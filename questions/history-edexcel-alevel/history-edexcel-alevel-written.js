@@ -4,6 +4,552 @@
  */
 
 const HISTORY_EDEXCEL_ALEVEL_WRITTEN = {
+ "35.1.1": {
+  "green": [
+   {
+    "q": "Outline two features of the old closed system of colonial trade.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Navigation Acts\n• British ships\n• Listed goods sold only to Britain\n• Chartered companies",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two terms of the Treaty of Nanjing of 1842.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Hong Kong\n• Five treaty ports\n• Payment by China\n• Fixed low tariff",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two steps towards free trade between 1820 and 1849.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Huskisson\n• Peel's budgets 1842 and 1845\n• Corn Laws 1846\n• Navigation Acts 1849",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three ports or bases gained for trade between 1819 and 1898.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Singapore 1819\n• Hong Kong 1842\n• Shanghai 1842\n• Aden 1839\n• Zanzibar 1890\n• Weihaiwei 1898",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the slave trade had been so important to Britain before 1807.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Sugar\n• Ports\n• Shipping\n• Goods sold in Africa\n• Banks and insurance\n• Naval training",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Britain adopted free trade in the 1840s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Industry\n• Smith's ideas\n• Cheap food\n• Manchester\n• Peel\n• Revenue from income tax",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Britain wanted to open China to trade.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Tea\n• Silver\n• Opium\n• Size of market\n• End of Company monopoly\n• Cotton exports",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Britain bought shares in the Suez Canal in 1875.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• India\n• Most ships were British\n• Khedive's debts\n• French control\n• Disraeli's speed",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The move to free trade was the most important change in British imperial trade in the years 1763 to 1914.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: 1840s end protection, world markets\n• Against: 1807, growth of Asia, steam and Suez\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"British trade with the wider world depended more on naval and military power than on the skill of merchants in the years 1763 to 1914.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Opium War, bases, Egypt\n• Against: Raffles, Lancashire cotton, City finance, informal empire\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "35.1.2": {
+  "green": [
+   {
+    "q": "Outline two ways in which the navy protected commerce.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Convoys\n• Attacks on pirates\n• Blockade\n• Charts\n• Patrols on trade routes",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two results of Captain Cook's voyages.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Maps\n• Claims to eastern Australia\n• Science\n• Better health at sea\n• Later settlement",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two features of HMS Dreadnought.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Ten 12-inch guns\n• Steam turbines\n• 21 knots\n• Made older ships out of date",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three naval bases gained or confirmed between 1783 and 1878 and why each mattered.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Gibraltar\n• Malta\n• Ceylon\n• Cape\n• Falklands\n• Aden\n• Cyprus",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Royal Navy was so successful in the years 1793 to 1815.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Gunnery\n• Leadership\n• Time at sea\n• Copper\n• Dockyards\n• Money",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the navy acted against the slave trade after 1807.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Law of 1807\n• Public opinion\n• Treaties\n• Fair competition\n• Moral prestige",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why coaling stations became so important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Steam\n• Range\n• India\n• Suez\n• Rivals\n• Telegraph",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the types of ship in the navy changed so much between 1850 and 1906.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Shell guns\n• Iron\n• Steam\n• French rivalry\n• Industry\n• Fisher",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The acquisition of bases was the most important reason for the strength of the Royal Navy in the years 1763 to 1914.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Gibraltar, Cape, Aden, coal\n• Against: ships, men, money, industry, enemies' weakness\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The protection of trade was always the main role of the Royal Navy in the years 1763 to 1914.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: convoys, piracy, China\n• Against: war fleets, slave trade, exploration, home defence\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "35.1.3": {
+  "green": [
+   {
+    "q": "Outline two decisions of the First Continental Congress.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Boycott\n• Declaration of rights\n• Committees\n• Meet again in 1775",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two battles that the Americans won and why they mattered.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Trenton, morale\n• Saratoga, France\n• Cowpens, South\n• Yorktown, end",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two ways in which France helped the American cause.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Money\n• Weapons\n• Navy\n• Troops\n• Attacks elsewhere",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three terms or results of the Peace of Paris.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Independence\n• Mississippi\n• Fishing\n• Debts\n• Loyalists\n• Florida to Spain",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why fighting broke out in Massachusetts in April 1775.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Gage\n• Weapons\n• Militias\n• Coercive Acts\n• Orders from London",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Congress issued the Declaration of Independence.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Allies\n• Unity\n• Justify war\n• King's actions\n• States",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Battle of Saratoga was a turning point.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Army lost\n• France\n• Morale\n• British plans changed",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the British government gave up the war in 1782.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Yorktown\n• Cost\n• Commons\n• Other enemies\n• North's fall",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"French help was the main reason why the Americans won their independence.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: money, Yorktown, world war\n• Against: Saratoga before treaty, Washington, British errors, distance\n• Judgement: the Americans had shown that they could not easily be beaten, but without France they could not have won so completely",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter home by a British officer serving under General Burgoyne, September 1777. \"We drag thirty carts of baggage and forty guns through a forest without a road. The country people drive off their cattle as we come near, and those who told us in Canada that thousands would join us have brought in a few hundred. Provisions for a month remain.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the state of the British army in America and the attitudes of the population in 1777. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Army: slow, short of food, too much baggage\n• Population: hostile, few loyalists\n• Origin: serving officer writing privately before defeat\n• Limits: one column, tired and gloomy, blames others\n• Knowledge: Saratoga in October 1777, Howe in Philadelphia",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "35.1.4": {
+  "green": [
+   {
+    "q": "Outline two problems of the colony of New South Wales between 1788 and 1792.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Poor soil\n• Hunger\n• Few tools\n• Sick convicts\n• Late ships",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reforms or projects of Lachlan Macquarie.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Roads\n• Public buildings\n• Bank\n• Emancipists\n• New towns\n• Schools",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons for the growth of Van Diemen's Land.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Farmland\n• Whaling and sealing\n• Convict labour\n• Fear of the French",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three dates in the spread of British settlement in Australia.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 1788 Sydney\n• 1803 Van Diemen's Land\n• 1813 Blue Mountains\n• 1815 Bathurst\n• 1824 Moreton Bay\n• 1826 King George Sound\n• 1829 Swan River",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the British government founded a penal colony in New South Wales.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Loss of America\n• Full prisons and hulks\n• Cook's report\n• French rivalry\n• Timber and flax",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Governor Macquarie's rule caused controversy.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Emancipists\n• Spending\n• Free settlers\n• Bigge\n• Violence at Appin",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why British settlement was a disaster for Aboriginal peoples.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Smallpox\n• Land\n• Food\n• Violence\n• No treaty\n• Loss of culture",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why settlers moved beyond the Sydney area after 1813.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Mountains crossed\n• Grass\n• Wool price\n• Land grants\n• Population",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Lachlan Macquarie was the main reason for the development of Australia in the years 1788 to 1829.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: buildings, roads, emancipists, order\n• Against: Phillip, wool, free settlers, convict labour\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by a marine officer at Sydney Cove, spring 1790. \"Our bread is nearly gone, and what is left moves by itself upon the table. No ship has come. The natives, who at first danced with us on the beach, now throw spears at any man who goes alone into the woods, since our people steal their canoes and nets.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing conditions in the colony in its early years and relations with the Aboriginal people. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Conditions: hunger, isolation\n• Relations: friendly start, now hostile because of theft\n• Origin: eye-witness, private, honest about his own side\n• Limits: one officer, European view, no Aboriginal voice\n• Knowledge: Second Fleet June 1790, smallpox 1789, Phillip and Bennelong",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "35.1.5": {
+  "green": [
+   {
+    "q": "Outline two grievances of the Patriotes in Lower Canada.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Château Clique\n• Money controlled by officials\n• British immigration\n• Ninety-Two Resolutions refused",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two recommendations of the Durham Report.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Union of the provinces\n• Responsible government\n• British control of trade and foreign affairs\n• Land policy",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two terms or effects of the Act of Union of 1840.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• One province\n• Equal seats for both parts\n• English as the language of record\n• Shared debts",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three events from the rebellions to the Act of Union.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Nov 1837 Lower Canada\n• Dec 1837 Toronto\n• Caroline\n• May 1838 Durham lands\n• Nov 1838 second rising\n• Feb 1839 report\n• 1840 Act",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why there was a rebellion in Lower Canada in 1837.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Language\n• Clique\n• Ten Resolutions\n• Bad harvests\n• Papineau\n• Arrests",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why there was discontent in Upper Canada in the 1830s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Family Compact\n• Clergy reserves\n• Land\n• Bond Head\n• Slump",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Durham's time in Canada was so short.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Bermuda order\n• Enemies in the Lords\n• Melbourne weak\n• Pride\n• Health",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Durham Report recommended the union of Upper and Lower Canada.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• English majority\n• Trade\n• Absorb the French\n• Finance\n• Defence",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Durham Report was more important for the Empire as a whole than for Canada.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: model for other colonies, Commonwealth\n• Against: Act of Union, 1848, French reaction\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by a village notary near Montreal to a cousin, December 1837. \"We asked for an assembly that could govern, and they sent us an insult and then a regiment. My neighbours had fowling pieces and pitchforks. The church is a shell. Those who never cared for politics speak of nothing else, and they speak of it in low voices.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the reasons for the rebellion in Lower Canada and the feelings of the French Canadians. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Reasons: no real power for the assembly, Ten Resolutions\n• Feelings: shock, bitterness\n• Origin: educated local, private, close to events\n• Limits: one side, one district\n• Knowledge: Saint-Eustache, Papineau's flight, Clique",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "35.1.6": {
+  "green": [
+   {
+    "q": "Outline two causes of the Indian Mutiny of 1857.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Cartridges\n• Annexations\n• Taxes\n• Religion\n• Army conditions",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons why the rising of 1857 failed.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• No single leader\n• Limited area\n• Loyal troops\n• Telegraph\n• Reinforcements",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three places and people linked with the rising of 1857.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Meerut\n• Delhi, Bahadur Shah\n• Cawnpore, Nana Sahib\n• Lucknow, Lawrence\n• Jhansi, the Rani\n• Punjab",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reforms made by the British in India between 1829 and 1856.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Ban on sati\n• Campaign against thuggee\n• English education\n• Railways\n• Telegraph\n• Widows could remarry",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Indian Mutiny broke out in 1857.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Army\n• Religion\n• Land\n• Taxes\n• Dalhousie's annexations\n• Rumour",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the rising did not spread to the whole of India.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Punjab\n• Princes\n• South\n• Educated Indians\n• Armies of Madras and Bombay",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the British banned sati in 1829.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Bentinck\n• Evangelicals\n• Ram Mohan Roy\n• Idea of improvement\n• Loss of life",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Lord Dalhousie took over so many Indian states.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Doctrine of lapse\n• Revenue\n• Faith in British rule\n• Security\n• Misrule claimed in Awadh",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Lord Dalhousie was to blame for the rising of 1857.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Awadh, lapse, speed\n• Against: older grievances, army, Canning\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by a captain of the Bengal army to his father, April 1857. \"The men are civil, but they no longer bring their children to see me. One old soldier asked if it were true that we mean to make them all Christians. The colonel, who has a box of tracts, laughed at this. I did not laugh. They say that the new cartridges are greased with something, and nobody will tell them what.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the feelings of sepoys before the rising and the attitudes of their officers. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Feelings: distrust, fear for religion\n• Attitudes: some careless or preaching, some worried\n• Origin: officer in daily contact, private, before the outbreak\n• Limits: British view, one regiment\n• Knowledge: Barrackpore, Meerut in May, Awadh",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "35.1.7": {
+  "green": [
+   {
+    "q": "Outline two reasons for British interest in Egypt.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Canal\n• Loans\n• Cotton\n• India\n• Rivalry with France",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reforms made under Baring in Egypt.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Debt managed\n• Irrigation\n• End of most forced labour\n• Fairer tax\n• New army",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two features of the Battle of Omdurman.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• 2 September 1898\n• Maxim guns\n• Gunboats\n• Charge of the 21st Lancers\n• About 11,000 dead",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three events in the Nile valley between 1881 and 1899.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Arabi 1881\n• Alexandria and Tel el-Kebir 1882\n• Hicks 1883\n• Gordon 1884 to 1885\n• Dongola 1896\n• Omdurman 1898\n• Condominium 1899",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Britain occupied Egypt in 1882.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Canal\n• Debt\n• Arabi\n• Riots in Alexandria\n• Pressure at home\n• France held back",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the death of Gordon caused such anger in Britain.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Hero\n• Delay\n• Press\n• Queen\n• Gladstone's image",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Mahdi was able to defeat Egyptian forces.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Religion\n• Egyptian taxes\n• Poor troops\n• Knowledge of land\n• Hicks's disaster",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Britain decided to reconquer the Sudan.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• France\n• Nile water\n• Italy\n• Gordon's memory\n• Egyptian money\n• Popular mood",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Britain extended its control in the Nile valley in the years 1882 to 1898 mainly to protect the route to India.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: canal, 1882, upper Nile\n• Against: debt, Gordon's memory, French rivalry, men on the spot\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by a sergeant of a British infantry battalion, September 1898. \"They came on like the sea, with flags and drums, and never one got within three hundred yards of us. It was not a battle, it was a machine. I never saw braver men. Some of ours finished off the wounded afterwards, and I did not care to watch.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the reasons for the British victory at Omdurman and attitudes to the enemy. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Reasons: firepower at long range\n• Attitudes: respect for courage, some cruelty\n• Origin: eye-witness from the ranks, private\n• Limits: saw one part of the field\n• Knowledge: Maxim guns, railway, casualty figures",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
  "36.1.1": {
   "green": [
    {

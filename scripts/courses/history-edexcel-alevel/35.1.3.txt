@@ -1,0 +1,40 @@
+# The loss of the American colonies, 1770–83
+## green
+@history-aqa-alevel/2G.2.green 4,5,6,18
+@history-aqa-alevel/2G.3.green 1,3,4,5,7,9,13,14
+@history-aqa-alevel/2G.4.green 1,2,3,5,6,8,16,18
+## amber
+@history-aqa-alevel/2G.2.amber 6,8,9,15,17
+@history-aqa-alevel/2G.3.amber 2,3,7,10,14,16
+@history-aqa-alevel/2G.4.amber 1,2,3,5,9,12,14,16,19
+## red
+@history-aqa-alevel/2G.2.red 7
+@history-aqa-alevel/2G.3.red 3,7
+@history-aqa-alevel/2G.4.red 2,4,6,8
+How far did the loss of America damage the British Empire? | It hurt pride and power for a time, but trade recovered and growth moved to Asia | It ended the Empire, as India, Canada and the Caribbean left within ten years | It made no difference, as the colonies had been of no value to British merchants | It ruined British trade, as the new states refused to buy any goods from Britain
+Why did British ministers think they had to act firmly after 1773? | They feared that weakness over tea would end all authority in America | They hoped that war with France would unite the colonies behind them | They had been told by the East India Company that it would leave India | They wanted to force the colonies to leave the Empire as cheaply as possible
+Which overall judgement on the loss of the American colonies is best supported? | British mistakes made a quarrel into a revolt, and France made a revolt into a defeat | British power was too weak in 1775 for there to be any chance of winning a battle | British leaders wanted to lose the colonies because of the high cost of defending them | British defeat was certain from 1770, as all colonists already wanted independence
+## w-green
+@history-aqa-alevel/2G.3.w-green 1
+@history-aqa-alevel/2G.4.w-green 1,2
+@history-aqa-alevel/2G.4.w-green 4
+## w-amber
+@history-aqa-alevel/2G.3.w-amber 1,4
+@history-aqa-alevel/2G.4.w-amber 2,4
+## w-red
+@history-aqa-alevel/2G.4.w-red 1
+V20 | the state of the British army in America and the attitudes of the population in 1777. ~ From a letter home by a British officer serving under General Burgoyne, September 1777. "We drag thirty carts of baggage and forty guns through a forest without a road. The country people drive off their cattle as we come near, and those who told us in Canada that thousands would join us have brought in a few hundred. Provisions for a month remain." | Army: slow, short of food, too much baggage; Population: hostile, few loyalists; Origin: serving officer writing privately before defeat; Limits: one column, tired and gloomy, blames others; Knowledge: Saratoga in October 1777, Howe in Philadelphia
+## practice
+@history-aqa-alevel/2G.3.practice 2,3
+@history-aqa-alevel/2G.4.practice 1
+@history-aqa-alevel/2G.4.practice 5,6
+@history-aqa-alevel/2G.3.practice 9
+@history-aqa-alevel/2G.4.practice 8,9
+P10 | Explain why British governments failed to end the crisis between 1770 and 1775. | Tea duty kept; Coercive Acts; Distance; King's firm views; Congress ignored
+@history-aqa-alevel/2G.3.practice 15,18
+@history-aqa-alevel/2G.4.practice 12,14,15,16
+E25 | Lord North was the person most to blame for the loss of the American colonies. | For: tea, Coercive Acts, weak war leader; Against: George III, Germain, generals, earlier ministers; Judgement
+E25 | The quarrel between Britain and the colonies was about power and not about tea in the years 1770 to 1775. | For: Declaratory principle, 1774 Acts; Against: monopoly, merchants, taxes; Judgement
+@history-aqa-alevel/2G.3.practice 19
+@history-aqa-alevel/2G.4.practice 19
+V20 | British reactions to the Boston Tea Party and the reasons for the policy that followed. ~ From a letter by a London merchant to a partner in Bristol, March 1774. "The town talks of nothing but the tea. Those who last year spoke up for the Americans are silent. The ministers say that America must now be taught who governs, and I believe that the House will give the minister whatever is asked, though our trade must bleed for it." | Reactions: anger, friends of America silent; Reasons: authority at stake, support in the Commons; Origin: merchant with interests on both sides, private; Limits: reports talk, London only; Knowledge: 10,000 pounds' worth of tea, Boston Port Act

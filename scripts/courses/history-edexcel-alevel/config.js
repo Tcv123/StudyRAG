@@ -97,6 +97,7 @@ module.exports = {
   subject: 'History', board: 'Edexcel', level: 'alevel', levelName: 'A-level', code: '9HI0',
   colours: ['#b45309', '#92400e', '#78350f', '#fef3c7', '#fffbeb'],
   topics: {
+    ...list('35.1', 'Gaining an Empire', ['The Changing Nature of Trade', 'The Changing Royal Navy', 'Loss of the American Colonies, 1770–83', 'British Australia, 1788–1829', 'Canada and the Durham Report, 1837–40', 'Learning to Rule India, 1829–58', 'The Nile Valley, 1882–98']),
     ...list('36.1', 'Protest and Reform', ['Reform of Parliament', 'Changing Influences on Parliament', 'Radical Reformers, c1790–1819', 'Chartism, c1838–c1850', 'Contagious Diseases Acts, 1862–86', 'The WSPU, 1903–14', 'Trades Union Militancy, 1915–27']),
     ...list('2B.2', 'The Dutch Revolt', ['Origins, c1563–67', 'Alva and Orange, 1567–73', 'Spain and the Reconquest, 1573–85', 'Securing Independence, 1585–1609']),
     ...list('2A.2', 'Henry II', ['Royal Authority Restored, 1154–72', 'Reforms in England, 1154–89', 'The English Church, 1154–74', 'Crises of the Angevin Empire, 1170–89']),

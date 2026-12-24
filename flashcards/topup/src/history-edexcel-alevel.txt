@@ -2,6 +2,230 @@ deck: History|Edexcel|alevel
 # Edexcel A-level History (9HI0).
 # Made by scripts/build-course.js from scripts/courses/history-edexcel-alevel/.
 
+## 35.1.1
+Which waterway opened in 1869 and shortened the voyage to India? ~~ The Suez Canal.
+Who bought shares in that canal for Britain in 1875? ~~ Benjamin Disraeli.
+Who founded the company that ruled much of the Niger region? ~~ Sir George Goldie.
+What did the Navigation Acts say? ~~ Trade with the colonies had to use English ships.
+Which writer argued for free trade in "The Wealth of Nations" in 1776? ~~ Adam Smith.
+Who founded a British trading post at Singapore in 1819? ~~ Stamford Raffles.
+Which island did Britain gain from China in 1842? ~~ Hong Kong.
+Which drug did British merchants sell in China to pay for tea? ~~ Opium.
+Which Chinese port was opened to British trade by the treaty of 1842? ~~ Shanghai.
+Which port in northern China did Britain lease in 1898? ~~ Weihaiwei.
+Which company held a monopoly of British trade with China until 1833? ~~ The East India Company.
+Which laws were repealed by Peel in 1846? ~~ The Corn Laws.
+What was the main crop grown by enslaved people in the British Caribbean? ~~ Sugar.
+Which British port grew rich on the slave trade and then on cotton? ~~ Liverpool.
+Which product made up the largest part of British exports for most of the nineteenth century? ~~ Cotton cloth.
+Which politician launched a campaign for tariff reform in 1903? ~~ Joseph Chamberlain.
+Why was India so important to the British economy in 1914? ~~ It bought British goods, above all cotton cloth, and supplied raw materials.
+What was "informal empire"? ~~ Influence through trade, loans and naval power without direct rule.
+Which area is a good example of Britain's informal empire? ~~ Argentina, where British money built railways and bought beef and grain.
+Why was the Suez Canal so important to Britain? ~~ Most ships that used it were British, and it was the shortest route to India.
+Why did governments like to use chartered companies? ~~ They extended British control at little cost to the taxpayer.
+What was the "triangular trade"? ~~ Goods to Africa, enslaved people to America, and crops to Britain.
+What was the aim of the Navigation Acts? ~~ To keep colonial trade in British ships and British hands.
+What replaced the trade in enslaved people in West Africa after 1807? ~~ Trade in palm oil and other raw materials.
+Why was Singapore such a good site for a port? ~~ It lay on the shortest sea route between India and China.
+Why did Britain go to war with China in 1839? ~~ China had destroyed opium that belonged to British merchants.
+What did the Treaty of Nanjing give to British merchants? ~~ Five open ports and the island of Hong Kong.
+How did free trade change the place of the colonies in British commerce? ~~ They lost their protected market and had to compete with others.
+Why did supporters of free trade think that Britain would gain? ~~ Its factories could sell more cheaply than any rival.
+How did the trade in cotton cloth between Britain and India change after about 1800? ~~ India went from selling cloth to Britain to buying it from Britain.
+
+## 35.1.2
+Where did Nelson defeat the French and Spanish fleets in October 1805? ~~ Trafalgar.
+What was the Royal Navy's great battleship of 1906 called? ~~ Dreadnought.
+What was a "ship of the line"? ~~ A large warship that fought in the battle line.
+What was a frigate mainly used for? ~~ Scouting and protecting trade.
+Who led three voyages of exploration to the Pacific between 1768 and 1779? ~~ James Cook.
+What was the name of the ship on Cook's first voyage? ~~ Endeavour.
+Which base at the entrance to the Mediterranean did Britain keep in 1783 after a long siege? ~~ Gibraltar.
+Which island in the central Mediterranean was confirmed as British in 1814 to 1815? ~~ Malta.
+Which southern African colony did Britain keep in 1815? ~~ The Cape.
+Which islands in the South Atlantic did Britain occupy in 1833? ~~ The Falklands.
+Which port near the mouth of the Red Sea did Britain take in 1839? ~~ Aden.
+Which Mediterranean island did Britain take over in 1878? ~~ Cyprus.
+Which city did Lord Exmouth bombard in 1816 to free Christian captives? ~~ Algiers.
+What was the job of the West Africa Squadron? ~~ To stop slave ships.
+What was HMS Warrior, launched in 1860? ~~ Britain's first iron-hulled armoured warship.
+Who was the First Sea Lord behind the Dreadnought? ~~ Sir John Fisher.
+What did ships carry from 1795 to prevent scurvy? ~~ Lemon juice.
+What was a press gang? ~~ A group that forced men into the navy.
+Which policy of 1889 said that the navy should match the next two fleets together? ~~ The Two-Power Standard.
+Why was Trafalgar so important? ~~ It ended any real threat of an invasion of Britain.
+Why was control of the sea vital to an island empire? ~~ Trade, troops and food all had to travel by ship.
+Why were bottoms of warships covered with copper from the 1770s? ~~ It kept off weed and worms, so that ships were faster.
+What did Cook's voyages give to Britain? ~~ Accurate maps and claims in the Pacific.
+How did the Royal Navy fight the slave trade after 1807? ~~ It patrolled West Africa, seized ships and freed captives.
+Why was the work of the West Africa Squadron so hard? ~~ Few ships, disease and foreign flags limited what it could do.
+What was the "Pax Britannica"? ~~ A period when British sea power helped to limit major wars.
+Why did steam change the bases that the navy needed? ~~ Ships now had to take on coal at regular stops.
+Why was the Cape so valuable to Britain? ~~ It guarded the sea route to India before the Suez Canal.
+Why did Britain take Aden in 1839? ~~ To hold a coaling station on the way to India.
+Why did Britain take over Cyprus in 1878? ~~ To watch Russia and protect the route to India.
+
+## 35.1.3
+How many people were killed in the Boston Massacre of 1770? ~~ Five.
+What happened at the Boston Tea Party in December 1773? ~~ Colonists threw tea into the harbour.
+What did colonists call the harsh laws of 1774? ~~ The Intolerable Acts.
+Who was Prime Minister from 1770 to 1782? ~~ Lord North.
+Where did the Continental Congresses meet? ~~ Philadelphia.
+Where were the first shots of the war fired? ~~ Lexington.
+Who wrote Common Sense? ~~ Thomas Paine.
+Who commanded the Continental Army? ~~ George Washington.
+Which general became governor of Massachusetts in 1774? ~~ Thomas Gage.
+Which battle was fought outside Boston in June 1775? ~~ Bunker Hill.
+What was the Olive Branch Petition of July 1775? ~~ A last appeal to the king to settle the quarrel.
+Which country joined the war on the American side in 1778? ~~ France.
+Which British general surrendered at Yorktown? ~~ Cornwallis.
+Which treaty ended the war? ~~ The Peace of Paris, 1783.
+What were colonists who supported Britain called? ~~ Loyalists.
+Which city did the British capture in September 1776 and hold until 1783? ~~ New York.
+Who was the British minister in charge of the war in America? ~~ Lord George Germain.
+Which French admiral blocked Chesapeake Bay in September 1781? ~~ De Grasse.
+What led to the Boston Massacre? ~~ A crowd threw snowballs and stones at soldiers, who opened fire.
+Why were colonists angry about the Tea Act of 1773? ~~ It helped the East India Company to undersell local merchants.
+What did the Intolerable Acts do? ~~ They closed Boston's port and cut the power of Massachusetts to govern itself.
+Why was there a period of calm between 1770 and 1772? ~~ Most duties had gone, trade revived and many merchants were tired of protest.
+Why did North's government react so harshly to the Tea Party? ~~ It believed that giving way before had only encouraged more defiance.
+What did the First Continental Congress agree to do in 1774? ~~ Boycott British goods and ask the king to end the Acts.
+What did Common Sense argue? ~~ It made no sense for a continent to be ruled by an island and a king.
+What was Galloway's Plan of Union? ~~ An American council that would share power with Parliament.
+How did Lexington and Concord change the crisis? ~~ Blood had been shed, and thousands of militia surrounded Boston.
+Why did some colonists remain loyal? ~~ Loyalty to the king, fear of disorder, trade links or office.
+Why did Congress delay independence until July 1776? ~~ Several colonies were not ready, and many still hoped that the king would act.
+Why was the victory at Saratoga so important? ~~ It persuaded France to join the war.
+
+## 35.1.4
+Who was the first governor of New South Wales? ~~ Arthur Phillip.
+Where was the first settlement made after Botany Bay was rejected? ~~ Sydney Cove.
+What was the Rum Rebellion of 1808? ~~ Officers removed Governor Bligh.
+Which governor ruled New South Wales from 1810 to 1821? ~~ Lachlan Macquarie.
+What was an "emancipist"? ~~ A convict who had been pardoned or had served the sentence.
+What was Van Diemen's Land later called? ~~ Tasmania.
+What did whalers and sealers sell? ~~ Oil and skins.
+Which mountains did explorers cross in 1813? ~~ The Blue Mountains.
+Which breed of sheep did John Macarthur make famous? ~~ Merino.
+Which animal product became the main export of New South Wales by the 1820s? ~~ Wool.
+Who was the first man known to have sailed all the way round Australia? ~~ Matthew Flinders.
+Which leader of the Bidjigal people fought the settlers near Sydney until 1802? ~~ Pemulwuy.
+Which disease killed large numbers of Aboriginal people near Sydney in 1789? ~~ Smallpox.
+Which governor of Van Diemen's Land declared martial law in 1828? ~~ George Arthur.
+What was the military force that guarded the early colony called? ~~ The New South Wales Corps.
+What was life like for convicts in Australia? ~~ Hard work and harsh rules, but some later earned freedom and land.
+Why did Britain decide to send convicts to Australia in 1786? ~~ The loss of America had closed the old place for transportation.
+What other reasons may have led to the settlement? ~~ A naval base, timber and flax, and keeping out the French.
+Why were the first years so hard? ~~ Poor soil, few skilled farmers and late supply ships.
+What did the term "terra nullius" come to mean? ~~ Land that was treated as belonging to nobody.
+Why did the officers of the New South Wales Corps become so rich? ~~ They controlled land, convict labour and the trade in rum.
+Why did the officers overthrow Governor Bligh? ~~ He tried to end their trade in spirits and was harsh in manner.
+What did Macquarie do for former convicts? ~~ He gave some of them land and posts in public life.
+Why did wealthy free settlers dislike Macquarie? ~~ They did not want former convicts treated as equals.
+What did Commissioner Bigge's reports of 1822 to 1823 recommend? ~~ Harsher treatment of convicts and support for large sheep farms.
+What was "assignment"? ~~ Convicts were sent to work for private settlers.
+What was a "ticket of leave"? ~~ Permission for a well-behaved convict to work for wages.
+How did British settlement affect the Aboriginal peoples near Sydney? ~~ They lost land and food, and disease and violence killed many.
+What was Macquarie's policy towards Aboriginal people? ~~ A school and gifts, but also armed raids on those who resisted.
+Why was crossing the Blue Mountains in 1813 important? ~~ It opened wide grasslands for sheep and cattle.
+
+## 35.1.5
+Which land did France give up to Britain in 1763? ~~ Canada.
+Which language did most people in Lower Canada speak? ~~ French.
+Who led the Patriote party in Lower Canada? ~~ Louis-Joseph Papineau.
+Who led the rebellion in Upper Canada in December 1837? ~~ William Lyon Mackenzie.
+Which lord was sent to Canada in 1838 to find out what was wrong? ~~ Durham.
+What was Lord Durham's nickname? ~~ Radical Jack.
+Who was the British Prime Minister who sent Durham to Canada? ~~ Lord Melbourne.
+Which member of Durham's staff was his chief secretary? ~~ Charles Buller.
+Which adviser to Durham wrote about the sale of colonial land? ~~ Edward Gibbon Wakefield.
+What was the small ruling group in Upper Canada called? ~~ The Family Compact.
+What was the small ruling group in Lower Canada called? ~~ The Château Clique.
+Which British commander put down the rebellion in Lower Canada? ~~ Sir John Colborne.
+What did the Act of Union of 1840 do? ~~ Joined Upper and Lower Canada.
+What was the "Caroline"? ~~ A steamboat that helped the rebels.
+What did the Patriotes set out in 1834? ~~ The Ninety-Two Resolutions.
+What was "responsible government"? ~~ Ministers who needed the support of the elected assembly.
+What was wrong with the system set up in 1791? ~~ Elected assemblies had no control over the governor's council.
+Why did French Canadians feel threatened by the 1830s? ~~ British immigrants were arriving, and English speakers held power.
+What were the "clergy reserves" in Upper Canada? ~~ Land set aside for the Church of England.
+What did the British government do in the Ten Resolutions of 1837? ~~ It refused the main demands and let the governor take money.
+How did the economy help to cause the rebellions? ~~ Bad harvests and a financial crisis hit farmers in 1836 to 1837.
+Why did the rebellion in Upper Canada fail so quickly? ~~ It was badly planned, and most people did not join it.
+What happened at Saint-Eustache in December 1837? ~~ British troops crushed the Patriotes and burned the village.
+Why did the "Caroline" affair cause tension with the USA? ~~ Canadian forces crossed the border and destroyed an American ship.
+Why did Melbourne choose Durham for the task? ~~ It would please Radicals and keep a difficult rival away.
+What powers was Durham given? ~~ He was governor-general of all the provinces, with special powers.
+Why did Durham resign in the autumn of 1838? ~~ The government in London did not support his Bermuda order.
+What did Durham mean by "two nations warring in the bosom of a single state"? ~~ The quarrel was between French and English speakers.
+Why did Durham want to unite the two provinces? ~~ He expected English speakers to absorb the French.
+What did the Durham Report say about self-government? ~~ Colonists should run their own local affairs.
+
+## 35.1.6
+Which body lost its right to rule India in 1858? ~~ The East India Company.
+What were Indian soldiers in the Company's army called? ~~ Sepoys.
+Which old emperor did the rebels name as their leader in Delhi? ~~ Bahadur Shah II.
+Which state had the Company taken over in 1856? ~~ Awadh.
+Who was Governor-General from 1848 to 1856? ~~ Lord Dalhousie.
+What was the "doctrine of lapse"? ~~ The Company took over states whose ruler died without a natural heir.
+Which new rifle was said to use greased cartridges? ~~ The Enfield.
+Which Indian queen died fighting the British in 1858? ~~ The Rani of Jhansi.
+Which leader was blamed for the killings at Cawnpore? ~~ Nana Sahib.
+What was sati? ~~ The burning of a widow on her husband's funeral fire.
+Which officer led the campaign against the "thugs"? ~~ William Sleeman.
+Which governor-general opened the first railway lines in India? ~~ Lord Dalhousie.
+Whose Minute of 1835 called for education in English? ~~ Thomas Macaulay.
+Which kingdom in the north-west did Britain take over in 1849? ~~ The Punjab.
+Which Indian reformer campaigned against sati? ~~ Ram Mohan Roy.
+What were the main causes of the Indian Mutiny? ~~ Rumours about cartridges, loss of land, new taxes and fear for religion and custom.
+Why did the cartridges cause such anger? ~~ Soldiers had to bite them, and the grease was said to come from cows and pigs.
+Why did the annexation of Awadh matter to the army? ~~ Many sepoys came from there and their families lost standing and rights.
+Why did sepoys fear service overseas? ~~ High-caste Hindus believed that crossing the sea would break their caste.
+Why did some landlords and peasants join the rising? ~~ Company land settlements and taxes had cost them land or income.
+How did reforms of custom, such as the ban on widow burning, affect feeling? ~~ Some Indians feared that the British meant to destroy their religion.
+Why was the capture of Delhi in September 1857 so important? ~~ It took from the rebels the symbol of a restored Mughal emperor.
+Why did the rebels fail to act together? ~~ They had different leaders and aims, and no single plan or command.
+How did communications help the British? ~~ The telegraph gave warning, and ships brought troops that were on their way to China.
+How did British soldiers take revenge? ~~ They hanged suspects without proper trial, and tied some to cannon and blew them apart.
+How did the British press report Cawnpore? ~~ Stories of murdered women and children produced a fierce demand for revenge.
+How did the East India Company rule India by 1829? ~~ As an agent of Britain that taxed, judged and kept an army.
+What did the Charter Act of 1833 do to the Company? ~~ It ended its trade and left it as a governing body.
+What were the "thugs", as the British saw them? ~~ Gangs who robbed and murdered travellers.
+How did Sleeman deal with the "thugs"? ~~ He used informers and special courts to break up the gangs.
+
+## 35.1.7
+Which waterway opened in 1869 and shortened the voyage to India? ~~ The Suez Canal.
+Who bought shares in that canal for Britain in 1875? ~~ Benjamin Disraeli.
+Which country did Britain occupy in 1882? ~~ Egypt.
+Which nationalist officer led the revolt in Egypt in 1881 to 1882? ~~ Arabi Pasha.
+Who was killed at Khartoum in January 1885? ~~ General Gordon.
+Who really ruled Egypt for Britain from 1883 as Consul-General? ~~ Sir Evelyn Baring (Lord Cromer).
+Who was the ruler of Egypt, known as the khedive, in 1882? ~~ Tewfik.
+Which Egyptian port did the Royal Navy bombard in July 1882? ~~ Alexandria.
+Who commanded the British army that landed in Egypt in 1882? ~~ Sir Garnet Wolseley.
+What title did Muhammad Ahmad take in the Sudan in 1881? ~~ The Mahdi.
+Which army officer was sent to Khartoum in 1884 to bring out its garrisons? ~~ Charles Gordon.
+Who was the British Prime Minister when Khartoum fell? ~~ W. E. Gladstone.
+Which British officer's army was destroyed by the Mahdi in November 1883? ~~ William Hicks.
+Who ruled the Sudan after the Mahdi died in 1885? ~~ The Khalifa.
+What was built across the desert to supply the army in 1897? ~~ A railway.
+Which new gun killed thousands at Omdurman? ~~ The Maxim gun.
+Where did British and French forces meet on the Nile in September 1898? ~~ Fashoda.
+Why was the Suez Canal so important to Britain? ~~ Most ships that used it were British, and it was the shortest route to India.
+Why did Britain occupy Egypt in 1882? ~~ It wanted to protect the canal and its loans from disorder and nationalism.
+Why did Britain reconquer the Sudan in 1896 to 1898? ~~ To secure the Nile and Egypt, keep France out and avenge Gordon.
+Why was Egypt so deeply in debt by 1876? ~~ The khedive had borrowed heavily for building and for show.
+What was "Dual Control"? ~~ British and French officials watched over Egypt's finances.
+Why did Arabi Pasha win support in 1881 to 1882? ~~ He spoke for army officers and Egyptians angry at foreign control.
+Why did Britain act alone in 1882? ~~ The French parliament refused to pay for an expedition.
+What was odd about Britain's position in Egypt after 1882? ~~ It ruled in practice while saying that it would soon leave.
+How did Baring improve Egypt's finances? ~~ He cut spending, taxed more fairly and repaired irrigation.
+What did critics say about Baring's rule? ~~ It neglected schools and gave Egyptians little share in power.
+Why did the Mahdi win so much support in the Sudan? ~~ He joined religious hope to anger at harsh Egyptian rule.
+What was Gordon told to do in January 1884? ~~ Arrange for Egyptian forces to leave the Sudan.
+Why did Gordon stay in Khartoum? ~~ He thought it wrong to leave and hoped to force Britain to send help.
+
 ## 36.1.1
 What was a "rotten borough"? ~~ A seat with very few voters.
 Which rotten borough was little more than a grassy mound? ~~ Old Sarum.

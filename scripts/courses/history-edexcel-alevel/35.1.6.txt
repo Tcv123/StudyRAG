@@ -1,0 +1,53 @@
+# Learning to rule India, 1829–58
+## green
+@history-ocr-alevel/Y320.5.green 1-12
+In which year did Lord William Bentinck ban sati in Bengal? | 1829 | 1857 | 1813 | 1848
+What was sati? | The burning of a widow on her husband's funeral fire | The payment of a dowry by the bride's family | A tax on land that was paid in grain | A fast that was held before a festival
+Which officer led the campaign against the "thugs"? | William Sleeman | Henry Havelock | Robert Clive | Stamford Raffles
+Which governor-general opened the first railway lines in India? | Lord Dalhousie | Lord Bentinck | Lord Canning | Lord Curzon
+Whose Minute of 1835 called for education in English? | Thomas Macaulay | William Sleeman | James Mill | Charles Napier
+Which kingdom in the north-west did Britain take over in 1849? | The Punjab | Bengal | Mysore | Ceylon
+Which Indian reformer campaigned against sati? | Ram Mohan Roy | Nana Sahib | Tipu Sultan | Bal Gangadhar Tilak
+In which part of India was the Company's largest army based? | Bengal | Ceylon | Kashmir | Goa
+## amber
+@history-ocr-alevel/Y320.5.amber 2,5-10,12-15
+How did the East India Company rule India by 1829? | As an agent of Britain that taxed, judged and kept an army | As a trading firm that had no soldiers and no courts | As a partner of the French, who held most of the coast | As a tenant of the emperor, who gave all of the orders
+What did the Charter Act of 1833 do to the Company? | It ended its trade and left it as a governing body | It ended its rule and gave all of India to the Crown | It gave it a new monopoly of the trade with China | It allowed it to choose Members of Parliament in Britain
+What were the "thugs", as the British saw them? | Gangs who robbed and murdered travellers | Soldiers who had run away from the Bengal army | Priests who led the protest against the railways | Merchants who refused to pay the salt tax
+How did Sleeman deal with the "thugs"? | He used informers and special courts to break up the gangs | He paid the gangs to move to land beyond the frontier | He left the matter to village councils and local princes | He burned every village where a robbery had taken place
+Why did the Company allow more missionaries after 1813? | Evangelical opinion in Britain had pressed Parliament for it | Indian princes had asked for more Christian schools | The army needed chaplains for its soldiers in Afghanistan | Missionaries had offered to collect taxes without pay
+Why were missionaries controversial in India? | Many Indians feared that the British wanted to end their religions | Many Indians thought that they were too friendly to the princes | They were banned by the Company from opening any schools | They preached that all British people should leave India
+What was Dalhousie's aim in India? | To modernise it and bring more of it under direct rule | To return power to the princes as quickly as he could | To cut the size of British territory so as to save money | To make Christianity the only legal religion in India
+Why did educated reformers in Britain want to change India? | They believed that British law and learning would improve it | They believed that Indian customs should replace British ones | They wanted to prepare it for independence within ten years | They wanted to stop all contact between the two peoples
+Why did the annexation of Awadh cause such bitterness? | The British ignored old treaties and removed a loyal ruler | The British had lost a long war there and wanted revenge | The British gave the kingdom to a rival prince from Delhi | The British closed the holy sites and sold off the temples
+## red
+@history-ocr-alevel/Y320.5.red 2-4,6-8
+How far did British reforms before 1857 help Indians? | Some saved lives or opened schools, but they were often forced and badly explained | All were welcomed, since they had been planned with the full consent of the people | None had any effect, since the reformers never left the Company's offices in London | All were harmful, since no Indian reformer had ever supported a change of custom
+Was Dalhousie a great moderniser or the cause of disaster? | Both, as railways and telegraphs came with rapid and careless annexation | Neither, as he spent little time in India and left matters to his officials | A moderniser only, as his policies had no link with the events of 1857 | A cause of disaster only, as he built nothing that lasted beyond his time
+What does the campaign against "thuggee" show about British rule? | Real crime was tackled, but fears of India shaped how it was described | Crime did not exist, and the whole campaign was a story made up in London | Crime was ended by Indian princes, who asked the British to stay away | Crime was ignored, as the Company cared only about the trade in opium
+Which overall judgement on British rule from 1829 to 1858 is best supported? | Confident reform and expansion bred resentment that burst out in 1857 | Careful and slow change won wide support until foreign agents spoiled it | A weak Company lost power each year until the princes took control | A purely trading interest left Indian society untouched until 1858
+## w-green
+@history-ocr-alevel/Y320.5.w-green 1,3,4
+O4 | reforms made by the British in India between 1829 and 1856. | Ban on sati; Campaign against thuggee; English education; Railways; Telegraph; Widows could remarry
+## w-amber
+@history-ocr-alevel/Y320.5.w-amber 1,3
+P10 | Explain why the British banned sati in 1829. | Bentinck; Evangelicals; Ram Mohan Roy; Idea of improvement; Loss of life
+P10 | Explain why Lord Dalhousie took over so many Indian states. | Doctrine of lapse; Revenue; Faith in British rule; Security; Misrule claimed in Awadh
+## w-red
+@history-ocr-alevel/Y320.5.practice 14
+V20 | the feelings of sepoys before the rising and the attitudes of their officers. ~ From a letter by a captain of the Bengal army to his father, April 1857. "The men are civil, but they no longer bring their children to see me. One old soldier asked if it were true that we mean to make them all Christians. The colonel, who has a box of tracts, laughed at this. I did not laugh. They say that the new cartridges are greased with something, and nobody will tell them what." | Feelings: distrust, fear for religion; Attitudes: some careless or preaching, some worried; Origin: officer in daily contact, private, before the outbreak; Limits: British view, one regiment; Knowledge: Barrackpore, Meerut in May, Awadh
+## practice
+@history-ocr-alevel/Y320.5.practice 7,8,9,10,13,19,20
+O4 | features of the East India Company's rule by the 1830s. | Governor-general; Own army; Land tax; Courts; Control by a board in London
+O4 | improvements in communications under Dalhousie. | Railways from 1853; Telegraph; Cheap post; Roads; Ganges Canal
+O6 | individuals who shaped British rule in India between 1829 and 1858. | Bentinck; Sleeman; Macaulay; Ram Mohan Roy; Dalhousie; Canning; Nana Sahib; Lakshmibai
+P10 | Explain why Macaulay wanted Indians to be taught in English. | Low view of Indian learning; Clerks; Shared ideas; Cost; Ram Mohan Roy's support for science
+P10 | Explain why missionaries were seen as a threat. | Preaching; Schools; Officers who preached; Law on inheritance 1850; Rumour
+E25 | The British brought more benefit than harm to India in the years 1829 to 1857. | For: law, schools, railways; Against: taxes, annexation, weavers, contempt; Judgement
+E25 | British reform of Indian customs was driven by a sense of superiority. | For: Macaulay, missionaries; Against: Indian reformers, lives saved; Judgement
+E25 | Bentinck was a more successful governor-general than Dalhousie. | For: peace, sati, budget; Against: railways, telegraph, Punjab; Judgement
+E25 | British rule in India rested on Indian soldiers more than on Indian consent. | For: size of the Bengal army, 1857 shock; Against: princes, landlords, educated allies, habit; Judgement
+E25 | The rising of 1857 could have been avoided. | For: cartridges, Awadh, officers; Against: long-term anger, army conditions; Judgement
+V20 | the methods used against the "thugs" and the attitude of British officials. ~ From a report by an assistant in the department for the suppression of thuggee, 1836. "We depend upon those who turn approver. A man who has strangled forty will name his uncle to save his neck. It is an ugly trade, but the roads of the Deccan are safe for the first time in memory, and the people bless the Company's name." | Methods: informers, pardon for evidence; Attitude: pride, belief in improvement, some doubt; Origin: official inside the campaign; Limits: wants to show success, informers may lie; Knowledge: Sleeman, special laws, historians' doubts
+V20 | the course of the siege of Lucknow and its effect on those inside. ~ From the diary of a clergyman's wife in the Residency, September 1857. "We buried five today, and one was the baby. The guns have not stopped for eighty days, and I no longer hear them. The sepoys who stayed with us are as thin as we are and as true. When the Highlanders came in we could not cheer." | Course: long siege, first relief in September; Effect: grief, exhaustion; Origin: eye-witness, private; Limits: British view, sees little outside; Knowledge: Havelock, second relief in November, loyal sepoys
+V20 | the British response to the rising and opinions about it in India. ~ From a letter by a civil servant in Allahabad to a friend, July 1857. "They hang men here by the cartload, and ask questions afterwards. I am told that it is necessary, and I am told so mostly by those who have been here a month. Lord Canning writes for clemency, and the Calcutta papers call him a traitor for it." | Response: mass executions, little justice; Opinions: divided, Canning attacked for mercy; Origin: official on the spot, critical; Limits: one city, private anger; Knowledge: Cawnpore, Neill, "Clemency Canning"
