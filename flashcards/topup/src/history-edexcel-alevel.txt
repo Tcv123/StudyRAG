@@ -2,6 +2,230 @@ deck: History|Edexcel|alevel
 # Edexcel A-level History (9HI0).
 # Made by scripts/build-course.js from scripts/courses/history-edexcel-alevel/.
 
+## 34.2.1
+What disease came to Britain in 1831 and killed thousands? ~~ Cholera.
+Who wrote the 1842 report on the health of poor workers? ~~ Edwin Chadwick.
+What was the hot summer of 1858 in London called? ~~ The Great Stink.
+What does "laissez-faire" mean? ~~ Government should leave things alone.
+What was back-to-back housing? ~~ Rows of houses that shared a rear wall.
+Which disease, spread by body lice, was common in crowded slums? ~~ Typhus.
+Who studied poverty in London in the 1880s and 1890s? ~~ Charles Booth.
+Which war showed that many recruits were unfit? ~~ The Boer War.
+What happened to the population of Manchester between 1801 and 1851? ~~ It grew about four times larger.
+Which doctor wrote a famous report on workers in Manchester in 1832? ~~ James Kay.
+What did the General Register Office, set up in 1837, record? ~~ Births, deaths and marriages.
+Which statistician used the figures of deaths to compare towns? ~~ William Farr.
+What was the Health of Towns Association of 1844? ~~ A pressure group for sanitary reform.
+Which German writer described the slums of Manchester in 1845? ~~ Friedrich Engels.
+What did most people believe caused disease before the 1860s? ~~ Bad air.
+Who published the germ theory in 1861? ~~ Louis Pasteur.
+What was the name for opponents of public spending on health in many towns? ~~ The Dirty Party.
+What was set up by the government in 1919 to deal with health and housing? ~~ The Ministry of Health.
+Which committee reported in 1904 on the poor condition of the people? ~~ The Committee on Physical Deterioration.
+Why did industrial towns have poor health? ~~ Houses were built quickly with no sewers or clean water.
+Why did working men's votes matter for public health after 1867? ~~ Politicians had to offer reforms to win their support.
+Why did town populations rise so fast after 1750? ~~ People came to work in new factories and mines.
+How did builders make housing worse? ~~ They built quickly and cheaply, with no rules about drains.
+How did people try to explain cholera in the 1830s? ~~ They blamed bad air, sin or the poor.
+How did some people react to doctors in the cholera riots of 1832? ~~ They feared that bodies were being taken to be cut up.
+What did Chadwick think caused disease? ~~ Bad smells from dirt.
+Why did the "Dirty Party" oppose public health reform? ~~ They did not want to pay higher rates or to lose control.
+Why did local action differ so much between towns? ~~ Before 1875 councils could choose how much to do.
+How did the Boer War increase interest in social reform? ~~ Many men who tried to join the army were found to be unfit.
+What did the poor health of recruits in 1899 to 1902 lead to? ~~ An official inquiry into physical deterioration, which backed school meals and medical checks.
+
+## 34.2.2
+Who developed vaccination? ~~ Edward Jenner.
+When did vaccination against smallpox become compulsory in England? ~~ 1853.
+Who linked cholera to the Broad Street pump in 1854? ~~ John Snow.
+Who designed London's new sewers? ~~ Joseph Bazalgette.
+Which act of 1875 made councils provide sewers and clean water? ~~ The Public Health Act.
+What was the Central Board of Health of 1848? ~~ A body that could advise and help towns on health.
+Who was Medical Officer of Health for London from 1848? ~~ John Simon.
+What did the act of 1906 allow councils to provide for poor children? ~~ School meals.
+What began in schools after the act of 1907? ~~ Medical inspections.
+What was the Children Act of 1908 often called? ~~ The Children's Charter.
+Who opened a birth control clinic in London in 1921? ~~ Marie Stopes.
+Which city chose the first Medical Officer of Health in 1847? ~~ Liverpool.
+Which disease did Edward Jenner's vaccine protect against? ~~ Smallpox.
+Which act of 1848 set up the General Board of Health? ~~ The Public Health Act.
+What was a sanatorium? ~~ A hospital where people with tuberculosis were treated.
+Which minister gave a name to the housing act of 1919? ~~ Christopher Addison.
+What did the Midwives Act of 1902 require? ~~ Training and registration.
+Which lake began to supply Glasgow with clean water in 1859? ~~ Loch Katrine.
+What did the Food and Drugs Act of 1875 try to stop? ~~ The sale of impure food.
+How did Jenner test his idea? ~~ He gave a boy cowpox and later tried to give him smallpox.
+What was the main weakness of the 1848 Public Health Act? ~~ It did not force most towns to act.
+What did the 1875 Public Health Act do? ~~ Made councils provide clean water and sewers.
+Why did Parliament finally agree to pay for London's sewers? ~~ The smell of the Thames reached Parliament.
+What did John Snow do in 1854 to test his idea about cholera? ~~ He had the handle of a water pump removed.
+What did Snow's map of 1854 show? ~~ Deaths were close to one water pump.
+How did sewers built after 1858 help London? ~~ They carried waste away from the river in the city centre.
+What did Octavia Hill do? ~~ She improved and managed homes for poor tenants.
+What did the Artisans' Dwellings Act of 1875 allow councils to do? ~~ Clear slums and build better housing.
+Why was the Children Act of 1908 important? ~~ It treated neglect as a crime and set up special courts for children.
+Why was vaccination opposed by many people in the nineteenth century? ~~ They disliked compulsion and doubted that it was safe.
+
+## 34.2.3
+What is a "pauper"? ~~ A person who receives poor relief.
+Which unit was responsible for the poor before 1834? ~~ The parish.
+What was the local tax that paid for poor relief called? ~~ The poor rate.
+Who collected and gave out poor relief in a parish? ~~ Overseers of the poor.
+Where did magistrates meet in 1795 to link relief to the price of bread? ~~ Speenhamland.
+What is "outdoor relief"? ~~ Help given to people in their own homes.
+Who argued that population would grow faster than food supply? ~~ Thomas Malthus.
+Which thinker is linked with utilitarianism? ~~ Jeremy Bentham.
+What did Gilbert's Act of 1782 allow parishes to do? ~~ Join together in unions.
+What was a "select vestry"? ~~ A small committee that ran poor relief in a parish.
+Which laws said that people could claim relief only in their home parish? ~~ The settlement laws.
+Which workhouse in Nottinghamshire became a model for strict rules in the 1820s? ~~ Southwell.
+What did the Swing rioters of 1830 often destroy? ~~ Threshing machines.
+What was set up in February 1832 to study the Poor Laws? ~~ A Royal Commission.
+What were the "impotent poor"? ~~ People too old, ill or young to work.
+What were the "able-bodied poor"? ~~ People who were fit but had no work or low pay.
+Which writer defended the right of the poor to relief in the Political Register? ~~ William Cobbett.
+What was the Speenhamland system? ~~ Wages were topped up from the rates according to the price of bread and family size.
+Why did poor rates rise so much between 1785 and 1818? ~~ Population grew, bread was dear in wartime and work was scarce after 1815.
+What was the "roundsman" system? ~~ Unemployed labourers were sent round local farms, with the parish paying part of their wage.
+How did critics say that allowances harmed the poor? ~~ They let farmers pay low wages and discouraged hard work and saving.
+How did Malthus's ideas affect the debate on the Poor Law? ~~ They suggested that relief encouraged large families and so made poverty worse.
+What did utilitarians want from the Poor Law? ~~ A uniform, efficient system run on rational rules by experts.
+How did the Swing riots affect the Poor Law? ~~ They showed landowners that the old system no longer kept the countryside quiet.
+What was the "labour rate"? ~~ Ratepayers chose to employ paupers or to pay a tax.
+What was new about Gilbert's Act of 1782? ~~ It said that the able-bodied should be helped outside the workhouse.
+How did war affect the poor between 1793 and 1815? ~~ Food prices rose sharply, and wages did not keep up.
+How did enclosure affect many farm labourers? ~~ They lost the common land where they had kept a cow or cut fuel.
+What did the Sturges Bourne Acts of 1818 to 1819 do? ~~ They gave larger ratepayers more say and allowed select vestries.
+What did Bentham want done about pauperism? ~~ Large, efficient workhouses run on a national plan.
+
+## 34.2.4
+Which two men wrote most of the Poor Law report of 1834? ~~ Nassau Senior and Edwin Chadwick.
+What were parishes grouped into by the 1834 Act? ~~ Poor Law unions.
+Who ran each union after 1834? ~~ An elected board of guardians.
+What was a workhouse? ~~ A building where paupers lived and worked in return for relief.
+What did "less eligibility" mean? ~~ Life in the workhouse should be worse than that of the poorest worker outside.
+Which novel by Dickens attacked the new Poor Law? ~~ Oliver Twist.
+What replaced the Poor Law Commission in 1847? ~~ The Poor Law Board.
+What was the main unit of poor relief after 1834? ~~ A union of parishes.
+Who became secretary to the Poor Law Commission in 1834? ~~ Edwin Chadwick.
+What were the three men who ran the new Poor Law often called? ~~ The "Bashaws of Somerset House".
+Which leader of the Ten Hours movement also attacked the new Poor Law? ~~ Richard Oastler.
+Which mill owner and Member for Oldham refused to work with the new law? ~~ John Fielden.
+Which name did opponents give to the new workhouses? ~~ Bastilles.
+Which newspaper led attacks on the new Poor Law in London? ~~ The Times.
+What did paupers at Andover have to crush as work? ~~ Bones.
+What was the name of the master of the Andover workhouse? ~~ Colin M'Dougal.
+What did paupers have to wear in a workhouse? ~~ A uniform.
+Why has the evidence of the 1832 to 1834 Royal Commission been criticised? ~~ Its authors had made up their minds first and chose evidence that suited them.
+What did the 1834 Act intend for the able-bodied poor? ~~ Relief only inside a workhouse, so that they would look for work.
+How were paupers divided inside a workhouse? ~~ Men, women, boys and girls were kept apart, so families were split up.
+Why was there strong opposition to the new Poor Law in the North? ~~ Factory workers faced short slumps, for which the workhouse was unsuitable.
+What form did opposition to the new Poor Law take? ~~ Meetings, attacks on workhouses, refusals to act and support for Chartism.
+Why did outdoor relief continue after 1834? ~~ It was cheaper than the workhouse and was needed when trade was bad.
+What was the effect of the Andover scandal? ~~ An inquiry led to the end of the Commission and to more control by Parliament.
+Why did poor rates rise so much between 1785 and 1818? ~~ Population grew, bread was dear in wartime and work was scarce after 1815.
+What was the main argument of the Poor Law Report of 1834? ~~ Relief to the able-bodied had made people idle and cut wages.
+What was the "workhouse test"? ~~ Only those truly in need would accept life in a workhouse.
+What powers did the Poor Law Commission have? ~~ It could issue rules and orders but could not easily force a union to build.
+Why was the new system carried out quickly in the south after 1834? ~~ Good harvests and railway building kept the numbers of poor low.
+Why were northern factory districts hostile to the new law? ~~ Slumps threw thousands out of work at once, and workhouses could not cope.
+
+## 34.2.5
+Who wrote "Self-Help", published in 1859? ~~ Samuel Smiles.
+Who wrote "London Labour and the London Poor"? ~~ Henry Mayhew.
+What did Titus Salt build near Bradford? ~~ A model village for his workers.
+What replaced the Poor Law Board in 1871? ~~ The Local Government Board.
+What did the Metropolitan Poor Act of 1867 set up in London? ~~ Hospitals and asylums for the sick poor.
+Which body was founded in 1869 to bring order to private charity? ~~ The Charity Organisation Society.
+Who opened a home for poor boys in Stepney in 1870? ~~ Dr Thomas Barnardo.
+What were the Oddfellows and the Foresters? ~~ Friendly societies.
+What did members of a friendly society pay for? ~~ Help when they were ill or needed a funeral.
+Which American banker gave money for homes for London workers in 1862? ~~ George Peabody.
+Which shortage caused deep poverty in Lancashire from 1861 to 1865? ~~ Raw cotton.
+Who managed homes for poor tenants in London from 1865? ~~ Octavia Hill.
+Which act of 1865 made the whole union share the cost of the poor? ~~ The Union Chargeability Act.
+Which medical journal exposed bad care in workhouse infirmaries in 1865? ~~ The Lancet.
+What was the "crusade against outdoor relief"? ~~ A drive in the 1870s to stop payments to people at home.
+Which savings bank was opened by the government in 1861? ~~ The Post Office Savings Bank.
+What did the Rochdale Pioneers open in 1844? ~~ A co-operative shop.
+What did Louisa Twining campaign to improve? ~~ Conditions in workhouses.
+What was the difference between the "deserving" and the "undeserving" poor? ~~ The first were poor through age, illness or bad luck, and the second were blamed for idleness or drink.
+What did Samuel Smiles teach? ~~ People could improve their lives through hard work, thrift and character.
+How did Dickens influence attitudes to the poor? ~~ His characters made middle-class readers feel the human cost of the system.
+Why was charity so important in the years 1834 to 1870? ~~ It was the main help for many who feared or were refused the workhouse.
+What was the aim of the Charity Organisation Society, founded in 1869? ~~ To make giving more careful, by checking whether people deserved help.
+How did the Lancashire cotton famine of 1861 to 1865 affect ideas about poverty? ~~ Respectable workers were plainly out of work through no fault of their own.
+What was the usual view of poverty in the nineteenth century? ~~ It was the fault of the poor, who should help themselves.
+How was the Poor Law Board of 1847 different from the Commission before it? ~~ It was led by a minister who had to answer in Parliament.
+Who made up most of the workhouse population by the 1860s? ~~ The old, the sick, children and people with disabilities.
+Why did medical care in workhouses begin to improve in the 1860s? ~~ Scandals over deaths led to pressure from doctors and visitors.
+What did Goschen's Minute of 1869 say about charity and the Poor Law? ~~ Charity should help the deserving, and the Poor Law should deal with the rest.
+How did the Charity Organisation Society work? ~~ Its visitors looked into each case before any help was given.
+
+## 34.2.6
+Which law of 1908 gave a weekly payment to poor people over 70? ~~ The Old Age Pensions Act.
+What did the National Insurance Act of 1911 cover? ~~ Sickness, and unemployment in some trades.
+Which investigator studied poverty in York? ~~ Seebohm Rowntree.
+What did Labour Exchanges, set up from 1909, do? ~~ Helped people without work to find jobs.
+Which investigator studied poverty in the East End of London? ~~ Charles Booth.
+What did Rowntree call the income needed for basic food, clothes and shelter? ~~ The poverty line.
+How much was the full old age pension of 1909 for a single person? ~~ 5 shillings a week.
+What did the Trade Boards Act of 1909 set in some "sweated" trades? ~~ Minimum wages.
+Which phrase did Lloyd George use to sell National Insurance? ~~ "Ninepence for fourpence".
+Which young civil servant advised Churchill on Labour Exchanges? ~~ William Beveridge.
+Which couple wrote the Minority Report on the Poor Law in 1909, with others? ~~ Sidney and Beatrice Webb.
+What does "national efficiency" mean? ~~ The idea that Britain needed a fit, educated people to compete.
+Which commission reported in 1909 on help for the poorest? ~~ The Royal Commission on the Poor Laws.
+Who introduced the People's Budget in April 1909? ~~ David Lloyd George.
+Which group of socialists, including the Webbs, wanted gradual change? ~~ The Fabian Society.
+What was Charles Booth's great study called? ~~ Life and Labour of the People in London.
+Which movement did William Booth found to help and convert the poor? ~~ The Salvation Army.
+What was Toynbee Hall, opened in 1884? ~~ A settlement where graduates lived among the poor.
+How did Charles Booth show levels of poverty in London? ~~ On maps with coloured streets.
+Which 1905 act set up committees to help people out of work? ~~ The Unemployed Workmen Act.
+What was "New Liberalism"? ~~ The belief that the state should act to give people a fair chance in life.
+What did the work of Booth and Rowntree show? ~~ About 30 per cent of people in the towns they studied lived in poverty.
+How did the Boer War increase interest in social reform? ~~ Many men who tried to join the army were found to be unfit.
+How did National Insurance work? ~~ Worker, employer and state each paid in, and the worker drew benefit when ill.
+What were the limits of the Liberal welfare reforms? ~~ Benefits were small, and many people such as wives and farm workers were left out.
+How did Rowntree explain most poverty in York? ~~ Low wages, large families, old age, illness or the death of the main earner.
+Why did pensions matter so much to old people? ~~ They could avoid the shame of the workhouse and stay with their families.
+What limits were placed on pensions? ~~ They started at 70, and people with a higher income or a prison record were excluded.
+How did Germany influence Liberal reform? ~~ It had run state insurance since the 1880s and seemed stronger for it.
+Why did some workers dislike National Insurance? ~~ Money was taken from their wages each week.
+
+## 34.2.7
+What was the Jarrow March of 1936? ~~ A walk to London by unemployed men to ask for work.
+What was the means test of 1931? ~~ A check on a family's income before benefit was paid.
+What event in New York in October 1929 helped to start the Depression? ~~ The Wall Street Crash.
+Which report of July 1931 called for deep cuts in spending? ~~ The May Report.
+Who wrote "The Road to Wigan Pier" (1937)? ~~ George Orwell.
+What did the Special Areas Act of 1934 try to do? ~~ Bring jobs to the most depressed regions.
+What were the "staple" industries? ~~ Coal, cotton, iron and steel, and shipbuilding.
+What was the "dole"? ~~ Money paid to people without a job.
+Which industry had closed in Jarrow? ~~ Shipbuilding.
+Which Member of Parliament for Jarrow marched with the men in 1936? ~~ Ellen Wilkinson.
+Who led the National Unemployed Workers' Movement? ~~ Wal Hannington.
+What closed in Jarrow in 1934? ~~ Palmer's shipyard.
+Which act of 1934 set up the Unemployment Assistance Board? ~~ The Unemployment Act.
+Which bodies took over poor relief when the boards of guardians ended in 1930? ~~ Public Assistance Committees.
+Which London borough's councillors went to prison in 1921 over the cost of poor relief? ~~ Poplar.
+Which law of 1920 extended insurance to most workers? ~~ The Unemployment Insurance Act.
+What did many people call a home visit by an official who asked about income? ~~ The Means Test.
+Which scientist wrote "Food, Health and Income" in 1936? ~~ John Boyd Orr.
+How did unemployment differ across Britain in the 1920s? ~~ It was high in areas of coal, cotton and ships, and low in the Midlands and South.
+Why did the old staple industries decline between the wars? ~~ They faced foreign rivals and had old methods and falling demand.
+Why was the means test hated? ~~ Officials looked into family life, and a child's wage could cut a father's benefit.
+Why did some people do well in the 1930s? ~~ Prices had fallen faster than wages, so those in work could buy more.
+Which industries grew in the 1930s? ~~ Cars, electrical goods, chemicals and house building.
+How effective was help for the Special Areas? ~~ It was too small to make much difference until rearmament began.
+Why did the government cut the dole by 10 per cent in 1931? ~~ To save money in a crisis over government spending.
+How did the Jarrow Crusade win public sympathy? ~~ The marchers were peaceful and carried a petition.
+How did families without work manage in the 1930s? ~~ They used pawnshops, soup kitchens and picked coal from tips.
+Why did the insurance scheme run into trouble in the 1920s? ~~ Long-term unemployment used up the fund that workers had paid into.
+What was "transitional" or "uncovenanted" benefit? ~~ Payments to people who had run out of insurance cover.
+How did the means test work? ~~ Officials counted the income and goods of the whole household.
+
 ## 35.1.1
 Which waterway opened in 1869 and shortened the voyage to India? ~~ The Suez Canal.
 Who bought shares in that canal for Britain in 1875? ~~ Benjamin Disraeli.

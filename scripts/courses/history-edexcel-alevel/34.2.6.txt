@@ -1,0 +1,41 @@
+# Paupers and pauperism, 1880–1914
+## green
+@history-ocr-alevel/Y112.2.green 1-6,11-15,18,20
+@history-aqa-alevel/2M.1.green 4
+@history-aqa-alevel/1G.2.green 15
+What was Charles Booth's great study called? | Life and Labour of the People in London | The Bitter Cry of Outcast London | Poverty: A Study of Town Life | The Road to Wigan Pier
+Which movement did William Booth found to help and convert the poor? | The Salvation Army | The Fabian Society | The Boys' Brigade | The Co-operative Society
+What was Toynbee Hall, opened in 1884? | A settlement where graduates lived among the poor | A workhouse for women and children | A theatre for the workers of the East End | A hospital for wounded soldiers
+How did Charles Booth show levels of poverty in London? | On maps with coloured streets | In photographs of workhouses | In a novel about one family | On a list of names in a newspaper
+Which 1905 act set up committees to help people out of work? | The Unemployed Workmen Act | The Trade Boards Act | The Factory Act | The Special Areas Act
+## amber
+@history-ocr-alevel/Y112.2.amber 1,2,3,4,5,7-14,19
+What share of Londoners did Charles Booth find to be living in poverty? | About 30 per cent | About 3 per cent | About 10 per cent | About 75 per cent
+What did Joseph Chamberlain's circular of 1886 suggest? | Councils should offer paid public works to the unemployed | Councils should send the unemployed to live in the workhouse | Councils should stop giving any work to skilled craftsmen | Councils should ask charities to take over all poor relief
+What did the Fabians want? | Gradual change to socialism through facts and laws | Sudden change to socialism through a general strike | A return to the strict rules of the Poor Law of 1834 | A wider use of private charity in place of the state
+What did the Majority Report of 1909 suggest? | Keeping a reformed Poor Law under councils, working with charity | Ending the Poor Law and giving its work to separate departments | Keeping the Poor Law as it was, with no changes of any kind | Ending all help for the poor, whether from the state or charity
+Why did Labour Exchanges help to reduce poverty? | They cut the time that workers spent looking for jobs | They paid wages to those who could not find any work | They forced employers to raise the pay of the unskilled | They trained children to do the work of their parents
+What were "sweated" trades? | Work such as sewing and box-making done for very low pay | Work in mines and ironworks that was done in great heat | Work on ships that was done by men who had been in prison | Work on farms that was done only in the summer months
+## red
+@history-ocr-alevel/Y112.2.red 1,2,4,5,6,7,8
+How did ideas about the causes of poverty change between 1880 and 1914? | Surveys showed that low pay, age and illness mattered more than bad character | Surveys showed that drink and laziness were the cause of nearly all poverty | Surveys were ignored, and character was still seen as the only cause | Surveys showed that poverty had vanished from every town except London
+How important was pressure from socialists and Labour? | It made reform more urgent, but Liberal ministers designed the laws | It had no part, as there were no Labour Members before the year 1914 | It was the only cause, as Labour was in power when the laws were passed | It delayed reform, as socialists were against any help for the poor
+Which overall judgement on 1880 to 1914 is best supported? | The state began to help some of the poor outside the Poor Law, which still survived | The state ended the Poor Law and gave a full income to everyone who was in need | The state left the poor to charity, as no government was willing to pass any laws | The state made the Poor Law harsher and closed the hospitals that it had opened
+## w-green
+@history-ocr-alevel/Y112.2.w-green 1,2,3,4
+## w-amber
+@history-ocr-alevel/Y112.2.w-amber 1,2,3
+P10 | Explain why the surveys of Booth and Rowntree had such an impact. | Numbers; Methods; Causes not character; York like London; Boer War; Press
+## w-red
+@history-ocr-alevel/Y112.2.w-red 2
+V20 | the lives of old people before 1909 and the effect of pensions. ~ From the memories of a village postmistress in Oxfordshire, written down in the 1930s. "Old Mrs Kemp had been two years with her son, and she cut her bread thin so as not to be noticed. On the first Friday she put the five shillings in her glove and cried. She brought me apples for it. She thought that it came out of my own pocket, and I could not make her see that it did not." | Lives: dependent, ashamed; Effect: dignity, small but welcome; Origin: eye-witness who paid out pensions; Limits: written much later, fond memory, one village; Knowledge: age 70, income limits, workhouse fear
+## practice
+@history-ocr-alevel/Y112.2.practice 2-5,7-11,13,14,16
+O4 | recommendations of the Minority Report of 1909. | End the Poor Law; Separate services; Labour ministry; Prevent poverty
+E25 | The Royal Commission of 1905 to 1909 achieved nothing. | For: split, no law; Against: Exchanges, ideas for later, Webbs; Judgement
+E25 | Social surveys did more than politics to change attitudes to poverty in the years 1880 to 1914. | For: Booth, Rowntree; Against: Labour, Boer War, Germany; Judgement
+E25 | The Fabians were the most important influence on social reform in the years 1880 to 1914. | For: facts, Minority Report; Against: Lloyd George, Churchill, Labour; Judgement
+E25 | Old age pensions were a greater break with the past than National Insurance. | For: no payment, no Poor Law; Against: small sum, insurance larger; Judgement
+V20 | the living conditions of a poor family in York and the methods of the investigator. ~ From the notebook of an investigator in York, 1899. "House 14. Labourer, 20s. when in full work. Wife, five children. Two rooms. Four houses to one tap and one closet. No fire, though cold. Wife says that they have meat on Sunday and he has the most of it, as he must keep up his strength. All clean. Not drinkers." | Conditions: crowded, shared tap, poor diet; Methods: house to house, facts on wage and drink; Origin: private working notes; Limits: one visit, family may hide things; Knowledge: poverty line 21s. 8d., primary poverty, 28 per cent
+V20 | opinions about National Insurance and how the scheme worked. ~ From a letter by a domestic employer to a London newspaper, December 1911. "I am to lick stamps every week for my cook, and she is to lose threepence of her wages, whether she is ill or no. She tells me that her club did it better. The Chancellor calls it ninepence for fourpence. In this house it is called an impertinence." | Opinions: hostile, sense of interference; Worked: stamps, shared payments; Origin: well-off employer, public; Limits: her own interest, puts words in the cook's mouth; Knowledge: 4d, 3d, 2d; doctors, friendly societies
+V20 | conditions in the sweated trades and the case for state action. ~ From a statement by a box-maker at an exhibition of home work in London, 1906. "It is twopence farthing for a gross of boxes, and that is a hundred and forty-four. I find my own paste. My little girl bends the lids after school until nine. When there is no order, there is no money. A lady asked me why I did not go in for some other work, and I asked her which." | Conditions: tiny pay, child labour, irregular; Case: workers have no power to bargain; Origin: first-hand; Limits: chosen by campaigners; Knowledge: Daily News exhibition, Trade Boards Act 1909

@@ -1,0 +1,71 @@
+# Changes in public health
+## green
+@history-aqa-gcse/2AA.2.green 16,18,20
+@history-ocr-b-gcse/PH.3.green 5,6,14,15,16
+@history-ocr-alevel/Y112.2.green 7,8,9
+@history-edexcel-alevel/1H.3.green 12
+Which city chose the first Medical Officer of Health in 1847? | Liverpool | London | Leeds | Bristol
+Which disease did Edward Jenner's vaccine protect against? | Smallpox | Cholera | Tuberculosis | Typhus
+Which act of 1848 set up the General Board of Health? | The Public Health Act | The Factory Act | The Poor Law Act | The Education Act
+What was a sanatorium? | A hospital where people with tuberculosis were treated | A town hall where health inspectors met | A public bath for workers in factories | A machine that cleaned drinking water
+Which minister gave a name to the housing act of 1919? | Christopher Addison | Joseph Chamberlain | Neville Chamberlain | Richard Cross
+What did the Midwives Act of 1902 require? | Training and registration | Payment by the state | Work only in hospitals | Service in the army
+Which lake began to supply Glasgow with clean water in 1859? | Loch Katrine | Loch Ness | Windermere | Lake Vyrnwy
+What did the Food and Drugs Act of 1875 try to stop? | The sale of impure food | The sale of all alcohol | The import of meat | The closing of small shops
+## amber
+@history-aqa-gcse/2AA.2.amber 18
+@history-ocr-b-gcse/PH.3.amber 2,3,4,6,13,14,17,18
+@history-ocr-alevel/Y112.2.amber 15
+Why was vaccination opposed by many people in the nineteenth century? | They disliked compulsion and doubted that it was safe | They had to pay a very high price for each injection | They were told by the Church that smallpox was not real | They wanted the older method, which carried no risk
+What did a Medical Officer of Health do? | Reported on disease and dirt and advised the council | Treated all the poor of the town without a charge | Built hospitals and chose the nurses who worked there | Checked that soldiers were fit before they went abroad
+What changed under the Public Health Act of 1858? | The General Board ended, and its powers went to local boards and the Privy Council | The General Board was given the power to take over every town in the country | The sewers of all large towns were sold to private companies for a fixed sum | The duty to pay for clean water passed from towns to individual landlords
+Why did the 1866 Sanitary Act matter? | It made local authorities act on sewers, water and nuisances | It gave money to every family that wished to move to the coast | It closed all the graveyards that lay outside the large towns | It ended the power of councils to inspect crowded houses
+How did town councils improve water in the later nineteenth century? | They bought out private companies and built large reservoirs | They dug a separate well in the yard of every new house | They sent carts of river water to the poorest streets | They banned factories from using any water at all
+Why did deaths from tuberculosis fall between 1850 and 1939? | Better food and housing, with some help from early treatment | A vaccine that was given to every child from the year 1850 | A cure that Robert Koch had found by the end of the century | A law that sent every sick person to live abroad
+What did the Maternity and Child Welfare Act of 1918 encourage? | Clinics and health visitors for mothers and babies | Hospitals where all births had to take place | Payments to women who had more than five children | Nurseries where children lived apart from families
+Why was Marie Stopes's clinic controversial? | It gave married women advice on birth control | It treated only women who had no children | It charged more than most families could pay | It was run by doctors who had no training
+How did housing policy change after 1919? | Councils built homes to rent with money from the state | Councils were banned from owning any kind of house | The state gave every soldier a house to keep for life | Builders were made to give one house in three to the poor
+What happened to infant mortality between 1900 and 1939? | It fell from about 150 to about 50 in every thousand births | It rose from about 50 to about 150 in every thousand births | It stayed at about 150 in every thousand births | It fell from about 500 to about 400 in every thousand births
+## red
+@history-aqa-gcse/2AA.2.red 7
+@history-ocr-b-gcse/PH.3.red 2,7,8
+How far had public health improved by 1875? | The legal framework was in place, but conditions still varied greatly between towns | Conditions were the same in every town, as all had obeyed the Act of 1848 in full | Nothing had improved, as death rates were higher than at any time since 1800 | All the slums had been cleared, though clean water was still not found in any town
+What was new about public health measures after 1900? | They looked after individuals such as mothers and children, not only the environment | They looked after sewers and water for the first time, and not only individuals | They were paid for by charities, as local councils had lost their powers | They applied only to soldiers, as civilians were thought to be healthy enough
+Why did compulsory vaccination matter beyond the fight against smallpox? | It showed that the state could make people act for the good of public health | It showed that no health law could work unless it was left to free choice | It ended the power of doctors, as nurses alone could give the vaccine | It proved the germ theory to be right many years before Pasteur wrote
+Who did more for London's health: Snow or Bazalgette? | Snow explained the danger, but Bazalgette's sewers removed it for millions | Snow built the sewers, but Bazalgette was given the credit for them | Bazalgette found the cause of cholera, but Snow had the pump removed | Neither, as London's death rate rose in every year until 1900
+How equal were improvements in health by 1939? | Average health was better, but babies in poor areas were still far more likely to die | Average health was better, and there was no difference left between rich and poor areas | Average health was worse, as the Depression had destroyed the progress made since 1875 | Average health was worse, as clinics and council homes were given only to the rich
+Which overall judgement on changes between c1780 and 1939 is best supported? | Piecemeal local steps slowly grew into a national system with real but uneven results | A national system in 1780 was slowly broken up and handed over to private companies | One great Act solved the main problems in 1848, and little else needed to be done | Science solved the main problems by 1861, and laws had very little part to play
+## w-green
+O4 | terms of the Public Health Act of 1875. | Clean water; Sewers and drains; Medical Officers; Street cleaning and lighting; Rules for new houses
+O4 | features of London's sewer system. | Bazalgette; Brick tunnels; Pumping stations; Embankments; Waste carried east
+O4 | measures to improve the health of children after 1900. | Meals 1906; Inspection 1907; Children Act 1908; Clinics; Health visitors
+O6 | dates in the improvement of public health between 1796 and 1939. | 1796 Jenner; 1848; 1853 vaccination; 1859 to 1875 sewers; 1875; 1906 to 1908; 1919; 1930
+## w-amber
+P10 | Explain why the Public Health Act of 1848 had a limited effect. | Choice left to towns; Board in London; Chadwick; Cost; Ended 1858
+P10 | Explain why the Act of 1875 was so important. | Compulsory; Clear duties; Officers; Whole country; Lasted to 1936
+P10 | Explain why London's sewers were rebuilt after 1858. | Great Stink; Cholera; Metropolitan Board of Works; Bazalgette; Parliament affected
+P10 | Explain why infant deaths fell in the early twentieth century. | Clean milk; Midwives; Clinics; Smaller families; Housing; Food
+## w-red
+E25 | The Public Health Act of 1875 was the most important turning point in public health in the years c1780 to 1939. | For: compulsion, whole country; Against: 1796, 1848, 1858 sewers, 1906 to 1919; Judgement
+E25 | Individuals did more than governments to improve public health in the years c1780 to 1939. | For: Jenner, Snow, Bazalgette, Stopes; Against: Acts, councils, Ministry of Health; Judgement
+## practice
+O4 | steps in the spread of vaccination between 1796 and 1871. | Jenner's test; Free 1840; Compulsory 1853; Officers to enforce it 1871
+O4 | results of the housing acts of 1919 to 1930. | Over a million council homes by 1939; Better standards; Slum clearance; High rents for the poorest
+O4 | ways in which tuberculosis was fought between 1900 and 1939. | Sanatoria; Notification; Dispensaries; Better homes; Cleaner milk
+O6 | individuals who changed public health and what each one did. | Jenner; Chadwick; Duncan; Simon; Snow; Bazalgette; Stopes
+O6 | public health problems and the measures used against them. | Smallpox; Cholera; Slums; Impure food; Infant deaths; TB
+P10 | Explain why John Snow's work on cholera was important. | Broad Street; Map; Water companies compared; Evidence before germs; Slow acceptance
+P10 | Explain why some towns improved much faster than others. | Civic leaders; Ratepayers; Officers; Water nearby; Wealth
+P10 | Explain why the health of women and babies received more attention after 1900. | Birth rate; Boer War; Women's groups; War losses; Doctors
+E25 | Clean water was the most important improvement in public health in the years c1780 to 1939. | For: cholera, typhoid; Against: vaccination, food, housing; Judgement
+E25 | Local councils achieved more than central government in public health. | For: Birmingham, Liverpool, Glasgow; Against: 1875, 1919 money, uneven results; Judgement
+E25 | Vaccination was the greatest success of public health in the years c1780 to 1939. | For: smallpox nearly gone; Against: only one disease, sewers; Judgement
+E25 | Changes after 1900 did more for the health of the poor than those of the nineteenth century. | For: children, homes; Against: cholera ended, water, 1875; Judgement
+E25 | Public health reform failed the poorest people. | For: slums in 1939, regional gaps; Against: water, schools, clinics; Judgement
+E25 | The General Board of Health was a failure. | For: abolished 1858, few towns forced; Against: 182 local boards, inspectors, model for later; Judgement
+E25 | Improvements in food and wages did more than laws to raise life expectancy. | For: TB fall, diet; Against: water, sewers, vaccination; Judgement
+E25 | Marie Stopes changed the lives of women more than any public health law. | For: birth control, smaller families; Against: few clinics, 1902, 1918 Acts; Judgement
+E25 | Compulsion was the key to success in public health. | For: 1853, 1875; Against: resistance, voluntary clinics, education; Judgement
+E25 | Housing was the weakest part of public health policy in the years c1780 to 1939. | For: slums, slow laws; Against: 1875, 1919, 1930; Judgement
+E25 | There was more change in public health between 1848 and 1875 than between 1875 and 1939. | For: Acts, sewers; Against: children, homes, Ministry; Judgement
+E25 | The state had full control of public health by 1939. | For: Ministry, councils; Against: voluntary hospitals, private doctors, charities; Judgement

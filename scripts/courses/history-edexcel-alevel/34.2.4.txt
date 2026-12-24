@@ -1,0 +1,64 @@
+# The Poor Law Amendment Act, 1832–47
+## green
+@1D.4.green 10-17,20
+@history-ocr-alevel/Y110.6.green 15
+Who became secretary to the Poor Law Commission in 1834? | Edwin Chadwick | Thomas Malthus | Samuel Smiles | John Snow
+What were the three men who ran the new Poor Law often called? | The "Bashaws of Somerset House" | The "Tolpuddle Martyrs" | The "Dirty Party" | The "Family Compact"
+Which leader of the Ten Hours movement also attacked the new Poor Law? | Richard Oastler | Nassau Senior | Lord Althorp | Edwin Chadwick
+Which mill owner and Member for Oldham refused to work with the new law? | John Fielden | Robert Peel | Titus Salt | John Bright
+Which name did opponents give to the new workhouses? | Bastilles | Palaces | Asylums | Barracks
+Which newspaper led attacks on the new Poor Law in London? | The Times | The Shield | The Daily Mail | The British Gazette
+What did paupers at Andover have to crush as work? | Bones | Coal | Shells | Glass
+What was the name of the master of the Andover workhouse? | Colin M'Dougal | Edwin Chadwick | John Fielden | Hugh Mundy
+In which decade were most of the new union workhouses built? | The 1830s | The 1790s | The 1870s | The 1900s
+What did paupers have to wear in a workhouse? | A uniform | Their Sunday clothes | A soldier's coat | Clothes sent by relatives
+## amber
+@1D.4.amber 8-14
+@history-ocr-alevel/Y110.6.amber 7
+What was the main argument of the Poor Law Report of 1834? | Relief to the able-bodied had made people idle and cut wages | Relief to the old was so small that many had died of hunger | Relief should be paid for by a new tax on factory owners only | Relief should be left to churches and to friendly societies
+What was the "workhouse test"? | Only those truly in need would accept life in a workhouse | Only those who could read were allowed into a workhouse | A doctor had to check each pauper once in every month | Each union had to prove that its workhouse made a profit
+What powers did the Poor Law Commission have? | It could issue rules and orders but could not easily force a union to build | It could tax the unions and send guardians who disobeyed it to prison | It could change Acts of Parliament without asking any of the ministers | It could give advice to unions but had no right to send inspectors
+Why was the new system carried out quickly in the south after 1834? | Good harvests and railway building kept the numbers of poor low | Bad harvests and strikes made people beg for the workhouses | The army was sent to build a workhouse in each southern town | The southern unions had been promised money from the Treasury
+Why were northern factory districts hostile to the new law? | Slumps threw thousands out of work at once, and workhouses could not cope | Workers there had never received any relief and did not want to start | Mill owners wanted the workhouses to be built in the south instead | The Church had told them that the law was against the Bible
+What happened at Huddersfield in 1837? | A crowd stopped the guardians from electing a clerk to run the new system | A crowd burned the mills whose owners had supported the Whig government | The guardians voted to double the amount of relief that was paid | The commissioners closed the workhouse because of a bad fever
+What was the Outdoor Relief Prohibitory Order of 1844 meant to do? | Stop relief to able-bodied people outside the workhouse | Stop the building of workhouses in the northern counties | Stop guardians from giving medical help to the sick | Stop paupers from leaving the workhouse to find work
+What was a "labour test", used in many northern towns? | Outdoor relief in return for hard work such as breaking stones | An examination that paupers took before they were given a job | A check by a doctor that a person was fit enough to work | A vote by ratepayers on how many paupers should be employed
+How did the new law treat unmarried mothers at first? | It made them alone responsible for their children | It made the fathers pay twice as much as before | It gave them a small pension until they married | It sent them to live with families in the country
+Why was the "Book of Murder" damaging to the commissioners? | People believed that they wanted to kill the babies of the poor | People believed that they had hidden deaths from cholera in London | It listed the names of guardians who had stolen workhouse food | It showed that Chadwick had written the Royal Commission's report
+How was education provided for workhouse children? | They had some lessons each day, though the quality varied greatly | They were all sent to grammar schools at the cost of the ratepayers | They were banned from learning to read until they had left | They were taught only by the oldest paupers, as the law required
+Why did the Poor Law Commission end in 1847? | The Andover inquiry had shown its weakness and the quarrels inside it | The Chartists had won a vote in Parliament to close it down | The number of paupers had fallen so far that it was not needed | The commissioners had resigned to lead the public health campaign
+## red
+@1D.4.red 3-6,9
+Was the opposition to the new Poor Law successful? | It delayed and softened the Act in places but could not get it repealed | It forced Parliament to repeal the Act within five years of its passing | It had no effect at all, as every union had obeyed the rules by 1836 | It succeeded only in the south, where no workhouses were ever built
+Why did the Whigs accept the report of 1834 so readily? | It fitted their faith in free markets and promised to cut the rates | It fitted the demands of the Chartists and promised to widen the vote | It had been written by the Tories, who had a majority in both Houses | It had been approved by a vote of the ratepayers in every parish
+Who had more influence on the 1834 Act: Bentham or Malthus? | Bentham on its machinery, Malthus on the fear that lay behind it | Malthus on its machinery, Bentham on the fear that lay behind it | Neither, as ministers had read nothing that was written by either man | Bentham alone, as Malthus had written that relief ought to be increased
+How useful is the case of Andover to a historian? | It shows what could happen when rules were strict and inspection was weak | It shows what happened in every union, as all of the masters were the same | It shows nothing, as the whole story was invented by a London newspaper | It shows that paupers were better fed than most independent workers
+Which overall judgement on the years 1832 to 1847 is best supported? | A bold national plan was bent by local needs, but it changed how poverty was seen | A bold national plan was carried out in full and brought an end to pauperism | A small local change was made without debate and was soon forgotten by the public | A kind reform was turned into a cruel one by the Chartists and the northern press
+## w-green
+@1D.4.w-green 2,3
+O4 | forms of opposition to the new Poor Law. | Meetings; Riots; Refusal to elect guardians; Newspapers; Links with Chartism
+O6 | principles or features of the system planned in 1834. | Less eligibility; Workhouse test; Unions; Guardians; Commission; No outdoor relief for the able-bodied
+## w-amber
+@1D.4.w-amber 2,3
+@1D.4.practice 9,10
+## w-red
+@1D.4.w-red 1
+V20 | conditions in the workhouse and the effect of the rules on paupers. ~ From evidence given by a former pauper to an inquiry into a southern workhouse, 1846. "We were set to pound the bones for the farmers' land. I have seen a man take a bone out and hide it, and eat the marrow after, though it stank. I did the same. The master weighed the bread, and his scales were short. I had my wife on the other side of the wall, and I heard her voice twice in a month." | Conditions: hunger, short rations, bone crushing; Effect: families split, loss of dignity; Origin: first-hand, under oath; Limits: one workhouse, may be angry; Knowledge: Andover, master dismissed, 1847 change
+## practice
+@1D.4.practice 3,5
+O4 | reasons why outdoor relief went on after 1834. | Cheaper; Slumps; Too few workhouse places; Local guardians; Winter work
+O4 | results of the Andover scandal. | Press outcry; Select Committee; Commission ended; Bone crushing banned; Board under a minister
+O6 | individuals linked with the new Poor Law. | Chadwick; Senior; Bentham; Oastler; Fielden; Stephens; Dickens
+P10 | Explain why the new Poor Law was easier to bring in in the south than in the north. | Harvests; Railways; Rural unions; Slump of 1837; Organised workers
+P10 | Explain why Richard Oastler and John Fielden opposed the new Poor Law. | Christian duty; Family; Local rights; Factory reform; Hatred of central power
+P10 | Explain why the Royal Commission's report was accepted with little debate. | 200,000 copies; Rates; Both parties; Swing; Little voice for the poor
+@1D.4.practice 12,14,16
+E25 | Edwin Chadwick was more responsible than anyone else for the new Poor Law. | For: report, secretary; Against: Senior, Bentham, Whig ministers, guardians; Judgement
+E25 | The new Poor Law was a triumph of central government over local power. | For: Commission, orders; Against: guardians' freedom, outdoor relief; Judgement
+E25 | The main aim of the 1834 Act was to punish the poor. | For: test, separation; Against: cost, order, care for the old and sick; Judgement
+E25 | The Andover scandal did more than the anti-Poor Law movement to change the system. | For: 1847; Against: movement delayed the north, press; Judgement
+E25 | The Royal Commission of 1832 to 1834 was prejudiced. | For: chosen evidence, leading questions; Against: great size, real problems; Judgement
+E25 | The new Poor Law made the north of England more radical. | For: Chartism, Stephens; Against: earlier radicalism, wages, 1832; Judgement
+V20 | the arguments used against the new Poor Law and the strength of feeling in the north. ~ From a handbill given out in a Yorkshire mill town, January 1838. "Whom God hath joined, let no commissioner put asunder! Fellow townsmen, shall a man who has wrought for thirty years be parted from his wife because the looms stand still? Come to the moor on Monday. Bring your neighbours, and let the guardians count us." | Arguments: against splitting families, Bible, unemployment is not a fault; Strength: mass meeting, threat of numbers; Origin: organisers of protest; Limits: meant to stir, gives no numbers; Knowledge: Oastler, Huddersfield, start of Chartism
+V20 | the aims of the Act and how it worked in its early years. ~ From a report by an assistant commissioner to Somerset House, 1836. "In this union the rate has fallen by near a half in two years. Of sixty able-bodied men offered the house, five came in and three stayed. The rest have found work which, before, they swore was not to be had. The farmers are content, and I hear of no distress that the guardians have not met." | Aims: lower rates, workhouse test; Worked: few entered, cost fell; Origin: official who had to make it succeed; Limits: good harvests, ignores hidden hardship; Knowledge: southern counties, railway work, 1837 slump
+V20 | the attitudes of guardians and the problems of applying the law in an industrial town. ~ From the minutes of a board of guardians in Lancashire, December 1841. "The clerk stated that 2,100 persons had applied since Monday, and that the house will hold 260. Resolved, that the order from London be laid upon the table. Resolved, that those with families receive two shillings and bread, and that the men break stones on the turnpike." | Attitudes: practical, ignore orders; Problems: numbers far beyond places; Origin: official local record; Limits: brief, no reasons given; Knowledge: slump of 1841 to 1842, labour test, outdoor relief

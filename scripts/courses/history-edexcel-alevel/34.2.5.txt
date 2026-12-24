@@ -1,0 +1,80 @@
+# Less eligibility reinforced, 1847–80
+## green
+@1D.4.green 18,19
+@history-ocr-b-gcse/PH.3.green 12
+What replaced the Poor Law Board in 1871? | The Local Government Board | The Ministry of Health | The Poor Law Commission | The Home Office
+What did the Metropolitan Poor Act of 1867 set up in London? | Hospitals and asylums for the sick poor | Schools for all children under ten | Labour exchanges for the unemployed | A single workhouse for the whole city
+Which body was founded in 1869 to bring order to private charity? | The Charity Organisation Society | The Salvation Army | The Fabian Society | The Red Cross
+Who opened a home for poor boys in Stepney in 1870? | Dr Thomas Barnardo | Seebohm Rowntree | William Booth | Titus Salt
+What were the Oddfellows and the Foresters? | Friendly societies | Trade unions | Political clubs | Burial grounds
+What did members of a friendly society pay for? | Help when they were ill or needed a funeral | A share in the profits of a railway | The vote in local elections | A place in a workhouse
+Which American banker gave money for homes for London workers in 1862? | George Peabody | Andrew Carnegie | John D. Rockefeller | J. P. Morgan
+Which shortage caused deep poverty in Lancashire from 1861 to 1865? | Raw cotton | Coal | Wheat | Iron
+Who managed homes for poor tenants in London from 1865? | Octavia Hill | Josephine Butler | Louisa Twining | Florence Nightingale
+Which act of 1865 made the whole union share the cost of the poor? | The Union Chargeability Act | The Public Works Act | The Workhouse Test Act | The Settlement Act
+Which medical journal exposed bad care in workhouse infirmaries in 1865? | The Lancet | The Shield | Punch | The Northern Star
+What was the "crusade against outdoor relief"? | A drive in the 1870s to stop payments to people at home | A march in the 1840s to demand more help for the poor | A church campaign to collect food for the workhouses | A plan to give every pauper a job on the railways
+In which novel did Dickens show the harsh values of Coketown? | Hard Times | Oliver Twist | David Copperfield | Bleak House
+For which newspaper did Mayhew first write about the London poor? | The Morning Chronicle | The Times | The Daily Mail | The Manchester Guardian
+Which savings bank was opened by the government in 1861? | The Post Office Savings Bank | The Bank of England | The Penny Bank of London | The Railway Savings Bank
+What did the Rochdale Pioneers open in 1844? | A co-operative shop | A workhouse school | A hospital for women | A free library
+What did Louisa Twining campaign to improve? | Conditions in workhouses | Pay in cotton mills | Housing in Ireland | Safety in coal mines
+## amber
+@1D.4.amber 15-20
+@history-ocr-alevel/Y112.2.amber 6
+How was the Poor Law Board of 1847 different from the Commission before it? | It was led by a minister who had to answer in Parliament | It was led by Chadwick, who no longer had to share power | It was elected by all the ratepayers in England and Wales | It was controlled by the bishops and paid for by the Church
+Who made up most of the workhouse population by the 1860s? | The old, the sick, children and people with disabilities | Healthy men who had chosen not to work for low wages | Former soldiers who had been wounded in the Crimean War | Irish farmers who were waiting for a ship to America
+Why did medical care in workhouses begin to improve in the 1860s? | Scandals over deaths led to pressure from doctors and visitors | Paupers had gone on strike and refused to work without it | Germ theory had shown that only paupers could spread disease | The queen had paid for a hospital in each of the large towns
+What did Goschen's Minute of 1869 say about charity and the Poor Law? | Charity should help the deserving, and the Poor Law should deal with the rest | Charity should be ended, so that the Poor Law could deal with everybody | The Poor Law should help the deserving, and charity should deal with the rest | The Poor Law and charity should be joined together under one minister
+How did the Charity Organisation Society work? | Its visitors looked into each case before any help was given | Its visitors gave money to every person who asked for it | It collected food and handed it out at the workhouse gate | It ran a lottery and gave the profits to large families
+What happened to outdoor relief in the 1870s? | It was cut sharply, and the number receiving it fell by about a third | It was raised sharply, and the number receiving it grew by about a third | It was ended by an Act of Parliament, and no one received it by 1880 | It was moved to private charities, which were paid by the government
+Why did many workers join friendly societies? | They wanted security without the shame of asking for relief | They were made to join by a law that was passed in 1834 | They hoped to use the societies to win the right to strike | They were promised a free house when they reached sixty
+What were the limits of friendly societies? | The poorest could not afford the weekly payment | The societies refused to help any skilled worker | The members had to live in the same street as the leader | The law banned them from holding any money in a bank
+Why did some critics dislike Barnardo's methods? | He sometimes took children away without parents' consent | He refused to help any child who had been in a workhouse | He spent all of the money on churches and not on homes | He made the children work in coal mines and factories
+What did the Public Works Act of 1863 do? | Lent money to Lancashire towns to give work to the unemployed | Built workhouses in all the towns that did not yet have one | Ended relief to cotton workers who would not move to London | Paid American planters to send cotton to the mills in the North
+What did Mayhew's work show about London's poor? | Many worked hard but earned too little to live on | Many had hidden savings and only pretended to be poor | Most had come from abroad and could not speak English | Most were happy with their lives and wanted no change
+How did visitors such as Louisa Twining change workhouses? | They made conditions public and pressed for nurses and comforts | They took over as masters and ended the use of all rules | They bought the buildings and turned them into schools | They wrote novels that made people forget about the poor
+Why did the Union Chargeability Act of 1865 matter? | Rich and poor parishes in a union now shared the cost | Each parish now had to pay only for its own paupers | The government now paid the whole cost of poor relief | Landlords now had to give homes to paupers without rent
+## red
+@1D.4.red 7,8
+How far was "less eligibility" really reinforced by 1880? | It was tightened for the able-bodied, while care for the sick was improving | It was tightened for everybody, and all care for the sick was brought to an end | It was given up for everybody, as workhouses had been turned into free hospitals | It was given up for the able-bodied, who now received pay without any work
+Which best explains the crusade against outdoor relief? | Belief in self-help joined with worry about rising costs in the late 1860s | Belief in socialism joined with worry about the strength of friendly societies | A sudden fall in the number of paupers, which made relief seem unnecessary | A demand from paupers themselves, who preferred the workhouse to their homes
+How should the Charity Organisation Society be judged? | It brought order and trained visitors, but it judged the poor by strict moral rules | It brought disorder, as it gave out money without asking any questions at all | It ended the need for the Poor Law, as it helped everyone who was in need | It was a branch of the government, as its members were chosen by a minister
+How useful is the work of Dickens as evidence of poverty? | It shows attitudes and moved readers, but it exaggerates for effect | It gives exact figures that can be used in place of official reports | It is of no use, as novels can tell us nothing about real people | It shows only the lives of the rich, as he never wrote of the poor
+Why did poverty continue in an age of great wealth? | Low and irregular wages were seen as the fault of the person and not of the system | No one knew that poverty existed until Rowntree wrote about it at the end of the century | The rich had given away so much money that there was not enough left to pay wages | The law had banned poor people from working in the new industries of the North
+What did the cotton famine show about the Poor Law? | It could not deal with mass unemployment that was nobody's fault | It could deal easily with any crisis without help from outside | It was no longer used in the North, as charity had replaced it | It had caused the famine by paying workers to stay at home
+Did self-help work? | It worked for many skilled workers but offered little to the lowest paid | It worked best for the lowest paid but offered little to skilled workers | It worked for everyone, since pauperism had ended by the year 1880 | It worked for nobody, since friendly societies had few members
+Which overall judgement on 1847 to 1880 is best supported? | A harder line on relief at home went with better care for those who could not help themselves | A softer line on relief at home went with worse care for the old, the sick and the young | A harder line was taken on all the poor, and every kind of care was cut without exception | No change of any kind took place, as the rules of 1834 were left just as they had been
+## w-green
+O4 | changes made to the Poor Law system between 1847 and 1871. | Poor Law Board; 1865 shared costs; 1867 infirmaries; Local Government Board
+O4 | features of friendly societies. | Weekly payments; Sick pay; Funerals; Lodges and meetings; Mostly skilled men
+O4 | aims of the Charity Organisation Society. | End double giving; Look into cases; Help the deserving; Teach self-help
+O6 | individuals who influenced ideas about poverty between 1847 and 1880. | Mayhew; Dickens; Smiles; Twining; Octavia Hill; Barnardo; Peabody
+## w-amber
+@1D.4.w-amber 4
+@1D.4.practice 11
+P10 | Explain why outdoor relief was attacked in the 1870s. | Cost; COS; Goschen; Longley; Self-help; End of cotton famine
+P10 | Explain why the care of the sick poor improved after 1865. | Lancet; Deaths; Twining; Nightingale; 1867 Act; Fear of disease
+## w-red
+E25 | Attitudes to the poor became harsher in the years 1847 to 1880. | For: crusade, COS, Smiles; Against: infirmaries, charity, children, Mayhew; Judgement
+V20 | the methods of charity visitors and attitudes to the poor. ~ From the casebook of a visitor for a London charity society, 1874. "Mrs D., widow, three children. Clean room, no drink. Pawned her bed. Landlady says that the late husband was idle, but the widow is not. Recommended: a loan of a mangle, and not money. No. 14, same stair: refused. The man was at the public house when I called, and the wife would not say so until pressed." | Methods: visits, questions to neighbours, loans; Attitudes: worthy and unworthy, drink; Origin: working record, not for the public; Limits: one visitor's judgement, no voice of the poor; Knowledge: COS 1869, Goschen Minute, crusade
+## practice
+O4 | groups found in workhouses in the 1860s. | Old; Sick; Children; Mentally ill; Unmarried mothers; Tramps
+O4 | terms or results of the Metropolitan Poor Act of 1867. | Common fund; Separate infirmaries; Asylums; Fever hospitals
+@1D.4.practice 4
+O6 | ways in which working people tried to avoid the workhouse. | Friendly societies; Co-ops; Savings banks; Unions; Pawnshops; Family; Emigration
+O6 | types of charity between 1847 and 1880. | Barnardo; Peabody; Ragged schools; Soup kitchens; Church missions; COS
+P10 | Explain why the Poor Law Board was more acceptable than the Commission. | Minister; Parliament; Milder tone; No Chadwick; Less press attack
+P10 | Explain why the book "Self-Help" sold so well. | Real lives; Hope; Mood of progress; Skilled workers; Simple message
+P10 | Explain why the Lancashire cotton famine affected opinion. | Blameless workers; Quiet conduct; Public works; National appeal; Vote in 1867
+@1D.4.practice 17,19
+E25 | Friendly societies were the most important defence against poverty in the years 1847 to 1880. | For: about 4 million members; Against: poorest left out, Poor Law, charity; Judgement
+E25 | The writings of Mayhew and Dickens changed attitudes more than policy. | For: public feeling; Against: some effect on visiting and hospitals; Judgement
+E25 | The Charity Organisation Society did the poor more harm than good. | For: judged, refused; Against: casework, loans; Judgement
+E25 | The Metropolitan Poor Act of 1867 was the most important change in the Poor Law in the years 1847 to 1880. | For: state hospitals; Against: 1847, 1865, crusade; Judgement
+E25 | Workhouses had become hospitals and homes for the helpless by 1880. | For: inmates, infirmaries; Against: rural unions, shame, tramps; Judgement
+E25 | The fall in outdoor relief in the 1870s was a success. | For: cost, aims of 1834; Against: hidden hunger, burden on families; Judgement
+E25 | Fear of the undeserving poor shaped policy in the years 1847 to 1880. | For: COS, Goschen; Against: cotton famine, children, sick; Judgement
+V20 | the condition of a workhouse infirmary and the reasons for reform. ~ From notes by a doctor who visited a London workhouse for a medical journal, 1865. "The nurses are paupers themselves, and one cannot read the label on a bottle. Forty beds, each two feet and a half wide, and one towel. A man had asked for water for three hours. The guardians are not cruel. They have simply never been upstairs." | Condition: untrained nurses, crowding, neglect; Reasons: public shame, need for trained care; Origin: expert witness; Limits: campaign by the journal, picks the worst; Knowledge: Lancet, Twining, 1867
+V20 | the effects of the cotton famine and the feelings of those who needed relief. ~ From the diary of a weaver in Preston, December 1862. "Broke stones again. There were three spinners, a Sunday school teacher and a man who used to own six looms. They give us tickets for the shop as if we could not be trusted with a shilling. I hope the North will win, though it is their ships that keep the cotton out." | Effects: skilled people in need, stone breaking; Feelings: shame, anger at tickets, support for the North; Origin: private diary; Limits: one man, one town; Knowledge: American Civil War, 1863 Act
+V20 | the lives of the London poor and the methods of the investigator. ~ From an interview with a seamstress printed in a London newspaper, 1849. "I make shirts at twopence halfpenny each. By working from five in the morning until midnight I can do seven in the week. I find my own thread and candle. I was not always so. I have wanted bread, sir, but I have never asked the parish." | Lives: sweated work, tiny pay, pride; Methods: interviews in people's own words, exact sums; Origin: journalist seeking facts; Limits: chosen and edited, one trade; Knowledge: Mayhew, Morning Chronicle, fear of the workhouse

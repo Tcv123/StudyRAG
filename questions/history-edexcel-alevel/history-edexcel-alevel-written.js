@@ -4,6 +4,552 @@
  */
 
 const HISTORY_EDEXCEL_ALEVEL_WRITTEN = {
+ "34.2.1": {
+  "green": [
+   {
+    "q": "Outline two features of early industrial towns that harmed health.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Back-to-back houses\n• Shared privies\n• Dirty water\n• Cellar homes\n• Smoke",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reports or studies that revealed poor health between 1832 and 1904.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Kay 1832\n• Chadwick 1842\n• Farr's figures\n• Booth and Rowntree\n• Physical Deterioration 1904",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons why some people opposed public health reform.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Cost to ratepayers\n• Laissez-faire\n• Private water companies\n• Doubts about cause\n• Dislike of London",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three pressures for public health reform between c1780 and 1939.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Town growth\n• Cholera\n• Reports\n• Germ theory\n• Votes\n• Boer War\n• First World War",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why cholera was so important in bringing about change.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Fear\n• All classes\n• Four epidemics\n• Boards of health\n• Snow",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the towns grew so unhealthy in the years c1780 to 1850.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Speed\n• Cheap building\n• No rules\n• Water\n• Waste\n• Poverty",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why laissez-faire ideas held back reform.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Property\n• Cost\n• Self-help\n• Local pride\n• Distrust of Chadwick",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why governments did more for health after 1900.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Boer War\n• Germany\n• Labour\n• Infant deaths\n• Science\n• War 1914 to 1918",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Fear of disease was the main reason for public health reform in the years c1780 to 1939.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: cholera, fever, TB\n• Against: reports, votes, national efficiency, technology, war\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The attitudes of those in power were the greatest obstacle to better public health in the years c1780 to 1939.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: laissez-faire, ratepayers, cuts of the 1920s and 1930s\n• Against: ignorance of causes, cost, speed of growth\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "34.2.2": {
+  "green": [
+   {
+    "q": "Outline two terms of the Public Health Act of 1875.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Clean water\n• Sewers and drains\n• Medical Officers\n• Street cleaning and lighting\n• Rules for new houses",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two features of London's sewer system.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Bazalgette\n• Brick tunnels\n• Pumping stations\n• Embankments\n• Waste carried east",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two measures to improve the health of children after 1900.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Meals 1906\n• Inspection 1907\n• Children Act 1908\n• Clinics\n• Health visitors",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three dates in the improvement of public health between 1796 and 1939.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 1796 Jenner\n• 1848\n• 1853 vaccination\n• 1859 to 1875 sewers\n• 1875\n• 1906 to 1908\n• 1919\n• 1930",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Public Health Act of 1848 had a limited effect.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Choice left to towns\n• Board in London\n• Chadwick\n• Cost\n• Ended 1858",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Act of 1875 was so important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Compulsory\n• Clear duties\n• Officers\n• Whole country\n• Lasted to 1936",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why London's sewers were rebuilt after 1858.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Great Stink\n• Cholera\n• Metropolitan Board of Works\n• Bazalgette\n• Parliament affected",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why infant deaths fell in the early twentieth century.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Clean milk\n• Midwives\n• Clinics\n• Smaller families\n• Housing\n• Food",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Public Health Act of 1875 was the most important turning point in public health in the years c1780 to 1939.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: compulsion, whole country\n• Against: 1796, 1848, 1858 sewers, 1906 to 1919\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Individuals did more than governments to improve public health in the years c1780 to 1939.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Jenner, Snow, Bazalgette, Stopes\n• Against: Acts, councils, Ministry of Health\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "34.2.3": {
+  "green": [
+   {
+    "q": "Outline two methods of relief used before 1834.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Speenhamland\n• Roundsman\n• Labour rate\n• Poorhouses\n• Money, food or clothing",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons for the rise in poor rates by 1818.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• War prices\n• Bad harvests\n• Soldiers home\n• Population\n• Enclosure",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two terms of Gilbert's Act of 1782.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Unions of parishes\n• Paid guardians\n• Poorhouses for old and sick\n• Work found for the able-bodied",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three ideas about pauperism between 1780 and 1832.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Malthus\n• Bentham\n• Ricardo\n• Paine\n• Cobbett\n• Christian duty",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the old Poor Law was criticised by the 1820s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Cost\n• Allowances\n• Malthus\n• Low wages\n• Unfairness between parishes\n• Laziness feared",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Speenhamland system was introduced.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Bread price\n• War\n• Fear of revolution\n• Low wages\n• Humanity",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why poverty increased in the countryside between 1780 and 1832.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Population\n• Enclosure\n• Prices\n• Threshing machines\n• End of war",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why a Royal Commission on the Poor Laws was set up in 1832.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Cost\n• Swing\n• New Whig government\n• Malthus and Bentham\n• Uneven practice",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The old Poor Law worked well until the wars with France.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: small parishes, flexible\n• Against: settlement, uneven, idle\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From the notebook of an overseer in a Sussex village, winter 1830. \"Gave J. Pratt five shillings and a bushel of flour, he having six children and nine shillings a week. Sent four men to Mr Carey, who does not want them, to stand in his barn. The farmers say that we breed idlers. But I have seen Pratt's children, and I would not care to be Mr Malthus in that house.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing how relief was given in rural parishes and attitudes towards the poor. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Given: allowance by family size, roundsman\n• Attitudes: farmers blame idleness, overseer sympathetic\n• Origin: official who gave relief, private notes\n• Limits: one village, one crisis winter\n• Knowledge: Swing in Sussex, Speenhamland, Malthus",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "34.2.4": {
+  "green": [
+   {
+    "q": "Outline two terms of the Poor Law Amendment Act, 1834.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Commission of three\n• Unions\n• Elected guardians\n• Workhouses\n• No outdoor relief for the able-bodied",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two conditions inside a workhouse.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Families split\n• Uniform\n• Plain food\n• Hard dull work\n• Strict rules",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two forms of opposition to the new Poor Law.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Meetings\n• Riots\n• Refusal to elect guardians\n• Newspapers\n• Links with Chartism",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three principles or features of the system planned in 1834.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Less eligibility\n• Workhouse test\n• Unions\n• Guardians\n• Commission\n• No outdoor relief for the able-bodied",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why there was opposition to the new Poor Law.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Cruelty\n• Separation\n• Trade slumps\n• Local control lost\n• Fear\n• Tory radicals",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Andover scandal was important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Hunger\n• Press\n• Inquiry\n• End of the Commission\n• Weakness of control",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Whigs reformed the Poor Law in 1834.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Cost\n• Swing\n• Commission\n• Utilitarian ideas\n• New voters who paid rates",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why workhouses were designed to be unpleasant.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Less eligibility\n• Deterrent\n• Savings\n• Moral reform\n• Work ethic",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Poor Law Amendment Act of 1834 was a failure.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: outdoor relief, scandal, opposition\n• Against: costs, national system, deterrent\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From evidence given by a former pauper to an inquiry into a southern workhouse, 1846. \"We were set to pound the bones for the farmers' land. I have seen a man take a bone out and hide it, and eat the marrow after, though it stank. I did the same. The master weighed the bread, and his scales were short. I had my wife on the other side of the wall, and I heard her voice twice in a month.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing conditions in the workhouse and the effect of the rules on paupers. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Conditions: hunger, short rations, bone crushing\n• Effect: families split, loss of dignity\n• Origin: first-hand, under oath\n• Limits: one workhouse, may be angry\n• Knowledge: Andover, master dismissed, 1847 change",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "34.2.5": {
+  "green": [
+   {
+    "q": "Outline two changes made to the Poor Law system between 1847 and 1871.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Poor Law Board\n• 1865 shared costs\n• 1867 infirmaries\n• Local Government Board",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two features of friendly societies.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Weekly payments\n• Sick pay\n• Funerals\n• Lodges and meetings\n• Mostly skilled men",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two aims of the Charity Organisation Society.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• End double giving\n• Look into cases\n• Help the deserving\n• Teach self-help",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three individuals who influenced ideas about poverty between 1847 and 1880.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Mayhew\n• Dickens\n• Smiles\n• Twining\n• Octavia Hill\n• Barnardo\n• Peabody",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why private charity grew in the years 1834 to 1870.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Religion\n• Harsh Poor Law\n• Middle-class wealth\n• Dickens\n• Cotton famine",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the writings of Mayhew and Dickens had an impact.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Real voices\n• Popular novels\n• Serial form\n• Middle-class readers\n• Sympathy",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why outdoor relief was attacked in the 1870s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Cost\n• COS\n• Goschen\n• Longley\n• Self-help\n• End of cotton famine",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the care of the sick poor improved after 1865.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Lancet\n• Deaths\n• Twining\n• Nightingale\n• 1867 Act\n• Fear of disease",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Attitudes to the poor became harsher in the years 1847 to 1880.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: crusade, COS, Smiles\n• Against: infirmaries, charity, children, Mayhew\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From the casebook of a visitor for a London charity society, 1874. \"Mrs D., widow, three children. Clean room, no drink. Pawned her bed. Landlady says that the late husband was idle, but the widow is not. Recommended: a loan of a mangle, and not money. No. 14, same stair: refused. The man was at the public house when I called, and the wife would not say so until pressed.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the methods of charity visitors and attitudes to the poor. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Methods: visits, questions to neighbours, loans\n• Attitudes: worthy and unworthy, drink\n• Origin: working record, not for the public\n• Limits: one visitor's judgement, no voice of the poor\n• Knowledge: COS 1869, Goschen Minute, crusade",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "34.2.6": {
+  "green": [
+   {
+    "q": "Outline two groups helped by the Liberal welfare reforms.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Children\n• Old people\n• Sick workers\n• Unemployed\n• Low-paid workers",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two causes of poverty found by social investigators.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Low pay\n• Old age\n• Illness\n• Death of wage earner\n• Large families\n• Irregular work",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two arguments used against the Liberal welfare reforms.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Self-help\n• Cost\n• Loss of freedom\n• Harm to friendly societies\n• Socialism",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three reasons for social reform after 1900.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Booth and Rowntree\n• Boer War\n• Germany\n• Labour\n• New Liberalism\n• National efficiency",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Liberals introduced welfare reforms after 1906.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Poverty studies\n• Boer War\n• New Liberalism\n• Labour\n• German example",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the National Insurance Act was controversial.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Doctors\n• Friendly societies\n• Deductions from wages\n• Women\n• Cost",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why old age pensions were introduced in 1908.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Poverty of the old\n• Workhouse shame\n• New Zealand and Germany\n• By-elections\n• Asquith's budget",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the surveys of Booth and Rowntree had such an impact.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Numbers\n• Methods\n• Causes not character\n• York like London\n• Boer War\n• Press",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Liberal welfare reforms were limited in their aims and in their effects.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: small sums, exclusions, Poor Law\n• Against: pensions, insurance, new principle\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From the memories of a village postmistress in Oxfordshire, written down in the 1930s. \"Old Mrs Kemp had been two years with her son, and she cut her bread thin so as not to be noticed. On the first Friday she put the five shillings in her glove and cried. She brought me apples for it. She thought that it came out of my own pocket, and I could not make her see that it did not.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the lives of old people before 1909 and the effect of pensions. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Lives: dependent, ashamed\n• Effect: dignity, small but welcome\n• Origin: eye-witness who paid out pensions\n• Limits: written much later, fond memory, one village\n• Knowledge: age 70, income limits, workhouse fear",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "34.2.7": {
+  "green": [
+   {
+    "q": "Outline two reasons for high unemployment in the depressed areas.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Lost exports\n• Old industries\n• Foreign rivals\n• Wall Street Crash\n• One main employer",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two features of the means test.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Household income counted\n• Home visits\n• Savings and goods checked\n• Benefit cut or stopped",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two features of the Jarrow March.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• 200 men\n• Shipyard closed\n• Petition\n• Ellen Wilkinson\n• Peaceful\n• Little result",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three laws or measures dealing with unemployment between 1920 and 1934.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Act of 1920\n• Dole 1921\n• Local Government Act 1929\n• Cuts and means test 1931\n• Unemployment Act 1934\n• Special Areas Act 1934",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why unemployment stayed so high in the North between the wars.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Coal\n• Ships\n• Cotton\n• Exports\n• Little new industry",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the means test caused so much bitterness.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Pride\n• Family\n• Strangers in the home\n• Unequal rates\n• Earlier taxes paid",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why hunger marches took place in the 1920s and 1930s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Benefit cuts\n• Means test\n• NUWM\n• Publicity\n• Depressed areas",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Unemployment Act was passed in 1934.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Uneven rates\n• Cost\n• Debt of the fund\n• Politics out of relief\n• Chamberlain",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The government dealt poorly with the problem of unemployment in the years 1920 to 1939.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: cuts, means test, weak Special Areas Act\n• Against: steady benefits, 1934, cheap money, wider world causes\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From an account written by a miner's daughter in County Durham for a local history group, about her life in 1933. \"The man lifted the lid of the pan to see what we had. He asked Mam if she needed two chairs in the front room. Our Jack had started at the Co-op at fourteen shillings, so they took it off my dad, and Jack went to lodge with my aunt. Dad never looked at that man. He looked at the clock.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the effect of the means test on family life and attitudes to the officials. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Effect: shame, son leaves home, father loses pride\n• Attitudes: anger, silence\n• Origin: eye-witness as a child\n• Limits: written years later, one family\n• Knowledge: household rule, Public Assistance Committees, 1934 change",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
  "35.1.1": {
   "green": [
    {

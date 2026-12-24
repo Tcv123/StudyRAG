@@ -1,0 +1,70 @@
+# Depression and the dole, 1920–39
+## green
+@history-aqa-alevel/2M.4.green 2,4,5,7,9,18,19
+@history-ocr-alevel/Y112.6.green 14
+@history-eduqas-gcse/2D.1.green 12,15
+Which Member of Parliament for Jarrow marched with the men in 1936? | Ellen Wilkinson | Nancy Astor | Margaret Bondfield | Jennie Lee
+Who led the National Unemployed Workers' Movement? | Wal Hannington | Oswald Mosley | Ernest Bevin | J. H. Thomas
+What closed in Jarrow in 1934? | Palmer's shipyard | The coal mine | The car factory | The steel bridge
+Which act of 1934 set up the Unemployment Assistance Board? | The Unemployment Act | The Special Areas Act | The Trade Disputes Act | The Local Government Act
+Which bodies took over poor relief when the boards of guardians ended in 1930? | Public Assistance Committees | Labour Exchanges | Trade Boards | Citizens' Bureaux
+Which London borough's councillors went to prison in 1921 over the cost of poor relief? | Poplar | Chelsea | Camden | Greenwich
+By how much was unemployment benefit cut in 1931? | 10 per cent | 1 per cent | 50 per cent | 25 per cent
+Which law of 1920 extended insurance to most workers? | The Unemployment Insurance Act | The National Assistance Act | The Beveridge Act | The Poor Law Act
+What did many people call a home visit by an official who asked about income? | The Means Test | The Dole Queue | The Special Test | The Labour Test
+Which scientist wrote "Food, Health and Income" in 1936? | John Boyd Orr | Alexander Fleming | J. B. Priestley | William Beveridge
+## amber
+@history-ocr-alevel/Y112.6.amber 9,11,12,16-18
+@history-eduqas-gcse/2D.1.amber 13,15,18
+Why did the insurance scheme run into trouble in the 1920s? | Long-term unemployment used up the fund that workers had paid into | Workers had refused to pay into the fund after the General Strike | Employers had been allowed to spend the fund on new machines | The fund had been lost when a bank in New York had collapsed
+What was "transitional" or "uncovenanted" benefit? | Payments to people who had run out of insurance cover | Payments to workers who were moving to jobs overseas | Payments to families who had lost a father in the war | Payments to miners who were taking part in a strike
+How did the means test work? | Officials counted the income and goods of the whole household | Officials counted only the wage that a man had earned before | Officials checked whether a man was fit enough to do his old job | Officials asked neighbours to vote on who should be paid
+Why did the means test split some families? | Grown-up children moved out so that their wages would not be counted | Grown-up children were ordered by law to join the armed forces | Husbands and wives were paid more if they had been divorced | Grandparents were sent by the state to live in seaside homes
+What did the Local Government Act of 1929 do to the Poor Law? | It ended the unions and guardians and gave their work to councils | It ended all relief and gave the money saved to the mine owners | It built a new workhouse in every county for people out of work | It gave the vote to paupers, who had not been allowed one before
+What did the two parts of the Unemployment Act of 1934 set up? | One system for insurance and another for long-term need | One system for men and another for women and children | One system for England and another for Scotland and Wales | One system for miners and another for all other workers
+Why was there an outcry in January and February 1935? | The new national rates were lower than those that many families had been getting | The new national rates were paid only to families who agreed to leave their homes | The government had ended all payments to families in Wales and the North East | The government had made every unemployed man join a labour camp without pay
+How did the government react to the protests of 1935? | It put the new rates on hold and let people keep the higher sum | It sent troops to South Wales and arrested all of the leaders | It called an election and was defeated by the Labour Party | It ended the means test and went back to the old Poor Law
+How did the Jarrow Crusade differ from the hunger marches? | It was non-political, small and backed by all parties in the town | It was led by Communists, very large and attacked by the police | It was made up of women and asked for the vote on equal terms | It was paid for by the government and asked for higher taxes
+Why did the government disapprove of hunger marches? | It thought that they were run by Communists and could cause disorder | It thought that they were run by employers who wanted to cut wages | It believed that marching would spread disease from town to town | It believed that most marchers had jobs and were on holiday
+What did reports on diet and health show in the 1930s? | Many poor families could not afford enough good food | Most poor families ate better than they had before 1914 | Poor diet was found only in villages far from the towns | Poor diet was caused only by a lack of cooking skills
+## red
+@history-aqa-alevel/2M.4.red 1,6
+@history-ocr-alevel/Y112.6.red 8
+@history-eduqas-gcse/2D.1.red 4,7
+How far had the Poor Law gone by 1939? | Its name and guardians had gone, but means-tested relief kept its spirit | Its name and guardians were still in place, though no one asked for help | It had been replaced by a full system of free care for everyone in need | It had been made stricter, as every unemployed man had to enter a workhouse
+Which best compares the treatment of the unemployed in 1834 and in 1934? | Cash at home had replaced the workhouse, but suspicion of the poor was still there | Cash at home had replaced the workhouse, and all suspicion of the poor had gone | The workhouse was still the only form of help, as the rules had not been changed | The workhouse was still used for the unemployed, but paupers now ran it themselves
+Did the government do enough for the depressed areas? | It gave some help, but far too little to replace the lost industries | It gave huge help, and all of the lost industries were soon replaced | It gave no help at all, as it did not know where unemployment was high | It gave help only to the South East, where unemployment was highest
+Why did mass unemployment not lead to revolution in Britain? | Benefits, regional differences and faith in Parliament limited anger | Benefits had been stopped, so that people were too weak to protest | All of the marches had been banned, and their leaders sent abroad | All of the unemployed had joined the army by the end of 1932
+Which overall judgement on 1920 to 1939 is best supported? | The state accepted that it had to support the unemployed, but grudgingly and with strict checks | The state refused to support the unemployed, who had to depend on charity as in the 1870s | The state gave the unemployed as much as they had earned at work, without any checks at all | The state ended unemployment by 1932, so that support was needed only by a few old people
+## w-green
+O4 | reasons for high unemployment in the depressed areas. | Lost exports; Old industries; Foreign rivals; Wall Street Crash; One main employer
+O4 | features of the means test. | Household income counted; Home visits; Savings and goods checked; Benefit cut or stopped
+@history-aqa-alevel/2M.4.practice 5
+O6 | laws or measures dealing with unemployment between 1920 and 1934. | Act of 1920; Dole 1921; Local Government Act 1929; Cuts and means test 1931; Unemployment Act 1934; Special Areas Act 1934
+## w-amber
+@history-aqa-alevel/2M.4.practice 1
+P10 | Explain why the means test caused so much bitterness. | Pride; Family; Strangers in the home; Unequal rates; Earlier taxes paid
+P10 | Explain why hunger marches took place in the 1920s and 1930s. | Benefit cuts; Means test; NUWM; Publicity; Depressed areas
+P10 | Explain why the Unemployment Act was passed in 1934. | Uneven rates; Cost; Debt of the fund; Politics out of relief; Chamberlain
+## w-red
+E25 | The government dealt poorly with the problem of unemployment in the years 1920 to 1939. | For: cuts, means test, weak Special Areas Act; Against: steady benefits, 1934, cheap money, wider world causes; Judgement
+V20 | the effect of the means test on family life and attitudes to the officials. ~ From an account written by a miner's daughter in County Durham for a local history group, about her life in 1933. "The man lifted the lid of the pan to see what we had. He asked Mam if she needed two chairs in the front room. Our Jack had started at the Co-op at fourteen shillings, so they took it off my dad, and Jack went to lodge with my aunt. Dad never looked at that man. He looked at the clock." | Effect: shame, son leaves home, father loses pride; Attitudes: anger, silence; Origin: eye-witness as a child; Limits: written years later, one family; Knowledge: household rule, Public Assistance Committees, 1934 change
+## practice
+O4 | results of the Local Government Act of 1929 for the poor. | Guardians ended; Councils in charge; Infirmaries become hospitals; Public Assistance Committees
+O4 | features of the hunger marches. | NUWM; Long distances; Petitions; Clashes with police; 1932 the largest
+O4 | terms or results of the Special Areas Act of 1934. | Two commissioners; Small grants; Trading estates; Few jobs
+@history-aqa-alevel/2M.4.practice 8,13,15
+O6 | people or groups who drew attention to poverty in the 1930s. | Wilkinson; Hannington; Orwell; Boyd Orr; Priestley; Pilgrim Trust; Jarrow men
+P10 | Explain why the Jarrow Crusade became so famous. | Peaceful; Town support; Wilkinson; Press; Church; Memory
+P10 | Explain why unemployment was so much higher in some areas than in others. | Old industries; Exports; New factories in South; Lack of other work
+P10 | Explain why the councillors of Poplar went to prison in 1921. | Rates; Poor borough; Lansbury; Unfair burden; Law change won
+E25 | The Jarrow Crusade achieved nothing. | For: no shipyard, petition ignored; Against: publicity, steelworks later, public memory; Judgement
+E25 | The Unemployment Act of 1934 was a great improvement on what went before. | For: national system, no guardians; Against: rates, means test kept; Judgement
+E25 | The Wall Street Crash was the main cause of poverty in Britain in the 1930s. | For: 3 million out of work; Against: old industries weak since 1920; Judgement
+E25 | Hunger marches had more effect than the Jarrow Crusade. | For: numbers, pressure in 1935; Against: Communist label, Jarrow's fame; Judgement
+E25 | Unemployed people in the 1930s were better treated than paupers had been in the 1830s. | For: cash, home, insurance; Against: means test, shame; Judgement
+E25 | The state had taken full responsibility for the unemployed by 1939. | For: UAB, insurance; Against: low rates, charity, conditions; Judgement
+E25 | Protest changed government policy towards the unemployed very little. | For: 1931, 1936; Against: standstill of 1935, Poplar; Judgement
+V20 | the aims of the Jarrow marchers and the reactions to them. ~ From a report in a Midlands newspaper, October 1936. "They came in singing, two hundred of them, shaved and in step, with a mouth-organ band and a dog. The Conservative Club gave them supper. A leader told the crowd that they had not come to beg. 'We want work, and we have brought eleven thousand names to say so.' Many people pressed coins on them, which went into a common box." | Aims: work, not charity, petition; Reactions: warm, across parties; Origin: local press, eye-witness; Limits: friendly, one stop; Knowledge: Baldwin refused to meet them, Wilkinson
+V20 | the reasons for the government's policy on benefits and the fears of ministers. ~ From a note by a Treasury official, summer 1931. "The Fund borrows a million pounds a week. Foreign bankers read these figures as closely as we do. If relief is not reduced, the pound cannot be held, and if it is reduced, there will be marching in every town north of the Trent. Of the two, the first is the greater danger." | Reasons: debt, confidence in the pound; Fears: unrest, collapse of the currency; Origin: insider, private; Limits: Treasury view, little on hardship; Knowledge: May Report, split in Cabinet, 10 per cent cut
+V20 | life in a depressed area and the effect of long unemployment on men. ~ From a study by visitors to a mining valley in South Wales, 1937. "In this street of forty houses, twenty-nine men are without work, and nineteen have had none for five years. They keep their gardens, and they sit in the Institute and read. A man of thirty told us that he used to dream of the pit, and now he does not dream of anything. The shops sell on credit or not at all." | Life: mass unemployment, debt, reading rooms; Effect: loss of hope; Origin: outside researchers, careful counts; Limits: short visit, one valley; Knowledge: Pilgrim Trust, Special Areas, Rhondda

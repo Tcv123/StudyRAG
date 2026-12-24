@@ -1,0 +1,69 @@
+# The impetus for public health reform
+## green
+@history-ocr-b-gcse/PH.3.green 2,4,7,8,9,11
+@history-aqa-gcse/2AA.4.green 10,12
+What happened to the population of Manchester between 1801 and 1851? | It grew about four times larger | It stayed about the same | It fell by about a half | It grew about forty times larger
+In which year did the first cholera epidemic reach its height in Britain? | 1832 | 1801 | 1866 | 1919
+Which doctor wrote a famous report on workers in Manchester in 1832? | James Kay | John Snow | Edward Jenner | Joseph Lister
+What did the General Register Office, set up in 1837, record? | Births, deaths and marriages | The price of bread | Wages in factories | The number of new houses
+Which statistician used the figures of deaths to compare towns? | William Farr | Charles Booth | John Simon | Robert Koch
+What was the Health of Towns Association of 1844? | A pressure group for sanitary reform | A company that sold clean water | A union of hospital doctors | A charity that ran workhouses
+Which German writer described the slums of Manchester in 1845? | Friedrich Engels | Karl Benz | Robert Koch | Otto von Bismarck
+What did most people believe caused disease before the 1860s? | Bad air | Germs | Insects | Cold food
+Who published the germ theory in 1861? | Louis Pasteur | John Snow | Edwin Chadwick | William Farr
+What was the name for opponents of public spending on health in many towns? | The Dirty Party | The Blue Coats | The Water Board | The Ditchers
+What was set up by the government in 1919 to deal with health and housing? | The Ministry of Health | The Medical Research Council | The National Health Service | The Poor Law Board
+Which committee reported in 1904 on the poor condition of the people? | The Committee on Physical Deterioration | The Committee on National Expenditure | The Royal Sanitary Commission | The Special Areas Commission
+## amber
+@history-ocr-b-gcse/PH.3.amber 1,5,7,8,9,10,11,12,15
+@history-ocr-alevel/Y112.2.amber 3,20
+Why did growing towns become so unhealthy after about 1780? | People arrived faster than houses, drains and water could be supplied | People brought new diseases from the farms that towns had never seen | People were banned from leaving the towns to buy fresh food | People refused to use the free baths and toilets that towns provided
+Why did cholera cause more alarm than other diseases that killed more people? | It was sudden, killed within hours and struck all classes | It was found only among the rich and the royal family | It was known to be spread by the government's own water | It was the only disease that doctors were able to cure
+How did cholera push local authorities to act? | Towns set up boards of health and cleaned streets, but often stopped later | Towns built complete sewers in 1832 and never needed to act again | Towns closed all their factories until the disease had gone for good | Towns gave every family a new house with a tap and a toilet
+Which figure in Chadwick's report shocked many readers? | Labourers' families in Manchester died at 17 on average | Labourers' families in Manchester died at 45 on average | One in every three doctors in Manchester had died of cholera | One in every three houses in Manchester had been burned down
+Why did Chadwick think that public health reform would save money? | Healthy workers would not need poor relief | Healthy workers would pay for private doctors | Clean streets would bring in foreign visitors | Clean water could be sold at a high price abroad
+How did new technology make reform possible? | Steam pumps and glazed pipes could move water and waste | Steam trains could carry the sick away to the seaside | Electric lights could kill the germs in dark streets | Telegraph wires could warn towns that a storm was near
+How did the germ theory change the case for reform? | It gave proof that clean water and sewage control saved lives | It showed that disease could not be stopped by any government | It proved Chadwick right to blame bad smells for all illness | It persuaded Parliament to end all compulsory health laws
+Why did the health of children become a national concern after 1900? | High infant deaths and a falling birth rate worried politicians | School places were empty because so many families had moved abroad | Children had begun to refuse the medicines that schools gave out | Parents had asked the king to close the factories to children
+Why did the First World War lead to calls for better housing? | Returning soldiers had been promised homes fit for heroes | Returning soldiers had brought new building methods home | Bombing had destroyed most of the houses in northern towns | Rents had fallen so low that builders had gone bankrupt
+## red
+@history-ocr-b-gcse/PH.3.red 1,3,4,5,6
+Which best explains why public health reform began in the 1840s? | Cholera, statistics and campaigners turned a local problem into a national one | A cure for cholera had been found, and the government had to pay for it | Workers had won the vote and elected a government that promised clean towns | The French had passed a health law, and Britain was bound by treaty to copy it
+How did the reasons for reform change between 1842 and 1914? | From fear of disease and cost to concern for a fit and efficient nation | From concern for a fit and efficient nation to fear of cholera and riots | From religious duty alone to a wish to win the votes of the wealthy | From pressure by scientists to pressure by the owners of water companies
+Which was the greater barrier to reform before 1875: ignorance or attitude? | Attitudes, as towns could have acted on dirt before the cause of disease was known | Ignorance, as nobody had noticed that dirty towns had higher death rates than villages | Neither, as reform had been completed in every large town before that date | Neither, as Parliament had no legal power to pass laws on health at that time
+How did ideas about the role of the state change by 1939? | Health had moved from a private and local matter to a duty of government | Health had moved from a duty of government to a private and local matter | The state had taken over all hospitals and paid every doctor in Britain | The state had given up its earlier laws because they had cost too much
+Which overall judgement on the impetus for reform between c1780 and 1939 is best supported? | Crisis often started action, but lasting reform needed evidence and a change in attitudes | Individuals did everything, as towns, Parliament and disease played no part in the story | Technology did everything, as reform followed each new machine without any argument | Reform came mainly from the poor, who marched in every decade to demand clean water
+## w-green
+O4 | features of early industrial towns that harmed health. | Back-to-back houses; Shared privies; Dirty water; Cellar homes; Smoke
+O4 | reports or studies that revealed poor health between 1832 and 1904. | Kay 1832; Chadwick 1842; Farr's figures; Booth and Rowntree; Physical Deterioration 1904
+O4 | reasons why some people opposed public health reform. | Cost to ratepayers; Laissez-faire; Private water companies; Doubts about cause; Dislike of London
+O6 | pressures for public health reform between c1780 and 1939. | Town growth; Cholera; Reports; Germ theory; Votes; Boer War; First World War
+## w-amber
+P10 | Explain why cholera was so important in bringing about change. | Fear; All classes; Four epidemics; Boards of health; Snow
+P10 | Explain why the towns grew so unhealthy in the years c1780 to 1850. | Speed; Cheap building; No rules; Water; Waste; Poverty
+P10 | Explain why laissez-faire ideas held back reform. | Property; Cost; Self-help; Local pride; Distrust of Chadwick
+P10 | Explain why governments did more for health after 1900. | Boer War; Germany; Labour; Infant deaths; Science; War 1914 to 1918
+## w-red
+E25 | Fear of disease was the main reason for public health reform in the years c1780 to 1939. | For: cholera, fever, TB; Against: reports, votes, national efficiency, technology, war; Judgement
+E25 | The attitudes of those in power were the greatest obstacle to better public health in the years c1780 to 1939. | For: laissez-faire, ratepayers, cuts of the 1920s and 1930s; Against: ignorance of causes, cost, speed of growth; Judgement
+## practice
+O4 | ways in which people reacted to cholera in 1832. | Prayer and fasting; Riots; Cleaning; Flight; Blaming the poor
+O4 | findings of Chadwick's report of 1842. | Link between dirt and disease; Low age of death; Cost to the Poor Law; Need for drains and water
+O4 | technological changes that helped public health. | Steam pumps; Pipes; Reservoirs; Microscope; Cheap brick and concrete
+O6 | people who drew attention to poor health between 1832 and 1939. | Kay; Chadwick; Farr; Snow; Dickens; Booth; Rowntree; Boyd Orr
+O6 | attitudes that helped or hindered reform. | Laissez-faire; Civic pride; Religion; National efficiency; Self-help; Belief in state action
+P10 | Explain why Chadwick was both important and unpopular. | Evidence; Energy; Rude manner; Poor Law; Central control
+P10 | Explain why the vote of 1867 mattered to public health. | Working men in towns; Parties compete; Disraeli; Local councils
+P10 | Explain why the poor health of army recruits caused such alarm. | Empire; Germany; Numbers rejected; Press; Children
+E25 | Edwin Chadwick did more than anyone else to bring about public health reform in the years c1780 to 1875. | For: report, 1848; Against: Snow, Farr, Simon, Bazalgette, cholera; Judgement
+E25 | Statistics were more powerful than suffering in winning support for reform. | For: Farr, Chadwick, Rowntree; Against: cholera, the Great Stink, war; Judgement
+E25 | Technology was more important than changing attitudes in improving public health. | For: pipes, pumps, science; Against: laws, votes, cost; Judgement
+E25 | The state acted on public health only when it feared for its own interests. | For: poor rates, recruits; Against: humanitarian campaigns, doctors; Judgement
+E25 | The Boer War was the most important turning point in attitudes to public health in the years c1780 to 1939. | For: 1904 report, children; Against: 1832, 1848, 1875, 1919; Judgement
+E25 | Humanitarian concern had little to do with public health reform. | For: cost, fear; Against: Ashley, Octavia Hill, doctors, churches; Judgement
+E25 | Private interests did more than ignorance to delay reform. | For: water companies, landlords; Against: bad air theory; Judgement
+E25 | The germ theory transformed the campaign for better public health. | For: proof, vaccines; Against: 1848 and sewers came first, slow acceptance; Judgement
+E25 | Town councils, not Parliament, were the driving force behind better public health. | For: Liverpool, Birmingham; Against: 1875 Act, slow towns; Judgement
+E25 | Rapid urban growth explains both the problem and the solution in public health. | For: crowding, but also wealth and skill; Against: politics, science; Judgement
+E25 | War was a more important influence on public health than peace in the years c1780 to 1939. | For: Boer War, First World War; Against: cholera, 1842, 1875; Judgement
+E25 | By 1939 most people in Britain believed that the state should look after public health. | For: Ministry, clinics, council homes; Against: charges, cuts, voluntary hospitals; Judgement
