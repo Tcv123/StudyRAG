@@ -15,6 +15,8 @@ module.exports = {
   notesNever: /\bAQA\b|Edexcel|Eduqas|Component [123]\b|Paper [123]\b/,
   drop: '',
   fix: [
+    [/ This is the mechanism behind the damage described in 3\.2\./g, ''], [/ \(topic \d\.\d\)| \(this topic\)/g, ''],
+    [/<p>OCR B Topic 4 asks you[\s\S]*?<\/p>\s*/g, ''], [/OCR asks how an LIDC/g, 'You may be asked how an LIDC'],
     [/Paper 2 asks about the UK for all three resources, then you answer[^<]*/g, 'Be ready to describe supply and demand in the UK for each resource, and to say why they do not match.'],
     [/, before studying coasts \(4A\) and rivers \(4B\) in detail/g, ''], [/Edexcel B Topic 7 asks you/g, 'You need'], [/(Edexcel|OCR)( B)? (asks|expects) you to/g, 'You need to'],
     [/ Understanding that difference is the point of this part of the specification\./g, ''],

@@ -246,7 +246,7 @@ for (const [id, t] of Object.entries(cfg.topics)) {
   flush();
   let n = 0;
   // The page style already prints "Exam Tip:" in front of a tip.
-  body = fixText(body).replace(/(<div class="exam-tip">\s*(?:<p>)?)\s*<strong>\s*(?:Exam )?tip\s*:?\s*<\/strong>\s*:?\s*/gi, '$1').replace(/<h2([^>]*)>\s*([\s\S]*?)<\/h2>/g, (m, a, s) => `<h2>${/^(What this topic|Check yourself|Summary)/.test(strip(s)) ? '' : `${++n}. `}${s.replace(/^\s*[\w.]*\d[\d.]*[a-z]?(\s*(&mdash;|—|–|-))?\s+/, '').trim()}</h2>`);
+  body = fixText(body).replace(/(<div class="exam-tip">\s*(?:<p>)?)\s*<strong>\s*(?:Exam )?tip\s*:?\s*<\/strong>\s*:?\s*/gi, '$1').replace(/(<div class="exam-tip">\s*(?:<p>)?\s*<strong>)\s*Exam Tip\s*(?:—|–|-|&mdash;|&ndash;)\s*/gi, '$1').replace(/<h2([^>]*)>\s*([\s\S]*?)<\/h2>/g, (m, a, s) => `<h2>${/^(What this topic|Check yourself|Summary)/.test(strip(s)) ? '' : `${++n}. `}${s.replace(/^\s*[\w.]*\d[\d.]*[a-z]?(\s*(&mdash;|—|–|-))?\s+/, '').trim()}</h2>`);
   const plain = strip(body);
   const others = ['AQA', 'Edexcel', 'OCR', 'Eduqas', 'MEI', 'Pearson'].filter(b => !`${cfg.board} ${cfg.boardWords || ''}`.includes(b));
   const bad = new RegExp(`.{0,70}(\\b(${others.join('|')})\\b${cfg.notesNever ? `|${cfg.notesNever.source}` : ''}).{0,60}`, 'g');

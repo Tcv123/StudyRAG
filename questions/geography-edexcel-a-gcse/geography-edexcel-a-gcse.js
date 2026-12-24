@@ -5774,16 +5774,6 @@ const GEOGRAPHY_EDEXCEL_A_GCSE_QUESTIONS = {
     "answer": 3
    },
    {
-    "q": "What does developing country stand for?",
-    "options": [
-     "Low Income Country",
-     "Least Industrialised Country",
-     "Low Investment Country",
-     "Low Infrastructure Country"
-    ],
-    "answer": 0
-   },
-   {
     "q": "Which of these is a human cause of uneven development?",
     "options": [
      "A tropical climate",
@@ -5882,6 +5872,16 @@ const GEOGRAPHY_EDEXCEL_A_GCSE_QUESTIONS = {
      "Food Distribution Index — a measure of how much people eat"
     ],
     "answer": 1
+   },
+   {
+    "q": "Which indicator is NOT used to measure development?",
+    "options": [
+     "Literacy rate",
+     "GDP per capita",
+     "Average rainfall",
+     "Infant mortality rate"
+    ],
+    "answer": 2
    }
   ],
   "amber": [
