@@ -13,6 +13,8 @@ module.exports = {
   notesNever: /\bAQA\b|\bOCR\b|Eduqas|Component [123]\b|Paper [123]\b/,
   drop: '',
   fix: [
+    [/, before studying coasts \(4A\) and rivers \(4B\) in detail/g, ''], [/Edexcel B Topic 7 asks you/g, 'You need'], [/Edexcel B (asks|expects) you to/g, 'You need to'],
+    [/ Understanding that difference is the point of this part of the specification\./g, ''],
     [/an Advanced Country \(Australia\)/g, 'a developed country (Australia)'], [/an LIDC\/EDC/g, 'an emerging country'], [/\bNEEs\b/g, 'emerging countries'], [/\ban NEE\b/g, 'an emerging country'], [/\bNEE\b/g, 'emerging country'],
     [/Paper 2 asks about the UK for all three resources, then you answer[^<]*/g, 'Be ready to describe supply and demand in the UK for each resource, and to say why they do not match.'],
     [/Component 3 questions often ask/g, 'Questions often ask'],
