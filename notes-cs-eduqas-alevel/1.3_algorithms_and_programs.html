@@ -1,0 +1,1101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.3 — Algorithms and Programs</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+        .tight th, .tight td { padding: 6px 3px; font-size: 0.7rem; text-align: center; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.3 Algorithms and Programs</h1>
+<p class="spec-ref">Eduqas A-Level Computer Science (A500) &mdash; Component 1: Programming and System Development</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 1</strong>. It is the largest topic on the paper. You need to follow, write, change and compare algorithms, including searching, sorting, shortest path, recursion and compression.</p>
+
+<div class="definition">
+    <strong>Algorithm</strong> — A finite set of clear steps, in order, that solves a problem.
+</div>
+
+<p>Algorithms are usually defined with <strong>pseudo-code</strong> or a <strong>flowchart</strong>.</p>
+
+<table>
+    <tr><th>Flowchart symbol</th><th>Meaning</th></tr>
+    <tr><td><strong>Rounded box</strong></td><td>Start or stop</td></tr>
+    <tr><td><strong>Rectangle</strong></td><td>Operation</td></tr>
+    <tr><td><strong>Diamond</strong></td><td>Decision</td></tr>
+    <tr><td><strong>Parallelogram</strong></td><td>Input or output</td></tr>
+    <tr><td><strong>Rectangle with double sides</strong></td><td>Subroutine call</td></tr>
+    <tr><td><strong>Small circle</strong></td><td>Connector to another part of the chart</td></tr>
+</table>
+
+<h2>1. Programming constructs</h2>
+
+<h3>Selection / Branching</h3>
+
+<p>Selection chooses one of several execution paths depending on a Boolean condition.</p>
+
+<ul>
+    <li><strong><code>if</code> / <code>else if</code> (elif) / <code>else</code></strong> &mdash; the general form. Conditions are tested in order; the first true branch runs and the rest are skipped.</li>
+    <li><strong><code>switch</code> / <code>case</code></strong> &mdash; selects a branch based on the value of a single expression. Often compiled to a more efficient <em>jump table</em> than equivalent <code>if/elif</code> chains.</li>
+</ul>
+
+<pre>IF score &gt;= 70 THEN
+    grade = "A"
+ELSE IF score &gt;= 60 THEN
+    grade = "B"
+ELSE IF score &gt;= 50 THEN
+    grade = "C"
+ELSE
+    grade = "U"
+ENDIF
+
+SWITCH day:
+    CASE "Mon": open = 9
+    CASE "Sat", "Sun": open = 10
+    DEFAULT:     open = 8
+ENDSWITCH</pre>
+
+<div class="exam-tip">In pseudocode, examiners accept both <code>ELSEIF</code> and <code>ELSE IF</code>. Always close with <code>ENDIF</code> / <code>ENDSWITCH</code> to avoid ambiguity in nested conditionals.</div>
+
+<h3>Iteration</h3>
+
+<p>Iteration repeats a block of statements. Two main forms:</p>
+
+<table>
+    <tr><th>Type</th><th>Pseudocode</th><th>Use when...</th></tr>
+    <tr><td><strong>Count-controlled</strong> (<code>for</code>)</td><td><code>FOR i &larr; 0 TO 9 ... NEXT i</code></td><td>Number of iterations known in advance (e.g. process every element of an array).</td></tr>
+    <tr><td><strong>Condition-controlled pre-test</strong> (<code>while</code>)</td><td><code>WHILE cond DO ... ENDWHILE</code></td><td>May execute zero times; condition tested before entry.</td></tr>
+    <tr><td><strong>Condition-controlled post-test</strong> (<code>do-while</code> / <code>repeat-until</code>)</td><td><code>REPEAT ... UNTIL cond</code></td><td>Must execute at least once (e.g. input validation).</td></tr>
+</table>
+
+<pre># Count-controlled
+FOR i &larr; 1 TO 10
+    OUTPUT i * i
+NEXT i
+
+# Pre-test
+WHILE NOT eof(file) DO
+    line &larr; readLine(file)
+    process(line)
+ENDWHILE
+
+# Post-test &mdash; guarantees at least one prompt
+REPEAT
+    OUTPUT "Enter 1-10:"
+    n &larr; INPUT
+UNTIL n &gt;= 1 AND n &lt;= 10</pre>
+
+<p><strong>Break and continue.</strong> <code>break</code> exits the innermost loop immediately; <code>continue</code> (sometimes <code>next</code>) skips the rest of the current iteration and tests the loop condition again. Overuse can hurt readability but they are invaluable for early-exit searches.</p>
+
+<p><strong>Nested loops.</strong> A loop inside another loop. If the outer runs <em>m</em> times and the inner <em>n</em>, the inner body runs <em>m &times; n</em> times &mdash; this quickly leads to O(n&sup2;) or worse complexity. Common in grid/matrix work.</p>
+
+<pre>FOR row &larr; 0 TO 9
+    FOR col &larr; 0 TO 9
+        IF grid[row][col] = target THEN
+            OUTPUT row, col
+            BREAK              # exits inner loop only
+        ENDIF
+    NEXT col
+NEXT row</pre>
+
+<h3>Counts and rogue values</h3>
+
+<div class="definition">
+    <strong>Count</strong> — A variable that goes up each time something happens.
+</div>
+
+<div class="definition">
+    <strong>Rogue value</strong> — A special value, outside the normal range, that marks the end of the data.
+</div>
+
+<p><strong>Example.</strong> Marks are typed in until the user enters −1. Here −1 is the rogue value, and it must not be added to the total.</p>
+
+<ol>
+    <li>Set Total = 0 and Count = 0.</li>
+    <li>Input Mark.</li>
+    <li>While Mark is not −1: add Mark to Total, add 1 to Count, then input the next Mark.</li>
+    <li>If Count &gt; 0, output Total ÷ Count.</li>
+</ol>
+
+<div class="exam-tip">Read the first value <strong>before</strong> the loop and the next one at the <strong>end</strong> of the loop. Then the rogue value is never processed.</div>
+
+<h3>DIV and MOD</h3>
+
+<ul>
+    <li><strong>DIV</strong> gives the whole number part of a division: 17 DIV 5 = <strong>3</strong>.</li>
+    <li><strong>MOD</strong> gives the remainder: 17 MOD 5 = <strong>2</strong>.</li>
+    <li>Use n MOD 2 = 0 to test for an even number.</li>
+    <li>Use MOD and DIV by 10 to split a number into its digits.</li>
+</ul>
+
+<h2>2. Variables, scope and good style</h2>
+
+<h3>Scope and Lifetime</h3>
+
+<div class="definition">
+    The <strong>scope</strong> of an identifier is the region of source code where that name is visible and usable. The <strong>lifetime</strong> of a variable is the period during execution when memory is allocated for it.
+</div>
+
+<table>
+    <tr><th>Kind</th><th>Scope</th><th>Lifetime</th><th>Notes</th></tr>
+    <tr><td><strong>Global</strong></td><td>Whole program (every module/function)</td><td>Entire program execution</td><td>Easy to read/write from anywhere &mdash; but creates hidden dependencies and makes testing hard.</td></tr>
+    <tr><td><strong>Local</strong></td><td>Only inside the block/subroutine where declared</td><td>From entry to exit of that call (on the call stack)</td><td>Safer, supports re-entrancy and recursion; different calls get independent copies.</td></tr>
+    <tr><td><strong>Static local</strong></td><td>Local to a function</td><td>Entire program execution &mdash; retains value between calls</td><td>Less common at A-Level but mentioned in some textbooks.</td></tr>
+</table>
+
+<div class="exam-tip">A classic exam question gives a snippet with a variable named the same inside and outside a function and asks what is printed. Answer: the local variable <em>shadows</em> the global inside the function, but outside the function the global is unchanged (unless <code>global</code>/<code>nonlocal</code> is used in Python, or reference semantics in other languages).</div>
+
+<h3>Code that explains itself</h3>
+
+<ul>
+    <li><strong>Self-documenting identifiers:</strong> TotalPrice, not x.</li>
+    <li><strong>Annotation:</strong> comments that explain <strong>why</strong> a step is there.</li>
+    <li><strong>Layout:</strong> indent the code inside loops and selections, and leave blank lines between parts.</li>
+</ul>
+
+<p>These help other programmers to read, correct and maintain the program.</p>
+
+<h2>3. Subprograms and parameters</h2>
+
+<h3>Procedures vs Functions</h3>
+
+<div class="definition">
+    A <strong>procedure</strong> (sometimes called a <em>subroutine</em> or <em>void function</em>) is a named block of code that performs an action but does not return a value. A <strong>function</strong> is a named block that computes and <strong>returns</strong> a value, and ideally has no side effects.
+</div>
+
+<table>
+    <tr><th>Aspect</th><th>Procedure</th><th>Function</th></tr>
+    <tr><td>Returns value?</td><td>No (or implicit nothing/void)</td><td>Yes &mdash; explicit <code>return</code></td></tr>
+    <tr><td>Called as...</td><td>A statement: <code>drawLine(x,y)</code></td><td>Part of an expression: <code>a = sqrt(n) + 1</code></td></tr>
+    <tr><td>Typical purpose</td><td>Perform I/O, mutate state, orchestrate other calls</td><td>Compute a derived value from inputs</td></tr>
+    <tr><td>Side effects</td><td>Usually &mdash; that&rsquo;s the point</td><td>Ideally none (pure function)</td></tr>
+</table>
+
+<h3>Parameters: By-Value vs By-Reference</h3>
+
+<div class="definition">
+    <strong>Pass-by-value</strong>: the called routine receives a <em>copy</em> of the argument. Changes to the parameter do not affect the caller&rsquo;s variable. <strong>Pass-by-reference</strong>: the called routine receives a reference (address) to the caller&rsquo;s variable; assignments propagate back to the caller.
+</div>
+
+<pre>PROCEDURE doubleIt(BYVAL x)      # x is a copy
+    x &larr; x * 2                   # caller sees no change
+ENDPROCEDURE
+
+PROCEDURE doubleRef(BYREF y)     # y is a reference
+    y &larr; y * 2                   # caller&rsquo;s variable is updated
+ENDPROCEDURE
+
+n &larr; 5
+doubleIt(n)                      # n is still 5
+doubleRef(n)                     # n is now 10</pre>
+
+<p>Many modern languages (Java, Python) pass <em>object references by value</em>: the reference is copied but both names refer to the same underlying object, so mutations through the reference are visible but reassignment is not.</p>
+
+<h3>Benefits of modular programming</h3>
+
+<ul>
+    <li>Each module can be written and tested <strong>by itself</strong>, by different people.</li>
+    <li>A module can be <strong>used again</strong> in another program.</li>
+    <li>Errors are easier to <strong>find</strong>, and changes affect only one place.</li>
+    <li><strong>Standard functions</strong>, such as square root or string length, are already written and tested.</li>
+</ul>
+
+<h3>Recursion</h3>
+
+<div class="definition">
+    <strong>Recursion</strong> is a technique in which a subroutine solves a problem by calling itself on a smaller version of that problem. Every recursive definition must include a <strong>base case</strong> (the smallest instance, solved directly, no further call) and at least one <strong>recursive (general) case</strong> that reduces towards the base case.
+</div>
+
+<p><strong>Why two cases are required:</strong> without a base case, recursion never stops and the program crashes with a <em>stack overflow</em>. Without a recursive case, the algorithm only handles the trivial input. Together they define an inductive process: solve the smallest case, then express bigger cases in terms of smaller ones.</p>
+
+<h3>Worked Example 1: Factorial</h3>
+
+<p><strong>Definition</strong>: <em>n!</em> = n &times; (n&minus;1) &times; &hellip; &times; 2 &times; 1; and <em>0!</em> = 1.</p>
+
+<pre># Recursive
+FUNCTION factorial(n)
+    IF n &lt;= 1 THEN              # base case
+        RETURN 1
+    ELSE
+        RETURN n * factorial(n - 1)   # recursive case
+    ENDIF
+ENDFUNCTION
+
+# Iterative equivalent
+FUNCTION factorialIter(n)
+    result &larr; 1
+    FOR i &larr; 2 TO n
+        result &larr; result * i
+    NEXT i
+    RETURN result
+ENDFUNCTION</pre>
+
+<p>Both are O(n) time. The recursive version uses O(n) additional stack memory for frames; the iterative uses O(1).</p>
+
+<h3>Recursion vs Iteration</h3>
+
+<table>
+    <tr><th>Aspect</th><th>Recursion</th><th>Iteration</th></tr>
+    <tr><td>Code clarity</td><td>Often closer to the mathematical/structural definition (trees, fractals, divide-and-conquer)</td><td>Simpler for linear processes (sums, counts, loops over arrays)</td></tr>
+    <tr><td>Memory</td><td>One stack frame per call &mdash; O(depth) extra memory</td><td>Constant memory (one loop counter)</td></tr>
+    <tr><td>Speed</td><td>Call overhead per invocation</td><td>Slightly faster; no call overhead</td></tr>
+    <tr><td>Risk</td><td>Stack overflow on deep input; may recompute subproblems</td><td>No stack overflow; easy to write infinite loops if condition wrong</td></tr>
+    <tr><td>Termination</td><td>Must hit base case</td><td>Must eventually falsify loop condition</td></tr>
+</table>
+
+<p><strong>Converting recursion to iteration</strong> is always possible: replace the implicit call stack with an explicit <code>Stack</code> data structure and loop until it is empty. Example &mdash; iterative DFS in place of recursive:</p>
+
+<pre>PROCEDURE dfsIter(root)
+    stack &larr; new Stack()
+    stack.push(root)
+    WHILE NOT stack.isEmpty()
+        node &larr; stack.pop()
+        IF node &ne; NULL THEN
+            visit(node)
+            stack.push(node.right)   # pushed first so left is visited first
+            stack.push(node.left)
+        ENDIF
+    ENDWHILE
+ENDPROCEDURE</pre>
+
+<h2>4. Validation and verification</h2>
+
+<table>
+    <tr><th>Validation check</th><th>What it tests</th></tr>
+    <tr><td><strong>Presence</strong></td><td>Something has been entered</td></tr>
+    <tr><td><strong>Range</strong></td><td>The value is between two limits</td></tr>
+    <tr><td><strong>Length</strong></td><td>The number of characters is right</td></tr>
+    <tr><td><strong>Format</strong></td><td>The pattern is right, for example a postcode</td></tr>
+    <tr><td><strong>Type</strong></td><td>The data type is right</td></tr>
+    <tr><td><strong>Look-up</strong></td><td>The value is in a list</td></tr>
+    <tr><td><strong>Check digit</strong></td><td>An extra digit, worked out from the others, matches</td></tr>
+</table>
+
+<ul>
+    <li><strong>Validation</strong> checks that data is <strong>sensible</strong>. It cannot show that the data is true.</li>
+    <li><strong>Verification</strong> checks that data has been <strong>copied correctly</strong>, for example by typing it twice or by checking it against the source.</li>
+</ul>
+
+<h2>5. Searching</h2>
+
+<h3>Linear Search</h3>
+
+<div class="definition">
+    <strong>Linear (sequential) search</strong> examines each element of a list in turn from the start until either the target value is found or the end of the list is reached.
+</div>
+
+<p>Linear search works on any list &mdash; the list does <em>not</em> need to be sorted. This is its only real advantage.</p>
+
+<pre>FUNCTION linearSearch(list, target)
+    FOR i := 0 TO length(list) - 1
+        IF list[i] = target THEN
+            RETURN i                 // found &mdash; return index
+        ENDIF
+    ENDFOR
+    RETURN -1                        // not found
+ENDFUNCTION</pre>
+
+<p><strong>Worked example.</strong> Searching for <code>17</code> in <code>[4, 22, 17, 11, 8]</code>:</p>
+<ol>
+    <li>i=0: compare 4 vs 17 &mdash; no match.</li>
+    <li>i=1: compare 22 vs 17 &mdash; no match.</li>
+    <li>i=2: compare 17 vs 17 &mdash; match! Return <code>2</code>.</li>
+</ol>
+
+<table>
+    <tr><th>Case</th><th>Input description</th><th>Complexity</th></tr>
+    <tr><td>Best</td><td>Target is the first element</td><td>O(1)</td></tr>
+    <tr><td>Average</td><td>Target equally likely at any position</td><td>O(n)</td></tr>
+    <tr><td>Worst</td><td>Target is last or not present</td><td>O(n)</td></tr>
+    <tr><td>Space</td><td>Uses a single index variable</td><td>O(1)</td></tr>
+</table>
+
+<p><strong>When to use:</strong> unsorted data; very short lists where the constant overhead of binary search is not worth it; data held in a structure that does not support random access (e.g. a linked list).</p>
+
+<h4>Linear search on a linked list</h4>
+
+<p>Because a linked list does not provide O(1) random access, binary search cannot be used on it directly &mdash; finding the middle element takes O(n) in itself. For linked lists, linear search is therefore the default:</p>
+
+<pre>FUNCTION linearSearchLinkedList(head, target)
+    current := head
+    position := 0
+    WHILE current != NULL
+        IF current.value = target THEN
+            RETURN position
+        ENDIF
+        current := current.next
+        position := position + 1
+    ENDWHILE
+    RETURN -1
+ENDFUNCTION</pre>
+
+<p>Average performance of linear search (expected number of comparisons) is about <code>n / 2</code> when the target is present and uniformly distributed, which still simplifies to O(n).</p>
+
+<h3>Binary Search</h3>
+
+<div class="definition">
+    <strong>Binary search</strong> finds a value in a <strong>sorted</strong> list by repeatedly halving the search space. At each step the middle element is compared to the target; the half that cannot contain the target is discarded.
+</div>
+
+<div class="exam-tip">Binary search <strong>requires sorted data</strong>. Every long-answer question must state this assumption. If the data is not sorted, you must sort it first (costing O(n log n)) or use linear search.</div>
+
+<p>Three pointers are maintained: <code>low</code>, <code>high</code>, and the midpoint <code>mid = (low + high) DIV 2</code>.</p>
+
+<h4>Iterative version</h4>
+
+<pre>FUNCTION binarySearchIter(list, target)
+    low  := 0
+    high := length(list) - 1
+    WHILE low &lt;= high
+        mid := (low + high) DIV 2
+        IF list[mid] = target THEN
+            RETURN mid
+        ELSEIF list[mid] &lt; target THEN
+            low := mid + 1
+        ELSE
+            high := mid - 1
+        ENDIF
+    ENDWHILE
+    RETURN -1
+ENDFUNCTION</pre>
+
+<h4>Recursive version</h4>
+
+<pre>FUNCTION binarySearchRec(list, target, low, high)
+    IF low &gt; high THEN
+        RETURN -1                    // base case &mdash; not found
+    ENDIF
+    mid := (low + high) DIV 2
+    IF list[mid] = target THEN
+        RETURN mid
+    ELSEIF list[mid] &lt; target THEN
+        RETURN binarySearchRec(list, target, mid + 1, high)
+    ELSE
+        RETURN binarySearchRec(list, target, low, mid - 1)
+    ENDIF
+ENDFUNCTION</pre>
+
+<h4>Why O(log n)?</h4>
+
+<p>After 1 comparison we have <code>n/2</code> elements left, after 2 we have <code>n/4</code>, after <code>k</code> comparisons we have <code>n/2<sup>k</sup></code>. The search finishes when only one element remains: <code>n/2<sup>k</sup> = 1</code>, i.e. <code>k = log<sub>2</sub> n</code>. Doubling the list size adds only <strong>one more comparison</strong>.</p>
+
+<h4>Worked example &mdash; find 17 in [1, 4, 7, 11, 14, 17, 22, 28, 31, 35]</h4>
+
+<table>
+    <tr><th>Step</th><th>low</th><th>high</th><th>mid</th><th>list[mid]</th><th>Comparison</th><th>Action</th></tr>
+    <tr><td>1</td><td>0</td><td>9</td><td>4</td><td>14</td><td>14 &lt; 17</td><td>low := 5</td></tr>
+    <tr><td>2</td><td>5</td><td>9</td><td>7</td><td>28</td><td>28 &gt; 17</td><td>high := 6</td></tr>
+    <tr><td>3</td><td>5</td><td>6</td><td>5</td><td>17</td><td>17 = 17</td><td>return 5</td></tr>
+</table>
+
+<p>Found after just 3 comparisons. Linear search would have needed 6.</p>
+
+
+<svg viewBox="0 0 720 360" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <text x="360" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Binary Search: find 17 in sorted array</text>
+  
+  
+  <text x="40" y="70" font-size="12" font-weight="bold" fill="#1e3a5f">Step 1</text>
+  <g font-size="12" font-family="Consolas, monospace">
+    <rect x="100" y="50" width="50" height="32" fill="#eff6ff" stroke="#2563eb"/><text x="125" y="72" text-anchor="middle">1</text>
+    <rect x="150" y="50" width="50" height="32" fill="#eff6ff" stroke="#2563eb"/><text x="175" y="72" text-anchor="middle">4</text>
+    <rect x="200" y="50" width="50" height="32" fill="#eff6ff" stroke="#2563eb"/><text x="225" y="72" text-anchor="middle">7</text>
+    <rect x="250" y="50" width="50" height="32" fill="#eff6ff" stroke="#2563eb"/><text x="275" y="72" text-anchor="middle">11</text>
+    <rect x="300" y="50" width="50" height="32" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/><text x="325" y="72" text-anchor="middle" font-weight="bold">14</text>
+    <rect x="350" y="50" width="50" height="32" fill="#eff6ff" stroke="#2563eb"/><text x="375" y="72" text-anchor="middle">17</text>
+    <rect x="400" y="50" width="50" height="32" fill="#eff6ff" stroke="#2563eb"/><text x="425" y="72" text-anchor="middle">22</text>
+    <rect x="450" y="50" width="50" height="32" fill="#eff6ff" stroke="#2563eb"/><text x="475" y="72" text-anchor="middle">28</text>
+    <rect x="500" y="50" width="50" height="32" fill="#eff6ff" stroke="#2563eb"/><text x="525" y="72" text-anchor="middle">31</text>
+    <rect x="550" y="50" width="50" height="32" fill="#eff6ff" stroke="#2563eb"/><text x="575" y="72" text-anchor="middle">35</text>
+  </g>
+  <text x="125" y="100" text-anchor="middle" font-size="10" fill="#16a34a" font-weight="bold">low</text>
+  <text x="325" y="100" text-anchor="middle" font-size="10" fill="#b45309" font-weight="bold">mid=4</text>
+  <text x="575" y="100" text-anchor="middle" font-size="10" fill="#dc2626" font-weight="bold">high</text>
+  <text x="620" y="70" font-size="11" fill="#374151">14 &lt; 17</text>
+
+  
+  <text x="40" y="170" font-size="12" font-weight="bold" fill="#1e3a5f">Step 2</text>
+  <g font-size="12" font-family="Consolas, monospace">
+    <rect x="100" y="150" width="50" height="32" fill="#f3f4f6" stroke="#9ca3af"/><text x="125" y="172" text-anchor="middle" fill="#9ca3af">1</text>
+    <rect x="150" y="150" width="50" height="32" fill="#f3f4f6" stroke="#9ca3af"/><text x="175" y="172" text-anchor="middle" fill="#9ca3af">4</text>
+    <rect x="200" y="150" width="50" height="32" fill="#f3f4f6" stroke="#9ca3af"/><text x="225" y="172" text-anchor="middle" fill="#9ca3af">7</text>
+    <rect x="250" y="150" width="50" height="32" fill="#f3f4f6" stroke="#9ca3af"/><text x="275" y="172" text-anchor="middle" fill="#9ca3af">11</text>
+    <rect x="300" y="150" width="50" height="32" fill="#f3f4f6" stroke="#9ca3af"/><text x="325" y="172" text-anchor="middle" fill="#9ca3af">14</text>
+    <rect x="350" y="150" width="50" height="32" fill="#eff6ff" stroke="#2563eb"/><text x="375" y="172" text-anchor="middle">17</text>
+    <rect x="400" y="150" width="50" height="32" fill="#eff6ff" stroke="#2563eb"/><text x="425" y="172" text-anchor="middle">22</text>
+    <rect x="450" y="150" width="50" height="32" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/><text x="475" y="172" text-anchor="middle" font-weight="bold">28</text>
+    <rect x="500" y="150" width="50" height="32" fill="#eff6ff" stroke="#2563eb"/><text x="525" y="172" text-anchor="middle">31</text>
+    <rect x="550" y="150" width="50" height="32" fill="#eff6ff" stroke="#2563eb"/><text x="575" y="172" text-anchor="middle">35</text>
+  </g>
+  <text x="375" y="200" text-anchor="middle" font-size="10" fill="#16a34a" font-weight="bold">low</text>
+  <text x="475" y="200" text-anchor="middle" font-size="10" fill="#b45309" font-weight="bold">mid=7</text>
+  <text x="575" y="200" text-anchor="middle" font-size="10" fill="#dc2626" font-weight="bold">high</text>
+  <text x="620" y="170" font-size="11" fill="#374151">28 &gt; 17</text>
+
+  
+  <text x="40" y="270" font-size="12" font-weight="bold" fill="#1e3a5f">Step 3</text>
+  <g font-size="12" font-family="Consolas, monospace">
+    <rect x="100" y="250" width="50" height="32" fill="#f3f4f6" stroke="#9ca3af"/><text x="125" y="272" text-anchor="middle" fill="#9ca3af">1</text>
+    <rect x="150" y="250" width="50" height="32" fill="#f3f4f6" stroke="#9ca3af"/><text x="175" y="272" text-anchor="middle" fill="#9ca3af">4</text>
+    <rect x="200" y="250" width="50" height="32" fill="#f3f4f6" stroke="#9ca3af"/><text x="225" y="272" text-anchor="middle" fill="#9ca3af">7</text>
+    <rect x="250" y="250" width="50" height="32" fill="#f3f4f6" stroke="#9ca3af"/><text x="275" y="272" text-anchor="middle" fill="#9ca3af">11</text>
+    <rect x="300" y="250" width="50" height="32" fill="#f3f4f6" stroke="#9ca3af"/><text x="325" y="272" text-anchor="middle" fill="#9ca3af">14</text>
+    <rect x="350" y="250" width="50" height="32" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="375" y="272" text-anchor="middle" font-weight="bold">17</text>
+    <rect x="400" y="250" width="50" height="32" fill="#eff6ff" stroke="#2563eb"/><text x="425" y="272" text-anchor="middle">22</text>
+    <rect x="450" y="250" width="50" height="32" fill="#f3f4f6" stroke="#9ca3af"/><text x="475" y="272" text-anchor="middle" fill="#9ca3af">28</text>
+    <rect x="500" y="250" width="50" height="32" fill="#f3f4f6" stroke="#9ca3af"/><text x="525" y="272" text-anchor="middle" fill="#9ca3af">31</text>
+    <rect x="550" y="250" width="50" height="32" fill="#f3f4f6" stroke="#9ca3af"/><text x="575" y="272" text-anchor="middle" fill="#9ca3af">35</text>
+  </g>
+  <text x="375" y="300" text-anchor="middle" font-size="10" fill="#16a34a" font-weight="bold">low, mid=5</text>
+  <text x="425" y="300" text-anchor="middle" font-size="10" fill="#dc2626" font-weight="bold">high</text>
+  <text x="620" y="270" font-size="11" fill="#16a34a" font-weight="bold">17 = 17: return 5</text>
+
+  <text x="360" y="340" text-anchor="middle" font-size="10" fill="#6b7280" font-style="italic">Each step halves the remaining search space &rarr; log&#8322;(10) &asymp; 3 comparisons</text>
+</svg>
+
+<table>
+    <tr><th>Case</th><th>Complexity</th></tr>
+    <tr><td>Best (target at mid)</td><td>O(1)</td></tr>
+    <tr><td>Average</td><td>O(log n)</td></tr>
+    <tr><td>Worst (target absent)</td><td>O(log n)</td></tr>
+    <tr><td>Space (iterative)</td><td>O(1)</td></tr>
+    <tr><td>Space (recursive)</td><td>O(log n) call stack</td></tr>
+</table>
+
+<h2>6. Sorting</h2>
+
+<p>Eduqas expects you to know the <strong>bubble sort</strong>, <strong>insertion sort</strong> and <strong>quicksort</strong>. Quicksort is recursive. The other two are usually not.</p>
+
+<h3>Bubble Sort</h3>
+
+<div class="definition">
+    <strong>Bubble sort</strong> makes repeated passes through a list, comparing each adjacent pair and swapping them if they are out of order. Larger elements "bubble up" to the end of the list one position per pass.
+</div>
+
+<pre>PROCEDURE bubbleSort(list)
+    n := length(list)
+    FOR i := 0 TO n - 2
+        swapped := FALSE
+        FOR j := 0 TO n - 2 - i      // last i items already sorted
+            IF list[j] &gt; list[j + 1] THEN
+                swap(list[j], list[j + 1])
+                swapped := TRUE
+            ENDIF
+        ENDFOR
+        IF NOT swapped THEN
+            RETURN                   // early termination &mdash; already sorted
+        ENDIF
+    ENDFOR
+ENDPROCEDURE</pre>
+
+<h4>Worked example &mdash; one full pass through [5, 2, 8, 1, 9]</h4>
+
+<table>
+    <tr><th>Compare</th><th>Before</th><th>Swap?</th><th>After</th></tr>
+    <tr><td>5 vs 2</td><td>[<strong>5, 2</strong>, 8, 1, 9]</td><td>Yes (5&gt;2)</td><td>[2, 5, 8, 1, 9]</td></tr>
+    <tr><td>5 vs 8</td><td>[2, <strong>5, 8</strong>, 1, 9]</td><td>No</td><td>[2, 5, 8, 1, 9]</td></tr>
+    <tr><td>8 vs 1</td><td>[2, 5, <strong>8, 1</strong>, 9]</td><td>Yes (8&gt;1)</td><td>[2, 5, 1, 8, 9]</td></tr>
+    <tr><td>8 vs 9</td><td>[2, 5, 1, <strong>8, 9</strong>]</td><td>No</td><td>[2, 5, 1, 8, 9]</td></tr>
+</table>
+
+<p>After one pass the largest value (9) is in its final position. Subsequent passes will bubble 8 into position, then 5, and so on.</p>
+
+
+<svg viewBox="0 0 720 360" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <text x="360" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Bubble Sort &mdash; one full pass through [5, 2, 8, 1, 9]</text>
+
+  <g font-family="Consolas, monospace" font-size="14">
+    
+    <text x="40" y="72" font-size="11" font-weight="bold" fill="#1e3a5f">Start</text>
+    <g><rect x="100" y="50" width="60" height="36" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/><text x="130" y="74" text-anchor="middle" font-weight="bold">5</text></g>
+    <g><rect x="160" y="50" width="60" height="36" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/><text x="190" y="74" text-anchor="middle" font-weight="bold">2</text></g>
+    <g><rect x="220" y="50" width="60" height="36" fill="#eff6ff" stroke="#2563eb"/><text x="250" y="74" text-anchor="middle">8</text></g>
+    <g><rect x="280" y="50" width="60" height="36" fill="#eff6ff" stroke="#2563eb"/><text x="310" y="74" text-anchor="middle">1</text></g>
+    <g><rect x="340" y="50" width="60" height="36" fill="#eff6ff" stroke="#2563eb"/><text x="370" y="74" text-anchor="middle">9</text></g>
+    <text x="430" y="74" font-size="11" fill="#dc2626">5&gt;2 swap</text>
+
+    
+    <text x="40" y="132" font-size="11" font-weight="bold" fill="#1e3a5f">After</text>
+    <g><rect x="100" y="110" width="60" height="36" fill="#eff6ff" stroke="#2563eb"/><text x="130" y="134" text-anchor="middle">2</text></g>
+    <g><rect x="160" y="110" width="60" height="36" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/><text x="190" y="134" text-anchor="middle" font-weight="bold">5</text></g>
+    <g><rect x="220" y="110" width="60" height="36" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/><text x="250" y="134" text-anchor="middle" font-weight="bold">8</text></g>
+    <g><rect x="280" y="110" width="60" height="36" fill="#eff6ff" stroke="#2563eb"/><text x="310" y="134" text-anchor="middle">1</text></g>
+    <g><rect x="340" y="110" width="60" height="36" fill="#eff6ff" stroke="#2563eb"/><text x="370" y="134" text-anchor="middle">9</text></g>
+    <text x="430" y="134" font-size="11" fill="#16a34a">5&lt;8 no swap</text>
+
+    
+    <text x="40" y="192" font-size="11" font-weight="bold" fill="#1e3a5f">Next</text>
+    <g><rect x="100" y="170" width="60" height="36" fill="#eff6ff" stroke="#2563eb"/><text x="130" y="194" text-anchor="middle">2</text></g>
+    <g><rect x="160" y="170" width="60" height="36" fill="#eff6ff" stroke="#2563eb"/><text x="190" y="194" text-anchor="middle">5</text></g>
+    <g><rect x="220" y="170" width="60" height="36" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/><text x="250" y="194" text-anchor="middle" font-weight="bold">8</text></g>
+    <g><rect x="280" y="170" width="60" height="36" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/><text x="310" y="194" text-anchor="middle" font-weight="bold">1</text></g>
+    <g><rect x="340" y="170" width="60" height="36" fill="#eff6ff" stroke="#2563eb"/><text x="370" y="194" text-anchor="middle">9</text></g>
+    <text x="430" y="194" font-size="11" fill="#dc2626">8&gt;1 swap</text>
+
+    
+    <text x="40" y="252" font-size="11" font-weight="bold" fill="#1e3a5f">After</text>
+    <g><rect x="100" y="230" width="60" height="36" fill="#eff6ff" stroke="#2563eb"/><text x="130" y="254" text-anchor="middle">2</text></g>
+    <g><rect x="160" y="230" width="60" height="36" fill="#eff6ff" stroke="#2563eb"/><text x="190" y="254" text-anchor="middle">5</text></g>
+    <g><rect x="220" y="230" width="60" height="36" fill="#eff6ff" stroke="#2563eb"/><text x="250" y="254" text-anchor="middle">1</text></g>
+    <g><rect x="280" y="230" width="60" height="36" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/><text x="310" y="254" text-anchor="middle" font-weight="bold">8</text></g>
+    <g><rect x="340" y="230" width="60" height="36" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/><text x="370" y="254" text-anchor="middle" font-weight="bold">9</text></g>
+    <text x="430" y="254" font-size="11" fill="#16a34a">8&lt;9 no swap</text>
+
+    
+    <text x="40" y="312" font-size="11" font-weight="bold" fill="#1e3a5f">End of pass</text>
+    <g><rect x="100" y="290" width="60" height="36" fill="#eff6ff" stroke="#2563eb"/><text x="130" y="314" text-anchor="middle">2</text></g>
+    <g><rect x="160" y="290" width="60" height="36" fill="#eff6ff" stroke="#2563eb"/><text x="190" y="314" text-anchor="middle">5</text></g>
+    <g><rect x="220" y="290" width="60" height="36" fill="#eff6ff" stroke="#2563eb"/><text x="250" y="314" text-anchor="middle">1</text></g>
+    <g><rect x="280" y="290" width="60" height="36" fill="#eff6ff" stroke="#2563eb"/><text x="310" y="314" text-anchor="middle">8</text></g>
+    <g><rect x="340" y="290" width="60" height="36" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="370" y="314" text-anchor="middle" font-weight="bold">9</text></g>
+    <text x="430" y="314" font-size="11" fill="#16a34a" font-weight="bold">9 in final position</text>
+  </g>
+</svg>
+
+<table>
+    <tr><th>Property</th><th>Value</th></tr>
+    <tr><td>Best case</td><td>O(n) &mdash; sorted input, one pass, flag catches it</td></tr>
+    <tr><td>Average</td><td>O(n<sup>2</sup>)</td></tr>
+    <tr><td>Worst</td><td>O(n<sup>2</sup>) &mdash; reverse-sorted input</td></tr>
+    <tr><td>Space</td><td>O(1) in-place</td></tr>
+    <tr><td>Stable?</td><td>Yes &mdash; only swaps strictly out-of-order pairs</td></tr>
+    <tr><td>Adaptive?</td><td>Yes (with early-termination flag)</td></tr>
+</table>
+
+<p><strong>When to use:</strong> teaching, very small or nearly-sorted data. In practice bubble sort is almost never the right choice in production software.</p>
+
+<h3>Insertion Sort</h3>
+
+<div class="definition">
+    <strong>Insertion sort</strong> builds a sorted sub-array at the start of the list. For each subsequent element it shuffles that element leftwards past larger values until it sits in the correct position of the sorted prefix.
+</div>
+
+<pre>PROCEDURE insertionSort(list)
+    FOR i := 1 TO length(list) - 1
+        key := list[i]
+        j   := i - 1
+        WHILE j &ge; 0 AND list[j] &gt; key
+            list[j + 1] := list[j]   // shift right
+            j := j - 1
+        ENDWHILE
+        list[j + 1] := key           // insert into gap
+    ENDFOR
+ENDPROCEDURE</pre>
+
+<h4>Worked example &mdash; sort [5, 2, 8, 1, 9]</h4>
+
+<table>
+    <tr><th>Pass</th><th>key</th><th>Sorted prefix before</th><th>Array after insert</th></tr>
+    <tr><td>i=1</td><td>2</td><td>[5]</td><td>[2, 5, 8, 1, 9]</td></tr>
+    <tr><td>i=2</td><td>8</td><td>[2, 5]</td><td>[2, 5, 8, 1, 9]</td></tr>
+    <tr><td>i=3</td><td>1</td><td>[2, 5, 8]</td><td>[1, 2, 5, 8, 9]</td></tr>
+    <tr><td>i=4</td><td>9</td><td>[1, 2, 5, 8]</td><td>[1, 2, 5, 8, 9]</td></tr>
+</table>
+
+
+<svg viewBox="0 0 720 320" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <text x="360" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Insertion Sort &mdash; [5, 2, 8, 1, 9]</text>
+  <g font-family="Consolas, monospace" font-size="14">
+    
+    <text x="40" y="72" font-size="11" font-weight="bold" fill="#1e3a5f">Start</text>
+    <rect x="110" y="50" width="50" height="36" fill="#dcfce7" stroke="#16a34a"/><text x="135" y="74" text-anchor="middle">5</text>
+    <rect x="160" y="50" width="50" height="36" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/><text x="185" y="74" text-anchor="middle" font-weight="bold">2</text>
+    <rect x="210" y="50" width="50" height="36" fill="#eff6ff" stroke="#2563eb"/><text x="235" y="74" text-anchor="middle">8</text>
+    <rect x="260" y="50" width="50" height="36" fill="#eff6ff" stroke="#2563eb"/><text x="285" y="74" text-anchor="middle">1</text>
+    <rect x="310" y="50" width="50" height="36" fill="#eff6ff" stroke="#2563eb"/><text x="335" y="74" text-anchor="middle">9</text>
+    <text x="400" y="74" font-size="11" fill="#374151">key=2, insert before 5</text>
+
+    
+    <text x="40" y="122" font-size="11" font-weight="bold" fill="#1e3a5f">Pass 1</text>
+    <rect x="110" y="100" width="50" height="36" fill="#dcfce7" stroke="#16a34a"/><text x="135" y="124" text-anchor="middle">2</text>
+    <rect x="160" y="100" width="50" height="36" fill="#dcfce7" stroke="#16a34a"/><text x="185" y="124" text-anchor="middle">5</text>
+    <rect x="210" y="100" width="50" height="36" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/><text x="235" y="124" text-anchor="middle" font-weight="bold">8</text>
+    <rect x="260" y="100" width="50" height="36" fill="#eff6ff" stroke="#2563eb"/><text x="285" y="124" text-anchor="middle">1</text>
+    <rect x="310" y="100" width="50" height="36" fill="#eff6ff" stroke="#2563eb"/><text x="335" y="124" text-anchor="middle">9</text>
+    <text x="400" y="124" font-size="11" fill="#374151">key=8, already in place</text>
+
+    
+    <text x="40" y="172" font-size="11" font-weight="bold" fill="#1e3a5f">Pass 2</text>
+    <rect x="110" y="150" width="50" height="36" fill="#dcfce7" stroke="#16a34a"/><text x="135" y="174" text-anchor="middle">2</text>
+    <rect x="160" y="150" width="50" height="36" fill="#dcfce7" stroke="#16a34a"/><text x="185" y="174" text-anchor="middle">5</text>
+    <rect x="210" y="150" width="50" height="36" fill="#dcfce7" stroke="#16a34a"/><text x="235" y="174" text-anchor="middle">8</text>
+    <rect x="260" y="150" width="50" height="36" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/><text x="285" y="174" text-anchor="middle" font-weight="bold">1</text>
+    <rect x="310" y="150" width="50" height="36" fill="#eff6ff" stroke="#2563eb"/><text x="335" y="174" text-anchor="middle">9</text>
+    <text x="400" y="174" font-size="11" fill="#374151">key=1, shift 2,5,8 right</text>
+
+    
+    <text x="40" y="222" font-size="11" font-weight="bold" fill="#1e3a5f">Pass 3</text>
+    <rect x="110" y="200" width="50" height="36" fill="#dcfce7" stroke="#16a34a"/><text x="135" y="224" text-anchor="middle">1</text>
+    <rect x="160" y="200" width="50" height="36" fill="#dcfce7" stroke="#16a34a"/><text x="185" y="224" text-anchor="middle">2</text>
+    <rect x="210" y="200" width="50" height="36" fill="#dcfce7" stroke="#16a34a"/><text x="235" y="224" text-anchor="middle">5</text>
+    <rect x="260" y="200" width="50" height="36" fill="#dcfce7" stroke="#16a34a"/><text x="285" y="224" text-anchor="middle">8</text>
+    <rect x="310" y="200" width="50" height="36" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/><text x="335" y="224" text-anchor="middle" font-weight="bold">9</text>
+    <text x="400" y="224" font-size="11" fill="#374151">key=9, already in place</text>
+
+    
+    <text x="40" y="272" font-size="11" font-weight="bold" fill="#1e3a5f">Done</text>
+    <rect x="110" y="250" width="50" height="36" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="135" y="274" text-anchor="middle">1</text>
+    <rect x="160" y="250" width="50" height="36" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="185" y="274" text-anchor="middle">2</text>
+    <rect x="210" y="250" width="50" height="36" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="235" y="274" text-anchor="middle">5</text>
+    <rect x="260" y="250" width="50" height="36" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="285" y="274" text-anchor="middle">8</text>
+    <rect x="310" y="250" width="50" height="36" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="335" y="274" text-anchor="middle">9</text>
+    <text x="400" y="274" font-size="11" fill="#16a34a" font-weight="bold">sorted</text>
+  </g>
+  <text x="360" y="305" text-anchor="middle" font-size="10" fill="#6b7280" font-style="italic">Green = sorted prefix; yellow = key being inserted</text>
+</svg>
+
+<table>
+    <tr><th>Property</th><th>Value</th></tr>
+    <tr><td>Best case</td><td>O(n) &mdash; already sorted; inner loop never runs</td></tr>
+    <tr><td>Average</td><td>O(n<sup>2</sup>)</td></tr>
+    <tr><td>Worst</td><td>O(n<sup>2</sup>) &mdash; reverse-sorted</td></tr>
+    <tr><td>Space</td><td>O(1) in-place</td></tr>
+    <tr><td>Stable?</td><td>Yes</td></tr>
+    <tr><td>Adaptive?</td><td>Yes &mdash; very fast on nearly-sorted data</td></tr>
+</table>
+
+<p><strong>When to use:</strong> small data (up to ~20 elements), nearly sorted data, online sorting (each new element arrives one at a time). Production sort libraries often fall back to insertion sort for small sub-arrays inside quick sort or merge sort.</p>
+
+<h3>Quick Sort</h3>
+
+<div class="definition">
+    <strong>Quick sort</strong> is a divide-and-conquer algorithm. A <strong>pivot</strong> element is chosen and the list is <strong>partitioned</strong> into elements &lt; pivot, the pivot itself, and elements &ge; pivot. Quick sort is then applied recursively to the two sub-lists.
+</div>
+
+<h4>Lomuto partition scheme</h4>
+
+<pre>FUNCTION quickSort(list, low, high)
+    IF low &lt; high THEN
+        p := partition(list, low, high)
+        quickSort(list, low, p - 1)
+        quickSort(list, p + 1, high)
+    ENDIF
+ENDFUNCTION
+
+FUNCTION partition(list, low, high)
+    pivot := list[high]              // Lomuto: pivot = last element
+    i := low - 1
+    FOR j := low TO high - 1
+        IF list[j] &le; pivot THEN
+            i := i + 1
+            swap(list[i], list[j])
+        ENDIF
+    ENDFOR
+    swap(list[i + 1], list[high])    // place pivot in final position
+    RETURN i + 1
+ENDFUNCTION</pre>
+
+<p><strong>Hoare scheme</strong> (briefly): two pointers move inward from opposite ends, swapping elements they find on the wrong side of the pivot until they cross. Hoare does fewer swaps on average but is trickier to code correctly.</p>
+
+<h4>Pivot selection strategies</h4>
+
+<ul>
+    <li><strong>First or last element</strong> &mdash; simplest; degenerates to O(n<sup>2</sup>) on already-sorted input.</li>
+    <li><strong>Random element</strong> &mdash; expected O(n log n) regardless of input shape; eliminates adversarial inputs.</li>
+    <li><strong>Median-of-three</strong> &mdash; pick the median of first, middle, last element. Cheap, usually good, used in most production implementations (e.g. C++ <code>std::sort</code>).</li>
+    <li><strong>Middle element</strong> &mdash; simple and works well on sorted input.</li>
+</ul>
+
+<h4>Worked example &mdash; sort [7, 2, 8, 1, 6, 3]; pivot = last</h4>
+
+<table>
+    <tr><th>Step</th><th>List</th><th>Pivot</th><th>Result</th></tr>
+    <tr><td>1</td><td>[7, 2, 8, 1, 6, 3]</td><td>3</td><td>Partition &rarr; [2, 1, 3, 7, 6, 8]; pivot index 2</td></tr>
+    <tr><td>2a</td><td>Left: [2, 1]</td><td>1</td><td>Partition &rarr; [1, 2]; pivot index 0</td></tr>
+    <tr><td>2b</td><td>Right: [7, 6, 8]</td><td>8</td><td>Partition &rarr; [7, 6, 8]; pivot index 2</td></tr>
+    <tr><td>3</td><td>[7, 6]</td><td>6</td><td>Partition &rarr; [6, 7]</td></tr>
+    <tr><td>Final</td><td colspan="3">[1, 2, 3, 6, 7, 8]</td></tr>
+</table>
+
+
+<svg viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <text x="360" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Quick Sort &mdash; partition with Lomuto (pivot = last)</text>
+
+  <g font-family="Consolas, monospace" font-size="12">
+    
+    <text x="40" y="72" font-size="11" font-weight="bold" fill="#1e3a5f">Initial</text>
+    <rect x="110" y="50" width="40" height="32" fill="#eff6ff" stroke="#2563eb"/><text x="130" y="72" text-anchor="middle">7</text>
+    <rect x="150" y="50" width="40" height="32" fill="#eff6ff" stroke="#2563eb"/><text x="170" y="72" text-anchor="middle">2</text>
+    <rect x="190" y="50" width="40" height="32" fill="#eff6ff" stroke="#2563eb"/><text x="210" y="72" text-anchor="middle">8</text>
+    <rect x="230" y="50" width="40" height="32" fill="#eff6ff" stroke="#2563eb"/><text x="250" y="72" text-anchor="middle">1</text>
+    <rect x="270" y="50" width="40" height="32" fill="#eff6ff" stroke="#2563eb"/><text x="290" y="72" text-anchor="middle">6</text>
+    <rect x="310" y="50" width="40" height="32" fill="#fecaca" stroke="#dc2626" stroke-width="2"/><text x="330" y="72" text-anchor="middle" font-weight="bold">3</text>
+    <text x="390" y="72" font-size="11" fill="#dc2626">pivot = 3</text>
+
+    
+    <text x="40" y="132" font-size="11" font-weight="bold" fill="#1e3a5f">After partition</text>
+    <rect x="110" y="110" width="40" height="32" fill="#dcfce7" stroke="#16a34a"/><text x="130" y="132" text-anchor="middle" transform="translate(12 0)">2</text>
+    <rect x="150" y="110" width="40" height="32" fill="#dcfce7" stroke="#16a34a"/><text x="170" y="132" text-anchor="middle">1</text>
+    <rect x="190" y="110" width="40" height="32" fill="#fecaca" stroke="#dc2626" stroke-width="2"/><text x="210" y="132" text-anchor="middle" font-weight="bold">3</text>
+    <rect x="230" y="110" width="40" height="32" fill="#fed7aa" stroke="#ea580c"/><text x="250" y="132" text-anchor="middle">7</text>
+    <rect x="270" y="110" width="40" height="32" fill="#fed7aa" stroke="#ea580c"/><text x="290" y="132" text-anchor="middle">6</text>
+    <rect x="310" y="110" width="40" height="32" fill="#fed7aa" stroke="#ea580c"/><text x="330" y="132" text-anchor="middle">8</text>
+    <text x="390" y="132" font-size="11" fill="#374151">3 fixed; recurse left/right</text>
+
+    
+    <text x="40" y="202" font-size="11" font-weight="bold" fill="#16a34a">Left [2,1]</text>
+    <rect x="110" y="180" width="40" height="32" fill="#dcfce7" stroke="#16a34a"/><text x="130" y="202" text-anchor="middle">2</text>
+    <rect x="150" y="180" width="40" height="32" fill="#fecaca" stroke="#dc2626" stroke-width="2"/><text x="170" y="202" text-anchor="middle" font-weight="bold">1</text>
+    <text x="220" y="202" font-size="11" fill="#dc2626">pivot = 1</text>
+    <rect x="290" y="180" width="40" height="32" fill="#dcfce7" stroke="#16a34a"/><text x="310" y="202" text-anchor="middle">1</text>
+    <rect x="330" y="180" width="40" height="32" fill="#dcfce7" stroke="#16a34a"/><text x="350" y="202" text-anchor="middle">2</text>
+    <text x="410" y="202" font-size="11" fill="#16a34a">&rarr; [1, 2]</text>
+
+    
+    <text x="40" y="262" font-size="11" font-weight="bold" fill="#ea580c">Right [7,6,8]</text>
+    <rect x="110" y="240" width="40" height="32" fill="#fed7aa" stroke="#ea580c"/><text x="130" y="262" text-anchor="middle">7</text>
+    <rect x="150" y="240" width="40" height="32" fill="#fed7aa" stroke="#ea580c"/><text x="170" y="262" text-anchor="middle">6</text>
+    <rect x="190" y="240" width="40" height="32" fill="#fecaca" stroke="#dc2626" stroke-width="2"/><text x="210" y="262" text-anchor="middle" font-weight="bold">8</text>
+    <text x="260" y="262" font-size="11" fill="#dc2626">pivot = 8</text>
+    <rect x="330" y="240" width="40" height="32" fill="#fed7aa" stroke="#ea580c"/><text x="350" y="262" text-anchor="middle">7</text>
+    <rect x="370" y="240" width="40" height="32" fill="#fed7aa" stroke="#ea580c"/><text x="390" y="262" text-anchor="middle">6</text>
+    <rect x="410" y="240" width="40" height="32" fill="#dcfce7" stroke="#16a34a"/><text x="430" y="262" text-anchor="middle">8</text>
+
+    
+    <text x="40" y="322" font-size="11" font-weight="bold" fill="#ea580c">[7, 6]</text>
+    <rect x="110" y="300" width="40" height="32" fill="#fed7aa" stroke="#ea580c"/><text x="130" y="322" text-anchor="middle">7</text>
+    <rect x="150" y="300" width="40" height="32" fill="#fecaca" stroke="#dc2626" stroke-width="2"/><text x="170" y="322" text-anchor="middle" font-weight="bold">6</text>
+    <text x="220" y="322" font-size="11" fill="#dc2626">pivot = 6</text>
+    <rect x="290" y="300" width="40" height="32" fill="#dcfce7" stroke="#16a34a"/><text x="310" y="322" text-anchor="middle">6</text>
+    <rect x="330" y="300" width="40" height="32" fill="#dcfce7" stroke="#16a34a"/><text x="350" y="322" text-anchor="middle">7</text>
+    <text x="410" y="322" font-size="11" fill="#16a34a">&rarr; [6, 7]</text>
+
+    
+    <text x="40" y="382" font-size="11" font-weight="bold" fill="#16a34a">Final</text>
+    <rect x="110" y="360" width="40" height="32" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="130" y="382" text-anchor="middle">1</text>
+    <rect x="150" y="360" width="40" height="32" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="170" y="382" text-anchor="middle">2</text>
+    <rect x="190" y="360" width="40" height="32" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="210" y="382" text-anchor="middle">3</text>
+    <rect x="230" y="360" width="40" height="32" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="250" y="382" text-anchor="middle">6</text>
+    <rect x="270" y="360" width="40" height="32" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="290" y="382" text-anchor="middle">7</text>
+    <rect x="310" y="360" width="40" height="32" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="330" y="382" text-anchor="middle">8</text>
+    <text x="390" y="382" font-size="11" fill="#16a34a" font-weight="bold">sorted</text>
+  </g>
+</svg>
+
+<table>
+    <tr><th>Property</th><th>Value</th></tr>
+    <tr><td>Best case</td><td>O(n log n) &mdash; balanced partitions</td></tr>
+    <tr><td>Average</td><td>O(n log n)</td></tr>
+    <tr><td>Worst</td><td>O(n<sup>2</sup>) &mdash; sorted input with first/last pivot</td></tr>
+    <tr><td>Space</td><td>O(log n) recursion stack (average)</td></tr>
+    <tr><td>Stable?</td><td>No &mdash; swaps can cross equal keys</td></tr>
+    <tr><td>Adaptive?</td><td>Not naturally; worst case occurs on sorted data with naive pivot</td></tr>
+</table>
+
+<div class="exam-tip">If you are asked <em>why</em> quick sort is usually preferred over merge sort in practice, mention: (1) in-place &mdash; only O(log n) space, (2) better cache locality from contiguous swaps, (3) smaller hidden constants. Merge sort wins only when worst-case guarantees or stability are required.</div>
+
+<h4>Why the O(n<sup>2</sup>) worst case happens</h4>
+
+<p>If the pivot is always the smallest (or largest) element of the current sub-array &mdash; which happens with a "first element" or "last element" pivot when the input is already sorted or reverse-sorted &mdash; then each partition shaves just one element off the sub-array. Instead of halving the work at every step we decrement by one, giving a recursion depth of <code>n</code> rather than <code>log n</code>. Total work becomes <code>n + (n-1) + (n-2) + &hellip; + 1 = n(n+1)/2</code>, i.e. O(n<sup>2</sup>).</p>
+
+<p>Randomised pivot selection or median-of-three makes this worst case vanishingly unlikely. Production libraries such as the C++ STL's <code>std::sort</code> use <strong>introsort</strong>, which starts as quick sort but falls back to heap sort if recursion goes too deep &mdash; giving the best of both worlds (quick sort's speed with an O(n log n) worst-case guarantee).</p>
+
+<h4>Tail-call optimisation and stack depth</h4>
+
+<p>A naive recursive implementation of quick sort can use O(n) stack space in the worst case. Production implementations recurse only on the smaller sub-array and iterate over the larger one (or use <em>tail-call optimisation</em> where available). This bounds the stack depth at O(log n) even in adverse cases.</p>
+
+<h3>Comparing the three sorts</h3>
+
+<table>
+    <tr><th></th><th>Bubble</th><th>Insertion</th><th>Quicksort</th></tr>
+    <tr><td><strong>Best time</strong></td><td>O(n) with a flag</td><td>O(n)</td><td>O(n log n)</td></tr>
+    <tr><td><strong>Average time</strong></td><td>O(n²)</td><td>O(n²)</td><td>O(n log n)</td></tr>
+    <tr><td><strong>Worst time</strong></td><td>O(n²)</td><td>O(n²)</td><td>O(n²)</td></tr>
+    <tr><td><strong>Extra space</strong></td><td>O(1)</td><td>O(1)</td><td>O(log n) on average, for the stack</td></tr>
+    <tr><td><strong>Good for</strong></td><td>Very small lists</td><td>Small or nearly sorted lists</td><td>Large lists</td></tr>
+</table>
+
+<p>There is no single best sort. The right one depends on the <strong>size</strong> of the list, how <strong>sorted</strong> it is already and how much <strong>memory</strong> is free. Compare them by the number of <strong>comparisons</strong>, <strong>exchanges</strong> and <strong>passes</strong>, and by the storage space.</p>
+
+<h2>7. Shortest path</h2>
+
+<h3>Dijkstra's Shortest-Path Algorithm</h3>
+
+<div class="definition">
+    <strong>Dijkstra's algorithm</strong> (1956) finds the shortest path from a single <em>source</em> vertex to every other vertex in a graph with <strong>non-negative</strong> edge weights. It is a greedy algorithm that repeatedly extracts the unvisited vertex with the smallest known distance and relaxes all its outgoing edges.
+</div>
+
+<div class="exam-tip">Dijkstra's algorithm <strong>requires non-negative edge weights</strong>. If negative weights are present, use <strong>Bellman&ndash;Ford</strong> instead. This is a favourite exam gotcha.</div>
+
+<h4>The algorithm</h4>
+
+<ol>
+    <li>Assign every vertex a tentative distance: 0 for the source, &infin; for every other vertex.</li>
+    <li>Mark all vertices unvisited; put the source into a priority queue keyed by distance.</li>
+    <li>Loop while the priority queue is non-empty:
+        <ol>
+            <li>Extract the vertex <code>u</code> with the smallest tentative distance.</li>
+            <li>Mark <code>u</code> as visited (its distance is now final).</li>
+            <li>For each unvisited neighbour <code>v</code> of <code>u</code>:
+                <ul>
+                    <li>Compute <code>alt = dist[u] + weight(u, v)</code>.</li>
+                    <li>If <code>alt &lt; dist[v]</code>, set <code>dist[v] := alt</code>, set <code>prev[v] := u</code>, and add/update <code>v</code> in the priority queue. This step is called <strong>relaxation</strong>.</li>
+                </ul>
+            </li>
+        </ol>
+    </li>
+    <li>When the queue is empty, <code>dist[]</code> holds the shortest distance from source to every vertex, and <code>prev[]</code> lets you reconstruct the path.</li>
+</ol>
+
+<pre>FUNCTION dijkstra(graph, source)
+    FOR each vertex v IN graph
+        dist[v] := INFINITY
+        prev[v] := UNDEFINED
+    ENDFOR
+    dist[source] := 0
+    pq := new PriorityQueue()
+    pq.insert(source, 0)
+
+    WHILE pq is not empty
+        u := pq.extractMin()
+        FOR each neighbour v OF u
+            alt := dist[u] + weight(u, v)
+            IF alt &lt; dist[v] THEN
+                dist[v] := alt
+                prev[v] := u
+                pq.insertOrDecreaseKey(v, alt)
+            ENDIF
+        ENDFOR
+    ENDWHILE
+    RETURN dist, prev
+ENDFUNCTION</pre>
+
+<h4>Worked example &mdash; 6-node weighted graph, source = A</h4>
+
+<p>Edges (undirected, non-negative weights): A&ndash;B=7, A&ndash;C=9, A&ndash;F=14, B&ndash;C=10, B&ndash;D=15, C&ndash;D=11, C&ndash;F=2, D&ndash;E=6, E&ndash;F=9.</p>
+
+
+<svg viewBox="0 0 720 340" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <text x="360" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Dijkstra's Algorithm &mdash; 6-node weighted graph</text>
+
+  
+  <g font-family="sans-serif" font-size="13" font-weight="bold">
+    
+    <line x1="120" y1="180" x2="270" y2="90" stroke="#374151" stroke-width="1.5"/>
+    <text x="180" y="125" font-size="11" fill="#dc2626">7</text>
+    <line x1="120" y1="180" x2="270" y2="260" stroke="#374151" stroke-width="1.5"/>
+    <text x="180" y="235" font-size="11" fill="#dc2626">9</text>
+    <line x1="120" y1="180" x2="360" y2="180" stroke="#374151" stroke-width="1.5"/>
+    <text x="240" y="172" font-size="11" fill="#dc2626">14</text>
+    <line x1="270" y1="90" x2="270" y2="260" stroke="#374151" stroke-width="1.5"/>
+    <text x="280" y="180" font-size="11" fill="#dc2626">10</text>
+    <line x1="270" y1="90" x2="470" y2="90" stroke="#374151" stroke-width="1.5"/>
+    <text x="360" y="82" font-size="11" fill="#dc2626">15</text>
+    <line x1="270" y1="260" x2="470" y2="260" stroke="#374151" stroke-width="1.5"/>
+    <text x="360" y="278" font-size="11" fill="#dc2626">11</text>
+    <line x1="270" y1="260" x2="360" y2="180" stroke="#374151" stroke-width="1.5"/>
+    <text x="325" y="225" font-size="11" fill="#dc2626">2</text>
+    <line x1="470" y1="90" x2="570" y2="180" stroke="#374151" stroke-width="1.5"/>
+    <text x="535" y="125" font-size="11" fill="#dc2626">6</text>
+    <line x1="570" y1="180" x2="360" y2="180" stroke="#374151" stroke-width="1.5"/>
+    <text x="460" y="172" font-size="11" fill="#dc2626">9</text>
+
+    
+    <circle cx="120" cy="180" r="22" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="120" y="185" text-anchor="middle" fill="#14532d">A</text>
+    <circle cx="270" cy="90"  r="22" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/><text x="270" y="95" text-anchor="middle" fill="#1e3a5f">B</text>
+    <circle cx="270" cy="260" r="22" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/><text x="270" y="265" text-anchor="middle" fill="#1e3a5f">C</text>
+    <circle cx="470" cy="90"  r="22" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/><text x="470" y="95" text-anchor="middle" fill="#1e3a5f">D</text>
+    <circle cx="570" cy="180" r="22" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/><text x="570" y="185" text-anchor="middle" fill="#1e3a5f">E</text>
+    <circle cx="360" cy="180" r="22" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/><text x="360" y="185" text-anchor="middle" fill="#1e3a5f">F</text>
+  </g>
+  <text x="360" y="320" text-anchor="middle" font-size="10" fill="#6b7280" font-style="italic">Green A = source. Red numbers are edge weights.</text>
+</svg>
+
+<p>Step-by-step distance table (&infin; means "no path found yet"; bold = distance now finalised):</p>
+
+<table>
+    <tr><th>Iter.</th><th>Visited vertex</th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th><th>Priority queue after step</th></tr>
+    <tr><td>0</td><td>&mdash; init</td><td><strong>0</strong></td><td>&infin;</td><td>&infin;</td><td>&infin;</td><td>&infin;</td><td>&infin;</td><td>{A:0}</td></tr>
+    <tr><td>1</td><td>A (dist 0)</td><td><strong>0</strong></td><td>7</td><td>9</td><td>&infin;</td><td>&infin;</td><td>14</td><td>{B:7, C:9, F:14}</td></tr>
+    <tr><td>2</td><td>B (dist 7)</td><td><strong>0</strong></td><td><strong>7</strong></td><td>9</td><td>22</td><td>&infin;</td><td>14</td><td>{C:9, F:14, D:22}</td></tr>
+    <tr><td>3</td><td>C (dist 9)</td><td><strong>0</strong></td><td><strong>7</strong></td><td><strong>9</strong></td><td>20</td><td>&infin;</td><td>11</td><td>{F:11, D:20}</td></tr>
+    <tr><td>4</td><td>F (dist 11)</td><td><strong>0</strong></td><td><strong>7</strong></td><td><strong>9</strong></td><td>20</td><td>20</td><td><strong>11</strong></td><td>{D:20, E:20}</td></tr>
+    <tr><td>5</td><td>D (dist 20)</td><td><strong>0</strong></td><td><strong>7</strong></td><td><strong>9</strong></td><td><strong>20</strong></td><td>20</td><td><strong>11</strong></td><td>{E:20}</td></tr>
+    <tr><td>6</td><td>E (dist 20)</td><td><strong>0</strong></td><td><strong>7</strong></td><td><strong>9</strong></td><td><strong>20</strong></td><td><strong>20</strong></td><td><strong>11</strong></td><td>{} &mdash; done</td></tr>
+</table>
+
+<p>Shortest distances from A: A=0, B=7, C=9, F=11, D=20, E=20. Shortest path A&rarr;E follows <code>prev[]</code>: E&larr;F&larr;C&larr;A, length 9+2+9 = 20.</p>
+
+<h4>Complexity</h4>
+
+<table>
+    <tr><th>Implementation</th><th>Time complexity</th></tr>
+    <tr><td>Array / scan for min</td><td>O(V<sup>2</sup>)</td></tr>
+    <tr><td>Binary heap (typical)</td><td>O((V + E) log V)</td></tr>
+    <tr><td>Fibonacci heap</td><td>O(E + V log V)</td></tr>
+</table>
+
+<h3>Reconstructing the Shortest Path</h3>
+
+<p>Dijkstra produces a <code>prev[]</code> array where <code>prev[v]</code> is the predecessor of <code>v</code> on the best-known path from source. To recover the actual vertex sequence, start at the destination and follow <code>prev</code> pointers back to the source, then reverse.</p>
+
+<pre>FUNCTION reconstructPath(prev, destination)
+    path := []
+    current := destination
+    WHILE current != UNDEFINED
+        prepend path, current
+        current := prev[current]
+    ENDWHILE
+    RETURN path
+ENDFUNCTION</pre>
+
+<p>In the worked example above, starting from E: prev[E]=F, prev[F]=C, prev[C]=A, prev[A]=undefined. Reversed: A&rarr;C&rarr;F&rarr;E, total distance 20.</p>
+
+<h2>8. Big O notation</h2>
+
+<h3>Big-O Notation</h3>
+
+<div class="definition">
+    <strong>Big-O notation</strong> describes an <strong>asymptotic upper bound</strong> on the growth of a function. We say <code>f(n) = O(g(n))</code> if there exist constants <code>c &gt; 0</code> and <code>n<sub>0</sub> &gt; 0</code> such that <code>0 &le; f(n) &le; c &middot; g(n)</code> for all <code>n &ge; n<sub>0</sub></code>. Intuitively, <code>g(n)</code> is a ceiling that <code>f(n)</code> never rises above (up to a constant factor) once <code>n</code> is large enough.
+</div>
+
+<p>Two key simplifications follow from this definition:</p>
+
+<ul>
+    <li><strong>Drop constants</strong>: <code>O(3n)</code> = <code>O(n)</code>; <code>O(n/2)</code> = <code>O(n)</code>. Constant factors reflect hardware, not the algorithm.</li>
+    <li><strong>Keep only the dominant term</strong>: <code>O(n<sup>2</sup> + 5n + 9)</code> = <code>O(n<sup>2</sup>)</code>. For large <code>n</code> the highest-order term overwhelms everything else.</li>
+</ul>
+
+<p>We care primarily about the <strong>worst case</strong> because it provides a <em>guarantee</em>: no matter what input arrives, the algorithm will never be slower than this. Average-case analysis is also used but usually requires assumptions about input distribution that may not hold in practice.</p>
+
+<div class="exam-tip">Big-O is an <em>upper</em> bound; Big-&Omega; (Omega) is a <em>lower</em> bound; Big-&Theta; (Theta) is a tight bound. Exam questions use Big-O, but knowing it is specifically the <em>worst-case upper bound</em> will stop you losing marks for saying "the algorithm runs in O(n)" when you mean on average.</div>
+
+<h3>Complexity Class Table with Examples</h3>
+
+<table>
+    <tr><th>Class</th><th>Name</th><th>n=10</th><th>n=10<sup>3</sup></th><th>Example algorithm</th></tr>
+    <tr><td>O(1)</td><td>Constant</td><td>1</td><td>1</td><td>Hash-table look-up (average); array index; stack push.</td></tr>
+    <tr><td>O(log n)</td><td>Logarithmic</td><td>3</td><td>10</td><td>Binary search; BST search (balanced); priority-queue operations on a heap.</td></tr>
+    <tr><td>O(n)</td><td>Linear</td><td>10</td><td>1 000</td><td>Linear search; sum of an array; BFS / DFS (counted per vertex).</td></tr>
+    <tr><td>O(n log n)</td><td>Linearithmic</td><td>33</td><td>9 966</td><td>Merge sort; heap sort; Dijkstra with binary heap on sparse graphs.</td></tr>
+    <tr><td>O(n<sup>2</sup>)</td><td>Quadratic</td><td>100</td><td>10<sup>6</sup></td><td>Bubble sort; insertion sort; naive matrix traversal; Dijkstra with array on dense graph.</td></tr>
+    <tr><td>O(n<sup>3</sup>)</td><td>Cubic</td><td>1 000</td><td>10<sup>9</sup></td><td>Schoolbook matrix multiply; Floyd&ndash;Warshall all-pairs shortest paths.</td></tr>
+    <tr><td>O(2<sup>n</sup>)</td><td>Exponential</td><td>1 024</td><td>&asymp; 10<sup>301</sup></td><td>Naive recursive Fibonacci; subset enumeration; exact TSP by brute force.</td></tr>
+    <tr><td>O(n!)</td><td>Factorial</td><td>3.6 M</td><td>intractable</td><td>Enumerating all permutations; brute-force travelling salesman.</td></tr>
+</table>
+
+<h3>Working out Big O from code</h3>
+
+<ul>
+    <li>One loop over n items: <strong>O(n)</strong></li>
+    <li>A loop inside a loop, both over n items: <strong>O(n²)</strong></li>
+    <li>The problem halves each time: <strong>O(log n)</strong></li>
+    <li>No loop, or a loop that always runs the same number of times: <strong>O(1)</strong></li>
+</ul>
+
+<p>For a formula such as 3n² + 5n + 20, keep the <strong>largest term</strong> and drop the constant: <strong>O(n²)</strong>.</p>
+
+<div class="exam-tip">Give both <strong>time</strong> and <strong>space</strong> when the question asks about efficiency.</div>
+
+<h2>9. Data compression</h2>
+
+<h3>Lossy vs Lossless Compression</h3>
+
+<table>
+    <tr><th>Feature</th><th>Lossy</th><th>Lossless</th></tr>
+    <tr><td>Reconstruction</td><td>Approximate &mdash; original cannot be recovered exactly</td><td>Exact &mdash; original recovered bit-for-bit after decompression</td></tr>
+    <tr><td>Compression ratio</td><td>High (often 10&times; or more)</td><td>Modest (typically 2&ndash;5&times;)</td></tr>
+    <tr><td>Typical data types</td><td>Images, audio, video (human perception masks small errors)</td><td>Text, source code, executables, spreadsheets, databases</td></tr>
+    <tr><td>Example formats</td><td>JPEG, MP3, AAC, MPEG-4, WebP</td><td>PNG, FLAC, ZIP, GZIP, Brotli</td></tr>
+    <tr><td>Suitable when&hellip;</td><td>Some quality loss is acceptable to save space</td><td>Every bit must be preserved (legal documents, program code)</td></tr>
+</table>
+
+<div class="exam-tip">Never suggest lossy compression for text, code or any file where a single wrong bit would be catastrophic. A corrupted program simply will not run. Lossy compression relies on the fact that the human ear and eye cannot perceive every detail &mdash; there is no equivalent tolerance for machine-readable data.</div>
+
+<h3>Run-Length Encoding (RLE)</h3>
+
+<div class="definition">
+    <strong>Run-Length Encoding</strong> is a lossless technique that replaces consecutive runs of the same value with a single (value, count) pair. For the string <code>AAAAABBBCCDAA</code> RLE produces <code>5A3B2C1D2A</code>.
+</div>
+
+<p>RLE works extremely well when data has long runs of repeated symbols &mdash; for example simple bitmap icons, fax documents or artificial test data. It performs badly (can even <em>enlarge</em> files) when runs are short or absent, e.g. natural-language text where the same letter rarely repeats more than two or three times in a row.</p>
+
+<p><strong>Worked example &mdash; compressing a black-and-white bitmap row:</strong> a single row of a scanned fax document might be represented as <code>WWWWWWWBBWWWWWWWWWWWWBBBBBBBBBBBB</code>. The naive representation uses 33 characters (or 33 bits). RLE encodes it as <code>7W 2B 12W 12B</code>, needing only 4 (count, value) pairs &mdash; roughly 4 bytes, a saving of over 70%. For a full page with long horizontal runs of white paper, the savings are dramatic, which is why fax machines historically used a form of RLE.</p>
+
+<h3>Measuring how good a compression algorithm is</h3>
+
+<table>
+    <tr><th>Measure</th><th>How to work it out</th></tr>
+    <tr><td><strong>Compression ratio</strong></td><td>Size after ÷ size before</td></tr>
+    <tr><td><strong>Saving percentage</strong></td><td>(Size before − size after) ÷ size before × 100</td></tr>
+    <tr><td><strong>Compression time</strong></td><td>Time taken to compress</td></tr>
+    <tr><td><strong>Decompression time</strong></td><td>Time taken to restore the file</td></tr>
+</table>
+
+<p><strong>Example.</strong> A 200 KB file is compressed to 50 KB.</p>
+
+<ul>
+    <li>Compression ratio = 50 ÷ 200 = <strong>0.25</strong>, or 4 to 1.</li>
+    <li>Saving percentage = 150 ÷ 200 × 100 = <strong>75%</strong></li>
+</ul>
+
+<p>A film that is watched many times needs a <strong>fast decompression</strong> time. The compression time matters less, as it is done only once.</p>
+
+<h2>10. Testing and dry runs</h2>
+
+<ul>
+    <li><strong>Normal</strong> data should be accepted.</li>
+    <li><strong>Boundary</strong> data is at the edge of what is allowed.</li>
+    <li><strong>Erroneous</strong> data should be rejected.</li>
+</ul>
+
+<p>A <strong>dry run</strong> follows an algorithm on paper with a <strong>trace table</strong>: one column for each variable and one row for each change. It shows logical errors that a translator cannot find, and helps to show what an unknown algorithm does.</p>
+
+<div class="exam-tip">In a trace, write a value only when it <strong>changes</strong>, and work through every line in order. Do not skip ahead because you think you know the answer.</div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.7 — Software Engineering</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+        .tight th, .tight td { padding: 6px 3px; font-size: 0.7rem; text-align: center; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.7 Software Engineering</h1>
+<p class="spec-ref">Eduqas A-Level Computer Science (A500) &mdash; Component 1: Programming and System Development</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 1</strong>. You need to describe the tools that help people to analyse, design, write, test and manage software.</p>
+
+<h2>1. Software tools at each stage</h2>
+
+<div class="definition">
+    <strong>CASE tools</strong> — Computer aided software engineering tools: software that helps people to build software.
+</div>
+
+<table>
+    <tr><th>Stage</th><th>Tools</th><th>What they do</th></tr>
+    <tr><td><strong>Project planning</strong></td><td>Project management software</td><td>Shows tasks, dates, people and progress</td></tr>
+    <tr><td><strong>Analysis</strong></td><td>Diagramming tools</td><td>Draw data flow diagrams and check that they are complete</td></tr>
+    <tr><td><strong>Specification</strong></td><td>Requirements tools</td><td>Store each requirement and link it to the design and tests</td></tr>
+    <tr><td><strong>Design</strong></td><td>Data dictionary, interface designers, entity relationship tools</td><td>Keep details of all the data in one place; make prototypes of the screens</td></tr>
+    <tr><td><strong>Implementation</strong></td><td>IDEs, code generators</td><td>Help to write, translate and debug code</td></tr>
+    <tr><td><strong>Testing</strong></td><td>Automated and load testing tools</td><td>Run many tests and compare the results</td></tr>
+    <tr><td><strong>Maintenance</strong></td><td>Version control, bug tracking</td><td>Record every change and every fault</td></tr>
+</table>
+
+<h3>Benefits</h3>
+
+<ul>
+    <li>Work is faster and there are fewer mistakes.</li>
+    <li>Diagrams, data and code <strong>agree</strong> with each other.</li>
+    <li>A team can share the same up-to-date information.</li>
+    <li>Changes are easier, because everything is recorded.</li>
+</ul>
+
+<h3>Drawbacks</h3>
+
+<ul>
+    <li>The tools can be expensive.</li>
+    <li>Staff need training.</li>
+    <li>Code from a generator may be hard to read and slower.</li>
+    <li>A tool cannot tell you that you have misunderstood the problem.</li>
+</ul>
+
+<h2>2. The integrated development environment (IDE)</h2>
+
+<div class="definition">
+    <strong>IDE</strong> — One program that brings together the tools for writing, translating and debugging code.
+</div>
+
+<table>
+    <tr><th>Tool</th><th>How it helps</th></tr>
+    <tr><td><strong>Editor</strong></td><td>Type and change code. It adds line numbers and indents code.</td></tr>
+    <tr><td><strong>Syntax highlighting</strong></td><td>Shows keywords, strings and comments in different colours</td></tr>
+    <tr><td><strong>Auto-complete</strong></td><td>Suggests the rest of a word or statement</td></tr>
+    <tr><td><strong>Error diagnostics</strong></td><td>Underlines or lists syntax errors, with the line number</td></tr>
+    <tr><td><strong>Translator</strong></td><td>Compiles or interprets the code without leaving the IDE</td></tr>
+    <tr><td><strong>Debugger</strong></td><td>Breakpoints, stepping and watches</td></tr>
+    <tr><td><strong>Run-time environment</strong></td><td>Lets the program run and shows its output</td></tr>
+</table>
+
+<h3>Debugging tools</h3>
+
+<ul>
+    <li><strong>Breakpoint:</strong> the program stops at a chosen line, so that you can look at its state.</li>
+    <li><strong>Conditional breakpoint:</strong> it stops only if a condition is true, for example when i = 100.</li>
+    <li><strong>Stepping:</strong> the program runs one line at a time.</li>
+    <li><strong>Variable watch:</strong> shows how the value of a variable changes.</li>
+    <li><strong>Trace:</strong> shows the order in which lines were run.</li>
+    <li><strong>Memory inspector:</strong> shows what is stored in memory.</li>
+</ul>
+
+<h3>Finding a logical error: an example</h3>
+
+<p>A program should add the marks in a list but the total is too small.</p>
+
+<ol>
+    <li>Set a <strong>breakpoint</strong> at the start of the loop.</li>
+    <li>Add a <strong>watch</strong> on Total and the counter.</li>
+    <li><strong>Step</strong> through the loop.</li>
+    <li>The counter starts at 2, so the first mark is missed.</li>
+    <li>Change the start value to 1 and run the test again.</li>
+</ol>
+
+<div class="exam-tip">An IDE finds <strong>syntax</strong> errors for you. It cannot find <strong>logical</strong> errors by itself, because it does not know what you wanted. The debugging tools help <strong>you</strong> to find them.</div>
+
+<h3>Debugging Techniques</h3>
+
+<p>Debugging is the disciplined activity of <em>locating</em> and <em>removing</em> defects. A defect (bug) is a difference between expected and actual behaviour. Techniques range from primitive to precise:</p>
+
+<ol>
+    <li><strong>Print/logging (&ldquo;printf debugging&rdquo;)</strong> &mdash; insert <code>print</code> or structured <code>log.debug</code> calls to dump variable values at key points. Quick and language-neutral. Downsides: editing code each time, noisy output, easy to forget to remove.</li>
+    <li><strong>Breakpoints</strong> &mdash; click a margin in the IDE to pause execution when a line is reached. Can be conditional (&ldquo;break only when <code>i == 50</code>&rdquo;).</li>
+    <li><strong>Step-through</strong> &mdash; advance execution one line at a time. <em>Step into</em> enters a called function; <em>step over</em> runs the call as a unit; <em>step out</em> runs to the end of the current function.</li>
+    <li><strong>Watch expressions</strong> &mdash; continuously display the value of an expression (e.g. <code>len(queue)</code>) each time execution halts.</li>
+    <li><strong>Call stack inspection</strong> &mdash; view the chain of pending calls; click any frame to inspect its local variables. Vital for recursion.</li>
+    <li><strong>Bisecting with version control</strong> &mdash; <code>git bisect</code> performs binary search over commits, testing each midpoint to locate the commit that introduced a regression. Turns &ldquo;when did this break?&rdquo; into O(log n) searches.</li>
+    <li><strong>Unit tests / regression tests</strong> &mdash; automate reproduction; once fixed, the test prevents the bug from re-entering.</li>
+</ol>
+
+<div class="exam-tip">Examiners often ask you to compare debugging methods. A strong answer pairs print-statements (quick, crude, messy) with breakpoints (precise, non-invasive, IDE-dependent). Mention conditional breakpoints to show depth.</div>
+
+<h2>3. Program version management</h2>
+
+<div class="definition">
+    <strong>Version control</strong> — Keeping a record of every change to a program, so that any earlier version can be brought back.
+</div>
+
+<h3>How it works</h3>
+
+<ol>
+    <li>The code is stored in a <strong>repository</strong> that the whole team can use.</li>
+    <li>A programmer takes a copy, or makes a <strong>branch</strong>, to work on.</li>
+    <li>They <strong>commit</strong> each set of changes with a message that says what was changed and why.</li>
+    <li>The branch is <strong>merged</strong> into the main version.</li>
+    <li>If two people changed the same line, the system reports a <strong>conflict</strong>, and a person must choose what to keep.</li>
+</ol>
+
+<h3>Why it matters</h3>
+
+<ul>
+    <li>Several people can work at once without <strong>overwriting</strong> each other's work.</li>
+    <li>If a change causes a fault, the team can go <strong>back</strong> to the last good version.</li>
+    <li>Every change has an <strong>author, date and reason</strong>.</li>
+    <li>Old versions can still be supported. If customers use version 2 while the team writes version 3, a fault can be corrected in <strong>both</strong>.</li>
+</ul>
+
+<h3>Version numbers</h3>
+
+<p>A number such as <strong>3.2.1</strong> usually shows:</p>
+
+<ul>
+    <li><strong>3</strong>: a major version with large changes</li>
+    <li><strong>2</strong>: a minor version with new features</li>
+    <li><strong>1</strong>: a correction to an error.</li>
+</ul>
+
+<h2>4. Testing tools</h2>
+
+<ul>
+    <li><strong>Automated tests</strong> run a set of inputs and compare the output with the expected output.</li>
+    <li><strong>Regression testing</strong> means running all the earlier tests again after a change, to check that nothing has been broken.</li>
+    <li><strong>Load testing</strong> tools act like many users at once.</li>
+    <li><strong>Profilers</strong> show which part of a program takes the most time.</li>
+</ul>
+
+<h2>5. Libraries</h2>
+
+<p>A library is a set of ready-made, tested routines, for example for graphics or statistics.</p>
+
+<ul>
+    <li><strong>Benefits:</strong> they save time, are already tested and are often written by experts.</li>
+    <li><strong>Drawbacks:</strong> you have less control, and you depend on someone else to correct faults.</li>
+</ul>
+
+<h2>6. Sample answer</h2>
+
+<p><strong>Question:</strong> Explain how software tools could help a team of ten people to develop an online shop. (6 marks)</p>
+
+<ul>
+    <li>Project management software shows who does each task and when it is due.</li>
+    <li>A diagramming tool draws the data flow diagrams, so everyone understands the system in the same way.</li>
+    <li>An interface tool makes a prototype that the client can try before any code is written.</li>
+    <li>An IDE helps each programmer to write and debug code.</li>
+    <li>Version control merges the work of ten people and keeps every earlier version.</li>
+    <li>Automated tests check the shop after every change, and load testing shows whether it can deal with a busy day.</li>
+</ul>
+
+<p>Each point names a tool <strong>and</strong> says how it helps this team. That is what earns the marks.</p>
+
+</div>
+</body>
+</html>

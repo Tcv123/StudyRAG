@@ -58,6 +58,10 @@ for (const [s, src] of Object.entries(cfg.sources)) {
   };
   const bank = load(src.bank), written = load(`${src.bank}-written`), practice = load(`${src.bank}-practice`);
   for (const t in bank) for (const k in TIER) add(t, k, bank[t][TIER[k]]);
+  // Older banks keep the answer as `marks_scheme`; the diagnostic pages read `modelAnswer`.
+  for (const t in written) for (const k in TIER) for (const r of written[t][TIER[k]] || []) {
+    if (!r.modelAnswer && r.marks_scheme) { r.modelAnswer = r.marks_scheme.replace(/\. (?=\d marks?\b)/g, '.\n'); delete r.marks_scheme; }
+  }
   for (const t in written) for (const k in TIER) add(t, `w${k}`, written[t][TIER[k]]);
   for (const t in practice) add(t, 'p', practice[t].questions || practice[t]);
   let t = '';

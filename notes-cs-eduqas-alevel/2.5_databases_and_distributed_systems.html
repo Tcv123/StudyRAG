@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.5 — Databases and Distributed Systems</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+        .tight th, .tight td { padding: 6px 3px; font-size: 0.7rem; text-align: center; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.5 Databases and Distributed Systems</h1>
+<p class="spec-ref">Eduqas A-Level Computer Science (A500) &mdash; Component 2: Computer Architecture, Data, Communication and Applications</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 2</strong>. You need to explain relational databases, restructure data into third normal form, draw entity relationship diagrams, write SQL, and discuss Big Data and distributed systems.</p>
+
+<h2>1. Three key ideas</h2>
+
+<div class="definition">
+    <strong>Data redundancy</strong> — The same data is stored more than once when it does not need to be.
+</div>
+
+<div class="definition">
+    <strong>Data consistency</strong> — Every copy of a piece of data has the same value.
+</div>
+
+<div class="definition">
+    <strong>Data independence</strong> — The structure of the data can be changed without changing the programs that use it.
+</div>
+
+<p>If a customer's address is in three files and only two are updated, the data is <strong>inconsistent</strong>. A relational database stores the address <strong>once</strong>, so this cannot happen.</p>
+
+<h2>2. Relational Databases</h2>
+
+<p>The relational model, invented by E. F. Codd in 1970, is the mathematical foundation of every mainstream SQL database (Oracle, SQL Server, PostgreSQL, MySQL, SQLite).</p>
+
+<div class="definition">
+    <strong>Relation</strong> &mdash; a two-dimensional table. Each <strong>tuple</strong> (row) represents one instance of the entity; each <strong>attribute</strong> (column) represents one property. The <strong>domain</strong> of an attribute is the set of permitted values (e.g. the domain of Age might be integers 0&ndash;150).
+</div>
+
+<h3>Keys</h3>
+
+<div class="definition">
+    <strong>Primary key</strong> &mdash; an attribute (or minimal set of attributes) whose value uniquely identifies each tuple in the relation. Every relation must have exactly one. Cannot be NULL (entity integrity).
+</div>
+
+<div class="definition">
+    <strong>Foreign key</strong> &mdash; an attribute in one relation whose values must match the primary key of another (or the same) relation. Enforces referential integrity: you cannot reference a row that does not exist.
+</div>
+
+<div class="definition">
+    <strong>Composite key</strong> &mdash; a primary key made up of two or more attributes because no single attribute is unique on its own. Typically found on link entities: (StudentID, CourseID) together identify an Enrolment, but neither alone does.
+</div>
+
+<ul>
+    <li><strong>Candidate key</strong> &mdash; any attribute (or minimal set) that <em>could</em> serve as primary key. A relation may have several candidate keys; the designer chooses one to be primary.</li>
+    <li><strong>Secondary (alternate) key</strong> &mdash; a candidate key not chosen as primary. Often given a UNIQUE index so lookups on it are fast.</li>
+</ul>
+
+<h3>Integrity rules</h3>
+
+<ul>
+    <li><strong>Entity integrity.</strong> No component of a primary key may be NULL. If the PK could be NULL you could not distinguish two NULL-keyed rows.</li>
+    <li><strong>Referential integrity.</strong> Every non-NULL foreign key value must match an existing primary key value in the referenced table. This prevents "orphan" rows &mdash; an Order referring to a CustomerID that has been deleted.</li>
+</ul>
+
+<div class="exam-tip">
+    Referential integrity does not prevent <em>bad data</em>, it prevents <em>dangling references</em>. A foreign key still lets you type any valid CustomerID &mdash; it just refuses CustomerIDs that do not exist. Students often confuse this with data validation.
+</div>
+
+<h3>Benefits and drawbacks of relational databases</h3>
+
+<table>
+    <tr><th>Benefits</th><th>Drawbacks</th></tr>
+    <tr><td>Less redundancy, so data is consistent</td><td>Designing it needs skill</td></tr>
+    <tr><td>Data can be searched in many ways with SQL</td><td>Joining many tables can be slow</td></tr>
+    <tr><td>Each user can be given their own view</td><td>Hard to spread over many machines</td></tr>
+    <tr><td>Rules protect the links between tables</td><td>Data must fit into rows and columns</td></tr>
+</table>
+
+<p><strong>Other modern systems:</strong></p>
+
+<ul>
+    <li><strong>Object-oriented databases</strong> store objects with their methods, and suit complex data such as designs.</li>
+    <li><strong>NoSQL databases</strong> store documents, key–value pairs or graphs. They have no fixed structure and spread easily over many servers, so they suit very large amounts of mixed data.</li>
+</ul>
+
+<h2>3. Entity relationship modelling</h2>
+
+<h3>Cardinality</h3>
+
+<p>Every relationship has a <strong>cardinality</strong> (or degree) describing how many instances of one entity can relate to how many instances of the other. The three A-Level cases are:</p>
+
+<ul>
+    <li><strong>One-to-one (1:1)</strong> &mdash; each A relates to at most one B and vice versa. Example: a Person has one Passport; each Passport belongs to one Person.</li>
+    <li><strong>One-to-many (1:M)</strong> &mdash; each A relates to many Bs, but each B relates to exactly one A. Example: a Customer places many Orders; each Order belongs to exactly one Customer.</li>
+    <li><strong>Many-to-many (M:M)</strong> &mdash; each A relates to many Bs and each B relates to many As. Example: a Student takes many Courses; a Course is taken by many Students.</li>
+</ul>
+
+<h3>Worked ERD &mdash; Student, Course, Enrolment</h3>
+
+<p>A student can enrol on many courses and a course has many students &mdash; a classic M:M. Relational databases cannot implement M:M directly because a single foreign key column cannot hold a list. The resolution is a <strong>link entity</strong> (also called an associative or junction entity) that sits between the two and splits the relationship into two 1:M relationships.</p>
+
+<pre>
+   STUDENT  ----&lt;  ENROLMENT  &gt;----  COURSE
+   (1)         (M)     (M)            (1)
+
+   Student(StudentID PK, Surname, Forename, DateOfBirth)
+   Course (CourseID  PK, Title, Level, Credits)
+   Enrolment(StudentID FK, CourseID FK, EnrolDate, Grade)
+            -- composite PK = (StudentID, CourseID)
+</pre>
+
+<p>The link entity Enrolment has a <strong>composite primary key</strong> made of the two foreign keys to Student and Course. It can also carry its own attributes that describe the relationship itself (the enrolment date, the grade eventually awarded) &mdash; facts that belong to neither Student nor Course alone.</p>
+
+<h3>Rules for drawing</h3>
+
+<ol>
+    <li>Draw a box for each <strong>entity</strong> (a thing you store data about).</li>
+    <li>Join boxes that are related, and mark the "many" end with a <strong>crow's foot</strong>.</li>
+    <li>If a relationship is <strong>many-to-many</strong>, add a <strong>link entity</strong> between the two. It turns into two one-to-many relationships.</li>
+</ol>
+
+<div class="exam-tip">The foreign key always goes in the table at the <strong>many</strong> end.</div>
+
+<h2>4. Normalisation</h2>
+
+<table>
+    <tr><th>Form</th><th>Rule</th></tr>
+    <tr><td><strong>First (1NF)</strong></td><td>No repeating groups. Each field holds one value. There is a primary key.</td></tr>
+    <tr><td><strong>Second (2NF)</strong></td><td>In 1NF, and every non-key field depends on the <strong>whole</strong> key.</td></tr>
+    <tr><td><strong>Third (3NF)</strong></td><td>In 2NF, and no non-key field depends on another <strong>non-key</strong> field.</td></tr>
+</table>
+
+<p>A way to remember it: every non-key field depends on <strong>the key, the whole key, and nothing but the key</strong>.</p>
+
+<h3>Worked normalisation example</h3>
+
+<p>Start with an unnormalised "enrolment sheet":</p>
+
+<table>
+    <tr><th>StudentID</th><th>Name</th><th>Courses taken</th></tr>
+    <tr><td>S01</td><td>Ali Khan</td><td>CS101 Databases (Dr Smith, Room 12); MA201 Calculus (Dr Green, Room 07)</td></tr>
+    <tr><td>S02</td><td>Beth Lee</td><td>CS101 Databases (Dr Smith, Room 12)</td></tr>
+</table>
+
+<p><strong>Step 1 &rarr; 1NF.</strong> Split the repeating "Courses taken" column into separate atomic rows:</p>
+
+<table>
+    <tr><th>StudentID</th><th>Name</th><th>CourseID</th><th>CourseTitle</th><th>Tutor</th><th>Room</th></tr>
+    <tr><td>S01</td><td>Ali Khan</td><td>CS101</td><td>Databases</td><td>Dr Smith</td><td>12</td></tr>
+    <tr><td>S01</td><td>Ali Khan</td><td>MA201</td><td>Calculus</td><td>Dr Green</td><td>07</td></tr>
+    <tr><td>S02</td><td>Beth Lee</td><td>CS101</td><td>Databases</td><td>Dr Smith</td><td>12</td></tr>
+</table>
+
+<p>Composite PK = (StudentID, CourseID). The table is in 1NF.</p>
+
+<p><strong>Step 2 &rarr; 2NF.</strong> Examine partial dependencies. <em>Name</em> depends only on StudentID (half of the key). <em>CourseTitle</em>, <em>Tutor</em>, <em>Room</em> depend only on CourseID (the other half). These are partial dependencies &mdash; bad. Split into three tables:</p>
+
+<pre>
+Student  (<u>StudentID</u>, Name)
+Course   (<u>CourseID</u>,  CourseTitle, Tutor, Room)
+Enrolment(<u>StudentID, CourseID</u>)
+</pre>
+
+<p><strong>Step 3 &rarr; 3NF.</strong> Examine the Course table. Does any non-key attribute depend on another non-key attribute? <em>Room</em> arguably depends on <em>Tutor</em> (each tutor has their own office), not directly on CourseID. That is a transitive dependency: CourseID &rarr; Tutor &rarr; Room. Factor out:</p>
+
+<pre>
+Student  (<u>StudentID</u>, Name)
+Course   (<u>CourseID</u>,  CourseTitle, Tutor)      -- Tutor is FK to Staff
+Staff    (<u>Tutor</u>,     Room)
+Enrolment(<u>StudentID, CourseID</u>)
+</pre>
+
+<p>Now every non-key attribute in every relation depends on the key, the whole key, and nothing but the key. The schema is in 3NF.</p>
+
+<h3>Why normalise?</h3>
+
+<ul>
+    <li>Data is not repeated, so files are smaller.</li>
+    <li>A change is made in <strong>one place</strong>, so data stays consistent.</li>
+    <li>Deleting one record does not remove other facts by accident.</li>
+</ul>
+
+<h2>5. Views, indexes and validation</h2>
+
+<ul>
+    <li>A <strong>view</strong> shows a user only the data they need. A nurse may see a patient's treatment but not their address. This protects privacy and makes screens simpler.</li>
+    <li>An <strong>index</strong> on a field makes searches faster, but changes are slower, because the index must be updated too.</li>
+    <li><strong>Validation</strong> rules, such as a range check or a look-up in another table, stop unsuitable data. <strong>Verification</strong>, such as typing an email address twice, finds copying errors.</li>
+</ul>
+
+<h2>6. SQL</h2>
+
+<p>Eduqas gives a list of commands that you must know.</p>
+
+<table>
+    <tr><th>Command</th><th>Use</th></tr>
+    <tr><td><strong>CREATE TABLE</strong></td><td>Make a table, with PRIMARY KEY and NOT NULL</td></tr>
+    <tr><td><strong>INT, CHAR(n), NUMERIC(m,n), DATETIME</strong></td><td>Data types</td></tr>
+    <tr><td><strong>INSERT INTO … VALUES</strong></td><td>Add a record</td></tr>
+    <tr><td><strong>SELECT … FROM … WHERE</strong></td><td>Find data</td></tr>
+    <tr><td><strong>AND, OR, IN</strong></td><td>Combine conditions</td></tr>
+    <tr><td><strong>ORDER BY, GROUP BY</strong></td><td>Sort or group the results</td></tr>
+    <tr><td><strong>UPDATE … SET</strong></td><td>Change data</td></tr>
+</table>
+
+<h3>Examples</h3>
+
+<p>The table is Book(BookID, Title, Author, Price, Stock).</p>
+
+<p><strong>Make the table:</strong></p>
+
+<pre>
+CREATE TABLE Book (
+    BookID INT NOT NULL,
+    Title CHAR(50) NOT NULL,
+    Author CHAR(30),
+    Price NUMERIC(5,2),
+    Stock INT,
+    PRIMARY KEY (BookID)
+);
+</pre>
+
+<p><strong>Add a record:</strong></p>
+
+<pre>
+INSERT INTO Book VALUES (101, 'Skirrid Hill', 'Owen Sheers', 8.99, 4);
+</pre>
+
+<p><strong>Find the titles under £10, in alphabetical order:</strong></p>
+
+<pre>
+SELECT Title
+FROM Book
+WHERE Price &lt; 10
+ORDER BY Title;
+</pre>
+
+<p><strong>Find books by either of two authors:</strong></p>
+
+<pre>
+SELECT *
+FROM Book
+WHERE Author IN ('Owen Sheers', 'Sarah Waters');
+</pre>
+
+<p><strong>Change a price:</strong></p>
+
+<pre>
+UPDATE Book SET Price = 9.99 WHERE BookID = 101;
+</pre>
+
+<p><strong>Join two tables</strong>, where Sale(SaleID, BookID, SaleDate):</p>
+
+<pre>
+SELECT Book.Title, Sale.SaleDate
+FROM Book, Sale
+WHERE Book.BookID = Sale.BookID;
+</pre>
+
+<p><strong>Use a subquery</strong> to find the books that have never been sold:</p>
+
+<pre>
+SELECT Title
+FROM Book
+WHERE BookID NOT IN (SELECT BookID FROM Sale);
+</pre>
+
+<div class="exam-tip">If you leave WHERE out of an UPDATE, <strong>every</strong> record is changed. If you forget to link the keys in a join, every record is matched with every other one.</div>
+
+<div class="exam-tip">Put text and dates in quotation marks. Do not put numbers in them.</div>
+
+<h2>7. The database management system</h2>
+
+<div class="definition">
+    <strong>DBMS</strong> — Software that controls all access to a database.
+</div>
+
+<p>It:</p>
+
+<ul>
+    <li>creates, changes and searches tables</li>
+    <li>controls <strong>who</strong> can see and change data</li>
+    <li>keeps the links between tables correct</li>
+    <li>makes <strong>backups</strong> and recovers data</li>
+    <li>controls what happens when two users change the same record.</li>
+</ul>
+
+<div class="definition">
+    <strong>Data dictionary</strong> — Data about the data: the tables, field names, types, validation rules, keys and links.
+</div>
+
+<h2>8. Big Data</h2>
+
+<div class="definition">
+    <strong>Big Data</strong> — Data that is too large, too fast or too varied to be handled in the usual ways.
+</div>
+
+<ul>
+    <li><strong>Volume:</strong> too much to fit on one server.</li>
+    <li><strong>Velocity:</strong> it arrives quickly and must be processed quickly.</li>
+    <li><strong>Variety:</strong> text, pictures, video and sensor readings, often with no structure.</li>
+</ul>
+
+<table>
+    <tr><th>Term</th><th>Meaning</th></tr>
+    <tr><td><strong>Data warehouse</strong></td><td>A very large store of old data from many sources, kept for analysis</td></tr>
+    <tr><td><strong>Data mining</strong></td><td>Searching large amounts of data for patterns that nobody knew about</td></tr>
+    <tr><td><strong>Predictive analytics</strong></td><td>Using patterns in old data to say what is likely to happen next</td></tr>
+</table>
+
+<p><strong>Example.</strong> A supermarket puts five years of sales in a <strong>warehouse</strong>. <strong>Mining</strong> shows that people who buy barbecue food also buy a certain drink. <strong>Predictive analytics</strong> uses the weather forecast to say how much of each to order for the weekend.</p>
+
+<h2>9. Distributed systems</h2>
+
+<p>Both <strong>data</strong> and <strong>processing</strong> can be distributed.</p>
+
+<ul>
+    <li><strong>Distributed processing:</strong> several computers share the work of one task.</li>
+    <li><strong>Distributed database:</strong> parts of the database are stored on computers in different places, but it looks like one database to the user.</li>
+</ul>
+
+<table>
+    <tr><th>Way of distributing</th><th>How it works</th></tr>
+    <tr><td><strong>Partitioned (horizontally)</strong></td><td>Each site holds different records, for example its own customers</td></tr>
+    <tr><td><strong>Partitioned (vertically)</strong></td><td>Each site holds different fields</td></tr>
+    <tr><td><strong>Replicated</strong></td><td>Each site holds a full copy, and changes are sent to the others</td></tr>
+</table>
+
+<p><strong>Advantages:</strong></p>
+
+<ul>
+    <li>Data that is used locally is found <strong>faster</strong>.</li>
+    <li>If one site fails, the others can go on working.</li>
+    <li>There is less network traffic.</li>
+    <li>It is easy to add a new site.</li>
+</ul>
+
+<p><strong>Drawbacks:</strong></p>
+
+<ul>
+    <li>It is hard to keep copies <strong>consistent</strong>.</li>
+    <li>There are more places to protect.</li>
+    <li>It is more complex and more expensive to manage.</li>
+</ul>
+
+</div>
+</body>
+</html>

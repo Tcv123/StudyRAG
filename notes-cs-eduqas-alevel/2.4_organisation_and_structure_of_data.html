@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.4 — Organisation and Structure of Data</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+        .tight th, .tight td { padding: 6px 3px; font-size: 0.7rem; text-align: center; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.4 Organisation and Structure of Data</h1>
+<p class="spec-ref">Eduqas A-Level Computer Science (A500) &mdash; Component 2: Computer Architecture, Data, Communication and Applications</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 2</strong>. You need to describe how files are organised, searched, updated and protected, and design files and records for a task.</p>
+
+<h2>1. Files, records and fields</h2>
+
+<div class="definition">
+    <strong>File</strong> — A set of related records, stored on a device so that the data is kept when the program ends.
+</div>
+
+<div class="definition">
+    <strong>Record</strong> — All the data about one person or thing. It is made of <strong>fields</strong>.
+</div>
+
+<div class="definition">
+    <strong>Key field</strong> — A field that is different in every record, such as a membership number.
+</div>
+
+<p>Files let a program keep data after it is closed, share it with other programs, and handle more data than fits in memory.</p>
+
+<h3>Designing a record</h3>
+
+<p><strong>Example.</strong> A gym stores its members.</p>
+
+<table>
+    <tr><th>Field</th><th>Data type</th><th>Size in bytes</th><th>Validation</th></tr>
+    <tr><td><strong>MemberID</strong> (key)</td><td>String</td><td>6</td><td>Format check</td></tr>
+    <tr><td><strong>Surname</strong></td><td>String</td><td>20</td><td>Presence check</td></tr>
+    <tr><td><strong>DateJoined</strong></td><td>Date</td><td>4</td><td>Not in the future</td></tr>
+    <tr><td><strong>MonthlyFee</strong></td><td>Real</td><td>4</td><td>Range 10 to 90</td></tr>
+    <tr><td><strong>Active</strong></td><td>Boolean</td><td>1</td><td></td></tr>
+</table>
+
+<p>Total: 35 bytes. For 12 000 members the file is 35 × 12 000 = 420 000 bytes, about <strong>420 KB</strong>.</p>
+
+<h3>Fixed or variable length?</h3>
+
+<table>
+    <tr><th></th><th>Fixed length</th><th>Variable length</th></tr>
+    <tr><td><strong>Space</strong></td><td>Wasted when the data is short</td><td>None wasted</td></tr>
+    <tr><td><strong>Finding a record</strong></td><td>Its position can be calculated</td><td>The file must be read to find it</td></tr>
+    <tr><td><strong>Updating</strong></td><td>Easy: the new data fits in the same place</td><td>Hard: the new data may be longer</td></tr>
+    <tr><td><strong>Good for</strong></td><td>Codes, dates, Booleans</td><td>Comments and addresses</td></tr>
+</table>
+
+<p>The start of record n is <strong>(n − 1) × record length</strong>, if the first record starts at 0.</p>
+
+<div class="exam-tip">A variable-length field needs a marker at its end, or a number in front that gives its length.</div>
+
+<h2>2. Ways of organising a file</h2>
+
+<table>
+    <tr><th>Organisation</th><th>Order of records</th><th>Good for</th><th>Drawback</th></tr>
+    <tr><td><strong>Serial</strong></td><td>As they were added</td><td>Logs, collecting transactions</td><td>Slow to search</td></tr>
+    <tr><td><strong>Sequential</strong></td><td>By key field</td><td>Jobs that use nearly every record, such as payroll</td><td>Hard to add a record</td></tr>
+    <tr><td><strong>Indexed sequential</strong></td><td>By key field, with an index</td><td>Files that are read both in order and one at a time</td><td>The index takes space, and overflow slows it down</td></tr>
+    <tr><td><strong>Direct (random)</strong></td><td>At an address worked out from the key</td><td>Finding one record very quickly</td><td>No useful order; collisions</td></tr>
+</table>
+
+<div class="exam-tip">Serial and sequential both mean reading from the start. The difference is the <strong>order</strong>: serial has none, sequential uses a key.</div>
+
+<h2>3. Working with sequential files</h2>
+
+<h3>Searching</h3>
+
+<ol>
+    <li>Read the first record.</li>
+    <li>While it is not the end of the file and the key is <strong>less than</strong> the one wanted, read the next record.</li>
+    <li>If the keys match, the record has been found. If not, it does not exist.</li>
+</ol>
+
+<p>The search can stop early, because the keys are in order. In a serial file you must read to the end before you can say "not found".</p>
+
+<h3>Adding a record</h3>
+
+<p>You cannot squeeze a record into the middle. The program must write a <strong>new file</strong>:</p>
+
+<ol>
+    <li>Copy records from the old file while their keys are smaller.</li>
+    <li>Write the new record.</li>
+    <li>Copy the rest.</li>
+</ol>
+
+<h3>Master and transaction files</h3>
+
+<div class="definition">
+    <strong>Master file</strong> — The main file, which is kept for a long time.
+</div>
+
+<div class="definition">
+    <strong>Transaction file</strong> — A file of changes that will be used to update the master file.
+</div>
+
+<p><strong>To update a master file:</strong></p>
+
+<ol>
+    <li><strong>Sort</strong> the transaction file into the same order as the master file.</li>
+    <li>Read the first record from each file.</li>
+    <li>If the master key is <strong>smaller</strong>, there is no change. Copy it to the new master file and read the next master record.</li>
+    <li>If the keys are <strong>equal</strong>, make the change (or leave the record out if it is to be deleted).</li>
+    <li>If the transaction key is <strong>smaller</strong>, it is a new record. Write it to the new master file and read the next transaction.</li>
+    <li>Repeat until both files have ended.</li>
+</ol>
+
+<p>The old master file is kept as a <strong>backup</strong>.</p>
+
+<h2>4. Hashing and direct access</h2>
+
+<div class="definition">
+    <strong>Hashing algorithm</strong> — A calculation on the key field that gives the address of the record.
+</div>
+
+<p><strong>Example.</strong> Address = key MOD 97. Key 1000 gives 1000 MOD 97 = <strong>30</strong>.</p>
+
+<p><strong>To store a record:</strong> work out the address. If it is free, store the record there.</p>
+
+<p><strong>To find a record:</strong> do the same calculation, go to the address and compare the key.</p>
+
+<h3>Collisions and overflow</h3>
+
+<p>Two keys can give the same address. The second record is then placed:</p>
+
+<ul>
+    <li>in the <strong>next free</strong> address, or</li>
+    <li>in a separate <strong>overflow area</strong>, which is searched in order.</li>
+</ul>
+
+<h3>Comparing hashing algorithms</h3>
+
+<p>A good algorithm:</p>
+
+<ul>
+    <li>spreads records <strong>evenly</strong> over all the addresses</li>
+    <li>uses <strong>all</strong> of the key, so that similar keys do not collide</li>
+    <li>is <strong>quick</strong> to work out</li>
+    <li>always gives an address inside the file.</li>
+</ul>
+
+<table>
+    <tr><th>Algorithm for 6-digit keys and 1000 addresses</th><th>Comment</th></tr>
+    <tr><td><strong>First three digits</strong></td><td>Poor. Many keys may start in the same way.</td></tr>
+    <tr><td><strong>Last three digits</strong></td><td>Better, but keys may often end in 000 or 500.</td></tr>
+    <tr><td><strong>Key MOD 997</strong></td><td>Good. A prime number spreads the keys evenly.</td></tr>
+</table>
+
+<h3>Re-organising the file</h3>
+
+<p>As records are added, more of them go into overflow, and searches become <strong>slow</strong>. Deleted records leave gaps. From time to time the file is written again with <strong>more addresses</strong>, and every record is hashed again.</p>
+
+<div class="exam-tip">If a record is simply removed, a later search may stop at the gap and miss a record that was pushed past it. Programs mark the place as "deleted" instead.</div>
+
+<h2>5. Indexes</h2>
+
+<p>An <strong>index</strong> holds key values and the address of each record or block. The index is much smaller than the file, so it is quick to search.</p>
+
+<h3>Multi-level indexes</h3>
+
+<p>If the index itself is large, make an <strong>index of the index</strong>.</p>
+
+<p><strong>Example.</strong> A file has 10 000 records.</p>
+
+<ol>
+    <li>The main index has 100 entries, one for each block of 100 records.</li>
+    <li>To find a record, search the main index for the right block.</li>
+    <li>Read the second index for that block.</li>
+    <li>Go straight to the record.</li>
+</ol>
+
+<p>It is like a set of dictionaries: first choose the right book, then the right page, and then the word.</p>
+
+<p>New records go into an <strong>overflow area</strong>. The index must be updated, and the file is re-organised when overflow makes it slow.</p>
+
+<h2>6. Keeping files safe</h2>
+
+<table>
+    <tr><th>Method</th><th>How it helps</th></tr>
+    <tr><td><strong>Backup</strong></td><td>A copy kept in another place. It protects against loss, fire and theft.</td></tr>
+    <tr><td><strong>Generations of files</strong></td><td>The son is the latest version, the father is the one before, and the grandfather is the one before that.</td></tr>
+    <tr><td><strong>Transaction log</strong></td><td>A record of every change since the last backup.</td></tr>
+</table>
+
+<p><strong>If the son is damaged:</strong> run the update again with the <strong>father</strong> and its transaction file.</p>
+
+<p><strong>If a disk fails in the afternoon:</strong> restore last night's backup, and then apply the <strong>transaction log</strong>.</p>
+
+<h3>Archiving</h3>
+
+<div class="definition">
+    <strong>Archiving</strong> — Moving data that is rarely used to long-term storage.
+</div>
+
+<ul>
+    <li>It frees space and makes the main system <strong>faster</strong>.</li>
+    <li>The data can still be found if it is needed, for example for the law or for tax.</li>
+</ul>
+
+<div class="exam-tip">An archive is <strong>not</strong> a backup. A backup is a copy of data in use. An archive holds data that has been moved out of use.</div>
+
+<h2>7. Sample answer</h2>
+
+<p><strong>Question:</strong> A library has 200 000 books. Recommend a file organisation. (6 marks)</p>
+
+<ul>
+    <li>Staff need to find <strong>one book</strong> at once, so reading the file from the start would be too slow.</li>
+    <li>A hash file would find one book fastest.</li>
+    <li>But the library also prints lists of books in order of their number.</li>
+    <li>An <strong>indexed sequential</strong> file can be read in order and can be searched quickly through its index.</li>
+    <li>New books go into overflow, so the file must be re-organised, perhaps once a month at night.</li>
+    <li>Indexed sequential is the best choice, because it does <strong>both</strong> jobs well.</li>
+</ul>
+
+</div>
+</body>
+</html>

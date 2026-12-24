@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.6 — The Operating System</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+        .tight th, .tight td { padding: 6px 3px; font-size: 0.7rem; text-align: center; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.6 The Operating System</h1>
+<p class="spec-ref">Eduqas A-Level Computer Science (A500) &mdash; Component 2: Computer Architecture, Data, Communication and Applications</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 2</strong>. You need to explain what an operating system does, the modes in which it can work, interrupts, memory, buffering and scheduling.</p>
+
+<div class="definition">
+    <strong>Operating system</strong> — Software that controls the hardware and gives programs and users a simple way to use it.
+</div>
+
+<h2>1. What the operating system manages</h2>
+
+<p>The <strong>kernel</strong> is the central part of the operating system. It is always in memory, and it manages:</p>
+
+<ul>
+    <li><strong>Peripherals:</strong> it sends data to and from devices through device drivers.</li>
+    <li><strong>Processes:</strong> it decides which one has the processor.</li>
+    <li><strong>Memory protection:</strong> it gives each process its own space and stops one from changing another's data.</li>
+    <li><strong>Backing store:</strong> it decides where each file is stored and keeps track of free space.</li>
+</ul>
+
+<p>It also provides the <strong>user interface</strong> between people and the hardware.</p>
+
+<h3>Components of an Operating System</h3>
+
+<table>
+    <tr><th>Component</th><th>Role</th></tr>
+    <tr><td><strong>Kernel</strong></td><td>The core of the OS. Runs in privileged (kernel) mode; manages processes, memory, interrupts, and I/O. All other components rely on it.</td></tr>
+    <tr><td><strong>Shell</strong></td><td>Outer layer that communicates with the user &mdash; CLI (Bash, PowerShell, cmd) or GUI (Explorer, Finder, GNOME). Translates user commands into kernel calls.</td></tr>
+    <tr><td><strong>Device drivers</strong></td><td>Small programs that translate generic OS I/O requests into the specific commands a particular piece of hardware understands. One driver per device class (printer driver, NIC driver, GPU driver).</td></tr>
+    <tr><td><strong>HAL (Hardware Abstraction Layer)</strong></td><td>A thin layer between the kernel and device drivers that presents a uniform hardware interface. Lets the same kernel binary run on different motherboards/CPUs.</td></tr>
+    <tr><td><strong>Utilities</strong></td><td>Support programs bundled with the OS (defrag, antivirus, file manager).</td></tr>
+</table>
+
+
+<svg viewBox="0 0 720 360" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <defs>
+    <marker id="arrOS" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#2563eb"/></marker>
+  </defs>
+  <text x="360" y="24" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Operating System Layers</text>
+  
+  <rect x="90" y="50" width="540" height="50" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="360" y="72" text-anchor="middle" font-size="13" font-weight="bold" fill="#92400e">Applications</text>
+  <text x="360" y="90" text-anchor="middle" font-size="10" fill="#374151">Word, Chrome, games, user programs (run in user mode)</text>
+  
+  <rect x="150" y="115" width="420" height="40" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="360" y="139" text-anchor="middle" font-size="12" font-weight="bold" fill="#5b21b6">System calls / API (user &rarr; kernel boundary)</text>
+  
+  <rect x="90" y="170" width="540" height="60" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="360" y="192" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e3a5f">OS Kernel</text>
+  <text x="360" y="210" text-anchor="middle" font-size="10" fill="#374151">Process scheduler, memory manager, file system, IPC, interrupt handler</text>
+  <text x="360" y="224" text-anchor="middle" font-size="9" fill="#6b7280" font-style="italic">(privileged / kernel mode)</text>
+  
+  <rect x="90" y="245" width="540" height="45" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+  <text x="360" y="266" text-anchor="middle" font-size="12" font-weight="bold" fill="#065f46">Device Drivers &amp; HAL</text>
+  <text x="360" y="282" text-anchor="middle" font-size="10" fill="#374151">Translate generic requests into device-specific commands</text>
+  
+  <rect x="90" y="305" width="540" height="40" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="360" y="329" text-anchor="middle" font-size="13" font-weight="bold" fill="#991b1b">Hardware (CPU, RAM, Disks, Peripherals)</text>
+  
+  <line x1="360" y1="100" x2="360" y2="113" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arrOS)"/>
+  <line x1="360" y1="155" x2="360" y2="168" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arrOS)"/>
+  <line x1="360" y1="230" x2="360" y2="243" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arrOS)"/>
+  <line x1="360" y1="290" x2="360" y2="303" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arrOS)"/>
+</svg>
+
+<div class="exam-tip">A common misconception is that "the OS" and "the kernel" are synonymous. The <strong>kernel</strong> is only the core component; the OS is the kernel <em>plus</em> the shell, drivers, libraries and utilities. Saying "the kernel handles everything" in an exam will lose nuance marks.</div>
+
+<h3>Files and directories</h3>
+
+<p>Files are kept in a <strong>hierarchical</strong> structure, like a tree. The root is at the top. Each directory can hold files and more directories.</p>
+
+<ul>
+    <li>A <strong>path</strong> shows where a file is, for example C:\School\Computing\project.docx.</li>
+    <li>Two files may have the same name if they are in <strong>different</strong> directories.</li>
+    <li>File <strong>attributes</strong> include the name, type, size, dates of creation and change, whether it is hidden or read-only, and who may use it.</li>
+</ul>
+
+<h3>Utility Software</h3>
+
+<div class="definition">
+    <strong>Utility software</strong> performs housekeeping tasks that maintain, optimise or protect the computer system. It is classed as <em>systems software</em> because it manages the machine itself rather than solving user problems directly.
+</div>
+
+<table>
+    <tr><th>Utility</th><th>Purpose</th></tr>
+    <tr><td><strong>Defragmenter</strong></td><td>Rearranges file blocks on a magnetic disk so each file occupies contiguous sectors &rarr; fewer head movements &rarr; faster read. Not needed (and harmful) on SSDs.</td></tr>
+    <tr><td><strong>Disk cleanup</strong></td><td>Removes temporary files, cached installers, obsolete system logs to reclaim space.</td></tr>
+    <tr><td><strong>Compression</strong></td><td>Reduces file size using lossless algorithms (ZIP, 7z, gzip) for storage or transfer.</td></tr>
+    <tr><td><strong>Backup</strong></td><td>Creates copies of files on separate media. May be <em>full</em>, <em>incremental</em> (only changes since last backup) or <em>differential</em> (all changes since last full backup).</td></tr>
+    <tr><td><strong>Antivirus / antimalware</strong></td><td>Scans storage and memory for known malware signatures and suspicious behaviour; quarantines or deletes threats.</td></tr>
+    <tr><td><strong>Encryption</strong></td><td>Converts data to ciphertext (e.g. BitLocker, FileVault, VeraCrypt) so it is unreadable without the key.</td></tr>
+    <tr><td><strong>File manager</strong></td><td>Provides a UI for browsing, copying, renaming, searching files (Windows Explorer, Finder, Nautilus).</td></tr>
+    <tr><td><strong>Device drivers</strong></td><td>Supply the OS with the code needed to communicate with specific hardware.</td></tr>
+</table>
+
+<h2>2. Modes of operation</h2>
+
+<table>
+    <tr><th>Mode</th><th>What it does</th><th>Suitable for</th></tr>
+    <tr><td><strong>Batch processing</strong></td><td>Jobs are collected and run together, with no user</td><td>Payroll, bills, marking multiple-choice tests</td></tr>
+    <tr><td><strong>Real time transaction</strong></td><td>Each transaction is finished before the next one on the same data</td><td>Booking seats, paying by card</td></tr>
+    <tr><td><strong>Real time control</strong></td><td>Input from sensors is processed at once, and the output changes the system</td><td>Car brakes, chemical plants, autopilots</td></tr>
+</table>
+
+<ul>
+    <li><strong>Batch</strong> makes good use of the computer at quiet times, but results are delayed.</li>
+    <li><strong>Real time transaction</strong> stops two people from booking the same seat.</li>
+    <li><strong>Real time control</strong> must give a response within a fixed time. A late response could be dangerous.</li>
+</ul>
+
+<table>
+    <tr><th>Type of system</th><th>Meaning</th></tr>
+    <tr><td><strong>Single-user (standalone)</strong></td><td>One person uses one computer</td></tr>
+    <tr><td><strong>Multi-user (multi-access)</strong></td><td>Many people use one powerful computer through terminals</td></tr>
+    <tr><td><strong>Multi-tasking</strong></td><td>One user seems to run several programs at once</td></tr>
+    <tr><td><strong>Multi-programming</strong></td><td>Several programs are in memory, and the processor switches between them</td></tr>
+</table>
+
+<div class="exam-tip">With one processor core, only <strong>one</strong> process runs at any moment. Switching is so fast that they seem to run together.</div>
+
+<h3>Designing for all users</h3>
+
+<p>A system must suit everyone who uses it, from beginners to experts, and the place where it is used. A factory may need a tough touch screen that works with gloves. An office worker may want keyboard shortcuts.</p>
+
+<h3>Interrupts and Interrupt Handling</h3>
+
+<div class="definition">
+    An <strong>interrupt</strong> is a signal to the CPU from hardware or software indicating that an event needs immediate attention. The CPU suspends what it is doing, saves its state, runs an <strong>Interrupt Service Routine (ISR)</strong>, then resumes the interrupted program.
+</div>
+
+<table>
+    <tr><th>Type</th><th>Source</th><th>Example</th></tr>
+    <tr><td><strong>Hardware interrupt</strong></td><td>Raised by a device via the control bus (IRQ line)</td><td>Key press, mouse move, disk-transfer complete, clock tick, power failure</td></tr>
+    <tr><td><strong>Software interrupt (trap)</strong></td><td>Raised by an executing instruction</td><td>System call, divide-by-zero, page fault, illegal instruction</td></tr>
+</table>
+
+<h4>The Interrupt Cycle</h4>
+<ol>
+    <li>At the end of every FDE cycle the CPU <strong>checks the interrupt register</strong> for pending interrupts.</li>
+    <li>If one is present and its <strong>priority</strong> exceeds that of the current task, the CPU pushes the PC, registers and flags onto the <strong>stack</strong>.</li>
+    <li>The PC is loaded with the address of the relevant <strong>ISR</strong> (from the interrupt vector table).</li>
+    <li>The ISR executes, communicating with the device.</li>
+    <li>On <code>RTI</code> (return from interrupt), the saved state is popped back and the original task resumes transparently.</li>
+</ol>
+
+<h4>Interrupt Priority</h4>
+<p>Each interrupt source is assigned a priority level. A low-priority ISR can itself be interrupted by a higher-priority one (nested interrupts), but not by an equal or lower one. This ensures critical events (e.g. power fail) always get serviced first.</p>
+
+<h4>Polling vs Interrupt-Driven I/O</h4>
+
+<table>
+    <tr><th>Approach</th><th>How it works</th><th>Pros</th><th>Cons</th></tr>
+    <tr><td><strong>Polling</strong></td><td>CPU repeatedly checks the device's status register in a loop</td><td>Simple, deterministic</td><td>Wastes CPU cycles when device is idle; poor for many devices</td></tr>
+    <tr><td><strong>Interrupt-driven</strong></td><td>Device raises an IRQ; CPU only services it when signalled</td><td>CPU can do useful work while waiting; scales to many devices</td><td>More complex hardware; ISR must be short</td></tr>
+</table>
+
+<div class="exam-tip">For "why are interrupts used?" questions, always contrast with polling: interrupts free the CPU to do other work, whereas polling wastes cycles constantly checking a status flag.</div>
+
+<h3>Priorities</h3>
+
+<p>Some events matter more than others. A typical order, from highest to lowest:</p>
+
+<ol>
+    <li><strong>Power failure:</strong> data must be saved in the few moments that are left.</li>
+    <li><strong>Hardware fault</strong></li>
+    <li><strong>Timer</strong></li>
+    <li><strong>Input or output:</strong> a disk has finished, a key has been pressed.</li>
+    <li><strong>Program request</strong></li>
+</ol>
+
+<p>When priorities are set, the designer asks how <strong>urgent</strong> the event is, how long it can <strong>wait</strong>, and what would be <strong>lost</strong> if it were ignored. A higher priority interrupt can stop the service routine of a lower one.</p>
+
+<h2>3. Memory</h2>
+
+<h3>Memory Management</h3>
+
+<p>Most modern OSes give every process its own <strong>virtual address space</strong> &mdash; the process sees a flat, contiguous region of memory, but physically its bytes are scattered across RAM (and possibly disk). The three key techniques are <strong>paging</strong>, <strong>segmentation</strong> and <strong>virtual memory</strong>.</p>
+
+<h4>Paging</h4>
+
+<div class="definition">
+    <strong>Paging</strong> divides physical RAM into fixed-size blocks called <strong>frames</strong> (typically 4&nbsp;KiB) and divides each process's virtual address space into equally sized <strong>pages</strong>. A <strong>page table</strong> per process maps virtual pages to physical frames.
+</div>
+
+<ul>
+    <li>Fixed-size &rarr; easy to allocate, no external fragmentation.</li>
+    <li>Suffers from <strong>internal fragmentation</strong> (last page usually partially filled).</li>
+    <li>Page table is consulted on every memory access; caches called <strong>TLBs</strong> speed this up (not examinable detail, but useful context).</li>
+</ul>
+
+<h4>Segmentation</h4>
+
+<div class="definition">
+    <strong>Segmentation</strong> divides a program into <strong>variable-size logical segments</strong> that correspond to program structure (code, stack, heap, individual procedures). Each segment has a base address and a length.
+</div>
+
+<ul>
+    <li>Matches the programmer's view &mdash; protect the code segment as read-only, the stack as non-executable.</li>
+    <li>Suffers from <strong>external fragmentation</strong> because segments are different sizes and leave awkward gaps when freed.</li>
+</ul>
+
+<h4>Virtual Memory</h4>
+
+<div class="definition">
+    <strong>Virtual memory</strong> extends apparent RAM by using part of secondary storage (a <strong>swap file</strong> / <strong>page file</strong>) to hold pages that do not fit in physical RAM. When a process accesses a page that is on disk, a <strong>page fault</strong> is raised; the OS suspends the process, pages in the needed block (evicting another via e.g. LRU), then resumes execution.
+</div>
+
+<ul>
+    <li>Lets programs exceed installed RAM and lets many processes coexist.</li>
+    <li>If the working set is much bigger than RAM, the system spends most of its time paging &mdash; this pathological state is called <strong>thrashing</strong>.</li>
+    <li>Disk access is ~10<sup>5</sup>&times; slower than RAM, so frequent page faults devastate performance.</li>
+</ul>
+
+<div class="exam-tip">Do not confuse <strong>virtual memory</strong> (swap-to-disk technique) with <strong>virtual address space</strong> (the logical view each process has of memory). Exam answers often demand all three terms: <em>paging</em>, <em>page fault</em>, <em>page table</em>.</div>
+
+<h3>Partitioning main memory</h3>
+
+<p>Memory is split into areas so that several programs can be loaded at the same time.</p>
+
+<ul>
+    <li><strong>Reason:</strong> the processor always has another program ready to run while one is waiting.</li>
+    <li><strong>Reason:</strong> each program is protected from the others.</li>
+    <li><strong>Consequence:</strong> with <strong>fixed</strong> partitions, space is wasted when a program is smaller than its partition.</li>
+    <li><strong>Consequence:</strong> with <strong>variable</strong> partitions, small gaps are left between programs. The operating system may have to move programs together.</li>
+</ul>
+
+<h2>4. Buffers</h2>
+
+<div class="definition">
+    <strong>Buffer</strong> — An area of memory that holds data for a short time while it moves between devices of different speeds.
+</div>
+
+<p><strong>Example.</strong> A processor can send a page to a printer much faster than the printer can print it.</p>
+
+<ol>
+    <li>The processor fills the buffer.</li>
+    <li>It goes on with other work while the printer empties the buffer.</li>
+    <li>When the buffer is empty, the printer sends an <strong>interrupt</strong> to ask for more.</li>
+</ol>
+
+<h3>Double buffering</h3>
+
+<p>With <strong>two</strong> buffers, one is filled while the other is emptied, and then they change places. The printer or screen never has to wait. In video, one frame is shown while the next is being drawn, so the picture does not flicker.</p>
+
+<h2>5. Scheduling</h2>
+
+<div class="definition">
+    <strong>High-level scheduling</strong> — Deciding which jobs are loaded, in which order they get the processor, and which devices they can use.
+</div>
+
+<p>It depends on the <strong>priority</strong> of each job, how long it will take, and the devices and memory it needs.</p>
+
+<h3>The three states of a process</h3>
+
+<table>
+    <tr><th>State</th><th>Meaning</th><th>Moves to</th></tr>
+    <tr><td><strong>Running</strong></td><td>It has the processor now</td><td>Ready, when its time slice ends. Blocked, when it needs input or output.</td></tr>
+    <tr><td><strong>Ready</strong></td><td>It could run, and is waiting for its turn</td><td>Running, when it is chosen</td></tr>
+    <tr><td><strong>Blocked</strong></td><td>It is waiting for something, such as a disk</td><td>Ready, when the event has happened</td></tr>
+</table>
+
+<div class="exam-tip">A blocked process goes to <strong>ready</strong>, not straight to running. It must wait for its turn again.</div>
+
+<h3>Scheduling</h3>
+
+<div class="definition">
+    <strong>Scheduling</strong> is the mechanism by which the OS decides which ready process gets the CPU next, and for how long. The aim is to maximise throughput, minimise response time, and keep the system fair.
+</div>
+
+<table>
+    <tr><th>Algorithm</th><th>How it works</th><th>Notes</th></tr>
+    <tr><td><strong>Round Robin (RR)</strong></td><td>Each process gets a fixed time slice (<em>quantum</em>) in turn; preempted when the quantum expires.</td><td>Fair, good response time; needs a well-chosen quantum (too short &rarr; overhead; too long &rarr; sluggish).</td></tr>
+    <tr><td><strong>First Come First Served (FCFS)</strong></td><td>Runs processes in arrival order to completion; non-preemptive.</td><td>Simple but suffers from the <em>convoy effect</em> &mdash; one long job blocks many short ones.</td></tr>
+    <tr><td><strong>Shortest Job First (SJF)</strong></td><td>Picks the ready process with the shortest expected CPU burst; non-preemptive.</td><td>Minimises average waiting time but can starve long jobs; burst length must be estimated.</td></tr>
+    <tr><td><strong>Shortest Remaining Time (SRT)</strong></td><td>Preemptive SJF &mdash; if a newly arrived job is shorter than what's left of the current job, switch.</td><td>Even better throughput than SJF but higher overhead and still can starve long jobs.</td></tr>
+    <tr><td><strong>Priority scheduling</strong></td><td>Each process has a priority; highest-priority ready process runs.</td><td>Good for real-time. Low-priority jobs can starve &mdash; mitigated by <em>ageing</em> (gradually raise priority of waiting jobs).</td></tr>
+    <tr><td><strong>Multi-level Feedback Queues (MLFQ)</strong></td><td>Multiple queues at different priorities; a job that uses its full quantum drops to a lower queue; a job that blocks on I/O stays high.</td><td>Adaptive &mdash; favours interactive jobs, penalises CPU hogs. Used (in practice) by most modern OSes.</td></tr>
+</table>
+
+<div class="exam-tip">If a question asks which scheduler is best for a desktop OS, the answer is usually <strong>multi-level feedback queues</strong> or <strong>round robin</strong> &mdash; both give good response time to interactive users.</div>
+
+<h3>Time-slicing, polling and threading</h3>
+
+<ul>
+    <li><strong>Time-slicing:</strong> each process gets the processor for a short, fixed time in turn. If the slice is too short, too much time is spent on switching. If it is too long, users notice delays.</li>
+    <li><strong>Polling:</strong> the processor asks each device in turn, "Do you need attention?" It is simple but wastes time if the answer is usually no. Interrupts avoid this.</li>
+    <li><strong>Threading:</strong> one program is split into parts (threads) that can run at the same time. A browser can load a picture in one thread and respond to the mouse in another. Threads <strong>share</strong> the program's memory, so they must not change the same data at once.</li>
+</ul>
+
+</div>
+</body>
+</html>

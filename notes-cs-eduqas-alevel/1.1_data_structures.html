@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.1 — Data Structures</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+        .tight th, .tight td { padding: 6px 3px; font-size: 0.7rem; text-align: center; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.1 Data Structures</h1>
+<p class="spec-ref">Eduqas A-Level Computer Science (A500) &mdash; Component 1: Programming and System Development</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 1</strong>. You need to describe, interpret and manipulate seven data structures, show how some are built from arrays and pointers, and choose the best one for a problem.</p>
+
+<table>
+    <tr><th>Structure</th><th>Main idea</th><th>Good for</th></tr>
+    <tr><td><strong>Array</strong></td><td>Items of one type, reached by index</td><td>Fixed tables of data</td></tr>
+    <tr><td><strong>Record</strong></td><td>Fields of different types under one name</td><td>Details of one person or thing</td></tr>
+    <tr><td><strong>Stack</strong></td><td>Last in, first out (LIFO)</td><td>Undo, return addresses</td></tr>
+    <tr><td><strong>Queue</strong></td><td>First in, first out (FIFO)</td><td>Print jobs, customers waiting</td></tr>
+    <tr><td><strong>Linked list</strong></td><td>Nodes joined by pointers</td><td>Lists that change often</td></tr>
+    <tr><td><strong>Tree</strong></td><td>Nodes with children</td><td>Sorted data that is searched often</td></tr>
+    <tr><td><strong>Hash table</strong></td><td>Key turned into an address</td><td>Very fast look-up</td></tr>
+</table>
+
+<h3>Arrays</h3>
+
+<div class="definition">
+    An <strong>array</strong> is a <strong>static</strong>, <strong>contiguous</strong>, <strong>zero-indexed</strong> block of memory holding a <strong>fixed number</strong> of elements of the <strong>same type (homogeneous)</strong>. Access by index is O(1) because the address of element <em>i</em> is base + <em>i</em>&times;size.
+</div>
+
+<h4>1D Arrays</h4>
+<pre>
+scores = [85, 92, 78, 66, 100]     // 5 elements, indices 0..4
+scores[0]  &rarr; 85
+scores[4]  &rarr; 100
+scores[5]  &rarr; index out of range
+</pre>
+
+<h4>2D Arrays</h4>
+
+<p>A 2D array is a grid indexed by (row, column) and can be thought of as an array of arrays.</p>
+<pre>
+grid[3][4]  &rarr; 3 rows, 4 columns
+
+     col 0  col 1  col 2  col 3
+row0  [  1,    2,     3,    4 ]
+row1  [  5,    6,     7,    8 ]
+row2  [  9,   10,    11,   12 ]
+
+grid[1][2]  &rarr; 7
+grid[2][0]  &rarr; 9
+</pre>
+
+<p>Traversal:</p>
+<pre>
+for r = 0 to 2
+    for c = 0 to 3
+        print grid[r][c]
+    next c
+next r
+</pre>
+
+<h3>Two and three dimensions</h3>
+
+<ul>
+    <li><strong>Two dimensions:</strong> Marks[3, 5] is row 3, column 5. Think of a table.</li>
+    <li><strong>Three dimensions:</strong> Marks[2, 3, 5] is table 2, row 3, column 5. Think of several sheets of paper, each with a table.</li>
+</ul>
+
+<p>To visit every item in a three-dimensional array, use <strong>three nested loops</strong>, one for each index.</p>
+
+<h3>Records</h3>
+
+<div class="definition">
+    A <strong>record</strong> is a <strong>heterogeneous</strong> collection of named <strong>fields</strong> grouped into a single composite data item. Each field has its own name and type.
+</div>
+
+<pre>
+record Student
+    studentID : integer
+    name      : string
+    gpa       : real
+    enrolled  : boolean
+end record
+
+Student s
+s.studentID &larr; 20471
+s.name      &larr; "Alice Wong"
+s.gpa       &larr; 3.8
+s.enrolled  &larr; true
+</pre>
+
+<p>Records are the basis of file records and rows in relational databases.</p>
+
+<h3>An array of records</h3>
+
+<p>A record holds the details of one thing. An <strong>array of records</strong> holds many. For example, Pupil[7].Surname is the Surname field of the seventh record.</p>
+
+<p>To find a pupil, loop through the array and compare the key field of each record.</p>
+
+<h2>1. Stacks</h2>
+
+<div class="definition">
+    A <strong>stack</strong> is a Last-In-First-Out (LIFO) abstract data type. Items are <em>pushed</em> onto the top and <em>popped</em> from the top. Only the top item is ever accessible. Think of a pile of plates: you add and remove from the top; you never pull one out of the middle.
+</div>
+
+<h3>Standard Operations</h3>
+
+<ul>
+    <li><code>push(item)</code> &mdash; place <code>item</code> on top of the stack. Fails if <code>isFull()</code>.</li>
+    <li><code>pop()</code> &mdash; remove and return the top item. Fails if <code>isEmpty()</code>.</li>
+    <li><code>peek()</code> / <code>top()</code> &mdash; return the top item without removing it.</li>
+    <li><code>isEmpty()</code>, <code>isFull()</code> &mdash; as for queues.</li>
+</ul>
+
+<h3>Array Implementation with a Top Pointer</h3>
+
+<pre>CONSTANT SIZE = 100
+DECLARE stack : ARRAY[0..SIZE-1] OF Integer
+DECLARE top   : Integer &larr; -1      // -1 means empty
+
+PROCEDURE push(item)
+    IF top = SIZE - 1 THEN
+        OUTPUT "Stack overflow"
+    ELSE
+        top &larr; top + 1
+        stack[top] &larr; item
+    ENDIF
+ENDPROCEDURE
+
+FUNCTION pop() RETURNS Integer
+    IF top = -1 THEN
+        OUTPUT "Stack underflow" ; RETURN -1
+    ELSE
+        item &larr; stack[top]
+        top  &larr; top - 1
+        RETURN item
+    ENDIF
+ENDFUNCTION
+
+FUNCTION peek() RETURNS Integer
+    IF top = -1 THEN RETURN -1 ELSE RETURN stack[top] ENDIF
+ENDFUNCTION</pre>
+
+<h3>Worked Trace &mdash; Push / Pop</h3>
+
+<p>Starting with <code>top = &minus;1</code>:</p>
+
+<table>
+    <tr><th>Step</th><th>Operation</th><th>top</th><th>Stack (bottom &rarr; top)</th><th>Return</th></tr>
+    <tr><td>1</td><td>push(7)</td><td>0</td><td>[7]</td><td>&ndash;</td></tr>
+    <tr><td>2</td><td>push(3)</td><td>1</td><td>[7, 3]</td><td>&ndash;</td></tr>
+    <tr><td>3</td><td>push(9)</td><td>2</td><td>[7, 3, 9]</td><td>&ndash;</td></tr>
+    <tr><td>4</td><td>peek()</td><td>2</td><td>[7, 3, 9]</td><td>9</td></tr>
+    <tr><td>5</td><td>pop()</td><td>1</td><td>[7, 3]</td><td>9</td></tr>
+    <tr><td>6</td><td>push(4)</td><td>2</td><td>[7, 3, 4]</td><td>&ndash;</td></tr>
+    <tr><td>7</td><td>pop()</td><td>1</td><td>[7, 3]</td><td>4</td></tr>
+    <tr><td>8</td><td>pop()</td><td>0</td><td>[7]</td><td>3</td></tr>
+</table>
+
+<h3>Array vs Linked-List Implementation</h3>
+
+<table>
+    <tr><th>Aspect</th><th>Array + top pointer</th><th>Linked list</th></tr>
+    <tr><td>Memory</td><td>Pre-allocated, may waste space or overflow.</td><td>One node per item, but each node carries pointer overhead.</td></tr>
+    <tr><td>Size</td><td>Fixed maximum (static).</td><td>Grows and shrinks freely (dynamic).</td></tr>
+    <tr><td>Push / pop</td><td>O(1) &mdash; direct index access.</td><td>O(1) &mdash; manipulate head pointer.</td></tr>
+    <tr><td>Cache behaviour</td><td>Excellent &mdash; contiguous memory.</td><td>Poor &mdash; nodes scattered across heap.</td></tr>
+    <tr><td>Overflow</td><td>Possible if SIZE is exceeded.</td><td>Only if the entire heap is exhausted.</td></tr>
+</table>
+
+<h3>Applications of Stacks</h3>
+
+<ul>
+    <li><strong>Expression evaluation</strong> &mdash; in particular Reverse Polish (postfix) notation.</li>
+    <li><strong>Function call / recursion support</strong> &mdash; each call pushes a stack frame; <code>RETURN</code> pops one.</li>
+    <li><strong>Undo / redo</strong> in editors &mdash; each edit pushes a reversible action; <code>undo</code> pops.</li>
+    <li><strong>Back button</strong> in web browsers &mdash; URLs pushed on navigation.</li>
+    <li><strong>Depth-first search</strong> on graphs / trees &mdash; explicit stack replaces recursion.</li>
+    <li><strong>Syntax parsing</strong> &mdash; matching brackets, compiler symbol tables.</li>
+</ul>
+
+<h2>2. Queues</h2>
+
+<div class="definition">
+    A <strong>queue</strong> is a First-In-First-Out (FIFO) abstract data type. Items are added at the <em>rear</em> (<code>enQueue</code>) and removed from the <em>front</em> (<code>deQueue</code>). The first element added is always the first one removed &mdash; mirroring a real-world queue at a supermarket till.
+</div>
+
+<h3>Standard Operations</h3>
+
+<ul>
+    <li><code>enQueue(item)</code> &mdash; add <code>item</code> to the rear. Fails if <code>isFull()</code>.</li>
+    <li><code>deQueue()</code> &mdash; remove and return the front item. Fails if <code>isEmpty()</code>.</li>
+    <li><code>peek()</code> / <code>front()</code> &mdash; return the front item without removing it.</li>
+    <li><code>isEmpty()</code> &mdash; return <code>True</code> if the queue has no items.</li>
+    <li><code>isFull()</code> &mdash; return <code>True</code> if the queue has no space (bounded implementations only).</li>
+</ul>
+
+<h3>Array-Backed Linear Queue &mdash; the Problem</h3>
+
+<p>The naive implementation uses an array with two pointers (<code>front</code> and <code>rear</code>). Each <code>deQueue</code> increments the front pointer, so the queue <em>drifts</em> rightwards through the array and wastes the space at the left. Eventually <code>rear</code> hits the end even though the left of the array is empty.</p>
+
+<h3>Circular Queue (Ring Buffer)</h3>
+
+<p>The standard fix is to treat the array as <em>circular</em>: when a pointer passes the last index it wraps around to index 0 using the <strong>modulo</strong> operator.</p>
+
+<pre>CONSTANT SIZE = 5
+DECLARE q     : ARRAY[0..SIZE-1] OF Integer
+DECLARE front : Integer &larr; 0
+DECLARE rear  : Integer &larr; 0
+DECLARE count : Integer &larr; 0
+
+PROCEDURE enQueue(item)
+    IF count = SIZE THEN
+        OUTPUT "Queue full"
+    ELSE
+        q[rear] &larr; item
+        rear  &larr; (rear + 1) MOD SIZE
+        count &larr; count + 1
+    ENDIF
+ENDPROCEDURE
+
+FUNCTION deQueue() RETURNS Integer
+    IF count = 0 THEN
+        OUTPUT "Queue empty" ; RETURN -1
+    ELSE
+        item  &larr; q[front]
+        front &larr; (front + 1) MOD SIZE
+        count &larr; count - 1
+        RETURN item
+    ENDIF
+ENDFUNCTION</pre>
+
+<h3>Worked Trace &mdash; Circular Queue of Size 5</h3>
+
+<p>Starting with <code>front = 0</code>, <code>rear = 0</code>, <code>count = 0</code>:</p>
+
+<table>
+    <tr><th>Step</th><th>Operation</th><th>front</th><th>rear</th><th>count</th><th>Array contents</th></tr>
+    <tr><td>1</td><td>enQueue(10)</td><td>0</td><td>1</td><td>1</td><td>[10, _, _, _, _]</td></tr>
+    <tr><td>2</td><td>enQueue(20)</td><td>0</td><td>2</td><td>2</td><td>[10, 20, _, _, _]</td></tr>
+    <tr><td>3</td><td>enQueue(30)</td><td>0</td><td>3</td><td>3</td><td>[10, 20, 30, _, _]</td></tr>
+    <tr><td>4</td><td>deQueue() &rarr; 10</td><td>1</td><td>3</td><td>2</td><td>[_, 20, 30, _, _]</td></tr>
+    <tr><td>5</td><td>enQueue(40)</td><td>1</td><td>4</td><td>3</td><td>[_, 20, 30, 40, _]</td></tr>
+    <tr><td>6</td><td>enQueue(50)</td><td>1</td><td>0</td><td>4</td><td>[_, 20, 30, 40, 50]</td></tr>
+    <tr><td>7</td><td>enQueue(60)</td><td>1</td><td>1</td><td>5</td><td>[60, 20, 30, 40, 50]</td></tr>
+    <tr><td>8</td><td>enQueue(70)</td><td colspan="4">Queue full &mdash; rejected</td></tr>
+</table>
+
+<p>Notice step 6: <code>rear</code> wraps from 4 to 0 via <code>(4 + 1) MOD 5 = 0</code>. This is why modulo arithmetic is essential.</p>
+
+<h3>Linked-List Queue</h3>
+
+<p>An alternative implementation uses nodes on the heap, each with a <code>data</code> field and a <code>next</code> pointer. The queue object stores just two pointers: <code>head</code> (front) and <code>tail</code> (rear).</p>
+
+<pre>TYPE Node = RECORD
+    data : Integer
+    next : Pointer TO Node
+ENDRECORD
+
+head &larr; NULL
+tail &larr; NULL
+
+PROCEDURE enQueue(x)
+    newNode &larr; NEW Node
+    newNode.data &larr; x
+    newNode.next &larr; NULL
+    IF tail = NULL THEN
+        head &larr; newNode
+    ELSE
+        tail.next &larr; newNode
+    ENDIF
+    tail &larr; newNode
+ENDPROCEDURE</pre>
+
+<h3>Priority Queue</h3>
+
+<div class="definition">
+    A <strong>priority queue</strong> is a queue in which each element has an associated <strong>priority</strong>. <code>deQueue()</code> returns the element with the <em>highest</em> priority, not necessarily the one added earliest. Ties are usually broken by insertion order (FIFO).
+</div>
+
+<p>Implementations include: a sorted linked list, an unsorted array scanned linearly for the highest priority, or a <strong>binary heap</strong> (the most efficient, giving O(log n) insert and remove). Priority queues underlie CPU scheduling, Dijkstra's shortest-path algorithm, and print-job queues.</p>
+
+<div class="exam-tip">When a 3-mark question says "describe a queue", write all three of: (1) FIFO discipline, (2) <code>enQueue</code> at rear and <code>deQueue</code> at front, (3) a real-world example (print queue, keyboard buffer, OS process queue). One mark each.</div>
+
+<h3>Linked Lists</h3>
+
+<div class="definition">
+    A <strong>linked list</strong> is a dynamic linear data structure made of <strong>nodes</strong>. Each node holds a <strong>data value</strong> and a <strong>pointer</strong> to the next node. The last node's pointer is <code>null</code>. A <strong>head pointer</strong> locates the first node.
+</div>
+
+<p>Variants:</p>
+<ul>
+    <li><strong>Singly-linked</strong> &mdash; each node has one pointer (to next). Traverse forwards only.</li>
+    <li><strong>Doubly-linked</strong> &mdash; each node has two pointers (prev and next). Traverse both ways; easier deletion.</li>
+    <li><strong>Circular</strong> &mdash; the last node points back to the head (not null). Useful for round-robin scheduling.</li>
+</ul>
+
+
+<svg viewBox="0 0 720 140" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <defs>
+    <marker id="arrLL" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#2563eb"/></marker>
+  </defs>
+  <text x="360" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">Singly-Linked List</text>
+  
+  <rect x="20" y="60" width="60" height="36" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="50" y="83" text-anchor="middle" font-size="12" font-weight="bold" fill="#92400e">HEAD</text>
+  <line x1="80" y1="78" x2="120" y2="78" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arrLL)"/>
+  
+  <g>
+    <rect x="125" y="55" width="110" height="46" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+    <line x1="185" y1="55" x2="185" y2="101" stroke="#2563eb" stroke-width="1.5"/>
+    <text x="155" y="82" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e3a5f">17</text>
+    <text x="210" y="82" text-anchor="middle" font-size="10" fill="#374151">ptr</text>
+  </g>
+  <line x1="235" y1="78" x2="275" y2="78" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arrLL)"/>
+  
+  <g>
+    <rect x="280" y="55" width="110" height="46" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+    <line x1="340" y1="55" x2="340" y2="101" stroke="#2563eb" stroke-width="1.5"/>
+    <text x="310" y="82" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e3a5f">42</text>
+    <text x="365" y="82" text-anchor="middle" font-size="10" fill="#374151">ptr</text>
+  </g>
+  <line x1="390" y1="78" x2="430" y2="78" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arrLL)"/>
+  
+  <g>
+    <rect x="435" y="55" width="110" height="46" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+    <line x1="495" y1="55" x2="495" y2="101" stroke="#2563eb" stroke-width="1.5"/>
+    <text x="465" y="82" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e3a5f">8</text>
+    <text x="520" y="82" text-anchor="middle" font-size="10" fill="#374151">ptr</text>
+  </g>
+  <line x1="545" y1="78" x2="585" y2="78" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arrLL)"/>
+  
+  <g>
+    <rect x="590" y="55" width="110" height="46" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+    <line x1="650" y1="55" x2="650" y2="101" stroke="#2563eb" stroke-width="1.5"/>
+    <text x="620" y="82" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e3a5f">29</text>
+    <text x="675" y="82" text-anchor="middle" font-size="10" fill="#374151">&empty;</text>
+  </g>
+  <text x="675" y="118" text-anchor="middle" font-size="10" fill="#dc2626">null (end)</text>
+  <text x="155" y="48" text-anchor="middle" font-size="10" fill="#6b7280">data</text>
+  <text x="210" y="48" text-anchor="middle" font-size="10" fill="#6b7280">next</text>
+</svg>
+
+<h4>Operations</h4>
+
+<table>
+    <tr><th>Op</th><th>Steps</th><th>Complexity</th></tr>
+    <tr><td>Insert at head</td><td>new.next &larr; head; head &larr; new</td><td>O(1)</td></tr>
+    <tr><td>Insert after node p</td><td>new.next &larr; p.next; p.next &larr; new</td><td>O(1) given p</td></tr>
+    <tr><td>Delete node after p</td><td>p.next &larr; p.next.next</td><td>O(1) given p</td></tr>
+    <tr><td>Traverse</td><td>walk pointers from head until null</td><td>O(n)</td></tr>
+    <tr><td>Search</td><td>traverse comparing data</td><td>O(n)</td></tr>
+</table>
+
+<div class="exam-tip">When inserting into a linked list, always update the new node's pointer <em>before</em> redirecting the existing pointer &mdash; otherwise the tail of the list is lost.</div>
+
+<h3>A linked list stored in arrays</h3>
+
+<p>You can store a linked list in an array of data and an array of pointers. Start = 2 in this example.</p>
+
+<table>
+    <tr><th>Index</th><th>Data</th><th>Next</th></tr>
+    <tr><td>1</td><td>Mango</td><td>0</td></tr>
+    <tr><td>2</td><td>Apple</td><td>4</td></tr>
+    <tr><td>3</td><td>(free)</td><td></td></tr>
+    <tr><td>4</td><td>Fig</td><td>1</td></tr>
+</table>
+
+<p>Follow the pointers from Start: Apple (2), Fig (4), Mango (1). A pointer of <strong>0</strong> marks the end.</p>
+
+<p><strong>To add Banana in order:</strong></p>
+
+<ol>
+    <li>Put Banana in the free place, index 3.</li>
+    <li>It goes between Apple and Fig, so set Next[3] = 4.</li>
+    <li>Set Next[2] = 3.</li>
+</ol>
+
+<div class="exam-tip">Set the new node's pointer <strong>first</strong>. If you change Apple's pointer first, you lose the link to the rest of the list.</div>
+
+<p><strong>To delete Fig,</strong> set the pointer before it (Banana's) to 1, and return index 4 to the free list.</p>
+
+<h2>3. Trees</h2>
+
+<div class="definition">
+    A <strong>tree</strong> is a connected, acyclic graph with a designated <strong>root</strong> vertex. Every non-root vertex has exactly one parent. A tree with n vertices has exactly n &minus; 1 edges. Nodes with no children are called <strong>leaves</strong>.
+</div>
+
+<h3>Tree Terminology</h3>
+
+<ul>
+    <li><strong>Root</strong> &mdash; the unique topmost node; it has no parent.</li>
+    <li><strong>Parent / child</strong> &mdash; immediate predecessor / successor.</li>
+    <li><strong>Sibling</strong> &mdash; nodes sharing the same parent.</li>
+    <li><strong>Ancestor / descendant</strong> &mdash; any node on the path from root / to leaves.</li>
+    <li><strong>Leaf (external node)</strong> &mdash; has no children.</li>
+    <li><strong>Depth</strong> of a node &mdash; number of edges from the root to that node.</li>
+    <li><strong>Height</strong> of a tree &mdash; maximum depth of any leaf (height of single-node tree is 0).</li>
+    <li><strong>Subtree</strong> &mdash; a node together with all its descendants.</li>
+</ul>
+
+<h3>Binary Trees</h3>
+
+<p>A <strong>binary tree</strong> is a tree in which every node has <em>at most two</em> children, conventionally called <code>left</code> and <code>right</code>. Special cases:</p>
+
+<ul>
+    <li><strong>Full</strong> binary tree &mdash; every internal node has exactly two children.</li>
+    <li><strong>Complete</strong> binary tree &mdash; every level is filled left-to-right, with only the last level possibly short.</li>
+    <li><strong>Balanced</strong> &mdash; for every node, the heights of its two subtrees differ by no more than 1.</li>
+</ul>
+
+<h3>Binary Search Tree (BST)</h3>
+
+<div class="definition">
+    A <strong>binary search tree (BST)</strong> is a binary tree that maintains the <em>BST property</em>: for every node N, every key in N's left subtree is strictly less than N's key, and every key in its right subtree is strictly greater. This property enables O(log n) search, insert and delete on a balanced tree.
+</div>
+
+<h3>Building a BST &mdash; Worked Example</h3>
+
+<p>Insert the sequence <strong>50, 30, 70, 20, 40, 60, 80</strong> into an initially empty BST.</p>
+
+<ol>
+    <li><strong>50</strong> becomes the root.</li>
+    <li><strong>30</strong> &lt; 50 &rarr; left child of 50.</li>
+    <li><strong>70</strong> &gt; 50 &rarr; right child of 50.</li>
+    <li><strong>20</strong> &lt; 50 &rarr; go left to 30; 20 &lt; 30 &rarr; left child of 30.</li>
+    <li><strong>40</strong> &lt; 50 &rarr; go left to 30; 40 &gt; 30 &rarr; right child of 30.</li>
+    <li><strong>60</strong> &gt; 50 &rarr; go right to 70; 60 &lt; 70 &rarr; left child of 70.</li>
+    <li><strong>80</strong> &gt; 50 &rarr; go right to 70; 80 &gt; 70 &rarr; right child of 70.</li>
+</ol>
+
+<pre>               50
+             /    \
+           30      70
+          /  \    /  \
+        20   40  60   80</pre>
+
+<h3>BST Insertion (Recursive Pseudocode)</h3>
+
+<pre>TYPE TreeNode = RECORD
+    key   : Integer
+    left  : Pointer TO TreeNode
+    right : Pointer TO TreeNode
+ENDRECORD
+
+FUNCTION insert(node, key) RETURNS Pointer TO TreeNode
+    IF node = NULL THEN
+        newNode &larr; NEW TreeNode
+        newNode.key &larr; key
+        newNode.left &larr; NULL
+        newNode.right &larr; NULL
+        RETURN newNode
+    ENDIF
+    IF key &lt; node.key THEN
+        node.left &larr; insert(node.left, key)
+    ELSE IF key &gt; node.key THEN
+        node.right &larr; insert(node.right, key)
+    ENDIF
+    RETURN node
+ENDFUNCTION</pre>
+
+<h3>Searching a BST</h3>
+
+<pre>FUNCTION search(node, target) RETURNS Boolean
+    IF node = NULL THEN RETURN False ENDIF
+    IF node.key = target THEN RETURN True ENDIF
+    IF target &lt; node.key THEN
+        RETURN search(node.left, target)
+    ELSE
+        RETURN search(node.right, target)
+    ENDIF
+ENDFUNCTION</pre>
+
+<p>Worst-case complexity is O(h) where h is the tree's height. For a <em>balanced</em> tree h = &lceil;log<sub>2</sub>n&rceil;, giving O(log n). A pathologically unbalanced tree (keys inserted in sorted order) degenerates to h = n, so search becomes O(n).</p>
+
+<h3>Tree Traversals</h3>
+
+<p>A traversal visits every node exactly once in a defined order. The three canonical depth-first orders differ only in <em>where</em> the current node is visited relative to its subtrees.</p>
+
+<table>
+    <tr><th>Traversal</th><th>Order (for each node)</th><th>Result on example BST</th><th>Typical use</th></tr>
+    <tr><td>Pre-order</td><td>Node, Left, Right</td><td>50, 30, 20, 40, 70, 60, 80</td><td>Copy a tree; prefix notation.</td></tr>
+    <tr><td>In-order</td><td>Left, Node, Right</td><td>20, 30, 40, 50, 60, 70, 80</td><td>Visit BST in sorted order.</td></tr>
+    <tr><td>Post-order</td><td>Left, Right, Node</td><td>20, 40, 30, 60, 80, 70, 50</td><td>Delete / free a tree; postfix notation.</td></tr>
+</table>
+
+<p>A <strong>breadth-first</strong> (level-order) traversal visits nodes level by level and requires a queue (not a stack). Result: 50, 30, 70, 20, 40, 60, 80.</p>
+
+<pre>PROCEDURE inOrder(node)
+    IF node &ne; NULL THEN
+        inOrder(node.left)
+        OUTPUT node.key
+        inOrder(node.right)
+    ENDIF
+ENDPROCEDURE
+
+PROCEDURE preOrder(node)
+    IF node &ne; NULL THEN
+        OUTPUT node.key
+        preOrder(node.left)
+        preOrder(node.right)
+    ENDIF
+ENDPROCEDURE
+
+PROCEDURE postOrder(node)
+    IF node &ne; NULL THEN
+        postOrder(node.left)
+        postOrder(node.right)
+        OUTPUT node.key
+    ENDIF
+ENDPROCEDURE</pre>
+
+<div class="exam-tip">For BST-insertion questions, always write out each insertion step comparing the new key against every node on the path. Examiners award a mark per correct comparison as well as for the final tree diagram.</div>
+
+<h3>A binary tree stored in arrays</h3>
+
+<p>Use three arrays: <strong>Data</strong>, <strong>Left</strong> and <strong>Right</strong>. Each pointer holds the index of a child, or 0 if there is no child. A variable called Root holds the index of the first node.</p>
+
+<h2>4. Hash Tables</h2>
+
+<div class="definition">
+    A <strong>hash table</strong> is a data structure that maps <em>keys</em> to <em>values</em> by passing the key through a <strong>hash function</strong> to obtain an array index. If the hash function spreads keys evenly, insert, look-up and delete run in <strong>O(1)</strong> average time.
+</div>
+
+<h3>Properties of a Good Hash Function</h3>
+
+<ul>
+    <li><strong>Deterministic</strong> &mdash; the same key always hashes to the same index.</li>
+    <li><strong>Uniform distribution</strong> &mdash; output values are spread evenly across the array's indices to minimise collisions.</li>
+    <li><strong>Fast to compute</strong> &mdash; hashing should add negligible overhead.</li>
+    <li><strong>Use the full key</strong> &mdash; every bit of the key should influence the output; otherwise similar keys collide.</li>
+</ul>
+
+<pre>// A simple hash function for an integer key
+FUNCTION hash(key, tableSize) RETURNS Integer
+    RETURN key MOD tableSize
+ENDFUNCTION
+
+// A simple hash function for a string key
+FUNCTION hashString(s, tableSize) RETURNS Integer
+    total &larr; 0
+    FOR i &larr; 1 TO LENGTH(s)
+        total &larr; (total * 31 + ASC(s[i])) MOD tableSize
+    ENDFOR
+    RETURN total
+ENDFUNCTION</pre>
+
+<h3>Collisions</h3>
+
+<div class="definition">
+    A <strong>collision</strong> occurs when two distinct keys hash to the same index. The pigeonhole principle guarantees collisions are unavoidable in any table with more possible keys than slots.
+</div>
+
+<h3>Collision Resolution &mdash; Chaining</h3>
+
+<p>Each slot in the array holds a <em>linked list</em> (or other small container) of all keys that hashed there. Insertion adds to the front of the list; look-up scans the list.</p>
+
+<pre>index 0: &rarr; (key="tom", val=25)
+index 1: &rarr; (key="ann", val=18) &rarr; (key="ian", val=42)   // collision
+index 2:
+index 3: &rarr; (key="eve", val=31)</pre>
+
+<h3>Collision Resolution &mdash; Open Addressing with Linear Probing</h3>
+
+<p>All entries live in the array itself. On collision, try the next slot, then the next, wrapping with modulo, until an empty slot is found.</p>
+
+<pre>FUNCTION insertLinear(key, value)
+    i &larr; hash(key, SIZE)
+    WHILE table[i] &ne; NULL AND table[i].key &ne; key DO
+        i &larr; (i + 1) MOD SIZE
+    ENDWHILE
+    table[i] &larr; (key, value)
+ENDFUNCTION</pre>
+
+<p>Linear probing is cache-friendly but suffers from <strong>primary clustering</strong>: long runs of occupied cells cause subsequent insertions to pile up. <em>Quadratic probing</em> (step by 1, 4, 9, 16, ...) and <em>double hashing</em> (step by a second hash of the key) reduce clustering.</p>
+
+<h3>Load Factor and Rehashing</h3>
+
+<div class="definition">
+    The <strong>load factor</strong> &lambda; of a hash table is the ratio <code>n / size</code> where <code>n</code> is the number of stored entries and <code>size</code> is the array length. As &lambda; rises, the probability of collision rises, and average operation time degrades.
+</div>
+
+<p><strong>Rehashing</strong> keeps performance near O(1): when &lambda; exceeds a threshold (typically 0.7 for open addressing, 1.0 for chaining) the table is replaced with one roughly double the size, and every existing key is re-inserted using the new size. Amortised cost of insertion remains O(1).</p>
+
+<div class="exam-tip">For a 4-mark "explain how a hash table works" question, hit: (1) keys hashed via a hash function, (2) resulting index gives O(1) access, (3) collisions resolved by chaining or open addressing, (4) load factor triggers rehashing when the table fills.</div>
+
+<h2>5. Choosing a data structure</h2>
+
+<p>Exam questions often give a situation and ask you to <strong>justify</strong> a structure. Ask these questions:</p>
+
+<ul>
+    <li>Does the <strong>size</strong> change? A static array is simple, but a linked list or tree can grow.</li>
+    <li>In what <strong>order</strong> are items needed? Last first: stack. First first: queue. Sorted: tree.</li>
+    <li>How often will you <strong>search</strong>? A hash table is fastest for one key. A tree is fast and also keeps the order.</li>
+    <li>How often will you <strong>add and remove</strong> in the middle? A linked list changes only pointers. An array must move items.</li>
+</ul>
+
+<div class="exam-tip">Always link your reason to the situation. "A queue, because print jobs must be printed in the order in which they were sent" scores more than "a queue, because it is FIFO".</div>
+
+</div>
+</body>
+</html>

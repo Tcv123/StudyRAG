@@ -462,6 +462,11 @@ const EXAM_DATES = {
     { paper: 'Component 01 — Drama and Poetry pre-1900', date: '2027-05-13', time: 'AM', duration: '2h 30m' },
     { paper: 'Component 02 — Comparative and Contextual Study', date: '2027-05-20', time: 'AM', duration: '2h 30m' },
   ],
+  // Eduqas A-level Computer Science A500, from Eduqas's final summer 2027 timetable. Component 3 is the project.
+  'Computer Science_Eduqas|alevel': [
+    { paper: 'Component 1 — Programming and System Development', date: '2027-06-07', time: 'PM', duration: '2h 45m' },
+    { paper: 'Component 2 — Computer Architecture, Data, Communication and Applications', date: '2027-06-15', time: 'AM', duration: '2h 45m' },
+  ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Government and Politics of the USA & Comparative', date: '2027-05-24', time: 'PM', duration: '2h' },

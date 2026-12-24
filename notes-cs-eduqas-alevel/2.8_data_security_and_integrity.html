@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.8 — Data Security and Integrity</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+        .tight th, .tight td { padding: 6px 3px; font-size: 0.7rem; text-align: center; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.8 Data Security and Integrity</h1>
+<p class="spec-ref">Eduqas A-Level Computer Science (A500) &mdash; Component 2: Computer Architecture, Data, Communication and Applications</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 2</strong>. You need to explain threats to data, ways of protecting it, cryptography, biometrics, and how an organisation recovers from a disaster.</p>
+
+<div class="definition">
+    <strong>Data security</strong> — Keeping data safe from loss and from people who should not see or change it.
+</div>
+
+<div class="definition">
+    <strong>Data integrity</strong> — Keeping data correct and complete.
+</div>
+
+<h2>1. Problems when files are updated online</h2>
+
+<ul>
+    <li><strong>Two users at once:</strong> both open the same record. The second to save replaces the first one's change. <strong>Record locking</strong> prevents this.</li>
+    <li><strong>A failure half-way:</strong> money has left one account but has not reached the other. The system must finish <strong>all</strong> of a transaction or none of it.</li>
+    <li><strong>Data on the move:</strong> it can be intercepted, so it must be encrypted.</li>
+    <li><strong>Wrong data is used at once,</strong> before anyone has time to notice.</li>
+</ul>
+
+<h2>2. The dangers of storing personal data</h2>
+
+<ul>
+    <li>It can be <strong>copied</strong> in seconds, and thousands of records can be stolen at once.</li>
+    <li>It may be <strong>wrong</strong> or out of date, and people may be refused a loan or a job as a result.</li>
+    <li>Data from different files can be <strong>joined</strong>, which shows far more about a person than they expect.</li>
+    <li>It may be <strong>sold</strong> or used for something that the person did not agree to.</li>
+</ul>
+
+<h2>3. Ways to protect data</h2>
+
+<table>
+    <tr><th>Method</th><th>How it helps</th></tr>
+    <tr><td><strong>Clerical procedures</strong></td><td>Rules for staff: lock screens, shred paper, check who is asking for data, change passwords</td></tr>
+    <tr><td><strong>Levels of access</strong></td><td>Each user can see or change only what they need. A receptionist sees appointments but not medical notes.</td></tr>
+    <tr><td><strong>Passwords</strong></td><td>Show that the user is allowed in. They should be long, secret and different for each system.</td></tr>
+    <tr><td><strong>Write-protect</strong></td><td>Data can be read but not changed or deleted</td></tr>
+    <tr><td><strong>Firewall</strong></td><td>Checks traffic and blocks anything that breaks the rules</td></tr>
+    <tr><td><strong>Physical security</strong></td><td>Locks, guards and cameras</td></tr>
+    <tr><td><strong>Audit trail</strong></td><td>Records who did what, and when</td></tr>
+</table>
+
+<h2>4. Cryptography</h2>
+
+<div class="definition">
+    <strong>Encryption</strong> — Changing plaintext into ciphertext with an algorithm and a key, so that others cannot understand it.
+</div>
+
+<div class="exam-tip">Encryption does not stop data from being <strong>stolen</strong>. It stops the thief from <strong>understanding</strong> it.</div>
+
+<h3>Caesar cipher</h3>
+
+<p>A <em>substitution cipher</em> shifting every letter by a fixed key <em>k</em> through the alphabet (modulo 26).</p>
+
+<pre>FUNCTION caesarEncrypt(plaintext, k)
+    ciphertext &larr; ""
+    FOR EACH ch IN plaintext
+        IF ch is a letter THEN
+            base &larr; ord('A')  (if upper) or ord('a')  (if lower)
+            ciphertext &larr; ciphertext + chr( (ord(ch) &minus; base + k) MOD 26 + base )
+        ELSE
+            ciphertext &larr; ciphertext + ch
+        ENDIF
+    ENDFOR
+    RETURN ciphertext
+
+Example  plaintext = "HELLO",  k = 3
+         H&rarr;K  E&rarr;H  L&rarr;O  L&rarr;O  O&rarr;R    &rArr;  "KHOOR"</pre>
+
+<p>The Caesar cipher has only 25 useful keys and is trivially broken by frequency analysis or exhaustive search. It survives only as a teaching example.</p>
+
+<h3>Vernam cipher (one-time pad)</h3>
+
+<div class="definition">
+    <strong>Vernam cipher</strong> &mdash; an encryption scheme in which each bit (or character) of plaintext is combined by XOR with the corresponding bit of a random key of equal length. If the key is <em>truly random</em>, <em>at least as long as the plaintext</em>, <em>used only once</em>, and <em>kept completely secret</em>, the Vernam cipher is <strong>information-theoretically secure</strong> (Shannon, 1949) &mdash; no amount of computing power can break it, because every possible plaintext of the right length is equally consistent with the ciphertext.
+</div>
+
+<p><strong>Worked 8-bit example.</strong> Plaintext byte 0x48 ('H'); key byte 0xA5 (random).</p>
+
+<pre>Plaintext   P  =  0 1 0 0 1 0 0 0      (0x48 = 'H')
+Key         K  =  1 0 1 0 0 1 0 1      (0xA5)
+            ------------------------
+Ciphertext  C  =  1 1 1 0 1 1 0 1      (0xED)   <-- P XOR K
+
+Decryption: C XOR K = P
+            C  =  1 1 1 0 1 1 0 1
+            K  =  1 0 1 0 0 1 0 1
+            --------------------
+            P  =  0 1 0 0 1 0 0 0      (0x48 = 'H')  &#10003;</pre>
+
+<p>The four conditions really matter: if the key is pseudo-random the scheme inherits the PRNG's weaknesses; if reused across two messages, XORing the two ciphertexts cancels the key and leaks P1&oplus;P2; if the key is shorter than the plaintext (a <em>stream cipher</em> such as RC4) the scheme stops being information-theoretically secure and relies on computational assumptions.</p>
+
+<h3>An algorithm for a Caesar cipher</h3>
+
+<ol>
+    <li>Take each character of the message in turn.</li>
+    <li>Change it to a number from 0 to 25, where A is 0.</li>
+    <li>Add the key.</li>
+    <li>Use MOD 26, so that Z goes round to A.</li>
+    <li>Change the number back into a letter, and add it to the ciphertext.</li>
+</ol>
+
+<p>To decrypt, <strong>subtract</strong> the key.</p>
+
+<h3>Symmetric Encryption</h3>
+
+<div class="definition">
+    <strong>Symmetric encryption</strong> uses a <strong>single shared secret key</strong> for both encryption and decryption. Both parties must already possess the key before secure communication can begin.
+</div>
+
+<p>Symmetric ciphers such as <strong>AES (Advanced Encryption Standard)</strong> and the older DES/3DES are very fast because they are designed to be implemented efficiently in hardware (AES-NI instructions on modern CPUs). They scale well to large volumes of data, which is why HTTPS uses symmetric encryption (AES-GCM or ChaCha20-Poly1305) for the bulk of the session after the initial handshake.</p>
+
+<p>The fundamental weakness is the <strong>key distribution problem</strong>: the shared key itself must be exchanged securely. Sending the key over the same insecure channel would defeat the whole scheme.</p>
+
+<h3>Asymmetric Encryption</h3>
+
+<div class="definition">
+    <strong>Asymmetric (public-key) encryption</strong> uses a <strong>pair of mathematically linked keys</strong>: a <strong>public key</strong> that can be freely published, and a <strong>private key</strong> that must be kept secret. Data encrypted with the public key can only be decrypted with the corresponding private key (and vice versa).
+</div>
+
+<p>The canonical algorithm is <strong>RSA</strong>, whose security rests on the difficulty of factoring the product of two very large primes: given <em>n = p &times; q</em> for 2048-bit primes, no known classical algorithm can recover <em>p</em> and <em>q</em> in reasonable time. Modern systems increasingly favour <strong>elliptic-curve cryptography (ECC)</strong> which achieves equivalent strength at shorter key lengths.</p>
+
+<p>Asymmetric encryption solves the key distribution problem: anyone can encrypt a message to you using your public key, but only your private key decrypts it. In practice asymmetric encryption is slow (hundreds of times slower than symmetric), so it is used to <strong>exchange a symmetric session key</strong>, after which the parties switch to AES. This is the pattern used in TLS, PGP and Signal.</p>
+
+
+<svg viewBox="0 0 720 360" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <defs>
+    <marker id="arrE" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#2563eb"/></marker>
+  </defs>
+  <text x="360" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Symmetric vs Asymmetric Encryption</text>
+
+  
+  <text x="180" y="50" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e40af">Symmetric (AES)</text>
+  <rect x="40" y="70" width="110" height="55" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="95" y="93" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e3a5f">Sender</text>
+  <text x="95" y="110" text-anchor="middle" font-size="10" fill="#374151">plaintext</text>
+  <rect x="210" y="70" width="110" height="55" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="265" y="93" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e3a5f">Receiver</text>
+  <text x="265" y="110" text-anchor="middle" font-size="10" fill="#374151">plaintext</text>
+  <line x1="150" y1="97" x2="210" y2="97" stroke="#2563eb" stroke-width="2" marker-end="url(#arrE)"/>
+  <text x="180" y="92" text-anchor="middle" font-size="10" fill="#1e40af">ciphertext</text>
+  
+  <rect x="130" y="145" width="100" height="30" rx="6" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+  <text x="180" y="165" text-anchor="middle" font-size="11" font-weight="bold" fill="#b45309">Shared key K</text>
+  <line x1="95" y1="125" x2="150" y2="145" stroke="#f59e0b" stroke-width="1.5"/>
+  <line x1="265" y1="125" x2="210" y2="145" stroke="#f59e0b" stroke-width="1.5"/>
+
+  
+  <text x="540" y="50" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e40af">Asymmetric (RSA)</text>
+  <rect x="400" y="70" width="110" height="55" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="455" y="93" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e3a5f">Sender</text>
+  <text x="455" y="110" text-anchor="middle" font-size="10" fill="#374151">plaintext</text>
+  <rect x="570" y="70" width="110" height="55" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="625" y="93" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e3a5f">Receiver</text>
+  <text x="625" y="110" text-anchor="middle" font-size="10" fill="#374151">plaintext</text>
+  <line x1="510" y1="97" x2="570" y2="97" stroke="#2563eb" stroke-width="2" marker-end="url(#arrE)"/>
+  <text x="540" y="92" text-anchor="middle" font-size="10" fill="#1e40af">ciphertext</text>
+  
+  <rect x="390" y="145" width="130" height="30" rx="6" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+  <text x="455" y="165" text-anchor="middle" font-size="11" font-weight="bold" fill="#065f46">Public key (Rx)</text>
+  <line x1="455" y1="125" x2="455" y2="145" stroke="#059669" stroke-width="1.5"/>
+  
+  <rect x="560" y="145" width="130" height="30" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+  <text x="625" y="165" text-anchor="middle" font-size="11" font-weight="bold" fill="#991b1b">Private key (Rx)</text>
+  <line x1="625" y1="125" x2="625" y2="145" stroke="#b91c1c" stroke-width="1.5"/>
+
+  
+  <text x="180" y="230" text-anchor="middle" font-size="11" fill="#374151">Single key shared in advance.</text>
+  <text x="180" y="248" text-anchor="middle" font-size="11" fill="#374151">Fast. Key distribution is the problem.</text>
+  <text x="540" y="230" text-anchor="middle" font-size="11" fill="#374151">Public key encrypts, private key decrypts.</text>
+  <text x="540" y="248" text-anchor="middle" font-size="11" fill="#374151">Slow, but no shared-secret problem.</text>
+
+  
+  <rect x="100" y="285" width="520" height="55" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="360" y="307" text-anchor="middle" font-size="11" font-weight="bold" fill="#1e40af">Hybrid approach (HTTPS/TLS)</text>
+  <text x="360" y="325" text-anchor="middle" font-size="10" fill="#374151">Asymmetric crypto exchanges a symmetric session key &rarr; then AES does the bulk work.</text>
+</svg>
+
+<h3>Comparing the strength of methods</h3>
+
+<table>
+    <tr><th>Method</th><th>Strength</th><th>Weakness</th></tr>
+    <tr><td><strong>Caesar</strong></td><td>Very weak</td><td>Only 25 keys. Letter patterns stay the same.</td></tr>
+    <tr><td><strong>Substitution</strong></td><td>Weak</td><td>The most common letters can be spotted</td></tr>
+    <tr><td><strong>XOR with a short key</strong></td><td>Weak</td><td>The key repeats</td></tr>
+    <tr><td><strong>Vernam (one-time pad)</strong></td><td>Cannot be broken if used correctly</td><td>The key must be random, as long as the message, and used once</td></tr>
+    <tr><td><strong>Modern symmetric</strong> (AES)</td><td>Very strong and fast</td><td>Both people need the same secret key</td></tr>
+    <tr><td><strong>Asymmetric</strong> (RSA)</td><td>Very strong, no shared secret</td><td>Slow</td></tr>
+</table>
+
+<p>Each extra bit in a key <strong>doubles</strong> the number of keys that an attacker must try.</p>
+
+<p>In practice, systems use both: asymmetric encryption to share a key, and then symmetric encryption for the data.</p>
+
+<h3>Digital Signatures</h3>
+
+<p>Reversing the roles of the key pair gives a <strong>digital signature</strong>. The sender hashes the message, encrypts the hash with their <strong>private</strong> key and sends both message and signature. The receiver decrypts the signature with the sender's <strong>public</strong> key and compares the result with a freshly computed hash. If they match, the message is authentic (only the holder of the private key could have signed it) and untampered (any change would alter the hash).</p>
+
+<p>Digital signatures provide three guarantees at once:</p>
+<ul>
+    <li><strong>Authenticity</strong> &mdash; the message really came from the claimed sender.</li>
+    <li><strong>Integrity</strong> &mdash; the message has not been altered in transit.</li>
+    <li><strong>Non-repudiation</strong> &mdash; the sender cannot later plausibly deny having sent it, because only they hold the private key.</li>
+</ul>
+
+<p>This is why HTTPS certificates (issued by a Certificate Authority) are digitally signed: your browser trusts <code>www.example.com</code> because it can verify the CA's signature on the site's certificate against the CA's public key, which is built into the operating system.</p>
+
+<h2>5. Biometrics</h2>
+
+<div class="definition">
+    <strong>Biometrics</strong> — Using a feature of a person's body or behaviour to identify them.
+</div>
+
+<p><strong>Examples:</strong> fingerprint, face, iris, voice, hand shape, the way a person signs or types.</p>
+
+<h3>How it works</h3>
+
+<ol>
+    <li>The feature is <strong>scanned</strong> when the person is enrolled.</li>
+    <li>Key points are measured and stored as a <strong>template</strong>, not as a picture.</li>
+    <li>Later, a new scan is compared with the template.</li>
+    <li>If they are close enough, the person is accepted.</li>
+</ol>
+
+<table>
+    <tr><th>Benefits</th><th>Drawbacks</th></tr>
+    <tr><td>Cannot be forgotten or lent</td><td>Cannot be <strong>changed</strong> if it is stolen</td></tr>
+    <tr><td>Hard to copy</td><td>Scanners cost money</td></tr>
+    <tr><td>Quick to use</td><td>Injuries, dirt, age or poor light can cause errors</td></tr>
+    <tr><td>Shows that the person was really there</td><td>Some people see it as an invasion of privacy</td></tr>
+</table>
+
+<h3>Why it is complex</h3>
+
+<ul>
+    <li>Two scans of the same finger are <strong>never exactly the same</strong>, so the system must allow some difference.</li>
+    <li>If it allows too much, it accepts the <strong>wrong</strong> person. If it allows too little, it rejects the <strong>right</strong> one.</li>
+    <li>Templates are sensitive personal data. The law sets strict rules for storing them.</li>
+    <li>Searching millions of templates needs a lot of processing.</li>
+</ul>
+
+<h2>6. Threats</h2>
+
+<table>
+    <tr><th>Malicious</th><th>Accidental</th></tr>
+    <tr><td>Malware</td><td>A user deletes a file by mistake</td></tr>
+    <tr><td>Hacking</td><td>A drink is spilt on a laptop</td></tr>
+    <tr><td>A worker who sells or destroys data</td><td>A disk fails</td></tr>
+    <tr><td>Theft of a laptop</td><td>Fire or flood</td></tr>
+</table>
+
+<h3>Malicious software</h3>
+
+<table>
+    <tr><th>Type</th><th>How it works</th><th>How it spreads</th></tr>
+    <tr><td><strong>Virus</strong></td><td>Attaches itself to a file and runs when the file is opened</td><td>Email attachments, USB sticks</td></tr>
+    <tr><td><strong>Worm</strong></td><td>Copies itself across a network without any help</td><td>Weak points in software</td></tr>
+    <tr><td><strong>Trojan</strong></td><td>Looks useful but hides a harmful program</td><td>Downloads</td></tr>
+    <tr><td><strong>Spyware</strong></td><td>Records what the user does, such as key presses</td><td>Hidden in other software</td></tr>
+    <tr><td><strong>Ransomware</strong></td><td>Encrypts files and demands money</td><td>Email links, weak points</td></tr>
+</table>
+
+<p>The way that malware gets in is called its <strong>vector</strong>.</p>
+
+<p><strong>Protection:</strong> anti-malware software that is kept up to date, software updates, care with links and attachments, a firewall, limited rights for users, and backups.</p>
+
+<h3>Hacking</h3>
+
+<ul>
+    <li><strong>Black hat</strong> hackers break in without permission, to steal, damage or make money. This is a crime.</li>
+    <li><strong>White hat</strong> hackers look for weak points with the owner's <strong>permission</strong>, so that they can be corrected.</li>
+    <li><strong>Penetration testing</strong> is a planned attack on a system by white hat hackers. They report what they found and how to fix it.</li>
+</ul>
+
+<div class="exam-tip">The difference is <strong>permission</strong>. Someone who "only looked" at a system without permission has still broken the law.</div>
+
+<h2>7. Contingency planning</h2>
+
+<div class="definition">
+    <strong>Contingency plan</strong> — A plan for how an organisation will go on working and recover its data after a disaster.
+</div>
+
+<p><strong>Before a disaster</strong></p>
+
+<ul>
+    <li>List the risks, and how likely and how serious each one is.</li>
+    <li>Make regular <strong>backups</strong> and keep a copy in another place.</li>
+    <li>Choose who is responsible for each task.</li>
+    <li><strong>Practise</strong> the plan and train the staff.</li>
+</ul>
+
+<p><strong>During a disaster</strong></p>
+
+<ul>
+    <li>Follow the plan, contact the right people, and move to other hardware or another site.</li>
+</ul>
+
+<p><strong>After a disaster</strong></p>
+
+<ul>
+    <li>Restore the backups and apply the transaction log.</li>
+    <li>Check that the data is correct.</li>
+    <li>Find out what went wrong, and <strong>improve</strong> the plan.</li>
+</ul>
+
+<p>A bank may pay for a second site that is always ready. A small shop may need only a copy of its files in the cloud. The plan should match the <strong>cost of being without the system</strong>.</p>
+
+</div>
+</body>
+</html>

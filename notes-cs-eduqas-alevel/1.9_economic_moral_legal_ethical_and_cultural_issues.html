@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.9 — Economic, Moral, Legal, Ethical and Cultural Issues</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+        .tight th, .tight td { padding: 6px 3px; font-size: 0.7rem; text-align: center; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.9 Economic, Moral, Legal, Ethical and Cultural Issues</h1>
+<p class="spec-ref">Eduqas A-Level Computer Science (A500) &mdash; Component 1: Programming and System Development</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 1</strong>. You need to discuss how computing changes society and work, how codes of conduct guide professionals, and how the law affects security, privacy, data protection and freedom of information.</p>
+
+<h3>Four kinds of issue</h3>
+
+<table>
+    <tr><th>Issue</th><th>The question it asks</th><th>Example</th></tr>
+    <tr><td><strong>Economic</strong></td><td>Who gains or loses money?</td><td>Online shops have closed many high street shops</td></tr>
+    <tr><td><strong>Moral and ethical</strong></td><td>Is it right?</td><td>Should an employer read its workers' messages?</td></tr>
+    <tr><td><strong>Legal</strong></td><td>Is it allowed?</td><td>Storing personal data without permission</td></tr>
+    <tr><td><strong>Cultural</strong></td><td>How does it change the way people live?</td><td>Friends who meet online more than in person</td></tr>
+</table>
+
+<div class="exam-tip">A question may use one word, such as "ethical". Answer <strong>that</strong> issue. Naming a law does not answer a question about whether something is right.</div>
+
+<h2>1. Legislation</h2>
+
+<p>Eduqas asks how <strong>current</strong> law affects security, privacy, data protection and freedom of information.</p>
+
+<h2>2. Relevant UK Legislation</h2>
+
+<p>You are expected to know <strong>four</strong> statutes in depth and be able to apply them to unseen scenarios: the Data Protection Act 2018 (which enacts the UK GDPR), the Computer Misuse Act 1990, the Copyright, Designs and Patents Act 1988, and the Regulation of Investigatory Powers Act 2000.</p>
+
+<h3>Data Protection Act 2018 / UK GDPR</h3>
+
+<p>The DPA 2018 implements the EU General Data Protection Regulation into UK law (and is retained post-Brexit as "UK GDPR"). It is the single most exam-relevant statute in the whole spec &mdash; almost every scenario involving personal data invokes it.</p>
+
+<div class="definition">
+    <strong>Personal data</strong> &mdash; any information relating to an identified or identifiable living individual. Includes obvious identifiers (name, address, NI number) and also IP addresses, cookie IDs, device fingerprints, and combinations of data that, taken together, could identify a person.
+</div>
+
+<div class="definition">
+    <strong>Data subject</strong> &mdash; the individual to whom the personal data relates. The data subject has legally enforceable rights over how their data is processed.
+</div>
+
+<p>The Act codifies <strong>seven principles</strong> that every data controller must observe:</p>
+
+<table>
+    <thead>
+        <tr><th>#</th><th>Principle</th><th>What it requires in practice</th></tr>
+    </thead>
+    <tbody>
+        <tr><td>1</td><td>Lawfulness, fairness, transparency</td><td>Must have a lawful basis (consent, contract, legal obligation, vital interests, public task, legitimate interests). Must tell the subject what you are doing with their data (privacy notice).</td></tr>
+        <tr><td>2</td><td>Purpose limitation</td><td>Data collected for one purpose cannot be reused for an incompatible new purpose without a fresh basis.</td></tr>
+        <tr><td>3</td><td>Data minimisation</td><td>Collect only what is necessary. Do not hoover up "might be useful" data.</td></tr>
+        <tr><td>4</td><td>Accuracy</td><td>Keep data correct and up-to-date; correct or delete inaccurate data.</td></tr>
+        <tr><td>5</td><td>Storage limitation</td><td>Keep data no longer than necessary. Define and enforce retention periods.</td></tr>
+        <tr><td>6</td><td>Integrity and confidentiality</td><td>Protect with appropriate technical and organisational measures (encryption, access control, backups).</td></tr>
+        <tr><td>7</td><td>Accountability</td><td>The controller must be able to <em>demonstrate</em> compliance (records of processing, DPIAs, appointed DPO where required).</td></tr>
+    </tbody>
+</table>
+
+<p><strong>Rights of the data subject</strong> (often tested as a short-answer question):</p>
+<ul>
+    <li><strong>Right of access</strong> &mdash; the Subject Access Request (SAR); the controller must supply a copy of all personal data held, usually within one month and free of charge.</li>
+    <li><strong>Right to rectification</strong> &mdash; correct inaccurate data.</li>
+    <li><strong>Right to erasure</strong> ("right to be forgotten") &mdash; delete data where there is no overriding reason to keep it.</li>
+    <li><strong>Right to data portability</strong> &mdash; receive your data in a structured, machine-readable format so you can move to a competitor.</li>
+    <li><strong>Right to object</strong> &mdash; especially to direct marketing and to profiling.</li>
+    <li><strong>Rights related to automated decision-making</strong> &mdash; the subject may demand human review of a significant automated decision (e.g. a credit refusal).</li>
+</ul>
+
+<p>The <strong>Information Commissioner's Office (ICO)</strong> is the UK regulator. It can investigate breaches, issue enforcement notices, and levy fines up to <strong>&pound;17.5 million or 4% of global annual turnover, whichever is higher</strong>. Notable UK fines: British Airways (&pound;20m in 2020 for the 2018 Magecart breach); Marriott (&pound;18.4m for the Starwood breach); TikTok (&pound;12.7m in 2023 for unlawful processing of children's data).</p>
+
+<h3>Computer Misuse Act 1990 (as amended 2006 and 2015)</h3>
+
+<p>Passed in direct response to <em>R v Gold and Schifreen</em> (1988), in which two hackers accessed the Duke of Edinburgh's Prestel mailbox and were acquitted because no law existed to prosecute them. The Act creates three tiers of offence.</p>
+
+<div class="definition">
+    <strong>Unauthorised access</strong> &mdash; causing a computer to perform any function with intent to secure access to a program or data, knowing that access is unauthorised. The intent need not succeed; merely trying counts.
+</div>
+
+<table>
+    <thead>
+        <tr><th>Section</th><th>Offence</th><th>Maximum penalty</th></tr>
+    </thead>
+    <tbody>
+        <tr><td>s.1</td><td>Unauthorised access to computer material (basic hacking, password guessing, snooping)</td><td>2 years' imprisonment and/or fine</td></tr>
+        <tr><td>s.2</td><td>Unauthorised access with intent to commit further offences (e.g. fraud, blackmail)</td><td>5 years' imprisonment and/or fine</td></tr>
+        <tr><td>s.3</td><td>Unauthorised acts with intent to impair operation (malware, denial-of-service, ransomware)</td><td>10 years' imprisonment and/or fine</td></tr>
+        <tr><td>s.3A (2006 amendment)</td><td>Making, supplying or obtaining articles for use in offences (hacking tools, malware kits)</td><td>2 years' imprisonment and/or fine</td></tr>
+        <tr><td>s.3ZA (2015 amendment)</td><td>Unauthorised acts causing serious damage (national security, economy, environment, human welfare)</td><td>Life imprisonment</td></tr>
+    </tbody>
+</table>
+
+<p>Critically, the Act is <strong>intent-based on the access, not on the harm</strong>. A security researcher who connects to a server they are not authorised to access &mdash; even with the benevolent aim of disclosing a vulnerability &mdash; technically commits a s.1 offence. This tension is the heart of the "responsible disclosure" debate.</p>
+
+<h3>Copyright, Designs and Patents Act 1988</h3>
+
+<div class="definition">
+    <strong>Copyright</strong> &mdash; an automatic intellectual-property right that arises the moment an original literary, dramatic, musical or artistic work is fixed in a permanent form. Software is treated in law as a <em>literary work</em>. No registration is required in the UK; the right exists from the moment the code is written.
+</div>
+
+<p>Protects source code, object code, preparatory design material, and some non-literal elements (structure, sequence, organisation). Does <em>not</em> protect ideas, algorithms in the abstract, or functionality &mdash; these fall under patent law, if at all.</p>
+
+<p><strong>Duration:</strong> for literary works authored by a human, life of the author plus 70 years. For computer-generated works where no human author exists, 50 years from creation. Employer-owned works (software written in the course of employment) vest in the employer.</p>
+
+<table>
+    <thead>
+        <tr><th>IP right</th><th>Protects</th><th>How granted</th><th>Typical duration</th></tr>
+    </thead>
+    <tbody>
+        <tr><td>Copyright</td><td>Expression of ideas: source code, documentation, artwork, music</td><td>Automatic on creation</td><td>Life + 70 years (50 for computer-generated)</td></tr>
+        <tr><td>Patent</td><td>Novel, non-obvious, industrially applicable inventions. In the UK/EU, pure software is <em>not</em> patentable &mdash; but software producing a "technical effect" may be.</td><td>Granted by UKIPO after examination; strict novelty requirement</td><td>20 years from filing</td></tr>
+        <tr><td>Trademark</td><td>Distinctive signs identifying goods/services (names, logos)</td><td>Registered with UKIPO</td><td>10 years, renewable indefinitely</td></tr>
+        <tr><td>Trade secret</td><td>Confidential commercial information (algorithms, customer lists)</td><td>Kept secret; enforced by NDA</td><td>Indefinite (while secret)</td></tr>
+    </tbody>
+</table>
+
+<h3>Regulation of Investigatory Powers Act 2000 (RIPA)</h3>
+
+<p>RIPA regulates the interception of communications by the state. It requires public authorities to obtain a warrant before intercepting communications, and specifies which bodies may do so (police, security services, HMRC, local authorities for narrow purposes). It has been heavily criticised for <strong>scope creep</strong>: local councils were found to have used RIPA powers to investigate trivial matters such as dog fouling and school catchment-area fraud.</p>
+
+<p>RIPA was partially superseded by the <strong>Investigatory Powers Act 2016</strong> ("Snoopers' Charter"), which mandates twelve-month retention of internet connection records by ISPs and authorises bulk collection of communications data. The 2016 Act was itself ruled partially incompatible with EU law by the High Court in 2018.</p>
+
+<table>
+    <thead>
+        <tr><th>Act</th><th>Year</th><th>Scope</th><th>Key exam hook</th></tr>
+    </thead>
+    <tbody>
+        <tr><td>Data Protection Act / UK GDPR</td><td>2018</td><td>Processing of personal data</td><td>Seven principles; ICO fines up to 4% global turnover</td></tr>
+        <tr><td>Computer Misuse Act</td><td>1990 (amd. 2006, 2015)</td><td>Unauthorised access and damage to computer systems</td><td>Three tiers of offence plus s.3A tools and s.3ZA serious damage</td></tr>
+        <tr><td>Copyright, Designs and Patents Act</td><td>1988</td><td>Intellectual property in creative works and software</td><td>Software as literary work; life + 70 years; basis for OSS licences</td></tr>
+        <tr><td>Regulation of Investigatory Powers Act</td><td>2000</td><td>Interception of communications by the state</td><td>Warrant requirement; scope-creep controversies</td></tr>
+        <tr><td>Investigatory Powers Act</td><td>2016</td><td>Bulk collection and retention of comms metadata</td><td>"Snoopers' Charter"; partially ruled unlawful</td></tr>
+        <tr><td>Online Safety Act</td><td>2023</td><td>Duty of care on platforms to remove illegal/harmful content</td><td>Ofcom as regulator; fines up to 10% global turnover</td></tr>
+    </tbody>
+</table>
+
+<div class="exam-tip">
+    When a scenario question gives you a fact pattern ("A nurse copies patient records onto a USB stick and sells them..."), work through the statutes in order: does the DPA apply? (almost always yes, if there is personal data). Does the CMA apply? (yes if there was unauthorised access or modification). Does the CDPA apply? (yes if there was copying of copyrighted software or data). Name every relevant section; marks are awarded for each correctly applied statute.
+</div>
+
+<h3>5. Freedom of Information Act 2000</h3>
+
+<div class="definition">
+    The <strong>Freedom of Information Act 2000 (FOIA)</strong> gives any person a <strong>right of access to recorded information held by UK public authorities</strong>. This includes government departments, the NHS, state schools, universities, the police, and local councils. A request must be answered within <strong>20 working days</strong>, with a fee only if the cost exceeds statutory limits (approximately &pound;450).
+</div>
+
+<p>Exemptions include national security, law enforcement, personal data (deferred to the DPA), commercial confidentiality, and information likely to cause "prejudice". The FOIA is the counterpart to the DPA: the DPA gives individuals rights over data about <em>themselves</em>; the FOIA gives everyone rights over information about <em>public authorities</em>. Investigative journalism and accountability campaigns (MPs' expenses scandal 2009, police use-of-force statistics) rely heavily on FOIA requests.</p>
+
+<h3>Which law fits?</h3>
+
+<table>
+    <tr><th>Situation</th><th>Law</th></tr>
+    <tr><td>Guessing someone's password to read their email</td><td>Computer Misuse Act 1990</td></tr>
+    <tr><td>A company loses customers' data through poor security</td><td>Data Protection Act 2018</td></tr>
+    <tr><td>Sharing a film or program without permission</td><td>Copyright, Designs and Patents Act 1988</td></tr>
+    <tr><td>The police want to read a suspect's messages</td><td>Regulation of Investigatory Powers Act 2000 and the Investigatory Powers Act 2016</td></tr>
+    <tr><td>A resident asks a council how much it spent on computers</td><td>Freedom of Information Act 2000</td></tr>
+</table>
+
+<h2>3. Codes of conduct</h2>
+
+<h2>4. Professional Codes of Conduct</h2>
+
+<p>A professional code of conduct is a deontological framework: a set of rules a member of the profession promises to abide by, independent of whether following them would produce the best outcomes in a given case.</p>
+
+<p>The <strong>British Computer Society (BCS) Code of Conduct</strong> has four pillars:</p>
+<ol>
+    <li><strong>Public interest</strong> &mdash; have due regard for public health, privacy, security, wellbeing and the environment; promote equal access; respect the rights of third parties.</li>
+    <li><strong>Professional competence and integrity</strong> &mdash; only undertake work you are competent to perform; keep your skills current (CPD); reject bribes; respect alternative viewpoints.</li>
+    <li><strong>Duty to the relevant authority</strong> &mdash; your employer or client. Avoid conflicts of interest; respect confidentiality.</li>
+    <li><strong>Duty to the profession</strong> &mdash; uphold the reputation of the profession; support fellow members in following the code.</li>
+</ol>
+
+<table>
+    <thead>
+        <tr><th>Element</th><th>BCS Code (UK)</th><th>ACM Code (international)</th></tr>
+    </thead>
+    <tbody>
+        <tr><td>Issuing body</td><td>British Computer Society, the Chartered Institute for IT</td><td>Association for Computing Machinery</td></tr>
+        <tr><td>Geographic reach</td><td>UK-focused; underpins CITP / Chartered Engineer status</td><td>International; the de facto global CS professional code</td></tr>
+        <tr><td>Structure</td><td>4 pillars (public interest, competence, authority, profession)</td><td>7 general principles + 9 professional responsibilities + leadership duties</td></tr>
+        <tr><td>Enforcement</td><td>Disciplinary committee; can expel members, which removes chartered status</td><td>Voluntary; public censure rather than legal consequences</td></tr>
+        <tr><td>Notable emphasis</td><td>Equality of access; environment; CPD</td><td>"Avoid harm"; explicit discussion of dual-use research and whistleblowing</td></tr>
+    </tbody>
+</table>
+
+<div class="definition">
+    <strong>Whistleblowing</strong> &mdash; the disclosure, by an employee or contractor, of wrongdoing within their organisation to a regulator, the media, or the public. Protected in the UK under the Public Interest Disclosure Act 1998. Professional codes oblige members to raise concerns through appropriate channels first &mdash; Snowden is debated precisely because he went to journalists before exhausting internal processes.
+</div>
+
+<h2>5. Effects on employment</h2>
+
+<h3>Computing in the Workforce &mdash; Automation</h3>
+
+<p>Automation means substituting software or robotics for tasks previously done by humans. Three waves are evident:</p>
+
+<ul>
+    <li><strong>Industrial automation</strong> &mdash; car-factory welding robots, pick-and-place machines, warehouse robotics (Amazon Kiva).</li>
+    <li><strong>Retail/service automation</strong> &mdash; self-checkout, ATMs, chatbots, automated phone systems.</li>
+    <li><strong>Cognitive automation (2020s)</strong> &mdash; generative AI (LLMs, image generators) performing writing, coding, design and analysis tasks previously reserved for degree-educated "knowledge workers".</li>
+</ul>
+
+<h4>Arguments For</h4>
+<ul>
+    <li>Higher productivity &rarr; cheaper goods and services</li>
+    <li>Removes dull, dirty or dangerous work (e.g. robotic welding in extreme heat)</li>
+    <li>Consistency and 24/7 operation</li>
+    <li>Frees humans for creative, interpersonal work</li>
+    <li>New job categories (AI prompt engineers, robotics technicians)</li>
+</ul>
+
+<h4>Arguments Against</h4>
+<ul>
+    <li>Short-term job displacement concentrated in specific sectors and regions</li>
+    <li>Widening inequality &mdash; capital owners benefit; displaced workers often cannot retrain</li>
+    <li>Loss of skills / tacit knowledge (e.g. handcraft trades)</li>
+    <li>Social effects &mdash; loss of dignity, community, purpose</li>
+    <li>Concentration of economic power in a few tech firms</li>
+    <li>Retraining costs often borne by taxpayer, not the automating company</li>
+</ul>
+
+<div class="definition">
+    <strong>Technological unemployment</strong> &mdash; unemployment caused by technological change that destroys jobs faster than new ones are created. Keynes warned of it in 1930; economists still dispute whether the 21st-century wave is qualitatively different from earlier transitions (agricultural &rarr; industrial &rarr; service &rarr; information).
+</div>
+
+<h3>In the computing industry</h3>
+
+<ul>
+    <li>New jobs appear, such as data analyst, security tester and app developer.</li>
+    <li>Skills go out of date quickly, so workers must keep <strong>training</strong>.</li>
+    <li>Work can be sent to <strong>other countries</strong> where pay is lower.</li>
+    <li>Many people can work from home, at different times of day.</li>
+</ul>
+
+<h3>In wider society</h3>
+
+<ul>
+    <li>Some jobs disappear, such as bank clerks and typists.</li>
+    <li>Many jobs change. A mechanic now uses a computer to find a fault.</li>
+    <li>Workers can be <strong>monitored</strong> more closely.</li>
+    <li>People without digital skills find it harder to get work.</li>
+</ul>
+
+<h2>6. Social, moral and cultural effects</h2>
+
+<h3>Artificial Intelligence and Automated Decision Making</h3>
+
+<p>Machine-learning systems are increasingly used for consequential decisions: recruitment shortlisting, loan approvals, insurance premiums, criminal-risk scoring, medical triage, social-welfare eligibility, predictive policing. Ethical issues cluster around four themes:</p>
+
+<h4>1. Bias</h4>
+
+<p>Training data reflects historical human decisions, which often contain discrimination. Examples:</p>
+
+<ul>
+    <li><strong>COMPAS</strong> (US criminal risk tool) &mdash; ProPublica's 2016 investigation found it wrongly flagged Black defendants as high-risk at nearly twice the rate of white defendants.</li>
+    <li><strong>Amazon recruiting tool (2018)</strong> &mdash; scrapped after it was found to downrank CVs mentioning "women's" (e.g. "women's chess club"), because it had trained on a male-dominated 10-year dataset.</li>
+    <li><strong>Facial recognition</strong> &mdash; NIST's 2019 study of 189 algorithms found higher false-positive rates for Black and Asian faces, and for women, than for white males.</li>
+    <li><strong>Apple Card credit limits (2019)</strong> &mdash; couples reported very different limits for husband vs wife despite shared finances; investigation found no overt sex-based variable, but proxy features correlated.</li>
+</ul>
+
+<h4>2. Explainability</h4>
+
+<p>Deep-learning models are often "black boxes". The GDPR includes a limited <strong>right to explanation</strong> for solely-automated decisions with significant effects. This is hard to deliver for a 70-billion-parameter neural network; research fields such as <em>interpretable ML</em> and <em>XAI (Explainable AI)</em> attempt to bridge the gap.</p>
+
+<h4>3. Accountability</h4>
+
+<p>When an AI system causes harm, <em>who is liable</em>? The developer, the deployer, the user, the data supplier? Current UK/EU approaches treat AI as a tool &mdash; the deployer remains legally responsible &mdash; but the <strong>EU AI Act 2024</strong> introduces risk-tiered obligations and may influence UK practice.</p>
+
+<h4>4. Power and Autonomy</h4>
+
+<p>Generative AI reshapes creative industries, journalism, education and public discourse. Concerns include deepfakes undermining trust in evidence, scale-industrial disinformation, erosion of teacher&ndash;student assessment integrity, and concentration of cutting-edge capability in a small number of firms controlling frontier compute.</p>
+
+<div class="case-study">
+<h4>Microsoft "Tay", March 2016 &mdash; AI gone wrong</h4>
+<p>Microsoft released <strong>Tay</strong>, a chatbot on Twitter designed to learn from conversation. Within <strong>16 hours</strong>, coordinated trolls exploited Tay's online learning to make it post racist, antisemitic and sexually explicit tweets; Microsoft took it offline. The incident illustrates (a) the brittleness of models that learn live from untrusted inputs, (b) the need for content moderation <em>and</em> adversarial testing before deployment, and (c) that the deploying company retains moral and reputational responsibility even when "the AI" did the posting.</p>
+</div>
+
+<div class="case-study">
+<h4>Uber self-driving fatality, Tempe AZ, March 2018</h4>
+<p>An Uber autonomous-test SUV in self-driving mode struck and killed pedestrian <strong>Elaine Herzberg</strong>, who was walking a bicycle across the road at night. The system's perception pipeline detected her but misclassified her repeatedly (vehicle &rarr; bicycle &rarr; unknown) and delayed braking. A safety driver was behind the wheel but was watching a streaming show. Prosecutors <em>declined</em> to charge Uber as a corporation; the safety driver pleaded guilty to endangerment (2023). The case raises core A-Level questions: <strong>who is liable when a self-driving car kills?</strong> The driver, the company, the sensor suppliers, the software engineers, the regulator? Jurisdictions are still converging on an answer.</p>
+</div>
+
+<h3>Environmental Effects</h3>
+
+<p>Computing's environmental footprint has four main pressure points:</p>
+
+<h4>1. Energy Consumption</h4>
+
+<ul>
+    <li>Data centres consumed roughly <strong>1&ndash;1.5% of global electricity</strong> pre-AI-boom; figures for 2024&ndash;25 are rising sharply due to LLM training and inference.</li>
+    <li><strong>Bitcoin</strong> mining alone consumes more electricity annually than some countries (Argentina-scale by some estimates). Proof-of-work's energy cost is the core target of critics; Ethereum's 2022 move to proof-of-stake cut its energy use by ~99.95%.</li>
+    <li>Mitigations: renewable-powered data centres (Google carbon-neutral since 2007, 24/7 clean-energy matching target 2030), liquid cooling, workload scheduling to follow renewable generation.</li>
+</ul>
+
+<h4>2. E-Waste</h4>
+
+<ul>
+    <li>The UN reported <strong>62 million tonnes</strong> of e-waste generated globally in 2022 &mdash; growing five times faster than recycling.</li>
+    <li>E-waste contains toxic metals (lead, cadmium, mercury) and valuable ones (gold, silver, copper, palladium).</li>
+    <li>Informal recycling in <strong>Agbogbloshie (Ghana)</strong>, Guiyu (China, historically), and parts of Pakistan and India involves burning cables for copper, releasing dioxins and poisoning groundwater.</li>
+    <li>The UK <strong>Waste Electrical and Electronic Equipment (WEEE) Regulations 2013</strong> require producers to fund collection and treatment; retailers must offer take-back.</li>
+</ul>
+
+<h4>3. Rare-Earth and Mineral Extraction</h4>
+
+<ul>
+    <li><strong>Cobalt</strong> (lithium-ion batteries) &mdash; ~70% comes from the Democratic Republic of Congo, with documented child labour and dangerous artisanal mining.</li>
+    <li><strong>Lithium</strong> &mdash; extraction in the Atacama (Chile/Bolivia/Argentina) depletes groundwater in arid regions.</li>
+    <li><strong>Rare-earth elements</strong> (neodymium, dysprosium) &mdash; processing concentrated in China; radioactive tailings; geopolitical leverage.</li>
+    <li>Ethical sourcing frameworks: EU Conflict Minerals Regulation, OECD Due Diligence Guidance, "Fairphone" business model.</li>
+</ul>
+
+<h4>4. Positive Environmental Effects of Computing</h4>
+
+<ul>
+    <li><strong>Smart grids</strong> balance renewable supply and demand, reducing fossil peaking.</li>
+    <li><strong>Remote work</strong> (post-2020) cut commuter emissions; offset by increased home energy and cloud use.</li>
+    <li><strong>Precision agriculture</strong> &mdash; sensors and drones reduce fertiliser, pesticide and water use.</li>
+    <li><strong>Climate modelling</strong> &mdash; HPC simulations underpin IPCC assessments.</li>
+    <li><strong>Digital documents</strong> &mdash; reduced paper demand (though the "paperless office" has been over-promised for decades).</li>
+</ul>
+
+<h3>Cultural Issues and the Digital Divide</h3>
+
+<div class="definition">
+    The <strong>digital divide</strong> is the gap between those with access to, and skills to use, modern digital technology and those without. It operates on three levels: <strong>access</strong> (hardware, broadband), <strong>skills</strong> (digital literacy) and <strong>outcomes</strong> (economic, educational, civic).
+</div>
+
+<ul>
+    <li><strong>Geographic</strong> &mdash; rural UK broadband lags urban; gigabit coverage had reached about <strong>91% of UK premises by mid-2026</strong>, and Project Gigabit is subsidising the hard-to-reach final stretch towards a target of <strong>99% by 2032</strong>. Globally, sub-Saharan Africa still has mobile-internet penetration below 50%.</li>
+    <li><strong>Economic</strong> &mdash; a laptop, smartphone and home broadband cost hundreds of pounds annually; UK "poverty-premium" sees the poorest paying more per GB.</li>
+    <li><strong>Generational</strong> &mdash; older adults may struggle with banking apps as branches close.</li>
+    <li><strong>Disability</strong> &mdash; Equality Act requires reasonable adjustments; not all services comply.</li>
+    <li><strong>Linguistic</strong> &mdash; the web is still skewed towards English; LLMs are dramatically worse in low-resource languages.</li>
+    <li><strong>Cultural acceptance</strong> &mdash; attitudes to privacy, surveillance, gambling and speech vary between cultures; a service designed in California may be inappropriate or illegal in Germany or Saudi Arabia.</li>
+</ul>
+
+<p>COVID-19 sharply exposed the divide: pupils without devices or broadband fell behind during remote schooling, and the gap persisted post-pandemic.</p>
+
+<h3>Monitoring and Surveillance</h3>
+
+<h4>Workplace Monitoring</h4>
+
+<ul>
+    <li>Keystroke logging, screenshot capture, email scanning, webcam checks &mdash; widely used in remote-work era.</li>
+    <li>Legal under UK law if proportionate, necessary, and covered by a Data Protection Impact Assessment; <strong>must be transparent</strong> under GDPR Principle 1.</li>
+    <li>Excessive monitoring can breach Article 8 ECHR (privacy) and cause psychological harm.</li>
+</ul>
+
+<h4>Public-Space Facial Recognition</h4>
+
+<ul>
+    <li>UK police trials (Metropolitan Police, South Wales Police) challenged successfully in <em>Bridges v South Wales Police</em> (Court of Appeal, 2020) on DPA/Equality grounds.</li>
+    <li>"Chilling effect" &mdash; the knowledge that one is being watched alters behaviour, potentially suppressing legitimate protest and free assembly.</li>
+</ul>
+
+<h4>The Surveillance Economy</h4>
+
+<p>Beyond the state, ad-tech firms construct detailed behavioural profiles from cookies, device fingerprints, location, and purchase histories. Targeted advertising funds much of the free web; the ethical question is whether users have meaningfully consented given pervasive dark patterns in cookie banners.</p>
+
+<div class="case-study">
+<h4>Cambridge Analytica / Facebook, 2018</h4>
+<p>A personality-quiz app (<em>thisisyourdigitallife</em>), run by academic Aleksandr Kogan, collected data not just from ~270,000 consenting users but &mdash; under Facebook's then-loose platform rules &mdash; from their friends, totalling <strong>~87 million profiles</strong>. The data were passed to <em>Cambridge Analytica</em> and used to build psychographic models for targeted political advertising, reportedly in the 2016 US presidential campaign and the UK Brexit referendum. The ICO fined Facebook <strong>&pound;500,000</strong> (the pre-GDPR maximum; a 2018 GDPR fine would have been potentially billions). Facebook later settled a US FTC case for <strong>$5 billion</strong>. The case illustrates: DPA principles (lawfulness, transparency, purpose limitation), platform responsibility for third-party developers, and democratic legitimacy of microtargeting.</p>
+</div>
+
+<h2>7. Writing a "discuss" answer</h2>
+
+<p>These questions are often worth 8 marks or more. A good answer:</p>
+
+<ol>
+    <li>gives points on <strong>both sides</strong></li>
+    <li>uses <strong>facts and examples</strong> from the situation in the question</li>
+    <li>uses the correct <strong>technical words</strong></li>
+    <li>joins points into clear sentences and paragraphs</li>
+    <li>ends with a <strong>conclusion</strong> that follows from the points.</li>
+</ol>
+
+</div>
+</body>
+</html>

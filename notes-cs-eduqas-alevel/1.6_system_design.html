@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.6 — System Design</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+        .tight th, .tight td { padding: 6px 3px; font-size: 0.7rem; text-align: center; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.6 System Design</h1>
+<p class="spec-ref">Eduqas A-Level Computer Science (A500) &mdash; Component 1: Programming and System Development</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 1</strong>. You need to discuss how people communicate with computers, the problems of spoken language, why designs are reviewed, and how to evaluate a solution.</p>
+
+<h2>1. Ways of communicating with computers</h2>
+
+<div class="definition">
+    <strong>User interface</strong> — The part of a system that a person uses to communicate with it.
+</div>
+
+<table>
+    <tr><th>Interface</th><th>Good points</th><th>Drawbacks</th></tr>
+    <tr><td><strong>Graphical (GUI)</strong></td><td>Easy for beginners. Icons and menus show the choices.</td><td>Uses more memory and processing power</td></tr>
+    <tr><td><strong>Command line</strong></td><td>Fast for experts. Commands can be stored in a script. Uses few resources.</td><td>The exact commands must be learned</td></tr>
+    <tr><td><strong>Menu or form</strong></td><td>Few mistakes, as the choices are fixed.</td><td>Slow if there are many levels</td></tr>
+    <tr><td><strong>Touch screen</strong></td><td>No training and no mouse. The layout can change.</td><td>Hard for people with shaky hands. Screens get dirty.</td></tr>
+    <tr><td><strong>Voice</strong></td><td>Hands-free. Helps people who cannot type.</td><td>Noise, accents and privacy</td></tr>
+    <tr><td><strong>Gesture</strong></td><td>Useful when hands are dirty or full. Good for games.</td><td>Movements can be misread</td></tr>
+    <tr><td><strong>Handwriting</strong></td><td>Natural for notes on a tablet.</td><td>Untidy writing is misread</td></tr>
+</table>
+
+<p>Other modern methods include <strong>virtual reality</strong> headsets, <strong>haptic feedback</strong> (such as a phone that vibrates), <strong>eye tracking</strong>, and watches and bands that sense movement and heart rate.</p>
+
+<h3>Matching the interface to the user</h3>
+
+<ul>
+    <li><strong>Young children:</strong> large pictures, few words, sound.</li>
+    <li><strong>Experts:</strong> keyboard shortcuts or a command line.</li>
+    <li><strong>The public:</strong> touch screens with clear steps and a way to go back.</li>
+    <li><strong>People with poor sight:</strong> large text, strong contrast, a screen reader.</li>
+    <li><strong>People who cannot use a mouse:</strong> voice, keyboard or eye tracking.</li>
+    <li><strong>Drivers and surgeons:</strong> voice, because their hands and eyes are busy.</li>
+</ul>
+
+<div class="exam-tip">In an answer, name the <strong>user</strong> and the <strong>place</strong> as well as the interface. "Voice, because a driver's hands must stay on the wheel" is a full reason.</div>
+
+<h2>2. Natural language interfaces</h2>
+
+<div class="definition">
+    <strong>Natural language interface</strong> — An interface where the user types or speaks ordinary sentences.
+</div>
+
+<h3>Potential</h3>
+
+<ul>
+    <li>No commands have to be learned, so almost <strong>anyone</strong> can use it.</li>
+    <li>Speaking is <strong>faster</strong> than typing for most people.</li>
+    <li>It helps people with a <strong>disability</strong>.</li>
+    <li>It can be used to search, control a home, write messages or <strong>translate</strong> between languages.</li>
+</ul>
+
+<h3>Problems of ambiguity</h3>
+
+<table>
+    <tr><th>Problem</th><th>Example</th></tr>
+    <tr><td><strong>Words that sound the same</strong></td><td>"two", "to" and "too"; "flour" and "flower"</td></tr>
+    <tr><td><strong>Words with more than one meaning</strong></td><td>"bank" of a river or a bank for money</td></tr>
+    <tr><td><strong>Sentences with more than one meaning</strong></td><td>"Book a table for two at eight"</td></tr>
+    <tr><td><strong>Missing context</strong></td><td>"Turn it off": what is "it"?</td></tr>
+    <tr><td><strong>Word boundaries</strong></td><td>"ice cream" and "I scream"</td></tr>
+</table>
+
+<p>Other problems are <strong>accents and dialects</strong>, <strong>background noise</strong>, coughs and pauses, and new names that the system has not met.</p>
+
+<h3>How systems deal with it</h3>
+
+<ol>
+    <li>Use the <strong>context</strong>: the words before and after, and the user's location or earlier requests.</li>
+    <li><strong>Ask</strong> the user: "Did you mean Newport in Wales or in Shropshire?"</li>
+    <li><strong>Train</strong> the system on a user's voice.</li>
+    <li><strong>Limit</strong> the words that can be used. A lift needs to know only the floor numbers.</li>
+</ol>
+
+<h3>Privacy</h3>
+
+<p>A voice assistant listens all the time for its wake word. Recordings may be sent to a company and stored. Other people nearby may also hear private information.</p>
+
+<h2>3. The design review</h2>
+
+<div class="definition">
+    <strong>Design review</strong> — A check of the design, before any code is written, by the team and often by people outside it.
+</div>
+
+<p>It checks that:</p>
+
+<ul>
+    <li>the design meets <strong>every part of the specification</strong></li>
+    <li><strong>appropriate techniques</strong> have been used, such as suitable data structures, algorithms and validation</li>
+    <li>the <strong>user interface</strong> is suitable for the people who will use it.</li>
+</ul>
+
+<h3>Why it is worth doing</h3>
+
+<ul>
+    <li>An error found in the design costs little to correct. The same error found after coding may mean that weeks of work must be done again.</li>
+    <li>A person from outside may see a problem that the designers have missed.</li>
+    <li>The client can see what they will get, and can ask for changes early.</li>
+</ul>
+
+<p>A <strong>prototype</strong> often helps. This is an early version of the screens, with little or no processing behind them.</p>
+
+<h2>4. Evaluating a solution</h2>
+
+<p>You need criteria that can be <strong>measured</strong>. "It is good" is not a criterion.</p>
+
+<table>
+    <tr><th>Criterion</th><th>How to measure it</th></tr>
+    <tr><td><strong>Meets the requirements</strong></td><td>Tick off each requirement in the specification</td></tr>
+    <tr><td><strong>Reliability</strong></td><td>Number of failures in a month</td></tr>
+    <tr><td><strong>Performance</strong></td><td>Time to complete a task or to respond</td></tr>
+    <tr><td><strong>Usability</strong></td><td>Time for a new user to learn a task; number of mistakes</td></tr>
+    <tr><td><strong>Robustness</strong></td><td>How it behaves with wrong data</td></tr>
+    <tr><td><strong>Maintainability</strong></td><td>Time needed to make a change</td></tr>
+    <tr><td><strong>Cost</strong></td><td>Cost to run compared with the old system</td></tr>
+    <tr><td><strong>Security</strong></td><td>Results of a security test</td></tr>
+</table>
+
+<p><strong>Example.</strong> A leisure centre has a new booking system.</p>
+
+<ol>
+    <li>Compare it with the requirements that were agreed.</li>
+    <li>Time 20 bookings, and compare the mean with the old system.</li>
+    <li>Count the errors and complaints in the first month.</li>
+    <li>Ask staff and customers for their opinions in a questionnaire.</li>
+</ol>
+
+<p>Then give a balanced judgement: what works well, what does not, and what should be improved next.</p>
+
+<div class="exam-tip">In your project you must evaluate your own solution. Go back to your original objectives and give <strong>evidence</strong> for each one, such as a test result or a comment from a user.</div>
+
+<h2>5. Sample answer</h2>
+
+<p><strong>Question:</strong> Discuss the use of voice input in a hospital. (6 marks)</p>
+
+<ul>
+    <li>A surgeon can call up a scan without touching anything, which keeps their hands clean.</li>
+    <li>Doctors can speak their notes while they examine a patient, which saves time.</li>
+    <li>But medical words are long and some sound alike. A mistake in the name of a drug could be dangerous.</li>
+    <li>Wards are noisy, so words may not be recognised.</li>
+    <li>Other patients could hear private details.</li>
+    <li>Voice is useful for simple commands, but important notes should be shown on a screen and <strong>checked</strong> before they are saved.</li>
+</ul>
+
+<p>The last point is a <strong>conclusion</strong>. "Discuss" questions need one.</p>
+
+</div>
+</body>
+</html>

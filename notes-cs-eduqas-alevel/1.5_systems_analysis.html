@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.5 — Systems Analysis</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+        .tight th, .tight td { padding: 6px 3px; font-size: 0.7rem; text-align: center; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.5 Systems Analysis</h1>
+<p class="spec-ref">Eduqas A-Level Computer Science (A500) &mdash; Component 1: Programming and System Development</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 1</strong>. You need to describe how a system is developed, from the first idea to maintenance. The project in Component 3 uses the same stages.</p>
+
+<h2>1. Approaches to development</h2>
+
+<h3>Waterfall</h3>
+
+<p>The <strong>Waterfall</strong> model is a linear, sequential approach. Each stage is fully completed and signed off before the next begins, and (in its strict form) you do not revisit earlier stages.</p>
+
+<ol>
+    <li><strong>Requirements</strong> &mdash; gather and document what the system must do.</li>
+    <li><strong>Analysis</strong> &mdash; model the problem domain; produce formal specifications.</li>
+    <li><strong>Design</strong> &mdash; system and detailed design documents; architecture, data structures.</li>
+    <li><strong>Implementation</strong> &mdash; programmers write the code.</li>
+    <li><strong>Testing</strong> &mdash; verify against requirements (unit, integration, system, acceptance).</li>
+    <li><strong>Maintenance</strong> &mdash; fix bugs and adapt to changing environment after release.</li>
+</ol>
+
+
+<svg viewBox="0 0 720 340" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <defs>
+    <marker id="arrW" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#2563eb"/></marker>
+  </defs>
+  <text x="360" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Waterfall Model</text>
+  <rect x="40" y="50" width="160" height="45" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="120" y="77" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e3a5f">Requirements</text>
+  <rect x="140" y="100" width="160" height="45" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="220" y="127" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e3a5f">Analysis</text>
+  <rect x="240" y="150" width="160" height="45" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="320" y="177" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e3a5f">Design</text>
+  <rect x="340" y="200" width="160" height="45" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="420" y="227" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e3a5f">Implementation</text>
+  <rect x="440" y="250" width="160" height="45" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="520" y="277" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e3a5f">Testing</text>
+  <rect x="500" y="300" width="160" height="35" rx="6" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="580" y="322" text-anchor="middle" font-size="12" font-weight="bold" fill="#92400e">Maintenance</text>
+  <line x1="200" y1="95" x2="160" y2="100" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arrW)"/>
+  <line x1="300" y1="145" x2="260" y2="150" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arrW)"/>
+  <line x1="400" y1="195" x2="360" y2="200" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arrW)"/>
+  <line x1="500" y1="245" x2="460" y2="250" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arrW)"/>
+  <line x1="600" y1="295" x2="560" y2="300" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arrW)"/>
+</svg>
+
+<table>
+    <tr><th>Advantages</th><th>Disadvantages</th></tr>
+    <tr><td>Simple to understand and manage; clear milestones</td><td>Very inflexible &mdash; late changes are expensive</td></tr>
+    <tr><td>Documentation heavy &mdash; good for handover</td><td>Customer only sees software near the end</td></tr>
+    <tr><td>Works well when requirements are fixed and well known</td><td>Bugs found late (in testing) can force major rework</td></tr>
+    <tr><td>Easy to contract and bill &mdash; each stage has deliverables</td><td>Assumes requirements can be fully known up front &mdash; often false</td></tr>
+</table>
+
+<p>Best suited to: safety-critical, well-understood, regulated projects (medical devices, aerospace firmware, government systems) where requirements are frozen early.</p>
+
+<h3>Agile</h3>
+
+<div class="definition">
+    <strong>Agile</strong> is an umbrella term for iterative methodologies (Scrum, XP, Kanban, etc.) that break development into short cycles (<strong>sprints</strong>, typically 1&ndash;4 weeks), each producing potentially shippable software. Requirements evolve through continuous collaboration with the customer.
+</div>
+
+<p>Core Agile ideas from the Agile Manifesto:</p>
+<ul>
+    <li><strong>Individuals and interactions</strong> over processes and tools.</li>
+    <li><strong>Working software</strong> over comprehensive documentation.</li>
+    <li><strong>Customer collaboration</strong> over contract negotiation.</li>
+    <li><strong>Responding to change</strong> over following a plan.</li>
+</ul>
+
+<p><strong>User stories</strong> describe features from the user's viewpoint (<em>"As a [role] I want [goal] so that [benefit]"</em>). The <strong>product backlog</strong> is the prioritised list of all stories; each sprint pulls from the top of the backlog. <strong>Continuous delivery</strong> means the software is always in a releasable state.</p>
+
+<table>
+    <tr><th>Advantages</th><th>Disadvantages</th></tr>
+    <tr><td>Handles changing requirements gracefully</td><td>Less predictable cost/time &mdash; hard to fix-price</td></tr>
+    <tr><td>Customer sees working software early and often</td><td>Light documentation complicates handover and audit</td></tr>
+    <tr><td>Defects caught within each sprint</td><td>Needs a highly engaged customer &mdash; not always available</td></tr>
+    <tr><td>High team morale, responsive to feedback</td><td>Scope creep risk if backlog is not managed</td></tr>
+</table>
+
+<h3>Choosing between them</h3>
+
+<table>
+    <tr><th>Waterfall suits</th><th>Agile suits</th></tr>
+    <tr><td>Requirements that are clear and will not change</td><td>Requirements that are not clear or may change</td></tr>
+    <tr><td>Large, safety related systems that need full documents</td><td>Smaller systems that are needed quickly</td></tr>
+    <tr><td>A client who is not free to meet often</td><td>A client who can give feedback often</td></tr>
+</table>
+
+<h2>2. The feasibility study</h2>
+
+<div class="definition">
+    <strong>Feasibility study</strong> — An early report on whether a new system is possible and worth building.
+</div>
+
+<p>An analyst asks:</p>
+
+<ul>
+    <li><strong>Technical:</strong> do the hardware, software and skills exist?</li>
+    <li><strong>Economic:</strong> are the benefits worth the cost? Is it within the agreed <strong>budget</strong>?</li>
+    <li><strong>Time:</strong> can it be finished by the agreed <strong>date</strong>?</li>
+    <li><strong>Legal:</strong> does it follow laws such as data protection?</li>
+    <li><strong>Operational:</strong> will the staff be able and willing to use it?</li>
+</ul>
+
+<p>The analyst talks to the managers, looks at the present system, estimates the costs and benefits, and suggests one or more solutions. The client then decides whether to go on.</p>
+
+<h2>3. Methods of investigation</h2>
+
+<table>
+    <tr><th>Method</th><th>Advantages</th><th>Drawbacks</th></tr>
+    <tr><td><strong>Interview</strong></td><td>Detailed answers. Follow-up questions are possible.</td><td>Takes a long time for many people</td></tr>
+    <tr><td><strong>Questionnaire</strong></td><td>Quick and cheap for large numbers</td><td>Some people do not reply. No follow-up questions.</td></tr>
+    <tr><td><strong>Observation</strong></td><td>Shows what really happens</td><td>People may act differently when they are watched</td></tr>
+    <tr><td><strong>Studying documents</strong></td><td>Shows the data that is stored and its format</td><td>Documents may be out of date</td></tr>
+</table>
+
+<div class="exam-tip">Match the method to the situation. Use a questionnaire for 500 customers, but an interview for the one manager.</div>
+
+<h2>4. Analysing the problem</h2>
+
+<h3>Abstraction and decomposition</h3>
+
+<div class="definition">
+    <strong>Abstraction</strong> — Removing detail that does not matter, so that a problem is easier to understand.
+</div>
+
+<div class="definition">
+    <strong>Decomposition</strong> — Breaking a problem into smaller parts that can be solved one at a time.
+</div>
+
+<p><strong>Example.</strong> For a cinema booking system, abstraction keeps films, screens, seats and bookings but leaves out the colour of the seats. Decomposition splits it into: search for a film, choose seats, pay, and print a ticket.</p>
+
+<h3>Data flow diagrams</h3>
+
+<p>A data flow diagram (DFD) shows how data moves through a system. It has four parts:</p>
+
+<table>
+    <tr><th>Part</th><th>Meaning</th><th>Example</th></tr>
+    <tr><td><strong>External</strong></td><td>A person or system outside that sends or gets data</td><td>Customer</td></tr>
+    <tr><td><strong>Process</strong></td><td>Something that changes or uses data</td><td>Check payment</td></tr>
+    <tr><td><strong>Data store</strong></td><td>A place where data is kept</td><td>Bookings file</td></tr>
+    <tr><td><strong>Data flow</strong></td><td>An arrow, labelled with the data that moves</td><td>Card details</td></tr>
+</table>
+
+<p>Rules to remember:</p>
+
+<ul>
+    <li>Label <strong>every</strong> arrow with the data, not with an action.</li>
+    <li>Data cannot flow straight from one store to another, or from an external to a store. There must be a <strong>process</strong> between them.</li>
+    <li>Each process must have at least one flow in and one flow out.</li>
+</ul>
+
+<h3>Choosing hardware and software</h3>
+
+<p>Think about the amount of data, the number of users, the speed needed, the cost, the skills of the staff, and whether the new system must work with the old one.</p>
+
+<h2>5. Changeover</h2>
+
+<table>
+    <tr><th>Method</th><th>What happens</th><th>Merits</th><th>Drawbacks</th></tr>
+    <tr><td><strong>Direct</strong></td><td>The old system stops and the new one starts</td><td>Quick and cheap</td><td>No fallback if it fails</td></tr>
+    <tr><td><strong>Parallel</strong></td><td>Both run together for a time</td><td>Safest. Results can be compared.</td><td>Costly, as work is done twice</td></tr>
+    <tr><td><strong>Pilot</strong></td><td>One branch or group uses it first</td><td>Problems affect few people</td><td>Takes longer. Two systems must share data.</td></tr>
+    <tr><td><strong>Phased</strong></td><td>One part is brought in at a time</td><td>Staff learn slowly. Errors are easy to trace.</td><td>Old and new parts must work together</td></tr>
+</table>
+
+<p><strong>Example.</strong> An air traffic control system needs <strong>parallel</strong> running, because a failure could cost lives. A small shop could use a <strong>direct</strong> changeover on a day when it is closed.</p>
+
+<h2>6. Testing</h2>
+
+<table>
+    <tr><th>Type</th><th>Who does it</th><th>When</th></tr>
+    <tr><td><strong>Alpha</strong></td><td>The developers, inside the company</td><td>Before anyone outside sees it</td></tr>
+    <tr><td><strong>Beta</strong></td><td>A group of real users</td><td>Before the final release</td></tr>
+    <tr><td><strong>Acceptance</strong></td><td>The client</td><td>At the end, to check that the requirements are met</td></tr>
+</table>
+
+<h2>7. Maintenance</h2>
+
+<ul>
+    <li><strong>Corrective:</strong> fixes errors that were found after release.</li>
+    <li><strong>Adaptive:</strong> changes the system because needs have changed, such as a new law or new hardware.</li>
+    <li><strong>Perfective:</strong> improves a system that already works, for example by making it faster.</li>
+</ul>
+
+<div class="exam-tip">Look at the <strong>reason</strong> for the change. If something was wrong, it is corrective. If the world changed, it is adaptive. If it could be better, it is perfective.</div>
+
+<h2>8. Backup and recovery</h2>
+
+<ul>
+    <li>Make a <strong>full backup</strong> often, and keep a copy in <strong>another place</strong>.</li>
+    <li>An <strong>incremental</strong> backup copies only what has changed since the last one, so it is quicker.</li>
+    <li>A <strong>transaction log</strong> records every change made since the last backup.</li>
+</ul>
+
+<p><strong>To recover lost data:</strong> restore the last backup, and then apply the changes from the transaction log.</p>
+
+<h2>9. Documentation</h2>
+
+<table>
+    <tr><th>Stage</th><th>Documents made</th></tr>
+    <tr><td><strong>Feasibility</strong></td><td>Feasibility report</td></tr>
+    <tr><td><strong>Analysis</strong></td><td>Requirements specification, data flow diagrams</td></tr>
+    <tr><td><strong>Design</strong></td><td>Algorithms, screen designs, data dictionary, test plan</td></tr>
+    <tr><td><strong>Implementation</strong></td><td>Annotated program listings</td></tr>
+    <tr><td><strong>Testing</strong></td><td>Test results</td></tr>
+    <tr><td><strong>Installation</strong></td><td>User guide and training notes</td></tr>
+    <tr><td><strong>Maintenance</strong></td><td>A record of each change</td></tr>
+</table>
+
+<h3>User documentation</h3>
+
+<p>For the people who use the system. It has: the hardware needed, how to install it, how to do each task with screenshots, error messages and what to do, and common questions. It does <strong>not</strong> contain code.</p>
+
+<h3>Maintenance documentation</h3>
+
+<p>For programmers who will change the system later. It has:</p>
+
+<ul>
+    <li><strong>annotated listings</strong> of the code</li>
+    <li>a <strong>list of variables</strong> and what each is for</li>
+    <li>the <strong>algorithms</strong></li>
+    <li>a <strong>data dictionary</strong>: the name, type, size, purpose and validation of each data item.</li>
+</ul>
+
+</div>
+</body>
+</html>

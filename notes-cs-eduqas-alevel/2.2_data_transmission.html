@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.2 — Data Transmission</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+        .tight th, .tight td { padding: 6px 3px; font-size: 0.7rem; text-align: center; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.2 Data Transmission</h1>
+<p class="spec-ref">Eduqas A-Level Computer Science (A500) &mdash; Component 2: Computer Architecture, Data, Communication and Applications</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 2</strong>. You need to describe how data is sent along a link and across a network, and to calculate transfer rates and lowest-cost routes.</p>
+
+<h3>Serial vs parallel transmission</h3>
+
+<div class="definition">
+    <strong>Serial transmission</strong> &mdash; bits are sent one after another down a single data line. <strong>Parallel transmission</strong> &mdash; several bits (typically 8, 16, 32 or 64) are sent simultaneously down multiple parallel data lines, one wire per bit.
+</div>
+
+<p>Parallel is intuitively faster because <em>n</em> wires carry <em>n</em> bits per clock tick. In practice modern high-speed interfaces are almost all serial: SATA replaced PATA, PCIe replaced PCI, USB replaced the parallel printer port. The two reasons are physical.</p>
+
+<ul>
+    <li><strong>Skew.</strong> Parallel bits that left the transmitter together do not necessarily arrive together. Tiny differences in wire length, capacitance and impedance mean that one line's bit arrives a few picoseconds before another's. At low clock rates this is negligible; at gigabit-plus rates the spread of arrival times exceeds the bit period and the receiver cannot tell which set of bits belongs together. Parallel links therefore cannot be clocked arbitrarily fast; serial links can.</li>
+    <li><strong>Crosstalk.</strong> Adjacent parallel wires behave as coupled inductors and capacitors: a rising edge on one line induces noise on its neighbours. The problem worsens as wires get closer (miniaturisation) and as data rates rise. Serial links have fewer adjacent wires and can be shielded more aggressively (twisted pair, differential signalling).</li>
+</ul>
+
+<p>Parallel still wins in very short, controlled environments &mdash; the internal data bus of a CPU, the address and data buses on a motherboard &mdash; where distance is millimetres and clock can be kept modest. For anything longer than a few centimetres, modern design is serial with differential signalling.</p>
+
+<h2>1. Direction of transmission</h2>
+
+<table>
+    <tr><th>Type</th><th>Direction</th><th>Example</th></tr>
+    <tr><td><strong>Simplex</strong></td><td>One way only</td><td>A radio broadcast</td></tr>
+    <tr><td><strong>Half duplex</strong></td><td>Both ways, but one at a time</td><td>A walkie-talkie</td></tr>
+    <tr><td><strong>Full duplex</strong></td><td>Both ways at the same time</td><td>A telephone call</td></tr>
+</table>
+
+<h2>2. Multiplexing and switching</h2>
+
+<div class="definition">
+    <strong>Multiplexing</strong> — Combining several signals so that they can share one link.
+</div>
+
+<p>A long cable costs a lot and can carry far more data than one user needs. Multiplexing lets many users share it.</p>
+
+<ul>
+    <li><strong>Time division:</strong> each signal has the link for a very short slot, in turn. The slots are so short that nobody notices.</li>
+    <li><strong>Frequency division:</strong> each signal uses a different range of frequencies, all at the same time. Radio stations work like this.</li>
+</ul>
+
+<p>At the other end, a demultiplexer separates the signals again.</p>
+
+<div class="definition">
+    <strong>Switching</strong> — Making a path between two devices through a network, so that a wire is not needed between every pair.
+</div>
+
+<h3>Packet switching vs circuit switching</h3>
+
+<div class="definition">
+    <strong>Circuit switching</strong> &mdash; a dedicated end-to-end path is reserved for the duration of a conversation; bandwidth is guaranteed. Classic example: the traditional telephone network (PSTN). <strong>Packet switching</strong> &mdash; data is chopped into packets, each labelled with a destination address, and each packet is routed independently across a shared network; no path is reserved in advance.
+</div>
+
+<table>
+    <thead>
+        <tr><th>Property</th><th>Circuit switching</th><th>Packet switching</th></tr>
+    </thead>
+    <tbody>
+        <tr><td>Path setup</td><td>Explicit call setup; a fixed route held open</td><td>No setup; packets routed independently (datagrams)</td></tr>
+        <tr><td>Bandwidth</td><td>Guaranteed for the circuit</td><td>Best-effort; shared across many flows</td></tr>
+        <tr><td>Efficiency</td><td>Low &mdash; idle circuit still consumes capacity</td><td>High &mdash; idle senders consume nothing</td></tr>
+        <tr><td>Resilience to link failure</td><td>Poor &mdash; call drops if a link on the path fails</td><td>Good &mdash; packets reroute around failures</td></tr>
+        <tr><td>Jitter/latency predictability</td><td>Very predictable</td><td>Variable (queueing)</td></tr>
+        <tr><td>Use case</td><td>Historical voice (PSTN)</td><td>The internet; modern voice (VoIP over IP)</td></tr>
+    </tbody>
+</table>
+
+<p>Packet switching has two flavours. In a pure <strong>datagram</strong> service (IP), each packet stands alone and can take a different route to its peer. In a <strong>virtual-circuit</strong> service (ATM, MPLS, some legacy X.25), a logical path is signalled before data flows, all subsequent packets follow that label-switched path, but the underlying network is still statistically multiplexed rather than reserving physical capacity. Virtual circuits deliver predictable ordering and latency without the bandwidth waste of a true circuit.</p>
+
+<div class="definition">
+    <strong>Packet vs circuit switching</strong> &mdash; packet switching statistically multiplexes many flows over shared links; circuit switching reserves end-to-end capacity for the duration of a conversation. The internet chose packet switching because it scales efficiently and survives partial failures; voice networks historically chose circuit switching because it delivered predictable voice quality &mdash; a choice that has now been reversed as VoIP matured.
+</div>
+
+<h2>3. Packets</h2>
+
+<h3>Packet structure</h3>
+
+<p>An IPv4 packet consists of a header (minimum 20 bytes) followed by a payload. Key header fields you should know:</p>
+
+<pre> 0                   1                   2                   3
+ 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1
++-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+|Ver=4  |  IHL  |Type of Service|          Total Length         |
++-------+-------+---------------+-------------------------------+
+|         Identification        |Flags|     Fragment Offset     |
++-------+---------------+-------+-------------------------------+
+|      TTL      |    Protocol   |         Header Checksum       |
++---------------+---------------+-------------------------------+
+|                       Source IP Address                       |
++---------------------------------------------------------------+
+|                    Destination IP Address                     |
++---------------------------------------------------------------+
+|                           ...Payload...                        |</pre>
+
+<ul>
+    <li><strong>Source / destination IP</strong> &mdash; 32 bits each; who sent it, where it is going.</li>
+    <li><strong>TTL (Time to Live)</strong> &mdash; decremented by each router. When it hits zero, the packet is discarded and an ICMP Time-Exceeded message is sent back. Prevents packets looping forever if a routing table is misconfigured.</li>
+    <li><strong>Protocol</strong> &mdash; what's inside the payload (6 = TCP, 17 = UDP, 1 = ICMP).</li>
+    <li><strong>Header checksum</strong> &mdash; protects the header only. The payload is protected by TCP/UDP checksums.</li>
+</ul>
+
+<h3>Why each part is there</h3>
+
+<ul>
+    <li><strong>Source address:</strong> so that the receiver can reply.</li>
+    <li><strong>Destination address:</strong> so that routers know where to send it.</li>
+    <li><strong>Sequence number:</strong> so that packets can be put back in order.</li>
+    <li><strong>Payload:</strong> the part of the message being carried.</li>
+    <li><strong>Checksum:</strong> so that errors can be found.</li>
+    <li><strong>Hop limit:</strong> so that a lost packet does not travel for ever.</li>
+</ul>
+
+<h3>The four layers</h3>
+
+<table>
+    <thead>
+        <tr><th>TCP/IP layer</th><th>Role</th><th>Units of data</th><th>Example protocols</th></tr>
+    </thead>
+    <tbody>
+        <tr><td>Application</td><td>End-user protocols; generates the data to send</td><td>Messages / streams</td><td>HTTP, HTTPS, DNS, SMTP, IMAP, FTP, SSH</td></tr>
+        <tr><td>Transport</td><td>End-to-end delivery; reliability (TCP) or speed (UDP); multiplexes by port number</td><td>Segments (TCP) / datagrams (UDP)</td><td>TCP, UDP, QUIC (over UDP)</td></tr>
+        <tr><td>Internet (Network)</td><td>Addressing and routing across networks</td><td>Packets</td><td>IP (v4/v6), ICMP, ARP-adjacent</td></tr>
+        <tr><td>Network Access (Link)</td><td>Framing and bit-level delivery on a single physical link</td><td>Frames / bits</td><td>Ethernet, Wi-Fi (802.11), PPP</td></tr>
+    </tbody>
+</table>
+
+<h2>4. Collisions</h2>
+
+<div class="definition">
+    <strong>Collision</strong> — Two devices send at the same time on a shared link, so the signals mix and the data is lost.
+</div>
+
+<p><strong>CSMA/CD</strong> (carrier sense multiple access with collision detection) deals with this on a wired network:</p>
+
+<ol>
+    <li>A device <strong>listens</strong>. If the link is busy, it waits.</li>
+    <li>If the link is free, it sends, and keeps listening.</li>
+    <li>If it detects a collision, it <strong>stops</strong> and sends a short jamming signal so that every device knows.</li>
+    <li>Each device waits for a <strong>random</strong> time, and then tries again.</li>
+</ol>
+
+<p>The time must be random. If both waited for the same time, they would collide again.</p>
+
+<p>Wireless devices cannot easily hear a collision, so they try to <strong>avoid</strong> one. They ask for permission to send first. This is CSMA/CA.</p>
+
+<p>A modern network uses a <strong>switch</strong>, which sends data only to the device it is meant for. This prevents most collisions.</p>
+
+<h2>5. Routing</h2>
+
+<h3>Routing &mdash; how a router decides where to send a packet</h3>
+
+<p>Every router holds a <strong>routing table</strong> keyed by destination network prefix. When a packet arrives the router performs a <strong>longest-prefix match</strong> against its table and forwards the packet out of the interface associated with the winning entry. The packet's destination IP is used &mdash; never the source. Layer-2 framing (with MAC addresses) is rewritten at every hop; Layer-3 addresses are preserved end-to-end.</p>
+
+<h3>What decides the route</h3>
+
+<ul>
+    <li>the number of <strong>hops</strong> (routers) on the way</li>
+    <li>how <strong>busy</strong> each link is</li>
+    <li>the <strong>speed</strong> of each link</li>
+    <li>links that have <strong>failed</strong></li>
+    <li>the <strong>cost</strong> of using a link.</li>
+</ul>
+
+<p>Each router keeps a <strong>routing table</strong> and updates it by exchanging information with its neighbours.</p>
+
+<h3>Finding the lowest-cost route</h3>
+
+<p><strong>Example.</strong> The links and their costs are: P–Q 5, P–R 2, R–Q 2, Q–S 4, R–S 9, S–T 1, Q–T 8. Find the cheapest route from P to T.</p>
+
+<table>
+    <tr><th>Router</th><th>Lowest cost from P</th><th>Comes from</th></tr>
+    <tr><td><strong>P</strong></td><td>0</td><td></td></tr>
+    <tr><td><strong>R</strong></td><td>2</td><td>P</td></tr>
+    <tr><td><strong>Q</strong></td><td>4 (not 5)</td><td>R</td></tr>
+    <tr><td><strong>S</strong></td><td>8 (not 11)</td><td>Q</td></tr>
+    <tr><td><strong>T</strong></td><td>9 (not 12)</td><td>S</td></tr>
+</table>
+
+<p>The cheapest route is <strong>P–R–Q–S–T</strong>, with a cost of <strong>9</strong>. It has the most hops, but the lowest cost.</p>
+
+<div class="exam-tip">Show the cost of the routes you <strong>rejected</strong> as well. This proves that yours is the lowest.</div>
+
+<h2>6. Calculating transfer rates</h2>
+
+<p><strong>Time = size of the file in bits ÷ transfer rate in bits per second</strong></p>
+
+<ul>
+    <li>File sizes are in <strong>bytes</strong>. Transfer rates are in <strong>bits</strong> per second.</li>
+    <li>Multiply bytes by <strong>8</strong> to get bits.</li>
+</ul>
+
+<p><strong>Example 1.</strong> A 45 MB file is sent at 90 megabits per second.</p>
+
+<ol>
+    <li>45 × 8 = 360 megabits</li>
+    <li>360 ÷ 90 = <strong>4 seconds</strong></li>
+</ol>
+
+<p><strong>Example 2.</strong> A camera sends 25 images a second, each of 60 kilobytes. What rate is needed?</p>
+
+<ol>
+    <li>25 × 60 000 = 1 500 000 bytes per second</li>
+    <li>× 8 = 12 000 000 bits per second</li>
+    <li><strong>12 megabits per second</strong></li>
+</ol>
+
+<p><strong>Example 3.</strong> 16 megabytes are sent at 8 megabits per second, but 20% of each packet is headers.</p>
+
+<ol>
+    <li>Useful rate: 0.80 × 8 = 6.4 megabits per second</li>
+    <li>Data: 16 × 8 = 128 megabits</li>
+    <li>Time: 128 ÷ 6.4 = <strong>20 s</strong></li>
+</ol>
+
+<div class="exam-tip">The real time is usually longer, because of headers, errors, and other users on the link.</div>
+
+<h2>7. The internet</h2>
+
+<div class="definition">
+    <strong>Internet</strong> — A worldwide system of linked networks that all use TCP/IP.
+</div>
+
+<ul>
+    <li>It is the <strong>infrastructure</strong>: the cables, satellites, routers and servers.</li>
+    <li>The <strong>World Wide Web</strong> is one service that uses it. Email, video calls and file transfer are others.</li>
+    <li>Nobody owns the whole internet. Many organisations own parts of it.</li>
+    <li>Data can take many routes, so it still works if one part fails.</li>
+    <li><strong>DNS</strong> servers turn a name such as example.com into an IP address.</li>
+</ul>
+
+</div>
+</body>
+</html>

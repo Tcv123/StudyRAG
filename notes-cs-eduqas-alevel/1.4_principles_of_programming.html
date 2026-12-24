@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.4 — Principles of Programming</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+        .tight th, .tight td { padding: 6px 3px; font-size: 0.7rem; text-align: center; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.4 Principles of Programming</h1>
+<p class="spec-ref">Eduqas A-Level Computer Science (A500) &mdash; Component 1: Programming and System Development</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 1</strong>. You need to compare programming paradigms and languages, explain why languages are standardised, and read and write syntax diagrams and BNF.</p>
+
+<h2>1. Programming paradigms</h2>
+
+<div class="definition">
+    <strong>Paradigm</strong> — A style or way of thinking about how a program is organised.
+</div>
+
+<table>
+    <tr><th>Paradigm</th><th>Main features</th><th>Used for</th></tr>
+    <tr><td><strong>Procedural</strong></td><td>A sequence of instructions, grouped into procedures and functions. The programmer decides the order.</td><td>Calculations, control programs</td></tr>
+    <tr><td><strong>Event-driven</strong></td><td>Code runs when an event happens, such as a click. A main loop waits for events.</td><td>Programs with windows and buttons, games</td></tr>
+    <tr><td><strong>Visual</strong></td><td>The programmer builds the program by placing objects on the screen, and then adds code to them.</td><td>Forms and simple business programs</td></tr>
+    <tr><td><strong>Mark-up</strong></td><td>Tags describe the structure and layout of a document.</td><td>Web pages</td></tr>
+    <tr><td><strong>Object-oriented</strong></td><td>Data and the methods that use it are kept together in objects.</td><td>Large systems, games, simulations</td></tr>
+</table>
+
+<div class="exam-tip">Most mark-up languages have no variables, selection or loops. They describe a page; they do not carry out a calculation.</div>
+
+<h2>2. The object-oriented approach</h2>
+
+<div class="definition">
+    <strong>Class</strong> — A template that defines the attributes and methods of a type of object.
+</div>
+
+<div class="definition">
+    <strong>Object</strong> — One instance of a class, with its own attribute values.
+</div>
+
+<div class="definition">
+    <strong>Method</strong> — A subprogram that belongs to a class and works on its data.
+</div>
+
+<p><strong>Example.</strong> The class BankAccount has the attributes Name and Balance, and the methods Deposit and Withdraw. Two objects made from it could be Ana's account with £50 and Tom's account with £900.</p>
+
+<ul>
+    <li><strong>Encapsulation:</strong> data can be changed only through the methods. So Withdraw can refuse to let Balance go below zero.</li>
+    <li><strong>Inheritance:</strong> a class SavingsAccount can take everything from BankAccount and add an InterestRate.</li>
+</ul>
+
+<h3>Advantages and Disadvantages of OOP</h3>
+
+<table>
+    <tr><th>Advantages</th><th>Disadvantages</th></tr>
+    <tr><td>Models real-world domains naturally (students, invoices, animals)</td><td>More boilerplate &mdash; short scripts become verbose</td></tr>
+    <tr><td>Reuse via inheritance and composition</td><td>Inheritance overused leads to fragile, rigid hierarchies</td></tr>
+    <tr><td>Encapsulation improves maintainability</td><td>Indirection and dynamic dispatch have a small performance cost</td></tr>
+    <tr><td>Polymorphism enables extensible, open/closed designs</td><td>Steep learning curve; easy to misuse (God objects, tight coupling)</td></tr>
+    <tr><td>Large teams can divide work by class</td><td>Debugging call graphs across many classes can be hard</td></tr>
+</table>
+
+<h2>3. High-level and low-level languages</h2>
+
+<table>
+    <tr><th></th><th>High-level</th><th>Low-level</th></tr>
+    <tr><td><strong>Looks like</strong></td><td>English and maths</td><td>Mnemonics (assembly) or binary (machine code)</td></tr>
+    <tr><td><strong>One statement becomes</strong></td><td>Many machine instructions</td><td>One machine instruction</td></tr>
+    <tr><td><strong>Runs on</strong></td><td>Many types of computer</td><td>One type of processor</td></tr>
+    <tr><td><strong>Control of hardware</strong></td><td>Indirect</td><td>Direct</td></tr>
+    <tr><td><strong>Writing and debugging</strong></td><td>Quicker</td><td>Slower</td></tr>
+</table>
+
+<p><strong>Choose a low-level language when:</strong></p>
+
+<ul>
+    <li>the program must control hardware directly, such as a <strong>device driver</strong></li>
+    <li>memory is very limited, as in a small <strong>embedded system</strong></li>
+    <li>speed is critical, and every instruction counts.</li>
+</ul>
+
+<p><strong>Choose a high-level language when:</strong></p>
+
+<ul>
+    <li>the program is large or must be finished quickly</li>
+    <li>it must run on <strong>different types</strong> of computer</li>
+    <li>other people will maintain it.</li>
+</ul>
+
+<h3>The same task in both</h3>
+
+<p>To add 5 to a total in a high-level language:</p>
+
+<pre>
+total = total + 5
+</pre>
+
+<p>In assembly language, the same task needs three instructions:</p>
+
+<pre>
+LDA total
+ADD five
+STA total
+</pre>
+
+<h2>4. Why computer languages are standardised</h2>
+
+<p>A <strong>standard</strong> is an agreed definition of a language: its keywords, its grammar and what each statement does.</p>
+
+<p><strong>Reasons for a standard:</strong></p>
+
+<ul>
+    <li>A program can be moved to another computer with few changes.</li>
+    <li>Programmers can work on different projects without learning a new version.</li>
+    <li>Different compilers give the same results.</li>
+</ul>
+
+<p><strong>Difficulties:</strong></p>
+
+<ul>
+    <li>Companies have already spent money on their own versions.</li>
+    <li>It takes years to agree on a standard, and by then new features are wanted.</li>
+    <li>A change to the standard may stop old programs from working.</li>
+    <li>Nobody can force every company to follow it.</li>
+</ul>
+
+<h2>5. Natural language is ambiguous</h2>
+
+<p>Computer languages need an exact syntax, because a computer cannot guess what is meant.</p>
+
+<table>
+    <tr><th>Sentence</th><th>Possible meanings</th></tr>
+    <tr><td>"I saw the man with the telescope"</td><td>Who has the telescope?</td></tr>
+    <tr><td>"Delete the files from last week that are old"</td><td>Are the files old, or the week?</td></tr>
+    <tr><td>"Give the students tests and books for practice"</td><td>Are the tests for practice too?</td></tr>
+</table>
+
+<p>In a programming language, each statement must have <strong>exactly one meaning</strong>.</p>
+
+<h2>6. Syntax diagrams</h2>
+
+<p>A syntax diagram shows the allowed order of symbols. Follow the arrows from left to right.</p>
+
+<ul>
+    <li><strong>Rounded shapes or circles</strong> hold characters that appear exactly as shown (terminals).</li>
+    <li><strong>Rectangles</strong> hold names that are defined in another diagram (non-terminals).</li>
+    <li>A path that <strong>splits</strong> shows a choice.</li>
+    <li>A path that <strong>loops back</strong> shows that something can be repeated.</li>
+</ul>
+
+<p>If you can follow a path from start to end for a string, the string is <strong>valid</strong>.</p>
+
+<h2>7. Backus-Naur form (BNF)</h2>
+
+<p>BNF describes the same rules in text. Eduqas does <strong>not</strong> use extended BNF.</p>
+
+<table>
+    <tr><th>Symbol</th><th>Meaning</th></tr>
+    <tr><td><strong>&lt; &gt;</strong></td><td>A name that is defined by a rule</td></tr>
+    <tr><td><strong>::=</strong></td><td>Is defined as</td></tr>
+    <tr><td><strong>A vertical line</strong></td><td>Or</td></tr>
+</table>
+
+<p><strong>Example 1.</strong> A digit and a letter:</p>
+
+<ul>
+    <li>&lt;digit&gt; ::= 0|1|2|3|4|5|6|7|8|9</li>
+    <li>&lt;letter&gt; ::= A|B|C| … |Z</li>
+</ul>
+
+<p><strong>Example 2.</strong> One or more digits:</p>
+
+<ul>
+    <li>&lt;integer&gt; ::= &lt;digit&gt; | &lt;digit&gt;&lt;integer&gt;</li>
+</ul>
+
+<p>This rule is <strong>recursive</strong>: it uses its own name. That is how BNF shows a repeat. To test 407:</p>
+
+<ol>
+    <li>407 is the digit 4 followed by the integer 07.</li>
+    <li>07 is the digit 0 followed by the integer 7.</li>
+    <li>7 is a digit, so it is an integer. <strong>407 is valid.</strong></li>
+</ol>
+
+<p><strong>Example 3.</strong> A product code is two letters followed by one or more digits:</p>
+
+<ul>
+    <li>&lt;code&gt; ::= &lt;letter&gt;&lt;letter&gt;&lt;integer&gt;</li>
+    <li>AB7 and XY120 are valid. A77 is not, because its second character is a digit.</li>
+</ul>
+
+<p><strong>Example 4.</strong> A variable name starts with a letter, then has any number of letters or digits:</p>
+
+<ul>
+    <li>&lt;name&gt; ::= &lt;letter&gt; | &lt;name&gt;&lt;letter&gt; | &lt;name&gt;&lt;digit&gt;</li>
+</ul>
+
+<div class="exam-tip">Every recursive rule needs a part that is <strong>not</strong> recursive. Without &lt;digit&gt; as a choice in Example 2, the rule would never end.</div>
+
+<div class="exam-tip">Check your rules by testing one valid string and one string that should fail.</div>
+
+</div>
+</body>
+</html>

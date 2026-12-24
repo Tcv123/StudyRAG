@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.1 — Hardware and Communication</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+        .tight th, .tight td { padding: 6px 3px; font-size: 0.7rem; text-align: center; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.1 Hardware and Communication</h1>
+<p class="spec-ref">Eduqas A-Level Computer Science (A500) &mdash; Component 2: Computer Architecture, Data, Communication and Applications</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 2</strong>. You need to describe the parts of a computer and how they work together, parallel processing, simple assembly language, devices, storage, and how networks communicate.</p>
+
+<h2>1. Computer architecture</h2>
+
+<h3>Von Neumann vs Harvard Architecture</h3>
+
+<div class="definition">
+    The <strong>Von Neumann architecture</strong> stores both <strong>program instructions and data in the same memory</strong>, accessed through a <strong>single shared bus</strong>. Instructions are fetched and executed <strong>sequentially</strong> using the stored program concept (1945). Virtually all general-purpose computers (PCs, servers, smartphones running application code) use this model.
+</div>
+
+<div class="definition">
+    The <strong>Harvard architecture</strong> uses <strong>physically separate memories</strong> for instructions and data, connected by <strong>separate buses</strong>. This allows the CPU to fetch an instruction and read data <strong>simultaneously</strong>, improving throughput. It is common in embedded systems, microcontrollers (PIC, AVR, ARM Cortex-M) and digital signal processors (DSPs).</div>
+
+<p>Modern high-performance CPUs (x86, ARM Cortex-A) are said to be <strong>modified Harvard</strong>: the main memory is unified (Von Neumann), but the on-chip L1 cache is split into a separate <strong>instruction cache (L1i)</strong> and <strong>data cache (L1d)</strong>. This gives Harvard-style simultaneous fetch at cache level while retaining Von Neumann's programming flexibility.</p>
+
+<table>
+    <tr><th>Feature</th><th>Von Neumann</th><th>Harvard</th></tr>
+    <tr><td>Memory</td><td>Single unified memory for instructions + data</td><td>Separate instruction memory and data memory</td></tr>
+    <tr><td>Buses</td><td>One shared bus (address + data + control)</td><td>Separate buses for instructions and data</td></tr>
+    <tr><td>Simultaneous fetch/read?</td><td>No &mdash; one at a time (Von Neumann bottleneck)</td><td>Yes &mdash; instruction and data accessed in parallel</td></tr>
+    <tr><td>Flexibility</td><td>High &mdash; instructions and data interchangeable (self-modifying code possible)</td><td>Lower &mdash; instruction memory often read-only</td></tr>
+    <tr><td>Complexity / cost</td><td>Simpler, cheaper hardware</td><td>More complex, higher hardware cost</td></tr>
+    <tr><td>Typical use</td><td>General-purpose computers (desktops, laptops, servers)</td><td>Embedded systems, microcontrollers, DSPs (audio, radio, motor control)</td></tr>
+    <tr><td>Example</td><td>x86 PC running Windows</td><td>ATmega328 (Arduino Uno), TI C6000 DSP</td></tr>
+</table>
+
+<div class="exam-tip">The <strong>Von Neumann bottleneck</strong> is the fact that instructions and data share a single bus, so only one can be transferred at a time. Mentioning this by name earns marks in compare/contrast questions. Harvard architecture removes this bottleneck by duplicating the bus.</div>
+
+<h3>Key CPU Components</h3>
+
+<table>
+    <tr><th>Component</th><th>Function</th><th>A-Level detail</th></tr>
+    <tr><td><strong>ALU (Arithmetic Logic Unit)</strong></td><td>Performs all arithmetic and logical operations</td><td>Arithmetic (ADD, SUB, MUL, DIV, shifts), logic (AND, OR, NOT, XOR) and comparisons. Reads operands from registers, writes result back to a register (typically ACC) and updates <strong>status register flags</strong> (zero, negative, carry, overflow).</td></tr>
+    <tr><td><strong>Control Unit (CU)</strong></td><td>Orchestrates execution of instructions</td><td>Fetches instructions, decodes the opcode, and issues <strong>micro-operations</strong> / control signals on the control bus to direct data flow between registers, ALU, cache and memory. Can be <strong>hardwired</strong> (fast, fixed logic) or <strong>microcoded</strong> (flexible, uses a small program in ROM).</td></tr>
+    <tr><td><strong>Registers</strong></td><td>Tiny, extremely fast on-die storage</td><td>Accessed in a single clock cycle. Include dedicated special-purpose registers (PC, MAR, MDR, CIR, ACC, SR) plus a bank of general-purpose registers (e.g. R0&ndash;R15 on ARM, RAX/RBX/... on x86-64) used to hold operands and intermediate results.</td></tr>
+    <tr><td><strong>Cache</strong></td><td>Fast SRAM buffer between CPU and RAM</td><td>Keeps copies of recently used instructions/data. Organised as L1 (split i/d, per-core), L2 (per-core), L3 (shared). Reduces average memory access time by exploiting <strong>locality of reference</strong>.</td></tr>
+    <tr><td><strong>Clock</strong></td><td>Synchronises operations</td><td>Crystal oscillator produces a square-wave signal at a fixed frequency (e.g. 3.5&nbsp;GHz = 3.5&times;10<sup>9</sup> cycles/sec). Each micro-operation takes one or more clock cycles.</td></tr>
+    <tr><td><strong>Buses</strong></td><td>Communication pathways</td><td>See next section &mdash; address, data and control buses.</td></tr>
+</table>
+
+<h3>Buses &mdash; Function and Typical Widths</h3>
+
+<table>
+    <tr><th>Bus</th><th>Carries</th><th>Direction</th><th>Typical width</th><th>Effect of wider bus</th></tr>
+    <tr><td><strong>Address Bus</strong></td><td>Memory addresses specifying the location to read/write</td><td>Unidirectional (CPU &rarr; memory)</td><td>32 or 64 bits (some embedded: 16&ndash;24)</td><td>More addressable memory: <em>n</em>-bit bus &rarr; 2<sup><em>n</em></sup> locations. 32-bit = 4&nbsp;GiB; 64-bit = 16&nbsp;EiB (theoretical).</td></tr>
+    <tr><td><strong>Data Bus</strong></td><td>Actual data and instructions being transferred</td><td>Bidirectional</td><td>64 bits (modern desktop); 128/256/512 in memory channels</td><td>More data per transfer &rarr; higher throughput, fewer memory cycles for wide values.</td></tr>
+    <tr><td><strong>Control Bus</strong></td><td>Control signals: <code>READ</code>, <code>WRITE</code>, clock, interrupt request (IRQ), bus request/grant, reset</td><td>Bidirectional (mix of CPU-out and device-in signals)</td><td>Typically ~10&ndash;20 individual lines</td><td>More lines = more control signals &rarr; richer behaviour (e.g. DMA, multiple IRQs).</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Bus width</strong> = the number of parallel wires in the bus, i.e. how many bits can be transmitted simultaneously. The <strong>address bus width</strong> determines the <strong>maximum addressable memory</strong>; the <strong>data bus width</strong> determines <strong>how much data is transferred per cycle</strong>.
+</div>
+
+<h2>2. Memory and cache</h2>
+
+<table>
+    <tr><th>Type</th><th>Volatile?</th><th>Use</th></tr>
+    <tr><td><strong>RAM</strong></td><td>Yes</td><td>Programs and data in use now</td></tr>
+    <tr><td><strong>ROM</strong></td><td>No</td><td>Start-up instructions</td></tr>
+    <tr><td><strong>Cache</strong></td><td>Yes</td><td>Copies of data and instructions that are used often</td></tr>
+    <tr><td><strong>Registers</strong></td><td>Yes</td><td>The few values that the processor is working on now</td></tr>
+</table>
+
+<p><strong>Cache</strong> is faster than RAM but smaller and more expensive. The processor looks in cache first. If the data is there (a <strong>hit</strong>), it saves time. If it is not (a <strong>miss</strong>), it is fetched from RAM and copied into cache.</p>
+
+<h3>The Fetch-Decode-Execute (FDE) Cycle</h3>
+
+<p>The FDE cycle is the fundamental execution loop of a Von Neumann CPU. At A-Level you must be able to describe each step using <strong>register transfer notation (RTN)</strong>, e.g. <code>MAR &larr; [PC]</code> means "the contents of PC are copied into MAR".</p>
+
+<h4>Fetch</h4>
+<pre>
+1.  MAR   &larr; [PC]                  ; address of next instruction into MAR
+2.  PC    &larr; [PC] + 1              ; increment PC (ready for next fetch)
+3.  MDR   &larr; [Memory[MAR]]         ; CU issues READ; data bus returns value
+4.  CIR   &larr; [MDR]                 ; copy instruction into CIR, freeing MDR
+</pre>
+
+<h4>Decode</h4>
+<pre>
+5.  CU splits [CIR] into opcode and operand
+6.  CU selects the appropriate micro-operations for this opcode
+</pre>
+
+<h4>Execute</h4>
+<pre>
+7a. (Arithmetic)   ACC &larr; [ACC] OP [operand]     ; ALU sets SR flags
+7b. (Load)         MAR &larr; operand
+                    MDR &larr; [Memory[MAR]]
+                    ACC &larr; [MDR]
+7c. (Store)        MAR &larr; operand
+                    MDR &larr; [ACC]
+                    Memory[MAR] &larr; [MDR]         ; CU issues WRITE
+7d. (Branch taken) PC  &larr; operand                ; changes next fetch address
+</pre>
+
+<p>After the execute phase the cycle repeats &mdash; step 1 begins again using the new PC.</p>
+
+
+<svg viewBox="0 0 720 360" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <defs>
+    <marker id="arrF" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#2563eb"/></marker>
+  </defs>
+  <text x="360" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Fetch-Decode-Execute Cycle &mdash; Data Flow</text>
+  
+  <rect x="30" y="60" width="100" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="80" y="82" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e3a5f">PC</text>
+  <text x="80" y="99" text-anchor="middle" font-size="9" fill="#374151">next addr</text>
+  
+  <rect x="180" y="60" width="100" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="230" y="82" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e3a5f">MAR</text>
+  <text x="230" y="99" text-anchor="middle" font-size="9" fill="#374151">address bus</text>
+  
+  <rect x="330" y="40" width="110" height="90" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="385" y="65" text-anchor="middle" font-size="12" font-weight="bold" fill="#166534">Memory</text>
+  <text x="385" y="85" text-anchor="middle" font-size="9" fill="#374151">RAM</text>
+  <text x="385" y="100" text-anchor="middle" font-size="9" fill="#374151">data + instr</text>
+  <text x="385" y="115" text-anchor="middle" font-size="9" fill="#374151">stored together</text>
+  
+  <rect x="490" y="60" width="100" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="540" y="82" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e3a5f">MDR</text>
+  <text x="540" y="99" text-anchor="middle" font-size="9" fill="#374151">data bus</text>
+  
+  <rect x="490" y="150" width="100" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="540" y="172" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e3a5f">CIR</text>
+  <text x="540" y="189" text-anchor="middle" font-size="9" fill="#374151">instruction</text>
+  
+  <rect x="330" y="160" width="110" height="60" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="385" y="185" text-anchor="middle" font-size="12" font-weight="bold" fill="#92400e">Control Unit</text>
+  <text x="385" y="203" text-anchor="middle" font-size="9" fill="#374151">decode + signals</text>
+  
+  <rect x="330" y="250" width="110" height="60" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="385" y="275" text-anchor="middle" font-size="12" font-weight="bold" fill="#166534">ALU</text>
+  <text x="385" y="293" text-anchor="middle" font-size="9" fill="#374151">execute, set SR</text>
+  
+  <rect x="180" y="250" width="100" height="60" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="230" y="275" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e3a5f">ACC</text>
+  <text x="230" y="293" text-anchor="middle" font-size="9" fill="#374151">working register</text>
+  
+  <line x1="130" y1="85" x2="178" y2="85" stroke="#2563eb" stroke-width="2" marker-end="url(#arrF)"/>
+  <text x="154" y="78" text-anchor="middle" font-size="8" fill="#2563eb">MAR&larr;[PC]</text>
+  <line x1="280" y1="85" x2="328" y2="85" stroke="#dc2626" stroke-width="2" marker-end="url(#arrF)"/>
+  <text x="304" y="78" text-anchor="middle" font-size="8" fill="#dc2626">addr bus</text>
+  <line x1="440" y1="85" x2="488" y2="85" stroke="#2563eb" stroke-width="2" marker-end="url(#arrF)"/>
+  <text x="464" y="78" text-anchor="middle" font-size="8" fill="#2563eb">data bus</text>
+  <line x1="540" y1="110" x2="540" y2="148" stroke="#2563eb" stroke-width="2" marker-end="url(#arrF)"/>
+  <text x="560" y="132" text-anchor="middle" font-size="8" fill="#2563eb">CIR&larr;[MDR]</text>
+  <line x1="488" y1="175" x2="442" y2="185" stroke="#7c3aed" stroke-width="2" marker-end="url(#arrF)"/>
+  <line x1="385" y1="220" x2="385" y2="248" stroke="#7c3aed" stroke-width="2" marker-end="url(#arrF)"/>
+  <text x="405" y="238" text-anchor="middle" font-size="8" fill="#7c3aed">ctrl signals</text>
+  <line x1="330" y1="280" x2="282" y2="280" stroke="#2563eb" stroke-width="2" marker-end="url(#arrF)"/>
+  <text x="306" y="273" text-anchor="middle" font-size="8" fill="#2563eb">result</text>
+  <line x1="230" y1="248" x2="230" y2="115" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="360" y="340" text-anchor="middle" font-size="10" fill="#6b7280" font-style="italic">Blue = data path &middot; Red = address path &middot; Purple = control path</text>
+</svg>
+
+<div class="exam-tip">At A-Level you are expected to use <strong>register transfer notation</strong>. Write <code>MAR &larr; [PC]</code> rather than prose. Square brackets mean "the contents of"; the arrow means "copy into". Always show the PC increment on its own line: <code>PC &larr; [PC] + 1</code>.</div>
+
+<h4>Worked FDE Trace &mdash; Three Instructions</h4>
+<pre>
+Memory layout:
+  0:  LOAD  10     (load value at addr 10 into ACC)
+  1:  ADD   11     (add value at addr 11 to ACC)
+  2:  STORE 12     (store ACC into addr 12)
+  10: 7              (data)
+  11: 5              (data)
+  12: ?              (result destination)
+
+Cycle 1  LOAD 10
+  FETCH    MAR &larr; [PC]=0     PC &larr; 1
+           MDR &larr; Memory[0]="LOAD 10"
+           CIR &larr; [MDR]
+  DECODE   opcode=LOAD, operand=10
+  EXECUTE  MAR &larr; 10
+           MDR &larr; Memory[10]=7
+           ACC &larr; [MDR]=7
+
+Cycle 2  ADD 11
+  FETCH    MAR &larr; [PC]=1     PC &larr; 2
+           MDR &larr; Memory[1]="ADD 11"
+           CIR &larr; [MDR]
+  DECODE   opcode=ADD, operand=11
+  EXECUTE  MAR &larr; 11
+           MDR &larr; Memory[11]=5
+           ALU:  ACC &larr; [ACC]+[MDR] = 7+5 = 12
+           SR: Z=0, N=0, C=0, V=0
+
+Cycle 3  STORE 12
+  FETCH    MAR &larr; [PC]=2     PC &larr; 3
+           MDR &larr; Memory[2]="STORE 12"
+           CIR &larr; [MDR]
+  DECODE   opcode=STORE, operand=12
+  EXECUTE  MAR &larr; 12
+           MDR &larr; [ACC]=12
+           Memory[12] &larr; [MDR]   (CU asserts WRITE on control bus)
+</pre>
+
+<h2>3. Parallel processing</h2>
+
+<div class="definition">
+    <strong>Parallel processing</strong> — Several processors or cores work on parts of the same problem at the same time.
+</div>
+
+<h3>Multicore and Parallel Systems</h3>
+
+<div class="definition">
+    A <strong>multicore processor</strong> contains two or more independent processing cores on a single chip, each with its own ALU, CU, registers and usually private L1 and L2 caches, sharing L3 cache and the memory controller. Cores can execute different threads <strong>truly in parallel</strong>.
+</div>
+
+<p>Related terms:</p>
+<ul>
+    <li><strong>Multi-processor</strong>: multiple physically separate CPU chips in one system (used in servers).</li>
+    <li><strong>Simultaneous Multithreading (SMT / Hyper-Threading)</strong>: a single core appears as 2 logical cores to the OS by duplicating register files and running two threads interleaved through the pipeline. Gives ~20&ndash;30% extra throughput, not 2&times;.</li>
+    <li><strong>SIMD (Single Instruction, Multiple Data)</strong>: one instruction operates on a vector of values simultaneously (e.g. x86 SSE/AVX, ARM NEON). The core principle behind GPUs.</li>
+    <li><strong>MIMD (Multiple Instruction, Multiple Data)</strong>: what general-purpose multicore CPUs are &mdash; each core can run different code on different data.</li>
+</ul>
+
+<p><strong>Parallel processing</strong> is only effective if the task can be decomposed into independent sub-tasks. Tasks with heavy data dependencies or sequential logic gain little. Overheads of synchronisation (locks, cache coherency, communication) reduce real-world speed-up below the theoretical maximum (Amdahl's Law).</p>
+
+<h3>What limits it</h3>
+
+<ul>
+    <li>Some steps must wait for the <strong>result</strong> of an earlier step, so they cannot run at the same time.</li>
+    <li>Work has to be <strong>shared out</strong> and the results <strong>joined</strong> again, which takes time.</li>
+    <li>Processors may have to wait to use the same <strong>memory</strong>.</li>
+    <li>Programs must be <strong>written</strong> in a way that allows it.</li>
+</ul>
+
+<h3>Calculating the new run time</h3>
+
+<p><strong>New time = time that cannot be shared + (time that can be shared ÷ number of processors)</strong></p>
+
+<p><strong>Example.</strong> A task takes 100 s. 80% of it can be run in parallel on 4 processors.</p>
+
+<ol>
+    <li>Cannot be shared: 20 s</li>
+    <li>Can be shared: 80 ÷ 4 = 20 s</li>
+    <li>New time: <strong>40 s</strong>, which is 2.5 times faster and not 4 times.</li>
+</ol>
+
+<p>However many processors you add, this task can never take less than <strong>20 s</strong>.</p>
+
+<div class="exam-tip">Work out the part that <strong>cannot</strong> be shared first. It does not get any shorter.</div>
+
+<h2>4. Assembly language</h2>
+
+<p>Eduqas gives you the instruction set in the question. A typical small set is:</p>
+
+<table>
+    <tr><th>Instruction</th><th>Meaning</th></tr>
+    <tr><td><strong>LDA x</strong></td><td>Load the value at address x into the accumulator</td></tr>
+    <tr><td><strong>STA x</strong></td><td>Store the accumulator at address x</td></tr>
+    <tr><td><strong>ADD x / SUB x</strong></td><td>Add or subtract the value at address x</td></tr>
+    <tr><td><strong>CMP x</strong></td><td>Compare the accumulator with the value at address x</td></tr>
+    <tr><td><strong>BRA label</strong></td><td>Branch (jump) always</td></tr>
+    <tr><td><strong>BEQ / BNE / BGE label</strong></td><td>Branch if equal, not equal, greater or equal</td></tr>
+    <tr><td><strong>HLT</strong></td><td>Stop</td></tr>
+</table>
+
+<p><strong>Example 1.</strong> Add the values in 50 and 51, and store the result in 52.</p>
+
+<ol>
+    <li>LDA 50</li>
+    <li>ADD 51</li>
+    <li>STA 52</li>
+    <li>HLT</li>
+</ol>
+
+<p><strong>Example 2.</strong> Store the larger of the values in 70 and 71 in 72.</p>
+
+<ol>
+    <li>LDA 70</li>
+    <li>CMP 71</li>
+    <li>BGE save</li>
+    <li>LDA 71</li>
+    <li>save: STA 72</li>
+    <li>HLT</li>
+</ol>
+
+<h3>Showing how a program runs</h3>
+
+<p>Draw a table with a column for the <strong>accumulator</strong> and one for each <strong>address</strong>. For Example 1, with 6 in address 50 and 9 in address 51:</p>
+
+<table>
+    <tr><th>Instruction</th><th>Accumulator</th><th>Address 52</th></tr>
+    <tr><td>LDA 50</td><td>6</td><td></td></tr>
+    <tr><td>ADD 51</td><td>15</td><td></td></tr>
+    <tr><td>STA 52</td><td>15</td><td>15</td></tr>
+</table>
+
+<div class="exam-tip">LDA <strong>copies</strong> a value. The number in memory stays where it is.</div>
+
+<h2>5. Input and output</h2>
+
+<h3>Input Devices</h3>
+
+<table>
+    <tr><th>Device</th><th>How it works</th><th>Typical use</th></tr>
+    <tr><td><strong>Keyboard</strong></td><td>Matrix of switches; microcontroller scans the matrix, sends scan codes over USB/Bluetooth.</td><td>Text input, command entry</td></tr>
+    <tr><td><strong>Mouse</strong></td><td>Optical sensor (LED + tiny camera) tracks surface texture; changes sent as dx/dy deltas.</td><td>GUI pointing</td></tr>
+    <tr><td><strong>Scanner</strong></td><td>Strip of CCD/CIS sensors illuminated by LED; captures reflected light to produce a bitmap. OCR software may then convert the image to text.</td><td>Digitising documents and photos</td></tr>
+    <tr><td><strong>Microphone</strong></td><td>Diaphragm vibrates with sound waves, producing an analogue voltage; ADC samples at e.g. 44.1&nbsp;kHz to produce digital audio.</td><td>Voice input, recording, calls</td></tr>
+    <tr><td><strong>Barcode reader</strong></td><td>Laser or CCD reads the widths of black/white stripes representing a number; software looks the code up in a database.</td><td>Retail, inventory, libraries</td></tr>
+    <tr><td><strong>RFID reader</strong></td><td>Reader emits a radio field; a passive tag (with no battery) uses that energy to transmit its unique ID back. Active tags have batteries and longer range.</td><td>Contactless cards, warehouse tracking, passports, livestock tagging</td></tr>
+    <tr><td><strong>Biometric sensors</strong></td><td>Capture a physical or behavioural characteristic: fingerprint (capacitive/optical), iris pattern, face geometry, voice. Converted to a template and compared to a stored one.</td><td>Authentication, border control, phone unlock</td></tr>
+    <tr><td><strong>Sensors</strong> (automatic input)</td><td>Transducers convert a physical quantity to an electrical signal; ADC digitises it. Examples: <strong>temperature</strong> (thermistor, thermocouple), <strong>pressure</strong> (piezoelectric), <strong>light</strong> (LDR, photodiode), <strong>humidity</strong>, <strong>proximity</strong>, <strong>accelerometer/gyro</strong>.</td><td>Embedded/control systems, IoT, cars, weather stations, factory automation</td></tr>
+    <tr><td><strong>Touchscreen</strong></td><td>Capacitive: detects change in electric field when a finger touches the glass. Resistive: two conductive layers pressed together.</td><td>Phones, kiosks, tablets</td></tr>
+</table>
+
+<h3>Output Devices</h3>
+
+<h4>Monitors</h4>
+
+<table>
+    <tr><th>Type</th><th>How it works</th><th>Pros / cons</th></tr>
+    <tr><td><strong>LCD</strong> (Liquid Crystal Display)</td><td>A fluorescent backlight (historically CCFL) shines through a sheet of liquid crystal cells. Each cell twists light by an amount controlled by voltage, and a colour filter and polariser determine which colours reach the viewer.</td><td>Thin, cheap, energy-efficient vs CRT; but requires separate backlight and has limited contrast (blacks are grey).</td></tr>
+    <tr><td><strong>LED</strong> (LED-backlit LCD)</td><td>Same LCD panel, but backlit with <strong>LEDs</strong> instead of a fluorescent tube. The LCD still forms the image; "LED TV" is a marketing term for LED-backlit LCD.</td><td>Thinner, more energy-efficient, better contrast than CCFL (local dimming possible), longer lifetime.</td></tr>
+    <tr><td><strong>OLED</strong> (Organic LED)</td><td>Each pixel is a tiny organic LED that emits its own light when current is applied &mdash; <strong>no backlight</strong>. Black pixels are completely off.</td><td>Perfect blacks, infinite contrast, very thin, flexible, wide viewing angle. Drawbacks: more expensive, organic materials degrade (especially blue pixels) causing possible <strong>burn-in</strong>.</td></tr>
+</table>
+
+<h4>Printers</h4>
+
+<table>
+    <tr><th>Type</th><th>How it works</th><th>Typical use</th></tr>
+    <tr><td><strong>Inkjet</strong></td><td>Print head sprays microscopic droplets of liquid ink onto paper. Droplets are formed by thermal (heating ink to create a bubble) or piezoelectric methods.</td><td>Home printing, photos. Cheap hardware, expensive ink.</td></tr>
+    <tr><td><strong>Laser</strong></td><td>Laser draws the page image as an electrostatic charge pattern on a rotating drum. Charged toner (powdered plastic/pigment) sticks to those areas, is transferred to paper, and fused by heat/pressure from the fuser unit.</td><td>Office, high-volume text. Fast, high quality, lower cost per page.</td></tr>
+    <tr><td><strong>3D printer</strong></td><td>Additive manufacturing &mdash; builds an object layer by layer from a digital model. <strong>FDM</strong>: extrudes molten plastic filament. <strong>SLA</strong>: uses a UV laser to cure liquid resin. <strong>SLS</strong>: sintered powder with a laser.</td><td>Prototyping, custom parts, medical implants, small-run manufacturing.</td></tr>
+</table>
+
+<h4>Speakers and Actuators</h4>
+<ul>
+    <li><strong>Speakers</strong>: DAC converts digital audio to an analogue voltage, amplified and sent to a coil. The coil in a magnetic field moves a diaphragm, producing sound waves.</li>
+    <li><strong>Actuators</strong> are output devices used in control systems to <em>physically act on the environment</em>: motors (rotation), solenoids (linear push/pull), servo motors (precise angular position), relays (switch high-current circuits), heaters, valves, speakers. Essential in embedded/robotic systems &mdash; the output that closes the feedback loop started by sensors.</li>
+</ul>
+
+<h3>Three kinds of voice input</h3>
+
+<table>
+    <tr><th>Type</th><th>What it does</th><th>How suitable?</th></tr>
+    <tr><td><strong>Command and control</strong></td><td>Recognises a small set of commands, such as "call home"</td><td>Reliable, as there are few words. Good in cars.</td></tr>
+    <tr><td><strong>Vocabulary dictation</strong></td><td>Turns any speech into text</td><td>Must know many words. Needs a quiet room and checking.</td></tr>
+    <tr><td><strong>Voice print recognition</strong></td><td>Checks <strong>who</strong> is speaking</td><td>Used for security, such as telephone banking. A cold or a recording can cause errors.</td></tr>
+</table>
+
+<h2>6. Secondary storage</h2>
+
+<h3>Secondary Storage Comparison</h3>
+
+<table>
+    <tr><th>Type</th><th>Capacity</th><th>Speed</th><th>Cost/GB</th><th>Durability</th><th>Typical use</th></tr>
+    <tr><td>HDD</td><td>1&ndash;20&nbsp;TB</td><td>~100&ndash;200&nbsp;MB/s, 5&ndash;10&nbsp;ms seek</td><td>Very low (~£0.02/GB)</td><td>Fragile (shock); magnetic patterns stable for decades if undisturbed</td><td>Bulk desktop / NAS / servers</td></tr>
+    <tr><td>SSD</td><td>128&nbsp;GB&ndash;8&nbsp;TB</td><td>500&ndash;7,000&nbsp;MB/s, &lt;0.1&nbsp;ms</td><td>Medium (~£0.08/GB)</td><td>Shock-resistant; finite write cycles</td><td>OS drive, laptops, gaming, performance-critical</td></tr>
+    <tr><td>Optical</td><td>700&nbsp;MB (CD) &ndash; 50&nbsp;GB (BD)</td><td>Slow (~1&ndash;72&nbsp;MB/s)</td><td>Very low per disc</td><td>Scratch-sensitive; 50&ndash;100&nbsp;yr if kept properly</td><td>Distribution, archival, read-only media</td></tr>
+    <tr><td>Magnetic tape</td><td>Up to 18&nbsp;TB/cartridge</td><td>Fast sequential (~400&nbsp;MB/s); very slow random</td><td>Extremely low (~£0.003/GB)</td><td>Excellent 30+ year shelf life if stored properly</td><td>Long-term archival, cold backup</td></tr>
+</table>
+
+<h3>Disc fragmentation</h3>
+
+<div class="definition">
+    <strong>Fragmentation</strong> — The parts of a file are stored in separate places on a disc.
+</div>
+
+<ol>
+    <li>When files are deleted, they leave gaps.</li>
+    <li>A new file may be too big for one gap, so it is split between several.</li>
+    <li>The read/write head must move to several places to read one file, so access is <strong>slower</strong>.</li>
+    <li>A <strong>defragmentation</strong> program moves the parts of each file together and joins up the free space.</li>
+</ol>
+
+<p>Solid state drives have no moving head, so they do not need this. Extra writing would also wear them out sooner.</p>
+
+<h2>7. How networks communicate</h2>
+
+<div class="definition">
+    <strong>Protocol</strong> — An agreed set of rules for communication between devices.
+</div>
+
+<p><strong>Standards</strong> matter because devices from different makers must be able to work together. Without them, each maker's equipment would work only with its own.</p>
+
+<table>
+    <tr><th>Protocol</th><th>What it is for</th></tr>
+    <tr><td><strong>HTTP</strong></td><td>Sending web pages</td></tr>
+    <tr><td><strong>FTP</strong></td><td>Sending files</td></tr>
+    <tr><td><strong>SMTP</strong></td><td>Sending email</td></tr>
+    <tr><td><strong>IMAP</strong></td><td>Reading email that is kept on a server, from several devices</td></tr>
+    <tr><td><strong>TCP/IP</strong></td><td>Splitting data into packets, addressing them, and checking that they arrive</td></tr>
+    <tr><td><strong>UDP</strong></td><td>Sending data quickly without checking that it arrives, for example live video</td></tr>
+    <tr><td><strong>DHCP</strong></td><td>Giving each device an IP address automatically</td></tr>
+    <tr><td><strong>Wi-Fi and Bluetooth</strong></td><td>Wireless links, for a building or for a few metres</td></tr>
+</table>
+
+<h3>Handshaking</h3>
+
+<div class="definition">
+    <strong>Handshaking</strong> — An exchange of signals between two devices before data is sent.
+</div>
+
+<p>The devices agree:</p>
+
+<ol>
+    <li>that both are <strong>ready</strong></li>
+    <li>which <strong>protocol</strong> to use</li>
+    <li>the <strong>speed</strong> of transmission</li>
+    <li>how <strong>errors</strong> will be found.</li>
+</ol>
+
+<p>They also signal that the data has been received, and when to end the link.</p>
+
+<h3>Wireless connections</h3>
+
+<ul>
+    <li><strong>Hardware:</strong> a wireless network interface card in the device, and a <strong>wireless access point</strong> joined to the wired network.</li>
+    <li><strong>Uses:</strong> laptops and phones, tablets for taking orders, stock scanners in a warehouse, payment terminals, and medical monitors on a ward.</li>
+    <li><strong>Good points:</strong> people can move about, and no cables are needed.</li>
+    <li><strong>Drawbacks:</strong> the signal can be blocked by walls or suffer interference, many users share the bandwidth, and data can be intercepted, so it must be <strong>encrypted</strong>.</li>
+</ul>
+
+</div>
+</body>
+</html>

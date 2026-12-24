@@ -1,0 +1,545 @@
+deck: Computer Science|Eduqas|alevel
+
+## 1.1
+What is a record? ~~ A set of related fields, which can have different data types, stored under one name.
+What does a leaf node have? ~~ No children.
+How is a node deleted from the middle of a linked list? ~~ The pointer of the node before it is changed to point to the node after it.
+How is an item added to a circular queue held in an array? ~~ Check that it is not full, move the rear pointer on by one (back to the start if needed) and store the item there.
+What is the parent of a node in a tree? ~~ The node directly above it, which points to it.
+What is the difference between a static and a dynamic data structure? ~~ Static: fixed size (arrays). Dynamic: size can change during execution (linked lists), using the heap.
+What is a field? ~~ One item of data in a record, such as a surname.
+What is a fixed-length record? ~~ A record in which each field always has the same number of characters, so every record is the same size.
+When is a two-dimensional array a good choice? ~~ When the data fits a table with rows and columns, such as marks for 30 students in 5 tests.
+Why do records often have a unique ID? ~~ So that each record can be told apart, even if two people have the same name.
+What does scores[2][4] mean? ~~ The item in row 2 and column 4 of a two-dimensional array called scores.
+What is a rooted tree? ~~ A tree with one node designated as the root, from which all other nodes descend with parent–child relationships.
+What is a pre-order traversal used for? ~~ Copying a tree or producing prefix expressions.
+How do you push onto a stack? ~~ Check whether the stack is full; if not, increment the top pointer and insert the item at that position.
+What is a table? ~~ A collection of records about one type of entity, e.g. Students.
+How do you pop from a stack? ~~ Check whether it is empty; if not, return the item at the top pointer and decrement the pointer.
+What is a linked list? ~~ A dynamic data structure where each node contains data and a pointer to the next node.
+How do you add to a linear queue? ~~ Check whether it is full; if not, increment the rear pointer and insert the item there.
+What is a tree data structure? ~~ A hierarchical structure of nodes connected by edges, with a root node and no cycles.
+What is a one-dimensional array? ~~ A list of items reached with one index, such as marks[3].
+What is a hash table? ~~ A data structure that uses a hash function to map keys to indexes in an array, allowing near-constant-time lookup.
+What is chaining in hash tables? ~~ Each position in the table holds a linked list of all items that hash to that position, resolving collisions.
+What is rehashing? ~~ Creating a larger hash table and reinserting all items when the load factor becomes too high.
+What does peek do on a stack? ~~ It returns the top item without removing it.
+How is a record stored in Python? ~~ As a list in which each position holds one field, such as ["Asha", 15, True].
+What is an array? ~~ A data structure that stores multiple values of the same data type under one name, accessed by index.
+What is a file made of in data organisation? ~~ A set of records.
+What is used to find one item in an array? ~~ Its index.
+What is a record in a database table? ~~ A single row containing all the data about one item.
+Why does each record in a file often have an ID number? ~~ So that every record can be told apart.
+
+## 1.2
+What is Boolean logic? ~~ Logic using the values TRUE (1) and FALSE (0).
+What does AND do? ~~ Gives 1 only when both inputs are 1.
+What does an AND gate do? ~~ Outputs 1 only if both inputs are 1.
+What is a bitwise AND mask used for? ~~ To clear (set to 0) specific bits while keeping others, e.g. AND 00001111 keeps the lower nibble.
+What does OR do? ~~ Gives 1 when at least one input is 1.
+What does NOT do? ~~ Reverses the input: 1 becomes 0 and 0 becomes 1.
+Draw the truth table for XOR. ~~ 0 XOR 0 = 0; 0 XOR 1 = 1; 1 XOR 0 = 1; 1 XOR 1 = 0.
+What does a NOT gate do? ~~ Outputs the opposite of the input.
+What is the output of a NOR gate? ~~ 1 only when both inputs are 0; otherwise 0.
+What is a truth table? ~~ A table that shows the output for every possible combination of inputs.
+Simplify A + A.B. ~~ A (absorption law).
+Simplify NOT(NOT A). ~~ A (double negation).
+How many rows does a truth table with n inputs need? ~~ 2 to the power n: 2 rows for one input, 4 for two, 8 for three.
+What are the output values for A AND B, in the order 00, 01, 10, 11? ~~ 0, 0, 0, 1.
+What is a logic circuit? ~~ A combination of logic gates that produces an output from inputs.
+In what order should you list the inputs of a truth table? ~~ Count up in binary: 000, 001, 010, 011, 100, 101, 110, 111.
+Simplify A.(A + B) using Boolean algebra. ~~ Absorption: A.(A + B) = A.
+Which part of a logic expression do you work out first? ~~ The part inside the brackets.
+In what order are NOT, AND and OR worked out when there are no brackets? ~~ NOT first, then AND, then OR.
+What is the Boolean expression for an AND gate? ~~ A AND B (also written A ∧ B or A.B).
+Why add extra columns to a truth table? ~~ To work out each part of the expression, such as NOT A, before combining the parts.
+When is A AND (NOT A) equal to 1? ~~ Never. One of the two is always 0.
+What is the output of NOT (1 AND 0)? ~~ 1 AND 0 = 0, so NOT 0 = 1.
+Which word in a problem usually means AND? ~~ "Both", "and" or "only when ... as well".
+Write an expression for "P is true when A is true or B is false". ~~ P = A OR (NOT B).
+Why are logic gates important in computers? ~~ They are the building blocks of all digital circuits, such as the CPU.
+What is the symbol shape for an AND gate? ~~ A D-shape with a flat input side.
+What is the value of NOT (A OR B) when A = 0 and B = 0? ~~ 1.
+What Boolean values do 1 and 0 stand for? ~~ 1 stands for True and 0 stands for False.
+What is P = A AND NOT B when A = 1, B = 1? ~~ NOT B = 0; 1 AND 0 = 0.
+
+## 1.3
+What is the time complexity of bubble sort? ~~ O(n^2) in the average and worst cases; O(n) in the best case with an early-exit check.
+What is linear search? ~~ Checking each item in a list in turn until the target is found or the end is reached. O(n).
+What is a global variable? ~~ A variable declared outside all subroutines, accessible throughout the whole program.
+What is iteration? ~~ Repeating a set of instructions, either a fixed number of times (definite, FOR) or until a condition is met (indefinite, WHILE or REPEAT).
+What is input validation? ~~ Checking that data entered is sensible and reasonable before it is processed.
+What precondition does binary search require? ~~ The list must be sorted.
+What is a local variable? ~~ A variable declared inside a subroutine, only accessible within that subroutine.
+What is selection? ~~ Choosing which instructions to execute based on a condition, e.g. IF, ELSE IF or CASE statements.
+What are the three building blocks of every algorithm? ~~ Sequence, selection and repetition (count-controlled or condition-controlled loops), plus iteration over a data structure.
+What is validation? ~~ Checking that data is sensible before it is used.
+Describe how binary search works. ~~ Compare the target with the middle item. If they are not equal, discard the half that can't contain the target, and repeat on the remaining half.
+What is nested iteration? ~~ A loop inside another loop, e.g. iterating through the rows and columns of a 2D array.
+What is a postcondition? ~~ A condition that must be true after a subroutine has executed.
+What is a variable? ~~ A named memory location whose value can change while a program runs.
+What is a range check? ~~ Checking that data is within a set range, e.g. age between 0 and 120.
+What is a function? ~~ A subprogram that returns a value.
+What is a subroutine? ~~ A named block of code that performs a specific task and can be called from elsewhere in a program.
+What does validation not do? ~~ It cannot show that the data is true, only that it is sensible.
+What is a procedure? ~~ A subprogram that carries out a task but does not return a value.
+What are parameters and arguments? ~~ Parameters are variables in a subroutine's definition; arguments are the actual values passed when it is called.
+What is a decision point? ~~ A point in a program where the flow depends on a condition, e.g. an IF statement or loop condition.
+What is a subprogram? ~~ A named, self-contained block of code that does one task and can be called whenever it is needed.
+What is a parameter? ~~ A variable in the brackets of a subprogram's definition that receives a value.
+What is O(log n)? ~~ Logarithmic time: the problem size is halved at each step, e.g. binary search.
+What is the purpose of a return value? ~~ A function passes a value back to the calling code when it finishes.
+What is a constant? ~~ A named value that doesn't change while a program runs.
+What is a presence check? ~~ Checking that data has been entered.
+What is a format check? ~~ Checking that data is in the correct format, e.g. a postcode.
+What is an argument? ~~ The actual value passed to a subprogram when it is called.
+What is an in-order traversal used for? ~~ Outputting the contents of a binary search tree in sorted order.
+
+## 1.4
+What is a high-level language? ~~ A programming language close to human language, e.g. Python or Java.
+What is machine code? ~~ Binary instructions that a processor can carry out directly.
+What is a class and an object? ~~ A class is a template defining attributes and methods; an object is an instance of a class.
+What is assembly language? ~~ A low-level language that uses short mnemonics, one for each machine code instruction.
+What is inheritance in OOP? ~~ A subclass inherits the attributes and methods of a superclass and can add or override them.
+What is the difference between low-level and high-level languages? ~~ Low-level languages (machine code, assembly) are close to hardware and processor-specific. High-level languages are portable and closer to human language.
+Give an advantage of low-level languages. ~~ They give direct control over hardware and can be more efficient in speed and memory.
+What is a constructor? ~~ A special method called when an object is created, used to initialise its attributes.
+Give one advantage of a high-level language. ~~ It is easier to read, write and correct, and one line can do the work of many machine instructions.
+What is a translator? ~~ A program that converts source code into machine code.
+What is the difference between a class and an object? ~~ A class is a blueprint defining attributes and methods; an object is an instance created from that class.
+What is instantiation? ~~ Creating an object from a class.
+What is a syntax diagram? ~~ A graphical way of representing BNF rules, showing the valid sequences of symbols.
+What is an assembler? ~~ A translator that converts assembly language into machine code.
+What is the difference between public, private and protected access? ~~ Public: accessible from anywhere. Private: only within the class. Protected: within the class and its subclasses.
+Why does each type of processor need its own machine code? ~~ Each type has its own set of instructions.
+What do programmers call a language that is close to English? ~~ High-level.
+What is the advantage of high-level over assembly language? ~~ High-level code is easier to write, more readable, and portable across different hardware architectures.
+What is object code? ~~ Machine code output produced by a compiler from source code.
+What is the advantage of compiled languages at runtime? ~~ The code is already translated to machine code, so execution is faster than interpretation.
+What are the short codes such as LDA and ADD in assembly language called? ~~ Mnemonics.
+Why do most programmers use a high-level language? ~~ It is closer to English, so it is easier to write.
+When would a programmer choose assembly language? ~~ To control hardware directly in little memory.
+What is a mark-up language used for? ~~ To describe the layout and structure of a document.
+What does a visual programming language let a programmer do? ~~ Build programs by placing objects on the screen.
+What does BNF stand for? ~~ Backus-Naur form.
+What is an algorithm in a procedural language written as? ~~ A sequence of instructions in procedures.
+Why is natural language unsuitable for programming? ~~ Its sentences can have more than one meaning.
+What does the assembly mnemonic ADD do? ~~ Adds two values and stores the result in a register.
+What is the main purpose of a constructor method? ~~ To initialise a new instance of a class.
+
+## 1.5
+What is a pilot changeover? ~~ One branch or group uses the new system first, before everyone else.
+What is a phased changeover? ~~ The new system replaces the old one a part at a time.
+What is adaptive maintenance? ~~ Changing a system to meet new needs, such as a new law or new hardware.
+What is perfective maintenance? ~~ Improving a system that already works, for example by making it faster or easier to use.
+What does a data dictionary contain? ~~ The name, type, size, purpose and validation of each data item.
+What is acceptance testing? ~~ Testing by the client to check that the system meets the agreed requirements.
+What is a requirement? ~~ Something that the program must do. A good one can be tested.
+What does a user interface design show? ~~ Where the labels, text boxes and buttons go, and the messages that the user will see.
+Why is it useful to look at the current system first? ~~ It shows what works well and what needs to change.
+What is boundary test data? ~~ Values at the very edge of what is allowed.
+What makes "It should be easy to use" a poor requirement? ~~ It cannot be tested. "Every text box has a label" is better.
+What is the purpose of a structure diagram? ~~ It shows how a problem is decomposed into sub-problems in a hierarchical way.
+What is computational thinking? ~~ Approaching problems in a way that a computer could help solve them, using abstraction, decomposition and algorithmic thinking.
+What is defensive design? ~~ Designing programs to anticipate misuse and handle errors so they don't crash.
+What is abstraction? ~~ Removing unnecessary detail to focus on the important parts of a problem.
+What is the purpose of comments in code? ~~ To explain what the code does, improving readability and maintainability for other developers.
+What is an example of abstraction in a map? ~~ The London Underground map shows stations and connections but ignores real distances and geography.
+What is decomposition? ~~ Breaking a complex problem down into smaller, more manageable parts.
+What is maintainability? ~~ Writing code that is easy to understand and update.
+What is the spiral model? ~~ A risk-driven development model that repeats cycles of planning, risk analysis, engineering and evaluation, suitable for large, high-risk projects.
+How can code be made more maintainable? ~~ Using comments, sensible variable names, indentation and subprograms.
+What is a type check? ~~ Verifying that data is of the correct data type (e.g. integer, string, Boolean).
+What is Extreme Programming (XP)? ~~ An agile methodology using pair programming, test-driven development, frequent releases and continuous customer feedback.
+Why use meaningful variable names? ~~ They make code easier to understand and maintain.
+What is Rapid Application Development (RAD)? ~~ Development using iterative prototypes, repeatedly refined with user feedback, rather than detailed upfront design.
+What is modelling in problem solving? ~~ Making a simple version of a real thing to study it.
+What is the purpose of meaningful variable names? ~~ They make the code self-documenting, easier to understand, debug, and maintain.
+What is a user interface? ~~ The part of a program that the user sees and uses.
+What is testing? ~~ Running a program with test data to check it works correctly.
+Who should agree the requirements of a new program? ~~ The people who will use it.
+
+## 1.6
+What is a gesture interface? ~~ One that responds to movements of the hands or body, read by a camera or sensor.
+What is a natural language interface? ~~ One where the user types or speaks ordinary sentences.
+Give one advantage of a command line interface. ~~ Experts can work quickly, and commands can be stored in scripts.
+Give one drawback of a graphical user interface. ~~ It needs more memory and processing power.
+Why is spoken input often ambiguous? ~~ Words can sound the same, and a sentence can have more than one meaning.
+What is checked in a design review? ~~ That the design meets the specification, uses suitable techniques and has a suitable interface.
+Name four criteria for evaluating a computer system. ~~ Meets the requirements, reliability, speed and ease of use.
+Why is it cheaper to correct an error at the design stage? ~~ No code has been written yet, so nothing has to be redone.
+How can an interface help users with poor eyesight? ~~ Large text, strong contrast and support for a screen reader.
+What is haptic feedback? ~~ Feedback that the user feels, such as a vibration.
+Why do public information points often use touch screens? ~~ They need no training, and there is no mouse or keyboard to break.
+What is an operating system? ~~ System software that manages hardware and software and provides a user interface.
+What is reusability? ~~ Designing components (functions, classes, libraries) that can be used again in other programs, saving time.
+What is a user interface? ~~ The means by which a user interacts with a computer, e.g. a GUI or command line.
+What is a GUI? ~~ A graphical user interface using windows, icons, menus and pointers.
+Why does each check need its own error message? ~~ So that the user knows which box to correct and what is wrong.
+What is a command-line interface? ~~ A text-based interface where the user types commands.
+Name four parts of a good data entry form. ~~ Clear labels, text boxes, Save and Back buttons, and messages for the user.
+What is layout, colour and character sets in cultural contexts? ~~ Software must be localised to different languages, scripts, right-to-left layouts and cultural meanings of colours and symbols.
+What is the responsibility of software developers regarding accessibility? ~~ To design software that can be used by people with disabilities, e.g. screen reader support, alt text and keyboard navigation.
+Why should a login message not say which part was wrong? ~~ It would help an attacker to find real usernames.
+What is a text box on a form for? ~~ Typing in data.
+What happens when a user clicks a button on a form? ~~ A subroutine linked to the button runs.
+What does a label do on a form? ~~ Tells the user what a box is for.
+What should a form do when a box has been left empty? ~~ Show a message that says what is missing.
+What is meant by accessibility in technology? ~~ How easily people with disabilities or different needs can use technology effectively.
+Why does a form need a Back button? ~~ So that the user can leave without saving.
+What should happen after a record has been saved? ~~ A message should tell the user that it worked.
+Why should a form use a drop-down list for the title Mr, Mrs, Ms or Dr? ~~ The user can choose only a valid value.
+What is a menu-driven interface? ~~ One where the user picks from a list of options.
+
+## 1.7
+What is a branch in version control? ~~ A separate copy of the code that can be changed without affecting the main version.
+What does a commit record? ~~ A set of changes, with the author, the date and a message.
+What is a merge conflict? ~~ Two people have changed the same lines, so someone must choose which change to keep.
+What is regression testing? ~~ Running earlier tests again after a change, to check that nothing has been broken.
+What is a CASE tool? ~~ Software that helps to analyse, design, build or test software.
+What is a profiler? ~~ A tool that shows which parts of a program take the most time or memory.
+What is an IDE? ~~ An integrated development environment: software that provides tools for writing, testing and debugging code.
+What is an editor in an IDE? ~~ A tool for writing and editing code, often with syntax highlighting and auto-completion.
+What is error diagnostics? ~~ An IDE feature that identifies errors and suggests where they are.
+What are the features of an IDE that help debugging? ~~ Breakpoints, stepping through code, variable watches, and error diagnostics.
+What is a run-time environment? ~~ An IDE feature that allows a program to be run and tested within the IDE.
+What is a breakpoint? ~~ A point where program execution pauses so the programmer can inspect variables.
+What is auto-completion? ~~ An IDE feature that suggests code as you type.
+What is auto-indentation? ~~ An IDE feature that automatically indents code to show its structure.
+What is debugging? ~~ Finding and fixing errors in a program.
+What is the purpose of modular programming? ~~ Breaking a program into subroutines that can be written, tested and maintained independently, and reused.
+What does a variable watch do? ~~ Shows the value of a variable as the program runs.
+What is a library in programming? ~~ A set of ready-made routines.
+Why does an editor number the lines? ~~ So that errors are easier to find.
+What does a trace tool do? ~~ Shows the order in which lines are run.
+What does automatic formatting do? ~~ Sets out the code neatly, such as by indenting it.
+What is a standard function? ~~ One that is already part of the language.
+What does syntax error detection do? ~~ Marks code that breaks the rules of the language.
+What does IDE stand for? ~~ Integrated Development Environment.
+What does a syntax highlighter in an IDE do? ~~ Colours different parts of code (keywords, strings, comments) to improve readability.
+What is a debugger in an IDE? ~~ A tool that helps identify and fix errors by allowing the programmer to step through execution line by line.
+What is autocomplete in an IDE? ~~ A feature that suggests and completes code as the programmer types, reducing errors and speeding up development.
+What is a breakpoint in a debugger? ~~ A marker set by the programmer that pauses execution at a specific line so the state of variables can be inspected.
+What does a memory inspector show? ~~ What is stored in memory as the program runs.
+What do error diagnostics give the programmer? ~~ A message about what went wrong and where.
+
+## 1.8
+What is a library program? ~~ Pre-written, tested code (e.g. subroutines or classes) that programmers can use in their own programs.
+Give one drawback of a compiler. ~~ The program must be compiled again after every change, and a separate version is needed for each type of processor.
+What is an interpreter? ~~ A translator that converts and runs source code one line at a time.
+What is a virtual machine? ~~ Software that emulates a computer system, allowing programs or operating systems to run in an isolated environment, e.g. running bytecode.
+Give one advantage of an interpreter. ~~ It stops at the line with the error, so mistakes are easy to find.
+What is a translator's role in an IDE? ~~ It compiles or interprets code so it can be run.
+What are the three types of program error? ~~ Syntax errors, logic errors and runtime errors.
+What is a translator? ~~ Software that converts source code into machine code: compilers, interpreters and assemblers.
+Give an advantage of a compiler. ~~ The compiled program runs faster and can be distributed without the source code.
+What is an advantage of a compiler over an interpreter? ~~ The compiled program runs faster and can be distributed without the source code.
+What is a syntax error? ~~ An error that breaks the rules of the programming language, so the program won't run.
+What does a linker do? ~~ Joins compiled code with library files.
+What does a loader do? ~~ Puts a program into memory so that it can run.
+What is a runtime error? ~~ An error that happens while the program is running and makes it stop, such as dividing by zero.
+What is a logic error? ~~ An error that makes a program produce the wrong output, although it still runs.
+Give an example of a logic error. ~~ Using > instead of >= in a condition.
+Give a disadvantage of an interpreter. ~~ The program runs more slowly and needs the interpreter every time it runs.
+What is source code? ~~ The program as the programmer wrote it.
+What is the advantage of interpreted languages during development? ~~ Errors are reported immediately at the line where they occur, speeding up the write-test-fix cycle.
+Why might a company sell a compiled program and not its source code? ~~ Customers cannot easily read or copy the code.
+Why must a high-level program be translated? ~~ A processor only understands machine code.
+What is the first stage of compilation? ~~ Lexical analysis.
+What does a symbol table store? ~~ Details of each identifier in the program.
+What does optimisation do to a program? ~~ Makes it run faster or use less memory.
+How does an interpreter work? ~~ It translates and runs one statement at a time.
+What is the main purpose of a linker? ~~ Combine object files and libraries into a single executable.
+What does lexical analysis remove from the source code? ~~ Spaces and comments.
+What is a token? ~~ A code that stands for one item, such as a keyword or identifier.
+How is an assembler different from a compiler? ~~ Most instructions become just one machine code instruction.
+What is a parse tree used for? ~~ To show the structure of a statement in syntax analysis.
+
+## 1.9
+What is the impact of computing on individual privacy? ~~ Large amounts of personal data are collected and analysed, which can be used for targeted advertising, profiling or surveillance.
+What is the Data Protection Act 2018? ~~ UK law (implementing GDPR) controlling how personal data is collected, stored and used.
+What are the benefits of big data analytics? ~~ Improved healthcare, targeted services, fraud detection and better decision-making.
+How does the replacement cycle of devices harm the environment? ~~ People replace devices that still work, so more raw materials are mined and more electronic waste is made.
+What are the ethical issues of facial recognition? ~~ Privacy, surveillance without consent, higher error rates for some groups (bias), and potential misuse by authorities.
+What is the Regulation of Investigatory Powers Act 2000? ~~ UK law governing surveillance and interception of communications by public bodies.
+Give three principles of data protection. ~~ Data must be used fairly and lawfully, kept secure, accurate, up to date, and not kept longer than necessary.
+What are the issues with censorship on the internet? ~~ Balancing protection from harmful content against freedom of speech; different countries have different values and laws.
+What are the issues with cyberbullying? ~~ It can happen anonymously at any time, reaching many people quickly, and causing serious psychological harm.
+What is a patent? ~~ Legal protection for an invention. Others may not make or sell it without permission for a set time.
+What are the cultural impacts of computing? ~~ Changes to how people communicate, work and socialise, globalisation of culture, and the loss of some traditional skills.
+What is the Computer Misuse Act 1990? ~~ UK law making unauthorised access to computer material and modification of data illegal.
+What is e-waste and why is it a problem? ~~ Discarded electronic devices containing toxic materials; often shipped abroad and dismantled unsafely.
+How can software developers act ethically? ~~ By following professional codes (e.g. BCS), considering the public interest, being honest about system limitations and protecting user data.
+What is a trademark? ~~ A registered name, logo or sign that shows who made a product.
+What ethical issues arise from monitoring employees? ~~ Invasion of privacy, lack of trust, and misuse of personal data, balanced against security and productivity.
+What is intellectual property? ~~ Creations of the mind, such as software, music and inventions, protected by copyright, patents and trademarks.
+What are the three offences in the Computer Misuse Act? ~~ Unauthorised access; unauthorised access with intent to commit further crimes; unauthorised modification of data.
+What is piracy? ~~ Illegally copying or distributing copyrighted software, music or films, which breaches the Copyright, Designs and Patents Act.
+What is the impact of computing on the workplace? ~~ Increased productivity, remote working, and changing skill requirements, but job losses in some sectors through automation.
+What is the Copyright, Designs and Patents Act 1988? ~~ UK law protecting intellectual property, such as software, music and images, from being copied without permission.
+What are the moral issues of AI decision making? ~~ Lack of transparency, accountability for mistakes, bias in training data, and job losses.
+What are the benefits of cloud computing? ~~ Access anywhere, scalability, reduced hardware costs and automatic backup.
+What is software licensing? ~~ Legal permission to use software, which sets out how it can be used.
+What is the right to be forgotten? ~~ Under GDPR, individuals can request the removal of personal data that is no longer necessary or lawfully processed.
+How can computers affect people's health? ~~ Repetitive strain injury, eye strain, back problems, and reduced physical activity.
+What is the issue with data stored in different countries? ~~ Data protection laws differ, so it may be accessible to foreign governments or less protected.
+How can computing help the environment? ~~ Smart grids, modelling climate change, reducing travel through video conferencing, and optimising energy use.
+What right does the Data Protection Act give individuals? ~~ The right to access, correct, and in some cases request deletion of their personal data.
+How can social media affect society? ~~ It can spread misinformation, cause addiction and cyberbullying, and influence elections, as well as connecting people and communities.
+
+## 2.1
+What does the Program Counter (PC) hold? ~~ The memory address of the next instruction to be fetched.
+What is the role of the Memory Address Register (MAR)? ~~ It holds the address of the memory location to be read from or written to.
+What is the purpose of the CPU? ~~ To fetch, decode and execute instructions, processing data to run programs.
+What is primary storage? ~~ Memory that the CPU can access directly, such as RAM and ROM.
+What is the role of the accumulator? ~~ A general-purpose register that holds the results of calculations performed by the ALU.
+What is the role of the Memory Buffer Register (MBR)? ~~ It holds data read from or to be written to memory.
+What is the stored program concept? ~~ Instructions and data are both held in main memory and are fetched one at a time by the CPU.
+What is RAM? ~~ Random access memory: volatile memory that stores data, programs and the operating system currently in use.
+What does the Control Unit do? ~~ It decodes instructions and sends control signals to coordinate the movement of data and the operation of other components.
+What is the role of the status register? ~~ It holds flags describing the result of the last operation, e.g. zero, negative, carry and overflow.
+What does the fetch–decode–execute cycle do? ~~ The CPU repeatedly fetches an instruction from memory, decodes it to work out what to do, then executes it.
+What does volatile mean? ~~ The contents are lost when the power is turned off.
+What are the three buses in a computer system? ~~ The address bus (carries addresses, one-way), data bus (carries data, two-way) and control bus (carries control signals such as read/write and clock).
+What is an opcode and operand? ~~ The opcode specifies the operation; the operand specifies the data or address to use.
+What does the clock do? ~~ Sends regular pulses that keep the parts of the CPU in step.
+What is ROM? ~~ Read-only memory: non-volatile memory that stores the boot-up instructions (BIOS).
+How does clock speed affect CPU performance? ~~ A higher clock speed means more fetch–decode–execute cycles per second, so instructions are executed faster.
+What is direct addressing? ~~ The operand holds the memory address of the data to be used.
+What is a bus topology? ~~ All devices share a single backbone cable, with terminators at each end.
+What is the difference between RAM and ROM? ~~ RAM is volatile and can be written to; ROM is non-volatile and usually read-only.
+How do multiple cores affect performance? ~~ Each core can process instructions independently, so tasks that can be run in parallel are completed faster; not all programs benefit.
+What is indirect addressing? ~~ The operand holds an address, which contains the address of the data.
+What is Wi-Fi and how does it avoid collisions? ~~ Wireless LAN technology (IEEE 802.11) using CSMA/CA: it listens before transmitting and can use RTS/CTS.
+What are registers? ~~ Tiny, very fast stores inside the CPU that hold the data and instructions being used now.
+How does cache size affect performance? ~~ More cache means more frequently used data and instructions can be stored close to the CPU, reducing slower accesses to RAM.
+What happens during the decode stage? ~~ The instruction in the CIR is split into opcode and operand, and the control unit decodes the opcode.
+Why do computers need primary storage? ~~ To hold data and instructions the CPU needs quickly, because secondary storage is too slow.
+What is the difference between L1, L2 and L3 cache? ~~ L1 is smallest and fastest, usually per core; L2 is larger and slower; L3 is largest, shared between cores and slowest of the three.
+What is a gateway? ~~ A device that connects networks using different protocols, translating between them.
+What is prefetching? ~~ Loading instructions or data into memory or cache before they are needed, predicting future requests.
+
+## 2.2
+What is synchronous transmission? ~~ Data is sent in a continuous stream, synchronised by a shared clock signal.
+What is a network? ~~ Two or more computers connected together to share data and resources.
+What is asynchronous transmission? ~~ Data is sent one byte at a time with start and stop bits, with no shared clock.
+What is latency? ~~ The delay between sending data and it arriving.
+What is a LAN? ~~ A local area network covering a small geographical area, such as a school, using its own hardware.
+What is bandwidth? ~~ The range of frequencies a channel can carry; the bit rate is directly proportional to bandwidth.
+How do you work out transmission time? ~~ File size in bits ÷ transmission rate in bits per second.
+What is a WAN? ~~ A wide area network covering a large geographical area, often using third-party infrastructure; the internet is the largest WAN.
+What is the difference between a megabit and a megabyte? ~~ A byte is 8 bits, so a megabyte is 8 times as large as a megabit.
+What is a router? ~~ A device that forwards packets between networks based on IP addresses.
+What factors affect network performance? ~~ Bandwidth, number of users, transmission media, errors, and interference.
+What is the TCP/IP stack? ~~ A four-layer model for networking: application, transport, internet (network) and link.
+What is a client–server network? ~~ A network where servers provide services and resources to client computers.
+What device connects a home network to the internet? ~~ Router.
+What is DHCP? ~~ A protocol that automatically assigns IP addresses and network settings to devices on a network.
+Give an advantage of a client–server network. ~~ Centralised security, backups and file management.
+What does HTTP stand for? ~~ HyperText Transfer Protocol.
+What is a socket? ~~ The combination of an IP address and a port number, identifying one end of a network connection.
+What does IP stand for? ~~ Internet Protocol.
+What is a wireless access point (WAP)? ~~ A device that allows wireless devices to connect to a wired network.
+What does a network switch do? ~~ Directs data to specific devices on the local network.
+What is a switch? ~~ A device that connects devices on a LAN and sends data only to the intended device using MAC addresses.
+What is Wi-Fi? ~~ A wireless networking technology based on IEEE 802.11 standards.
+What is a NIC? ~~ A network interface card (controller), which allows a device to connect to a network.
+What is the internet? ~~ A global WAN — a worldwide network of interconnected networks.
+What is the World Wide Web? ~~ A service running on the internet — a collection of web pages accessed via HTTP.
+What is a network protocol? ~~ A set of agreed rules for how data is formatted and transmitted between devices.
+What is hosting? ~~ Storing websites or files on a server connected to the internet so others can access them.
+What does FTP stand for? ~~ File Transfer Protocol.
+What is a star topology? ~~ All devices connect to a central switch.
+
+## 2.3
+How do you convert binary to hexadecimal? ~~ Split the binary number into groups of 4 bits (nibbles) from the right and convert each to a hex digit.
+What is a natural number, integer, rational and real number? ~~ Natural: 0, 1, 2… Integers: whole numbers including negatives. Rational: can be written as a fraction. Real: all numbers on the number line, including irrationals.
+What is the base of binary, denary and hexadecimal? ~~ Binary is base 2, denary is base 10, and hexadecimal is base 16.
+What is ASCII? ~~ A 7-bit code that gives each character its own number.
+How are two binary numbers subtracted using two's complement? ~~ Convert the number being subtracted to two's complement (negate it) and add.
+What is binary? ~~ The base 2 number system, which uses only the digits 0 and 1.
+How many characters does 7-bit ASCII have? ~~ 128, with codes 0 to 127.
+What is sign and magnitude representation? ~~ The most significant bit represents the sign (0 positive, 1 negative) and the rest represent the magnitude.
+How do you convert binary 1011.101 to decimal? ~~ 8 + 2 + 1 + 0.5 + 0.125 = 11.625.
+Convert binary 11010110 to denary. ~~ 128 + 64 + 16 + 4 + 2 = 214.
+How many bits are in a nibble and in a byte? ~~ 4 bits in a nibble and 8 bits in a byte.
+What is the precision/range trade-off in floating-point? ~~ More mantissa bits give greater precision; more exponent bits give a greater range.
+Why do computers use binary? ~~ They are made of switches (transistors) with two states: on (1) and off (0).
+What is the ASCII code for "A" and for "a"? ~~ "A" is 65 and "a" is 97.
+What is a bitwise OR mask used for? ~~ To set specific bits to 1 while keeping others unchanged.
+Convert denary 200 to binary. ~~ 11001000.
+How do you work out the ASCII code of another letter? ~~ Count on from a code you know, because the letters are in order.
+What is the effect of normalising a floating-point number? ~~ It maximises precision for a given number of bits and ensures each number has a unique representation.
+How many patterns can n bits make? ~~ 2 to the power n. For example, 8 bits make 256 patterns.
+Which data type should a telephone number have? ~~ String, because an integer would lose the zero at the start.
+What is a logical shift left? ~~ Moving all bits one place left and adding a 0 on the right, which multiplies an unsigned number by 2.
+Convert binary 10111110 to hexadecimal. ~~ Split into nibbles 1011 and 1110: B and E, so BE.
+What do you divide by to go from bits to bytes? ~~ 8.
+What is the range of an 8-bit unsigned integer? ~~ 0 to 255.
+What is majority voting in error checking? ~~ Each bit is sent multiple times (e.g. three), and the receiver takes the most common value.
+Convert hexadecimal A7 to binary. ~~ A = 1010, 7 = 0111, so 10100111.
+What is the range of an 8-bit two's complement integer? ~~ −128 to +127.
+What is an integer? ~~ A whole number data type.
+Convert hexadecimal 3C to denary. ~~ 3 × 16 + 12 = 60.
+What is a real (float)? ~~ A number with a decimal point.
+
+## 2.4
+What is a serial file? ~~ One whose records are stored in the order in which they were added.
+What is a sequential file? ~~ One whose records are stored in order of a key field.
+What is an indexed sequential file? ~~ A file in key order with an index, so it can be read in order or searched quickly.
+What is direct (random) access? ~~ Going straight to a record without reading the records before it.
+What is a master file? ~~ The main file, whose data is kept for a long time and updated.
+What is a transaction file? ~~ A file of changes that is used to update the master file.
+What is an overflow area in a hash file? ~~ Space for records whose calculated address is already full.
+Why does a hash file need to be re-organised? ~~ Many records end up in overflow, so searches become slow.
+What is a multi-level index? ~~ An index to an index, so that less has to be searched.
+What is archiving? ~~ Moving data that is rarely needed to long-term storage.
+What is a transaction log? ~~ A record of every change, used to repeat the changes made since the last backup.
+What are generations of files? ~~ Older versions (grandfather, father and son) kept so that a lost file can be made again.
+What is a flat-file database and its drawback? ~~ A single table holding all the data. It leads to data redundancy and inconsistency.
+What is a CSV file? ~~ A text file in which each line is a record and commas separate the fields.
+What is disk defragmentation? ~~ Reorganising fragmented files on an HDD so they are stored contiguously, improving read speed.
+How do you open a file for reading? ~~ file = open("data.csv", "r")
+What is hashing used for in databases? ~~ Mapping a key to a storage location for fast direct access to records.
+What is a file system? ~~ The method an OS uses to organise, name, and store files on a storage device.
+What does mode "w" do? ~~ Opens a file for writing and replaces anything already in it.
+What is defragmentation? ~~ Reorganising files on a hard disk so their parts are stored together, improving access speed.
+What does mode "a" do? ~~ Opens a file so that new data is added to the end.
+Why should you close a file? ~~ To make sure all the data is saved and other programs can use the file.
+What is a data type in a database field? ~~ The type of data stored, e.g. text, integer, real, date or Boolean.
+How do you read a file line by line? ~~ for line in file:
+Why is a text field used for phone numbers? ~~ They can start with 0 and contain spaces or symbols, and aren't used in calculations.
+What is a full backup? ~~ A copy of all data.
+What is an incremental backup? ~~ A backup of only the data that has changed since the last backup.
+How do you write a record to a CSV file? ~~ Join the fields with commas, add "\n", then use file.write().
+What is a backup utility? ~~ Software that creates copies of data that can be restored if the original is lost or corrupted.
+Give an advantage of incremental backups. ~~ They are faster and use less storage space than full backups.
+
+## 2.5
+What is a relational database? ~~ A database that stores data in tables (relations) linked by primary and foreign keys.
+What is data consistency? ~~ All copies of the same data are the same throughout the database.
+What is Big Data? ~~ A catch-all term for data that does not fit the usual containers. It is described by volume, velocity and variety.
+What is data redundancy? ~~ Unnecessary duplication of data, which wastes space and can cause inconsistency.
+Which three features describe Big Data? ~~ Volume, velocity and variety.
+What is a foreign key? ~~ A field in one table that refers to the primary key of another table, creating a relationship.
+What is Second Normal Form (2NF)? ~~ The table is in 1NF and has no partial dependencies: all non-key attributes depend on the whole composite key.
+In Big Data, what does volume mean? ~~ There is too much data to fit on a single server.
+What is a composite key? ~~ A primary key made up of two or more attributes.
+Give the SQL to select all customers from London ordered by surname. ~~ SELECT * FROM Customers WHERE City = 'London' ORDER BY Surname;
+What is an entity–relationship diagram? ~~ A diagram showing entities and the relationships between them (one-to-one, one-to-many, many-to-many).
+What is record locking? ~~ A technique that prevents two users from editing the same record at the same time, avoiding lost updates.
+Write SQL to count orders per customer. ~~ SELECT CustomerID, COUNT(*) FROM Orders GROUP BY CustomerID;
+A bank checks each card payment for fraud before approving it. Which feature of Big Data is this? ~~ Velocity: the payments arrive as a stream and each one needs an answer very quickly.
+What is redundancy in database management? ~~ Keeping duplicate copies of data or systems so data isn't lost if one fails.
+Write SQL to insert a new student record. ~~ INSERT INTO Students (StudentID, Name) VALUES (101, 'Asha');
+A social network stores names, messages, photos and video. Which feature of Big Data is this? ~~ Variety: the data is in many different forms.
+Write SQL to update a price. ~~ UPDATE Products SET Price = 9.99 WHERE ProductID = 5;
+Which feature of Big Data is the most difficult to deal with? ~~ Its lack of structure, not its size.
+Write SQL to delete old orders. ~~ DELETE FROM Orders WHERE OrderDate < '2020-01-01';
+What is a length check? ~~ Checking that data has the correct number of characters.
+What does CREATE TABLE do? ~~ It defines a new table, specifying its fields, data types and constraints such as PRIMARY KEY and NOT NULL.
+Why are relational databases not a good fit for unstructured data? ~~ They need every record to fit into rows and columns, and the structure of each table is fixed before data is added.
+What is a pattern check? ~~ A check that an entry has the right layout, such as two letters followed by four digits.
+What is a client–server database? ~~ A database management system on a server that handles requests from multiple clients, managing concurrent access.
+Why is a relational database slow when its data is spread over many machines? ~~ Joining tables and keeping them consistent means sending a great deal of data between the machines.
+What is timestamp ordering? ~~ A concurrency control method where each transaction has a timestamp and conflicting operations are ordered by timestamp.
+How is machine learning used with Big Data? ~~ To find patterns in the data and pull useful information out of it.
+What is commitment ordering? ~~ A concurrency control method that orders transactions based on dependencies, so they are committed in a consistent order.
+What is distributed processing? ~~ Sharing the processing of data between more than one machine.
+
+## 2.6
+What are the three states of a process? ~~ Running, ready and blocked.
+What is a real time transaction system? ~~ One where each transaction is processed at once, before the next, such as booking a seat.
+What is a real time control system? ~~ One where sensor input is processed at once to control something, such as a car's brakes.
+What is double buffering? ~~ Using two buffers so that one can be filled while the other is emptied.
+What is polling? ~~ Checking each device in turn to see whether it needs attention.
+Why is main memory partitioned? ~~ So that several programs can be in memory at once without changing each other's data.
+What is a device driver? ~~ Software that allows the operating system to communicate with a specific hardware device.
+What is utility software? ~~ System software that performs maintenance tasks, e.g. backup, compression, antivirus and disk defragmentation.
+What is memory management? ~~ The OS allocates and frees memory for processes, protects processes from accessing each other's memory, and handles paging and segmentation.
+What does process management do? ~~ Shares processor time between programs and gives each one the memory it needs.
+What is segmentation? ~~ Dividing memory into logical, variable-sized blocks (segments) that match the structure of a program, such as functions or data.
+What is an interrupt service routine (ISR)? ~~ Code that handles an interrupt. The CPU saves its current state to the stack, runs the ISR, then restores its state.
+What does peripheral management do? ~~ Controls devices such as printers and keyboards through their drivers.
+What is First Come First Served scheduling? ~~ Processes are run in the order they arrive, until each finishes. It is simple but can cause long waits behind long jobs.
+What is Shortest Remaining Time scheduling? ~~ A pre-emptive algorithm that runs the process with the least time remaining, switching when a shorter job arrives.
+What is virtual memory? ~~ Part of secondary storage used as extra RAM when RAM is full.
+What are the types of operating system? ~~ Distributed, embedded, multi-tasking, multi-user and real-time.
+What is an interrupt? ~~ A signal to the processor that an event needs attention; the processor saves its state and runs an interrupt service routine.
+What does file repair software do? ~~ Tries to fix files that have been damaged, so that they can be opened again.
+What is multitasking? ~~ Running more than one program at the same time, with the OS sharing CPU time between them.
+Why is virtual memory slow? ~~ Secondary storage is much slower than RAM, so swapping data in and out slows the computer down.
+What is user management? ~~ The OS controls user accounts, logins, passwords and access rights.
+What is RAM? ~~ Random access memory: volatile memory that stores data, programs and the operating system currently in use.
+Why isn't defragmentation needed on an SSD? ~~ SSDs have no moving parts, so data access time isn't affected by fragmentation; it would also cause unnecessary wear.
+What does an OS scheduler do? ~~ Manage which processes run on the CPU and for how long.
+What is user account management in an OS? ~~ Controlling who can log in, what they can access, and their permission levels.
+What is batch processing? ~~ Jobs are collected and run together without the user.
+What does the ready state mean for a process? ~~ It is waiting for its turn on the processor.
+Why is double buffering used? ~~ One buffer can be filled while the other is emptied.
+What is the main role of an operating system? ~~ To hide the complexity of the hardware from the user.
+
+## 2.7
+What is bespoke software? ~~ Software written to meet the needs of one client.
+What is off-the-shelf software? ~~ Ready-made software sold to many customers.
+What is a safety critical system? ~~ One where a failure could cause injury or death.
+What does the knowledge base of an expert system hold? ~~ Facts and rules collected from human experts.
+What does the inference engine do? ~~ Applies the rules to the user's answers to reach a conclusion.
+Name four uses of expert systems. ~~ Medical diagnosis, fault finding, giving loans and identifying plants or chemicals.
+How do computers help with weather forecasting? ~~ They run a mathematical model on data from satellites and weather stations.
+What is computer control? ~~ A computer uses data from sensors to control devices through actuators.
+What does CAD software do? ~~ It lets engineers draw, change and test designs on a computer.
+What is a web crawler? ~~ A program that follows links and collects details of web pages for a search engine's index.
+What is an intranet? ~~ A private network that uses web technology and is open only to an organisation's staff.
+Give one benefit and one drawback of automation. ~~ Work is faster and more accurate, but some people lose their jobs.
+Why is safety critical software expensive? ~~ It needs specialist developers, detailed specifications and very thorough testing.
+How does a feedback loop work in a control system? ~~ The output changes the surroundings, and sensors measure the change and send it back as input.
+Give one advantage of open source software. ~~ The source code can be read and changed, and there is usually no licence fee.
+Give one drawback of bespoke software. ~~ It is expensive and takes time to develop.
+What is computer generated imagery used for? ~~ Films, games, adverts and simulations.
+Why do forecasts become less accurate further ahead? ~~ Small errors in the starting data grow as the model runs.
+What is an extranet? ~~ Part of an intranet that chosen people outside the organisation can use.
+What are the risks of cloud computing? ~~ Reliance on internet access, security and privacy concerns, and less control over data.
+What is open-source software? ~~ Software whose source code is freely available to view, modify and distribute.
+Compare open-source and closed-source software. ~~ Open source: source code available to view and modify, often free. Closed source: code kept private, sold under licence, with official support.
+What is proprietary software? ~~ Software whose source code is kept secret, usually sold with a licence restricting use.
+Give an advantage of proprietary software. ~~ It usually comes with professional support and regular updates.
+What is an embedded system? ~~ A computer system built into a larger device to perform a dedicated function, e.g. in a washing machine or car.
+Give three examples of embedded systems. ~~ Washing machines, microwave ovens, car engine management systems, traffic lights and digital watches.
+What are the characteristics of embedded systems? ~~ Dedicated function, small size, low power consumption, low cost, and usually reliable.
+What ethical issues arise from AI decision-making? ~~ Concerns about algorithmic bias, job displacement, lack of transparency, and accountability when AI makes harmful decisions.
+What is the difference between a general-purpose computer and an embedded system? ~~ A general-purpose computer can run many different programs; an embedded system performs one specific task.
+What is an expert system? ~~ A program that gives advice using knowledge from human experts.
+
+## 2.8
+What is malware? ~~ Malicious software designed to damage, disrupt or gain unauthorised access to computer systems.
+What is phishing? ~~ Sending fraudulent messages that appear to come from trusted sources to trick people into revealing personal data or passwords.
+What is penetration testing? ~~ Attacking a system with permission to find its weaknesses.
+What is a virus? ~~ Malware that attaches itself to files and spreads when those files are copied or opened.
+What is ethical hacking? ~~ Looking for security weaknesses with the owner's permission, so that they can be fixed.
+How does a virus spread? ~~ It attaches itself to a file and spreads when the file is opened or copied.
+What is a worm? ~~ Malware that replicates itself and spreads across networks without user action.
+What is a parity bit? ~~ An extra bit added to make the number of 1s even (even parity) or odd (odd parity), used to detect single-bit errors.
+What is access control? ~~ Deciding which users can open, change or delete each file or system.
+What is a checksum? ~~ A value calculated from a block of data and sent with it; the receiver recalculates it to detect errors.
+How does a worm spread? ~~ It copies itself across a network without anyone opening a file.
+What is a Trojan? ~~ Malware disguised as legitimate software.
+What is physical security? ~~ Protecting equipment with locks, cameras, guards and alarms.
+What is ransomware? ~~ Malware that encrypts a user's files and demands payment for their release.
+What is spyware? ~~ Malware that secretly monitors user activity and collects information.
+What is shouldering? ~~ Watching someone enter a password or PIN over their shoulder.
+Why is a Caesar cipher insecure? ~~ There are only 25 possible keys, so it can be broken by brute force or frequency analysis.
+What does a key logger do? ~~ Records what is typed, including passwords, and sends it to the attacker.
+What is social engineering? ~~ Manipulating people into giving away confidential information.
+What does a firewall do? ~~ Monitors and filters incoming and outgoing network traffic based on security rules.
+How does anti-malware find threats? ~~ It compares files with the signatures of known malware and watches for suspicious behaviour.
+What is two-factor authentication (2FA)? ~~ Requiring two separate forms of verification (e.g. password + SMS code) to access an account.
+How does encryption protect data? ~~ It scrambles the data so that only someone with the key can read it.
+What is a brute-force attack? ~~ Trying every possible combination of characters to guess a password.
+What is a denial of service (DoS) attack? ~~ Flooding a server with requests so it can't respond to genuine users.
+What makes a strong password? ~~ A long combination of upper/lower case letters, numbers, and symbols.
+What should a backup and recovery procedure say? ~~ What is copied, how often, where it is kept, and how it is restored and tested.
+What is a network intrusion? ~~ Unauthorised access to a computer network.
+Why is unpatched software a risk? ~~ It still has weaknesses that attackers know about.
+What is SQL injection? ~~ Entering malicious SQL code into an input field to access or change a database.

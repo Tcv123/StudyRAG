@@ -52512,6 +52512,17 @@ window.SUBJECTS = [
   {
     name: 'Computer Science', icon: '💻',
     boards: [
+      // ── Eduqas A-level Computer Science A500. Print-only: links to the board's own files, no transcribed questions. Every link checked 2026-12-24.
+      { board: 'Eduqas', specCode: 'A500', level: 'alevel',
+        officialPageUrl: 'https://www.eduqas.co.uk/qualifications/computer-science-asa-level/',
+        papers: [
+          {"id": "cs-eduqas-a500-2025-c1", "year": "June 2025", "paperName": "Component 1 — Programming and System Development", "paperCode": "A500U10-1", "totalMarks": 100, "durationMins": 165, "qpUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-A500U10-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-A500U10-1-ms.pdf"},
+          {"id": "cs-eduqas-a500-2025-c2", "year": "June 2025", "paperName": "Component 2 — Computer Architecture, Data, Communication and Applications", "paperCode": "A500U20-1", "totalMarks": 100, "durationMins": 165, "qpUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-A500U20-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-A500U20-1-ms.pdf"},
+          {"id": "cs-eduqas-a500-2024-c1", "year": "June 2024", "paperName": "Component 1 — Programming and System Development", "paperCode": "A500U10-1", "totalMarks": 100, "durationMins": 165, "qpUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-A500U10-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-A500U10-1-ms.pdf"},
+          {"id": "cs-eduqas-a500-2024-c2", "year": "June 2024", "paperName": "Component 2 — Computer Architecture, Data, Communication and Applications", "paperCode": "A500U20-1", "totalMarks": 100, "durationMins": 165, "qpUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-A500U20-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-A500U20-1-ms.pdf"},
+          {"id": "cs-eduqas-a500-2023-c1", "year": "June 2023", "paperName": "Component 1 — Programming and System Development", "paperCode": "A500U10-1", "totalMarks": 100, "durationMins": 165, "qpUrl": "https://pastpapers.download.wjec.co.uk/S23/s23-a500u10-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S23/s23-a500u10-1-ms.pdf"},
+          {"id": "cs-eduqas-a500-2023-c2", "year": "June 2023", "paperName": "Component 2 — Computer Architecture, Data, Communication and Applications", "paperCode": "A500U20-1", "totalMarks": 100, "durationMins": 165, "qpUrl": "https://pastpapers.download.wjec.co.uk/S23/s23-a500u20-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S23/s23-a500u20-1-ms.pdf"},
+        ] },
       // ── Eduqas GCSE Computer Science C500. Print-only: links to the board's own files, no transcribed questions. Every link checked 2026-12-24.
       { board: 'Eduqas', specCode: 'C500', level: 'gcse',
         officialPageUrl: 'https://www.eduqas.co.uk/qualifications/computer-science-gcse/#tab_pastpapers',

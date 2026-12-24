@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.3 — Data Representation and Data Types</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+        .tight th, .tight td { padding: 6px 3px; font-size: 0.7rem; text-align: center; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.3 Data Representation and Data Types</h1>
+<p class="spec-ref">Eduqas A-Level Computer Science (A500) &mdash; Component 2: Computer Architecture, Data, Communication and Applications</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 2</strong>. You need to convert between number systems, do binary arithmetic, use floating point form, and explain rounding, shifts, overflow and underflow.</p>
+
+<table>
+    <tr><th>Term</th><th>Meaning</th></tr>
+    <tr><td><strong>Bit</strong></td><td>One binary digit, 0 or 1</td></tr>
+    <tr><td><strong>Byte</strong></td><td>8 bits</td></tr>
+    <tr><td><strong>Word</strong></td><td>The number of bits that a processor handles in one go, for example 64</td></tr>
+</table>
+
+<h2>1. Data types</h2>
+
+<table>
+    <tr><th>Type</th><th>Holds</th><th>Typical storage</th></tr>
+    <tr><td><strong>Boolean</strong></td><td>True or false</td><td>1 bit, but often 1 byte</td></tr>
+    <tr><td><strong>Character</strong></td><td>One letter, digit or symbol</td><td>1 byte or more</td></tr>
+    <tr><td><strong>String</strong></td><td>A sequence of characters</td><td>1 byte or more for each character</td></tr>
+    <tr><td><strong>Integer</strong></td><td>A whole number</td><td>2, 4 or 8 bytes</td></tr>
+    <tr><td><strong>Real</strong></td><td>A number with a fractional part</td><td>4 or 8 bytes</td></tr>
+</table>
+
+<h2>2. Character Sets</h2>
+
+<h3>ASCII</h3>
+
+<div class="definition">
+    <strong>ASCII</strong> (American Standard Code for Information Interchange) is a <strong>7-bit</strong> character encoding with <strong>128 code points</strong> (0&ndash;127). It covers the uppercase and lowercase Latin alphabet, decimal digits, standard punctuation, and <strong>33 non-printing control codes</strong> (e.g. CR, LF, TAB, BEL, NUL, ESC).
+</div>
+
+<p>The 8th bit was originally left zero or used as a parity bit. Letters are arranged so that simple bit manipulations convert between cases: <code>'A' = 65 = 1000001</code>, <code>'a' = 97 = 1100001</code> &mdash; differ only in bit 5.</p>
+
+<h3>Extended ASCII</h3>
+
+<p><strong>Extended ASCII</strong> uses the 8th bit, giving 256 code points. The lower 128 match ASCII; the upper 128 depend on the <strong>code page</strong> (e.g. Windows-1252, ISO-8859-1). This adds accented letters and box-drawing characters but is not internationally standardised &mdash; the same byte can mean different characters in different regions.</p>
+
+<h3>Unicode</h3>
+
+<div class="definition">
+    <strong>Unicode</strong> is a universal character set defining a code point for every character in every human script &mdash; currently over 150,000 assigned code points. The <strong>encoding</strong> (UTF-8, UTF-16, UTF-32) determines how the code point is serialised into bytes.
+</div>
+
+<table>
+    <tr><th>Encoding</th><th>Unit size</th><th>Code point range</th><th>Notes</th></tr>
+    <tr><td><strong>UTF-8</strong></td><td>Variable: 1&ndash;4 bytes</td><td>U+0000 to U+10FFFF</td><td>ASCII-compatible (U+0000&ndash;U+007F encode as single ASCII byte). Dominant on the web.</td></tr>
+    <tr><td><strong>UTF-16</strong></td><td>Variable: 2 or 4 bytes (surrogate pairs)</td><td>U+0000 to U+10FFFF</td><td>Default internal format of Windows and Java strings.</td></tr>
+    <tr><td><strong>UTF-32</strong></td><td>Fixed: 4 bytes</td><td>U+0000 to U+10FFFF</td><td>Fastest indexing but wasteful for Latin text.</td></tr>
+</table>
+
+<p>A <strong>BOM (byte-order mark)</strong> at the start of a Unicode file indicates endianness: <code>FE FF</code> for UTF-16 BE, <code>FF FE</code> for UTF-16 LE, <code>EF BB BF</code> for UTF-8.</p>
+
+<h2>3. The Binary Number System</h2>
+
+<div class="definition">
+    <strong>Binary</strong> is a base-2 positional number system using only the digits 0 and 1. Each digit position represents a power of 2. Binary is used internally by all digital computers because transistors have two stable states (on/off, high/low voltage) which can directly encode 0 and 1.
+</div>
+
+<h3>Place-Value Table &mdash; Powers of 2</h3>
+
+<table class="tight">
+    <tr><th>Bit position</th><th>2<sup>15</sup></th><th>2<sup>14</sup></th><th>2<sup>13</sup></th><th>2<sup>12</sup></th><th>2<sup>11</sup></th><th>2<sup>10</sup></th><th>2<sup>9</sup></th><th>2<sup>8</sup></th><th>2<sup>7</sup></th><th>2<sup>6</sup></th><th>2<sup>5</sup></th><th>2<sup>4</sup></th><th>2<sup>3</sup></th><th>2<sup>2</sup></th><th>2<sup>1</sup></th><th>2<sup>0</sup></th></tr>
+    <tr><td>Denary</td><td>32768</td><td>16384</td><td>8192</td><td>4096</td><td>2048</td><td>1024</td><td>512</td><td>256</td><td>128</td><td>64</td><td>32</td><td>16</td><td>8</td><td>4</td><td>2</td><td>1</td></tr>
+</table>
+
+<p>Memorise at least the first 10 powers of 2 (up to 1024). The columns double each time you move left. 2<sup>10</sup>&nbsp;=&nbsp;1024 is the key "K" boundary used in KiB/MiB/GiB.</p>
+
+<h3>Denary &rarr; Binary Conversion (Two Methods)</h3>
+
+<p><strong>Method 1: Repeated subtraction from a place-value table.</strong> Write out the powers of 2; work left to right subtracting each when possible.</p>
+
+<p>Convert <strong>173</strong> to 8-bit binary:</p>
+<pre>
+Power:  128  64  32  16   8   4   2   1
+173 &minus; 128 = 45   &rarr; 1 in the 128 column
+ 45 &minus;  64 = &minus;  &rarr; 0 (64 won't go)
+ 45 &minus;  32 = 13   &rarr; 1 in the 32 column
+ 13 &minus;  16 = &minus;  &rarr; 0
+ 13 &minus;   8 =  5   &rarr; 1
+  5 &minus;   4 =  1   &rarr; 1
+  1 &minus;   2 = &minus;  &rarr; 0
+  1 &minus;   1 =  0   &rarr; 1
+
+Result: 10101101
+Check: 128+32+8+4+1 = 173  &#10003;
+</pre>
+
+<p><strong>Method 2: Repeated division by 2.</strong> Divide by 2 repeatedly, reading the remainders <em>bottom-to-top</em>.</p>
+<pre>
+173 &divide; 2 = 86 r 1   &larr; LSB
+ 86 &divide; 2 = 43 r 0
+ 43 &divide; 2 = 21 r 1
+ 21 &divide; 2 = 10 r 1
+ 10 &divide; 2 =  5 r 0
+  5 &divide; 2 =  2 r 1
+  2 &divide; 2 =  1 r 0
+  1 &divide; 2 =  0 r 1   &larr; MSB
+
+Read upwards: 10101101
+</pre>
+
+<h3>Binary &rarr; Denary Conversion</h3>
+
+<p>Write each bit under its place value and add the columns where a 1 appears.</p>
+<pre>
+  1  1  0  0  1  0  1  1
+128 64 32 16  8  4  2  1
+128+64+ 0+ 0+ 8+ 0+ 2+ 1 = 203
+</pre>
+
+<div class="exam-tip">A common 1-mark trap: always check the <strong>number of bits requested</strong>. "Express 13 as an 8-bit binary number" requires <code>00001101</code>, not <code>1101</code>. Leading zeros carry marks.</div>
+
+<h3>Unsigned vs Signed</h3>
+
+<p>An <strong>unsigned</strong> <em>n</em>-bit number represents 0 to 2<sup><em>n</em></sup>&minus;1. An <strong>8-bit</strong> unsigned integer holds 0 to 255. Signed representations sacrifice one value-bit for a sign, giving &minus;128 to +127 in two's complement.</p>
+
+<h2>4. Hexadecimal (Base 16)</h2>
+
+<div class="definition">
+    <strong>Hexadecimal</strong> is a base-16 positional number system using the sixteen digits 0&ndash;9 and A&ndash;F (where A=10, B=11, C=12, D=13, E=14, F=15). Each hex digit represents exactly <strong>four binary digits (one nibble)</strong>, making hex a compact human-readable shorthand for binary.
+</div>
+
+<h3>Why Use Hex?</h3>
+
+<ul>
+    <li><strong>Compactness</strong> &mdash; a 32-bit pattern takes 8 hex digits instead of 32 binary digits.</li>
+    <li><strong>Easy conversion</strong> &mdash; no maths: group bits into nibbles and translate.</li>
+    <li><strong>Error-resistant</strong> &mdash; fewer digits to read or type reduces mis-transcription in memory addresses, machine code, colour codes and MAC addresses.</li>
+    <li><strong>Conventional</strong> &mdash; used for HTML colours (<code>#FF5733</code>), IPv6 addresses, assembly language, debugger output.</li>
+</ul>
+
+<h3>Hex Digit Table</h3>
+
+<table>
+    <tr><th>Denary</th><th>Binary</th><th>Hex</th><th>Denary</th><th>Binary</th><th>Hex</th></tr>
+    <tr><td>0</td><td>0000</td><td>0</td><td>8</td><td>1000</td><td>8</td></tr>
+    <tr><td>1</td><td>0001</td><td>1</td><td>9</td><td>1001</td><td>9</td></tr>
+    <tr><td>2</td><td>0010</td><td>2</td><td>10</td><td>1010</td><td>A</td></tr>
+    <tr><td>3</td><td>0011</td><td>3</td><td>11</td><td>1011</td><td>B</td></tr>
+    <tr><td>4</td><td>0100</td><td>4</td><td>12</td><td>1100</td><td>C</td></tr>
+    <tr><td>5</td><td>0101</td><td>5</td><td>13</td><td>1101</td><td>D</td></tr>
+    <tr><td>6</td><td>0110</td><td>6</td><td>14</td><td>1110</td><td>E</td></tr>
+    <tr><td>7</td><td>0111</td><td>7</td><td>15</td><td>1111</td><td>F</td></tr>
+</table>
+
+<h3>Binary &harr; Hex (via nibbles)</h3>
+
+<p>Convert <strong>10110110</strong><sub>2</sub> to hex:</p>
+<pre>
+Split into nibbles from the right:   1011 | 0110
+Translate each nibble:                  B  |   6
+Result: B6
+</pre>
+
+<p>Convert <strong>2F</strong><sub>16</sub> to binary:</p>
+<pre>
+2 &rarr; 0010
+F &rarr; 1111
+Concatenate: 00101111
+</pre>
+
+<h3>Denary &harr; Hex</h3>
+
+<p>Convert <strong>218</strong><sub>10</sub> to hex via binary:</p>
+<pre>
+218 = 128+64+16+8+2   &rarr; 11011010
+Split:    1101 1010
+Hex:        D    A
+Result: DA
+</pre>
+
+<p>Convert <strong>4F</strong><sub>16</sub> to denary directly (place values 16 and 1):</p>
+<pre>
+4 &times; 16  = 64
+F &times;  1  = 15
+Sum      = 79
+</pre>
+
+<div class="exam-tip">Hex conversion questions are almost always worth 1 or 2 marks &mdash; the fastest route is via binary. Never try to divide by 16 under pressure.</div>
+
+<h2>5. Signed Binary Representations</h2>
+
+<h3>Sign-and-Magnitude</h3>
+
+<div class="definition">
+    <strong>Sign-and-magnitude</strong> uses the <strong>most significant bit (MSB) as a sign bit</strong> (0 = positive, 1 = negative) and the remaining bits to encode the magnitude in ordinary unsigned binary.
+</div>
+
+<p>With <em>n</em> bits, sign-and-magnitude represents values in the range &minus;(2<sup><em>n</em>&minus;1</sup>&minus;1) to +(2<sup><em>n</em>&minus;1</sup>&minus;1). For 8 bits this is &minus;127 to +127.</p>
+
+<p>Examples (8 bits):</p>
+<pre>
++13 &rarr; 0 0001101
+&minus;13 &rarr; 1 0001101
++0  &rarr; 0 0000000
+&minus;0  &rarr; 1 0000000   (!)
+</pre>
+
+<p><strong>Problems with sign-and-magnitude:</strong></p>
+<ul>
+    <li><strong>Two representations of zero</strong> (+0 and &minus;0) &mdash; wastes a bit pattern and complicates equality tests.</li>
+    <li><strong>Addition is awkward</strong> &mdash; the CPU must inspect the sign bits, compare magnitudes, and decide whether to add or subtract. This requires extra hardware.</li>
+</ul>
+
+<p>Because of these problems, modern CPUs do <strong>not</strong> use sign-and-magnitude for integer arithmetic.</p>
+
+<h3>Two's Complement</h3>
+
+<div class="definition">
+    <strong>Two's complement</strong> is the dominant representation for signed integers. The MSB has <strong>negative place value</strong>: for 8 bits the column weights are &minus;128, 64, 32, 16, 8, 4, 2, 1. This gives a single zero and allows normal binary addition hardware to handle signed arithmetic with no modification.
+</div>
+
+<p>For <em>n</em> bits, two's complement represents &minus;2<sup><em>n</em>&minus;1</sup> to +2<sup><em>n</em>&minus;1</sup>&minus;1. For 8 bits: <strong>&minus;128 to +127</strong>.</p>
+
+<h4>Converting a Negative Denary to Two's Complement</h4>
+
+<p>Two methods &mdash; both accepted in exams.</p>
+
+<p><strong>Method A: Flip and add 1.</strong> Convert +X to binary, flip all bits, add 1.</p>
+<pre>
+Convert &minus;45 to 8-bit two's complement:
+
++45 in binary:          00101101
+Flip (one's complement): 11010010
+Add 1:                   11010011
+
+Check (column sums): &minus;128 + 64 + 16 + 2 + 1 = &minus;45  &#10003;
+</pre>
+
+<p><strong>Method B: Negative place value.</strong> Use the &minus;128 column directly.</p>
+<pre>
+&minus;45 = &minus;128 + 83
+83 = 64 + 16 + 2 + 1 &rarr; 1010011
+So &minus;45 = 1 1010011  (the &minus;128 column is set)
+     = 11010011
+</pre>
+
+<h4>Reading a Two's Complement Number</h4>
+
+<p>Interpret <strong>10110101</strong> as a signed 8-bit value:</p>
+<pre>
+Columns: &minus;128  64  32  16  8  4  2  1
+Bits:       1   0   1   1  0  1  0  1
+Sum:     &minus;128 + 0 + 32 +16 + 0 + 4 + 0 + 1 = &minus;75
+</pre>
+
+<div class="exam-tip">The fastest exam check: if the MSB is 1, the number is negative. Flip all bits, add 1, convert to denary, put a minus sign. For <code>10110101</code>: flip &rarr; <code>01001010</code>, +1 &rarr; <code>01001011</code> = 75, so the original is &minus;75.</div>
+
+<h3>Range and Advantages of Two's Complement</h3>
+
+<table>
+    <tr><th>Bits</th><th>Unsigned range</th><th>Two's complement range</th></tr>
+    <tr><td>4</td><td>0 to 15</td><td>&minus;8 to +7</td></tr>
+    <tr><td>8</td><td>0 to 255</td><td>&minus;128 to +127</td></tr>
+    <tr><td>16</td><td>0 to 65,535</td><td>&minus;32,768 to +32,767</td></tr>
+    <tr><td>32</td><td>0 to 4,294,967,295</td><td>&minus;2,147,483,648 to +2,147,483,647</td></tr>
+</table>
+
+<p>Advantages over sign-and-magnitude:</p>
+<ul>
+    <li><strong>Single zero</strong> &mdash; only <code>00000000</code>, freeing one extra negative value.</li>
+    <li><strong>Simpler hardware</strong> &mdash; ordinary binary adder works for signed addition and subtraction.</li>
+    <li><strong>Subtraction = addition of complement</strong> &mdash; the CPU reuses the adder.</li>
+</ul>
+
+<h2>6. Binary Addition</h2>
+
+<h3>Rules</h3>
+<table>
+    <tr><th>A</th><th>B</th><th>Sum</th><th>Carry</th></tr>
+    <tr><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+    <tr><td>0</td><td>1</td><td>1</td><td>0</td></tr>
+    <tr><td>1</td><td>0</td><td>1</td><td>0</td></tr>
+    <tr><td>1</td><td>1</td><td>0</td><td>1</td></tr>
+    <tr><td>1</td><td>1 + carry 1</td><td>1</td><td>1</td></tr>
+</table>
+
+<h3>Worked Example</h3>
+<pre>
+  Add   01011010  (90)
+      + 00110111  (55)
+  ---------------
+  Carry:1111 11
+        01011010
+      + 00110111
+  ---------------
+        10010001  (145)   &#10003;
+</pre>
+
+<h3>Overflow</h3>
+
+<div class="definition">
+    <strong>Overflow</strong> occurs when the result of an arithmetic operation cannot be represented within the fixed number of bits available. In two's complement, overflow is detected when <strong>the carry into the sign bit differs from the carry out of the sign bit</strong>, equivalently when two positives sum to a negative or two negatives sum to a positive.
+</div>
+
+<p>Adding two positive 8-bit two's complement numbers: 100 + 50.</p>
+<pre>
+  01100100   (+100)
++ 00110010   (+50)
+-----------
+  10010110   &rarr; interpreted as &minus;106 (!)
+</pre>
+<p>Two positives produced a negative result. The true answer 150 lies outside the &minus;128..+127 range &mdash; <strong>overflow detected</strong>. The V flag in the status register would be set.</p>
+
+
+<svg viewBox="0 0 700 260" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Two's Complement Overflow Detection</text>
+  <text x="350" y="45" text-anchor="middle" font-size="11" fill="#374151">Carry <tspan font-style="italic">into</tspan> MSB &ne; carry <tspan font-style="italic">out of</tspan> MSB  &rArr;  Overflow</text>
+  
+  <g font-family="Consolas, monospace" font-size="14">
+    <text x="60" y="85" fill="#374151">A</text>
+    <text x="60" y="120" fill="#374151">B</text>
+    <text x="60" y="170" fill="#374151">Sum</text>
+    <text x="60" y="220" fill="#dc2626">Carry</text>
+  </g>
+  
+  <g>
+    <rect x="90"  y="70" width="30" height="30" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="120" y="70" width="30" height="30" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="150" y="70" width="30" height="30" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="180" y="70" width="30" height="30" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="210" y="70" width="30" height="30" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="240" y="70" width="30" height="30" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="270" y="70" width="30" height="30" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="300" y="70" width="30" height="30" fill="#dbeafe" stroke="#2563eb"/>
+    <text x="105" y="91" text-anchor="middle" font-family="Consolas" font-size="14">0</text>
+    <text x="135" y="91" text-anchor="middle" font-family="Consolas" font-size="14">1</text>
+    <text x="165" y="91" text-anchor="middle" font-family="Consolas" font-size="14">1</text>
+    <text x="195" y="91" text-anchor="middle" font-family="Consolas" font-size="14">0</text>
+    <text x="225" y="91" text-anchor="middle" font-family="Consolas" font-size="14">0</text>
+    <text x="255" y="91" text-anchor="middle" font-family="Consolas" font-size="14">1</text>
+    <text x="285" y="91" text-anchor="middle" font-family="Consolas" font-size="14">0</text>
+    <text x="315" y="91" text-anchor="middle" font-family="Consolas" font-size="14">0</text>
+  </g>
+  
+  <g>
+    <rect x="90"  y="105" width="30" height="30" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="120" y="105" width="30" height="30" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="150" y="105" width="30" height="30" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="180" y="105" width="30" height="30" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="210" y="105" width="30" height="30" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="240" y="105" width="30" height="30" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="270" y="105" width="30" height="30" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="300" y="105" width="30" height="30" fill="#dbeafe" stroke="#2563eb"/>
+    <text x="105" y="126" text-anchor="middle" font-family="Consolas" font-size="14">0</text>
+    <text x="135" y="126" text-anchor="middle" font-family="Consolas" font-size="14">1</text>
+    <text x="165" y="126" text-anchor="middle" font-family="Consolas" font-size="14">0</text>
+    <text x="195" y="126" text-anchor="middle" font-family="Consolas" font-size="14">1</text>
+    <text x="225" y="126" text-anchor="middle" font-family="Consolas" font-size="14">0</text>
+    <text x="255" y="126" text-anchor="middle" font-family="Consolas" font-size="14">0</text>
+    <text x="285" y="126" text-anchor="middle" font-family="Consolas" font-size="14">1</text>
+    <text x="315" y="126" text-anchor="middle" font-family="Consolas" font-size="14">0</text>
+  </g>
+  <line x1="90" y1="148" x2="330" y2="148" stroke="#1a1a2e" stroke-width="1.5"/>
+  
+  <g>
+    <rect x="90"  y="155" width="30" height="30" fill="#fee2e2" stroke="#dc2626"/>
+    <rect x="120" y="155" width="30" height="30" fill="#fef3c7" stroke="#f59e0b"/>
+    <rect x="150" y="155" width="30" height="30" fill="#fef3c7" stroke="#f59e0b"/>
+    <rect x="180" y="155" width="30" height="30" fill="#fef3c7" stroke="#f59e0b"/>
+    <rect x="210" y="155" width="30" height="30" fill="#fef3c7" stroke="#f59e0b"/>
+    <rect x="240" y="155" width="30" height="30" fill="#fef3c7" stroke="#f59e0b"/>
+    <rect x="270" y="155" width="30" height="30" fill="#fef3c7" stroke="#f59e0b"/>
+    <rect x="300" y="155" width="30" height="30" fill="#fef3c7" stroke="#f59e0b"/>
+    <text x="105" y="176" text-anchor="middle" font-family="Consolas" font-size="14" font-weight="bold">1</text>
+    <text x="135" y="176" text-anchor="middle" font-family="Consolas" font-size="14">0</text>
+    <text x="165" y="176" text-anchor="middle" font-family="Consolas" font-size="14">0</text>
+    <text x="195" y="176" text-anchor="middle" font-family="Consolas" font-size="14">1</text>
+    <text x="225" y="176" text-anchor="middle" font-family="Consolas" font-size="14">0</text>
+    <text x="255" y="176" text-anchor="middle" font-family="Consolas" font-size="14">1</text>
+    <text x="285" y="176" text-anchor="middle" font-family="Consolas" font-size="14">1</text>
+    <text x="315" y="176" text-anchor="middle" font-family="Consolas" font-size="14">0</text>
+  </g>
+  
+  <text x="105" y="210" text-anchor="middle" font-family="Consolas" font-size="12" fill="#dc2626" transform="translate(-8 -2)">C_out=0</text>
+  <text x="135" y="210" text-anchor="middle" font-family="Consolas" font-size="12" fill="#dc2626">C_in=1</text>
+  
+  <text x="105" y="60" text-anchor="middle" font-size="10" fill="#6b7280">sign bit</text>
+  <text x="350" y="89" font-size="11" fill="#6b7280">= +100</text>
+  <text x="350" y="124" font-size="11" fill="#6b7280">= +50</text>
+  <text x="350" y="174" font-size="11" fill="#dc2626" font-weight="bold">= &minus;106 (wrong!)</text>
+  <text x="350" y="210" font-size="11" fill="#dc2626">C_out&ne;C_in &rArr; OVERFLOW</text>
+  
+  <rect x="90" y="230" width="530" height="22" rx="4" fill="#fef3c7" stroke="#f59e0b"/>
+  <text x="355" y="246" text-anchor="middle" font-size="11" fill="#92400e" font-weight="bold">Two positives produced a negative: the V (overflow) flag is set in the Status Register.</text>
+</svg>
+
+<div class="exam-tip">Distinguish <strong>carry</strong> from <strong>overflow</strong>. Carry is set when <em>unsigned</em> arithmetic produces a result &gt; 2<sup><em>n</em></sup>&minus;1 (a carry out of the MSB). Overflow is set when <em>signed</em> arithmetic leaves the two's complement range. In sign-less contexts you use C; in signed contexts you use V.</div>
+
+<h2>7. Binary Subtraction via Two's Complement</h2>
+
+<p>To subtract B from A, negate B (flip + add 1) and add to A. The carry out of the MSB is ignored &mdash; the result sits in the <em>n</em> result bits.</p>
+
+<p><strong>Compute 57 &minus; 22 in 8-bit two's complement:</strong></p>
+<pre>
+ 57         = 00111001
+ 22         = 00010110
+&minus;22 (flip+1) = 11101010
+
+  00111001
++ 11101010
+----------
+1 00100011   (ignore the 1 that falls off the top)
+  00100011   = 35   &#10003;
+</pre>
+
+<h2>8. Shifts</h2>
+
+<table>
+    <tr><th>Shift</th><th>What happens</th><th>Effect</th></tr>
+    <tr><td><strong>Logical left</strong></td><td>Bits move left. Zeros fill the right.</td><td>× 2 for each place</td></tr>
+    <tr><td><strong>Logical right</strong></td><td>Bits move right. Zeros fill the left.</td><td>÷ 2 for each place, for <strong>unsigned</strong> numbers</td></tr>
+    <tr><td><strong>Arithmetic right</strong></td><td>Bits move right. The <strong>sign bit</strong> is copied into the gap.</td><td>÷ 2 for each place, for <strong>two's complement</strong> numbers</td></tr>
+</table>
+
+<p><strong>Example 1.</strong> Logical shift left by 2: 0001 0110 becomes <strong>0101 1000</strong>. In denary, 22 × 4 = 88.</p>
+
+<p><strong>Example 2.</strong> Arithmetic shift right by 2: 1011 0100 becomes <strong>1110 1101</strong>. In denary, −76 ÷ 4 = −19.</p>
+
+<p>If a 1 is lost from the right, the answer is rounded down. If a 1 is lost from the left, there has been an overflow.</p>
+
+<p><strong>Use in programs:</strong> a shift is much faster than a multiplication. To multiply by 10, shift left by 3 (× 8), shift the first number left by 1 (× 2), and add.</p>
+
+<h2>9. Floating point form</h2>
+
+<div class="definition">
+    <strong>Floating point</strong> — A number stored as a mantissa and an exponent: mantissa × 2^exponent.
+</div>
+
+<ul>
+    <li>The <strong>mantissa</strong> holds the digits. More bits give more <strong>precision</strong> (accuracy).</li>
+    <li>The <strong>exponent</strong> says how far to move the binary point. More bits give a larger <strong>range</strong>.</li>
+    <li>In Eduqas questions both parts are usually in <strong>two's complement</strong>. The point comes after the first bit of the mantissa.</li>
+</ul>
+
+<h3>From floating point to denary</h3>
+
+<p><strong>Example.</strong> Mantissa 0.1010000, exponent 0011.</p>
+
+<ol>
+    <li>The exponent is 3, so move the point 3 places right.</li>
+    <li>0101.0000</li>
+    <li>This is <strong>5</strong>.</li>
+</ol>
+
+<p><strong>Example with negative numbers.</strong> Mantissa 1.0110000, exponent 1111.</p>
+
+<ol>
+    <li>The exponent is −1. The mantissa starts with 1, so it is negative.</li>
+    <li>Value of the mantissa: −1 + 0.25 + 0.125 = −0.625</li>
+    <li>−0.625 × 2⁻¹ = <strong>−0.3125</strong></li>
+</ol>
+
+<h3>From denary to floating point</h3>
+
+<p><strong>Example.</strong> Store 6.5 with an 8-bit mantissa and a 4-bit exponent.</p>
+
+<ol>
+    <li>6.5 in binary is 0110.1</li>
+    <li>Move the point 3 places left: 0.1101</li>
+    <li>Mantissa <strong>0.1101000</strong>, exponent <strong>0011</strong></li>
+</ol>
+
+<h3>Normalised form</h3>
+
+<ul>
+    <li>A <strong>positive</strong> mantissa starts with <strong>0.1</strong></li>
+    <li>A <strong>negative</strong> mantissa starts with <strong>1.0</strong></li>
+</ul>
+
+<p>Normalising uses every bit well, so it gives the most precision. It also means that each number has only one form.</p>
+
+<h3>Integer or floating point?</h3>
+
+<table>
+    <tr><th></th><th>Integer</th><th>Floating point</th></tr>
+    <tr><td><strong>Range</strong></td><td>Smaller</td><td>Much larger</td></tr>
+    <tr><td><strong>Fractions</strong></td><td>No</td><td>Yes</td></tr>
+    <tr><td><strong>Accuracy</strong></td><td>Exact</td><td>May be approximate</td></tr>
+    <tr><td><strong>Speed</strong></td><td>Faster</td><td>Slower</td></tr>
+    <tr><td><strong>Use</strong></td><td>Counting, money in pence</td><td>Science, graphics</td></tr>
+</table>
+
+<h2>10. Truncation and rounding</h2>
+
+<ul>
+    <li><strong>Truncation</strong> cuts off the digits that do not fit: 6.78 becomes 6.7</li>
+    <li><strong>Rounding</strong> goes to the nearest value: 6.78 becomes 6.8</li>
+</ul>
+
+<p>Rounding is usually more accurate. Its largest error is half as big as with truncation. Truncating many values pushes a total in <strong>one direction</strong>, so the errors build up.</p>
+
+<p>Some numbers can never be stored exactly in binary. 0.1 is 0.000110011… and repeats for ever.</p>
+
+<table>
+    <tr><th>Error</th><th>How to work it out</th></tr>
+    <tr><td><strong>Absolute error</strong></td><td>Difference between the stored value and the true value</td></tr>
+    <tr><td><strong>Relative error</strong></td><td>Absolute error ÷ true value</td></tr>
+</table>
+
+<h2>11. Overflow and underflow</h2>
+
+<div class="definition">
+    <strong>Overflow</strong> — A result is too <strong>large</strong> to be stored in the space available.
+</div>
+
+<div class="definition">
+    <strong>Underflow</strong> — A result is too <strong>close to zero</strong> to be stored, so it becomes zero.
+</div>
+
+<ul>
+    <li>Overflow: adding 0110 0100 (100) and 0011 0010 (50) in 8-bit two's complement gives 1001 0110, which is −106.</li>
+    <li>Underflow: dividing a very small floating point number by a large one.</li>
+</ul>
+
+<div class="exam-tip">In two's complement, there is an overflow if two positive numbers give a negative answer, or two negative numbers give a positive one.</div>
+
+</div>
+</body>
+</html>

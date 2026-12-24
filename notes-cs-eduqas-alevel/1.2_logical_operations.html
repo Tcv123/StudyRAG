@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.2 — Logical Operations</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+        .tight th, .tight td { padding: 6px 3px; font-size: 0.7rem; text-align: center; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.2 Logical Operations</h1>
+<p class="spec-ref">Eduqas A-Level Computer Science (A500) &mdash; Component 1: Programming and System Development</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 1</strong>. You need to draw truth tables for six operations, use logical operations in programs, and simplify Boolean expressions.</p>
+
+<h2>1. The six logical operations</h2>
+
+<table>
+    <tr><th>A</th><th>B</th><th>A AND B</th><th>A OR B</th><th>A XOR B</th><th>A NAND B</th><th>A NOR B</th></tr>
+    <tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td></tr>
+    <tr><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td></tr>
+    <tr><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td></tr>
+    <tr><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td></tr>
+</table>
+
+<ul>
+    <li><strong>NOT</strong> changes 0 to 1 and 1 to 0.</li>
+    <li><strong>NAND</strong> is NOT AND. <strong>NOR</strong> is NOT OR.</li>
+    <li><strong>XOR</strong> gives 1 when the inputs are <strong>different</strong>.</li>
+</ul>
+
+<p>Eduqas papers write AND as a <strong>dot</strong> (A.B), OR as a <strong>plus</strong> (A + B) and NOT as a <strong>bar</strong> over the letter.</p>
+
+<h2>2. Drawing a truth table</h2>
+
+<ol>
+    <li>Work out the number of rows: <strong>2ⁿ</strong> for n inputs.</li>
+    <li>List the inputs by counting up in binary: 000, 001, 010 and so on.</li>
+    <li>Add a column for each part of the expression.</li>
+    <li>Fill in the final column from the columns before it.</li>
+</ol>
+
+<p><strong>Example.</strong> P = (A AND B) OR (NOT C)</p>
+
+<table>
+    <tr><th>A</th><th>B</th><th>C</th><th>A AND B</th><th>NOT C</th><th>P</th></tr>
+    <tr><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td></tr>
+    <tr><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td></tr>
+    <tr><td>0</td><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td></tr>
+    <tr><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td></tr>
+    <tr><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td></tr>
+    <tr><td>1</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td></tr>
+    <tr><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td></tr>
+    <tr><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>1</td></tr>
+</table>
+
+<h2>3. Combined conditions in programs</h2>
+
+<p>Programs join conditions with logical operators.</p>
+
+<ul>
+    <li><strong>AND:</strong> IF Age &gt;= 18 AND HasTicket THEN</li>
+    <li><strong>OR:</strong> IF Day = "Sat" OR Day = "Sun" THEN</li>
+    <li><strong>NOT:</strong> WHILE NOT EndOfFile</li>
+</ul>
+
+<div class="exam-tip">Take care with ranges. "Between 1 and 10" is <strong>x &gt;= 1 AND x &lt;= 10</strong>. "Outside the range" is <strong>x &lt; 1 OR x &gt; 10</strong>.</div>
+
+<h2>4. Masks</h2>
+
+<div class="definition">
+    <strong>Mask</strong> — A bit pattern used with a logical operation to test or change chosen bits of a register.
+</div>
+
+<table>
+    <tr><th>Aim</th><th>Operation</th><th>Mask bit for each chosen bit</th><th>Mask bit for the others</th></tr>
+    <tr><td><strong>Clear</strong> bits to 0</td><td>AND</td><td>0</td><td>1</td></tr>
+    <tr><td><strong>Set</strong> bits to 1</td><td>OR</td><td>1</td><td>0</td></tr>
+    <tr><td><strong>Flip</strong> bits</td><td>XOR</td><td>1</td><td>0</td></tr>
+    <tr><td><strong>Test</strong> a bit</td><td>AND</td><td>1</td><td>0</td></tr>
+</table>
+
+<p><strong>Example 1.</strong> Keep only the last four bits of 1011 0110.</p>
+
+<ul>
+    <li>1011 0110 AND 0000 1111 = <strong>0000 0110</strong></li>
+</ul>
+
+<p><strong>Example 2.</strong> Set the top bit of 0110 1001 to 1.</p>
+
+<ul>
+    <li>0110 1001 OR 1000 0000 = <strong>1110 1001</strong></li>
+</ul>
+
+<p><strong>Example 3.</strong> Is the third bit from the right of 1011 0110 set?</p>
+
+<ul>
+    <li>1011 0110 AND 0000 0100 = 0000 0100. This is <strong>not zero</strong>, so the bit is set.</li>
+</ul>
+
+<h3>Clearing a register</h3>
+
+<ul>
+    <li>AND with <strong>all zeros</strong> makes every bit 0.</li>
+    <li>XOR a register with <strong>itself</strong> also makes every bit 0, because each bit matches.</li>
+</ul>
+
+<h3>Encryption with XOR</h3>
+
+<p>XOR gives back the first value when you use the same key twice.</p>
+
+<ol>
+    <li>Message: 0100 0001. Key: 0011 0110.</li>
+    <li>Encrypt: 0100 0001 XOR 0011 0110 = <strong>0111 0111</strong></li>
+    <li>Decrypt: 0111 0111 XOR 0011 0110 = <strong>0100 0001</strong></li>
+</ol>
+
+<p>AND and OR cannot be used in this way, because you cannot work back to the first value.</p>
+
+<h2>5. Boolean identities and rules</h2>
+
+<table>
+    <tr><th>Name</th><th>With AND</th><th>With OR</th></tr>
+    <tr><td><strong>Identity</strong></td><td>A.1 = A</td><td>A + 0 = A</td></tr>
+    <tr><td><strong>Null</strong></td><td>A.0 = 0</td><td>A + 1 = 1</td></tr>
+    <tr><td><strong>Idempotent</strong></td><td>A.A = A</td><td>A + A = A</td></tr>
+    <tr><td><strong>Inverse</strong></td><td>A.NOT(A) = 0</td><td>A + NOT(A) = 1</td></tr>
+    <tr><td><strong>Commutative</strong></td><td>A.B = B.A</td><td>A + B = B + A</td></tr>
+    <tr><td><strong>Associative</strong></td><td>(A.B).C = A.(B.C)</td><td>(A + B) + C = A + (B + C)</td></tr>
+    <tr><td><strong>Distributive</strong></td><td>A.(B + C) = A.B + A.C</td><td>A + B.C = (A + B).(A + C)</td></tr>
+    <tr><td><strong>Absorption</strong></td><td>A.(A + B) = A</td><td>A + A.B = A</td></tr>
+    <tr><td><strong>Double negation</strong></td><td>NOT(NOT(A)) = A</td><td></td></tr>
+</table>
+
+<h3>De Morgan's laws &mdash; proof by truth table</h3>
+
+<p>The two laws say that negating an AND gives an OR of negations, and vice versa. Verify the first form exhaustively:</p>
+
+<pre>A  B  | A&middot;B  (A&middot;B)'  | A'  B'  A'+B'
+------+----------------+-----------------
+0  0  |  0     1       |  1   1     1
+0  1  |  0     1       |  1   0     1
+1  0  |  0     1       |  0   1     1
+1  1  |  1     0       |  0   0     0
+
+Columns (A&middot;B)' and A'+B' match row-for-row. QED.</pre>
+
+<p>The second form is proved identically by swapping the middle operator. De Morgan lets us &ldquo;push&rdquo; a bubble through a gate, converting an AND-NOT into an OR-of-NOTs &mdash; crucial for simplification and for converting between NAND-only and NOR-only implementations.</p>
+
+<h3>How to use De Morgan's laws</h3>
+
+<p><strong>Break the bar and change the sign.</strong></p>
+
+<ul>
+    <li>NOT(A.B) = NOT(A) + NOT(B)</li>
+    <li>NOT(A + B) = NOT(A).NOT(B)</li>
+</ul>
+
+<p>A real example: "not (raining and cold)" is the same as "not raining or not cold".</p>
+
+<h2>6. Worked examples</h2>
+
+<p><strong>Example 1.</strong> Simplify A.B + A.NOT(B).</p>
+
+<ol>
+    <li>Take out A: A.(B + NOT(B))</li>
+    <li>B + NOT(B) = 1, so A.1</li>
+    <li><strong>A</strong></li>
+</ol>
+
+<p><strong>Example 2.</strong> Simplify (A + B).(A + NOT(B)).</p>
+
+<ol>
+    <li>Expand: A.A + A.NOT(B) + A.B + B.NOT(B)</li>
+    <li>A.A = A and B.NOT(B) = 0: A + A.NOT(B) + A.B</li>
+    <li>Absorption, twice: <strong>A</strong></li>
+</ol>
+
+<p><strong>Example 3.</strong> Simplify NOT(NOT(A) + B) + A.B.</p>
+
+<ol>
+    <li>De Morgan: NOT(NOT(A)).NOT(B) + A.B</li>
+    <li>Double negation: A.NOT(B) + A.B</li>
+    <li>Take out A: A.(NOT(B) + B)</li>
+    <li><strong>A</strong></li>
+</ol>
+
+<p><strong>Example 4.</strong> Simplify NOT(A + B) + A.B + NOT(A).B.</p>
+
+<ol>
+    <li>De Morgan: NOT(A).NOT(B) + A.B + NOT(A).B</li>
+    <li>Group the NOT(A) terms: NOT(A).(NOT(B) + B) + A.B</li>
+    <li>Inverse: NOT(A) + A.B</li>
+    <li>Distributive: (NOT(A) + A).(NOT(A) + B)</li>
+    <li><strong>NOT(A) + B</strong></li>
+</ol>
+
+<div class="exam-tip">Show <strong>one rule on each line</strong> and name it. You can get marks for correct steps even if your final answer is wrong.</div>
+
+<h3>Checking your answer</h3>
+
+<p>Draw a truth table for the first expression and for your answer. If the last columns match in every row, your answer is correct. Two expressions are equal <strong>only</strong> if every row matches.</p>
+
+</div>
+</body>
+</html>

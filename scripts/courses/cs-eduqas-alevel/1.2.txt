@@ -1,0 +1,38 @@
+g When is the output of A OR B equal to 0? || When both A and B are 0 || When A and B are different || When both A and B are 1 || When only A is 1
+g When does a NOR gate give an output of 1? || When both inputs are 0 || When both inputs are 1 || When one input is 1 || When the inputs differ
+g What is A OR 1 equal to? || 1 || A || 0 || NOT A
+g What is A AND 1 equal to? || A || 1 || 0 || NOT A
+g What is A AND 0 equal to? || 0 || A || 1 || NOT A
+g What is A OR 0 equal to? || A || 0 || 1 || NOT A
+g What is NOT (NOT A) equal to? || A || NOT A || 0 || 1
+g What is a mask? || A bit pattern that is used to change or test chosen bits || A password that hides the contents of a file from users || A gate that turns every 1 into a 0 and every 0 into a 1 || A rule that is used to make a Boolean expression shorter
+g Which operation can be used to set chosen bits of a register to 1? || OR || AND || NOT || NOR
+g Which operation can be used to clear chosen bits of a register to 0? || AND || OR || XOR || NAND
+g How many rows are there in a truth table with three inputs? || 8 || 3 || 6 || 9
+a What is the result of 1011 0110 AND 0000 1111? || 0000 0110 || 1011 1111 || 1011 0000 || 1011 1001
+a What is the result of 1010 0101 OR 0000 1111? || 1010 1111 || 0000 0101 || 1010 0000 || 1010 1010
+a What is the result of 1100 1010 XOR 1111 0000? || 0011 1010 || 1100 0000 || 1111 1010 || 0000 1010
+a Which mask, used with AND, keeps only the four least significant bits of a byte? || 0000 1111 || 1111 0000 || 1111 1111 || 0000 0001
+a What happens when a register is XORed with itself? || Every bit becomes 0 || Every bit becomes 1 || The bits are reversed || The bits do not change
+a Simplify A.B + A.NOT(B). || A || B || A + B || A.B
+a Simplify A + A.B. || A || B || A.B || A + B
+a What is NOT (A + B) equal to, by De Morgan's laws? || NOT A . NOT B || NOT A + NOT B || NOT A . B || A . B
+a A program must run a block only if a user is logged in and is not blocked. Which condition is correct? || LoggedIn AND NOT Blocked || LoggedIn OR NOT Blocked || NOT (LoggedIn AND Blocked) || LoggedIn XOR NOT Blocked
+r Simplify (A + B).(A + C). || A + B.C || A.B + C || A.B.C || A + B + C
+r Simplify NOT(NOT A . NOT B). || A + B || A . B || NOT A + NOT B || NOT A . NOT B
+r A byte is XORed with a key and the result is XORed with the same key. What is the final value? || The original byte || The key || All zeros || All ones
+r Simplify A.B + NOT(A).B + A.NOT(B). || A + B || A.B || NOT(A.B) || A XOR B
+r The byte 0110 1001 must have only its top bit changed to 1. Which operation and mask are needed? || OR with 1000 0000 || AND with 1000 0000 || AND with 0111 1111 || XOR with 0111 1111
+r Which expression is always equal to A XOR B? || A.NOT(B) + NOT(A).B || A.B + NOT(A).NOT(B) || (A + B).(NOT A) || NOT(A.B) + A.B
+wg 3 Complete the truth table for A XOR B by giving the output for each pair of inputs, and describe the rule in words. || 0,0 gives 0 and 1,1 gives 0; 0,1 gives 1 and 1,0 gives 1; the output is 1 only when the two inputs are different
+wa 4 Explain how an AND mask can be used to test whether the third bit from the right of a register is set. || Use a mask with a 1 only in that position: 0000 0100; AND the register with the mask; every other bit becomes 0; if the result is not zero the bit was 1, and if it is zero the bit was 0
+wa 4 Simplify A.B.C + A.B.NOT(C) + A.NOT(B), showing each step and naming one rule that you use. || Take out A.B: A.B.(C + NOT C) + A.NOT(B); C + NOT C = 1, so this is A.B + A.NOT(B); Take out A: A.(B + NOT B); B + NOT B = 1, so the answer is A
+wr 6 Explain how the XOR operation can be used both to encrypt and to decrypt a message, using the byte 0100 0001 and the key 0011 0110 as an example, and state one weakness of using a short key. || Each byte of the message is XORed with the key; 0100 0001 XOR 0011 0110 = 0111 0111, which is the ciphertext; The receiver XORs the ciphertext with the same key; 0111 0111 XOR 0011 0110 = 0100 0001, the original byte; This works because XORing twice with the same value gives back the first value; A short key is repeated, so patterns appear or it can be found by trying every key
+wr 6 Simplify NOT(A + B) + A.B + NOT(A).B, showing each step and naming the rules that you use. || De Morgan: NOT(A + B) = NOT(A).NOT(B); The expression is NOT(A).NOT(B) + A.B + NOT(A).B; Group the terms with NOT(A): NOT(A).(NOT(B) + B) + A.B; NOT(B) + B = 1, so this is NOT(A) + A.B; Distributive rule: (NOT(A) + A).(NOT(A) + B); NOT(A) + A = 1, so the answer is NOT(A) + B
+p 1 State State the name of the logical operation that gives an output of 0 only when both of its inputs are 1. || NAND
+p 2 Calculate A register holds 1101 0110. It is ANDed with the mask 0011 1100. Give the result and state the effect of the mask. || 0001 0100; It keeps the middle four bits and sets all the others to 0
+p 3 Complete The expression P = NOT(A AND B) OR B is used in a program. Give the value of P for each of the four pairs of inputs and state what this shows. || A=0, B=0 gives 1 and A=0, B=1 gives 1; A=1, B=0 gives 1 and A=1, B=1 gives 1; P is always 1, so the condition can be replaced by TRUE
+p 4 Simplify Simplify (A + B).(A + NOT(B)), showing each step of your working. || Expand: A.A + A.NOT(B) + A.B + B.NOT(B); A.A = A and B.NOT(B) = 0; A + A.NOT(B) + A.B = A.(1 + NOT(B) + B); 1 + anything = 1, so the answer is A
+p 5 Describe A games console stores eight on/off settings in one byte. Describe how masks and logical operations can be used to turn one setting on, turn one setting off and switch one setting over. Use an example mask for the setting held in the least significant bit. || To turn the setting on, OR the byte with 0000 0001; To turn the setting off, AND the byte with 1111 1110; To switch it over, XOR the byte with 0000 0001; In an OR or XOR mask a 0 leaves a bit unchanged; In an AND mask a 1 leaves a bit unchanged
+p 6 Simplify A designer writes the expression Q = NOT(NOT(A.B) . NOT(A.C)). Simplify it as far as possible, naming De Morgan's laws where you use them, and explain why a simpler expression is useful. || De Morgan: Q = NOT(NOT(A.B)) + NOT(NOT(A.C)); Double negation: Q = A.B + A.C; Take out A: Q = A.(B + C); The first form uses several operations but the last uses only two; A simpler expression is easier to read and test; It also runs faster or needs fewer gates
+p 6 Explain A theme park ride may start only if the gate is closed (G = 1), no emergency button is pressed (E = 0), and either every seat is locked (S = 1) or the ride is in test mode (T = 1). Write a Boolean expression for this and explain, using De Morgan's laws, when the ride must not start. || Start = G . NOT(E) . (S + T); The ride must not start when NOT(G . NOT(E) . (S + T)); De Morgan: this is NOT(G) + E + NOT(S + T); NOT(S + T) = NOT(S) . NOT(T); So the ride must not start if the gate is open or the emergency button is pressed; or if the seats are not locked and it is not in test mode

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.7 — Types of Software Systems</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+        .tight th, .tight td { padding: 6px 3px; font-size: 0.7rem; text-align: center; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.7 Types of Software Systems</h1>
+<p class="spec-ref">Eduqas A-Level Computer Science (A500) &mdash; Component 2: Computer Architecture, Data, Communication and Applications</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 2</strong>. You need to compare types of software and describe how computers are used in forecasting, design, robotics, animation, control, expert systems and the internet, together with their effects on people.</p>
+
+<h2>1. Ways of getting software</h2>
+
+<table>
+    <tr><th>Type</th><th>Advantages</th><th>Drawbacks</th></tr>
+    <tr><td><strong>Open source</strong></td><td>Usually no licence fee. The code can be read and changed. Many people find and fix faults.</td><td>Support may come only from volunteers. Skilled staff are needed to change it.</td></tr>
+    <tr><td><strong>Bespoke</strong></td><td>Fits one organisation's needs exactly. Can be changed later by agreement.</td><td>Expensive. Takes a long time. Few users to find errors.</td></tr>
+    <tr><td><strong>Off-the-shelf</strong></td><td>Cheap and ready at once. Tested by many users. Help is easy to find.</td><td>May lack a feature, or have many that are not needed.</td></tr>
+</table>
+
+<div class="exam-tip"><strong>Open source</strong> does not mean only "free of charge". It means that the source code is open and may be changed.</div>
+
+<p><strong>Example.</strong> A small shop needs accounts software by next week: <strong>off-the-shelf</strong> is best. A police force has unusual needs and strict security rules: <strong>bespoke</strong> may be worth the cost.</p>
+
+<h2>2. Safety critical systems</h2>
+
+<div class="definition">
+    <strong>Safety critical system</strong> — A system where a failure could injure or kill people, or cause serious damage.
+</div>
+
+<p><strong>Examples:</strong> aeroplane controls, railway signals, nuclear plants, heart pacemakers, car brakes.</p>
+
+<p>These systems need <strong>high dependability</strong>. Their development is a <strong>specialised field</strong>:</p>
+
+<ul>
+    <li>The specification is written very exactly, sometimes in mathematical language.</li>
+    <li>Much more time is spent on <strong>testing</strong>, often by a separate team.</li>
+    <li>There are <strong>back-up</strong> systems, so that one failure is not a disaster.</li>
+    <li>Every step is recorded and checked against safety standards.</li>
+    <li>All of this makes them <strong>expensive</strong> and slow to develop.</li>
+</ul>
+
+<h2>3. Weather forecasting</h2>
+
+<ol>
+    <li>Satellites, weather stations, ships and balloons <strong>collect data</strong> on pressure, temperature, wind and humidity.</li>
+    <li>The atmosphere is split into a three-dimensional grid of boxes.</li>
+    <li>A <strong>mathematical model</strong> works out what will happen in each box a few minutes later, again and again.</li>
+    <li>The results are turned into maps and warnings.</li>
+</ol>
+
+<ul>
+    <li>The computer must be extremely <strong>powerful</strong>, because the forecast is useless if it is finished after the weather has arrived. Parallel processing suits this task.</li>
+    <li>Small errors in the starting data <strong>grow</strong>, so forecasts for ten days ahead are much less certain than those for tomorrow.</li>
+    <li>The model is often run many times with slightly different data, to see how likely each result is.</li>
+</ul>
+
+<h2>4. Computer aided design (CAD)</h2>
+
+<ul>
+    <li>Designs can be <strong>changed</strong> quickly and stored in libraries of parts.</li>
+    <li>A three-dimensional model can be <strong>turned</strong> and seen from any side.</li>
+    <li>It can be <strong>tested</strong> on the computer: will the bridge stand up to strong wind?</li>
+    <li>The design can be sent straight to a <strong>machine</strong> or 3D printer.</li>
+    <li>Engineers in different countries can work on the same design.</li>
+</ul>
+
+<p>The drawbacks are the cost of the software and training, and the risk of trusting a simulation too much.</p>
+
+<h2>5. Robotics</h2>
+
+<div class="definition">
+    <strong>Robot</strong> — A machine, controlled by a computer, that can move and carry out tasks.
+</div>
+
+<ul>
+    <li>A robot has <strong>sensors</strong> (cameras, touch, distance) and <strong>actuators</strong> (motors that move its parts).</li>
+    <li><strong>Uses:</strong> welding and painting cars, moving goods in a warehouse, surgery, exploring Mars, making bombs safe.</li>
+    <li><strong>Benefits:</strong> accurate, never tired, can work in dangerous places.</li>
+    <li><strong>Drawbacks:</strong> expensive to buy, needs maintenance, cannot easily deal with something unexpected.</li>
+</ul>
+
+<h2>6. Computer generated graphics and animation</h2>
+
+<ol>
+    <li>An artist builds a <strong>model</strong> of a character and gives it a skeleton.</li>
+    <li>The artist sets its position at <strong>key frames</strong>.</li>
+    <li>The computer works out the frames in between. This is called <strong>tweening</strong>.</li>
+    <li>It adds light, shadow and surfaces to each frame. This is <strong>rendering</strong>, and it needs a great deal of processing.</li>
+</ol>
+
+<p><strong>Motion capture</strong> records the movement of a real actor and applies it to the character. Graphics are used in films, games, adverts, medicine and flight simulators.</p>
+
+<h2>7. Computer control and automation</h2>
+
+<div class="definition">
+    <strong>Automation</strong> — Using machines and computers to do tasks without people.
+</div>
+
+<h3>How a control system works</h3>
+
+<ol>
+    <li>A <strong>sensor</strong> measures something, such as temperature.</li>
+    <li>An analogue-to-digital converter changes the reading into a number.</li>
+    <li>The computer <strong>compares</strong> it with a set value.</li>
+    <li>If it is too high or too low, the computer sends a signal to an <strong>actuator</strong>, such as a valve or motor.</li>
+    <li>The change is measured again by the sensor. This is called <strong>feedback</strong>.</li>
+</ol>
+
+<p><strong>Example.</strong> A greenhouse is set to 20 °C. When the sensor reads 23 °C, a motor opens the windows. When it reads 18 °C, they close and the heater starts.</p>
+
+<h3>Benefits and implications</h3>
+
+<table>
+    <tr><th>Benefits</th><th>Implications</th></tr>
+    <tr><td>Works all day without a break</td><td>Some jobs are lost</td></tr>
+    <tr><td>The same quality each time</td><td>Workers must learn new skills</td></tr>
+    <tr><td>Keeps people away from danger</td><td>High cost at the start</td></tr>
+    <tr><td>Lower costs over many years</td><td>A fault can stop the whole factory</td></tr>
+    <tr><td>Less waste of energy and materials</td><td>It may not be clear who is to blame for an accident</td></tr>
+</table>
+
+<h2>8. Expert systems</h2>
+
+<div class="definition">
+    <strong>Expert system</strong> — A program that uses the knowledge of human experts to give advice or make decisions.
+</div>
+
+<table>
+    <tr><th>Part</th><th>What it does</th></tr>
+    <tr><td><strong>Knowledge base</strong></td><td>Holds facts and rules, such as IF temperature &gt; 38 AND rash = true THEN …</td></tr>
+    <tr><td><strong>Inference engine</strong></td><td>Applies the rules to the user's answers and reaches a conclusion</td></tr>
+    <tr><td><strong>User interface</strong></td><td>Asks questions, shows the advice and explains the reasons</td></tr>
+</table>
+
+<p><strong>Uses:</strong> medical diagnosis, finding faults in engines, deciding on loans, searching for oil, identifying plants.</p>
+
+<table>
+    <tr><th>Advantages</th><th>Drawbacks</th></tr>
+    <tr><td>Always available, and never tired</td><td>Knows only what it has been told</td></tr>
+    <tr><td>Holds the knowledge of many experts</td><td>Has no common sense</td></tr>
+    <tr><td>Gives the same answer each time</td><td>The knowledge must be kept up to date</td></tr>
+    <tr><td>Can be used where there are few experts</td><td>Expensive to build</td></tr>
+</table>
+
+<h3>Effects on professionals and the community</h3>
+
+<ul>
+    <li>A nurse in a remote village can get expert advice.</li>
+    <li>Doctors can check rare conditions, and so spend more time with patients.</li>
+    <li>But professionals may rely on it and <strong>lose skills</strong>.</li>
+    <li>If the advice is wrong, who is <strong>responsible</strong>: the doctor, the programmer or the expert?</li>
+    <li>Patients may miss contact with a person, or may diagnose themselves wrongly.</li>
+</ul>
+
+<div class="exam-tip">An expert system <strong>supports</strong> a decision. For a high mark, explain why a person should still check the advice.</div>
+
+<h2>9. The internet and intranets</h2>
+
+<h3>Search engines</h3>
+
+<ol>
+    <li><strong>Crawlers</strong> follow links and copy details of each page.</li>
+    <li>The words are stored in a very large <strong>index</strong>.</li>
+    <li>The user's words are looked up in the index, not on the live web.</li>
+    <li>An algorithm <strong>ranks</strong> the pages, using things such as how well they match and how many other pages link to them.</li>
+</ol>
+
+<p>To get better results, use exact phrases in quotation marks, or take words out with a minus sign.</p>
+
+<h3>Internet and intranet</h3>
+
+<div class="definition">
+    <strong>Intranet</strong> — A private network that uses web technology and is open only to people in one organisation.
+</div>
+
+<table>
+    <tr><th>Internet</th><th>Intranet</th></tr>
+    <tr><td>Open to everyone</td><td>Staff only, with a login</td></tr>
+    <tr><td>Holds a very wide range of information</td><td>Holds the organisation's own documents, news and forms</td></tr>
+    <tr><td>Content is not checked</td><td>Content is controlled</td></tr>
+</table>
+
+<p><strong>Common applications:</strong> email, online shopping and banking, streaming, video calls, social media, cloud storage, online learning.</p>
+
+<h3>Effects on professionals and the community</h3>
+
+<ul>
+    <li><strong>Teachers</strong> can share resources and teach at a distance.</li>
+    <li><strong>Journalists</strong> publish at once, but income from printed papers has fallen.</li>
+    <li><strong>Doctors</strong> can speak to patients by video, but patients may arrive with wrong information.</li>
+    <li><strong>Shops</strong> can sell to the whole world, but high streets have lost trade.</li>
+    <li><strong>Families</strong> can keep in touch, but people may feel more alone or be bullied online.</li>
+    <li><strong>People without access</strong> are left out. This is the <strong>digital divide</strong>.</li>
+    <li>False information spreads quickly.</li>
+</ul>
+
+</div>
+</body>
+</html>

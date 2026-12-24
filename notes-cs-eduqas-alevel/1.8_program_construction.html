@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.8 — Program Construction</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+        .tight th, .tight td { padding: 6px 3px; font-size: 0.7rem; text-align: center; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.8 Program Construction</h1>
+<p class="spec-ref">Eduqas A-Level Computer Science (A500) &mdash; Component 1: Programming and System Development</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 1</strong>. You need to compare the three types of translator, describe the stages of compilation, and tell translation errors from execution errors.</p>
+
+<h2>1. Why programs must be translated</h2>
+
+<p>A processor can carry out only <strong>machine code</strong>: binary instructions for that type of processor. A <strong>translator</strong> turns source code into a form that can be run.</p>
+
+<table>
+    <tr><th>Translator</th><th>Changes</th><th>Into</th></tr>
+    <tr><td><strong>Assembler</strong></td><td>Assembly language</td><td>Machine code, usually one instruction for each mnemonic</td></tr>
+    <tr><td><strong>Compiler</strong></td><td>A whole high-level program</td><td>An executable file, before it is run</td></tr>
+    <tr><td><strong>Interpreter</strong></td><td>One statement of a high-level program at a time</td><td>It carries out each statement at once</td></tr>
+</table>
+
+<h3>Compiler or interpreter?</h3>
+
+<table>
+    <tr><th></th><th>Compiler</th><th>Interpreter</th></tr>
+    <tr><td><strong>Speed when run</strong></td><td>Fast, as it has been translated already</td><td>Slower, as it is translated each time</td></tr>
+    <tr><td><strong>Errors</strong></td><td>Lists all of the errors at the end</td><td>Stops at the first error</td></tr>
+    <tr><td><strong>To run the program</strong></td><td>Only the executable file is needed</td><td>The interpreter and the source code are needed</td></tr>
+    <tr><td><strong>Source code</strong></td><td>Can be kept secret</td><td>Can be seen by the user</td></tr>
+    <tr><td><strong>Different computers</strong></td><td>Must be compiled again for each type</td><td>Runs on any computer that has the interpreter</td></tr>
+    <tr><td><strong>Best for</strong></td><td>Finished programs that will be sold</td><td>Development, and programs that change often</td></tr>
+</table>
+
+<div class="exam-tip">"Compilers are better" gains nothing. Say <strong>better for what</strong>, and link it to the situation.</div>
+
+<h3>Stages of Compilation</h3>
+
+<p>A compiler is not a monolith &mdash; it is a pipeline of distinct phases. The main phases are: <strong>lexical analysis</strong>, <strong>syntax analysis</strong>, <strong>code generation</strong> and <strong>optimisation</strong> (semantic analysis, below, is extra detail often shown between syntax analysis and code generation).</p>
+
+
+<svg viewBox="0 0 720 320" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <defs>
+    <marker id="arrC" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#2563eb"/></marker>
+  </defs>
+  <text x="360" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Compilation Pipeline</text>
+  
+  <rect x="20" y="55" width="110" height="60" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="75" y="80" text-anchor="middle" font-size="12" font-weight="bold" fill="#92400e">Source code</text>
+  <text x="75" y="98" text-anchor="middle" font-size="9" fill="#374151">e.g. .c, .java</text>
+  
+  <rect x="155" y="55" width="110" height="60" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="210" y="78" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e3a5f">Lexical</text>
+  <text x="210" y="94" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e3a5f">analysis</text>
+  <text x="210" y="108" text-anchor="middle" font-size="8" fill="#374151">&rarr; tokens</text>
+  
+  <rect x="290" y="55" width="110" height="60" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="345" y="78" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e3a5f">Syntax</text>
+  <text x="345" y="94" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e3a5f">analysis</text>
+  <text x="345" y="108" text-anchor="middle" font-size="8" fill="#374151">&rarr; AST</text>
+  
+  <rect x="425" y="55" width="110" height="60" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="480" y="78" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e3a5f">Semantic</text>
+  <text x="480" y="94" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e3a5f">analysis</text>
+  <text x="480" y="108" text-anchor="middle" font-size="8" fill="#374151">&rarr; IR</text>
+  
+  <rect x="560" y="55" width="130" height="60" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="625" y="78" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e3a5f">Code</text>
+  <text x="625" y="94" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e3a5f">generation</text>
+  <text x="625" y="108" text-anchor="middle" font-size="8" fill="#374151">&rarr; assembly</text>
+  
+  <line x1="130" y1="85" x2="153" y2="85" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arrC)"/>
+  <line x1="265" y1="85" x2="288" y2="85" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arrC)"/>
+  <line x1="400" y1="85" x2="423" y2="85" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arrC)"/>
+  <line x1="535" y1="85" x2="558" y2="85" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arrC)"/>
+  
+  <rect x="230" y="160" width="130" height="55" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="295" y="182" text-anchor="middle" font-size="12" font-weight="bold" fill="#5b21b6">Optimisation</text>
+  <text x="295" y="200" text-anchor="middle" font-size="9" fill="#374151">on IR and/or asm</text>
+  <rect x="395" y="160" width="130" height="55" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+  <text x="460" y="182" text-anchor="middle" font-size="12" font-weight="bold" fill="#065f46">Machine code</text>
+  <text x="460" y="200" text-anchor="middle" font-size="9" fill="#374151">object .o / .obj</text>
+  
+  <path d="M 625 120 Q 625 150 460 160" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arrC)"/>
+  <line x1="360" y1="188" x2="392" y2="188" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arrC)"/>
+  
+  <rect x="160" y="245" width="180" height="55" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="250" y="267" text-anchor="middle" font-size="12" font-weight="bold" fill="#991b1b">Linker</text>
+  <text x="250" y="284" text-anchor="middle" font-size="9" fill="#374151">resolves external refs</text>
+  <rect x="380" y="245" width="180" height="55" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="470" y="267" text-anchor="middle" font-size="12" font-weight="bold" fill="#991b1b">Loader</text>
+  <text x="470" y="284" text-anchor="middle" font-size="9" fill="#374151">brings exe into RAM</text>
+  <line x1="460" y1="215" x2="400" y2="245" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arrC)"/>
+  <line x1="340" y1="272" x2="378" y2="272" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arrC)"/>
+</svg>
+
+<h4>1. Lexical Analysis (the lexer / tokenizer)</h4>
+
+<div class="definition">
+    <strong>Lexical analysis</strong> reads the raw source character by character and groups characters into <strong>tokens</strong> &mdash; keywords, identifiers, literals, operators, punctuation. Whitespace and comments are discarded. Identifiers are entered into the <strong>symbol table</strong>.
+</div>
+
+<pre>
+Source:    total = price * 1.2   // add VAT
+
+Tokens:    IDENT("total")  ASSIGN  IDENT("price")  MUL  NUMBER(1.2)
+Symbols:   total &rarr; (type: real, scope: local)
+           price &rarr; (type: real, scope: local)
+</pre>
+
+<ul>
+    <li>Output: a stream of tokens plus a partially-built symbol table.</li>
+    <li>Detects errors such as <em>invalid characters</em> or <em>malformed numeric literals</em>.</li>
+</ul>
+
+<h4>2. Syntax Analysis (the parser)</h4>
+
+<div class="definition">
+    <strong>Syntax analysis</strong> takes the token stream and verifies it matches the language's grammar (usually expressed in BNF). It builds an <strong>Abstract Syntax Tree (AST)</strong> &mdash; a tree representing the hierarchical structure of the program.
+</div>
+
+<pre>
+Tokens for:  total = price * 1.2
+
+AST:
+                   ASSIGN
+                  /      \
+            IDENT(total)  MUL
+                         /   \
+                 IDENT(price) NUM(1.2)
+</pre>
+
+<ul>
+    <li>Detects <strong>syntax errors</strong> (missing semicolons, unmatched brackets, illegal expressions).</li>
+    <li>The AST is the canonical input to all later phases.</li>
+</ul>
+
+<h4>3. Semantic Analysis</h4>
+
+<div class="definition">
+    <strong>Semantic analysis</strong> walks the AST and checks it makes <em>sense</em> &mdash; type compatibility, variable declared before use, correct number of arguments, scope rules. It annotates the tree with type information and produces an <strong>intermediate representation (IR)</strong>, a simplified, machine-independent form.
+</div>
+
+<p>Semantic errors (e.g. adding a string to an integer, calling an undeclared function) are reported here. The IR is typically a linear three-address-code form such as <code>t1 = price * 1.2; total = t1;</code> which is easy to optimise.</p>
+
+<h4>4. Code Generation &amp; Optimisation</h4>
+
+<div class="definition">
+    <strong>Code generation</strong> converts the IR into target <strong>machine code</strong> (or assembly, then assembled). <strong>Optimisation</strong> improves the code without changing its behaviour &mdash; faster, smaller, or less power-hungry.
+</div>
+
+<p>Common optimisations include:</p>
+<ul>
+    <li><strong>Constant folding</strong> &mdash; evaluate constant expressions at compile time (<code>2*3.14*r</code> &rarr; <code>6.28*r</code>).</li>
+    <li><strong>Dead code elimination</strong> &mdash; remove code that cannot affect output.</li>
+    <li><strong>Loop unrolling</strong> &mdash; replicate the loop body to reduce branch overhead.</li>
+    <li><strong>Register allocation</strong> &mdash; keep hot variables in CPU registers rather than RAM.</li>
+    <li><strong>Common sub-expression elimination</strong> &mdash; compute <code>a*b</code> once if it appears twice.</li>
+</ul>
+
+<div class="exam-tip">In the exam, name the stages <em>in order</em> and describe the output of each: lexical &rarr; tokens; syntax &rarr; AST; semantic &rarr; IR / type-checked tree; code generation &rarr; machine code; optimisation &rarr; faster/smaller code with the same behaviour. The four the specification itself names are <strong>lexical analysis, syntax analysis, code generation and optimisation</strong> &mdash; do not drop optimisation. A useful mnemonic: <strong>"Lexer Parses Semantics, Generates, Optimises"</strong>.</div>
+
+<h3>The stages at a glance</h3>
+
+<table>
+    <tr><th>Stage</th><th>What happens</th><th>Error found</th></tr>
+    <tr><td><strong>Lexical analysis</strong></td><td>Spaces and comments are removed. The code is split into tokens.</td><td>Invalid names or characters</td></tr>
+    <tr><td><strong>Symbol table construction</strong></td><td>Each identifier is stored with its type, scope and address.</td><td>An identifier declared twice</td></tr>
+    <tr><td><strong>Syntax analysis</strong></td><td>Tokens are checked against the grammar. A parse tree is built.</td><td>A missing bracket</td></tr>
+    <tr><td><strong>Semantic analysis</strong></td><td>The meaning is checked: types match and variables are declared.</td><td>Adding a string to an integer</td></tr>
+    <tr><td><strong>Code generation</strong></td><td>Machine code is produced.</td><td></td></tr>
+    <tr><td><strong>Optimisation</strong></td><td>The code is changed to run faster or use less memory.</td><td></td></tr>
+</table>
+
+<h3>One line through the compiler</h3>
+
+<p>Take the line *<em>total = price </em> 2 // double it**</p>
+
+<ol>
+    <li><strong>Lexical analysis</strong> removes the comment and spaces. It makes tokens: identifier, =, identifier, *, number.</li>
+    <li><strong>The symbol table</strong> now holds total and price.</li>
+    <li><strong>Syntax analysis</strong> checks that this order of tokens is allowed for an assignment.</li>
+    <li><strong>Semantic analysis</strong> checks that price has been declared and that it is a number.</li>
+    <li><strong>Code generation</strong> makes instructions such as load, multiply and store.</li>
+    <li><strong>Optimisation</strong> may change "multiply by 2" into a left shift, which is faster.</li>
+</ol>
+
+<h3>More about optimisation</h3>
+
+<p>The <strong>results must stay the same</strong>. A compiler can:</p>
+
+<ul>
+    <li>work out constants once: 60 * 60 becomes 3600</li>
+    <li>move a calculation that never changes <strong>out of a loop</strong></li>
+    <li>remove code that can never be reached</li>
+    <li>keep a value that is used often in a register.</li>
+</ul>
+
+<p>Optimisation makes compiling slower, and it can make debugging harder.</p>
+
+<h3>Linkers and Loaders</h3>
+
+<div class="definition">
+    A <strong>linker</strong> combines one or more <strong>object files</strong> (the compiled output of each source file) together with library code to produce a single executable, resolving symbolic references between them. A <strong>loader</strong> is the OS component that copies that executable from disk into RAM and hands control to its entry point when you run the program.
+</div>
+
+<h4>Static vs Dynamic Linking</h4>
+
+<table>
+    <tr><th></th><th>Static linking</th><th>Dynamic linking</th></tr>
+    <tr><td><strong>When it happens</strong></td><td>At compile-time: library code is copied into the executable</td><td>At load/run-time: the OS maps the library into the process's address space</td></tr>
+    <tr><td><strong>Executable size</strong></td><td>Large &mdash; contains all library code</td><td>Small &mdash; only references to external DLL/.so</td></tr>
+    <tr><td><strong>RAM usage</strong></td><td>Each process has its own copy of the library</td><td>One shared copy in RAM used by all processes (shared libraries)</td></tr>
+    <tr><td><strong>Updates</strong></td><td>Must recompile/relink whole program to get new library version</td><td>Replace the DLL/.so &mdash; all programs benefit immediately</td></tr>
+    <tr><td><strong>Portability</strong></td><td>Self-contained &mdash; just ship the executable</td><td>Missing / wrong-version libraries cause "DLL hell"</td></tr>
+    <tr><td><strong>Typical extension</strong></td><td><code>.a</code> (UNIX), <code>.lib</code> (Windows)</td><td><code>.so</code> (UNIX), <code>.dll</code> (Windows), <code>.dylib</code> (macOS)</td></tr>
+</table>
+
+<h2>2. Translation errors and execution errors</h2>
+
+<div class="definition">
+    <strong>Translation error</strong> — An error that is found while the program is being translated. The program is not produced.
+</div>
+
+<div class="definition">
+    <strong>Execution error</strong> — An error that happens while the program is running.
+</div>
+
+<table>
+    <tr><th>Translation errors</th><th>Execution errors</th></tr>
+    <tr><td>A missing bracket or quotation mark</td><td>Division by zero</td></tr>
+    <tr><td>A keyword that is spelled wrongly</td><td>Opening a file that does not exist</td></tr>
+    <tr><td>A variable that was never declared</td><td>An array index that is out of range</td></tr>
+    <tr><td>A string used where a number is needed</td><td>Running out of memory, or a stack overflow</td></tr>
+</table>
+
+<p>A compiler cannot find an execution error, because it depends on the <strong>data</strong> that the program meets when it is run.</p>
+
+<p>There is a third type. A <strong>logical error</strong> gives the wrong result, for example when + is used in place of −. The program translates and runs, so no message appears. You find it by testing and dry runs.</p>
+
+<div class="exam-tip">Some languages check types only when the program runs. If a question depends on this, state your assumption.</div>
+
+<h2>3. Sample answer</h2>
+
+<p><strong>Question:</strong> A company writes a game for phones. Explain which type of translator should be used when the game is being developed and when it is sold. (6 marks)</p>
+
+<ul>
+    <li>During development an <strong>interpreter</strong> is useful, because a change can be tested at once.</li>
+    <li>It stops at the line with the error, which makes errors easier to find.</li>
+    <li>For sale the game should be <strong>compiled</strong>.</li>
+    <li>The compiled game runs faster, which matters for smooth graphics.</li>
+    <li>Players do not need a translator on their phones.</li>
+    <li>They cannot see the source code, so it is harder to copy.</li>
+    <li>The company must compile the game again for each type of phone processor.</li>
+</ul>
+
+</div>
+</body>
+</html>

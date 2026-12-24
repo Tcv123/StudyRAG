@@ -74,7 +74,6 @@
   const gcseOnlyBoards = {
     'Biology': ['Edexcel IGCSE'],
     'Mathematics': ['Edexcel IGCSE', 'Eduqas'],
-    'Computer Science': ['Eduqas'],
     'Geography': ['Edexcel A', 'Eduqas A', 'OCR A'],
     'English Language': ['Edexcel IGCSE'],
     // Eduqas has no A-level History; OCR's A-level is listed as plain "OCR".
