@@ -1,0 +1,88 @@
+# Language change: new words and new meanings
+## green
+What is a neologism? | A newly created word or a new meaning | A word that is no longer in general use | A word that is found only in legal texts | A word that is spelled the same backwards
+What is a loanword? | A word taken from another language | A word that is used only when talking about money | A word that has lost its first syllable | A word that is used by one person
+What is compounding? | Joining two whole words, as in "laptop" | Joining parts of two words, as in "brunch" | Adding an ending to a word, as in "singer" | Shortening a word, as in "phone"
+What is blending? | Joining parts of two words, as in "brunch" | Joining two whole words, as in "laptop" | Using initials as a word, as in "NASA" | Changing word class, as in "to google"
+What is clipping? | Shortening a word, as in "gym" | Adding a prefix, as in "unhappy" | Borrowing a word, as in "pizza" | Repeating a word, as in "bye-bye"
+What is an acronym? | Initials said as a word, as in "NASA" | Initials said letter by letter, as in "BBC" | Two words that are joined together, as in "toothbrush" | A word that has been named after a person, as in "sandwich"
+What is conversion? | Changing a word's class without adding an ending, as in "to text" | Changing a word's meaning so that it becomes more negative, as in "silly" | Changing a word's spelling so that it looks more modern, as in "nite" | Changing a word's order so that it can be read backwards, as in "level"
+What is affixation? | Adding a prefix or suffix, as in "rewrite" | Removing a syllable, as in "exam" | Borrowing a word, as in "yoga" | Combining initials, as in "laser"
+What is an eponym? | A word that comes from a person's name | A word that comes from the sound it makes | A word that comes from two other words | A word that comes from a mistake in print
+Which of these is an eponym? | "Sandwich" | "Keyboard" | "Smog" | "Unhelpful"
+What is broadening? | A word's meaning becoming wider | A word's meaning becoming narrower | A word's meaning becoming more negative | A word's meaning becoming more positive
+What is narrowing? | A word's meaning becoming more specific | A word's meaning becoming more general | A word's spelling becoming much shorter | A word's use becoming more frequent
+What is amelioration? | A word's meaning becoming more positive | A word's meaning becoming more negative | A word's meaning becoming more general | A word's meaning becoming lost for good
+What is pejoration? | A word's meaning becoming more negative | A word's meaning becoming more positive | A word's meaning becoming more specific | A word's meaning staying the same
+Which word shows narrowing? | "Meat", which once meant food in general | "Holiday", which once meant a holy day | "Dog", which once meant one kind of dog | "Nice", which once meant foolish
+Which word shows broadening? | "Holiday", which once meant a holy day | "Meat", which once meant food in general | "Girl", which once meant a young person of any gender | "Deer", which once meant any animal
+Which word shows amelioration? | "Nice", which once meant foolish | "Silly", which once meant blessed or happy | "Villain", which once meant a farm worker | "Hound", which once meant any kind of dog
+Which word shows pejoration? | "Villain", which once meant a farm worker | "Pretty", which once meant cunning | "Knight", which once meant a boy or servant | "Holiday", which once meant a holy day
+What is semantic change? | Change in the meaning of a word | Change in the sound of a word | Change in the spelling of a word | Change in the order of words
+What does obsolete mean? | No longer in use | Newly invented | Borrowed from Latin | Rude or offensive
+## amber
+What is back-formation? | Making a new word by removing a supposed affix, as in "edit" from "editor" | Making a new word by reversing the letters of another, as in "yob" from "boy" | Making a new word by repeating part of another, as in "hip-hop" from "hop" | Making a new word by translating another, as in "skyscraper" from French
+Which word is a blend? | "Hangry" | "Handbag" | "Hopeful" | "Hamburger"
+Which word comes from a proprietary name? | "Hoover" | "Vacuum" | "Carpet" | "Sweep"
+What is bleaching, or weakening? | A word losing some of its force, as with "awesome" | A word gaining more force, as with "starve" | A word losing its spelling, as with "nite" | A word gaining an ending, as with "cleaner"
+What is metaphorical extension? | Applying a word to something similar, as with a computer "mouse" | Applying a word to one narrow type of thing, as with "meat" | Applying a word to its exact opposite, as with "cleave" | Applying a word to a thing that shares its sound, as with "bank"
+What does etymology study? | The origins and history of words | The structure of insect bodies | The rules for joining sentences | The sounds of regional accents
+Which languages gave English many words during the Renaissance? | Latin and Greek | Hindi and Urdu | Welsh and Irish | Russian and Polish
+Which words came into English from languages of South Asia? | "Bungalow", "shampoo" and "pyjamas" | "Piano", "opera" and "balcony" | "Kindergarten", "hamster" and "noodle" | "Skirt", "sky" and "egg"
+Which words came from Old Norse? | "Sky", "egg" and "window" | "Beef", "court" and "prince" | "Tsunami", "karate" and "emoji" | "Algebra", "sofa" and "cotton"
+What is a calque, or loan translation? | A phrase translated piece by piece, as in "flea market" | A phrase borrowed without any change, as in "déjà vu" | A phrase shortened to its first letters, as in "ETA" | A phrase created from a person's name, as in "Achilles heel"
+Which process created "emoji" as an English word? | Borrowing from Japanese | Blending of "emotion" and "jingle" | Clipping of "emotional image" | Conversion from an English verb
+What does a dictionary's "word of the year" often reflect? | A topic or concern that was widely discussed | A word that has been in use for the longest time | A word that has been removed from the dictionary | A mistake that was found in the previous edition
+What is the difference between denotation and connotation when meanings change? | Core meaning may stay while associations shift | Associations may stay while all core meaning shifts | Both must always change at the same moment | Neither can change once a word is in print
+What is polysemy? | One word having several related meanings | Several words having one shared meaning | One word having no agreed meaning | Several words having the same spelling
+What is a retronym? | A new name for an old thing, as in "landline" or "acoustic guitar" | An old name for a new thing, as in "car" or "computer mouse" | A name that is read backwards, as in "Trebor" or "Harpo" | A name that comes from a place, as in "denim" or "jeans"
+What is grammaticalisation? | A word gaining a grammatical function, as with "going to" for the future | A word losing its grammatical function, as with "text" as a verb | A word being corrected by a teacher, as with "ain't" in an essay | A word being added to a grammar book, as with "noun" or "verb"
+What does the word "decimate" show about disputes over meaning? | Some people still insist on an older sense, "to kill one in ten" | Some people have forgotten that it was once used for counting | Some people use it only in mathematics, for "to divide by ten" | Some people want to replace it with a shorter word from Latin
+What is a nonce word? | A word made up for one occasion | A word used once every century | A word that has no vowels in it | A word that cannot be translated
+Which word has gone through amelioration? | "Pretty" | "Cunning" | "Hussy" | "Awful"
+What happened to the meaning of "awful"? | It moved from "inspiring awe" to "very bad" | It moved from "very bad" to "inspiring awe" | It moved from "full of food" to "very hungry" | It moved from "very small" to "very large"
+## red
+Why might one neologism survive while another disappears? | Survival depends on need, ease of use, wide networks and links with a lasting idea, and not on quality alone | Survival depends on approval by a dictionary, since no word can be used in speech until it has been printed | Survival depends on length, since words of more than two syllables are always forgotten within a few months | Survival depends on the inventor, since the public will use only those words that were made by famous authors
+Why is "gay" a complex example of semantic change? | It has shifted from "cheerful" to an identity term, been used as an insult and been claimed with pride | It has shifted from an identity term to "cheerful", been used only in poems and then been forgotten | It has kept one meaning in all periods, been borrowed by other languages and then been returned | It has been shortened from a longer word, been used by scientists and then been replaced by initials
+What does the pair "hound" and "dog" illustrate? | One word narrowed while the other broadened, so that they almost exchanged roles | Both words narrowed together, so that English no longer has any general term | Both words broadened together, so that they can now be used for any animal | One word was borrowed while the other was invented, so that neither one changed
+Why does the older meaning of "silly" not make its present use wrong? | Meaning rests on current shared use, and origin is evidence of history and not a rule for today | Meaning rests on the first recorded use, and current use is evidence of a decline in education | Meaning rests on spelling, and a word can change only when its letters have been altered first | Meaning rests on sound, and words with cheerful vowels will always have cheerful meanings
+What is this mistaken belief about origins called? | The etymological fallacy | The euphemism treadmill | The critical period | The crumbling castle
+How do borrowings such as "chutney" and "kiosk" act as historical evidence? | They point to contact through trade, empire, war and travel, and to the balance of power within it | They point to a lack of imagination among speakers, and to the small number of words in Old English | They point to errors made by early printers, and to the difficulty of reading handwriting from abroad | They point to a planned programme of borrowing, and to the work of an official language committee
+What does the verb "to ghost" show about word formation and need? | An old noun is converted and extended by metaphor to name a behaviour that digital life makes common | An old verb is shortened and narrowed by law to name a crime that has only recently been discovered | A foreign noun is translated and broadened by experts to name a disease that is caused by computers | A new noun is blended and weakened by journalists to name a feeling that nobody had before phones
+How might "literally" be explained as part of a wider pattern? | Words that vouch for truth, such as "really" and "very", often weaken into general intensifiers | Words that vouch for truth, such as "really" and "very", always return to their first meaning | Words that express doubt, such as "maybe" and "perhaps", often weaken into general intensifiers | Words that express number, such as "two" and "ten", always gain an emotional meaning over time
+What should be considered before calling a word "new"? | It may be an earlier word revived or used by a community long before the media noticed it | It must be less than a year old, because words lose their novelty after they have been printed | It must have been invented by one person, because groups do not create words by themselves | It may be new only in writing, because all words were spoken by the first users of English
+What do productive affixes such as "-gate" and "-aholic" show? | Parts of words can be reanalysed and become new building blocks with meanings of their own | Parts of words can never be used again, since each affix belongs to a single original word | Parts of words lose all meaning when they are moved, since nobody can recognise the source | Parts of words are always borrowed from Latin, since English has no affixes of its own
+## w-green
+Q | "Brunch", "smog", "hangry" ~ blending | Parts of two words; Transparent; Gap filled; Playful
+Q | "Can you message me?" "I'll email you." ~ conversion | Noun to verb; No ending; Technology; Speed
+Q | "That sandwich was awesome." ~ weakening of meaning | Once awe; Now approval; Overuse; New intensifiers needed
+Q | "The villein tilled his lord's field" (Middle English "farm worker") ~ pejoration | Class prejudice; Now evil; Social attitudes; Compare "churl"
+## w-amber
+T | (Online article) "Situationship" is this year's word that everyone claims to hate and nobody can replace. It has a clear parent in "relationship" and an unreliable one in "situation". It will not commit to a definition. That is the definition. ~ how the writer presents a new word | Blend or compound; Family metaphor; Personification; Paradox; Short last sentence; "Everyone"; Hate and need; Attitude to change
+T | (Written in the style of a diary of 1665) Dined upon a goodly peece of Meat and some white meats, viz. chees and butter. My wife very merrie, and wore her new Gown, which is pretty, but I think did cost a silly price. ~ how word meanings and forms have changed | "White meats" for dairy; Narrowing of "meat"; "Viz."; Spelling; "Silly" sense uncertain; Emphatic "did"; Missing subject and verb; Attitudes to wife
+S | New words are created because we need them. | Technology; Gaps; Play; Identity; Selling; Survivors; Judgement
+S | When a word changes its meaning, something useful is lost. | Literally; Decimate; Etymological fallacy; New uses; Synonyms; Ambiguity; Judgement
+## w-red
+S | The history of a nation can be read in its vocabulary. | Norse; French; Latin; Empire; Technology; Attitudes; Limits; Judgement
+C | (Written in the style of a dictionary of 1780) COFFEE-HOUSE. A Houſe of Entertainment where Coffee is ſold, and the Gueſts are ſupplied with News, whether they deſire it or no. ~ (User-made online dictionary, today) coffice (n): a cafe that a person with a laptop has decided is their office. one latte = six hours rent ~ how the two entries define words and represent a place | Capitals and long s; Compound; Passive; Dry joke; Blend; Lower case; Equation; User as author; Attitudes to customers; Authority
+## practice
+Q | "Staycation" ~ blending and society | "Stay" and "vacation"; Meaning shift to UK holiday; Economy; Media
+Q | "To google" ~ proprietary names | Brand; Conversion; Lower case; Generic use
+Q | "Nice" once meant foolish ~ amelioration | From Latin "nescius"; Several steps; Now weak; Context
+Q | "Laser", "scuba", "radar" ~ acronyms that became ordinary words | Initials; Said as words; Lower case; Origin forgotten
+Q | "Wicked", "sick", "bad" for "excellent" ~ slang and reversal | Amelioration in slang; In-group; Tone; May not last
+Q | "Mistress" and "master" ~ pejoration and gender | Once equal; Sexual sense; Semantic derogation; Attitudes
+Q | "Phone", "bus", "flu" ~ clipping | Different parts cut; Formal to normal; Frequency; Speech
+Q | "Analogue clock" ~ retronyms | Old thing; New rival; Modifier needed; Change in the world
+Q | "Burgle" from "burglar" ~ back-formation | Removed ending; False analysis; Accepted; Compare "edit"
+Q | "Clean eating", "clean energy", "clean code" ~ broadening by metaphor | Moral approval; New fields; Selling; Vague
+T | (Shop sign, 1990) SHOP FOR SALE: VIDEOS, FAXES SENT, FILMS DEVELOPED. (Sign now in the same window) Vapes. Phone repairs. Parcels. Oat flat whites. ~ how vocabulary reflects social change | Obsolescence; Compounds; Clipping "vapes"; New noun phrases; Capitals or not; Ellipsis; Technology; Taste
+T | (Advertisement) Meet athleisure: clothes for people who might go for a run. Glow up your downtime. No sweat. Really. None. ~ how new words help to sell | Blend; Definition as joke; "Glow up"; Compound "downtime"; Pun on idiom; Minor sentences; Imperatives; Lifestyle
+T | (Written in the style of a letter of 1745) I was so nice in my Diet at Bath, that I eat nothing but Bread, and was thought very ſad and ſober Company. ~ how meanings have changed | "Nice" as particular; "Sad" as serious; "Eat" as past; Capitals; Long s; Syntax; False friends; Reader's risk
+C | (Written in the style of a medical book of 1700) For the Melancholy, let the Patient be merry, eat Lettice, and avoid Lawyers. ~ (Health website, today) Low mood can affect anyone. Talk to someone you trust, or contact your GP. ~ how language about health has changed | "Melancholy" and "low mood"; Subjunctive "let"; Third person; Direct "you"; Joke; Modal "can"; Initialism; Attitudes and evidence
+C | (Fashion magazine, 1965 style) Swinging! Groovy! The mini is THE look, and every dolly bird has one. ~ (Fashion post, today) the mini is back and its giving main character. slay ~ how slang marks a period | Exclamations; "Dolly bird"; Clipped "mini"; Ellipsis of apostrophe; "Giving"; "Slay" amelioration; Age-grading; Dated soon; Representation of women
+S | English has always been a borrower and is richer for it. | Layers; Synonyms; Inkhorn debate; Empire; Purism; Judgement
+S | Slang words rarely last. | "Mob", "bus"; Turnover; Age; Spread online; Need; Judgement
+S | Most new words come from technology. | Compounds; Social change; Food; Identity; Old processes; Judgement
+S | Dictionaries should not include slang. | Description; Evidence; Respect; Speed; Readers; Judgement
+S | The original meaning of a word is its true meaning. | Fallacy; Nice; Decimate; Use; History as evidence; Judgement
