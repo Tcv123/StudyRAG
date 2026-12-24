@@ -2500,6 +2500,1254 @@ const HISTORY_OCR_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "Y203.1": {
+  "green": [
+   {
+    "q": "Outline two causes of the First Crusade.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Manzikert\n• Alexios's appeal\n• Papal reform\n• Pilgrimage\n• Violence in France",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two leaders of the First Crusade and their origins.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Raymond\n• Bohemond\n• Godfrey\n• Robert\n• Hugh\n• Adhemar",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two results of the First Crusade by 1099.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Jerusalem\n• Edessa\n• Antioch\n• Papal prestige\n• Byzantine land",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three motives of those who went on the First Crusade.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Forgiveness\n• Pilgrimage\n• Land\n• Family\n• Lordship\n• Adventure\n• Jerusalem",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Pope Urban II called the First Crusade.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Alexios\n• Papal power\n• Violence\n• Reunion of Churches\n• Jerusalem",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the People's Crusade failed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• No leaders\n• Supplies\n• Discipline\n• Turks\n• Too early",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the First Crusade succeeded in capturing Jerusalem.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Muslim division\n• Faith\n• Leaders\n• Genoese ships\n• Fatimids",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the capture of Antioch was the hardest part of the First Crusade.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Walls\n• Hunger\n• Relief armies\n• Betrayal\n• Kerbogha\n• Morale",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The leadership of the nobles was the main reason for the success of the First Crusade.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Bohemond at Dorylaeum and Antioch, Godfrey\n• Against: quarrels, Muslim disunity, faith, Byzantine help\n• Judgement: skilful at moments of danger, but division among Muslims gave the chance",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following did more to cause the First Crusade?\n(i) The appeal of Alexios in 1095\n(ii) The aims of Pope Urban II\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Need for troops, timing, Piacenza\n• (ii) Papal leadership, Jerusalem, indulgence, preaching tour\n• The appeal gave the occasion and Urban gave it its scale",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y203.2": {
+  "green": [
+   {
+    "q": "Outline two the crusader states and how they were founded.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Edessa\n• Antioch\n• Jerusalem\n• Tripoli",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two roles of the Military Orders.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Escort pilgrims\n• Castles\n• Hospital\n• Banking\n• Army",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two weaknesses of the kingdom of Jerusalem in the 1180s.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Leper king\n• Factions\n• Few men\n• Little help\n• Reynald",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three rulers of Jerusalem between 1099 and 1149 and what they achieved.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Godfrey\n• Baldwin I\n• Baldwin II\n• Fulk\n• Melisende\n• Baldwin III",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the crusader states were short of people.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Return home\n• Distance\n• Farming\n• Disease\n• Towns",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Military Orders became so powerful.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Papal privileges\n• Gifts\n• Castles\n• Discipline\n• Need",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the kings of Jerusalem tried to conquer Egypt.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Wealth\n• Weak caliphs\n• Nur ad-Din\n• Ports\n• Byzantium",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the succession was such a problem in Jerusalem after 1174.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Leprosy\n• Women heirs\n• Factions\n• Guy\n• Baldwin V",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Disputes over the succession were the greatest weakness of the kingdom of Jerusalem in the years 1100 to 1186.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: 1131, 1152, 1174 to 1186\n• Against: manpower, money, Muslim unity, little Western help\n• Judgement: they became fatal only when Saladin was ready to use them",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following did more to help the Crusader States to survive?\n(i) The Military Orders\n(ii) Muslim disunity\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Trained knights, castles, income from Europe\n• (ii) Rival cities, Sunni and Shia, truces\n• Disunity gave the time in which the Orders grew",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y203.3": {
+  "green": [
+   {
+    "q": "Outline two reasons why Edessa fell in 1144.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Exposed\n• Joscelin away\n• Zengi\n• Poor help from Antioch",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two leaders of the Second Crusade.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Louis VII\n• Conrad III\n• Bernard\n• Eugenius III",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two results of the Second Crusade.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Damascus\n• Lisbon\n• Blame\n• Nur ad-Din\n• Byzantium distrusted",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three reasons why Muslim power revived after 1128.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Zengi\n• Aleppo and Mosul\n• Jihad\n• Edessa\n• Scholars\n• Nur ad-Din",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Zengi was a danger to the crusader states.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Mosul and Aleppo\n• Ruthless\n• Edessa\n• Jihad",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Second Crusade failed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Asia Minor\n• Damascus\n• Rivalry\n• Byzantium\n• Planning",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the attack on Damascus was a mistake.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Former ally\n• Orchards\n• Water\n• Nur ad-Din\n• Mistrust",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Bernard of Clairvaux's preaching was so effective.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Fame\n• Letters\n• Forgiveness\n• Kings\n• Miracles",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Second Crusade failed because its leaders made poor decisions.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Anatolia, refusal at Antioch, Damascus, change of camp\n• Against: Byzantine attitude, supplies, distance, Muslim resistance\n• Judgement: conditions were hard, but the choice and conduct of the siege were their own",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following was the more important reason for the failure of the Second Crusade?\n(i) The losses in Anatolia\n(ii) The attack on Damascus\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Conrad's army, Mount Cadmus, few troops left\n• (ii) Wrong target, four days, blame\n• Losses limited what was possible, Damascus wasted what was left",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y203.4": {
+  "green": [
+   {
+    "q": "Outline two steps by which Saladin rose to power.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Egypt\n• Fatimids ended\n• Damascus\n• Aleppo\n• Mosul",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two results of the Battle of Hattin.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Army lost\n• True Cross\n• Towns fall\n• Jerusalem\n• Third Crusade",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two leaders of the Third Crusade and what happened to them.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Barbarossa\n• Philip\n• Richard\n• Leopold\n• Guy\n• Conrad",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three people involved in the crisis of the kingdom of Jerusalem and their roles.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Baldwin IV\n• Sibylla\n• Guy\n• Raymond\n• Reynald\n• Gerard\n• Balian\n• Saladin",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the crusaders were defeated at Hattin.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Water\n• Heat\n• Advice\n• Numbers\n• Tactics",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the rulers of western Europe joined the Third Crusade.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Jerusalem\n• Gregory VIII\n• Honour\n• Family\n• Rivalry",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why rivalry weakened the Third Crusade.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Philip\n• Richard\n• Leopold\n• Crown\n• Burgundians",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the siege of Acre was so important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Port\n• Length\n• Saladin's prestige\n• Kings\n• Prisoners",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Third Crusade was a failure.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Jerusalem not taken, German army lost, quarrels\n• Against: Acre, Arsuf, Cyprus, coast saved, pilgrims\n• Judgement: it failed in its aim, but it gave Outremer another hundred years",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following did more to cause the loss of Jerusalem in 1187?\n(i) The Battle of Hattin\n(ii) Divisions within the kingdom\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Army and garrisons lost, towns undefended\n• (ii) Guy and Raymond, Reynald, poor advice\n• Divisions led to the choice made at Hattin",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y206.1": {
+  "green": [
+   {
+    "q": "Outline two problems that faced Isabella in Castile in 1474.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Rival\n• Portugal\n• Nobles\n• Lost income\n• Disorder",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two methods used to restore royal authority in Castile.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Hermandad\n• Corregidores\n• Royal Council\n• Travel\n• Act of Resumption",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two sources of royal income in Castile.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Sales tax\n• Church money\n• Crusade tax\n• Orders\n• Cortes",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three ways in which Isabella and Ferdinand controlled the nobility.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Resumption 1480\n• Castles\n• Council\n• Orders\n• War\n• Court\n• Entail",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Castile and Aragon were governed differently.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Laws\n• Cortes\n• Size\n• Privileges",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Isabella won the civil war of 1474 to 1479.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Ferdinand\n• Toro\n• Nobles\n• Portugal\n• Legitimacy",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Ferdinand returned to govern Castile in 1507.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Philip dies\n• Joanna\n• Cisneros\n• Disorder",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the towns of Castile supported the monarchs.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Order\n• Hermandad\n• Trade\n• Nobles\n• Corregidores",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Isabella and Ferdinand had created a united Spain by 1516.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: joint rule, faith, foreign policy, Granada\n• Against: separate laws, Cortes, customs, 1504 crisis\n• Judgement: they created a union of crowns and of faith, but not a single state",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following did more to strengthen royal authority in Castile?\n(i) The Santa Hermandad\n(ii) The Cortes of Toledo of 1480\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Order on the roads, troops for Granada, reduced in 1498\n• (ii) Income recovered, council reformed, settlement with nobles\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y206.2": {
+  "green": [
+   {
+    "q": "Outline two religious groups in Spain in 1469.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Christians\n• Jews\n• Conversos\n• Mudéjars",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of the Spanish Inquisition.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Royal\n• Secret evidence\n• Conversos\n• Autos de fe",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons why the war for Granada was won.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Artillery\n• Money\n• Muslim civil war\n• Leadership",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three steps towards religious uniformity in Spain between 1478 and 1516.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Inquisition\n• Granada\n• Expulsion\n• Cisneros\n• Revolt\n• 1502\n• Navarre",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Isabella and Ferdinand fought the war against Granada.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Crusade\n• Nobles\n• Land\n• Security\n• Prestige",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Jews were expelled from Spain in 1492.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Conversos\n• Inquisition\n• Victory\n• Uniformity\n• Popular feeling",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the promises made to the Muslims of Granada were broken.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Cisneros\n• Slow conversion\n• Revolt\n• Fear\n• Uniformity",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Inquisition was set up in Castile.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Conversos\n• Seville\n• Friars\n• Control\n• Faith",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The main aim of Isabella and Ferdinand's religious policy was political unity.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Inquisition in both crowns, 1492, control of posts\n• Against: Isabella's faith, Cisneros, cost of expulsion\n• Judgement: faith set the goal, and power made it possible",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following had the greater effect on Spain?\n(i) The conquest of Granada\n(ii) The expulsion of the Jews\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Territory, prestige, Muslim minority\n• (ii) Loss of people and skills, end of coexistence\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y206.3": {
+  "green": [
+   {
+    "q": "Outline two lands that Charles inherited or won by 1519.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Castile\n• Aragon\n• Naples\n• Netherlands\n• Austria\n• Empire",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two causes of the revolt of the Comuneros.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Foreigners\n• Taxes\n• Absence\n• Offices\n• Cortes",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of the government of Spain under Charles.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Councils\n• Secretaries\n• Regents\n• Cortes\n• Letters",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three changes in religion in Spain between 1516 and 1556.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Alumbrados\n• Erasmians\n• Moriscos\n• Inquisition\n• Jesuits\n• Trent\n• Index",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Comuneros were defeated.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Nobles\n• Divided towns\n• Concessions\n• Villalar\n• Leadership",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Charles was often short of money.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Wars\n• Loans\n• Exemptions\n• Inflation\n• Interest",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Castile accepted Charles after 1522.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Pardons\n• Language\n• Marriage\n• Offices\n• Empire",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Charles gave up his Spanish throne in 1556.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Health\n• Metz\n• Debt\n• Philip\n• Religion",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Charles I governed Spain successfully in the years 1516 to 1556.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: recovery after 1522, councils, loyal nobles, religious unity\n• Against: revolts, debt, absences, unfair taxes\n• Judgement: a political success and a financial failure",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following was the greater threat to Charles I?\n(i) The revolt of the Comuneros\n(ii) The revolt of the Germanía\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Heart of Castile, Cortes demands, Joanna\n• (ii) Valencia, social war, distance\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y206.4": {
+  "green": [
+   {
+    "q": "Outline two enemies whom Charles faced in his foreign policy.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• France\n• Ottomans\n• German princes\n• Popes",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons why American silver mattered to the crown.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Potosí\n• Loans\n• Fifth\n• War",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two ways in which native peoples of the Americas were affected by conquest.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Disease\n• Labour\n• Religion\n• Land\n• Population",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three stages in the Spanish conquest of the Americas between 1519 and 1556.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Cortés\n• Tenochtitlan\n• Pizarro\n• Cuzco\n• Civil war\n• New Laws\n• Potosí\n• Viceroys",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Ferdinand fought in Italy.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Sicily\n• Naples\n• France\n• Trade\n• Prestige",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Charles was often short of money.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Wars\n• Loans\n• Exemptions\n• Inflation\n• Interest",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Cortés was able to conquer the Aztec Empire.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Allies\n• Smallpox\n• Weapons\n• Leadership\n• Tribute",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the crown issued the New Laws of 1542.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Las Casas\n• Settlers' power\n• Conscience\n• Labour",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The New World brought Spain more benefits than problems in the years 1492 to 1556.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: silver, credit, prestige, trade of Seville\n• Against: prices, war, dependence, native deaths\n• Judgement: a gain for the crown at once, and a doubtful one for the economy",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following was the more important conquest for Spain?\n(i) Mexico\n(ii) Peru\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) First great empire, model of rule, silver at Zacatecas\n• (ii) Potosí, civil wars, distance\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y208.1": {
+  "green": [
+   {
+    "q": "Outline two features of Philip II's style of government.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Paper\n• Councils\n• Secretaries\n• Madrid\n• Delay",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two problems in the Spanish economy by 1598.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Prices\n• Farming\n• Taxes\n• Imports\n• Plague",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two taxes and other sources of income used by Philip II.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Alcabala\n• Silver\n• Church\n• Millones\n• Juros",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three groups or people who opposed Philip II within Spain.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Don Carlos\n• Moriscos\n• Aragon\n• Pérez\n• Ávila\n• Cortes\n• Protestants",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Moriscos of Granada rebelled in 1568.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• 1567 law\n• Silk\n• Land\n• Inquisition\n• Ottomans",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why there was a revolt in Aragon in 1591.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Fueros\n• Pérez\n• Inquisition\n• Viceroy\n• Disorder",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Philip II was so often short of money.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• War\n• Interest\n• Exemptions\n• Netherlands\n• Armada",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Philip II trusted few of his ministers.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Father's advice\n• Pérez\n• Factions\n• Character",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Philip II governed Spain effectively in the years 1556 to 1598.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: order, justice, councils, revolts ended\n• Against: delay, debt, factions, taxes\n• Judgement: effective in keeping authority, much less so in using resources",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following was the greater threat to the authority of Philip II in Spain?\n(i) The Morisco revolt\n(ii) The revolt of Aragon\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Two years, mountains, fear of Ottomans\n• (ii) Laws, Pérez, one city, quick end\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y208.2": {
+  "green": [
+   {
+    "q": "Outline two ways in which Philip II supported the Catholic Church in Spain.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Trent\n• Inquisition\n• Bishops\n• Seminaries\n• Escorial",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two groups that the Inquisition acted against.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Protestants\n• Conversos\n• Moriscos\n• Clergy\n• Ordinary Catholics",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two issues that divided Philip II and the popes.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Trent\n• Appointments\n• Carranza\n• Italy\n• France",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three features of religious life in Spain between 1556 and 1598.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Inquisition\n• Index\n• Trent\n• Jesuits\n• Teresa\n• Moriscos\n• Autos de fe",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why relations between Philip II and the Papacy were difficult.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Control\n• Appointments\n• France\n• Carranza\n• Italy",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Protestantism failed to take root in Spain.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Inquisition\n• Early action\n• Few printers\n• Reform\n• Loyalty",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the policy towards the Moriscos failed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Few priests\n• Force\n• Distrust\n• Language\n• Revolt",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Philip II supported the decrees of Trent.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Faith\n• Clergy\n• Unity\n• Control\n• Example",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Philip II's religious policy in Spain was driven by political aims.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: control of Church, Aragon, clash with popes\n• Against: personal faith, Trent, cost of wars\n• Judgement: he saw no difference between the two, because heresy meant disorder",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following did more to keep Spain Catholic?\n(i) The Inquisition\n(ii) Reform of the Church\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) 1559, Index, fear\n• (ii) Trent, seminaries, Teresa, preaching\n• Fear acted quickly and reform lasted",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y208.3": {
+  "green": [
+   {
+    "q": "Outline two aims of Philip II's foreign policy.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Inheritance\n• Faith\n• Mediterranean\n• Reputation\n• Trade",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons why war broke out between Spain and England.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Pirates\n• Nonsuch\n• Mary\n• Religion\n• Drake",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two gains made by Philip II from the union with Portugal.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Lisbon\n• Ships\n• Brazil\n• Spice trade\n• Unity",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three events in Spain's struggle in the Mediterranean between 1559 and 1580.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Djerba\n• Malta\n• Alpujarras\n• Cyprus\n• Lepanto\n• Tunis\n• Truce",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Philip II was able to take over Portugal.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Claim\n• Sebastian\n• Nobles\n• Alba\n• Bribes",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Spanish Armada failed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Plan\n• Parma\n• Guns\n• Weather\n• Santa Cruz's death",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Battle of Lepanto was important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Morale\n• Slaves freed\n• Myth broken\n• Limits",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Philip II wanted peace with France in 1559.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Bankruptcy\n• Protestants\n• Mediterranean\n• Marriage",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Philip II's foreign policy was a failure.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Dutch, Armada, France, debt\n• Against: Portugal, Lepanto, empire kept, south Netherlands\n• Judgement: he kept almost all that he had inherited and added to it, but at a cost that his successors could not pay",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following was the greater success for Philip II?\n(i) The victory at Lepanto\n(ii) The annexation of Portugal\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Morale, limited results\n• (ii) Empire, fleet, Lisbon, low cost\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y208.4": {
+  "green": [
+   {
+    "q": "Outline two causes of the Dutch Revolt.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Heresy laws\n• Bishops\n• Nobles\n• Taxes\n• Calvinism\n• Alba",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two actions of the Duke of Alba in the Netherlands.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Council of Troubles\n• Egmont and Hoorn\n• Tenth Penny\n• Haarlem",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two governors sent by Philip II to the Netherlands.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Margaret\n• Alba\n• Requesens\n• Don John\n• Parma",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three stages of the Dutch Revolt between 1566 and 1598.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 1566\n• Alba\n• Brielle\n• Antwerp\n• Ghent\n• Arras and Utrecht\n• Orange dies\n• Parma\n• Maurice",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Netherlands were so hard to control.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Distance\n• Towns\n• Water\n• Mutiny\n• Religion\n• Other wars",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Duke of Parma was successful in the south.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Skill\n• Terms\n• Catholic nobles\n• Sieges\n• Antwerp",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why unrest broke out in the Netherlands in 1566.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Heresy laws\n• Petition\n• Prices\n• Preachers\n• Letters",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the rule of the Duke of Alba made the revolt worse.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Council\n• Executions\n• Tenth Penny\n• Sea Beggars",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Philip II was personally responsible for the outbreak and spread of the Dutch Revolt.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: 1565, Alba, absence, no compromise\n• Against: nobles, Calvinism, Charles's legacy, economy\n• Judgement: others lit the fire, but he chose the policy that spread it",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following was the more important cause of the Dutch Revolt?\n(i) Religious policy\n(ii) The grievances of the nobles\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Heresy laws, new bishops, Calvinists\n• (ii) Granvelle, loss of influence, privileges\n• Nobles opened the way for popular anger",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y210.1": {
+  "green": [
+   {
+    "q": "Outline two problems that faced Russia in 1682.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Serfdom\n• No ports\n• Weak army\n• Succession\n• Church split",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons why the regency of Sophia ended.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Crimean failures\n• Peter's age\n• Streltsy\n• Naryshkins",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of the reign of Tsar Alexis.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• 1649\n• Nikon\n• Poland\n• Razin\n• Foreigners",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three events in Russia between 1645 and 1698.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Alexis\n• Law Code\n• Nikon\n• Kiev\n• 1682\n• Sophia\n• 1689\n• Azov\n• Embassy",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Peter went on the Great Embassy.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Allies\n• Ships\n• Skills\n• Curiosity\n• Recruits",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Streltsy were a danger to Peter.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• 1682\n• Sophia\n• Tradition\n• Moscow\n• 1698",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why serfdom was made legal in 1649.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Nobles\n• Army\n• Runaways\n• Tax\n• 1648 riots",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why there was a schism in the Russian Church.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Nikon\n• Greek books\n• Ritual\n• Pride\n• Old Believers",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Russia changed very little in the years 1645 to 1698.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: serfdom, Church, autocracy, few towns\n• Against: law code, schism, Kiev, foreign officers, Azov, Embassy\n• Judgement: life changed little for most people, but the state had already begun to look West",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following had the greater effect on Russia?\n(i) The Law Code of 1649\n(ii) The schism in the Church\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Serfdom, service, lasted 200 years\n• (ii) Old Believers, weaker Church, distrust of change\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y210.2": {
+  "green": [
+   {
+    "q": "Outline two changes that Peter made to central government.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Senate\n• Colleges\n• Procurator\n• Synod\n• Provinces",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two burdens placed on the peasants by Peter.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Soul tax\n• Recruits\n• Labour\n• Passports\n• Lords",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two changes made by Peter to Russian customs.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Beards\n• Clothes\n• Calendar\n• Assemblies\n• Smoking",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three changes in education and culture under Peter.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Naval Academy\n• Cipher schools\n• Alphabet\n• Newspaper\n• Museum\n• Assemblies\n• Academy",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Peter reformed the Church.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Money\n• Control\n• Opposition\n• Western example\n• Education",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Peter introduced the Table of Ranks.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Service\n• Merit\n• Officers\n• Officials\n• Control",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Peter founded St Petersburg.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Baltic\n• Trade\n• Navy\n• West\n• Moscow",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Peter replaced the old departments with colleges.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Confusion\n• Sweden\n• Shared decisions\n• Corruption",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The needs of war were the main reason for Peter the Great's reforms.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: army, tax, industry, Senate\n• Against: dress, alphabet, Church, St Petersburg, Western ideas\n• Judgement: war set the order and speed, and Peter's vision went beyond it after 1715",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following was the more important reform of Peter the Great?\n(i) The Table of Ranks\n(ii) The reform of the Church\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Service, nobles, officials\n• (ii) End of Patriarch, Synod, income\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y210.3": {
+  "green": [
+   {
+    "q": "Outline two gains made by Russia under the Treaty of Nystad.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Livonia\n• Estonia\n• Ingria\n• Karelia\n• Status",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two gains made by Russia before 1689.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Smolensk\n• Kiev\n• Eastern Ukraine\n• Siberia\n• Peace 1686",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two enemies of Russia in the south.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Tatars\n• Turks\n• Poland\n• Cossack rebels",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three stages of the Great Northern War between 1707 and 1721.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Invasion\n• Lesnaya\n• Poltava\n• Pruth\n• Finland\n• Hangö\n• Raids\n• Nystad",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Russia was defeated at Narva in 1700.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Training\n• Officers\n• Supplies\n• Snow\n• Charles",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Peter won the Battle of Poltava.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Winter\n• Lesnaya\n• Numbers\n• Guns\n• Charles wounded",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Peter wanted to capture Azov.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Black Sea\n• Trade\n• Tatars\n• Prestige\n• Allies",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Pruth campaign was a failure.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Supplies\n• Numbers\n• Allies\n• Overconfidence",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Peter the Great's foreign policy was successful.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Baltic, Poltava, Nystad, status\n• Against: Azov lost, cost, Persia short-lived, fear abroad\n• Judgement: a clear success in the north that outweighed failure in the south",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following was the more important achievement for Russia?\n(i) The gain of Kiev and eastern Ukraine\n(ii) The Treaty of Nystad\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Size, Orthodox lands, weak Poland\n• (ii) Baltic, trade, great power\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y210.4": {
+  "green": [
+   {
+    "q": "Outline two reasons why people joined the revolt of Stenka Razin.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Serfdom\n• Cossacks\n• Taxes\n• Hunger\n• Non-Russians",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons why the regency of Sophia ended.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Crimean failures\n• Peter's age\n• Streltsy\n• Naryshkins",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two ways in which the Old Believers resisted change.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Refusal\n• Monastery\n• Flight\n• Burning\n• Leaflets",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three events that led from the death of Peter the Great to the rule of Anna.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 1725\n• Guards\n• Council\n• Menshikov falls\n• Dolgorukys\n• Peter II dies\n• Conditions\n• Torn up",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why there were revolts in the south and east of Russia.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Taxes\n• Runaways\n• Officials\n• Dress\n• Distance",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Guards were so important in politics.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Place\n• Nobles\n• Weapons\n• No law\n• Rewards",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Anna was able to rule as an autocrat.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Lesser nobles\n• Guards\n• Fear of a few families\n• Tradition",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the revolt of Stenka Razin failed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Training\n• Simbirsk\n• Division\n• Cossack elders",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Opposition to the rulers of Russia was ineffective in the years 1645 to 1741.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Razin, Streltsy, Bulavin, Alexis\n• Against: Guards, 1730, Old Believers survived, some laws eased\n• Judgement: risings from below failed, but pressure from nobles near the throne succeeded",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following was the greater threat to the tsars?\n(i) Cossack revolts\n(ii) The Streltsy\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Size, Razin and Bulavin, distance\n• (ii) In the capital, 1682, 1698\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
  "Y213.1": {
   "green": [
    {

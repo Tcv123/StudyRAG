@@ -16292,6 +16292,8140 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
    }
   ]
  },
+ "Y203.1": {
+  "name": "The Crusades: The First Crusade",
+  "green": [
+   {
+    "q": "Which pope called for the First Crusade?",
+    "options": [
+     "Urban II",
+     "Gregory VII",
+     "Alexander II",
+     "Innocent III"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which town did Urban give his famous speech in November 1095?",
+    "options": [
+     "Rome",
+     "Paris",
+     "Cologne",
+     "Clermont"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which Muslim people had taken much of Asia Minor from the Byzantines?",
+    "options": [
+     "The Fatimids",
+     "The Mughals",
+     "The Seljuk Turks",
+     "The Normans"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What are the two main branches of Islam?",
+    "options": [
+     "Greek and Latin",
+     "Sunni and Shia",
+     "North and south",
+     "Orthodox and Catholic"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who led the People's Crusade?",
+    "options": [
+     "Peter the Hermit",
+     "Bohemond",
+     "Godfrey of Bouillon",
+     "Raymond of Toulouse"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which Norman from southern Italy joined the crusade?",
+    "options": [
+     "William Rufus",
+     "Raymond of Toulouse",
+     "Robert of Flanders",
+     "Bohemond of Taranto"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which city was the first that the main crusade captured, in June 1097?",
+    "options": [
+     "Jerusalem",
+     "Antioch",
+     "Nicaea",
+     "Edessa"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "When did the siege of Antioch begin?",
+    "options": [
+     "July 1099",
+     "October 1097",
+     "November 1095",
+     "May 1096"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which leader kept Antioch for himself?",
+    "options": [
+     "Bohemond",
+     "Raymond",
+     "Adhemar",
+     "Tancred"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When did the crusaders capture Jerusalem?",
+    "options": [
+     "June 1098",
+     "November 1095",
+     "August 1100",
+     "July 1099"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who held Jerusalem when the crusaders arrived?",
+    "options": [
+     "The Seljuk Turks",
+     "The Byzantines",
+     "The Fatimids of Egypt",
+     "The Armenians"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which battle in August 1099 was against an Egyptian army?",
+    "options": [
+     "Dorylaeum",
+     "Ascalon",
+     "Manzikert",
+     "Panipat"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who ruled the Byzantine Empire at the time of the First Crusade?",
+    "options": [
+     "Alexios Komnenos",
+     "Romanos Diogenes",
+     "Manuel Komnenos",
+     "Isaac Angelos"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which great Seljuk vizier was murdered in 1092?",
+    "options": [
+     "Saladin",
+     "Kerbogha",
+     "Nur ad-Din",
+     "Nizam al-Mulk"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which count of southern France led the largest army on the First Crusade?",
+    "options": [
+     "Stephen of Blois",
+     "Robert of Flanders",
+     "Raymond of Toulouse",
+     "Baldwin of Boulogne"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which was the first crusader state to be set up?",
+    "options": [
+     "Tripoli",
+     "Edessa",
+     "Jerusalem",
+     "Antioch"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who took control of Edessa in March 1098?",
+    "options": [
+     "Baldwin of Boulogne",
+     "Bohemond",
+     "Tancred",
+     "Stephen of Blois"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which bishop was the pope's representative on the First Crusade?",
+    "options": [
+     "Bernard of Clairvaux",
+     "Arnulf of Chocques",
+     "Peter Bartholomew",
+     "Adhemar of Le Puy"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "At which battle in July 1097 did the crusaders beat Kilij Arslan?",
+    "options": [
+     "Manzikert",
+     "Harran",
+     "Dorylaeum",
+     "Hattin"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What name was given to the ruler chosen for Jerusalem in July 1099, who refused to be called king?",
+    "options": [
+     "Raymond of Toulouse",
+     "Godfrey of Bouillon",
+     "Robert of Normandy",
+     "Baldwin of Bourcq"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "What did Alexios want from the pope in 1095?",
+    "options": [
+     "Some trained soldiers to help him win back land from the Turks",
+     "A huge army of ordinary people to capture Jerusalem for France",
+     "A treaty that would give the Byzantine Empire to the Normans",
+     "A new bishop to lead the Church in Constantinople"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the Seljuk Empire weaker by 1095?",
+    "options": [
+     "Its army had been destroyed by the English at Manzikert",
+     "Its people had all become Christians and left the cities",
+     "Its money had been spent on a new palace in Rome",
+     "Its sultan had died in 1092, and his family fought over power"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How might a crusade help Pope Urban's power?",
+    "options": [
+     "It would let him give up the Church and live in peace in France",
+     "It would make him the emperor of the Byzantines after Alexios",
+     "It would show that he, and not a king, led the Christian world",
+     "It would allow him to stop priests from preaching in public"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What reward did Urban offer to those who went?",
+    "options": [
+     "Free land in France for each person who came back alive",
+     "Forgiveness, so that they need do no other penance for their sins",
+     "A large payment in silver from the treasury of the Church",
+     "The right to become a bishop without any more training"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the crusade fit with the idea of pilgrimage?",
+    "options": [
+     "It was seen as an armed pilgrimage to a holy place",
+     "It was meant to end all pilgrimages to the East",
+     "It was open only to those who had never prayed",
+     "It was a journey to Rome with a stop at Jerusalem"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did many poor people follow Peter the Hermit?",
+    "options": [
+     "They had been trained as knights by the French king",
+     "They had been paid by Alexios to come to his city",
+     "They were forced to go by the lords who owned them",
+     "They believed his preaching and hoped for a better life"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What happened to the People's Crusade in October 1096?",
+    "options": [
+     "It reached Jerusalem and took the city",
+     "It turned round at Rome and went home",
+     "It was destroyed by the Turks near Civetot",
+     "It joined the Fatimids and settled in Egypt"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did some crusaders attack Jews in 1096?",
+    "options": [
+     "They had been told to do so by the pope in his speech at Clermont",
+     "They blamed Jews for the death of Jesus and wanted their money",
+     "They thought that the Jews were soldiers of the Seljuk sultan",
+     "They wanted to stop the Jews from joining the crusade in large numbers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the leaders promise in their oath to Alexios?",
+    "options": [
+     "To give back any land that had once been Byzantine",
+     "To give him half of all the land that they owned in France",
+     "To leave Jerusalem in the hands of the Turks for ever",
+     "To make him the head of the Church in place of the pope"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was Antioch so hard to capture?",
+    "options": [
+     "It stood on an island in the middle of a deep lake",
+     "It was defended by a Byzantine army and its fleet",
+     "It had been left empty, and no one could find the gates",
+     "It had huge walls, hundreds of towers and steep hills"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Alexios turn back in June 1098?",
+    "options": [
+     "Kerbogha had beaten him in a battle near the coast",
+     "The pope had written to ask him to come to Rome",
+     "Stephen of Blois told him that the crusade was lost",
+     "His army had refused to march in the summer heat"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the Holy Lance affect the crusaders?",
+    "options": [
+     "It made them give up the siege and go home",
+     "It gave them hope before the battle with Kerbogha",
+     "It was sold to buy food for the whole army",
+     "It was used to break open the gate of the citadel"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Kerbogha lose the battle of 28 June 1098?",
+    "options": [
+     "His allies did not trust him, and some left the field",
+     "His men had no horses and had to fight on foot",
+     "His army was much smaller and had eaten nothing",
+     "His camp had been flooded by the river that night"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Bohemond say that he need not give Antioch to Alexios?",
+    "options": [
+     "Alexios had written to say that he did not want the city",
+     "Alexios had never asked the leaders to swear any oath",
+     "Alexios had already sold the city to Raymond of Toulouse",
+     "Alexios had broken his side of the deal by not coming to help"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the defeat at Manzikert harm Byzantium?",
+    "options": [
+     "It led to the immediate fall of Constantinople and all of Greece",
+     "It ended Byzantine control of Jerusalem, which had been its capital",
+     "It led to civil war and let the Turks settle across Asia Minor",
+     "It forced the emperor to become a vassal of the king of France"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What split the Muslim world in the 1090s?",
+    "options": [
+     "Sunni Seljuks and Shia Fatimids had joined together, but Spain had broken away",
+     "Sunni Seljuks and Shia Fatimids were rivals, and Seljuk princes fought one another",
+     "All Muslims had accepted one caliph, but merchants refused to pay their taxes",
+     "All Seljuks had become Shia, but the ruler of Egypt had asked for Christian help"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Raymond of Toulouse join the crusade?",
+    "options": [
+     "He was rich, pious and had close links with the Pope, so faith seems important",
+     "He was poor, landless and had been banished, so he had no other choice left",
+     "He was a Byzantine general, and the emperor had ordered him to take part",
+     "He was a merchant, and he hoped to control the spice trade through Antioch"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Baldwin leave the main army in 1097 to 1098?",
+    "options": [
+     "He wanted to go home and had been given a ship by the Byzantine emperor",
+     "He had been wounded at Nicaea and was unable to march with the infantry",
+     "He had been sent to Egypt to make an alliance with the Fatimid caliph",
+     "He wanted lands of his own and was invited to help the Christians of Edessa"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Turkish armies usually fight?",
+    "options": [
+     "With heavy cavalry who charged in a line and carried long lances",
+     "With foot soldiers who fought in a square and used very long spears",
+     "With fast horse archers who avoided close combat and used surprise",
+     "With large siege towers that were pulled along by teams of oxen"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the main strength of the crusaders in battle?",
+    "options": [
+     "The skill of their horse archers, supported by light camels",
+     "The charge of heavily armed knights, supported by foot soldiers",
+     "The size of their fleet, which could carry the whole army",
+     "The use of gunpowder, which frightened the Turkish horses"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "Which was probably the most common motive for crusaders?",
+    "options": [
+     "Religious faith and hope of forgiveness",
+     "A wish to see the ships of Venice",
+     "A wish to learn Arabic and Greek",
+     "Anger at the high price of bread"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What evidence goes against the idea that most went for land and wealth?",
+    "options": [
+     "It cost nothing, and most of those who went stayed there",
+     "It made everyone rich, and each person was given a town",
+     "It was quick, and all were home within two months",
+     "It cost a great deal, and most who lived went home"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did events in the Byzantine Empire help to cause the crusade?",
+    "options": [
+     "Its conquest of Jerusalem led the Turks to ask the pope for help",
+     "Its strength led the pope to fear that it would take over Rome",
+     "Loss of land to the Turks led Alexios to ask the West for help",
+     "Its trade with England led Norman lords to ask for more ships"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which best explains why the crusade came in 1095 and not earlier?",
+    "options": [
+     "A weak pope, a rich harvest and Turkish unity came together",
+     "A strong pope, a request for help and Muslim division came together",
+     "A new road, a printed map and a peace with the Turks came together",
+     "A French king, an English queen and a Greek army came together"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which was the most important reason why the crusaders survived at Antioch?",
+    "options": [
+     "Belief and leadership held them together when their enemies were divided",
+     "They had more food, horses and men than Kerbogha from start to finish",
+     "The Byzantine army arrived in time and drove Kerbogha out of Syria",
+     "Kerbogha let them leave in peace and gave them a guide to Jerusalem"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was more to blame for the breakdown between crusaders and Byzantines?",
+    "options": [
+     "Only the Byzantines, as they had attacked the crusaders at Antioch",
+     "Only the crusaders, as they had burned down Constantinople in 1097",
+     "Neither side, as they stayed close allies for the next century",
+     "Both sides, as each thought that the other had broken its word"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the main reason why the First Crusade succeeded?",
+    "options": [
+     "Greater numbers at every stage meant that it could not lose",
+     "Strong support from the Byzantines took it to the walls of Jerusalem",
+     "Muslim divisions let a determined army win against the odds",
+     "One king led it from start to finish and settled every quarrel"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How far did the crusade achieve Urban's aims?",
+    "options": [
+     "Jerusalem was not taken, but the two Churches were joined again",
+     "Jerusalem was taken, but relations with the Byzantines got worse",
+     "All of his aims were met, as the Churches became one in 1099",
+     "None of his aims were met, as no one had ever reached the East"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the First Crusade change relations between Byzantium and the West by 1099?",
+    "options": [
+     "The empire regained land in Asia Minor, but the quarrel over Antioch left deep distrust",
+     "The empire lost all its land, and Alexios was replaced by a ruler chosen by the crusaders",
+     "The two sides became firm allies, and Bohemond handed Antioch back to the emperor",
+     "The two Churches were reunited, and the Pope moved his court to Constantinople"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How should the capture of Edessa, Antioch and Jerusalem be compared?",
+    "options": [
+     "Edessa was won by assault, Antioch by a deal and Jerusalem by treachery",
+     "All three were won by long sieges in which Byzantine troops led the attack",
+     "All three were given up by their Muslim rulers in return for large payments",
+     "Edessa was won by a deal, Antioch by treachery and Jerusalem by assault"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "Y203.2": {
+  "name": "The Crusades: The Crusader States in the 12th Century",
+  "green": [
+   {
+    "q": "Who became the first king of Jerusalem in 1100?",
+    "options": [
+     "Godfrey",
+     "Baldwin",
+     "Tancred",
+     "Raymond"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How many main crusader states were there by 1109?",
+    "options": [
+     "Four",
+     "One",
+     "Ten",
+     "Two"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the name for the lands that the crusaders ruled?",
+    "options": [
+     "Aquitaine",
+     "Asia Minor",
+     "Anatolia",
+     "Outremer"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which crusader state was the last to be set up, in 1109?",
+    "options": [
+     "Edessa",
+     "Antioch",
+     "Tripoli",
+     "Jerusalem"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who were the Knights Hospitaller?",
+    "options": [
+     "A group of doctors from the city of Baghdad",
+     "An order that cared for the sick and also fought",
+     "A family that ruled the county of Tripoli",
+     "A guild of merchants from the port of Venice"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who were the Knights Templar?",
+    "options": [
+     "Monks who were also trained knights",
+     "Muslim soldiers from the city of Cairo",
+     "Builders who worked for the emperor",
+     "Merchants who sold relics to pilgrims"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which queen of Jerusalem ruled from 1131?",
+    "options": [
+     "Sibylla",
+     "Eleanor",
+     "Isabella",
+     "Melisende"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which king of Jerusalem reigned from 1118 to 1131?",
+    "options": [
+     "Baldwin IV",
+     "Fulk",
+     "Baldwin II",
+     "Godfrey"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "At which battle of 1119 was an army of Antioch destroyed?",
+    "options": [
+     "The Battle of Hattin",
+     "The Field of Blood",
+     "The Battle of Ascalon",
+     "The Battle of Dorylaeum"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which important Muslim port did Baldwin III capture in 1153?",
+    "options": [
+     "Ascalon",
+     "Acre",
+     "Tyre",
+     "Tripoli"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which king of Jerusalem led several invasions of Egypt in the 1160s?",
+    "options": [
+     "Fulk",
+     "Guy",
+     "Baldwin IV",
+     "Amalric"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which disease did Baldwin IV suffer from?",
+    "options": [
+     "Smallpox",
+     "Plague",
+     "Leprosy",
+     "Typhoid"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "At which battle of 1177 did Baldwin IV defeat Saladin?",
+    "options": [
+     "Hattin",
+     "Montgisard",
+     "Arsuf",
+     "Marj Ayyun"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was the mother of Baldwin V and the sister of Baldwin IV?",
+    "options": [
+     "Sibylla",
+     "Melisende",
+     "Isabella",
+     "Agnes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who became king of Jerusalem in 1186 as Sibylla's husband?",
+    "options": [
+     "Raymond of Tripoli",
+     "Reynald of Châtillon",
+     "Conrad of Montferrat",
+     "Guy of Lusignan"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which count was regent and led the opponents of Guy?",
+    "options": [
+     "Baldwin of Ibelin",
+     "Joscelin of Edessa",
+     "Raymond III of Tripoli",
+     "Bohemond III of Antioch"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which lord of Kerak attacked Muslim caravans in time of truce?",
+    "options": [
+     "Raymond of Tripoli",
+     "Reynald of Châtillon",
+     "Humphrey of Toron",
+     "Balian of Ibelin"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the word \"Outremer\" mean?",
+    "options": [
+     "\"Beyond the sea\"",
+     "\"Land of God\"",
+     "\"New kingdom\"",
+     "\"Holy city\""
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which woman held power in Jerusalem with her son Baldwin III until 1152?",
+    "options": [
+     "Sibylla",
+     "Alice",
+     "Agnes of Courtenay",
+     "Melisende"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which child became king of Jerusalem in 1185 and died in 1186?",
+    "options": [
+     "Baldwin IV",
+     "Amalric",
+     "Baldwin V",
+     "Conrad"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "What was the greatest problem for the new kingdom?",
+    "options": [
+     "It had far too many knights to feed",
+     "It had very few people to defend it",
+     "It had no holy places for pilgrims",
+     "It had no enemies near its borders"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did many Muslim leaders react at first?",
+    "options": [
+     "They did little, as they were busy with their own quarrels",
+     "They joined together at once and won the city back in a week",
+     "They became Christians and joined the new kingdom",
+     "They left the area and moved to Spain and Sicily"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Italian merchants help the crusader states?",
+    "options": [
+     "They had been ordered to do so by the caliph",
+     "They wanted to move the pope from Rome to Acre",
+     "They hoped to stop all trade with the East",
+     "They were given their own streets and paid less tax"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How were most Muslims in the crusader states treated after the first years?",
+    "options": [
+     "They were made to leave for Egypt within one month",
+     "They had the same rights as all of the Frankish lords",
+     "They could farm and pray, but had to pay an extra tax",
+     "They were all made to become Christians by force"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the crusader states build so many castles?",
+    "options": [
+     "They had too much stone and needed to use it up",
+     "They had few soldiers to defend a long border",
+     "They wanted homes for all the pilgrims from Europe",
+     "They had been told to do so by Muslim rulers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did ports such as Acre matter so much?",
+    "options": [
+     "People, supplies and money came through them",
+     "They were the only places with any fresh water",
+     "They held the tombs of all of the crusader kings",
+     "They were safe, as no enemy had any ships"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the Military Orders help the crusader states?",
+    "options": [
+     "They grew all of the food for the towns",
+     "They made peace with every Muslim ruler",
+     "They chose who would become the pope",
+     "They held castles and gave trained soldiers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Baldwin I strengthen the kingdom of Jerusalem?",
+    "options": [
+     "He made a lasting peace with Egypt and gave up all the ports on the coast",
+     "He moved the capital to Antioch and handed Jerusalem to the Patriarch",
+     "He captured ports such as Acre with Italian help and controlled the nobles",
+     "He brought in thousands of farmers from Germany and closed the ports to trade"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Melisende quarrel with her husband, Fulk of Anjou?",
+    "options": [
+     "He wanted to hand the kingdom to Zengi, and she had refused to agree",
+     "He tried to rule alone, although her father had left power to them together",
+     "He wished to return to France, and she had asked the Pope to stop him",
+     "He supported the Byzantines, and she had promised Jerusalem to Venice"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was agreed at the Council of Nablus in 1120?",
+    "options": [
+     "Laws for the kingdom on the Church, morals and relations between peoples",
+     "A plan for a new crusade against Egypt that would be led by the Pope",
+     "A peace treaty between Antioch and the Byzantine emperor in Cilicia",
+     "A division of the kingdom of Jerusalem between Baldwin II's daughters"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Byzantium deal with Antioch between 1099 and 1149?",
+    "options": [
+     "Emperors gave up all claims to it and paid its princes to fight against Jerusalem",
+     "Emperors captured it in 1108 and ruled it directly from Constantinople after that",
+     "Emperors never took an interest in it because they had no army in the region",
+     "Emperors claimed it and at times forced its princes to recognise them as overlord"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did King Amalric's Egyptian policy fail?",
+    "options": [
+     "He captured Cairo in 1168, but then gave it back to Nur ad-Din for money",
+     "He refused all Byzantine help, and his fleet was destroyed by a great storm",
+     "He broke his treaty in 1168, and this pushed the Egyptians to call in Shirkuh",
+     "He sent no soldiers at all, and relied on priests to convert the people there"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Baldwin IV's illness affect the kingdom?",
+    "options": [
+     "He was unable to speak, and the Pope had to govern the kingdom from Rome",
+     "He could have no children, and factions fought over who should rule for him",
+     "He became cruel, and the barons drove him out of the country in 1180",
+     "He gave up the throne at once, and the kingdom was divided into four parts"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were the two factions at court in the 1180s?",
+    "options": [
+     "Guy, Sibylla and the Templar master against Raymond of Tripoli and the Ibelins",
+     "Raymond, Sibylla and the Patriarch against Guy of Lusignan and Reynald",
+     "Saladin's friends in Jerusalem against the supporters of the Byzantine emperor",
+     "The Italians and the Hospitallers against the merchants of Acre and Tyre"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was Outremer short of help from the West after 1149?",
+    "options": [
+     "The Pope had banned crusading, and western kings had lost their ships in a storm",
+     "The West had been invaded by the Turks, and every knight was needed at home",
+     "The barons of Jerusalem had refused all help, and turned crusaders away at Acre",
+     "The Second Crusade had failed, and western kings were busy with their own quarrels"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Byzantium help the kingdom of Jerusalem under Manuel?",
+    "options": [
+     "A permanent army of thirty thousand men based in Jerusalem",
+     "A gift of Antioch and Edessa to the king of Jerusalem in 1150",
+     "Royal marriages, money and a joint attack on Egypt in 1169",
+     "An alliance with Saladin that kept him out of Syria for years"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the effect of the Battle of Myriokephalon in 1176?",
+    "options": [
+     "The Byzantines defeated the Turks and won back all the land lost since 1071",
+     "The Byzantines were beaten by the Turks and could give Outremer little support",
+     "The crusaders were beaten by the Byzantines and had to give up Antioch",
+     "The Seljuks were beaten by Saladin and handed over control of Asia Minor"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What happened when Baldwin II died in 1131?",
+    "options": [
+     "Melisende, Fulk and their baby son were all to share the crown",
+     "The barons chose a new king from the Italian merchants of Acre",
+     "The kingdom was divided between his four sons and a nephew",
+     "The Templars took control and ruled until a crusade arrived"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How was the quarrel between Baldwin III and Melisende settled in 1152?",
+    "options": [
+     "She defeated him in battle, and he went to live in Constantinople",
+     "They agreed to divide the kingdom, and each ruled half until 1174",
+     "The Pope chose between them, and she was sent to a French convent",
+     "He took Jerusalem by force, and she kept Nablus but gave up power"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What happened after the death of Baldwin V in 1186?",
+    "options": [
+     "Raymond was crowned by the Patriarch and then sent Guy and Sibylla back to France",
+     "Saladin entered the city and then chose Raymond as king in return for a yearly payment",
+     "Sibylla was crowned and then crowned her husband Guy, against the wishes of Raymond",
+     "The barons met at Nablus and then crowned Reynald with the support of the Templars"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "What was the greatest weakness of the crusader states?",
+    "options": [
+     "A lack of castles on their borders",
+     "A shortage of settlers and soldiers",
+     "A ban on trade with cities in Italy",
+     "A law that stopped pilgrims from coming"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How far were the crusader states united?",
+    "options": [
+     "Not very, as rulers often quarrelled and acted for themselves",
+     "Fully, as they had one king, one army and one set of laws",
+     "Not at all, as they were at war with each other every year",
+     "Fully, as the pope chose each ruler and told them what to do"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How should we describe relations between Franks and Muslims by 1140?",
+    "options": [
+     "Always at war, with no contact except for battles",
+     "Always friendly, with shared churches and one ruler",
+     "Unknown, as no one wrote anything about the period",
+     "Often tense, but with trade, truces and even alliances"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which is the fairest judgement of the Military Orders?",
+    "options": [
+     "Useless in war, though they were very good at farming",
+     "Loyal at all times, as they always obeyed the king of Jerusalem",
+     "Vital for defence, though they sometimes acted for themselves",
+     "Unimportant, as they had fewer than ten members at any time"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the crusader states survive for so long with so few settlers?",
+    "options": [
+     "They had a large standing army that was sent every year by the Holy Roman Emperor",
+     "They had castles, Military Orders, sea links and neighbours who were divided",
+     "They had driven out all Muslims and farmed the land only with settlers from Europe",
+     "They had a permanent peace treaty with every Muslim ruler in Syria and Egypt"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Were the divisions in Jerusalem fatal?",
+    "options": [
+     "They weakened leadership at a vital moment, but Saladin's strength was needed to exploit them",
+     "They had no effect, since Guy and Raymond had always agreed on how the war should be fought",
+     "They were the only cause, since Saladin had fewer men and no experience of command",
+     "They had been settled in 1186, since Raymond had been accepted as king by all of the barons"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the reign of Baldwin IV suggest about the kingdom?",
+    "options": [
+     "It had already collapsed, and the king was only a prisoner of Saladin in Damascus",
+     "It was stronger than ever, and the king had conquered most of Egypt by the year 1185",
+     "It was ruled by the Pope, and the king took no part in either war or government",
+     "It could still fight well under a brave king, but it had no answer to the succession"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which was the most important reason why the Crusader States survived until the 1140s?",
+    "options": [
+     "The large number of settlers, who soon made up most of the population of Outremer",
+     "The regular armies sent each year by the Pope, who paid for all of the main castles",
+     "The disunity of their Muslim neighbours, which gave the settlers time to build defences",
+     "The friendship of Egypt, whose rulers guarded the southern border of the kingdom"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How strong was the monarchy in Jerusalem?",
+    "options": [
+     "Weak at all times, since the barons were able to choose a new king at the start of each year",
+     "Strong under able adult kings, but at risk whenever the heir was a child, a woman or ill",
+     "Strong at all times, since the crown always passed quietly from father to eldest son",
+     "Weak until 1174, when Baldwin IV ended the power of the barons and Military Orders"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Did castles or armies matter more to the defence of Outremer?",
+    "options": [
+     "They worked together, since castles could hold out only if a field army came to relieve them",
+     "Castles mattered more, since the Crusader States never put an army into the field before 1187",
+     "Armies mattered more, since nearly all the castles had been given up by the year 1130",
+     "Neither mattered, since the sea and the desert kept every Muslim army out of the region"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "Y203.3": {
+  "name": "The Crusades: The Second Crusade",
+  "green": [
+   {
+    "q": "Which city fell to Zengi in December 1144?",
+    "options": [
+     "Jerusalem",
+     "Antioch",
+     "Edessa",
+     "Acre"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was Zengi?",
+    "options": [
+     "The Byzantine emperor",
+     "The Muslim ruler of Mosul and Aleppo",
+     "The king of Jerusalem",
+     "The leader of the Templars"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which year did the main armies of the Second Crusade set out?",
+    "options": [
+     "1147",
+     "1096",
+     "1187",
+     "1100"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which pope called for the Second Crusade?",
+    "options": [
+     "Urban II",
+     "Gregory VII",
+     "Innocent III",
+     "Eugenius III"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which famous monk preached the Second Crusade?",
+    "options": [
+     "Peter the Hermit",
+     "Peter Bartholomew",
+     "Bernard of Clairvaux",
+     "Adhemar of Le Puy"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which French king went on the Second Crusade?",
+    "options": [
+     "Philip VI",
+     "Louis VII",
+     "Charles IV",
+     "John II"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which German king went on the Second Crusade?",
+    "options": [
+     "Conrad III",
+     "Henry IV",
+     "Frederick II",
+     "Otto I"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which city did the crusaders attack in July 1148?",
+    "options": [
+     "Cairo",
+     "Baghdad",
+     "Mosul",
+     "Damascus"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How long did the siege of Damascus last?",
+    "options": [
+     "About eleven months",
+     "About two years",
+     "About four days",
+     "About six weeks"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which son of Zengi became a powerful leader?",
+    "options": [
+     "Saladin",
+     "Nur ad-Din",
+     "Kerbogha",
+     "Kilij Arslan"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which two cities did Zengi rule from 1128?",
+    "options": [
+     "Mosul and Aleppo",
+     "Cairo and Damascus",
+     "Baghdad and Acre",
+     "Edessa and Tripoli"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the word \"jihad\" mean in this context?",
+    "options": [
+     "A tax paid by Christians to a Muslim ruler",
+     "A truce between two rulers in time of famine",
+     "A council of religious leaders in Baghdad",
+     "Struggle for the faith, including holy war"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was count of Edessa when it fell?",
+    "options": [
+     "Baldwin of Boulogne",
+     "Raymond of Poitiers",
+     "Joscelin II",
+     "Bohemond II"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the name of the pope's letter that called for the Second Crusade?",
+    "options": [
+     "Audita tremendi",
+     "Quantum praedecessores",
+     "Unam sanctam",
+     "Ad liberandam"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Where did Bernard preach to a huge crowd in March 1146?",
+    "options": [
+     "Vézelay",
+     "Clermont",
+     "Rome",
+     "Cologne"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which queen went with Louis VII on the crusade?",
+    "options": [
+     "Melisende",
+     "Blanche of Castile",
+     "Matilda",
+     "Eleanor of Aquitaine"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was prince of Antioch when Louis arrived in 1148?",
+    "options": [
+     "Bohemond III",
+     "Fulk of Anjou",
+     "Raymond of Poitiers",
+     "Tancred"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which place was it decided in June 1148 to attack Damascus?",
+    "options": [
+     "Antioch",
+     "Acre",
+     "Tyre",
+     "Constantinople"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which city in Portugal was captured by crusaders in October 1147?",
+    "options": [
+     "Lisbon",
+     "Porto",
+     "Faro",
+     "Coimbra"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was the Byzantine emperor at the time of the Second Crusade?",
+    "options": [
+     "Alexios I",
+     "John II",
+     "Isaac II",
+     "Manuel I"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did the fall of Edessa cause such shock?",
+    "options": [
+     "It was the place where Jesus had been buried",
+     "It was the largest city in the Islamic world",
+     "It was the first crusader state to be lost",
+     "It was the home of the pope at that time"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was Bernard of Clairvaux a good choice to preach the crusade?",
+    "options": [
+     "He had fought at the siege of Antioch in 1098",
+     "He was famous, holy and a gifted speaker",
+     "He was the brother of the French king",
+     "He was rich enough to pay for the armies"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was new about the leaders of the Second Crusade?",
+    "options": [
+     "Kings took part",
+     "Women led the armies",
+     "No one came from France",
+     "The pope himself went to fight"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What happened to Conrad's army at Dorylaeum in October 1147?",
+    "options": [
+     "It won the greatest victory of the crusade",
+     "It refused to march and went back home",
+     "It joined with the Byzantine army for good",
+     "It was badly beaten by the Turks"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Louis VII lose so many men in Asia Minor?",
+    "options": [
+     "A long siege of the city of Constantinople",
+     "A battle at sea against ships from Egypt",
+     "Turkish attacks in the mountains, hunger and cold",
+     "A quarrel in which the Germans attacked them"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the Byzantine emperor Manuel affect the crusade?",
+    "options": [
+     "He led the attack on Damascus, and crusaders followed his orders",
+     "He made a truce with the Turks, and crusaders did not trust him",
+     "He paid for all of the ships, and crusaders praised his kindness",
+     "He joined Zengi's army, and crusaders captured him in battle"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was the attack on Damascus a strange choice?",
+    "options": [
+     "The city had been an ally of Jerusalem against Zengi",
+     "The city was already ruled by a Christian king",
+     "The city had been destroyed by an earthquake",
+     "The city was too far away to be reached on foot"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the siege of Damascus fail?",
+    "options": [
+     "The crusaders ran out of ships, and the river was too deep to cross on foot",
+     "The crusaders were called home by the pope, and had to leave at once",
+     "The crusaders were given the city, but chose to hand it back to Nur ad-Din",
+     "The crusaders moved to a place with no water, and a Muslim army was near"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did leaders do after the failure at Damascus?",
+    "options": [
+     "They attacked again and won within a week",
+     "They set up a new state at Damascus",
+     "They blamed each other and went home",
+     "They asked Nur ad-Din to rule Jerusalem"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was Edessa exposed in 1144?",
+    "options": [
+     "It lay on the coast, had no castle and was cut off by an Egyptian fleet",
+     "It lay far inland, had poor defences and got no help from Antioch",
+     "It had no walls, since the Byzantines had ordered them to be pulled down",
+     "It had no ruler, since the count had left to become the king of Jerusalem"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Zengi use the capture of Edessa?",
+    "options": [
+     "He was praised as a champion of Islam, which strengthened his position",
+     "He sold the city back to the Franks, which paid for his war with Egypt",
+     "He gave the city to the Byzantines, which won him a strong new ally",
+     "He moved his capital there, which angered his supporters in Damascus"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the first response to the pope's letter weak?",
+    "options": [
+     "It had been written in Arabic, and nobody in Europe was able to read it",
+     "It had offered no reward, and the king of France had banned its reading",
+     "It had asked only for monks, and the monasteries refused to let them go",
+     "It reached a small audience, and the French nobles were not keen at first"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Bernard do in Germany in late 1146?",
+    "options": [
+     "He led an army against the Slavs and captured the city of Prague",
+     "He argued with the Emperor and told Germans to stay at home",
+     "He stopped attacks on Jews and persuaded Conrad III to take the cross",
+     "He raised money for the Templars and then sailed to Jerusalem"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Louis refuse to help Raymond of Antioch?",
+    "options": [
+     "He had no soldiers left at all, and Raymond had joined with Nur ad-Din against him",
+     "He wanted to go to Jerusalem first, and there were rumours about his wife and Raymond",
+     "He had been told by the Pope that Antioch was no longer to be treated as Christian",
+     "He wanted to attack Constantinople first, and Raymond had promised to stay neutral"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Damascus seem a possible target?",
+    "options": [
+     "It was rich and important, and its ruler had recently moved closer to Nur ad-Din",
+     "It was a small, weak town, and its ruler had offered to become a Christian",
+     "It was the city that Zengi had captured in 1144 and used as his capital",
+     "It was the port through which all supplies from the West had to pass"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who ruled Damascus in 1148?",
+    "options": [
+     "Zengi, who had been warned of the attack by spies",
+     "Saladin, who was at the beginning of his long career",
+     "Shirkuh, who had just returned from the war in Egypt",
+     "Unur, who called on Nur ad-Din and others for help"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the failure at Damascus affect Muslims?",
+    "options": [
+     "It ended their interest in jihad and led to a long peace with the Franks",
+     "It divided Aleppo from Mosul and allowed the Franks to retake Edessa",
+     "It raised their confidence and lessened their fear of armies from the West",
+     "It persuaded them to ask Byzantium for help against further attacks"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Nur ad-Din do in June 1149?",
+    "options": [
+     "He captured the city of Jerusalem and let all of its people go free",
+     "He destroyed the army of Antioch at Inab and killed Prince Raymond",
+     "He made a treaty with Louis VII and gave back the city of Edessa",
+     "He was beaten outside Damascus and lost control of northern Syria"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "Which was the most important reason for the failure of the Second Crusade?",
+    "options": [
+     "The weather, which kept every ship from leaving port",
+     "The pope, who called the armies home before they had arrived",
+     "Poor leadership and quarrels, which wasted strong armies",
+     "The Fatimids, who beat the crusaders in a battle near Cairo"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How was the Second Crusade different from the First?",
+    "options": [
+     "It had no French knights, and it was led only by poor people",
+     "It had kings as leaders, and its enemies were less divided",
+     "It had more success, and it took a larger number of cities",
+     "It had no religious aim, and the pope had tried to stop it"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the career of Zengi show about Muslim politics?",
+    "options": [
+     "He fought other Muslims as well as Franks to gain power",
+     "He had ruled over a united Islamic world since his birth",
+     "He was chosen by the Byzantine emperor to attack Edessa",
+     "He wanted peace with Edessa and was forced to attack it"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How far was the response to the crusaders a \"jihad\" before 1149?",
+    "options": [
+     "It was preached by every ruler from 1099, and all Muslims united at once",
+     "It did not exist, since no Muslim writer mentioned the crusaders before 1149",
+     "It was led from Egypt, whose Shia caliph commanded the armies of Zengi",
+     "Religious writers called for it early, but rulers often put local power first"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the most serious result of the Second Crusade for Outremer?",
+    "options": [
+     "The kingdom of Jerusalem fell at once, and all its ports were given to Damascus",
+     "The Military Orders were abolished, and their castles were handed to local lords",
+     "The West lost confidence, and Nur ad-Din gained prestige and later took Damascus",
+     "The Byzantine Empire collapsed, and Antioch became the centre of a new empire"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Was the choice of Damascus a mistake from the start?",
+    "options": [
+     "It had no logic at all, since the city was already held by the Franks and had asked for help",
+     "It had some logic in 1148, but the attack was rushed, badly planned and drove an old ally away",
+     "It was the best choice, and it failed only because the walls were hit by an earthquake",
+     "It was not a choice, since the Pope had ordered the attack in his letter of December 1145"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How far was Byzantium responsible for the failure of the Second Crusade?",
+    "options": [
+     "Its help was limited and suspicious, but the main defeats came from the crusaders' own decisions",
+     "Its army had fought beside the Turks at Dorylaeum, and it alone was to blame for the disaster",
+     "It had no part in events, since the crusaders had travelled by sea and never entered its lands",
+     "It had given all the help that was asked, and Manuel had led the attack on Damascus himself"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the failure affect the West?",
+    "options": [
+     "It ended the power of the papacy, and no pope called for a crusade in the next hundred years",
+     "It strengthened the French king, who used his fame to conquer England and part of Germany",
+     "It had no effect, since news of the defeat was kept secret from everybody except the Pope",
+     "It damaged Bernard's reputation and made people unwilling to go on another large crusade"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which best explains why Edessa was never recovered?",
+    "options": [
+     "Its people had chosen to become Muslims, and they fought against every Christian army that came",
+     "It had been given to the Byzantine emperor, and he refused to let the crusaders enter the city",
+     "Its people were killed or driven out after a failed attempt in 1146, and the crusade turned elsewhere",
+     "It had been returned by treaty in 1149, and it remained in Christian hands until the year 1187"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which judgement on the Second Crusade is best supported?",
+    "options": [
+     "It succeeded in the East, weakened Muslim unity and doubled the size of the Crusader States",
+     "It failed in the East, encouraged Muslim unity and left the Crusader States more isolated",
+     "It failed in the East, but it ended all rivalry between the French, Germans and Byzantines",
+     "It succeeded in the East, but its leaders gave up their gains in order to win Constantinople"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "Y203.4": {
+  "name": "The Crusades: The Third Crusade",
+  "green": [
+   {
+    "q": "Which Kurdish general led Nur ad-Din's armies into Egypt?",
+    "options": [
+     "Zengi",
+     "Unur",
+     "Al-Adil",
+     "Shirkuh"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who became vizier of Egypt in 1169?",
+    "options": [
+     "Nur ad-Din",
+     "Shawar",
+     "Saladin",
+     "Al-Kamil"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which Shia caliphate did Saladin end in 1171?",
+    "options": [
+     "The Abbasid",
+     "The Fatimid",
+     "The Umayyad",
+     "The Almohad"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What dynasty did Saladin found?",
+    "options": [
+     "The Ayyubids",
+     "The Seljuks",
+     "The Mamluks",
+     "The Zengids"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "On which date was the Battle of Hattin?",
+    "options": [
+     "2 October 1187",
+     "15 July 1099",
+     "7 September 1191",
+     "4 July 1187"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What holy relic did the crusaders lose at Hattin?",
+    "options": [
+     "The Holy Lance",
+     "The Crown of Thorns",
+     "The True Cross",
+     "The Holy Grail"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "On which date did Jerusalem surrender to Saladin?",
+    "options": [
+     "4 July 1187",
+     "2 October 1187",
+     "12 July 1191",
+     "13 April 1204"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who organised the defence of Jerusalem in 1187?",
+    "options": [
+     "Balian of Ibelin",
+     "Guy of Lusignan",
+     "Raymond of Tripoli",
+     "Gerard of Ridefort"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which port held out against Saladin in 1187 under Conrad of Montferrat?",
+    "options": [
+     "Acre",
+     "Ascalon",
+     "Jaffa",
+     "Tyre"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who captured Jerusalem in 1187?",
+    "options": [
+     "Philip II",
+     "Leopold of Austria",
+     "Saladin",
+     "Richard I"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which king of France went on the Third Crusade with Richard?",
+    "options": [
+     "Louis IX",
+     "Philip II",
+     "Charles VI",
+     "Henry VI"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which city did the crusaders capture in July 1191?",
+    "options": [
+     "Acre",
+     "Jerusalem",
+     "Damascus",
+     "Cairo"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which battle did Richard win in September 1191?",
+    "options": [
+     "Bouvines",
+     "Hattin",
+     "Lincoln",
+     "Arsuf"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which island did Richard capture on his way to the Holy Land?",
+    "options": [
+     "Malta",
+     "Sicily",
+     "Cyprus",
+     "Crete"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who captured Richard in December 1192?",
+    "options": [
+     "Philip II of France",
+     "Leopold of Austria",
+     "Saladin",
+     "King John"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How long was the truce that Richard and Saladin agreed in 1192?",
+    "options": [
+     "About three years",
+     "About thirty years",
+     "About three weeks",
+     "About ten years"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which pope called for the Third Crusade in October 1187?",
+    "options": [
+     "Urban II",
+     "Innocent III",
+     "Eugenius III",
+     "Gregory VIII"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which German emperor drowned in June 1190 on the way to the Holy Land?",
+    "options": [
+     "Henry VI",
+     "Conrad III",
+     "Frederick Barbarossa",
+     "Otto IV"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the \"Saladin tithe\" of 1188?",
+    "options": [
+     "A payment made by Saladin to win the release of prisoners",
+     "A tax of a tenth in England and France to pay for the crusade",
+     "A gift of one tenth of all land in Outremer to the Templars",
+     "A fine paid by crusaders who had failed to reach Jerusalem"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which year did Saladin die?",
+    "options": [
+     "1193",
+     "1187",
+     "1192",
+     "1204"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did both sides want control of Egypt in the 1160s?",
+    "options": [
+     "It was poor and empty, and whoever held it could settle new farmers along the Nile",
+     "It was a Christian country, and its people had asked both sides for protection",
+     "It was the home of the Seljuk Sultan, and he had promised it to the first to arrive",
+     "It was rich and badly ruled, and whoever held it would surround or save Jerusalem"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Saladin gain power in Syria after 1174?",
+    "options": [
+     "Nur ad-Din left him the throne in his will, and all Syrian cities welcomed him at once",
+     "The crusaders gave him Damascus, and in return he promised to attack only Aleppo",
+     "Nur ad-Din died with a young heir, and Saladin took Damascus as a loyal protector",
+     "The caliph removed Nur ad-Din, and he sent Saladin a large army from Baghdad"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did critics doubt Saladin's commitment to jihad?",
+    "options": [
+     "He spent much of the years 1174 to 1186 living in Constantinople",
+     "He spent much of the years 1174 to 1186 fighting other Muslims",
+     "He had made a lasting peace treaty with the Pope in the year 1177",
+     "He had given Aleppo to the crusaders in return for ships and money"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Reynald of Châtillon help to provoke war in 1187?",
+    "options": [
+     "He seized a rich caravan during a truce and refused to pay it back",
+     "He invited Saladin to a feast in Kerak and then put him in prison",
+     "He gave the city of Acre to Egypt without the king's permission",
+     "He led the whole of the royal army into Damascus without water"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Guy march to relieve Tiberias in July 1187?",
+    "options": [
+     "He was following the careful advice of Raymond, whose wife was in the castle",
+     "He had been promised fresh water and food by the people living at Hattin",
+     "He had received an order from the Pope to fight on that particular day",
+     "He feared being called a coward and listened to the Templar master and Reynald"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Saladin win at Hattin?",
+    "options": [
+     "He attacked a sleeping army at night, crossed a river and burned its ships",
+     "He bribed most of the knights to change sides just before the fighting started",
+     "He trapped a thirsty army away from water, surrounded it and used fire and arrows",
+     "He waited behind the walls of Tiberias until the crusaders had run out of arrows"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did so many towns fall quickly after Hattin?",
+    "options": [
+     "Their walls had been taken down to provide stone for churches in Jerusalem",
+     "Their garrisons had been called up for the army, so few defenders were left",
+     "Their people had all become Muslims and opened the gates before the battle",
+     "Their lords had been promised land in Egypt if they left within a week"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Saladin treat the people of Jerusalem in 1187?",
+    "options": [
+     "Those who paid a ransom could leave, and there was no massacre as in 1099",
+     "All were put to death, and he said it was in return for the killings of 1099",
+     "All were allowed to stay freely, and he paid each of them for any damage",
+     "Those who were Christians had to join his army, and the rest were sent away"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the fall of Jerusalem lead to the Third Crusade?",
+    "options": [
+     "It was the largest port for the wool trade, and merchants lost money",
+     "It was the home of the Pope, and he had been taken prisoner there",
+     "It belonged to the king of England, and he wanted to have it back",
+     "It was a holy city for Christians, and the Pope called for its return"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Richard and Philip II quarrel?",
+    "options": [
+     "They belonged to two different religions",
+     "They had both been elected Pope in the same year",
+     "They were rivals for land in France and for glory",
+     "They both wanted to be king of Austria"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was the capture of Acre important?",
+    "options": [
+     "It gave the crusaders control of Jerusalem",
+     "It gave the crusaders a port for men and supplies",
+     "It ended the war with Saladin for a hundred years",
+     "It led Saladin to become a Christian"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Richard do with about 2,700 prisoners at Acre?",
+    "options": [
+     "He had them killed when a deal was delayed",
+     "He sent them to England to work on farms",
+     "He gave them ships so that they could go home",
+     "He made them join his army for the next battle"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Philip II leave the crusade in 1191?",
+    "options": [
+     "He had captured Jerusalem and had no more to do",
+     "He had been wounded in the Battle of Arsuf",
+     "He had been told to leave by Saladin's brother",
+     "He was ill and wanted to gain land in France"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Richard win at Arsuf?",
+    "options": [
+     "He hid his army in the city and waited for Saladin to leave",
+     "He made a night attack on Saladin's camp with small boats",
+     "He kept his army in order and then used a cavalry charge",
+     "He used cannon to break up the lines of Saladin's army"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Richard turn back from Jerusalem?",
+    "options": [
+     "He had been told by the Pope to end the crusade at once",
+     "He did not think that he could hold it if he took it",
+     "He had run out of ships to carry his army to the city",
+     "He had been wounded and could no longer ride his horse"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Leopold of Austria dislike Richard?",
+    "options": [
+     "Richard had insulted him by taking down his flag at Acre",
+     "Richard had stolen his horse on the way to Jerusalem",
+     "Richard had refused to marry his sister in Vienna",
+     "Richard had tried to become the ruler of Austria"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What happened to the German army after Barbarossa's death?",
+    "options": [
+     "It captured Damascus and then returned in triumph",
+     "It joined Saladin and fought against King Richard",
+     "It stayed in Constantinople and seized the city",
+     "Most went home, and only a small part reached Acre"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was there a dispute over the crown of Jerusalem during the Third Crusade?",
+    "options": [
+     "Richard wanted the crown for himself, and Philip had promised it to Saladin",
+     "Philip supported Guy of Lusignan, and Richard supported Frederick Barbarossa",
+     "Richard supported Guy of Lusignan, and Philip supported Conrad of Montferrat",
+     "Saladin had offered it to Conrad, and both of the kings had agreed to this"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Treaty of Jaffa leave in Christian hands?",
+    "options": [
+     "The city of Jerusalem itself",
+     "The coast from Tyre to Jaffa",
+     "The whole of Egypt and Sinai",
+     "The castles east of the Jordan"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the Third Crusade affect Saladin?",
+    "options": [
+     "His prestige suffered at Acre and Arsuf, but he kept Jerusalem",
+     "His prestige rose at Acre and Arsuf, but he lost Jerusalem",
+     "He was captured at Jaffa and had to pay a very large ransom",
+     "He was removed by his brother and fled to live in Baghdad"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "What best explains the fall of the kingdom of Jerusalem in 1187?",
+    "options": [
+     "The kingdom had been ruined by a long famine, and its people had already left for Europe",
+     "The Military Orders had joined Saladin, and they opened the gates of Jerusalem to him",
+     "The Byzantine army had captured the northern states, and it then marched on Jerusalem",
+     "Muslim unity under Saladin met a divided kingdom that risked its whole army at once"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How important was Nur ad-Din in preparing Saladin's success?",
+    "options": [
+     "Not important, since he had never fought the Franks and had died before Saladin was born",
+     "Very important, since he had captured Jerusalem himself and handed it on to Saladin",
+     "Very important, since he united Syria, revived jihad and sent the army that took Egypt",
+     "Not important, since he had supported the Franks and had tried to stop the idea of jihad"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How should Saladin's motives be judged?",
+    "options": [
+     "He cared only for wealth, and he left a huge treasure when he died in 1193",
+     "He mixed dynastic ambition with real piety, and used each to serve the other",
+     "He cared only for religion, and he never fought against any other Muslims",
+     "He was forced into war by his nephews, and he had wished to live in Europe"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Was the decision to march to Hattin a disaster that could have been avoided?",
+    "options": [
+     "Yes, since an army that stayed by water at Saffuriya had kept Saladin back in 1183",
+     "No, since Saladin had already captured Saffuriya and there was no other place to go",
+     "Yes, since the king had been offered a peace treaty that gave him all of Egypt",
+     "No, since the army had been defeated two days before the march had even begun"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Saladin's treatment of Jerusalem become famous?",
+    "options": [
+     "It was the first time that any medieval ruler had captured a city without using any force",
+     "It was invented in the nineteenth century, and no writer at the time had mentioned it",
+     "It shocked his own followers so much that they removed him from power the next year",
+     "It contrasted with 1099 and served both his honour and his need for a quick surrender"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Was the Third Crusade a success?",
+    "options": [
+     "Completely: Jerusalem was taken and held for 100 years",
+     "Not at all: every battle was lost, and no land was won",
+     "Partly: the coast was won back, but Jerusalem was not",
+     "Partly: Jerusalem was taken, but all the coast was lost"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the Third Crusade affect relations between England and France?",
+    "options": [
+     "It ended an old rivalry, because the kings became close friends",
+     "It made an old rivalry worse, because the kings fell out",
+     "It had no effect, because the kings never met on the crusade",
+     "It led to a marriage that joined the two countries together"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why can Saladin be seen as the real winner of the Third Crusade?",
+    "options": [
+     "He kept control of Jerusalem",
+     "He captured Richard at Arsuf",
+     "He won back Acre in 1192",
+     "He made Philip II his ally"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the Third Crusade unable to retake Jerusalem?",
+    "options": [
+     "The army had been destroyed at Arsuf and had no siege machines or knights left at all",
+     "The army had refused to fight, because the Pope had made a separate peace with Saladin",
+     "The army had reached the city, but the people inside had voted to stay under Saladin",
+     "The army was far from the coast and could not have held the city after capturing it"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which judgement best compares the roles of Richard I and Philip Augustus?",
+    "options": [
+     "Both left after a month, and the crusade was led to success by Conrad of Montferrat",
+     "Philip won all the main battles, but Richard was given the credit by his own writers",
+     "Both were needed at Acre, but Richard's skill and longer stay shaped what followed",
+     "Richard stayed in Cyprus, and Philip made the final treaty with Saladin by himself"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "Y206.1": {
+  "name": "Spain 1469–1556: Isabella and Ferdinand: Government",
+  "green": [
+   {
+    "q": "Which marriage took place in 1469?",
+    "options": [
+     "Isabella of Castile and Ferdinand of Aragon",
+     "Joanna and Philip of Burgundy",
+     "Catherine and Arthur of England",
+     "Henry IV and Joanna of Portugal"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was king of Castile before Isabella?",
+    "options": [
+     "John II of Aragon",
+     "Ferdinand IV",
+     "Philip I",
+     "Henry IV"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which year did Isabella claim the throne of Castile?",
+    "options": [
+     "1469",
+     "1479",
+     "1474",
+     "1492"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was Isabella's rival for the throne of Castile?",
+    "options": [
+     "Eleanor of Navarre",
+     "Joanna, called \"la Beltraneja\"",
+     "Germaine de Foix",
+     "Margaret of Austria"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which country supported Isabella's rival in the civil war?",
+    "options": [
+     "Portugal",
+     "England",
+     "Granada",
+     "Naples"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which year did Ferdinand become king of Aragon?",
+    "options": [
+     "1469",
+     "1474",
+     "1504",
+     "1479"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Santa Hermandad?",
+    "options": [
+     "A council that judged cases of heresy",
+     "A company that traded with the Americas",
+     "A league of towns that policed the countryside",
+     "A group of nobles that chose the king"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What were corregidores?",
+    "options": [
+     "Judges of the Inquisition",
+     "Royal officials sent to the towns",
+     "Captains of treasure ships",
+     "Priests who taught new converts"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the Mesta?",
+    "options": [
+     "The powerful guild of sheep owners",
+     "The royal council of finance",
+     "The parliament of Aragon",
+     "The tax on goods for sale"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which year did Isabella die?",
+    "options": [
+     "1498",
+     "1512",
+     "1516",
+     "1504"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which kingdom did Ferdinand add to his lands in 1512?",
+    "options": [
+     "Portugal",
+     "Granada",
+     "Navarre",
+     "Milan"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which group of the population paid few direct taxes in Castile?",
+    "options": [
+     "Peasants",
+     "Nobles",
+     "Craftsmen",
+     "Merchants"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the alcabala in Castile?",
+    "options": [
+     "A sales tax",
+     "A tax on ships",
+     "A payment to Rome",
+     "A fine for nobles"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the Cortes?",
+    "options": [
+     "A court of the Inquisition",
+     "A royal bodyguard",
+     "A guild of wool merchants",
+     "A parliament of a Spanish kingdom"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which kingdoms made up the Crown of Aragon in Spain?",
+    "options": [
+     "Aragon, Navarre and Granada",
+     "Aragon, Castile and León",
+     "Aragon, Catalonia and Valencia",
+     "Aragon, Portugal and Murcia"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which battle in 1476 did Ferdinand hold off the Portuguese army?",
+    "options": [
+     "Pavia",
+     "Toro",
+     "Villalar",
+     "Cerignola"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which treaty of 1479 ended the war with Portugal?",
+    "options": [
+     "Alcáçovas",
+     "Tordesillas",
+     "Barcelona",
+     "Granada"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What were letrados?",
+    "options": [
+     "Nobles who held land on the border",
+     "Converts who had become priests",
+     "Soldiers who had served in Italy",
+     "University-trained lawyers in royal service"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who ruled as regent in Castile for a time in 1506 and 1516?",
+    "options": [
+     "Torquemada",
+     "Cobos",
+     "Cisneros",
+     "Adrian of Utrecht"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Whom did Ferdinand marry as his second wife in 1505 to 1506?",
+    "options": [
+     "Isabella of Portugal",
+     "Germaine de Foix",
+     "Margaret of Austria",
+     "Joanna of Castile"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "How united were Castile and Aragon after 1479?",
+    "options": [
+     "They shared rulers but kept their own laws, parliaments and taxes",
+     "They shared one parliament, one tax system and one code of law",
+     "They were joined in name, but each had its own king and army",
+     "They were united by a treaty that ended the rights of Aragon"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was Castile more important than Aragon?",
+    "options": [
+     "It had a longer coast, and its crown was elected by the towns and nobles",
+     "It had fewer nobles, and its people paid their taxes directly to Rome",
+     "It had an older monarchy, and its king also ruled Portugal and Navarre",
+     "It had far more people and land, and its crown had more freedom to act"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was Ferdinand's power limited in Aragon?",
+    "options": [
+     "Its kingdoms were ruled by the Pope, and he could only visit as a guest",
+     "Its kingdoms were poor, and they had been sold to the merchants of Genoa",
+     "Its kingdoms had strong privileges and parliaments that he had to respect",
+     "Its kingdoms had no nobles, and he could find nobody to govern for him"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Cortes of Toledo achieve in 1480?",
+    "options": [
+     "It gave the nobles about half of the seats in the Royal Council",
+     "It took back about half of the royal income given away since 1464",
+     "It ended all taxes in Castile for as long as the war with Granada lasted",
+     "It made the Inquisition a court that answered only to the Cortes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the monarchs manage the nobility?",
+    "options": [
+     "They limited their political power but protected their land and wealth",
+     "They took all their land and drove most of them out of the kingdom",
+     "They gave them control of the Royal Council in return for new taxes",
+     "They ignored them and ruled only through a small group of merchants"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was there a crisis after Isabella's death?",
+    "options": [
+     "Isabella had left no children, and Castile was claimed by Portugal",
+     "Ferdinand died in the same year, and Charles was too young to rule",
+     "The nobles elected a new king, and the towns refused to accept him",
+     "Joanna inherited Castile, and her husband Philip challenged Ferdinand"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was the economy of Castile unbalanced?",
+    "options": [
+     "Corn was grown everywhere, and there was no land left for sheep",
+     "All trade was run by the crown, and merchants were not allowed",
+     "Wool exports were favoured over farming and the making of cloth",
+     "Silver from Peru had made it cheaper to buy goods from abroad"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What had the marriage agreement of 1469 made clear?",
+    "options": [
+     "Ferdinand would be the ruler in both kingdoms, and Isabella would have only a title",
+     "Isabella would be the ruler in Castile, and Ferdinand's power there would be limited",
+     "The two kingdoms would be joined at once, and one new parliament would be created",
+     "The children of the marriage would inherit Portugal, and not Castile or Aragon"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why were the grandees dangerous in 1474?",
+    "options": [
+     "They had private armies, castles and royal lands gained under weak kings",
+     "They had taken over the Cortes and passed a law to end the monarchy",
+     "They had all joined with Granada and planned to restore Muslim rule",
+     "They had moved to Aragon and refused to pay any rent to the crown"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the Santa Hermandad work?",
+    "options": [
+     "Nobles paid for knights and castles that guarded the border with Portugal",
+     "Bishops paid for priests and schools that taught the new converts",
+     "Merchants paid for ships and sailors that protected the wool trade",
+     "Towns paid for patrols and courts that gave quick, harsh justice on the roads"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the monarchs take over the military orders?",
+    "options": [
+     "They wanted to close them down and send the knights to live in Rome",
+     "They had to stop them from trading with the enemy during the war",
+     "They gained land, income and offices with which to reward supporters",
+     "They planned to turn them into schools for the sons of merchants"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did corregidores do?",
+    "options": [
+     "They collected silver, sailed to the Indies and brought back reports",
+     "They judged cases, watched town councils and carried out royal orders",
+     "They preached to converts, checked books and reported on heresy",
+     "They trained soldiers, built fortresses and led the armies in Italy"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How often did the Cortes of Castile meet under Isabella?",
+    "options": [
+     "Rarely between 1483 and 1497, when the crown had other sources of money",
+     "Every year without a break, since it had to approve each new royal order",
+     "Never, since the crown had abolished it soon after the end of the civil war",
+     "Only when the king of Portugal asked for it to be called for peace talks"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was a customs barrier?",
+    "options": [
+     "A law that stopped nobles from marrying outside their own class",
+     "A wall that was built to protect a town from attack by bandits",
+     "A rule that kept foreign bishops from holding posts in Spain",
+     "A place where duty was paid on goods crossing between kingdoms"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Ferdinand govern Aragon when he was away?",
+    "options": [
+     "Through the Santa Hermandad and an army of paid foreigners",
+     "Through Isabella, who moved to Zaragoza for half of the year",
+     "Through viceroys and a council that travelled with the court",
+     "Through the Pope, who sent a new governor every three years"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Sentence of Guadalupe of 1486 do?",
+    "options": [
+     "It banned Catalan merchants from trading with the port of Genoa",
+     "It freed many Catalan peasants from harsh duties to their lords",
+     "It gave the nobles of Catalonia full control over their workers",
+     "It joined Catalonia to Castile under a single system of law"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did royal income change in Castile?",
+    "options": [
+     "It rose many times over, helped by better collection and Church grants",
+     "It fell by about half, since the nobles were no longer asked to pay",
+     "It stayed the same, since the crown had decided to spend much less",
+     "It came to an end, since the war with Granada had ruined the country"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the entail, or mayorazgo, protect?",
+    "options": [
+     "Town charters, which could not be changed by a royal official",
+     "Church lands, which could not be taxed without papal agreement",
+     "Peasant farms, which could not be sold to pay a family's debts",
+     "Noble estates, which could be passed on whole to a single heir"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why were the Laws of Toro of 1505 important?",
+    "options": [
+     "They ended the power of the Inquisition and let the converts return to Spain",
+     "They named Ferdinand as king of Portugal and set out the terms of the union",
+     "They settled points of family and land law and helped noble estates to survive",
+     "They closed the fairs of Castile and moved all trade to the ports of Aragon"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What happened to the union of the crowns when Isabella died?",
+    "options": [
+     "It was made complete, as Aragon and Castile voted for a single parliament",
+     "It was put at risk, as Ferdinand had no right to stay on as king of Castile",
+     "It was ended for good, as Castile was given to the king of Portugal",
+     "It was not affected, as Ferdinand had already been crowned as sole ruler"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "What was the greatest achievement of Isabella and Ferdinand in Castile?",
+    "options": [
+     "They restored the respect and income of the crown after years of civil disorder",
+     "They created a single Spanish nation with one parliament, one law and one army",
+     "They destroyed the nobility as a class and shared out its land among the towns",
+     "They ended religious differences by persuading every group to live in peace"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How far was Spain a united country by 1516?",
+    "options": [
+     "It had one government and one language, but not one official faith",
+     "It had one parliament and one tax, but not one ruler",
+     "It had one army and one law, but not one foreign policy",
+     "It had one ruler and one official faith, but not one government"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Was Isabella or Ferdinand more important in the making of Spain?",
+    "options": [
+     "Isabella did everything, since Ferdinand never left Aragon and took no part in rule",
+     "Ferdinand did everything, since Isabella had no legal right to govern in Castile",
+     "They depended on each other, with her authority in Castile and his skill in Europe",
+     "Neither mattered much, since all decisions were made by Cisneros and Torquemada"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which statement best sums up royal finances by 1516?",
+    "options": [
+     "Income had fallen greatly, but the crown had no debts and few expenses",
+     "Income had grown greatly, but debt had grown and the poor paid the most",
+     "Income came mainly from America, and taxes in Castile had been ended",
+     "Income came mainly from Aragon, and Castile had stopped paying taxes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the crisis of 1504 to 1506 suggest about the union of crowns?",
+    "options": [
+     "It depended on the family of the rulers and could easily have ended",
+     "It had been made permanent by a law that no ruler was able to change",
+     "It was so popular that ordinary people fought a war to protect it",
+     "It had already ended, since Aragon had chosen a French king in 1503"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Did Isabella and Ferdinand create a \"New Monarchy\"?",
+    "options": [
+     "Fully, since they had ended the Cortes, noble titles and all of the local laws",
+     "Not at all, since they left the nobles in control of the Royal Council and army",
+     "Fully, since they had written a constitution that applied to both of the crowns",
+     "Partly, since they used old institutions with new energy and better-trained men"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What best explains the loyalty of the nobles after 1480?",
+    "options": [
+     "The monarchs had put the greatest families on trial and ended their titles",
+     "The nobles had lost their income and could no longer afford to live at court",
+     "The monarchs offered land, honour and war service in return for obedience",
+     "The nobles had been given a permanent majority on the Royal Council"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which contrast between Castile and Aragon is most accurate?",
+    "options": [
+     "The crown was loved in Aragon, but in Castile it was opposed by every large town",
+     "The crown could innovate in Castile, but in Aragon it had to work within the law",
+     "The crown was rich in Aragon, but in Castile it had no income except from wool",
+     "The crown lived in Aragon, but in Castile it governed only by letters and viceroys"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How strong was the Spanish monarchy in 1516?",
+    "options": [
+     "Strong in Castile compared with 1474, but dependent on the skill of an heir nobody knew",
+     "Weaker than in 1474, since the nobles had taken back all their castles after 1504",
+     "Equally strong in all parts of Spain, since the laws of the kingdoms had been joined",
+     "Strong only in the Indies, since Castile and Aragon had returned to civil war"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which policy did most to restore order in Castile in the 1470s and 1480s?",
+    "options": [
+     "The expulsion of the Jews, which had removed the main cause of the earlier civil wars",
+     "The conquest of Naples, which had sent most of the violent nobles out of the country",
+     "The reform of the Church, which had closed the monasteries where bandits were hiding",
+     "The combination of a personal royal presence and local forces paid for by the towns"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "Y206.2": {
+  "name": "Spain 1469–1556: Isabella and Ferdinand: Religion",
+  "green": [
+   {
+    "q": "In which year did Granada surrender?",
+    "options": [
+     "1482",
+     "1492",
+     "1478",
+     "1502"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which year did the Pope allow the Spanish Inquisition to be set up?",
+    "options": [
+     "1478",
+     "1469",
+     "1492",
+     "1516"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who became the first Inquisitor General in 1483?",
+    "options": [
+     "Hernando de Talavera",
+     "Jiménez de Cisneros",
+     "Bartolomé de las Casas",
+     "Tomás de Torquemada"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What were conversos?",
+    "options": [
+     "Muslims who lived under Christian rule in Granada",
+     "Christians who had moved to the Americas",
+     "Jews who had become Christians, and their descendants",
+     "Nobles who had joined a religious order"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who became Archbishop of Toledo in 1495 and led church reform?",
+    "options": [
+     "Torquemada",
+     "Cisneros",
+     "Talavera",
+     "Mendoza"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the word \"convivencia\" refer to?",
+    "options": [
+     "Christians, Muslims and Jews living side by side",
+     "The meeting of the Cortes in Castile",
+     "The law that united Castile and Aragon",
+     "The first voyage to the Americas"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the Reconquista?",
+    "options": [
+     "The return of Aragonese land from France",
+     "The recovery of royal income from the nobles",
+     "The attempt to win back Jerusalem",
+     "The Christian conquest of Muslim lands in Spain"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What were Mudéjars?",
+    "options": [
+     "Jews who had left for Portugal",
+     "Christians who lived in Granada",
+     "Muslims who lived under Christian rule",
+     "Priests who spoke Arabic"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was the last Muslim ruler of Granada?",
+    "options": [
+     "Barbarossa",
+     "Boabdil",
+     "Suleiman",
+     "Saladin"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which year did the war against Granada begin?",
+    "options": [
+     "1482",
+     "1469",
+     "1478",
+     "1492"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What title did the Pope give Isabella and Ferdinand in the 1490s?",
+    "options": [
+     "Defenders of the Faith",
+     "Holy Roman Emperors",
+     "Most Christian Kings",
+     "Catholic Kings"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which pope gave them this title?",
+    "options": [
+     "Julius II",
+     "Leo X",
+     "Alexander VI",
+     "Sixtus IV"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was an auto de fe?",
+    "options": [
+     "A secret meeting of converts who kept their former customs",
+     "A public ceremony at which the Inquisition announced sentences",
+     "A royal order that gave land to new monasteries",
+     "A type of prayer book used by the Franciscans"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which university did Cisneros found?",
+    "options": [
+     "Alcalá",
+     "Salamanca",
+     "Seville",
+     "Toledo"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was the first Archbishop of Granada, who tried gentle conversion?",
+    "options": [
+     "Torquemada",
+     "Cisneros",
+     "Mendoza",
+     "Talavera"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which mountains did Muslims rebel in 1499 to 1501?",
+    "options": [
+     "The Pyrenees",
+     "The Sierra Morena",
+     "The Alpujarras",
+     "The Picos de Europa"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which year did Muslims in Castile have to convert or leave?",
+    "options": [
+     "1492",
+     "1502",
+     "1478",
+     "1516"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the cruzada?",
+    "options": [
+     "A tax linked to indulgences for war against Muslims",
+     "A group of knights who guarded the road to Rome",
+     "A law against converts who held public office",
+     "A book that explained the Catholic faith to children"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which religious order did Cisneros belong to?",
+    "options": [
+     "The Jesuits",
+     "The Dominicans",
+     "The Benedictines",
+     "The Franciscans"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which country did many Jews first go to in 1492?",
+    "options": [
+     "England",
+     "France",
+     "Portugal",
+     "Germany"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did the war against Granada help the monarchs?",
+    "options": [
+     "It gave Portugal a reason to join Castile under a single crown",
+     "It gave the nobles a common cause and brought in papal money",
+     "It ended quickly and cost the crown almost nothing to fight",
+     "It brought large numbers of Muslim soldiers into the royal army"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What terms were first given to the Muslims of Granada in 1491 to 1492?",
+    "options": [
+     "They could keep their religion, laws and property",
+     "They had to leave Spain within four months",
+     "They had to become Christian or be put to death",
+     "They could stay only if they joined the army"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Muslims in Granada revolt in 1499?",
+    "options": [
+     "Talavera had closed all of the schools and moved them to the Americas",
+     "Ferdinand had given the city of Granada to the king of Portugal",
+     "The monarchs had ordered them to fight against the French in Naples",
+     "Cisneros had pressed for mass conversion and broken the promises made"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What choice was given to Jews in March 1492?",
+    "options": [
+     "To pay a tax or to go to prison",
+     "To move to Granada or to Navarre",
+     "To be baptised or to leave Spain",
+     "To join the army or to lose their land"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was the Inquisition useful to the crown?",
+    "options": [
+     "It was a papal army that could be used against the nobles",
+     "It was a royal body that acted in both Castile and Aragon",
+     "It was a source of trained officials for the Americas",
+     "It was a parliament that could agree new taxes quickly"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were Isabella's religious beliefs like?",
+    "options": [
+     "Deep and sincere, with a strong sense of duty to spread the faith",
+     "Weak and uncertain, with a private interest in the Jewish faith",
+     "Deep and sincere, but hostile to monks, nuns and the Pope",
+     "Weak and changing, with a wish to let each town choose its faith"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why had many Jews converted before 1469?",
+    "options": [
+     "A royal offer in 1450 had given free land to every convert",
+     "The leaders of the community had decided that they should",
+     "A plague in 1440 had been blamed on the Muslims of Granada",
+     "Attacks in 1391 and later laws made life as a Jew dangerous"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did old Christians resent conversos?",
+    "options": [
+     "Most had refused to pay taxes, and their towns were free from royal law",
+     "Many had fought for Portugal, and their leaders had been made nobles",
+     "Some had risen to high office and wealth, and their faith was doubted",
+     "All had been given land by the Church, and their sons became bishops"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the monarchs win greater control over the Church?",
+    "options": [
+     "They gained the right to choose the Pope and to change the text of the Mass",
+     "They gained the right to choose bishops in Granada and then in the Indies",
+     "They made the clergy pay for the whole of the army in return for new lands",
+     "They made themselves heads of the Church and broke away from Rome in 1482"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was the war for Granada so slow?",
+    "options": [
+     "It was fought through sieges in mountain country with many strong towns",
+     "It was fought at sea against a much larger fleet from the Ottoman Empire",
+     "It was fought only in winter, when farmers were free to leave their land",
+     "It was fought by foreign soldiers, who stopped each time they were unpaid"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What gave the Christians an advantage in the war for Granada?",
+    "options": [
+     "Larger ships, better maps and a revolt of the Jews inside the city",
+     "Help from the French, new horses and a plague among the enemy",
+     "Gold from the Indies, new castles and an alliance with Egypt",
+     "Artillery, regular supplies and a civil war within the ruling family"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the Inquisition begin a case?",
+    "options": [
+     "It held a public debate and then asked the town to take a vote",
+     "It read out a letter from the Pope and then arrested the bishop",
+     "It offered a period of grace and then took in secret accusations",
+     "It paid for witnesses and then let the accused choose a judge"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What made the Inquisition so feared?",
+    "options": [
+     "Suspects were always put to death, and their towns were burned to the ground",
+     "Suspects were not told who had accused them, and their goods could be seized",
+     "Suspects were sent to the Indies, and their children were sold to merchants",
+     "Suspects were judged by foreigners, and they had to speak only in Latin"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the expulsion of 1492 target Jews who had not converted?",
+    "options": [
+     "The Inquisition said that they encouraged conversos to return to their old faith",
+     "The nobles said that they had helped Granada to defend its walls in the war",
+     "The Pope said that they had to leave before Columbus could be given ships",
+     "The merchants said that they had moved the wool trade from Castile to Portugal"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What reforms did Cisneros make to the religious orders?",
+    "options": [
+     "He let friars marry and gave each of them a share of the monastery's land",
+     "He closed all the houses of nuns and sent the women back to their families",
+     "He joined all the orders together and put them under the Archbishop of Seville",
+     "He made friars follow their rules of poverty and discipline more strictly"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How effective was Church reform by 1516?",
+    "options": [
+     "Parish priests were well trained, but bishops had refused to accept any change",
+     "It had been completed, and Spain had one of the first seminaries in every town",
+     "Leaders and friars improved, but many parish priests were still poorly trained",
+     "It had not begun, since Isabella had been too busy with foreign wars to act"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the monarchs treat the Muslims of Aragon and Valencia?",
+    "options": [
+     "They expelled them in 1492, as they had joined in the war for Granada",
+     "They left them alone, as local nobles depended on them as workers",
+     "They converted them by force in 1499, as Cisneros had wanted them to",
+     "They moved them to Granada, as the land there had been left empty"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did relations with Rome matter to the monarchs?",
+    "options": [
+     "They wanted papal grants of money, control of posts and support for their policies",
+     "They wanted papal troops, a safe place of exile and support against the Portuguese",
+     "They wanted to end papal power in Italy and to choose a Spanish pope each time",
+     "They wanted to be crowned in Rome and to rule the Papal States as their own land"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the significance of the fall of Granada in Europe?",
+    "options": [
+     "It was ignored, since few people outside Spain knew that it had taken place",
+     "It was criticised, since the Pope had supported the Muslim ruler of the city",
+     "It was feared, since France expected that it would be the next to be attacked",
+     "It was celebrated as a Christian victory after the loss of Constantinople"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What happened to books in Granada in 1499 to 1500?",
+    "options": [
+     "Talavera had all of the Arabic books printed in Castilian",
+     "Boabdil had carried the whole of the royal library to Africa",
+     "Cisneros had large numbers of Arabic religious books burned",
+     "Isabella had moved the Arabic books to her palace in Toledo"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "Why did the monarchs move towards religious uniformity?",
+    "options": [
+     "A shortage of money meant that they had to take the property of all minorities",
+     "Faith, fear of false converts and the wish for a loyal kingdom worked together",
+     "The Pope had ordered it, and they would have lost their crowns if they had refused",
+     "They had been defeated by Granada and had to accept the terms of the peace treaty"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the main cost of the expulsion of the Jews?",
+    "options": [
+     "The loss of skilled people and great human suffering",
+     "The loss of the Americas and of the wool trade",
+     "The start of a civil war in Castile and Aragon",
+     "The end of good relations with the Pope and Portugal"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which best describes the change in religious policy between 1469 and 1516?",
+    "options": [
+     "A move from enforced Catholic unity towards equal rights for all three faiths",
+     "A continued policy of toleration, which was broken only by the war for Granada",
+     "A continued policy of force, which had begun long before Isabella became queen",
+     "A move from limited toleration, based on treaties, towards enforced Catholic unity"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Was the Inquisition mainly a political or a religious body?",
+    "options": [
+     "Mainly political in purpose, since it dealt only with nobles who had plotted against the king",
+     "Mainly financial in purpose, since it closed as soon as the war with Granada had been paid for",
+     "Mainly religious in purpose, though it also gave the crown a useful arm across Spain",
+     "Mainly foreign in purpose, since the Pope chose its judges and received all of its reports"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the policies of Talavera and Cisneros differ?",
+    "options": [
+     "Talavera used pressure and mass baptism, while Cisneros used teaching and patience",
+     "Talavera used teaching and patience, while Cisneros used pressure and mass baptism",
+     "Both used force from the start, but Cisneros wanted converts to keep their own language",
+     "Both used patience, but Talavera was removed because he had become a Muslim himself"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Did the conquest of Granada solve a problem or create one?",
+    "options": [
+     "It ended the last Muslim state but left a large minority that Spain did not know how to treat",
+     "It ended the last Muslim state and removed every Muslim from Spain within a few months",
+     "It created a new enemy in Portugal, which had claimed the city as part of its own land",
+     "It created a new Christian kingdom that refused to accept the rule of the monarchs"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How much did conversos suffer under the Inquisition?",
+    "options": [
+     "Very little, since most of those condemned were nobles who had taken part in the civil war",
+     "Greatly at first, but the Pope stopped the arrests after only a year and paid them back",
+     "Very little, since the Inquisition had no right to act against people who had been baptised",
+     "Greatly in the first decades, when nearly all of those condemned were of Jewish descent"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the long-term result of the policies of 1492 to 1502?",
+    "options": [
+     "Spain had a single official religion and quickly forgot the differences of the past",
+     "Spain had two official religions, and Muslims and Christians were equal before the law",
+     "Spain had a single official religion and a lasting distrust of those with other ancestors",
+     "Spain had no official religion, and each lord decided what his own people should believe"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which evidence best supports the view that the title \"Catholic Kings\" was deserved?",
+    "options": [
+     "They refused every quarrel with Rome and obeyed each papal order",
+     "They backed reform, won Granada and took the faith to the Indies",
+     "They never used force in religion and protected all the converts",
+     "They gave all of their income to the Church and lived as monks"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which evidence most challenges that title?",
+    "options": [
+     "They used Church offices and money for the ends of the state",
+     "They had allowed Protestants to preach in the city of Seville",
+     "They had refused to let priests travel to the new lands overseas",
+     "They had made peace with Granada and let it stay independent"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "Y206.3": {
+  "name": "Spain 1469–1556: Charles I: Government and Religion",
+  "green": [
+   {
+    "q": "Who became king of Spain in 1516?",
+    "options": [
+     "Philip II",
+     "Ferdinand II",
+     "Charles I",
+     "Philip I"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which title did Charles win in 1519?",
+    "options": [
+     "King of Portugal",
+     "Holy Roman Emperor",
+     "King of France",
+     "Duke of Milan"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the revolt of the Comuneros?",
+    "options": [
+     "A rising of Castilian towns in 1520 to 1521",
+     "A rising of nobles in Naples in 1547",
+     "A rising of Muslims in Granada in 1499",
+     "A rising of settlers in Peru in 1544"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where were the Comuneros defeated in April 1521?",
+    "options": [
+     "Toro",
+     "Pavia",
+     "Mühlberg",
+     "Villalar"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which kingdom did the Germanía revolt begin?",
+    "options": [
+     "Castile",
+     "Navarre",
+     "Valencia",
+     "Naples"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was Charles's most important secretary in Spain?",
+    "options": [
+     "Antonio Pérez",
+     "Francisco de los Cobos",
+     "Tomás de Torquemada",
+     "Hernando de Talavera"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Whom did Charles marry in 1526?",
+    "options": [
+     "Isabella of Portugal",
+     "Mary of England",
+     "Germaine de Foix",
+     "Margaret of Austria"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was Charles's mother, who was still queen in name?",
+    "options": [
+     "Isabella",
+     "Catherine",
+     "Margaret",
+     "Joanna"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which country had Charles been brought up?",
+    "options": [
+     "Castile",
+     "Austria",
+     "The Netherlands",
+     "Italy"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which young foreigner was made Archbishop of Toledo in 1517?",
+    "options": [
+     "Adrian of Utrecht",
+     "Guillaume de Croy",
+     "Mercurino Gattinara",
+     "Antoine Perrenot"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was left as regent in Castile in 1520?",
+    "options": [
+     "Adrian of Utrecht",
+     "Cisneros",
+     "Cobos",
+     "The Duke of Alba"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which city led the Comunero revolt?",
+    "options": [
+     "Seville",
+     "Barcelona",
+     "Burgos",
+     "Toledo"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was the best-known leader of the Comuneros, executed in 1521?",
+    "options": [
+     "Germán Pérez",
+     "Juan de Vega",
+     "Juan de Padilla",
+     "Diego de Silva"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the Holy Junta?",
+    "options": [
+     "The court of the Inquisition in Toledo",
+     "The council set up by the rebel towns",
+     "The army sent by the king of France",
+     "The group of bishops who advised Charles"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which town did the rebels visit Queen Joanna?",
+    "options": [
+     "Tordesillas",
+     "Granada",
+     "Valladolid",
+     "Yuste"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which council was set up in 1523?",
+    "options": [
+     "The Council of Portugal",
+     "The Council of Troubles",
+     "The Council of Trent",
+     "The Council of Finance"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which Dutch scholar's writings were popular at court in the 1520s?",
+    "options": [
+     "Calvin",
+     "Loyola",
+     "Erasmus",
+     "Luther"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the Complutensian Polyglot?",
+    "options": [
+     "A list of books banned by the Inquisition",
+     "A Bible with texts in several languages",
+     "A map of the coast of the Americas",
+     "A law code for Castile and Aragon"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the name for baptised Muslims after 1500?",
+    "options": [
+     "Moriscos",
+     "Conversos",
+     "Mudéjars",
+     "Comuneros"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where did Charles live after he gave up his crowns?",
+    "options": [
+     "The palace of the Escorial",
+     "The castle of Simancas",
+     "The Alhambra in Granada",
+     "The monastery of Yuste"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why was Charles unpopular when he arrived in Spain in 1517?",
+    "options": [
+     "He was a Protestant who refused to go to Mass with the court",
+     "He was an old man who had no son and wanted to give away Spain",
+     "He was a foreigner who gave high offices to his Flemish advisers",
+     "He was a soldier who ended the Cortes and ruled only by force"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the towns object to in 1520?",
+    "options": [
+     "A new law that closed the markets on feast days",
+     "A new grant of tax for a king who was leaving Spain",
+     "A new council that was to be led by the Inquisition",
+     "A new war to win back Granada from the Ottomans"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the nobles turn against the Comuneros?",
+    "options": [
+     "The revolt spread to their lands and became a social threat",
+     "The revolt ended quickly and left the towns in full control",
+     "The rebels had asked the French king to rule over Castile",
+     "The rebels had promised to give all power to the monasteries"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the Germanía?",
+    "options": [
+     "A company of German bankers that lent large sums to the king of Spain",
+     "A league of nobles that wanted Charles to remain in the German lands",
+     "A group of friars that wanted to reform the monasteries of Valencia",
+     "A brotherhood of craftsmen that attacked nobles and their Muslim workers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Charles treat Spain after his return in 1522?",
+    "options": [
+     "He punished every town, closed the Cortes and used only Germans",
+     "He gave the crown to his brother and lived quietly in a monastery",
+     "He pardoned most rebels, learned the language and used Spaniards",
+     "He moved the capital to Brussels and never came to Spain again"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How was Charles's Spanish monarchy governed?",
+    "options": [
+     "By one parliament for the whole empire, which met every year in the city of Madrid",
+     "By councils for different areas and subjects, with letters to an often absent king",
+     "By the Inquisition, which chose the king's ministers and collected all the taxes",
+     "By the nobles in turn, who each ruled the whole country for a period of one year"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who ruled Spain as regent during many of Charles's absences?",
+    "options": [
+     "His wife Isabella and later his son Philip",
+     "His mother Joanna and later his uncle Ferdinand",
+     "His brother Ferdinand and later the Duke of Alba",
+     "His minister Cobos and later the Inquisitor General"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the word \"juros\" mean?",
+    "options": [
+     "Judges who worked for the royal councils",
+     "Muslims who had converted to Christianity",
+     "Ships that brought silver from America",
+     "Bonds that paid interest out of royal income"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who were the alumbrados?",
+    "options": [
+     "Spaniards who had fought for the towns and were later pardoned by the king",
+     "Muslims who had kept their faith in secret and were protected by the nobles",
+     "Spaniards who sought God through inner prayer and were suspected of heresy",
+     "Sailors who had travelled round the world and were rewarded by the king"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the Cortes of 1520 cause such anger?",
+    "options": [
+     "Members were arrested and replaced by merchants from the Netherlands and Italy",
+     "Members were pressed and bribed to grant money for Charles's journey to Germany",
+     "Members had agreed to end the Inquisition and to welcome the Jews back to Spain",
+     "Members had voted to make Joanna the only ruler and to send Charles back home"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Comuneros ask for?",
+    "options": [
+     "Fewer foreign officials, lower taxes and a stronger voice for the Cortes",
+     "A new religion, free land for all and an end to every noble title",
+     "Union with Portugal, a new army and war against the Ottomans",
+     "The return of Granada, a Muslim council and lower prices for bread"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the rebels fail to use Joanna?",
+    "options": [
+     "She had escaped to Portugal before they could reach the town where she lived",
+     "She had given up her rights and had been replaced by Charles's sister",
+     "She demanded large sums of money that the towns were not able to find",
+     "She would not sign their documents or put herself at the head of the revolt"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the Germanía differ from the Comunero revolt?",
+    "options": [
+     "It was led by great nobles and was mainly about foreign policy",
+     "It was led by bishops and was mainly about reform of the clergy",
+     "It was led by craftsmen and was more openly a social conflict",
+     "It was led by foreigners and wanted to join Valencia to France"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Cobos achieve in government?",
+    "options": [
+     "He defeated the rebel towns and became viceroy of the new lands",
+     "He built up a team of trained secretaries and managed royal finance",
+     "He reformed the monasteries and wrote a new code of Church law",
+     "He taught Charles to speak Castilian and arranged his marriage"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What happened at the Cortes of 1538?",
+    "options": [
+     "The nobles refused a new tax on food and were not called again",
+     "The towns refused to pay for the war and began a second revolt",
+     "The clergy refused to attend and were replaced by royal officials",
+     "The king refused to speak and handed over all his power to Philip"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How were Erasmians treated after about 1530?",
+    "options": [
+     "They were given high office, and some became leaders of the Church",
+     "They were sent to Germany, and some became followers of Luther",
+     "They were left alone, and their books were printed in larger numbers",
+     "They lost protection, and some were investigated by the Inquisition"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What policy was used towards the Moriscos of Granada in 1526?",
+    "options": [
+     "Their lands were taken away, but they were allowed to move to Africa",
+     "Their children were taken to Castile, but the parents were left alone",
+     "Their customs were banned, but they paid for the ban not to be enforced",
+     "Their mosques were reopened, but they had to serve in the royal army"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was Philip's role between 1543 and 1555?",
+    "options": [
+     "He led the army in Germany and refused to return to Spain when he was asked",
+     "He acted as regent in Spain and wrote often to his father about its troubles",
+     "He lived in the Indies as viceroy and sent silver to pay his father's debts",
+     "He studied in Rome as a priest and took no part in the government of Spain"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Philip report about Castile in the 1540s?",
+    "options": [
+     "Its ordinary people were so heavily taxed that they were worn out",
+     "Its ordinary people were so well off that taxes could be doubled",
+     "Its nobles were so angry that a civil war was about to begin",
+     "Its merchants were so successful that silver was not needed"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Charles give up his thrones in 1555 to 1556?",
+    "options": [
+     "He was defeated by the Comuneros and was made to leave the country",
+     "He had become a Protestant and could no longer be a Catholic king",
+     "He had been ordered to do so by the Pope after the sack of Rome",
+     "He was ill, tired and disappointed by failure in Germany and against France"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "How serious was the revolt of the Comuneros?",
+    "options": [
+     "It was a minor local quarrel, and it ended before Charles had heard anything about it",
+     "It was a complete success, and it forced Charles to give the Cortes control of taxes",
+     "It was the greatest threat of the reign, but it also taught Charles how to rule Castile",
+     "It was the work of France, and it had no real support in any of the towns of Castile"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Was the empire of Charles V a benefit to Spain?",
+    "options": [
+     "It brought peace and low taxes, and Castile gained new lands in Germany and the Netherlands",
+     "It brought prestige and leadership in Europe, but Castile paid for wars that were not its own",
+     "It brought no change at all, since Charles kept Spain apart from all of his other lands",
+     "It brought ruin at once, since Castile lost control of the Americas and of southern Italy"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Protestant ideas make little progress in Spain?",
+    "options": [
+     "The Inquisition acted early, and the Church had already begun to reform itself",
+     "The people could not read, and no foreign book had ever been brought to Spain",
+     "Charles himself was a Protestant, and he let people choose their own beliefs",
+     "The Cortes had banned all preaching, and churches were closed until 1556"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which statement best describes Spain in 1556?",
+    "options": [
+     "A weak power with a small empire, a rebellious nobility and no debts at all",
+     "A united state with a single parliament, a strong economy and few enemies",
+     "A divided state with two rival kings, no empire and a bankrupt Church",
+     "A leading power with a large empire, a loyal nobility and a dangerous debt"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was Spain stable after 1524?",
+    "options": [
+     "Charles kept a large German army in every town and banned all meetings of the Cortes",
+     "Charles freed Castile from taxes and paid for his wars with money from the Netherlands",
+     "Charles compromised with towns and nobles, used Spaniards and let local laws stand",
+     "Charles lived in Spain for the rest of his reign and dealt with every complaint himself"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Did the Comuneros want to change the monarchy?",
+    "options": [
+     "From the start they wanted a republic, and they had planned to put the royal family on trial",
+     "At first they wanted good government by custom, but some demands would have limited the king",
+     "They wanted no change of any kind, since the revolt was only about the price of bread",
+     "They wanted a foreign king, since they had invited Francis I to be crowned in Toledo"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the main effect of Charles's absences on Spain?",
+    "options": [
+     "Decisions were slow, but regents and councils grew in skill and importance",
+     "Decisions were quick, but regents and councils ignored everything he ordered",
+     "The Cortes took control, and the king's power had disappeared by the 1540s",
+     "The Inquisition took control, and it had appointed its own ministers by 1530"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How tolerant was Charles's religious policy in Spain?",
+    "options": [
+     "He gave full freedom of worship to Moriscos, but he expelled all those of Jewish descent",
+     "He allowed Lutherans to preach in Castile, but he banned the works of all Spanish writers",
+     "He took no interest in religion, and he left all decisions about belief to the towns",
+     "He gave way on Morisco customs for money, but he accepted no open difference in belief"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which was the most serious long-term problem that Charles left in Spain?",
+    "options": [
+     "A revolt that had begun in Valencia and continued into the reign of his son Philip",
+     "A Church that had broken with Rome and refused to accept the authority of the crown",
+     "A debt that used up future income and depended on the taxes of ordinary Castilians",
+     "A nobility that had been excluded from office and was planning to replace the dynasty"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How far did Charles become a \"Spanish\" king?",
+    "options": [
+     "He refused to learn the language or visit the country, and he never appointed any Spaniards",
+     "He came to depend on Spain and chose to retire there, but his policies served a wider empire",
+     "He gave up his other lands early in the reign, and he lived in Castile for most of his life",
+     "He was Spanish from the beginning, since he had been born and brought up in Toledo"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "Y206.4": {
+  "name": "Spain 1469–1556: Overseas Policies and the Economy",
+  "green": [
+   {
+    "q": "Who led the Spanish voyage across the Atlantic in 1492?",
+    "options": [
+     "Hernán Cortés",
+     "Francisco Pizarro",
+     "Ferdinand Magellan",
+     "Christopher Columbus"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which countries signed the Treaty of Tordesillas in 1494?",
+    "options": [
+     "Spain and France",
+     "Spain and England",
+     "Spain and Portugal",
+     "Portugal and Italy"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which town did the Spanish found on Hispaniola in 1496?",
+    "options": [
+     "Mexico City",
+     "Santo Domingo",
+     "Lima",
+     "La Paz"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was a conquistador?",
+    "options": [
+     "A Spanish soldier who conquered new lands",
+     "A priest who converted native people",
+     "A merchant who sold spices",
+     "An official who checked ships in Seville"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who led the voyage of 1519 that became the first to go round the world?",
+    "options": [
+     "Christopher Columbus",
+     "Vasco Núñez de Balboa",
+     "Diego Velázquez",
+     "Ferdinand Magellan"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who led the expedition to Mexico in 1519?",
+    "options": [
+     "Diego Velázquez",
+     "Francisco Pizarro",
+     "Hernán Cortés",
+     "Francisco de Bobadilla"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which month and year did Tenochtitlan fall?",
+    "options": [
+     "October 1492",
+     "August 1521",
+     "June 1520",
+     "November 1533"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the name for the land that Spain took from the Aztecs?",
+    "options": [
+     "New Spain",
+     "New Granada",
+     "New Castile",
+     "New Cuba"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who led the conquest of the Incas?",
+    "options": [
+     "Hernán Cortés",
+     "Diego Velázquez",
+     "Christopher Columbus",
+     "Francisco Pizarro"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What were the New Laws of 1542 meant to do?",
+    "options": [
+     "Allow settlers to have more enslaved workers",
+     "Stop Spanish ships from carrying silver",
+     "Protect native people and limit the encomienda",
+     "Make Pizarro the king of Peru"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Council of the Indies do?",
+    "options": [
+     "Sold spices from Asia",
+     "Advised the king and made laws for the American lands",
+     "Trained soldiers to fight the Incas",
+     "Chose the Inca emperor"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which king of France was Charles's great rival?",
+    "options": [
+     "Francis I",
+     "Henry IV",
+     "Louis XI",
+     "Charles VIII"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "At which battle in 1525 was the French king captured?",
+    "options": [
+     "Villalar",
+     "Cerignola",
+     "Lepanto",
+     "Pavia"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which Ottoman sultan did Charles face?",
+    "options": [
+     "Mehmed II",
+     "Selim II",
+     "Suleiman",
+     "Murad III"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which North African city did Charles capture in 1535?",
+    "options": [
+     "Algiers",
+     "Tunis",
+     "Tripoli",
+     "Cairo"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Ottoman ally raided the coasts of Spain and Italy?",
+    "options": [
+     "Barbarossa",
+     "Andrea Doria",
+     "Boabdil",
+     "Don John"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where was a mountain of silver found in 1545?",
+    "options": [
+     "Lima in Peru",
+     "Veracruz in Mexico",
+     "Cuzco in Peru",
+     "Potosí in Bolivia"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which Spanish city was the House of Trade?",
+    "options": [
+     "Madrid",
+     "Barcelona",
+     "Seville",
+     "Granada"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which island in the Caribbean was the first centre of Spanish rule?",
+    "options": [
+     "Cuba",
+     "Hispaniola",
+     "Jamaica",
+     "Puerto Rico"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Italian duchy did Charles take over in 1535?",
+    "options": [
+     "Milan",
+     "Naples",
+     "Venice",
+     "Savoy"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did Isabella change her mind in 1492?",
+    "options": [
+     "Granada had been lost, so she needed a new place to live",
+     "Columbus had found gold in Africa and had given it to her",
+     "Portugal had asked her to share the cost of the voyage",
+     "Granada had fallen, so she had time and money for new plans"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the Treaty of Tordesillas help Spain?",
+    "options": [
+     "It gave Spain the right to use Portugal's route to India",
+     "It gave Spain the right to rule Portugal after a war",
+     "It gave Spain the right to most of the lands to the west",
+     "It gave Spain the right to all the land in Africa"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the encomienda system?",
+    "options": [
+     "Settlers were given wages by the king and were meant to build new roads",
+     "Settlers were given native people as workers and were meant to protect them",
+     "Native people were given land by the king and were meant to pay a small rent",
+     "Native people were given ships by the king and were meant to trade with Spain"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was Isabella's official policy on native people?",
+    "options": [
+     "They were her subjects and should become Christians, not slaves",
+     "They were enemies and should be driven out of the islands",
+     "They were equal partners and should share the gold with Spain",
+     "They were citizens of Portugal and should be left alone"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the Spanish crown try to control its new lands?",
+    "options": [
+     "It let ships from every country trade with them for free",
+     "It gave full control of them to Columbus's family for ever",
+     "It asked the Pope to choose a governor for each island",
+     "It allowed only licensed Spanish ships to trade with them"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the aim of Ferdinand's foreign policy?",
+    "options": [
+     "To conquer England and to put his daughter Catherine on the throne",
+     "To avoid all wars and to keep out of the affairs of other countries",
+     "To protect Aragon's interests in Italy and to surround France with allies",
+     "To support France in Italy and to weaken the Holy Roman Emperor"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was \"El Gran Capitán\"?",
+    "options": [
+     "Francisco Pizarro, who won Peru for the crown",
+     "Gonzalo de Córdoba, who won Naples for Ferdinand",
+     "The Duke of Alba, who conquered Navarre in 1512",
+     "Christopher Columbus, who reached the Americas"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Cortés destroy his ships?",
+    "options": [
+     "So that his men could not go back to Cuba",
+     "So that the Aztecs could not learn how to use them",
+     "So that he could sell the wood to the Tlaxcalans",
+     "So that Velázquez would think that he was dead"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the Tlaxcalans join Cortés?",
+    "options": [
+     "They had been paid in Spanish gold to fight for one month",
+     "They had been told by the Pope that they must help Spain",
+     "They thought that the Spanish were weaker than the Aztecs",
+     "They hated the Aztecs, who took people from them for sacrifice"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did smallpox help the Spanish?",
+    "options": [
+     "It killed many Spaniards, so more were sent from Cuba",
+     "It made the Tlaxcalans give up and leave the war",
+     "It killed many Aztecs, including their new emperor",
+     "It made Montezuma decide to become a Christian"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did King Charles reward Cortés in 1522?",
+    "options": [
+     "He made him king of Mexico for life",
+     "He made him governor of New Spain",
+     "He put him in prison for his crimes",
+     "He gave him control of Cuba and Spain"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was the Inca empire weak when Pizarro arrived in 1532?",
+    "options": [
+     "It had just been through a civil war and an outbreak of smallpox",
+     "It had just been beaten by the Aztecs and had lost its gold",
+     "It had never had an army, roads or a single ruler",
+     "It had been told by the Pope that it must obey Spain"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the crown send viceroys to its new lands?",
+    "options": [
+     "To make sure that native people chose their own rulers",
+     "To make sure that no gold or silver was sent to Spain",
+     "To make sure that Portugal had a share of the land",
+     "To make sure that conquistadors obeyed the king"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did settlers hate the New Laws of 1542?",
+    "options": [
+     "They would have to pay for the king's wars in Italy",
+     "They would have to share their land with the Portuguese",
+     "They would lose the right to pass on their encomiendas",
+     "They would lose their right to go to church in Peru"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did silver change the Spanish empire?",
+    "options": [
+     "It made the crown much poorer and drove settlers away",
+     "It made the crown much richer and brought in more settlers",
+     "It ended the use of forced labour in all of the colonies",
+     "It led Spain to give up its lands and use only the mines"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did silver and gold affect prices in Spain?",
+    "options": [
+     "Prices rose, because there was more money to spend",
+     "Prices fell, because there were more goods to buy",
+     "Prices stayed the same, because it was all kept in churches",
+     "Prices ended, because people no longer needed money"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Charles fight so many wars with France?",
+    "options": [
+     "Both rulers claimed the throne of England, and neither would accept Henry VIII",
+     "Both rulers wanted to lead the Protestants, and the Pope had refused to choose",
+     "Both rulers claimed the Americas, and France had founded colonies in Mexico",
+     "Both rulers claimed lands in Italy and Burgundy, and France felt surrounded"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How were Charles's wars paid for?",
+    "options": [
+     "By taxes on the French, the Portuguese and the German princes",
+     "By the sale of the Americas to bankers from Genoa and Augsburg",
+     "By Castilian taxes, American silver and loans at high interest",
+     "By the Pope, who paid for each war with a tax on pilgrims"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Spanish farming come under strain by the 1550s?",
+    "options": [
+     "Population fell so much that there was nobody to work the land",
+     "Population and prices grew faster than the supply of grain",
+     "The crown had banned sheep farming and closed the main markets",
+     "Farmers had moved to the Indies and had taken their animals there"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did trade with the Indies affect Seville?",
+    "options": [
+     "It grew quickly, as all ships to and from the New World had to use it",
+     "It declined quickly, as merchants preferred to use the port of Burgos",
+     "It was closed to Spaniards, as the trade was run by Genoese bankers",
+     "It stayed a small town, as most of the goods were landed in Portugal"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "Which was the most important reason why Spain supported Columbus?",
+    "options": [
+     "The hope of finding new land for farmers, supported by a wish to end war",
+     "The hope of finding a cure for disease, supported by a wish to help Portugal",
+     "The hope of reaching Africa, supported by a wish to join with its rulers",
+     "The hope of wealth and trade, supported by a wish to spread Christianity"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the gap between royal policy and what happened in the islands?",
+    "options": [
+     "The crown wanted native people enslaved, but settlers set them free and paid them",
+     "The crown wanted gold to be left alone, but settlers built mines without telling anyone",
+     "The crown wanted native people protected, but settlers used them as forced labour",
+     "The crown wanted no settlers to go, but thousands went in secret to start farms"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which statement best describes the Spanish empire by 1512?",
+    "options": [
+     "It was large and covered Mexico and Peru, but it had no towns or governors",
+     "It was small and based in the Caribbean, but its main methods were in place",
+     "It had failed, and most of the settlers had gone back to live in Spain",
+     "It was shared equally with Portugal, and gold was split between the two"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the crown want to limit the power of conquistadors?",
+    "options": [
+     "Rich, distant leaders with armies might ignore the king's orders",
+     "Poor, weak leaders without armies might be beaten by Portugal",
+     "They were sending too much gold, and prices in Spain had fallen",
+     "They were too friendly with native people and gave them good land"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the conquest of Mexico change the Spanish empire?",
+    "options": [
+     "It moved from great wealth to a few small islands with almost no people",
+     "It ended the empire, because Spain could not pay for such a large army",
+     "It had little effect, because Mexico was given to Portugal in 1529",
+     "It moved from small islands to the control of millions of people and great wealth"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How were the conquests of the Aztecs and the Incas alike?",
+    "options": [
+     "In both a large army marched in and won every battle without native help",
+     "In both the ruler joined the Spanish and kept control of his own empire",
+     "In both a small force captured the ruler and used divisions and disease",
+     "In both the Spanish came by land from the north and had no horses or guns"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which was the most important result of the discovery of silver?",
+    "options": [
+     "It made the empire a place that was visited by scientists from across Europe",
+     "It made the empire a major source of income for Spain and shaped its economy",
+     "It made native people rich, so that they no longer needed to work for others",
+     "It made settlers leave the Americas, because the mines needed no workers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Was Spain made stronger by its American silver?",
+    "options": [
+     "In the short term yes, but it led to rising prices and costly wars",
+     "In the short term no, but it led to falling prices and lasting peace",
+     "In no way at all, because all of the silver was stolen by pirates",
+     "In every way, because it was spent on farms and factories in Spain"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How successful was Charles against the Ottomans?",
+    "options": [
+     "He won Algiers, and he drove the Ottoman navy from the whole Mediterranean",
+     "He avoided every battle, and he signed a lasting alliance with the sultan",
+     "He lost Naples and Sicily, and he had to pay a yearly tribute to the sultan",
+     "He won Tunis, but he failed at Algiers and never controlled the Mediterranean"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How far was Spanish foreign policy after 1519 shaped by Spanish interests?",
+    "options": [
+     "Entirely, since Charles refused to fight outside the lands of Castile and Aragon",
+     "Not at all, since no Spanish soldier took part in any of Charles's campaigns",
+     "Partly, since the Mediterranean mattered to Spain but the German wars did not",
+     "Mainly, since the wars in Germany had been started by the merchants of Seville"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "Y208.1": {
+  "name": "Philip II: Political Authority",
+  "green": [
+   {
+    "q": "Who became king of Spain in 1556?",
+    "options": [
+     "Philip II",
+     "Charles I",
+     "Philip III",
+     "Ferdinand II"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which city did Philip fix his court in 1561?",
+    "options": [
+     "Toledo",
+     "Seville",
+     "Barcelona",
+     "Madrid"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Escorial?",
+    "options": [
+     "A fortress that guarded the harbour of Cádiz",
+     "A prison used by the Inquisition in Seville",
+     "A palace, monastery and royal tomb near Madrid",
+     "A ship that carried silver from the Americas"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was the leader of the \"hawks\" at Philip's court?",
+    "options": [
+     "The Prince of Eboli",
+     "The Duke of Alba",
+     "Antonio Pérez",
+     "Cardinal Granvelle"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which royal secretary fled to Aragon in 1590?",
+    "options": [
+     "Antonio Pérez",
+     "Mateo Vázquez",
+     "Francisco de los Cobos",
+     "Gonzalo Pérez"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Whose murder in 1578 caused a scandal at court?",
+    "options": [
+     "Ruy Gómez",
+     "Don Carlos",
+     "Mateo Vázquez",
+     "Juan de Escobedo"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What were Moriscos?",
+    "options": [
+     "Jews who had returned to Spain from abroad",
+     "Protestants who had been arrested in Seville",
+     "Muslims who had been baptised as Christians, and their descendants",
+     "Settlers who had been born in the Americas"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which years was the revolt of the Alpujarras?",
+    "options": [
+     "1520 to 1521",
+     "1568 to 1570",
+     "1588 to 1590",
+     "1598 to 1600"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who commanded the army that ended the revolt in Granada?",
+    "options": [
+     "Don John of Austria",
+     "The Duke of Parma",
+     "The Duke of Medina Sidonia",
+     "Alessandro Farnese"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was Philip's troubled eldest son, who died in 1568?",
+    "options": [
+     "Philip III",
+     "Don John",
+     "Don Sebastian",
+     "Don Carlos"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How many times did Philip's government declare bankruptcy?",
+    "options": [
+     "Once, in 1598",
+     "Never",
+     "Four, counting 1560",
+     "Ten, one every four years"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the millones?",
+    "options": [
+     "A fleet that carried silver to Spain",
+     "A new tax agreed in 1590 on basic foods",
+     "A council for the affairs of Italy",
+     "A gift from the Pope for a crusade"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the alcabala?",
+    "options": [
+     "A sales tax",
+     "A royal court",
+     "A type of warship",
+     "A religious order"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which year did Philip II die?",
+    "options": [
+     "1588",
+     "1580",
+     "1603",
+     "1598"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was the Prince of Eboli?",
+    "options": [
+     "Gonzalo Pérez",
+     "Don Luis de Requesens",
+     "Ruy Gómez",
+     "Mateo Vázquez"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which nobleman from the Netherlands was secretly executed in Spain in 1570?",
+    "options": [
+     "Egmont",
+     "Montigny",
+     "Hoorn",
+     "Brederode"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which secretary became Philip's closest helper after 1579?",
+    "options": [
+     "Mateo Vázquez",
+     "Antonio Pérez",
+     "Gonzalo Pérez",
+     "Juan de Escobedo"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which cardinal was called to Madrid as a leading minister in 1579?",
+    "options": [
+     "Cisneros",
+     "Quiroga",
+     "Borromeo",
+     "Granvelle"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Junta de Noche?",
+    "options": [
+     "A secret group of rebels who met in the city of Zaragoza",
+     "A fleet that guarded the coast of Granada after dark",
+     "A small night committee that advised Philip in his last years",
+     "A council of bishops that met during the feast of Easter"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the chief judge who protected the laws of Aragon called?",
+    "options": [
+     "The Corregidor",
+     "The Justiciar",
+     "The Viceroy",
+     "The Inquisitor"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "What was Philip's style of government?",
+    "options": [
+     "He worked alone on huge amounts of paper and trusted few people",
+     "He travelled constantly and settled most matters by speaking to people",
+     "He left all decisions to the Cortes and spent his time on hunting",
+     "He gave full power to one chief minister and never read reports"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was Philip's government often slow?",
+    "options": [
+     "He refused to use written reports and waited for people to visit",
+     "He met his councils only once a year and never replied to letters",
+     "He lived in Brussels and had to wait for news to arrive from Spain",
+     "He insisted on reading and deciding even small matters himself"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the councils work under Philip?",
+    "options": [
+     "They voted on matters and sent orders, and the king had to sign them",
+     "They collected the taxes and kept the money, and the king asked for a share",
+     "They discussed matters and sent written advice, and the king decided",
+     "They met in public and heard complaints, and the king took no part in them"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why were there factions at Philip's court?",
+    "options": [
+     "Castile and Aragon each had a rival king who claimed to rule all of Spain",
+     "Alba and Eboli led groups that competed for the king's favour and offices",
+     "Jesuits and Dominicans fought a civil war for control of the Royal Council",
+     "Merchants and nobles disagreed about whether Spain should have a king at all"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was Pérez arrested in 1579?",
+    "options": [
+     "He was linked to the murder of Escobedo and had deceived the king",
+     "He was linked to the Protestants and had sent money to the English",
+     "He had lost the silver fleet and had blamed the Duke of Alba for it",
+     "He had refused to become archbishop and had insulted the Pope"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What caused the Revolt of Aragon in 1591?",
+    "options": [
+     "Philip had closed its Cortes for good, and the towns refused to pay the sales tax",
+     "The French had invaded its northern valleys, and the nobles had joined with them",
+     "The Moriscos had seized Zaragoza, and the viceroy had refused to send for help",
+     "Pérez claimed the protection of its laws, and the crown tried to use the Inquisition"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Philip settle Aragon after the revolt?",
+    "options": [
+     "He burned Zaragoza and ended all of its laws, and Aragon became part of Castile",
+     "He gave Aragon its freedom, and it chose its own king from among the great nobles",
+     "He sent an army and punished leaders, but kept most of its laws with some changes",
+     "He took no action, since the rebels had won and his army had refused to fight them"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the Moriscos of Granada rebel in 1568?",
+    "options": [
+     "They were ordered to serve in the fleet against their own relatives",
+     "Laws were enforced against their language, dress and customs",
+     "The price of silver had fallen and their mines had been closed",
+     "They had been refused permission to leave Spain for the Americas"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What happened to the Moriscos after the revolt?",
+    "options": [
+     "About 80,000 were moved from Granada to other parts of Castile",
+     "About 80,000 were allowed to return and were given back their mosques",
+     "All of them were sent to the Americas to work in the silver mines",
+     "All of them were pardoned, and the laws against them were cancelled"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did prices rise in sixteenth-century Spain?",
+    "options": [
+     "Population fell sharply, and farmers had to pay workers in foreign coins",
+     "The crown fixed all prices at a high level in order to help the peasants",
+     "The Church had banned lending, and nobody could buy food without gold",
+     "Population growth raised demand, and silver increased the supply of money"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did farming fail to meet Spain's needs by the 1580s?",
+    "options": [
+     "Rich soil and low taxes had led farmers to give up and live in towns",
+     "All of the land had been given to foreign soldiers after the wars",
+     "Poor soil, heavy taxes, debt and price limits discouraged farmers",
+     "Farmers grew only cotton for sale in the markets of the Americas"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Spanish industry struggle to compete?",
+    "options": [
+     "Low prices made its goods so cheap that merchants made no profit",
+     "High prices made its goods dearer than those from northern Europe",
+     "The Cortes had closed the ports to stop foreigners from buying cloth",
+     "The nobles owned every workshop and would sell only to each other"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the government suspend payments to bankers?",
+    "options": [
+     "War had pledged future income, so it forced lenders to accept new terms",
+     "Silver had stopped arriving, so it sold the Americas to the bankers",
+     "The Pope had banned interest, so it asked the bankers to leave Spain",
+     "The Cortes had voted against the war, so it returned all of its loans"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Charles advise Philip about his ministers?",
+    "options": [
+     "To leave every matter of war and money for them to decide",
+     "To choose only foreigners, as they had no family in Spain",
+     "To change them once a year, so that none became too rich",
+     "To listen to them all but not to depend on any single one"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the factions of Alba and Eboli usually disagree about?",
+    "options": [
+     "Whether to accept the Pope or to set up a separate Spanish Church",
+     "Whether to keep the Americas or to sell them to pay off the debt",
+     "Whether to use force or compromise, above all in the Netherlands",
+     "Whether to live in Madrid or to move the court back to Brussels"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Philip have Don Carlos arrested in 1568?",
+    "options": [
+     "His son had won too many battles and was more popular than the king",
+     "His son was unstable and seemed to be planning to flee to the Netherlands",
+     "His son had become a Protestant and had preached in public in Seville",
+     "His son had refused to marry and wanted to enter a monastery instead"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was Philip's attitude to justice?",
+    "options": [
+     "He wanted fair courts for all, though he used secret methods in cases of state",
+     "He let the nobles judge every case and refused to hear complaints from the poor",
+     "He closed the royal courts and gave their work to the bishops and Inquisition",
+     "He judged every case himself and would not allow lawyers to work in Castile"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What part did the Cortes of Castile play under Philip?",
+    "options": [
+     "It never met, since the king had abolished it soon after he returned in 1559",
+     "It met once, chose the king's ministers and then controlled foreign policy",
+     "It was run by the nobles, who used it to stop all taxes on the peasants",
+     "It met often, complained about taxes and bargained hard over the millones"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Philip try to raise money by unusual means?",
+    "options": [
+     "He sold the Escorial, the Alhambra and the royal library in Madrid",
+     "He taxed the nobles heavily and took one third of all their estates",
+     "He sold offices, noble status, common land and rights over villages",
+     "He printed paper money and forced the bankers of Genoa to accept it"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did provincial feeling remain strong?",
+    "options": [
+     "Each kingdom had its own king, foreign policy, army and Church",
+     "Each kingdom had its own laws, language, taxes and officials",
+     "Each kingdom had been conquered by Philip and wanted revenge",
+     "Each kingdom had been given to a different one of Philip's sons"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "How absolute was Philip's power in Spain?",
+    "options": [
+     "Great in Castile, but limited everywhere by law, distance, privilege and money",
+     "Complete in every kingdom, since all local laws had been ended by his father",
+     "Very small in Castile, since the Cortes chose his ministers and led his army",
+     "Complete in Aragon, but he had no authority over the towns or nobles of Castile"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the career of Pérez show about Philip's government?",
+    "options": [
+     "A system based on public debate allowed the best ministers to rise by their talent",
+     "A system controlled by the nobles left no place for men who had trained in the law",
+     "A system run by the Church punished anyone who had not taken holy orders",
+     "A system based on private access to the king could be abused by a clever secretary"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How serious was opposition within Spain?",
+    "options": [
+     "Both revolts nearly succeeded, and he was forced to leave Madrid on two occasions",
+     "There was no opposition, since all Spaniards accepted every one of his policies",
+     "The Morisco revolt was dangerous, but neither revolt came close to removing him",
+     "The Aragonese revolt was the most serious, since it was led by his son Don Carlos"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which was the greatest weakness of Spain in 1598?",
+    "options": [
+     "Its culture, since writers and painters had all moved away to live in Italy",
+     "Its finances, since most income was already owed before it was collected",
+     "Its religion, since Protestants controlled most of the towns in the south",
+     "Its unity, since Portugal, Aragon and Granada had all become independent"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How far did silver hide economic problems?",
+    "options": [
+     "It paid for war and imports and allowed deeper weaknesses to be left alone",
+     "It solved every problem and made Castile the main producer of cloth in Europe",
+     "It had no effect, since nearly all of it stayed in the mines of Mexico and Peru",
+     "It revealed the problems at once and forced Philip to reform the tax system"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which best explains why Castile stayed loyal in spite of heavy taxes?",
+    "options": [
+     "Regular visits by the king, along with a Cortes that could reject any tax it disliked",
+     "Fear of the Moriscos, along with an army of foreign soldiers in every large town",
+     "High wages for all workers, along with a promise that taxes would end after ten years",
+     "Respect for the king and faith, along with nobles who had much to lose from change"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which judgement on Philip II's rule at home is best supported?",
+    "options": [
+     "He was lazy and lost control, but he left a rich country that had no enemies at all",
+     "He was a tyrant who ruled by terror, and he was removed from power by a revolt",
+     "He was dutiful and kept order, but he left problems that hard work could not solve",
+     "He was a reformer who ended privilege, and he left all Spaniards equal under law"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Was Philip's system of government a strength or a weakness?",
+    "options": [
+     "It gave quick decisions in a crisis, but it left the king without information",
+     "It gave good information and royal control, but it was too slow for a crisis",
+     "It gave power to elected bodies, but it allowed the king to be outvoted",
+     "It gave power to a chief minister, but it left the king with little to do"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How far did Philip centralise power in Spain?",
+    "options": [
+     "The court became fixed and papers flowed to it, but local rights largely survived",
+     "The court moved round the country, and all local rights were ended within ten years",
+     "The court had no role, since each province was given full independence in 1561",
+     "The court became fixed, and officials from Castile replaced all of those in Aragon"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which best explains the king's survival of scandal in 1568 and 1578?",
+    "options": [
+     "A free press, open trials and a full apology to the families concerned",
+     "Support from foreign kings, who had helped to hide what had happened",
+     "The weakness of the Church, which had been forbidden to speak about it",
+     "Respect for the monarchy, tight control of news and the lack of any rival"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "Y208.2": {
+  "name": "Philip II: Religion",
+  "green": [
+   {
+    "q": "What were Moriscos?",
+    "options": [
+     "Jews who had returned to Spain from abroad",
+     "Muslims who had been baptised as Christians, and their descendants",
+     "Protestants who had been arrested in Seville",
+     "Settlers who had been born in the Americas"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which archbishop of Toledo was arrested for heresy in 1559?",
+    "options": [
+     "Carranza",
+     "Cisneros",
+     "Quiroga",
+     "Talavera"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where were groups of Protestants found in 1557 to 1558?",
+    "options": [
+     "Madrid and Toledo",
+     "Barcelona and Valencia",
+     "Granada and Cádiz",
+     "Seville and Valladolid"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who founded the Jesuits?",
+    "options": [
+     "Teresa of Ávila",
+     "John of the Cross",
+     "Ignatius Loyola",
+     "Luis de León"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which woman reformed the Carmelite nuns?",
+    "options": [
+     "Joanna of Austria",
+     "Teresa of Ávila",
+     "Ana de Mendoza",
+     "Isabella Clara Eugenia"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which council of the Church ended in 1563?",
+    "options": [
+     "Trent",
+     "Basel",
+     "Constance",
+     "Lateran"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was a sanbenito?",
+    "options": [
+     "A holy day on which nobody was allowed to work",
+     "A small church that was built beside a palace",
+     "A prayer book used by the Jesuits in schools",
+     "A garment worn by people punished by the Inquisition"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Index?",
+    "options": [
+     "A register of converts",
+     "A tax on churches",
+     "A list of banned books",
+     "A plan of the Escorial"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which queen of England was Philip's second wife?",
+    "options": [
+     "Elizabeth I",
+     "Mary I",
+     "Catherine of Aragon",
+     "Jane Seymour"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which year did Philip attend a great auto de fe in Valladolid?",
+    "options": [
+     "1559",
+     "1571",
+     "1588",
+     "1598"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was a seminary?",
+    "options": [
+     "A court for trying heretics",
+     "A house for sick pilgrims",
+     "A meeting of all bishops",
+     "A college for training priests"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What were the statutes of purity of blood?",
+    "options": [
+     "Laws that forced nobles to marry only within their own families",
+     "Orders that banned doctors from treating patients of another faith",
+     "Rules that barred people of Jewish or Muslim descent from many posts",
+     "Lists of families that could send their sons to serve at court"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which friar and poet reformed the male Carmelites with Teresa of Ávila?",
+    "options": [
+     "Luis de León",
+     "John of the Cross",
+     "Ignatius Loyola",
+     "Francis Xavier"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which strict pope helped to form the Holy League of 1571?",
+    "options": [
+     "Pius V",
+     "Paul IV",
+     "Sixtus V",
+     "Gregory XIII"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which pope was at war with Philip in 1556 to 1557?",
+    "options": [
+     "Pius V",
+     "Clement VIII",
+     "Leo X",
+     "Paul IV"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Suprema?",
+    "options": [
+     "The highest noble title in Castile",
+     "The largest ship of the royal fleet",
+     "The council that directed the Inquisition",
+     "The main cathedral in Toledo"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which archbishop of Toledo led the Inquisition from 1573 to 1594?",
+    "options": [
+     "Carranza",
+     "Quiroga",
+     "Valdés",
+     "Granvelle"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "To which saint was the Escorial dedicated?",
+    "options": [
+     "Saint Lawrence",
+     "Saint James",
+     "Saint Peter",
+     "Saint Francis"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which Church income tax was granted to Philip by the Pope from 1561?",
+    "options": [
+     "The alcabala",
+     "The millones",
+     "The Tenth Penny",
+     "The subsidio"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Philip collect in large numbers at the Escorial?",
+    "options": [
+     "Ship models",
+     "Dutch coins",
+     "Holy relics",
+     "Foreign laws"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "How did Philip see his role in religion?",
+    "options": [
+     "He believed that each of his peoples should choose its own religion",
+     "He believed that he must defend the Catholic faith in all of his lands",
+     "He believed that the king should be head of a separate Spanish Church",
+     "He believed that religion was a private matter and not one for the king"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Philip often quarrel with the popes?",
+    "options": [
+     "He controlled Church posts and papers in Spain and expected them to support his policy",
+     "He refused to accept Catholic teaching and had stopped people from going to Mass",
+     "He wanted to move the papacy to Madrid and to choose each new pope from his family",
+     "He had made an alliance with the Ottomans and refused to fight any crusade at sea"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Inquisition deal with most often after about 1560?",
+    "options": [
+     "Large groups of Protestants who had taken over the main cities of Spain",
+     "Nobles who had refused to pay their taxes or to serve in the army",
+     "Foreign merchants who had sold cloth without a licence from the king",
+     "Ordinary Catholics who swore, held odd beliefs or broke moral rules"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How were the decrees of Trent used in Spain?",
+    "options": [
+     "Philip banned them, and bishops were told to follow the older Spanish customs",
+     "Philip ignored them, and only the Jesuits tried to put them into practice",
+     "Philip supported them, and bishops improved training, preaching and discipline",
+     "Philip rewrote them, and bishops had to swear loyalty to him and not to Rome"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the Jesuits have an uneasy relationship with Philip?",
+    "options": [
+     "They were loyal to England and had been trained in secret in London",
+     "They were loyal to the Pope and had powerful rivals among the Dominicans",
+     "They refused to teach and would not send any priests to the Americas",
+     "They supported the Moriscos and had led the revolt in Granada"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What limited intellectual life under Philip?",
+    "options": [
+     "Lists of banned books and a rule against study at most foreign universities",
+     "The closing of all Spanish universities and a ban on printing in Castilian",
+     "A shortage of students and a law that priests should not be able to read",
+     "A lack of paper and a tax that made books too expensive for the Church"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was Philip's personal religion like?",
+    "options": [
+     "He rarely went to Mass, but he forced others to do so for political reasons",
+     "He admired the Protestants, but he was afraid to tell the Pope about it",
+     "He followed the alumbrados, but he hid his beliefs from the Inquisition",
+     "He prayed daily, went to Mass often and saw his work as a duty to God"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did his family life strengthen his religious outlook?",
+    "options": [
+     "The conversion of his eldest son made him turn against the Catholic Church",
+     "The advice of his English wife made him bring in Protestant services",
+     "The deaths of wives and children made him accept suffering as God's will",
+     "The long life of his father made him give up all interest in religion"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Philip react to the discovery of Protestants in 1558 to 1559?",
+    "options": [
+     "He asked them to debate with bishops and allowed them to leave Spain",
+     "He backed quick trials, burnings and strict control of books and travel",
+     "He blamed the Jesuits and closed all of the schools that they had set up",
+     "He kept the matter secret and let the groups continue to hold meetings"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was Archbishop Carranza's case so important?",
+    "options": [
+     "It showed that nobody was safe and that king and Pope could clash over justice",
+     "It showed that the Inquisition had no real power over leaders of the Church",
+     "It showed that most bishops in Spain had become followers of Martin Luther",
+     "It showed that the king was ready to give way to Rome on every single point"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Philip delay before he published the decrees of Trent?",
+    "options": [
+     "He wanted to change Catholic teaching about the sacraments",
+     "He wanted to ask the Cortes of Castile for a public vote",
+     "He wanted to see if the king of England would accept them",
+     "He wanted to protect royal rights over the Spanish Church"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What changes followed Trent in Spanish parishes?",
+    "options": [
+     "Fewer sermons, married priests and the use of Castilian in the Mass",
+     "More monasteries, the end of confession and new festivals for each town",
+     "More sermons, better records and closer checks by bishops on the clergy",
+     "Fewer churches, the closing of schools and an end to all pilgrimages"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did reform spread slowly in the north and in mountain areas?",
+    "options": [
+     "There were many Protestants, and bishops were attacked in the villages",
+     "There were few trained priests, and many people knew little of the faith",
+     "There were strong Jesuit colleges, and they refused to obey the bishops",
+     "There were large armies, and soldiers had taken over all of the churches"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Philip treat the Moriscos before 1568?",
+    "options": [
+     "He let the Church press for real conversion and banned their old customs",
+     "He gave them their own bishops and allowed them to use Arabic at Mass",
+     "He sent them to the Netherlands as soldiers to fight the Calvinists",
+     "He ignored them, since he believed that they were already good Catholics"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did efforts to convert the Moriscos fail?",
+    "options": [
+     "Preaching was so good that they had wanted to become priests, which was forbidden",
+     "They had all left for North Africa by 1570, and there was nobody left to convert",
+     "They had been offered money to remain Muslim by the nobles and by the Inquisition",
+     "Preaching was limited, distrust was deep, and force made them cling to their past"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the Inquisition affect daily behaviour?",
+    "options": [
+     "It chose the food that people ate, the houses they built and the work they did",
+     "It judged disputes over land, wages and prices and collected the royal taxes",
+     "It punished swearing, bigamy and odd beliefs and taught people correct prayers",
+     "It kept people from marrying, learning a trade or moving to another village"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How large was the Inquisition's staff?",
+    "options": [
+     "A soldier in every house, helped by a force of thousands of monks",
+     "A few judges in each region, helped by lay agents called familiars",
+     "Only three judges for the whole empire, helped by the royal guards",
+     "A court in every village, helped by the nobles and their servants"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Philip dislike papal interference in Spain?",
+    "options": [
+     "He believed that the crown should guard the Church and name its leaders",
+     "He believed that the papacy had been wrong to condemn Martin Luther",
+     "He wanted the Spanish people to have the right to choose their bishops",
+     "He wanted to use the wealth of the Church to pay for a new religion"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did popes often have to give way to Philip?",
+    "options": [
+     "He had arrested several of them and kept their families in Madrid as hostages",
+     "He had paid for their election and could remove them whenever he wanted to",
+     "He had threatened to join the Protestants and to give Naples to the Ottomans",
+     "He had troops in Italy and was the strongest defender of the Catholic cause"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did foreign critics say about religion in Spain?",
+    "options": [
+     "That it was too gentle and gave Protestants equal rights at court",
+     "That it was controlled by Rome and that the king had no influence",
+     "That it was ruled by a cruel Inquisition and a fanatical king",
+     "That it had died out and that churches were being used as stables"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "Why is the \"Black Legend\" a problem for historians?",
+    "options": [
+     "It was written by Philip himself and gives only praise of his government",
+     "It grew out of enemies' propaganda and can hide the more ordinary truth",
+     "It was invented in modern times and has no link with sixteenth-century events",
+     "It deals only with the Americas and says nothing about the Inquisition or Philip"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Was Philip driven more by religion or by politics?",
+    "options": [
+     "He rarely separated them, but he put security first when the two pulled apart",
+     "He cared only for religion, and he never made peace with a non-Catholic ruler",
+     "He cared only for politics, and he let Protestants worship freely in Castile",
+     "He cared for neither, and he left both of them to the Pope and the Royal Council"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Did the Inquisition create religious unity in Spain?",
+    "options": [
+     "It did so alone, since most Spaniards had become Protestants by 1558",
+     "It failed, since Protestant churches were open in every large town by 1598",
+     "It made no difference, since it had stopped its work before Philip became king",
+     "It helped, but most Spaniards were already Catholic and shared its aims"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How independent was the Spanish Church under Philip?",
+    "options": [
+     "Loyal to Rome in belief, and controlled by the Pope in appointments, money and discipline",
+     "Separate from Rome in belief, but controlled by the bishops in every matter of discipline",
+     "Loyal to Rome in belief, but controlled by the king in appointments, money and discipline",
+     "Separate from Rome in belief, and controlled by the towns through elected councils"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How successful was Catholic reform in Spain by 1598?",
+    "options": [
+     "Knowledge of the faith and the quality of clergy had declined sharply in nearly all regions",
+     "Knowledge of the faith and the quality of clergy had improved, though unevenly by region",
+     "Every parish had a trained priest and every village had a school run by the Jesuit order",
+     "No change had been made, since Philip had refused to accept any of the decrees of Trent"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which group suffered most from Philip's religious policy?",
+    "options": [
+     "The Moriscos, who faced revolt, deportation and lasting suspicion",
+     "The Jesuits, who faced trial, exile and the loss of all their colleges",
+     "The Franciscans, who faced heavy taxes and the closing of their houses",
+     "The nobles, who faced forced conversion and the loss of their estates"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What best explains why there was no religious war in Spain?",
+    "options": [
+     "There were many Protestants, but Philip had given them their own towns and leaders",
+     "There were strong nobles on both sides, but neither had enough money to begin a war",
+     "There was no interest in religion, and people cared only about food, work and taxes",
+     "There were very few Protestants, and the state and Church acted together against them"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How should the great autos de fe of 1559 to 1560 be understood?",
+    "options": [
+     "As trials in public at which the crowd could decide whether each person was guilty",
+     "As protests by Protestants, who had taken over the main squares of the two cities",
+     "As displays that joined king, Church and crowd in a show of unity against heresy",
+     "As royal weddings at which prisoners were set free as a sign of the king's mercy"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Was Philip's quarrel with the papacy about faith or power?",
+    "options": [
+     "Mostly about faith, since Philip had refused to accept the authority of the Council of Trent",
+     "Mostly about power, since both sides shared the same faith but not the same interests",
+     "Entirely about money, since the popes had refused to let Philip tax the Spanish clergy",
+     "Entirely about faith, since the popes had wanted Philip to be more tolerant to Protestants"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which judgement on the religious condition of Spain in 1598 is best supported?",
+    "options": [
+     "It was orthodox and devout, but its unity rested on exclusion as well as belief",
+     "It was divided and weak, and most people had stopped going to church on Sundays",
+     "It was tolerant and open, and people of all faiths could hold public office",
+     "It was unchanged since 1556, and no new religious houses or schools had been set up"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "Y208.3": {
+  "name": "Philip II: Foreign Policy",
+  "green": [
+   {
+    "q": "Which peace ended the war between Spain and France in 1559?",
+    "options": [
+     "Vervins",
+     "Madrid",
+     "Cateau-Cambrésis",
+     "Crépy"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "At which battle in 1557 did Spain defeat France?",
+    "options": [
+     "Pavia",
+     "Saint-Quentin",
+     "Gravelines",
+     "Lepanto"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which naval battle did a Holy League win against the Ottomans in October 1571?",
+    "options": [
+     "Lepanto",
+     "Djerba",
+     "Malta",
+     "Preveza"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which island survived an Ottoman siege in 1565?",
+    "options": [
+     "Cyprus",
+     "Rhodes",
+     "Sicily",
+     "Malta"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who commanded the fleet of the Holy League in 1571?",
+    "options": [
+     "The Duke of Alba",
+     "The Duke of Parma",
+     "Don John of Austria",
+     "The Marquis of Santa Cruz"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which kingdom did Philip gain in 1580?",
+    "options": [
+     "England",
+     "Portugal",
+     "France",
+     "Scotland"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Portuguese king was killed in Morocco in 1578?",
+    "options": [
+     "Sebastian",
+     "Henry",
+     "Manuel",
+     "John III"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who led the army that took Lisbon in 1580?",
+    "options": [
+     "Don John",
+     "The Duke of Parma",
+     "The Prince of Eboli",
+     "The Duke of Alba"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which treaty of 1585 brought English soldiers to the Netherlands?",
+    "options": [
+     "Joinville",
+     "Vervins",
+     "Nonsuch",
+     "Arras"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who commanded the Armada of 1588?",
+    "options": [
+     "The Marquis of Santa Cruz",
+     "The Duke of Medina Sidonia",
+     "The Duke of Parma",
+     "Don John of Austria"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Spanish port did Drake attack in 1587?",
+    "options": [
+     "Cádiz",
+     "Lisbon",
+     "Seville",
+     "Corunna"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which islands in Asia were colonised by Spain from 1565?",
+    "options": [
+     "The Moluccas",
+     "Ceylon",
+     "Japan",
+     "The Philippines"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which peace ended Spain's war with France in 1598?",
+    "options": [
+     "Cateau-Cambrésis",
+     "Joinville",
+     "Vervins",
+     "London"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who were the Barbary Corsairs?",
+    "options": [
+     "Dutch rebels who fought at sea",
+     "Muslim raiders based in North Africa",
+     "Portuguese traders in the Indies",
+     "French nobles in the Catholic League"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which island was attacked by the Ottomans in 1570 and lost by Venice?",
+    "options": [
+     "Cyprus",
+     "Malta",
+     "Crete",
+     "Sicily"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which queen of France was Philip's wife's mother and a cautious rival?",
+    "options": [
+     "Mary, Queen of Scots",
+     "Margaret of Valois",
+     "Anne of Austria",
+     "Catherine de' Medici"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which French princess did Philip marry in 1559 to 1560?",
+    "options": [
+     "Margaret of Valois",
+     "Mary Stuart",
+     "Elisabeth of Valois",
+     "Louise of Lorraine"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which secret treaty of December 1584 linked Philip with the French Catholic League?",
+    "options": [
+     "Nonsuch",
+     "Joinville",
+     "Vervins",
+     "Arras"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Portuguese claimant opposed Philip in 1580?",
+    "options": [
+     "Dom António",
+     "Dom Sebastian",
+     "Henry of Navarre",
+     "Henry of Portugal"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which year did the English and Dutch sack Cádiz?",
+    "options": [
+     "1587",
+     "1580",
+     "1571",
+     "1596"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "What were Philip's main aims in foreign policy?",
+    "options": [
+     "To conquer all of Europe and to become emperor in Germany",
+     "To give up distant lands and to make Spain a trading nation",
+     "To keep what he had inherited and to defend the Catholic faith",
+     "To make peace with all his rivals and to end the use of armies"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was Spain's army respected?",
+    "options": [
+     "Its soldiers were all nobles who fought on horseback without any pay",
+     "Its tercios were experienced, trained units of pikemen and gunners",
+     "Its generals never fought outside Spain and always had local support",
+     "Its size was limited by law, so only the very best men could join it"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did France cease to be a serious rival after 1559?",
+    "options": [
+     "It was weakened by civil wars of religion and by young or weak kings",
+     "It had lost its whole army and had to join the Holy Roman Empire",
+     "It had become Protestant and was attacked by all its neighbours",
+     "It had been bought by Philip and was governed from Brussels"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What were the results of Lepanto?",
+    "options": [
+     "It ended Ottoman power for ever, and Constantinople was taken a year later",
+     "It was a defeat for Spain, and the coast of Italy was open to attack for years",
+     "It gave Spain control of Cyprus, and Venice became part of Philip's empire",
+     "It raised morale and checked the Ottomans, but they soon rebuilt their fleet"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Philip make truces with the Ottomans from 1577 to 1580?",
+    "options": [
+     "Both sides had been defeated by Venice and needed time to build ships",
+     "The Pope had ordered peace and had threatened to excommunicate Philip",
+     "Both sides had greater worries elsewhere and could not afford the war",
+     "The sultan had become a Christian and had asked for Spanish protection"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Philip have a good claim to Portugal?",
+    "options": [
+     "His father had conquered Portugal, and he had ruled it as prince for ten years",
+     "His mother was a Portuguese princess, and he was the grandson of King Manuel",
+     "His wife was the Portuguese queen, and she had named him as heir in her will",
+     "His sister was married to Sebastian, and the Pope had promised him the throne"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Philip gain from Portugal?",
+    "options": [
+     "An Atlantic fleet, Lisbon and an empire in Brazil, Africa and Asia",
+     "An army of peasants, new silver mines and control of North Africa",
+     "A border with England, new wool markets and the title of emperor",
+     "A share in the Pope's income, new schools and control of Venice"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Philip win acceptance in Portugal?",
+    "options": [
+     "He ended its laws and offices, and moved its nobles to the Americas by force",
+     "He offered to become a Portuguese citizen, and gave up his claim to Castile",
+     "He defeated the English in Lisbon, and was asked to stay by the merchants",
+     "He promised to respect its laws and offices, and used bribes as well as force"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did relations with England get worse?",
+    "options": [
+     "Philip had refused to marry Elizabeth and had closed all English ports",
+     "Elizabeth had claimed the Spanish throne and had invaded Portugal in 1570",
+     "Piracy, English help for the Dutch and religious plots built up distrust",
+     "England had joined the Ottomans and had fought against Spain at Lepanto"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the Armada fail?",
+    "options": [
+     "It reached London, but its soldiers had no orders and returned home without fighting",
+     "It could not link up with Parma's army, and guns, fireships and storms broke it up",
+     "It was defeated by the Dutch army, and all of its ships were captured in Antwerp",
+     "It never left Lisbon, and Philip had to sell its ships in order to pay the crews"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were the effects of the Armada's failure on Spain?",
+    "options": [
+     "It hurt prestige and cost a fortune, but Spain rebuilt its navy and fought on",
+     "It ended the empire at once, and Spain signed a treaty with England that year",
+     "It had no cost, since most of the ships had been lent by France and Venice",
+     "It led to a revolt in Madrid, and Philip had to give up power to his son"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Philip intervene in France in the 1590s?",
+    "options": [
+     "He wanted to help Henry of Navarre to defeat the Catholic League",
+     "He wanted to win back Calais, which had been Spanish since 1492",
+     "He wanted to join France and Scotland under his nephew's rule",
+     "He wanted to stop the Protestant Henry of Navarre from becoming king"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the foreign situation when Philip came to power?",
+    "options": [
+     "He was at peace with all rulers and had a large sum in reserve",
+     "He was at war with England and Portugal and had lost his navy",
+     "He was at war with France and the Pope and was short of money",
+     "He was at peace with France but had been attacked by Germany"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the defeat at Djerba in 1560 lead to?",
+    "options": [
+     "A lasting peace with the Ottoman sultan",
+     "A large programme of building new galleys",
+     "The loss of all Spanish land in Italy",
+     "The end of Spanish interest in Africa"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the Holy League of 1571 not last?",
+    "options": [
+     "Venice wanted to protect its trade and made a separate peace in 1573",
+     "Venice wanted to conquer Egypt and used its ships to attack Alexandria",
+     "The Pope wanted to lead the fleet and refused to work with Don John",
+     "Philip wanted to save money and broke up the fleet a week after Lepanto"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was Philip friendly to Elizabeth I at first?",
+    "options": [
+     "He hoped that England would become a Protestant ally in the war against the Pope",
+     "He needed English soldiers for the war against the Muslim rebels in Granada",
+     "He believed that Elizabeth had a stronger claim than he did to the throne of Portugal",
+     "He feared that Mary, Queen of Scots, would bring England under French influence"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What happened in 1568 to 1569 to harm relations with England?",
+    "options": [
+     "English ships captured Lisbon, and Elizabeth named herself queen of Portugal",
+     "English troops landed at Cádiz, and Elizabeth offered help to the Moriscos",
+     "English ships were attacked in Mexico, and Elizabeth seized money meant for Alba",
+     "English spies killed Escobedo, and Elizabeth gave Pérez a post at her court"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was Philip's daughter Isabella offered in the 1590s?",
+    "options": [
+     "A claim to the English throne, which Elizabeth accepted in 1593",
+     "A claim to the French throne, which most French Catholics rejected",
+     "The rule of Portugal, which she held until the death of her father",
+     "The rule of the Indies, which she governed from the city of Lima"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Philip use marriage in his foreign policy?",
+    "options": [
+     "He linked himself in turn with Portugal, England, France and Austria",
+     "He refused all marriages after 1558 and left the matter to his sisters",
+     "He married only Spanish women in order to please the nobles of Castile",
+     "He married the sultan's daughter in order to end the war in the south"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How was Philip seen abroad by the 1590s?",
+    "options": [
+     "As a weak ruler who was pitied by rivals and forgotten by most Protestant writers",
+     "As a peacemaker who was trusted by both sides in the wars of religion in France",
+     "As a reformer who was admired in England for his policy of religious toleration",
+     "As a powerful ruler who was feared by rivals and attacked in Protestant writings"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "Was Philip's foreign policy mainly defensive?",
+    "options": [
+     "Never, since he had written a plan to conquer the world on the day he became king",
+     "Always, since he never sent an army or a fleet outside the borders of Spain",
+     "Largely, though what he saw as defence looked like aggression to his neighbours",
+     "Only in Asia, since his policy in Europe was controlled by the Emperor"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was Philip's greatest foreign success?",
+    "options": [
+     "The defeat of England, which gave him control of the Channel for ten years",
+     "The gain of Portugal, which brought an empire and an ocean fleet at low cost",
+     "The end of the Dutch Revolt, which secured all the provinces for his son",
+     "The conquest of France, which made his daughter queen in Paris in 1593"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Did the Mediterranean or northern Europe matter more in the reign?",
+    "options": [
+     "The balance moved from the Mediterranean to the Atlantic in the 1570s and 1580s",
+     "The Mediterranean mattered throughout, and northern Europe was always ignored",
+     "Northern Europe mattered until 1570, and after that all the ships were sent to Malta",
+     "Neither mattered, since all of his resources were used in Peru and the Philippines"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How real was Spanish power by 1598?",
+    "options": [
+     "Entirely false, since it had no army, no fleet and no lands outside the Iberian peninsula",
+     "Complete, since England, France and the Dutch had all accepted Spanish rule by that date",
+     "Growing fast, since its debts had been paid and its enemies had all made lasting peace",
+     "Real but overstretched, since it could defend its empire but not force its will on all enemies"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does the settlement of 1598 suggest?",
+    "options": [
+     "Philip had won all of his wars and could set terms for each country",
+     "Philip had lost interest in religion and wanted to help the Calvinists",
+     "Philip knew that Spain could no longer fight three enemies at once",
+     "Philip had been removed from power by nobles who wanted a peace"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did contemporaries fear Spain as a threat to all Europe?",
+    "options": [
+     "After 1580 it had joined with the Ottomans and was planning to attack the Pope",
+     "After 1580 it held two world empires and was fighting in several countries at once",
+     "It had been elected to rule the Holy Roman Empire and had taken over Germany",
+     "It had a much larger population than France and the Ottoman Empire put together"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How consistent were Philip's aims?",
+    "options": [
+     "His aims stayed the same, but his methods became bolder after he gained Portugal",
+     "His aims changed each year, but his methods were always the same careful ones",
+     "His aims became smaller, since he gave up any interest in the north after 1580",
+     "His aims were never clear, since he refused to explain them to his own ministers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Was the war with England a mistake?",
+    "options": [
+     "It had no causes, since England had been a loyal ally of Spain until August 1588",
+     "It was a success, since it forced England to leave the Netherlands in the year 1588",
+     "It was forced on him, since an English army had invaded Castile in early 1585",
+     "It had real causes, but it added a costly enemy before the Dutch war had been won"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which best explains Philip's success in Portugal and failure in France?",
+    "options": [
+     "In Portugal he had a weak claim and no army, but in France he had the backing of all sides",
+     "In Portugal he was opposed by the nobles, but in France he was invited to rule by the king",
+     "In Portugal he had a strong claim and local support, but in France he was a foreign Catholic enemy",
+     "In Portugal he faced a Protestant ruler, but in France he had to fight against the Pope"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which judgement on Philip's foreign policy as a whole is best supported?",
+    "options": [
+     "He gave up most of what he had, but he left Spain rich and free from any enemies",
+     "He defended most of what he had, but he took on more wars than Spain could afford",
+     "He conquered all of his rivals, but he then gave back what he had won out of piety",
+     "He avoided war at all costs, but he lost the Americas because of his lack of action"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "Y208.4": {
+  "name": "Philip II: The Netherlands",
+  "green": [
+   {
+    "q": "Who governed the Netherlands for Philip from 1559 to 1567?",
+    "options": [
+     "Mary of Hungary",
+     "Isabella Clara Eugenia",
+     "Joanna of Austria",
+     "Margaret of Parma"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What happened in the Netherlands in summer 1566?",
+    "options": [
+     "Spanish soldiers took Antwerp",
+     "William of Orange was murdered",
+     "Crowds destroyed images in churches",
+     "The north declared independence"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the Council of Troubles, set up in 1567?",
+    "options": [
+     "A council that planned the Armada against England",
+     "A court that punished rebels in the Netherlands",
+     "A meeting of bishops that reformed the Church",
+     "A committee that dealt with the royal debt"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the \"Tenth Penny\"?",
+    "options": [
+     "A sales tax proposed by Alba",
+     "A coin made from American silver",
+     "A payment to the Ottoman sultan",
+     "A fine for missing Mass"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which city was sacked by unpaid Spanish soldiers in 1576?",
+    "options": [
+     "Brussels",
+     "Amsterdam",
+     "Bruges",
+     "Antwerp"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was the leading figure of the Dutch Revolt until 1584?",
+    "options": [
+     "The Count of Egmont",
+     "Maurice of Nassau",
+     "William of Orange",
+     "The Count of Hoorn"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which governor won back much of the southern Netherlands after 1578?",
+    "options": [
+     "The Duke of Alba",
+     "The Duke of Parma",
+     "Don John of Austria",
+     "Luis de Requesens"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How many provinces made up the Netherlands?",
+    "options": [
+     "17",
+     "7",
+     "10",
+     "25"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which cardinal was removed from the Netherlands in 1564 after noble protests?",
+    "options": [
+     "Quiroga",
+     "Cisneros",
+     "Borromeo",
+     "Granvelle"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which two great nobles were executed in Brussels in June 1568?",
+    "options": [
+     "Orange and Brederode",
+     "Montigny and Bergen",
+     "Egmont and Hoorn",
+     "Nassau and Aerschot"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What nickname was given to the lesser nobles who presented a petition in 1566?",
+    "options": [
+     "Calvinists",
+     "Beggars",
+     "Moriscos",
+     "Patriots"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who replaced the Duke of Alba as governor in 1573?",
+    "options": [
+     "Requesens",
+     "Parma",
+     "Don John",
+     "Granvelle"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which city was saved in October 1574 when the dykes were cut?",
+    "options": [
+     "Haarlem",
+     "Antwerp",
+     "Alkmaar",
+     "Leiden"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who shot William of Orange in 1584?",
+    "options": [
+     "Jacques Clément",
+     "François Ravaillac",
+     "Balthasar Gérard",
+     "Guy Fawkes"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which French duke was invited to rule the rebel provinces in 1581?",
+    "options": [
+     "Guise",
+     "Anjou",
+     "Mayenne",
+     "Nevers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which son of William of Orange led the Dutch army in the 1590s?",
+    "options": [
+     "Maurice of Nassau",
+     "Philip William",
+     "Frederick of Saxony",
+     "Louis of Nassau"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which statesman of Holland led the politics of the north after 1586?",
+    "options": [
+     "Leicester",
+     "Marnix",
+     "Grotius",
+     "Oldenbarnevelt"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which English earl commanded the troops sent in 1585?",
+    "options": [
+     "Essex",
+     "Warwick",
+     "Leicester",
+     "Sussex"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the Act of Abjuration of 1581?",
+    "options": [
+     "The peace that joined the southern provinces to Spain",
+     "The rebels' statement that Philip was no longer their ruler",
+     "The law that made Calvinism the only faith in the south",
+     "The treaty that brought French soldiers to Antwerp"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which port did Parma recapture after a long siege in August 1585?",
+    "options": [
+     "Antwerp",
+     "Amsterdam",
+     "Brielle",
+     "Flushing"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "What was the \"Spanish Road\"?",
+    "options": [
+     "The sea route by which silver ships sailed from Panama to Seville",
+     "The main road by which pilgrims walked from France to Santiago",
+     "The trade route by which wool was carried from Burgos to Lisbon",
+     "The land route by which soldiers marched from Italy to the Netherlands"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did opposition grow in the Netherlands in the 1560s?",
+    "options": [
+     "Nobles wanted to join France, and many disliked the end of the war with England",
+     "Merchants had been banned from trading, and all of the towns had lost their charters",
+     "Nobles feared loss of power, and many disliked harsh heresy laws and new bishops",
+     "Peasants had been called to fight the Ottomans, and all of the churches were closed"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the effect of the Duke of Alba's rule?",
+    "options": [
+     "Low taxes and mercy won back the loyalty of almost every province",
+     "Executions and tax plans united many different groups against Spain",
+     "He lost every battle and was driven out by the English within a year",
+     "He made peace with William of Orange and allowed Calvinist worship"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the capture of Brielle by the Sea Beggars in 1572 do?",
+    "options": [
+     "It gave the rebels a base and set off a wider revolt in Holland and Zeeland",
+     "It gave Spain a base and allowed Alba to starve the northern towns",
+     "It brought France into the war and led to the capture of Amsterdam",
+     "It ended the revolt and led to a peace that lasted for twelve years"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the Pacification of Ghent of 1576?",
+    "options": [
+     "An agreement by the provinces to accept the Inquisition and new bishops",
+     "An agreement by Philip to give the crown of the Netherlands to William",
+     "An agreement by France and England to divide the Netherlands between them",
+     "An agreement by the provinces to act together to remove Spanish soldiers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the southern provinces return to Philip in 1579?",
+    "options": [
+     "Calvinist nobles had been defeated by an army sent by the Pope",
+     "They had been promised independence and a parliament of their own",
+     "Catholic nobles feared Calvinist radicals and social disorder",
+     "They had been conquered by France and wanted Spanish protection"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was intervention in France a mistake for the war in the Netherlands?",
+    "options": [
+     "It brought the Ottomans into the war and closed the Spanish Road",
+     "It drew Parma's army south and gave the Dutch time to recover",
+     "It used up the silver fleet and led to the loss of the Philippines",
+     "It made the English change sides and join the southern provinces"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How were the Netherlands governed before the revolt?",
+    "options": [
+     "Each province had its own laws and assembly, under a governor for the ruler",
+     "All the provinces had one law and one assembly, under a king who lived there",
+     "All the provinces were ruled by the Church, under a council of seventeen bishops",
+     "Each province was fully independent, and they met only in time of foreign war"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the plan for new bishops cause anger in 1561?",
+    "options": [
+     "It ended the Catholic religion and seemed to support the followers of Calvin",
+     "It moved all church services to Spain and seemed to insult the Pope in Rome",
+     "It gave the bishops an army of their own and seemed to threaten the English",
+     "It threatened noble and Church interests and seemed to bring in the Inquisition"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the great nobles oppose Granvelle?",
+    "options": [
+     "They felt that he was too friendly to Protestants in the towns",
+     "They felt that he had wasted money on a war against France",
+     "They felt that he and a small group made decisions without them",
+     "They felt that he had tried to make William of Orange a king"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Philip decide in his letters from Segovia in October 1565?",
+    "options": [
+     "The heresy laws should be suspended",
+     "The heresy laws must be fully enforced",
+     "The great nobles should run the state",
+     "The new bishops should be withdrawn"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What economic problems helped to cause unrest in 1565 to 1566?",
+    "options": [
+     "High grain prices, unemployment and trouble in trade with England and the Baltic",
+     "Low grain prices, a shortage of workers and the arrival of too much silver",
+     "The loss of Antwerp, the closing of the mines and a tax on English wool",
+     "The end of the cloth trade, a flood in the south and a rise in wages"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Philip send Alba in 1567, even though order had been restored?",
+    "options": [
+     "He wanted to reward the nobles and to announce that the heresy laws had been ended",
+     "He had not been told about the unrest and believed that Alba was going to France",
+     "He had promised the provinces a new parliament and needed a general to open it",
+     "He wanted to punish the guilty and to make sure that such a revolt could not happen again"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Alba fail to end the revolt in 1572 to 1573?",
+    "options": [
+     "Mercy at towns such as Naarden and Haarlem made others rebel, and his army deserted him",
+     "He had too few soldiers to attack any town, and he was beaten in a battle by the French",
+     "Cruelty at towns such as Naarden and Haarlem made others resist, and his money ran out",
+     "He had left the country before the revolt began, and there was nobody to lead the army"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did William of Orange help the revolt?",
+    "options": [
+     "He stayed loyal to Philip, led the Spanish army and tried to protect the bishops",
+     "He raised money and troops, looked for allies and tried to unite different faiths",
+     "He became king of Holland, made peace with England and drove out the Calvinists",
+     "He led the crowds that broke the images and wrote the main works of Calvinist belief"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What effect did mutinies have on the Spanish army?",
+    "options": [
+     "They lost time and trust and turned even loyal provinces against Spain",
+     "They made the soldiers richer and helped them to win back the north",
+     "They forced Philip to raise pay and ended all problems after 1576",
+     "They were kept secret and had no influence on the course of the war"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the difference between the Unions of Arras and Utrecht in 1579?",
+    "options": [
+     "Arras bound the north for war, while Utrecht brought southern Catholic provinces back to Philip",
+     "Arras joined the south to France, while Utrecht joined the north to the kingdom of England",
+     "Arras gave Calvinists control of the south, while Utrecht gave Catholics control of the north",
+     "Arras brought southern Catholic provinces back to Philip, while Utrecht bound the north for war"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was Parma so successful between 1579 and 1587?",
+    "options": [
+     "He combined harsh executions with new taxes and refused to talk to any southern nobles",
+     "He had the largest fleet in Europe and was able to block every port in the northern provinces",
+     "He combined skilful sieges with generous terms and good relations with southern nobles",
+     "He had the support of William of Orange and was able to enter most towns without a fight"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What changed after the murder of William of Orange?",
+    "options": [
+     "The rebels lost their leader and asked Philip for peace within a few weeks",
+     "The rebels lost their leader and turned to England, but they did not give up",
+     "The rebels chose his murderer as leader and joined the southern provinces",
+     "The rebels chose Parma as leader and ended the war against the Spanish king"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why could the northern provinces keep fighting?",
+    "options": [
+     "Water defences, growing trade and strong finances supported a small, well-drilled army",
+     "High mountains, rich silver mines and a large population supported a huge peasant army",
+     "French money, papal support and a Spanish mutiny supplied them with everything they needed",
+     "English rule, German princes and an Ottoman fleet protected them from any kind of attack"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "Why could Spain not end the Dutch Revolt?",
+    "options": [
+     "The Spanish army was too small to fight, and it had lost every battle against the Dutch",
+     "The Dutch had the full support of the Pope, the Emperor and all the southern provinces",
+     "Philip had no interest in the area, and he never sent any soldiers or money after 1567",
+     "Distance, water, money, rival wars and Philip's refusal to accept heresy all worked against it"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who or what was most to blame for the spread of revolt in the Netherlands?",
+    "options": [
+     "William of Orange, who had planned independence since he was a small child",
+     "The English queen, who had paid the crowds that attacked the churches in 1566",
+     "Philip's distant and rigid policy, which Alba's methods made much worse",
+     "Margaret of Parma, who had led the nobles against the king's soldiers in 1567"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which was the most important cause of the revolt in 1566 to 1572?",
+    "options": [
+     "The wish of all seventeen provinces for a single, independent Protestant republic",
+     "The clash between Philip's idea of royal and Catholic authority and local freedoms",
+     "The English plan to win back Calais by causing a rebellion against Spanish rule",
+     "The decision of the southern nobles to become Calvinists and join with France"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Did Philip lose the Netherlands because he never went there after 1559?",
+    "options": [
+     "His absence mattered, but his refusal to compromise over religion would have remained",
+     "His absence was the only cause, since nobody had any other complaint about his rule",
+     "His absence helped him, since Margaret of Parma had the full support of every group",
+     "His absence did not exist, since he had lived in Brussels for most of the 1560s"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How important was foreign help to the rebels?",
+    "options": [
+     "Decisive at all times, since the rebels had no soldiers, ships or money of their own at all",
+     "Harmful at all times, since every foreign army had changed sides and joined the Spanish",
+     "Of no importance, since no foreign ruler had ever sent any soldiers to the Netherlands",
+     "Useful at key times, but Dutch money, water and leadership mattered more in the long run"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did north and south divide?",
+    "options": [
+     "Language, race and an old hatred had already separated them fully long before 1555",
+     "The Pope had divided them by a treaty that gave the north to the king of England",
+     "War, geography and Calvinist control of the north gradually separated them after 1572",
+     "William of Orange had wanted a division and had sold the southern provinces to Parma"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which policy had the best chance of keeping all the provinces loyal?",
+    "options": [
+     "Alba's mixture of executions and heavy taxes, if used for a much longer time",
+     "Parma's mixture of force and respect for local rights, if used from the start",
+     "Granvelle's plan to rule through a small council, if used without the nobles",
+     "Requesens's offer to accept Calvinism in every town, if made in the year 1566"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the grant of the Netherlands to Isabella and Albert in 1598 show?",
+    "options": [
+     "Philip hoped that rulers of their own would win back the provinces, though Spain kept control",
+     "Philip had accepted that the north was independent, and Spain withdrew all of its soldiers",
+     "Philip had lost interest in the area, and the south was allowed to become part of France",
+     "Philip had been forced by the Dutch to give up the south, and the war came to an end that year"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Was the Dutch Revolt a religious war?",
+    "options": [
+     "It was only about religion, since taxes and local rights had never been mentioned",
+     "It had nothing to do with religion, since both sides were led by Catholic nobles",
+     "It began as a religious war, but by 1579 everyone had agreed on toleration for all",
+     "It began with several grievances, but religion made compromise almost impossible"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which best describes the situation in 1598?",
+    "options": [
+     "The north and south were both secure for Spain, and the war had been won",
+     "The north and south had both been lost, and Spain had no troops in the area",
+     "The south was secure for Spain, and the north was independent in all but name",
+     "The south was independent, and the north had returned to Spanish rule"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "Y210.1": {
+  "name": "Russia 1645–1741: Russia 1645–1698",
+  "green": [
+   {
+    "q": "In which year did Peter become joint tsar?",
+    "options": [
+     "1682",
+     "1689",
+     "1696",
+     "1700"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "With which half-brother did Peter share the throne?",
+    "options": [
+     "Fyodor III",
+     "Alexis",
+     "Paul",
+     "Ivan V"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was regent from 1682 to 1689?",
+    "options": [
+     "Natalia Naryshkina",
+     "Catherine",
+     "Sophia",
+     "Anna"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who were the Streltsy?",
+    "options": [
+     "Nobles who advised the tsar on new laws",
+     "Soldiers with muskets who guarded Moscow",
+     "Monks who opposed changes to the Church",
+     "Merchants who traded with Western Europe"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which family did Peter's mother come from?",
+    "options": [
+     "Naryshkin",
+     "Miloslavsky",
+     "Romodanovsky",
+     "Menshikov"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the old council of nobles called?",
+    "options": [
+     "The Senate",
+     "The Holy Synod",
+     "The Zemstvo",
+     "The Boyar Duma"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the head of the Russian Orthodox Church called?",
+    "options": [
+     "The Cardinal",
+     "The Procurator",
+     "The Patriarch",
+     "The Metropolitan of Rome"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who were the Old Believers?",
+    "options": [
+     "People who wanted Russia to join the Catholic Church",
+     "People who rejected the Church reforms of the 1650s",
+     "Soldiers who had served the first Romanov tsar",
+     "Nobles who refused to live in St Petersburg"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the \"German Suburb\"?",
+    "options": [
+     "The foreigners' district outside Moscow",
+     "The first street in St Petersburg",
+     "A trading post on the Baltic coast",
+     "A school for Russian army officers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which fortress did Peter capture from the Turks in 1696?",
+    "options": [
+     "Narva",
+     "Poltava",
+     "Riga",
+     "Azov"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which country did Peter work in shipyards in 1697?",
+    "options": [
+     "Spain",
+     "Sweden",
+     "The Dutch Republic",
+     "Poland"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which event brought Peter home early in 1698?",
+    "options": [
+     "The death of Sophia",
+     "A revolt of the Streltsy",
+     "An attack by Sweden",
+     "A fire in Moscow"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was tsar from 1645 to 1676?",
+    "options": [
+     "Alexis",
+     "Fyodor III",
+     "Michael",
+     "Ivan V"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the law code of 1649 do to the peasants?",
+    "options": [
+     "It gave them land of their own",
+     "It freed them from paying taxes",
+     "It let them elect their judges",
+     "It tied them to their lords for ever"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which patriarch began reforms of Church books and rituals in 1652?",
+    "options": [
+     "Adrian",
+     "Joachim",
+     "Nikon",
+     "Filaret"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the split in the Russian Church in the mid seventeenth century called?",
+    "options": [
+     "The Embassy",
+     "The Schism",
+     "The Assembly",
+     "The Service"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was tsar from 1676 to 1682?",
+    "options": [
+     "Fyodor III",
+     "Alexis",
+     "Ivan V",
+     "Michael"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which minister led Sophia's government?",
+    "options": [
+     "Boris Sheremetev",
+     "Fyodor Romodanovsky",
+     "Franz Lefort",
+     "Vasily Golitsyn"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which village did Peter spend much of his boyhood?",
+    "options": [
+     "Poltava",
+     "Voronezh",
+     "Preobrazhenskoe",
+     "Taganrog"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was abolished in 1682, when its record books were burned?",
+    "options": [
+     "The system of taxing foreign merchants",
+     "The system of ranking nobles by family",
+     "The right of the Church to own any land",
+     "The right of soldiers to trade in Moscow"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "How was Russia different from Western Europe in 1682?",
+    "options": [
+     "It had serfdom, few towns, little trade by sea and hardly any schools",
+     "It had no Church, many large ports and a strong parliament of peasants",
+     "It had no nobles, free farmers and more universities than France",
+     "It had a modern navy, many factories and a small, crowded population"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was serfdom?",
+    "options": [
+     "A system in which peasants owned the land and elected their lord",
+     "A system in which soldiers were given land in return for their service",
+     "A system in which towns paid money to the tsar in return for freedom",
+     "A system in which peasants were tied to the land and to their lord"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the Streltsy revolt in May 1682?",
+    "options": [
+     "They had been told to shave their beards and to wear Western clothes",
+     "They had been defeated by Sweden and wanted to have better weapons",
+     "They had grievances over pay and believed rumours against the Naryshkins",
+     "They had been ordered to build a new city on the marshes of the north"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Sophia's government lose support?",
+    "options": [
+     "Two attempts to build a navy on the Baltic failed in 1687 and 1689",
+     "Two costly campaigns against the Crimean Tatars failed in 1687 and 1689",
+     "She had freed the serfs and had ended the rights of the Orthodox Church",
+     "She had married a foreign prince and had given Moscow to the Poles"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Golitsyn achieve in 1686?",
+    "options": [
+     "A lasting peace with Poland that confirmed Russia's hold on Kiev",
+     "A lasting peace with Sweden that gave Russia a port on the Baltic",
+     "A victory over the Turks that gave Russia control of the Crimea",
+     "A new law code that limited the power of lords over their serfs"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Peter gain power in 1689?",
+    "options": [
+     "He attacked the Kremlin, and Sophia was killed in the fighting",
+     "He was elected by the people, and Sophia agreed to be his adviser",
+     "He returned from abroad, and the Streltsy handed Moscow over to him",
+     "He fled to a monastery, and nobles and soldiers came over to his side"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Peter's \"play regiments\" become important?",
+    "options": [
+     "They turned into a theatre company that toured the country",
+     "They joined the Streltsy and led the revolt of 1698 against him",
+     "They grew into the Preobrazhensky and Semyonovsky Guards",
+     "They were sent abroad and became the first Russian diplomats"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the first attack on Azov in 1695 teach Peter?",
+    "options": [
+     "Russia needed help from Sweden to win any war in the south",
+     "Russia needed a fleet to cut the fortress off from supplies by sea",
+     "Russia needed to use more cavalry and to stop using heavy guns",
+     "Russia needed to make peace and to give up its hopes of a port"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were the aims of the Great Embassy?",
+    "options": [
+     "To find allies against the Turks and to learn Western skills",
+     "To find a wife for Peter and to borrow money from the Pope",
+     "To sell Russian land and to invite the French to rule Poland",
+     "To escape a revolt and to ask the Emperor for an army"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the Great Embassy succeed?",
+    "options": [
+     "It brought back a strong alliance of all Christian states against Turkey",
+     "It ended with a trade treaty that gave Russia a port in England",
+     "It ended the war in the south and won back the whole of the Crimea",
+     "It brought back hundreds of experts and much technical knowledge"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the government want peasants tied to the land in 1649?",
+    "options": [
+     "Merchants wanted cheaper bread and had asked for more people on farms",
+     "The Church wanted larger congregations in every village in the country",
+     "Nobles served in the army and needed workers who could not run away",
+     "The tsar feared that the peasants would all leave to live in Siberia"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did riots break out in Moscow in 1648?",
+    "options": [
+     "A new calendar and shorter coats had angered the clergy",
+     "A new salt tax and corrupt officials had angered townspeople",
+     "A Polish army had entered the city and burned the markets",
+     "A plague had closed the churches and stopped all trade"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What changes did Nikon make?",
+    "options": [
+     "He corrected service books and rituals to match Greek practice",
+     "He allowed priests to marry and to preach in the Latin language",
+     "He closed monasteries and gave their land to the army",
+     "He joined the Russian Church with the Church of Rome"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did many believers reject these reforms?",
+    "options": [
+     "They believed that the reforms had not gone far enough towards the West",
+     "They believed that the tsar should be the head of the Church, not Nikon",
+     "They believed that the new books had been written by Swedish Lutherans",
+     "They believed that salvation depended on keeping the old rituals exactly"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Nikon fall from power?",
+    "options": [
+     "He lost a battle against the Poles, and the army refused to follow him again",
+     "He supported the Old Believers, and Alexis sent him to live in Siberia",
+     "He claimed that the Church stood above the tsar, and a council removed him",
+     "He tried to free the serfs, and the nobles had him killed in his palace"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Western influence grow under Alexis?",
+    "options": [
+     "Foreign kings and princes visited Moscow, and the first university was opened",
+     "Foreign officers, doctors and craftsmen worked in Russia, and court plays were staged",
+     "Russian nobles were ordered to live abroad, and all children were taught French",
+     "Russian merchants opened shops in London, and the army was moved to the Baltic"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the purpose of the new-style regiments?",
+    "options": [
+     "To train Russian soldiers to fight in the Western way",
+     "To guard the tsar's palace against a rising of the serfs",
+     "To collect taxes from the peasants in distant provinces",
+     "To protect foreign merchants on the road to Archangel"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What reform of the army and nobility did Fyodor III carry out?",
+    "options": [
+     "He ended the use of guns and brought back the old cavalry",
+     "He let serfs become officers after they had served for ten years",
+     "He replaced all Russian officers with men from Poland and Sweden",
+     "He ended appointments based on a family's place in old records"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Peter's childhood affect him?",
+    "options": [
+     "He was educated by monks, loved the Kremlin and disliked all soldiers and foreigners",
+     "He grew up in Sweden, disliked Russia and could speak very little of the language",
+     "He saw relatives killed, disliked the Kremlin and learned from soldiers and foreigners",
+     "He was raised by Sophia, trusted her fully and wished to rule in the same way"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Ivan V remain tsar after 1689?",
+    "options": [
+     "He had led the soldiers who had removed Sophia from her position",
+     "He was no threat to Peter and carried out the religious ceremonies",
+     "He had the support of the Streltsy, who refused to accept Peter",
+     "He was the elder brother and had taken control of foreign policy"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "How far did Russia need Peter to begin Westernisation?",
+    "options": [
+     "Change had begun under earlier tsars, but he made it faster, wider and compulsory",
+     "Change had been completed under Sophia, and he only gave new names to old laws",
+     "No change had taken place before him, and no foreigner had ever lived in Moscow",
+     "Change had been stopped by earlier tsars, and he refused to start it again until 1725"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How important was 1689 as a turning point?",
+    "options": [
+     "It ended the monarchy, but Peter was able to restore it with the help of the Streltsy in 1698",
+     "It changed nothing, since Sophia continued to rule Russia until the Great Embassy returned",
+     "It changed everything, since Peter announced all his main reforms in the same month",
+     "It ended Sophia's power, but Peter only took a full part in government after his mother died in 1694"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does the punishment of the Streltsy show about Peter's rule?",
+    "options": [
+     "He believed in mercy and wished to win over his enemies by good treatment",
+     "He was controlled by his generals and could not prevent them from taking revenge",
+     "He used terror to destroy a threat and to warn others against opposing change",
+     "He had no fear of revolt and saw the matter as a minor problem for the police"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How backward was Russia in 1645?",
+    "options": [
+     "It lagged behind the West in every way, and it had no Church, no laws and no army of any kind",
+     "It lagged behind the West in trade, schooling and technology, but its state was already able to grow",
+     "It was ahead of the West in trade and technology, but it had a weak and divided government",
+     "It was equal to the West in every way, and it had many ports, banks, schools and factories"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the main significance of the Law Code of 1649?",
+    "options": [
+     "It completed serfdom and tied every group to its duties to the state",
+     "It ended serfdom and gave each group the freedom to choose its work",
+     "It weakened the tsar and gave the nobles the right to approve taxes",
+     "It weakened the nobles and gave the Church the power to judge them"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the Church schism help the growth of the state?",
+    "options": [
+     "A stronger and united Church gave the tsar more money and more soldiers",
+     "The Old Believers joined the government and brought in Western methods",
+     "The schism ended all religious life and left the state with no opponents",
+     "A divided and weakened Church was less able to resist control by the tsar"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How far did Alexis prepare the way for Peter?",
+    "options": [
+     "He completed the reforms of the army, Church and calendar, and Peter only copied them",
+     "He opposed all change, and Peter had to start with nothing when he became tsar",
+     "He began to use Western skills and a stronger state, but he respected tradition",
+     "He built St Petersburg and a navy, and Peter was given the credit for both"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How successful was Sophia as regent?",
+    "options": [
+     "She won the Crimea and a port on the Black Sea, but her own ministers turned against her",
+     "She gained peace with Poland and China, but military failure and her sex weakened her claim",
+     "She ended serfdom and gave power to a parliament, but the nobles restored the old system",
+     "She lost Kiev and all of Siberia, and Peter was asked to return by the King of Poland"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which was the most important result of the Great Embassy for Russia?",
+    "options": [
+     "Peter returned with experts and a firmer belief in the need for change",
+     "Peter returned with an army from England that defeated the Streltsy",
+     "Peter returned with a treaty that brought all of Europe into war with Turkey",
+     "Peter returned with a loan that paid for the whole of the Great Northern War"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which best explains why there was more change by 1698 than in earlier reigns?",
+    "options": [
+     "A strong middle class had grown up in the towns and demanded a new kind of state",
+     "A series of defeats by Poland had led the nobles to ask for foreign government",
+     "A new Church leader had ordered that all of the old customs should be given up",
+     "A ruler with real power, energy and experience of the West was now in full control"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "Y210.2": {
+  "name": "Russia 1645–1741: The Reforms of Peter the Great",
+  "green": [
+   {
+    "q": "In which year was St Petersburg founded?",
+    "options": [
+     "1696",
+     "1703",
+     "1709",
+     "1712"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "On which river was St Petersburg built?",
+    "options": [
+     "The Neva",
+     "The Volga",
+     "The Don",
+     "The Dnieper"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Peter tax from 1698 to change the look of Russians?",
+    "options": [
+     "Hats",
+     "Boots",
+     "Gloves",
+     "Beards"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which calendar did Russia adopt from 1 January 1700?",
+    "options": [
+     "The Gregorian",
+     "The Islamic",
+     "The Julian",
+     "The French republican"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was Peter's close friend, who rose from a humble background?",
+    "options": [
+     "Vasily Golitsyn",
+     "Alexander Menshikov",
+     "Boris Sheremetev",
+     "Franz Lefort"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which title did Peter take in 1721?",
+    "options": [
+     "Emperor",
+     "King",
+     "Patriarch",
+     "Grand Duke"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which body did Peter set up in 1711 to govern in his absence?",
+    "options": [
+     "The Holy Synod",
+     "The Duma",
+     "The Preobrazhensky Office",
+     "The Senate"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What replaced the old government departments from 1718?",
+    "options": [
+     "Assemblies",
+     "Guilds",
+     "Colleges",
+     "Communes"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What replaced the Patriarch in 1721?",
+    "options": [
+     "The Senate",
+     "The Holy Synod",
+     "The College of War",
+     "The Boyar Duma"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the Table of Ranks of 1722?",
+    "options": [
+     "A list of fourteen grades of state service",
+     "A list of taxes to be paid by each village",
+     "A record of all the soldiers killed in the war",
+     "A guide to manners for the children of nobles"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the soul tax?",
+    "options": [
+     "A tax paid by priests on each church service",
+     "A tax on foreigners who lived in Russia",
+     "A tax on land that was owned by the nobles",
+     "A tax on every male peasant and townsman"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which year did St Petersburg become the capital?",
+    "options": [
+     "1703",
+     "1721",
+     "1712",
+     "1725"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the secret police court called?",
+    "options": [
+     "The Holy Synod",
+     "The Preobrazhensky Office",
+     "The College of Justice",
+     "The Great Embassy"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which important institution of learning did Peter plan before his death?",
+    "options": [
+     "The Academy of Sciences",
+     "Moscow University",
+     "The Smolny Institute",
+     "The Free Economic Society"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which army law book did Peter issue in 1716?",
+    "options": [
+     "The Nakaz",
+     "The Charter of the Nobility",
+     "The Law of Toro",
+     "The Military Statute"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Where was the shipyard at the centre of St Petersburg?",
+    "options": [
+     "The Kremlin",
+     "The Winter Palace",
+     "The Admiralty",
+     "The Hermitage"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "From which year was the first census of male taxpayers carried out?",
+    "options": [
+     "1698 to 1699",
+     "1718 to 1719",
+     "1709 to 1710",
+     "1724 to 1725"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which region became the centre of the iron industry?",
+    "options": [
+     "The Urals",
+     "The Crimea",
+     "Finland",
+     "Ukraine"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was simplified by Peter in 1708 to 1710?",
+    "options": [
+     "The list of Orthodox saints",
+     "The laws about serfdom",
+     "The uniform of the clergy",
+     "The alphabet used for books"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who wrote the Spiritual Regulation for the Church?",
+    "options": [
+     "Patriarch Adrian",
+     "Stefan Yavorsky",
+     "Feofan Prokopovich",
+     "Avvakum"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was the first Procurator General?",
+    "options": [
+     "Alexander Menshikov",
+     "Pavel Yaguzhinsky",
+     "Peter Tolstoy",
+     "Boris Sheremetev"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did Peter attack beards and long coats?",
+    "options": [
+     "He had been told that they were banned by the Orthodox Church",
+     "He saw them as signs of an old Russia that he wanted to change",
+     "He believed that they were too expensive for ordinary peasants",
+     "He wanted all Russians to look like the soldiers of the Streltsy"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who could keep a beard?",
+    "options": [
+     "Peasants and clergy, and others who paid a tax",
+     "Nobles and soldiers, and others who had been abroad",
+     "Nobody, since every man had to be shaved by law",
+     "Everybody, since the new law was never announced"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What happened to the Church after Patriarch Adrian died in 1700?",
+    "options": [
+     "Peter took the title himself and led the services in the Kremlin",
+     "Peter chose a foreign Protestant who closed all the monasteries",
+     "Peter let the bishops elect a new leader without his approval",
+     "Peter left the post empty and put a temporary caretaker in charge"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Peter raise soldiers?",
+    "options": [
+     "From 1705 every noble had to send his eldest son for one year",
+     "He paid foreign princes to send him complete armies each spring",
+     "From 1705 groups of households had to send a recruit for life",
+     "He asked for volunteers and gave each of them a farm of his own"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How was the soul tax collected?",
+    "options": [
+     "It was a share of the harvest, and priests took it to the nearest town",
+     "It was a fixed sum for each male, and landowners helped to collect it",
+     "It was paid by women only, and the army collected it once in ten years",
+     "It was paid by the nobles, and serfs were allowed to keep their money"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were the effects of the soul tax?",
+    "options": [
+     "State income rose greatly, and the difference between serfs and slaves almost disappeared",
+     "State income fell sharply, and serfs gained the right to leave the land they worked on",
+     "State income stayed the same, and most of the peasants moved into the new towns",
+     "State income was no longer needed, and the army was paid by the Church instead"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Peter create the Senate?",
+    "options": [
+     "He needed a body to represent the people and to vote on new laws each year",
+     "He needed a place for old boyars to retire to after they had left the army",
+     "He needed a court in which peasants could complain about their landowners",
+     "He needed a body to run the country and its finances while he was at war"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Procurator General do from 1722?",
+    "options": [
+     "He led the army in the south as \"the sword of the tsar\"",
+     "He taught the heir to the throne as \"the voice of the tsar\"",
+     "He watched over the Senate as \"the eye of the tsar\"",
+     "He controlled the navy yards as \"the hand of the tsar\""
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why were colleges an improvement on the old departments?",
+    "options": [
+     "Each dealt with one province, and a single noble made all the decisions there",
+     "Each dealt with one area of work for the whole country, and decisions were shared",
+     "Each was run by the Church, and so its officers did not have to be paid",
+     "Each was open to peasants, and so new ideas could be heard by the tsar"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the Holy Synod change the Church?",
+    "options": [
+     "It put the Church under a body whose members were supervised by a state official",
+     "It made the Church independent and gave it the right to choose its own leader",
+     "It joined the Church with that of Rome and brought in Catholic services",
+     "It closed the Church and gave all of its buildings to the new schools"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Table of Ranks allow?",
+    "options": [
+     "Serfs could buy their freedom by paying for a rank in the government",
+     "Nobles could avoid service by giving their land to the College of War",
+     "Priests could become generals by passing an examination in mathematics",
+     "Commoners could become nobles by rising in military or civil service"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Peter control the nobles?",
+    "options": [
+     "He took away their serfs and paid each of them a fixed yearly pension",
+     "He let them choose the Senate and asked their permission for each war",
+     "He made service compulsory for life and education necessary for a career",
+     "He sent them to live in the villages and banned them from the new capital"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the Law of Single Inheritance of 1714?",
+    "options": [
+     "Peasants had to leave their land to the state, so the army could be paid",
+     "Nobles had to leave their land to one heir, so other sons had to serve",
+     "The tsar had to be followed by his eldest son, so there would be no dispute",
+     "Merchants had to leave their business to the town, so trade would increase"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did industry grow under Peter?",
+    "options": [
+     "The state set up ironworks and mines, often in the Urals, with forced labour",
+     "The nobles set up cotton mills, often in Moscow, with workers paid by the day",
+     "Foreign merchants bought all the mines and sent the iron to Sweden and Turkey",
+     "Serfs were set free to open workshops, and the state stopped taking an interest"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the succession law of 1722 say?",
+    "options": [
+     "The eldest son should always succeed",
+     "The Senate should elect the next ruler",
+     "The Guards should approve the next ruler",
+     "The ruler could choose who should succeed"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Peter change the army?",
+    "options": [
+     "A small force of nobles was paid to fight on horseback with swords and bows",
+     "A force of volunteers was called up each spring and sent home before harvest",
+     "A permanent force of about 200,000 men was trained, dressed and armed in one way",
+     "A force of foreign soldiers was hired, and Russians no longer had to serve"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Peter build a navy?",
+    "options": [
+     "He bought all of his ships from Sweden and hired Turkish captains to sail them",
+     "He began shipyards at Voronezh and the Baltic and trained Russians abroad",
+     "He captured the English fleet at Archangel and moved it to the Black Sea",
+     "He asked the monasteries to build ships and to train their monks as sailors"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What happened to provincial government in 1708 to 1719?",
+    "options": [
+     "The country was divided into large provinces and then into about fifty smaller ones",
+     "The country was given to eight princes, who no longer had to obey the tsar",
+     "The provinces were abolished, and every village was governed from the capital",
+     "The provinces were run by the Church, and governors were chosen by the bishops"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Peter encourage education?",
+    "options": [
+     "Village schools, free books and a rule that every serf should learn to read",
+     "Church schools, lessons in Greek and a rule that only priests could teach",
+     "Girls' schools, French teachers and a rule that women should serve the state",
+     "Technical schools, study abroad and a rule that nobles should learn arithmetic"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did farming change so little under Peter?",
+    "options": [
+     "He had banned all new tools, and landowners had moved to live in the towns",
+     "He had given the land to the Church, and monks refused to grow new crops",
+     "He put war and industry first, and serfs had little reason to improve the land",
+     "He had freed the serfs, and most of them had left the villages for Siberia"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "How efficient was Peter's new government?",
+    "options": [
+     "It was perfect in every way, and corruption had disappeared from all parts of the country",
+     "It was better planned than before, but it lacked trained, honest officials and depended on him",
+     "It was worse than before, and the old departments had to be brought back within two years",
+     "It was run by the nobles alone, and Peter was not able to change any of their decisions"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Did the Table of Ranks create a society based on merit?",
+    "options": [
+     "Partly, as it opened doors, but noble families still held most of the higher ranks",
+     "Fully, as noble birth no longer brought any advantage in the army or the court",
+     "Not at all, as it was open only to princes and had been written by the old boyars",
+     "Mainly, as most of the generals and ministers by 1725 had been born as serfs"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who paid the highest price for Peter's achievements?",
+    "options": [
+     "The nobles, through the loss of all their land and serfs",
+     "The merchants, through the closing of every Russian port",
+     "The clergy, through the banning of all church services",
+     "The peasants, through taxes, forced labour and recruitment"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Was Peter's Church reform an attack on religion?",
+    "options": [
+     "It attacked belief itself, and he ordered that no Russian should be taught to pray",
+     "It attacked foreign religions, and all Protestants and Catholics had to leave Russia",
+     "It attacked the Church's independence and not belief, which he saw as useful to the state",
+     "It attacked the Old Believers alone, and it left the Orthodox Church as it had been"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How should the \"Service State\" be understood?",
+    "options": [
+     "Every group was served by the state, and the tsar gave food and houses to the poor",
+     "Every group owed duties to the state, and the tsar called himself its first servant",
+     "Only the serfs owed duties, and nobles had been set free from any kind of service",
+     "Only the army was served by the state, and the tsar himself had no real authority"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How far had society been Westernised by 1725?",
+    "options": [
+     "A gap had opened between a Westernised elite and a traditional peasant majority",
+     "A single Western culture was shared by nobles, townspeople and peasants alike",
+     "Peasants had taken up Western ways, but the nobles had gone back to old customs",
+     "Nobody had been affected, since all foreign goods and books had been banned"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which judgement on Peter the Great is best supported?",
+    "options": [
+     "He made Russia a free country, but it lost its place as a great power within a few months",
+     "He left Russia as he had found it, but he became famous because of his travels in the West",
+     "He made Russia rich and equal, but his work was destroyed by the nobles after his death",
+     "He made Russia a great power, but by methods that tied it more tightly to serfdom and autocracy"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the significance of founding St Petersburg before the war was won?",
+    "options": [
+     "It showed Peter's fear of the Turks and his wish to move further from the south",
+     "It showed Peter's respect for tradition and his wish to rebuild old Moscow",
+     "It showed Peter's determination to hold the Baltic and to turn Russia to the West",
+     "It showed Peter's lack of money and his need to find a cheaper place to live"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which group did Peter's reforms change most?",
+    "options": [
+     "The peasants, who were allowed to move, trade and choose their work",
+     "The nobles, who had to serve, study, dress and live in new ways",
+     "The clergy, who gained control of the state and of the new schools",
+     "The townspeople, who gained a parliament and freedom from taxes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the main weakness in Peter's economic policy?",
+    "options": [
+     "Industry depended on state orders and forced labour more than on private enterprise",
+     "Industry was banned near the capital and depended on goods that came from Sweden",
+     "Trade was given to foreigners, and no Russian was allowed to own a ship or factory",
+     "Farming took all of the state's money, and nothing was left for the army or navy"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "Y210.3": {
+  "name": "Russia 1645–1741: Foreign Relations, 1645–1725",
+  "green": [
+   {
+    "q": "Which fortress did Peter capture from the Turks in 1696?",
+    "options": [
+     "Narva",
+     "Poltava",
+     "Azov",
+     "Riga"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was king of Sweden from 1697?",
+    "options": [
+     "Gustavus Adolphus",
+     "Charles XII",
+     "Frederick IV",
+     "Augustus II"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Where were the Russians badly defeated in November 1700?",
+    "options": [
+     "Narva",
+     "Azov",
+     "Poltava",
+     "Lesnaya"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "At which battle in 1709 did Peter defeat Charles XII?",
+    "options": [
+     "Narva",
+     "Pruth",
+     "Hangö",
+     "Poltava"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Where was Peter trapped by the Turks in 1711?",
+    "options": [
+     "At Azov",
+     "On the River Neva",
+     "On the River Pruth",
+     "At Kiev"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which treaty ended the Great Northern War in 1721?",
+    "options": [
+     "Utrecht",
+     "Nystad",
+     "Belgrade",
+     "Kuchuk-Kainardzhi"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Ukrainian leader joined Charles XII in 1708?",
+    "options": [
+     "Mazeppa",
+     "Bulavin",
+     "Khmelnytsky",
+     "Sheremetev"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which Cossack leader placed Ukraine under the protection of the tsar in 1654?",
+    "options": [
+     "Mazeppa",
+     "Bulavin",
+     "Razin",
+     "Khmelnytsky"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which truce of 1667 gave Russia Kiev and land east of the Dnieper?",
+    "options": [
+     "Nystad",
+     "Nerchinsk",
+     "Andrusovo",
+     "Pruth"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which treaty with China was signed in 1689?",
+    "options": [
+     "Azov",
+     "Nerchinsk",
+     "Kiakhta",
+     "Constantinople"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Along which river had Russia and China clashed?",
+    "options": [
+     "The Amur",
+     "The Volga",
+     "The Neva",
+     "The Danube"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Against whom did Golitsyn lead campaigns in 1687 and 1689?",
+    "options": [
+     "The Swedes",
+     "The Chinese",
+     "The Persians",
+     "The Crimean Tatars"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "With which two states did Peter ally against Sweden in 1699?",
+    "options": [
+     "France and England",
+     "Prussia and Austria",
+     "Denmark and Saxony-Poland",
+     "Turkey and Persia"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was both ruler of Saxony and king of Poland?",
+    "options": [
+     "Charles XII",
+     "Augustus II",
+     "Frederick IV",
+     "Stanislaw Leszczynski"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Swedish supply column was defeated in 1708?",
+    "options": [
+     "The one led by Lewenhaupt at Lesnaya",
+     "The one led by Rehnskiöld at Riga",
+     "The one led by Stenbock at Narva",
+     "The one led by Mazeppa at Kiev"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "At which naval battle in 1714 did Russia beat Sweden?",
+    "options": [
+     "Chesme",
+     "Azov",
+     "Lepanto",
+     "Hangö"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which Persian ports did Russia gain in 1722 to 1723?",
+    "options": [
+     "Basra and Hormuz",
+     "Odessa and Kherson",
+     "Derbent and Baku",
+     "Riga and Reval"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which state's throne did Peter's daughter Anna's husband come from?",
+    "options": [
+     "France",
+     "Holstein-Gottorp",
+     "Austria",
+     "Prussia"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which province on the Gulf of Finland did Peter win first?",
+    "options": [
+     "Ingria",
+     "Livonia",
+     "Finland",
+     "Pomerania"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which year did Charles XII die?",
+    "options": [
+     "1709",
+     "1721",
+     "1725",
+     "1718"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "What did Golitsyn achieve in 1686?",
+    "options": [
+     "A lasting peace with Sweden that gave Russia a port on the Baltic",
+     "A victory over the Turks that gave Russia control of the Crimea",
+     "A lasting peace with Poland that confirmed Russia's hold on Kiev",
+     "A new law code that limited the power of lords over their serfs"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the first attack on Azov in 1695 teach Peter?",
+    "options": [
+     "Russia needed help from Sweden to win any war in the south",
+     "Russia needed a fleet to cut the fortress off from supplies by sea",
+     "Russia needed to use more cavalry and to stop using heavy guns",
+     "Russia needed to make peace and to give up its hopes of a port"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Peter go to war with Sweden in 1700?",
+    "options": [
+     "He wanted land on the Baltic, and Sweden had a very young king",
+     "He wanted revenge for a Swedish attack on Moscow the year before",
+     "He had been promised the Swedish throne by Denmark and Poland",
+     "He had been defeated by the Turks and needed to find new allies"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Russia lose at Narva?",
+    "options": [
+     "Its army was small but well trained, and the town had been warned by a Polish spy",
+     "Its generals had all been captured, and Peter had to lead the attack without guns",
+     "Its soldiers refused to fight on a holy day, and the Swedes marched on to Moscow",
+     "Its army was large but poorly trained, and Swedish troops attacked in a snowstorm"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was Peter able to recover after Narva?",
+    "options": [
+     "Charles XII died of a fever and left Sweden without an army",
+     "The Turks attacked Sweden and forced it to ask for peace",
+     "Charles XII turned to fight in Poland and left him time to rebuild",
+     "The Poles defeated Sweden and gave Peter the Baltic coast"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Peter replace his lost guns in 1701?",
+    "options": [
+     "He bought them from the king of Sweden with a loan from Poland",
+     "He ordered church bells to be melted down to make new ones",
+     "He captured them from the Turks in a surprise attack on Azov",
+     "He used wooden ones until the end of the war with Sweden"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Charles XII's invasion of Russia fail?",
+    "options": [
+     "Burned land, a terrible winter and lost supplies weakened his army before Poltava",
+     "Heavy rain and a plague in Sweden made him turn back before he reached Russia",
+     "A revolt in his army and a Polish attack forced him to surrender near Moscow",
+     "A Turkish attack and the loss of his fleet left him with no soldiers at all by 1708"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was Poltava a turning point?",
+    "options": [
+     "It ended the war at once and gave Russia control of all of Poland",
+     "It forced Peter to give up St Petersburg and to move back to Moscow",
+     "It led the Turks to join Russia and to give back the whole of Crimea",
+     "It destroyed Sweden's main army and won Russia allies and respect"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Peter lose by the peace of 1711?",
+    "options": [
+     "St Petersburg and Riga",
+     "Kiev and the lands around it",
+     "Azov and his southern fleet",
+     "The Baltic coast and Finland"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Russia gain in 1721?",
+    "options": [
+     "Finland, Norway, Denmark and part of Sweden",
+     "Livonia, Estonia, Ingria and part of Karelia",
+     "Azov, the Crimea, Georgia and part of Persia",
+     "Poland, Lithuania, Prussia and part of Austria"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the Ukrainian Cossacks turn to Russia in 1654?",
+    "options": [
+     "They were at war with Poland and shared the Orthodox faith with Moscow",
+     "They were at war with Sweden and had been promised a port on the Baltic",
+     "They had been defeated by the Chinese and needed a place to settle",
+     "They had become Catholics and wanted protection from the Turks"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Thirteen Years War with Poland achieve?",
+    "options": [
+     "Russia gained Warsaw, Riga and western Ukraine",
+     "Russia lost Moscow, Smolensk and eastern Ukraine",
+     "Russia lost Archangel, Kiev and the lower Volga",
+     "Russia gained Smolensk, Kiev and eastern Ukraine"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the first Crimean campaign of 1687 fail?",
+    "options": [
+     "The Tatars had a large fleet, and the army could not cross the Black Sea",
+     "The Turks sent an army of 200,000, and the Russians were surrounded",
+     "The Tatars burned the steppe grass, and the army ran out of water and food",
+     "The Cossacks changed sides, and the Russian guns were all captured"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Treaty of Nerchinsk settle?",
+    "options": [
+     "A border along which China gave up the Amur and paid a yearly tribute",
+     "A border along which Russia gave up the Amur but gained regular trade",
+     "A military alliance in which Russia and China would fight the Turks",
+     "A marriage alliance in which Peter would marry a Chinese princess"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Russia want land on the Baltic?",
+    "options": [
+     "It would give direct trade and contact with Western Europe all year round",
+     "It would give a safe route to China and protection from the Crimean Tatars",
+     "It would give new farmland and a place to send the Old Believers in exile",
+     "It would give control of Constantinople and a route to the Mediterranean"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the Turks declare war in 1710?",
+    "options": [
+     "Peter had captured Constantinople and refused to give back the city",
+     "Russia had made an alliance with Persia and had invaded Baghdad",
+     "The French had asked them to rescue Augustus of Saxony-Poland",
+     "Charles XII was in their land and urged them to stop the growth of Russia"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Peter survive the disaster on the Pruth?",
+    "options": [
+     "The Turkish army retreated when it heard that winter had come",
+     "A second Russian army arrived and defeated the Tatars",
+     "The grand vizier accepted modest terms and perhaps a bribe",
+     "Charles XII asked the sultan to let the Russians go home"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the war with Sweden last until 1721?",
+    "options": [
+     "Russia refused to accept any land, and Denmark wanted the war to continue",
+     "Sweden refused to give up its lands, and Britain feared Russian naval power",
+     "Sweden had won every battle after 1709, and Russia had lost its new capital",
+     "Russia had no soldiers left after Poltava, and Sweden had no wish to attack"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Russian raids affect Sweden in 1719 to 1721?",
+    "options": [
+     "They burned coastal towns and forced Sweden to accept peace",
+     "They captured Stockholm and forced the queen to leave the throne",
+     "They failed completely and allowed Sweden to win back Livonia",
+     "They brought France into the war and led to the fall of Riga"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Peter attack Persia in 1722?",
+    "options": [
+     "The Persian state had grown too strong, and it had just captured Astrakhan",
+     "The Shah had insulted him in a letter, and the Senate had voted for war",
+     "The Turks had asked for his help, and he wanted to win back Azov from them",
+     "The Persian state was collapsing, and he wanted trade routes to the East"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "Was the defeat at Narva a disaster for Russia?",
+    "options": [
+     "In the long term yes, since Russia never again fought against a Swedish army",
+     "Not at all, since Peter had lost on purpose in order to trap the king of Sweden",
+     "In the short term yes, but it forced reforms that made later victories possible",
+     "Not at all, since the battle had been won and Sweden had given up its Baltic land"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which best describes Russia's international position in 1707?",
+    "options": [
+     "It had won the war, but it had chosen to give the Baltic coast back to Sweden",
+     "It had gained a Baltic foothold, but it faced a Swedish invasion without strong allies",
+     "It had lost all its gains, but it had kept the friendship of Turkey and France",
+     "It had become the leading power in Europe, but it had no army left to defend itself"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the most important result of the Great Northern War?",
+    "options": [
+     "Russia replaced Sweden as the leading power in the Baltic and joined European politics",
+     "Russia replaced France as the leading power in Germany and took over the Holy Roman Empire",
+     "Russia gained the Black Sea coast and no longer needed to trade through the north",
+     "Russia lost its best soldiers and withdrew from European affairs for fifty years"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which foreign policy success before 1689 mattered most?",
+    "options": [
+     "The gain of the Crimea, confirmed by the peace with the Turks in 1687",
+     "The gain of the Baltic coast, confirmed by the peace with Sweden in 1661",
+     "The gain of the Amur valley, confirmed by the peace with China in 1689",
+     "The gain of Kiev and eastern Ukraine, confirmed by the peace of 1686"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How consistent were Russian aims between 1645 and 1725?",
+    "options": [
+     "The search for religious unity went on, and every war was fought against Muslim states",
+     "There were no shared aims, since each ruler had given up all the gains of the last one",
+     "The search for secure borders and access to the sea went on, but the main target changed",
+     "There was a single aim, since every ruler had planned to conquer Sweden from the start"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Was Peter's southern policy a failure?",
+    "options": [
+     "By 1711 he had won the whole coast of the Black Sea, though he lost it again in 1721",
+     "By 1711 he had lost what he had won there, though he had learned how to build a fleet",
+     "It was a success, since Azov remained in Russian hands until the end of the century",
+     "It was a success, since the Turks had agreed to pay for the war against Sweden"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Did Charles XII lose the war or did Peter win it?",
+    "options": [
+     "Charles took great risks, but Peter's patience and rebuilt army made them fatal",
+     "Charles made no mistakes, and Peter won only because of the terrible weather",
+     "Charles had wanted to lose, since he hoped to become an ally of the Russians",
+     "Peter took no part in events, since the war had been fought by Polish troops"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did other European states react to Russia's rise?",
+    "options": [
+     "With no interest, since Russia was still thought to be part of Asia by every ruler",
+     "With delight, since they had all fought on Peter's side from beginning to end",
+     "With contempt, since Russia had lost more land than it had won by the treaty of 1721",
+     "With alarm as well as respect, since the balance of power had shifted in the north"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which cost of foreign policy was the most serious for Russia?",
+    "options": [
+     "The loss of trade with the West after the closing of the Baltic ports in 1703",
+     "The loss of the southern provinces to Poland in the last years of the war",
+     "The burden of men and money placed on the peasants for more than twenty years",
+     "The burden of foreign debt that Peter owed to the bankers of Amsterdam"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which judgement on foreign policy from 1645 to 1725 is best supported?",
+    "options": [
+     "Russia moved from being a great power to border wars with its Asian neighbours",
+     "Russia moved from border wars with Poland to a place among the great powers",
+     "Russia avoided war for most of the period and grew only by means of marriage",
+     "Russia fought without success and had the same borders in 1725 as in 1645"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "Y210.4": {
+  "name": "Russia 1645–1741: Opposition and Reaction, 1645–1741",
+  "green": [
+   {
+    "q": "Who was Peter's son and heir, who died in prison in 1718?",
+    "options": [
+     "Ivan",
+     "Paul",
+     "Peter Petrovich",
+     "Alexis"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "To which country did Alexis flee in 1716?",
+    "options": [
+     "England",
+     "Sweden",
+     "Austria",
+     "Turkey"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who led the Don Cossack revolt of 1707 to 1708?",
+    "options": [
+     "Pugachev",
+     "Bulavin",
+     "Razin",
+     "Mazeppa"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which city was there a revolt in 1705 to 1706?",
+    "options": [
+     "Astrakhan",
+     "Kiev",
+     "Riga",
+     "Archangel"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which people in the southern Urals rebelled from 1705?",
+    "options": [
+     "The Finns",
+     "The Poles",
+     "The Germans",
+     "The Bashkirs"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who ruled Russia from 1725 to 1727?",
+    "options": [
+     "Peter II",
+     "Anna",
+     "Catherine I",
+     "Elizabeth"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which body, set up in 1726, held real power under Catherine I and Peter II?",
+    "options": [
+     "The Legislative Commission",
+     "The Supreme Privy Council",
+     "The Holy Synod",
+     "The College of War"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How old was Peter II when he became tsar in 1727?",
+    "options": [
+     "11",
+     "21",
+     "5",
+     "30"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was sent to Siberia in 1727 after being the most powerful man in Russia?",
+    "options": [
+     "Biron",
+     "Ostermann",
+     "Shuvalov",
+     "Menshikov"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which family dominated Peter II's court?",
+    "options": [
+     "The Orlovs",
+     "The Shuvalovs",
+     "The Dolgorukys",
+     "The Naryshkins"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who became empress in 1730?",
+    "options": [
+     "Elizabeth",
+     "Anna",
+     "Catherine II",
+     "Sophia"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was Anna asked to sign before she became empress?",
+    "options": [
+     "The Conditions",
+     "The Table of Ranks",
+     "The Charter of Nobility",
+     "The Nakaz"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was Anna's hated favourite?",
+    "options": [
+     "Potemkin",
+     "Razumovsky",
+     "Lefort",
+     "Biron"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What name is given to the rule of Germans at Anna's court?",
+    "options": [
+     "The Oprichnina",
+     "The Raskol",
+     "The Bironovshchina",
+     "The Nakaz"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which baby was named emperor in 1740?",
+    "options": [
+     "Peter III",
+     "Ivan VI",
+     "Paul",
+     "Alexis"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who led the great Cossack and peasant revolt of 1670 to 1671?",
+    "options": [
+     "Stenka Razin",
+     "Kondraty Bulavin",
+     "Emelyan Pugachev",
+     "Ivan Mazeppa"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which archpriest led the Old Believers and was burned in 1682?",
+    "options": [
+     "Nikon",
+     "Prokopovich",
+     "Adrian",
+     "Avvakum"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which northern monastery resisted Church reform for eight years?",
+    "options": [
+     "Trinity",
+     "New Maiden",
+     "Solovetsky",
+     "Alexander Nevsky"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did some Old Believers do when soldiers came to arrest them?",
+    "options": [
+     "They joined the Swedish army",
+     "They burned themselves to death",
+     "They fled together to China",
+     "They agreed to shave their beards"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "To which convent was Sophia sent in 1689?",
+    "options": [
+     "Novodevichy",
+     "Solovetsky",
+     "Suzdal",
+     "Smolny"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did the Streltsy revolt in May 1682?",
+    "options": [
+     "They had been told to shave their beards and to wear Western clothes",
+     "They had been defeated by Sweden and wanted to have better weapons",
+     "They had been ordered to build a new city on the marshes of the north",
+     "They had grievances over pay and believed rumours against the Naryshkins"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Peter punish the Streltsy in 1698 to 1699?",
+    "options": [
+     "About a hundred were fined, and the regiments were given better officers",
+     "All of them were sent to the Netherlands, where they had to build new ships",
+     "Over a thousand were tortured and executed, and the regiments were broken up",
+     "None of them was punished, but their leaders had to apologise to the tsar"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did many Russians call Peter \"Antichrist\"?",
+    "options": [
+     "His refusal to go to war seemed to show that he had no courage",
+     "His changes to dress, calendar and custom seemed to attack their faith",
+     "His marriage to a French princess had broken the laws of the Church",
+     "His plan to free the serfs had been rejected by all of the bishops"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the Don Cossacks rebel in 1707?",
+    "options": [
+     "The state tried to take back runaway serfs and to limit their freedom",
+     "The state tried to send them to Sweden and to make them wear uniforms",
+     "The Turks had promised them land and had paid them to attack Kiev",
+     "The Church had banned their leaders and had closed all their churches"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the city of Astrakhan revolt in 1705?",
+    "options": [
+     "People resented the loss of the port, foreign priests and orders to free serfs",
+     "Merchants had been banned from the river and wanted to join the Persian Empire",
+     "Soldiers had been told to attack the Turks and wanted to return to Moscow",
+     "People resented new taxes, corrupt officials and orders on dress and beards"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Peter turn against his son Alexis?",
+    "options": [
+     "Alexis had lost a major battle, and the army refused to obey him",
+     "Alexis had become a Catholic, and the Church wanted to remove him",
+     "Alexis disliked his reforms, and opponents of change looked to him",
+     "Alexis had asked for faster reform, and the nobles were afraid of him"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What happened to Alexis?",
+    "options": [
+     "He was brought back, forgiven and sent to rule the Baltic provinces",
+     "He was brought back, tortured and condemned, and he died in prison",
+     "He was left in Vienna, where he married and became an Austrian general",
+     "He was caught in Naples, where he was killed by agents of the sultan"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was there no clear heir in 1725?",
+    "options": [
+     "Peter's law let the ruler choose, but he died without naming anyone",
+     "Peter's law gave the throne to the Senate, but it could not agree",
+     "Peter had left two adult sons, and each claimed to be the elder",
+     "Peter had ended the monarchy, and the nobles wanted a republic"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the Guards support Catherine I?",
+    "options": [
+     "They were loyal to the old boyars and wanted to end all the reforms",
+     "They had been paid by the Swedes and wanted to give back Livonia",
+     "They had been ordered to do so by the Church and by the merchants",
+     "They were loyal to Menshikov and Peter's memory and were owed pay"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the purpose of the Supreme Privy Council?",
+    "options": [
+     "To let elected nobles vote on taxes and on the army",
+     "To let the Church advise the ruler on matters of faith",
+     "To let a few leading men direct policy above the Senate",
+     "To let foreign experts control the schools and the navy"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the \"Conditions\" of 1730 try to do?",
+    "options": [
+     "Force Anna to free the serfs and to share out the land",
+     "Limit Anna's power over war, taxes, marriage and appointments",
+     "Make Anna give the throne to her sister's German husband",
+     "Let the Guards choose all the members of the government"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Anna tear up the \"Conditions\"?",
+    "options": [
+     "Lesser nobles and the Guards preferred an autocrat to rule by a few families",
+     "Peasants and merchants had marched to Moscow and demanded a parliament",
+     "The Church had declared them to be a sin and had refused to crown her",
+     "Foreign rulers had threatened war unless she ruled without any council"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Anna reward the nobles?",
+    "options": [
+     "She gave them their own parliament and ended the poll tax on their serfs",
+     "She let them trade without tax and gave each of them a house in Moscow",
+     "She freed them from all service and gave them control of the Guards",
+     "She limited service to 25 years and ended the law of single inheritance"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was Anna's rule unpopular?",
+    "options": [
+     "Low taxes, weak courts and the end of the secret police had led to disorder",
+     "She had moved to Germany and governed by letters that nobody could understand",
+     "Biron, harsh tax collection and the secret chancellery caused fear and anger",
+     "She had given up all the land won by Peter and had closed St Petersburg"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Russia fight in the War of the Polish Succession?",
+    "options": [
+     "To take the city of Warsaw and make it the new capital of Russia",
+     "To put its own candidate on the throne and keep French influence out",
+     "To help France to put its own candidate on the throne of Poland",
+     "To force the Poles to free their serfs and to accept Orthodoxy"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Razin's revolt attract so many people?",
+    "options": [
+     "Runaway serfs, poor Cossacks and non-Russian peoples hated the new controls",
+     "Rich merchants, nobles and foreign officers wanted to replace the royal family",
+     "Old boyars, bishops and soldiers wanted to stop the building of St Petersburg",
+     "Swedish, Polish and Turkish agents had promised them land and pay"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How was Razin's revolt defeated?",
+    "options": [
+     "Trained troops trapped his followers in Moscow, and he was killed as he tried to escape",
+     "A storm sank his boats on the Caspian Sea, and he was captured by the ruler of Persia",
+     "A royal pardon was offered to his followers, and he agreed to serve in the tsar's army",
+     "Trained troops beat his followers at Simbirsk, and he was handed over by other Cossacks"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Peter tax the Old Believers and not destroy them?",
+    "options": [
+     "He admired their customs and wanted other Russians to follow their example",
+     "He had promised the Patriarch that he would protect every religious group",
+     "He needed money and workers and cared more about obedience than belief",
+     "He believed that they were loyal supporters of his Western reforms"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was the \"German period\" under Anna resented by nobles?",
+    "options": [
+     "Foreign soldiers had taken over the villages and had freed the serfs",
+     "Foreign favourites seemed to take the best posts and to rule by fear",
+     "German had become the only language allowed in schools and churches",
+     "German princes had divided the Baltic provinces among themselves"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What happened to Russia's navy after 1725?",
+    "options": [
+     "It was neglected, and many ships were left to rot",
+     "It was doubled in size, and it captured Stockholm",
+     "It was sold to Britain, and the money paid for schools",
+     "It was moved to the Black Sea, and it defeated the Turks"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "Why did opposition fail to stop Peter before 1707?",
+    "options": [
+     "It was united and strong, but its leaders had chosen to go into exile in Sweden",
+     "It was led by the nobles, but they had been bought with the offer of a parliament",
+     "It was led by the Patriarch, but he had agreed to every one of the reforms",
+     "It was scattered and had no leader once Sophia and the Streltsy were removed"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How serious were the revolts of 1705 to 1711?",
+    "options": [
+     "They were very close to success, since the rebels had captured Moscow and held it for a year",
+     "They were unimportant, since they had taken place after the war and involved very few people",
+     "They were dangerous because of the war, but they were far from the centre and did not join up",
+     "They were the main reason for Poltava, since the rebels had fought there on the Swedish side"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the case of Alexis reveal about Peter's rule?",
+    "options": [
+     "He put his family above his reforms and was ready to give up the throne to his son",
+     "He put the survival of his reforms above his family and left the succession uncertain",
+     "He was weak and let the Senate decide the future of the dynasty against his wishes",
+     "He had no interest in who would succeed him and had never spoken about the matter"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did palace coups happen so often between 1725 and 1762?",
+    "options": [
+     "There was no fixed succession, and the Guards in the capital could decide between rivals",
+     "There was a strong parliament, and it voted for a new ruler whenever it was displeased",
+     "There were many peasant armies, and they marched on the capital at the end of each harvest",
+     "There were foreign invasions, and each one brought its own ruler to St Petersburg"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How much did the coups change Russia?",
+    "options": [
+     "They changed the whole system, and power passed from the ruler to the merchants",
+     "They ended autocracy, and the Senate became an elected body with real authority",
+     "They destroyed the army, and Russia was no longer able to fight a foreign war",
+     "They changed the people at the top, but autocracy, serfdom and the army continued"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Was 1730 a lost chance for limited monarchy?",
+    "options": [
+     "Fully, as the plan had given the vote to all free men and had been widely praised",
+     "Not at all, as nobody in Russia had ever suggested any limits to the power of the tsar",
+     "Partly, but the plan served a few great families and most nobles did not trust it",
+     "Mainly, as the plan had been written by peasants and was then stolen by the Guards"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How should the \"rule of the Germans\" under Anna be judged?",
+    "options": [
+     "Biron was loved, and he had tried to protect Russians from the cruelty of their own nobles",
+     "Biron was hated, but many Germans were able servants and Russians also held high posts",
+     "It is a complete myth, as no person of German birth had held office in the 1730s",
+     "It was a disaster, as the Germans had sold St Petersburg and the navy to Prussia"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did opposition change between 1645 and 1741?",
+    "options": [
+     "Mass risings on the edges gave way in importance to plots and coups at the centre",
+     "Plots and coups at the centre gave way to elections and debates in a parliament",
+     "Religious opposition ended in 1667, and political opposition ended in 1698",
+     "Foreign-led opposition grew, and peasants took no part in any revolt after 1645"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which was the most serious weakness shared by the opponents of the tsars?",
+    "options": [
+     "They had the same aims and leaders but were too few to hold any town for a day",
+     "They had no weapons of any kind and refused to use violence for religious reasons",
+     "They had been paid by foreign powers and left the country as soon as fighting began",
+     "They had different aims and regions and still believed in the idea of a good tsar"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How far was opposition to Peter a reaction to Westernisation?",
+    "options": [
+     "Entirely, since no rebel had ever complained about taxes, officials or military service",
+     "Not at all, since nobody had objected to the changes in dress, calendar and customs",
+     "Partly, but taxes, recruitment and the loss of old freedoms were often more important",
+     "Mainly, since every revolt had been led by priests who wanted the old alphabet back"
+    ],
+    "answer": 2
+   }
+  ]
+ },
  "Y213.1": {
   "name": "French Revolution and Napoleon: Causes and the Events of 1789",
   "green": [

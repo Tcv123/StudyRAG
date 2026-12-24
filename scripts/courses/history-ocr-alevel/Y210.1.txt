@@ -1,0 +1,57 @@
+# Russia 1645-1698
+## green
+@history-aqa-alevel/1E.1.green 1-10,12,13
+Who was tsar from 1645 to 1676? | Alexis | Fyodor III | Michael | Ivan V
+What did the law code of 1649 do to the peasants? | It tied them to their lords for ever | It gave them land of their own | It freed them from paying taxes | It let them elect their judges
+Which patriarch began reforms of Church books and rituals in 1652? | Nikon | Adrian | Joachim | Filaret
+What is the split in the Russian Church in the mid seventeenth century called? | The Schism | The Embassy | The Assembly | The Service
+Who was tsar from 1676 to 1682? | Fyodor III | Alexis | Ivan V | Michael
+Which minister led Sophia's government? | Vasily Golitsyn | Boris Sheremetev | Fyodor Romodanovsky | Franz Lefort
+In which village did Peter spend much of his boyhood? | Preobrazhenskoe | Poltava | Voronezh | Taganrog
+What was abolished in 1682, when its record books were burned? | The system of ranking nobles by family | The system of taxing foreign merchants | The right of the Church to own any land | The right of soldiers to trade in Moscow
+## amber
+@history-aqa-alevel/1E.1.amber 1-10
+Why did the government want peasants tied to the land in 1649? | Nobles served in the army and needed workers who could not run away | Merchants wanted cheaper bread and had asked for more people on farms | The Church wanted larger congregations in every village in the country | The tsar feared that the peasants would all leave to live in Siberia
+Why did riots break out in Moscow in 1648? | A new salt tax and corrupt officials had angered townspeople | A new calendar and shorter coats had angered the clergy | A Polish army had entered the city and burned the markets | A plague had closed the churches and stopped all trade
+What changes did Nikon make? | He corrected service books and rituals to match Greek practice | He allowed priests to marry and to preach in the Latin language | He closed monasteries and gave their land to the army | He joined the Russian Church with the Church of Rome
+Why did many believers reject these reforms? | They believed that salvation depended on keeping the old rituals exactly | They believed that the reforms had not gone far enough towards the West | They believed that the tsar should be the head of the Church, not Nikon | They believed that the new books had been written by Swedish Lutherans
+Why did Nikon fall from power? | He claimed that the Church stood above the tsar, and a council removed him | He lost a battle against the Poles, and the army refused to follow him again | He supported the Old Believers, and Alexis sent him to live in Siberia | He tried to free the serfs, and the nobles had him killed in his palace
+How did Western influence grow under Alexis? | Foreign officers, doctors and craftsmen worked in Russia, and court plays were staged | Foreign kings and princes visited Moscow, and the first university was opened | Russian nobles were ordered to live abroad, and all children were taught French | Russian merchants opened shops in London, and the army was moved to the Baltic
+What was the purpose of the new-style regiments? | To train Russian soldiers to fight in the Western way | To guard the tsar's palace against a rising of the serfs | To collect taxes from the peasants in distant provinces | To protect foreign merchants on the road to Archangel
+What reform of the army and nobility did Fyodor III carry out? | He ended appointments based on a family's place in old records | He ended the use of guns and brought back the old cavalry | He let serfs become officers after they had served for ten years | He replaced all Russian officers with men from Poland and Sweden
+How did Peter's childhood affect him? | He saw relatives killed, disliked the Kremlin and learned from soldiers and foreigners | He was educated by monks, loved the Kremlin and disliked all soldiers and foreigners | He grew up in Sweden, disliked Russia and could speak very little of the language | He was raised by Sophia, trusted her fully and wished to rule in the same way
+Why did Ivan V remain tsar after 1689? | He was no threat to Peter and carried out the religious ceremonies | He had led the soldiers who had removed Sophia from her position | He had the support of the Streltsy, who refused to accept Peter | He was the elder brother and had taken control of foreign policy
+## red
+@history-aqa-alevel/1E.1.red 1,3,4
+How backward was Russia in 1645? | It lagged behind the West in trade, schooling and technology, but its state was already able to grow | It lagged behind the West in every way, and it had no Church, no laws and no army of any kind | It was ahead of the West in trade and technology, but it had a weak and divided government | It was equal to the West in every way, and it had many ports, banks, schools and factories
+What was the main significance of the Law Code of 1649? | It completed serfdom and tied every group to its duties to the state | It ended serfdom and gave each group the freedom to choose its work | It weakened the tsar and gave the nobles the right to approve taxes | It weakened the nobles and gave the Church the power to judge them
+How did the Church schism help the growth of the state? | A divided and weakened Church was less able to resist control by the tsar | A stronger and united Church gave the tsar more money and more soldiers | The Old Believers joined the government and brought in Western methods | The schism ended all religious life and left the state with no opponents
+How far did Alexis prepare the way for Peter? | He began to use Western skills and a stronger state, but he respected tradition | He completed the reforms of the army, Church and calendar, and Peter only copied them | He opposed all change, and Peter had to start with nothing when he became tsar | He built St Petersburg and a navy, and Peter was given the credit for both
+How successful was Sophia as regent? | She gained peace with Poland and China, but military failure and her sex weakened her claim | She won the Crimea and a port on the Black Sea, but her own ministers turned against her | She ended serfdom and gave power to a parliament, but the nobles restored the old system | She lost Kiev and all of Siberia, and Peter was asked to return by the King of Poland
+Which was the most important result of the Great Embassy for Russia? | Peter returned with experts and a firmer belief in the need for change | Peter returned with an army from England that defeated the Streltsy | Peter returned with a treaty that brought all of Europe into war with Turkey | Peter returned with a loan that paid for the whole of the Great Northern War
+Which best explains why there was more change by 1698 than in earlier reigns? | A ruler with real power, energy and experience of the West was now in full control | A strong middle class had grown up in the towns and demanded a new kind of state | A series of defeats by Poland had led the nobles to ask for foreign government | A new Church leader had ordered that all of the old customs should be given up
+## w-green
+@history-aqa-alevel/1E.1.w-green 1,2
+O4 | features of the reign of Tsar Alexis. | 1649; Nikon; Poland; Razin; Foreigners
+O6 | events in Russia between 1645 and 1698. | Alexis; Law Code; Nikon; Kiev; 1682; Sophia; 1689; Azov; Embassy
+## w-amber
+@history-aqa-alevel/1E.1.w-amber 1,2
+P10 | Explain why serfdom was made legal in 1649. | Nobles; Army; Runaways; Tax; 1648 riots
+P10 | Explain why there was a schism in the Russian Church. | Nikon; Greek books; Ritual; Pride; Old Believers
+## w-red
+E25 | Russia changed very little in the years 1645 to 1698. | For: serfdom, Church, autocracy, few towns; Against: law code, schism, Kiev, foreign officers, Azov, Embassy; Judgement: life changed little for most people, but the state had already begun to look West
+W10 | Which of the following had the greater effect on Russia? ~ The Law Code of 1649 ~ The schism in the Church | (i) Serfdom, service, lasted 200 years; (ii) Old Believers, weaker Church, distrust of change; Judgement
+## practice
+@history-aqa-alevel/1E.1.practice 1,2,6,8,10,11,14,16
+O4 | reasons why Sophia was able to become regent. | Streltsy; Ivan; Age; Ability
+O4 | foreign influences in Russia before 1698. | Officers; German Suburb; Trade; Kiev scholars; Theatre
+O6 | problems of Russia in 1645. | Serfs; Trade; Poland; Sweden; Tatars; Education; Church; Finance
+P10 | Explain why Tsar Alexis was called a ruler between old and new. | Piety; Foreigners; Theatre; Law; Army
+P10 | Explain why Peter was able to take full power by 1696. | 1689; Mother; Ivan; Guards; Azov
+E25 | Tsar Alexis did more to strengthen serfdom than to modernise Russia. | For: 1649; Against: army, trade, Kiev; Judgement
+E25 | The Church schism was the most important event in Russia before 1682. | For: Old Believers; Against: 1649, Kiev, Razin; Judgement
+W10 | Which of the following did more to help Peter to gain power? ~ The failures of Sophia ~ His own supporters | (i) Crimea, regency ended with age; (ii) Regiments, Naryshkins, Patriarch; Judgement
+W10 | Which of the following was the greater obstacle to change in Russia before 1698? ~ The Church ~ Serfdom | (i) Tradition, distrust of foreigners; (ii) No free labour, few towns; Judgement
+W10 | Which of the following had the greater influence on Peter? ~ His childhood ~ The Great Embassy | (i) 1682, German Suburb; (ii) Shipyards, experts; Judgement
+W10 | Which of the following was the more important event? ~ The capture of Azov ~ The defeat of the Streltsy revolt | (i) First fleet, prestige; (ii) End of old army, terror; Judgement
+W10 | Which of the following ruled Russia more successfully? ~ Tsar Alexis ~ Sophia | (i) Law, Kiev, but revolts; (ii) Peace of 1686, Nerchinsk, but Crimea; Judgement

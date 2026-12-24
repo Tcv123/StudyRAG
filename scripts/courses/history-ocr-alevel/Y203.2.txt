@@ -1,0 +1,37 @@
+# The Crusader States in the 12th century
+## green
+@history-aqa-alevel/1A.2.green 1-3,5,16-20
+@history-aqa-alevel/1A.3.green 3,4,9-14
+What does the word "Outremer" mean? | "Beyond the sea" | "Land of God" | "New kingdom" | "Holy city"
+Which woman held power in Jerusalem with her son Baldwin III until 1152? | Melisende | Sibylla | Alice | Agnes of Courtenay
+Which child became king of Jerusalem in 1185 and died in 1186? | Baldwin V | Baldwin IV | Amalric | Conrad
+## amber
+@history-aqa-alevel/1A.2.amber 1-6,16-20
+@history-aqa-alevel/1A.3.amber 4,8-10,12,13
+What happened when Baldwin II died in 1131? | Melisende, Fulk and their baby son were all to share the crown | The barons chose a new king from the Italian merchants of Acre | The kingdom was divided between his four sons and a nephew | The Templars took control and ruled until a crusade arrived
+How was the quarrel between Baldwin III and Melisende settled in 1152? | He took Jerusalem by force, and she kept Nablus but gave up power | She defeated him in battle, and he went to live in Constantinople | They agreed to divide the kingdom, and each ruled half until 1174 | The Pope chose between them, and she was sent to a French convent
+What happened after the death of Baldwin V in 1186? | Sibylla was crowned and then crowned her husband Guy, against the wishes of Raymond | Raymond was crowned by the Patriarch and then sent Guy and Sibylla back to France | Saladin entered the city and then chose Raymond as king in return for a yearly payment | The barons met at Nablus and then crowned Reynald with the support of the Templars
+## red
+@history-aqa-alevel/1A.2.red 1-3,7,10
+@history-aqa-alevel/1A.3.red 4,8
+Which was the most important reason why the Crusader States survived until the 1140s? | The disunity of their Muslim neighbours, which gave the settlers time to build defences | The large number of settlers, who soon made up most of the population of Outremer | The regular armies sent each year by the Pope, who paid for all of the main castles | The friendship of Egypt, whose rulers guarded the southern border of the kingdom
+How strong was the monarchy in Jerusalem? | Strong under able adult kings, but at risk whenever the heir was a child, a woman or ill | Weak at all times, since the barons were able to choose a new king at the start of each year | Strong at all times, since the crown always passed quietly from father to eldest son | Weak until 1174, when Baldwin IV ended the power of the barons and Military Orders
+Did castles or armies matter more to the defence of Outremer? | They worked together, since castles could hold out only if a field army came to relieve them | Castles mattered more, since the Crusader States never put an army into the field before 1187 | Armies mattered more, since nearly all the castles had been given up by the year 1130 | Neither mattered, since the sea and the desert kept every Muslim army out of the region
+## w-green
+@history-aqa-alevel/1A.2.w-green 1,2
+@history-aqa-alevel/1A.3.w-green 2
+@history-aqa-alevel/1A.2.w-green 4
+## w-amber
+@history-aqa-alevel/1A.2.w-amber 1,2
+@history-aqa-alevel/1A.3.w-amber 2,3
+## w-red
+E25 | Disputes over the succession were the greatest weakness of the kingdom of Jerusalem in the years 1100 to 1186. | For: 1131, 1152, 1174 to 1186; Against: manpower, money, Muslim unity, little Western help; Judgement: they became fatal only when Saladin was ready to use them
+W10 | Which of the following did more to help the Crusader States to survive? ~ The Military Orders ~ Muslim disunity | (i) Trained knights, castles, income from Europe; (ii) Rival cities, Sunni and Shia, truces; Disunity gave the time in which the Orders grew
+## practice
+@history-aqa-alevel/1A.2.practice 1,2,5,6,8,9,12,14,15
+@history-aqa-alevel/1A.3.practice 2,4,6,9,10,16
+W10 | Which of the following was the greater problem for the Crusader States? ~ Shortage of people ~ Shortage of money | (i) Pilgrims went home, few knights, open land; (ii) Castles, fiefs of money, Orders bought land; Judgement
+W10 | Which of the following did more to strengthen the kingdom of Jerusalem? ~ Baldwin I ~ Baldwin III | (i) Ports, borders, royal power; (ii) Ascalon 1153, Byzantine marriage, but Damascus lost to Nur ad-Din; Judgement
+W10 | Which of the following was more useful to the Crusader States? ~ Italian merchants ~ Castles | (i) Ships, ports, trade tax; (ii) Shelter, control of roads, need for garrisons; Judgement
+W10 | Which of the following was the more serious crisis? ~ The dispute between Baldwin III and Melisende ~ The events of 1183 to 1186 | (i) Short, clear result; (ii) Dying king, Guy and Raymond, Saladin ready; Judgement
+W10 | Which of the following gave more help to Outremer in the 12th century? ~ Byzantium ~ Western Europe | (i) Marriages, 1158, Egypt 1169, ended after 1180; (ii) Settlers, money, Orders, few crusades; Judgement

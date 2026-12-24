@@ -1,0 +1,31 @@
+# The First Crusade, 1095-99
+## green
+@history-aqa-alevel/1A.1.green 1,2,4,6-8,11-16,18-20
+@history-aqa-alevel/1A.2.green 4
+Who took control of Edessa in March 1098? | Baldwin of Boulogne | Bohemond | Tancred | Stephen of Blois
+Which bishop was the pope's representative on the First Crusade? | Adhemar of Le Puy | Bernard of Clairvaux | Arnulf of Chocques | Peter Bartholomew
+At which battle in July 1097 did the crusaders beat Kilij Arslan? | Dorylaeum | Manzikert | Harran | Hattin
+What name was given to the ruler chosen for Jerusalem in July 1099, who refused to be called king? | Godfrey of Bouillon | Raymond of Toulouse | Robert of Normandy | Baldwin of Bourcq
+## amber
+@history-aqa-alevel/1A.1.amber 1,2,4-9,11-19
+Why did Baldwin leave the main army in 1097 to 1098? | He wanted lands of his own and was invited to help the Christians of Edessa | He wanted to go home and had been given a ship by the Byzantine emperor | He had been wounded at Nicaea and was unable to march with the infantry | He had been sent to Egypt to make an alliance with the Fatimid caliph
+How did Turkish armies usually fight? | With fast horse archers who avoided close combat and used surprise | With heavy cavalry who charged in a line and carried long lances | With foot soldiers who fought in a square and used very long spears | With large siege towers that were pulled along by teams of oxen
+What was the main strength of the crusaders in battle? | The charge of heavily armed knights, supported by foot soldiers | The skill of their horse archers, supported by light camels | The size of their fleet, which could carry the whole army | The use of gunpowder, which frightened the Turkish horses
+## red
+@history-aqa-alevel/1A.1.red 1-4,6-10
+How should the capture of Edessa, Antioch and Jerusalem be compared? | Edessa was won by a deal, Antioch by treachery and Jerusalem by assault | Edessa was won by assault, Antioch by a deal and Jerusalem by treachery | All three were won by long sieges in which Byzantine troops led the attack | All three were given up by their Muslim rulers in return for large payments
+## w-green
+@history-aqa-alevel/1A.1.w-green 1-4
+## w-amber
+@history-aqa-alevel/1A.1.w-amber 1,3,4
+P10 | Explain why the capture of Antioch was the hardest part of the First Crusade. | Walls; Hunger; Relief armies; Betrayal; Kerbogha; Morale
+## w-red
+E25 | The leadership of the nobles was the main reason for the success of the First Crusade. | For: Bohemond at Dorylaeum and Antioch, Godfrey; Against: quarrels, Muslim disunity, faith, Byzantine help; Judgement: skilful at moments of danger, but division among Muslims gave the chance
+W10 | Which of the following did more to cause the First Crusade? ~ The appeal of Alexios in 1095 ~ The aims of Pope Urban II | (i) Need for troops, timing, Piacenza; (ii) Papal leadership, Jerusalem, indulgence, preaching tour; The appeal gave the occasion and Urban gave it its scale
+## practice
+@history-aqa-alevel/1A.1.practice 1,3-12,14-17
+W10 | Which of the following was the greater reason why people joined the First Crusade? ~ Religious belief ~ Hope of land and wealth | (i) Indulgence, pilgrimage, cost of going; (ii) Baldwin and Bohemond, but most went home; Judgement
+W10 | Which of the following was the more important event in the First Crusade? ~ The capture of Antioch ~ The capture of Jerusalem | (i) Eight months, Kerbogha beaten, way south opened; (ii) The goal itself, massacre, new kingdom; Judgement
+W10 | Which of the following did more to help the First Crusade to succeed? ~ Muslim disunity ~ Military skill | (i) Deaths of 1092, Sunni and Shia, rival princes; (ii) Dorylaeum, siege towers, knights; Judgement
+W10 | Which of the following had the greater effect on the First Crusade? ~ Byzantine help ~ Quarrels among the leaders | (i) Guides, supplies, Nicaea, but Tatikios left; (ii) Antioch delay, Raymond and Bohemond; Judgement
+W10 | Which of the following was more important in the First Crusade? ~ Bohemond ~ Raymond of Toulouse | (i) Battles, plan to enter Antioch, stayed behind; (ii) Largest army, money, pushed on to Jerusalem; Judgement

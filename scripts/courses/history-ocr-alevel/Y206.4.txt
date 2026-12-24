@@ -1,0 +1,39 @@
+# Spain: overseas policies and the economy
+## green
+@history-aqa-alevel/1B.1.green 1,3,4
+@history-aqa-alevel/1B.2.green 1-8,15-19
+@history-edexcel-gcse/P1.3.green 15,18
+Which island in the Caribbean was the first centre of Spanish rule? | Hispaniola | Cuba | Jamaica | Puerto Rico
+Which Italian duchy did Charles take over in 1535? | Milan | Naples | Venice | Savoy
+## amber
+@history-aqa-alevel/1B.1.amber 2-6,17,18
+@history-aqa-alevel/1B.2.amber 1-9,17,18
+Why did Spanish farming come under strain by the 1550s? | Population and prices grew faster than the supply of grain | Population fell so much that there was nobody to work the land | The crown had banned sheep farming and closed the main markets | Farmers had moved to the Indies and had taken their animals there
+How did trade with the Indies affect Seville? | It grew quickly, as all ships to and from the New World had to use it | It declined quickly, as merchants preferred to use the port of Burgos | It was closed to Spaniards, as the trade was run by Genoese bankers | It stayed a small town, as most of the goods were landed in Portugal
+## red
+@history-aqa-alevel/1B.1.red 1-3
+@history-aqa-alevel/1B.2.red 1-5,8
+How far was Spanish foreign policy after 1519 shaped by Spanish interests? | Partly, since the Mediterranean mattered to Spain but the German wars did not | Entirely, since Charles refused to fight outside the lands of Castile and Aragon | Not at all, since no Spanish soldier took part in any of Charles's campaigns | Mainly, since the wars in Germany had been started by the merchants of Seville
+## w-green
+@history-aqa-alevel/1B.2.w-green 3
+@history-aqa-alevel/1B.2.practice 3,4
+@history-aqa-alevel/1B.2.w-green 4
+## w-amber
+@history-aqa-alevel/1B.1.w-amber 4
+@history-aqa-alevel/1B.2.w-amber 2,3
+@history-aqa-alevel/1B.2.practice 10
+## w-red
+E25 | The New World brought Spain more benefits than problems in the years 1492 to 1556. | For: silver, credit, prestige, trade of Seville; Against: prices, war, dependence, native deaths; Judgement: a gain for the crown at once, and a doubtful one for the economy
+W10 | Which of the following was the more important conquest for Spain? ~ Mexico ~ Peru | (i) First great empire, model of rule, silver at Zacatecas; (ii) Potosí, civil wars, distance; Judgement
+## practice
+@history-aqa-alevel/1B.1.practice 5,7,10,15,17
+@history-aqa-alevel/1B.2.practice 5,7,9,14,15,16
+O4 | effects of the New World on the Spanish economy. | Silver; Prices; Seville; Credit; Emigration
+P10 | Explain why Pizarro was able to conquer the Incas. | Civil war; Smallpox; Capture; Horses; Allies
+P10 | Explain why the Italian Wars mattered to Spain. | Naples; France; Milan; Route north; Prestige
+E25 | The motives of the conquistadors were gold and nothing else. | For: ransom, encomienda; Against: faith, honour, crown; Judgement
+W10 | Which of the following did more to destroy the Aztec Empire? ~ Disease ~ The leadership of Cortés | (i) Smallpox 1520; (ii) Allies, siege; Judgement
+W10 | Which of the following was the greater threat to Spain between 1516 and 1556? ~ France ~ The Ottoman Empire | (i) Italy, Navarre, Pavia; (ii) Coasts, Algiers, Moriscos; They worked together; Judgement
+W10 | Which of the following gained more from the New World by 1556? ~ The crown ~ The settlers | (i) Fifth, credit, control; (ii) Labour, land, New Laws weakened; Judgement
+W10 | Which of the following was the more successful ruler in foreign policy? ~ Ferdinand ~ Charles I | (i) Naples, Navarre, limited aims; (ii) Pavia, Milan, Tunis, but debt; Judgement
+W10 | Which of the following did more harm to the economy of Castile? ~ Rising prices ~ War taxation | (i) Exports, wages; (ii) Commoners, loans; Judgement
