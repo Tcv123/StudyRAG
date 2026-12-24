@@ -343,6 +343,7 @@ const EXAM_DATES = {
     { paper: 'Component 3 — Study of Judaism', date: '2027-06-07', time: 'AM', duration: '1h' },
   ],
   // OCR H505, from OCR's final June 2027 timetable.
+  // OCR H505, from OCR's final June 2027 timetable.
   'History_OCR|alevel': [
     { paper: 'Unit 3 — Thematic Study and Historical Interpretations', date: '2027-05-19', time: 'PM', duration: '2h 30m' },
     { paper: 'Unit 1 — British Period Study and Enquiry', date: '2027-05-26', time: 'AM', duration: '1h 30m' },

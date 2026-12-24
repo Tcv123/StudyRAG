@@ -4604,7 +4604,7 @@
       emoji: '📜',
       page: 'diagnostics/history-ocr-alevel-diagnostic.html',
       examinedTotal: 18,
-      /* One unit from each of three groups, so 18 of these 198 topics are examined.
+      /* One unit from each of three groups, so 18 of these 202 topics are examined.
          Y106 and Y107 share the EQ enquiry, so a Unit 1 choice names what it hides.
          OCR has more units than these; they are added when their content is built. */
       optionGroups: [
@@ -4640,6 +4640,7 @@
             { value: 'Y214', label: 'Y214 France 1814–70', prefix: 'Y214.' },
             { value: 'Y215', label: 'Y215 Italy and Unification 1789–1896', prefix: 'Y215.' },
             { value: 'Y216', label: 'Y216 The USA in the 19th Century 1803–c.1890', prefix: 'Y216.' },
+            { value: 'Y217', label: 'Y217 Japan 1853–1937', prefix: 'Y217.' },
             { value: 'Y218', label: 'Y218 International Relations 1890–1941', prefix: 'Y218.' },
             { value: 'Y219', label: 'Y219 Russia 1894–1941', prefix: 'Y219.' },
             { value: 'Y220', label: 'Y220 Italy 1896–1943', prefix: 'Y220.' },
@@ -4774,6 +4775,10 @@
         { id: 'Y216.2', name: 'USA in the 19th Century: Native Americans', sub: 'Tecumseh, removal, the Plains, the Dawes Act' },
         { id: 'Y216.3', name: 'USA in the 19th Century: Sectional Tension, 1850–61', sub: '1850, Kansas, Dred Scott, secession' },
         { id: 'Y216.4', name: 'USA in the 19th Century: The Civil War, 1861–65', sub: 'Lincoln, Lee, Grant, emancipation' },
+        { id: 'Y217.1', name: 'Japan: Foreign Intrusion and Tokugawa Japan, 1853–68', sub: 'Perry, the unequal treaties, Satsuma and Choshu' },
+        { id: 'Y217.2', name: 'Japan: Westernisation and Nationalism in Meiji Japan, 1868–1912', sub: 'The end of the samurai, industry, the 1889 constitution' },
+        { id: 'Y217.3', name: 'Japan: Foreign Relations and Overseas Expansion, 1868–1920', sub: 'China, Russia, Korea, Versailles, Washington' },
+        { id: 'Y217.4', name: 'Japan: The Growth of Nationalism, 1920–37', sub: 'The 1920s, the Depression, Manchuria, the 1936 coup' },
         { id: 'Y218.1', name: 'International Relations: The Causes and Nature of the First World War', sub: 'Crises, July 1914, the fronts, victory' },
         { id: 'Y218.2', name: 'International Relations: The Paris Peace Conference and the League, 1919–35', sub: 'Treaties, the League, Locarno, Abyssinia' },
         { id: 'Y218.3', name: 'International Relations: Dictators and Appeasers, 1929–41', sub: 'Hitler, Mussolini, Munich, the Pact' },
