@@ -4358,7 +4358,7 @@
       emoji: '📜',
       page: 'diagnostics/history-aqa-alevel-diagnostic.html',
       examinedTotal: 10,
-      /* One breadth study and one depth study, so 10 of these 110 topics are examined.
+      /* One breadth study and one depth study, so 10 of these 116 topics are examined.
          AQA has more options than these; they are added when their content is built. */
       optionGroups: [
         {
@@ -4394,6 +4394,7 @@
             { value: '2Q', label: '2Q The American Dream: USA, 1945–1980', prefix: '2Q.' },
             { value: '2R', label: '2R The Cold War, c1945–1991', prefix: '2R.' },
             { value: '2S', label: '2S The Making of Modern Britain, 1951–2007', prefix: '2S.' },
+            { value: '2T', label: '2T The Crisis of Communism: the USSR and the Soviet Empire, 1953–2000', prefix: '2T.' },
           ],
         },
       ],
@@ -4508,6 +4509,12 @@
         { id: '2S.4', name: 'Making of Modern Britain: The Impact of Thatcherism, 1979–87', sub: 'Monetarism, Falklands, miners, privatisation' },
         { id: '2S.5', name: 'Making of Modern Britain: Towards a New Consensus, 1987–97', sub: 'Poll tax, Major, Labour changes' },
         { id: '2S.6', name: 'Making of Modern Britain: The Era of New Labour, 1997–2007', sub: 'Blair, devolution, peace in Ireland, Iraq' },
+        { id: '2T.1', name: 'Crisis of Communism: De-Stalinisation, 1953–64', sub: 'Khrushchev, Secret Speech, Cuba' },
+        { id: '2T.2', name: 'Crisis of Communism: Years of Stagnation, 1964–85', sub: 'Brezhnev, dissidents, Afghanistan' },
+        { id: '2T.3', name: 'Crisis of Communism: The Gorbachev Revolution, 1985–2000', sub: 'Glasnost, the coup, Yeltsin, Putin' },
+        { id: '2T.4', name: 'Crisis of Communism: Soviet Satellites, 1953–68', sub: 'Hungary, Berlin Wall, Prague Spring' },
+        { id: '2T.5', name: 'Crisis of Communism: ‘Real Existing Socialism’, 1968–80', sub: 'Husák, Kádár, Honecker, Solidarity' },
+        { id: '2T.6', name: 'Crisis of Communism: Collapse of the Soviet Empire, 1980–2000', sub: '1989, Romania, the new states' },
       ],
     },
     'Politics_AQA|alevel': {

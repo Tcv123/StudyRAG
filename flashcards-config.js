@@ -1800,6 +1800,12 @@
       { num: '2S.4', name: 'Making of Modern Britain: The Impact of Thatcherism, 1979–87' },
       { num: '2S.5', name: 'Making of Modern Britain: Towards a New Consensus, 1987–97' },
       { num: '2S.6', name: 'Making of Modern Britain: The Era of New Labour, 1997–2007' },
+      { num: '2T.1', name: 'Crisis of Communism: De-Stalinisation, 1953–64' },
+      { num: '2T.2', name: 'Crisis of Communism: Years of Stagnation, 1964–85' },
+      { num: '2T.3', name: 'Crisis of Communism: The Gorbachev Revolution, 1985–2000' },
+      { num: '2T.4', name: 'Crisis of Communism: Soviet Satellites, 1953–68' },
+      { num: '2T.5', name: 'Crisis of Communism: ‘Real Existing Socialism’, 1968–80' },
+      { num: '2T.6', name: 'Crisis of Communism: Collapse of the Soviet Empire, 1980–2000' },
     ],
     'Politics|AQA|alevel': [
       { num: '1.1', name: 'The Constitution' },
