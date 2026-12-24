@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 2.2 — Equality</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #6d28d9; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #5b21b6; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #5b21b6; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #6d28d9; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.2 Equality</h1>
+<p class="spec-ref">Edexcel A-level Religious Studies (9RS0) &mdash; Paper 2: Religion and ethics</p>
+
+<h2>What this topic covers</h2>
+
+<p>Are all people really treated as <strong>equal</strong>? This topic looks at <strong>gender</strong>, <strong>race</strong> and <strong>disability</strong>. It asks how Christian and secular ideas have helped or harmed equality.</p>
+
+<table>
+    <tr><th>Term</th><th>Meaning</th></tr>
+    <tr><td><strong>Prejudice</strong></td><td>An unfair <strong>attitude</strong> formed without good reason</td></tr>
+    <tr><td><strong>Discrimination</strong></td><td>Unfair <strong>treatment</strong> because of who someone is</td></tr>
+    <tr><td><strong>Equality</strong></td><td>The idea that all people have the same <strong>worth</strong></td></tr>
+</table>
+
+<p>Equality doesn't always mean treating people <strong>the same</strong>. A person who uses a wheelchair needs a ramp to have the same chance as someone else.</p>
+
+<h2>1. Christian teaching</h2>
+
+<ul>
+    <li><strong>Genesis 1:27:</strong> all people are made in the <strong>image of God</strong>, "male and female".</li>
+    <li><strong>Galatians 3:28:</strong> there is neither Jew nor Greek, slave nor free, male nor female, for all are <strong>one in Christ</strong>.</li>
+    <li><strong>Luke 10:25–37:</strong> in the <strong>Good Samaritan</strong>, the hero belongs to a hated group.</li>
+    <li><strong>James 2:1–4:</strong> don't treat the rich better than the poor.</li>
+</ul>
+
+<p>But the Bible also has passages that have been used <strong>against</strong> equality, such as those that tell slaves to obey their masters and women to be silent.</p>
+
+<h2>2. Gender</h2>
+
+<table>
+    <tr><th></th><th>Complementarian</th><th>Egalitarian</th></tr>
+    <tr><td><strong>Main idea</strong></td><td>Men and women have equal worth but different <strong>roles</strong></td><td>Men and women may take the <strong>same</strong> roles</td></tr>
+    <tr><td><strong>Bible</strong></td><td>Genesis 2: Eve is made as a "<strong>helper</strong>"; Ephesians 5; 1 Timothy 2</td><td>Genesis 1:27; Galatians 3:28; women such as Phoebe and Junia in Romans 16</td></tr>
+    <tr><td><strong>Leaders in church</strong></td><td>Men only</td><td>Men and women</td></tr>
+</table>
+
+<ul>
+    <li>The <strong>Catholic</strong> Church ordains only men.</li>
+    <li>The <strong>Church of England</strong> has ordained women as priests since <strong>1994</strong>. Its Synod voted in <strong>2014</strong> to allow women <strong>bishops</strong>.</li>
+</ul>
+
+<p><strong>Secular</strong> thinkers have argued for equal rights too. <strong>John Stuart Mill</strong> wrote <em>The Subjection of Women</em> in 1869. He said that society wastes half of its talent. In Britain, women gained the vote on the same terms as men in <strong>1928</strong>, and the <strong>Equal Pay Act</strong> came in 1970.</p>
+
+<h2>3. Race</h2>
+
+<h3>Martin Luther King</h3>
+
+<p>King (1929 to 1968) was a Baptist minister in the USA. He led the struggle against <strong>segregation</strong>, which kept black and white people apart.</p>
+
+<table>
+    <tr><th>Year</th><th>Event</th></tr>
+    <tr><td>1955 to 1956</td><td><strong>Montgomery bus boycott</strong>, after Rosa Parks refused to give up her seat</td></tr>
+    <tr><td>1963</td><td><em>Letter from Birmingham Jail</em> and the "<strong>I Have a Dream</strong>" speech</td></tr>
+    <tr><td>1964</td><td><strong>Civil Rights Act</strong>; King won the Nobel Peace Prize</td></tr>
+    <tr><td>1968</td><td>King was <strong>murdered</strong> in Memphis</td></tr>
+</table>
+
+<p>His ideas came from his faith and from <strong>Gandhi</strong>.</p>
+
+<ul>
+    <li><strong>Agape:</strong> we should love our enemies, and try to win them over, not defeat them.</li>
+    <li><strong>Non-violence</strong> isn't passive. It creates a <strong>tension</strong> that makes people face injustice.</li>
+    <li><strong>Unjust laws:</strong> King quoted <strong>Augustine</strong>, who said that an unjust law is no law at all. A person who breaks such a law must do so <strong>openly</strong> and accept the punishment.</li>
+</ul>
+
+<p><strong>Criticism:</strong> <strong>Malcolm X</strong> thought that non-violence asked black people to accept suffering. Others say that court cases, and the fear of unrest, also brought change.</p>
+
+<h3>Apartheid</h3>
+
+<p>In South Africa, some leaders of the <strong>Dutch Reformed Church</strong> used the Bible to defend <strong>apartheid</strong>, the separation of races. Archbishop <strong>Desmond Tutu</strong> said that it was completely against the gospel. After it ended, he led the <strong>Truth and Reconciliation Commission</strong>, which looked for truth and forgiveness and not revenge.</p>
+
+<h2>4. Disability</h2>
+
+<table>
+    <tr><th>Model</th><th>Where is the problem?</th><th>Answer</th></tr>
+    <tr><td><strong>Medical</strong></td><td>In the person's <strong>condition</strong></td><td>Treat or cure it</td></tr>
+    <tr><td><strong>Social</strong></td><td>In <strong>barriers</strong> in society, such as steps and attitudes</td><td>Remove the barriers</td></tr>
+</table>
+
+<p><strong>Joni Eareckson Tada</strong> was paralysed in a diving accident in <strong>1967</strong>, when she was 17. She became an artist, writer and Christian campaigner. She teaches that God can work through <strong>suffering</strong>, and that disabled people have full worth. Her organisation gives out wheelchairs around the world. She also speaks against <strong>assisted dying</strong>.</p>
+
+<h3>Healing stories</h3>
+
+<p>Jesus healed blind and paralysed people. Some disabled Christians welcome these stories, because Jesus <strong>noticed</strong> people whom others ignored. Others worry that they make disability look like something <strong>wrong</strong> that must be taken away. In <strong>John 9:3</strong>, Jesus says that a man's blindness wasn't caused by sin.</p>
+
+<h2>5. Secular theories</h2>
+
+<table>
+    <tr><th>Theory</th><th>Why equality?</th><th>Problem</th></tr>
+    <tr><td><strong>Kant</strong></td><td>All rational beings have <strong>dignity</strong></td><td>What about people who can't reason?</td></tr>
+    <tr><td><strong>Utilitarianism</strong></td><td>"Each to count for one". Prejudice causes misery.</td><td>A majority might <strong>gain</strong> from treating a minority badly</td></tr>
+    <tr><td><strong>Human rights</strong></td><td>Everyone has the same basic rights</td><td>What are they <strong>based</strong> on, if not on God or human nature?</td></tr>
+</table>
+
+<p>The <strong>Equality Act 2010</strong> protects people in Great Britain from discrimination on grounds that include sex, race, disability, age, religion and sexual orientation.</p>
+
+<h2>6. Has religion helped or harmed equality?</h2>
+
+<table>
+    <tr><th>Helped</th><th>Harmed</th></tr>
+    <tr><td><strong>Wilberforce</strong> and the end of the slave trade</td><td>Slave owners quoted the <strong>Bible</strong></td></tr>
+    <tr><td><strong>King</strong> and civil rights</td><td>Some white churches defended <strong>segregation</strong></td></tr>
+    <tr><td><strong>Tutu</strong> and the end of apartheid</td><td>Some churches supported <strong>apartheid</strong></td></tr>
+    <tr><td>Hospitals, schools and charities</td><td>Women kept out of <strong>leadership</strong></td></tr>
+</table>
+
+<p>One explanation is that religious people have often followed the <strong>culture</strong> around them. Reformers went back to the Bible's central teaching to challenge it.</p>
+
+<h2>7. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 12-mark "assess" question.</p>
+
+<p><em>"Religion has done more to prevent equality than to promote it."</em></p>
+
+<div class="answer">
+    <p>There is evidence for this claim. Slave owners used Paul's words to slaves, some South African churches defended apartheid, and many Christians still say that women can't be priests. Critics see a pattern in which religion gives God's blessing to those who have power. However, some of the strongest movements for equality were also religious. King's belief that all people are made in God's image was the reason for his protest, and not just decoration. Tutu used the same belief against apartheid. It could be said that the harm came when Christians followed their culture, and that the good came when they went back to their central teaching. The record is therefore mixed, but the heart of Christian teaching supports equality more than it prevents it.</p>
+</div>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up <strong>prejudice</strong> and <strong>discrimination</strong>.</li>
+    <li>Telling King's life story without explaining his <strong>ideas</strong>.</li>
+    <li>Writing about disabled people only as people who <strong>suffer</strong>.</li>
+    <li>Saying that <strong>all</strong> Christians agree on the roles of men and women.</li>
+</ul>
+
+<div class="exam-tip">Use Galatians 3:28 with care. Say how it is used, and then how a complementarian would reply that it's about <strong>salvation</strong> and not about roles.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give two Bible texts that support equality?</li>
+    <li>Can you compare complementarian and egalitarian views?</li>
+    <li>Can you explain King's view of unjust laws?</li>
+    <li>Can you explain the medical and social models of disability?</li>
+    <li>Can you say whether religion has helped or harmed equality?</li>
+</ul>
+
+</div>
+</body>
+</html>

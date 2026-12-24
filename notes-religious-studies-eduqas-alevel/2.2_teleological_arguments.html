@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.2 — Teleological Arguments</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #6d28d9; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #5b21b6; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #5b21b6; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #6d28d9; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.2 Teleological Arguments</h1>
+<p class="spec-ref">Eduqas A-level Religious Studies (A120) &mdash; Component 2: Philosophy of religion</p>
+
+<h2>What this topic covers</h2>
+
+<p>The design argument starts from <strong>order</strong> and <strong>purpose</strong> in the world. It concludes that there must be a <strong>designer</strong>, and that this is God. It is also called the <strong>teleological</strong> argument, from the Greek <em>telos</em>, meaning end or purpose.</p>
+
+<div class="definition">
+    The argument is <strong>a posteriori</strong> (based on experience) and <strong>inductive</strong> (the evidence makes the conclusion <strong>probable</strong>, not certain).
+</div>
+
+<h2>1. Aquinas: the Fifth Way</h2>
+
+<p>Thomas Aquinas (1225 to 1274) noticed that natural things act in a <strong>regular</strong> way towards an <strong>end</strong>. An acorn becomes an oak. But an acorn has no mind, so it can't aim at anything. Something with intelligence must direct it.</p>
+
+<p>His example is an <strong>arrow</strong>. It reaches its target only because an <strong>archer</strong> aims it. The being that directs all natural things to their end is God.</p>
+
+<h2>2. Paley: the watch</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 111" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Paley’s argument" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="rs_design" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#5b21b6"/></marker></defs>
+<rect x="10" y="10" width="150.5" height="91" rx="8" fill="#ede9fe" stroke="#5b21b6" stroke-width="1.5"/><text x="85.25" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">A watch</text><text x="85.25" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Parts work</text><text x="85.25" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">together</text><rect x="186.5" y="10" width="150.5" height="91" rx="8" fill="#ede9fe" stroke="#5b21b6" stroke-width="1.5"/><text x="261.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">A maker</text><text x="261.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">It must have</text><text x="261.75" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">a designer</text><line x1="162.5" y1="55.5" x2="183.5" y2="55.5" stroke="#5b21b6" stroke-width="2" marker-end="url(#rs_design)"/><rect x="363" y="10" width="150.5" height="91" rx="8" fill="#ede9fe" stroke="#5b21b6" stroke-width="1.5"/><text x="438.25" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">The world</text><text x="438.25" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Also has order</text><text x="438.25" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">and purpose</text><line x1="339" y1="55.5" x2="360" y2="55.5" stroke="#5b21b6" stroke-width="2" marker-end="url(#rs_design)"/><rect x="539.5" y="10" width="150.5" height="91" rx="8" fill="#ede9fe" stroke="#5b21b6" stroke-width="1.5"/><text x="614.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">God</text><text x="614.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">So the world</text><text x="614.75" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">has a designer</text><line x1="515.5" y1="55.5" x2="536.5" y2="55.5" stroke="#5b21b6" stroke-width="2" marker-end="url(#rs_design)"/>
+</svg></div>
+
+<p>William Paley wrote <em>Natural Theology</em> in 1802. Imagine that you find a <strong>watch</strong> on a heath. Its parts are made and fitted together for a <strong>purpose</strong>. You would conclude that it had a maker. This would be true even if:</p>
+
+<ul>
+    <li>you had <strong>never seen</strong> a watch being made,</li>
+    <li>it sometimes <strong>went wrong</strong>, or</li>
+    <li>you didn't know what <strong>every part</strong> was for.</li>
+</ul>
+
+<p>The natural world shows the same signs of design, but far greater ones. Paley's favourite example was the <strong>eye</strong>.</p>
+
+<table>
+    <tr><th>Kind of design</th><th>Meaning</th><th>Example</th></tr>
+    <tr><td><strong>Qua purpose</strong></td><td>Parts fit together for an end</td><td>The eye</td></tr>
+    <tr><td><strong>Qua regularity</strong></td><td>Things follow constant laws</td><td>The paths of the planets</td></tr>
+</table>
+
+<h2>3. Hume's criticisms</h2>
+
+<p>David Hume's <em>Dialogues Concerning Natural Religion</em> came out in 1779, before Paley's book. But his points are still used against Paley.</p>
+
+<table>
+    <tr><th>Criticism</th><th>Explanation</th></tr>
+    <tr><td><strong>Weak analogy</strong></td><td>The world is not much like a machine. It is more like a <strong>vegetable</strong> or an animal, which grows by itself.</td></tr>
+    <tr><td><strong>Only one world</strong></td><td>We know that watches have makers because we have seen many. We have never seen a world being made.</td></tr>
+    <tr><td><strong>Like effects, like causes</strong></td><td>If the world is like a human product, its maker may be like a human: limited, mortal or one of <strong>many</strong>.</td></tr>
+    <tr><td><strong>Faults</strong></td><td>The world might be the work of an "infant" or inferior god.</td></tr>
+    <tr><td><strong>Chance</strong></td><td>Given enough time, matter moving at random might fall into order.</td></tr>
+</table>
+
+<h2>4. The challenge of evolution</h2>
+
+<p>Charles Darwin's <em>On the Origin of Species</em> (1859) explained how living things come to look designed. Small differences appear. Those that help survival are passed on. This is <strong>natural selection</strong>.</p>
+
+<p><strong>Richard Dawkins</strong> calls it "the blind watchmaker". It has no plan and no aim.</p>
+
+<p><strong>John Stuart Mill</strong> added a moral problem. Nature is full of cruelty. If it has a designer, he is not both <strong>good</strong> and <strong>all-powerful</strong>.</p>
+
+<h2>5. Later versions of the argument</h2>
+
+<table>
+    <tr><th>Version</th><th>Main idea</th><th>Reply</th></tr>
+    <tr><td><strong>Anthropic</strong> (F.R. Tennant)</td><td>The world supports life and can be understood by reason. Evolution itself seems to lead to beings like us.</td><td>We could only ever find ourselves in a universe that allows life.</td></tr>
+    <tr><td><strong>Fine tuning</strong></td><td>If constants such as gravity were slightly different, there would be no life.</td><td>There may be <strong>many universes</strong>.</td></tr>
+    <tr><td><strong>Aesthetic</strong> (Tennant)</td><td>There is more <strong>beauty</strong> than we need in order to survive.</td><td>Beauty may be in our minds, or a side effect of evolution.</td></tr>
+    <tr><td><strong>Regularity</strong> (Richard Swinburne)</td><td>Science uses laws, but can't explain <strong>why</strong> there are laws. A personal God is the simplest explanation.</td><td>Order may be a brute fact (<strong>Russell</strong>).</td></tr>
+</table>
+
+<p>Notice that evolution is a strong answer to Paley's <strong>eye</strong>. It is a weaker answer to Swinburne, because evolution itself depends on natural laws.</p>
+
+<h2>6. Strengths and weaknesses</h2>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Starts from evidence that anyone can check</td><td>The evidence can be explained in other ways</td></tr>
+    <tr><td>Fits with the way in which science looks for order</td><td>Darwin explains order in living things without God</td></tr>
+    <tr><td>New versions use modern physics</td><td>At most it shows a designer, not a loving God</td></tr>
+    <tr><td>Can be part of a <strong>cumulative</strong> case</td><td>Evil and waste count against a good designer</td></tr>
+</table>
+
+<h2>7. What is its value for faith?</h2>
+
+<ul>
+    <li>For <strong>Aquinas</strong>, reason and faith support each other. Reason can show that God exists, but revelation is needed to know that God is a Trinity.</li>
+    <li>The Bible says that God's nature can be seen in creation (<strong>Romans 1:20</strong>; <strong>Psalm 19:1</strong>).</li>
+    <li><strong>Karl Barth</strong> disagreed. We know God only because God chooses to be known, in Christ.</li>
+    <li>The argument is <strong>not a proof</strong>. It may show that belief is <strong>reasonable</strong>.</li>
+</ul>
+
+<h2>8. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 30-mark part (b) question.</p>
+
+<p><em>"The theory of evolution has destroyed the design argument."</em></p>
+
+<div class="answer">
+    <p>Evolution is a serious problem for Paley. He used the eye as evidence of a designer, but natural selection can explain how an eye develops in small steps, each of which helps an animal to survive. Dawkins therefore calls evolution a blind watchmaker. However, this does not touch every form of the argument. Swinburne starts from the laws of nature. Evolution can't explain these laws, because it needs them in order to work. Tennant even saw evolution as part of God's plan. So evolution has destroyed the idea that each living thing must have been designed separately, but it has not destroyed the argument from the order of the universe as a whole.</p>
+</div>
+
+<h2>9. Common mistakes</h2>
+
+<ul>
+    <li>Saying that Hume <strong>replied</strong> to Paley. Hume died in 1776, before Paley wrote.</li>
+    <li>Saying that the argument claims to be <strong>certain</strong>. It is inductive.</li>
+    <li>Treating evolution as an answer to <strong>every</strong> version.</li>
+    <li>Telling the story of the watch at length and forgetting the <strong>conclusion</strong>.</li>
+</ul>
+
+<div class="exam-tip">Match each criticism to the version that it hits. This turns a list of weaknesses into real evaluation.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain the difference between Aquinas and Paley?</li>
+    <li>Can you give four of Hume's criticisms?</li>
+    <li>Can you explain which versions survive evolution, and why?</li>
+    <li>Can you explain the anthropic and aesthetic arguments?</li>
+    <li>Can you say how far the argument supports belief in the Christian God?</li>
+</ul>
+
+</div>
+</body>
+</html>

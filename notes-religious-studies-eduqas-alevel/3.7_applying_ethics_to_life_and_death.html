@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 3.7 — Applying Ethics to Life and Death</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #6d28d9; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #5b21b6; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #5b21b6; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #6d28d9; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.7 Applying Ethics to Life and Death</h1>
+<p class="spec-ref">Eduqas A-level Religious Studies (A120) &mdash; Component 3: Religion and ethics</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic applies ethical theories to questions of human life and death. The main ideas, <strong>sanctity of life</strong>, <strong>quality of life</strong> and <strong>personhood</strong>, are used in every issue here.</p>
+
+<h2>1. Three key ideas</h2>
+
+<table>
+    <tr><th>Idea</th><th>Meaning</th><th>Who uses it</th></tr>
+    <tr><td><strong>Sanctity of life</strong></td><td>All human life is <strong>holy</strong>, because God gives it</td><td>Many Christians</td></tr>
+    <tr><td><strong>Quality of life</strong></td><td>What matters is how <strong>good</strong> the life is for the person</td><td>Singer, Glover</td></tr>
+    <tr><td><strong>Autonomy</strong></td><td>People should make their <strong>own</strong> decisions</td><td>Mill, supporters of assisted dying</td></tr>
+</table>
+
+<h3>Sanctity of life</h3>
+
+<ul>
+    <li>We are made in God's <strong>image</strong> (<strong>Genesis 1:27</strong>).</li>
+    <li>"Do not murder" (<strong>Exodus 20:13</strong>).</li>
+    <li>"The Lord gave and the Lord has taken away" (<strong>Job 1:21</strong>).</li>
+</ul>
+
+<p>A <strong>strong</strong> view says that life must always be preserved. A <strong>weak</strong> view says that life is holy, but that love may sometimes allow it to end.</p>
+
+<h3>Personhood</h3>
+
+<p>Some people say that what matters isn't being <strong>human</strong> but being a <strong>person</strong>: being aware, able to reason and able to want things. <strong>Peter Singer</strong> says that a life matters because of the being's <strong>interests</strong>. Critics say that this puts babies and severely disabled people at <strong>risk</strong>.</p>
+
+<h2>2. Euthanasia</h2>
+
+<div class="definition">
+    <strong>Euthanasia</strong> means "a good death". It is ending a life in order to end suffering.
+</div>
+
+<table>
+    <tr><th>Type</th><th>Meaning</th></tr>
+    <tr><td><strong>Voluntary</strong></td><td>The person <strong>asks</strong> for it</td></tr>
+    <tr><td><strong>Non-voluntary</strong></td><td>The person <strong>can't</strong> express a view, for example in a coma</td></tr>
+    <tr><td><strong>Involuntary</strong></td><td>Against the person's <strong>will</strong>. This is murder.</td></tr>
+    <tr><td><strong>Active</strong></td><td>Something is <strong>done</strong> to cause death</td></tr>
+    <tr><td><strong>Passive</strong></td><td>Treatment is <strong>stopped</strong> or not given</td></tr>
+    <tr><td><strong>Assisted suicide</strong></td><td>A person is given the means to end their <strong>own</strong> life</td></tr>
+</table>
+
+<h3>The law</h3>
+
+<ul>
+    <li>In England and Wales, helping someone to end their life is a <strong>crime</strong> (<strong>Suicide Act 1961</strong>).</li>
+    <li>In September <strong>2026</strong>, MPs voted against a bill to allow assisted dying for terminally ill adults. The Scottish Parliament had voted against its own bill in March.</li>
+    <li>The <strong>Isle of Man</strong> and <strong>Jersey</strong> have passed laws that will allow it. Check for any changes before your exam.</li>
+    <li><strong>Tony Bland</strong> was hurt in the Hillsborough disaster in 1989 and had no awareness. In 1993, the House of Lords said that doctors could stop his artificial <strong>feeding</strong>.</li>
+</ul>
+
+<h3>Killing and letting die</h3>
+
+<p>Is it worse to <strong>kill</strong> than to <strong>let die</strong>? Doctors may stop a treatment that isn't helping. They may not give a deadly injection. <strong>James Rachels</strong> disagreed that this difference matters. If the aim is the same, a quick death may be <strong>kinder</strong> than a slow one.</p>
+
+<h2>3. Applying the theories to euthanasia</h2>
+
+<table>
+    <tr><th>Theory</th><th>View</th></tr>
+    <tr><td><strong>Natural law</strong></td><td>Breaks "preserve life" and harms society. But <strong>double effect</strong> allows pain relief that may shorten life. <strong>Extraordinary</strong> treatment can be refused.</td></tr>
+    <tr><td><strong>Situation Ethics</strong></td><td>No fixed rule. Ask what is most <strong>loving</strong> for this person. Fletcher supported voluntary euthanasia in some cases.</td></tr>
+    <tr><td><strong>Utilitarianism</strong></td><td>Weigh the suffering ended against the harm to trust and the pressure on others</td></tr>
+    <tr><td><strong>Kant</strong></td><td>To end one's life to escape pain uses oneself as a <strong>means</strong>. Others say that respect for reason supports a free choice.</td></tr>
+    <tr><td><strong>Virtue ethics</strong></td><td>What would a <strong>compassionate</strong> and courageous person do?</td></tr>
+</table>
+
+<table>
+    <tr><th>For voluntary euthanasia</th><th>Against</th></tr>
+    <tr><td><strong>Autonomy</strong>: it is my life</td><td>Life is a <strong>gift</strong> from God</td></tr>
+    <tr><td><strong>Compassion</strong> for people in pain</td><td><strong>Hospices</strong> can relieve most pain</td></tr>
+    <tr><td>People already travel to <strong>Switzerland</strong></td><td>People who are ill may feel like a <strong>burden</strong></td></tr>
+    <tr><td></td><td><strong>Slippery slope</strong> to non-voluntary euthanasia</td></tr>
+</table>
+
+<h2>4. Abortion</h2>
+
+<table>
+    <tr><th>When does a person begin?</th><th>View</th></tr>
+    <tr><td><strong>Conception</strong></td><td>Official Catholic teaching</td></tr>
+    <tr><td><strong>Viability</strong></td><td>When the foetus could live outside the womb</td></tr>
+    <tr><td><strong>Birth</strong></td><td>When it lives separately</td></tr>
+</table>
+
+<ul>
+    <li>The <strong>Abortion Act 1967</strong> allows abortion in Great Britain with the agreement of two doctors, usually up to <strong>24 weeks</strong>.</li>
+    <li>Since 2026, women in England and Wales no longer commit a crime if they end their <strong>own</strong> pregnancy. Doctors must still follow the Act.</li>
+    <li><strong>Judith Jarvis Thomson</strong> asked you to imagine waking up connected to a famous <strong>violinist</strong> who needs your body to live. It would be kind to stay, but is it your <strong>duty</strong>?</li>
+</ul>
+
+<table>
+    <tr><th>Theory</th><th>View on abortion</th></tr>
+    <tr><td><strong>Natural law</strong></td><td>Breaks "preserve life". Double effect may allow treatment that saves the mother.</td></tr>
+    <tr><td><strong>Situation Ethics</strong></td><td>Depends on what is most loving, for example after rape</td></tr>
+</table>
+
+<h2>5. Immigration and capital punishment</h2>
+
+<p>These two issues are linked with <strong>Finnis</strong> and with <strong>proportionalism</strong>.</p>
+
+<ul>
+    <li><strong>Immigration, Finnis:</strong> migrants need the same basic goods as everyone else, such as <strong>life</strong>, <strong>friendship</strong> and knowledge. Nobody should be treated as a <strong>favourite</strong>. But a state must also serve the <strong>common good</strong> of its own community, so it may set fair limits.</li>
+    <li><strong>Immigration, proportionalism:</strong> a rule on borders may be set aside if there is a <strong>proportionate reason</strong>, such as saving lives.</li>
+    <li><strong>Capital punishment, Finnis:</strong> nobody may act directly against the basic good of <strong>life</strong>, so most readers take him to rule it out.</li>
+    <li><strong>Capital punishment, proportionalism:</strong> killing is a <strong>pre-moral evil</strong>. A proportionalist would ask if anything could be a serious enough reason, when prison can protect the public.</li>
+</ul>
+
+<h2>6. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 30-mark part (b) question.</p>
+
+<p><em>"A person should have the right to choose when to die."</em></p>
+
+<div class="answer">
+    <p>The strongest reason to agree is autonomy. We respect a person's choices about work, marriage and medical treatment, so it seems odd to ignore the choice that may matter most to them. Situation Ethics adds that it may be loving to end hopeless suffering. However, a choice made by one person can affect others. If the law changes, ill or disabled people may feel that they ought to die so as not to be a burden, and then their choice isn't really free. A Christian who believes in the sanctity of life would also say that life isn't ours to give away, although this reason won't persuade everyone. Autonomy therefore gives a strong reason for respect, but it doesn't settle the matter, because a law has to protect the weak as well as the strong.</p>
+</div>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up <strong>non-voluntary</strong> and <strong>involuntary</strong>.</li>
+    <li>Saying that natural law always demands <strong>every</strong> treatment. Extraordinary treatment can be refused.</li>
+    <li>Giving your own <strong>opinion</strong> without a theory or a scholar.</li>
+    <li>Writing about the law as if it settled the <strong>moral</strong> question.</li>
+</ul>
+
+<div class="exam-tip">For each issue, start with the same question: "What gives this life its value?" Then bring in the theories.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain sanctity of life and quality of life?</li>
+    <li>Can you name the types of euthanasia?</li>
+    <li>Can you apply natural law and Situation Ethics to a case?</li>
+    <li>Can you explain the debate about killing and letting die?</li>
+    <li>Can you give the strongest argument on each side?</li>
+</ul>
+
+</div>
+</body>
+</html>

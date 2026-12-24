@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.9 — Christianity and Science</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #6d28d9; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #5b21b6; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #5b21b6; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #6d28d9; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.9 Christianity and Science</h1>
+<p class="spec-ref">Eduqas A-level Religious Studies (A120) &mdash; Component 1 Option A: Christianity</p>
+
+<h2>What this topic covers</h2>
+
+<p>Has <strong>science</strong> shown that Christianity is wrong? Or can the two live together? This topic looks at the challenges from <strong>Darwin</strong> and the <strong>Big Bang</strong>, and at how Christians have answered.</p>
+
+<h2>1. Two ways of knowing</h2>
+
+<table>
+    <tr><th></th><th>Science</th><th>Religion</th></tr>
+    <tr><td><strong>Asks</strong></td><td><strong>How</strong> does it work?</td><td><strong>Why</strong> is there anything? What does it mean?</td></tr>
+    <tr><td><strong>Method</strong></td><td>Observe, test, change the theory</td><td>Revelation, tradition, reason, experience</td></tr>
+    <tr><td><strong>Certainty</strong></td><td>Open to being shown <strong>wrong</strong></td><td>Held in <strong>faith</strong></td></tr>
+</table>
+
+<p>This is helpful, but it isn't a perfect division. Christianity also makes claims about <strong>facts</strong>, such as the resurrection.</p>
+
+<h2>2. Four possible relationships</h2>
+
+<p><strong>Ian Barbour</strong> listed four.</p>
+
+<table>
+    <tr><th>Relationship</th><th>Meaning</th><th>Example</th></tr>
+    <tr><td><strong>Conflict</strong></td><td>Only one can be right</td><td>Dawkins; young Earth creationists</td></tr>
+    <tr><td><strong>Independence</strong></td><td>They deal with different things</td><td><strong>Gould</strong>: "non-overlapping magisteria"</td></tr>
+    <tr><td><strong>Dialogue</strong></td><td>They can learn from each other</td><td><strong>Polkinghorne</strong></td></tr>
+    <tr><td><strong>Integration</strong></td><td>They form one picture</td><td>Some theistic evolutionists</td></tr>
+</table>
+
+<h2>3. Challenge 1: evolution</h2>
+
+<p>In <strong>1859</strong>, <strong>Charles Darwin</strong> explained how species develop by <strong>natural selection</strong>. Living things vary. Those that are best suited to their surroundings survive and have young.</p>
+
+<table>
+    <tr><th>What it challenges</th><th>Why</th></tr>
+    <tr><td><strong>Genesis</strong> 1</td><td>Species developed over millions of years, not in <strong>days</strong></td></tr>
+    <tr><td>The <strong>design</strong> argument</td><td>Living things look designed, but no <strong>designer</strong> is needed</td></tr>
+    <tr><td>The special place of <strong>humans</strong></td><td>We share <strong>ancestors</strong> with other animals</td></tr>
+    <tr><td>The <strong>goodness</strong> of God</td><td>The process is slow and full of <strong>suffering</strong></td></tr>
+</table>
+
+<h2>4. Challenge 2: the Big Bang</h2>
+
+<p>About <strong>13.8 billion</strong> years ago, the universe began to expand from a hot, dense state. This doesn't fit with a <strong>literal</strong> reading of Genesis. But the first person to suggest the idea, <strong>Georges Lemaître</strong>, was a Catholic <strong>priest</strong>. Many Christians like the theory because it gives the universe a <strong>beginning</strong>.</p>
+
+<p>It isn't a <strong>proof</strong> of God, though. A beginning may need an explanation, but this need not be the God of Christianity.</p>
+
+<h2>5. Christian responses</h2>
+
+<table>
+    <tr><th>Response</th><th>View</th></tr>
+    <tr><td><strong>Young Earth creationism</strong></td><td>God made the world in six days, a few <strong>thousand</strong> years ago. Science has made mistakes.</td></tr>
+    <tr><td><strong>Old Earth creationism</strong></td><td>The "days" of Genesis were long <strong>ages</strong></td></tr>
+    <tr><td><strong>Intelligent design</strong></td><td>Some parts of living things are too <strong>complex</strong> to have evolved by themselves</td></tr>
+    <tr><td><strong>Theistic evolution</strong></td><td>God creates <strong>through</strong> evolution</td></tr>
+    <tr><td><strong>Liberal</strong></td><td>Genesis is a <strong>story with meaning</strong>, not science</td></tr>
+</table>
+
+<p>The <strong>Catholic Church</strong> accepts evolution but teaches that God gives each person a <strong>soul</strong>. In 1996, Pope John Paul II said that evolution was "more than a hypothesis".</p>
+
+<div class="definition">
+    <strong>God of the gaps</strong>: using God to explain whatever science can't <strong>yet</strong> explain.
+</div>
+
+<p>This is a weak argument. Each time that science fills a gap, God seems to get <strong>smaller</strong>. <strong>Bonhoeffer</strong> said that we should find God in what we <strong>know</strong>, not in what we don't know. Critics say that intelligent design is a God of the gaps argument.</p>
+
+<h2>6. John Polkinghorne</h2>
+
+<p><strong>Polkinghorne</strong> (1930 to 2021) was a professor of physics who became an Anglican priest.</p>
+
+<ul>
+    <li><strong>The kettle:</strong> why is the water boiling? Because the gas heats it, and also because I'd like some <strong>tea</strong>. Both answers are true.</li>
+    <li>Science and religion both look for <strong>truth</strong> about the same world.</li>
+    <li>The universe is <strong>finely tuned</strong> for life. This fits well with belief in a creator.</li>
+    <li>God has given the world freedom to <strong>make itself</strong>. This explains some of the suffering in it.</li>
+</ul>
+
+<p><strong>Criticism:</strong> if science can already explain an event, is there any need to add a <strong>purpose</strong>? There might also be many universes, of which ours happens to suit life.</p>
+
+<h2>7. Dawkins and McGrath</h2>
+
+<p><strong>Richard Dawkins</strong> is a biologist and wrote <em>The God Delusion</em> (2006). <strong>Alister McGrath</strong> has degrees in both science and theology, and replied in <em>The Dawkins Delusion?</em> (2007).</p>
+
+<table>
+    <tr><th>Dawkins</th><th>McGrath</th></tr>
+    <tr><td>Faith is belief <strong>without evidence</strong></td><td>Christians have always given <strong>reasons</strong> for their faith</td></tr>
+    <tr><td>Science will be able to explain everything</td><td>Science has <strong>limits</strong>. It can't answer questions of meaning.</td></tr>
+    <tr><td>Belief in God is a "<strong>virus</strong> of the mind"</td><td>There's no evidence for this, and one could say the same of <strong>atheism</strong></td></tr>
+    <tr><td>Religion causes <strong>harm</strong></td><td>So have atheist governments. Religion also does much <strong>good</strong>.</td></tr>
+</table>
+
+<p>McGrath says that the real choice isn't between science and faith. It's between two <strong>ways of seeing</strong> the world, neither of which can be proved by science.</p>
+
+<h2>8. Science and Christian ethics</h2>
+
+<p><strong>Genetic engineering</strong> means changing the genes of a living thing.</p>
+
+<table>
+    <tr><th>For</th><th>Against</th></tr>
+    <tr><td><strong>Healing</strong> follows the example of Jesus</td><td>It may be "<strong>playing God</strong>"</td></tr>
+    <tr><td>God gave people <strong>reason</strong> and creative gifts</td><td>Changes may be passed on to <strong>future</strong> people, who can't agree to them</td></tr>
+    <tr><td>It could end terrible <strong>diseases</strong></td><td><strong>Embryos</strong> may be destroyed; rich people may benefit most</td></tr>
+</table>
+
+<p>Many Christians accept changes that <strong>heal</strong> a person but reject changes that are meant only to <strong>improve</strong> a child.</p>
+
+<h2>9. How far has Christianity been influenced?</h2>
+
+<p>Many Christians now read <strong>Genesis</strong>, <strong>miracles</strong> and even the <strong>Fall</strong> in new ways because of science. Others believe that this has gone too far. They say that if human ideas are allowed to judge the Bible, its <strong>authority</strong> is lost. <strong>Augustine</strong> had already warned, long before Darwin, that Christians look foolish if they defend a reading of Genesis that is clearly against what people know about the world.</p>
+
+<h2>10. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 30-mark part (b) question.</p>
+
+<p><em>"Science has made belief in God unnecessary."</em></p>
+
+<div class="answer">
+    <p>This is a strong claim if God is needed only to fill gaps in our knowledge. Darwin explained how living things come to look designed, and lightning and disease no longer need a divine cause. Dawkins therefore sees God as an extra idea that explains nothing. However, Bonhoeffer and others reject this kind of God in any case. Polkinghorne's example of the kettle shows that a complete scientific account can leave room for a purpose. Science also takes for granted that there is a universe with regular laws, and it can't say why. An atheist may answer that the universe simply exists, but this is a philosophical view and not a result of science. Science has made God unnecessary as an explanation of particular events, but it hasn't settled the question of why there is anything at all.</p>
+</div>
+
+<h2>11. Common mistakes</h2>
+
+<ul>
+    <li>Saying that <strong>all</strong> Christians reject evolution. Most large Churches accept it.</li>
+    <li>Saying that evolution explains how life <strong>began</strong>. It explains how life <strong>developed</strong>.</li>
+    <li>Saying that the Big Bang was an <strong>explosion in space</strong>. Space itself expanded.</li>
+    <li>Using "God of the gaps" as if it were a <strong>strength</strong>.</li>
+</ul>
+
+<div class="exam-tip">When you use Polkinghorne or McGrath, add how an atheist would reply. This is what turns knowledge into evaluation.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain four ways in which evolution challenges Christianity?</li>
+    <li>Can you explain five Christian responses?</li>
+    <li>Can you say why "God of the gaps" is a weak argument?</li>
+    <li>Can you explain Polkinghorne's kettle?</li>
+    <li>Can you set out McGrath's answers to Dawkins?</li>
+</ul>
+
+</div>
+</body>
+</html>

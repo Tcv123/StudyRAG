@@ -1,0 +1,95 @@
+# Meta-ethics
+## green
+What does meta-ethics study? | What moral words such as "good" mean | What the law says about moral issues | What people should do in hard cases | What most people think about right and wrong
+What does "normative ethics" ask? | What should we do? | What does "good" mean? | Who wrote the law? | How do we feel?
+What is "naturalism" in ethics? | Moral truths are facts about the natural world | Moral truths are only feelings that people have | Moral truths are seen directly by the mind | Moral truths don't exist in any form at all
+What is "intuitionism"? | We know what is good directly, without proof | We know what is good only by doing experiments | We know what is good only by asking other people | We can never know anything about what is good
+What is "emotivism"? | Moral statements express feelings | Moral statements state scientific facts | Moral statements come from the Bible | Moral statements are always false
+Which thinker is linked with intuitionism? | G.E. Moore | A.J. Ayer | J.S. Mill | Thomas Aquinas
+Which thinker is linked with emotivism? | A.J. Ayer | G.E. Moore | Aristotle | Immanuel Kant
+What nickname is given to emotivism? | The "boo/hurrah" theory | The "ghost in the machine" theory | The "blind watchmaker" theory | The "yes/no" theory
+To what did Moore compare "good"? | The colour yellow | The sound of a bell | The taste of salt | The shape of a circle
+What is the "naturalistic fallacy"? | Defining "good" in terms of something natural | Thinking that nature is always kind to people | Believing that animals can make moral choices | Saying that God is the creator of nature
+Who said that you can't get an "ought" from an "is"? | David Hume | Jeremy Bentham | Aristotle | F.H. Bradley
+What does "cognitivism" mean in ethics? | Moral statements can be true or false | Moral statements only show feelings | Moral statements are always very clever | Moral statements have no meaning
+What does "non-cognitivism" mean in ethics? | Moral statements can't be true or false | Moral statements are facts about nature | Moral statements are known by intuition | Moral statements are always true
+What is "moral realism"? | Moral truths exist independently of what we think | Moral truths are made up by each person for themselves | Moral truths are found only in books by philosophers | Moral truths change whenever a new law is passed
+What is "moral relativism"? | What is right depends on the culture or person | What is right is the same for all people and times | What is right depends only on God's commands | What is right can be shown by the methods of science
+Which book did G.E. Moore write in 1903? | Principia Ethica | Language, Truth and Logic | After Virtue | Situation Ethics
+What is the "open question" argument about? | Whether "good" can be defined | Whether God is able to speak | Whether people have free will | Whether the state can punish
+Which statement is an example of an "is" statement? | This knife is sharp | You should be kind | Stealing is wrong | We ought to vote
+In emotivism, what does "stealing is wrong" really mean? | "Boo to stealing!" | "Stealing is illegal." | "God forbids stealing." | "Stealing causes pain."
+Which of these theories is a kind of ethical naturalism? | Utilitarianism | Emotivism | Intuitionism | Prescriptivism
+## amber
+How is utilitarianism an example of naturalism? | It says that "good" means bringing pleasure, which we can observe | It says that "good" means obeying God, whom we can't observe | It says that "good" can't be defined and is known by intuition | It says that "good" shows only what the speaker feels inside
+How does Moore's open question argument work? | We can always ask whether something pleasant is really good | We can never ask whether something pleasant is really good | We can ask questions only about things that have been proved | We can close a question only by means of an experiment
+Why did Moore compare "good" with "yellow"? | Both are simple ideas that we recognise but can't define | Both are complex ideas that we can break into smaller parts | Both are things that people like when they see them | Both are words that mean different things to each person
+What did H.A. Prichard say about moral duty? | "Ought" can't be defined, and we simply see what our duty is | "Ought" can be defined as doing what brings the most pleasure | "Ought" is a word that ought to be removed from the language | "Ought" is the same as what the law of the land requires
+Which two kinds of thinking did Prichard describe? | General reasoning about facts and moral intuition | Religious reasoning and scientific experiments | Male thinking and female thinking about duty | Conscious thinking and unconscious dreams
+What did W.D. Ross add to intuitionism? | A list of prima facie duties that we see to be true | A list of scientific facts that prove what is good | A list of feelings that all moral words express | A list of commandments that were given to Moses
+What is the main problem with intuitionism? | People's intuitions disagree, and there's no way to settle this | People's intuitions all agree, so there's nothing to discuss | People have no intuitions, so nobody could ever use the theory | People have been taught not to follow what they feel is right
+How did Ayer's verification principle lead to emotivism? | Moral statements can't be tested, so they don't state facts | Moral statements can be tested, so they must state facts | Moral statements are true by definition, so they need no test | Moral statements are holy, so nobody is allowed to test them
+How did C.L. Stevenson develop emotivism? | Moral words also try to change other people's attitudes | Moral words describe facts about the world outside us | Moral words have no effect at all on other people | Moral words are used only by people who have faith
+What is a common criticism of emotivism? | It reduces serious moral debate to the expression of feelings | It turns simple feelings into a very serious moral debate | It says that moral debate should be held only by experts | It says that moral feelings are the same in every person
+What is a strength of emotivism? | It explains why moral disagreements are so hard to settle | It explains why everyone agrees about right and wrong | It explains how we can prove that murder is truly wrong | It explains how God makes his commands known to us
+What is a strength of naturalism? | It allows moral claims to be discussed and tested with evidence | It allows moral claims to be made without any reasons at all | It allows people to be sure that all their intuitions are right | It allows every person to decide what is right for themselves
+What is Hume's point about "is" and "ought"? | Facts alone can't tell us what we should do | Facts alone always tell us what we should do | Facts can't be known until we know our duty | Facts and duties are two names for one thing
+How might a naturalist reply to Hume? | Some facts, such as needs, do give us reasons to act | No facts, such as needs, can ever give us reasons to act | All facts are moral, so there is no "is" statement at all | All duties are feelings, so there is no need for facts
+What did F.H. Bradley say about duty? | It comes from our place in society, "my station and its duties" | It comes from our private feelings, "my heart and its wishes" | It comes from a holy book, "my God and his commandments" | It comes from calculating, "my pleasure and its amount"
+What is R.M. Hare's "prescriptivism"? | Moral statements tell everyone in a like case how to act | Moral statements tell only the speaker how they feel | Moral statements tell us facts about the natural world | Moral statements tell a doctor which drugs to give
+What did J.L. Mackie argue? | There are no objective moral values, so moral claims are mistaken | There are many objective moral values, which are all easy to prove | There is only one moral value, and this is the value of friendship | There are moral values, but they are known only by religious people
+Which view would say that slavery was wrong even when most people accepted it? | Moral realism | Cultural relativism | Emotivism | Moral nihilism
+How does Divine Command Theory define "good"? | As what God commands | As what brings pleasure | As what society accepts | As what can't be defined
+Why did Moore call his kind of good "non-natural"? | It is real, but can't be found by the senses or by science | It is unreal, but can be found by the senses and by science | It is made by human beings in factories and not by nature | It is something that harms the natural world around us
+## red
+"Torture for fun is wrong" and "I dislike torture for fun." Why do many people think that these don't mean the same? | The first seems to be true whatever anyone happens to feel about it | The second seems to be true whatever anyone happens to feel about it | The first is about the past, while the second is about the future | The first is about one person, while the second is about everyone
+Philippa Foot asked if moral terms can be separated from facts about human good. Which example fits best? | Calling it "good" to clasp one's hands three times an hour makes no sense without a reason | Calling it "good" to help other people makes no sense unless they have asked for this first | Calling it "good" to eat healthy food makes no sense, as food has no moral value to anyone | Calling it "good" to obey the law makes no sense, as laws are different in each country
+Which reply could a Moorean give to the fact that people disagree about morality? | Some people see less clearly, as some people can't see colours well | All people see equally well, so they must all be speaking the truth | No people see at all, so what they say is only a kind of guess | Some people have been told lies, so there is no truth to be seen
+Does the open question argument succeed? What is the best objection? | Two words can name the same thing although we can ask if they do | Two words can never name the same thing, as each is always unique | A question can't be open if somebody has already tried to answer it | A question can be asked only when we know that there is no answer
+If emotivism were true, what would follow for the statement, "Moral progress was made when slavery ended"? | It would express approval of the change and not state a truth about morality | It would state a truth about morality and not express approval of the change | It would be a scientific claim that could be tested by means of statistics | It would be a contradiction, as nobody can feel anything about the past
+How could emotivism still allow for moral argument? | People can argue about the facts on which their attitudes depend | People can argue about which moral statements have been proved | People can argue about which intuitions are found in all of us | People can argue about what God has commanded in the Bible
+Which of these shows why meta-ethics matters for normative ethics? | If "good" is only a feeling, then no theory of what to do can be proved right | If "good" is only a feeling, then every theory of what to do must be right | If "good" is a natural fact, then nobody needs to think about how to act | If "good" can't be defined, then nobody can ever do a good action
+Which theory would find it easiest to explain why moral claims move us to act? | Emotivism, as they express our own attitudes | Naturalism, as they describe facts in the world | Intuitionism, as they describe non-natural facts | Realism, as they're true whatever we may feel
+Which is the best argument that moral values are not just relative to culture? | We think that some practices in other cultures, such as genocide, are really wrong | We think that some practices in other cultures, such as greetings, are different | We think that other cultures have the right to choose the food that they eat | We think that other cultures can't be understood by anyone who isn't in them
+Which conclusion is best supported? | Each theory captures something: facts, insight and feeling all play a part in moral language | Each theory is a complete failure: facts, insight and feeling have no part in moral language | Only emotivism is right: people never give reasons when they make any moral claims | Only intuitionism is right: people never disagree when they talk about moral matters
+## w-green
+K | ethical naturalism | Moral facts are natural facts; Observed; Utilitarianism: pleasure; Aquinas: purpose; Bradley: society; Cognitive, realist; Hume's and Moore's criticism
+K | intuitionism | Moore: good can't be defined, yellow; Naturalistic fallacy; Open question; Prichard: duty; Ross: prima facie; Cognitive, realist; Self-evident
+K | emotivism | Ayer: verification; Boo/hurrah; Not true or false; Stevenson: persuade; Non-cognitive; Hume's influence; Explains disagreement
+K | the difference between cognitive and non-cognitive theories of ethics | Cognitive: true or false: naturalism, intuitionism; Non-cognitive: emotivism, prescriptivism; Realism; Example sentence; Effects on debate
+## w-amber
+K | the naturalistic fallacy and the open question argument | Moore; Define good as natural property; Bachelor closed, pleasure open; Hume; Aim: utilitarians; Replies: water, H2O
+K | the relationship between meta-ethics and normative ethics | Meaning first; Theories depend on good; Utilitarian: naturalist; Emotivism weakens; Practical debates; Can live without settling
+J | Moral statements are only expressions of emotion | For: Ayer; disagreement; motivation; Against: reasons given; torture; progress; Foot; Conclusion: include emotion, but claim more
+J | Intuition is a reliable way of knowing what is good | For: self-evident truths; shared; Against: disagreement; upbringing; no test; Mackie; Conclusion: a start, needs reason to check it
+## w-red
+L | "Good" can't be defined | For: Moore, open question; attempts fail; Against: naturalism; Aquinas, Mill; Divine command; Foot; Conclusion: no simple definition, but not without links to human good
+L | Whether moral terms have an objective meaning is the most important question in ethics | For: base of all else; law, rights; Against: can act without; practical urgency; applied ethics; Conclusion: basic in theory, not first in practice
+## practice
+K | Hume's is-ought problem | Facts; Values; Gap; Example; Used against naturalism; Reply: needs, promise: Searle
+K | how Moore's view differs from naturalism | Both cognitive; Non-natural; Not science; Simple; Intuition
+K | Prichard's view of moral obligation | Duty is unique; Two kinds of thinking; Conflict: greater duty; Criticism: people differ
+K | Ross's prima facie duties | Seven: promise, reparation, gratitude, justice, beneficence, self-improvement, not harming; Self-evident; Weigh
+K | Stevenson's development of emotivism | Attitudes; Persuade; Two kinds of disagreement: belief, attitude; Improvement on Ayer
+K | the criticisms of emotivism | No reasons; All feelings equal; Can't condemn; Rachels: reasons; Moral words without feeling
+K | Bradley's form of naturalism | Society; Station, duties; Self-realisation; Hegel; Critic: unjust societies
+K | moral realism and anti-realism | Exists independently or not; Examples of each; Mackie; Relativism; Consequences
+K | the strengths of ethical naturalism | Objective; Test; Common sense; Can condemn; Guides action
+K | the strengths of intuitionism | No fallacy; Fits experience; Shared basics; Realist; Explains certainty
+J | Naturalism is a better theory than emotivism | For: truth, reasons; Against: is-ought; Conclusion: better at explaining debate
+J | Emotivism makes moral debate pointless | For: no truth; Against: facts, attitudes change; Conclusion: weaker but not pointless
+J | You can't get an ought from an is | For: Hume; Against: Foot, needs; Conclusion: not by logic alone
+J | People share the same basic moral intuitions | For: murder, fairness; Against: history; Conclusion: some basics
+J | Moral values are created by society | For: Bradley, Mackie; Against: reformers; Conclusion: shaped, not simply created
+J | If there's no God, there are no moral facts | For: Mackie, commands; Against: naturalism, Moore; Conclusion: not proved
+J | Meta-ethics has no use in everyday life | For: abstract; Against: "that's just your opinion"; Conclusion: hidden behind many debates
+J | Ayer was wrong about ethics | For: verification fails; Against: feelings matter; Conclusion: wrong to say only feelings
+L | It is impossible to show that any moral statement is true | For: Ayer, Mackie, Hume; Against: realism; Conclusion: can't be proved as in science, but can be supported
+L | Emotivism gives the most accurate account of how people use moral words | For: approval; Against: reasons, universality; Conclusion: describes some use
+## cards
+What is the naturalistic fallacy? ~~ Moore's name for the mistake of defining "good" as some natural thing, such as pleasure.
+What does Moore say about "good"? ~~ It is simple and can't be defined. We know it by intuition, as we know yellow.
+What does Ayer say about moral statements? ~~ They express feelings, such as "boo" or "hurrah". They aren't true or false.
+What does Hume say about "is" and "ought"? ~~ We can't move from facts alone to what we should do.
+What does Prichard say about duty? ~~ "Ought" can't be defined. We see our duty directly by intuition.
+What is the difference between cognitivism and non-cognitivism? ~~ Cognitivism says that moral statements can be true or false. Non-cognitivism says that they can't.

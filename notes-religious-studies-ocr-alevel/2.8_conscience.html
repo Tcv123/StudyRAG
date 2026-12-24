@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 2.8 — Conscience</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #6d28d9; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #5b21b6; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #5b21b6; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #6d28d9; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.8 Conscience</h1>
+<p class="spec-ref">OCR A-level Religious Studies (H573) &mdash; H573/02 Religion and ethics</p>
+
+<h2>What this topic covers</h2>
+
+<p>You find a wallet full of money. Something inside you says, "Give it back." What <strong>is</strong> that something? Is it God, reason or the voice of your parents? And should you always <strong>obey</strong> it?</p>
+
+<table>
+    <tr><th>View</th><th>Conscience is</th><th>Thinker</th></tr>
+    <tr><td><strong>Reason</strong></td><td>The mind working out what is right</td><td>Aquinas</td></tr>
+    <tr><td><strong>Voice of God</strong></td><td>God speaking within us</td><td>Newman, Augustine</td></tr>
+    <tr><td><strong>Super-ego</strong></td><td>Rules learned from parents and society</td><td>Freud</td></tr>
+    <tr><td><strong>Verb</strong></td><td>The act of deciding lovingly</td><td>Fletcher</td></tr>
+</table>
+
+<h2>1. Aquinas: reason making decisions</h2>
+
+<p>Aquinas called the power of reason <strong>ratio</strong>. It is what makes us different from animals, and it comes from God. Conscience isn't a <strong>voice</strong> or a feeling. It is reason at work.</p>
+
+<table>
+    <tr><th>Step</th><th>Meaning</th></tr>
+    <tr><td><strong>Synderesis</strong></td><td>A natural habit of seeking <strong>good</strong> and avoiding evil</td></tr>
+    <tr><td><strong>Conscientia</strong></td><td>Applying this principle in a <strong>particular</strong> case</td></tr>
+</table>
+
+<p>We need <strong>prudence</strong>, or practical wisdom, to do this well.</p>
+
+<h3>Can conscience be wrong?</h3>
+
+<p>Yes. Synderesis points us in the right direction, but reason can make <strong>mistakes</strong>. It then matters <strong>why</strong> we were wrong.</p>
+
+<table>
+    <tr><th></th><th>Meaning</th><th>To blame?</th></tr>
+    <tr><td><strong>Vincible ignorance</strong></td><td>You <strong>should</strong> have known</td><td>Yes</td></tr>
+    <tr><td><strong>Invincible ignorance</strong></td><td>You <strong>couldn't</strong> have known</td><td>No</td></tr>
+</table>
+
+<p>Aquinas' example is a man who sleeps with another man's wife. If he thinks that adultery is allowed, he is to blame, because he ought to know God's law. If he honestly and reasonably believed that she was <strong>his</strong> wife, he isn't.</p>
+
+<p>We must still <strong>follow</strong> our conscience, even when it's mistaken. To go against it is to choose what we believe to be evil. But we also have a duty to <strong>educate</strong> it.</p>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Explains why people make <strong>mistakes</strong></td><td>Depends on belief in <strong>God</strong> and purpose</td></tr>
+    <tr><td>Conscience can be <strong>trained</strong></td><td>Leaves out <strong>feelings</strong> such as guilt</td></tr>
+    <tr><td>Fits with <strong>natural law</strong></td><td>Trusts reason too much, as the <strong>Fall</strong> has harmed it</td></tr>
+</table>
+
+<h2>2. Freud: the super-ego</h2>
+
+<p><strong>Sigmund Freud</strong> saw the mind as mostly hidden, like an iceberg.</p>
+
+<table>
+    <tr><th>Part</th><th>What it does</th></tr>
+    <tr><td><strong>Id</strong></td><td>Wants <strong>pleasure</strong> now</td></tr>
+    <tr><td><strong>Ego</strong></td><td>Deals with <strong>reality</strong></td></tr>
+    <tr><td><strong>Super-ego</strong></td><td>Holds the <strong>rules</strong> of parents and society</td></tr>
+</table>
+
+<p>As children, we fear our parents' <strong>anger</strong>. Later, we take their rules inside us. When we break them, the super-ego punishes us with <strong>guilt</strong>. So conscience isn't the voice of God. It is an echo of our <strong>childhood</strong>.</p>
+
+<h3>Development</h3>
+
+<p>Freud described five stages of <strong>psychosexual development</strong>: oral, anal, phallic, latency and genital. The super-ego forms at the <strong>phallic</strong> stage, at the time of the <strong>Oedipus complex</strong>. If something goes wrong, a person may suffer guilt for no good reason.</p>
+
+<ul>
+    <li>An <strong>immature</strong> super-ego follows rules blindly, from fear.</li>
+    <li>A <strong>mature</strong> one thinks about whether the rules are <strong>reasonable</strong>.</li>
+</ul>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Explains why consciences <strong>differ</strong></td><td>Based on a few <strong>patients</strong> and hard to test</td></tr>
+    <tr><td>Explains guilt that seems <strong>unreasonable</strong></td><td>Reformers go <strong>against</strong> what their society taught them</td></tr>
+    <tr><td>Takes childhood seriously</td><td>If it's only upbringing, why should we <strong>obey</strong> it?</td></tr>
+</table>
+
+<h2>3. Aquinas and Freud compared</h2>
+
+<table>
+    <tr><th></th><th>Aquinas</th><th>Freud</th></tr>
+    <tr><td><strong>Source</strong></td><td>Reason, given by <strong>God</strong></td><td>Parents and <strong>society</strong></td></tr>
+    <tr><td><strong>Guilt</strong></td><td>Shows that we've gone against <strong>reason</strong></td><td>Shows a <strong>conflict</strong> in the mind</td></tr>
+    <tr><td><strong>Mainly</strong></td><td>Conscious</td><td>Unconscious</td></tr>
+    <tr><td><strong>Can it be wrong?</strong></td><td>Yes, by a mistake of reason</td><td>It isn't about truth, but about what we were taught</td></tr>
+</table>
+
+<h2>4. Conscience as the voice of God</h2>
+
+<ul>
+    <li><strong>Paul</strong> said that people have the law "written on their hearts" (<strong>Romans 2:15</strong>).</li>
+    <li><strong>John Henry Newman</strong> said that when we feel guilt, we feel that we have to answer to <strong>someone</strong>. This someone is God.</li>
+    <li><strong>Joseph Butler</strong> said that conscience is a natural guide, given by God, which should <strong>rule</strong> over our other desires.</li>
+</ul>
+
+<p><strong>Problem:</strong> if it is God's voice, why do sincere people hear <strong>different</strong> things? Supporters say that we may mishear because of sin.</p>
+
+<h2>5. Is conscience linked to God or to the unconscious?</h2>
+
+<p>Aquinas links conscience to God in an <strong>indirect</strong> way. God gives us reason, and we then have to use it. Freud leaves God out. But the two may not be complete opposites. A person's conscience could be <strong>shaped</strong> by parents and still be able to <strong>judge</strong> what they taught.</p>
+
+<h2>6. Should we always follow our conscience?</h2>
+
+<table>
+    <tr><th>Yes</th><th>No</th></tr>
+    <tr><td>To go against it is to do what we <strong>believe</strong> is wrong</td><td>Terrible acts have been done with a <strong>clear</strong> conscience</td></tr>
+    <tr><td>It protects our <strong>integrity</strong></td><td>It may be badly <strong>formed</strong></td></tr>
+    <tr><td>It has inspired <strong>reformers</strong></td><td>Others may be <strong>harmed</strong></td></tr>
+</table>
+
+<h2>7. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 40-mark essay.</p>
+
+<p><em>"Conscience is only the voice of our parents and society."</em></p>
+
+<div class="answer">
+    <p>Freud's view explains a good deal. People from different cultures feel guilty about different things, and many adults still feel uneasy when they break a harmless rule from childhood. This is what we'd expect if conscience was put there by parents. However, the word "only" is a problem. Some people, such as those who campaigned against slavery, followed their conscience against what their own society had taught them. This suggests that we can stand back and judge the rules that we were given. Aquinas can explain this, because for him conscience is reason at work. He can also explain mistakes, as reason can lack information. Conscience is therefore strongly shaped by upbringing, but it is more than an echo.</p>
+</div>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Saying that Aquinas thought that conscience is God's <strong>voice</strong>. For him, it is <strong>reason</strong>.</li>
+    <li>Mixing up <strong>vincible</strong> and <strong>invincible</strong> ignorance.</li>
+    <li>Saying that the super-ego is the <strong>same</strong> as reason.</li>
+    <li>Describing both thinkers but never <strong>comparing</strong> them.</li>
+</ul>
+
+<div class="exam-tip">Remember "vincible" by thinking of "able to be beaten". You could have beaten this ignorance by finding out.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain synderesis and conscientia?</li>
+    <li>Can you explain the two kinds of ignorance with examples?</li>
+    <li>Can you explain the super-ego and where it comes from?</li>
+    <li>Can you compare Aquinas and Freud on guilt?</li>
+    <li>Can you say whether we should always follow our conscience?</li>
+</ul>
+
+</div>
+</body>
+</html>

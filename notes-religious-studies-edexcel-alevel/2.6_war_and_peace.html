@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 2.6 — War and Peace</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #6d28d9; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #5b21b6; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #5b21b6; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #6d28d9; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.6 War and Peace</h1>
+<p class="spec-ref">Edexcel A-level Religious Studies (9RS0) &mdash; Paper 2: Religion and ethics</p>
+
+<h2>What this topic covers</h2>
+
+<p>Can it ever be right to go to war? Christians have given different answers. Most have accepted some form of <strong>just war theory</strong>. Others are <strong>pacifists</strong>. This topic also asks whether these ideas still work in an age of <strong>nuclear weapons</strong>.</p>
+
+<h2>1. Biblical teaching</h2>
+
+<table>
+    <tr><th>May support war</th><th>May support peace</th></tr>
+    <tr><td>God orders battles in <strong>Joshua</strong></td><td>"Do not murder" (<strong>Exodus 20:13</strong>)</td></tr>
+    <tr><td>Rulers "bear the sword" (<strong>Romans 13:4</strong>)</td><td>"They will beat their swords into ploughshares" (<strong>Isaiah 2:4</strong>)</td></tr>
+    <tr><td>Jesus drives traders from the <strong>temple</strong></td><td>"Blessed are the <strong>peacemakers</strong>" (<strong>Matthew 5:9</strong>)</td></tr>
+    <tr><td></td><td>"Turn the other <strong>cheek</strong>" (<strong>Matthew 5:39</strong>)</td></tr>
+    <tr><td></td><td>"All who draw the sword will die by the sword" (<strong>Matthew 26:52</strong>)</td></tr>
+</table>
+
+<h2>2. Just war theory</h2>
+
+<p>The idea goes back to Greek and Roman writers. <strong>Augustine</strong> (354 to 430) gave it a Christian form. War is always <strong>sad</strong>, but love for our neighbour may mean that we have to protect people. The aim must be <strong>peace</strong>. <strong>Aquinas</strong> set out three conditions, and later thinkers added more.</p>
+
+<h3>Jus ad bellum: when to go to war</h3>
+
+<table>
+    <tr><th>Condition</th><th>Meaning</th></tr>
+    <tr><td><strong>Lawful authority</strong> (Aquinas)</td><td>A proper government must decide</td></tr>
+    <tr><td><strong>Just cause</strong> (Aquinas)</td><td>For example, defence against attack</td></tr>
+    <tr><td><strong>Right intention</strong> (Aquinas)</td><td>To bring peace, not revenge or gain</td></tr>
+    <tr><td><strong>Last resort</strong></td><td>All peaceful ways have been tried</td></tr>
+    <tr><td><strong>Proportionality</strong></td><td>The good must outweigh the harm</td></tr>
+    <tr><td><strong>Reasonable chance of success</strong></td><td>Lives mustn't be wasted</td></tr>
+</table>
+
+<h3>Jus in bello: how to fight</h3>
+
+<ul>
+    <li><strong>Discrimination:</strong> soldiers may be attacked, but <strong>civilians</strong> may not.</li>
+    <li><strong>Proportionality:</strong> use no more force than is needed.</li>
+</ul>
+
+<p>These ideas lie behind the <strong>Geneva Conventions</strong>.</p>
+
+<h3>Jus post bellum: after the war</h3>
+
+<p>This is a newer part of the theory. It asks for <strong>fair</strong> peace terms, <strong>trials</strong> for war crimes and help with <strong>rebuilding</strong>. After the Second World War, there were trials at <strong>Nuremberg</strong>, and American money helped to rebuild Europe. After the invasion of <strong>Iraq</strong> in 2003, many people said that too little thought had been given to what would come next.</p>
+
+<h3>Evaluation</h3>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Sets <strong>limits</strong> on war</td><td><strong>Both</strong> sides can claim that they are right</td></tr>
+    <tr><td>Protects <strong>civilians</strong></td><td>Hard to know when it's really the <strong>last resort</strong></td></tr>
+    <tr><td>Has shaped international <strong>law</strong></td><td>Can the results be <strong>predicted</strong>?</td></tr>
+    <tr><td>Balances peace with <strong>justice</strong></td><td>Modern weapons, terrorism and cyber attacks don't fit easily</td></tr>
+</table>
+
+<h2>3. Pacifism</h2>
+
+<div class="definition">
+    <strong>Pacifism</strong> is the belief that war and violence are wrong.
+</div>
+
+<table>
+    <tr><th>Type</th><th>View</th></tr>
+    <tr><td><strong>Absolute</strong></td><td>All violence is wrong, always</td></tr>
+    <tr><td><strong>Conditional</strong></td><td>Violence is wrong, but there may be rare exceptions</td></tr>
+    <tr><td><strong>Nuclear</strong></td><td>A nuclear war could never be just</td></tr>
+</table>
+
+<ul>
+    <li>Many of the <strong>earliest Christians</strong> wouldn't fight.</li>
+    <li>The <strong>Quakers</strong> rejected all war in their <strong>Peace Testimony</strong> of 1660. Many worked as ambulance drivers in the world wars.</li>
+    <li><strong>Martin Luther King</strong> showed that non-violence isn't weakness. It is a way of <strong>resisting</strong> evil without hatred.</li>
+    <li><strong>Walter Wink</strong> said that turning the other cheek was a brave way for poor people to <strong>stand up</strong> to those who hit them.</li>
+</ul>
+
+<h3>Criticisms</h3>
+
+<ul>
+    <li><strong>Reinhold Niebuhr</strong> said that in a <strong>sinful</strong> world, love alone won't stop evil. Justice sometimes needs force. This is called <strong>Christian realism</strong>.</li>
+    <li><strong>Dietrich Bonhoeffer</strong> admired pacifism but joined people who were planning to overthrow <strong>Hitler</strong>. He thought that to do nothing would also bring guilt.</li>
+    <li>Pacifists reply that war usually brings more war, and that peaceful ways are rarely given the same <strong>money</strong> and effort.</li>
+</ul>
+
+<h2>4. Nuclear weapons</h2>
+
+<p>In August <strong>1945</strong>, atom bombs destroyed <strong>Hiroshima</strong> and <strong>Nagasaki</strong>. More than 100,000 people died, most of them civilians.</p>
+
+<table>
+    <tr><th>For having them</th><th>Against having them</th></tr>
+    <tr><td><strong>Deterrence</strong>: fear stops both sides from attacking</td><td>They can't <strong>discriminate</strong> between soldiers and civilians</td></tr>
+    <tr><td>There has been no world war since 1945</td><td>Destruction would never be <strong>proportionate</strong></td></tr>
+    <tr><td>They can't be un-invented</td><td>The <strong>money</strong> could be used for people in need</td></tr>
+    <tr><td></td><td>A mistake could end human life</td></tr>
+</table>
+
+<p>A hard question is whether it's right to <strong>threaten</strong> what it would be wrong to <strong>do</strong>. A deterrent works only if others believe that you would really use it. In 1983, the Catholic bishops of the USA said in <em>The Challenge of Peace</em> that deterrence could be accepted only as a step towards <strong>disarmament</strong>. Pope <strong>Francis</strong> went further and said that even having nuclear weapons is immoral.</p>
+
+<h2>5. Applying other theories</h2>
+
+<table>
+    <tr><th>Theory</th><th>View</th></tr>
+    <tr><td><strong>Utilitarianism</strong></td><td>Which choice leads to the fewest deaths? Some defend Hiroshima in this way. Others say that nobody could know.</td></tr>
+    <tr><td><strong>Natural law</strong></td><td>We may defend life. <strong>Double effect</strong> may allow a raid on a weapons factory if civilian deaths aren't intended and aren't out of proportion.</td></tr>
+    <tr><td><strong>Kant</strong></td><td>Civilians mustn't be used as a means to victory</td></tr>
+    <tr><td><strong>Situation Ethics</strong></td><td>What does love require? It might mean using force to protect the weak.</td></tr>
+</table>
+
+<h2>6. Is religion a cause of war?</h2>
+
+<p>Religion has been used to support war, as in the <strong>Crusades</strong>. But wars are often about land, power and money as well. Non-religious leaders such as Stalin have also killed millions. And religious people have been among the strongest workers for <strong>peace</strong>.</p>
+
+<h2>7. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 12-mark "assess" question.</p>
+
+<p><em>"The just war theory is of no use in modern war."</em></p>
+
+<div class="answer">
+    <p>Modern weapons do create problems for the theory. A nuclear bomb can't tell a soldier from a child, and it is hard to say who is responsible for an attack by a computer. Leaders on both sides also claim that their cause is just, which makes the theory look like an excuse. However, these problems don't make it useless. It is because of the idea of discrimination that we can say why the bombing of cities was wrong. The Geneva Conventions, which protect prisoners and civilians, come from the same way of thinking. The recent interest in jus post bellum also shows that the theory can grow. It can't prevent every unjust war, but it gives us the questions that we need to ask. It is therefore more useful than having no standard at all.</p>
+</div>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up jus <strong>ad</strong> bellum and jus <strong>in</strong> bello.</li>
+    <li>Saying that pacifists do <strong>nothing</strong>. Non-violent resistance is active.</li>
+    <li>Giving a list of conditions without applying them to a <strong>real</strong> war.</li>
+    <li>Quoting "an eye for an eye" without saying that <strong>Jesus</strong> changed it (Matthew 5:38–39).</li>
+</ul>
+
+<div class="exam-tip">Choose one war and test it against three conditions. This is much better than listing all of them.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain Aquinas' three conditions?</li>
+    <li>Can you explain the two rules of jus in bello?</li>
+    <li>Can you explain two kinds of pacifism and a criticism of each?</li>
+    <li>Can you give arguments for and against a nuclear deterrent?</li>
+    <li>Can you say whether just war theory still works?</li>
+</ul>
+
+</div>
+</body>
+</html>

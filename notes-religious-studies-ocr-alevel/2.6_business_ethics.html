@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 2.6 — Business Ethics</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #6d28d9; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #5b21b6; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #5b21b6; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #6d28d9; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.6 Business Ethics</h1>
+<p class="spec-ref">OCR A-level Religious Studies (H573) &mdash; H573/02 Religion and ethics</p>
+
+<h2>What this topic covers</h2>
+
+<p>Do companies have <strong>moral</strong> duties, or is their only job to make money? This topic applies <strong>Kantian ethics</strong> and <strong>utilitarianism</strong> to four issues: corporate social responsibility, whistle-blowing, good ethics as good business, and globalisation.</p>
+
+<table>
+    <tr><th>Term</th><th>Meaning</th></tr>
+    <tr><td><strong>Shareholder</strong></td><td>Someone who <strong>owns</strong> part of a company</td></tr>
+    <tr><td><strong>Stakeholder</strong></td><td>Anyone <strong>affected</strong> by a company: staff, customers, suppliers, neighbours</td></tr>
+    <tr><td><strong>Consumer</strong></td><td>Someone who buys and uses goods</td></tr>
+</table>
+
+<h2>1. Corporate social responsibility (CSR)</h2>
+
+<div class="definition">
+    <strong>CSR</strong> is the idea that a business has duties to the <strong>community</strong> and the <strong>environment</strong>, and not only to its owners.
+</div>
+
+<table>
+    <tr><th>View</th><th>Thinker</th><th>Reason</th></tr>
+    <tr><td>A firm's only social duty is to increase <strong>profit</strong> within the rules</td><td><strong>Milton Friedman</strong> (1970)</td><td>Managers who give to good causes are spending <strong>other people's</strong> money</td></tr>
+    <tr><td>A firm should balance the interests of all its <strong>stakeholders</strong></td><td><strong>R. Edward Freeman</strong></td><td>A firm depends on all of them and affects them all</td></tr>
+</table>
+
+<p><strong>Is CSR just window dressing?</strong> Some firms talk about the planet but change very little. This is called <strong>greenwashing</strong>.</p>
+
+<ul>
+    <li><strong>Kant</strong> would look at the <strong>motive</strong>. Giving to charity in order to look good has no moral worth.</li>
+    <li><strong>A utilitarian</strong> would look at the <strong>result</strong>. If a school gets new books, the good is real, whatever the reason.</li>
+</ul>
+
+<h2>2. Whistle-blowing</h2>
+
+<div class="definition">
+    <strong>Whistle-blowing</strong> is when an employee reports wrongdoing by their employer, either inside the firm or to the public.
+</div>
+
+<p>A whistle-blower may lose their <strong>job</strong>, friends and peace of mind. In the UK, the <strong>Public Interest Disclosure Act 1998</strong> gives some protection.</p>
+
+<p><strong>Example:</strong> in 2001, <strong>Sherron Watkins</strong> warned the head of the American firm <strong>Enron</strong> about false accounts. The company collapsed soon afterwards. Thousands of people lost their jobs and savings.</p>
+
+<table>
+    <tr><th>Theory</th><th>View</th></tr>
+    <tr><td><strong>Kant</strong></td><td>I couldn't will that everyone should hide serious harm. Customers must be treated as <strong>ends</strong> and told the truth. But I have also made a promise of <strong>loyalty</strong>, so duties may conflict.</td></tr>
+    <tr><td><strong>Utilitarianism</strong></td><td>Weigh the harm that is prevented against the harm to staff and owners. A <strong>rule</strong> that protects whistle-blowers may bring the most good.</td></tr>
+</table>
+
+<h2>3. Good ethics is good business</h2>
+
+<p>Behaving well can help a firm.</p>
+
+<ul>
+    <li>Customers <strong>trust</strong> it.</li>
+    <li>Staff work harder and <strong>stay</strong> longer.</li>
+    <li>It avoids <strong>scandals</strong> and fines.</li>
+</ul>
+
+<p><strong>Kant's shopkeeper</strong> gives the right change because it keeps customers. This is the correct <strong>act</strong>, but it isn't done from duty. There's also a practical problem. If a firm is honest only because it pays, what will it do when <strong>dishonesty</strong> pays more?</p>
+
+<p><strong>A utilitarian</strong> is less worried. If good ethics brings trust, better work and more happiness, then it's right.</p>
+
+<h2>4. Globalisation</h2>
+
+<div class="definition">
+    <strong>Globalisation</strong> is the growing links between economies, firms and cultures across the world.
+</div>
+
+<table>
+    <tr><th>Benefits</th><th>Problems</th></tr>
+    <tr><td><strong>Jobs</strong> and growth in poorer countries</td><td>Work may move to places with weak <strong>laws</strong></td></tr>
+    <tr><td>Cheaper goods</td><td><strong>Sweatshops</strong>: low pay and unsafe conditions</td></tr>
+    <tr><td>News of bad practice <strong>spreads</strong> fast</td><td>Damage to the <strong>environment</strong></td></tr>
+    <tr><td></td><td>Big firms can have more <strong>power</strong> than governments</td></tr>
+</table>
+
+<p><strong>Example:</strong> in <strong>2013</strong>, the <strong>Rana Plaza</strong> building in Bangladesh collapsed. More than 1,100 people died. Many had been making clothes for well-known brands.</p>
+
+<ul>
+    <li><strong>Kant:</strong> workers were used <strong>merely as a means</strong> to cheap clothes. Would we will that everyone should have to work like this?</li>
+    <li><strong>Utilitarian:</strong> some say that a low-paid job is better than none. Others reply that safer factories would cost each customer very little and save many lives.</li>
+</ul>
+
+<h2>5. Kant and utilitarianism compared</h2>
+
+<table>
+    <tr><th></th><th>Kantian ethics</th><th>Utilitarianism</th></tr>
+    <tr><td><strong>Strengths</strong></td><td>Protects each <strong>person</strong>; demands honesty</td><td>Can <strong>weigh</strong> the interests of many stakeholders; fits with how firms plan</td></tr>
+    <tr><td><strong>Weaknesses</strong></td><td>Little help when duties <strong>conflict</strong>; the profit motive isn't a pure motive</td><td>May allow a few to <strong>suffer</strong>; results are hard to predict</td></tr>
+</table>
+
+<h3>Cost and benefit</h3>
+
+<p>In the 1970s, the car maker <strong>Ford</strong> was criticised over its <strong>Pinto</strong>. A document compared the cost of a safety change with the money value of the lives it might save. Critics said that this is what happens when we put a <strong>price</strong> on people. A utilitarian could reply that a full sum should also count grief, fear and loss of trust.</p>
+
+<h2>6. Can people flourish under capitalism?</h2>
+
+<ul>
+    <li><strong>Yes:</strong> it gives <strong>freedom</strong>, choice and new ideas. <strong>Adam Smith</strong> said that people who look for their own gain can also help society.</li>
+    <li><strong>No:</strong> it can treat people only as workers and buyers. <strong>Marx</strong> said that workers are cut off from what they make.</li>
+    <li>A <strong>Christian</strong> might say that you can't serve both God and money (<strong>Matthew 6:24</strong>), but that honest business can serve others. The Quaker family firm <strong>Cadbury</strong> built good homes for its workers.</li>
+</ul>
+
+<h2>7. Who is responsible?</h2>
+
+<p>A company isn't a person, so can it be <strong>blamed</strong>? It has policies and ways of deciding, and the law can fine it. But real people make the choices. <strong>Consumers</strong> also share in the responsibility if they always look for the lowest price.</p>
+
+<h2>8. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 40-mark essay.</p>
+
+<p><em>"Corporate social responsibility is nothing more than hypocritical window dressing."</em></p>
+
+<div class="answer">
+    <p>There is some truth in this claim. A firm that prints a green leaf on its products but goes on polluting is using ethics as a mask. Kant would say that even real gifts have no moral worth if they are made for the sake of the brand. However, the words "nothing more" go too far. A utilitarian would point out that a clean river is good for the people who live by it, whatever the firm's motive was. It is also hard to know motives, and companies may have several. Freeman's idea that a firm should balance the interests of all its stakeholders gives us a better test than motive. We can ask whether CSR has changed how the firm treats its workers and suppliers. Where it has, it is more than window dressing.</p>
+</div>
+
+<h2>9. Common mistakes</h2>
+
+<ul>
+    <li>Writing a general essay on business with no <strong>ethical theory</strong>.</li>
+    <li>Mixing up <strong>shareholders</strong> and <strong>stakeholders</strong>.</li>
+    <li>Saying that Kant is against <strong>profit</strong>. He is against treating people merely as a means to it.</li>
+    <li>Using an example without saying what it <strong>shows</strong>.</li>
+</ul>
+
+<div class="exam-tip">Learn two real examples well, such as Enron and Rana Plaza. Each can be used for more than one of the four issues.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain Friedman's view and one criticism?</li>
+    <li>Can you apply Kant to whistle-blowing?</li>
+    <li>Can you explain why "good ethics is good business" worries a Kantian?</li>
+    <li>Can you give two benefits and two problems of globalisation?</li>
+    <li>Can you say which theory is more helpful in business, and why?</li>
+</ul>
+
+</div>
+</body>
+</html>

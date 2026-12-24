@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 3.1 — Augustine on Human Nature</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #6d28d9; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #5b21b6; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #5b21b6; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #6d28d9; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.1 Augustine on Human Nature</h1>
+<p class="spec-ref">OCR A-level Religious Studies (H573) &mdash; H573/03 Developments in Christian thought</p>
+
+<h2>What this topic covers</h2>
+
+<p>Why do people do what they know is <strong>wrong</strong>? <strong>Augustine of Hippo</strong> (354 to 430) said that something has gone wrong with human nature itself. His teaching on the <strong>Fall</strong>, <strong>original sin</strong> and <strong>grace</strong> has shaped western Christianity ever since.</p>
+
+<h2>1. Augustine's life</h2>
+
+<p>His ideas grew out of his own story, which he told in his <em>Confessions</em>.</p>
+
+<ul>
+    <li>His mother, <strong>Monica</strong>, was a Christian. As a young man, he lived with a lover and had a son.</li>
+    <li>As a boy he <strong>stole pears</strong> that he didn't even want. He saw that he had enjoyed doing wrong for its own sake.</li>
+    <li>For about nine years he followed the <strong>Manichees</strong>, who taught that good and evil are two equal powers. Later he said that evil is only a <strong>lack of good</strong>.</li>
+    <li>In a garden in Milan, he heard a child say, "<strong>Take up and read.</strong>" He read <strong>Romans 13:13–14</strong> and became a Christian.</li>
+</ul>
+
+<p>He knew what it was like to pray, "Give me chastity, but not yet."</p>
+
+<h2>2. Before the Fall</h2>
+
+<table>
+    <tr><th>Area</th><th>State</th></tr>
+    <tr><td><strong>Will</strong></td><td>Free, and in line with God</td></tr>
+    <tr><td><strong>Body</strong></td><td>Obeyed the <strong>mind</strong></td></tr>
+    <tr><td><strong>Relationships</strong></td><td><strong>Friendship</strong> and harmony (<em>concordia</em>)</td></tr>
+    <tr><td><strong>Sex</strong></td><td>Without <strong>lust</strong>, under the control of reason</td></tr>
+</table>
+
+<h2>3. The Fall</h2>
+
+<p>In <strong>Genesis 3</strong>, Adam and Eve eat from the tree of the knowledge of good and evil. For Augustine, the root of this was <strong>pride</strong>. They wanted to be their own masters.</p>
+
+<h2>4. After the Fall</h2>
+
+<div class="definition">
+    <strong>Original sin</strong> is the sinful state that all people inherit from Adam.
+</div>
+
+<ul>
+    <li>Death came into the world (<strong>Romans 5:12</strong>).</li>
+    <li>We were all present in Adam, so sin is passed on by <strong>reproduction</strong>.</li>
+    <li><strong>Concupiscence</strong>: our desires are no longer ruled by <strong>reason</strong>. Sexual desire was his main example.</li>
+    <li>The will is <strong>divided</strong>. Augustine quoted Paul: "I do not do the good I want to do" (<strong>Romans 7:19</strong>). This weakness of will is called <strong>akrasia</strong>.</li>
+</ul>
+
+<h3>Two kinds of love</h3>
+
+<table>
+    <tr><th>Caritas</th><th>Cupiditas</th></tr>
+    <tr><td>Generous love of <strong>God</strong> and others</td><td>Selfish love of <strong>earthly</strong> things</td></tr>
+    <tr><td>Builds the <strong>city of God</strong></td><td>Builds the <strong>earthly</strong> city</td></tr>
+</table>
+
+<h2>5. Grace</h2>
+
+<p>We can't heal ourselves. Only <strong>grace</strong>, God's free and undeserved love, can do this. It comes through <strong>Christ</strong>, and it leads people to the <strong>summum bonum</strong>, the highest good, which is life with God. God gives this grace to those whom he has chosen, the <strong>elect</strong>.</p>
+
+<h2>6. Augustine and Pelagius</h2>
+
+<table>
+    <tr><th></th><th>Augustine</th><th>Pelagius</th></tr>
+    <tr><td><strong>Adam's sin</strong></td><td>Damaged us <strong>all</strong></td><td>Set a bad <strong>example</strong></td></tr>
+    <tr><td><strong>Babies</strong></td><td>Born with original sin</td><td>Born <strong>innocent</strong></td></tr>
+    <tr><td><strong>Will</strong></td><td>Damaged</td><td>Free to choose good</td></tr>
+    <tr><td><strong>Grace</strong></td><td>Needed even to <strong>begin</strong></td><td>A help</td></tr>
+</table>
+
+<p>The Church said that Pelagius was wrong. If people can save themselves, why did Christ have to <strong>die</strong>?</p>
+
+<h2>7. Was Augustine right?</h2>
+
+<table>
+    <tr><th>Support</th><th>Criticism</th></tr>
+    <tr><td><strong>Reinhold Niebuhr</strong>: even good people and nations are <strong>selfish</strong>; those who forget this build dangerous dreams</td><td><strong>Evolution</strong>: there was no perfect couple</td></tr>
+    <tr><td>Wars and cruelty in every age</td><td><strong>Justice</strong>: how can a baby be guilty of what Adam did?</td></tr>
+    <tr><td>We know what it is like to have a <strong>divided</strong> will</td><td><strong>Dawkins</strong>: it is a dark and unhealthy idea</td></tr>
+    <tr><td>Explains why <strong>laws</strong> are needed</td><td>It treats <strong>sex</strong> and women as dangerous</td></tr>
+</table>
+
+<h3>Can it be read as a symbol?</h3>
+
+<p>Many Christians don't take Adam as a <strong>historical</strong> person. "Adam" means "man". The story then describes <strong>every</strong> human being. We're born into a world that is already broken, and we make the same choices ourselves.</p>
+
+<h2>8. Other views of human nature</h2>
+
+<table>
+    <tr><th>Thinker</th><th>View</th></tr>
+    <tr><td><strong>Rousseau</strong></td><td>People are born <strong>good</strong>. Society makes them bad.</td></tr>
+    <tr><td><strong>Hobbes</strong></td><td>Without a strong ruler, life would be a <strong>war</strong> of all against all</td></tr>
+    <tr><td><strong>Freud</strong></td><td>The mind is in <strong>conflict</strong>, but this comes from childhood and not from Adam</td></tr>
+    <tr><td><strong>Sartre</strong></td><td>There is <strong>no</strong> fixed human nature. We make ourselves by our choices.</td></tr>
+</table>
+
+<p>So is there <strong>one</strong> human nature? Augustine says yes, and it is damaged. Sartre says that this is an excuse. Biology suggests that we share both selfish and caring tendencies.</p>
+
+<h2>9. Pessimistic or optimistic?</h2>
+
+<p>Augustine is <strong>pessimistic</strong> about what people can do <strong>alone</strong>. But he is <strong>optimistic</strong> about what God can do for them. Some people find this freeing, because they don't have to be perfect. Others say that it takes away the reason to <strong>try</strong>.</p>
+
+<h2>10. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 40-mark essay.</p>
+
+<p><em>"Augustine's view of human nature is too pessimistic."</em></p>
+
+<div class="answer">
+    <p>Augustine certainly gives a dark picture. He says that even newborn babies share Adam's guilt, and that nobody can choose good without grace. This seems unfair to babies, and it ignores the many kind acts done by people of all beliefs. His suspicion of sexual desire also owes a lot to his own past. However, Niebuhr argued that history supports Augustine more than it supports those who trust in progress. The twentieth century had great knowledge and also terrible wars. Most of us also recognise the divided will, because we know what it's like to do what we said we wouldn't. Augustine's picture isn't hopeless either, since grace is offered. So he is right that something is wrong with us, but his teaching on inherited guilt says more than the evidence allows.</p>
+</div>
+
+<h2>11. Common mistakes</h2>
+
+<ul>
+    <li>Saying that Augustine thought that people have <strong>no</strong> will. The will is damaged, not removed.</li>
+    <li>Using <strong>concupiscence</strong> to mean only sexual desire.</li>
+    <li>Saying that Pelagius didn't believe in <strong>God's help</strong>.</li>
+    <li>Judging Augustine only by whether Adam <strong>existed</strong>.</li>
+</ul>
+
+<div class="exam-tip">Use the story of the pears. It's a short example that explains akrasia, pride and original sin.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you compare human nature before and after the Fall?</li>
+    <li>Can you explain how original sin is passed on?</li>
+    <li>Can you explain caritas and cupiditas?</li>
+    <li>Can you explain what Pelagius believed and why it was rejected?</li>
+    <li>Can you say whether Augustine was too pessimistic?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 2.6 — Meta-ethics</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #6d28d9; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #5b21b6; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #5b21b6; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #6d28d9; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.6 Meta-ethics</h1>
+<p class="spec-ref">AQA A-level Religious Studies (7062) &mdash; Component 1 Section B: Ethics and religion</p>
+
+<h2>What this topic covers</h2>
+
+<p>People say that things are "good", "bad", "right" and "wrong". But what do these words <strong>mean</strong>? Are they <strong>facts</strong>, or only <strong>feelings</strong>? This is called <strong>meta-ethics</strong>.</p>
+
+<table>
+    <tr><th>Level</th><th>Question</th></tr>
+    <tr><td><strong>Meta-ethics</strong></td><td>What does "good" <strong>mean</strong>?</td></tr>
+    <tr><td><strong>Normative ethics</strong></td><td>What should we <strong>do</strong>?</td></tr>
+    <tr><td><strong>Applied ethics</strong></td><td>Is <strong>euthanasia</strong> right?</td></tr>
+</table>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 109" style="width:100%;max-width:700px;height:auto" role="img" aria-label="What does “good” mean?" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="rs_meta" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#5b21b6"/></marker></defs>
+<rect x="10" y="10" width="217.33333333333334" height="85" rx="8" fill="#ede9fe" stroke="#5b21b6" stroke-width="1.5"/><text x="118.66666666666667" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Naturalism</text><text x="118.66666666666667" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">A natural fact,</text><text x="118.66666666666667" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">such as happiness</text><rect x="241.33333333333334" y="10" width="217.33333333333334" height="85" rx="8" fill="#ede9fe" stroke="#5b21b6" stroke-width="1.5"/><text x="350" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Intuitionism</text><text x="350" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Known directly,</text><text x="350" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">not defined</text><rect x="472.6666666666667" y="10" width="217.33333333333334" height="85" rx="8" fill="#ede9fe" stroke="#5b21b6" stroke-width="1.5"/><text x="581.3333333333334" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Emotivism</text><text x="581.3333333333334" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">A feeling of</text><text x="581.3333333333334" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">approval</text>
+</svg></div>
+
+<table>
+    <tr><th>Term</th><th>Meaning</th></tr>
+    <tr><td><strong>Cognitive</strong></td><td>Moral statements can be <strong>true or false</strong></td></tr>
+    <tr><td><strong>Non-cognitive</strong></td><td>They <strong>can't</strong> be true or false</td></tr>
+    <tr><td><strong>Realism</strong></td><td>Moral truths exist, whatever anyone thinks</td></tr>
+</table>
+
+<h2>1. Naturalism</h2>
+
+<div class="definition">
+    <strong>Ethical naturalism</strong> says that moral truths are facts about the <strong>natural</strong> world. We can find them by observation and reason.
+</div>
+
+<ul>
+    <li><strong>Utilitarians</strong> say that "good" means what brings <strong>pleasure</strong> or happiness.</li>
+    <li><strong>Aquinas</strong> links "good" with our natural <strong>purpose</strong>.</li>
+    <li><strong>F.H. Bradley</strong> said that duty comes from our <strong>place in society</strong>: "my station and its duties".</li>
+</ul>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Morality is <strong>objective</strong></td><td><strong>Hume</strong>: we can't get an "<strong>ought</strong>" from an "<strong>is</strong>"</td></tr>
+    <tr><td>We can give <strong>evidence</strong></td><td><strong>Moore</strong>: this commits the <strong>naturalistic fallacy</strong></td></tr>
+    <tr><td>We can say that some acts are really wrong</td><td>Naturalists disagree about <strong>which</strong> facts matter</td></tr>
+</table>
+
+<h3>Hume: is and ought</h3>
+
+<p>"This man <strong>is</strong> in pain" is a fact. "You <strong>ought</strong> to help him" is a value. Hume said that facts alone never give us a duty. Something has to be added.</p>
+
+<p><strong>Reply:</strong> <strong>Philippa Foot</strong> argued that moral words can't be cut off from facts about human good and harm. It would make no sense to call it "good" to clasp your hands three times an hour, unless there was some reason.</p>
+
+<h2>2. Intuitionism</h2>
+
+<p><strong>G.E. Moore</strong> wrote <em>Principia Ethica</em> (1903). He agreed that there are moral <strong>truths</strong>. But he said that "good" <strong>can't be defined</strong>.</p>
+
+<h3>The open question argument</h3>
+
+<p>Suppose that "good" means "pleasant". Then to ask, "Is pleasure good?" would be as silly as asking, "Is a bachelor unmarried?" But it isn't silly. It's an <strong>open question</strong>. So "good" can't mean the same as "pleasant", or as any other natural thing.</p>
+
+<h3>Good is like yellow</h3>
+
+<p>You can't explain <strong>yellow</strong> to a person who has never seen it. It is a <strong>simple</strong> idea. You just recognise it. Good is the same, but we see it with the <strong>mind</strong> and not with the eyes. It is a <strong>non-natural</strong> property.</p>
+
+<h3>Prichard and Ross</h3>
+
+<ul>
+    <li><strong>H.A. Prichard</strong> said that "<strong>ought</strong>" can't be defined either. General reasoning collects the facts, and <strong>moral thinking</strong> sees our duty. Some people see more clearly than others.</li>
+    <li><strong>W.D. Ross</strong> listed <strong>prima facie duties</strong>, such as to keep promises. We see that they are true, but have to judge which is strongest in each case.</li>
+</ul>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Avoids the <strong>naturalistic fallacy</strong></td><td>People's intuitions <strong>disagree</strong></td></tr>
+    <tr><td>Fits our feeling that some things are <strong>just wrong</strong></td><td>There's no way to <strong>settle</strong> a disagreement</td></tr>
+    <tr><td>Keeps moral <strong>truth</strong></td><td>Intuitions may come from <strong>upbringing</strong></td></tr>
+</table>
+
+<h2>3. Emotivism</h2>
+
+<p><strong>A.J. Ayer</strong> said that a statement has meaning only if it's true by definition or can be tested by the senses. "Stealing is wrong" is neither. So it states <strong>no fact</strong>. It only shows how we <strong>feel</strong>. It is like saying "Stealing: <strong>boo!</strong>" This is why it's called the <strong>boo/hurrah</strong> theory.</p>
+
+<p><strong>C.L. Stevenson</strong> added that we also want to <strong>change</strong> other people's attitudes. When I say "That's wrong", I mean, "I disapprove. Do so as well."</p>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Explains why moral debates are so <strong>hard to settle</strong></td><td>"Murder is wrong" seems to say more than "I don't like murder"</td></tr>
+    <tr><td>Explains why moral words <strong>move</strong> us</td><td>We give <strong>reasons</strong> in moral debates, not just cheers</td></tr>
+    <tr><td>Doesn't need strange "non-natural" facts</td><td>Can't say that one view is really <strong>better</strong> than another</td></tr>
+    <tr><td></td><td>It rests on the <strong>verification principle</strong>, which fails its own test</td></tr>
+</table>
+
+<h2>4. The three theories compared</h2>
+
+<table>
+    <tr><th></th><th>Naturalism</th><th>Intuitionism</th><th>Emotivism</th></tr>
+    <tr><td><strong>Cognitive?</strong></td><td>Yes</td><td>Yes</td><td>No</td></tr>
+    <tr><td><strong>Realist?</strong></td><td>Yes</td><td>Yes</td><td>No</td></tr>
+    <tr><td><strong>Can "good" be defined?</strong></td><td>Yes</td><td>No</td><td>It only expresses feeling</td></tr>
+    <tr><td><strong>How do we know?</strong></td><td>Observation</td><td>Intuition</td><td>There is nothing to know</td></tr>
+</table>
+
+<h2>5. Religious approaches</h2>
+
+<p><strong>Divine Command Theory</strong> says that "good" <strong>means</strong> "commanded by God". This makes morality objective without basing it on nature. But Moore's question can be asked again: is what God commands <strong>good</strong>? This brings us to the <strong>Euthyphro dilemma</strong>. If God commands things because they're good, then goodness doesn't depend on his command.</p>
+
+<h2>6. Why does it matter?</h2>
+
+<p>If emotivism is right, then normative theories such as natural law and utilitarianism only express attitudes. If naturalism is right, one of them could be <strong>true</strong>. But many people act well without ever studying meta-ethics.</p>
+
+<h2>7. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 15-mark "evaluate this claim" question.</p>
+
+<p><em>"Moral statements are only expressions of emotion."</em></p>
+
+<div class="answer">
+    <p>Ayer is right that moral statements often carry strong feelings, and this helps to explain why people argue about abortion for years without agreeing. However, the word "only" is hard to accept. When people disagree about a moral question, they give reasons and point to facts. They would hardly do this if they were just cheering or booing. Emotivism also implies that a person who praises torture is not mistaken, but only has different feelings. Most of us think that this person has got something wrong. Finally, Ayer's view depends on the verification principle, which can't be verified itself. Moral statements therefore express emotion, but they also seem to make claims that need reasons.</p>
+</div>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Answering with <strong>normative</strong> theories and never discussing what "good" <strong>means</strong>.</li>
+    <li>Saying that Moore thought that "good" is a <strong>feeling</strong>. For Moore, it is a real property.</li>
+    <li>Mixing up Hume's <strong>is-ought</strong> point and Moore's <strong>naturalistic fallacy</strong>.</li>
+    <li>Saying that emotivists have no moral <strong>views</strong>. They do, but they say that these aren't facts.</li>
+</ul>
+
+<div class="exam-tip">Take one sentence, "Murder is wrong", and write what each theory says that it means. This makes a clear opening paragraph.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain naturalism with one example?</li>
+    <li>Can you explain the open question argument?</li>
+    <li>Can you explain what Prichard and Ross added to intuitionism?</li>
+    <li>Can you explain the boo/hurrah theory and three criticisms?</li>
+    <li>Can you say which theory is most convincing, and why?</li>
+</ul>
+
+</div>
+</body>
+</html>

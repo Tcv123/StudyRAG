@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 1.8 — The Nature and Attributes of God</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #6d28d9; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #5b21b6; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #5b21b6; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #6d28d9; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.8 The Nature and Attributes of God</h1>
+<p class="spec-ref">OCR A-level Religious Studies (H573) &mdash; H573/01 Philosophy of religion</p>
+
+<h2>What this topic covers</h2>
+
+<p>Christians say that God is all-powerful, all-knowing, all-loving and eternal. This topic asks what these words <strong>mean</strong>, and whether they can all be <strong>true together</strong>.</p>
+
+<table>
+    <tr><th>Attribute</th><th>Meaning</th></tr>
+    <tr><td><strong>Omnipotence</strong></td><td>All-powerful</td></tr>
+    <tr><td><strong>Omniscience</strong></td><td>All-knowing</td></tr>
+    <tr><td><strong>Omnibenevolence</strong></td><td>All-loving, perfectly good</td></tr>
+    <tr><td><strong>Eternity</strong></td><td>Timeless, or everlasting</td></tr>
+</table>
+
+<h2>1. Omnipotence</h2>
+
+<p>Can God do <strong>anything</strong>?</p>
+
+<table>
+    <tr><th>View</th><th>Thinker</th><th>Problem</th></tr>
+    <tr><td>Anything at all, even what is <strong>logically impossible</strong></td><td><strong>Descartes</strong></td><td>God could then make evil good. Nothing makes sense.</td></tr>
+    <tr><td>Anything that is <strong>logically possible</strong> and fits his nature</td><td><strong>Aquinas</strong></td><td>Is this still "all"-powerful?</td></tr>
+    <tr><td>God <strong>limits himself</strong> so that people can be free</td><td><strong>Peter Vardy</strong>, <strong>John Polkinghorne</strong></td><td>Is a God who holds back still in control?</td></tr>
+</table>
+
+<p><strong>The paradox of the stone:</strong> can God make a stone that is too heavy for him to lift? If he can, there is something he can't lift. If he can't, there is something he can't make. Aquinas would say that this asks for a <strong>contradiction</strong>. A contradiction is not a thing that could be done, so it is no limit on God.</p>
+
+<p>God also <strong>can't sin</strong>. To sin is to fail, and this is a weakness and not a power.</p>
+
+<h3>Kenosis</h3>
+
+<p>Paul says that Christ "<strong>emptied himself</strong>" (<strong>Philippians 2:7</strong>). Some theologians use this idea, called <strong>kenosis</strong>, to explain how God could limit his own power out of love.</p>
+
+<h2>2. Omniscience and free will</h2>
+
+<p>If God already <strong>knows</strong> what you'll do tomorrow, can you do anything else? If you can't, is it <strong>fair</strong> for God to punish or reward you?</p>
+
+<h3>Boethius: God is outside time</h3>
+
+<p>Boethius (about 480 to 524) wrote <em>The Consolation of Philosophy</em> in prison. He imagined Lady Philosophy answering his doubts.</p>
+
+<div class="definition">
+    <strong>Eternity</strong> is the "whole, simultaneous and perfect possession of unending life".
+</div>
+
+<ul>
+    <li>God isn't <strong>in</strong> time. He sees past, present and future in one eternal <strong>now</strong>.</li>
+    <li>He is like a person on a <strong>mountain</strong> who sees the whole road at once.</li>
+    <li>So God doesn't <strong>fore</strong>see what you do. He simply <strong>sees</strong> it.</li>
+    <li>Seeing doesn't <strong>cause</strong>. If I see you sitting, I don't make you sit.</li>
+</ul>
+
+<table>
+    <tr><th>Necessity</th><th>Example</th></tr>
+    <tr><td><strong>Simple</strong></td><td>The sun must rise. It has no choice.</td></tr>
+    <tr><td><strong>Conditional</strong></td><td>If I see a man walking, he must be walking. But he was free not to walk.</td></tr>
+</table>
+
+<p>Our actions have only <strong>conditional</strong> necessity. So we are free, and God can judge us fairly.</p>
+
+<h3>Anselm: all times are in God</h3>
+
+<p>Anselm developed this idea. His view is called <strong>four-dimensionalism</strong>. Past, present and future are all <strong>equally real</strong>, as different places are. God isn't <strong>contained</strong> by any time or place. All times are present to him. He knows your choice <strong>because you make it</strong>, at the time when you make it.</p>
+
+<h3>Swinburne: God is in time</h3>
+
+<p>Richard Swinburne disagrees. God is <strong>everlasting</strong>. He has always existed and always will, but he lives <strong>through</strong> time.</p>
+
+<ul>
+    <li>A timeless being can't <strong>respond</strong>, forgive or answer prayers.</li>
+    <li>The Bible shows God changing his mind, as with <strong>Nineveh</strong> (<strong>Jonah 3</strong>).</li>
+    <li>God knows everything that <strong>can</strong> be known. Future free choices can't be known yet, so not knowing them is no defect.</li>
+</ul>
+
+<h2>3. Comparing the three</h2>
+
+<table>
+    <tr><th></th><th>Boethius</th><th>Anselm</th><th>Swinburne</th></tr>
+    <tr><td><strong>God and time</strong></td><td>Outside time</td><td>All times are in God</td><td>Within time</td></tr>
+    <tr><td><strong>Knows our future choices?</strong></td><td>Yes, as present</td><td>Yes, as present</td><td>No</td></tr>
+    <tr><td><strong>Are we free?</strong></td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td><strong>Main strength</strong></td><td>Knowledge doesn't cause</td><td>Explains <strong>how</strong> times are present</td><td>A God who can relate to us</td></tr>
+    <tr><td><strong>Main weakness</strong></td><td>See Kenny, below</td><td>If the future is real, is it fixed?</td><td>Is this God great enough?</td></tr>
+</table>
+
+<p><strong>Anthony Kenny</strong> objects to Boethius. If all times are simultaneous with God, then they'd be simultaneous with <strong>each other</strong>. The fire of Rome would be happening while I write these words. This makes no sense.</p>
+
+<h2>4. Goodness, love and justice</h2>
+
+<p>God's <strong>love</strong> seems to mean that he forgives. God's <strong>justice</strong> seems to mean that he gives people what they deserve. Christians often see the <strong>cross</strong> as the place where the two meet.</p>
+
+<p>The <strong>Euthyphro</strong> question also matters. Is something good <strong>because</strong> God wills it? Then "God is good" tells us very little. Or does God will it <strong>because</strong> it is good? Then goodness seems to be separate from God. Aquinas' answer is that goodness <strong>is</strong> God's own nature.</p>
+
+<h2>5. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 40-mark essay.</p>
+
+<p><em>"A God who is outside time can't be a loving God."</em></p>
+
+<div class="answer">
+    <p>Swinburne supports this claim. When we love someone, we listen, respond and are changed by them. A timeless God can't do any of this, because he can never be different from what he already is. This also fits the Bible, where God speaks with people and even changes his mind about Nineveh. However, Boethius might reply that human love is a poor guide. God's love may be so complete that it doesn't need to grow or react. He is present to every moment of our lives at once, so he is closer to us than anyone in time could be. This is possible, but it is hard to call it a relationship in any sense that we understand. The claim is therefore persuasive if love must include response, although a timeless love is not a contradiction.</p>
+</div>
+
+<h2>6. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up <strong>eternal</strong> (outside time) and <strong>everlasting</strong> (in time without end).</li>
+    <li>Saying that Boethius thinks that God knows things <strong>in advance</strong>.</li>
+    <li>Saying that Swinburne's God is <strong>not</strong> omniscient. Swinburne says that he is.</li>
+    <li>Defining the attributes but not showing how they <strong>conflict</strong>.</li>
+</ul>
+
+<div class="exam-tip">Keep one example, such as a choice that you'll make tomorrow. Ask what each thinker would say that God knows about it.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain three views of omnipotence?</li>
+    <li>Can you explain Boethius' two kinds of necessity?</li>
+    <li>Can you explain how Anselm goes further than Boethius?</li>
+    <li>Can you give two reasons why Swinburne puts God in time?</li>
+    <li>Can you decide whether the attributes are consistent?</li>
+</ul>
+
+</div>
+</body>
+</html>

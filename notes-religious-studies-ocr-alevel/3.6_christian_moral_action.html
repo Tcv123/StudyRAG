@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 3.6 — Christian Moral Action</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #6d28d9; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #5b21b6; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #5b21b6; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #6d28d9; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.6 Christian Moral Action</h1>
+<p class="spec-ref">OCR A-level Religious Studies (H573) &mdash; H573/03 Developments in Christian thought</p>
+
+<h2>What this topic covers</h2>
+
+<p>What should a Christian do when their own government does <strong>evil</strong>? <strong>Dietrich Bonhoeffer</strong> (1906 to 1945) had to answer this question under <strong>Hitler</strong>. His answer cost him his life.</p>
+
+<h2>1. His life</h2>
+
+<table>
+    <tr><th>Year</th><th>Event</th></tr>
+    <tr><td>1906</td><td>Born in Germany</td></tr>
+    <tr><td>1933</td><td><strong>Hitler</strong> takes power. Bonhoeffer speaks against him on the radio, and the broadcast is cut off.</td></tr>
+    <tr><td>1934</td><td>The <strong>Barmen Declaration</strong> and the <strong>Confessing Church</strong></td></tr>
+    <tr><td>1935 to 1937</td><td>Runs a secret college at <strong>Finkenwalde</strong>. The Gestapo closes it.</td></tr>
+    <tr><td>1939</td><td>Goes to <strong>New York</strong> but returns to share the trials of his people</td></tr>
+    <tr><td>1943</td><td><strong>Arrested</strong></td></tr>
+    <tr><td>April 1945</td><td><strong>Hanged</strong> at Flossenbürg, about a month before the war in Europe ended</td></tr>
+</table>
+
+<h2>2. Duty to God and duty to the state</h2>
+
+<h3>Two views of the state</h3>
+
+<ul>
+    <li><strong>Romans 13:1</strong>: rulers are set up by God, so obey them.</li>
+    <li><strong>Acts 5:29</strong>: "We must obey <strong>God</strong> rather than human beings!"</li>
+</ul>
+
+<p>Luther had spoken of <strong>two kingdoms</strong>, one spiritual and one earthly. Many Germans took this to mean that the Church should stay out of <strong>politics</strong>. Bonhoeffer thought that this was a mistake. The state has a real task, which is to keep order and justice. If it fails, the Church can't be silent.</p>
+
+<p>In <strong>1933</strong>, he named three things that the Church could do.</p>
+
+<ol>
+    <li><strong>Ask</strong> the state whether it's acting as it should.</li>
+    <li><strong>Help</strong> the victims of the state.</li>
+    <li>Not only bandage those who are caught under the <strong>wheel</strong>, but put a <strong>spoke</strong> in the wheel itself.</li>
+</ol>
+
+<h3>Can we be sure?</h3>
+
+<p>No. To act against the state is a "<strong>bold venture</strong>" made in faith. A Christian may be wrong and must trust in God's <strong>forgiveness</strong>.</p>
+
+<h3>Tyrannicide</h3>
+
+<p>Bonhoeffer admired <strong>pacifism</strong>. But he joined a group in German military intelligence that was planning to remove Hitler. He helped some <strong>Jewish</strong> people to escape to Switzerland. He didn't say that killing was good. He said that a responsible person may have to <strong>take on guilt</strong> for the sake of others. To do nothing would also be guilt.</p>
+
+<h2>3. The Church as community</h2>
+
+<div class="definition">
+    The Church is "<strong>Christ existing as community</strong>".
+</div>
+
+<ul>
+    <li><strong>German Christians</strong> accepted Nazi control and wanted to keep people of Jewish family out of church jobs.</li>
+    <li>The <strong>Confessing Church</strong> said no. The <strong>Barmen Declaration</strong> (1934), written mainly by <strong>Barth</strong>, said that <strong>Jesus Christ</strong> is the one Word of God that we must obey.</li>
+</ul>
+
+<p>At <strong>Finkenwalde</strong>, new pastors shared a simple life of <strong>prayer</strong>, <strong>meditation</strong>, <strong>Bible</strong> study and <strong>service</strong>. This wasn't an escape from the world. It gave them the <strong>discipline</strong> to act in it. He described it in <em>Life Together</em>.</p>
+
+<p>"The Church is only the Church when it exists for <strong>others</strong>."</p>
+
+<h2>4. The cost of discipleship</h2>
+
+<table>
+    <tr><th>Cheap grace</th><th>Costly grace</th></tr>
+    <tr><td>Forgiveness without <strong>repentance</strong></td><td>A call to <strong>follow</strong> Christ</td></tr>
+    <tr><td>Baptism without <strong>discipline</strong></td><td>May cost a person their <strong>life</strong></td></tr>
+    <tr><td>Leaves a person <strong>unchanged</strong></td><td>Gives a person true <strong>life</strong></td></tr>
+</table>
+
+<p>Bonhoeffer didn't reject Luther. He thought that people had <strong>misused</strong> the idea of grace. "Only the one who believes is obedient, and only the one who is obedient believes."</p>
+
+<p>When Jesus called <strong>Levi</strong> (<strong>Mark 2:14</strong>), he got up and followed. Faith is <strong>action</strong>.</p>
+
+<h2>5. Suffering and solidarity</h2>
+
+<p>Jesus is "<strong>the man for others</strong>". To follow him is to stand with those who <strong>suffer</strong>. This is <strong>solidarity</strong>. "When Christ calls a man, he bids him come and die." Bonhoeffer didn't think that pain was good in itself. It is what may happen when we <strong>love</strong> in an evil world.</p>
+
+<h2>6. Religionless Christianity</h2>
+
+<p>In his letters from <strong>prison</strong>, he said that the world had "<strong>come of age</strong>". People no longer use God to fill <strong>gaps</strong> in what they know. Christians shouldn't be sorry about this. They should find God in the <strong>middle</strong> of life and serve others. He died before he could explain this fully.</p>
+
+<h2>7. Evaluation</h2>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>His life <strong>matched</strong> his words</td><td>Can anyone be sure that they know <strong>God's will</strong>?</td></tr>
+    <tr><td>A warning against a comfortable <strong>Church</strong></td><td>Other people could use this to support <strong>violence</strong></td></tr>
+    <tr><td>Inspired others, such as <strong>Desmond Tutu</strong></td><td>May put too much stress on <strong>suffering</strong> and too little on joy</td></tr>
+    <tr><td>Puts <strong>others</strong> first</td><td>Formed under Hitler. Does it fit a <strong>democracy</strong>?</td></tr>
+</table>
+
+<h3>Is he relevant today?</h3>
+
+<p><strong>No:</strong> in a democracy, we can vote, protest and go to court. We don't need plots.</p>
+
+<p><strong>Yes:</strong> Christians in some countries are still <strong>persecuted</strong>. And cheap grace, racism and silence about injustice are found <strong>everywhere</strong>.</p>
+
+<h2>8. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 40-mark essay.</p>
+
+<p><em>"Christians should practise civil disobedience."</em></p>
+
+<div class="answer">
+    <p>Bonhoeffer gives strong support for this claim. When the state itself does evil, it isn't enough to help the victims. The Church must try to stop the wheel. The apostles also said that they had to obey God and not human beings. However, Paul tells Christians to obey rulers, and a society in which everyone broke the laws that they disliked would fall apart. There's also the danger that people will mistake their own opinions for God's will. Bonhoeffer saw this. He said that such action is a venture made in faith, and he was ready to pay for it. This suggests some limits. Civil disobedience should be a last resort, it should be for the sake of others, and people should be willing to accept the punishment. Within these limits, Christians may sometimes have a duty to disobey.</p>
+</div>
+
+<h2>9. Common mistakes</h2>
+
+<ul>
+    <li>Telling his life story without explaining his <strong>teaching</strong>.</li>
+    <li>Saying that Bonhoeffer thought that killing was <strong>right</strong>. He spoke of guilt.</li>
+    <li>Mixing up the <strong>Confessing Church</strong> and the <strong>German Christians</strong>.</li>
+    <li>Saying that costly grace means <strong>earning</strong> salvation.</li>
+</ul>
+
+<div class="exam-tip">For each part of his teaching, add one event from his life that shows it. The two together make a strong paragraph.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain what Bonhoeffer said about duty to the state?</li>
+    <li>Can you explain the purpose of Finkenwalde?</li>
+    <li>Can you explain cheap and costly grace?</li>
+    <li>Can you explain solidarity and "the man for others"?</li>
+    <li>Can you say how far his ideas apply today?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 2.4 — Utilitarianism</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #6d28d9; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #5b21b6; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #5b21b6; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #6d28d9; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.4 Utilitarianism</h1>
+<p class="spec-ref">OCR A-level Religious Studies (H573) &mdash; H573/02 Religion and ethics</p>
+
+<h2>What this topic covers</h2>
+
+<p>Utilitarianism judges acts by their <strong>results</strong>. The right act is the one that brings the most happiness. It doesn't need God or holy books. It has had a huge influence on law, medicine and government.</p>
+
+<div class="definition">
+    <strong>Principle of utility:</strong> act to bring about the <strong>greatest happiness for the greatest number</strong>.
+</div>
+
+<p>It is <strong>teleological</strong> and <strong>consequentialist</strong>, because it looks at the end result.</p>
+
+<h2>1. Bentham: act utilitarianism</h2>
+
+<p><strong>Jeremy Bentham</strong> (1748 to 1832) wanted to reform laws and prisons in Britain. He said that nature has put us under two masters, <strong>pain</strong> and <strong>pleasure</strong>. We all look for pleasure and avoid pain, so good means pleasure. This is <strong>hedonism</strong>.</p>
+
+<ul>
+    <li><strong>Everybody</strong> counts equally: "each to count for one".</li>
+    <li>Pleasures differ only in <strong>quantity</strong>. A simple game is as good as poetry if it gives as much pleasure.</li>
+    <li><strong>Animals</strong> count too. The question isn't whether they can reason, but whether they can <strong>suffer</strong>.</li>
+</ul>
+
+<h3>The hedonic calculus</h3>
+
+<table>
+    <tr><th>Factor</th><th>Question</th></tr>
+    <tr><td><strong>Intensity</strong></td><td>How strong is it?</td></tr>
+    <tr><td><strong>Duration</strong></td><td>How long will it last?</td></tr>
+    <tr><td><strong>Certainty</strong></td><td>How likely is it?</td></tr>
+    <tr><td><strong>Remoteness</strong></td><td>How soon will it come?</td></tr>
+    <tr><td><strong>Fecundity</strong></td><td>Will it lead to more pleasure?</td></tr>
+    <tr><td><strong>Purity</strong></td><td>Is it free from pain?</td></tr>
+    <tr><td><strong>Extent</strong></td><td>How many people does it affect?</td></tr>
+</table>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Clear and <strong>equal</strong></td><td>We can't <strong>predict</strong> all the results</td></tr>
+    <tr><td><strong>Flexible</strong>, as each case is judged on its own</td><td>Pleasure is hard to <strong>measure</strong></td></tr>
+    <tr><td>Deals with real <strong>effects</strong></td><td>It could allow <strong>injustice</strong> to a few</td></tr>
+    <tr><td></td><td>Takes too much <strong>time</strong></td></tr>
+</table>
+
+<h2>2. Mill: quality and rules</h2>
+
+<p><strong>John Stuart Mill</strong> (1806 to 1873) knew that critics called the theory a "<strong>swine ethic</strong>", fit only for pigs. He answered that pleasures also differ in <strong>quality</strong>.</p>
+
+<table>
+    <tr><th>Higher pleasures</th><th>Lower pleasures</th></tr>
+    <tr><td>Of the <strong>mind</strong>: books, music, friendship</td><td>Of the <strong>body</strong>: food, drink, sex</td></tr>
+</table>
+
+<p>How do we know which are higher? Ask <strong>competent judges</strong>, who have known both. Mill said that it is better to be a human being who is dissatisfied than a pig who is satisfied.</p>
+
+<p>Mill also said two other important things.</p>
+
+<ul>
+    <li><strong>Rules:</strong> human experience has taught us that keeping promises and telling the truth usually bring happiness. We don't need to work it out each time. For this reason, he is often seen as a <strong>rule</strong> utilitarian.</li>
+    <li><strong>The harm principle</strong> (<em>On Liberty</em>, 1859): power may be used over a person against their will only to <strong>prevent harm to others</strong>.</li>
+</ul>
+
+<p>He thought that Jesus' <strong>golden rule</strong>, to do to others as you would like them to do to you, holds the whole spirit of utilitarianism.</p>
+
+<p><strong>Criticism:</strong> is this just <strong>snobbery</strong>? People who know both kinds don't always choose the higher.</p>
+
+<h2>3. Act and rule compared</h2>
+
+<table>
+    <tr><th></th><th>Act</th><th>Rule</th></tr>
+    <tr><td><strong>What is judged?</strong></td><td>Each <strong>act</strong></td><td>The <strong>rule</strong> that the act follows</td></tr>
+    <tr><td><strong>Lying</strong></td><td>Right if it helps this time</td><td>Wrong if the rule "don't lie" brings more happiness overall</td></tr>
+    <tr><td><strong>Strength</strong></td><td>Flexible</td><td>Protects trust and rights</td></tr>
+    <tr><td><strong>Weakness</strong></td><td>Can allow terrible acts</td><td>May keep a rule when breaking it would do good</td></tr>
+</table>
+
+<ul>
+    <li><strong>Strong</strong> rule utilitarians never break the rule.</li>
+    <li><strong>Weak</strong> rule utilitarians allow exceptions. But then the theory seems to turn back into <strong>act</strong> utilitarianism.</li>
+</ul>
+
+<h2>4. Peter Singer</h2>
+
+<p>Singer took a <strong>preference</strong> approach in his earlier work. We should look for what best meets the <strong>interests</strong> of all who are affected, and not only their pleasure.</p>
+
+<p><strong>Peter Singer</strong> says that <strong>equal interests</strong> should count equally, whoever has them. A chicken wants to avoid pain, and so do I. To ignore this only because it isn't human is <strong>speciesism</strong>. He also says that people in rich countries should give far more to help those in extreme <strong>poverty</strong>.</p>
+
+<h2>5. Criticisms of the whole approach</h2>
+
+<ul>
+    <li><strong>Justice:</strong> should an <strong>innocent</strong> person be punished to stop a riot? A simple utilitarian might have to say yes.</li>
+    <li><strong>Minorities:</strong> the happiness of many could be used to harm a few. This is the "<strong>tyranny of the majority</strong>".</li>
+    <li><strong>Special duties:</strong> don't I owe more to my own <strong>child</strong> than to a stranger?</li>
+    <li><strong>Integrity:</strong> <strong>Bernard Williams</strong> told of Jim, who may shoot one captive to save nineteen others. Even if the sums are clear, it matters that <strong>he</strong> would be the killer.</li>
+    <li><strong>Experience machine:</strong> <strong>Robert Nozick</strong> imagined a machine that could give us any pleasure. Many people wouldn't want to plug in, so we seem to value more than pleasure.</li>
+</ul>
+
+<h2>6. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 40-mark essay.</p>
+
+<p><em>"Utilitarianism fails to protect the rights of minorities."</em></p>
+
+<div class="answer">
+    <p>In its simple form, Bentham's theory is open to this charge. If the pleasure of a large crowd is greater than the pain of one victim, nothing in the calculus forbids the act. Rights don't appear in the sum at all. However, Mill saw the danger. His harm principle says that the majority may not use its power over a person except to prevent harm to others. A rule utilitarian could also say that a society in which anyone might be sacrificed would be full of fear, so a rule that protects each person brings more happiness. This is a good reply, but it makes rights depend on results. If the results changed, the right could go. Utilitarianism can therefore protect minorities in practice, but it can't explain why they have rights that may never be traded.</p>
+</div>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Writing as if there were only <strong>one</strong> kind of utilitarianism.</li>
+    <li>Saying that Mill <strong>rejected</strong> pleasure as the aim. He kept it, but added quality.</li>
+    <li>Listing the seven factors without <strong>using</strong> them.</li>
+    <li>Forgetting that <strong>everyone's</strong> happiness counts, not just the majority's.</li>
+</ul>
+
+<div class="exam-tip">When you apply the calculus, choose the two or three factors that matter most in the case. There's no need to go through all seven.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain the principle of utility and the hedonic calculus?</li>
+    <li>Can you explain how Mill changed Bentham's theory?</li>
+    <li>Can you compare act and rule utilitarianism with an example?</li>
+    <li>Can you explain Singer's idea of speciesism?</li>
+    <li>Can you give three criticisms and a reply to one of them?</li>
+</ul>
+
+</div>
+</body>
+</html>

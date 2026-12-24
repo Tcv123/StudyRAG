@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 1.8 — Miracles</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #6d28d9; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #5b21b6; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #5b21b6; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #6d28d9; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.8 Miracles</h1>
+<p class="spec-ref">AQA A-level Religious Studies (7062) &mdash; Component 1 Section A: Philosophy of religion</p>
+
+<h2>What this topic covers</h2>
+
+<p>What is a <strong>miracle</strong>? Is it ever reasonable to believe that one has happened? And what would it tell us about God?</p>
+
+<h2>1. What is a miracle?</h2>
+
+<table>
+    <tr><th>Thinker</th><th>Definition</th><th>Example</th></tr>
+    <tr><td><strong>Aquinas</strong></td><td>Something done by God <strong>beyond the usual order</strong> of nature</td><td>The sun going back in the sky</td></tr>
+    <tr><td><strong>David Hume</strong></td><td>A <strong>violation of a law of nature</strong> by the will of God</td><td>A dead man coming to life</td></tr>
+    <tr><td><strong>R.F. Holland</strong></td><td>A <strong>coincidence</strong> seen in a religious way</td><td>A child is stuck on a railway line. The driver faints and the train stops in time.</td></tr>
+    <tr><td><strong>Richard Swinburne</strong></td><td>A one-off <strong>exception</strong> to a law, caused by God for a <strong>religious purpose</strong></td><td>Healing in answer to prayer</td></tr>
+</table>
+
+<h3>Aquinas' three ranks</h3>
+
+<ol>
+    <li>Things that nature could <strong>never</strong> do.</li>
+    <li>Things that nature can do, but not in that <strong>order</strong>, such as living after death.</li>
+    <li>Things that nature can do, but done <strong>without</strong> the usual cause, such as an instant cure.</li>
+</ol>
+
+<h3>Realist and anti-realist views</h3>
+
+<ul>
+    <li><strong>Realist:</strong> miracles are real events in which <strong>God acts</strong>.</li>
+    <li><strong>Anti-realist:</strong> a miracle is about <strong>meaning</strong>. The event may have a natural cause, but it points people to God. <strong>Paul Tillich</strong> called miracles "<strong>sign-events</strong>" that cause awe and show the mystery of being.</li>
+</ul>
+
+<h2>2. Hume: we should not believe in miracles</h2>
+
+<p>A wise person <strong>matches belief to the evidence</strong>. A law of nature rests on the constant experience of everybody. A report of a miracle rests on a few witnesses. It is always <strong>more likely</strong> that they are mistaken.</p>
+
+<p>Hume added four practical points.</p>
+
+<ol>
+    <li>No miracle has had enough <strong>educated</strong>, honest witnesses.</li>
+    <li>People <strong>enjoy</strong> surprise and wonder.</li>
+    <li>Reports come mostly from "ignorant and barbarous" nations.</li>
+    <li>Miracles in <strong>rival religions</strong> cancel each other out.</li>
+</ol>
+
+<table>
+    <tr><th>Reply to Hume</th><th>Explanation</th></tr>
+    <tr><td><strong>Laws describe</strong></td><td>They tell us what usually happens. They don't forbid exceptions (<strong>Swinburne</strong>).</td></tr>
+    <tr><td><strong>Circular</strong></td><td>He says that experience against miracles is "uniform". This assumes that nobody has ever seen one (<strong>C.S. Lewis</strong>).</td></tr>
+    <tr><td><strong>Unfair on witnesses</strong></td><td>Some modern claims, as at <strong>Lourdes</strong>, are studied by doctors.</td></tr>
+    <tr><td><strong>Religions</strong></td><td>Two religions may both contain some truth.</td></tr>
+</table>
+
+<h2>3. Swinburne: belief can be reasonable</h2>
+
+<p>Swinburne says that we should look at <strong>memories</strong>, <strong>testimony</strong> and <strong>physical traces</strong>, as we do for any past event. If we already have reasons to believe in God, a miracle is less unlikely. But it must have a <strong>purpose</strong>. If God upset a child's box of toys for no reason, we wouldn't call it a miracle.</p>
+
+<h2>4. Wiles: a good God would not do miracles</h2>
+
+<p><strong>Maurice Wiles</strong> was a Christian theologian. In <em>God's Action in the World</em> (1986), he argued that God has <strong>one great act</strong>: creating and sustaining the world.</p>
+
+<ul>
+    <li>If God healed one person but did nothing at <strong>Auschwitz</strong>, he would be <strong>unfair</strong>. Such a God would not be worthy of worship.</li>
+    <li>Miracle stories are <strong>symbols</strong> that show God's purpose.</li>
+    <li><strong>Prayer</strong> helps us to see what God wants. It doesn't change events.</li>
+</ul>
+
+<table>
+    <tr><th>Strength</th><th>Weakness</th></tr>
+    <tr><td>Helps with the <strong>problem of evil</strong></td><td>What about the <strong>resurrection</strong>?</td></tr>
+    <tr><td>Fits with <strong>science</strong></td><td>It moves away from what most Christians believe</td></tr>
+</table>
+
+<h2>5. Comparing Hume and Wiles</h2>
+
+<table>
+    <tr><th></th><th>Hume</th><th>Wiles</th></tr>
+    <tr><td><strong>Main reason</strong></td><td><strong>Evidence</strong>: never strong enough</td><td><strong>Moral</strong>: God would be unjust</td></tr>
+    <tr><td><strong>View of God</strong></td><td>Critic of religion</td><td>Christian</td></tr>
+    <tr><td><strong>Value of the stories</strong></td><td>Little</td><td>High, as symbols</td></tr>
+</table>
+
+<h2>6. Why do miracles matter?</h2>
+
+<ul>
+    <li>They can show God's <strong>love</strong> and <strong>power</strong>.</li>
+    <li>In John's Gospel they are <strong>signs</strong> of who Jesus is.</li>
+    <li>Paul wrote that if Christ has not been raised, faith is useless (<strong>1 Corinthians 15:17</strong>).</li>
+    <li>But Jesus also <strong>refused</strong> to give signs to people who only wanted proof (<strong>Matthew 12:39</strong>).</li>
+</ul>
+
+<h2>7. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 15-mark "evaluate this claim" question.</p>
+
+<p><em>"Hume shows that it is never reasonable to believe in miracles."</em></p>
+
+<div class="answer">
+    <p>Hume's main point is about probability. We have constant experience of natural laws, but only a few reports of miracles, so it always seems more likely that a witness is wrong. This is good advice when we hear strange stories. However, "never" goes too far. Swinburne points out that laws describe what normally happens, so they can't show that an exception is impossible. Hume also says that experience against miracles is uniform, but this assumes that all reports are false before we look at them. If a person already has good reasons to believe in God, a well-supported miracle may be reasonable for them. Hume shows that we should be careful, not that belief is always wrong.</p>
+</div>
+
+<h2>8. Miracles today</h2>
+
+<p>At <strong>Lourdes</strong>, doctors look for every possible medical explanation before the Church decides on a claim. Only about 70 cures have been officially recognised since 1858. Believers say that this shows care. Critics say that a few unexplained recoveries among millions of visitors are what we would expect by chance.</p>
+
+<h2>9. Common mistakes</h2>
+
+<ul>
+    <li>Saying that Hume said that miracles are <strong>impossible</strong>. He said that we never have good enough <strong>reason</strong> to believe in one.</li>
+    <li>Treating Wiles as an <strong>atheist</strong>.</li>
+    <li>Calling any <strong>lucky</strong> event a miracle without explaining Holland's view.</li>
+    <li>Telling Bible stories at length without using them in an <strong>argument</strong>.</li>
+</ul>
+
+<div class="exam-tip">Start by saying which <strong>definition</strong> you're using. An event can be a miracle for Holland and not for Hume.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give four definitions of a miracle?</li>
+    <li>Can you explain Hume's main argument and his four practical points?</li>
+    <li>Can you give three replies to Hume?</li>
+    <li>Can you explain why Wiles rejects miracles?</li>
+    <li>Can you explain the difference between realist and anti-realist views?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -59,8 +59,9 @@
     // (H431) are the old courses, last sat in summer 2027: remove them after that.
     // GCSE: AQA is 8132, Edexcel is 1BS0, OCR is J204, Eduqas is C510.
     'Business Studies':    ['AQA', 'AQA 2027', 'Edexcel', 'OCR', 'OCR 2027', 'Eduqas'],
-    // GCSE only. AQA is A (8062), Edexcel is B (1RB0), OCR is J625, Eduqas is C120 Route A.
-    // The Catholic boards are separate courses: AQA B (8063), Edexcel A (1RA0) and Eduqas C120 Route B.
+    // A-level: AQA is 7062, Edexcel is 9RS0, OCR is H573, Eduqas is A120. Christianity is the religion covered
+    // (plus New Testament for Edexcel). GCSE: AQA is A (8062), Edexcel is B (1RB0), OCR is J625, Eduqas is C120 Route A.
+    // The Catholic boards are separate GCSE courses: AQA B (8063), Edexcel A (1RA0) and Eduqas C120 Route B.
     'Religious Studies':   ['AQA', 'AQA Catholic', 'Edexcel', 'Edexcel Catholic', 'OCR', 'Eduqas', 'Eduqas Catholic'],
     // Eduqas does not offer GCSE French, German or Spanish in England.
     'French':              ['AQA', 'Edexcel'],
@@ -83,6 +84,7 @@
     // Eduqas has no A-level History; OCR's A-level is listed as plain "OCR".
     'History': ['OCR A', 'OCR B', 'Eduqas'],
     'English Literature': ['AQA', 'Edexcel IGCSE'],
+    'Religious Studies': ['AQA Catholic', 'Edexcel Catholic', 'Eduqas Catholic'],
   };
 
   // Boards that are A-Level-only for a given subject (hidden at GCSE).
@@ -119,8 +121,8 @@
   }
 
   // Subject set restricted to GCSE. Further Maths and Economics are not
-  // offered at GCSE on this platform; Religious
-  // Studies and the MFL subjects are GCSE-only for now (no A-Level content yet).
+  // offered at GCSE on this platform; the
+  // MFL subjects are GCSE-only for now (no A-Level content yet).
   const gcseSubjectNames = [
     'Mathematics',
     'Physics',
@@ -142,7 +144,6 @@
   // Subjects that only have GCSE content — hidden at AS / A-Level.
   const gcseOnlySubjectNames = [
     'Combined Science',
-    'Religious Studies',
     'French',
     'German',
     'Spanish',

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 3.8 — Determinism and Free Will</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #6d28d9; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #5b21b6; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #5b21b6; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #6d28d9; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.8 Determinism and Free Will</h1>
+<p class="spec-ref">Eduqas A-level Religious Studies (A120) &mdash; Component 3: Religion and ethics</p>
+
+<h2>What this topic covers</h2>
+
+<p>You chose to read this page. But could you have chosen <strong>not</strong> to? If everything we do is caused by our genes, our past or God, can anyone be <strong>praised</strong> or <strong>blamed</strong>?</p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 109" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Are we free?" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="rs_freewill" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#5b21b6"/></marker></defs>
+<rect x="10" y="10" width="217.33333333333334" height="85" rx="8" fill="#ede9fe" stroke="#5b21b6" stroke-width="1.5"/><text x="118.66666666666667" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Hard determinism</text><text x="118.66666666666667" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">No: every choice</text><text x="118.66666666666667" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">is caused</text><rect x="241.33333333333334" y="10" width="217.33333333333334" height="85" rx="8" fill="#ede9fe" stroke="#5b21b6" stroke-width="1.5"/><text x="350" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Compatibilism</text><text x="350" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Yes, if we do</text><text x="350" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">what we want</text><rect x="472.6666666666667" y="10" width="217.33333333333334" height="85" rx="8" fill="#ede9fe" stroke="#5b21b6" stroke-width="1.5"/><text x="581.3333333333334" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Libertarianism</text><text x="581.3333333333334" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Yes: we could have</text><text x="581.3333333333334" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">chosen otherwise</text>
+</svg></div>
+
+<table>
+    <tr><th>View</th><th>Are our acts caused?</th><th>Are we free?</th><th>Are we responsible?</th></tr>
+    <tr><td><strong>Hard determinism</strong></td><td>Yes</td><td>No</td><td>No</td></tr>
+    <tr><td><strong>Soft determinism</strong> (compatibilism)</td><td>Yes</td><td>Yes, if not forced</td><td>Yes</td></tr>
+    <tr><td><strong>Libertarianism</strong></td><td>Not fully</td><td>Yes</td><td>Yes</td></tr>
+</table>
+
+<h2>1. Hard determinism</h2>
+
+<p>Every event has a <strong>cause</strong>. Human choices are events. So they're caused too, and nobody could have acted <strong>differently</strong>.</p>
+
+<ul>
+    <li><strong>Philosophy:</strong> <strong>John Locke</strong> described a man who wakes in a room and chooses to stay. He doesn't know that the door is <strong>locked</strong>. He feels free, but he couldn't have left.</li>
+    <li><strong>Psychology:</strong> <strong>Ivan Pavlov</strong> trained dogs to drool at a sound by linking it with food. <strong>Skinner</strong> showed that rewards shape behaviour. Perhaps human beings have been <strong>conditioned</strong> too.</li>
+    <li><strong>Biology:</strong> our <strong>genes</strong> affect our character and health.</li>
+    <li><strong>Law:</strong> in 1924, <strong>Clarence Darrow</strong> defended two young men, Leopold and Loeb, who had murdered a boy. He said that their nature and upbringing had made them what they were. They weren't hanged.</li>
+</ul>
+
+<p><strong>Criticism:</strong> influence isn't the same as <strong>control</strong>. Many people with a hard childhood don't commit crimes.</p>
+
+<h2>2. Soft determinism</h2>
+
+<p>Compatibilists say that freedom and causes can go <strong>together</strong>. The opposite of freedom isn't cause but <strong>force</strong>.</p>
+
+<ul>
+    <li><strong>Thomas Hobbes:</strong> water flows freely downhill if nothing blocks it. I'm free if nothing stops me from doing what I want.</li>
+    <li><strong>A.J. Ayer:</strong> if someone holds a gun to my head, I'm <strong>forced</strong>. If I act on my own wishes, I'm free, although my wishes have causes.</li>
+</ul>
+
+<table>
+    <tr><th>Free</th><th>Not free</th></tr>
+    <tr><td>Going without food to protest</td><td>Going without food in a desert</td></tr>
+</table>
+
+<p><strong>Criticism:</strong> if my <strong>wishes</strong> are caused by things that I didn't choose, am I really free? Kant called this kind of answer a "wretched" trick.</p>
+
+<h2>3. Libertarianism</h2>
+
+<p>We have a real power to choose between <strong>alternatives</strong>.</p>
+
+<ul>
+    <li><strong>Experience:</strong> we think, we choose and we <strong>regret</strong>. This makes sense only if we're free.</li>
+    <li><strong>Jean-Paul Sartre:</strong> there's no God and no fixed human nature. We make ourselves by what we choose. We are "condemned to be free". A waiter who acts as if he were <strong>only</strong> a waiter is in "<strong>bad faith</strong>", because he hides from his freedom.</li>
+    <li><strong>Psychology:</strong> <strong>Carl Rogers</strong> thought that people can grow and become freer.</li>
+</ul>
+
+<ul>
+    <li><strong>Science:</strong> <strong>Angela Sirigu</strong> and her team studied patients during brain surgery. Stimulating one part of the brain gave them a wish to move. Some people use this to say that there's a real place in the brain for <strong>intention</strong>. Others say that it shows that wishes have physical causes.</li>
+</ul>
+
+<p><strong>Criticism:</strong> if a choice has <strong>no</strong> cause, isn't it just <strong>chance</strong>?</p>
+
+<h2>4. Religious views: predestination</h2>
+
+<div class="definition">
+    <strong>Predestination</strong> is the belief that God has already decided who will be <strong>saved</strong>.
+</div>
+
+<p>Support is found in <strong>Romans 8:29–30</strong> and <strong>Ephesians 1:4–5</strong>.</p>
+
+<h3>Augustine</h3>
+
+<p>After the <strong>Fall</strong>, human nature is damaged. We can't choose good without God's <strong>grace</strong>. God gives this grace to those whom he has chosen, the <strong>elect</strong>. Nobody deserves it.</p>
+
+<h3>Calvin</h3>
+
+<p><strong>John Calvin</strong> (1509 to 1564) stressed that God is completely in control. Before creation, he chose some for eternal life and others for damnation (<strong>double predestination</strong>). God's grace can't be <strong>resisted</strong>.</p>
+
+<table>
+    <tr><th>For</th><th>Against</th></tr>
+    <tr><td>Protects God's <strong>power</strong></td><td>Seems <strong>unfair</strong> to those not chosen</td></tr>
+    <tr><td>Salvation is a <strong>gift</strong>, not earned</td><td>Makes God responsible for <strong>evil</strong></td></tr>
+    <tr><td>Has support in Paul</td><td>Why preach or try to be <strong>good</strong>?</td></tr>
+</table>
+
+<h2>5. Religious views: free will</h2>
+
+<ul>
+    <li><strong>Pelagius</strong> (about 354 to 418) said that God wouldn't command what we <strong>can't</strong> do. Adam's sin hurt only Adam, although he set a bad example. The Church condemned him, because he seemed to make grace unnecessary.</li>
+    <li><strong>Jacobus Arminius</strong> (1560 to 1609) tried to find a middle way. God offers grace to <strong>all</strong>. People can accept or reject it. God <strong>knows</strong> who will believe but doesn't force them. John Wesley and the Methodists followed this view.</li>
+</ul>
+
+<h2>6. Moral responsibility</h2>
+
+<p>"Ought implies <strong>can</strong>." It seems wrong to blame a person who couldn't have done otherwise.</p>
+
+<table>
+    <tr><th></th><th>Reward and punishment</th></tr>
+    <tr><td><strong>Hard determinist</strong></td><td>Nobody <strong>deserves</strong> punishment, but society may protect itself and change behaviour</td></tr>
+    <tr><td><strong>Soft determinist</strong></td><td>Punish those who acted from their own wishes</td></tr>
+    <tr><td><strong>Libertarian</strong></td><td>People get what they deserve</td></tr>
+    <tr><td><strong>Religion</strong></td><td>God's judgement seems fair only if we are free</td></tr>
+</table>
+
+<p>The law already takes account of this. A person who acted under threat, or who was severely mentally ill, may not be held fully responsible.</p>
+
+<h2>7. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 30-mark part (b) question.</p>
+
+<p><em>"Science has shown that free will is an illusion."</em></p>
+
+<div class="answer">
+    <p>Science has certainly shown that we're less free than we think. Pavlov's dogs learned to respond without choosing, and genes affect our character. Libet found that brain activity begins before people are aware of their decision to move. However, these results have limits. A finger movement is not a moral choice that somebody thinks about for days. Being influenced by genes or upbringing isn't the same as being controlled by them, as people from the same family often act very differently. A soft determinist would add that even if our choices have causes, they're free when they come from our own wishes. Science has therefore shown that our freedom has limits, but not that it's an illusion.</p>
+</div>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up <strong>hard</strong> and <strong>soft</strong> determinism.</li>
+    <li>Mixing up <strong>predestination</strong> (God's decision) and <strong>foreknowledge</strong> (God's knowledge).</li>
+    <li>Using "<strong>libertarian</strong>" in the political sense.</li>
+    <li>Forgetting to link your answer to <strong>responsibility</strong>.</li>
+</ul>
+
+<div class="exam-tip">Try each view on one case, such as a teenager from a violent home who steals a car. Who is to blame, and how much?</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain the three views, with a thinker for each?</li>
+    <li>Can you explain what Locke's locked room shows?</li>
+    <li>Can you compare Calvin and Arminius?</li>
+    <li>Can you explain why Pelagius was condemned?</li>
+    <li>Can you say how each view affects punishment?</li>
+</ul>
+
+</div>
+</body>
+</html>

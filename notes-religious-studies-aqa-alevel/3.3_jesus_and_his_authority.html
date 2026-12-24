@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 3.3 — Jesus and his Authority</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #6d28d9; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #5b21b6; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #5b21b6; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #6d28d9; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.3 Jesus and his Authority</h1>
+<p class="spec-ref">AQA A-level Religious Studies (7062) &mdash; Component 2B: Christianity and the dialogues</p>
+
+<h2>What this topic covers</h2>
+
+<p>Who was <strong>Jesus</strong>? A wise teacher, a champion of the poor, or God himself? This topic looks at different answers and at why they matter.</p>
+
+<table>
+    <tr><th>View</th><th>Main evidence</th><th>Question</th></tr>
+    <tr><td><strong>Son of God</strong></td><td>Miracles, resurrection, John 1</td><td>How can one person be God <strong>and</strong> human?</td></tr>
+    <tr><td><strong>Teacher of wisdom</strong></td><td>Sermon on the Mount, parables</td><td>Was he <strong>more</strong> than this?</td></tr>
+    <tr><td><strong>Liberator</strong></td><td>Care for the poor and outcast</td><td>Was his aim <strong>political</strong>?</td></tr>
+</table>
+
+<h2>1. Jesus as Son of God</h2>
+
+<div class="definition">
+    The <strong>incarnation</strong> is the belief that God became human in Jesus.
+</div>
+
+<p>"The Word became <strong>flesh</strong>" (<strong>John 1:14</strong>).</p>
+
+<h3>Arius and Nicaea</h3>
+
+<p><strong>Arius</strong> taught that the Son was <strong>created</strong>: "There was a time when he was not." <strong>Athanasius</strong> replied that only God can save us. If Jesus is a creature, he can't join us to God. The Council of <strong>Nicaea</strong> (325) said that the Son is of <strong>one being</strong> with the Father.</p>
+
+<h3>Chalcedon: two natures</h3>
+
+<p>In <strong>451</strong>, the Council of <strong>Chalcedon</strong> said that Christ is <strong>one person</strong> in <strong>two natures</strong>, fully divine and fully human. They aren't mixed, and they can't be separated.</p>
+
+<table>
+    <tr><th>Mistake</th><th>Meaning</th></tr>
+    <tr><td><strong>Docetism</strong></td><td>He only <strong>seemed</strong> human</td></tr>
+    <tr><td><strong>Arianism</strong></td><td>He wasn't <strong>fully</strong> God</td></tr>
+</table>
+
+<p>It sets <strong>limits</strong> to what Christians may say, but it doesn't explain <strong>how</strong> it is possible.</p>
+
+<h3>What did Jesus know?</h3>
+
+<p>In <strong>Mark 13:32</strong>, Jesus says that not even the Son knows the day of the end. Was he <strong>ignorant</strong>? One answer is <strong>kenosis</strong>. Christ "<strong>emptied</strong> himself" (<strong>Philippians 2:7</strong>) and accepted human limits.</p>
+
+<h3>Miracles</h3>
+
+<p>Jesus walked on water (<strong>Mark 6:47–52</strong>) and healed a man born blind (<strong>John 9</strong>). For some, these show his <strong>divine power</strong>. But in the Bible, prophets also worked miracles. So miracles are <strong>signs</strong> for people of faith and not proofs.</p>
+
+<h2>2. The resurrection</h2>
+
+<p>Paul said that if Christ hasn't been raised, "your faith is <strong>futile</strong>" (<strong>1 Corinthians 15:17</strong>).</p>
+
+<table>
+    <tr><th>View</th><th>Thinker</th><th>Reasons</th></tr>
+    <tr><td><strong>Bodily</strong> and historical</td><td><strong>N.T. Wright</strong></td><td>Jews didn't expect one man to rise before the end. Only an <strong>empty tomb</strong> and real <strong>appearances</strong> together explain what the disciples said and did.</td></tr>
+    <tr><td>The rise of <strong>faith</strong></td><td><strong>Rudolf Bultmann</strong></td><td>History can't prove a miracle. Jesus rose in the <strong>preaching</strong> and faith of the disciples.</td></tr>
+</table>
+
+<p><strong>Other explanations</strong> are that the body was stolen, that the women went to the wrong tomb, or that the disciples had visions. <strong>Replies:</strong> the disciples were ready to suffer for their belief. Women found the tomb, and an inventor would hardly have chosen them, because their word had little legal weight at that time.</p>
+
+<h2>3. Jesus as a teacher of wisdom</h2>
+
+<p>In the <strong>Sermon on the Mount</strong>, Jesus looked behind acts to what is in the <strong>heart</strong>. Anger is like murder, and lust is like adultery (<strong>Matthew 5:21–28</strong>). He taught people to <strong>forgive</strong>, to love their <strong>enemies</strong> and to put others first.</p>
+
+<ul>
+    <li><strong>John Hick</strong> saw Jesus as a man who was unusually <strong>open to God</strong>. The incarnation is a <strong>metaphor</strong>.</li>
+    <li><strong>C.S. Lewis</strong> replied that a man who spoke as Jesus did, and claimed to forgive sins, couldn't just be a good teacher. He'd be mad, bad or <strong>God</strong>.</li>
+    <li><strong>Against Lewis:</strong> some of these claims may have been written by the <strong>early Church</strong>.</li>
+</ul>
+
+<h2>4. Jesus as liberator</h2>
+
+<ul>
+    <li>He read from Isaiah: "good news to the <strong>poor</strong> ... freedom for the prisoners" (<strong>Luke 4:18</strong>).</li>
+    <li>He healed a woman with <strong>bleeding</strong>, whom others thought unclean (<strong>Mark 5:24–34</strong>).</li>
+    <li>He told the story of the <strong>Good Samaritan</strong> (<strong>Luke 10:25–37</strong>).</li>
+    <li>He ate with <strong>tax collectors</strong> and sinners.</li>
+</ul>
+
+<p><strong>Liberation theologians</strong> say that he took the side of the poor and challenged unjust systems. But he wasn't a <strong>Zealot</strong>. He didn't fight Rome, he refused to be made king, and he said, "My kingdom is not of this world" (<strong>John 18:36</strong>).</p>
+
+<h2>5. Jesus' authority</h2>
+
+<table>
+    <tr><th>If his authority is <strong>God's</strong></th><th>If his authority is <strong>only human</strong></th></tr>
+    <tr><td>His teaching is a <strong>command</strong> for all time</td><td>It is good <strong>advice</strong> from a wise man of his time</td></tr>
+    <tr><td>To follow him leads to <strong>salvation</strong></td><td>To follow him leads to a <strong>better</strong> life</td></tr>
+    <tr><td>We can't pick and choose</td><td>We may adapt it</td></tr>
+</table>
+
+<p>Both groups may see him as a <strong>role model</strong>. He served others, as when he washed his disciples' feet (<strong>John 13</strong>), and he forgave those who killed him. But if he was God, is he <strong>too perfect</strong> for us to copy? Many Christians reply that he was fully human too, and was tempted as we are (<strong>Hebrews 4:15</strong>).</p>
+
+<h2>6. Does it matter?</h2>
+
+<p>Some say that what counts is <strong>living</strong> as Jesus taught. Others reply that Christian hope, worship and forgiveness depend on <strong>who he was</strong>. The three roles may belong together. If Jesus is God's Son, then his care for the poor shows what <strong>God</strong> is like.</p>
+
+<h2>7. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 15-mark "evaluate this claim" question.</p>
+
+<p><em>"Jesus was no more than a wise teacher."</em></p>
+
+<div class="answer">
+    <p>Jesus' teaching clearly stands among the great moral teaching of the world, and people of any faith can learn from it. Hick would add that calling him divine is a metaphor that shows how open he was to God. However, the words "no more" are hard to square with the evidence. Our earliest Christian sources, the letters of Paul, already call him Lord. Paul based his faith on the resurrection and not on the parables. Lewis argued that a man who claimed to forgive sins can't be treated just as a good teacher, although this depends on whether Jesus really said such things. If Wright is right about the resurrection, then Jesus was far more than a teacher. If Bultmann is right, the first Christians still saw him as more. So the claim goes too far, although what more he was can't be settled by history alone.</p>
+</div>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Saying that Jesus was <strong>half</strong> God and half man. Chalcedon says <strong>fully</strong> both.</li>
+    <li>Mixing up <strong>resurrection</strong> and <strong>incarnation</strong>.</li>
+    <li>Treating "<strong>Son of God</strong>" and "<strong>Messiah</strong>" as the same title.</li>
+    <li>Describing the three roles without <strong>weighing</strong> them.</li>
+</ul>
+
+<div class="exam-tip">In a longer essay, ask of each piece of evidence, "Would this also be true of a prophet?" This helps you to judge claims about divinity.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain what Chalcedon taught?</li>
+    <li>Can you explain two views of the resurrection?</li>
+    <li>Can you give evidence for Jesus as teacher and as liberator?</li>
+    <li>Can you explain why Jesus' knowledge is a problem?</li>
+    <li>Can you say which view of Jesus is best supported, and why?</li>
+</ul>
+
+</div>
+</body>
+</html>

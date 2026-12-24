@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 3.6 — Resurrection and How to Live</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #6d28d9; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #5b21b6; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #5b21b6; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #6d28d9; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.6 Resurrection and How to Live</h1>
+<p class="spec-ref">Edexcel A-level Religious Studies (9RS0) &mdash; Paper 3: New Testament studies</p>
+
+<h2>What this topic covers</h2>
+
+<p>Did <strong>Jesus</strong> really rise from the dead? And how did he say that people should <strong>live</strong>? This topic looks at the evidence for the <strong>resurrection</strong> and at some of the best-known <strong>teaching</strong> in Matthew and Luke.</p>
+
+<h2>1. The resurrection accounts</h2>
+
+<table>
+    <tr><th>Gospel</th><th>Who came to the tomb?</th><th>Where did Jesus appear?</th></tr>
+    <tr><td><strong>Mark 16:1–8</strong></td><td>Three women</td><td>The oldest copies <strong>end</strong> with the empty tomb</td></tr>
+    <tr><td><strong>Matthew 28</strong></td><td>Two women</td><td>Jerusalem and <strong>Galilee</strong></td></tr>
+    <tr><td><strong>Luke 24</strong></td><td>Several women; then Peter</td><td><strong>Emmaus</strong> and Jerusalem</td></tr>
+    <tr><td><strong>John 20–21</strong></td><td>Mary Magdalene; then Peter and the Beloved Disciple</td><td><strong>Jerusalem</strong> and Galilee</td></tr>
+</table>
+
+<p><strong>Paul</strong> wrote even earlier than the Gospels, in about 55 CE. He gives a list of people who saw Jesus (<strong>1 Corinthians 15:3–8</strong>), among them a group of more than <strong>five hundred</strong>.</p>
+
+<p>What do the accounts <strong>share</strong>? The tomb was empty, women were the first to find it, and Jesus was seen <strong>alive</strong>.</p>
+
+<h2>2. Is it true?</h2>
+
+<h3>Evidence for</h3>
+
+<ul>
+    <li><strong>The empty tomb.</strong> His enemies could have shown the <strong>body</strong>, but they didn't.</li>
+    <li><strong>Women</strong> as witnesses. In that society, their word counted for less. Why would anyone <strong>make this up</strong>?</li>
+    <li><strong>Appearances</strong> to different people at different times.</li>
+    <li><strong>The disciples changed</strong> from frightened people into brave preachers.</li>
+    <li><strong>Paul</strong> had been an enemy.</li>
+    <li><strong>The Church</strong> began, and met on a <strong>Sunday</strong>.</li>
+</ul>
+
+<h3>Other explanations</h3>
+
+<table>
+    <tr><th>Theory</th><th>Claim</th><th>Problem</th></tr>
+    <tr><td><strong>Stolen body</strong></td><td>The disciples <strong>took</strong> it (<strong>Matthew 28:13</strong>)</td><td>Would they <strong>suffer</strong> for something they knew to be a lie?</td></tr>
+    <tr><td><strong>Swoon</strong></td><td>Jesus wasn't really <strong>dead</strong></td><td>Roman soldiers knew their job. A badly injured man wouldn't look like someone who had <strong>defeated death</strong>.</td></tr>
+    <tr><td><strong>Wrong tomb</strong></td><td>The women made a <strong>mistake</strong> in the dark</td><td>Someone would have <strong>corrected</strong> them</td></tr>
+    <tr><td><strong>Hallucination</strong></td><td>They saw what they <strong>wished</strong> to see</td><td><strong>Groups</strong> saw him, and they weren't expecting it</td></tr>
+    <tr><td><strong>Legend</strong></td><td>The story <strong>grew</strong> over time</td><td>Paul's list is very <strong>early</strong></td></tr>
+</table>
+
+<h3>Two writers</h3>
+
+<ul>
+    <li><strong>Frank Morison</strong>, in <em>Who Moved the Stone?</em> (1930), wanted to write a book <strong>against</strong> the resurrection. He looked at the evidence like a lawyer and ended up <strong>believing</strong> it.</li>
+    <li><strong>Ian Wilson</strong>, in <em>Jesus: The Evidence</em> (1984), looked at each of the natural theories. He found <strong>problems</strong> in all of them, but he also stressed how <strong>difficult</strong> it is to fit the accounts together. Something happened that made the disciples certain, but history alone can't tell us exactly what.</li>
+</ul>
+
+<h3>Can history decide?</h3>
+
+<p><strong>Hume</strong> would say that it's always more <strong>likely</strong> that people were mistaken than that a dead man rose. A Christian may answer that this depends on whether <strong>God</strong> exists. If he does, we can't rule out a miracle before we look at the evidence.</p>
+
+<p>Christians also differ on what <strong>kind</strong> of resurrection it was.</p>
+
+<table>
+    <tr><th>Bodily</th><th>Spiritual</th></tr>
+    <tr><td>The tomb was <strong>empty</strong>; Jesus ate fish (<strong>Luke 24:42–43</strong>)</td><td>Paul speaks of a "<strong>spiritual body</strong>" (<strong>1 Corinthians 15:44</strong>)</td></tr>
+    <tr><td>He was <strong>touched</strong></td><td>He came through <strong>locked doors</strong> and wasn't always recognised</td></tr>
+</table>
+
+<h3>Why does it matter?</h3>
+
+<p>"If Christ has not been raised, your faith is <strong>futile</strong>" (<strong>1 Corinthians 15:17</strong>). For Christians, it shows that Jesus is God's Son, that <strong>death</strong> has been defeated, and that the cross wasn't a failure.</p>
+
+<h2>3. How to live: the Sermon on the Mount</h2>
+
+<p><strong>Matthew 5 to 7</strong> brings together much of Jesus' teaching.</p>
+
+<table>
+    <tr><th>Teaching</th><th>Text</th></tr>
+    <tr><td>"<strong>Blessed</strong> are the poor in spirit ... the peacemakers"</td><td>5:3–12</td></tr>
+    <tr><td>Be <strong>salt</strong> and <strong>light</strong></td><td>5:13–16</td></tr>
+    <tr><td>Not only murder but <strong>anger</strong>; not only adultery but <strong>lust</strong></td><td>5:21–30</td></tr>
+    <tr><td>Turn the other <strong>cheek</strong></td><td>5:39</td></tr>
+    <tr><td>Love your <strong>enemies</strong></td><td>5:44</td></tr>
+    <tr><td>Don't <strong>worry</strong>; seek God's kingdom first</td><td>6:25–34</td></tr>
+    <tr><td>Do to others as you'd have them do to <strong>you</strong></td><td>7:12</td></tr>
+</table>
+
+<p>The pattern is "You have heard that it was said ... <strong>but I tell you</strong>". Jesus doesn't cancel the Law. He <strong>fulfils</strong> it (<strong>5:17</strong>) and takes it to the <strong>heart</strong>.</p>
+
+<h3>Can anyone live like this?</h3>
+
+<table>
+    <tr><th>View</th><th>Meaning</th></tr>
+    <tr><td><strong>Literal</strong></td><td>Christians should really do it (<strong>Quakers</strong>, Tolstoy)</td></tr>
+    <tr><td><strong>Luther</strong></td><td>It shows us that we <strong>need grace</strong></td></tr>
+    <tr><td><strong>Interim ethic</strong> (Schweitzer)</td><td>It was for the <strong>short time</strong> before the end</td></tr>
+    <tr><td><strong>Ideal</strong></td><td>We should always move <strong>towards</strong> it</td></tr>
+</table>
+
+<h2>4. How to live: parables in Luke</h2>
+
+<h3>The Good Samaritan (10:25–37)</h3>
+
+<p>A lawyer asks, "<strong>Who is my neighbour?</strong>" A priest and a Levite pass by the injured man. A <strong>Samaritan</strong>, from a group that many Jews disliked, looks after him. Jesus turns the question round: which of them <strong>was</strong> a neighbour? "Go and do likewise."</p>
+
+<h3>The Lost Son (15:11–32)</h3>
+
+<p>The younger son wastes his share and comes home ashamed. The father <strong>runs</strong> to meet him. The <strong>older brother</strong> is angry. The story tells us about God's <strong>mercy</strong> and warns those who think that they have <strong>earned</strong> his love.</p>
+
+<h3>The Rich Man and Lazarus (16:19–31)</h3>
+
+<p>A rich man ignores <strong>Lazarus</strong>, a beggar at his gate. After death, their places are <strong>reversed</strong>. The rich man isn't said to have been cruel. His sin was that he didn't <strong>care</strong>.</p>
+
+<h3>What do they have in common?</h3>
+
+<ul>
+    <li>God cares for the <strong>outsider</strong>.</li>
+    <li><strong>Mercy</strong> matters more than status.</li>
+    <li>It isn't enough to know the Law. You must <strong>act</strong>.</li>
+</ul>
+
+<h2>5. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 12-mark "assess" question.</p>
+
+<p><em>"The resurrection of Jesus is the best explanation of the evidence."</em></p>
+
+<div class="answer">
+    <p>Morison thought so. The tomb was empty, women were named as the first witnesses, and the frightened disciples became people who were ready to die for their message. None of the natural theories explains all of this well. People don't usually suffer for a lie that they have made up themselves, and a hallucination wouldn't empty a tomb. However, the evidence comes from believers, and the accounts disagree on many details. Hume would say that any natural explanation, however unlikely, is better than a miracle. Whether the resurrection is the best explanation therefore depends partly on what we think is possible. For someone who already has reason to believe in God, it fits the facts well. For someone who doesn't, the honest answer may be that we don't know what happened.</p>
+</div>
+
+<h2>6. Common mistakes</h2>
+
+<ul>
+    <li>Saying that the Gospels describe the resurrection <strong>itself</strong>. They describe the empty tomb and the appearances.</li>
+    <li>Saying that the evidence <strong>proves</strong> or <strong>disproves</strong> it.</li>
+    <li>Retelling a parable without explaining what it <strong>teaches</strong>.</li>
+    <li>Forgetting the <strong>older brother</strong>.</li>
+</ul>
+
+<div class="exam-tip">In an answer on the resurrection, weigh the theories against each other. Don't just list them.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give five pieces of evidence for the resurrection?</li>
+    <li>Can you explain four other theories and a problem with each?</li>
+    <li>Can you explain what Morison and Wilson concluded?</li>
+    <li>Can you explain three teachings from the Sermon on the Mount?</li>
+    <li>Can you explain what three parables in Luke teach?</li>
+</ul>
+
+</div>
+</body>
+</html>

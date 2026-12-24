@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 1.9 — Self, Death and the Afterlife</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #6d28d9; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #5b21b6; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #5b21b6; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #6d28d9; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.9 Self, Death and the Afterlife</h1>
+<p class="spec-ref">AQA A-level Religious Studies (7062) &mdash; Component 1 Section A: Philosophy of religion</p>
+
+<h2>What this topic covers</h2>
+
+<p>What <strong>are</strong> you? Are you a <strong>soul</strong> with a body, or a <strong>body</strong> that can think? Your answer affects whether life after death is possible and what it could be like.</p>
+
+<table>
+    <tr><th>View</th><th>Meaning</th><th>Thinkers</th></tr>
+    <tr><td><strong>Dualism</strong></td><td>Mind (or soul) and body are <strong>two</strong> different things</td><td>Plato, Descartes, Swinburne</td></tr>
+    <tr><td><strong>Monism</strong></td><td>A person is <strong>one</strong> thing</td><td>Aristotle, Hick</td></tr>
+    <tr><td><strong>Materialism</strong></td><td>Only <strong>physical</strong> things exist</td><td>Dawkins, Ryle's followers</td></tr>
+</table>
+
+<h2>1. Plato: the soul is trapped</h2>
+
+<p>For Plato, the soul is <strong>immaterial</strong> and <strong>eternal</strong>. The body is like a <strong>prison</strong> that distracts us with hunger and pain. At death, the soul is set free. It may be born again.</p>
+
+<p>The soul has three parts. <strong>Reason</strong> should guide <strong>spirit</strong> and <strong>appetite</strong>, as a driver guides two horses.</p>
+
+<table>
+    <tr><th>Argument</th><th>Explanation</th><th>Problem</th></tr>
+    <tr><td><strong>Opposites</strong></td><td>Everything comes from its opposite. Life comes from death, so souls must exist before birth.</td><td>Not everything has an opposite</td></tr>
+    <tr><td><strong>Recollection</strong></td><td>We know what perfect equality is without having seen it, so we must have learned it before birth</td><td>We may simply form the idea in our minds</td></tr>
+</table>
+
+<h2>2. Aristotle: the soul is the form of the body</h2>
+
+<p>Aristotle said that the soul is what makes a body <strong>alive</strong>. If an <strong>eye</strong> were an animal, sight would be its soul. If an <strong>axe</strong> were alive, its soul would be its power to cut.</p>
+
+<p>So the soul isn't a separate thing. When the body dies, the soul ends. He did suggest that <strong>reason</strong> might last in some way, but this isn't a personal life after death.</p>
+
+<h2>3. Descartes: two substances</h2>
+
+<p>Descartes tried to <strong>doubt</strong> everything. He could doubt that he had a body. But he couldn't doubt that he was <strong>thinking</strong>. "I think, therefore I am."</p>
+
+<table>
+    <tr><th>Mind</th><th>Body</th></tr>
+    <tr><td>Thinks</td><td>Can't think</td></tr>
+    <tr><td>Takes up no <strong>space</strong></td><td>Takes up space</td></tr>
+    <tr><td>Can't be divided</td><td>Can be divided</td></tr>
+</table>
+
+<p>He thought that they meet in the <strong>pineal gland</strong> in the brain. Because they are different, the mind could live on without the body.</p>
+
+<h3>Criticisms</h3>
+
+<ul>
+    <li><strong>Interaction:</strong> how can something that isn't physical <strong>move</strong> something physical?</li>
+    <li><strong>Doubt:</strong> the fact that I can doubt one thing and not another shows something about what I <strong>know</strong>, not about what exists.</li>
+    <li><strong>Gilbert Ryle</strong> called this "the <strong>ghost in the machine</strong>". It is a <strong>category error</strong>. A visitor who has seen the colleges and libraries, but then asks where the <strong>university</strong> is, has made the same mistake. The mind isn't an extra thing. It is how we talk about what people <strong>do</strong>.</li>
+</ul>
+
+<h2>4. Materialism</h2>
+
+<ul>
+    <li>The mind depends on the <strong>brain</strong>. Damage to the brain can change a person's memory and character.</li>
+    <li><strong>Richard Dawkins</strong> says that we are "survival machines" for our <strong>genes</strong>. He rejects "<strong>soul one</strong>", a spirit that lives on. He accepts "<strong>soul two</strong>", which means our feelings, imagination and intellect.</li>
+</ul>
+
+<h3>Replies to materialism</h3>
+
+<ul>
+    <li><strong>Thomas Nagel</strong> asked what it is like to be a <strong>bat</strong>. Knowing every fact about its brain wouldn't tell us. So something seems to be left out.</li>
+    <li>A damaged <strong>piano</strong> spoils the music, but this doesn't show that the pianist is the piano.</li>
+    <li><strong>Swinburne</strong> argues that facts about brains can't tell us <strong>who</strong> has an experience.</li>
+</ul>
+
+<h2>5. Is life after death possible?</h2>
+
+<table>
+    <tr><th>Belief</th><th>What survives?</th><th>Questions</th></tr>
+    <tr><td><strong>Immortality of the soul</strong></td><td>A soul without a body</td><td>Would it still be <strong>me</strong>?</td></tr>
+    <tr><td><strong>Resurrection</strong></td><td>The whole person, raised by <strong>God</strong></td><td>What links the old and new bodies?</td></tr>
+    <tr><td><strong>Reincarnation</strong></td><td>A soul in a new body</td><td>If I remember nothing, was it my life?</td></tr>
+</table>
+
+<h3>Hick's replica theory</h3>
+
+<p>John Hick was a Christian and a <strong>monist</strong>. He said that a person is one mind and body together. Suppose that John Smith dies in London and at once an exact <strong>replica</strong>, with the same body and memories, appears in New York. We would say that it was him. Now suppose that the replica appears in another world. So <strong>resurrection</strong> is logically possible.</p>
+
+<p><strong>Objection:</strong> a perfect copy may not be the <strong>same</strong> person. If God made two, which would be John Smith?</p>
+
+<h3>Near-death experiences</h3>
+
+<p>Some people who almost died report a tunnel, a light or a sense of peace. Critics point to a lack of <strong>oxygen</strong>, drugs and chemicals in the brain. They also say that these people had not really <strong>died</strong>.</p>
+
+<h3>Christian resurrection</h3>
+
+<p>In <strong>1 Corinthians 15</strong>, Paul compares the body with a <strong>seed</strong>. What rises is linked to what was buried, but it has been changed. He calls it a "<strong>spiritual body</strong>".</p>
+
+<h2>6. Why does it matter for religion?</h2>
+
+<p>If a person is only a body, life after death needs an <strong>act of God</strong>. If a person is a soul, survival seems natural. Christians have held both ideas. The creeds speak of the "<strong>resurrection of the body</strong>", while many believers think of the soul going to heaven.</p>
+
+<h2>7. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 15-mark "evaluate this claim" question.</p>
+
+<p><em>"There is no such thing as a soul."</em></p>
+
+<div class="answer">
+    <p>If "soul" means a separate thing that lives inside the body, there are good reasons to agree. Descartes could never explain how something that isn't physical can move an arm. Changes in the brain also change a person's memory and character, which is what we'd expect if the mind depends on it. Ryle says that the whole idea rests on a category error. However, materialism has not explained everything. Nagel shows that a full description of a brain still leaves out what an experience is like. Aristotle offers a middle way. The soul is real, but as the life and form of the body and not as an extra object. So the soul as a ghost in the machine is hard to defend, but the word may still point to something true about persons.</p>
+</div>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Calling Aristotle a <strong>dualist</strong> in Plato's sense.</li>
+    <li>Mixing up <strong>resurrection</strong>, <strong>reincarnation</strong> and <strong>immortality of the soul</strong>.</li>
+    <li>Saying that Hick <strong>proved</strong> that resurrection happens. He argued only that it is possible.</li>
+    <li>Forgetting that Christians can be <strong>monists</strong>.</li>
+</ul>
+
+<div class="exam-tip">Link the two halves of the topic. For each view of the person, ask, "So what could survive death?"</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you compare Plato and Aristotle on the soul?</li>
+    <li>Can you explain Descartes' argument and the interaction problem?</li>
+    <li>Can you explain Ryle's category error with an example?</li>
+    <li>Can you explain the replica theory and one objection?</li>
+    <li>Can you say which view of the person you find most convincing, and why?</li>
+</ul>
+
+</div>
+</body>
+</html>

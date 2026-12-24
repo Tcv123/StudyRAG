@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 2.3 — Kantian Ethics</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #6d28d9; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #5b21b6; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #5b21b6; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #6d28d9; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.3 Kantian Ethics</h1>
+<p class="spec-ref">OCR A-level Religious Studies (H573) &mdash; H573/02 Religion and ethics</p>
+
+<h2>What this topic covers</h2>
+
+<p><strong>Immanuel Kant</strong> (1724 to 1804) wanted a morality that didn't depend on feelings, results or even on religion. He based it on <strong>reason</strong> and <strong>duty</strong>.</p>
+
+<div class="definition">
+    Kant's ethics is <strong>deontological</strong>. An act is right or wrong in <strong>itself</strong>, not because of its results.
+</div>
+
+<h2>1. The good will</h2>
+
+<p>Many things are good, such as courage, cleverness and wealth. But each can be used for evil. Only one thing is good <strong>without limit</strong>: a <strong>good will</strong>. A person has a good will if they do their duty <strong>because it is their duty</strong>.</p>
+
+<table>
+    <tr><th>Example</th><th>Moral worth?</th></tr>
+    <tr><td>A shopkeeper gives the right change to <strong>keep customers</strong></td><td>No. It agrees with duty, but it isn't done <strong>from</strong> duty.</td></tr>
+    <tr><td>A person helps others because it <strong>feels good</strong></td><td>No, although it should be praised</td></tr>
+    <tr><td>A person helps others because it's <strong>right</strong>, although they feel no wish to</td><td>Yes</td></tr>
+</table>
+
+<p>Why not use feelings? Feelings <strong>change</strong>, and nobody can <strong>command</strong> us to feel. Why not use results? They're out of our <strong>control</strong>.</p>
+
+<p><strong>"Ought implies can."</strong> If I have a duty, I must be able to do it.</p>
+
+<h2>2. Two kinds of imperative</h2>
+
+<p>An <strong>imperative</strong> is a command.</p>
+
+<table>
+    <tr><th>Hypothetical</th><th>Categorical</th></tr>
+    <tr><td><strong>If</strong> you want X, do Y</td><td>Do Y</td></tr>
+    <tr><td>Depends on what I <strong>want</strong></td><td>Applies to <strong>everyone</strong>, always</td></tr>
+    <tr><td>If you want to pass, study</td><td>Don't make false promises</td></tr>
+    <tr><td>Not moral</td><td><strong>Moral</strong></td></tr>
+</table>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 109" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Kant’s categorical imperative" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="rs_imperative" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#5b21b6"/></marker></defs>
+<rect x="10" y="10" width="217.33333333333334" height="85" rx="8" fill="#ede9fe" stroke="#5b21b6" stroke-width="1.5"/><text x="118.66666666666667" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Universal law</text><text x="118.66666666666667" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Could everyone</text><text x="118.66666666666667" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">do this?</text><rect x="241.33333333333334" y="10" width="217.33333333333334" height="85" rx="8" fill="#ede9fe" stroke="#5b21b6" stroke-width="1.5"/><text x="350" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Ends</text><text x="350" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Never use people</text><text x="350" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">only as a means</text><rect x="472.6666666666667" y="10" width="217.33333333333334" height="85" rx="8" fill="#ede9fe" stroke="#5b21b6" stroke-width="1.5"/><text x="581.3333333333334" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Kingdom of ends</text><text x="581.3333333333334" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Act as if making</text><text x="581.3333333333334" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">laws for all</text>
+</svg></div>
+
+<h2>3. The three formulations</h2>
+
+<h3>1. Universal law</h3>
+
+<p><em>Act only on a maxim that you could will to become a law for everyone.</em></p>
+
+<p>A <strong>maxim</strong> is the principle on which you act. Try it out.</p>
+
+<ul>
+    <li><strong>False promises:</strong> if everyone made them, nobody would believe a promise. The maxim destroys itself. This is a <strong>contradiction in nature</strong>, and it gives a <strong>perfect</strong> duty, with no exceptions.</li>
+    <li><strong>Never helping others:</strong> this could be a law, but nobody could <strong>want</strong> it, because we all need help at some time. This is a <strong>contradiction in the will</strong>. It gives an <strong>imperfect</strong> duty, which leaves some choice about when and how.</li>
+</ul>
+
+<h3>2. Ends, not merely means</h3>
+
+<p><em>Treat people always as ends, and never merely as a means.</em></p>
+
+<p>People are <strong>rational</strong> beings with their own aims, so they have <strong>dignity</strong>. I may use a bus driver to get to town, as long as I also respect the driver. <strong>Slavery</strong> treats people as mere tools.</p>
+
+<h3>3. The kingdom of ends</h3>
+
+<p><em>Act as if you were a law-making member of a kingdom of ends.</em></p>
+
+<p>Imagine a community in which everyone is both a maker and a keeper of the moral law, and in which everyone treats the others as ends.</p>
+
+<h2>4. The three postulates</h2>
+
+<p>Kant said that we should aim at the <strong>summum bonum</strong>, the highest good. In this, perfect <strong>virtue</strong> is joined with perfect <strong>happiness</strong>. We never see this in the present life. So we have to <strong>assume</strong> three things.</p>
+
+<table>
+    <tr><th>Postulate</th><th>Why it is needed</th></tr>
+    <tr><td><strong>Freedom</strong></td><td>Without it, "ought" makes no sense</td></tr>
+    <tr><td><strong>Immortality</strong></td><td>We need more than one life to reach the highest good</td></tr>
+    <tr><td><strong>God</strong></td><td>Only God could join virtue with happiness</td></tr>
+</table>
+
+<p>These aren't <strong>proofs</strong>. Kant thought that God's existence couldn't be proved, but that morality gives us a reason to believe.</p>
+
+<h2>5. Strengths and weaknesses</h2>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td><strong>Clear</strong> and the same for everyone</td><td><strong>Rigid</strong>. Kant said that you mustn't lie even to a murderer who asks where your friend is.</td></tr>
+    <tr><td>Protects human <strong>dignity</strong> and rights</td><td>Gives no clear answer when duties <strong>conflict</strong></td></tr>
+    <tr><td>Doesn't let people make <strong>excuses</strong> for themselves</td><td>Ignores <strong>results</strong></td></tr>
+    <tr><td>Based on <strong>reason</strong>, so it isn't limited to one religion</td><td>Seems <strong>cold</strong>: isn't it better to visit a friend from love?</td></tr>
+    <tr><td></td><td>Dignity depends on reason. What about <strong>animals</strong>, or people who can't reason?</td></tr>
+</table>
+
+<h3>Ross: a more flexible duty</h3>
+
+<p><strong>W.D. Ross</strong> said that we have several <strong>prima facie</strong> duties, such as to keep promises, not to harm and to be grateful. Each holds <strong>unless</strong> a stronger one overrides it. This helps with conflicts, but he gives no fixed <strong>order</strong>.</p>
+
+<h2>6. Applying Kant to euthanasia and business</h2>
+
+<ul>
+    <li><strong>Euthanasia:</strong> Kant said that to end one's life to escape pain is to use oneself as a <strong>means</strong>. Others reply that respect for a rational person's <strong>choice</strong> could support it.</li>
+    <li><strong>Business:</strong> staff and customers must be treated as <strong>ends</strong>. A firm that is honest only because it is good for sales has done nothing of moral worth.</li>
+</ul>
+
+<h2>7. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 40-mark essay.</p>
+
+<p><em>"Kant's ethics is too rigid to be useful."</em></p>
+
+<div class="answer">
+    <p>Kant's own example gives weight to this claim. He says that I must not lie to a murderer who asks where my friend is. Most people feel that saving a life matters more than telling the truth here. However, his theory isn't rigid in every way. Imperfect duties, such as helping others, leave us to judge when and how to act. There is also some value in being firm. If we allow exceptions whenever the result seems good, we may start to use people. Ross keeps the idea of duty but lets a stronger duty override a weaker one, which seems a wise change. Kant's ethics is therefore too rigid if taken alone, but it is very useful in setting limits on what may be done to people.</p>
+</div>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Saying that we must <strong>never</strong> use people as a means. The word <strong>merely</strong> matters.</li>
+    <li>Saying that Kant based morality on <strong>God</strong>. God is a postulate that comes afterwards.</li>
+    <li>Treating the first formulation as "<strong>do as you would be done by</strong>". It is about what can be a law for all.</li>
+    <li>Using <strong>results</strong> to explain why a maxim fails. The problem is a <strong>contradiction</strong>.</li>
+</ul>
+
+<div class="exam-tip">To apply Kant, first write the <strong>maxim</strong> in one sentence. Then test it with the first two formulations.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain why the good will is good without limit?</li>
+    <li>Can you give your own example of each kind of imperative?</li>
+    <li>Can you explain the three formulations, with examples?</li>
+    <li>Can you explain why Kant needs each postulate?</li>
+    <li>Can you give three criticisms and explain how Ross helps?</li>
+</ul>
+
+</div>
+</body>
+</html>

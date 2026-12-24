@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 1.7 — The Problem of Evil</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #6d28d9; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #5b21b6; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #5b21b6; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #6d28d9; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.7 The Problem of Evil</h1>
+<p class="spec-ref">OCR A-level Religious Studies (H573) &mdash; H573/01 Philosophy of religion</p>
+
+<h2>What this topic covers</h2>
+
+<p>If God is perfect, why is there evil? This is often called the strongest argument <strong>against</strong> God. A <strong>theodicy</strong> is an attempt to show that God is still <strong>just</strong>.</p>
+
+<table>
+    <tr><th>Type of evil</th><th>Cause</th><th>Examples</th></tr>
+    <tr><td><strong>Moral</strong></td><td>Human choices</td><td>Murder, war, cruelty</td></tr>
+    <tr><td><strong>Natural</strong></td><td>The way in which nature works</td><td>Earthquakes, disease</td></tr>
+</table>
+
+<h2>1. The logical problem</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 109" style="width:100%;max-width:700px;height:auto" role="img" aria-label="The inconsistent triad" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="rs_triad" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#5b21b6"/></marker></defs>
+<rect x="10" y="10" width="217.33333333333334" height="85" rx="8" fill="#ede9fe" stroke="#5b21b6" stroke-width="1.5"/><text x="118.66666666666667" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">All-powerful</text><text x="118.66666666666667" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">God could</text><text x="118.66666666666667" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">stop evil</text><rect x="241.33333333333334" y="10" width="217.33333333333334" height="85" rx="8" fill="#ede9fe" stroke="#5b21b6" stroke-width="1.5"/><text x="350" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">All-loving</text><text x="350" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">God would want</text><text x="350" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">to stop evil</text><rect x="472.6666666666667" y="10" width="217.33333333333334" height="85" rx="8" fill="#ede9fe" stroke="#5b21b6" stroke-width="1.5"/><text x="581.3333333333334" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Evil exists</text><text x="581.3333333333334" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">So can all three</text><text x="581.3333333333334" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">be true?</text>
+</svg></div>
+
+<p>The ancient thinker <strong>Epicurus</strong> asked the question, and <strong>David Hume</strong> repeated it. <strong>J.L. Mackie</strong> (1955) called the three statements <strong>inconsistent</strong>. A good being removes evil as far as it can, and there are no limits to what an all-powerful being can do. So if evil exists, there is no such God.</p>
+
+<p>This is a <strong>deductive</strong> argument. If it works, belief in God is a <strong>contradiction</strong>.</p>
+
+<h2>2. The evidential problem</h2>
+
+<p><strong>William Rowe</strong> makes a weaker but more careful claim. The <strong>amount</strong> and <strong>kind</strong> of suffering make God <strong>unlikely</strong>. His example is a <strong>fawn</strong> that is trapped in a forest fire and dies slowly. Nobody sees it, and no good seems to come of it.</p>
+
+<h2>3. Augustine's theodicy</h2>
+
+<p>Augustine (354 to 430) wanted to show that God is <strong>not to blame</strong>.</p>
+
+<ol>
+    <li>God made a world that was <strong>good</strong> (Genesis 1).</li>
+    <li>Evil is not a thing. It is a <strong>lack of good</strong> (<em>privatio boni</em>), as blindness is a lack of sight.</li>
+    <li><strong>Angels</strong> and then <strong>humans</strong> used their <strong>free will</strong> to turn away from God. This is the <strong>Fall</strong> (Genesis 3).</li>
+    <li><strong>Natural evil</strong> came from the disorder that followed.</li>
+    <li>All human beings were "<strong>seminally present</strong>" in Adam, so all share his guilt. Suffering is a <strong>just punishment</strong>.</li>
+    <li>God offers <strong>grace</strong> through Jesus.</li>
+</ol>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>God didn't create evil</td><td><strong>Schleiermacher</strong>: how could a perfect world go wrong?</td></tr>
+    <tr><td>Takes human responsibility seriously</td><td>Evolution shows that death came long <strong>before</strong> humans</td></tr>
+    <tr><td>Fits with the Bible story</td><td>It is <strong>unfair</strong> to punish people for Adam's sin</td></tr>
+</table>
+
+<h2>4. Hick's theodicy</h2>
+
+<p><strong>Irenaeus</strong> (about 130 to 202) said that humans were made in God's <strong>image</strong> but have to grow into God's <strong>likeness</strong>. <strong>John Hick</strong> developed this.</p>
+
+<ol>
+    <li>Humans were made <strong>immature</strong>, not perfect.</li>
+    <li>The world is a "<strong>vale of soul-making</strong>". We grow through real challenges.</li>
+    <li>Virtues that are won through <strong>struggle</strong> are better than ready-made ones.</li>
+    <li>God keeps an <strong>epistemic distance</strong>. If God were obvious, we wouldn't be free to choose him.</li>
+    <li>Few people finish growing in this life, so there is <strong>life after death</strong>.</li>
+    <li>In the end, <strong>everyone</strong> will be saved.</li>
+</ol>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Fits with <strong>evolution</strong></td><td>There is far <strong>more</strong> suffering than we need</td></tr>
+    <tr><td>Gives suffering a <strong>purpose</strong></td><td>Babies and animals don't grow morally</td></tr>
+    <tr><td>Offers <strong>hope</strong></td><td><strong>D.Z. Phillips</strong>: it is wrong to use suffering as a means to an end</td></tr>
+    <tr><td></td><td>If all are saved, do our choices matter?</td></tr>
+</table>
+
+<h2>5. The free will defence</h2>
+
+<p>Real love and goodness need <strong>freedom</strong>. Freedom means that people can do wrong.</p>
+
+<ul>
+    <li><strong>Mackie's objection:</strong> God could have made people who <strong>always freely</strong> choose good.</li>
+    <li><strong>Alvin Plantinga's reply:</strong> if God makes sure that they choose good, they aren't free. So it is possible that God could not have made a world with freedom and no evil.</li>
+    <li><strong>Natural evil:</strong> <strong>Richard Swinburne</strong> says that we need stable laws and knowledge of danger in order to make real choices.</li>
+</ul>
+
+<h2>6. Comparing the responses</h2>
+
+<table>
+    <tr><th></th><th>Augustine</th><th>Hick</th></tr>
+    <tr><td><strong>First humans</strong></td><td>Perfect</td><td>Immature</td></tr>
+    <tr><td><strong>Cause of evil</strong></td><td>Human choice</td><td>Part of God's plan</td></tr>
+    <tr><td><strong>Looks to</strong></td><td>The past</td><td>The future</td></tr>
+    <tr><td><strong>Who is saved?</strong></td><td>Those who receive grace</td><td>Everyone</td></tr>
+</table>
+
+<h2>7. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 40-mark essay.</p>
+
+<p><em>"Hick's theodicy is more successful than Augustine's."</em></p>
+
+<div class="answer">
+    <p>Hick's theodicy fits modern knowledge better. Augustine says that death and disorder came from the Fall, but science shows that animals suffered long before there were humans. Hick can accept this, because he thinks that humans began immature in a world of challenge. Hick also gives suffering a purpose, while Augustine explains only where it came from. However, Hick has a serious moral problem. Phillips argues that it is wrong to treat a child's pain as a tool for growth, and much suffering destroys people instead of making them better. Augustine at least does not say that God planned evil. Hick is more believable today, but only if we accept his claim that there is a life after death in which the process is completed.</p>
+</div>
+
+<h2>8. Does theodicy help?</h2>
+
+<p>Some believers think that the whole project is a mistake. <strong>Jürgen Moltmann</strong> says that Christians should start from the <strong>cross</strong>, where God shares in human pain. In the book of <strong>Job</strong>, a good man suffers greatly. God gives him no reason, but does speak to him. Job learns to trust and not to explain. On this view, the best answer to suffering is <strong>compassion</strong> and action, not a theory.</p>
+
+<h2>9. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up the <strong>logical</strong> and <strong>evidential</strong> problems.</li>
+    <li>Saying that Augustine thought that God <strong>created</strong> evil.</li>
+    <li>Calling Hick's theodicy "Irenaeus's theodicy" with no difference. Hick changed it.</li>
+    <li>Forgetting <strong>natural</strong> evil when you use the free will defence.</li>
+</ul>
+
+<div class="exam-tip">Test each theodicy with one hard case, such as a baby who dies of a disease. This shows quickly what it can and can't explain.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain both forms of the problem?</li>
+    <li>Can you give six steps in Augustine's theodicy?</li>
+    <li>Can you give six steps in Hick's?</li>
+    <li>Can you explain Mackie's objection to the free will defence and a reply?</li>
+    <li>Can you say which response is strongest, and why?</li>
+</ul>
+
+</div>
+</body>
+</html>

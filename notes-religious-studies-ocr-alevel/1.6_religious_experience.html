@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 1.6 — Religious Experience</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #6d28d9; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #5b21b6; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #5b21b6; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #6d28d9; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.6 Religious Experience</h1>
+<p class="spec-ref">OCR A-level Religious Studies (H573) &mdash; H573/01 Philosophy of religion</p>
+
+<h2>What this topic covers</h2>
+
+<p>Many people say that they have <strong>met</strong> or <strong>felt</strong> God. This topic asks what such experiences are like, whether they are <strong>real</strong>, and whether they give good reason to believe.</p>
+
+<div class="definition">
+    A <strong>religious experience</strong> is one that a person believes to be of God or of an ultimate reality beyond the ordinary world.
+</div>
+
+<h2>1. Types of religious experience</h2>
+
+<table>
+    <tr><th>Type</th><th>Meaning</th><th>Example</th></tr>
+    <tr><td><strong>Vision</strong></td><td>Seeming to see or hear something from beyond</td><td>Bernadette at Lourdes, 1858</td></tr>
+    <tr><td><strong>Numinous</strong></td><td>A feeling of <strong>awe</strong> before the holy</td><td>Moses at the burning bush</td></tr>
+    <tr><td><strong>Mystical</strong></td><td>A sense of <strong>union</strong> with God</td><td>Teresa of Avila</td></tr>
+    <tr><td><strong>Conversion</strong></td><td>A change to a new faith or life</td><td>Paul on the road to Damascus</td></tr>
+    <tr><td><strong>Corporate</strong></td><td>Shared by a <strong>group</strong></td><td>The Toronto Blessing, 1994</td></tr>
+</table>
+
+<h3>Three kinds of vision</h3>
+
+<ul>
+    <li><strong>Corporeal:</strong> seems to be seen with the <strong>eyes</strong>.</li>
+    <li><strong>Imaginative:</strong> seen in the <strong>mind</strong>, as in a dream.</li>
+    <li><strong>Intellectual:</strong> no picture, only a sure sense of <strong>presence</strong> or understanding. Teresa said that she saw Christ, but not with the eyes of the body.</li>
+</ul>
+
+<h2>2. William James</h2>
+
+<p>James wrote <em>The Varieties of Religious Experience</em> (1902). He was a psychologist who studied many reports.</p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 92" style="width:100%;max-width:700px;height:auto" role="img" aria-label="James’ four marks of mystical experience" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="rs_mystic" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#5b21b6"/></marker></defs>
+<rect x="10" y="10" width="159.5" height="68" rx="8" fill="#ede9fe" stroke="#5b21b6" stroke-width="1.5"/><text x="89.75" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Ineffable</text><text x="89.75" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Beyond words</text><rect x="183.5" y="10" width="159.5" height="68" rx="8" fill="#ede9fe" stroke="#5b21b6" stroke-width="1.5"/><text x="263.25" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Noetic</text><text x="263.25" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Gives knowledge</text><rect x="357" y="10" width="159.5" height="68" rx="8" fill="#ede9fe" stroke="#5b21b6" stroke-width="1.5"/><text x="436.75" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Transient</text><text x="436.75" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Soon over</text><rect x="530.5" y="10" width="159.5" height="68" rx="8" fill="#ede9fe" stroke="#5b21b6" stroke-width="1.5"/><text x="610.25" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Passive</text><text x="610.25" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Not controlled</text>
+</svg></div>
+
+<p>His main conclusions were these.</p>
+
+<ul>
+    <li>Judge an experience by its <strong>fruits</strong>, not its <strong>roots</strong>. Ask how it changes a life, not only what caused it. This is <strong>pragmatism</strong>.</li>
+    <li><strong>Conversion</strong> can bring together a <strong>divided self</strong>.</li>
+    <li>Personal experience is the heart of religion. Beliefs and institutions come second.</li>
+    <li>People seem to be in touch with something "<strong>more</strong>". This doesn't prove the Christian God.</li>
+    <li>An experience has authority for the <strong>person</strong> who has it, but not for <strong>others</strong>.</li>
+</ul>
+
+<h2>3. Rudolf Otto</h2>
+
+<p>In <em>The Idea of the Holy</em> (1917), Otto said that religion begins with the <strong>numinous</strong>. God is "<strong>wholly other</strong>", unlike anything we know. The experience is <em>mysterium tremendum et fascinans</em>: a mystery that is both <strong>terrifying</strong> and <strong>attractive</strong>.</p>
+
+<p><strong>A criticism:</strong> if God is wholly other, how can we know or say anything about him?</p>
+
+<h2>4. Does religious experience show that God exists?</h2>
+
+<h3>Swinburne: yes, it makes God more likely</h3>
+
+<table>
+    <tr><th>Principle</th><th>Meaning</th></tr>
+    <tr><td><strong>Credulity</strong></td><td>If it <strong>seems</strong> that something is there, it probably is, unless there is a special reason to doubt</td></tr>
+    <tr><td><strong>Testimony</strong></td><td>We should normally <strong>believe</strong> what others tell us</td></tr>
+</table>
+
+<p><strong>Special reasons</strong> for doubt include drugs, known lies, or strong evidence that God doesn't exist. Swinburne adds experience to other arguments in a <strong>cumulative</strong> case.</p>
+
+<h3>Challenges</h3>
+
+<table>
+    <tr><th>Challenge</th><th>Explanation</th><th>Reply</th></tr>
+    <tr><td><strong>Psychological</strong></td><td><strong>Freud</strong>: an illusion from our wish for a father</td><td>An idea that we want to be true can still be true</td></tr>
+    <tr><td><strong>Physiological</strong></td><td><strong>Persinger</strong>'s helmet used magnetic fields on the brain. Some people felt a presence.</td><td>All experiences involve the <strong>brain</strong>, including real ones</td></tr>
+    <tr><td><strong>Verification</strong></td><td><strong>Ayer</strong>: the claim can't be checked, so it tells us only about the person's mind</td><td>Many inner experiences, such as pain, can't be checked either</td></tr>
+    <tr><td><strong>Conflicting claims</strong></td><td><strong>Hume</strong>: people of different religions have different experiences</td><td>They may be of one reality seen through different <strong>cultures</strong></td></tr>
+</table>
+
+<h2>5. Individual or corporate?</h2>
+
+<p>Shared experiences have <strong>more witnesses</strong>. But strong emotion can <strong>spread</strong> through a crowd. In the Toronto Blessing, people laughed, cried and fell down. Some Christians asked whether this showed God's Spirit or only group feeling.</p>
+
+<h2>6. What effect do they have on faith?</h2>
+
+<ul>
+    <li>They can <strong>start</strong> a religion or movement, as with Paul.</li>
+    <li>They can <strong>strengthen</strong> the faith of a person or a community.</li>
+    <li>They lead to <strong>practices</strong>, such as pilgrimage to Lourdes.</li>
+    <li>They can also <strong>divide</strong> people, if some claim special authority.</li>
+</ul>
+
+<h2>7. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 40-mark essay.</p>
+
+<p><em>"Religious experiences are nothing more than the workings of the mind."</em></p>
+
+<div class="answer">
+    <p>There is evidence for this view. Freud explained religious experience as an illusion that meets our deepest wishes, and Persinger claimed that a sense of presence can be produced by stimulating the brain. People also tend to see figures from their own religion, which suggests that the mind supplies the content. However, showing that the brain is involved does not show that the experience is false. My brain is also active when I see a real tree. If there is a God, he could make himself known through the brain. James adds that some experiences change lives in lasting ways, although this could have other causes. Natural explanations do not disprove religious experiences, but they do mean that the experience alone can't prove that God was the cause.</p>
+</div>
+
+<h2>8. Can we test an experience?</h2>
+
+<p>Christian tradition has used simple tests. Does the experience fit with <strong>scripture</strong> and the teaching of the Church? Does it lead to <strong>humility</strong>, peace and love? Is the person <strong>healthy</strong> and honest? These tests can rule out some claims. They can't prove that the others came from God.</p>
+
+<h2>9. Common mistakes</h2>
+
+<ul>
+    <li>Listing James' four marks with no <strong>explanation</strong> or example.</li>
+    <li>Saying that James <strong>proved</strong> that God exists.</li>
+    <li>Forgetting that Swinburne allows <strong>special reasons</strong> for doubt.</li>
+    <li>Treating "it happened in the brain" as a <strong>disproof</strong>.</li>
+</ul>
+
+<div class="exam-tip">Keep two questions apart. Did the person <strong>have</strong> an experience? And was it an experience <strong>of God</strong>? Most people agree on the first and argue about the second.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain James' four marks, with an example for each?</li>
+    <li>Can you explain what Otto meant by the numinous?</li>
+    <li>Can you explain Swinburne's two principles and a criticism?</li>
+    <li>Can you give three challenges and a reply to each?</li>
+    <li>Can you judge whether corporate experiences are more reliable?</li>
+</ul>
+
+</div>
+</body>
+</html>

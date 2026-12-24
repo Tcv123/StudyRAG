@@ -1,0 +1,1251 @@
+deck: Religious Studies|Edexcel|alevel
+# Edexcel A-level Religious Studies (9RS0).
+# Made by scripts/build-course.js from scripts/courses/religious-studies-edexcel-alevel/.
+
+## 1.1
+What does Paley conclude from the watch? ~~ That something with parts working together for a purpose must have a designer, and so must the world.
+What does Aquinas' Fifth Way say? ~~ Natural things without minds act for an end, so an intelligent being must direct them.
+What is Hume's "infant deity" point? ~~ Faults in the world might show that its designer was young, weak or not very good.
+What is the Epicurean hypothesis? ~~ Over a very long time, matter moving at random could fall into order by itself.
+Who called natural selection "the blind watchmaker"? ~~ Richard Dawkins.
+What does Swinburne say that science can't explain? ~~ Why there are simple laws of nature that work everywhere and at all times.
+What does the design argument try to show? ~~ That order in the world points to a designer, God.
+What does "teleological" come from? ~~ Telos, a Greek word for an end or purpose.
+What does "a posteriori" mean? ~~ Based on experience.
+What kind of argument is the design argument? ~~ Inductive: its conclusion is probable.
+What object did William Paley compare with the world? ~~ A watch.
+Where does Paley imagine finding this object? ~~ On a heath.
+What does Paley say that this object must have had? ~~ A maker.
+Which part of the body did Paley use as an example of design? ~~ The eye.
+Which of Aquinas' Five Ways is a design argument? ~~ The Fifth Way.
+Which example did Aquinas use for something that needs guiding to its goal? ~~ An arrow and an archer.
+What is an "analogy"? ~~ A comparison that is used to explain or to argue.
+Which philosopher is the best-known critic of the design argument? ~~ David Hume.
+Which scientist's theory gave another explanation for design in nature? ~~ Charles Darwin.
+What is "natural selection"? ~~ Living things that suit their surroundings survive and have more young.
+What does the "anthropic principle" say? ~~ The universe seems to be finely tuned for human life.
+Who developed the anthropic and aesthetic versions of the argument? ~~ F.R. Tennant.
+What does the aesthetic argument start from? ~~ Beauty that isn't needed for survival.
+Which modern philosopher argues from the order of natural laws? ~~ Richard Swinburne.
+Which phrase did Dawkins use for natural selection? ~~ The blind watchmaker.
+What is design "qua purpose"? ~~ Parts of a thing work together for an end.
+What is design "qua regularity"? ~~ The universe follows constant laws, as planets do.
+Why does Aquinas say that natural things need a guide? ~~ They act for an end, but have no mind of their own.
+What did Paley say about a watch that sometimes goes wrong? ~~ It would still show that it had a designer.
+Why does Hume say that the analogy with a machine is weak? ~~ The world is more like a living thing, such as a vegetable.
+
+## 1.2
+What is the conclusion of Aquinas' First Way? ~~ There must be an unmoved mover, which is God.
+What is the conclusion of Aquinas' Third Way? ~~ There must be a necessary being that is the reason why contingent things exist.
+What does Russell mean by "the universe is just there"? ~~ It is a brute fact. It has no explanation and doesn't need one.
+What are the three steps of the Kalam argument? ~~ Whatever begins to exist has a cause. The universe began to exist. So it has a cause.
+What does Hume say about parts and wholes? ~~ If you have explained each part of a collection, there is nothing more to explain.
+Which example did Russell use for the fallacy of composition? ~~ Every human being has a mother, but it doesn't follow that the human race has one.
+What does the cosmological argument start from? ~~ The fact that the universe exists.
+What does the word "cosmos" mean? ~~ The universe as an ordered whole.
+How many Ways did Aquinas give for showing that God exists? ~~ Five.
+Which of the Ways are cosmological arguments? ~~ The first three.
+What is Aquinas' First Way about? ~~ Motion or change.
+What is Aquinas' Second Way about? ~~ Cause.
+What is Aquinas' Third Way about? ~~ Contingency and necessity.
+What does "contingent" mean? ~~ It could have not existed.
+What is a "necessary being"? ~~ A being that must exist.
+What is "infinite regress"? ~~ A chain of causes that goes back forever.
+What did Aquinas call God in the First Way? ~~ The unmoved mover.
+Which philosopher first wrote of an unmoved mover? ~~ Aristotle.
+What is the "principle of sufficient reason"? ~~ Everything has a full explanation for why it is as it is.
+Who is linked with the principle of sufficient reason? ~~ Leibniz.
+Which two thinkers debated the argument on BBC radio in 1948? ~~ Copleston and Russell.
+What did Russell say about the universe? ~~ It is "just there, and that's all".
+Which version of the argument says that the universe began to exist? ~~ The Kalam argument.
+Which modern philosopher defends the Kalam argument? ~~ William Lane Craig.
+What is the main scientific theory about the start of the universe? ~~ The Big Bang.
+What kind of argument is the cosmological argument? ~~ A posteriori, as it starts from experience.
+How does Aquinas explain motion in the First Way? ~~ A thing moves from being potentially something to being actually it.
+Which example does Aquinas give of change from potential to actual? ~~ Fire makes wood hot.
+Why does Aquinas say that nothing can cause itself? ~~ It would have to exist before it existed.
+Why does Aquinas conclude that there must be a necessary being? ~~ Nothing comes from nothing, and yet things exist now.
+
+## 1.3
+What is Anselm's definition of God? ~~ That than which nothing greater can be conceived.
+What does Anselm say about existing in the mind and in reality? ~~ It is greater to exist in reality than in the mind alone.
+What does Gaunilo argue with the perfect island? ~~ If Anselm's reasoning worked, we could prove the existence of any perfect thing.
+What does Kant's example of the hundred thalers show? ~~ Existence adds nothing to the idea of a thing, so it isn't a real predicate.
+What is Malcolm's conclusion? ~~ God's existence is either impossible or necessary. It isn't impossible, so it is necessary.
+What is Descartes' version? ~~ God is supremely perfect, existence is a perfection, so God exists.
+What does the ontological argument start from? ~~ The definition of God.
+Who first set out the ontological argument? ~~ Anselm.
+What does "a priori" mean? ~~ Known by reason, without experience.
+What kind of argument is it? ~~ Deductive.
+How did Anselm define God? ~~ That than which nothing greater can be conceived.
+Whom did Anselm say that he was replying to? ~~ The fool who says in his heart, "There is no God".
+Which monk replied to Anselm "on behalf of the fool"? ~~ Gaunilo.
+What did Gaunilo ask people to think of? ~~ A perfect island.
+Which philosopher said that existence is not a predicate? ~~ Kant.
+What is a "predicate"? ~~ A word that describes a quality of something.
+Who compared God's existence with a triangle and its angles? ~~ Descartes.
+How did Descartes define God? ~~ A supremely perfect being.
+What does "de dicto" mean? ~~ It is about words.
+What does "in re" mean in Anselm's argument? ~~ In reality.
+What does "in intellectu" mean in Anselm's argument? ~~ In the understanding.
+What is an "analytic" statement? ~~ One that is true by definition.
+What does the argument claim to show, if it works? ~~ That God must exist.
+Which example did Anselm use to explain existence in the mind and in reality? ~~ A painter who plans a picture and then paints it.
+What is the key idea in Anselm's second argument (Proslogion 3)? ~~ God can't be thought of as not existing.
+Why is it greater to exist necessarily? ~~ A being that can't fail to exist is greater than one that can.
+What did Gaunilo's island try to show? ~~ You can't define things into existence.
+How did Anselm answer Gaunilo? ~~ The argument works only for God, whose existence is necessary.
+How did Plantinga answer the island objection? ~~ Islands have no top limit, as more palm trees can be added.
+Why did Aquinas reject the argument? ~~ God's nature isn't known to us, so his existence isn't self-evident to us.
+
+## 1.4
+What are James' four marks of mystical experience? ~~ Ineffable, noetic, transient and passive.
+What does James mean by "fruits, not roots"? ~~ Judge an experience by its effects on a life, not by its cause.
+What is Otto's "numinous"? ~~ A feeling of awe before a holy power that is wholly other.
+What is Swinburne's principle of credulity? ~~ Things probably are as they seem, unless there is a special reason to doubt.
+What is Swinburne's principle of testimony? ~~ Without special reasons for doubt, we should believe what people report.
+What did Persinger claim? ~~ That a sense of a presence can be produced by stimulating the brain's temporal lobes.
+What is a "religious experience"? ~~ An experience that a person believes is of God or the divine.
+Who wrote "The Varieties of Religious Experience"? ~~ William James.
+How many marks of mystical experience did James give? ~~ Four.
+What does "ineffable" mean? ~~ It can't be put into words.
+What does "noetic" mean? ~~ It gives knowledge or insight.
+What does "transient" mean? ~~ It doesn't last long.
+What does "passive" mean in James' list? ~~ The person feels that they are not in control.
+What is a "conversion"? ~~ A change to a new way of life or belief.
+Who had a conversion on the road to Damascus? ~~ Paul.
+Who used the word "numinous"? ~~ Rudolf Otto.
+How did Otto describe the holy? ~~ As a mystery that is both terrifying and attractive.
+What is a "corporate" religious experience? ~~ One that is shared by a group of people.
+Which event of 1994 is an example of a corporate experience? ~~ The Toronto Blessing.
+What is a "vision"? ~~ An experience of seeing something from beyond the ordinary world.
+Who saw visions of Mary at Lourdes in 1858? ~~ Bernadette Soubirous.
+What is "mysticism"? ~~ A direct sense of union with God or ultimate reality.
+Who put forward the principles of credulity and testimony? ~~ Richard Swinburne.
+What does the principle of credulity say? ~~ If it seems to a person that something is there, it probably is.
+What does the principle of testimony say? ~~ We should normally believe what people tell us.
+Which writer described religion as a wish for a father figure? ~~ Sigmund Freud.
+What is a "corporeal" vision? ~~ One that seems to be seen with the eyes.
+What is an "imaginative" vision? ~~ One that is seen in the mind, as in a dream.
+How did James judge religious experiences? ~~ By their fruits, or their effects on the person's life.
+What does James mean by the "more"? ~~ A wider reality that people seem to be in touch with.
+
+## 1.5
+What does Augustine say that evil is? ~~ A lack of good (privatio boni), not a thing that God made.
+What does Hick mean by "soul-making"? ~~ People grow into the likeness of God by facing real challenges and choices.
+What does Mackie argue? ~~ That an all-powerful, all-loving God and evil can't all exist together.
+What is Rowe's fawn an example of? ~~ Suffering that seems to have no purpose, which counts as evidence against God.
+What does Plantinga's free will defence claim? ~~ Even God can't make people who are free and also guarantee that they always choose good.
+What does Griffin say about God's power? ~~ God can persuade but not control, so God can't simply remove evil.
+What is "moral evil"? ~~ Suffering that is caused by human actions.
+What is "natural evil"? ~~ Suffering that is caused by events such as earthquakes.
+What is a "theodicy"? ~~ An attempt to show that God is just although there is evil.
+Which three statements form the "inconsistent triad"? ~~ God is all-powerful, God is all-loving, evil exists.
+Which modern philosopher restated the triad in 1955? ~~ J.L. Mackie.
+What does "omnipotent" mean? ~~ All-powerful.
+What does "omnibenevolent" mean? ~~ All-loving.
+What is the "logical" problem of evil? ~~ Evil and a perfect God can't both exist without contradiction.
+What is the "evidential" problem of evil? ~~ The amount of evil makes God's existence unlikely.
+Which theologian said that evil is a lack of good? ~~ Augustine.
+What does "privatio boni" mean? ~~ A lack of good.
+Which story in Genesis is central to Augustine's theodicy? ~~ The Fall of Adam and Eve.
+Which early Christian thinker influenced Hick's theodicy? ~~ Irenaeus.
+How did John Hick describe the world? ~~ As a "vale of soul-making".
+What is an "epistemic distance"? ~~ A gap in knowledge between God and people.
+What does the free will defence say? ~~ Evil is the price of having real freedom.
+Who is a well-known defender of the free will defence? ~~ Alvin Plantinga.
+What does "eschatological" mean? ~~ About the end of time and life after death.
+What does Hick believe will happen to everyone in the end? ~~ All people will be saved.
+Which book of the Bible is about a good man who suffers greatly? ~~ Job.
+How does Augustine explain natural evil? ~~ The Fall upset the order of nature, as a just punishment.
+Why does Augustine say that all human beings deserve punishment? ~~ All were "seminally present" in Adam.
+How did Schleiermacher criticise Augustine? ~~ A perfect world could not go wrong by itself.
+How does modern science challenge Augustine's theodicy? ~~ Suffering and death existed long before human beings.
+
+## 1.6
+What is the via negativa? ~~ Speaking about God only by saying what God is not.
+What is the analogy of attribution? ~~ Words fit God because God is the cause of the qualities that we see in creation.
+What is the analogy of proper proportion? ~~ A quality belongs to each thing in the way that suits its nature.
+What does Tillich say about symbols and signs? ~~ A sign only points. A symbol also takes part in what it points to.
+What do "univocal" and "equivocal" mean? ~~ Univocal: the same meaning each time. Equivocal: completely different meanings.
+What does Ramsey mean by a model and a qualifier? ~~ A model is a word that we know, such as "good". A qualifier, such as "infinitely", shows that God goes beyond it.
+What is the "via negativa"? ~~ Speaking of God by saying what God is not.
+What is another name for the via negativa? ~~ The apophatic way.
+What is the "via positiva"? ~~ Saying what God is, in positive terms.
+Which thinker is linked with the via negativa? ~~ Pseudo-Dionysius.
+Which Jewish thinker used negative language about God? ~~ Maimonides.
+Who said that we should speak about God by analogy? ~~ Aquinas.
+What is an "analogy"? ~~ A comparison between two things that are alike in some way.
+What does "univocal" mean? ~~ Having the same meaning each time.
+What does "equivocal" mean? ~~ Having completely different meanings.
+Which word is a clear example of equivocal language? ~~ Bat.
+Who said that religious language is symbolic? ~~ Paul Tillich.
+What did Tillich say that a symbol does? ~~ It takes part in what it points to.
+What did Tillich call God? ~~ The ground of being.
+What does Tillich mean by "ultimate concern"? ~~ What matters most to a person.
+Which Christian symbol points to the death and love of Jesus? ~~ The cross.
+What are the two kinds of analogy in Aquinas? ~~ Attribution and proportion.
+Which animal did Aquinas mention in his example of health? ~~ An ox.
+What is a "myth", in the study of religion? ~~ A story that expresses a deep truth or value.
+Which modern theologian developed "models and qualifiers"? ~~ Ian Ramsey.
+Why do supporters use the via negativa? ~~ God is beyond human words, so positive words would limit him.
+Which example might be used to explain the via negativa? ~~ Finding out what a ship is by ruling out what it isn't.
+How did Brian Davies criticise the via negativa? ~~ Ruling things out may leave us no nearer to what a thing is.
+What did Flew's point about "the invisible gardener" suggest about the via negativa? ~~ A God who is described only by what he isn't may be the same as no God.
+Why does Aquinas reject univocal language about God? ~~ It would make God just like created things.
+
+## 1.7
+What does the verification principle say? ~~ A statement has meaning only if it is true by definition or can be tested by the senses.
+What does Flew's gardener show? ~~ If nothing could count against a claim, the claim says nothing.
+What is Hare's blik? ~~ A basic outlook that can't be proved or disproved, but that shapes a whole life.
+What does Mitchell's partisan show? ~~ Believers see that evidence counts against faith, but go on trusting.
+What does Hick's celestial city show? ~~ Religious claims could be shown to be true after death, so they have meaning.
+What is a language game? ~~ A setting with its own rules, in which words get their meaning from how they are used.
+What is "logical positivism"? ~~ A view that only statements that can be checked have meaning.
+Which group of thinkers began logical positivism? ~~ The Vienna Circle.
+Who brought these ideas to Britain in "Language, Truth and Logic"? ~~ A.J. Ayer.
+Who applied falsification to religious statements? ~~ Antony Flew.
+Whose ideas on science did Flew use? ~~ Karl Popper's.
+What does "falsify" mean? ~~ Show to be false.
+Which parable did Flew use? ~~ The invisible gardener.
+What is a "blik"? ~~ A basic way of seeing the world that can't be proved or disproved.
+Who came up with the word "blik"? ~~ R.M. Hare.
+Who told the parable of the partisan and the stranger? ~~ Basil Mitchell.
+Who told the parable of the celestial city? ~~ John Hick.
+What is "eschatological verification"? ~~ The claim that religious beliefs could be checked after death.
+Who developed the idea of "language games"? ~~ Ludwig Wittgenstein.
+What does Wittgenstein mean by a "form of life"? ~~ The shared activities in which words have their meaning.
+What does "cognitive" mean when used of language? ~~ It makes claims that can be true or false.
+What does "non-cognitive" mean when used of language? ~~ It doesn't state facts that are true or false.
+What does "tautology" mean? ~~ A statement that is true by definition.
+What is "fideism"? ~~ The view that faith doesn't depend on reason.
+What are the two kinds of meaningful statement, according to Ayer? ~~ Analytic statements and statements that can be tested by the senses.
+What did Ayer say about the sentence "God exists"? ~~ It isn't true or false, but simply has no factual meaning.
+What is the difference between strong and weak verification? ~~ Strong needs conclusive proof, while weak needs evidence that makes it probable.
+Why did Ayer accept weak verification? ~~ Strong verification would rule out history and the laws of science.
+What is the best-known problem with the verification principle? ~~ It can't itself be verified.
+What does Flew mean by "death by a thousand qualifications"? ~~ Believers change their claim so often that it no longer says anything.
+
+## 1.8
+What does Freud mean by calling religion an illusion? ~~ It comes from our wishes, such as the wish for a father who protects us.
+What is Jung's collective unconscious? ~~ A deep level of mind, shared by all people, that holds the archetypes.
+What does individuation mean? ~~ The process of becoming a whole person by balancing conscious and unconscious.
+What is the genetic fallacy? ~~ Saying that a belief is false only because of how it began.
+What does Dawkins say about faith? ~~ It is belief without evidence, and it can cause harm.
+What does Westphal say to believers about their critics? ~~ Listen, because critics can expose selfish motives in religion.
+What did Freud call religion? ~~ An illusion.
+What does Freud mean by an "illusion"? ~~ A belief that comes from our wishes.
+What is "neurosis"? ~~ A mental disorder with signs such as anxiety.
+What is the "Oedipus complex"? ~~ A child's hidden desire for one parent and rivalry with the other.
+What does "collective unconscious" mean in Jung's work? ~~ A deep level of mind that all human beings share.
+What did Jung call the shared images in the unconscious? ~~ Archetypes.
+What does "individuation" mean? ~~ Becoming a whole and balanced person.
+What does an atheist believe? ~~ There is no God.
+What does an agnostic say? ~~ We don't or can't know whether God exists.
+Who first used the word "agnostic"? ~~ T.H. Huxley.
+Who wrote "The God Delusion"? ~~ Richard Dawkins.
+What is "New Atheism"? ~~ A recent movement that attacks religion strongly in public.
+Who wrote "God Is Not Great"? ~~ Christopher Hitchens.
+What did Marx call religion? ~~ The opium of the people.
+What is a "totem"? ~~ An object or animal that is sacred to a group.
+What is the "id"? ~~ The part of the mind that wants pleasure at once.
+Which archetype is the public mask that we wear? ~~ The persona.
+Which archetype is the hidden dark side of a person? ~~ The shadow.
+How does Freud explain belief in a loving God? ~~ Adults facing a dangerous world long for a father who protects them.
+What did Freud suggest in "Totem and Taboo"? ~~ Sons killed the father of the horde, felt guilt and began to worship him.
+Why did Freud compare religious practice with obsessional neurosis? ~~ Both involve repeated acts that bring guilt if they're left out.
+Which criticism is often made of Freud's theory of the primal horde? ~~ There is no good historical evidence that it took place.
+How is Jung's view of religion different from Freud's? ~~ Jung thought that religion can help the mind to become whole.
+How did Jung explain images of God? ~~ As expressions of an archetype within the human mind.
+
+## 1.9
+What does Plato say about the soul and the body? ~~ The soul is immortal and is trapped in the body until death sets it free.
+What does Aristotle say about the soul? ~~ It is the form of the body, as sight is to the eye. It can't exist alone.
+What is substance dualism? ~~ Descartes' view that mind and body are two different kinds of thing.
+What is Ryle's category error? ~~ Thinking that the mind is an extra thing, when the word describes how a person acts.
+What is Hick's replica theory? ~~ God could create an exact replica of a person after death, so resurrection is logically possible.
+What are Dawkins' soul one and soul two? ~~ Soul one is a spirit that survives death, which he rejects. Soul two is human feeling and intellect.
+What is "dualism"? ~~ The view that mind and body are two different things.
+What is "materialism" (or physicalism)? ~~ The view that only physical things exist.
+Which French philosopher said, "I think, therefore I am"? ~~ René Descartes.
+What did Plato think happens to the soul at death? ~~ It leaves the body and lives on.
+What did Aristotle say that the soul is? ~~ The form of the body.
+Which phrase did Gilbert Ryle use to mock dualism? ~~ The ghost in the machine.
+Who wrote "The Selfish Gene"? ~~ Richard Dawkins.
+What is "resurrection"? ~~ Rising to new life with a body after death.
+What is "reincarnation"? ~~ The soul is born again in a new body.
+Which thought experiment did John Hick use? ~~ The replica theory.
+What is a "near-death experience"? ~~ An experience that some people report after coming close to death.
+Which part of the brain did Descartes link with the soul? ~~ The pineal gland.
+What does "monism" mean here? ~~ A person is one single thing.
+What are the three parts of the soul in Plato? ~~ Reason, spirit and appetite.
+What did Plato compare the soul to in the Phaedrus? ~~ A chariot with two horses.
+Which word means that a thing has no end and never dies? ~~ Immortal.
+What is "consciousness"? ~~ Being aware of oneself and one's surroundings.
+What does "psychosomatic unity" mean? ~~ Mind and body belong together as one.
+Which Bible chapter describes the resurrection body? ~~ 1 Corinthians 15.
+What is a "category error"? ~~ Treating something as if it belonged to the wrong type.
+Why did Descartes think that mind and body are different substances? ~~ He could doubt that he had a body, but not that he was thinking.
+Which qualities did Descartes give to mind and body? ~~ Mind thinks and has no size, while body has size and can't think.
+What is the "interaction problem"? ~~ How can a mind that isn't physical move a physical body?.
+What does Ryle's example of a visitor to a university show? ~~ The mind isn't an extra thing beyond what people do.
+
+## 1.10
+What is Hume's definition of a miracle? ~~ A violation of a law of nature by the will of God.
+What is Holland's definition of a miracle? ~~ A remarkable coincidence that is seen in a religious way.
+What does Wiles say about God's action? ~~ God has one act, the making and keeping of the world. He doesn't step in to change single events.
+What is Hume's main test for a miracle report? ~~ Believe it only if it would be more miraculous for the report to be false.
+How does Swinburne see natural laws? ~~ They say what nearly always happens. A one-off exception is possible.
+What does Aquinas say that miracles are? ~~ Events done by God beyond the usual order of nature.
+What does Hume say that a miracle is? ~~ A violation of a law of nature by the will of God.
+What does "violation" mean here? ~~ Breaking.
+Which philosopher wrote "Of Miracles"? ~~ David Hume.
+What did R.F. Holland say that a miracle could be? ~~ A coincidence that is seen in a religious way.
+Which example did Holland give? ~~ A child on a railway line and a train that stops.
+Who gave three kinds of miracle, such as things that nature could never do? ~~ Aquinas.
+What is a "realist" view of miracles? ~~ They are real events caused by God.
+What is an "anti-realist" view of miracles? ~~ Their meaning lies in how people respond, not in God acting from outside.
+Which theologian said that God doesn't act in single miracles? ~~ Maurice Wiles.
+What did Wiles say was God's one great act? ~~ The creation and sustaining of the world.
+Which French town is famous for claims of healing miracles? ~~ Lourdes.
+What does Hume tell a wise person to do? ~~ Match belief to the evidence.
+What does "testimony" mean? ~~ A report given by a witness.
+Which event is the central miracle for Christians? ~~ The resurrection of Jesus.
+What is a "law of nature"? ~~ A description of how the world regularly behaves.
+Which biologist wrote "The God Delusion"? ~~ Richard Dawkins.
+What does "interventionist" mean when used of God? ~~ God steps into the world to change events.
+How did Swinburne describe a miracle? ~~ A rare, non-repeatable exception to a natural law, caused by God.
+What is Hume's main argument against believing in miracles? ~~ It is always more likely that the witness is wrong than that a natural law was broken.
+What did Hume say about the people who report miracles? ~~ They are often from "ignorant and barbarous" nations.
+What did Hume say about human nature and miracles? ~~ People enjoy surprise and wonder, so stories spread.
+Why did Hume say that miracles in different religions cancel each other out? ~~ Each one is claimed as support for a religion that contradicts the others.
+How many good witnesses would be enough, according to Hume? ~~ He said that no miracle has ever had enough of them.
+How does Swinburne answer Hume on natural laws? ~~ They describe what usually happens, so exceptions are possible.
+
+## 2.1
+What is the Gaia hypothesis? ~~ Lovelock's idea that the Earth works as one self-regulating system.
+What is deep ecology? ~~ Næss's view that all life has intrinsic value, whatever its use to us.
+What is the difference between dominion and stewardship? ~~ Dominion means rule over creation. Stewardship means caring for it on God's behalf.
+What is speciesism? ~~ Singer's word for unfair bias in favour of our own species.
+What is the difference between intrinsic and instrumental value? ~~ Intrinsic: value in itself. Instrumental: value because of its use.
+What did Bentham say matters about animals? ~~ Whether they can suffer, not whether they can reason or talk.
+Why did Aquinas think that cruelty to animals is wrong? ~~ It may lead people to be cruel to one another.
+What is "conservation"? ~~ Protecting nature and using it with care.
+Who put forward the Gaia hypothesis? ~~ James Lovelock.
+What does the Gaia hypothesis say? ~~ The Earth works like one living, self-regulating system.
+Who is linked with "deep ecology"? ~~ Arne Næss.
+What is "sustainability"? ~~ Meeting our needs without harming those who come after us.
+What is "climate change" mainly caused by today? ~~ Greenhouse gases from human activity.
+What does "biodiversity" mean? ~~ The variety of living things.
+Which pope wrote "Laudato Si'" about care for our common home? ~~ Pope Francis.
+What does "ecocentric" mean? ~~ The whole of nature is at the centre.
+What is the "rapture", which some Christians link with the end times? ~~ Believers being taken up to meet Christ.
+What does "stewardship" mean in Christian ethics? ~~ Caring for the world on God's behalf.
+What does "dominion" mean in Genesis 1? ~~ Rule or power over other creatures.
+Which Bible verse gives humans dominion over animals? ~~ Genesis 1:28.
+What does "anthropocentric" mean? ~~ Human beings are at the centre.
+What does "intrinsic value" mean? ~~ Value in itself, whatever its use.
+What does "instrumental value" mean? ~~ Value because of how it can be used.
+What is "speciesism"? ~~ Treating other species unfairly just because they aren't ours.
+Which thinker made the word "speciesism" well known? ~~ Peter Singer.
+What does "sentient" mean? ~~ Able to feel pain and pleasure.
+Which saint is linked with love of animals and nature? ~~ St Francis of Assisi.
+What are key ideas of Næss's deep ecology? ~~ All life has intrinsic value, and humans should live more simply.
+How does "shallow ecology" differ from deep ecology? ~~ It protects nature because this is good for people.
+How did Lovelock warn about the future? ~~ The Earth may restore its balance in ways that harm human beings.
+
+## 2.2
+What is the difference between prejudice and discrimination? ~~ Prejudice is an unfair attitude. Discrimination is unfair treatment.
+What does Galatians 3:28 say? ~~ There is neither Jew nor Greek, slave nor free, male nor female, for all are one in Christ.
+What did King say about unjust laws? ~~ A law that goes against God's moral law and harms human dignity should be disobeyed openly and peacefully.
+What is the difference between the medical and social models of disability? ~~ Medical: the problem is the person's condition. Social: the problem is barriers in society.
+What do complementarian Christians believe? ~~ Men and women are equal in worth but have different roles.
+What do egalitarian Christians believe? ~~ Men and women are equal in worth and may take the same roles.
+What is "prejudice"? ~~ Judging people before you know them.
+What is "discrimination"? ~~ Treating people unfairly because of who they are.
+What does "equality" mean here? ~~ All people have the same worth and should be treated fairly.
+Which verse says that God made human beings in his image? ~~ Genesis 1:27.
+Which verse says that there is neither Jew nor Greek, slave nor free, male nor female in Christ? ~~ Galatians 3:28.
+Which law brought together UK rules against discrimination in 2010? ~~ The Equality Act.
+What is "racism"? ~~ Treating people as worth less because of their race.
+What is "sexism"? ~~ Unfair treatment because of a person's sex.
+Who led the bus boycott in Montgomery in 1955 to 1956? ~~ Martin Luther King.
+Whose refusal to give up a bus seat led to this boycott? ~~ Rosa Parks.
+What kind of protest did King use? ~~ Non-violent direct action.
+What was "segregation"? ~~ Keeping races apart by law or custom.
+What was "apartheid"? ~~ The system of racial separation in South Africa.
+Which archbishop opposed apartheid? ~~ Desmond Tutu.
+What is "ableism"? ~~ Unfair treatment of disabled people.
+Who is the Christian writer and campaigner who became paralysed after a diving accident? ~~ Joni Eareckson Tada.
+What is "equality of opportunity"? ~~ Everyone has a fair chance to succeed.
+What is "positive action"? ~~ Steps to help groups that have been held back.
+Which parable of Jesus crosses a barrier of race and religion? ~~ The Good Samaritan.
+How have some Christians used Genesis 2 to argue that men should lead? ~~ Eve was made after Adam and as his helper.
+How do egalitarian Christians reply to this use of Genesis 2? ~~ "Helper" is also used of God, so it doesn't mean lower in rank.
+What is "complementarianism"? ~~ Men and women are equal in worth but have different roles.
+How did King justify breaking unjust laws? ~~ A law that harms human dignity isn't in line with God's moral law.
+What did King learn from Gandhi? ~~ Non-violent resistance can bring about change.
+
+## 2.3
+What is the principle of utility? ~~ Act to bring about the greatest happiness for the greatest number.
+What are the seven factors of the hedonic calculus? ~~ Intensity, duration, certainty, remoteness (how near in time), fecundity, purity and extent.
+What are higher and lower pleasures? ~~ Mill's terms. Higher pleasures are of the mind. Lower ones are of the body.
+What is the difference between act and rule utilitarianism? ~~ Act judges each act by its results. Rule follows rules that generally bring the most happiness.
+What is Mill's harm principle? ~~ Power may be used against a person's will only to prevent harm to others.
+What does preference utilitarianism say? ~~ Do what best satisfies the interests of everyone affected.
+Who is known as the founder of modern utilitarianism? ~~ Jeremy Bentham.
+What does "hedonism" mean? ~~ The view that pleasure is the only good.
+What did Bentham use to measure pleasure? ~~ The hedonic calculus.
+How many factors are in the hedonic calculus? ~~ Seven.
+Who divided pleasures into higher and lower ones? ~~ John Stuart Mill.
+Which is an example of a higher pleasure for Mill? ~~ Reading poetry.
+What kind of theory is utilitarianism? ~~ Teleological.
+What does "act utilitarianism" say? ~~ Judge each act by its own results.
+What does "rule utilitarianism" say? ~~ Follow rules that bring the most happiness if people keep them.
+Which utilitarian is known for work on animals? ~~ Peter Singer.
+What does "preference utilitarianism" aim to satisfy? ~~ People's preferences or interests.
+What does "consequentialist" mean? ~~ Judging acts by their results.
+Which two masters rule human beings, according to Bentham? ~~ Pain and pleasure.
+What did Bentham say about animals? ~~ The question is whether they can suffer.
+What is meant by the "tyranny of the majority"? ~~ The happiness of many is used to harm a few.
+What does Bentham's phrase "each to count for one" mean? ~~ Everybody's happiness has equal weight.
+Which list gives factors from the hedonic calculus? ~~ Intensity, duration, certainty, extent.
+What do "fecundity" and "purity" mean in the calculus? ~~ Whether it leads to more pleasure and is free from pain.
+Why did Mill change Bentham's theory? ~~ He wanted to answer the charge that it was fit only for pigs.
+Who are Mill's "competent judges"? ~~ People who have known both higher and lower pleasures.
+What is Mill's "harm principle"? ~~ Power may be used over a person only to prevent harm to others.
+How did Mill link utilitarianism to rules? ~~ Experience shows that some rules usually bring happiness.
+What did Mill say about Jesus' golden rule? ~~ It contains the complete spirit of the ethics of utility.
+What is the difference between strong and weak rule utilitarianism? ~~ Strong says never break the rule, while weak allows exceptions.
+
+## 2.4
+What are the four working principles? ~~ Pragmatism, relativism, positivism and personalism.
+What does agape mean? ~~ Selfless love that wills the good of every person, even enemies.
+What are legalism and antinomianism? ~~ Legalism follows fixed rules. Antinomianism has no rules at all.
+What does Fletcher say about conscience? ~~ It is a verb. It is what we do when we make a loving decision.
+What does Fletcher say about justice? ~~ Justice is love shared out among people.
+What did Barclay say about Fletcher's examples? ~~ They are so rare that they are a poor guide for ordinary life.
+Who wrote "Situation Ethics: The New Morality"? ~~ Joseph Fletcher.
+What is the only thing that is always good, according to Fletcher? ~~ Love.
+Which Greek word is used for this kind of love? ~~ Agape.
+What does "agape" mean? ~~ Selfless love for all people.
+What is "legalism"? ~~ Following fixed rules in every case.
+What is "antinomianism"? ~~ Having no rules or principles at all.
+Where does Situation Ethics stand between these two? ~~ In the middle.
+How many working principles did Fletcher give? ~~ Four.
+How many fundamental principles (propositions) did Fletcher give? ~~ Six.
+What does "personalism" mean for Fletcher? ~~ People come before rules.
+What is conscience, according to Fletcher? ~~ Something that we do, a verb.
+Which British bishop supported a similar approach in "Honest to God"? ~~ John Robinson.
+What kind of theory is Situation Ethics? ~~ Teleological (it looks at the result).
+What does "relativism" mean as one of Fletcher's working principles? ~~ Rules depend on the situation, but always serve love.
+Which commandment did Fletcher see as central? ~~ Love your neighbour.
+What does "pragmatism" mean here? ~~ The action must work in practice.
+What does "positivism" mean here? ~~ We begin with a choice to believe in love.
+What does Fletcher say justifies the means? ~~ Only the end, if it is love.
+What does Fletcher mean by "love and justice are the same"? ~~ Justice is love shared out among many people.
+What does Fletcher mean by "love is not liking"? ~~ We should will the good of others, even of our enemies.
+What does "love decides there and then" mean? ~~ We decide in the situation, not in advance.
+How does a situationist use moral rules? ~~ As helpful guides that can be set aside if love requires it.
+Why did Fletcher use extreme cases like Mrs Bergmeier's? ~~ To show that keeping a rule can sometimes be unloving.
+Which teaching of Jesus did supporters use? ~~ "The Sabbath was made for man, not man for the Sabbath".
+
+## 2.5
+What are the five primary precepts? ~~ Preserve life, reproduce, educate the young, live in an ordered society, worship God.
+What are the four tiers of law? ~~ Eternal, divine, natural and human.
+What is a secondary precept? ~~ A rule worked out by reason from a primary precept, such as "do not murder".
+What is the doctrine of double effect? ~~ An act with a bad side effect may be allowed if the act is good, the good is intended and there's a serious reason.
+What is the difference between a real and an apparent good? ~~ A real good fits our purpose. An apparent good only seems to.
+What does proportionalism say? ~~ Keep the rule unless there is a proportionate reason not to.
+Which thinker developed Christian natural law? ~~ Thomas Aquinas.
+Whose ideas on purpose did Aquinas use? ~~ Aristotle's.
+What is the key principle, or "synderesis" rule, of natural law? ~~ Do good and avoid evil.
+How many primary precepts did Aquinas list? ~~ Five.
+What does "telos" mean? ~~ Purpose or end.
+What are "secondary precepts"? ~~ Rules worked out from the primary precepts.
+How many tiers, or kinds, of law did Aquinas describe? ~~ Four.
+Which law is God's plan for the whole universe? ~~ Eternal law.
+Which law is found in the Bible? ~~ Divine law.
+Which law is made by governments? ~~ Human law.
+How do people know the natural law, according to Aquinas? ~~ By using reason.
+What is a "real good"? ~~ Something that fits our true purpose.
+What is an "apparent good"? ~~ Something that seems good but isn't.
+What does "absolutist" mean in ethics? ~~ Some acts are always right or wrong.
+What does the "doctrine of double effect" deal with? ~~ An act that has both a good and a bad result.
+What is an "interior act"? ~~ The intention behind an action.
+What is the final purpose of human beings, for Aquinas? ~~ To be united with God.
+What is "proportionalism"? ~~ The view that a rule may be broken for a good enough reason.
+Which are Aquinas' five primary precepts? ~~ Preserve life, reproduce, educate the young, live in society, worship God.
+How is a secondary precept linked to a primary one? ~~ "Do not murder" follows from "preserve life".
+Why did Aquinas think that all people can know the natural law? ~~ God has given reason to all people, whatever their religion.
+What is the relationship between natural law and eternal law? ~~ Natural law is how human beings share in the eternal law by reason.
+How does human law relate to natural law, for Aquinas? ~~ An unjust human law that breaks natural law isn't truly a law.
+What are the conditions of double effect? ~~ The act isn't evil itself, the good is intended, the bad isn't the means and there is a serious reason.
+
+## 2.6
+What are Aquinas' three conditions for a just war? ~~ Lawful authority, just cause and right intention.
+What is the difference between jus ad bellum and jus in bello? ~~ Ad bellum is about when to go to war. In bello is about how to fight.
+What is jus post bellum? ~~ Justice after war, such as fair peace terms, rebuilding and trials.
+What is the difference between absolute and conditional pacifism? ~~ Absolute rejects all violence. Conditional allows rare exceptions.
+What does "discrimination" mean in war? ~~ Soldiers may be attacked, but civilians may not.
+What does Niebuhr say about war? ~~ In a sinful world, force is sometimes needed to resist evil and protect people.
+What is the "just war theory"? ~~ A set of conditions for when and how war may be right.
+What does "jus ad bellum" mean? ~~ Justice in going to war.
+What does "jus in bello" mean? ~~ Justice in the way war is fought.
+What does "jus post bellum" mean? ~~ Justice after war.
+What is "pacifism"? ~~ The belief that war and violence are wrong.
+Which Christian group is well known for pacifism? ~~ The Quakers.
+Which two thinkers helped to develop the Christian just war theory? ~~ Augustine and Aquinas.
+What does "proportionality" mean in war? ~~ The force used mustn't be greater than is needed.
+What does "discrimination" mean in jus in bello? ~~ Telling soldiers and civilians apart.
+What is a "civilian"? ~~ A person who isn't in the armed forces.
+What is a "nuclear deterrent"? ~~ Having nuclear weapons to stop others from attacking.
+What does WMD stand for? ~~ Weapons of mass destruction.
+Which commandment do pacifists often quote? ~~ Do not murder.
+Which saying of Jesus is often used by Christian pacifists? ~~ "Turn the other cheek".
+What is "conscientious objection"? ~~ Refusing to fight for reasons of conscience.
+What is a "holy war"? ~~ A war believed to be commanded by God.
+Which Quaker statement of 1660 rejected war? ~~ The Peace Testimony.
+What must war be under the condition of "last resort"? ~~ Tried only after all peaceful ways have failed.
+Who can declare a just war, according to Aquinas? ~~ A lawful authority.
+What does "unilateral disarmament" mean? ~~ One country gives up its weapons without waiting for others.
+Which three conditions did Aquinas give for a just war? ~~ Lawful authority, just cause and right intention.
+Which is an example of a just cause? ~~ Defending people against an attack.
+What does "right intention" mean? ~~ The aim must be peace and justice, not hatred or gain.
+What does "reasonable chance of success" mean? ~~ Lives shouldn't be lost in a war that can't be won.
+
+## 2.7
+What are the two purposes of sex in Catholic teaching? ~~ To unite the couple (unitive) and to have children (procreative).
+What did Humanae Vitae teach? ~~ Each act of sex must be open to life, so artificial contraception is wrong.
+How does Situation Ethics judge a sexual relationship? ~~ By whether it is loving and does no harm, not by a fixed rule.
+What does Matthew 5:28 say about lust? ~~ To look at someone lustfully is already adultery in the heart.
+What did Dominian say about sex? ~~ It is a language of love, and love is the main test.
+What did the Church of England allow from December 2023? ~~ Prayers of blessing for same-sex couples within ordinary services, but not weddings.
+What is "premarital sex"? ~~ Sex before marriage.
+What is "extramarital sex"? ~~ Sex with someone other than one's husband or wife.
+What is "adultery"? ~~ A married person having sex with someone else.
+What does "celibacy" mean? ~~ Choosing not to marry or have sex.
+What does "cohabitation" mean? ~~ Living together as a couple without being married.
+What does "monogamy" mean? ~~ Having only one partner.
+Which commandment is about marriage? ~~ Do not commit adultery.
+Which Act partly decriminalised homosexual acts in England and Wales? ~~ The Sexual Offences Act 1967.
+Which verse says that two people become "one flesh"? ~~ Genesis 2:24.
+What does the Catholic Church teach about contraception? ~~ Artificial methods are wrong.
+Which papal letter of 1968 rejected artificial contraception? ~~ Humanae Vitae.
+What is a "sacrament"? ~~ A sign through which God's grace is given.
+Which Church treats marriage as a sacrament? ~~ The Roman Catholic Church.
+Which commandment of love would Fletcher use for sexual ethics? ~~ Do what is most loving.
+What does "consent" mean? ~~ Freely agreeing to something.
+Which Old Testament book says that a man must not lie with a man as with a woman? ~~ Leviticus.
+What did Paul say about being single? ~~ It can be a good thing, as it lets one serve God.
+What does "heterosexual" mean? ~~ Attracted to people of the opposite sex.
+How did Augustine's view of sex influence the Church? ~~ He linked sexual desire with original sin, so sex was treated with suspicion.
+How does natural law usually judge sex outside marriage? ~~ It is wrong, as children need the stable home of a marriage.
+How would a situation ethicist judge a sexual relationship? ~~ By asking if it is loving and does no harm to anyone.
+How might Kant judge casual sex? ~~ It may use the other person merely as a means to pleasure.
+How would a utilitarian use Mill's harm principle in sexual ethics? ~~ What consenting adults do in private is their own affair if nobody is harmed.
+What does Romans 1:26–27 appear to say? ~~ Same-sex acts are against nature.
+
+## 2.8
+What is the naturalistic fallacy? ~~ Moore's name for the mistake of defining "good" as some natural thing, such as pleasure.
+What does Moore say about "good"? ~~ It is simple and can't be defined. We know it by intuition, as we know yellow.
+What does Ayer say about moral statements? ~~ They express feelings, such as "boo" or "hurrah". They aren't true or false.
+What does Hume say about "is" and "ought"? ~~ We can't move from facts alone to what we should do.
+What does Prichard say about duty? ~~ "Ought" can't be defined. We see our duty directly by intuition.
+What is the difference between cognitivism and non-cognitivism? ~~ Cognitivism says that moral statements can be true or false. Non-cognitivism says that they can't.
+What does meta-ethics study? ~~ What moral words such as "good" mean.
+What does "normative ethics" ask? ~~ What should we do?.
+What is "naturalism" in ethics? ~~ Moral truths are facts about the natural world.
+What is "intuitionism"? ~~ We know what is good directly, without proof.
+What is "emotivism"? ~~ Moral statements express feelings.
+Which thinker is linked with intuitionism? ~~ G.E. Moore.
+Which thinker is linked with emotivism? ~~ A.J. Ayer.
+What nickname is given to emotivism? ~~ The "boo/hurrah" theory.
+What is the "naturalistic fallacy"? ~~ Defining "good" in terms of something natural.
+Who said that you can't get an "ought" from an "is"? ~~ David Hume.
+What does "cognitivism" mean in ethics? ~~ Moral statements can be true or false.
+What does "non-cognitivism" mean in ethics? ~~ Moral statements can't be true or false.
+What is "moral realism"? ~~ Moral truths exist independently of what we think.
+What is "moral relativism"? ~~ What is right depends on the culture or person.
+Which book did G.E. Moore write in 1903? ~~ Principia Ethica.
+What is the "open question" argument about? ~~ Whether "good" can be defined.
+Which statement is an example of an "is" statement? ~~ This knife is sharp.
+How is utilitarianism an example of naturalism? ~~ It says that "good" means bringing pleasure, which we can observe.
+How does Moore's open question argument work? ~~ We can always ask whether something pleasant is really good.
+Why did Moore compare "good" with "yellow"? ~~ Both are simple ideas that we recognise but can't define.
+What did H.A. Prichard say about moral duty? ~~ "Ought" can't be defined, and we simply see what our duty is.
+Which two kinds of thinking did Prichard describe? ~~ General reasoning about facts and moral intuition.
+What did W.D. Ross add to intuitionism? ~~ A list of prima facie duties that we see to be true.
+What is the main problem with intuitionism? ~~ People's intuitions disagree, and there's no way to settle this.
+
+## 2.9
+What does Divine Command Theory say? ~~ An act is right because God commands it, and wrong because he forbids it.
+What are the two horns of the Euthyphro dilemma? ~~ Either good is whatever God commands (random), or God commands what is already good (so good is independent of him).
+What does Robert Adams say? ~~ Wrong means against the commands of a loving God.
+What is the difference between ethical and psychological egoism? ~~ Ethical: we ought to act in our own interest. Psychological: we always do.
+What does Max Stirner say? ~~ I should act for my own interest and not be ruled by fixed ideas such as God, state or morality.
+What does heteronomy mean? ~~ Living by a law that comes from outside oneself.
+What does the Euthyphro dilemma ask? ~~ Is an act good because God commands it, or does God command it because it's good?.
+Which modern thinker put forward a "modified" divine command theory? ~~ Robert Adams.
+What does "heteronomy" mean? ~~ Living by a law that comes from outside oneself.
+What does "autonomy" mean? ~~ Living by a law that one gives to oneself.
+What does "theonomy" mean? ~~ Living by a law whose source is God.
+What is "ethical egoism"? ~~ The view that we ought to act in our own interest.
+What is "psychological egoism"? ~~ The view that people always do act in their own interest.
+What is "altruism"? ~~ Putting other people's good first.
+Whom did God tell Abraham to sacrifice in Genesis 22? ~~ Isaac.
+Which thinker wrote "The Ego and Its Own"? ~~ Max Stirner.
+What is the "arbitrariness problem"? ~~ If good is whatever God wills, he could have willed cruelty.
+What is the "pluralism objection" to Divine Command Theory? ~~ Religions disagree about what God has commanded.
+Where in the Bible are the Ten Commandments? ~~ Exodus 20.
+What did Kant call God in his moral argument? ~~ A postulate of practical reason.
+What does "omnibenevolent" mean? ~~ Perfectly good and loving.
+What is "moral absolutism"? ~~ Some acts are always right or wrong.
+Which biblical figure is told to "take your son, your only son"? ~~ Abraham.
+What is the problem if God commands things because they are good? ~~ Goodness seems to be independent of God and above him.
+What is the problem if things are good because God commands them? ~~ Morality seems random, and "God is good" says nothing.
+How does Adams try to solve the arbitrariness problem? ~~ He says that wrong means against the commands of a loving God.
+What did Adams say we should do if God commanded cruelty for its own sake? ~~ We wouldn't be wrong to disobey, as this wouldn't be a loving God.
+How would Aquinas answer the Euthyphro dilemma? ~~ Goodness is God's own nature, so it is neither above him nor random.
+Why is the story of Abraham and Isaac used in this topic? ~~ God commands an act that seems to be morally wrong.
+What did Kant think about acting only because God commands it? ~~ It is heteronomy, and so it lacks real moral worth.
+
+## 2.10
+What does Kant mean by a good will? ~~ The will to do one's duty because it's right. It's the only thing good without limit.
+What is the difference between hypothetical and categorical imperatives? ~~ Hypothetical ones depend on what you want. Categorical ones apply to everyone, always.
+What is the universal law formulation? ~~ Act only on a maxim that you could will to become a law for everyone.
+What does it mean to treat people as ends? ~~ Respect them as rational beings, and never use them merely as a means.
+What are Kant's three postulates? ~~ Freedom, immortality and God.
+What is the summum bonum? ~~ The highest good, in which perfect virtue is joined with perfect happiness.
+Which word best describes Kant's ethics? ~~ Deontological.
+What is the only thing that is good without limit, according to Kant? ~~ A good will.
+What should we act from, according to Kant? ~~ Duty.
+What is a "maxim"? ~~ The principle on which a person acts.
+What is a "categorical imperative"? ~~ A command that applies whatever we want.
+What is a "hypothetical imperative"? ~~ A command that depends on what we want.
+What is the first formulation of the categorical imperative about? ~~ Universal law.
+What does the second formulation tell us? ~~ Never treat people only as a means.
+What is the "kingdom of ends"? ~~ A community in which everyone treats each other as ends.
+What does "autonomy" mean? ~~ Making one's own moral decisions by reason.
+What does the "summum bonum" mean? ~~ The highest good.
+How many postulates of practical reason did Kant give? ~~ Three.
+Which are Kant's three postulates? ~~ Freedom, immortality and God.
+What does "ought implies can" mean? ~~ We can have a duty only if we're able to do it.
+What does "universalise" mean? ~~ To make something apply to everyone.
+What did Kant say about lying? ~~ It is always wrong.
+Which country did Kant come from? ~~ Prussia.
+What does a "deontological" theory look at? ~~ The act or duty itself.
+What did Kant say filled him with wonder, besides the starry heavens above? ~~ The moral law within.
+Why is a good will the only thing good without limit? ~~ Other goods, such as courage, can be used for evil.
+Why did Kant distrust feelings as a basis for morality? ~~ They change, and we can't be commanded to feel.
+How does the first formulation test a false promise? ~~ If everyone made false promises, nobody would believe any promise.
+What is a "contradiction in the law of nature"? ~~ A maxim that can't even be thought of as a universal law.
+What is a "contradiction in the will"? ~~ A maxim that is possible as a law, but that no rational person could want.
+
+## 2.11
+What is eudaimonia? ~~ Flourishing: living and doing well over a whole life, guided by reason.
+What is the golden mean? ~~ The virtue that lies between a vice of excess and a vice of deficiency.
+What is phronesis? ~~ Practical wisdom, which judges what the mean is in each situation.
+What are the four cardinal virtues? ~~ Prudence, justice, courage and temperance.
+What does MacIntyre say about virtues? ~~ They are learned in communities with shared practices and traditions.
+What does Foot say about the virtues? ~~ They benefit us and others, and they correct our natural weaknesses.
+Which Greek thinker is the main source of virtue ethics? ~~ Aristotle.
+What is virtue ethics mainly about? ~~ Being a good person.
+What does "eudaimonia" mean? ~~ Flourishing, or living well.
+What is a "virtue"? ~~ A good habit of character.
+What is a "vice"? ~~ A bad habit of character.
+What is the "golden mean"? ~~ The point between too much and too little.
+Which virtue lies between cowardice and rashness? ~~ Courage.
+How do we gain moral virtues, according to Aristotle? ~~ By practice and habit.
+How do we gain intellectual virtues? ~~ By teaching.
+What does "phronesis" mean? ~~ Practical wisdom.
+Which modern thinker wrote "After Virtue"? ~~ Alasdair MacIntyre.
+What are the three theological virtues? ~~ Faith, hope and love.
+Which question does virtue ethics ask first? ~~ What sort of person should I be?.
+What is the vice of deficiency for the virtue of courage? ~~ Cowardice.
+What is the vice of excess for the virtue of courage? ~~ Rashness.
+What is "temperance"? ~~ Self-control over desires.
+Which thinker joined Aristotle's virtues with Christian faith? ~~ Thomas Aquinas.
+What does "agent-centred" mean? ~~ It focuses on the person who acts.
+Why did Aristotle call eudaimonia the highest good? ~~ We want it for its own sake and not for something else.
+Which three kinds of life did Aristotle describe? ~~ The life of pleasure, of politics and of contemplation.
+How did Aristotle divide the soul in his ethics? ~~ A rational part and a non-rational part that can listen to reason.
+Which acts have no mean at all, according to Aristotle? ~~ Acts such as murder and adultery, which are always wrong.
+Why does practice matter in virtue ethics? ~~ We become just by doing just acts, as builders learn by building.
+What is the role of role models in virtue ethics? ~~ We learn by copying people who already have the virtues.
+
+## 2.12
+What is the difference between voluntary and non-voluntary euthanasia? ~~ Voluntary: the person asks for it. Non-voluntary: the person can't express a view.
+What is the sanctity of life? ~~ The belief that all human life is holy because God gives it.
+What is quality of life? ~~ How good a life is for the person who lives it.
+What did the Tony Bland case allow? ~~ Doctors could stop artificial feeding for a patient with no awareness.
+What does the slippery slope argument say about euthanasia? ~~ Allowing it in a few cases may lead to its use in cases where it's wrong.
+What is personhood? ~~ The set of qualities, such as awareness and reason, that give a being full moral status.
+When does life begin, according to official Catholic teaching? ~~ At conception.
+Which Act made abortion legal under certain conditions in Great Britain? ~~ The Abortion Act 1967.
+What does "viability" mean? ~~ The point at which a foetus could live outside the womb.
+What is IVF? ~~ Fertilising an egg outside the body.
+What is a "stem cell"? ~~ A cell that can become other types of cell.
+What does "euthanasia" literally mean? ~~ A good death.
+What is "voluntary euthanasia"? ~~ Ending the life of a person who has asked for this.
+What is "non-voluntary euthanasia"? ~~ Ending the life of a person who isn't able to choose.
+What is "assisted suicide"? ~~ Giving a person the means to end their own life.
+What does "sanctity of life" mean? ~~ Life is holy, as it is given by God.
+What does "quality of life" mean? ~~ How good a person's life is for them.
+What does "autonomy" mean in medical ethics? ~~ The right to make one's own decisions.
+Which verse is used to support the sanctity of life? ~~ Genesis 1:27.
+Which commandment is used against euthanasia? ~~ Do not murder.
+What is "active euthanasia"? ~~ Doing something that causes death.
+What is "passive euthanasia"? ~~ Letting a person die by stopping treatment.
+What is a "hospice"? ~~ A place that cares for people who are dying.
+What is "palliative care"? ~~ Care that relieves pain and other symptoms.
+What limit does the Abortion Act set for most abortions in Great Britain? ~~ 24 weeks.
+What did the Crime and Policing Act 2026 change for women in England and Wales? ~~ They no longer commit a crime by ending their own pregnancy.
+How did Judith Jarvis Thomson's violinist example support abortion? ~~ Even if the foetus is a person, a woman need not let it use her body.
+What is a "designer baby"? ~~ A baby whose genes have been chosen or changed.
+What is a "saviour sibling"? ~~ A child chosen so that their cells can help a sick brother or sister.
+How could the doctrine of double effect apply to a dying patient? ~~ Pain relief may be given, even if it might shorten life.
+
+## 3.1
+What does "Messiah" mean? ~~ Anointed one. The Greek word is Christ.
+What does Isaiah 53 describe? ~~ The Suffering Servant, who suffers for the sins of others.
+What is the messianic secret? ~~ In Mark, Jesus often tells people not to say who he is.
+How did Wrede explain the messianic secret? ~~ It was created by the early Church or Mark, not by Jesus.
+What was the main difference between Pharisees and Sadducees? ~~ Pharisees accepted oral law and resurrection. Sadducees accepted only the written Torah and rejected resurrection.
+What does Hellenism mean? ~~ The spread of Greek language and culture.
+What is the Greek word for Messiah? ~~ Christ.
+Which empire ruled Palestine in Jesus' time? ~~ The Roman Empire.
+Who was the Roman governor when Jesus was crucified? ~~ Pontius Pilate.
+Who was the king of Judea when Jesus was born, according to Matthew? ~~ Herod the Great.
+Which group stressed keeping the Law in daily life? ~~ The Pharisees.
+Which group was made up mainly of priests and rich families? ~~ The Sadducees.
+Which group is often linked with the Dead Sea Scrolls? ~~ The Essenes.
+Which group wanted to drive out the Romans by force? ~~ The Zealots.
+What was the Sanhedrin? ~~ The Jewish council in Jerusalem.
+What does "Hellenism" mean? ~~ The spread of Greek language and culture.
+Which prophet wrote about the Suffering Servant? ~~ Isaiah.
+Which Gospel says most often that something happened to fulfil what the prophet had said? ~~ Matthew.
+Which town did Micah say that a ruler would come from? ~~ Bethlehem.
+What is the "messianic secret"? ~~ Jesus tells people not to say who he is.
+Whose descendant was the Messiah expected to be? ~~ David.
+Which language did most Jews in Galilee speak at home? ~~ Aramaic.
+What was the Jewish Diaspora? ~~ Jews living outside Palestine.
+What did most Jews hope that the Messiah would do? ~~ Free Israel and rule justly as God's chosen king.
+What does Isaiah 53 say about the servant? ~~ He was pierced for our transgressions.
+How do many Jewish readers understand the servant in Isaiah? ~~ As the people of Israel.
+Why does Matthew quote the Hebrew scriptures so often? ~~ He wants to show that Jesus is the promised Messiah.
+Which prophecy does Matthew 1:23 quote? ~~ A virgin will conceive and give birth to a son.
+What does the Hebrew word "almah" in Isaiah 7:14 mean most exactly? ~~ Young woman.
+How did Raymond Brown see Matthew's use of prophecy? ~~ The evangelist looked back at scripture in order to explain who Jesus was.
+
+## 3.2
+What does the Prologue say about the Word? ~~ The Word was with God, was God, made all things and became flesh.
+What are the seven "I am" sayings? ~~ Bread of life; light of the world; gate; good shepherd; resurrection and life; way, truth and life; true vine.
+What lies behind the words "I am"? ~~ God's name in Exodus 3:14, "I am who I am".
+What does "Son of Man" come from? ~~ Daniel 7, where one like a son of man is given power by God. It can also just mean a human being.
+What did "Son of God" mean in the Hebrew scriptures? ~~ Someone close to God, such as Israel or the king.
+How might Greeks have understood Logos? ~~ As the reason that gives order to the universe.
+What is the "Prologue" of John's Gospel? ~~ John 1:1–18.
+What is the Greek word for "Word" in John 1? ~~ Logos.
+How does John's Gospel begin? ~~ "In the beginning was the Word".
+What does John 1:14 say about the Word? ~~ It became flesh and lived among us.
+What do the opening words of John's Gospel remind readers of? ~~ Genesis 1.
+How many "I am" sayings with a picture are there in John's Gospel? ~~ Seven.
+What does Jesus say after feeding the five thousand? ~~ "I am the bread of life".
+What does Jesus say before raising Lazarus? ~~ "I am the resurrection and the life".
+Which "I am" saying speaks of branches? ~~ "I am the true vine".
+What does the good shepherd do for his sheep? ~~ He lays down his life for them.
+Where does the title "Son of Man" come from? ~~ Daniel 7.
+Which title did Jesus use most often for himself in the Gospels? ~~ Son of Man.
+Who said to Jesus, "You are the Messiah, the Son of the living God"? ~~ Peter.
+What does "incarnation" mean? ~~ God becoming human.
+Who came as a witness to the light, according to John 1? ~~ John the Baptist.
+What does "monotheism" mean? ~~ Belief in one God.
+Which contrast is found in the Prologue? ~~ Light and darkness.
+Which disciple called Jesus "My Lord and my God"? ~~ Thomas.
+What does John 1:1 say about the Word and God? ~~ The Word was with God, and the Word was God.
+What might a Greek reader have understood by Logos? ~~ The reason that gives order to the universe.
+What might a Jewish reader have understood by the Word? ~~ God's powerful speech, which creates and reveals.
+How is Wisdom in Proverbs 8 like the Logos? ~~ Wisdom was with God when the world was made.
+What did C. H. Dodd stress about the background to John's Gospel? ~~ It can speak to educated Greek readers as well as to Jews.
+How does Morna Hooker see the Prologue? ~~ As the key that helps readers to understand the rest of the Gospel.
+
+## 3.3
+What is the purpose of the Fourth Gospel, according to John 20:31? ~~ So that readers may believe that Jesus is the Messiah, the Son of God, and have life in his name.
+What are the seven signs? ~~ Water into wine; official's son; man at Bethesda; feeding 5,000; walking on water; man born blind; Lazarus.
+Why does John use the word "signs"? ~~ They point beyond themselves to who Jesus is.
+How did Raymond Brown explain the writing of the Gospel? ~~ It grew in stages in a community that looked back to the Beloved Disciple.
+Who said in the second century that the apostle John wrote the Gospel? ~~ Irenaeus.
+What does the healing of the blind man show? ~~ Jesus is the light of the world. The real blindness is refusing to believe.
+What does John's Gospel call the miracles of Jesus? ~~ Signs.
+Where did Jesus turn water into wine? ~~ Cana.
+Which man did Jesus raise after four days in the tomb? ~~ Lazarus.
+How many signs are usually counted in John 2 to 11? ~~ Seven.
+Which sign takes place at a wedding? ~~ Water into wine.
+Where was the man who had been ill for 38 years healed? ~~ At the pool of Bethesda.
+What did Jesus put on the blind man's eyes in John 9? ~~ Mud made with saliva.
+Whose son did Jesus heal from a distance in John 4? ~~ A royal official's.
+Which verses give the purpose of the Fourth Gospel? ~~ John 20:30–31.
+Why does John say that his Gospel was written? ~~ So that people may believe and have life.
+Who was traditionally said to have written the Fourth Gospel? ~~ John, the son of Zebedee.
+What is the unnamed disciple in the Fourth Gospel called? ~~ The disciple whom Jesus loved.
+Who came to Jesus by night in John 3? ~~ Nicodemus.
+What did Jesus tell Nicodemus that a person must be? ~~ Born again.
+What does John 3:16 say that God gave? ~~ His one and only Son.
+Which feast was near when Jesus fed the five thousand, according to John? ~~ Passover.
+What did Jesus use to feed the crowd? ~~ Five loaves and two fish.
+Which women were the sisters of Lazarus? ~~ Martha and Mary.
+What did Jesus do when he saw people crying for Lazarus? ~~ He wept.
+What is the first half of John's Gospel often called? ~~ The Book of Signs.
+What is the difference between a "sign" and a simple miracle? ~~ A sign points beyond itself to who Jesus is.
+What might the water jars at Cana stand for? ~~ The old Jewish rites, now replaced by something new.
+What do many see in the wine at Cana? ~~ The joy of the messianic age, and perhaps the Eucharist.
+Why did the healing at Bethesda cause conflict? ~~ It took place on the Sabbath.
+
+## 3.4
+What is the synoptic problem? ~~ Explaining why Matthew, Mark and Luke are so similar and yet different.
+What is Q? ~~ A supposed lost source of sayings used by both Matthew and Luke.
+What does Markan priority mean? ~~ Mark was written first and used by Matthew and Luke.
+What are the four senses of scripture? ~~ Literal, allegorical, moral and anagogical.
+What did Bultmann mean by demythologising? ~~ Interpreting the mythical language of the New Testament to find its message for human life today.
+What is the difference between form and redaction criticism? ~~ Form: how separate stories were used before being written. Redaction: how each writer edited them.
+Which three Gospels are called "Synoptic"? ~~ Matthew, Mark and Luke.
+What does "synoptic" mean? ~~ Seen together.
+What is the "synoptic problem"? ~~ Why three Gospels are so alike and yet different.
+Which Gospel do most scholars think was written first? ~~ Mark.
+What is "Q"? ~~ A supposed source shared by Matthew and Luke.
+Where does the name "Q" come from? ~~ The German word for "source".
+What does "source criticism" study? ~~ Which written sources an author used.
+What does "form criticism" study? ~~ The types of story and how they were used before they were written down.
+What does "redaction criticism" study? ~~ How each writer edited the material.
+What is "M"? ~~ Material found only in Matthew.
+What is "L"? ~~ Material found only in Luke.
+What does "Markan priority" mean? ~~ Mark was written before Matthew and Luke.
+Who wrote "The New Testament and Mythology" in 1941? ~~ Rudolf Bultmann.
+What does "demythologise" mean? ~~ Explain the meaning that lies behind mythical language.
+Which theologian said that the Bible becomes God's word when God speaks through it? ~~ Karl Barth.
+What is the "literal sense" of scripture? ~~ What the words themselves say.
+What is the "allegorical sense" of scripture? ~~ The hidden meaning that points to Christ or the faith.
+What does the "moral sense" of scripture teach? ~~ How we should live.
+What does "kerygma" mean? ~~ The preaching of the Christian message.
+What does "Sitz im Leben" mean? ~~ Setting in life.
+Which fact supports Markan priority? ~~ Matthew and Luke seldom agree with each other against Mark in the order of events.
+Why would it be strange if Mark had shortened Matthew? ~~ He'd have left out the Sermon on the Mount and the birth of Jesus.
+What is the "two-source hypothesis"? ~~ Matthew and Luke both used Mark and Q.
+What did B. H. Streeter suggest? ~~ Four sources: Mark, Q, M and L.
+
+## 3.5
+What is realised eschatology? ~~ Dodd's view that the kingdom had already come in the work of Jesus.
+What is futurist eschatology? ~~ The view (for example Schweitzer's) that Jesus expected the kingdom to come soon, at the end of the world.
+What is inaugurated eschatology? ~~ The kingdom has begun but isn't yet complete.
+What did Rivkin ask in his book on Jesus? ~~ "What crucified Jesus?" and not "who?" He blamed the Roman political system.
+What was the charge against Jesus before Pilate? ~~ That he claimed to be a king, which was rebellion against Rome.
+How does John present the cross? ~~ As the hour of Jesus' glory. He dies as the Passover lambs are killed.
+What does "kingdom of God" mean? ~~ God's rule over people and the world.
+What does "eschatology" mean? ~~ Teaching about the last things.
+What did Jesus often use to teach about the kingdom? ~~ Parables.
+Which small seed is used as a picture of the kingdom? ~~ A mustard seed.
+Who was the high priest when Jesus was tried? ~~ Caiaphas.
+Who gave the order for Jesus to be crucified? ~~ Pontius Pilate.
+Which disciple betrayed Jesus? ~~ Judas Iscariot.
+Which prisoner was set free in place of Jesus? ~~ Barabbas.
+What did the sign on the cross say? ~~ King of the Jews.
+What was Jesus' first reported action in the Temple before his arrest? ~~ He drove out the traders.
+What does "blasphemy" mean? ~~ Insulting God or claiming to be equal with him.
+What did Jesus say on the cross in Mark's Gospel? ~~ "My God, my God, why have you forsaken me?".
+What are Jesus' last words in John's Gospel? ~~ "It is finished".
+What happened to the Temple curtain when Jesus died? ~~ It was torn in two.
+What does "atonement" mean? ~~ Making people at one with God.
+Who helped to carry the cross in the Synoptic Gospels? ~~ Simon of Cyrene.
+Which festival was taking place when Jesus died? ~~ Passover.
+What does "parousia" mean? ~~ The second coming of Christ.
+Which work of Jesus on the Sabbath caused conflict? ~~ Healing.
+Who asked for the body of Jesus? ~~ Joseph of Arimathea.
+What did Albert Schweitzer say about Jesus? ~~ He expected the end of the world very soon.
+What did C. H. Dodd say about the kingdom? ~~ It had already arrived in the work of Jesus.
+What does "inaugurated eschatology" mean? ~~ The kingdom has begun but isn't yet complete.
+Which words in Luke 11:20 suggest that the kingdom is present? ~~ "The kingdom of God has come upon you".
+
+## 3.6
+What did Frank Morison do? ~~ He set out to disprove the resurrection, but the evidence convinced him that it had happened.
+What are three natural explanations of the resurrection? ~~ The body was stolen, Jesus hadn't died (swoon), or the disciples had hallucinations.
+What does Paul say if Christ hasn't been raised? ~~ Faith is futile (1 Corinthians 15:17).
+What does the Good Samaritan teach? ~~ A neighbour is anyone in need, and love crosses barriers.
+What does the Lost Son teach? ~~ God gladly forgives those who return to him, and we shouldn't resent it.
+What does the Rich Man and Lazarus teach? ~~ Ignoring the poor has serious results, and the time to change is now.
+Who came first to the tomb in John's Gospel? ~~ Mary Magdalene.
+Who doubted the resurrection until he saw Jesus' wounds? ~~ Thomas.
+When did the disciples on the road recognise Jesus? ~~ When he broke the bread.
+Which chapter of 1 Corinthians is about the resurrection? ~~ Chapter 15.
+What did Paul say if Christ hasn't been raised? ~~ Your faith is futile.
+Where is the Sermon on the Mount found? ~~ Matthew 5 to 7.
+What are the "Beatitudes"? ~~ Sayings that begin with "Blessed are".
+What did Jesus say to do if someone strikes you on the right cheek? ~~ Turn the other cheek.
+Who helped the injured man in the parable in Luke 10? ~~ A Samaritan.
+What did the father do when the lost son came home? ~~ He ran to him and held a feast.
+Who was angry when the lost son was welcomed? ~~ The older brother.
+Who lay at the rich man's gate? ~~ Lazarus.
+Which sin does Jesus compare to anger in Matthew 5? ~~ Murder.
+What question led to the parable of the Good Samaritan? ~~ "Who is my neighbour?".
+Which parable comes just before the lost son in Luke 15? ~~ The lost coin.
+Who wrote "Who Moved the Stone?" ~~ Frank Morison.
+Who wrote "Jesus: The Evidence"? ~~ Ian Wilson.
+What does "You are the salt of the earth" ask disciples to do? ~~ Have a good effect on the world.
+What did Frank Morison set out to do? ~~ Show that the resurrection hadn't happened, but he came to believe in it.
+What does the empty tomb show by itself? ~~ The body was no longer there, but not why.
+What is the main problem with the theory that the disciples stole the body? ~~ They were later ready to suffer for saying that he was alive.
+What does the "swoon theory" claim? ~~ Jesus didn't really die on the cross.
+What is the main problem with the swoon theory? ~~ A badly injured man couldn't have made them believe that he had defeated death.
+What is the hallucination theory? ~~ The disciples saw what they wanted to see.
+
+## 4.1
+What does the doctrine of the Trinity say? ~~ God is one being in three persons: Father, Son and Holy Spirit.
+What is modalism? ~~ The rejected view that God is one person who appears in three different ways.
+What is the filioque? ~~ The words "and the Son", added in the West to the line that the Spirit proceeds from the Father.
+What does impassible mean? ~~ Unable to suffer or be changed by anything outside oneself.
+What does Moltmann say about God and suffering? ~~ God suffers in the cross and shares in human pain.
+How do process theologians see God's power? ~~ God persuades but doesn't force. He is affected by the world.
+What does "monotheism" mean? ~~ Belief in one God.
+Who are the three persons of the Trinity? ~~ Father, Son and Holy Spirit.
+What does "transcendent" mean? ~~ Beyond the world.
+What does "immanent" mean? ~~ Present within the world.
+What does "omnipotent" mean? ~~ All-powerful.
+Which creed describes the Son as "of one being with the Father"? ~~ The Nicene Creed.
+What does "incarnation" mean? ~~ God becoming human in Jesus.
+What does the "Holy Spirit" do, according to Christians? ~~ Guides and strengthens believers.
+Which prayer of Jesus begins by calling God "Our Father"? ~~ The Lord's Prayer.
+What is the "filioque" about? ~~ Whether the Spirit comes from the Father "and the Son".
+Which two branches of Christianity split partly over the filioque? ~~ Eastern Orthodox and Western Catholic.
+Which verse says "God is love"? ~~ 1 John 4:8.
+Who wrote "The Crucified God"? ~~ Jürgen Moltmann.
+What does "impassible" mean? ~~ Unable to suffer or be changed by others.
+What does "modalism" say? ~~ God is one person who appears in three different ways.
+What does "tritheism" mean? ~~ Belief in three gods.
+Which Church father used memory, understanding and will to picture the Trinity? ~~ Augustine.
+Which Latin word did Tertullian use for the three in one God? ~~ Trinitas.
+What does Martin Buber's "I-Thou" relationship describe? ~~ Meeting another as a person and not as a thing.
+Why did early Christians need the doctrine of the Trinity? ~~ They worshipped Jesus and felt the Spirit, but believed in only one God.
+What does John 10:30 say that is used to support Jesus' divinity? ~~ "I and the Father are one".
+What does 1 Corinthians 8:6 say? ~~ There is one God, the Father, and one Lord, Jesus Christ.
+How does God as "Father" help Christians to understand him? ~~ It suggests care, authority and a close relationship.
+Why do some Christians object to calling God only "Father"? ~~ It may suggest that God is male and support male power.
+
+## 4.2
+What is transubstantiation? ~~ The Catholic teaching that the bread and wine become the body and blood of Christ, although they look the same.
+What did Zwingli teach about the Eucharist? ~~ It is a memorial. The bread and wine are symbols.
+What is consubstantiation? ~~ Christ is really present with the bread and wine, which stay bread and wine.
+What is the difference between infant and believers' baptism? ~~ Infant: stresses God's grace and family. Believers': stresses personal faith and choice.
+What does the ecumenical movement aim for? ~~ Unity and cooperation between the Christian Churches.
+What are the four marks of the Church? ~~ One, holy, catholic and apostolic.
+What is "baptism"? ~~ A rite with water that welcomes a person into the Church.
+What is the "Eucharist"? ~~ The sharing of bread and wine in memory of Jesus.
+What is a "sacrament"? ~~ An outward sign of an inward grace.
+How many sacraments does the Catholic Church have? ~~ Seven.
+How many sacraments do most Protestants accept? ~~ Two.
+What does "transubstantiation" mean? ~~ The bread and wine really become the body and blood of Christ.
+Who believes in transubstantiation? ~~ Roman Catholics.
+What is "believers' baptism"? ~~ Baptism of people who are old enough to choose it.
+Which Church is best known for believers' baptism? ~~ The Baptist Church.
+What does "ecumenical" mean? ~~ Working for unity between Christian Churches.
+What does WCC stand for? ~~ World Council of Churches.
+What is "mission"? ~~ Sending people out to spread and live the Christian message.
+What does "evangelism" mean? ~~ Sharing the good news about Jesus.
+Which festival celebrates the resurrection of Jesus? ~~ Easter.
+What does "charismatic" worship stress? ~~ The gifts of the Holy Spirit.
+What does "speaking in tongues" mean? ~~ Speaking in a language given by the Spirit.
+Which event in Acts 2 is often called the birthday of the Church? ~~ Pentecost.
+What are the four marks of the Church in the Nicene Creed? ~~ One, holy, catholic and apostolic.
+What did Jesus say at the Last Supper about the bread? ~~ "This is my body".
+What do Christians call the first Christian community's shared life? ~~ Fellowship.
+What did Cyprian say about the Church? ~~ Outside the Church there is no salvation.
+What does John Calvin's view of the Eucharist stress? ~~ Believers truly meet Christ through the Spirit.
+Why do Catholics baptise babies? ~~ To wash away original sin and bring them into God's family.
+Why do Baptists not baptise babies? ~~ They say that a person must have faith and choose it.
+
+## 4.3
+What are the two greatest commandments, according to Jesus? ~~ Love God with all your heart, and love your neighbour as yourself.
+What does theonomous ethics mean? ~~ Moral rules come from God, for example directly through the Bible.
+What does heteronomous Christian ethics mean? ~~ Moral guidance comes from several sources: the Bible, the Church and reason.
+What does autonomous Christian ethics mean? ~~ Each person uses reason and love (agape) to decide what is right.
+How often should a Christian forgive, according to Matthew 18:22? ~~ Seventy-seven times, which means without limit.
+What is a problem with using only the Bible in ethics? ~~ It must be interpreted, some passages seem to conflict, and it doesn't mention many modern issues.
+Which commandment did Jesus say is the greatest? ~~ Love God with all your heart.
+What did Jesus say is the second greatest commandment? ~~ Love your neighbour as yourself.
+What does "agape" mean? ~~ Selfless love for others.
+What does "theonomous" ethics mean? ~~ Moral rules come from God.
+What does "heteronomous" ethics mean here? ~~ Moral guidance comes from more than one source.
+What does "autonomous" Christian ethics stress? ~~ Each person decides by love and reason.
+Which sources do Catholics use for moral teaching? ~~ The Bible, Church teaching and reason.
+What is "forgiveness"? ~~ Letting go of anger and of the wish for revenge.
+How many times did Jesus tell Peter to forgive? ~~ Seventy-seven times (or seventy times seven).
+Which parable is about a servant who won't forgive another? ~~ The Unforgiving Servant.
+What does "repent" mean? ~~ Turn away from sin and back to God.
+What did Augustine say that sums up ethics based on love? ~~ "Love, and do what you will".
+What does "conscience" mean? ~~ A sense of right and wrong.
+Which Reformation principle makes the Bible the main moral authority? ~~ Sola scriptura.
+What is a "papal encyclical"? ~~ A letter from the Pope on an important matter.
+Which commandment is about honesty? ~~ Do not give false testimony.
+Which parable shows who our neighbour is? ~~ The Good Samaritan.
+What is the "golden rule"? ~~ Do to others as you would have them do to you.
+Which prayer asks God to forgive us as we forgive others? ~~ The Lord's Prayer.
+Why do some Christians base their ethics on the Bible alone? ~~ They believe that it is God's word and tells us his will.
+What is a problem with using the Bible alone in ethics? ~~ It has different kinds of writing, and some rules seem to conflict.
+Which modern issue does the Bible not mention directly? ~~ Embryo research.
+What do Christians who combine the Bible, Church and reason say? ~~ God guides people through all three, and each helps to interpret the others.
+What did Richard Hooker, an Anglican, stress? ~~ Scripture, tradition and reason together.
+
+## 4.4
+What does "sola scriptura" mean? ~~ By scripture alone. It is the Protestant view that the Bible has the highest authority.
+What is the Magisterium? ~~ The teaching authority of the Catholic Church: the Pope and the bishops.
+What is the canon of the New Testament? ~~ The 27 books that Christians accept as scripture, listed by Athanasius in AD 367.
+What does Calvin's idea of accommodation mean? ~~ God speaks in simple ways that suit our limited minds.
+What does Barth say about the Bible? ~~ It is a witness to the Word of God, who is Jesus Christ.
+What is the difference between a literalist and a liberal reading? ~~ A literalist takes the words as exactly true. A liberal looks for God's message in the writers' own time and style.
+What are the two main parts of the Christian Bible? ~~ The Old and New Testaments.
+What does "canon" mean when used of the Bible? ~~ The list of books that are accepted as scripture.
+What does "inspiration" mean when used of the Bible? ~~ God guided the people who wrote it.
+How many Gospels are there in the New Testament? ~~ Four.
+Which movement stressed the idea of "sola scriptura"? ~~ The Protestant Reformation.
+What do Catholics accept as sources of authority? ~~ Scripture and Tradition.
+What is the "Magisterium"? ~~ The teaching authority of the Catholic Church.
+What do "literalist" readers believe about the Bible? ~~ Its words are true exactly as written.
+What do "liberal" readers usually say about the Bible? ~~ It contains God's message in human words from their time.
+What are the "Psalms"? ~~ Songs and prayers.
+Which Reformer said that people should read the Bible for themselves? ~~ Martin Luther.
+What does "infallible" mean? ~~ Unable to be wrong.
+Who wrote many of the letters in the New Testament? ~~ Paul.
+What is the "Sermon on the Mount"? ~~ A collection of Jesus' teaching in Matthew 5 to 7.
+What does "revelation" mean? ~~ God making himself known.
+What does the word "gospel" mean? ~~ Good news.
+Which three Gospels are called "synoptic"? ~~ Matthew, Mark and Luke.
+Which verse says that all scripture is "God-breathed"? ~~ 2 Timothy 3:16.
+What are the four traditional "senses" of scripture? ~~ Literal, allegorical, moral and anagogical.
+What did Rudolf Bultmann mean by "demythologising"? ~~ Explaining the message of ancient images for people today.
+How do Protestants and Catholics differ over the authority of the Bible? ~~ Protestants put scripture above the Church, while Catholics hold scripture and Tradition together.
+What reason do Catholics give for the authority of the Church over interpretation? ~~ The Church existed before the New Testament and decided which books belonged in it.
+What is meant by an "objective" view of inspiration? ~~ The Bible's words are God's words, whoever reads them.
+What is meant by a "subjective" view of inspiration? ~~ God speaks through the text as a person reads it with faith.
+
+## 4.5
+What did the Council of Chalcedon teach? ~~ Christ is one person with two natures, fully divine and fully human.
+What did Arius teach about Jesus? ~~ The Son was created, so he isn't equal to the Father.
+What is the difference between the Jesus of history and the Christ of faith? ~~ The first is the man whom historians study. The second is the Lord whom Christians believe in.
+What does N.T. Wright say about the resurrection? ~~ It was bodily, and it best explains the empty tomb and the appearances.
+What does Bultmann say about the resurrection? ~~ It happened in the faith of the disciples and can't be proved as history.
+What does Philippians 2 say about Jesus? ~~ He emptied himself, became a servant and was obedient to death on a cross.
+What does "incarnation" mean? ~~ God became human in Jesus.
+What does the title "Christ" mean? ~~ Anointed one.
+What do Christians mean when they call Jesus "Son of God"? ~~ He is divine and has a unique relationship with the Father.
+How many natures does Christ have, according to the Council of Chalcedon? ~~ Two: divine and human.
+Which Council in 451 set out the teaching on Christ's two natures? ~~ Chalcedon.
+What does "resurrection" mean? ~~ Jesus was raised from death to new life.
+Which Gospel begins with "In the beginning was the Word"? ~~ John.
+What did Jesus do that people saw as signs of God's power? ~~ Miracles.
+Which teaching of Jesus is found in Matthew 5 to 7? ~~ The Sermon on the Mount.
+What does it mean to call Jesus a "teacher of wisdom"? ~~ He taught people how to live well.
+What does it mean to call Jesus a "liberator"? ~~ He set free the poor and the outcast.
+Which group did Jesus often eat with, to the anger of religious leaders? ~~ Tax collectors and sinners.
+What is the "empty tomb"? ~~ The grave of Jesus, found with no body in it.
+Who was the first person to see the risen Jesus, according to John's Gospel? ~~ Mary Magdalene.
+What did Arius teach about the Son? ~~ He was created by God and wasn't equal to him.
+Who opposed Arius? ~~ Athanasius.
+What does "crucifixion" mean? ~~ Being killed on a cross.
+Which chapter of Paul's letters lists people who saw the risen Jesus? ~~ 1 Corinthians 15.
+What does "Messiah" mean to many Jews at the time of Jesus? ~~ A promised leader sent by God.
+What does "kenosis" mean? ~~ Self-emptying.
+What did Thomas Weinandy argue against modern ideas of a suffering God? ~~ God doesn't suffer in his divine nature, but the Son really suffered as man.
+What did the Council of Chalcedon say about how the two natures are joined? ~~ They are in one person, without being mixed or separated.
+Why does it matter to Christians that Jesus was fully human? ~~ Only then could he share our life and represent us.
+Why does it matter to Christians that Jesus was fully divine? ~~ Only God could save people and show us what God is like.
+
+## 4.6
+What is the "God of the gaps"? ~~ Using God to explain what science can't yet explain. God then shrinks as science advances.
+What does Polkinghorne's kettle show? ~~ The same event can have a scientific cause (heat) and a purpose (someone wants tea).
+How does McGrath answer Dawkins? ~~ Faith can have reasons, science can't settle whether God exists, and atheism is also a belief.
+What did Gould mean by non-overlapping magisteria? ~~ Science deals with facts about nature. Religion deals with meaning and values.
+What is theistic evolution? ~~ The belief that God creates through the process of evolution.
+Who first suggested what became the Big Bang theory? ~~ Georges Lemaître, a Catholic priest and physicist.
+What did Charles Darwin publish in 1859? ~~ On the Origin of Species.
+What is "natural selection"? ~~ Living things that are better suited to their surroundings survive and breed.
+What does the Big Bang theory describe? ~~ The universe expanding from a hot, dense state.
+What is "creationism"? ~~ The belief that God made the world as Genesis describes.
+What does "God of the gaps" mean? ~~ Using God to explain what science can't yet explain.
+Who wrote "The God Delusion"? ~~ Richard Dawkins.
+Who was both a physicist and an Anglican priest? ~~ John Polkinghorne.
+Who wrote "The Dawkins Delusion?" ~~ Alister McGrath.
+Which Catholic priest first suggested what became the Big Bang theory? ~~ Georges Lemaître.
+What is "intelligent design"? ~~ The claim that some living things are too complex to have come from evolution alone.
+What is "genetic engineering"? ~~ Changing the genes of a living thing.
+Who said that science and religion are "non-overlapping magisteria"? ~~ Stephen Jay Gould.
+What was Galileo in trouble with the Church for teaching? ~~ That the Earth goes round the sun.
+What is "theistic evolution"? ~~ God works through evolution.
+What is "empirical" evidence? ~~ Evidence from the senses and experiments.
+What is a "young Earth creationist" likely to believe? ~~ The Earth is only thousands of years old.
+What does "falsifiable" mean? ~~ Able to be tested and shown to be wrong.
+What does "scientism" claim? ~~ Science is the only way to real knowledge.
+Which famous scientist wrote that God "does not play dice"? ~~ Albert Einstein.
+Why is "God of the gaps" a weak argument? ~~ God seems to shrink each time that science explains something new.
+What did Dietrich Bonhoeffer say about finding God? ~~ We should find God in what we know, and not in what we don't know.
+How did Darwin's theory challenge Paley's design argument? ~~ It explained how living things fit their surroundings without a designer.
+How did Darwin's theory challenge belief that humans are special? ~~ It says that we share ancestors with other animals.
+How can a liberal Christian accept both Genesis and evolution? ~~ By reading Genesis as a story about meaning and not as science.
+
+## 4.7
+What is the difference between secularisation and secularism? ~~ Secularisation is the decline of religion's influence. Secularism is the view that religion should have no special power in public life.
+What did Freud say about religion? ~~ It is an illusion: a wish for a powerful father who will protect us.
+What are Rowan Williams's two kinds of secularism? ~~ Programmatic (keep religion out of public life) and procedural (hear all views fairly, favour none).
+What does "believing without belonging" mean? ~~ Grace Davie's phrase for people who keep some belief but don't go to church.
+What are Fresh Expressions? ~~ New forms of church for people who don't usually go, such as café church.
+What does secular humanism teach? ~~ There's no God. People can live good lives through reason and care for others.
+What is "secularisation"? ~~ The decline of religion's influence in society.
+What is "secularism"? ~~ The view that religion should not have special power in public life.
+What is "atheism"? ~~ The belief that there's no God.
+Who called belief in God a "delusion"? ~~ Richard Dawkins.
+How did Sigmund Freud describe religion? ~~ As an illusion based on wishes.
+What did Freud say that God is like? ~~ A father figure.
+What is "humanism"? ~~ A non-religious way of life based on reason and care for people.
+Who wrote "God Is Not Great"? ~~ Christopher Hitchens.
+What is a "faith school"? ~~ A school with a religious character.
+What did the 2021 census show for England and Wales? ~~ Fewer than half of the people said they were Christian.
+How many bishops of the Church of England may sit in the House of Lords? ~~ 26.
+What is an "established Church"? ~~ A Church that is officially linked with the state.
+What is "materialism" in philosophy? ~~ The view that only physical things exist.
+What does NRM stand for? ~~ New Religious Movement.
+What are "Fresh Expressions"? ~~ New forms of church for people who don't go to church.
+What is a "house church"? ~~ Christians meeting for worship in a home.
+What does "privatisation of religion" mean? ~~ Religion becomes a personal matter.
+What does "SBNR" stand for? ~~ Spiritual but not religious.
+What is "Collective Worship"? ~~ A daily act of worship that schools in England must provide by law.
+What is "militant atheism"? ~~ Actively arguing against religion.
+Which evidence supports the view that Britain is becoming secular? ~~ Fewer people go to church, are baptised or marry in church.
+Which evidence suggests that Britain isn't completely secular? ~~ Bishops sit in the Lords, and the monarch is head of the Church of England.
+What did Grace Davie call the religion of many British people? ~~ Believing without belonging.
+How does world Christianity challenge the idea of secularisation? ~~ It is growing fast in Africa and parts of Asia.
+
+## 4.8
+What is the preferential option for the poor? ~~ The belief that God and the Church should put the needs of the poor first.
+What is orthopraxis? ~~ Right action. Liberation theologians stress it alongside right belief (orthodoxy).
+What did Marx mean by alienation? ~~ Workers are cut off from what they make, from each other and from their true selves.
+What are Gutiérrez's three levels of liberation? ~~ From social injustice, from feeling powerless, and from sin.
+What did the Vatican warn about in 1984? ~~ Using Marxist ideas without enough care, so that faith is reduced to politics.
+What is structural sin? ~~ Evil built into the way society is organised, such as unfair economic systems.
+What is "liberation theology"? ~~ Christian thinking that begins with the freeing of the poor.
+Who wrote "A Theology of Liberation"? ~~ Gustavo Gutiérrez.
+What does "preferential option for the poor" mean? ~~ God and the Church should put the needs of the poor first.
+What does "orthopraxis" mean? ~~ Right action.
+What does "orthodoxy" mean? ~~ Right belief.
+Who wrote about alienation and the exploitation of workers? ~~ Karl Marx.
+What did Marx call religion? ~~ The opium of the people.
+Which Bible book tells of the Israelites being freed from slavery? ~~ Exodus.
+Which song of Mary says that God has filled the hungry? ~~ The Magnificat.
+What are "base communities"? ~~ Small groups of poor Christians who read the Bible and act together.
+What is "structural sin"? ~~ Evil that is built into the way society is organised.
+Who founded Black theology in the USA? ~~ James Cone.
+Which archbishop was murdered in El Salvador in 1980? ~~ Óscar Romero.
+What does "exploitation" mean? ~~ Using other people unfairly for one's own gain.
+What does "capitalism" mean? ~~ An economy based on private ownership and profit.
+What did Jesus say about a camel and a needle's eye? ~~ It's easier for the camel to go through than for a rich person to enter the kingdom.
+Which prophet cried, "Let justice roll on like a river"? ~~ Amos.
+What does "praxis" mean? ~~ Action joined with thinking.
+What did Sallie McFague suggest as models for God? ~~ Mother, lover and friend.
+What does McFague call the world, to help people to care for it? ~~ God's body.
+How do Pentecostal churches often help poor people? ~~ Through hope, close community and practical support.
+What is McFague's view of language about God? ~~ It is metaphor, so more than one model is needed.
+What does "contextual theology" mean? ~~ Theology shaped by the situation in which people live.
+What did Marx mean by "alienation"? ~~ People are cut off from their work, from others and from their true selves.
+
+## 4.9
+What is Christus Victor? ~~ The view that on the cross Christ won a victory over sin, death and the Devil.
+What is Anselm's satisfaction theory? ~~ Sin takes away God's honour. Only the God-man could make this good.
+What is penal substitution? ~~ The view that Jesus took the punishment that sinners deserved.
+What is the moral example view? ~~ The cross shows God's love and moves us to love. It's linked with Abelard.
+What does "sola fide" mean? ~~ By faith alone: people are put right with God by trust and not by works.
+What did the Council of Trent say about grace and works? ~~ Grace comes first, but people must freely cooperate with it by faith and good works.
+What does "atonement" mean? ~~ Putting right the relationship between God and people.
+What does "salvation" mean? ~~ Being saved from sin and its results.
+What does "grace" mean? ~~ God's free and undeserved love and help.
+What does "justification" mean? ~~ Being put right with God.
+What does "justification by faith" mean? ~~ People are put right with God by trusting him.
+What does "sanctification" mean? ~~ Becoming more holy.
+Which Reformer stressed justification by faith alone? ~~ Martin Luther.
+Which letter of Paul did Luther use most for this teaching? ~~ Romans.
+Which New Testament letter says that faith without works is dead? ~~ James.
+What does "Christus Victor" mean? ~~ Christ the winner.
+What does "substitution" mean here? ~~ Jesus took the place of sinners.
+What does the "moral example" view say? ~~ The cross shows God's love and moves us to love in return.
+What are "good works"? ~~ Acts of love and obedience to God.
+Which Catholic council answered the Reformers between 1545 and 1563? ~~ The Council of Trent.
+What does "original sin" mean? ~~ A fallen state that all people share since Adam.
+What does "sola gratia" mean? ~~ By grace alone.
+What does "predestination" mean? ~~ God has chosen in advance who will be saved.
+What is a "ransom"? ~~ A price paid to set someone free.
+What did Anselm say in "Cur Deus Homo"? ~~ Sin takes away God's honour, and only a God-man could make this good.
+How does penal substitution differ from Anselm's view? ~~ It says that Jesus took the punishment that we deserved.
+Which thinker is linked with the moral example view? ~~ Peter Abelard.
+Who wrote a well-known modern book called "Christus Victor"? ~~ Gustaf Aulén.
+Which verse calls Jesus' life "a ransom for many"? ~~ Mark 10:45.
+What is a criticism of penal substitution? ~~ It seems unjust to punish an innocent person in place of the guilty.
+
+## 4.10
+What is exclusivism? ~~ The view that salvation is only through Christ (John 14:6).
+What is inclusivism? ~~ Christ is the one saviour, but his grace can also save people of other faiths (Rahner).
+What is pluralism, according to Hick? ~~ The great religions are different human answers to one ultimate reality, the Real.
+What is an anonymous Christian? ~~ Rahner's name for a person of another faith who answers God's grace without knowing Christ.
+What does Redemptoris Missio say about mission? ~~ Dialogue with other faiths is good, but the Church must still share the gospel.
+What is reverse mission? ~~ Christians from Africa, Asia and Latin America bring the faith back to Europe.
+What is "exclusivism"? ~~ The view that people can be saved only through Christ.
+What is "inclusivism"? ~~ Christ saves, but people of other faiths may also be saved through him.
+What is "pluralism" in the theology of religions? ~~ Different religions are all ways to salvation.
+Who called good people of other faiths "anonymous Christians"? ~~ Karl Rahner.
+Who is the best-known Christian pluralist? ~~ John Hick.
+Which words of Jesus are used to support exclusivism? ~~ "I am the way and the truth and the life".
+What does "multicultural" mean? ~~ Made up of people from several cultures.
+What is "interfaith dialogue"? ~~ People of different religions talking to understand each other.
+What does "migration" mean? ~~ People moving from one place or country to another.
+What does "conversion" mean? ~~ Changing to a new religion.
+What does the Universal Declaration of Human Rights say about religion? ~~ Everyone has the right to freedom of religion.
+What is "tolerance"? ~~ Accepting that others may hold beliefs that you don't share.
+What did Hick call the ultimate reality behind all religions? ~~ The Real.
+What is "scriptural reasoning"? ~~ People of different faiths reading their holy books together.
+What does "Redemptoris Missio" mean? ~~ The mission of the Redeemer.
+Which document of the Second Vatican Council is about other religions? ~~ Nostra Aetate.
+What does "syncretism" mean? ~~ Mixing beliefs from different religions.
+Which parable shows a person of another group acting well? ~~ The Good Samaritan.
+What does "salvation" mean? ~~ Being saved from sin and brought to God.
+What did Karl Barth teach about how we know God? ~~ God is known only as he shows himself in Christ.
+What is a strength of exclusivism? ~~ It takes seriously the unique claims made about Christ.
+What is a common criticism of exclusivism? ~~ It seems unfair to people who have never heard of Christ.
+What did Rahner say about how people of other faiths can be saved? ~~ By God's grace, which comes from Christ even if they don't know it.
+What is a criticism of the term "anonymous Christian"? ~~ It may seem to insult people who have chosen another faith.
+
+## 4.11
+What did Mary Daly mean by "If God is male, then the male is God"? ~~ Male language for God gives men a godlike power over women.
+What did Ruether ask about Jesus? ~~ "Can a male saviour save women?" She answered yes, because Jesus gave up power and maleness isn't what matters.
+What does Mulieris Dignitatem teach? ~~ Women and men are equal in dignity but have different callings. It stresses motherhood and virginity.
+What does Ephesians 5 say about marriage? ~~ Wives should submit to their husbands, and husbands should love their wives as Christ loved the Church.
+What does Daphne Hampson believe about Christianity? ~~ It is sexist by nature and can't be reformed, so she calls herself post-Christian.
+What reasons does the Catholic Church give against women priests? ~~ Jesus chose only men as apostles, this has always been the tradition, and the priest represents Christ.
+What is "patriarchy"? ~~ A society in which men hold most of the power.
+What does "feminism" stand for? ~~ Equal rights and respect for women.
+What does "ordination" mean? ~~ Being made a priest or minister.
+Which Church ordains only men as priests? ~~ The Roman Catholic Church.
+When were the first women ordained as priests in the Church of England? ~~ 1994.
+When was the first woman bishop consecrated in the Church of England? ~~ 2015.
+Which feminist theologian left Christianity behind? ~~ Mary Daly.
+Which feminist theologian wanted to reform Christianity from within? ~~ Rosemary Radford Ruether.
+Who wrote, "If God is male, then the male is God"? ~~ Mary Daly.
+Which passage says, "Wives, submit yourselves to your own husbands"? ~~ Ephesians 5.
+Which letter says that a woman should learn in quietness and not teach? ~~ 1 Timothy.
+Which verse says that there is neither male nor female in Christ? ~~ Galatians 3:28.
+What is "Mulieris Dignitatem"? ~~ A letter by Pope John Paul II on the dignity of women.
+Who was the first witness of the risen Jesus, in John 20? ~~ Mary Magdalene.
+What is Mary the mother of Jesus a model of, in Catholic teaching? ~~ Obedience and motherhood.
+What does "sexism" mean? ~~ Unfair treatment because of a person's sex.
+Which figure in Romans 16 is called a deacon? ~~ Phoebe.
+What does "gender equality" mean? ~~ Men and women have the same rights and chances.
+Which woman was at the well when Jesus spoke with her in John 4? ~~ A Samaritan woman.
+What does "egalitarian" mean? ~~ Believing that men and women may take the same roles.
+What does Ephesians 5 also tell husbands to do? ~~ Love their wives as Christ loved the Church.
+What did Mulieris Dignitatem say about men and women? ~~ They are equal in dignity, but have different callings.
+Which two callings for women did John Paul II stress? ~~ Motherhood and virginity.
+How does the Catholic Church explain why women can't be priests? ~~ Jesus chose only men as apostles, and a priest represents Christ.

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.4 — Atonement, Faith and Works</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #6d28d9; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #5b21b6; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #5b21b6; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #6d28d9; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.4 Atonement, Faith and Works</h1>
+<p class="spec-ref">Eduqas A-level Religious Studies (A120) &mdash; Component 1 Option A: Christianity</p>
+
+<h2>What this topic covers</h2>
+
+<p>Christians say that Jesus died <strong>for us</strong>. But how can one man's death change anything? And what do people have to do to be <strong>saved</strong>: have faith, do good works, or both?</p>
+
+<table>
+    <tr><th>Term</th><th>Meaning</th></tr>
+    <tr><td><strong>Atonement</strong></td><td>Putting right the broken relationship between God and people ("at-one-ment")</td></tr>
+    <tr><td><strong>Salvation</strong></td><td>Being saved from sin and its results</td></tr>
+    <tr><td><strong>Grace</strong></td><td>God's free, undeserved love and help</td></tr>
+    <tr><td><strong>Justification</strong></td><td>Being put <strong>right</strong> with God</td></tr>
+    <tr><td><strong>Sanctification</strong></td><td>Becoming more <strong>holy</strong></td></tr>
+</table>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 92" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Models of atonement" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="rs_atonement" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#5b21b6"/></marker></defs>
+<rect x="10" y="10" width="159.5" height="68" rx="8" fill="#ede9fe" stroke="#5b21b6" stroke-width="1.5"/><text x="89.75" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Victory</text><text x="89.75" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Over evil</text><rect x="183.5" y="10" width="159.5" height="68" rx="8" fill="#ede9fe" stroke="#5b21b6" stroke-width="1.5"/><text x="263.25" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Satisfaction</text><text x="263.25" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">A debt is paid</text><rect x="357" y="10" width="159.5" height="68" rx="8" fill="#ede9fe" stroke="#5b21b6" stroke-width="1.5"/><text x="436.75" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Substitution</text><text x="436.75" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Takes our place</text><rect x="530.5" y="10" width="159.5" height="68" rx="8" fill="#ede9fe" stroke="#5b21b6" stroke-width="1.5"/><text x="610.25" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Example</text><text x="610.25" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Shows love</text>
+</svg></div>
+
+<h2>1. Why is atonement needed?</h2>
+
+<p>Paul said that all people have <strong>sinned</strong> and fall short of God's glory (<strong>Romans 3:23</strong>). <strong>Augustine</strong> taught that we share in Adam's <strong>original sin</strong> and can't save ourselves. <strong>Pelagius</strong> said that people could choose good by their own effort. The Church rejected this.</p>
+
+<h2>2. Theories of the atonement</h2>
+
+<p>The New Testament uses many <strong>pictures</strong>: a sacrifice, a ransom, a victory and a law court. Later thinkers built theories on them.</p>
+
+<h3>1. Ransom and Christus Victor</h3>
+
+<ul>
+    <li>Human beings are <strong>slaves</strong> to sin, death and the Devil. Jesus gave his life as "a <strong>ransom</strong> for many" (<strong>Mark 10:45</strong>).</li>
+    <li><strong>Gustaf Aulén</strong> called the older view <strong>Christus Victor</strong>: Christ won a <strong>victory</strong> over the powers of evil.</li>
+</ul>
+
+<table>
+    <tr><th>Strength</th><th>Weakness</th></tr>
+    <tr><td>Makes the <strong>resurrection</strong> central</td><td>Why would God owe a ransom to the <strong>Devil</strong>?</td></tr>
+    <tr><td>Speaks to people who feel trapped</td><td>Evil still seems very <strong>powerful</strong></td></tr>
+</table>
+
+<h3>2. Satisfaction and substitution</h3>
+
+<ul>
+    <li><strong>Anselm</strong> (<em>Cur Deus Homo</em>, about 1098): sin takes away God's <strong>honour</strong>. People owe the debt, but only God can pay it. So we need a <strong>God-man</strong>.</li>
+    <li><strong>Calvin</strong> and others put it in terms of law. We deserve <strong>punishment</strong>, and Jesus took it in our place. This is <strong>penal substitution</strong> (compare <strong>Isaiah 53:5</strong>).</li>
+</ul>
+
+<table>
+    <tr><th>Strength</th><th>Weakness</th></tr>
+    <tr><td>Takes sin and <strong>justice</strong> seriously</td><td>Is it just to punish an <strong>innocent</strong> person?</td></tr>
+    <tr><td>Has strong support in Paul</td><td>May make the Father seem <strong>cruel</strong></td></tr>
+</table>
+
+<p><strong>Reply:</strong> the Father and the Son act <strong>together</strong>. Jesus gives himself <strong>freely</strong>.</p>
+
+<h3>3. Moral example</h3>
+
+<p><strong>Peter Abelard</strong> (1079 to 1142) said that the cross shows how much God <strong>loves</strong> us. It moves us to love in return. "Christ suffered for you, leaving you an <strong>example</strong>" (<strong>1 Peter 2:21</strong>).</p>
+
+<table>
+    <tr><th>Strength</th><th>Weakness</th></tr>
+    <tr><td>Changes people from <strong>within</strong></td><td>Does it really deal with <strong>sin</strong>?</td></tr>
+    <tr><td>No idea of a violent punishment</td><td>Why was a <strong>death</strong> needed to show love?</td></tr>
+</table>
+
+<h3>Do we need to choose?</h3>
+
+<p>Many Christians say that no single theory is enough. If the problem is <strong>guilt</strong>, we need pardon. If it is <strong>slavery</strong>, we need freedom. If it is a <strong>cold heart</strong>, we need love.</p>
+
+<h2>3. Faith and works</h2>
+
+<h3>Luther: faith alone</h3>
+
+<p><strong>Martin Luther</strong> was a monk who never felt that he had done <strong>enough</strong> to please God. He found an answer in <strong>Romans 1:17</strong>: "The righteous will live by <strong>faith</strong>."</p>
+
+<ul>
+    <li>We are saved by <strong>grace alone</strong> (<em>sola gratia</em>), through <strong>faith alone</strong> (<em>sola fide</em>).</li>
+    <li>Good works are the <strong>fruit</strong> of faith. A good tree gives good fruit, but the fruit doesn't make the tree good.</li>
+    <li>A Christian is "at the same time <strong>righteous</strong> and a <strong>sinner</strong>".</li>
+    <li>He attacked the sale of <strong>indulgences</strong>, which people thought could shorten punishment for sin.</li>
+</ul>
+
+<h3>Trent: faith and works</h3>
+
+<p>The Catholic <strong>Council of Trent</strong> (1545 to 1563) gave this answer.</p>
+
+<ul>
+    <li>Salvation begins with God's <strong>grace</strong>. Nobody can earn this first step.</li>
+    <li>But people have <strong>free will</strong> and must <strong>cooperate</strong> with grace, by faith, the sacraments and good works.</li>
+    <li>Nobody should be too <strong>certain</strong> that they are saved.</li>
+</ul>
+
+<h3>What does the Bible say?</h3>
+
+<table>
+    <tr><th>Paul</th><th>James</th></tr>
+    <tr><td>"A person is justified by <strong>faith</strong> apart from the works of the law" (<strong>Romans 3:28</strong>)</td><td>"Faith without <strong>deeds</strong> is dead" (<strong>James 2:26</strong>)</td></tr>
+    <tr><td>Writes against those who say that non-Jews must keep the <strong>Law</strong></td><td>Writes against people who say that they believe but ignore the <strong>poor</strong></td></tr>
+</table>
+
+<p>They may be answering <strong>different</strong> problems. Real faith shows itself in what we do. In the <strong>sheep and the goats</strong> (<strong>Matthew 25:31–46</strong>), people are judged by how they treated those in need.</p>
+
+<h3>E.P. Sanders</h3>
+
+<p><strong>E.P. Sanders</strong> said that Luther had misunderstood <strong>Judaism</strong>. Jews in Paul's time didn't think that they earned a place with God by keeping the Law. They were already in the <strong>covenant</strong> by God's grace, and they kept the Law in order to <strong>stay</strong> in it. So Paul wasn't attacking people who tried to earn salvation. His main question was how <strong>non-Jews</strong> could join God's people. Critics say that Paul really does see a danger in trusting in works.</p>
+
+<h3>Have the Churches agreed?</h3>
+
+<p>In <strong>1999</strong>, the Catholic Church and the Lutheran World Federation signed a <strong>Joint Declaration</strong>. It says that we are accepted by God by grace alone, through faith in Christ's saving work, and that we are then called to <strong>good works</strong>. Differences remain, but the old condemnations no longer apply to this teaching.</p>
+
+<h2>4. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 30-mark part (b) question.</p>
+
+<p><em>"Good works can't help a person to be saved."</em></p>
+
+<div class="answer">
+    <p>Luther would agree. Paul says that a person is put right with God by faith and not by the works of the law. If good works could save us, we might become proud, or live in fear that we hadn't done enough. The Church also rejected Pelagius, who trusted too much in human effort. However, James says that faith without deeds is dead, and in the parable of the sheep and the goats people are judged by what they did for the hungry and the stranger. The Council of Trent tried to keep both sides together: grace comes first, but we have to work with it. Good works can't earn salvation, then, but it is misleading to say that they have no part in it. A faith that never leads to love may not be real faith at all.</p>
+</div>
+
+<h2>5. Common mistakes</h2>
+
+<ul>
+    <li>Saying that Luther was <strong>against</strong> good works. He was against trusting in them.</li>
+    <li>Saying that Catholics believe that they <strong>earn</strong> salvation. Trent says that grace comes first.</li>
+    <li>Mixing up <strong>satisfaction</strong> (honour) and <strong>penal substitution</strong> (punishment).</li>
+    <li>Describing the theories without <strong>weighing</strong> them.</li>
+</ul>
+
+<div class="exam-tip">For each theory, ask, "What does it say is <strong>wrong</strong> with us?" The answer explains what the cross is supposed to do.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain three theories of the atonement?</li>
+    <li>Can you give a strength and a weakness of each?</li>
+    <li>Can you explain Luther's view of faith and works?</li>
+    <li>Can you explain what the Council of Trent taught?</li>
+    <li>Can you say how Paul and James might be brought together?</li>
+</ul>
+
+</div>
+</body>
+</html>

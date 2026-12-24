@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 3.4 — Interpreting the Text</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #6d28d9; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #5b21b6; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #5b21b6; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #6d28d9; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.4 Interpreting the Text</h1>
+<p class="spec-ref">Edexcel A-level Religious Studies (9RS0) &mdash; Paper 3: New Testament studies</p>
+
+<h2>What this topic covers</h2>
+
+<p><strong>Matthew</strong>, <strong>Mark</strong> and <strong>Luke</strong> tell many of the same stories, often in the same words. Why? And how should people today <strong>interpret</strong> what they wrote? This topic looks at the tools that scholars use and at different ways of finding meaning.</p>
+
+<h2>1. The synoptic problem</h2>
+
+<div class="definition">
+    <strong>Synoptic</strong> means "seen together". The <strong>synoptic problem</strong> asks how the first three Gospels are related.
+</div>
+
+<table>
+    <tr><th>Fact</th><th>Detail</th></tr>
+    <tr><td>Most of <strong>Mark</strong> is in Matthew</td><td>About 90 per cent</td></tr>
+    <tr><td>More than half of Mark is in <strong>Luke</strong></td><td></td></tr>
+    <tr><td>Matthew and Luke share about <strong>200 verses</strong> that aren't in Mark</td><td>Mostly <strong>sayings</strong> of Jesus</td></tr>
+    <tr><td>Each also has material of its <strong>own</strong></td><td>For example, the Good Samaritan is only in Luke</td></tr>
+</table>
+
+<h3>Why do most scholars think that Mark was first?</h3>
+
+<ul>
+    <li>Mark is the <strong>shortest</strong>. Why would he leave out the Lord's Prayer and the birth of Jesus if he had known Matthew?</li>
+    <li>Matthew and Luke usually keep Mark's <strong>order</strong>. When one leaves it, the other nearly always stays with it.</li>
+    <li>Mark's Greek is <strong>rougher</strong>. Matthew and Luke seem to improve it.</li>
+    <li>Mark has <strong>harder</strong> sayings, which Matthew softens. Compare <strong>Mark 6:5</strong> with <strong>Matthew 13:58</strong>.</li>
+</ul>
+
+<h3>The main theories</h3>
+
+<table>
+    <tr><th>Theory</th><th>Idea</th><th>Problem</th></tr>
+    <tr><td><strong>Two-source</strong></td><td>Matthew and Luke both used <strong>Mark</strong> and <strong>Q</strong></td><td>No copy of Q has ever been <strong>found</strong></td></tr>
+    <tr><td><strong>Four-source</strong> (Streeter, 1924)</td><td>Mark, Q, <strong>M</strong> (only in Matthew) and <strong>L</strong> (only in Luke)</td><td>M and L may not have been <strong>written</strong> sources</td></tr>
+    <tr><td><strong>Farrer</strong></td><td>Luke used Mark <strong>and Matthew</strong>, so there was no Q</td><td>Why did Luke break up the <strong>Sermon on the Mount</strong>?</td></tr>
+    <tr><td><strong>Griesbach</strong></td><td><strong>Matthew</strong> came first; Mark used Matthew and Luke</td><td>Why did Mark leave <strong>so much</strong> out?</td></tr>
+</table>
+
+<p><strong>Q</strong> comes from the German word <em>Quelle</em>, "source".</p>
+
+<h2>2. Three kinds of criticism</h2>
+
+<p>"Criticism" here means careful <strong>study</strong>. It doesn't mean finding fault.</p>
+
+<table>
+    <tr><th>Method</th><th>Question</th><th>Example</th></tr>
+    <tr><td><strong>Source</strong> criticism</td><td>What <strong>written sources</strong> were used?</td><td>Mark and Q</td></tr>
+    <tr><td><strong>Form</strong> criticism</td><td>How was each story used <strong>before</strong> it was written down?</td><td>A healing story told in preaching</td></tr>
+    <tr><td><strong>Redaction</strong> criticism</td><td>How did the writer <strong>edit</strong> it, and why?</td><td>Matthew writes "kingdom of <strong>heaven</strong>" for "kingdom of God"</td></tr>
+</table>
+
+<h3>Form criticism</h3>
+
+<p>The stories were passed on by word of mouth for perhaps 30 years. Form critics such as <strong>Bultmann</strong> divided the Gospels into short units (<strong>pericopes</strong>). They asked about the <em><strong>Sitz im Leben</strong></em>, the setting in the life of the Church in which each one was used.</p>
+
+<p><strong>Weakness:</strong> it may suggest that the Church <strong>made up</strong> much of the material. Critics say that <strong>eyewitnesses</strong> were still alive and could correct mistakes.</p>
+
+<h3>Redaction criticism</h3>
+
+<p>A <strong>redactor</strong> is an editor. <strong>Luke</strong> often adds the poor, women, prayer and the Holy Spirit. <strong>Matthew</strong> often adds that a prophecy has been fulfilled. This shows us what each writer <strong>cared</strong> about.</p>
+
+<p><strong>Weakness:</strong> if Mark wasn't the first Gospel, many of the results are <strong>wrong</strong>.</p>
+
+<h2>3. The four senses of scripture</h2>
+
+<p>Christians in the Middle Ages found several <strong>levels</strong> of meaning in the Bible. Take the word "<strong>Jerusalem</strong>".</p>
+
+<table>
+    <tr><th>Sense</th><th>Question</th><th>"Jerusalem" means</th></tr>
+    <tr><td><strong>Literal</strong></td><td>What do the words <strong>say</strong>?</td><td>The city in Judea</td></tr>
+    <tr><td><strong>Allegorical</strong></td><td>What does it teach about <strong>Christ</strong> and the faith?</td><td>The Church</td></tr>
+    <tr><td><strong>Moral</strong></td><td>How should I <strong>live</strong>?</td><td>The soul of a believer</td></tr>
+    <tr><td><strong>Anagogical</strong></td><td>What may we <strong>hope</strong> for?</td><td>Heaven</td></tr>
+</table>
+
+<p><strong>Aquinas</strong> said that the other senses must be based on the <strong>literal</strong> one. If not, people can make a text mean anything they like.</p>
+
+<h2>4. Karl Barth</h2>
+
+<p><strong>Barth</strong> (1886 to 1968) reacted against <strong>liberal</strong> theology, which had made God seem like the best of human ideas. His commentary on <strong>Romans</strong> (1919) said that God is <strong>wholly other</strong>.</p>
+
+<ul>
+    <li>The Word of God is first of all <strong>Christ</strong>.</li>
+    <li>The Bible is a human <strong>witness</strong> to him. It <strong>becomes</strong> the Word of God when God speaks through it.</li>
+    <li>Historical criticism has its place, but it doesn't reach the real <strong>subject</strong> of the text, which is God.</li>
+</ul>
+
+<p><strong>Criticism:</strong> conservatives say that the Bible <strong>is</strong> God's word whether or not we hear it. Liberals say that Barth doesn't let <strong>reason</strong> test his claims.</p>
+
+<h2>5. Rudolf Bultmann</h2>
+
+<p><strong>Bultmann</strong> (1884 to 1976) said that the New Testament uses the <strong>myths</strong> of its time.</p>
+
+<ul>
+    <li>It describes a world of <strong>three storeys</strong>: heaven above, earth, and hell below.</li>
+    <li>It has <strong>angels</strong>, demons and miracles.</li>
+    <li>People who use electric light can't really <strong>believe</strong> in this picture.</li>
+</ul>
+
+<p>We shouldn't throw the myths away. We should <strong>interpret</strong> them. He called this <strong>demythologising</strong>. The message (<em><strong>kerygma</strong></em>) calls each person to a <strong>decision</strong>: to live an <strong>authentic</strong> life, by faith and open to the future. The <strong>resurrection</strong> isn't an event that a camera could have recorded. It is the rise of <strong>faith</strong> in the meaning of the cross.</p>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Speaks to <strong>modern</strong> people</td><td>Loses the <strong>history</strong> on which Christianity is based</td></tr>
+    <tr><td>Makes the message <strong>personal</strong></td><td>Is Easter only something in the disciples' <strong>minds</strong>?</td></tr>
+    <tr><td></td><td>Many modern people <strong>do</strong> believe in miracles</td></tr>
+    <tr><td></td><td>Says little about <strong>society</strong> and justice</td></tr>
+</table>
+
+<h2>6. Barth and Bultmann compared</h2>
+
+<table>
+    <tr><th></th><th>Barth</th><th>Bultmann</th></tr>
+    <tr><td><strong>Starting point</strong></td><td><strong>God's</strong> revelation</td><td><strong>Human</strong> existence</td></tr>
+    <tr><td><strong>Myth</strong></td><td>Let the text speak for itself</td><td><strong>Interpret</strong> it for today</td></tr>
+    <tr><td><strong>Resurrection</strong></td><td>An act of <strong>God</strong> in history, though it can't be proved</td><td>The rise of <strong>faith</strong></td></tr>
+</table>
+
+<h2>7. Do these methods help faith?</h2>
+
+<table>
+    <tr><th>Yes</th><th>No</th></tr>
+    <tr><td>We understand what the text meant <strong>then</strong></td><td>They may lead to <strong>doubt</strong></td></tr>
+    <tr><td>God worked through <strong>real</strong> people</td><td>Scholars <strong>disagree</strong>, so nothing is settled</td></tr>
+    <tr><td>They protect us from <strong>strange</strong> readings</td><td>They put human judgement <strong>above</strong> the Bible</td></tr>
+</table>
+
+<h2>8. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 12-mark "assess" question.</p>
+
+<p><em>"The theory that Mark was the first Gospel is the best answer to the synoptic problem."</em></p>
+
+<div class="answer">
+    <p>There is strong evidence for this view. If Mark had known Matthew, it's hard to see why he would have left out the Sermon on the Mount while making many of the shorter stories longer. The way in which Matthew and Luke improve his Greek also points to Mark as the earlier text. There are difficulties, however. In some passages, Matthew and Luke agree with each other against Mark, and the early Church believed that Matthew had been written first. Markan priority also doesn't explain the 200 verses that Matthew and Luke share, so another idea is needed, whether it is Q or Luke's use of Matthew. Mark's place as the first Gospel is therefore the best starting point, but it isn't a complete answer by itself.</p>
+</div>
+
+<h2>9. Common mistakes</h2>
+
+<ul>
+    <li>Including <strong>John</strong> among the Synoptic Gospels.</li>
+    <li>Writing about Q as if we <strong>had</strong> a copy of it.</li>
+    <li>Saying that Bultmann wanted to <strong>remove</strong> the myths. He wanted to interpret them.</li>
+    <li>Saying that Barth was a <strong>literalist</strong>.</li>
+</ul>
+
+<div class="exam-tip">Learn one good example of Matthew or Luke changing Mark. It can be used for the synoptic problem and also for redaction criticism.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain what the synoptic problem is?</li>
+    <li>Can you give three reasons for Markan priority?</li>
+    <li>Can you explain the case for and against Q?</li>
+    <li>Can you explain form and redaction criticism with examples?</li>
+    <li>Can you compare Barth and Bultmann?</li>
+</ul>
+
+</div>
+</body>
+</html>

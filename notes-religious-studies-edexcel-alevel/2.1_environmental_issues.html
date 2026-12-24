@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 2.1 — Environmental Issues</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #6d28d9; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #5b21b6; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #5b21b6; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #6d28d9; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.1 Environmental Issues</h1>
+<p class="spec-ref">Edexcel A-level Religious Studies (9RS0) &mdash; Paper 2: Religion and ethics</p>
+
+<h2>What this topic covers</h2>
+
+<p>What do we owe to the <strong>environment</strong>? This topic looks at religious and secular ideas about conservation, climate change and the value of nature, including animals.</p>
+
+<table>
+    <tr><th>Term</th><th>Meaning</th></tr>
+    <tr><td><strong>Dominion</strong></td><td>Rule or power over creation</td></tr>
+    <tr><td><strong>Stewardship</strong></td><td>Caring for the world on <strong>God's</strong> behalf</td></tr>
+    <tr><td><strong>Anthropocentric</strong></td><td>Human beings are at the centre</td></tr>
+    <tr><td><strong>Intrinsic value</strong></td><td>Value in <strong>itself</strong></td></tr>
+    <tr><td><strong>Instrumental value</strong></td><td>Value because of its <strong>use</strong></td></tr>
+    <tr><td><strong>Sentient</strong></td><td>Able to feel pain and pleasure</td></tr>
+</table>
+
+<h2>1. Christian ideas</h2>
+
+<h3>Dominion</h3>
+
+<p>In <strong>Genesis 1:28</strong>, God tells human beings to fill the earth and rule over the animals. Only humans are made in the <strong>image of God</strong> (Genesis 1:27). In <strong>Genesis 9:3</strong>, after the flood, God lets them eat meat.</p>
+
+<h3>Stewardship</h3>
+
+<p>In <strong>Genesis 2:15</strong>, Adam is put in the garden to work it and <strong>take care</strong> of it. "The earth is the Lord's" (<strong>Psalm 24:1</strong>). So we don't own it. We hold it in <strong>trust</strong> and will have to answer to God.</p>
+
+<ul>
+    <li><strong>St Francis of Assisi</strong> (about 1181 to 1226) called the sun and the birds his brothers and sisters.</li>
+    <li><strong>Pope Francis</strong> wrote <em>Laudato Si'</em> (2015). He linked the cry of the <strong>earth</strong> with the cry of the <strong>poor</strong>.</li>
+</ul>
+
+<h3>Is Christianity to blame?</h3>
+
+<p>In 1967, <strong>Lynn White</strong> argued that western Christianity taught people to see nature as something to <strong>use</strong>. Others reply that to rule in the image of a loving God means to <strong>care</strong>, and that the real cause is greed.</p>
+
+<h2>2. Aquinas and natural law</h2>
+
+<p>Aquinas saw an <strong>order</strong> in nature. Plants exist for animals, and animals for human beings, who have <strong>reason</strong>. So we may use animals. But we shouldn't be <strong>cruel</strong>, because cruelty to animals may lead to cruelty to people.</p>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Gives human beings a clear special <strong>value</strong></td><td>Gives animals and nature only <strong>instrumental</strong> value</td></tr>
+    <tr><td>Condemns pointless cruelty</td><td><strong>Darwin</strong> showed that we are related to other animals</td></tr>
+</table>
+
+<h2>3. Bentham and Singer</h2>
+
+<p><strong>Jeremy Bentham</strong> said that the question isn't whether animals can reason or talk, but whether they can <strong>suffer</strong>. <strong>Peter Singer</strong> built on this in <em>Animal Liberation</em> (1975).</p>
+
+<ul>
+    <li><strong>Equal interests</strong> should count equally, whoever has them.</li>
+    <li>To ignore animal pain just because it isn't human is <strong>speciesism</strong>.</li>
+    <li>This doesn't mean <strong>equal treatment</strong>. A pig has no interest in voting.</li>
+</ul>
+
+<p><strong>Criticism:</strong> Christians say that human beings have a <strong>unique</strong> dignity. If a dog and a child were in danger, most of us would save the child without doing any sums.</p>
+
+<h2>4. Situation Ethics and virtue ethics</h2>
+
+<ul>
+    <li><strong>Situation Ethics</strong> asks what <strong>love</strong> requires. It is mainly about people. But the harm done to nature and to animals also harms our neighbours, including those in the future.</li>
+    <li><strong>Virtue ethics</strong> asks what our behaviour says about our <strong>character</strong>. Does it show compassion and temperance, or greed and cruelty? This works even if animals have no rights.</li>
+</ul>
+
+<h2>5. Secular approaches</h2>
+
+<h3>Lovelock: Gaia</h3>
+
+<p><strong>James Lovelock</strong> said that the living and non-living parts of the Earth work together as <strong>one system</strong> that keeps conditions right for life. He called it <strong>Gaia</strong>, after a Greek goddess, but he didn't mean that it's a person. Gaia doesn't need <strong>us</strong>. If we upset the balance, the Earth may adjust in ways that harm people.</p>
+
+<p><strong>Criticism:</strong> a fact about how the Earth works doesn't tell us what we <strong>ought</strong> to do.</p>
+
+<h3>Næss: deep ecology</h3>
+
+<table>
+    <tr><th>Shallow ecology</th><th>Deep ecology</th></tr>
+    <tr><td>Protect nature because it's good for <strong>us</strong></td><td>Protect nature because it has value <strong>in itself</strong></td></tr>
+    <tr><td>People are managers</td><td>People are only <strong>one part</strong> of the web of life</td></tr>
+</table>
+
+<p><strong>Arne Næss</strong> said that we should live more <strong>simply</strong>, take only what we really need and have a smaller population. <strong>Criticism:</strong> if all life has equal value, how do we decide between a child and a virus? It may also ask too much of the <strong>poor</strong>.</p>
+
+<h2>6. Climate change and sustainability</h2>
+
+<p><strong>Sustainability</strong> means meeting our needs without harming those who come <strong>after</strong> us. Greenhouse gases from human activity are heating the planet. The people who did least to cause it often suffer the most.</p>
+
+<ul>
+    <li><strong>Utilitarians</strong> point to the huge number of people and animals who will suffer.</li>
+    <li>Do <strong>future generations</strong> have rights, although they don't yet exist?</li>
+    <li>Is it <strong>fair</strong> to ask a poor country to stop using coal?</li>
+    <li>Are <strong>green products</strong> a real answer, or do they just let us go on buying too much?</li>
+</ul>
+
+<h3>The end times</h3>
+
+<p>Some Christians believe that the world will soon <strong>end</strong>, and that believers will be taken up in the <strong>rapture</strong>. They may see little point in conservation. Others reply that a good servant should be found <strong>caring</strong> for what the master left (compare <strong>Luke 12:42–43</strong>).</p>
+
+<h3>Religious and secular ideas compared</h3>
+
+<table>
+    <tr><th>Christian stewardship</th><th>Secular environmental ethics</th></tr>
+    <tr><td>We answer to <strong>God</strong></td><td>We answer to each other and to <strong>future</strong> people</td></tr>
+    <tr><td>Nature is God's <strong>creation</strong></td><td>Nature is valuable to us or in itself</td></tr>
+    <tr><td>Both ask for care, simpler living and justice</td><td>Both ask for care, simpler living and justice</td></tr>
+</table>
+
+<h2>7. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 12-mark "assess" question.</p>
+
+<p><em>"Christian teaching gives a good basis for caring for the non-human world."</em></p>
+
+<div class="answer">
+    <p>Christian teaching offers strong reasons for care. If the earth belongs to God, then human beings are stewards who must answer for what they do with it. This gives nature a value that doesn't depend on its use to us. However, Lynn White argued that the idea of dominion has encouraged people to see nature as something to use. Aquinas also taught that animals exist for our sake. Much depends on how Genesis is read. To rule in the image of a God who cares for his creation is not the same as doing what we like. Pope Francis has taken this reading in <em>Laudato Si'</em>. Christian teaching can therefore be a good basis, but only when stewardship explains what dominion means.</p>
+</div>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Saying that Singer wants animals to be <strong>treated</strong> the same as people. He wants equal interests to <strong>count</strong> equally.</li>
+    <li>Quoting Genesis 1:28 without mentioning <strong>Genesis 2:15</strong>.</li>
+    <li>Describing the problem but not applying any <strong>theory</strong>.</li>
+    <li>Treating all Christians as if they had <strong>one</strong> view.</li>
+</ul>
+
+<div class="exam-tip">Decide first whether an argument gives nature <strong>intrinsic</strong> or <strong>instrumental</strong> value. This one question will help you to compare almost any two views.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain dominion and stewardship, with a Bible reference for each?</li>
+    <li>Can you explain Aquinas' view and one criticism?</li>
+    <li>Can you explain Singer's idea of speciesism?</li>
+    <li>Can you apply virtue ethics to an example?</li>
+    <li>Can you say whether human needs should always come first?</li>
+</ul>
+
+</div>
+</body>
+</html>

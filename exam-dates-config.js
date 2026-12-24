@@ -511,6 +511,30 @@ const EXAM_DATES = {
     { paper: 'Component 2 — Substantive Law in Practice', date: '2027-05-27', time: 'AM', duration: '2h 15m' },
     { paper: 'Component 3 — Perspectives on Substantive Law', date: '2027-06-10', time: 'PM', duration: '2h 15m' },
   ],
+  // AQA 7062, from the final summer 2027 timetable.
+  'Religious Studies_AQA|alevel': [
+    { paper: 'Component 1 — Philosophy of Religion and Ethics', date: '2027-05-27', time: 'AM', duration: '3h' },
+    { paper: 'Component 2 — Study of Religion and Dialogues', date: '2027-06-08', time: 'AM', duration: '3h' },
+  ],
+  // Edexcel 9RS0, from the final summer 2027 timetable.
+  'Religious Studies_Edexcel|alevel': [
+    { paper: 'Paper 1 — Philosophy of Religion', date: '2027-05-27', time: 'AM', duration: '2h' },
+    { paper: 'Paper 2 — Religion and Ethics', date: '2027-06-08', time: 'AM', duration: '2h' },
+    { paper: 'Paper 3 — New Testament Studies', date: '2027-06-16', time: 'AM', duration: '2h' },
+    { paper: 'Paper 4 — Study of Religion', date: '2027-06-21', time: 'PM', duration: '2h' },
+  ],
+  // OCR H573, from the final summer 2027 timetable.
+  'Religious Studies_OCR|alevel': [
+    { paper: 'Component 1 — Philosophy of Religion', date: '2027-05-27', time: 'AM', duration: '2h' },
+    { paper: 'Component 2 — Religion and Ethics', date: '2027-06-08', time: 'AM', duration: '2h' },
+    { paper: 'Component 3 — Developments in Religious Thought', date: '2027-06-16', time: 'AM', duration: '2h' },
+  ],
+  // Eduqas A120, from the final summer 2027 timetable.
+  'Religious Studies_Eduqas|alevel': [
+    { paper: 'Component 1 — A Study of Religion', date: '2027-05-27', time: 'AM', duration: '2h' },
+    { paper: 'Component 2 — Philosophy of Religion', date: '2027-06-08', time: 'AM', duration: '2h' },
+    { paper: 'Component 3 — Religion and Ethics', date: '2027-06-16', time: 'AM', duration: '2h' },
+  ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Government and Politics of the USA & Comparative', date: '2027-05-24', time: 'PM', duration: '2h' },
