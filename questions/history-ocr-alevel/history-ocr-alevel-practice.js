@@ -14927,6 +14927,506 @@ const HISTORY_OCR_ALEVEL_PRACTICE = {
    }
   ]
  },
+ "Y222.1": {
+  "name": "The Cold War in Asia: Western Policies in Post-War Asia, 1945–79",
+  "questions": [
+   {
+    "q": "Explain why the USA became frustrated with Jiang Jieshi.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Stilwell\nTroops held back\nCorruption\nIchigo\nDixie Mission's view of the CCP\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the USA failed to save the GMD.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Corruption\nPoor use of weapons\nFocus on Europe\nDoubts about Jiang\nNo troops sent\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two effects of the communist victory in China on US policy.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Refused recognition\nSupported Taiwan\nAid to Japan\nNSC-68\nFear at home\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why Japan was rebuilt as an ally of the USA.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "China lost\nKorea\nBases\nIndustry\nPeace treaty of 1951\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three steps in the improvement of relations between the USA and China.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Border clashes of 1969\nFewer trade limits\nPing-pong visit, 1971\nKissinger's secret trip\nUN seat, October 1971\nNixon's visit, 1972\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two terms agreed on Asia at Yalta in 1945.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Soviet entry\nKuriles\nSakhalin\nPort Arthur\nMongolia\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three countries in Asia where the West tried to stop communism.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "China\nJapan\nKorea\nPhilippines\nMalaya\nVietnam\nTaiwan\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why the USA stayed involved in the Philippines after 1946.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Bases\nTrade\nHuks\nRoxas\nContainment\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Nixon wanted better relations with China.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "USSR\nVietnam\nTrade\nElection\nSplit\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Sino-Soviet alliance of 1950 did not last.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Stalin's terms\nKhrushchev\nBorder\nLeadership\nNuclear help\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"The USA was more successful in Japan than anywhere else in Asia in the years 1945 to 1979.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: economy, democracy\nAgainst: Philippines, Korea, limits\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"American mistakes were the main reason for the fall of China to communism.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: aid wasted, Marshall\nAgainst: GMD, Mao\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"British policy in Asia was more effective than American policy in the years 1945 to 1979.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Malaya\nAgainst: scale, Japan\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Fear of the Soviet Union shaped Western policy in Asia more than fear of China did.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "USSR: 1946 to 1950\nChina: Korea, Vietnam\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The recognition of China in 1979 showed that containment in Asia had failed.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: China stays communist\nAgainst: split with USSR, trade\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following was the greater success for the West?\n(i) (i) The occupation of Japan\n(ii) (ii) The Malayan Emergency\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) democracy, growth, ally\n(ii) rebels beaten, independence\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following did more to shape US policy in Asia?\n(i) (i) Kennan's Long Telegram\n(ii) (ii) NSC-68\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) idea of containment, Europe first\n(ii) global, military, money\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following was the more important reason for the fall of China to communism?\n(i) (i) The weaknesses of Jiang Jieshi's government\n(ii) (ii) The limits of US support\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) inflation, corruption, strategy\n(ii) aid sent, no troops, Marshall\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following did more to change relations between the USA and China?\n(i) (i) The outbreak of the Korean War\n(ii) (ii) Nixon's visit in 1972\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) Taiwan, embargo, fighting\n(ii) talks, Shanghai statement, balance\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following had more influence on events in Asia by 1960?\n(i) (i) The USSR\n(ii) (ii) Communist China\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) aid, bomb, party model\n(ii) Korea, Vietnam, Bandung\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y222.2": {
+  "name": "The Cold War in Asia: The Korean War, 1950–53, and its Impact",
+  "questions": [
+   {
+    "q": "Outline three reasons why Truman dismissed MacArthur.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Wanted to attack China\nSpoke of atomic weapons\nWrote to politicians\nChallenged civilian control\nAllies' fears\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "\"The Korean War did China more harm than good.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Harm: losses, cost, Taiwan, US hostility\nGood: unity, prestige, control\nShort and long term\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Outline two reasons for the outbreak of war in Korea in 1950.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Kim\nStalin\nRhee\nAcheson\nDivision\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two principles of non-alignment.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "No blocs\nIndependence\nPeace\nEquality\nEnd of colonies\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three effects of the Korean War outside Korea.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Japan\nTaiwan\nNATO\nDefence spending\nChina\nSEATO\nIndochina\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why the UN was able to send forces to Korea.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Soviet boycott\nUS lead\nVote\nInvasion\nCredibility\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why it took two years to agree an armistice.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Prisoners\nLine\nRhee\nStalin\nPride\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Bandung Conference was held in 1955.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "New states\nColonies\nBlocs\nChina\nSukarno\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"Kim Il Sung was more to blame than Stalin for the Korean War.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: pressure, plan\nAgainst: approval, arms, Rhee\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"MacArthur did more harm than good in the Korean War.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Harm: Yalu, defiance\nGood: Inchon\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"China was the real winner of the Korean War.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: status, border\nAgainst: losses, Taiwan, embargo\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Korean War changed US policy in Asia more than any other event in the years 1945 to 1977.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: spending, Taiwan\nAgainst: China 1949, Vietnam\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Non-alignment had little effect on the Cold War in Asia.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Vietnam\nAgainst: Geneva, India, UN\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The United Nations played only a small part in the Korean War.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: US command\nAgainst: vote, 16 states, law\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Superpower fear of a wider war explains the stalemate in Korea.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: limits, MacArthur\nAgainst: terrain, equal forces\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following was more to blame for the Korean War?\n(i) (i) Kim Il Sung\n(ii) (ii) Joseph Stalin\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) plan, visits, unity\n(ii) consent, weapons\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following was the more important result of the Korean War?\n(i) (i) The growth of Japan as an ally of the USA\n(ii) (ii) The increase in China's prestige\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) orders, treaty, bases\n(ii) draw with USA, Geneva\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following had more influence on Asia by 1977?\n(i) (i) SEATO\n(ii) (ii) The Non-Aligned Movement\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) cover for Vietnam, few members\n(ii) many members, no force\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following did more to end the Korean War?\n(i) (i) The death of Stalin\n(ii) (ii) The policies of Eisenhower\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) new leaders want peace\n(ii) threats, visit, compromise\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following mattered more in the first year of the Korean War?\n(i) (i) The UN decision to help the South\n(ii) (ii) The UN decision to cross the 38th parallel\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) saved the South\n(ii) brought in China\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y222.3": {
+  "name": "The Cold War in Asia: Indochina, 1945–67",
+  "questions": [
+   {
+    "q": "Explain why the USA refused to accept a united communist Vietnam.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Domino theory\nLessons of China\nPolitics at home\nPrestige\nSEATO\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"The USA was mainly responsible for the scale of the war in Vietnam.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: troops, bombing, Diem\nAgainst: Hanoi, USSR, China, France\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Kennedy must take most of the blame for the war in Vietnam.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: advisers, Diem's fall, commitment\nAgainst: Truman and Eisenhower before him, Johnson's escalation\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Outline two aims of Ho Chi Minh.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Independence\nUnity\nLand\nCommunism\nEnd of foreign rule\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two weaknesses of the French position in Indochina by 1954.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Cost\nOpinion\nTerrain\nFew allies\nChinese aid to enemy\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three leaders who shaped events in Indochina from 1945 to 1967.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Ho\nGiap\nBao Dai\nDiem\nEisenhower\nKennedy\nJohnson\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why Ho Chi Minh was able to declare independence in 1945.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Japan\nFrench weak\nFamine\nViet Minh\nPower gap\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the NLF grew quickly after 1960.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Diem\nLand\nNorth\nFear\nOrganisation\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the USA supported the overthrow of Diem.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Buddhists\nArmy\nBrother\nWar going badly\nImage\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Operation Rolling Thunder failed.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Farming country\nRepairs\nAid\nTrail\nWill\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"The battle of Dien Bien Phu was the main reason why France left Indochina.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: shock, prisoners\nAgainst: cost, opinion, long war\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Diem was the main reason for the growth of the Vietcong.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: repression, land\nAgainst: Hanoi, nationalism\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Eisenhower's policy in Indochina was a success.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: no US war, South survives\nAgainst: Diem, elections, commitment\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The USA misunderstood the nature of the conflict in Vietnam.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: nationalism, bombing\nAgainst: real communist links\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Geneva Agreements made another war in Vietnam certain.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: division, elections\nAgainst: Diem, USA, NLF\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following was the greater turning point in Vietnam?\n(i) (i) The battle of Dien Bien Phu\n(ii) (ii) The Gulf of Tonkin incident\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) end of French rule, division\n(ii) US war\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following was more responsible for the weakness of South Vietnam by 1963?\n(i) (i) Ngo Dinh Diem\n(ii) (ii) The National Liberation Front\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) family rule, Buddhists\n(ii) violence, support\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following did more to help Ho Chi Minh?\n(i) (i) French mistakes\n(ii) (ii) Chinese aid\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) refusal of independence, Dien Bien Phu\n(ii) guns after 1949\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following had the greater effect on Vietnam?\n(i) (i) The Geneva Agreements of 1954\n(ii) (ii) The fall of Diem in 1963\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) two states\n(ii) instability, US control\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following better explains US escalation in 1965?\n(i) (i) The domino theory\n(ii) (ii) The weakness of South Vietnam\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) credibility, China\n(ii) coups, near defeat\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y222.4": {
+  "name": "The Cold War in Asia: Wars in Vietnam and Cambodia, 1968–93",
+  "questions": [
+   {
+    "q": "Outline three ways in which the Vietnam War harmed the USA.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "About 58,000 dead\nCost\nProtest\nLost trust\nInflation\nImage abroad\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why the USA failed to defeat the communists in Vietnam by 1968.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Guerrilla war\nWeak South\nTrail\nSoviet and Chinese aid\nPublic opinion\nLimits on the war\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the invasion of Cambodia caused such anger.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Seemed to widen the war\nSecret bombing\nKent State\nCongress not asked\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"Vietnamisation was a success.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: US deaths fell, troops home\nAgainst: weak southern army, defeat in 1975\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Outline two terms of the Paris Peace Accords of 1973.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Cease-fire\nUS leaves\nPrisoners\nNorthern troops stay\nThieu stays\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three reasons for the failure of the USA in Vietnam.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Guerrillas\nTrail\nOpinion\nTactics\nAllies\nAid to North\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why the My Lai massacre damaged the US war effort.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Civilians\nCover-up\nOpinion\nMorale\nImage\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Sihanouk lost power in 1970.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Neutrality\nEconomy\nVietnamese bases\nArmy\nLon Nol\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why peace came to Cambodia only in 1991.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Cold War\nVietnam\nChina\nFactions\nUN\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"Nixon's policies prolonged the war in Vietnam without changing the result.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1969 to 1973\nAgainst: troops home, terms\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Pol Pot alone was responsible for the disaster in Cambodia.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: ideas, orders\nAgainst: USA, China, Vietnam, civil war\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The media did more than the Vietcong to defeat the USA.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Tet, My Lai\nAgainst: losses, strategy\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Rivalry between communist states was the main cause of conflict in Indochina after 1975.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: China, Vietnam, USSR\nAgainst: Khmer nationalism, history\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The UN's work in Cambodia was a success.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: election, refugees\nAgainst: Khmer Rouge, Hun Sen\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Cambodia suffered more than Vietnam from the wars of the years 1968 to 1993.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Cambodia: genocide\nVietnam: deaths, bombs\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following had the greater effect on the war in Vietnam?\n(i) (i) The Tet Offensive\n(ii) (ii) Vietnamisation\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) opinion, Johnson\n(ii) troops home, weak army\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following had the greater effect on Cambodia?\n(i) (i) US bombing\n(ii) (ii) The Vietnamese invasion\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) deaths, recruits\n(ii) end of Pol Pot, occupation\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following did more to end the war in Vietnam?\n(i) (i) US public opinion\n(ii) (ii) The Paris peace talks\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) pressure on presidents\n(ii) terms, prisoners\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following better explains the victory of North Vietnam in 1975?\n(i) (i) The end of US support for the South\n(ii) (ii) The strength of the North's army\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) aid cut, morale\n(ii) tanks, Soviet arms\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following did more to bring peace to Cambodia?\n(i) (i) The withdrawal of Vietnam\n(ii) (ii) The work of the UN\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) 1989, removes cause\n(ii) 1991 to 1993 election\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
  "Y223.1": {
   "name": "Cold War in Europe: Origins to 1945",
   "questions": [
@@ -20186,6 +20686,12 @@ const HISTORY_OCR_ALEVEL_PRACTICE = {
     "marks": 25,
     "command": "How far do you agree?",
     "markScheme": "For: delay, coercion\nAgainst: reforms\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"The House of Lords was the greatest obstacle to reform in Ireland in the years 1830 to 1841.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: tithes, councils, Church\nAgainst: Whig divisions, landlords, disorder\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
    }
   ]
  },
@@ -20305,6 +20811,12 @@ const HISTORY_OCR_ALEVEL_PRACTICE = {
     "marks": 25,
     "command": "How far do you agree?",
     "markScheme": "For: Act\nAgainst: Ulster, suspension\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"George V's role in the crisis of 1914 was of little importance.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: failed conference, ministers decide\nAgainst: pressure for talks, assent\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
    }
   ]
  },

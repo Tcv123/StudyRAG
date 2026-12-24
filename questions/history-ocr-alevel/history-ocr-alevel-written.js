@@ -9286,6 +9286,318 @@ const HISTORY_OCR_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "Y222.1": {
+  "green": [
+   {
+    "q": "Outline two reasons why the communists won in China in 1949.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Peasant support for land reform\n• Nationalist corruption\n• Better discipline\n• Japan had weakened the Nationalists",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reforms made in Japan during the US occupation.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Constitution\n• Votes for women\n• Land\n• Unions\n• Article 9",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two methods used by the British in Malaya.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• New Villages\n• Food control\n• Templer\n• Intelligence\n• Independence",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three stages in US policy towards China and Taiwan between 1945 and 1979.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Aid to Jiang\n• White Paper\n• Seventh Fleet\n• Treaty 1954\n• 1971\n• 1972\n• 1979",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the USA rebuilt Japan.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• China\n• Korea\n• Bases\n• Trade\n• Stability",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Malayan Emergency ended in success for Britain.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Minority\n• Villages\n• Templer\n• Independence\n• Isolation",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the USA refused to recognise Communist China until 1979.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Korea\n• Taiwan\n• China lobby\n• Fear\n• Vietnam",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why NSC-68 was written in 1950.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Soviet bomb\n• China\n• Truman\n• Spending\n• Fear",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Western policies in Asia were successful in stopping the spread of communism in the years 1945 to 1979.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Japan, Malaya, South Korea\n• Against: China, Indochina\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following had the greater effect on US policy in Asia?\n(i) (i) The fall of China to communism in 1949\n(ii) (ii) The reconstruction of Japan\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) fear of dominoes, NSC-68, Taiwan, party politics\n• (ii) main ally, bases, trade\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y222.2": {
+  "green": [
+   {
+    "q": "Outline two stages of the Korean War.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Northern attack, June 1950\n• Inchon landing, September\n• Chinese entry, October to November\n• Stalemate and armistice, July 1953",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons why the Vietnamese beat the French.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Popular support for Ho Chi Minh\n• Giap's tactics\n• Chinese help\n• War-weary France",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two results of the Korean War.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• About three million Korean dead\n• Border near the 38th parallel\n• US defence spending rose\n• China seen as a great power",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three steps from the division of Korea in 1945 to the armistice of 1953.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 38th parallel\n• 1948 states\n• Invasion\n• Pusan\n• Inchon\n• Yalu\n• Stalemate\n• Armistice",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the USA sent troops to Korea in 1950.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Containment\n• China and the Soviet bomb\n• Domino theory\n• UN's authority\n• Criticism at home\n• Japan's safety",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Stalin approved the attack on South Korea.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• US seemed not to care\n• China's victory\n• Soviet bomb\n• Mao's support\n• Low risk to the USSR",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why China entered the Korean War.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Border\n• Security\n• Stalin\n• Taiwan\n• Prestige",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why SEATO failed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Members\n• No army\n• Vietnam\n• Neutral states\n• France and Pakistan",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Korean War was a defeat for the USA.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: no unity, losses, China's prestige\n• Against: South saved, alliances, Japan\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following had the greater effect on the course of the Korean War?\n(i) (i) The landing at Inchon\n(ii) (ii) Chinese intervention\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) reversed the war, led to the Yalu\n• (ii) saved the North, stalemate\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y222.3": {
+  "green": [
+   {
+    "q": "Outline two terms of the Geneva Agreements on Vietnam.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• French to leave\n• Division at the 17th parallel\n• Elections in 1956\n• No foreign bases",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons why the Vietnamese beat the French.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Popular support for Ho Chi Minh\n• Giap's tactics\n• Chinese help\n• War-weary France",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two US tactics in Vietnam.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Bombing, such as Rolling Thunder\n• Search and destroy\n• Napalm and Agent Orange\n• Helicopters",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three steps in US involvement in Vietnam from 1950 to 1967.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Aid to France\n• SEATO\n• Diem\n• Advisers\n• Coup\n• Tonkin\n• Rolling Thunder\n• Troops",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Gulf of Tonkin incident was important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Resolution\n• War powers\n• Doubtful second attack\n• Bombing began\n• Base for escalation",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Johnson escalated the war in Vietnam.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Domino theory\n• Weak South\n• Gulf of Tonkin\n• Fear of blame\n• Advisers inherited from Kennedy",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Kennedy increased US involvement in Vietnam.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Domino theory\n• Bay of Pigs and Berlin setbacks\n• Weak South Vietnam\n• Fear of seeming soft\n• Faith in advisers",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Diem's government was unpopular.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Catholic\n• Family\n• Land\n• Buddhists\n• Hamlets",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The French were mainly responsible for the conflict in Indochina in the years 1945 to 1967.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: return in 1945, war to 1954\n• Against: USA, Ho, Diem\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following did more to increase US involvement in Vietnam?\n(i) (i) The policies of Kennedy\n(ii) (ii) The policies of Johnson\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) advisers, hamlets, coup\n• (ii) Tonkin, bombing, troops\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y222.4": {
+  "green": [
+   {
+    "q": "Outline two effects of the Tet Offensive on US policy.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Bombing cut\n• Peace talks\n• Johnson withdrew\n• Move to Vietnamisation",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of Khmer Rouge rule.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Cities emptied\n• Forced labour\n• No money\n• Killings\n• Religion banned",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two results of the Vietnamese invasion of Cambodia.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Pol Pot falls\n• Occupation\n• Chinese attack\n• Isolation\n• Guerrilla war",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three events in Cambodia between 1955 and 1993.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Sihanouk\n• Lon Nol\n• Bombing\n• 1975\n• Killing Fields\n• 1978\n• Paris 1991\n• 1993",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why it took until 1973 for the USA to leave Vietnam.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Peace with honour\n• Vietnamisation needed time\n• Cambodia and Laos\n• Slow talks\n• Bombing of 1972",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Khmer Rouge came to power in 1975.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Lon Nol\n• Bombing\n• Sihanouk\n• North Vietnam\n• China",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why so many people died in Democratic Kampuchea.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Hunger\n• Work\n• Executions\n• Paranoia\n• No medicine",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Vietnam invaded Cambodia in 1978.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Raids\n• Minority\n• China\n• USSR\n• Security",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"North Vietnam's determination was the main reason for its victory by 1975.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: losses accepted, trail, patience\n• Against: US opinion, aid from China and USSR, weak South\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following was more responsible for the rise of the Khmer Rouge?\n(i) (i) US policy in Cambodia\n(ii) (ii) The weaknesses of Lon Nol's government\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) bombing, 1970\n• (ii) corruption, loss of Sihanouk\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
  "Y223.1": {
   "green": [
    {

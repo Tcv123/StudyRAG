@@ -60575,6 +60575,2042 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
    }
   ]
  },
+ "Y222.1": {
+  "name": "The Cold War in Asia: Western Policies in Post-War Asia, 1945–79",
+  "green": [
+   {
+    "q": "Where did the Nationalists flee in 1949?",
+    "options": [
+     "Japan",
+     "Korea",
+     "Tibet",
+     "Taiwan"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which country gave most help to the Nationalists in the Civil War?",
+    "options": [
+     "The USSR",
+     "Japan",
+     "The USA",
+     "Britain"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which US diplomat sent the Long Telegram in February 1946?",
+    "options": [
+     "George Marshall",
+     "George Kennan",
+     "Dean Rusk",
+     "Averell Harriman"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who commanded the US occupation of Japan?",
+    "options": [
+     "General Douglas MacArthur",
+     "General Matthew Ridgway",
+     "General George Marshall",
+     "General Joseph Stilwell"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Article 9 of Japan's constitution of 1947 do?",
+    "options": [
+     "End the monarchy",
+     "Ban trade unions",
+     "Grant votes to women",
+     "Give up war"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which year did the Philippines become independent?",
+    "options": [
+     "1941",
+     "1955",
+     "1946",
+     "1979"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was the first President of the independent Philippines?",
+    "options": [
+     "Ramon Magsaysay",
+     "Manuel Roxas",
+     "Ferdinand Marcos",
+     "Emilio Aguinaldo"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Stalin promise at Yalta about Asia?",
+    "options": [
+     "To enter the war against Japan after Germany's defeat",
+     "To hand Manchuria and Korea to the Americans",
+     "To help the French return to Indochina",
+     "To give up all claims to land lost in 1905"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which declaration of July 1945 demanded Japan's surrender?",
+    "options": [
+     "Cairo",
+     "Tehran",
+     "Manila",
+     "Potsdam"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which US Secretary of State described the \"defensive perimeter\" in January 1950?",
+    "options": [
+     "John Foster Dulles",
+     "Henry Kissinger",
+     "Dean Acheson",
+     "Cordell Hull"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was NSC-68?",
+    "options": [
+     "A treaty of 1950 that promised US troops for the defence of India",
+     "A paper of 1950 that called for a huge rise in US defence spending",
+     "A plan of 1968 to bring all US soldiers home from Vietnam in a year",
+     "A law of 1968 that limited the President's power to go to war"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "When did the Emergency in Malaya begin?",
+    "options": [
+     "1948",
+     "1945",
+     "1957",
+     "1963"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which people made up most of the communist fighters in Malaya?",
+    "options": [
+     "Ethnic Malays",
+     "Tamil workers",
+     "Japanese deserters",
+     "Ethnic Chinese"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What were the \"New Villages\" in Malaya?",
+    "options": [
+     "Camps in which captured communists were trained as British soldiers",
+     "Farms given to British soldiers who stayed after the war was over",
+     "Guarded settlements for people moved away from the jungle edge",
+     "Bases that the communists had built deep inside the jungle"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which year did Malaya become independent?",
+    "options": [
+     "1948",
+     "1957",
+     "1963",
+     "1971"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was formed in September 1963?",
+    "options": [
+     "Malaysia",
+     "SEATO",
+     "Bangladesh",
+     "Indonesia"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which US President visited China in February 1972?",
+    "options": [
+     "Lyndon Johnson",
+     "Gerald Ford",
+     "Jimmy Carter",
+     "Richard Nixon"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which year did the USA stop recognising Taiwan's government as that of China?",
+    "options": [
+     "1949",
+     "1972",
+     "1979",
+     "1954"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which country held China's seat at the UN until 1971?",
+    "options": [
+     "The USSR",
+     "Taiwan",
+     "Japan",
+     "South Korea"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which treaty was signed by the USSR and China in February 1950?",
+    "options": [
+     "A treaty of friendship and alliance",
+     "A treaty that divided Korea at the Yalu",
+     "A treaty that returned Taiwan to China",
+     "A treaty that banned nuclear weapons"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did Mao's victory in 1949 shock the USA?",
+    "options": [
+     "The Soviet army had won the war in China on Mao's behalf",
+     "China had been the largest market for American farm goods",
+     "Mao had promised to give up communism if he won the war",
+     "The most populous country in the world had become communist"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the USA respond to communist China?",
+    "options": [
+     "It sent an army to win back Beijing for the Nationalists",
+     "It offered Mao a large loan if he broke with Moscow",
+     "It refused to recognise it and kept China's UN seat for Taiwan",
+     "It gave him a permanent seat on the Security Council"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the USA change its policy towards Japan after 1947?",
+    "options": [
+     "It wanted Japan to pay for the war as soon as it could",
+     "It wanted a strong ally against communism in Asia",
+     "It feared that Japan would attack China once again",
+     "It planned to make Japan a state of the USA"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the USA want better relations with China?",
+    "options": [
+     "To put pressure on the USSR and help it out of Vietnam",
+     "To win China's help in an attack on North Korea",
+     "To replace its trade with Japan and Western Europe",
+     "To persuade China to return Taiwan to the West"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was decided about Korea by the end of the war in 1945?",
+    "options": [
+     "Japan would go on ruling it until a new king could be found for the throne",
+     "China would take over the north and Britain would take over the south",
+     "It would become independent at once, with a government chosen by the UN",
+     "Soviet and US forces would share the occupation until it could rule itself"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Kennan argue in the Long Telegram?",
+    "options": [
+     "Soviet power was so weak that it could be ignored, and the USA should cut its army",
+     "The USSR wanted friendship, and the USA should offer it loans and trade agreements",
+     "Soviet power would expand wherever it could but would hold back if it met firm resistance",
+     "The USSR would start a nuclear war at once, and the USA should attack before it did"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did US policy in Japan change after 1947?",
+    "options": [
+     "It moved from rebuilding Japan as an ally to breaking up its large companies",
+     "It moved from punishing and reforming Japan to rebuilding it as an ally",
+     "It moved from military rule to handing the country over to the Chinese",
+     "It moved from support for the Emperor to demands for him to be put on trial"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What reforms did the occupation bring to Japan?",
+    "options": [
+     "Votes for women, land for tenants, trade unions and a democratic constitution",
+     "Votes for landowners, larger estates, a new army and a stronger Emperor",
+     "A communist party in power, state farms, five-year plans and a one-party system",
+     "A new national language, a change of religion and the end of private business"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the limit of Philippine independence?",
+    "options": [
+     "The USA kept the right to choose each of the presidents",
+     "Japan kept control of the ports and of the rice harvest",
+     "Spain kept a claim to the islands and a garrison in Manila",
+     "The USA kept military bases and strong economic influence"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who were the Huks in the Philippines?",
+    "options": [
+     "US officers who trained the new army of the islands",
+     "Landlords who had worked with the Japanese in the war",
+     "Peasant guerrillas led by communists who fought the government",
+     "Traders who had moved to Manila from the south of China"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did US leaders become frustrated with Jiang Jieshi?",
+    "options": [
+     "His government was too democratic and refused to fight the communists",
+     "His government was corrupt and wasted American money and weapons",
+     "He had signed a secret treaty with Stalin to share out Manchuria",
+     "He had refused all offers of money and weapons from the Americans"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the \"defensive perimeter\" speech leave out?",
+    "options": [
+     "Korea and Taiwan",
+     "Japan and Okinawa",
+     "The Philippines and Japan",
+     "Hawaii and Alaska"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the China White Paper of August 1949 say?",
+    "options": [
+     "The USA had won the civil war and would now rule from Nanjing",
+     "Jiang had been the best ally that the USA had ever had in Asia",
+     "Mao should be helped to break away from the control of Moscow",
+     "The outcome of the civil war was beyond the control of the USA"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the USA protect Taiwan after June 1950?",
+    "options": [
+     "The discovery of oil there made it seem vital to keep out British companies",
+     "Mao had asked the USA to look after it until he could take it over peacefully",
+     "The Korean War made it seem vital to stop communism from spreading further",
+     "The UN had voted to make it the new home of the Korean government in exile"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the British win in Malaya?",
+    "options": [
+     "They used atomic weapons, and refused to talk about independence",
+     "They cut the rebels off from food and people, and promised independence",
+     "They received large Soviet loans, and gave the land to the rebels",
+     "They let the Chinese army cross the border, and gave up the towns"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did General Templer mean by \"hearts and minds\"?",
+    "options": [
+     "Winning the support of ordinary people mattered as much as fighting",
+     "Medical care for wounded soldiers mattered as much as their training",
+     "Prayers and church services mattered as much as schools and new roads",
+     "Killing the leaders of the rebels mattered more than anything else"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was Malaya important to Britain?",
+    "options": [
+     "Its oil and gold paid for the whole of the National Health Service",
+     "It was the only colony that Britain still held after 1947",
+     "It was the main base for British troops in the Korean War",
+     "Its rubber and tin earned dollars that Britain badly needed"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the USSR's influence in Asia weaken after 1960?",
+    "options": [
+     "It gave up communism and withdrew all its ambassadors",
+     "It lost a war with Japan and had to give up Vladivostok",
+     "It quarrelled with China over ideology, borders and leadership",
+     "It joined SEATO and so lost the trust of North Vietnam"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Shanghai Communiqué of 1972 say about Taiwan?",
+    "options": [
+     "The USA agreed to hand the island over to China before the end of that year",
+     "Each side stated its view, and the USA did not challenge the idea of one China",
+     "China agreed that Taiwan should be an independent state with a seat at the UN",
+     "Both sides agreed that the island should be returned to Japan by a vote of its people"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was Ho Chi Minh's movement a problem for Western planners after 1945?",
+    "options": [
+     "It joined nationalism, which the USA claimed to support, with communism, which it feared",
+     "It joined fascism, which the USA had just defeated, with support for the Emperor of Japan",
+     "It wanted French rule to return, which the USA had promised to make possible at Potsdam",
+     "It had asked to join the British Empire, which the USA wanted to bring to a quick end"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "Why did the Communists' victory in China matter so much to US policy?",
+    "options": [
+     "It seemed to show that containment was working, and it made later presidents eager to leave Asia alone",
+     "It ended all US interest in Asia, because trade with China had been the only reason for a policy there",
+     "It led at once to an American invasion of China, which was stopped only by the outbreak of war in Korea",
+     "It seemed to show that containment was failing, and it made later presidents afraid to \"lose\" another country"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How far did the USA \"lose\" China?",
+    "options": [
+     "US leaders gave China to Mao, because they had thought that he would become a loyal ally",
+     "The USA had no part in China at any time, because Congress had banned all aid to Jiang in 1945",
+     "Jiang's own failings decided the result, and US aid could not have saved him without a huge war",
+     "The USA won in China, because Jiang was able to return to the mainland in the year 1954"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Was the occupation of Japan a success?",
+    "options": [
+     "No in every way, because Japan had returned to military rule as soon as the Americans left",
+     "Yes for stability and democracy, although reform slowed when the Cold War changed US aims",
+     "Yes for the communists, because they had won the first election under the new constitution",
+     "No for the economy, because the Korean War had destroyed most of Japan's new factories"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did containment work in Malaya but prove so hard in Vietnam?",
+    "options": [
+     "Malaya's rebels came mostly from one minority and had little outside help",
+     "Malaya's rebels had more support and far more weapons from outside",
+     "The British sent many more soldiers and bombs than the USA did later",
+     "The British refused to promise independence until the rebels had won"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How significant was NSC-68?",
+    "options": [
+     "It ended the policy of containment, which Truman had never wanted and which Congress had rejected",
+     "It was a plan for peace with the USSR, which Stalin had accepted before the war in Korea broke out",
+     "It dealt only with Germany, and so it had no effect of any kind on US policy in Asia after 1950",
+     "It set out a much larger and more military form of containment, which the Korean War made possible"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What best explains Nixon's visit to China in 1972?",
+    "options": [
+     "Both sides feared Japan, and Nixon wanted to end the alliance with Tokyo",
+     "China had given up communism, and Nixon wanted to welcome it to NATO",
+     "Both sides feared the USSR, and Nixon wanted help in leaving Vietnam",
+     "China had recognised Taiwan, and Nixon wanted to thank Mao in person"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which was the greater turning point in US policy towards China, 1950 or 1972?",
+    "options": [
+     "1950, because it was the year when the USA recognised the People's Republic and dropped Jiang",
+     "1950 fixed twenty years of hostility, while 1972 began to undo it, so each marks a change of direction",
+     "1972, because it was the year when US troops first landed on Taiwan to defend it against Mao",
+     "Neither, because US policy towards China had been friendly at all times between 1949 and 1979"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Were Western policies in Asia mainly about communism?",
+    "options": [
+     "Fear of communism came first, but trade, bases and the end of empire mattered as well",
+     "Communism was never mentioned, and every decision was about the price of rubber",
+     "Fear of Japan came first, and communism was seen as a useful friend against it",
+     "Religion came first, and Western leaders hoped to spread their churches in Asia"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How far did the Soviet Union control communism in Asia?",
+    "options": [
+     "It gave every order, and leaders such as Mao and Ho had never made a choice of their own",
+     "It had no contact with Asia, and all of the communist parties there were run from Paris",
+     "It controlled only Japan, and it had handed over the rest of Asia to China by treaty",
+     "It gave aid and advice, but local leaders had their own aims, and China became a rival"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which overall judgement on Western policy between 1945 and 1979 is best supported?",
+    "options": [
+     "It won over all of Asia, because it always understood the wishes of local nationalists",
+     "It failed everywhere, because Japan, Malaya and the Philippines had become communist",
+     "It protected Japan and other allies, but often mistook nationalism for a Soviet plot",
+     "It had no clear aim, because no Western leader had ever paid attention to Asia at all"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "Y222.2": {
+  "name": "The Cold War in Asia: The Korean War, 1950–53, and its Impact",
+  "green": [
+   {
+    "q": "Which country had ruled Korea before 1945?",
+    "options": [
+     "Japan",
+     "China",
+     "The USA",
+     "France"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Along which line was Korea divided in 1945?",
+    "options": [
+     "The 17th Parallel",
+     "The Yalu River",
+     "The Ho Chi Minh Trail",
+     "The 38th Parallel"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who led North Korea?",
+    "options": [
+     "Syngman Rhee",
+     "Mao Zedong",
+     "Kim Il Sung",
+     "Ho Chi Minh"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who led South Korea?",
+    "options": [
+     "Kim Il Sung",
+     "Syngman Rhee",
+     "Ngo Dinh Diem",
+     "Chiang Kai-shek"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "On what date did North Korea invade the South?",
+    "options": [
+     "25 June 1950",
+     "7 December 1941",
+     "27 July 1953",
+     "1 October 1949"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which organisation sent an army to help South Korea?",
+    "options": [
+     "NATO",
+     "The League of Nations",
+     "The Warsaw Pact",
+     "The United Nations"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which country provided most of the UN troops in Korea?",
+    "options": [
+     "Britain",
+     "Australia",
+     "The USA",
+     "France"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which river did UN troops approach before China entered the Korean War?",
+    "options": [
+     "The Yangtze",
+     "The Yalu",
+     "The Yellow River",
+     "The Mekong"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who commanded the Chinese forces in Korea?",
+    "options": [
+     "Peng Dehuai",
+     "Lin Biao",
+     "Zhou Enlai",
+     "Deng Xiaoping"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Chinese call the troops they sent to Korea?",
+    "options": [
+     "The Red Guards",
+     "The Eighth Route Army",
+     "The Workers' Militia",
+     "The People's Volunteers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "At which port did MacArthur land troops in September 1950?",
+    "options": [
+     "Pusan",
+     "Wonsan",
+     "Inchon",
+     "Haiphong"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Into which corner of Korea were UN forces pushed in August 1950?",
+    "options": [
+     "The Yalu Pocket",
+     "The Pusan Perimeter",
+     "The Seoul Line",
+     "The Iron Triangle"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which general took command in Korea after MacArthur?",
+    "options": [
+     "Matthew Ridgway",
+     "Omar Bradley",
+     "William Westmoreland",
+     "George Patton"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where was the armistice signed in July 1953?",
+    "options": [
+     "Geneva",
+     "Seoul",
+     "Bandung",
+     "Panmunjom"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does \"DMZ\" stand for?",
+    "options": [
+     "Defended military zone",
+     "Divided Manchurian zone",
+     "Demilitarised zone",
+     "Direct missile zone"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which issue held up the armistice talks for longest?",
+    "options": [
+     "The price of rice",
+     "The return of prisoners",
+     "The status of Japan",
+     "The choice of a king"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was SEATO, set up in 1954?",
+    "options": [
+     "A defence pact for South-East Asia",
+     "A trade bloc of communist states",
+     "A bank for the rebuilding of Korea",
+     "A union of neutral countries"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where did 29 Asian and African states meet in April 1955?",
+    "options": [
+     "Belgrade",
+     "Manila",
+     "New Delhi",
+     "Bandung"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Where was the first summit of the Non-Aligned Movement held in 1961?",
+    "options": [
+     "Bandung",
+     "Cairo",
+     "Belgrade",
+     "Havana"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which year was SEATO dissolved?",
+    "options": [
+     "1954",
+     "1977",
+     "1962",
+     "1973"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why was the UN able to act over Korea?",
+    "options": [
+     "The USSR was boycotting the Security Council and could not use its veto",
+     "The USSR and China had both voted for sending troops to help the South",
+     "The General Assembly had the power to declare war without the Council",
+     "The USA had threatened to leave the UN if the Council did not agree"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did China enter the Korean War in October 1950?",
+    "options": [
+     "The USSR had ordered it to help Kim",
+     "It wanted to take over South Korea for itself",
+     "US planes had bombed the city of Beijing",
+     "UN forces were getting close to its border"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the Korean War end in a stalemate?",
+    "options": [
+     "Both sides had run out of soldiers and of ammunition",
+     "The UN had ordered both armies to leave the peninsula",
+     "Neither side could win without risking a much larger war",
+     "The two Korean leaders had agreed to share power"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the main result of the Korean War for US policy?",
+    "options": [
+     "The USA gave up its bases in Asia and the Pacific",
+     "Containment became global and more military",
+     "The USA began to rely on the UN for its defence",
+     "Containment was replaced by a return to isolation"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Kim Il Sung want in 1950?",
+    "options": [
+     "To unite Korea by force under communist rule",
+     "To divide Korea for good under two governments",
+     "To join North Korea to the Chinese republic",
+     "To open the North to trade with the USA"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Syngman Rhee want?",
+    "options": [
+     "To unite Korea as a neutral state led by both sides",
+     "To hand the South over to the control of the Japanese",
+     "To give the North to China in return for a peace treaty",
+     "To unite Korea under his own anti-communist rule"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Stalin agree to Kim's plan in 1950?",
+    "options": [
+     "He thought that it would be slow, and that the USA would send its whole army",
+     "He wanted to weaken Kim, who had become a rival for the control of China",
+     "He thought that it would be quick, and that the USA would not fight for Korea",
+     "He wanted to please the UN, which had asked for Korea to be united by war"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What help did the USSR give to North Korea?",
+    "options": [
+     "A large army that fought openly in every battle",
+     "Weapons, advisers and pilots who flew in secret",
+     "Food only, as Stalin had refused to send arms",
+     "Nothing, as Stalin did not know about the war"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was the Inchon landing so successful?",
+    "options": [
+     "It cut the North's supply lines far behind the front",
+     "It drew the Chinese into a trap on the Yalu river",
+     "It won over Kim's generals, who changed sides",
+     "It let the French army land its tanks in the north"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the UN cross the 38th parallel in October 1950?",
+    "options": [
+     "Defeat seemed certain unless the war was carried into Manchuria",
+     "Stalin had agreed that the North should be given to the South",
+     "China had invited MacArthur to meet its leaders on the border",
+     "Victory seemed to offer the chance to unite Korea without communism"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did China do before it entered the war?",
+    "options": [
+     "It promised through Britain that it would stay out whatever the UN decided",
+     "It bombed the US bases in Japan and sank several ships in the Yellow Sea",
+     "It warned through India that it would act if US troops crossed into the North",
+     "It asked the UN for permission to send a small force to guard the Yalu dams"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Truman dismiss MacArthur?",
+    "options": [
+     "He privately asked to retire and had refused to fight in the winter of 1950",
+     "He publicly called for a wider war against China and defied the President's orders",
+     "He had lost the Battle of Inchon and had handed Seoul over to the communists",
+     "He had begun peace talks with Kim and had offered to give up the South"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the US public react to MacArthur's dismissal?",
+    "options": [
+     "Many were angry and greeted him as a hero when he came home",
+     "Most were pleased and called for him to be put on trial",
+     "Few knew of it, because the news was kept secret for a year",
+     "Nearly all thought that he should replace Stalin's advisers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the nature of the war change after spring 1951?",
+    "options": [
+     "It became a war of fast movement from Pusan to the Yalu and back",
+     "It became a naval war fought between the USA and the Soviet fleet",
+     "It became a war of words, and there was no fighting after that date",
+     "It became a war of trenches and heavy shelling along a fixed line"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did US opinion turn against the war?",
+    "options": [
+     "Taxes fell while there was too much good news",
+     "The South had asked the US troops to go home",
+     "Losses rose while there was no sign of victory",
+     "The UN had voted to support the North instead"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did both sides sign an armistice in 1953?",
+    "options": [
+     "Kim had died, MacArthur wanted peace and the North had been taken",
+     "Stalin had died, Eisenhower wanted peace and neither side could win",
+     "Mao had been overthrown, and the Chinese army had returned home",
+     "The UN had run out of money, and the USA had already withdrawn"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the war mean for Korea?",
+    "options": [
+     "Millions of deaths, ruined cities and a lasting division",
+     "A quick recovery, new cities and a peaceful reunion",
+     "Few deaths, small losses and a new neutral government",
+     "A change of rulers, as the South had become communist"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was SEATO weak?",
+    "options": [
+     "All South-East Asian states joined, and they could not agree on a language",
+     "It was led by the USSR, and Western countries had refused to pay for it",
+     "It had a huge army, but no country in the region had asked for its help",
+     "Few South-East Asian states joined, and members did not have to send troops"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was non-alignment?",
+    "options": [
+     "Refusing to trade with any other country at all",
+     "Joining both power blocs at the same time",
+     "Refusing to join either of the two power blocs",
+     "Changing from one bloc to the other each year"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who were the leading figures of non-alignment?",
+    "options": [
+     "Rhee, Diem, Jiang and Marcos",
+     "Nehru, Sukarno, Nasser and Tito",
+     "Dulles, Eden, Menzies and Bidault",
+     "Stalin, Mao, Kim and Ho Chi Minh"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "How far was Stalin responsible for the Korean War?",
+    "options": [
+     "He approved and armed it, but the plan came from Kim",
+     "He planned and led it, and Kim had no part in the decision",
+     "He opposed it, and tried to stop Kim from going ahead",
+     "He knew nothing of it until the war had already started"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Was the Korean War a success for containment?",
+    "options": [
+     "No, as the whole of Korea was lost to communism by 1953",
+     "Yes, as communism was driven out of the whole of Korea",
+     "No, as the USA had refused to send any of its troops",
+     "Yes in saving the South, but the attempt to unite Korea failed"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which evidence best supports the view that the Korean War helped Mao at home?",
+    "options": [
+     "China lost hundreds of thousands of men in the fighting",
+     "The USSR charged China for the weapons that it sent",
+     "Mass campaigns used the war to unite people and find \"enemies\"",
+     "The war ended close to where it had begun"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Was the Korean War mainly a civil war or a Cold War conflict?",
+    "options": [
+     "It was only a Cold War conflict, because no Koreans had taken any part in the fighting on either side",
+     "It began as a struggle between two Korean leaders, but outside powers decided its scale and length",
+     "It was only a civil war, because neither the USSR nor the USA nor China had sent any help to Korea",
+     "It was a colonial war, because Japan had still been in control of the South when it broke out in 1950"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Was the decision to cross the 38th parallel a mistake?",
+    "options": [
+     "It brought China in and cost many lives, although the idea had wide support at the time",
+     "It ended the war within a week, although few people had supported the idea at the time",
+     "It had no effect, because the Chinese had already taken Seoul before it was even made",
+     "It was the UN's greatest success, because the whole of Korea was united by December 1950"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who gained most from the Korean War?",
+    "options": [
+     "North Korea won the whole country, while China lost its seat at the UN",
+     "The USSR won bases in the South, while Japan lost its recovery",
+     "South Korea won the North, while the USA had lost all its influence",
+     "China won prestige and Japan won trade, while Korea itself lost most"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Was Truman right to dismiss MacArthur?",
+    "options": [
+     "No in principle, since generals are elected to decide on war, though it won him support at home",
+     "Yes, since MacArthur had refused to attack the North, and he had wished to leave Korea in 1950",
+     "Yes in principle, since elected leaders must control policy, though it cost him support at home",
+     "No, since MacArthur had always followed each of the orders that he had been given by Washington"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How important was non-alignment by the 1970s?",
+    "options": [
+     "It ended the Cold War in Asia, since all of the states in the region had joined by 1961",
+     "It gave new states a voice, though many leaned to one side and members often disagreed",
+     "It had no members outside Europe, though its meetings had been held in Asia and Africa",
+     "It became a military alliance, and its army replaced SEATO's in Vietnam and in Thailand"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the failure of SEATO show?",
+    "options": [
+     "Military pacts could not work where local states did not share Western fears",
+     "Military pacts always worked where local states shared one religion",
+     "The USA had no interest in the area and had refused to join any pact",
+     "The USSR was so strong that it could close any alliance that it wished"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which overall judgement on the Korean War is best supported?",
+    "options": [
+     "It rolled communism back to China's border, and made the Cold War in Asia less dangerous for all",
+     "It let communism take the whole of Korea, and led the USA to give up its alliances in the region",
+     "It had little effect outside Korea, because each of the great powers had cut its army by 1954",
+     "It contained communism at the old border, but made the Cold War in Asia harsher and more military"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "Y222.3": {
+  "name": "The Cold War in Asia: Indochina, 1945–67",
+  "green": [
+   {
+    "q": "At which battle were the French defeated in Vietnam in 1954?",
+    "options": [
+     "Khe Sanh",
+     "Dien Bien Phu",
+     "Hue",
+     "Haiphong"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "At which parallel was Vietnam divided in 1954?",
+    "options": [
+     "The 17th",
+     "The 38th",
+     "The 49th",
+     "The 12th"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the Ho Chi Minh Trail?",
+    "options": [
+     "A railway from Hanoi to Saigon",
+     "A tunnel under the city of Saigon",
+     "A line of forts on the 17th Parallel",
+     "A supply route from the North to the South"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What happened in the Gulf of Tonkin in August 1964?",
+    "options": [
+     "US troops landed and took Hanoi",
+     "A peace agreement was signed on a ship",
+     "US ships were said to have been attacked",
+     "A Vietcong leader was captured at sea"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which President sent the first US combat troops to Vietnam in 1965?",
+    "options": [
+     "Dwight Eisenhower",
+     "Lyndon Johnson",
+     "Harry Truman",
+     "Richard Nixon"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which three countries made up French Indochina?",
+    "options": [
+     "Vietnam, Laos and Cambodia",
+     "Vietnam, Thailand and Burma",
+     "Laos, Malaya and Cambodia",
+     "Vietnam, Korea and Laos"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who led the Viet Minh?",
+    "options": [
+     "Ngo Dinh Diem",
+     "Bao Dai",
+     "Norodom Sihanouk",
+     "Ho Chi Minh"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "On which date did Ho Chi Minh declare independence in Hanoi?",
+    "options": [
+     "7 May 1954",
+     "4 July 1950",
+     "2 September 1945",
+     "21 July 1954"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which general led the Viet Minh army?",
+    "options": [
+     "Le Duan",
+     "Vo Nguyen Giap",
+     "Duong Van Minh",
+     "Lon Nol"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which former emperor did the French set up as head of state in 1949?",
+    "options": [
+     "Bao Dai",
+     "Sihanouk",
+     "Gia Long",
+     "Pu Yi"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which city was the capital of South Vietnam?",
+    "options": [
+     "Hanoi",
+     "Hue",
+     "Da Nang",
+     "Saigon"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the religion of Ngo Dinh Diem?",
+    "options": [
+     "Buddhist",
+     "Muslim",
+     "Roman Catholic",
+     "Hindu"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the National Liberation Front, formed in December 1960?",
+    "options": [
+     "A group of French settlers who wished to stay",
+     "A communist-led movement against Diem in the South",
+     "A party of Catholic landowners who supported Diem",
+     "A US agency that gave out food and medicine"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Americans call the fighters of the NLF?",
+    "options": [
+     "Vietcong",
+     "Viet Minh",
+     "Khmer Rouge",
+     "Pathet Lao"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did a Buddhist monk do in Saigon in June 1963 that shocked the world?",
+    "options": [
+     "Led an attack on the US embassy",
+     "Flew a plane into Diem's palace",
+     "Went on hunger strike for a year",
+     "Burned himself to death in protest"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "When was Diem killed?",
+    "options": [
+     "July 1954",
+     "August 1964",
+     "November 1963",
+     "March 1965"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How many US military advisers were in South Vietnam by the end of 1963?",
+    "options": [
+     "About 900",
+     "About 16,000",
+     "About 185,000",
+     "About 500,000"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was Operation Rolling Thunder?",
+    "options": [
+     "The bombing of North Vietnam from March 1965",
+     "The landing of the first US marines at Da Nang",
+     "The French plan to hold Dien Bien Phu",
+     "The search for enemy tunnels near Saigon"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which US general commanded the troops in Vietnam from 1964 to 1968?",
+    "options": [
+     "Creighton Abrams",
+     "Maxwell Taylor",
+     "Matthew Ridgway",
+     "William Westmoreland"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "About how many US troops were in Vietnam by the end of 1967?",
+    "options": [
+     "About 16,000",
+     "About 50,000",
+     "Almost 500,000",
+     "Over 2 million"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did the USA help France in Indo-China?",
+    "options": [
+     "It wanted France to keep all of its colonies for good",
+     "It feared the spread of communism in South-East Asia",
+     "It needed the rubber and rice that Vietnam produced",
+     "It had a treaty that bound it to defend French land"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Geneva Agreements of 1954 say about Vietnam?",
+    "options": [
+     "It would be split for a time, with elections to follow in 1956",
+     "It would be split for good into two separate and neutral states",
+     "It would be united at once under the rule of Ho Chi Minh",
+     "It would be ruled by the USA until it was ready for elections"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Kennedy change policy in Vietnam?",
+    "options": [
+     "He sent combat units but took away the military advisers",
+     "He asked the French to return and lead the war again",
+     "He agreed to hold the elections that had been promised",
+     "He sent many more advisers and money but no combat units"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was Diem a problem for the USA?",
+    "options": [
+     "He had made a secret peace with Ho Chi Minh in the North",
+     "He had asked the USA to leave his country at once",
+     "His harsh rule, above all of Buddhists, lost him support",
+     "He wanted to join the Soviet alliance for protection"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Johnson escalate the war in Vietnam?",
+    "options": [
+     "He wanted to attack China and saw Vietnam as a good place to begin",
+     "He feared a domino effect and did not want to be the President who lost it",
+     "He had been asked by the UN to protect the elections in the South",
+     "He had promised in the 1964 election that he would send an army there"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did US bombing fail to defeat North Vietnam?",
+    "options": [
+     "It had little heavy industry, and supplies kept moving south",
+     "It had the best air defences in the world and lost no bridges",
+     "US planes were not allowed to drop any bombs until 1970",
+     "The Vietcong had moved all of their forces into China"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What help did North Vietnam get from abroad?",
+    "options": [
+     "Troops from Cuba, East Germany and Poland",
+     "Money from France in return for trade rights",
+     "Ships and aircraft from India and Indonesia",
+     "Weapons and supplies from the USSR and China"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was French rule unpopular in Indochina?",
+    "options": [
+     "It brought free land, high wages and a large share in government",
+     "It let the Japanese run the schools and closed the Buddhist temples",
+     "It brought heavy taxes, forced labour and little share in government",
+     "It gave power to the peasants and took away the rights of landlords"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the Second World War help Ho Chi Minh?",
+    "options": [
+     "French power was increased by Japan, and Ho was made a minister",
+     "French power was broken by Japan, and Japan's defeat left a gap",
+     "The USA had bombed Hanoi, and the people asked Ho for his help",
+     "The Chinese had set him up as king, and then they had gone home"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the Viet Minh win support?",
+    "options": [
+     "They joined the demand for independence with land for the peasants",
+     "They joined the demand for French rule with land for the settlers",
+     "They were paid by the landlords and promised to keep rents high",
+     "They were led by Buddhist monks and refused to use any violence"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the French lose at Dien Bien Phu?",
+    "options": [
+     "Giap had more aircraft and dropped troops into the French camp",
+     "The French had no soldiers there and gave up without a fight",
+     "The Americans had bombed the French camp because of a mistake",
+     "Giap brought heavy guns up the hills and cut off supplies by air"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why were the elections planned for 1956 not held?",
+    "options": [
+     "Ho refused, with Soviet support, because Diem was likely to win",
+     "The French refused, because their army still controlled Hanoi",
+     "Diem refused, with US support, because Ho was likely to win",
+     "The UN refused, because it had no money to count the votes"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Eisenhower support South Vietnam?",
+    "options": [
+     "With half a million combat troops, but no money or weapons for Diem",
+     "With money, weapons and several hundred advisers, but not combat troops",
+     "With a promise of independence from France, but no aid of any other kind",
+     "With atomic weapons, which were kept under the control of Diem's family"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Diem's land policy fail?",
+    "options": [
+     "It gave little to peasants and even took back land that the Viet Minh had given them",
+     "It gave all land to peasants and so lost him the support of the communists in the North",
+     "It moved landlords to the North and so left the farms without any workers",
+     "It gave all the land to Buddhist temples, which the Catholic peasants hated"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the Strategic Hamlet programme?",
+    "options": [
+     "Soldiers were trained in small villages to prepare for an attack on Hanoi",
+     "Farmers were given US machines so that they could grow more rice for export",
+     "Cities were rebuilt with US money so that peasants would leave the land",
+     "Peasants were moved into guarded villages to separate them from the Vietcong"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was Johnson's difficulty in 1964 to 1965?",
+    "options": [
+     "He wanted a big war, but feared that Congress would refuse all funds",
+     "He wanted to help the North, but feared that China would be offended",
+     "He did not want a big war, but feared the blame if South Vietnam fell",
+     "He did not want peace, but Ho had already offered to give up the South"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did North Vietnam do in answer to US escalation?",
+    "options": [
+     "It withdrew its soldiers and asked for elections in 1965",
+     "It sent more regular soldiers and supplies to the South",
+     "It invaded Thailand and closed the port of Bangkok",
+     "It broke with China and the USSR and fought on alone"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did \"search and destroy\" missions do?",
+    "options": [
+     "US troops hunted the Vietcong by helicopter and often burned villages",
+     "US engineers looked for old French mines and made the fields safe again",
+     "US ships searched for submarines and sank them in the Gulf of Tonkin",
+     "US doctors visited villages and treated the wounded on both sides"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did body counts mislead US leaders?",
+    "options": [
+     "Numbers were always too low and so made victory look much further away",
+     "They counted only US soldiers and so gave no idea of the enemy's losses",
+     "They were kept secret from generals and so could not be used for planning",
+     "Numbers were often inflated, included civilians and did not measure support"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did coups follow Diem's death?",
+    "options": [
+     "Ho's agents had taken over the army, and they shot each ruler",
+     "The French returned each year, and they chose a new emperor",
+     "Generals competed for power, and none could win wide support",
+     "The Americans held elections, and each winner then resigned"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "Why could the USA not win in Vietnam?",
+    "options": [
+     "It had fewer weapons and soldiers than its enemy had",
+     "It fought a political war with mainly military methods",
+     "It had no support of any kind from the South's government",
+     "It was stopped by the UN from using its air force there"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How far was the Vietnam War a war of the superpowers?",
+    "options": [
+     "It was a civil and national war that superpower aid made much larger",
+     "It was only a superpower war, as few Vietnamese took part in it",
+     "It was only a civil war, as no outside help was given to either side",
+     "It was a war between China and the USSR that was fought in Vietnam"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did US policy in Vietnam between 1950 and 1955 matter later?",
+    "options": [
+     "It gave North Vietnam the weapons with which it won",
+     "It ended French influence over the whole of Africa",
+     "It showed that the USA would accept a communist victory",
+     "It tied US prestige to a weak and unpopular government"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why is it hard to judge what Kennedy would have done in Vietnam?",
+    "options": [
+     "He had already signed an order to send combat troops",
+     "He had never spoken or written about the war at all",
+     "He increased support but also spoke of withdrawal",
+     "He had handed all decisions about it to the UN"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Was Ho Chi Minh more a nationalist or a communist?",
+    "options": [
+     "He was only a communist, and he had never spoken about independence",
+     "He was both, and to many Vietnamese the two causes could not be separated",
+     "He was only a nationalist, and he had never belonged to any communist party",
+     "He was neither, and he had acted as an agent of the Chinese Nationalists"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which president was most responsible for the war in Vietnam by 1967?",
+    "options": [
+     "Johnson took the main step to full war, though Eisenhower and Kennedy had narrowed his choices",
+     "Eisenhower alone, because he had sent 500,000 troops before he left office in January 1961",
+     "Kennedy alone, because he had started the bombing of the North and called up the first soldiers",
+     "Truman alone, because he had made a treaty with Diem that promised to send troops for ever"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How important was the fall of Diem?",
+    "options": [
+     "It removed a popular ruler, but let the USA leave Vietnam within a year of the event",
+     "It ended the war for a time, because the Vietcong had been fighting only against him",
+     "It made no difference, because his brother had ruled in the same way until 1967",
+     "It removed a hated ruler, but tied the USA more closely to weak governments that followed"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Was the Geneva settlement of 1954 bound to fail?",
+    "options": [
+     "It was sure to succeed, because each country had signed it and had promised to send troops",
+     "It had no chance, because the French had refused to stop fighting and had retaken Hanoi",
+     "Its promise of elections had no one to enforce it, and the USA and Diem did not accept it",
+     "It was never put in place, because the line between North and South was not drawn until 1964"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Did the Gulf of Tonkin incident cause the war?",
+    "options": [
+     "It was the only cause, because there had been no Americans in Vietnam before August 1964",
+     "It gave Johnson the authority that he wanted, but the reasons for escalation went deeper",
+     "It prevented a war, because Congress had used it to forbid the President from sending troops",
+     "It had no effect, because the resolution had been turned down by the Senate in the same week"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which overall judgement on Indochina from 1945 to 1967 is best supported?",
+    "options": [
+     "A struggle for independence became a Cold War, because each side saw it through its own fears",
+     "A quarrel between two superpowers was fought in an empty land, because the people had fled",
+     "A peaceful end to French rule was arranged by the UN, and later wars had no link with it",
+     "A religious war between Catholics and Buddhists was the only cause of all of the fighting"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "Y222.4": {
+  "name": "The Cold War in Asia: Wars in Vietnam and Cambodia, 1968–93",
+  "green": [
+   {
+    "q": "What was the Tet Offensive?",
+    "options": [
+     "A surprise attack by the USA on North Vietnam in 1965",
+     "A peace plan that was put forward by monks in 1963",
+     "A surprise attack by communists on towns and cities in 1968",
+     "A protest by American students in Washington in 1969"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was Vietnamisation?",
+    "options": [
+     "Sending more US troops to take over the fighting from the South",
+     "Training the South's army to take over the fighting from US troops",
+     "Teaching American soldiers to speak Vietnamese before a battle",
+     "Making North and South Vietnam into one country by a vote"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was Nixon's National Security Adviser from 1969?",
+    "options": [
+     "Henry Kissinger",
+     "Dean Rusk",
+     "Robert McNamara",
+     "Walt Rostow"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which country next to Vietnam did US troops enter in April 1970?",
+    "options": [
+     "Thailand",
+     "Burma",
+     "Malaysia",
+     "Cambodia"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "When was the peace agreement for Vietnam signed in Paris?",
+    "options": [
+     "April 1975",
+     "May 1968",
+     "January 1973",
+     "August 1974"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which village did US troops murder hundreds of civilians in March 1968?",
+    "options": [
+     "Khe Sanh",
+     "My Lai",
+     "Ap Bac",
+     "Hue"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "When did Saigon fall to North Vietnam?",
+    "options": [
+     "April 1975",
+     "January 1973",
+     "March 1968",
+     "December 1978"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was Saigon renamed after the war?",
+    "options": [
+     "Hanoi South",
+     "Dien Bien Phu",
+     "Giap City",
+     "Ho Chi Minh City"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who ruled Cambodia for most of the years 1955 to 1970?",
+    "options": [
+     "Lon Nol",
+     "Pol Pot",
+     "Norodom Sihanouk",
+     "Heng Samrin"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who overthrew Sihanouk in March 1970?",
+    "options": [
+     "Pol Pot",
+     "Lon Nol",
+     "Hun Sen",
+     "Nguyen Van Thieu"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the Khmer Rouge?",
+    "options": [
+     "The Cambodian communist movement",
+     "The Cambodian royal guard",
+     "A Vietnamese army unit",
+     "A group of Buddhist monks"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who led the Khmer Rouge?",
+    "options": [
+     "Lon Nol",
+     "Le Duc Tho",
+     "Sihanouk",
+     "Pol Pot"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "When did the Khmer Rouge take Phnom Penh?",
+    "options": [
+     "March 1970",
+     "January 1979",
+     "April 1975",
+     "October 1991"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Khmer Rouge call Cambodia?",
+    "options": [
+     "The Khmer Republic",
+     "Democratic Kampuchea",
+     "The Kingdom of Angkor",
+     "People's Indochina"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Khmer Rouge call the start of their rule?",
+    "options": [
+     "Year Zero",
+     "The Great Leap",
+     "Day One",
+     "The New Dawn"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was Tuol Sleng, also known as S-21?",
+    "options": [
+     "A dam that was built by people from the towns",
+     "A camp for refugees on the border with Thailand",
+     "A US base from which Cambodia was bombed",
+     "A prison where thousands were tortured before being killed"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What were the \"Killing Fields\"?",
+    "options": [
+     "Rice farms that were bombed by US aircraft",
+     "Battlefields on the border with Vietnam",
+     "Places where victims were executed and buried",
+     "Minefields that were laid by the French"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which month did Vietnam launch its full invasion of Cambodia?",
+    "options": [
+     "April 1975",
+     "December 1978",
+     "October 1991",
+     "May 1970"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who won the largest number of seats in the UN-run election of 1993?",
+    "options": [
+     "FUNCINPEC, led by Prince Ranariddh",
+     "The Khmer Rouge, led by Pol Pot",
+     "The Khmer Republic, led by Lon Nol",
+     "The Liberal Party, led by Son Sann"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was UNTAC?",
+    "options": [
+     "The US office that directed the bombing of Laos",
+     "The Vietnamese army that occupied Phnom Penh",
+     "The Chinese agency that armed the Khmer Rouge",
+     "The UN body that ran Cambodia before the 1993 election"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why was Tet a turning point?",
+    "options": [
+     "It gave the communists control of all the cities in the South",
+     "It led to the first use of US combat troops in Vietnam",
+     "It broke the American public's belief that the war was being won",
+     "It ended the alliance between North Vietnam and the USSR"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Tet turn many Americans against the war?",
+    "options": [
+     "It was the first time that any US soldiers had been killed",
+     "It showed that victory was not near, as leaders had claimed",
+     "It led to the loss of Saigon and the end of the war",
+     "It showed that US forces had lost all of their battles"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did secret bombing of Cambodia lead to?",
+    "options": [
+     "More protest at home when it became known",
+     "The quick end of the war on US terms in 1970",
+     "The end of the draft and of all protest marches",
+     "Support for Nixon from most university students"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did North Vietnam gain from the peace of 1973?",
+    "options": [
+     "It was given control of Saigon straight away",
+     "It received weapons from the United States",
+     "It won a promise that Cambodia would be neutral",
+     "Its troops were allowed to stay in the South"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the USA not win in spite of its firepower?",
+    "options": [
+     "Its methods won over villages but could not find enough soldiers for the war",
+     "Its army was always smaller than the Vietcong and had no helicopters or aircraft",
+     "Its methods destroyed villages and could not build support for a weak government",
+     "Its leaders had refused to use bombs and had kept all troops inside Saigon"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was Nixon's \"madman\" idea?",
+    "options": [
+     "To persuade doctors that Ho Chi Minh was not fit to rule",
+     "To make Hanoi fear that he might do anything to end the war",
+     "To let the generals decide each move without telling him",
+     "To pretend that the war was over and to stop all the talks"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Nixon hope for help from Moscow and Beijing?",
+    "options": [
+     "They armed North Vietnam and could press it to make a deal",
+     "They armed South Vietnam and could force it to surrender",
+     "They had troops in Saigon and could bring them home",
+     "They had offered to pay for the rebuilding of the North"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Paris Peace Accords of January 1973 say?",
+    "options": [
+     "US troops would stay, but North Vietnamese troops had to leave the South",
+     "Vietnam would be united at once under a government chosen by the USA",
+     "Cambodia would be divided between Thailand and North Vietnam",
+     "US troops would leave, but North Vietnamese troops could stay in the South"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did South Vietnam collapse so quickly in 1975?",
+    "options": [
+     "US troops had changed sides, and Thieu had joined the government in Hanoi",
+     "The South had more tanks but had sent them all to fight in Cambodia",
+     "US aid had been cut, morale was low and Thieu ordered a chaotic retreat",
+     "The people had voted to join the North in an election held by the UN"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Sihanouk try to keep Cambodia safe?",
+    "options": [
+     "He joined SEATO while letting US troops use Phnom Penh as a base",
+     "He claimed to be neutral while letting North Vietnam use the border areas",
+     "He gave up the throne while letting the French army return to the country",
+     "He invaded Laos while letting the Thais use the western provinces"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did US bombing affect Cambodia?",
+    "options": [
+     "It killed many civilians, drove people to the towns and helped the Khmer Rouge to recruit",
+     "It killed very few people, protected the towns and destroyed the Khmer Rouge for good",
+     "It was aimed only at Lon Nol's army and helped Sihanouk to return to power in 1973",
+     "It had been asked for by Pol Pot and helped to end the civil war within a few weeks"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the Khmer Rouge win the civil war?",
+    "options": [
+     "Lon Nol's government was popular, but Sihanouk's army had joined the North Vietnamese",
+     "They had more aircraft than the government and could bomb the capital at will",
+     "They were supported by US ground troops until the final attack on Phnom Penh",
+     "Lon Nol's government was corrupt, and Sihanouk's name brought peasants to the rebels"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Pol Pot empty the cities?",
+    "options": [
+     "He wanted new factories and saw farmers as his enemies",
+     "He feared an earthquake and moved people to safe places",
+     "He wanted a farming society and saw city people as enemies",
+     "He had promised the cities to China as a reward for its help"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which groups did the Khmer Rouge target?",
+    "options": [
+     "Peasants with no land, miners and minorities who had supported the party in the war",
+     "Educated people, monks, officials and minorities such as the Vietnamese and Cham",
+     "Only foreigners, since all Khmers had been given equal shares of food and of housing",
+     "Only soldiers, since teachers and doctors were needed to build the new society"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did China influence the Khmer Rouge?",
+    "options": [
+     "It gave aid and a model in the Great Leap Forward and the Cultural Revolution",
+     "It gave orders to spare the educated and a model in Hong Kong's free trade",
+     "It sent an army to run the country and closed all of the prisons there",
+     "It refused all contact and supported the Vietnamese attack of 1978"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "About how many Cambodians died under the Khmer Rouge?",
+    "options": [
+     "Between 15,000 and 20,000, mostly soldiers of the old army",
+     "About 100,000, mostly in fighting on the border with Thailand",
+     "About 7 million, which was nearly the whole of the population",
+     "Between 1.5 and 2 million, about a fifth or more of the people"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Vietnam invade Cambodia?",
+    "options": [
+     "Khmer Rouge offers of land, trade with the USA and fear of the French",
+     "An order from the UN, which wished to put Pol Pot on trial",
+     "Khmer Rouge raids, attacks on ethnic Vietnamese and fear of China",
+     "A request from China, which wished to replace Pol Pot"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did China do in response to the invasion?",
+    "options": [
+     "It joined the Vietnamese in the march on Phnom Penh",
+     "It attacked northern Vietnam in February 1979",
+     "It broke with the Khmer Rouge and arrested Pol Pot",
+     "It gave back its seat at the UN in protest"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the UN go on giving Cambodia's seat to the Khmer Rouge side?",
+    "options": [
+     "The USA, China and others opposed the Vietnamese occupation more than they opposed Pol Pot",
+     "The UN had not heard of the killings and believed that Pol Pot was still a popular ruler",
+     "The Vietnamese had asked for this, as they wished to work with Pol Pot's government",
+     "The Soviet Union had demanded it as the price of its support for the war in Afghanistan"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What made the Paris settlement of 1991 possible?",
+    "options": [
+     "The Khmer Rouge had won, Vietnam had surrendered and the UN had given up",
+     "China had taken over the country, and Vietnam had been divided once again",
+     "The USA had landed troops, and all the armed groups had been destroyed",
+     "The Cold War was ending, Vietnam had withdrawn and outside powers wanted peace"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "How successful was Nixon in Vietnam?",
+    "options": [
+     "US troops won the war, and the South stayed free from the North",
+     "US troops stayed, as the peace talks in Paris had failed by 1973",
+     "US troops came home, but the South fell two years after the peace",
+     "US troops came home at once, as he had promised in January 1969"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Was Tet a military or a political defeat for the USA?",
+    "options": [
+     "Military, since US forces lost every city, although trust in the government had increased",
+     "Political, since the attack was beaten back but trust in the government's claims was broken",
+     "Neither, since the attack was cancelled and the news of it did not reach the USA for years",
+     "Both, since US troops had to leave Vietnam in the same month and Johnson was put on trial"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the main reason for US failure in Vietnam?",
+    "options": [
+     "The North's will to win was greater than America's, and the South never built a state that people would defend",
+     "The North had better weapons in every field, and the South had fought on the same side as the communists",
+     "The USA had never sent ground troops, and the South had been left to fight alone from the start of the war",
+     "The UN had ordered the USA to stop fighting, and the South had asked for a communist government in 1968"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How far was the USA to blame for the rise of the Khmer Rouge?",
+    "options": [
+     "It created the movement, because Pol Pot had been trained in the USA and paid by Nixon to overthrow Sihanouk",
+     "It had no influence at all, because no American bombs had ever fallen on Cambodia at any time before 1975",
+     "It stopped the movement, because the invasion of 1970 had destroyed its bases and most of its leaders",
+     "Its bombing and support for Lon Nol helped to create the conditions, but Pol Pot's ideas and choices were his own"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Was the Khmer Rouge regime communist, nationalist or something else?",
+    "options": [
+     "It followed the Soviet model closely, with large factories, schools and new cities",
+     "It was a royal government, with communist ministers and a free press in the capital",
+     "It joined extreme communism with racial nationalism and a hatred of towns and learning",
+     "It was a religious movement, led by monks who wanted to bring back old customs"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Was the Vietnamese invasion of 1978 a liberation or a conquest?",
+    "options": [
+     "It was only a conquest, because the Khmer Rouge had ruled well and the people had asked for no change",
+     "It ended a murderous regime, but it also served Vietnam's interests and led to a ten-year occupation",
+     "It was only a liberation, because Vietnamese troops left within a week and played no part in politics",
+     "It was neither, because the troops had been sent by the UN and included soldiers from several countries"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How successful was the UN in Cambodia?",
+    "options": [
+     "It ran a fair election with a high turnout, but failed to disarm the armed groups",
+     "It disarmed all of the armed groups, but was unable to hold any kind of election",
+     "It put Pol Pot on trial at once, but then handed the country over to Vietnam",
+     "It failed completely, because nobody voted and the king was not allowed to return"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the outside powers treat Cambodia between 1970 and 1991?",
+    "options": [
+     "Mostly as a valued friend, with large amounts of aid for its people",
+     "Mostly with indifference, since no foreign country had been involved",
+     "Mostly as an equal, since its leaders had been asked to every summit",
+     "Mostly as a piece in their own rivalries, with little thought for its people"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which overall judgement on the years 1968 to 1993 is best supported?",
+    "options": [
+     "The end of the US war brought peace at once, because all of the communist states were close friends",
+     "The wars were won by the USA, because both Vietnam and Cambodia had become its allies by 1975",
+     "The end of the US war did not bring peace, because rivalries between communist states took its place",
+     "The wars had no lasting effect, because the old French system had been restored in both countries"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which best explains why peace came to Vietnam in 1975 but to Cambodia only in the 1990s?",
+    "options": [
+     "Vietnam's war was ended by the UN, while Cambodia's had not begun until the year 1991",
+     "Vietnam's war ended in one side's victory, while Cambodia's was kept going by outside rivals",
+     "Vietnam had no foreign friends, while Cambodia had been occupied by the USA until 1990",
+     "Vietnam held free elections in 1975, while Cambodia had refused all offers of help from abroad"
+    ],
+    "answer": 1
+   }
+  ]
+ },
  "Y223.1": {
   "name": "Cold War in Europe: Origins to 1945",
   "green": [

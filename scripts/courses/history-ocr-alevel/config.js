@@ -112,6 +112,7 @@ module.exports = {
     ...list('Y219', 'Russia', ['The Rule of Nicholas II', 'The 1917 Revolutions', 'The Civil War and Lenin', 'The Rule of Stalin']),
     ...list('Y220', 'Italy', ['Italy, 1896–1915', 'Italy, 1915–25', 'Fascist Domestic Policy, 1925–43', 'Fascist Foreign Policy, 1922–43']),
     ...list('Y221', 'Germany', ['The Weimar Republic, 1919–33', 'The Nazi Dictatorship, 1933–39', 'War and Defeat, 1939–49', 'Divided Germany, 1949–63']),
+    ...list('Y222', 'The Cold War in Asia', ['Western Policies in Post-War Asia, 1945–79', 'The Korean War, 1950–53, and its Impact', 'Indochina, 1945–67', 'Wars in Vietnam and Cambodia, 1968–93']),
     ...list('Y223', 'Cold War in Europe', ['Origins to 1945', 'Development, 1946–55', 'The Cold War, 1956–84', 'The End, 1984–95']),
     ...list('Y224', 'Apartheid and Reconciliation', ['Establishing Apartheid, 1948–54', 'Apartheid and Growing Resistance, 1955–78', 'The Collapse of Apartheid, 1978–89', 'A New South Africa, 1989–99']),
     ...list('Y306', 'Tudor Rebellions', ['Causes', 'Frequency and Nature', 'Impact on Government', 'Maintaining Stability', 'Depth Study: Pilgrimage of Grace', 'Depth Study: Western Rebellion', 'Depth Study: Tyrone’s Rebellion']),

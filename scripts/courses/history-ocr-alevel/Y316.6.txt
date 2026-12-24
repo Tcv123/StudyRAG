@@ -84,3 +84,4 @@ E25 | Peel was O'Connell's most dangerous opponent. | For: police, 1825; Against
 E25 | The Tithe War achieved more than the Lichfield House compact. | War: 1838; Compact: Drummond; links; Judgement
 E25 | O'Connell's career reached its height in 1829. | For: Act; Against: 1835 to 1841, 1843; Judgement
 E25 | British governments handled Ireland badly in the years 1823 to 1841. | For: delay, coercion; Against: reforms; Judgement
+E25 | The House of Lords was the greatest obstacle to reform in Ireland in the years 1830 to 1841. | For: tithes, councils, Church; Against: Whig divisions, landlords, disorder; Judgement

@@ -85,3 +85,4 @@ E25 | Only the outbreak of war prevented civil war in Ireland in 1914. | For: ar
 E25 | The crisis of 1912 to 1914 made the Easter Rising possible. | For: Volunteers, guns, example; Against: war, IRB, 1916 executions; Judgement
 E25 | Partition was already certain by September 1914. | For: exclusion accepted in principle; Against: area, time limit, 1916 to 1920; Judgement
 E25 | Redmond achieved all that a constitutional leader could have achieved by 1914. | For: Act; Against: Ulster, suspension; Judgement
+E25 | George V's role in the crisis of 1914 was of little importance. | For: failed conference, ministers decide; Against: pressure for talks, assent; Judgement
