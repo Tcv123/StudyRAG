@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 3.1 — Production and the Supply Chain</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.1 Production and the Supply Chain</h1>
+<p class="spec-ref">Eduqas GCSE Business Studies (C510) &mdash; Components 1 and 2 (Business operations)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know how goods are made, how technology affects production, and how a business buys, stores and moves the things that it needs.</p>
+
+<h2>1. Methods of production</h2>
+
+<div class="definition">
+    <strong>Production</strong> is turning materials into goods, or providing a service.
+</div>
+
+<table>
+    <tr><th></th><th>Job</th><th>Flow</th></tr>
+    <tr><td><strong>What it is</strong></td><td>One item at a time, made to order</td><td>Many identical items, made without stopping</td></tr>
+    <tr><td><strong>Example</strong></td><td>A wedding dress</td><td>Cans of cola</td></tr>
+    <tr><td><strong>Workers</strong></td><td>Highly skilled</td><td>Fewer skills, helped by machines</td></tr>
+    <tr><td><strong>Cost of each item</strong></td><td>High</td><td>Low</td></tr>
+    <tr><td><strong>Choice for customers</strong></td><td>Each can be different</td><td>All the same</td></tr>
+</table>
+
+<h3>Job production</h3>
+
+<p><strong>Benefits:</strong> the product fits the customer's wishes, quality is high, workers take pride in it, and the firm can charge more.</p>
+
+<p><strong>Drawbacks:</strong> it is slow, labour costs are high, and there are few discounts for buying materials in bulk.</p>
+
+<h3>Batch production</h3>
+
+<p>A <strong>batch</strong> is a group of identical items. The firm makes one batch, resets its machines and then makes another. A bakery makes 100 white rolls and then 100 brown rolls.</p>
+
+<p><strong>Benefits:</strong> it gives customers some choice, and each item costs less than in job production.</p>
+
+<p><strong>Drawbacks:</strong> time is lost when machines are cleaned and reset, and stock has to be stored between batches.</p>
+
+<h3>Flow production</h3>
+
+<p><strong>Benefits:</strong> output is very high, the cost of each item is low, and every item is the same.</p>
+
+<p><strong>Drawbacks:</strong> the machines cost a lot, work can be boring, it is hard to change the product, and one breakdown stops the whole line.</p>
+
+<h3>Which method is best?</h3>
+
+<p>It depends on <strong>how many</strong> will sell, <strong>how different</strong> each one must be and <strong>how much</strong> the firm can spend. Flow production pays only when demand is high, because the cost of the machines must be shared by many items.</p>
+
+<h2>2. Technology in production</h2>
+
+<p><strong>Automation</strong> means using machines, computers and robots to do the work.</p>
+
+<table>
+    <tr><th>Helps with</th><th>Problem</th></tr>
+    <tr><td><strong>Cost:</strong> fewer wages for each item</td><td>Expensive to buy and repair</td></tr>
+    <tr><td><strong>Productivity:</strong> works fast and for long hours</td><td>Staff may lose their jobs or need training</td></tr>
+    <tr><td><strong>Quality:</strong> the same each time</td><td>Less personal</td></tr>
+    <tr><td><strong>Flexibility:</strong> some robots can be reprogrammed</td><td>Many can do only one task</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Productivity</strong> is the amount made by each worker or machine in a certain time.
+</div>
+
+<p><strong>Worked example.</strong> <em>A factory with 50 workers makes 6,000 chairs a week. After training, it makes 6,900.</em></p>
+
+<div class="answer">
+    <p>Before = 6,000 ÷ 50 = 120 chairs each</p>
+    <p>After = 6,900 ÷ 50 = 138 chairs each</p>
+    <p>Increase = 18 ÷ 120 × 100 = 15%</p>
+</div>
+
+<p>When productivity rises, each item costs less to make. The firm can cut its price to compete or keep more profit.</p>
+
+<h2>3. Managing stock</h2>
+
+<div class="definition">
+    <strong>Stock</strong> is the materials, part-finished goods and finished goods that a business holds.
+</div>
+
+<table>
+    <tr><th>Too much stock</th><th>Too little stock</th></tr>
+    <tr><td>Storage costs</td><td>Production may stop</td></tr>
+    <tr><td>Cash is tied up</td><td>Customers may go elsewhere</td></tr>
+    <tr><td>Goods may go out of date</td><td>No bulk discounts</td></tr>
+</table>
+
+<h3>Just in time (JIT)</h3>
+
+<p>Materials arrive <strong>just before</strong> they are needed, so very little is stored.</p>
+
+<table>
+    <tr><th>Benefits</th><th>Drawbacks</th></tr>
+    <tr><td>Lower storage costs</td><td>A late delivery stops production</td></tr>
+    <tr><td>Less waste</td><td>Few bulk discounts</td></tr>
+    <tr><td>Cash is free for other uses</td><td>Needs very reliable suppliers</td></tr>
+    <tr><td>Easy to change to new products</td><td>Many small deliveries</td></tr>
+</table>
+
+<h2>4. Working with suppliers</h2>
+
+<div class="definition">
+    <strong>Procurement</strong> means finding and buying what a business needs: deciding what is needed, choosing a supplier, ordering and checking the delivery.
+</div>
+
+<p>What makes a good supplier?</p>
+
+<ul>
+    <li><strong>Price:</strong> is it good value? Is there a bulk discount?</li>
+    <li><strong>Quality:</strong> poor materials lead to poor products.</li>
+    <li><strong>Reliability:</strong> does it deliver the right goods on time?</li>
+    <li><strong>Availability:</strong> can it meet a sudden large order?</li>
+    <li><strong>Trust:</strong> does it behave honestly and pay its own workers fairly?</li>
+</ul>
+
+<p>The cheapest supplier is not always the best. A firm that builds a good relationship may get help when it has a problem.</p>
+
+<h2>5. Logistics and the supply chain</h2>
+
+<div class="definition">
+    <strong>Logistics</strong> is moving and storing goods so that they arrive in the right place at the right time.
+</div>
+
+<p>The <strong>supply chain</strong> is every step from raw material to customer. A shorter chain is often faster and easier to control. A longer one may be cheaper, but more can go wrong.</p>
+
+<p>Good logistics <strong>cut costs</strong>, protect the firm's <strong>reputation</strong> and keep customers <strong>satisfied</strong>. A firm must balance low cost against good service.</p>
+
+<h2>6. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> a 6-mark "analyse" question about JIT.</p>
+
+<p><em>Context: Fresh Bowl makes salads for offices. It has a small kitchen and gets vegetables delivered each morning.</em></p>
+
+<div class="answer">
+    <p>Fresh Bowl has only a small kitchen, so having vegetables delivered each morning means that it does not need to pay for a cold store. Salad also goes off quickly. Daily deliveries mean that less is thrown away, which lowers its costs, and the salads are fresher than those of rivals. This may lead offices to order again. However, if a lorry is late one morning, it will have nothing to sell at lunchtime.</p>
+</div>
+
+<h2>7. Weighing up a decision</h2>
+
+<p><em>Should Fresh Bowl keep two days of stock instead?</em></p>
+
+<p><strong>For:</strong> a late lorry would no longer mean a lost day of sales.</p>
+
+<p><strong>Against:</strong> it has no space, and older salad would be less fresh, which is what customers pay for.</p>
+
+<p><strong>Judgement:</strong> it should stay with daily deliveries but have a second supplier that it can call. This keeps food fresh and reduces the risk at little cost.</p>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Saying that flow production is "better" than job production. It depends on the product.</li>
+    <li>Saying that JIT means having no stock at all. It means very little.</li>
+    <li>Confusing <strong>procurement</strong> (buying) with <strong>logistics</strong> (moving and storing).</li>
+    <li>Confusing <strong>production</strong> (how much is made) with <strong>productivity</strong> (how much each worker makes).</li>
+    <li>Judging a supplier on price alone.</li>
+</ul>
+
+<div class="exam-tip">Link production to other parts of the business. The method of production affects cost, so it affects price. It also affects quality, so it affects promotion.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you describe each method of production and give an example?</li>
+    <li>Can you give two benefits and two drawbacks of automation?</li>
+    <li>Can you explain just in time and its risks?</li>
+    <li>Can you name five things to look for in a supplier?</li>
+    <li>Can you work out productivity?</li>
+</ul>
+
+</div>
+</body>
+</html>

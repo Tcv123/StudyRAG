@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 3.5.4A — Marketing Mix: Product and Price</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.5.4A Marketing Mix: Product and Price</h1>
+<p class="spec-ref">AQA GCSE Business Studies (8132) &mdash; Paper 2 (spec section 3.5.4)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know how a business designs and manages its products, how a product's sales change over time, and how prices are set. These are two of the four parts of the <strong>marketing mix</strong>.</p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 92" style="width:100%;max-width:700px;height:auto" role="img" aria-label="The four parts of the marketing mix" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="gb_mix" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#1e40af"/></marker></defs>
+<rect x="10" y="10" width="159.5" height="68" rx="8" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/><text x="89.75" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Product</text><text x="89.75" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">What is sold</text><rect x="183.5" y="10" width="159.5" height="68" rx="8" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/><text x="263.25" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Price</text><text x="263.25" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">What it costs</text><rect x="357" y="10" width="159.5" height="68" rx="8" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/><text x="436.75" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Promotion</text><text x="436.75" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">How people hear</text><rect x="530.5" y="10" width="159.5" height="68" rx="8" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/><text x="610.25" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Place</text><text x="610.25" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Where it is sold</text>
+</svg></div>
+
+<h2>1. Product</h2>
+
+<p>A good product meets the needs of its target market and stands out from rivals.</p>
+
+<h3>Differentiation</h3>
+
+<div class="definition">
+    <strong>Differentiation</strong> means making a product clearly different from its rivals.
+</div>
+
+<p>A business can do this through <strong>design</strong>, <strong>quality</strong>, <strong>branding</strong>, <strong>packaging</strong> or a <strong>unique selling point (USP)</strong>, which is a feature that no rival has. A product that stands out is easier to promote, and customers may pay more for it.</p>
+
+<h3>Invention and innovation</h3>
+
+<p>An <strong>invention</strong> is a new idea or product. <strong>Innovation</strong> turns the idea into something that people will buy. New products can bring growth, but they are risky: development costs a lot and many new products fail.</p>
+
+<h2>2. The product life cycle</h2>
+
+<div class="definition">
+    The <strong>product life cycle</strong> shows how the sales of a product change from its launch until it is no longer sold.
+</div>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 320" style="width:100%;max-width:700px;height:auto" role="img" aria-label="The product life cycle" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<line x1="60" y1="20" x2="60" y2="275" stroke="#1f2937" stroke-width="2"/><line x1="60" y1="275" x2="680" y2="275" stroke="#1f2937" stroke-width="2"/><text x="370" y="310" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Time</text><text transform="translate(22 147.5) rotate(-90)" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Sales</text><path d="M65,270 C120,268 160,262 200,240 C260,205 300,90 380,80 C440,74 480,80 520,110 C570,150 610,190 660,215" fill="none" stroke="#1e40af" stroke-width="2.5"/><path d="M480,82 C530,60 590,58 660,70" fill="none" stroke="#b91c1c" stroke-width="2.5"/><text x="620" y="48" text-anchor="middle" font-size="12" font-weight="700" fill="#b91c1c">Extension strategy</text><line x1="180" y1="30" x2="180" y2="275" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 4"/><line x1="330" y1="30" x2="330" y2="275" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 4"/><line x1="500" y1="30" x2="500" y2="275" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 4"/><text x="120" y="200" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Introduction</text><text x="255" y="60" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Growth</text><text x="415" y="60" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Maturity</text><text x="600" y="250" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Decline</text>
+</svg></div>
+
+<table>
+    <tr><th>Stage</th><th>Sales</th><th>What the business may do</th></tr>
+    <tr><td><strong>Introduction</strong></td><td>Low</td><td>Spend on promotion. It may make a loss.</td></tr>
+    <tr><td><strong>Growth</strong></td><td>Rising fast</td><td>Increase output and find more shops to sell it</td></tr>
+    <tr><td><strong>Maturity</strong></td><td>High and steady</td><td>Defend its share against rivals</td></tr>
+    <tr><td><strong>Decline</strong></td><td>Falling</td><td>Extend its life or stop making it</td></tr>
+</table>
+
+<p>Before the introduction there is a <strong>research and development</strong> stage. Money is spent, but nothing is sold.</p>
+
+<p>The length of the cycle varies. A toy linked to a film may last for months. A chocolate bar may stay in maturity for 50 years.</p>
+
+<h3>Extension strategies</h3>
+
+<div class="definition">
+    An <strong>extension strategy</strong> is an action that keeps sales up for longer.
+</div>
+
+<ul>
+    <li><strong>Update the product:</strong> new features or flavours</li>
+    <li><strong>New packaging</strong></li>
+    <li><strong>New target market:</strong> a different age group or country</li>
+    <li><strong>More advertising</strong></li>
+    <li><strong>Lower price</strong></li>
+</ul>
+
+<p>They cost money, so they are worth it only if the product still has a future. They would not have saved the video recorder.</p>
+
+<h3>Product portfolio</h3>
+
+<p>A <strong>product portfolio</strong> is the full range of products that a business sells. A good range has products at different stages, so that new ones replace those in decline.</p>
+
+<h3>The Boston Matrix</h3>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 520 330" style="width:100%;max-width:520px;height:auto" role="img" aria-label="The Boston Matrix" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<line x1="60" y1="20" x2="60" y2="285" stroke="#1f2937" stroke-width="2"/><line x1="60" y1="285" x2="500" y2="285" stroke="#1f2937" stroke-width="2"/><text x="280" y="320" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Market share: high on the left, low on the right</text><text transform="translate(22 152.5) rotate(-90)" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Market growth</text><rect x="70" y="25" width="205" height="122" rx="8" fill="#dbeafe" stroke="#1e40af"/><text x="172" y="83" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2937">Star</text><text x="172" y="105" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">High share, fast growth</text><rect x="285" y="25" width="205" height="122" rx="8" fill="#dbeafe" stroke="#1e40af"/><text x="387" y="83" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2937">Question mark</text><text x="387" y="105" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Low share, fast growth</text><rect x="70" y="155" width="205" height="122" rx="8" fill="#dbeafe" stroke="#1e40af"/><text x="172" y="213" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2937">Cash cow</text><text x="172" y="235" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">High share, slow growth</text><rect x="285" y="155" width="205" height="122" rx="8" fill="#dbeafe" stroke="#1e40af"/><text x="387" y="213" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2937">Dog</text><text x="387" y="235" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Low share, slow growth</text>
+</svg></div>
+
+<table>
+    <tr><th>Type</th><th>Market share</th><th>Market growth</th><th>What to do</th></tr>
+    <tr><td><strong>Star</strong></td><td>High</td><td>High</td><td>Invest to keep the lead</td></tr>
+    <tr><td><strong>Cash cow</strong></td><td>High</td><td>Low</td><td>Use its profit to support others</td></tr>
+    <tr><td><strong>Question mark</strong></td><td>Low</td><td>High</td><td>Invest or drop</td></tr>
+    <tr><td><strong>Dog</strong></td><td>Low</td><td>Low</td><td>Often drop</td></tr>
+</table>
+
+<h2>3. Price</h2>
+
+<p>Price affects how many people buy, how much is earned on each sale, and what people think of the product. For most products, <strong>a higher price means lower demand</strong>.</p>
+
+<table>
+    <tr><th>Method</th><th>How it works</th><th>Best when</th><th>Drawback</th></tr>
+    <tr><td><strong>Skimming</strong></td><td>Start high and lower it later</td><td>The product is new and has few rivals</td><td>A high price puts some people off</td></tr>
+    <tr><td><strong>Penetration</strong></td><td>Start low to win customers</td><td>Entering a market with strong rivals</td><td>Little profit at first</td></tr>
+    <tr><td><strong>Competitive</strong></td><td>Charge about the same as rivals</td><td>Products are very similar</td><td>Must compete in other ways</td></tr>
+    <tr><td><strong>Cost-plus</strong></td><td>Cost + an amount for profit</td><td>A simple, safe method is wanted</td><td>Ignores rivals and customers</td></tr>
+    <tr><td><strong>Loss leader</strong></td><td>Sell one item below cost</td><td>A shop sells many items</td><td>Some people buy only that item</td></tr>
+</table>
+
+<p><strong>Worked example.</strong> <em>It costs £15 to make a hoodie. The business uses cost-plus pricing and adds 60%.</em></p>
+
+<div class="answer">
+    <p>Amount added = £15 × 0.60 = £9</p>
+    <p>Price = £15 + £9 = £24</p>
+</div>
+
+<h3>What affects price?</h3>
+
+<ul>
+    <li><strong>Costs:</strong> the price must cover them in the long run.</li>
+    <li><strong>Competitors:</strong> customers compare, and the internet makes this easy.</li>
+    <li><strong>The target market:</strong> what can they afford, and what do they expect?</li>
+    <li><strong>The product life cycle:</strong> a price may be high at launch and lower in decline.</li>
+    <li><strong>Technology:</strong> it can cut costs and lets firms change prices quickly.</li>
+</ul>
+
+<h2>4. How product and price work together</h2>
+
+<p>Price sends a message. A handmade watch at £20 would make people doubt its quality. A basic T-shirt at £90 would sell only with a famous brand. So price must fit the product, where it is sold and how it is promoted.</p>
+
+<p>A business that sells several products can also use one price to help another. A printer may be cheap because the firm earns its profit on the ink. A games console may be sold for little more than it costs because players then buy games for years. When you judge a price, ask what the customer will buy next.</p>
+
+<h2>5. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> a 9-mark "recommend" question about pricing.</p>
+
+<p><em>Context: Aroma has made a new candle that burns for 200 hours. It costs £7. Other candles burn for 40 hours and sell for £8. Aroma could charge £9 or £25.</em></p>
+
+<div class="answer">
+    <p>At £9, Aroma would earn only £2 a candle, but shoppers who compare it with an £8 candle would see much better value, so it could win market share fast. At £25, it would earn £18 a candle. The price can be justified because one candle lasts as long as five others, which would cost £40. However, shoppers may not notice this and see only a high price.</p>
+    <p>I would choose £25, with a label that says "lasts as long as five candles". The product is truly different, so Aroma does not need to be cheap. This depends on customers believing the claim, so it should offer proof, such as reviews.</p>
+</div>
+
+<h2>6. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up <strong>skimming</strong> (start high) and <strong>penetration</strong> (start low).</li>
+    <li>Saying that a lower price always means more revenue. Work it out: price × quantity.</li>
+    <li>Forgetting that a price cut reduces the profit on <strong>every</strong> item, even those that would have sold anyway.</li>
+    <li>Saying that every product goes through the life cycle at the same speed.</li>
+    <li>Putting a drawing of the life cycle in an answer without using it.</li>
+</ul>
+
+<div class="exam-tip">Name the stage of the life cycle in your answer. "Because the product is in <strong>maturity</strong> and has many rivals…" shows clear knowledge.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you name and describe the four stages of the product life cycle?</li>
+    <li>Can you explain four pricing methods and when each is best?</li>
+    <li>Can you work out a cost-plus price?</li>
+    <li>Can you explain three factors that affect price?</li>
+    <li>Can you say why differentiation matters?</li>
+</ul>
+
+</div>
+</body>
+</html>

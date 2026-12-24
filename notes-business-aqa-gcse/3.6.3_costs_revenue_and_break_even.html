@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 3.6.3 — Costs, Revenue and Break-even</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.6.3 Costs, Revenue and Break-even</h1>
+<p class="spec-ref">AQA GCSE Business Studies (8132) &mdash; Paper 2 (spec section 3.6.3)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to be able to work out revenue, costs and profit, and to understand what the break-even point tells a business.</p>
+
+<h2>1. Revenue</h2>
+
+<div class="definition">
+    <strong>Revenue</strong> is the money that a business receives from selling its goods or services.
+</div>
+
+<p><strong>Revenue = selling price × quantity sold</strong></p>
+
+<div class="answer">
+    <p>A café sells 240 cakes at £2.50. Revenue = 240 × £2.50 = £600</p>
+</div>
+
+<p>A business can raise revenue by selling <strong>more</strong> or by charging a <strong>higher price</strong>. But a higher price may mean fewer sales.</p>
+
+<h2>2. Costs</h2>
+
+<table>
+    <tr><th>Type</th><th>What it means</th><th>Examples</th></tr>
+    <tr><td><strong>Fixed costs</strong></td><td>Stay the same whatever the output</td><td>Rent, insurance, salaries, loan payments</td></tr>
+    <tr><td><strong>Variable costs</strong></td><td>Change as output changes</td><td>Raw materials, packaging, parts</td></tr>
+    <tr><td><strong>Total costs</strong></td><td>Fixed + variable</td><td>Everything that the firm spends</td></tr>
+</table>
+
+<p><strong>Total variable costs = variable cost per unit × number of units</strong></p>
+
+<p><strong>Total costs = fixed costs + total variable costs</strong></p>
+
+<p>Fixed does not mean that a cost can never change. Rent can go up. It means that it does not depend on <strong>how much is made</strong>.</p>
+
+<h2>3. Profit and loss</h2>
+
+<p><strong>Profit = total revenue − total costs</strong></p>
+
+<p>If the answer is negative, the business has made a <strong>loss</strong>.</p>
+
+<p><strong>Worked example.</strong> <em>A business makes picture frames. Fixed costs are £1,800 a month. Each frame costs £5 to make and sells for £11. It sells 420 in a month.</em></p>
+
+<div class="answer">
+    <p>Revenue = 420 × £11 = £4,620</p>
+    <p>Variable costs = 420 × £5 = £2,100</p>
+    <p>Total costs = £1,800 + £2,100 = £3,900</p>
+    <p>Profit = £4,620 − £3,900 = £720</p>
+</div>
+
+<h2>4. Break-even</h2>
+
+<div class="definition">
+    A business <strong>breaks even</strong> when its total revenue is equal to its total costs. It makes no profit and no loss.
+</div>
+
+<ul>
+    <li>Sell <strong>fewer</strong> than this, and it makes a <strong>loss</strong>.</li>
+    <li>Sell <strong>more</strong>, and it makes a <strong>profit</strong>.</li>
+</ul>
+
+<h3>Reading a break-even chart</h3>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 620 380" style="width:100%;max-width:620px;height:auto" role="img" aria-label="A break-even chart" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<line x1="60" y1="20" x2="60" y2="335" stroke="#1f2937" stroke-width="2"/><line x1="60" y1="335" x2="600" y2="335" stroke="#1f2937" stroke-width="2"/><text x="330" y="370" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Output (units)</text><text transform="translate(22 177.5) rotate(-90)" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Costs and revenue (£)</text><line x1="60" y1="235" x2="560" y2="235" stroke="#9ca3af" stroke-width="2.5"/><line x1="60" y1="235" x2="560" y2="110" stroke="#b91c1c" stroke-width="2.5"/><line x1="60" y1="335" x2="560" y2="35" stroke="#1e40af" stroke-width="2.5"/><text x="566" y="228" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937">Fixed costs</text><text x="566" y="150" text-anchor="end" font-size="13" font-weight="700" fill="#b91c1c">Total costs</text><text x="500" y="45" text-anchor="middle" font-size="13" font-weight="700" fill="#1e40af">Revenue</text><circle cx="346" cy="163.5" r="5" fill="#1f2937"/><line x1="346" y1="163" x2="346" y2="335" stroke="#1f2937" stroke-width="1.5" stroke-dasharray="5 4"/><line x1="470" y1="89" x2="470" y2="335" stroke="#1f2937" stroke-width="1.5" stroke-dasharray="5 4"/><text x="346" y="350" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2937">Break-even</text><text x="470" y="350" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2937">Actual output</text><line x1="350" y1="315" x2="466" y2="315" stroke="#15803d" stroke-width="2"/><text x="408" y="308" text-anchor="middle" font-size="12" font-weight="700" fill="#15803d">Margin of safety</text><text x="180" y="295" text-anchor="middle" font-size="13" font-weight="700" fill="#b91c1c">Loss</text><text x="512" y="102" text-anchor="middle" font-size="13" font-weight="700" fill="#15803d">Profit</text>
+</svg></div>
+
+<ul>
+    <li>The <strong>fixed cost</strong> line is flat, because these costs do not change.</li>
+    <li>The <strong>total cost</strong> line starts where fixed costs meet the side axis, and then rises.</li>
+    <li>The <strong>revenue</strong> line starts at zero. If nothing is sold, no money comes in.</li>
+    <li><strong>Break-even</strong> is where revenue and total costs cross. Read down to find the number of units.</li>
+    <li>The gap between the lines shows the <strong>profit</strong> or <strong>loss</strong> at any level of output.</li>
+    <li>The <strong>margin of safety</strong> is the gap between actual output and break-even. It shows how far sales can fall before there is a loss.</li>
+</ul>
+
+<p>You may be asked to read or complete a chart in the exam. You do not need to draw one from the beginning or use a formula.</p>
+
+<h2>5. What changes the break-even point?</h2>
+
+<table>
+    <tr><th>Change</th><th>Break-even point</th><th>Why</th></tr>
+    <tr><td>Price goes up</td><td>Falls</td><td>Each sale brings in more</td></tr>
+    <tr><td>Price goes down</td><td>Rises</td><td>Each sale brings in less</td></tr>
+    <tr><td>Variable cost goes up</td><td>Rises</td><td>Each unit leaves less to cover fixed costs</td></tr>
+    <tr><td>Fixed costs go up</td><td>Rises</td><td>There is more to cover</td></tr>
+    <tr><td>Any cost goes down</td><td>Falls</td><td>There is less to cover</td></tr>
+</table>
+
+<h2>6. How useful is break-even?</h2>
+
+<table>
+    <tr><th>Useful because…</th><th>Limited because…</th></tr>
+    <tr><td>It shows how much must be sold</td><td>It assumes that everything made is sold</td></tr>
+    <tr><td>It lets a firm test "what if" ideas</td><td>Costs and prices may change</td></tr>
+    <tr><td>It helps with setting prices</td><td>It is harder if a firm sells many products</td></tr>
+    <tr><td>It can support a loan application</td><td>It is only as good as the figures used</td></tr>
+</table>
+
+<p>It does <strong>not</strong> tell a firm how much it <strong>will</strong> sell.</p>
+
+<h2>7. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> a 6-mark "analyse" question about costs.</p>
+
+<p><em>Context: Pots makes plant pots. It sells 1,000 a month and breaks even at 940. The price of clay is about to rise.</em></p>
+
+<div class="answer">
+    <p>Clay is a variable cost, so each pot will cost more to make. If Pots keeps its price the same, it will earn less on each one, so its break-even point will go above 940. As it sells only 1,000 a month, even a small rise could turn its profit into a loss. Pots may have to raise its price, but this could lead some customers to buy cheaper plastic pots.</p>
+</div>
+
+<h2>8. Weighing up a decision</h2>
+
+<p><em>Should Pots raise its price from £4 to £4.50?</em></p>
+
+<p><strong>For:</strong> each pot would bring in 50p more, so the break-even point would fall. Pots needs this extra room, because it now sells only 60 more than break-even.</p>
+
+<p><strong>Against:</strong> shoppers may choose a cheaper pot. If sales fell by more than the price rise makes up for, profit would be lower.</p>
+
+<p><strong>Judgement:</strong> a small rise is sensible, because the price of clay is going up for its rivals too. Pots should watch its sales closely in the first month.</p>
+
+<h2>9. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up <strong>revenue</strong> and <strong>profit</strong>. Revenue comes before any costs are taken away.</li>
+    <li>Forgetting to multiply the variable cost by the number of units.</li>
+    <li>Calling wages variable without thinking. A manager's yearly salary is fixed. Pay for each item made is variable.</li>
+    <li>Leaving out the units: £ for money, and units or items for output.</li>
+    <li>Thinking that break-even means success. It means only that there is no loss.</li>
+</ul>
+
+<div class="exam-tip">Show every step. If your final answer is wrong, you can still get marks for the method.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give three fixed and three variable costs?</li>
+    <li>Can you work out revenue, total costs and profit?</li>
+    <li>Can you find the break-even point on a chart?</li>
+    <li>Can you say what happens to break-even when price or costs change?</li>
+    <li>Can you give two limits of break-even analysis?</li>
+</ul>
+
+</div>
+</body>
+</html>

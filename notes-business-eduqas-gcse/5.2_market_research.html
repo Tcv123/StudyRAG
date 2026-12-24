@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 5.2 — Market Research</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>5.2 Market Research</h1>
+<p class="spec-ref">Eduqas GCSE Business Studies (C510) &mdash; Components 1 and 2 (Marketing)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know why businesses do market research, the methods that they use, and how to judge and use the results.</p>
+
+<h2>1. Why do market research?</h2>
+
+<div class="definition">
+    <strong>Market research</strong> means collecting and studying information about customers, competitors and the market.
+</div>
+
+<p>Its purpose is to:</p>
+
+<ul>
+    <li>find out what <strong>customers need</strong> and what they will pay</li>
+    <li>spot <strong>gaps in the market</strong></li>
+    <li>learn about <strong>competitors</strong></li>
+    <li><strong>reduce the risk</strong> of a costly mistake</li>
+    <li>help managers to make <strong>decisions</strong> based on evidence</li>
+</ul>
+
+<p>Research does not remove risk. It makes a good decision more likely.</p>
+
+<h2>2. Primary research</h2>
+
+<div class="definition">
+    <strong>Primary research</strong> collects new information first-hand.
+</div>
+
+<table>
+    <tr><th>Method</th><th>What happens</th><th>Good for</th><th>Watch out for</th></tr>
+    <tr><td><strong>Questionnaire or survey</strong></td><td>Many people answer the same questions</td><td>Large numbers, easy to compare</td><td>Few may reply, and answers can be short</td></tr>
+    <tr><td><strong>Interview</strong></td><td>One person is asked in depth</td><td>Detail and complex questions</td><td>Slow and costly</td></tr>
+    <tr><td><strong>Focus group</strong></td><td>Six to ten people discuss a product</td><td>Opinions and new ideas</td><td>Loud people may influence others</td></tr>
+    <tr><td><strong>Observation</strong></td><td>Watching what people do</td><td>Seeing real behaviour</td><td>Does not tell you why</td></tr>
+    <tr><td><strong>Product trial</strong></td><td>People test the product</td><td>Finding faults before launch</td><td>A rival may see it</td></tr>
+</table>
+
+<table>
+    <tr><th>Advantages</th><th>Disadvantages</th></tr>
+    <tr><td>Up to date</td><td>Takes time</td></tr>
+    <tr><td>Fits the firm's own questions</td><td>Can be expensive</td></tr>
+    <tr><td>Rivals do not have it</td><td>A poor sample gives poor results</td></tr>
+</table>
+
+<h2>3. Secondary research</h2>
+
+<div class="definition">
+    <strong>Secondary research</strong> uses information that someone else has already collected.
+</div>
+
+<p><strong>Sources:</strong> the internet, newspapers and magazines, market reports, government data such as the <strong>census</strong>, and the firm's own past <strong>sales records</strong>.</p>
+
+<table>
+    <tr><th>Advantages</th><th>Disadvantages</th></tr>
+    <tr><td>Quick to find</td><td>May be out of date</td></tr>
+    <tr><td>Often free or cheap</td><td>May not fit the firm's needs</td></tr>
+    <tr><td>Can cover the whole country</td><td>Rivals can use it too</td></tr>
+</table>
+
+<p>Many firms start with secondary research to understand the market. They then use primary research to answer their own questions.</p>
+
+<h3>Social media</h3>
+
+<p>Comments, reviews and online polls give fast and cheap feedback. But the people who post may not be typical. Those who are very happy or very angry are the most likely to write.</p>
+
+<h2>4. Qualitative and quantitative data</h2>
+
+<table>
+    <tr><th></th><th>Qualitative</th><th>Quantitative</th></tr>
+    <tr><td><strong>What it is</strong></td><td>Opinions, feelings, reasons</td><td>Numbers</td></tr>
+    <tr><td><strong>Example</strong></td><td>"The seats are too hard"</td><td>62% rated the seats as poor</td></tr>
+    <tr><td><strong>Strength</strong></td><td>Explains <strong>why</strong></td><td>Easy to compare and put in charts</td></tr>
+    <tr><td><strong>Weakness</strong></td><td>Hard to add up</td><td>Does not explain the reason</td></tr>
+</table>
+
+<p>To remember which is which: <strong>quant</strong>itative is about <strong>quant</strong>ity.</p>
+
+<h2>5. Is the research reliable?</h2>
+
+<p>Ask these questions:</p>
+
+<ol>
+    <li><strong>Size:</strong> were enough people asked?</li>
+    <li><strong>Sample:</strong> were they the right people? A survey about skateboards should include skateboarders.</li>
+    <li><strong>Bias:</strong> were the questions fair? "Why do you love our shop?" pushes people towards one answer.</li>
+    <li><strong>Date:</strong> is it recent?</li>
+    <li><strong>Source:</strong> who collected it, and why?</li>
+</ol>
+
+<p>People do not always do what they say. Someone may tell you that they would pay £30, and then not buy.</p>
+
+<h2>6. Using data</h2>
+
+<p>You may be asked to read a table or chart, or to work out a figure.</p>
+
+<p><strong>Market share</strong> = sales of the business ÷ total market sales × 100</p>
+
+<p><strong>Worked example.</strong> <em>The market for scooters in a city is worth £750,000. Ride On has sales of £180,000.</em></p>
+
+<div class="answer">
+    <p>Market share = £180,000 ÷ £750,000 × 100 = 24%</p>
+</div>
+
+<p><strong>Market size</strong> is the total sales in the market. If you know the share and the sales, you can work backwards.</p>
+
+<div class="answer">
+    <p>If a firm sells £60,000 and has a 15% share, market size = £60,000 ÷ 0.15 = £400,000</p>
+</div>
+
+<p><strong>Percentage change</strong> = change ÷ original × 100</p>
+
+<p>When you describe a chart, say what the <strong>trend</strong> is, use a <strong>figure</strong>, and then say what it <strong>means for the business</strong>.</p>
+
+<h2>7. Choosing the best method</h2>
+
+<table>
+    <tr><th>If the business…</th><th>Use</th></tr>
+    <tr><td>Has little money or time</td><td>Secondary research, a short online survey</td></tr>
+    <tr><td>Wants to know <strong>why</strong> people like something</td><td>Interviews or a focus group</td></tr>
+    <tr><td>Wants to know <strong>how many</strong> people would buy</td><td>A large survey</td></tr>
+    <tr><td>Has a new product to test</td><td>A product trial</td></tr>
+    <tr><td>Wants to study the whole country</td><td>Government data or a market report</td></tr>
+</table>
+
+<h2>8. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> a 6-mark "analyse" question about research.</p>
+
+<p><em>Context: Pedal plans to hire out bikes in a seaside town. It has asked 200 visitors on the seafront how much they would pay.</em></p>
+
+<div class="answer">
+    <p>Asking 200 visitors on the seafront gives Pedal primary data from the people who are most likely to hire a bike. This means that the prices they suggest should be realistic, so Pedal is less likely to charge too much and lose customers. However, if all 200 were asked on one sunny day, the results may not show how few people would hire a bike in winter. Pedal could then buy more bikes than it needs.</p>
+</div>
+
+<h2>9. Weighing up a decision</h2>
+
+<p><em>Should Pedal spend £1,000 on a report about cycling across the UK?</em></p>
+
+<p><strong>For:</strong> it may show whether cycling is growing and who takes part.</p>
+
+<p><strong>Against:</strong> it will not say how many people want bikes in this one town. £1,000 could buy three more bikes.</p>
+
+<p><strong>Judgement:</strong> it should not buy the report. Local primary research is more useful to a business that serves one town, and free online data can show the national trend.</p>
+
+<h2>10. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up <strong>primary</strong> and <strong>secondary</strong>. Primary is new and first-hand.</li>
+    <li>Mixing up <strong>qualitative</strong> and <strong>quantitative</strong>.</li>
+    <li>Saying that internet research is always primary. Reading a website is secondary. An online survey that you write yourself is primary.</li>
+    <li>Saying that research guarantees success.</li>
+    <li>Suggesting an expensive method for a tiny business.</li>
+</ul>
+
+<div class="exam-tip">Say how the business will <strong>use</strong> the results. "It could ask customers" earns little. "It could ask customers what they would pay, and set its price to match" earns more.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give four purposes of market research?</li>
+    <li>Can you name four primary methods and three secondary sources?</li>
+    <li>Can you explain the difference between qualitative and quantitative data?</li>
+    <li>Can you work out market share and market size?</li>
+    <li>Can you say what makes research unreliable?</li>
+</ul>
+
+</div>
+</body>
+</html>

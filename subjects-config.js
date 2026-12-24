@@ -54,6 +54,7 @@
     'Sociology':           ['AQA', 'OCR', 'Eduqas'],
     // AQA is 7138 and OCR is H436 (first exams 2028). AQA 2027 (7132) and OCR 2027
     // (H431) are the old courses, last sat in summer 2027: remove them after that.
+    // GCSE: AQA is 8132, Edexcel is 1BS0, OCR is J204, Eduqas is C510.
     'Business Studies':    ['AQA', 'AQA 2027', 'Edexcel', 'OCR', 'OCR 2027', 'Eduqas'],
     // GCSE only. AQA is A (8062), Edexcel is B (1RB0), OCR is J625, Eduqas is C120 Route A.
     // The Catholic boards are separate courses: AQA B (8063), Edexcel A (1RA0) and Eduqas C120 Route B.
@@ -93,6 +94,8 @@
     // A-level History is one OCR course (H505); at GCSE it is OCR A and OCR B.
     'History':     ['OCR'],
     'English Literature': ['AQA A', 'AQA B'],
+    // The old A-level courses, last sat in summer 2027.
+    'Business Studies': ['AQA 2027', 'OCR 2027'],
   };
 
   // Subjects that are visible at A-Level / AS but not yet ready — render
@@ -102,7 +105,7 @@
   // GCSE subjects that are listed but have no notes or diagnostics yet.
   // Live at GCSE: Maths, Physics, Biology, Chemistry, Combined Science, Geography,
   // Computer Science, English Language, English Literature, History,
-  // Religious Studies, French, German, Spanish.
+  // Religious Studies, French, German, Spanish, Business Studies.
   const comingSoonGcse = [];
 
   // Despite the name (kept for existing callers), this checks the list for
@@ -130,6 +133,7 @@
     'French',
     'German',
     'Spanish',
+    'Business Studies',
   ];
 
   // Subjects that only have GCSE content — hidden at AS / A-Level.

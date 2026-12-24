@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 2.5.3 — Training, Development and Motivation</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.5.3 Training, Development and Motivation</h1>
+<p class="spec-ref">Edexcel GCSE Business Studies (1BS0) &mdash; Paper 2 (spec sections 2.5.3 and 2.5.4)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know why motivated staff matter, how a business can motivate them, and the different ways in which it can train them.</p>
+
+<h2>1. Why motivation matters</h2>
+
+<div class="definition">
+    <strong>Motivation</strong> is what makes a person want to work hard and do a job well.
+</div>
+
+<table>
+    <tr><th>Motivated staff…</th><th>So the business…</th></tr>
+    <tr><td>Work harder and faster</td><td>Has higher <strong>productivity</strong></td></tr>
+    <tr><td>Stay for longer</td><td>Has better <strong>staff retention</strong> and spends less on recruitment</td></tr>
+    <tr><td>Care about their work</td><td>Has better quality and happier customers</td></tr>
+    <tr><td>Are absent less often</td><td>Has fewer problems with covering shifts</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Staff turnover</strong> is the rate at which workers leave a business.
+</div>
+
+<div class="answer">
+    <p>If a firm has 80 workers and 12 leave in a year, staff turnover = 12 ÷ 80 × 100 = 15%</p>
+</div>
+
+<p>High staff turnover costs money and means that customers are often served by people who are new to the job.</p>
+
+<h2>2. Financial methods</h2>
+
+<table>
+    <tr><th>Method</th><th>What it is</th><th>Benefit</th><th>Drawback</th></tr>
+    <tr><td><strong>Wage</strong></td><td>Pay by the hour or week</td><td>Simple, and extra hours are paid</td><td>Does not reward effort</td></tr>
+    <tr><td><strong>Salary</strong></td><td>A fixed amount each year, paid monthly</td><td>Easy to plan</td><td>Does not reward extra effort</td></tr>
+    <tr><td><strong>Bonus</strong></td><td>Extra for meeting a target</td><td>Gives a clear goal</td><td>Upsets staff if the target is too hard</td></tr>
+    <tr><td><strong>Commission</strong></td><td>A share of what a person sells</td><td>Rewards good sellers</td><td>Staff may push customers too hard</td></tr>
+    <tr><td><strong>Promotion</strong></td><td>A better job, often with more pay</td><td>Rewards good work over time</td><td>Few places are available</td></tr>
+    <tr><td><strong>Fringe benefits</strong></td><td>Extras such as a company car or discount</td><td>Attracts and keeps staff</td><td>Not everyone wants the same extra</td></tr>
+</table>
+
+<p><strong>Worked example.</strong> <em>A sales assistant earns £1,400 a month and 2% commission on sales. In June, she sells £22,000 of goods.</em></p>
+
+<div class="answer">
+    <p>Commission = £22,000 × 0.02 = £440</p>
+    <p>Total pay = £1,400 + £440 = £1,840</p>
+</div>
+
+<h2>3. Non-financial methods</h2>
+
+<ul>
+    <li><strong>Praise and awards:</strong> people feel that their work is noticed.</li>
+    <li><strong>More responsibility:</strong> staff feel trusted.</li>
+    <li><strong>Training:</strong> staff can see a future in the business.</li>
+    <li><strong>A good place to work:</strong> a friendly manager, a safe building, a pleasant break room.</li>
+    <li><strong>Job rotation:</strong> workers move between tasks, so they are less bored.</li>
+    <li><strong>Job enrichment:</strong> workers get tasks that are harder and more interesting.</li>
+    <li><strong>Autonomy:</strong> workers have the freedom to decide how to do their job.</li>
+</ul>
+
+<p>These methods often cost little. But praise will not help much if people can't live on their pay. Most businesses use a mix of both.</p>
+
+<h2>4. Training</h2>
+
+<div class="definition">
+    <strong>Training</strong> means teaching workers the skills and knowledge that they need.
+</div>
+
+<h3>Induction training</h3>
+
+<p>This is for <strong>new</strong> workers. It may include a tour, meeting colleagues, safety rules and the basic tasks. It helps people to settle in, so they make fewer mistakes and are less likely to leave.</p>
+
+<h3>On the job and off the job</h3>
+
+<table>
+    <tr><th></th><th>On-the-job</th><th>Off-the-job</th></tr>
+    <tr><td><strong>Where</strong></td><td>At the normal place of work</td><td>Away from it, such as at a college</td></tr>
+    <tr><td><strong>Example</strong></td><td>Watching a colleague</td><td>A two-day course</td></tr>
+    <tr><td><strong>Benefits</strong></td><td>Cheap, relevant, some work is still done</td><td>Experts teach, no interruptions, new ideas</td></tr>
+    <tr><td><strong>Drawbacks</strong></td><td>Bad habits may be passed on, slows the trainer down</td><td>Costs more, the worker is away, may not fit the job exactly</td></tr>
+</table>
+
+<h3>Why do businesses train staff?</h3>
+
+<ul>
+    <li>To raise <strong>productivity</strong> and <strong>quality</strong></li>
+    <li>To use new <strong>technology</strong></li>
+    <li>To improve <strong>customer service</strong> and <strong>safety</strong></li>
+    <li>To <strong>motivate</strong> and keep workers</li>
+</ul>
+
+<p>The main drawbacks are the <strong>cost</strong>, the <strong>time</strong> and the risk that a trained worker leaves for a rival.</p>
+
+<h3>Development</h3>
+
+<ul>
+    <li><strong>Formal training</strong> is planned, such as a course. <strong>Informal training</strong> happens as people work together.</li>
+    <li><strong>Self-learning</strong> means that workers study by themselves, for example online.</li>
+    <li><strong>Target setting</strong> gives each worker clear goals, and a <strong>performance review</strong> checks how they have done and what they need next.</li>
+    <li><strong>Ongoing training</strong> for all employees keeps their skills up to date.</li>
+</ul>
+
+<h2>5. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> a 6-mark "analyse" or "discuss" question about motivation.</p>
+
+<p><em>Context: Wash &amp; Go is a car wash with 20 workers. They do the same task all day and are paid by the hour. Half of them leave each year.</em></p>
+
+<div class="answer">
+    <p>Doing one task all day is likely to be boring, and hourly pay gives workers no reason to do more than they have to. If Wash &amp; Go let them change tasks each day, such as washing, polishing and talking to customers, the work would be more varied. More of them might then stay. At present, it has to find and train about ten new people each year, so keeping even half of those would save money and mean that customers are served by people with experience.</p>
+</div>
+
+<h2>6. Weighing up a decision</h2>
+
+<p><em>Should Wash &amp; Go pay a bonus or offer training?</em></p>
+
+<p><strong>Bonus:</strong> staff would see the reward quickly. But they may rush and leave cars dirty.</p>
+
+<p><strong>Training:</strong> staff could learn to repair small scratches, so the work is more interesting and the business can sell a new service. But it costs money, and half of them may still leave.</p>
+
+<p><strong>Judgement:</strong> training is better in the long run, because it deals with boredom and brings in new sales. It could be offered to those who have stayed for six months, so that less of the money is lost.</p>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Saying that money is the only thing that motivates people.</li>
+    <li>Mixing up <strong>on-the-job</strong> and <strong>off-the-job</strong> training.</li>
+    <li>Thinking that induction training is for all staff. It is for new ones.</li>
+    <li>Mixing up a <strong>wage</strong> and a <strong>salary</strong>.</li>
+    <li>Giving a method without saying how it would affect <strong>this</strong> group of workers.</li>
+</ul>
+
+<div class="exam-tip">There is no need to learn the theories of famous writers on motivation. Marks come from explaining how a method would work in the business in the question.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give three benefits of a motivated workforce?</li>
+    <li>Can you explain three financial and three non-financial methods?</li>
+    <li>Can you describe the three main types of training?</li>
+    <li>Can you give two benefits and two drawbacks of training?</li>
+    <li>Can you work out commission and staff turnover?</li>
+</ul>
+
+</div>
+</body>
+</html>

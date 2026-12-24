@@ -1,0 +1,739 @@
+deck: Business Studies|AQA|gcse
+# AQA GCSE Business Studies (8132).
+# Made by scripts/build-course.js from scripts/courses/business-aqa-gcse/.
+
+## 3.1.1
+Name four qualities of an entrepreneur. ~~ For example: creative, determined, confident, willing to take risks, organised.
+Name three risks of starting a business. ~~ Business failure, financial loss and lack of security.
+Name three rewards of starting a business. ~~ Profit, independence and success or satisfaction.
+Give two reasons why new business ideas appear. ~~ For example: changes in technology, changes in what customers want, or products going out of date.
+Give one risk of starting a business. ~~ The business may fail. This would mean that the owner loses the money invested. They may also have debts to repay and no income.
+Give one characteristic that helps an entrepreneur to succeed. ~~ Creativity helps them to think of new ideas. This makes the product different from its rivals. So customers have a reason to buy it.
+Give one reason why new business ideas come about. ~~ Technology changes. This makes new products possible, such as apps. Businesses that act quickly can meet a need that did not exist before.
+Give one reason why a business needs to know its customers' needs. ~~ It can offer what people want. So they are more likely to buy. This increases sales and the chance of survival.
+Give one way in which technology can lead to a new business idea. ~~ Phones let people order from anywhere. An entrepreneur can create an app for a service. This reaches customers without the cost of a shop.
+Give one benefit to a local area of new businesses opening. ~~ They create jobs. People then have more income to spend. So other local shops may gain sales as well.
+Give one drawback of being your own boss. ~~ The owner may have to work long hours. There is no one to cover when they are ill. This can lead to stress and poor decisions.
+What are the four "factors of production"? ~~ Land, labour, capital and enterprise.
+What is "opportunity cost"? ~~ The next best option that you give up when you choose.
+Which sector takes raw materials from the land or sea? ~~ Primary.
+Which sector makes or builds products? ~~ Secondary.
+Which sector provides services? ~~ Tertiary.
+What is a "good" in business? ~~ A physical product that you can touch.
+What is a "service"? ~~ Something done for a customer, such as a haircut.
+What is an "entrepreneur"? ~~ Someone who takes the risk of starting a business.
+What is a "need"? ~~ Something people must have to live.
+What is a "want"? ~~ Something people would like but can live without.
+What is the main reward for the risk an entrepreneur takes? ~~ Profit.
+What does "business failure" mean? ~~ The business has to stop trading.
+Which quality helps an entrepreneur to think of new ideas? ~~ Creativity.
+What is meant by "being your own boss"? ~~ Making the decisions about the business yourself.
+What does an entrepreneur organise? ~~ The resources a business needs.
+What is a "gap in the market"? ~~ A customer need that no business is meeting.
+Which factor of production is a delivery van? ~~ Capital.
+Why might someone leave a well-paid job to start a business? ~~ To have more control over their working life.
+Why does an entrepreneur need determination? ~~ Early problems can make it tempting to give up.
+
+## 3.1.2
+Give two differences between an Ltd and a plc. ~~ An Ltd sells shares privately and a plc sells them to the public on a stock exchange. A plc must publish more information.
+Which types of business have unlimited liability? ~~ Sole traders and ordinary partnerships.
+Which types of business have limited liability? ~~ Private limited companies (Ltd) and public limited companies (plc).
+Give three things that a deed of partnership should cover. ~~ For example: how much each partner invests, how profit is shared, who does what, and what happens if someone leaves.
+Give one benefit of forming a partnership. ~~ The partners bring different skills. Work can be shared between them. So the service is better and each can take time off.
+Give one drawback of a public limited company. ~~ Anyone can buy its shares. A rival or investor could buy more than half. The original owners would then lose control of decisions.
+What is meant by a public limited company? ~~ A company that can sell its shares to the public on a stock exchange. Its owners have limited liability.
+Give one benefit of limited liability to an owner. ~~ Personal belongings are protected. So the owner can lose only what they invested. This makes them more willing to take a risk and expand.
+Give one drawback of a partnership. ~~ Profit must be shared. So each owner may earn less than they would alone. This can cause arguments if one of them works harder.
+Give one reason why a private limited company may find it easier to raise money than a sole trader. ~~ It can sell shares. New shareholders bring in money that does not have to be repaid. So it can expand without interest payments.
+Give one reason why a business owner may not want to sell shares. ~~ Each new shareholder has a say. The owner may lose control over decisions. They would also have to share the profit.
+What is the main aim of a "not-for-profit" organisation? ~~ To serve a cause and not to make owners rich.
+What is a "sole trader"? ~~ A business owned by one person.
+What is a "partnership"? ~~ A business owned by two or more people who share decisions.
+What does "unlimited liability" mean? ~~ The owner must pay all business debts, even from personal savings.
+What does "limited liability" mean? ~~ Owners can lose only the money they invested.
+Who owns a limited company? ~~ Its shareholders.
+What does "Ltd" after a name tell you? ~~ It is a private limited company.
+What does "plc" stand for? ~~ Public limited company.
+Where can the public buy shares in a plc? ~~ On a stock exchange.
+What is a "dividend"? ~~ A share of the profit paid to shareholders.
+What is a "share"? ~~ A part of the ownership of a company.
+Which type of business is the easiest to set up? ~~ Sole trader.
+Who keeps the profit of a sole trader after tax? ~~ The owner.
+What is a "deed of partnership"? ~~ A document that sets out how partners will share work and profit.
+Who runs a large company day to day on behalf of its owners? ~~ Directors and managers.
+How are shares in a private limited company sold? ~~ Privately, with the agreement of the shareholders.
+What is meant by "control" of a business? ~~ The power to make decisions.
+What must a limited company do that a sole trader does not? ~~ Publish some of its financial information.
+Which word describes a business that is legally separate from its owners? ~~ Incorporated.
+
+## 3.1.3
+Name five stakeholder groups. ~~ For example: owners or shareholders, employees, customers, suppliers and the local community.
+How do you calculate market share? ~~ Sales of the business ÷ total sales in the market × 100.
+Give two ways in which objectives change as a business grows. ~~ For example: from survival to growth, or from profit alone to social aims as well.
+Give one reason why a new business may aim to survive. ~~ It has few customers at first. Income may be lower than costs. So it must cover its bills before it can think about growth.
+Give one reason why a business may change its objectives. ~~ A new rival enters the market. Sales may fall as customers switch. So the firm may move from growth to protecting its market share.
+Give one way in which a supplier may be affected by the growth of a business. ~~ It may get larger orders. So its own sales and profit rise. It may be able to hire more workers.
+Give one way in which customers can influence a business. ~~ They can stop buying. Sales then fall. So the business may have to lower its price or improve quality.
+Give one benefit to a business of setting objectives. ~~ Everyone knows what to work towards. Managers can compare results with the target. So problems are seen and dealt with sooner.
+Give one reason why shareholders and employees may disagree. ~~ Employees want higher pay. This raises costs and cuts profit. So there is less money for dividends.
+What does "shareholder value" mean? ~~ What a business is worth to the people who own its shares.
+What is a business "aim"? ~~ A general goal that a business wants to reach.
+What is a business "objective"? ~~ A specific target that helps a business to reach its aim.
+What does "survival" mean as an objective? ~~ Making enough money to keep trading.
+What does "growth" mean as an objective? ~~ Becoming larger, for example in sales or size.
+What is "market share"? ~~ The percentage of total market sales made by one business.
+What is a "stakeholder"? ~~ Anyone with an interest in what a business does.
+Who is an "internal stakeholder"? ~~ An employee.
+Who is an "external stakeholder"? ~~ A supplier.
+What do employees usually want most from a business? ~~ Fair pay and a secure job.
+What do customers usually want? ~~ Good quality at a fair price.
+What do suppliers usually want? ~~ Regular orders that are paid for on time.
+What do shareholders usually want? ~~ Higher profit and dividends.
+What might a local community want from a factory? ~~ Jobs and little noise or pollution.
+What is a "social objective"? ~~ A target to help people or the environment.
+What is "stakeholder conflict"? ~~ When two groups want different things from a business.
+What is a financial objective? ~~ A target about money, such as sales or profit.
+What does "profit maximisation" mean? ~~ Making as much profit as possible.
+Why does the government have an interest in businesses? ~~ They pay taxes and provide jobs.
+Which is the best objective for "becoming a bigger bakery"? ~~ Open one more shop by the end of next year.
+Why is survival often the main aim of a new business? ~~ It has few customers and little cash at first.
+
+## 3.1.5
+List six things that a business plan should include. ~~ For example: the idea, aims and objectives, target market, marketing mix, location, sources of finance and financial forecasts.
+Name five factors that affect location. ~~ Closeness to customers, workers, materials and competitors, and the cost of the site.
+Give two drawbacks of business plans. ~~ They take time to write, and they are based on estimates that may be wrong.
+Give one benefit to an entrepreneur of writing a business plan. ~~ It makes them research the market. They may find problems before spending money. So the risk of failure is reduced.
+Give one reason why being close to raw materials may matter to a business. ~~ Heavy materials cost a lot to move. A shorter distance cuts transport costs. So the firm can charge less or make more profit.
+What is meant by a forecast? ~~ An estimate of what will happen in the future. For example, expected sales for next year.
+Give one drawback of writing a business plan. ~~ It takes time. A rival may launch first. So the business may lose early customers.
+Give one reason why a business may choose to be close to its competitors. ~~ Shoppers go there to compare. So more possible customers pass by. This may bring sales even though rivals are near.
+Give one way in which the internet has changed where businesses locate. ~~ Customers can order from anywhere. So a firm does not need a costly high-street site. It can lower its costs by using a cheaper place.
+Give one benefit to a lender of reading a business plan. ~~ It shows forecast income and costs. The lender can judge if the loan can be repaid. So it is less likely to lose its money.
+What is a "fixed cost" in a business plan? ~~ A cost that stays the same when output changes.
+What is a "business plan"? ~~ A document that sets out what a business will do and how.
+Who is most likely to ask to see a business plan? ~~ A bank that may lend money.
+What is a "target market"? ~~ The group of customers that a business aims to sell to.
+What does "financial forecast" mean in a business plan? ~~ An estimate of future revenue, costs and profit.
+What is one purpose of a business plan? ~~ To reduce risk by thinking ahead.
+What does "location" mean in business? ~~ The place where a business operates.
+What does "proximity to market" mean? ~~ Being close to customers.
+Why might a factory locate near its raw materials? ~~ To cut the cost of moving heavy materials.
+Why might a shop locate on a busy high street? ~~ Many people walk past it.
+What does "proximity to labour" mean? ~~ Being close to workers with the right skills.
+What are "fixed premises"? ~~ A building or site from which a business trades.
+What type of business needs a location that customers can visit easily? ~~ A hairdresser.
+What does an online business need less than a high-street shop does? ~~ A place with many people walking past.
+Which cost depends most directly on where a business is based? ~~ Rent.
+Which part of a business plan says what the owner hopes to achieve? ~~ Aims and objectives.
+Which part of a business plan explains how the product will be promoted? ~~ Marketing mix.
+Why might a business locate near its competitors? ~~ Customers already visit that area to buy the product.
+Why do businesses look at transport links when they choose a site? ~~ To make deliveries and journeys easier.
+Why does a bank want to see a business plan before it lends money? ~~ To judge whether the loan is likely to be repaid.
+
+## 3.1.7
+Name four methods of organic growth. ~~ New products, new markets, new branches and selling online.
+Name the two types of external growth. ~~ Merger and takeover.
+Give two problems that fast growth can cause. ~~ For example: running short of cash, poor communication or falling quality.
+Give two differences between a merger and a takeover. ~~ In a merger two firms agree to join. In a takeover one firm gains control of another, sometimes against its wishes.
+Give two benefits of organic growth. ~~ It is less risky, and the business keeps its own culture and control.
+Give two drawbacks of external growth. ~~ It is expensive, and staff with different ways of working may clash.
+Give one benefit of growing by taking over another business. ~~ It is quick. The firm gains customers, staff and buildings at once. So its market share rises straight away.
+Give one drawback of growing organically. ~~ It can be slow. Rivals may grow faster by buying other firms. So the business could lose market share.
+Give one way in which a larger business can gain economies of scale. ~~ It buys materials in bulk. Suppliers give a discount. So the cost of each unit falls.
+Give one reason why diseconomies of scale may happen. ~~ Communication becomes harder with more staff. Mistakes and delays rise. So the cost of each unit goes up.
+What is meant by external growth? ~~ When a business grows by joining with or buying another business. Through a merger or a takeover.
+Give one benefit to a business of growing by launching new products. ~~ It gives customers more to buy. Sales no longer depend on one product. So a fall in demand for one does less harm.
+Give one drawback of a merger for employees. ~~ The new firm may not need two of each department. Some jobs may be cut. So staff may worry and work less well.
+Give one reason why a business may expand overseas. ~~ The market at home may be full. Another country has new customers. So sales can go on growing.
+Give one benefit to a business of having a larger market share. ~~ It is better known. Shops want to stock its products. So sales are likely to rise further.
+What are "economies of scale"? ~~ Lower unit costs as a business gets bigger.
+What are "diseconomies of scale"? ~~ Rising unit costs when a business becomes too large.
+How is average unit cost calculated? ~~ Total cost ÷ number of units made.
+What is "outsourcing"? ~~ Paying another firm to do some of the work.
+What is "organic growth"? ~~ Growing from inside, for example by selling more products.
+What is a "merger"? ~~ Two businesses agree to join together as one.
+What is a "takeover"? ~~ One business gains control of another.
+What is another name for organic growth? ~~ Internal growth.
+What is another name for growth by merger or takeover? ~~ External growth.
+What does "launching in a new market" mean? ~~ Selling to a new group of customers or a new area.
+What is one benefit of growth to a business? ~~ Higher sales and profit.
+What does a business gain straight away from a takeover? ~~ The other firm's customers and staff.
+Why do businesses want to grow? ~~ To increase profit and market share.
+What is a "competitor"? ~~ A business that sells to the same customers.
+What is retained profit often used for? ~~ Paying for growth from the firm's own money.
+
+## 3.2.1
+Give two benefits and two drawbacks of e-commerce to a business. ~~ Benefits: wider market, open all hours. Drawbacks: delivery and returns cost money, and there are more rivals.
+Give two ways in which technology affects employees. ~~ It can remove dull or dangerous tasks, but it can also replace jobs.
+Name four ways in which businesses use technology. ~~ E-commerce, social media, digital communication and digital payment systems.
+How can technology affect a firm's sales, costs and marketing mix? ~~ It can raise sales by reaching more people, cut or add to costs, and change how products are promoted and sold.
+Give one benefit to a business of selling online. ~~ It can reach customers anywhere. It is open all day and night. So its sales are likely to rise.
+Give one drawback to a business of using social media. ~~ Customers can post complaints. These can be seen by many people. So the business may lose sales.
+Give one way in which digital payment can help a business. ~~ It is faster than cash. Queues are shorter. So more customers can be served and fewer leave.
+What is meant by a digital payment system? ~~ A way to pay electronically and not with cash. For example, by contactless card, phone or an online account.
+Give one way in which social media can affect a business's sales. ~~ Followers share its posts. More people hear about the product. So more of them may buy it.
+Give one drawback to employees of new technology. ~~ Machines may do their work. Some jobs may no longer be needed. So they may lose their job or need new skills.
+Give one benefit to customers of businesses using e-commerce. ~~ They can compare many sellers. They find the best price or product. So they save time and money.
+Give one reason why a business must keep its customers' data safe. ~~ Data can be stolen. Customers would lose trust. So they may stop buying from it.
+What is "e-commerce"? ~~ Buying and selling goods and services online.
+What is "m-commerce"? ~~ Buying and selling using a mobile device.
+What is "social media" used for in business? ~~ Promoting products and talking to customers.
+What is a "website" for a business? ~~ Pages on the internet that give information or sell products.
+What does "24/7 trading" mean? ~~ A business can sell at any time of any day.
+What is a "customer review"? ~~ An opinion about a product or service that others can read.
+What is one benefit to customers of shopping online? ~~ They can compare prices without leaving home.
+What is one drawback to customers of shopping online? ~~ They can't see or try the product first.
+What is a "video call" used for in business? ~~ Holding a meeting with people in different places.
+What is "automation"? ~~ Using machines or software to do tasks without much human help.
+Why do businesses use social media rather than only printed adverts? ~~ It can reach many people at a low cost.
+What is "cyber crime"? ~~ Crime carried out using computers or the internet.
+What does "online" mean? ~~ Connected to the internet.
+What does a business need for e-commerce besides a website? ~~ A way to take payment and deliver goods.
+What is a "target audience" for an online advert? ~~ The people that the business wants to see it.
+What is an "app"? ~~ A program that runs on a phone or tablet.
+What is remote working? ~~ Working away from the main workplace, such as at home.
+Why might a small shop's costs rise when it starts to sell online? ~~ It must pay for a website and delivery.
+
+## 3.2.2
+Give three ethical issues that a business may face. ~~ For example: how it treats workers, whether suppliers are paid fairly, and whether its adverts are honest.
+Give three environmental issues that a business may face. ~~ For example: pollution, waste and traffic congestion.
+Why can there be a trade-off between ethics and profit? ~~ Ethical choices, such as fair wages and greener materials, often cost more, so profit may fall in the short term.
+Give one benefit to a business of acting ethically. ~~ It gains a good reputation. Customers who share its values choose it. So sales and loyalty rise.
+Give one drawback to a business of becoming more environmentally friendly. ~~ Greener materials often cost more. This raises the cost of each product. So profit falls unless customers will pay more.
+What is meant by an ethical business? ~~ A business that tries to do what is right and not only what is legal or profitable. For example, one that makes sure its suppliers do not use child labour.
+Give one reason why a business may choose a more expensive but ethical supplier. ~~ Customers care how goods are made. They may avoid brands that use unfair labour. So the firm protects its sales and name.
+Give one way in which cutting waste can raise profit. ~~ Less material is thrown away. So the firm buys less. Costs fall and more of the revenue is kept.
+Give one effect on a local area of a business creating traffic. ~~ Roads become congested. Journeys take longer and the air is dirtier. So residents may complain about the business.
+Give one benefit to employees of working for an ethical business. ~~ They are treated fairly. They feel proud and secure. So they are more motivated and likely to stay.
+What are "business ethics"? ~~ Ideas about what is right and wrong in how a firm behaves.
+What does "sustainability" mean? ~~ Meeting today's needs without harming future generations.
+What does "recycling" mean? ~~ Turning used materials into something new.
+What is "pollution"? ~~ Harm to air, water or land caused by waste.
+What is "fair trade" about? ~~ Giving farmers and workers in poorer countries a fair deal.
+Which gas from burning fuel is a main cause of climate change? ~~ Carbon dioxide.
+What does "waste disposal" mean? ~~ How a business gets rid of things it does not need.
+Which action would reduce traffic congestion caused by a firm? ~~ Making fewer but fuller deliveries.
+What is a "trade-off"? ~~ Giving up some of one thing to get more of another.
+Why might ethical behaviour reduce profit in the short term? ~~ It can cost more, such as paying higher wages.
+What does "carbon footprint" measure? ~~ The greenhouse gases that an activity causes.
+What is "packaging"? ~~ The material that a product is wrapped in.
+How can a business treat its customers ethically? ~~ By giving honest information about its products.
+How can a business treat its workers ethically? ~~ By providing safe conditions and fair pay.
+What is "global warming"? ~~ The rise in the Earth's average temperature.
+What does "sourcing materials ethically" mean? ~~ Buying from suppliers who treat people and nature well.
+Why might being ethical raise a firm's sales? ~~ Some customers choose brands that share their values.
+Why might investors like a firm that cuts its waste? ~~ Its costs may fall and its image may improve.
+Which change would help a supermarket to be more sustainable? ~~ Selling loose fruit without plastic wrapping.
+Why might a small firm find it hard to use greener materials? ~~ They may cost more than it can afford.
+
+## 3.2.3
+What usually happens to demand for luxury goods when incomes fall? ~~ It falls, because people cut spending on things that they do not need.
+Give one benefit and one drawback to a business of high unemployment. ~~ Benefit: more people apply for its jobs. Drawback: customers have less to spend.
+Give one effect on a business of a rise in consumer income. ~~ People have more to spend. They buy more non-essential goods. So the business's sales may rise.
+Give one way in which high unemployment can help a business. ~~ More people are looking for work. The firm can choose from more applicants. So it may find better staff without raising pay.
+Give one effect on a business of low unemployment. ~~ Few people are looking for work. It must offer higher pay to attract staff. So its costs rise.
+What is meant by a luxury product? ~~ A product that people buy when they have money to spare. Demand for it rises when incomes rise.
+Give one effect on a business of a fall in consumer income. ~~ Customers spend less on wants. Sales of non-essential goods fall. So the business may make a loss.
+Give one drawback to a business of high unemployment in its area. ~~ Many local people have less to spend. Its sales may fall. So it may have to cut its own staff.
+Give one reason why a business may invest during a recession. ~~ Rent and equipment may be cheaper. Rivals may be closing. So it is ready to grow when the economy improves.
+Give one way in which a cheaper product range may help a business in a recession. ~~ Customers look for lower prices. They can stay with the brand they know. So the business does not lose them to a rival.
+What is an "interest rate"? ~~ The cost of borrowing and the reward for saving.
+What usually happens to loan repayments when a variable interest rate rises? ~~ They go up.
+What is "unemployment"? ~~ When people who want a job can't find one.
+What is "consumer income"? ~~ The money that people have to spend or save.
+What is a "consumer"? ~~ A person who buys and uses goods and services.
+What usually happens to spending when incomes rise? ~~ It goes up.
+What is a "luxury" product? ~~ Something people buy when they have money to spare.
+What is the "economy"? ~~ All the making, buying and selling in a country.
+What usually happens to unemployment when businesses are closing down? ~~ It rises.
+What does "economic growth" mean? ~~ A country is producing more goods and services.
+What is a "recession"? ~~ A period when the economy gets smaller.
+Which business is likely to do well when incomes fall? ~~ A discount supermarket.
+Which business is most likely to suffer when incomes fall? ~~ A company that sells cruises.
+What is "demand"? ~~ How much of a product people want and can buy.
+What is meant by "the economic climate"? ~~ How well the economy is doing at a certain time.
+How can high unemployment help a business that wants to hire? ~~ It has more people to choose from.
+What does "disposable income" mean? ~~ Income left to spend or save after tax.
+What does "low consumer confidence" mean? ~~ People are worried and spend less.
+Why do businesses watch changes in the economy? ~~ The changes affect how much customers will spend.
+Why might a furniture shop be hurt by a rise in interest rates? ~~ Many customers use credit to buy large items.
+
+## 3.2.4
+Give one benefit to a UK business of selling abroad. ~~ There are many more customers. Sales can grow even if the UK market is full. So profit may rise.
+Give one drawback to a UK business of globalisation. ~~ Foreign firms can sell in the UK. They may charge lower prices. So the UK business may lose customers.
+Give one way in which a multinational can benefit the country it moves to. ~~ It creates jobs. Local people earn wages and learn skills. So they spend more, which helps other businesses.
+Give one benefit to consumers of globalisation. ~~ There are more sellers. They compete on price and quality. So consumers have more choice and may pay less.
+Give one drawback to a business of making goods in another country. ~~ It is far away. It is hard to check quality. So faulty goods may reach customers.
+Give one way in which e-commerce helps a business to compete internationally. ~~ It can sell through a website. It does not need shops abroad. So it reaches foreign customers at a low cost.
+Give one drawback to a country of depending on a multinational for jobs. ~~ The firm may move to a cheaper country. Many people lose work at once. So incomes and spending in the area fall.
+What is an "exchange rate"? ~~ The price of one currency in terms of another.
+What is "globalisation"? ~~ The way that businesses and countries are becoming more connected.
+What is an "import"? ~~ A product bought from another country.
+What is an "export"? ~~ A product sold to another country.
+What is a "multinational"? ~~ A business that operates in more than one country.
+What is "international branding"? ~~ Using the same name and image in many countries.
+Why might a business make its products in another country? ~~ Wages or materials may be cheaper there.
+How does the internet help a small firm to sell abroad? ~~ Customers in any country can see its website.
+What is "foreign competition"? ~~ Rival businesses that are based in other countries.
+What may a multinational bring to a poorer country? ~~ Jobs and training.
+What is a possible drawback of a multinational for a country? ~~ It may send its profits back home.
+Why might a food company change its menu in another country? ~~ Tastes and customs are different.
+How do imports help UK consumers? ~~ They give more choice of goods.
+What does a UK business gain when it buys parts from a cheaper country? ~~ Lower costs.
+What extra cost does a business face when it sells abroad? ~~ Transport over a long distance.
+Why is language important when a business sells abroad? ~~ Customers need to understand its adverts and instructions.
+What is a "global market"? ~~ A market with buyers and sellers around the world.
+Why might a multinational choose to open a factory in the UK? ~~ To be close to UK customers and skilled workers.
+How may globalisation harm workers in a UK factory? ~~ The firm may move their jobs to a cheaper country.
+Why might importing goods lead to delays? ~~ They have to travel a long way.
+Why might a government welcome a large multinational? ~~ It creates jobs and pays taxes.
+How could a new multinational supermarket affect small local shops? ~~ They may lose customers to its lower prices.
+Why do some businesses bring production back to the UK? ~~ To have more control over quality and delivery.
+
+## 3.2.5
+Give one effect on a business of breaking consumer law. ~~ It may have to give refunds and pay a fine. The news may spread. So customers lose trust and sales fall.
+Give one benefit to a business of following health and safety rules. ~~ There are fewer accidents. Staff take less time off. So production is not interrupted and costs are lower.
+Give one way in which employment law can raise a business's costs. ~~ It must pay at least the minimum wage. This may be more than it would choose to pay. So its wage bill is higher.
+Give one benefit to a business of treating all job applicants fairly. ~~ It chooses the person with the best skills. They do the job well. So quality and productivity rise.
+Give one reason why a business should describe its products honestly. ~~ A false description breaks the law. Customers can claim their money back. So the firm loses money and its good name.
+Give one benefit to workers of employment law. ~~ They can't be treated unfairly. They have paid holiday and fair pay. So they feel secure and more motivated.
+Which law covers safety in the workplace? ~~ The Health and Safety at Work Act 1974.
+What is "legislation"? ~~ Laws made by a government.
+What does "employment law" cover? ~~ How businesses must treat their workers.
+What does "consumer law" protect? ~~ People who buy goods and services.
+What is "discrimination" at work? ~~ Treating someone unfairly because of who they are.
+What is the "minimum wage"? ~~ The lowest hourly pay that the law allows.
+Which law makes it illegal to discriminate at work because of age, sex or race? ~~ The Equality Act 2010.
+What must goods be under the Consumer Rights Act 2015? ~~ Of satisfactory quality, fit for purpose and as described.
+What does "fit for purpose" mean? ~~ The product does the job it is meant to do.
+What does "as described" mean in consumer law? ~~ The product matches what the seller said about it.
+What can happen to a business that breaks the law? ~~ It can be fined or taken to court.
+What is a "contract of employment"? ~~ An agreement between an employer and a worker.
+What do workers have a legal right to each year? ~~ Paid holiday.
+What is the purpose of health and safety law? ~~ To prevent injuries and illness at work.
+What is a "refund"? ~~ Money given back to a customer.
+How can a higher minimum wage help a business? ~~ Better-paid staff may be happier and stay longer.
+Why might good health and safety raise productivity? ~~ Fewer workers are away because of injury.
+How does employment law affect recruitment? ~~ Adverts and interviews must be fair to everyone.
+Which cost is caused directly by employment law? ~~ Paid holiday for staff.
+Why might a small business find new laws harder to deal with than a large one? ~~ It has less money and no expert staff.
+How can obeying consumer law help a business? ~~ Customers trust it and come back.
+Which action would help a business to avoid claims of discrimination? ~~ Using the same interview questions for each person.
+Why does the law limit how many hours most people can be made to work? ~~ Tired workers can become ill or have accidents.
+What is the main effect on a business when it must rewrite its adverts to be accurate? ~~ Extra cost now but less risk of legal action.
+
+## 3.2.6
+Give one benefit to customers of competition between businesses. ~~ Businesses try to win customers. They cut prices or improve quality. So customers get better value.
+Give one reason why a business should study its competitors. ~~ It can see what they do well and badly. It can offer something better or different. So customers have a reason to choose it.
+What is meant by a competitor? ~~ A business that sells similar products to the same customers. For example, two pizza shops in one town.
+Give one benefit to a business of segmenting its market. ~~ It knows who its customers are. It can aim its promotion at them. So less money is wasted on people who will not buy.
+Give one drawback to a business of having many competitors. ~~ Customers can easily go elsewhere. It may have to lower its prices. So it makes less profit on each sale.
+Give one reason why customer needs matter to a new business. ~~ It has no loyal customers yet. If it meets needs, people will return. So it is more likely to survive.
+Give one way in which a business can use income to segment its market. ~~ People with higher incomes may pay for luxury. It can offer a premium and a basic range. So it sells to both groups.
+What is "lifestyle" segmentation? ~~ Grouping people by how they live and what they enjoy.
+What is meant by "uncertainty" in business? ~~ Not being able to know what will happen in future.
+What is "marketing"? ~~ Finding out what customers want and persuading them to buy.
+What is "market segmentation"? ~~ Dividing customers into groups with similar needs.
+What is a "market segment"? ~~ A group of customers who share similar features.
+What is segmentation by "location"? ~~ Grouping customers by where they live.
+What is segmentation by "income"? ~~ Grouping customers by how much they earn.
+What are "customer needs"? ~~ The things that customers look for in a product.
+What is "competition"? ~~ When businesses try to win the same customers.
+What is a "competitive market"? ~~ A market with many businesses selling similar products.
+What does "convenience" mean to a customer? ~~ A product or service is easy to get and use.
+What does "choice" mean to a customer? ~~ Having a range of products to pick from.
+What is a "loyal customer"? ~~ One who buys from the same business again and again.
+What is meant by "repeat purchase"? ~~ Buying the same product or brand again.
+Which business is most likely to segment by age? ~~ A toy shop.
+What does a business look at when it studies its competitors? ~~ Their prices, quality, location, range and service.
+Why must a business understand its customers? ~~ To offer products that they will want to buy.
+How can an entrepreneur reduce risk before starting? ~~ Do research and make a business plan.
+Why might a business target one segment and not the whole market? ~~ It can match its product and promotion to that group.
+What is a drawback of targeting a very small segment? ~~ There may be too few customers to make a profit.
+Which business has least competition? ~~ The only ferry to a small island.
+How do customers usually gain from strong competition? ~~ Lower prices and better quality.
+Why does a small shop often give more personal service than a large rival? ~~ It is a strength that the larger shop finds hard to copy.
+
+## 3.3.1
+Give one benefit to a business of using automation. ~~ Machines can work for longer than people. Output rises and mistakes fall. So the cost of each item is lower.
+Give one drawback to a business of holding only a small amount of stock. ~~ A delivery may be late. It may run out of materials. So production stops and customers may be let down.
+Give one benefit to a business of using job production. ~~ Each product is made to the customer's wishes. It is unique and of high quality. So the business can charge a higher price.
+Give one drawback to employees of flow production. ~~ They repeat the same simple task. They may become bored. So they may work less carefully or leave.
+Give one benefit to a business of buying materials in bulk. ~~ The supplier gives a discount. Each item costs less. So the business can cut its price or make more profit.
+Give one reason why a business should build a good relationship with its suppliers. ~~ There is trust between them. The supplier may deliver quickly when there is a problem. So production is less likely to stop.
+What is "lean production"? ~~ Cutting waste so that fewer resources are used.
+What does "just in case" (JIC) mean? ~~ Holding extra stock in case it is needed.
+What is "buffer stock"? ~~ Extra stock kept in case of delays or a rise in demand.
+What is "job production"? ~~ Making one item at a time to a customer's order.
+What is "flow production"? ~~ Making large numbers of identical items non-stop.
+What is a "supplier"? ~~ A business that provides materials or goods to another business.
+What is "procurement"? ~~ Finding and buying the materials that a business needs.
+What is "logistics"? ~~ Moving and storing goods so that they arrive when needed.
+What is "stock"? ~~ Materials and goods that a business holds.
+What does "productivity" mean? ~~ How much each worker or machine makes in a given time.
+Which product is most likely to be made by job production? ~~ A wedding dress.
+Which product is most likely to be made by flow production? ~~ Cans of cola.
+What is "automation"? ~~ Using machines or robots in place of people.
+What is one benefit of flow production? ~~ Each item costs less to make.
+What is one drawback of job production? ~~ It is slow and each item costs a lot to make.
+What does "just in time" (JIT) mean? ~~ Materials arrive only when they are needed.
+What is a "supply chain"? ~~ The steps from raw materials to the final customer.
+What does it mean if a supplier is "reliable"? ~~ It delivers the right goods on time.
+What is one benefit of buying in bulk? ~~ A lower price for each item.
+What is a drawback of just in case? ~~ Money is tied up in stock that is not being used.
+Which firm would gain most from holding extra stock? ~~ A hospital that needs medicines at any moment.
+What problem might workers on an assembly line have? ~~ Boredom from repeating one task all day.
+Why might a supermarket like just in time for fresh food? ~~ Less food goes to waste.
+Which is the best reason to pay more for a supplier's materials? ~~ They are of better quality and always arrive on time.
+
+## 3.3.3
+Quality is judged against what? ~~ What customers expect for the price they pay.
+Give three features of good customer service. ~~ For example: product knowledge, speed, politeness, after-sales help.
+How do you work out the percentage of faulty items? ~~ Faulty items ÷ total items × 100.
+Give one benefit to a business of selling good-quality products. ~~ Customers are satisfied. They come back and tell others. So sales rise.
+Give one drawback to a business of poor customer service. ~~ Customers feel that they are not valued. They go to a rival and may write a bad review. So the business loses sales.
+What is meant by customer engagement? ~~ Building a relationship with customers so that they feel involved with the business. For example, through social media or loyalty schemes.
+Give one reason why customers may be loyal to a business. ~~ They trust the quality. They are treated well. So they see no reason to try a rival.
+Give one benefit to a business of offering a guarantee. ~~ Customers feel safe, as faults will be fixed. So they are more likely to buy.
+Give one way in which a website can improve customer service. ~~ It can answer common questions at any time. Customers do not have to wait. So they are more satisfied.
+Give one drawback to a business of recalling a product. ~~ It must pay to collect and replace items. People may lose trust in the brand. So profit falls.
+What does "TQM" stand for? ~~ Total quality management.
+What is "total quality management"? ~~ Every worker takes responsibility for quality.
+What does "quality" mean in business? ~~ A product or service meets customers' expectations.
+What is "customer service"? ~~ How a business looks after its customers.
+What is "after-sales service"? ~~ Help given to customers once they have bought a product.
+What does "product knowledge" mean? ~~ Staff understand what they are selling.
+Why is product knowledge useful to sales staff? ~~ They can answer customers' questions.
+What is "customer loyalty"? ~~ Customers return to the same business again.
+What is a "refund"? ~~ Money given back to a customer.
+What is a "product recall"? ~~ Asking customers to return a product because of a fault.
+What is one benefit of good quality to a business? ~~ It can often charge a higher price.
+What is a "customer review"? ~~ A customer's opinion that others can read.
+How can a business show that it listens to customers? ~~ It makes changes after feedback.
+Which feature of a website helps customer service? ~~ A live chat with staff.
+What is likely to happen after good customer service? ~~ Customers tell friends about the business.
+What does "speed of service" mean? ~~ How quickly customers are served.
+What is a drawback of introducing TQM? ~~ All staff need to be trained, which takes time.
+Why might a business offer free returns on online orders? ~~ Customers feel safer about buying.
+Why does keeping customers often cost less than finding new ones? ~~ They already know the business, so less promotion is needed.
+Which business depends most on friendly service to stand out? ~~ A hairdresser.
+
+## 3.4.1
+Which structure has long chains of command and narrow spans? ~~ A tall structure.
+Which structure usually has wide spans of control? ~~ A flat structure.
+Name three barriers to communication. ~~ For example: jargon, too many levels, poor technology, different languages, too much information.
+Give one benefit to a business of having a flat structure. ~~ There are few levels. Messages pass quickly. So decisions can be made faster.
+Give one drawback to a business of employing part-time workers. ~~ They are not there every day. They may miss messages, or tasks may have to be passed on. So mistakes may be made.
+What is meant by a hierarchical structure? ~~ A structure with several levels of authority, from directors at the top to workers at the bottom.
+Give one benefit to a business of good communication. ~~ Workers know what to do. Fewer mistakes are made. So customers are better served and costs are lower.
+Give one benefit to employees of flexible working. ~~ They can fit work around their family. They feel less stress. So they are more likely to stay.
+Give one drawback to a business of a wide span of control. ~~ A manager has many people to look after. Some may not get enough help. So the quality of work may fall.
+What is a "centralised" business? ~~ Most decisions are made at head office.
+What is a "decentralised" business? ~~ Branches can make many decisions themselves.
+What is "delayering"? ~~ Removing one or more levels of management.
+What is an "organisational structure"? ~~ The way in which jobs and responsibility are arranged in a business.
+What is a "hierarchy"? ~~ The levels of authority in a business.
+What is the "chain of command"? ~~ The path of orders from the top to the bottom.
+What is a "span of control"? ~~ The number of people a manager is directly in charge of.
+What is a "tall" structure? ~~ One with many levels of management.
+What is a "flat" structure? ~~ One with few levels of management.
+What does "delegation" mean? ~~ Giving a task or decision to someone lower down.
+What is a "subordinate"? ~~ A worker who reports to a manager.
+What does "communication" mean in a business? ~~ Passing information between people.
+What is a "barrier to communication"? ~~ Something that stops a message being understood.
+What does "part-time" work mean? ~~ Working fewer hours than a full-time worker.
+What does "flexible working" mean? ~~ Having some choice over when or where to work.
+What is a "temporary contract"? ~~ A contract for a limited period of time.
+What is a "permanent contract"? ~~ A contract with no fixed end date.
+What is a benefit of a centralised structure? ~~ Decisions are the same in every branch.
+Why may messages take longer in a tall structure? ~~ They pass through more levels.
+What is a benefit to workers of a tall structure? ~~ There are more chances of promotion.
+What is a possible problem with a very wide span of control? ~~ A manager may not have time for each person.
+
+## 3.4.2
+Which document describes the job, and which describes the person? ~~ The job description describes the job. The person specification describes the ideal person.
+Give two drawbacks of internal recruitment. ~~ It leaves another job to fill, and it brings in few new ideas.
+Give two reasons why businesses recruit. ~~ For example: the business is growing, a worker has left, or new skills are needed.
+Give one benefit to a business of internal recruitment. ~~ It already knows the person. They know how the business works. So less time and money is spent on finding and training them.
+Give one benefit to a business of using a person specification. ~~ It lists the skills that are needed. Each applicant can be compared with it. So the business is more likely to choose the right person.
+Give one drawback to a business of external recruitment. ~~ It must pay for adverts or an agency. The process takes longer. So costs are higher.
+Give one reason why a business may need to recruit. ~~ It is growing. It has more customers than its staff can serve. So it needs more people.
+Give one benefit to a business of using an interview. ~~ It can ask questions face to face. It can see how a person speaks and behaves. So it can judge if they would suit the job.
+What is a "job share"? ~~ Two people split the hours and pay of one full-time job.
+What is a "zero-hours contract"? ~~ A contract with no fixed number of hours.
+What does "full-time" mean? ~~ Working about 35 hours or more each week.
+What is "recruitment"? ~~ Finding and attracting people to fill a job.
+What is "internal recruitment"? ~~ Filling a job with someone who already works there.
+What is "external recruitment"? ~~ Filling a job with someone from outside the business.
+What is a "job description"? ~~ A document that lists the duties of a job.
+What is a "person specification"? ~~ A list of the skills and qualities needed for a job.
+What is a "CV"? ~~ A summary of a person's education, skills and experience.
+What is an "application form"? ~~ A form made by the business for people to fill in.
+What is an "interview"? ~~ A meeting to find out if a person suits a job.
+What does "shortlisting" mean? ~~ Choosing the best applicants to go on to the next stage.
+What is a "reference"? ~~ A statement about a person from someone who knows their work.
+What is a "recruitment agency"? ~~ A business that finds workers for other businesses.
+What is one benefit of internal recruitment? ~~ The business already knows the person.
+What is one benefit of external recruitment? ~~ New people bring fresh ideas.
+Why does a business need to recruit when a worker retires? ~~ To fill the job that they have left.
+What is a "vacancy"? ~~ A job that needs to be filled.
+Why might a parent like a job share? ~~ They can keep a career and work fewer hours.
+What is a drawback to workers of a zero-hours contract? ~~ They do not know how much they will earn.
+What is a drawback of promoting someone from inside? ~~ Their old job then has to be filled.
+Why might a firm use an application form and not CVs? ~~ Everyone gives the same information, so it is easy to compare.
+
+## 3.4.3
+Name three financial methods of motivation. ~~ For example: salary or wages, bonus, commission, fringe benefits.
+Name three non-financial methods of motivation. ~~ For example: praise, more responsibility, training, awards, a good place to work.
+Give a benefit and a drawback of off-the-job training. ~~ Workers learn from experts with no interruptions, but it costs money and they are away from work.
+Give one benefit to a business of having motivated workers. ~~ They work harder. They produce more or give better service. So sales and profit may rise.
+Give one drawback to a business of not training its workers. ~~ They do not have the skills that they need. They make mistakes or work slowly. So customers are less satisfied.
+Give one benefit to a business of on-the-job training. ~~ Workers learn while they work. There is no course to pay for. So it is often cheaper, and some work is still done.
+Give one benefit to employees of being given more responsibility. ~~ They feel trusted. Their work is more interesting. So they enjoy the job more.
+Give one effect on a business of high staff turnover. ~~ It must keep finding and training new people. This costs time and money. So profit may fall.
+What is "profit sharing"? ~~ Workers get part of the profit that the business makes.
+What is "motivation"? ~~ What makes people want to work hard.
+What is a "salary"? ~~ A fixed yearly amount that is paid in monthly parts.
+What is a "wage"? ~~ Pay that is often based on hours worked.
+What is "commission"? ~~ Pay that is based on how much a person sells.
+What is a "bonus"? ~~ An extra payment, for example for meeting a target.
+What is a "fringe benefit"? ~~ An extra such as a company car or free gym use.
+What is "training"? ~~ Teaching workers the skills they need for their job.
+What is "induction training"? ~~ Training that introduces a new worker to the business.
+What is "on-the-job training"? ~~ Learning at work while doing the job.
+What is "off-the-job training"? ~~ Learning away from the normal place of work.
+What is "staff retention"? ~~ Keeping workers in the business.
+What is "staff turnover"? ~~ The rate at which workers leave a business.
+What would you expect to learn on the first day of induction? ~~ Where things are and the safety rules.
+Which is a likely effect of good motivation? ~~ Workers are more productive.
+What does "promotion" mean for a worker? ~~ Moving to a higher job with more responsibility.
+What is a drawback of profit sharing for hard-working staff? ~~ Those who do little may get the same share.
+Why might training help a firm to keep its workers? ~~ They feel valued and can see a future there.
+What is a drawback to a firm of off-the-job training? ~~ It costs money, and the worker is away.
+What is a drawback of on-the-job training? ~~ Bad habits may be passed on.
+Why is training needed when a business buys new technology? ~~ Workers must learn how to use it properly.
+Which effect is high staff turnover likely to have? ~~ Higher spending on recruitment and training.
+
+## 3.5.3
+Name three ways to judge if research is reliable. ~~ The size of the sample, whether the right people were asked, whether the questions were fair, how recent it is and who collected it.
+Quantitative or qualitative: "38% of customers visit weekly"? ~~ Quantitative, because it is in numbers.
+How do you work out market share? ~~ Sales of the business ÷ total market sales × 100.
+Why might a focus group mislead a business? ~~ It is a small group, and loud people may influence the others.
+Give one benefit to a business of using secondary research. ~~ The information already exists. It can be found quickly and often free. So it suits a business with little time or money.
+Give one drawback to a business of using secondary research. ~~ It was collected for another purpose. It may be old or not fit the firm's needs. So decisions based on it may be wrong.
+Give one benefit to a business of using a questionnaire. ~~ It can be given to many people. Answers to the same questions can be compared. So the firm sees clear patterns that help it to decide.
+Give one drawback to a business of using interviews. ~~ Each one takes a long time. Only a few people can be asked. So the results may not represent all customers.
+Give one way in which market research can reduce risk. ~~ It shows if there is demand before the launch. The firm can change or drop a weak idea. So it is less likely to lose money.
+Give one reason why a large sample is better than a small one. ~~ It includes more types of people. One unusual answer has less effect. So the results are more likely to be accurate.
+What is a "survey"? ~~ Asking many people questions to gather information.
+What is "market research"? ~~ Collecting and studying information about customers and markets.
+What is "primary research"? ~~ Collecting new information first-hand.
+What is "secondary research"? ~~ Using information that someone else has collected.
+What is a "focus group"? ~~ A small group of people who discuss a product or idea.
+What is a "questionnaire"? ~~ A list of set questions for people to answer.
+What is "qualitative data"? ~~ Information about opinions and reasons.
+What is "quantitative data"? ~~ Information in the form of numbers.
+Why do businesses do market research? ~~ To make better decisions and reduce risk.
+What is a "sample" in market research? ~~ A group of people chosen to represent a larger group.
+What does "biased" mean in market research? ~~ Giving an unfair or one-sided picture.
+Which method involves a face-to-face talk with one person? ~~ An interview.
+What is one advantage of secondary research? ~~ It is usually quick and cheap.
+What is one advantage of primary research? ~~ It is up to date and specific to the business.
+What is one disadvantage of primary research? ~~ It can take a lot of time and money.
+Which source would give the fastest view of rivals' prices? ~~ Their websites.
+Which question is biased? ~~ Why do you love our tasty new drink?.
+How might social media help with market research? ~~ Comments show what customers think of products.
+Why might a business use both primary and secondary research? ~~ Each makes up for weaknesses in the other.
+Why is an interview better than a questionnaire for complex questions? ~~ The interviewer can ask for more detail.
+
+## 3.5.4A
+Give one benefit to a business of using cost-plus pricing. ~~ It adds an amount for profit to the cost. So each sale covers its cost. The business knows that it makes a profit on each item it sells.
+Give one reason why a business may lower the price of a product in the maturity stage. ~~ There are many rivals. Customers can easily switch. A lower price helps the business to keep its market share.
+Give one drawback to a business of charging a high price. ~~ Some customers can't afford it. They may buy from a cheaper rival. So the number of sales is lower.
+Give one benefit to a business of having a well-designed product. ~~ It works better or looks better than rivals. Customers are willing to pay more. So the firm can earn a higher profit on each one.
+Give one reason why sales fall in the decline stage. ~~ Tastes or technology change. Customers move to newer products. So fewer people buy the old one.
+Give one risk to a business of developing a new product. ~~ It costs a lot before anything is sold. Customers may not like it. So the business may never earn the money back.
+What is an "extension strategy"? ~~ A way to keep a product selling for longer.
+What is a "loss leader"? ~~ A product sold below cost to attract customers.
+What is a "unique selling point" (USP)? ~~ A feature that makes a product different from all others.
+What is a "product portfolio"? ~~ The range of products that a business sells.
+What is the "marketing mix"? ~~ Product, price, promotion and place.
+What is a "product life cycle"? ~~ The stages that a product goes through from launch to decline.
+Which stage comes first in the product life cycle? ~~ Introduction.
+What happens to sales in the decline stage? ~~ They fall.
+What is "price skimming"? ~~ Setting a high price at launch and lowering it later.
+What is "penetration pricing"? ~~ Setting a low price at first to win customers.
+What is "cost-plus pricing"? ~~ Working out the cost and adding an amount for profit.
+What is "competitive pricing"? ~~ Setting a price close to those of rival firms.
+What does "design" mean as part of a product? ~~ How it looks and works.
+What is a "brand"? ~~ A name or image that makes a product stand out.
+What usually happens to demand when the price of a product rises? ~~ It falls.
+Which pricing method suits a brand-new gadget with no rivals? ~~ Price skimming.
+Why might a new product make a loss at first? ~~ Development costs are high and sales are low.
+What is a risk of penetration pricing? ~~ Customers may leave when the price goes up.
+What is a risk of price skimming? ~~ A high price may put off many customers.
+Why is cost-plus pricing simple but risky? ~~ It ignores what customers will pay and rivals charge.
+Why do firms keep developing new products? ~~ Old products go into decline in the end.
+Which product is likely to have the shortest life cycle? ~~ A toy linked to a new film.
+Why might a business charge less at quiet times? ~~ To attract customers when it has spare space.
+How can technology affect pricing? ~~ Customers can compare prices online in seconds.
+
+## 3.5.4B
+Give one benefit to a business of promoting its products on social media. ~~ It costs little. Posts can be shared by followers. So many people hear about the product for a low cost.
+Give one reason why a business should make sure that the four parts of its marketing mix work together. ~~ Customers get one clear message. For example, a high price fits high quality and smart shops. So they trust the brand and are more likely to buy.
+Give one drawback to a business of advertising in a newspaper. ~~ Fewer people read them today. Younger people may not see it. So the money may be wasted if they are the target market.
+Give one benefit to a business of giving away free samples. ~~ People can try the product with no risk. They may like it. So they buy it and may become loyal.
+Give one benefit to customers of buying from a shop and not online. ~~ They can see and try the product. They can ask staff for advice. So they are less likely to choose the wrong thing.
+Give one way in which promotion may change when a product reaches maturity. ~~ People already know the product. Adverts remind them and stress what makes it better. So it keeps its market share.
+What is "sponsorship"? ~~ Paying to have your name linked to an event, team or person.
+What is "public relations" (PR)? ~~ Gaining a good image, for example through news stories.
+What is a "wholesaler"? ~~ A business that buys in bulk and sells smaller amounts to shops.
+What is "telesales"? ~~ Selling to customers by phone.
+What is "promotion"? ~~ Telling people about a product and persuading them to buy.
+What is "place" in the marketing mix? ~~ How a product gets to the customer and where it is sold.
+What is "advertising"? ~~ Paying to put a message about a product in the media.
+What is a "sales promotion"? ~~ A short-term offer to encourage people to buy.
+What is a "retailer"? ~~ A business that sells goods to the final customer.
+What is a "distribution channel"? ~~ The route that a product takes from producer to customer.
+What is a "free sample"? ~~ A small amount given away so that people can try it.
+What is a "competition" as a type of sales promotion? ~~ Customers can win a prize.
+What is a "point of sale" display? ~~ A display close to where customers pay.
+What is a "billboard"? ~~ A large outdoor advert.
+What is one benefit of television advertising? ~~ It can reach millions of people.
+What is one drawback of television advertising? ~~ It is very expensive.
+What is one benefit of selling through a website? ~~ Customers can buy at any time of day.
+What is a "leaflet"? ~~ A printed sheet that gives information about a business.
+Why might a small shop buy from a wholesaler and not from the maker? ~~ It can buy the small amounts that it needs.
+Which method is best for reaching teenagers cheaply? ~~ Short videos on social media.
+Why might a firm use a celebrity in its adverts? ~~ Fans may trust the person and copy them.
+What is a drawback of "buy one, get one free"? ~~ The firm earns less on each item.
+Why might a luxury brand avoid selling in discount shops? ~~ It could harm its exclusive image.
+Why does a firm use different types of promotion at the same time? ~~ To reach people in more than one way.
+
+## 3.6.1
+Internal or external: trade credit? ~~ External, because it comes from a supplier.
+Which source of finance suits a short-term need for cash? ~~ An overdraft or trade credit.
+Which source of finance can only a limited company use? ~~ Selling shares.
+What is the main drawback of selling assets? ~~ The business can no longer use them.
+Give one drawback to a business of using a bank loan. ~~ Interest must be paid. It must be repaid even if sales are poor. So costs rise and cash is lower.
+Give one benefit to a business of using an overdraft. ~~ It can be used as soon as cash is short. Interest is paid only on what is used. So bills can be paid until customers pay.
+Give one benefit to a business of selling an asset that it no longer needs. ~~ It gets cash quickly. There is no interest to pay. So it can spend the money on something more useful.
+Give one drawback to the owners of a company of selling new shares. ~~ New shareholders own part of the company. They can vote and receive dividends. So the owners have less control and less profit.
+Give one benefit to a business of using trade credit. ~~ It can sell goods before it has to pay for them. So it keeps more cash in the business.
+Give one reason why a new business may be refused a loan. ~~ It has no trading record. The bank can't be sure that it will be repaid. So it sees the loan as too risky.
+What is a "personal savings" source of finance? ~~ The owner's own money put into the business.
+What is "hire purchase"? ~~ Paying for equipment in instalments and owning it at the end.
+What is a "government grant"? ~~ Money that does not usually have to be repaid.
+What is a "source of finance"? ~~ A way for a business to get money.
+What is "retained profit"? ~~ Profit from earlier years that is kept in the business.
+What is an "overdraft"? ~~ Being allowed to take out more than is in a bank account.
+What is a "bank loan"? ~~ A fixed sum that is borrowed and paid back with interest.
+What is "trade credit"? ~~ Buying from a supplier now and paying later.
+What is "interest"? ~~ The extra amount paid for borrowing money.
+What is "share capital"? ~~ Money raised by selling part of a company.
+Which source is best for a short-term cash problem? ~~ An overdraft.
+Which source is best for buying a new factory? ~~ A long-term loan.
+Which type of business can sell shares? ~~ A limited company.
+What does "selling assets" mean as a source of finance? ~~ Selling things that the business owns, such as a van.
+What is one benefit of using retained profit? ~~ No interest has to be paid.
+What is one drawback of a bank loan? ~~ Interest must be paid.
+What does a bank often ask for before it gives a loan? ~~ A business plan.
+What is "security" for a loan? ~~ Something valuable that the lender can take if it is not repaid.
+Why might a builder use hire purchase for a £30,000 digger? ~~ It can use the digger while it spreads the cost.
+Why might a family company avoid selling shares? ~~ The family could lose some control.
+
+## 3.6.2
+How do you work out a closing balance? ~~ Opening balance + net cash flow.
+Name three cash outflows. ~~ For example: wages, rent, payments to suppliers, energy bills.
+Why is cash different from profit? ~~ Profit is revenue minus costs. Cash is the money actually in the business, and customers may not have paid yet.
+Give two ways to solve a cash shortage. ~~ For example: an overdraft, asking customers to pay sooner, cutting costs, paying suppliers later.
+Give one benefit to a business of having a cash-flow forecast. ~~ It shows when cash may be short. The business can arrange an overdraft in time. So it can pay its bills.
+Give one reason why a business that makes a profit may run out of cash. ~~ It may sell on credit. Its customers have not paid yet. So it has no money for its own bills.
+What is meant by insolvency? ~~ When a business can't pay its debts.
+Give one difference between cash and profit. ~~ Cash is the money that a business has at a moment. Profit is what is left when costs are taken from revenue. A sale on credit adds to profit before any cash arrives.
+Give one drawback to a business of asking customers to pay sooner. ~~ Customers may like having time to pay. They may go to a rival that offers it. So the business may lose sales.
+Give one effect on a business of running out of cash. ~~ It can't pay suppliers or staff. They may stop work or deliveries. So it may have to close.
+What is "cash flow"? ~~ Money moving into and out of a business.
+What is a "cash inflow"? ~~ Money coming into a business.
+What is a "cash outflow"? ~~ Money going out of a business.
+How do you work out "net cash flow"? ~~ Inflows − outflows.
+What is the "opening balance"? ~~ The cash at the start of a period.
+What is the "closing balance"? ~~ The cash at the end of a period.
+How do you work out the closing balance? ~~ Opening balance + net cash flow.
+What is a "cash-flow forecast"? ~~ A prediction of the money coming in and going out.
+What happens to the closing balance of January in a forecast? ~~ It becomes February's opening balance.
+What does "insolvent" mean? ~~ Unable to pay debts.
+What does it mean if net cash flow is negative? ~~ More cash has gone out than has come in.
+Why does a business need cash? ~~ To pay its bills when they are due.
+Which source of finance is often used to solve a short-term cash problem? ~~ An overdraft.
+How does giving customers 30 days to pay affect cash flow? ~~ Cash comes in later.
+How does being given 30 days to pay a supplier affect cash flow? ~~ Cash goes out later.
+Which action would help cash flow the fastest? ~~ Selling spare stock at a discount.
+Why is a loan an inflow when it is received but not profit? ~~ It has to be paid back.
+What is a benefit of a cash-flow forecast? ~~ It warns of a shortage before it happens.
+Why might a cash-flow forecast be wrong? ~~ Sales may be lower than expected.
+Why might a bank ask to see a cash-flow forecast? ~~ To check that a loan can be repaid.
+
+## 3.6.3
+Name three examples of fixed costs. ~~ For example: rent, insurance, loan payments, managers' salaries.
+Name three examples of variable costs. ~~ For example: raw materials, packaging, parts.
+How do you work out profit? ~~ Revenue − total costs.
+What happens to the break-even point if the price goes up? ~~ It falls, because each sale covers more of the costs.
+How do you work out total variable costs? ~~ Variable cost per unit × number of units.
+Why does the revenue line on a break-even chart start at zero? ~~ If nothing is sold, no money comes in.
+What does a break-even chart assume? ~~ That everything made is sold, and that price and costs stay the same.
+What happens to the break-even point if rent rises? ~~ It rises, because there are more fixed costs to cover.
+If a business sells more than its break-even output, what does it make? ~~ A profit, because total revenue is higher than total costs.
+Give one benefit to a business of knowing its break-even point. ~~ It knows how much it must sell to avoid a loss. It can set a target or change its price. So it can make better decisions.
+What is meant by profit? ~~ The money that is left when total costs have been taken away from revenue.
+Give one way in which a business could lower its break-even point. ~~ It could raise its price. Each sale would then cover more of the costs. So it needs to sell fewer to break even.
+Give one limitation to a business of using a break-even chart. ~~ It assumes that everything made is sold. In real life, some stock may be left. So the profit may be lower than the chart shows.
+Give one effect on a business of a fall in its variable costs. ~~ Each item costs less to make. So profit on each sale rises, or it can cut its price.
+What is the "margin of safety"? ~~ How far output is above the break-even point.
+What is "revenue"? ~~ The money that a business gets from its sales.
+How do you work out revenue? ~~ Selling price × number sold.
+What are "fixed costs"? ~~ Costs that do not change with the amount made.
+What are "variable costs"? ~~ Costs that change with the amount made.
+What are "total costs"? ~~ Fixed costs + variable costs.
+What happens if total costs are more than revenue? ~~ The business makes a loss.
+What does "break-even" mean? ~~ Total revenue is equal to total costs.
+How much profit does a business make at its break-even point? ~~ None.
+What happens to total variable costs when output goes up? ~~ They rise.
+What happens to fixed costs if a factory makes nothing? ~~ They still have to be paid.
+What is shown on the bottom axis of a break-even chart? ~~ Output or units sold.
+Why does the total cost line start above zero? ~~ Fixed costs must be paid even with no output.
+Which change would increase profit if sales stay the same? ~~ Paying less for materials.
+Why might a new business use break-even analysis? ~~ To see how much it must sell to cover its costs.
+What does break-even analysis assume that may not be true? ~~ All of the units that are made are sold.
+
+## 3.6.4
+What is the formula for the average rate of return? ~~ Average yearly profit ÷ cost of the investment × 100.
+Gross margin is steady but net margin falls. What has changed? ~~ Expenses, such as rent or salaries, have risen.
+Which costs are taken off to find gross profit? ~~ Only the cost of sales, such as stock or materials.
+What does a net profit margin of 6% mean? ~~ The business keeps 6p as profit from each £1 of sales.
+Gross margin falls. Give two possible causes. ~~ Suppliers have raised their prices, or the business has cut its own prices.
+Give one weakness of the average rate of return. ~~ It is based on forecasts, and it does not show when the profit arrives.
+Give one way in which a business could increase its net profit margin. ~~ It could cut an expense such as rent. Revenue stays the same. So more of each £1 of sales is left as profit.
+Give one reason why a business may accept a lower profit margin for a time. ~~ It may cut its price to win customers. Market share may rise. So total profit could be higher in the long run.
+Give one benefit to a business of comparing its profit margin with that of a rival. ~~ It can see if its costs or prices are out of line. It can act to improve. So it becomes more competitive.
+Give one limitation of using financial information to judge a business. ~~ It shows the past. It does not show things such as customer satisfaction. So it may give a wrong idea of the future.
+Give one drawback to a business of cutting the wages it pays in order to raise profit. ~~ Staff may be unhappy. Service may become worse or people may leave. So sales may fall.
+What does an "income statement" show? ~~ Revenue, costs and profit over a period.
+What does a "statement of financial position" show? ~~ What a business owns and owes at one point in time.
+What are "assets"? ~~ Things that a business owns.
+What are "liabilities"? ~~ Money that a business owes.
+What is "gross profit"? ~~ Revenue − cost of sales.
+What is "net profit"? ~~ Gross profit − other expenses.
+What does "cost of sales" mean? ~~ The direct cost of the goods that are sold.
+What does a "profit margin" show? ~~ Profit as a percentage of revenue.
+What is the formula for gross profit margin? ~~ Gross profit ÷ revenue × 100.
+What is the formula for net profit margin? ~~ Net profit ÷ revenue × 100.
+What does the "average rate of return" (ARR) measure? ~~ The yearly profit from an investment as a percentage of its cost.
+What is an "investment" by a business? ~~ Spending money now to earn more in the future.
+Which result is best for a business? ~~ A net profit margin of 15%.
+What does it mean if a firm's net profit is negative? ~~ It has made a loss.
+How could a clothes shop raise its gross profit margin? ~~ Buy its clothes at a lower cost.
+How could a restaurant raise its net margin but not its gross margin? ~~ Use less electricity.
+Why might a supermarket have a low profit margin and still make a large profit? ~~ It sells a huge number of goods.
+Why should a firm compare its margin with a rival's? ~~ To see if it is doing well for its industry.
+Which information would not be found in a firm's profit figures? ~~ How happy its customers are.

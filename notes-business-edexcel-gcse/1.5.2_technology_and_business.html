@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 1.5.2 — Technology and Business</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.5.2 Technology and Business</h1>
+<p class="spec-ref">Edexcel GCSE Business Studies (1BS0) &mdash; Paper 1 (spec sections 1.5.2 and 1.5.5)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know how businesses use technology, and how it affects their sales, costs, staff, customers and marketing mix.</p>
+
+<h2>1. The main uses of technology</h2>
+
+<table>
+    <tr><th>Technology</th><th>What it is</th><th>Example of use</th></tr>
+    <tr><td><strong>E-commerce</strong></td><td>Buying and selling online</td><td>A shop sells through its own website</td></tr>
+    <tr><td><strong>M-commerce</strong></td><td>Buying and selling on a phone or tablet</td><td>Ordering a taxi with an app</td></tr>
+    <tr><td><strong>Social media</strong></td><td>Sites where people share posts</td><td>A bakery shows its cakes each morning</td></tr>
+    <tr><td><strong>Digital communication</strong></td><td>Email, text, video calls, live chat</td><td>A team in three cities meets on screen</td></tr>
+    <tr><td><strong>Digital payment</strong></td><td>Paying without cash</td><td>Contactless cards and phone payments</td></tr>
+</table>
+
+<h2>2. E-commerce</h2>
+
+<h3>For the business</h3>
+
+<table>
+    <tr><th>Benefits</th><th>Drawbacks</th></tr>
+    <tr><td>Reaches customers across the country or the world</td><td>Faces rivals from everywhere</td></tr>
+    <tr><td>Open 24 hours a day</td><td>Must pay for a website, delivery and packaging</td></tr>
+    <tr><td>No need for costly shops</td><td>Customers can't touch or try the product, so more is returned</td></tr>
+    <tr><td>Collects data on what customers like</td><td>Risk of cyber crime and website failure</td></tr>
+</table>
+
+<h3>For customers</h3>
+
+<p>They can compare prices, shop at any time and choose from a wide range. But they may wait for delivery, pay for postage, or find that the product is not what they expected.</p>
+
+<h2>3. Social media and digital communication</h2>
+
+<p>Social media lets a business talk <strong>with</strong> its customers and not just <strong>to</strong> them.</p>
+
+<p><strong>Benefits:</strong></p>
+
+<ul>
+    <li>It is cheap, so a small firm can reach thousands of people.</li>
+    <li>Posts can be aimed at one age group or interest.</li>
+    <li>Comments are free market research.</li>
+    <li>Quick replies can turn a complaint into praise.</li>
+</ul>
+
+<p><strong>Drawbacks:</strong></p>
+
+<ul>
+    <li>Bad reviews spread fast.</li>
+    <li>It takes time and skill to do well.</li>
+    <li>A site can change its rules, and then fewer people see the posts.</li>
+</ul>
+
+<p>Email and video calls make communication with <strong>suppliers</strong> and <strong>staff</strong> faster. They cut travel costs and leave a record. But messages can be missed or misunderstood, and people may feel cut off from one another.</p>
+
+<h2>4. How technology affects a business</h2>
+
+<h3>Sales</h3>
+
+<p>Sales can rise because the business reaches more people and makes it easier to buy. They can fall if rivals use technology better.</p>
+
+<h3>Costs</h3>
+
+<table>
+    <tr><th>Costs that may fall</th><th>Costs that may rise</th></tr>
+    <tr><td>Rent, if fewer shops are needed</td><td>Buying and updating equipment</td></tr>
+    <tr><td>Wages, if machines do some tasks</td><td>Training staff</td></tr>
+    <tr><td>Printing, postage and travel</td><td>Delivery and returns</td></tr>
+    <tr><td>Advertising</td><td>Keeping data safe</td></tr>
+</table>
+
+<h3>The marketing mix</h3>
+
+<ul>
+    <li><strong>Product:</strong> new products become possible, such as streaming services.</li>
+    <li><strong>Price:</strong> customers compare prices in seconds, so firms must stay competitive.</li>
+    <li><strong>Place:</strong> goods are sold through websites and apps.</li>
+    <li><strong>Promotion:</strong> firms use targeted adverts, videos and online reviews.</li>
+</ul>
+
+<h3>People</h3>
+
+<p>Technology can remove boring or dangerous tasks and allow people to work from home. It can also replace jobs. Staff need training, and those who fear for their jobs may be less motivated.</p>
+
+<h2>5. Working out if technology is worth it</h2>
+
+<p><strong>Worked example.</strong> <em>A café can buy an ordering system for £3,600. It would save 15 hours of work a month at £12 an hour.</em></p>
+
+<div class="answer">
+    <p>Saving each month = 15 × £12 = £180</p>
+    <p>Time to cover the cost = £3,600 ÷ £180 = 20 months</p>
+</div>
+
+<p>If the system lasts for five years, it is likely to be worth buying. Faster service may also bring extra sales, which this sum leaves out.</p>
+
+<h2>6. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> a 6-mark "analyse" or "discuss" question about selling online.</p>
+
+<p><em>Context: Stitch is a tailor's shop that makes suits. It has one shop in Bristol and is thinking of selling online.</em></p>
+
+<div class="answer">
+    <p>If Stitch sells online, it can reach customers outside Bristol, so its market becomes much larger. This could raise sales without the cost of a second shop. However, suits must fit well. If customers measure themselves badly, many suits will come back, and Stitch can't easily sell a suit that was made for one person. This means that the cost of returns could be higher than for a firm that sells ready-made clothes.</p>
+</div>
+
+<p>This is strong because it is about <strong>suits</strong> and <strong>fitting</strong>, not about online selling in general.</p>
+
+<h2>7. Weighing up a decision</h2>
+
+<p><em>Should Stitch sell its suits online?</em></p>
+
+<p><strong>For:</strong> a wider market, low cost compared with a shop, and pictures of its work could spread on social media.</p>
+
+<p><strong>Against:</strong> measuring is hard at a distance, returns would be costly, and customers may value meeting the tailor.</p>
+
+<p><strong>Judgement:</strong> Stitch should use its website to show its work and take bookings, and should sell only ready-made items such as ties online. This gains the reach of the internet while avoiding costly returns.</p>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Saying that technology "saves money" without saying which cost falls.</li>
+    <li>Forgetting the cost of buying the technology and training people.</li>
+    <li>Writing that every business should go online. Think about the product and the customers.</li>
+    <li>Mixing up e-commerce (selling online) with online promotion (advertising online).</li>
+    <li>Ignoring customers who can't or do not want to use technology.</li>
+</ul>
+
+<div class="exam-tip">For a 12-mark "evaluate" question, look at both the short term (cost, training) and the long term (sales, reputation).</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give four types of technology that businesses use?</li>
+    <li>Can you explain two benefits and two drawbacks of e-commerce?</li>
+    <li>Can you say how technology affects each part of the marketing mix?</li>
+    <li>Can you explain how new technology can help and harm employees?</li>
+</ul>
+
+</div>
+</body>
+</html>

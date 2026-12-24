@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 3.4.2 — Recruitment and Selection</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.4.2 Recruitment and Selection</h1>
+<p class="spec-ref">AQA GCSE Business Studies (8132) &mdash; Paper 1 (spec section 3.4.2)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know why businesses recruit, how they find people, the documents that they use, and how they choose the right person.</p>
+
+<h2>1. Why do businesses recruit?</h2>
+
+<div class="definition">
+    <strong>Recruitment</strong> is finding and attracting people to fill a job.
+</div>
+
+<ul>
+    <li>The business is <strong>growing</strong> and needs more people.</li>
+    <li>A worker has <strong>left</strong>, retired or been promoted.</li>
+    <li>It needs <strong>new skills</strong>, for example to run a website.</li>
+    <li>It is <strong>busier</strong> at a certain time of year.</li>
+</ul>
+
+<p>Getting it right matters. The right person works well, helps customers and stays. The wrong person costs money twice: once for the mistakes, and again to replace them.</p>
+
+<h2>2. The recruitment process</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 111" style="width:100%;max-width:700px;height:auto" role="img" aria-label="The stages of recruitment" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="gb_recruit" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#1e40af"/></marker></defs>
+<rect x="10" y="10" width="115.2" height="91" rx="8" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/><text x="67.6" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Job analysis</text><text x="67.6" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">What is</text><text x="67.6" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">needed?</text><rect x="151.2" y="10" width="115.2" height="91" rx="8" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/><text x="208.79999999999998" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Documents</text><text x="208.79999999999998" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Description and</text><text x="208.79999999999998" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">specification</text><line x1="127.19999999999999" y1="55.5" x2="148.2" y2="55.5" stroke="#1e40af" stroke-width="2" marker-end="url(#gb_recruit)"/><rect x="292.4" y="10" width="115.2" height="91" rx="8" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/><text x="350" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Advertise</text><text x="350" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Inside or</text><text x="350" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">outside</text><line x1="268.4" y1="55.5" x2="289.4" y2="55.5" stroke="#1e40af" stroke-width="2" marker-end="url(#gb_recruit)"/><rect x="433.59999999999997" y="10" width="115.2" height="91" rx="8" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/><text x="491.2" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Shortlist</text><text x="491.2" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Compare with</text><text x="491.2" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">specification</text><line x1="409.59999999999997" y1="55.5" x2="430.59999999999997" y2="55.5" stroke="#1e40af" stroke-width="2" marker-end="url(#gb_recruit)"/><rect x="574.8" y="10" width="115.2" height="91" rx="8" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/><text x="632.4" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Select</text><text x="632.4" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Interview,</text><text x="632.4" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">tests</text><line x1="550.8" y1="55.5" x2="571.8" y2="55.5" stroke="#1e40af" stroke-width="2" marker-end="url(#gb_recruit)"/>
+</svg></div>
+
+<ol>
+    <li><strong>Identify the need.</strong> What job must be done?</li>
+    <li><strong>Write the documents:</strong> a job description and a person specification.</li>
+    <li><strong>Advertise</strong> inside or outside the business.</li>
+    <li><strong>Receive applications.</strong></li>
+    <li><strong>Shortlist</strong> the people who best match the person specification.</li>
+    <li><strong>Select</strong> the best one with an interview or a test.</li>
+    <li><strong>Check references</strong> and offer the job.</li>
+</ol>
+
+<h2>3. The documents</h2>
+
+<table>
+    <tr><th>Document</th><th>Written by</th><th>What it contains</th></tr>
+    <tr><td><strong>Job description</strong></td><td>The business</td><td>Job title, duties, hours, who the person reports to</td></tr>
+    <tr><td><strong>Person specification</strong></td><td>The business</td><td>Skills, qualifications, experience and qualities</td></tr>
+    <tr><td><strong>Application form</strong></td><td>Designed by the business, filled in by the applicant</td><td>Answers to set questions</td></tr>
+    <tr><td><strong>CV</strong></td><td>The applicant</td><td>Education, experience, skills</td></tr>
+    <tr><td><strong>Reference</strong></td><td>A past employer or teacher</td><td>An opinion about the person's work</td></tr>
+</table>
+
+<p>To remember the first two: one describes the <strong>job</strong>, the other describes the <strong>person</strong>.</p>
+
+<p>An application form makes people easy to compare, because all of them answer the same questions. A CV lets a person choose what to say, so it may leave out something important.</p>
+
+<h2>4. Internal or external?</h2>
+
+<table>
+    <tr><th></th><th>Internal</th><th>External</th></tr>
+    <tr><td><strong>What it is</strong></td><td>Someone who already works there</td><td>Someone from outside</td></tr>
+    <tr><td><strong>Methods</strong></td><td>Noticeboard, email, staff website, promotion</td><td>Job websites, newspapers, agencies, social media, job centres</td></tr>
+    <tr><td><strong>Benefits</strong></td><td>Cheaper, quicker, the person is known, motivates staff</td><td>New ideas and skills, wider choice</td></tr>
+    <tr><td><strong>Drawbacks</strong></td><td>Leaves another gap, few new ideas, others may be jealous</td><td>Costs more, takes longer, the person needs time to settle in</td></tr>
+</table>
+
+<h3>Choosing where to advertise</h3>
+
+<table>
+    <tr><th>Job</th><th>Good method</th><th>Why</th></tr>
+    <tr><td>Saturday shop assistant</td><td>Shop window, social media</td><td>Cheap, and local people see it</td></tr>
+    <tr><td>Finance director</td><td>Agency or national website</td><td>Special skills, and few people have them</td></tr>
+    <tr><td>Programmer</td><td>Online job site</td><td>People with these skills look there</td></tr>
+</table>
+
+<h3>What does recruitment cost?</h3>
+
+<p>Recruitment is more expensive than the price of an advert. A business also pays for the time that managers spend on reading applications and holding interviews, for training the new person, and for the lower output while they learn.</p>
+
+<div class="answer">
+    <p>Advert £600 + interviews £450 + training £900 = £1,950 to fill one job</p>
+</div>
+
+<p>If the person leaves after two months, the business has to pay it all again. This is why it is worth taking care over the choice.</p>
+
+<h2>5. Selecting the right person</h2>
+
+<table>
+    <tr><th>Method</th><th>What it shows</th><th>Drawback</th></tr>
+    <tr><td><strong>Interview</strong></td><td>How a person speaks and thinks</td><td>Some people are nervous, and others are good only at interviews</td></tr>
+    <tr><td><strong>Practical test</strong></td><td>Whether they can do the job</td><td>Takes time to set up</td></tr>
+    <tr><td><strong>Group task</strong></td><td>Teamwork and leadership</td><td>Quiet people may be missed</td></tr>
+    <tr><td><strong>Presentation</strong></td><td>Confidence and preparation</td><td>Not needed for every job</td></tr>
+    <tr><td><strong>References</strong></td><td>What others think of them</td><td>May not be complete or fair</td></tr>
+</table>
+
+<p>A business must treat every applicant <strong>fairly</strong>. It is against the law to reject someone because of, for example, their age, sex, race, religion or disability.</p>
+
+<h2>6. Types of contract</h2>
+
+<table>
+    <tr><th>Contract</th><th>What it means</th><th>Benefit to the worker</th><th>Drawback to the worker</th></tr>
+    <tr><td><strong>Full-time</strong></td><td>About 35 hours or more</td><td>Steady income</td><td>Less free time</td></tr>
+    <tr><td><strong>Part-time</strong></td><td>Fewer hours</td><td>Time for family or study</td><td>Lower income</td></tr>
+    <tr><td><strong>Job share</strong></td><td>Two people split one job</td><td>Keeps a career going</td><td>Must work closely with the other person</td></tr>
+    <tr><td><strong>Zero-hours</strong></td><td>No fixed hours</td><td>Freedom to say no to work</td><td>Income is not certain</td></tr>
+</table>
+
+<p>For the business, zero-hours contracts mean that it pays only for the hours it needs. But workers may leave for a steadier job.</p>
+
+<h2>7. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> a 6-mark "analyse" question about recruitment.</p>
+
+<p><em>Context: Bloom is a flower shop with four staff. Its manager is leaving in three weeks. One assistant has worked there for eight years.</em></p>
+
+<div class="answer">
+    <p>With only three weeks before the manager leaves, Bloom has little time. The assistant already knows the customers, the suppliers and how the shop works, so she could take over at once with little training. Promoting her would also show the other two that good work is rewarded, so they may work harder. However, Bloom would still have to find a new assistant, and with a team of four, being one person short would be noticed by customers.</p>
+</div>
+
+<h2>8. Weighing up a decision</h2>
+
+<p><em>Should Bloom interview only the assistant or advertise the job as well?</em></p>
+
+<p><strong>Only the assistant:</strong> it is quick and free. But Bloom can't be sure that she is the best person.</p>
+
+<p><strong>Advertise too:</strong> there is more choice. But it takes longer than three weeks, and the assistant may feel insulted and leave.</p>
+
+<p><strong>Judgement:</strong> it should offer her the job. Eight years of work tell Bloom more than any interview could.</p>
+
+<h2>9. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up the <strong>job description</strong> and the <strong>person specification</strong>.</li>
+    <li>Saying that internal recruitment has no costs. The old job still has to be filled.</li>
+    <li>Mixing up <strong>recruitment</strong> (attracting people) with <strong>selection</strong> (choosing one).</li>
+    <li>Suggesting an expensive agency for a part-time job in a small shop.</li>
+    <li>Writing about training in a question about recruitment.</li>
+</ul>
+
+<div class="exam-tip">Match the method to the <strong>job</strong>. Think about the skills needed, the time available and the cost.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you put the stages of recruitment in order?</li>
+    <li>Can you say what each document contains?</li>
+    <li>Can you give two benefits and two drawbacks of internal and external recruitment?</li>
+    <li>Can you name four methods of selection?</li>
+    <li>Can you explain what happens if a business chooses the wrong person?</li>
+</ul>
+
+</div>
+</body>
+</html>

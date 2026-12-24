@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 1.5.3 — Legislation and Business</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.5.3 Legislation and Business</h1>
+<p class="spec-ref">Edexcel GCSE Business Studies (1BS0) &mdash; Paper 1 (spec sections 1.5.3 and 1.5.5)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know the main laws that protect workers and customers, how they affect a business, and what happens when a business breaks them.</p>
+
+<h2>1. Why are there laws for business?</h2>
+
+<div class="definition">
+    <strong>Legislation</strong> means laws. Governments use them to protect people from unfair or unsafe treatment.
+</div>
+
+<p>You do not have to learn the full detail of each law. You need to know its <strong>purpose</strong> and its <strong>effect on businesses</strong>.</p>
+
+<h2>2. Employment law</h2>
+
+<p>Employment law protects <strong>workers</strong>, from the job advert to the day they leave.</p>
+
+<table>
+    <tr><th>Area</th><th>What the law says</th><th>Effect on the business</th></tr>
+    <tr><td><strong>Pay</strong></td><td>Workers must get at least the minimum wage for their age. Workers aged 21 and over get the National Living Wage.</td><td>Sets a lower limit on wage costs</td></tr>
+    <tr><td><strong>Discrimination</strong></td><td>The <strong>Equality Act 2010</strong> bans unfair treatment because of age, disability, race, sex, religion and other characteristics</td><td>Adverts, interviews, pay and promotion must be fair</td></tr>
+    <tr><td><strong>Contracts</strong></td><td>Workers have a right to a written statement of their main terms</td><td>Pay, hours and duties must be clear</td></tr>
+    <tr><td><strong>Holidays</strong></td><td>Full-time workers get at least 5.6 weeks of paid leave a year</td><td>Must pay for and plan cover</td></tr>
+    <tr><td><strong>Working hours</strong></td><td>Most can't be made to work more than 48 hours a week on average</td><td>May need more staff</td></tr>
+</table>
+
+<p>Minimum wage rates usually change every April, so check the current figures on the government website. In the exam you can explain the <strong>effect</strong> of a rise without knowing the rate.</p>
+
+<h3>Health and safety</h3>
+
+<p>The <strong>Health and Safety at Work Act 1974</strong> says that employers must keep workers and visitors safe as far as is reasonable. This means:</p>
+
+<ul>
+    <li>checking for dangers (a <strong>risk assessment</strong>)</li>
+    <li>giving <strong>training</strong> and <strong>protective equipment</strong></li>
+    <li>keeping machines and buildings in good order</li>
+</ul>
+
+<p>Workers must also follow the rules and take care.</p>
+
+<table>
+    <tr><th>Benefits of a safe workplace</th><th>Costs</th></tr>
+    <tr><td>Fewer accidents, so less time is lost</td><td>Equipment and training</td></tr>
+    <tr><td>Staff feel cared for, so they are more motivated</td><td>Managers' time</td></tr>
+    <tr><td>No fines or claims for compensation</td><td>Slower work at times</td></tr>
+</table>
+
+<h2>3. Consumer law</h2>
+
+<p>Consumer law protects <strong>customers</strong>. Under the <strong>Consumer Rights Act 2015</strong>, goods must be:</p>
+
+<ul>
+    <li><strong>of satisfactory quality:</strong> not faulty or damaged, and lasting a reasonable time</li>
+    <li><strong>fit for purpose:</strong> able to do the job they are meant to do</li>
+    <li><strong>as described:</strong> matching the label, advert or what the seller said</li>
+</ul>
+
+<p>If they are not, the customer has a right to a <strong>refund, repair or replacement</strong>, depending on how much time has passed. Services must be done with reasonable care and skill.</p>
+
+<p>A shop does <strong>not</strong> have to give a refund because someone has changed their mind. Many do so anyway to keep customers happy. Rules are different for online orders, where buyers usually have 14 days to cancel.</p>
+
+<p>It is also against the law to give <strong>false or misleading</strong> information, such as saying that a price has been cut when it has not.</p>
+
+<h2>4. How laws affect a business</h2>
+
+<h3>Costs</h3>
+
+<p>Firms may have to pay more for wages, safety equipment, training, better materials, new labels and legal advice. They may <strong>raise prices</strong>, which could lose customers, or <strong>accept less profit</strong>.</p>
+
+<h3>Benefits</h3>
+
+<ul>
+    <li>Customers <strong>trust</strong> a business that treats them fairly.</li>
+    <li>Workers who feel safe and fairly paid <strong>stay longer</strong> and work better.</li>
+    <li>All firms face the same rules, so honest ones are not undercut by those that take short cuts.</li>
+</ul>
+
+<h3>What happens if a business breaks the law?</h3>
+
+<ul>
+    <li><strong>Fines</strong> or court cases</li>
+    <li><strong>Compensation</strong> paid to people who were harmed</li>
+    <li><strong>Bad publicity</strong>, so customers and workers go elsewhere</li>
+    <li>In serious cases, the business may be <strong>closed</strong> or its managers may go to prison</li>
+</ul>
+
+<p><strong>Worked example.</strong> <em>A café pays eight workers £11.80 an hour. The legal minimum rises to £12.40. Each works 25 hours a week.</em></p>
+
+<div class="answer">
+    <p>Extra pay for each hour = £12.40 − £11.80 = £0.60</p>
+    <p>Extra cost each week = 8 × 25 × £0.60 = £120</p>
+    <p>Extra cost over 52 weeks = £120 × 52 = £6,240</p>
+</div>
+
+<p>The café could cover this by raising the price of each drink by a few pence, if it sells enough.</p>
+
+<h2>5. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> a 6-mark "analyse" or "discuss" question about a new law.</p>
+
+<p><em>Context: Bounce runs four trampoline parks. A new law says that there must be one trained worker for every ten children.</em></p>
+
+<div class="answer">
+    <p>Bounce will probably need more staff at busy times, such as weekends, so its wage bill will rise. It must also pay to train them. This could force it to raise its entry price, and some families may visit less often. On the other hand, there should be fewer accidents. Parents may feel that Bounce is safe and be more willing to bring their children, which could win back some of the lost sales.</p>
+</div>
+
+<h2>6. Weighing up a decision</h2>
+
+<p><em>Bounce could meet the law by hiring more staff or by letting in fewer children. Which is better?</em></p>
+
+<p><strong>Hire more staff:</strong> it keeps ticket sales high, and extra staff can also help customers. But wages must be paid even if few children come.</p>
+
+<p><strong>Let in fewer children:</strong> there is no extra wage cost, and each child has more space. But it loses money at the busiest times, when it earns the most.</p>
+
+<p><strong>Judgement:</strong> it should hire part-time staff for weekends and school holidays. This adds cost only when there are enough customers to pay for it.</p>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Saying that a customer can always have a refund. The product must be faulty, unfit or not as described.</li>
+    <li>Mixing up <strong>employment law</strong> (workers) and <strong>consumer law</strong> (customers).</li>
+    <li>Writing only about costs. Following the law also brings benefits.</li>
+    <li>Listing laws without saying how they affect the business.</li>
+    <li>Thinking that small businesses do not have to follow the law.</li>
+</ul>
+
+<div class="exam-tip">In your answer, name the <strong>type</strong> of law, say what it requires, and then follow the effect through to cost, reputation or sales.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give five things that employment law covers?</li>
+    <li>Can you name the three tests for goods in consumer law?</li>
+    <li>Can you explain two costs and two benefits of following the law?</li>
+    <li>Can you say what may happen to a business that breaks the law?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -473,6 +473,26 @@ const EXAM_DATES = {
     { paper: 'Component 2 — Exploring Economic Behaviour', date: '2027-05-17', time: 'PM', duration: '2h 30m' },
     { paper: 'Component 3 — Evaluating Economic Models and Policies', date: '2027-06-07', time: 'AM', duration: '2h 30m' },
   ],
+  // AQA 8132, from the final summer 2027 timetable.
+  'Business Studies_AQA|gcse': [
+    { paper: 'Paper 1 — Operations and HRM', date: '2027-05-12', time: 'PM', duration: '1h 45m' },
+    { paper: 'Paper 2 — Marketing and Finance', date: '2027-05-21', time: 'PM', duration: '1h 45m' },
+  ],
+  // Edexcel 1BS0, from the final summer 2027 timetable.
+  'Business Studies_Edexcel|gcse': [
+    { paper: 'Paper 1 — Investigating Small Business', date: '2027-05-12', time: 'PM', duration: '1h 45m' },
+    { paper: 'Paper 2 — Building a Business', date: '2027-05-21', time: 'PM', duration: '1h 45m' },
+  ],
+  // OCR J204, from the final summer 2027 timetable.
+  'Business Studies_OCR|gcse': [
+    { paper: 'Paper 1 — Business Activity, Marketing and People', date: '2027-05-12', time: 'PM', duration: '1h 30m' },
+    { paper: 'Paper 2 — Operations, Finance and Influences on Business', date: '2027-05-21', time: 'PM', duration: '1h 30m' },
+  ],
+  // Eduqas C510, from the final summer 2027 timetable.
+  'Business Studies_Eduqas|gcse': [
+    { paper: 'Component 1 — Business Dynamics', date: '2027-05-12', time: 'PM', duration: '2h' },
+    { paper: 'Component 2 — Business Considerations', date: '2027-05-21', time: 'PM', duration: '1h 30m' },
+  ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Government and Politics of the USA & Comparative', date: '2027-05-24', time: 'PM', duration: '2h' },

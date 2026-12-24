@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 3.1.5 — Location and Business Planning</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.1.5 Location and Business Planning</h1>
+<p class="spec-ref">AQA GCSE Business Studies (8132) &mdash; Papers 1 and 2 (spec sections 3.1.5 and 3.1.6)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know what goes into a business plan, why plans are useful, and how a business chooses where to locate.</p>
+
+<h2>1. The business plan</h2>
+
+<div class="definition">
+    A <strong>business plan</strong> is a document that sets out what a business wants to achieve and how it will do it.
+</div>
+
+<h3>What it includes</h3>
+
+<table>
+    <tr><th>Section</th><th>Question that it answers</th></tr>
+    <tr><td><strong>Business idea</strong></td><td>What will be sold, and why is it different?</td></tr>
+    <tr><td><strong>Aims and objectives</strong></td><td>What does the owner want to achieve, and by when?</td></tr>
+    <tr><td><strong>Target market</strong></td><td>Who will buy it? What does research show?</td></tr>
+    <tr><td><strong>Marketing mix</strong></td><td>What are the product, price, promotion and place?</td></tr>
+    <tr><td><strong>Location</strong></td><td>Where will it operate, and why there?</td></tr>
+    <tr><td><strong>Forecast revenue, costs and profit</strong></td><td>Is it likely to make money?</td></tr>
+    <tr><td><strong>Cash-flow forecast</strong></td><td>Can it pay its bills each month?</td></tr>
+    <tr><td><strong>Sources of finance</strong></td><td>How much is needed, and where will it come from?</td></tr>
+</table>
+
+<h3>Why write one?</h3>
+
+<ul>
+    <li><strong>To reduce risk.</strong> Writing a plan makes the owner do research and spot problems while they are still cheap to fix.</li>
+    <li><strong>To raise finance.</strong> Lenders and investors want proof that they will get their money back.</li>
+    <li><strong>To set objectives.</strong> The owner can compare real results with the plan.</li>
+    <li><strong>To organise the business.</strong> It shows what staff, equipment and stock are needed.</li>
+</ul>
+
+<p>Plans are not only for new firms. An established business may write one before it opens a branch or launches a product.</p>
+
+<h3>Limits of a business plan</h3>
+
+<ul>
+    <li>It takes <strong>time</strong>, and a rival may launch first.</li>
+    <li>It is based on <strong>forecasts</strong>, which may be wrong or too hopeful.</li>
+    <li>It can go <strong>out of date</strong> when costs, rivals or customers change.</li>
+    <li>It does <strong>not guarantee</strong> success or a loan.</li>
+</ul>
+
+<p>A plan is most useful when it is based on evidence and is updated often.</p>
+
+<h3>Simple forecasts</h3>
+
+<p><strong>Worked example.</strong> <em>A plan for a juice bar forecasts 1,200 drinks a month at £3.50. Ingredients cost £1.10 a drink. Rent, wages and energy cost £2,300 a month.</em></p>
+
+<div class="answer">
+    <p>Revenue = 1,200 × £3.50 = £4,200</p>
+    <p>Ingredients = 1,200 × £1.10 = £1,320</p>
+    <p>Total costs = £1,320 + £2,300 = £3,620</p>
+    <p>Forecast profit = £4,200 − £3,620 = £580 a month</p>
+</div>
+
+<p>Now ask "what if?". If only 900 drinks are sold, revenue is £3,150 and total costs are £990 + £2,300 = £3,290. The bar makes a <strong>loss</strong> of £140. A good plan shows both results.</p>
+
+<h2>2. Choosing a location</h2>
+
+<table>
+    <tr><th>Factor</th><th>Why it matters</th><th>Who cares most</th></tr>
+    <tr><td><strong>Closeness to the market</strong></td><td>Customers can visit, and delivery is cheap</td><td>Shops, cafés, hairdressers</td></tr>
+    <tr><td><strong>Closeness to labour</strong></td><td>Workers with the right skills can get there</td><td>Software firms, call centres</td></tr>
+    <tr><td><strong>Closeness to materials</strong></td><td>Heavy or fresh materials cost a lot to move</td><td>Quarries, food makers</td></tr>
+    <tr><td><strong>Closeness to competitors</strong></td><td>Shoppers visit an area to compare, but rivals may take sales</td><td>Restaurants, car dealers</td></tr>
+    <tr><td><strong>Cost</strong></td><td>Rent, rates and wages differ a lot between areas</td><td>Small firms with little cash</td></tr>
+</table>
+
+<p>Other points are transport links, parking, the size of the site and room to grow.</p>
+
+<h3>It depends on the type of business</h3>
+
+<p>The <strong>nature of the activity</strong> decides which factor matters most.</p>
+
+<ul>
+    <li>A <strong>nail bar</strong> needs people walking past.</li>
+    <li>A <strong>cement works</strong> needs to be near limestone.</li>
+    <li>A <strong>web designer</strong> can work from a spare room.</li>
+</ul>
+
+<h3>The effect of the internet</h3>
+
+<p>E-commerce means that many firms no longer need a shop. They can use a cheap unit near a main road and sell to the whole country. This lowers fixed costs, but delivery, returns and online advertising must be paid for. Some firms do both: a website for reach, and a few shops where people can see and try the product.</p>
+
+<h2>3. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> a 6-mark "analyse" question about a location.</p>
+
+<p><em>Context: Paws is a dog-grooming business. It may rent a unit next to a large pet shop on a retail park.</em></p>
+
+<div class="answer">
+    <p>Being next to a large pet shop puts Paws close to its market, because most people who visit the shop own a pet. This means that many possible customers will see Paws without it paying for adverts. Owners could leave their dog and then shop while they wait, which makes the visit convenient. As a result, Paws may gain bookings quickly and keep its promotion costs low.</p>
+</div>
+
+<h2>4. Weighing up a decision</h2>
+
+<p><em>The unit costs £2,000 a month. A unit on an industrial estate costs £700. Which should Paws choose?</em></p>
+
+<p><strong>Retail park:</strong> it is close to customers and has parking. If it brings 60 extra dogs a month at £35, that is £2,100 of revenue, which is more than the £1,300 of extra rent.</p>
+
+<p><strong>Industrial estate:</strong> it saves £1,300 a month and has more space. But owners must make a special journey, so Paws must spend more on promotion.</p>
+
+<p><strong>Judgement:</strong> the retail park is better <strong>if</strong> the extra bookings are realistic. Paws should count how many people pass the unit before it signs. If it already had a long list of loyal customers, the cheaper unit would be enough.</p>
+
+<div class="exam-tip">Use the figures that you are given. A short sum, such as extra revenue against extra rent, makes a judgement much stronger.</div>
+
+<h2>5. Common mistakes</h2>
+
+<ul>
+    <li>Saying that a business plan <strong>guarantees</strong> a loan or success.</li>
+    <li>Mixing up <strong>profit</strong> and <strong>cash flow</strong> forecasts. One shows if money is made. The other shows if bills can be paid on time.</li>
+    <li>Saying that a business should always choose the cheapest site. Low rent often means fewer customers.</li>
+    <li>Saying that competitors nearby are always bad.</li>
+    <li>Giving the same factors for every firm. Say what <strong>this</strong> business needs.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you list seven sections of a business plan?</li>
+    <li>Can you give two benefits and two drawbacks of planning?</li>
+    <li>Can you explain five factors that affect location?</li>
+    <li>Can you say how the internet has changed location decisions?</li>
+    <li>Can you compare two sites and choose one, with reasons?</li>
+</ul>
+
+</div>
+</body>
+</html>

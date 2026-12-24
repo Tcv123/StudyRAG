@@ -1,0 +1,108 @@
+# Costs, revenue and break-even
+## green
+What is "revenue"? | The money that a business gets from its sales | The money that a business has left after all costs | The money that a business has to pay its workers | The money that a business has borrowed from a bank
+How do you work out revenue? | Selling price × number sold | Selling price − total costs | Fixed costs + variable costs | Total costs ÷ number sold
+What are "fixed costs"? | Costs that do not change with the amount made | Costs that rise with each extra unit that is made | Costs that a business can choose never to pay | Costs that are paid only when a machine breaks
+What are "variable costs"? | Costs that change with the amount made | Costs that stay the same all year round | Costs that are paid once when a firm starts | Costs that are paid only by the customers
+Which of these is a fixed cost for a bakery? | Rent | Flour | Eggs | Packaging
+Which of these is a variable cost for a bakery? | Flour | Rent | Insurance | Business rates
+What are "total costs"? | Fixed costs + variable costs | Revenue − variable costs | Fixed costs − profit | Selling price × number sold
+How do you work out profit? | Revenue − total costs | Revenue + total costs | Total costs − fixed costs | Selling price × output
+What happens if total costs are more than revenue? | The business makes a loss | The business makes a profit | The business breaks even | The business pays no costs
+What does "break-even" mean? | Total revenue is equal to total costs | Total revenue is more than total costs | Total revenue is equal to fixed costs | Total costs are more than total revenue
+How much profit does a business make at its break-even point? | None | The same as its revenue | The same as its fixed costs | The most that it can make
+A stall sells 50 cakes at £3 each. What is its revenue? | £150 | £53 | £47 | £17
+Fixed costs are £400 and variable costs are £600. What are total costs? | £1,000 | £200 | £240 | £600
+Revenue is £900 and total costs are £650. What is the profit? | £250 | £1,550 | £650 | £900
+Revenue is £500 and total costs are £580. What is the result? | A loss of £80 | A profit of £80 | A profit of £1,080 | A loss of £580
+What happens to total variable costs when output goes up? | They rise | They fall | They stay the same | They become zero
+What happens to fixed costs if a factory makes nothing? | They still have to be paid | They fall to zero at once | They become variable costs | They are paid by customers
+What is shown on the bottom axis of a break-even chart? | Output or units sold | The name of the product | The time of the year | The number of workers
+On a break-even chart, where is the break-even point? | Where the revenue and total cost lines cross | Where the fixed cost line meets the bottom axis | Where the revenue line starts on the left side | Where the total cost line starts on the left side
+Which line on a break-even chart is flat? | Fixed costs | Total costs | Revenue | Profit
+[ap] What is the "margin of safety"? | How far output is above the break-even point | How far fixed costs are above variable costs | How much space there is between two machines | How much cash is kept in the bank for repairs
+[poe] What is the formula for the break-even point? | Fixed costs ÷ (selling price − variable cost per unit) | Fixed costs × (selling price − variable cost per unit) | Total revenue ÷ (fixed costs − variable cost per unit) | Variable cost per unit ÷ (selling price − fixed costs)
+[e] What is "contribution per unit"? | Selling price − variable cost per unit | Fixed costs + variable cost per unit | Selling price × the number of units sold | Total profit ÷ the number of units sold
+## amber
+Rent is £500 a month. Each candle costs £2 to make. What are the total costs of making 300 candles in a month? | £1,100 | £600 | £502 | £800
+A gym has 200 members who each pay £25 a month. What is its yearly revenue? | £60,000 | £5,000 | £2,400 | £50,000
+A firm sells 400 mugs at £8. Fixed costs are £900, and each mug costs £3 to make. What is the profit? | £1,100 | £2,000 | £2,300 | £3,200
+A firm's costs rise from £40,000 to £46,000. What is the percentage increase? | 15% | 6% | 13% | 60%
+A shop's rent goes up. What happens to its break-even point? | It rises | It falls | It stays the same | It falls to zero
+A firm raises its price, and its costs stay the same. What happens to the break-even point? | It falls | It rises | It stays the same | It doubles
+A supplier raises the price of materials. What happens to the break-even point? | It rises | It falls | It stays the same | It halves
+A taxi driver pays for fuel and for insurance. Which statement is correct? | Fuel is variable and insurance is fixed | Fuel is fixed and insurance is variable | Both of the costs are fixed | Both of the costs are variable
+A firm breaks even at 600 units and sells 550. What does this mean? | It makes a loss | It makes a profit | It breaks even | It has no costs
+A chart shows revenue above total costs at 900 units. What does this mean? | There is a profit at 900 units | There is a loss at 900 units | The firm must break even at 900 | The firm has no fixed costs
+Why does the total cost line start above zero? | Fixed costs must be paid even with no output | Variable costs are highest when output is zero | Customers pay for goods before they are made | A business always makes some profit at first
+Total costs are £7,200 for 600 units. What is the average cost of one unit? | £12 | £8.33 | £66 | £120
+Revenue rose by 10%, but profit fell. What is the most likely reason? | Costs rose by more than revenue did | The business sold fewer goods than before | The business did not have to pay any costs | Prices were raised while costs did not move
+A firm sells 1,000 units at £15. Total costs are £12,500. What is the profit per unit? | £2.50 | £12.50 | £15 | £27.50
+Which change would increase profit if sales stay the same? | Paying less for materials | Paying more rent for the shop | Giving customers a bigger discount | Hiring one more manager
+Why might a new business use break-even analysis? | To see how much it must sell to cover its costs | To find out exactly how much it is going to sell | To learn what customers think about its product | To choose the best person for a job in the shop
+What does break-even analysis assume that may not be true? | All of the units that are made are sold | All of the workers are paid the same wage | All customers live in the same local area | All rivals charge a higher price for goods
+Fixed costs are £3,000. At 500 units, total costs are £5,500. What is the variable cost of one unit? | £5 | £11 | £6 | £2.50
+A café sells more hot drinks in winter. Which of its costs will rise as a result? | Coffee beans and milk | Rent on the building | Insurance for the year | Interest on its loan
+A firm has revenue of £80,000, fixed costs of £30,000 and variable costs of £38,000. What is its profit? | £12,000 | £42,000 | £50,000 | £68,000
+[poe] Fixed costs are £2,400, the price is £10 and the variable cost is £4. What is the break-even point? | 400 units | 240 units | 600 units | 171 units
+[ap] A firm sells 1,300 units and breaks even at 900. What is the margin of safety? | 400 units | 2,200 units | 900 units | 1,300 units
+[e] A lamp sells for £25 and has a variable cost of £11. What is the contribution per unit? | £14 | £36 | £11 | £25
+[p] A firm borrows £5,000 and repays £5,600. What is the interest as a percentage? | 12% | 6% | 10.7% | 89%
+## red
+A shop sells 2,000 T-shirts at £12 and makes a profit of £6,000. Fixed costs are £8,000. What is the variable cost of each T-shirt? | £5 | £8 | £9 | £3
+A price rises from £20 to £22, and sales fall from 500 to 460. The variable cost is £8. What happens to profit? | It rises by £440 | It falls by £440 | It rises by £120 | It falls by £320
+A firm wants to double its output but has no more space in its factory. What will happen to its fixed costs? | They will rise because it needs a larger building | They will stay the same, as fixed costs never change | They will fall because more units share the rent bill | They will turn into variable costs as output doubles
+Two firms make the same profit. Firm A has high fixed costs, and Firm B has high variable costs. Sales halve. Which is hit harder? | Firm A, because most of its costs must still be paid | Firm B, because most of its costs must still be paid | Firm A, because its costs fall in line with its sales | Neither, because they were making the same profit
+A chart shows that a firm breaks even at 5,000 units. Its factory can make 4,500. What does this mean? | It can't make a profit without some change | It will make a profit if it works at full speed | It should stop selling after the 4,500th unit | It has a safety margin of 500 units each year
+A firm's break-even point has fallen, but its profit has not changed. What could explain this? | Costs fell, and it sold fewer units than before | Costs rose, and it sold fewer units than before | Its price fell, and it sold the same number as before | Its rent rose, and it sold the same number as before
+Why might a break-even forecast mislead a new ice cream seller? | Sales will change a lot with the weather and the season | Ice cream does not have a selling price that can be used | A new business does not have any costs that are variable | A forecast can be made only when the first year has ended
+A firm gets a bulk discount if it makes more than 1,000 units. How does this affect a break-even chart? | The total cost line would no longer be one straight line | The fixed cost line would begin to rise from the very start | The revenue line would become flat after the 1,000th unit | The break-even point would no longer need any fixed costs
+A shop makes a loss of £500 a month, but its rent of £2,000 must be paid for another year. Why might it stay open? | If it closes now, it would lose £2,000 a month | If it closes now, it would make a £500 profit | If it stays open, its rent will become variable | If it stays open, the rent will no longer be due
+A manager says, "We sold more, so we must have made more profit." When is this wrong? | When sales rose because the price was cut below cost | When sales rose and both price and costs did not move | When sales rose because rivals had to close their shops | When sales rose after costs had been cut by the manager
+## w-green
+D | fixed costs | Costs that do not change when output changes; For example, rent
+D | variable costs | Costs that change as output changes; For example, raw materials
+D | revenue | The money that a business receives from selling its products; Price × quantity sold
+C2 | A business sells 350 books at £9 each. Its total costs are £2,200. Calculate its profit. | 350 × £9 = £3,150; £3,150 − £2,200 = £950
+## w-amber
+C2 | A business has fixed costs of £4,800 a month. Each item costs £6 to make and sells for £14. Calculate the profit if it sells 750 items in a month. | Revenue £10,500 − total costs £9,300; £1,200
+X | one benefit to a business of knowing its break-even point. | It knows how much it must sell to avoid a loss; It can set a target or change its price; So it can make better decisions
+A | Stitch makes cushions. Its fixed costs are £1,500 a month. It breaks even at 250 cushions and now sells 280. Its landlord is going to raise the rent by £400 a month. ~ the effects of the rent rise on Stitch. | Fixed costs rise to £1,900, so it must sell more to break even; It now sells only 30 more than break-even, so it is likely to make a loss; It may need to raise its price, but customers could buy elsewhere; It may look for cheaper material or a smaller workshop
+S | Stitch makes cushions. It sells 280 a month at £15 each, and each one costs £9 in materials. Its fixed costs are £1,900 a month, so it makes a small loss. ~ Stitch ~ raise the price to £18 ~ use cheaper material that costs £7 | Option 1: if sales stay at 280, revenue rises by £840 a month, which turns the loss into a profit; But some customers may not pay 20% more; Option 2: it saves £560 a month, and the price stays the same; But quality may fall and harm its name; Judgement, e.g. Option 1, because it brings in more and protects quality. It could lose about 60 sales a month and still be better off than now
+## w-red
+E | Slice is a pizza van. Its fixed costs are £2,000 a month. Pizzas sell for £9, and each has a variable cost of £4. It breaks even at 400 pizzas and sells 520. The owner wants to rent a second van. This would add £1,500 a month to fixed costs. The owner hopes to sell 850 pizzas in total. ~ whether Slice should rent the second van. | For: 850 pizzas earn £5 each over variable cost, which is £4,250, less £3,500 of fixed costs, so profit is £750; Now it is 520 × £5 − £2,000 = £600, so profit would rise by £150; Against: break-even rises from 400 to 700, so there is much more risk; Sales must rise by over 60% for only £150 more; 850 is only a hope; Judgement: it should not, because the extra £150 is too small for the risk. It could first try to sell more from the van that it has, such as at evening events
+E | A cinema has fixed costs of £50,000 a month. Its tickets are £10. The manager wants to cut the price to £6 to fill empty seats. Last month it sold 6,500 tickets. The manager expects to sell 10,000 at £6. Customers spend an average of £4 on snacks, of which £3 is profit. ~ whether the cinema should cut the price to £6. | For: a full cinema sells more snacks, and 3,500 more people at £3 adds £10,500; Seats that are empty earn nothing; Against: ticket revenue falls from £65,000 to £60,000; Regular customers would have paid £10 anyway; 10,000 is a guess, and rivals may cut their prices too; Judgement: on these figures, the gain of £10,500 on snacks is more than the £5,000 lost on tickets, so it is better off by about £5,500. It should try £6 on quiet days only, so that it still earns £10 at weekends
+## practice
+D | profit | The money that is left when total costs have been taken away from revenue
+D | break-even | The level of output or sales where total revenue equals total costs; There is no profit and no loss
+D | total costs | Fixed costs added to variable costs
+L | two fixed costs that a restaurant may have | Rent; Insurance; Business rates; Loan payments; Manager's salary
+L | two variable costs that a car maker may have | Steel; Tyres; Paint; Parts; Hourly wages
+X | one way in which a business could lower its break-even point. | It could raise its price; Each sale would then cover more of the costs; So it needs to sell fewer to break even
+X | one limitation to a business of using a break-even chart. | It assumes that everything made is sold; In real life, some stock may be left; So the profit may be lower than the chart shows
+X | one effect on a business of a fall in its variable costs. | Each item costs less to make; So profit on each sale rises, or it can cut its price
+C2 | A business sells 1,200 pens at £2.50. Fixed costs are £600, and the variable cost is £0.80 a pen. Calculate the profit. | £3,000 − £1,560; £1,440
+C2 | A business has revenue of £48,000 and makes a loss of £3,500. Calculate its total costs. | £48,000 + £3,500; £51,500
+C2 | Total costs were £64,000 last year and £56,320 this year. Calculate the percentage fall. | £7,680 ÷ £64,000 × 100; 12%
+[poe] C2 | Fixed costs are £9,000. A product sells for £50 and has a variable cost of £32. Calculate the break-even point. | £9,000 ÷ £18; 500 units
+[poe] C2 | A craft stall costs £180 a day. Each item sells for £12 and costs £7.50 to make. Calculate how many must be sold each day to break even. | £180 ÷ £4.50; 40 items
+[ap] C2 | A firm breaks even at 2,250 units and sells 3,000. Calculate the margin of safety as a percentage of sales. | 750 ÷ 3,000 × 100; 25%
+T | the benefits to a new business of using break-even analysis | It shows how many it must sell to cover its costs; It helps to test different prices and costs before any money is spent; It can be used in a business plan to get a loan; However, it is only as good as the figures used
+T | the effects on a business of a rise in its fixed costs | It must sell more to break even; Profit falls if nothing else changes; It may raise prices or look for savings; A small business with little cash may be at risk
+A | A chart shows that a jewellery maker breaks even at 60 necklaces a month. It sells about 65. ~ the drawbacks to the jewellery maker of being so close to break-even. | A fall of just six sales would mean a loss; Jewellery sales go up and down, for example after Christmas; A small rise in the price of silver could remove its profit; There is little left to pay for growth
+A | A bus company has high fixed costs because it leases 40 buses. ~ the effects on the bus company of high fixed costs. | Leases must be paid even if the buses are empty, so a fall in passengers quickly leads to a loss; It must sell a lot of tickets to break even; One more passenger costs almost nothing, so it gains a lot when buses are full; It may offer cheap tickets at quiet times
+A | A drinks firm has switched to a supplier that charges 10% less for bottles. ~ the effects on the drinks firm of this change. | Its variable costs fall, so it earns more on each drink; Its break-even point falls, so it is safer if sales drop; It could pass on some of the saving to customers to gain market share; But if the bottles are of poor quality, there may be leaks and returns
+S | A candle business breaks even at 900 candles a month and sells 850. ~ the candle business ~ spend £300 a month on promotion ~ move to a workshop that is £500 a month cheaper | Option 1: more sales could take it above break-even; But £300 raises fixed costs, so it must sell even more to cover it; Option 2: it cuts costs for certain and lowers the break-even point; But moving takes time, and the new place may be further from customers; Judgement, e.g. Option 2, because the saving is certain and it is only 50 candles short. Promotion might not work
+S | A sandwich shop wants to increase its profit. ~ the sandwich shop ~ raise all of its prices by 10% ~ open for two more hours each evening | Option 1: it earns more on each sale at no extra cost; But office workers may go to a rival; Option 2: it can reach new customers on their way home, and the rent does not change; But wages and energy cost more, and few may want a sandwich in the evening; Judgement, e.g. Option 1 if its sandwiches are better than those of rivals. If there are many similar shops, it should test evening opening for a month
+E | A T-shirt business sells 4,000 shirts a year at £16. Its variable cost is £7, and its fixed costs are £30,000. It could buy a printing machine that adds £8,000 a year to fixed costs and cuts the variable cost to £4.50. ~ whether the T-shirt business should buy the machine. | For: it saves £2.50 on each shirt, which is £10,000 on 4,000 shirts; This is £2,000 more than the extra £8,000, so profit rises from £6,000 to £8,000; If sales grow, the gain is larger; Against: if sales fall below 3,200, it would be worse off; Fixed costs must be paid in a bad year; The machine may break; Judgement: it should buy the machine if sales are steady or growing, as profit would rise by a third. If sales fell last year, the risk may be too great
+E | A new bookshop has forecast that it will break even in month five. It has assumed that each customer will spend £14 and that 40 customers will buy each day. A similar shop nearby closed last year. ~ whether the bookshop can rely on its break-even forecast. | For: it gives a clear target of 40 customers a day, and the owner can act early if sales are lower; Lenders will want to see it; Against: both figures are guesses, and a similar shop has closed; Sales will not be the same each day; Costs such as energy may rise; Judgement: it is a useful guide but should not be relied on. The owner should make a second forecast with 25 customers a day and check that there is enough cash to survive for longer than five months
+## cards
+Name three examples of fixed costs. ~~ For example: rent, insurance, loan payments, managers' salaries.
+Name three examples of variable costs. ~~ For example: raw materials, packaging, parts.
+How do you work out profit? ~~ Revenue − total costs.
+What happens to the break-even point if the price goes up? ~~ It falls, because each sale covers more of the costs.
+How do you work out total variable costs? ~~ Variable cost per unit × number of units.
+Why does the revenue line on a break-even chart start at zero? ~~ If nothing is sold, no money comes in.
+What does a break-even chart assume? ~~ That everything made is sold, and that price and costs stay the same.
+What happens to the break-even point if rent rises? ~~ It rises, because there are more fixed costs to cover.
+If a business sells more than its break-even output, what does it make? ~~ A profit, because total revenue is higher than total costs.

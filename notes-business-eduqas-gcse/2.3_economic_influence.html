@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.3 — Economic Influence</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.3 Economic Influence</h1>
+<p class="spec-ref">Eduqas GCSE Business Studies (C510) &mdash; Components 1 and 2 (Influences on business)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know how changes in the economy affect businesses and their customers, and how a business can respond.</p>
+
+<h2>1. The economy and spending</h2>
+
+<div class="definition">
+    The <strong>economy</strong> is all the making, buying and selling of goods and services in a country.
+</div>
+
+<p>When the economy <strong>grows</strong>, businesses sell more, hire more people and pay higher wages. When it <strong>shrinks</strong> for some time, there is a <strong>recession</strong>: sales fall, some firms close and unemployment rises.</p>
+
+<p>Businesses can't control the economy, but they can watch it and prepare.</p>
+
+<h2>2. Consumer income</h2>
+
+<div class="definition">
+    <strong>Consumer income</strong> is the money that people have to spend or save.
+</div>
+
+<table>
+    <tr><th>Type of product</th><th>When incomes rise</th><th>When incomes fall</th></tr>
+    <tr><td><strong>Luxuries</strong>, such as holidays and jewellery</td><td>Demand rises a lot</td><td>Demand falls a lot</td></tr>
+    <tr><td><strong>Basics</strong>, such as bread and soap</td><td>Little change</td><td>Little change</td></tr>
+    <tr><td><strong>Budget goods</strong>, such as discount brands</td><td>Demand may fall as people trade up</td><td>Demand may rise as people trade down</td></tr>
+</table>
+
+<p>So the first question to ask is: <strong>what does this business sell?</strong> A fall in incomes hurts a cruise company and may help a discount supermarket.</p>
+
+<p>People's <strong>confidence</strong> matters too. Someone who still has a job may stop spending because they are worried.</p>
+
+<h2>3. Unemployment</h2>
+
+<div class="definition">
+    <strong>Unemployment</strong> is when people who are able to work and want a job can't find one.
+</div>
+
+<table>
+    <tr><th></th><th>Rising unemployment</th><th>Falling unemployment</th></tr>
+    <tr><td><strong>Sales</strong></td><td>Fall, as people have less to spend</td><td>Rise</td></tr>
+    <tr><td><strong>Recruitment</strong></td><td>Easier, with more applicants</td><td>Harder, with fewer applicants</td></tr>
+    <tr><td><strong>Wages</strong></td><td>May stay low</td><td>May have to rise to attract staff</td></tr>
+    <tr><td><strong>Staff turnover</strong></td><td>Lower, as people hold on to jobs</td><td>Higher, as people can move easily</td></tr>
+</table>
+
+<p>The effect is not all bad or all good. A business may gain a better choice of workers while it loses customers.</p>
+
+<h2>4. Interest rates</h2>
+
+<div class="definition">
+    An <strong>interest rate</strong> is the cost of borrowing money and the reward for saving it, shown as a percentage.
+</div>
+
+<p><strong>When interest rates rise:</strong></p>
+
+<ul>
+    <li>Firms with <strong>loans or overdrafts</strong> pay more, so their costs go up.</li>
+    <li><strong>Consumers</strong> with loans and mortgages have less to spend.</li>
+    <li>People save more, because they earn more interest.</li>
+    <li>Firms may <strong>delay investment</strong>, because borrowing costs more.</li>
+</ul>
+
+<p>When interest rates <strong>fall</strong>, the opposite happens: borrowing is cheaper and people spend more.</p>
+
+<p><strong>Worked example.</strong> <em>A firm has a loan of £80,000. The interest rate rises from 4% to 6% a year.</em></p>
+
+<div class="answer">
+    <p>Interest before = £80,000 × 0.04 = £3,200</p>
+    <p>Interest after = £80,000 × 0.06 = £4,800</p>
+    <p>Extra cost = £1,600 a year</p>
+</div>
+
+<p>A firm with no debt does not pay more itself, but its customers may still cut their spending.</p>
+
+<h2>5. Taxes</h2>
+
+<table>
+    <tr><th>Tax</th><th>Who pays it</th><th>Effect of a rise</th></tr>
+    <tr><td><strong>Income tax</strong></td><td>People, on what they earn</td><td>Less money to spend, so sales may fall</td></tr>
+    <tr><td><strong>VAT</strong></td><td>Customers, as part of the price</td><td>Prices go up, or the firm earns less</td></tr>
+    <tr><td><strong>Corporation tax</strong></td><td>Companies, on their profit</td><td>Less profit to invest or pay out</td></tr>
+</table>
+
+<p>The government spends tax on services such as roads, schools and health. This spending also creates work for businesses.</p>
+
+<h2>6. Two businesses, one recession</h2>
+
+<p>The same change can have opposite effects. Compare two businesses in a town where a factory has closed and 2,000 people have lost their jobs.</p>
+
+<table>
+    <tr><th></th><th>Bargain Basket, a discount food shop</th><th>Bella, a beauty spa</th></tr>
+    <tr><td>What it sells</td><td>Basics at low prices</td><td>Treatments from £60</td></tr>
+    <tr><td>Customers with less income</td><td>Come more often</td><td>Cancel or delay visits</td></tr>
+    <tr><td>New customers</td><td>People who used dearer shops</td><td>Very few</td></tr>
+    <tr><td>Recruitment</td><td>Many good applicants</td><td>Many, but it is not hiring</td></tr>
+    <tr><td>Likely result</td><td>Sales rise</td><td>Sales fall</td></tr>
+</table>
+
+<p>Bella is not badly run. It simply sells something that people can do without. It might offer shorter treatments at £25, or look for customers in the next town.</p>
+
+<p>Bargain Basket should be careful too. If more people leave the town to find work, its market will shrink in the end. This is why the <strong>length</strong> of a change matters as well as its size.</p>
+
+<h3>Which businesses are most at risk?</h3>
+
+<ul>
+    <li>those that sell <strong>luxuries</strong></li>
+    <li>those with large <strong>debts</strong> or high fixed costs</li>
+    <li>those with <strong>no spare cash</strong> to get through a bad few months</li>
+    <li>those that depend on <strong>one town or one type of customer</strong></li>
+</ul>
+
+<h2>7. How businesses can respond</h2>
+
+<table>
+    <tr><th>Change</th><th>Possible response</th><th>Risk</th></tr>
+    <tr><td>Incomes fall</td><td>Add a cheaper range</td><td>May harm a luxury image</td></tr>
+    <tr><td>Incomes fall</td><td>Cut costs, such as staff</td><td>Fewer trained workers when sales recover</td></tr>
+    <tr><td>Incomes rise</td><td>Add premium products</td><td>Costs of launch</td></tr>
+    <tr><td>Low unemployment</td><td>Raise pay or train new staff</td><td>Higher costs</td></tr>
+    <tr><td>Weak home market</td><td>Sell in other countries</td><td>Unknown market</td></tr>
+</table>
+
+<p>Keeping a <strong>reserve of cash</strong> and selling a <strong>mix</strong> of products make a business safer whatever happens.</p>
+
+<h2>8. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> a 6-mark "analyse" question about a change in incomes.</p>
+
+<p><em>Context: Gleam sells handmade jewellery. Its average order is £140. Incomes in the UK are falling.</em></p>
+
+<div class="answer">
+    <p>Jewellery is a luxury, so it is one of the first things that people give up when they have less money. With an average order of £140, Gleam is likely to lose many of its customers. Lower sales mean less revenue, but costs such as workshop rent stay the same. As a result, Gleam's profit may fall quickly. It could lose fewer customers if it added smaller items at around £30.</p>
+</div>
+
+<h2>9. Weighing up a decision</h2>
+
+<p><em>Should Gleam cut all of its prices by a third?</em></p>
+
+<p><strong>For:</strong> it may keep customers whose incomes have fallen, and it could win buyers from dearer brands.</p>
+
+<p><strong>Against:</strong> handmade items take the same time to make, so profit on each would drop sharply. People buy jewellery as a gift, and a low price may make it seem less special. It would be hard to raise prices again later.</p>
+
+<p><strong>Judgement:</strong> Gleam should keep its present prices and add a small lower-priced range. This attracts people with less to spend without harming its main products.</p>
+
+<h2>10. Common mistakes</h2>
+
+<ul>
+    <li>Saying that a recession harms <strong>every</strong> business. Discount shops may gain.</li>
+    <li>Saying that high unemployment is good for business because wages are low. It also cuts sales.</li>
+    <li>Mixing up interest rates and exchange rates. Interest is about borrowing and saving. Exchange is about currencies.</li>
+    <li>Explaining the economy but not linking it to <strong>this</strong> business.</li>
+    <li>Saying that a business can change the economy. It can only respond.</li>
+</ul>
+
+<div class="exam-tip">Follow the chain: change in the economy → effect on customers or costs → effect on sales → effect on profit.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you say how rising and falling incomes affect different products?</li>
+    <li>Can you give one benefit and two drawbacks of high unemployment to a business?</li>
+    <li>Can you suggest three ways in which a firm can respond to a recession?</li>
+    <li>Can you explain why two businesses may be affected in different ways?</li>
+</ul>
+
+</div>
+</body>
+</html>

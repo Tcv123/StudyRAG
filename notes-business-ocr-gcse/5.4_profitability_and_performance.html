@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 5.4 — Profitability and Performance</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>5.4 Profitability and Performance</h1>
+<p class="spec-ref">OCR GCSE Business Studies (J204) &mdash; Paper 2 (spec sections 5.3 and 7)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to work out and use profit figures, compare investments, and judge how well a business is doing.</p>
+
+<h2>1. Gross profit and net profit</h2>
+
+<div class="definition">
+    <strong>Gross profit</strong> = revenue − cost of sales
+</div>
+
+<p><strong>Cost of sales</strong> is what the business paid for the goods that it sold, such as stock or materials.</p>
+
+<div class="definition">
+    <strong>Net profit</strong> = gross profit − other expenses
+</div>
+
+<p><strong>Other expenses</strong> are costs such as rent, salaries, insurance and advertising.</p>
+
+<p><strong>Worked example.</strong> <em>A bike shop has revenue of £160,000. The bikes cost it £96,000. Its other expenses are £48,000.</em></p>
+
+<div class="answer">
+    <p>Gross profit = £160,000 − £96,000 = £64,000</p>
+    <p>Net profit = £64,000 − £48,000 = £16,000</p>
+</div>
+
+<h2>2. Profit margins</h2>
+
+<p>A margin shows how much of each £1 of sales is kept as profit. It lets you compare businesses of different sizes.</p>
+
+<table>
+    <tr><th>Margin</th><th>Formula</th><th>In the bike shop</th></tr>
+    <tr><td><strong>Gross profit margin</strong></td><td>Gross profit ÷ revenue × 100</td><td>£64,000 ÷ £160,000 × 100 = 40%</td></tr>
+    <tr><td><strong>Net profit margin</strong></td><td>Net profit ÷ revenue × 100</td><td>£16,000 ÷ £160,000 × 100 = 10%</td></tr>
+</table>
+
+<p>So the shop keeps 40p of each £1 before expenses and 10p after them.</p>
+
+<h3>What a change in margin tells you</h3>
+
+<table>
+    <tr><th>Change</th><th>Likely cause</th><th>Possible action</th></tr>
+    <tr><td><strong>Gross</strong> margin falls</td><td>Suppliers cost more, or prices were cut</td><td>Find a cheaper supplier, raise the price</td></tr>
+    <tr><td><strong>Net</strong> margin falls but gross is steady</td><td>Expenses have risen</td><td>Cut rent, energy or wages</td></tr>
+    <tr><td>Both rise</td><td>Costs are under control, or prices went up</td><td>Check that customers are still happy</td></tr>
+</table>
+
+<p>What counts as "good" depends on the industry. A supermarket may earn 3% and sell a huge amount. A jeweller may earn 20% on far fewer sales.</p>
+
+<h2>3. Average rate of return</h2>
+
+<div class="definition">
+    The <strong>average rate of return (ARR)</strong> shows the average yearly profit from an investment as a percentage of its cost.
+</div>
+
+<ol>
+    <li><strong>Total profit</strong> = total money brought in − cost of the investment</li>
+    <li><strong>Average yearly profit</strong> = total profit ÷ number of years</li>
+    <li><strong>ARR</strong> = average yearly profit ÷ cost of the investment × 100</li>
+</ol>
+
+<p><strong>Worked example.</strong> <em>A machine costs £40,000. It will bring in £64,000 over four years.</em></p>
+
+<div class="answer">
+    <p>Total profit = £64,000 − £40,000 = £24,000</p>
+    <p>Average yearly profit = £24,000 ÷ 4 = £6,000</p>
+    <p>ARR = £6,000 ÷ £40,000 × 100 = 15%</p>
+</div>
+
+<p><strong>Using it:</strong> compare the ARR with other projects and with the interest that the money could earn in a bank. A higher ARR is better if the risk is the same.</p>
+
+<p><strong>Limits:</strong> the profits are only forecasts, and the ARR does not show <strong>when</strong> they arrive.</p>
+
+<h2>4. Comparing two businesses</h2>
+
+<table>
+    <tr><th></th><th>Corner Store</th><th>Mega Mart</th></tr>
+    <tr><td><strong>Revenue</strong></td><td>£200,000</td><td>£5,000,000</td></tr>
+    <tr><td><strong>Net profit</strong></td><td>£18,000</td><td>£200,000</td></tr>
+    <tr><td><strong>Net profit margin</strong></td><td>9%</td><td>4%</td></tr>
+</table>
+
+<p>Mega Mart earns more profit in total, but Corner Store keeps more of each £1 of sales. If costs rose by 5% of revenue, Mega Mart would make a loss and Corner Store would not. So the "better" business depends on what you are asking: total profit, or how safe that profit is.</p>
+
+<h3>Reading graphs and tables</h3>
+
+<ul>
+    <li>Read the <strong>title</strong>, the <strong>axes</strong> and the <strong>units</strong> first. Is it in pounds or thousands of pounds?</li>
+    <li>Look for the <strong>trend</strong>: rising, falling or steady.</li>
+    <li>Pick out anything <strong>unusual</strong>, such as one month that does not fit.</li>
+    <li>Quote a <strong>figure</strong>, and then say what it means for the business.</li>
+</ul>
+
+<h2>5. Using data to judge a business</h2>
+
+<p>Financial data should be used with other information, such as market share, customer reviews and staff turnover.</p>
+
+<table>
+    <tr><th>Financial data can…</th><th>It can't…</th></tr>
+    <tr><td>Show trends over time</td><td>Tell you what will happen next</td></tr>
+    <tr><td>Compare a firm with its rivals</td><td>Show how customers or staff feel</td></tr>
+    <tr><td>Help managers and lenders to decide</td><td>Explain <strong>why</strong> something changed</td></tr>
+</table>
+
+<p>A firm can raise this year's profit by cutting training or quality, and harm itself later.</p>
+
+<h2>6. How the functions depend on each other</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 109" style="width:100%;max-width:700px;height:auto" role="img" aria-label="The four functions of a business" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="gb_functions" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#1e40af"/></marker></defs>
+<rect x="10" y="10" width="159.5" height="85" rx="8" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/><text x="89.75" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Operations</text><text x="89.75" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Makes and</text><text x="89.75" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">delivers</text><rect x="183.5" y="10" width="159.5" height="85" rx="8" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/><text x="263.25" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Finance</text><text x="263.25" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Pays for it and</text><text x="263.25" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">counts the cost</text><rect x="357" y="10" width="159.5" height="85" rx="8" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/><text x="436.75" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Marketing</text><text x="436.75" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Finds and keeps</text><text x="436.75" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">customers</text><rect x="530.5" y="10" width="159.5" height="85" rx="8" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/><text x="610.25" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Human resources</text><text x="610.25" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Finds, trains and</text><text x="610.25" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">motivates staff</text>
+</svg></div>
+
+<p>A decision in one function affects the rest. Suppose that <strong>marketing</strong> plans a half-price offer:</p>
+
+<ul>
+    <li><strong>Operations</strong> must make or buy enough stock.</li>
+    <li><strong>Human resources</strong> may need to find extra staff.</li>
+    <li><strong>Finance</strong> must check that the lower price still covers the costs.</li>
+</ul>
+
+<p>If the functions do not talk to each other, the offer may bring in customers who then find empty shelves.</p>
+
+<h2>7. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> a 3-mark or 6-mark "analyse" question about financial data.</p>
+
+<p><em>Context: Yum is a café. Its gross margin stayed at 65%, but its net margin fell from 12% to 4%.</em></p>
+
+<div class="answer">
+    <p>The gross margin has not changed, so Yum is still paying about the same for its food and drink compared with its prices. The problem must be its expenses, such as rent, wages or energy. Yum now keeps only 4p from each £1 of sales and not 12p, so a small fall in customers could lead to a loss. It should therefore look for savings in how it runs the café and not in its ingredients.</p>
+</div>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Dividing by the wrong number. For margins, always divide by <strong>revenue</strong>.</li>
+    <li>Forgetting to take away the <strong>cost of the investment</strong> before you work out ARR.</li>
+    <li>Forgetting to divide by the number of <strong>years</strong>.</li>
+    <li>Saying that a bigger profit always means a better business. Compare the margins.</li>
+    <li>Listing figures without saying what they mean.</li>
+</ul>
+
+<div class="exam-tip">When you use a figure, add the word "<strong>which</strong>": "Net margin fell to 4%, <strong>which</strong> means that a small drop in sales could lead to a loss."</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain the difference between gross and net profit?</li>
+    <li>Can you work out both profit margins?</li>
+    <li>Can you work out ARR in three steps?</li>
+    <li>Can you say what a fall in each margin suggests?</li>
+    <li>Can you give two limits of financial data?</li>
+</ul>
+
+</div>
+</body>
+</html>
