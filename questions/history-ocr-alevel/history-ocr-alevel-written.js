@@ -9364,6 +9364,318 @@ const HISTORY_OCR_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "Y209.1": {
+  "green": [
+   {
+    "q": "Outline two reasons for the rise of the Songhay Empire.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Mali's decline\n• Cavalry\n• River fleet\n• Sonni Ali\n• Trade",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of Timbuktu under Songhay rule.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Sankore\n• Scholars\n• Trade\n• Judges\n• Manuscripts",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons for the fall of the Songhay Empire.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Succession\n• Civil war\n• Firearms\n• Morocco\n• Size",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three important people in the history of Songhay.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Sonni Ali\n• Sonni Baru\n• Askia Muhammad\n• Al-Maghili\n• Askia Musa\n• Askia Dawud\n• Judar Pasha",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Sonni Ali was such a successful conqueror.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Cavalry\n• Fleet\n• Energy\n• Mali\n• Fear",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Askia Muhammad went on pilgrimage to Mecca.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Faith\n• Legitimacy\n• Scholars\n• Caliph\n• Trade",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why trade was important to the Songhay Empire.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Gold\n• Salt\n• Tax\n• Horses\n• Cities",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Morocco invaded Songhay in 1591.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Gold\n• Salt\n• Prestige\n• Civil war\n• Firearms",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The main reason for the strength of the Songhay Empire was its army.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: cavalry, fleet, Sonni Ali\n• Against: trade, Islam, government\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following did more to bring about the fall of the Songhay Empire?\n(i) (i) disputes over the succession\n(ii) (ii) the Moroccan invasion\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) 1528 on, 1588\n• (ii) Tondibi, guns\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y209.2": {
+  "green": [
+   {
+    "q": "Outline two reasons for the rise of the Kingdom of Kongo.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Position\n• Capital\n• Trade\n• Governors\n• Portugal",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two actions of Afonso I.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Schools\n• Church\n• Letters\n• Expansion\n• Stone buildings",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of the Antonian movement.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Beatriz\n• Saint Anthony\n• Capital\n• Unity\n• Black Christ",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three rulers of Kongo.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• João I\n• Afonso I\n• Diogo I\n• Álvaro I\n• Pedro II\n• Garcia II\n• António I\n• Pedro IV",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the rulers of Kongo adopted Christianity.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Power\n• Prestige\n• Belief\n• Allies\n• Education",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why relations between Kongo and Portugal worsened.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Slaves\n• Luanda\n• War\n• Dutch\n• Church",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Kongo fought alongside the Dutch in the 1640s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Luanda\n• Portugal\n• Trade\n• Garcia II\n• Hope",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why civil war broke out in Kongo after 1665.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Mbwila\n• Nobles\n• Factions\n• Provinces\n• Guns",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Contact with Portugal did more harm than good to the Kingdom of Kongo.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Harm: slaves, Luanda, wars\n• Good: trade, literacy, faith\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following had the greater impact on the Kingdom of Kongo?\n(i) (i) the conversion to Christianity\n(ii) (ii) the slave trade\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) kingship, culture\n• (ii) war, population\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y209.3": {
+  "green": [
+   {
+    "q": "Outline two features of the role of the Oba.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Sacred\n• War\n• Trade\n• Titles\n• Ritual",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons for the rise of Benin.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Army\n• Position\n• Ewuare\n• Trade\n• Organisation",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of Benin's trade with Europeans.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Pepper\n• Ivory\n• Cloth\n• Brass\n• Royal control",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three rulers of Benin.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Ewuare\n• Ozolua\n• Esigie\n• Orhogbua\n• Ehengbuda\n• Ohuan\n• Ewuakpe\n• Akenzua\n• Eresoyen",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Oba of Benin was so powerful.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Sacred\n• Trade\n• Titles\n• Army\n• Ritual",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Benin traded with the Portuguese.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Brass\n• Prestige\n• Guns\n• Wealth\n• Allies",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why art was important in Benin.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Power\n• Memory\n• Religion\n• Guilds\n• Status",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Benin suffered civil war in the late seventeenth century.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Succession\n• Chiefs\n• Iyase\n• Withdrawal\n• Trade",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The power of the Oba was the main reason for the success of Benin in the years c.1500 to c.1750.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: sacred rule, trade control, titles\n• Against: army, position, chiefs, craft\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following was more important in the decline of Benin after 1600?\n(i) (i) disputes over the succession\n(ii) (ii) changes in trade\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Ohuan, civil war\n• (ii) slaves, Dutch, rivals\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y209.4": {
+  "green": [
+   {
+    "q": "Outline two features of the army of Oyo.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Cavalry\n• Bashorun\n• War chiefs\n• Tribute troops\n• Savanna",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of government in Dahomey.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• King\n• Ministers\n• Queen mother\n• Customs\n• Taxes",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons for the decline of Oyo by 1800.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Gaha\n• Army\n• Egba\n• Awole\n• Succession",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three people important in the history of Oyo and Dahomey.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Ojigi\n• Agaja\n• Tegbesu\n• Gaha\n• Abiodun\n• Kpengla\n• Awole",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Oyo became a powerful empire.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Cavalry\n• Trade\n• Government\n• Leaders\n• Position",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Dahomey conquered Allada and Ouidah.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Coast\n• Guns\n• Trade\n• Weakness\n• Agaja",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Dahomey had to pay tribute to Oyo.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Cavalry\n• Invasions\n• Peace\n• Refugees\n• Trade",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Oyo Mesi was important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Choice\n• Rejection\n• Army\n• Balance\n• Gaha",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The slave trade was the main reason for the power of Dahomey in the years to c.1800.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: guns, income, Ouidah\n• Against: kingship, army, reform\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following did more to weaken the Oyo Empire?\n(i) (i) conflict between the Alafin and the chiefs\n(ii) (ii) the neglect of its army\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Gaha, Awole\n• (ii) Borgu, Nupe\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
  "Y210.1": {
   "green": [
    {

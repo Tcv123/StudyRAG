@@ -110,6 +110,7 @@ module.exports = {
     ...list('Y206', 'Spain 1469–1556', ['Isabella and Ferdinand: Government', 'Isabella and Ferdinand: Religion', 'Charles I: Government and Religion', 'Overseas Policies and the Economy']),
     ...list('Y207', 'Charles V and the Reformation', ['The German Reformation, 1517–29', 'The Spread of Lutheranism, 1530–55', 'Charles V and the Ottoman Empire', 'Charles V and the Wars with France']),
     ...list('Y208', 'Philip II', ['Political Authority', 'Religion', 'Foreign Policy', 'The Netherlands']),
+    ...list('Y209', 'African Kingdoms c.1400–c.1800', ['The Songhay Empire, c.1450–1591', 'The Kingdom of Kongo, c.1400–c.1709', 'The Kingdom of Benin, c.1500–c.1750', 'Oyo and Dahomey, 1608–c.1800']),
     ...list('Y210', 'Russia 1645–1741', ['Russia 1645–1698', 'The Reforms of Peter the Great', 'Foreign Relations, 1645–1725', 'Opposition and Reaction, 1645–1741']),
     ...list('Y211', 'The Mughal Empire 1526–1739', ['The foundation of the Mughal Empire, 1526–56', 'Akbar the Great, 1556–1605', 'Jahangir and Shah Jahan, 1605–58', 'Rule and decline, 1658–1739']),
     ...list('Y212', 'American Revolution', ['British Hegemony in America', 'The Causes of the American Revolution', 'The Revolution, 1774–83', 'The Early Republic, 1783–96']),

@@ -61084,6 +61084,2042 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
    }
   ]
  },
+ "Y209.1": {
+  "name": "African Kingdoms c.1400–c.1800: The Songhay Empire, c.1450–1591",
+  "green": [
+   {
+    "q": "On which great river was the Songhay Empire based?",
+    "options": [
+     "The Niger",
+     "The Congo",
+     "The Nile",
+     "The Zambezi"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the capital of the Songhay Empire?",
+    "options": [
+     "Timbuktu",
+     "Djenné",
+     "Kano",
+     "Gao"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which older empire did Songhay replace?",
+    "options": [
+     "Kongo",
+     "Benin",
+     "Mali",
+     "Oyo"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who captured Timbuktu in 1468?",
+    "options": [
+     "Askia Muhammad",
+     "Sonni Ali",
+     "Askia Dawud",
+     "Mansa Musa"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which people had held Timbuktu before 1468?",
+    "options": [
+     "The Tuareg",
+     "The Moroccans",
+     "The Hausa",
+     "The Portuguese"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which trading city did Sonni Ali take after a long siege?",
+    "options": [
+     "Kano",
+     "Agades",
+     "Taghaza",
+     "Djenné"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who seized power in 1493 and founded a new dynasty?",
+    "options": [
+     "Sonni Baru",
+     "Askia Ishaq II",
+     "Askia Muhammad",
+     "Sonni Ali"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which dynasty ruled Songhay before 1493?",
+    "options": [
+     "The Askia",
+     "The Sonni",
+     "The Keita",
+     "The Saadi"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which pilgrimage did Askia Muhammad make in 1496 to 1498?",
+    "options": [
+     "The hajj to Mecca",
+     "A journey to Jerusalem",
+     "A journey to Kano",
+     "A journey to Fez"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which North African scholar advised Askia Muhammad?",
+    "options": [
+     "Ibn Battuta",
+     "Al-Bakri",
+     "Leo X",
+     "Al-Maghili"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which mineral was mined at Taghaza in the Sahara?",
+    "options": [
+     "Gold",
+     "Copper",
+     "Salt",
+     "Iron"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which mosque was the most famous centre of learning in Timbuktu?",
+    "options": [
+     "Al-Azhar",
+     "Sankore",
+     "The Blue Mosque",
+     "Kairouan"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who ruled from 1549 to 1582 in a time of prosperity?",
+    "options": [
+     "Askia Dawud",
+     "Askia Musa",
+     "Askia Ishaq II",
+     "Sonni Ali"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the kanfari (or kurmina-fari)?",
+    "options": [
+     "The commander of the river fleet",
+     "The chief judge of Timbuktu",
+     "The keeper of the royal horses",
+     "The governor of the western provinces"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was the qadi of Timbuktu?",
+    "options": [
+     "The leader of the merchants",
+     "The chief of the army",
+     "The chief Islamic judge",
+     "The tax collector"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which country's army invaded Songhay in 1591?",
+    "options": [
+     "Portugal",
+     "Morocco",
+     "Egypt",
+     "Mali"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which sultan ordered the invasion?",
+    "options": [
+     "Ahmad al-Mansur",
+     "Suleiman I",
+     "Muhammad Ture",
+     "Abu Yazid"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who led the invading army?",
+    "options": [
+     "Al-Maghili",
+     "Askia Dawud",
+     "Diogo Cão",
+     "Judar Pasha"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "At which battle was the Songhay army defeated in 1591?",
+    "options": [
+     "Anfao",
+     "Mbwila",
+     "Tondibi",
+     "Karnal"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What new weapon gave the invaders an advantage?",
+    "options": [
+     "Crossbows",
+     "Firearms",
+     "War elephants",
+     "Chariots"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why was Mali unable to stop the rise of Songhay?",
+    "options": [
+     "Disputes over the throne and attacks by neighbours had weakened its control",
+     "It had lost all of its gold and salt after an attack by the Portuguese fleet",
+     "Its rulers had given up Islam and had lost the support of all the merchants",
+     "It had moved its capital to the coast and had no interest in the river cities"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did geography help Songhay?",
+    "options": [
+     "The mountains kept out all enemies and gave the empire its own iron mines",
+     "The sea gave it ports and a navy with which to trade directly with Europe",
+     "The forest hid its cities and gave the people timber, rubber and palm oil",
+     "The Niger carried goods and troops and gave fertile land in a dry region"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was cavalry important to Songhay?",
+    "options": [
+     "It could be used to fight in thick forest, where men on foot would lose their way",
+     "It was cheap to keep, since horses bred easily in every part of West Africa",
+     "It could move fast across open grassland, raid far away and overcome foot soldiers",
+     "It frightened the Moroccans, who had never seen a horse before the war of 1591"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Sonni Ali use the river in war?",
+    "options": [
+     "He built dams to flood the fields of the farmers of Timbuktu",
+     "He kept a fleet of canoes to move troops and blockade towns",
+     "He dug a canal to Morocco in order to bring in more guns",
+     "He hired Portuguese ships to attack the Tuareg in the desert"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why do the Timbuktu chronicles describe Sonni Ali as a tyrant?",
+    "options": [
+     "He had killed or driven out scholars whom he thought were allies of the Tuareg",
+     "He had closed the salt mines and had forbidden all trade across the desert",
+     "He had become a Christian and had invited Portuguese priests into the city",
+     "He had moved the city's people to Gao and had used the mosque as a stable"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was Sonni Ali's religious position?",
+    "options": [
+     "He was a strict Muslim who had banned all of the traditional religions",
+     "He was a Christian who had been baptised by the Portuguese at Elmina",
+     "He had no religion and had forbidden all worship within his empire",
+     "He was a Muslim in name but kept up traditional religious practices as well"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Askia Muhammad justify taking the throne?",
+    "options": [
+     "He claimed that Sonni Ali had named him as heir in a will that he had written",
+     "He claimed that the people had elected him in a free vote held in Timbuktu",
+     "He claimed that Sonni Baru would not accept Islam as a true Muslim ruler should",
+     "He claimed that he was a descendant of the kings of Mali and of Morocco"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the pilgrimage strengthen Askia Muhammad?",
+    "options": [
+     "He was given an army by the sultan of Egypt, and used it to conquer Morocco",
+     "He was named caliph of the Sudan, and gained prestige and contact with scholars",
+     "He was given the salt mines of Arabia, and sold the salt for gold in Timbuktu",
+     "He was made a general by the Ottomans, and sent troops to fight the Persians"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the purpose of his jihad against the Mossi in 1498?",
+    "options": [
+     "To spread Islam by war, and to raid a neighbour that had often attacked Songhay",
+     "To win the support of Christians, and to open a new road to the Portuguese coast",
+     "To take revenge for the killing of Sonni Ali, and to restore his son to the throne",
+     "To defend traditional religion, and to drive out the Muslim scholars of Timbuktu"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How was Songhay governed under the Askias?",
+    "options": [
+     "Through an elected council of merchants, while the king had only religious duties",
+     "Through Moroccan officials, while the Askias were allowed to keep the city of Gao",
+     "Through independent cities, while the army was divided equally among all of them",
+     "Through royal governors and ministers, while some client rulers kept their own lands"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What role did Muslim lawyers and scholars play?",
+    "options": [
+     "They commanded the cavalry, collected the taxes and chose each of the new rulers",
+     "They were kept out of public life, and could teach only outside of the main cities",
+     "They served as judges and advisers, wrote records and gave the ruler legitimacy",
+     "They ran the gold mines, and used the profit to build a new capital in the desert"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was Timbuktu important?",
+    "options": [
+     "It was the largest port on the Atlantic coast and the home of the royal navy",
+     "It was a meeting point of desert and river trade and a famous centre of learning",
+     "It was the place where all gold was mined and the birthplace of the Askias",
+     "It was a fortress that guarded the frontier with Kongo and with Benin"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were the main goods in trans-Saharan trade?",
+    "options": [
+     "Gold and slaves went north, and salt, horses and cloth came south",
+     "Salt and sugar went north, and gold, ivory and spices came south",
+     "Horses and guns went north, and slaves, silk and tea came south",
+     "Copper and iron went north, and palm oil, rice and fish came south"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How were enslaved people used within Songhay?",
+    "options": [
+     "They worked only in the salt mines, and were set free after seven years",
+     "They were all sold to the Portuguese, and none was kept in the empire",
+     "They were used only as sailors, and were given a share of any profits",
+     "They worked on royal farms, and served as soldiers, servants and officials"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the empire raise its income?",
+    "options": [
+     "From loans from Italian bankers, sales of land and gifts from Egypt",
+     "From a tax on scholars, fees for schools and sales of manuscripts",
+     "From taxes on trade and farming, royal estates, tribute and plunder",
+     "From paper money, a tax on windows and the profits of royal ships"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What were the limits to Islam's spread in Songhay?",
+    "options": [
+     "It was strong in the villages, but the cities and the court had rejected it",
+     "It was strong in the cities and at court, but many villagers kept older beliefs",
+     "It was the religion of everyone, and no older belief had survived by 1500",
+     "It was limited to foreign traders, and no Songhay ruler ever became a Muslim"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was there tension between Gao and Timbuktu?",
+    "options": [
+     "Timbuktu's scholars valued their independence, and resented control from the capital",
+     "Timbuktu's scholars were Christians, and wanted help from the kings of Portugal",
+     "Gao had no trade of its own, and had been given to Timbuktu as part of a treaty",
+     "Gao had been destroyed by floods, and its people had all moved to live in Timbuktu"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Askia Muhammad's reign end?",
+    "options": [
+     "Young and popular, he was killed in the battle of Tondibi",
+     "Rich and tired, he gave up power to become a monk in Mecca",
+     "Weak and ill, he was replaced by a governor from Morocco",
+     "Old and nearly blind, he was deposed by his son Musa in 1528"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the sultan of Morocco want Songhay?",
+    "options": [
+     "He sought its horses and slaves in order to fight the Spanish in Peru",
+     "He sought its ports, since Morocco had no coast of its own for trade",
+     "He sought its gold and salt, prestige and income to pay for his army",
+     "He sought to end slavery, which had been forbidden by the Ottomans"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What made Songhay weak just before the invasion?",
+    "options": [
+     "A plague of 1588 had killed the Askia and all of his generals",
+     "A civil war of 1588 had split the empire between the west and Gao",
+     "A treaty of 1588 had given half of the army to the Portuguese",
+     "A flood of 1588 had destroyed Timbuktu and the salt mines"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "Who did more to create the Songhay Empire: Sonni Ali or Askia Muhammad?",
+    "options": [
+     "Sonni Ali won its core by war, but Askia Muhammad gave it wider reach and firmer government",
+     "Sonni Ali gave it laws and schools, but Askia Muhammad lost most of the land that he had won",
+     "Askia Muhammad did it alone, since Sonni Ali had never captured any city outside the Gao region",
+     "Neither did much, since the empire had been given to them complete by the last rulers of Mali"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How should the chronicles written in Timbuktu be used?",
+    "options": [
+     "They are worthless, since they were written by Moroccans who had never seen the lands south of the Sahara",
+     "They are fully neutral, since their authors had been ordered to write down both sides of every argument",
+     "They are useful only for religion, since they contain no names of rulers and no accounts of their wars",
+     "They are rich and close to events, but reflect scholars who disliked Sonni Ali and favoured the Askias"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How far did Songhay depend on trade?",
+    "options": [
+     "Trade was everything, since the people of the empire had grown no food of their own",
+     "Trade was of no value, since the desert had cut the empire off from all other lands",
+     "Trade gave wealth and prestige, but farming, tribute and war also supported the state",
+     "Trade was in the hands of the Portuguese, who had paid the Askia a small yearly rent"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Was the coup of 1493 mainly religious?",
+    "options": [
+     "It was wholly religious, since Askia Muhammad had been a judge and had no army of his own",
+     "Religion gave it a cause and support, but ambition and rivalry among leaders also drove it",
+     "Religion had no part in it, since both of the rivals for the throne had been Christians",
+     "It was caused by the Moroccans, who had wanted a ruler who would give them the salt mines"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How centralised was the Songhay Empire?",
+    "options": [
+     "More than Mali had been, but it still relied on client rulers and on powerful royal relatives",
+     "Completely, since every village had been governed by an official who was sent out from Gao",
+     "Not at all, since the Askias had ruled only the city of Gao and had no officials or taxes",
+     "Less than Mali had been, since the Askias had given each of the provinces its full freedom"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the most important long-term reason for Songhay's decline?",
+    "options": [
+     "The rise of Christianity, which had divided the scholars and merchants of Timbuktu",
+     "The end of the gold trade, which had stopped completely after the death of Sonni Ali",
+     "The loss of the river Niger, which had changed its course and left the cities dry",
+     "Repeated quarrels over the succession, which divided the royal family and its army"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How far did firearms explain the defeat of 1591?",
+    "options": [
+     "They explain it completely, since Songhay had been united, rich and ready for the attack",
+     "They were unimportant, since the Moroccan guns had been lost in the desert on the journey",
+     "They mattered greatly on the day, but division and surprise had already weakened Songhay",
+     "They favoured Songhay, whose army had bought more modern guns from the Ottoman Empire"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Morocco gain less than it hoped from victory?",
+    "options": [
+     "The Portuguese took the cities, and the Moroccans were driven back across the desert",
+     "Resistance, distance and disruption of trade meant that the gold supply soon fell away",
+     "The people of Songhay moved away, and took all of the gold mines' secrets with them",
+     "The sultan had freed the empire at once, and asked only for a yearly gift of salt"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Did Askia Dawud's reign show strength or hidden weakness?",
+    "options": [
+     "It brought wealth and learning, but the problem of succession among many sons remained",
+     "It brought defeat and poverty, and the empire had already broken apart before he died",
+     "It brought complete security, since he had set out clear rules for choosing the next ruler",
+     "It brought a return to the old religion, and the scholars had been driven from Timbuktu"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which overall judgement on Songhay is best supported?",
+    "options": [
+     "It was a small, poor state which had survived only because no other power wished to conquer it",
+     "It was a peaceful trading league whose cities had shared power and had never fought a war",
+     "It was a colony of Morocco from its beginning, and its rulers had been chosen by the sultan",
+     "It was a powerful, wealthy state whose size and royal rivalries left it open to sudden attack"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "Y209.2": {
+  "name": "African Kingdoms c.1400–c.1800: The Kingdom of Kongo, c.1400–c.1709",
+  "green": [
+   {
+    "q": "What was the title of the king of Kongo?",
+    "options": [
+     "Oba",
+     "Manikongo",
+     "Alafin",
+     "Askia"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the capital of Kongo?",
+    "options": [
+     "Mbanza Kongo",
+     "Luanda",
+     "Gao",
+     "Ouidah"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What name did the Portuguese give to the capital?",
+    "options": [
+     "São Tomé",
+     "Santa Cruz",
+     "Porto Novo",
+     "São Salvador"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which Portuguese captain reached the Congo river in the early 1480s?",
+    "options": [
+     "Vasco da Gama",
+     "Bartolomeu Dias",
+     "Diogo Cão",
+     "Pedro Cabral"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which king was baptised as João I in 1491?",
+    "options": [
+     "Mvemba a Nzinga",
+     "Nzinga a Nkuwu",
+     "Nkanga a Mvika",
+     "Garcia II"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which king made Kongo a firmly Catholic kingdom?",
+    "options": [
+     "Afonso I",
+     "Diogo I",
+     "António I",
+     "Pedro IV"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was Afonso I's Kongolese name?",
+    "options": [
+     "Nzinga a Nkuwu",
+     "Nkanga a Lukeni",
+     "Mpanzu a Kitima",
+     "Mvemba a Nzinga"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Whom did Afonso defeat to win the throne?",
+    "options": [
+     "His uncle Diogo I",
+     "The Jaga leader",
+     "His brother Mpanzu a Kitima",
+     "The governor of Luanda"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What were nzimbu?",
+    "options": [
+     "Clan elders",
+     "Shells used as money",
+     "Royal drums",
+     "Iron spears"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which island supplied these shells?",
+    "options": [
+     "Luanda",
+     "São Tomé",
+     "Madeira",
+     "Príncipe"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a kanda?",
+    "options": [
+     "A royal tax on cloth",
+     "A Catholic priest",
+     "A type of war canoe",
+     "A clan or lineage group"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which invaders drove Álvaro I from his capital in 1568?",
+    "options": [
+     "The Dutch",
+     "The Moroccans",
+     "The Jaga",
+     "The Fon"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which year did the Portuguese found the city of Luanda?",
+    "options": [
+     "1483",
+     "1575 or 1576",
+     "1622",
+     "1709"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Europeans captured Luanda in 1641?",
+    "options": [
+     "The Dutch",
+     "The English",
+     "The French",
+     "The Spanish"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which king of Kongo made an alliance with them?",
+    "options": [
+     "Afonso I",
+     "João I",
+     "Pedro IV",
+     "Garcia II"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "At which battle of 1665 was King António I killed?",
+    "options": [
+     "Tondibi",
+     "Mbumbi",
+     "Mbwila",
+     "Samugarh"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which two main branches of the royal family fought in the civil war?",
+    "options": [
+     "Sonni and Askia",
+     "Kimpanzu and Kinlaza",
+     "Fon and Aja",
+     "Ogboni and Uzama"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who led the Antonian movement?",
+    "options": [
+     "Beatriz Kimpa Vita",
+     "Queen Nzinga",
+     "Idia",
+     "Ana Afonso"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which year was she burned to death?",
+    "options": [
+     "1665",
+     "1622",
+     "1568",
+     "1706"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which king reunited Kongo in 1709?",
+    "options": [
+     "Garcia II",
+     "António I",
+     "Pedro IV",
+     "Álvaro I"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why was Kongo's position good for trade?",
+    "options": [
+     "It lay on the edge of the Sahara, close to the salt mines and the Niger river",
+     "It lay between the Atlantic coast, the Congo river and routes to the interior",
+     "It lay at the southern tip of Africa, where ships stopped on the way to India",
+     "It lay on the Red Sea, where traders from Arabia and from Egypt met each other"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How was Kongo governed in the late fifteenth century?",
+    "options": [
+     "The king appointed governors to most provinces, and could remove them",
+     "The king was elected each year, and had to obey a parliament of farmers",
+     "The king had no officials, and each of the villages made its own laws",
+     "The king was chosen by the Portuguese, and they appointed his governors"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was Mbanza Kongo so important to royal power?",
+    "options": [
+     "Ships from Europe could sail straight into the harbour beneath its walls",
+     "It was the only place in Africa where gold and salt were both to be found",
+     "It was a holy city of Islam, and pilgrims brought large gifts of money",
+     "People, tribute, craftsmen and royal troops were concentrated around it"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Nzinga a Nkuwu accept baptism in 1491?",
+    "options": [
+     "He had been defeated in war, and was forced to accept it in order to survive",
+     "He wished to please his people, who had already become Christians without him",
+     "He saw the new faith as a source of power, prestige and useful foreign help",
+     "He had lived in Lisbon since childhood, and had been brought up by the Jesuits"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did he later turn away from Christianity?",
+    "options": [
+     "Priests had asked him to give up the throne, and wished to rule in his place",
+     "Priests attacked the custom of having several wives, on which alliances rested",
+     "The Portuguese had stopped all trade, and had sent their priests to Benin",
+     "The Pope had refused to accept the baptism, and had called him a false king"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Afonso I explain his victory over his brother?",
+    "options": [
+     "He said that Saint James had appeared in the sky with an army of horsemen",
+     "He said that the Portuguese king had led the army for him in the battle",
+     "He said that his brother had handed over the crown after a long debate",
+     "He said that the spirits of his ancestors had sent a flood to help him"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Afonso I build up the Church?",
+    "options": [
+     "He invited Dutch ministers, translated the Bible and closed the old shrines",
+     "He gave the Pope a province, and let him appoint the governors of the others",
+     "He moved the capital to Lisbon, and left priests in charge of the government",
+     "He set up schools, sent young men to Portugal, and had a son made a bishop"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Afonso I complain about in his letters of 1526?",
+    "options": [
+     "Priests were refusing to baptise any children, even those of the royal family",
+     "Portuguese soldiers were refusing to fight, even when they had been well paid",
+     "Traders were seizing free Kongolese, even nobles, and selling them as slaves",
+     "Merchants were bringing too few goods, even though he had given them his gold"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Did Afonso I want to end slavery?",
+    "options": [
+     "Yes: he had freed all enslaved people in Kongo and had asked other kings to join",
+     "No: he wanted royal control over it, since captives in war were also sold by Kongo",
+     "Yes: he had banned all ships from the coast after being given orders by the Pope",
+     "No: he had wanted it to grow without limit, and had offered his own people for sale"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Kongolese Christianity differ from that in Europe?",
+    "options": [
+     "It blended Catholic teaching with Kongolese ideas about spirits, charms and ancestors",
+     "It rejected saints and priests, and followed the ideas of Dutch Protestant preachers",
+     "It was used only by foreigners, and the people of Kongo had been banned from churches",
+     "It was the same in each detail, since priests had come from Rome to run every village"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the result of the Jaga invasion of 1568?",
+    "options": [
+     "Dutch troops drove out the king, and Kongo became a colony of the Netherlands",
+     "The Jaga founded a new dynasty, and ruled over the whole country until 1709",
+     "The invasion failed at once, and Kongo became stronger than it had been before",
+     "Portuguese troops restored the king, but Kongo became more dependent on them"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was the founding of Luanda a threat to Kongo?",
+    "options": [
+     "It gave the Dutch a fort from which they could attack Kongo and Portugal",
+     "It took all of the priests away from Kongo and ended the Catholic Church",
+     "It gave Portugal a rival base for trade, war and alliances with local rulers",
+     "It cut off the river Congo and prevented Kongo from selling any copper"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What happened in the war of 1622?",
+    "options": [
+     "The Dutch won at Luanda, but the king of Portugal regained it",
+     "The Portuguese won at Mbumbi, but Pedro II then defeated them",
+     "The Jaga won at Mbanza Kongo, but the Portuguese restored order",
+     "The king of Kongo was captured, and he was sent to live in Brazil"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Garcia II support the Dutch in the 1640s?",
+    "options": [
+     "He hoped that they would drive the Portuguese out of Angola",
+     "He hoped that they would convert his people to Protestantism",
+     "He had been captured by them and was forced to sign a treaty",
+     "He had been promised the island of São Tomé and part of Brazil"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the Portuguese recover Luanda in 1648?",
+    "options": [
+     "A peace treaty with Kongo gave it back in return for land in the north",
+     "The English captured it, and sold it to them in return for trade rights",
+     "The Dutch left it of their own free will after an outbreak of disease",
+     "A fleet and army from Brazil under Salvador de Sá defeated the Dutch"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What terms did Portugal try to impose on Kongo afterwards?",
+    "options": [
+     "A new king from Lisbon, a new language and an end to the use of shell money",
+     "Free trade, land north of the river Congo and an end to all use of slavery",
+     "Payment, land south of the river Dande and an end to ties with other Europeans",
+     "A joint army, a shared parliament and an end to the power of the Jesuits"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Kongo fall apart after 1665?",
+    "options": [
+     "The Portuguese had occupied the whole kingdom, and had abolished the monarchy at once",
+     "The king and many nobles had been killed, and rival families fought for the throne",
+     "The people had moved to the coast, and no one was left to govern the inland provinces",
+     "The Church had taken control, and had forbidden the election of any new king of Kongo"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did civil war increase the slave trade?",
+    "options": [
+     "Rival armies sold their captives in order to buy guns and other goods",
+     "Rival armies freed their captives, who then went to work for the Dutch",
+     "The king sold his own soldiers, who had refused to fight in the wars",
+     "The Church bought all of the captives, who were sent to Rome as monks"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Beatriz Kimpa Vita claim?",
+    "options": [
+     "That she was the daughter of the king, sent from Lisbon to take back her throne",
+     "That she was a prophet of Islam, sent to convert the people of the Congo river",
+     "That she was the Queen of Heaven, sent to lead the Portuguese army into Luanda",
+     "That she was Saint Anthony, sent by God to reunite Kongo and restore its capital"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Antonianism teach about Jesus?",
+    "options": [
+     "That he had never lived, and that only the ancestors should be honoured",
+     "That he would come again in Lisbon, and would then punish the Portuguese",
+     "That he had been born in Kongo, and that the holy family were Kongolese",
+     "That he was a servant of Saint James, who was the only true son of God"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "Was contact with Portugal the main reason for Kongo's power?",
+    "options": [
+     "It created the kingdom, since the people had lived without any ruler or towns before 1483",
+     "It added goods, prestige and allies, but the kingdom was already large and organised before 1483",
+     "It had no effect, since the kings of Kongo had refused to meet with the Portuguese until 1622",
+     "It destroyed the kingdom at once, since the Portuguese had conquered all of it by the year 1500"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How should Afonso I's reign be judged?",
+    "options": [
+     "He used Christianity and trade to strengthen the crown, but could not fully control the forces he let in",
+     "He was a puppet of Portugal, since he had taken no decisions of his own after his baptism in 1491",
+     "He was an enemy of Portugal, since he had closed the churches and had driven all the traders away",
+     "He was unimportant, since he had ruled for only two years and had left no records of any kind"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Was conversion to Christianity genuine?",
+    "options": [
+     "It was false, since all of the churches had been closed as soon as the Portuguese left",
+     "It was forced, since the Portuguese army had made every person accept it in the 1490s",
+     "It was limited to one king, since none of the later rulers had ever been baptised",
+     "Motives were mixed, but the faith took root and was shaped by the Kongolese themselves"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How far was the slave trade responsible for Kongo's decline?",
+    "options": [
+     "It was the only cause, since the royal family had been united and at peace until 1709",
+     "It had no part in it, since no enslaved people had been sold from Kongo after 1526",
+     "It fed war and disorder, but succession disputes and Portuguese attacks also did great harm",
+     "It strengthened the kingdom, since the profits had always been used to pay the army"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was the battle of Mbwila a turning point?",
+    "options": [
+     "It drove the Portuguese out of Angola, and opened a century of peace and unity",
+     "It killed the king and much of the ruling class, and opened decades of civil war",
+     "It made Kongo a Portuguese colony, and the king had been sent into exile in Brazil",
+     "It ended the slave trade, and the coast was given to the Dutch by the peace treaty"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which was the greater problem for Kongo: Portugal or its own royal family?",
+    "options": [
+     "Portugal struck hard blows, but disputes over the throne stopped Kongo from recovering",
+     "Portugal alone, since the rules of succession in Kongo had been clear and respected by all",
+     "The royal family alone, since Portugal had been a loyal friend and ally from 1483 to 1709",
+     "Neither, since the kingdom had been destroyed by the Jaga in 1568 and had not been restored"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Antonianism reveal about Kongo around 1700?",
+    "options": [
+     "A complete loss of faith, and a wish to return to the religion of the years before 1483",
+     "A strong love of Portugal, and a wish to be governed directly by officials from Lisbon",
+     "A small quarrel among priests, which had never been noticed by the rulers or the people",
+     "A deep wish for unity and peace, and a Christianity that people had made their own"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Pedro IV and the Capuchins act against Beatriz?",
+    "options": [
+     "She had asked the Portuguese to invade and take the capital",
+     "She had refused to allow any of her followers to be baptised",
+     "She challenged the authority of both the Church and the king",
+     "She had tried to sell the king's children to Dutch traders"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How centralised was Kongo in this period?",
+    "options": [
+     "Weakly at all times, since the kings had never been able to appoint any of the governors",
+     "Strongly around its capital until the 1660s, and far less after civil war and the city's ruin",
+     "Strongly at all times, since the capital had never been attacked and its people never left",
+     "Not until 1709, since the kingdom had been only a league of free villages before that date"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which overall judgement on Kongo to 1709 is best supported?",
+    "options": [
+     "A strong African state that adapted European ideas, but was broken by war, slavery and royal rivalry",
+     "A weak African state that had depended on Europeans since its foundation and had no culture of its own",
+     "A peaceful African state that had avoided all contact with Europe and had kept out of the slave trade",
+     "A Portuguese colony that had been given its freedom in 1709 after a long war against the slave trade"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "Y209.3": {
+  "name": "African Kingdoms c.1400–c.1800: The Kingdom of Benin, c.1500–c.1750",
+  "green": [
+   {
+    "q": "In which modern country was the Kingdom of Benin?",
+    "options": [
+     "The Republic of Benin",
+     "Ghana",
+     "Nigeria",
+     "Angola"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the title of the ruler of Benin?",
+    "options": [
+     "Alafin",
+     "Oba",
+     "Askia",
+     "Manikongo"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What are the people of Benin called?",
+    "options": [
+     "The Edo",
+     "The Fon",
+     "The Tuareg",
+     "The Songhay"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which ruler is remembered for rebuilding Benin City in the mid-fifteenth century?",
+    "options": [
+     "Esigie",
+     "Ewuakpe",
+     "Eresoyen",
+     "Ewuare"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which warrior Oba ruled from about 1480 and was called \"the Conqueror\"?",
+    "options": [
+     "Akenzua I",
+     "Ohuan",
+     "Ozolua",
+     "Ewuakpe"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which Oba ruled for much of the first half of the sixteenth century?",
+    "options": [
+     "Ewuare",
+     "Esigie",
+     "Ehengbuda",
+     "Akengbuda"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was Esigie's famous mother?",
+    "options": [
+     "Idia",
+     "Iden",
+     "Emotan",
+     "Beatriz"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the title of the queen mother in Benin?",
+    "options": [
+     "Iyase",
+     "Uzama",
+     "Kpojito",
+     "Iyoba"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which people did Benin fight in the Idah war?",
+    "options": [
+     "The Fon",
+     "The Moroccans",
+     "The Igala",
+     "The Kongo"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which Europeans first traded with Benin in the 1480s?",
+    "options": [
+     "The Dutch",
+     "The Portuguese",
+     "The English",
+     "The French"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the port used for trade with Benin City?",
+    "options": [
+     "Ughoton (Gwato)",
+     "Ouidah",
+     "Luanda",
+     "Elmina"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was Olokun the god of?",
+    "options": [
+     "War and iron",
+     "Thunder",
+     "The harvest moon",
+     "The sea and wealth"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which craft is Benin most famous for?",
+    "options": [
+     "Glass blowing",
+     "Silk weaving",
+     "Brass and bronze casting",
+     "Marble carving"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which material was controlled by the Oba, who took one tusk of each elephant?",
+    "options": [
+     "Leather",
+     "Ivory",
+     "Horn",
+     "Bone"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were manillas?",
+    "options": [
+     "Metal rings used as money",
+     "Palace guards",
+     "War canoes",
+     "Cotton robes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was the Iyase?",
+    "options": [
+     "The high priest of the sea god Olokun",
+     "The eldest son of the ruling Oba",
+     "The head of the brass casters' guild",
+     "The leading town chief and an army commander"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who were the Uzama?",
+    "options": [
+     "The royal bodyguards",
+     "The palace women",
+     "A group of hereditary chiefs",
+     "The foreign merchants"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What surrounded Benin City for defence?",
+    "options": [
+     "A wall built of marble",
+     "Great earth banks and ditches",
+     "A chain of stone castles",
+     "A wide artificial lake"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which European visitor described Benin City after the civil war, in about 1702?",
+    "options": [
+     "David van Nyendael",
+     "Diogo Cão",
+     "Judar Pasha",
+     "Thomas Roe"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which Oba faced a long civil war in the late seventeenth century?",
+    "options": [
+     "Esigie",
+     "Ozolua",
+     "Ewuare",
+     "Ewuakpe"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "What did Ewuare do to strengthen the monarchy?",
+    "options": [
+     "He gave all power to the Uzama, moved to the coast and ended the army",
+     "He invited the Dutch to rule, sold the palace and freed the client towns",
+     "He created new palace and town chiefs, enlarged the city and won new lands",
+     "He became a Christian, banned all old rituals and closed the city's gates"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the Oba balance the power of the chiefs?",
+    "options": [
+     "He sent all of the chiefs to live abroad and ruled with the help of priests",
+     "He used palace chiefs, town chiefs and the Uzama as checks on one another",
+     "He gave each group its own army and let them fight for the throne each year",
+     "He allowed only women to hold office and kept the chiefs out of the palace"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How was the Oba seen by his people?",
+    "options": [
+     "As a sacred ruler who linked the living with the ancestors and the gods",
+     "As a servant of the chiefs who could be dismissed at any village meeting",
+     "As a foreign general who had been sent to govern the city by Portugal",
+     "As a rich merchant who had bought his title from the family before him"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the purpose of royal ritual such as the Igue festival?",
+    "options": [
+     "To choose the new Oba and decide how long he should be allowed to rule",
+     "To welcome European traders and to agree the prices for the coming year",
+     "To punish those who had not paid tax and to free those who had been enslaved",
+     "To renew the Oba's spiritual power and show the loyalty of his chiefs"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did warfare help Benin to grow?",
+    "options": [
+     "It brought peace with all neighbours and ended the need for tribute",
+     "It brought new crops and tools, which were copied from the Portuguese",
+     "It brought tribute, captives and trade routes under the Oba's control",
+     "It brought immigrants from Europe, who settled in the empty provinces"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How was the Benin army organised?",
+    "options": [
+     "Portuguese officers led hired troops who had been sent to them from Goa",
+     "The Oba and senior chiefs led regiments raised from the city and villages",
+     "Each family fought by itself and chose its own leader before every battle",
+     "Women led all of the regiments, and men served only in the royal canoes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did horses matter less to Benin than to Songhay?",
+    "options": [
+     "Thick forest and disease made cavalry of little use",
+     "The Edo people were forbidden by religion to ride",
+     "The Portuguese had bought all the horses in the area",
+     "The army fought only at sea and had no land battles"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Benin first sell to the Portuguese?",
+    "options": [
+     "Gold, salt, horses and Islamic books",
+     "Silver, sugar, tobacco and rubber",
+     "Diamonds, tea, rice and fine porcelain",
+     "Pepper, cloth, ivory and some captives"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Benin want from the Portuguese?",
+    "options": [
+     "Pepper, ivory, leopard skins and enslaved people",
+     "Gold dust, salt blocks, kola nuts and camels",
+     "Brass, copper, coral, cloth and, if possible, firearms",
+     "Palm oil, yams, pottery and wooden carvings"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the Portuguese refuse to supply many guns?",
+    "options": [
+     "The Oba had forbidden all of his soldiers to use any foreign weapons",
+     "The Pope forbade the sale of weapons to rulers who were not Christians",
+     "The guns were too heavy to carry through the forest from the coast",
+     "The Dutch had paid the Portuguese to sell guns to nobody but them"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Esigie respond to Christianity?",
+    "options": [
+     "He let churches be built and his son be taught, but kept his own rituals",
+     "He burned the missions and killed all of the Portuguese in Benin City",
+     "He gave up his throne to become a priest and moved to live in Lisbon",
+     "He made it the only religion and destroyed the shrines of his ancestors"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What limits did Benin place on the slave trade?",
+    "options": [
+     "From the early sixteenth century all enslaved people in Benin were freed",
+     "From the early sixteenth century only children could be sold to Europeans",
+     "From the early sixteenth century only the Dutch were allowed to buy anyone",
+     "From the early sixteenth century the sale of men was restricted for a long time"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why might the Oba have limited the sale of male captives?",
+    "options": [
+     "He had been ordered to do so by the kings of Portugal and Spain",
+     "He believed that slavery was wrong and had freed his own slaves",
+     "He wanted their labour and service as soldiers within the kingdom",
+     "He had no captives, since Benin had never fought any foreign wars"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What do the brass plaques show?",
+    "options": [
+     "Maps of the trade routes that led across the Sahara to Egypt",
+     "Court life, warriors, chiefs, rituals and Portuguese visitors",
+     "Scenes from the Bible that had been copied from Italian art",
+     "Lists of taxes that were owed by each village in the empire"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who made the brass heads and plaques?",
+    "options": [
+     "Members of a hereditary guild who worked for the Oba",
+     "Portuguese prisoners who had been captured in battle",
+     "Village potters who sold their work in local markets",
+     "Palace women who had been trained by Dutch craftsmen"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Benin trade with several European nations?",
+    "options": [
+     "It had been conquered in turn by each of them and had no choice",
+     "It wished to join their wars and needed ships for its own navy",
+     "It sold a different religion to each and gained new converts",
+     "It could bargain between them and avoid depending on only one"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was Ehengbuda's death a turning point?",
+    "options": [
+     "Later Obas moved the capital to Lagos and gave up all inland territory",
+     "Later Obas became Muslims and joined with the rulers of Songhay",
+     "Later Obas gave up leading armies and stayed mostly inside the palace",
+     "Later Obas gave the throne to the Portuguese governor of São Tomé"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why were there succession disputes in the seventeenth century?",
+    "options": [
+     "Esigie had divided the kingdom between all of his sons and daughters equally",
+     "Ohuan died without an heir, and rival branches and chiefs competed for power",
+     "The Dutch had insisted on choosing each new Oba from outside of the royal family",
+     "The law said that a new Oba should be elected each year by the whole population"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the result of the civil war of the 1690s?",
+    "options": [
+     "The Oba survived, but parts of the city were ruined and chiefs won concessions",
+     "The monarchy was abolished, and Benin was ruled by a council until the 1890s",
+     "The Portuguese annexed the city, and the Oba was sent into exile in Brazil",
+     "The army conquered Oyo, and the chiefs were rewarded with large new estates"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Akenzua I and Eresoyen restore royal power?",
+    "options": [
+     "They closed the ports and returned to a simple life without any foreign trade",
+     "They gave up all ritual duties and became generals like the earlier warrior kings",
+     "They joined Benin to Dahomey and shared the profits from the port of Ouidah",
+     "They defeated rival chiefs and grew rich through the ivory trade with the Dutch"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "Was military strength the main reason for the rise of Benin?",
+    "options": [
+     "It was the only reason, since Benin had produced nothing to sell and had no system of government",
+     "It had no part in it, since Benin had grown only by peaceful marriages with neighbouring rulers",
+     "It was vital, but strong kingship, a favourable position and control of trade made conquests last",
+     "It came too late, since the Edo had first formed an army after the civil war of the 1690s"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How important were Europeans to the power of Benin?",
+    "options": [
+     "They created the state, since there had been no city or ruler in Benin before the 1480s",
+     "They added wealth and goods to a state that was already strong, and dealt with it on its terms",
+     "They controlled the state, since a Portuguese governor had chosen each Oba after 1500",
+     "They were of no interest, since the Oba had not allowed any foreigner to enter his land"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How should European accounts of Benin be used?",
+    "options": [
+     "They give rare detail from eyewitnesses, but reflect trade interests and limited understanding",
+     "They are entirely false, since no European is known to have visited Benin City before 1897",
+     "They are entirely reliable, since their authors had lived there for all of their lives",
+     "They are useful only for religion, since none of them mentions trade, war or the city"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How useful is Benin art as evidence?",
+    "options": [
+     "It gives a full record of village life, but says nothing at all about the royal court",
+     "It shows only European subjects, because it had been made to be sold in Lisbon",
+     "It has no value as evidence, because all of it was made after the kingdom had fallen",
+     "It reveals how the court wished power to be seen, but says less about ordinary people"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Benin not collapse through the slave trade as Kongo did?",
+    "options": [
+     "It never sold any captives, since slavery had been unknown to the Edo people until modern times",
+     "It had no contact with the coast, since other states had blocked every route from the city to it",
+     "It kept trade under royal control, sold other goods and limited the export of men for many years",
+     "It was protected by Portugal, whose army had prevented other nations from trading with Benin"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How far did the withdrawal of the Obas from war weaken the monarchy?",
+    "options": [
+     "It destroyed the monarchy at once, since the people had stopped believing in the Oba's power",
+     "It increased the power of chiefs, though the Oba's sacred role still gave him great influence",
+     "It strengthened the monarchy, since the chiefs had been sent away to live in the provinces",
+     "It had no effect, since the Obas had never at any time taken part in fighting before 1600"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Was Benin in decline by 1700?",
+    "options": [
+     "Its power had been damaged by civil war and lost tribute, but it recovered in part under later Obas",
+     "It had disappeared, since the city had been destroyed and its people had moved west to Dahomey",
+     "It was at its peak, since the largest conquests in its history were made in the 1690s",
+     "It had been taken over by the Dutch, who ruled it as a colony until the late nineteenth century"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the greatest achievement of Esigie's reign?",
+    "options": [
+     "He gave up the wars of his father, and used the money to build a fleet that sailed to Europe",
+     "He ended the power of the monarchy, and used elections to give a voice to ordinary people",
+     "He destroyed the Portuguese forts, and used their guns to conquer the whole Songhay Empire",
+     "He survived civil war and invasion, and used victory, trade and art to strengthen the crown"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the relationship between city and empire affect Benin's strength?",
+    "options": [
+     "Control was the same everywhere, since every village was within a day's walk of the palace",
+     "Control was weakest in the city, since the Oba lived far away among his most distant subjects",
+     "Control was tight near the city, but distant areas paid tribute only while Benin looked strong",
+     "Control was not attempted, since the Edo had wished only to trade and never to rule others"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which overall judgement on Benin to 1750 is best supported?",
+    "options": [
+     "A simple society without government, whose art had been brought from Portugal by its traders",
+     "A sophisticated kingdom whose fortunes depended on the balance between the Oba and his chiefs",
+     "A European colony whose rulers had been given power only to collect ivory and enslaved people",
+     "A religious community without an army, whose rulers had taken no interest in trade or in land"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "Y209.4": {
+  "name": "African Kingdoms c.1400–c.1800: Oyo and Dahomey, 1608–c.1800",
+  "green": [
+   {
+    "q": "What was the title of the ruler of Oyo?",
+    "options": [
+     "Oba of Benin",
+     "Askia",
+     "Kanfari",
+     "Alafin"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which people founded the Oyo Empire?",
+    "options": [
+     "The Fon",
+     "The Edo",
+     "The Yoruba",
+     "The Hausa"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which people founded Dahomey?",
+    "options": [
+     "The Yoruba",
+     "The Fon",
+     "The Igala",
+     "The Tuareg"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the capital of Dahomey?",
+    "options": [
+     "Abomey",
+     "Ouidah",
+     "Gao",
+     "Oyo-Ile"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the great strength of Oyo's army?",
+    "options": [
+     "War canoes",
+     "Heavy cannon",
+     "Elephants",
+     "Cavalry"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Oyo Mesi?",
+    "options": [
+     "A yearly festival of the harvest",
+     "A body of cavalry scouts",
+     "A council of seven leading chiefs",
+     "A tax on European ships"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the title of the leader of the Oyo Mesi?",
+    "options": [
+     "The Migan",
+     "The Bashorun",
+     "The Iyase",
+     "The Yovogan"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the Ogboni?",
+    "options": [
+     "A society of elders linked with the worship of the earth",
+     "A royal guard made up of soldiers captured in war",
+     "A group of European merchants living at the coast",
+     "A school in which young nobles learned to write"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which king of Dahomey conquered Allada and Ouidah in the 1720s?",
+    "options": [
+     "Tegbesu",
+     "Kpengla",
+     "Wegbaja",
+     "Agaja"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which year did Dahomey capture Allada?",
+    "options": [
+     "1608",
+     "1748",
+     "1724",
+     "1789"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which year did Dahomey capture Ouidah (Whydah)?",
+    "options": [
+     "1665",
+     "1727",
+     "1774",
+     "1800"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which state forced Dahomey to pay tribute?",
+    "options": [
+     "Oyo",
+     "Benin",
+     "Kongo",
+     "Portugal"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was king of Dahomey from 1740 to 1774?",
+    "options": [
+     "Agaja",
+     "Agonglo",
+     "Akaba",
+     "Tegbesu"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which Bashorun controlled Oyo from 1754 to 1774?",
+    "options": [
+     "Afonja",
+     "Abiodun",
+     "Gaha",
+     "Awole"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which Alafin overthrew him in 1774?",
+    "options": [
+     "Ojigi",
+     "Abiodun",
+     "Ajagbo",
+     "Onisile"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were the Annual Customs?",
+    "options": [
+     "Yearly ceremonies held by the kings of Dahomey",
+     "Taxes paid by Oyo to the kings of Dahomey",
+     "Rules for European ships at the port of Ouidah",
+     "Elections held to choose the council of Oyo"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the kpojito?",
+    "options": [
+     "The title of the general of Oyo's cavalry",
+     "A small copper coin used at the coast",
+     "A type of drum played before a battle",
+     "The title of the \"queen mother\" in Dahomey"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What were cowries?",
+    "options": [
+     "Iron weapons",
+     "Cotton robes",
+     "Shells used as money",
+     "Palace officials"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which official in Dahomey dealt with Europeans at Ouidah?",
+    "options": [
+     "The Bashorun",
+     "The Yovogan",
+     "The Ogboni",
+     "The Aremo"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which military group became famous in Dahomey?",
+    "options": [
+     "Women soldiers",
+     "Camel riders",
+     "Mounted archers",
+     "Naval captains"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did Oyo rise to power in the seventeenth century?",
+    "options": [
+     "It used guns bought from the Dutch to control the forest and the sea coast",
+     "It used ships built by the Portuguese to control the great river Niger",
+     "It used money lent by Benin to buy the loyalty of all of its neighbours",
+     "It used horses bought from the north to control open country and trade routes"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was Oyo's cavalry expensive to keep?",
+    "options": [
+     "Horses had to be shipped from Europe, and storms sank many of the ships",
+     "Horses had to be fed on meat, and hunters could not supply enough of it",
+     "Horses had to be bought from the north, and disease killed many of them",
+     "Horses had to be trained by Arabs, and they asked to be paid in land"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was cavalry less effective near the coast?",
+    "options": [
+     "Sea winds and sand made it hard for the riders to see their enemies",
+     "Forest, swamp and the tsetse fly made it hard to use or keep horses",
+     "European forts were built on hills that the horses could not climb",
+     "Local rulers had even larger bodies of horsemen of their own"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the Oyo Mesi limit the power of the Alafin?",
+    "options": [
+     "It could reject him, and he was then expected to take his own life",
+     "It could tax him, and he then had to sell his palace and horses",
+     "It could outvote him, and he then had to call a public election",
+     "It could exile him, and he then had to live on the coast for a year"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How was the Oyo Mesi itself kept in check?",
+    "options": [
+     "The Europeans had to be consulted, and the kings of Benin could veto its acts",
+     "The army had to be consulted, and each soldier could vote on every decision",
+     "The people had to be consulted, and a new council was elected each spring",
+     "The Ogboni had to be consulted, and the Alafin had his own palace officials"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Oyo govern its wider empire?",
+    "options": [
+     "Local kings were removed, and every town was governed by a member of the Ogboni",
+     "Local kings were free of all control, and gave help only when they wished to",
+     "Local kings kept their thrones but paid tribute and were watched by royal agents",
+     "Local kings took turns to be Alafin, and moved the capital every five years"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How was Dahomey's government different from Oyo's?",
+    "options": [
+     "It was less centralised, and a council of chiefs could order the king's death",
+     "It was more centralised, and the king appointed and could dismiss his officials",
+     "It was a democracy, and the king was chosen each year by the women soldiers",
+     "It was a federation, and each of the towns kept its own army and foreign policy"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did King Wegbaja (Huegbadja) contribute to Dahomey?",
+    "options": [
+     "He is credited with early laws, taxes and customs that strengthened the king",
+     "He is credited with the conquest of Oyo and the capture of its cavalry",
+     "He is credited with bringing Islam and the use of Arabic to the Fon people",
+     "He is credited with ending slavery and closing the markets on the coast"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Dahomey use to defeat its neighbours?",
+    "options": [
+     "Large bodies of cavalry with lances, long sieges and cannon",
+     "Fleets of war canoes with archers, blockades and fire ships",
+     "Hired European regiments with pikes, bribes and high walls",
+     "Disciplined infantry with muskets, surprise attacks and spies"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Agaja conquer Allada and Ouidah?",
+    "options": [
+     "He wanted new land for horses and a border with Songhay",
+     "He wanted to please Oyo by removing two of its enemies",
+     "He wanted direct access to the coast, to trade and to guns",
+     "He wanted to spread Christianity along the Slave Coast"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Oyo attack Dahomey from the 1720s?",
+    "options": [
+     "Its king had been invited to rule in Abomey after Agaja had left the throne",
+     "Its trade and its position as protector of Allada and others were threatened",
+     "Its army needed horses, which could be found only in the forests of Dahomey",
+     "Its priests had ordered a holy war against the Christian rulers of Dahomey"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Agaja react to Oyo's invasions?",
+    "options": [
+     "He burned supplies, withdrew into the bush and came back when the cavalry left",
+     "He met the cavalry in the open and beat it in every one of the battles",
+     "He surrendered at once and was taken to live as a prisoner in Oyo-Ile",
+     "He asked the king of France for ships and sailed away with his people"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was agreed in the settlement of 1730, renewed in 1748?",
+    "options": [
+     "Dahomey gave up its king and was governed by a chief from Oyo",
+     "Oyo gave up its cavalry and paid yearly tribute to Dahomey",
+     "Oyo and Dahomey joined together to form a single new kingdom",
+     "Dahomey kept much of its conquest but paid yearly tribute to Oyo"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Did Agaja aim to end the slave trade, as some have claimed?",
+    "options": [
+     "It is certain, since he freed all captives and closed the port of Ouidah",
+     "It is certain, since he signed a treaty with Britain to abolish the trade",
+     "It is doubtful, since he sold captives and made trade a royal concern",
+     "It is impossible, since no slaves were ever sold from the Slave Coast"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Tegbesu strengthen Dahomey?",
+    "options": [
+     "He conquered Oyo, abolished tribute and moved the capital to the coast",
+     "He removed rivals, organised trade officials and kept peace with Oyo",
+     "He ended royal rule, set up a council and gave the army to the chiefs",
+     "He became a Muslim, invited scholars and built a university in Abomey"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the role of religion in Dahomey's politics?",
+    "options": [
+     "Kings controlled cults, introduced new gods and honoured royal ancestors",
+     "Kings had no link with religion, which was left to the priests of Oyo",
+     "Kings were forbidden to take part in ceremonies except at their funerals",
+     "Kings made Islam the state religion and closed the shrines of the Fon"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Gaha weaken the Oyo Empire?",
+    "options": [
+     "He gave the cavalry to Dahomey and sold the capital to European merchants",
+     "He ended the Oyo Mesi and shared the empire equally among the client kings",
+     "He refused to hold any office and left the government without a leader",
+     "He forced several Alafins to die and gave power and tribute to his own family"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Oyo change under Abiodun?",
+    "options": [
+     "Trade to the coast ended, but the army was doubled",
+     "The capital was moved, and the tribute was abolished",
+     "Trade to the coast grew, but the army was neglected",
+     "The Oyo Mesi was destroyed, and elections were held"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What signs of Oyo's decline appeared between 1783 and 1797?",
+    "options": [
+     "Defeats by the British and French, and the loss of Lagos to Portugal",
+     "Defeats by Borgu and Nupe, revolt by the Egba and the fall of Awole",
+     "The loss of all its horses, and the conquest of Oyo-Ile by Dahomey",
+     "The conversion of the Alafin, and a holy war against the kings of Benin"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the slave trade affect both states?",
+    "options": [
+     "It brought guns, goods and income, but made them depend on war and on overseas demand",
+     "It brought peace and equality, but made them give up their armies and their old religion",
+     "It brought European rule, but left the kings with the right to judge cases of theft",
+     "It brought no change, since both of the states had refused to sell captives to Europeans"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "Was Oyo or Dahomey the stronger state in the eighteenth century?",
+    "options": [
+     "Dahomey dominated throughout, since Oyo had paid tribute to it in every year from 1730",
+     "Oyo was stronger in all ways, since Dahomey had been abolished after the invasion of 1730",
+     "They were equal, since they had formed a union in 1748 and had shared a single government",
+     "Oyo dominated by war and tribute, but Dahomey had a more stable and centralised monarchy"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the main strength of Oyo's political system?",
+    "options": [
+     "It gave the Alafin total power, so that no chief had ever been able to oppose his wishes",
+     "It gave ordinary people control, so that the chiefs could be dismissed at any election",
+     "It balanced ruler and chiefs, though this balance could break down in disputes over power",
+     "It had no officials at all, so that there had been no cost and no danger of corruption"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How important was geography in the rise of the two states?",
+    "options": [
+     "Mountains protected both of the states, and no army had been able to enter either from outside",
+     "Open savanna suited Oyo's horses, and a gap in the forest let trade and armies reach the coast",
+     "Both states lay on islands, and so each of them had relied on a navy to defend its trade",
+     "It was of no importance, since the two states had lain in the same type of dense rainforest"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How far was Dahomey a state built on the slave trade?",
+    "options": [
+     "The trade gave it money and guns, but royal organisation and conquest had begun before it reached the coast",
+     "It existed only for the trade, since European merchants had founded it and had chosen its first king",
+     "It had no link with the trade, since the kings had put to death any person who sold a captive overseas",
+     "It was destroyed by the trade, since the whole Fon population had been sold by the end of Agaja's reign"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Oyo decline before Dahomey did?",
+    "options": [
+     "Its government was too centralised, so that when the Alafin died no one else could take a decision",
+     "Its people were converted to Christianity, so that they no longer wished to fight in the army",
+     "Its lands were seized by Europeans, who had conquered the whole empire by the end of the 1780s",
+     "Its divided government, distant provinces and neglected army left it weaker in the face of revolt"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How should European accounts of Dahomey be treated?",
+    "options": [
+     "With full trust, since the writers had no interest in the slave trade and had no reason to lie",
+     "With no interest, since no European had visited Abomey before the late nineteenth century",
+     "With care, since writers for and against the slave trade used its violence to support their case",
+     "As fiction, since the kings had never held ceremonies and had never made use of soldiers"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was more responsible for Oyo's crisis: Gaha or Abiodun?",
+    "options": [
+     "Gaha alone, since Abiodun had restored the empire to a strength that lasted for another century",
+     "Gaha broke the balance of power, but Abiodun failed to rebuild the army or trust between chiefs",
+     "Abiodun alone, since Gaha had always respected the Alafins and had enlarged the empire's army",
+     "Neither, since the crisis had been caused entirely by an invasion from the kingdom of Kongo"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How significant was the defeat of Dahomey by Oyo?",
+    "options": [
+     "It limited Dahomey's freedom and cost it tribute, but did not destroy its state or its trade",
+     "It ended Dahomey as a state, since its lands had been divided among the chiefs of Oyo",
+     "It was a victory for Dahomey in the end, since Oyo had begun to pay tribute after 1748",
+     "It was of no importance, since the tribute had been agreed but had never once been paid"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did succession work differently in the two states?",
+    "options": [
+     "In Oyo the eldest son always followed, while in Dahomey each king was elected by Europeans",
+     "In Oyo women always ruled, while in Dahomey the throne had passed only to generals of the army",
+     "In both states the king of Benin made the choice, and the chiefs had no part in the decision",
+     "In Oyo the chiefs could choose and remove, while in Dahomey the king usually named his heir"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which overall judgement on Oyo and Dahomey is best supported?",
+    "options": [
+     "Both rose through peaceful farming, and their later history was decided by the weather and by disease",
+     "Both were created by Europeans, and their later history was decided in London, in Paris and in Lisbon",
+     "Both rose through war and trade, and their later history turned on how well power was shared or controlled",
+     "Both fell at the same time, and their later history was unknown until it was invented by modern writers"
+    ],
+    "answer": 2
+   }
+  ]
+ },
  "Y210.1": {
   "name": "Russia 1645–1741: Russia 1645–1698",
   "green": [
