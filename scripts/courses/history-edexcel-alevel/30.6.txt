@@ -1,0 +1,26 @@
+# The Yorkists divided, 1478-85
+## green
+@history-aqa-alevel/2B.4.green 1-3,15,16
+@history-aqa-alevel/2B.5.green 1-6,8,10-16,18
+## amber
+@history-aqa-alevel/2B.4.amber 3,13,20
+@history-aqa-alevel/2B.5.amber 1,3-10,13-20
+## red
+@history-aqa-alevel/2B.4.red 2,5
+@history-aqa-alevel/2B.5.red 1-5,8-10
+## w-green
+@history-aqa-alevel/2B.4.w-green 3
+@history-aqa-alevel/2B.5.w-green 1,3,4
+## w-amber
+@history-aqa-alevel/2B.5.w-amber 1-4
+## w-red
+@history-aqa-alevel/2B.5.w-red 1
+V20 | how Richard of Gloucester took the throne and how people in London reacted. ~ From a letter by a London mercer to his factor at Bruges, late June 1483. "Lord Hastings went to the council on the Friday and by dinner his head was off. A herald read out his treasons so fast that my wife said that the paper must have been written before breakfast. On the Sunday a doctor preached that King Edward's sons are bastards. Nobody cheered and nobody spoke. There are northern men camped in the fields. The Duke of Buckingham talks very well. Buy nothing on my account until August." | How: Hastings killed, sermon, northern troops, Buckingham's speeches; Reaction: silence, fear, traders cautious; Origin: private letter by a man in London; Limits: one citizen, jokes, no view of the council; Knowledge: Rivers, sanctuary, Titulus Regius, crowned 6 July
+## practice
+@history-aqa-alevel/2B.5.practice 1,4,6-11
+@history-aqa-alevel/2B.4.practice 8
+@history-aqa-alevel/2B.5.practice 12-18
+@history-aqa-alevel/2B.4.practice 17
+V20 | the reasons for the fall of the Duke of Clarence and its effect on the royal family. ~ From notes by a clerk of the Parliament, February 1478. "The King himself spoke against his brother, and no one else spoke but the Duke. It was said that he had judged a serving woman to death as if he were king, and had kept a paper from the time of Henry VI that made him heir. The Commons came twice to ask that it be ended. It was done in the Tower and not in the open. The Duke of Gloucester has some of the offices, and wept, I am told. The Queen's family did not." | Reasons: took royal power, old treason, king's anger; Effect: Gloucester gains, Woodvilles blamed; Origin: clerk present in Parliament; Limits: reports gossip about grief, official charges only; Knowledge: Ankarette Twynyho, Burgundy marriage refused, 1483
+V20 | the support for the rising of October 1483 and the reasons for its failure. ~ From a letter by a Wiltshire gentleman in hiding, November 1483. "We were not Lancaster men. I carried King Edward's cup, and so did half of those who met at Salisbury. When it was put about that the children were dead we agreed upon the Earl of Richmond, so that he would marry their sister. The Duke of Buckingham was to come over the Severn. It rained ten days, the bridges went, and his Welshmen went home. King Richard was quicker than we had thought. I hope to find a boat at Poole." | Support: Edward IV's household men, southern gentry, belief that princes were dead; Failure: floods, Buckingham's men left, Richard's speed; Origin: rebel, private; Limits: excuses himself, knows one county; Knowledge: Margaret Beaufort, Rennes oath, attainders, northerners given lands
+V20 | the course of the Battle of Bosworth and the part played by the Stanleys. ~ From an account told by a Leicestershire farmer to his priest, written down in 1486. "From the hill I saw three hosts, and one of them did nothing all morning. The King's banners went down on one side where the Earl of Oxford stood. Then the King himself came round with perhaps a hundred horse, straight at the Welshman's flag. He was so near that I shut my eyes. When I looked, the men in red coats had come in from the side, and it was over in the time of a short prayer. They hung the crown on Lord Stanley's stepson." | Course: Oxford holds, Richard's charge, quick end; Stanleys: stood aside, red coats decide; Origin: eyewitness at a distance; Limits: told after a year under Henry, details may be shaped; Knowledge: Northumberland did nothing, Norfolk killed, Lord Strange a hostage

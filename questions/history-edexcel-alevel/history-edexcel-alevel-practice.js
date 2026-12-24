@@ -4,6 +4,881 @@
  */
 
 const HISTORY_EDEXCEL_ALEVEL_PRACTICE = {
+ "30.1": {
+  "name": "Lancastrians to Henry VII: The Crown and the Nobility",
+  "questions": [
+   {
+    "q": "Outline two benefits that a retainer gained from his lord.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Fee\nProtection\nHelp in court\nOffice\nStatus\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two benefits that a lord gained from his retainers.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Soldiers\nInfluence\nLocal news\nPrestige\nVotes at elections\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two features of the laws against retaining.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "1468\nBadges limited\n1504 licences\nFines\nExceptions for servants\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two ways in which land passed between noble families.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Inheritance\nMarriage\nPurchase\nAttainder\nRoyal grant\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three noblemen whose rise or fall shows the power of the king.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Hotspur\nSuffolk\nWarwick\nClarence\nHastings\nBuckingham\nStanley\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three people who served the king in a county.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Sheriff\nJPs\nLord\nGentry\nBailiffs\nJudges on circuit\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the Nevilles became so powerful by 1461.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Marriage\nWarwick lands\nCalais\nWardenship\nYork alliance\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Readeption showed both the strength and the limits of noble power.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Warwick\nAlliance\nFew friends\nEdward's return\nClarence\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Henry VII made so much use of bonds.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Weak claim\nMoney\nThreat hung over families\nCheap\nExperience of revolt\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why some noble families died out.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "No sons\nBattle\nExecution\nAttainder\nMarriage of heiresses\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"Weak kings created over-mighty subjects in the years 1399 to 1509.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Henry VI, 1450s\nAgainst: Percies in 1403, Warwick under Edward IV\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The nobility did more to support the Crown than to threaten it in the years 1399 to 1509.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: war in France, local rule\nAgainst: 1403, 1455, 1469, 1483\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Henry VII controlled the nobility more successfully than any other king in the years 1399 to 1509.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: bonds, few new peers\nAgainst: Henry V's leadership, 1487, hatred by 1509\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Royal patronage was the main cause of trouble among the nobility in the years 1399 to 1509.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Suffolk, Woodvilles\nAgainst: feuds, claims, inheritance\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The Battle of Towton was the turning point in relations between Crown and nobility.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: deaths, attainders\nAgainst: 1469 revolt, 1485, bonds\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Local quarrels mattered more than national politics to most of the nobility and gentry in the years 1399 to 1509.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Pastons, Devon, north\nAgainst: court links, French war\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The gentry grew more important to the Crown at the expense of the nobility in the years 1399 to 1509.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: JPs, household men, Bray\nAgainst: Gloucester, Stanley, Oxford\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Edward IV failed to solve the problem of the over-mighty subject.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Warwick, Clarence, Gloucester\nAgainst: peace after 1471, regional councils\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The nobility was much weaker in 1509 than it had been in 1399.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: fewer great lords, bonds\nAgainst: land, office, retinues still needed\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The dispute between the Nevilles and the Percies was the most damaging noble feud of the years 1399 to 1509.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: north, St Albans\nAgainst: York and Somerset, Woodvilles and Gloucester\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "30.2": {
+  "name": "Lancastrians to Henry VII: The Sinews of Power",
+  "questions": [
+   {
+    "q": "Outline two reasons for the bankruptcy of Henry VI's government.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "War\nGrants\nTrade slump\nHousehold\nLoans\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two weaknesses of the Exchequer.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Slow\nOld rules\nPayment by tally\nAway from king\nHard to check\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two advantages of the Chamber.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Speed\nKing's control\nCash\nSecrecy\nAuditors\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three steps in foreign relations between 1399 and 1509.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Harfleur 1415\nTroyes 1420\nArras 1435\nCastillon 1453\nPicquigny 1475\nEtaples 1492\nSpanish marriage 1501\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three duties that an English king was expected to carry out.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Defence\nJustice\nOrder\nChurch\nLive of his own\nCouncil\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the customs were so important to the Crown.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Regular\nWool\nCloth\nGranted for life\nSecurity for loans\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Parliament's control of taxation gave it influence.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "1406\nComplaints before grants\nWar costs\nEdward IV avoided it\nHenry VII called few\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the defeat of 1453 damaged the monarchy.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Prestige\nDebt\nSoldiers\nBlame\nKing's collapse\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Henry VII valued the treaty of Medina del Campo.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Recognition\nMarriage\nPretenders\nTrade\nFrance\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Crown lands grew in value after 1461.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "York and Warwick lands\nAttainder\nResumption\nSurveyors\nDuchy\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"The reign of Edward IV was the turning point in royal finance in the years 1399 to 1509.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Chamber, land, pension\nAgainst: Henry VII's scale, Henry VI's collapse\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Parliament was a serious limit on royal power in the years 1399 to 1509.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1406, 1449 to 1450\nAgainst: rarely called, usually helpful\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Henry V managed the resources of the Crown better than any other king in the years 1399 to 1509.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: tax, order, victory\nAgainst: debts in 1422, Henry VII's surplus\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Trade did more than land to enrich the Crown in the years 1399 to 1509.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: customs, cloth\nAgainst: Crown estates, slumps\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The loss of France in 1453 was the most important change in the position of the English Crown.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: end of empire, new aims\nAgainst: 1461, 1485, finance\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"English foreign policy was driven by the need to secure the throne in the years 1399 to 1509.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Henry IV, Edward IV, Henry VII\nAgainst: Henry V's claim, trade\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Kings who fought in France were more successful than kings who made peace.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Henry V\nAgainst: Henry VI, Picquigny, Etaples\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Henry VII's wealth was gained at too high a price.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: hatred, bonds, 1497\nAgainst: independence, peaceful succession\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Poor financial management was the main reason for the fall of kings in the years 1399 to 1485.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Henry VI\nAgainst: Richard III, rivals, battle\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The financial methods of the Crown changed little in the years 1399 to 1509.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: same sources, Exchequer survived\nAgainst: Chamber, estates, bonds\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "30.3": {
+  "name": "Lancastrians to Henry VII: The Crisis of 1399–1405",
+  "questions": [
+   {
+    "q": "Outline two reasons why Henry IV was able to survive.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Lancaster lands\nSpeed\nSons\nChurch\nRivals' errors\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two reasons why Wales was hard to control between 1400 and 1405.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Mountains\nCastles cut off\nGrievances\nLittle money\nFrench help\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three people important in the overthrow of Richard II.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Bolingbroke\nNorthumberland\nHotspur\nYork\nArchbishop Arundel\nMowbray\nWiltshire\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the Epiphany Rising failed.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Betrayal\nFew men\nTownspeople\nSpeed\nRichard in prison\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the battle of Shrewsbury was a turning point.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Hotspur\nGlyndŵr absent\nSpeed\nFear\nDynasty\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Archbishop Scrope rebelled in 1405.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Taxes\nClergy\nPercies\nRights\nMisjudgement\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Duke of York did not stop Bolingbroke.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Doubt\nJustice of claim\nFew troops\nTime\nAge\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"Henry Bolingbroke's skill was the main reason for his success in 1399.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: oath, speed, allies\nAgainst: Richard's absence, unpopularity\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The nobles deserted Richard because he had attacked their property.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Lancaster, 1397\nAgainst: loyalty, fear, absence\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The deposition of Richard II was justified.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: law, oath\nAgainst: Lancastrian claims, force\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Owain Glyndŵr was the most dangerous enemy of Henry IV.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: length, cost, France\nAgainst: Percies, Scrope\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The way in which Henry IV became king caused most of his problems.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: revolts, Mortimer\nAgainst: debt, Wales, illness\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Henry IV owed his survival to luck more than to ability.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Shrewsbury, James\nAgainst: speed, organisation\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The support of the Percies was the main reason why Bolingbroke became king in 1399.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: men, control of the north, Conway\nAgainst: Richard's absence, seizure of Lancaster lands, York's surrender\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Battle of Shrewsbury saved the Lancastrian dynasty.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Hotspur killed, Welsh not joined\nAgainst: 1405, Wales until 1408, Northumberland free\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Henry IV was in greater danger in 1405 than in 1403.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Scrope, Indenture, French in Wales\nAgainst: no great battle, Shrewsbury a near thing\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Epiphany Rising did Henry IV more good than harm.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: enemies removed, Richard's death\nAgainst: showed weakness, rumours, cost\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a chronicle by a monk of a house near London, written about 1401. \"The Duke of Lancaster came with few, and before he reached Bristol he had more than he could feed. Men ran to him as to a father. The King, coming back out of Ireland, found that his army had melted in the night. When the lords were asked in Westminster Hall if they would have the Duke for king, all cried yes, though I was told that some cried it late.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing how Richard II lost his throne and how willing people were to accept Henry. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "How: absence, army lost, speed of the Duke\nWilling: crowds, lords agreed, some slow\nOrigin: monk near events, writing under Henry IV\nLimits: may flatter the new king, hearsay\nKnowledge: Lancaster lands, Flint, Record and Process\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a report by the constable of a royal castle in north Wales, 1403. \"The people say that they are taxed as subjects and judged as strangers, and that Lord Grey took land from Owain and was never called to answer. Every student and labourer has gone home to join him. I have in this castle eleven Englishmen and some boys. The watch is paid with promises. No cart has come by road since Easter, and we are fed from the sea.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the causes of the Welsh revolt and the difficulty of defeating it. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Causes: tax, unequal law, Grey's quarrel\nDifficulty: small garrisons, no pay, roads cut\nOrigin: official on the spot who needs help\nLimits: may stress weakness to get men\nKnowledge: penal laws of 1402, Harlech and Aberystwyth fell in 1404\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From an account by a clerk of York, written a few years after 1405. \"The Archbishop's bills were nailed to the church doors. They asked that the clergy and the merchants should not be crushed by taxes, and that the lords should be heard. He went out in armour, and trusted the Earl of Westmorland, and sent his men home to supper. Then he was taken. The judge would not sentence a bishop, so the King found another man who would. Now people leave candles at the tomb.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the aims of the Yorkshire rebels of 1405 and Henry's treatment of them. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Aims: lower taxes, a voice for lords, clergy\nTreatment: tricked, executed without a proper trial\nOrigin: local clerk with sympathy for Scrope\nLimits: written later, when Scrope was seen as a martyr\nKnowledge: Percy link, Mowbray, Church's anger\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "30.4": {
+  "name": "Lancastrians to Henry VII: Henry V and France, 1413–21",
+  "questions": [
+   {
+    "q": "Outline two threats that faced Henry V at home.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Oldcastle\nSouthampton\nMortimer\nScots\nWales\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two qualities that made Henry V an effective king.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Energy\nJustice\nPiety\nCommand\nAttention to detail\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three people who served Henry V.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Bedford\nClarence\nGloucester\nBeaufort\nChichele\nSalisbury\nWarwick\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two results of the capture of Rouen in January 1419.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Normandy open\nPrestige\nFear in Paris\nBase for government\nFrench talks\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the Southampton Plot failed.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "March\nTiming\nFew nobles\nSpeed\nWeak claim\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Agincourt was important.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Prestige\nTax\nFrench losses\nGod's favour\nAlliance\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Philip of Burgundy allied with England.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Murder\nRevenge\nDauphin\nTrade\nTroyes\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the siege of Rouen lasted so long.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Walls\nSize\nHunger\nHope of relief\nWinter\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"The Lollards were a serious threat to Henry V.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1414, Oldcastle\nAgainst: few, defeated\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Henry V used war to strengthen his position at home.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: unity, nobles\nAgainst: real claim, risk\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Treaty of Troyes was Henry V's greatest mistake.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: endless war\nAgainst: crown, Burgundy\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Henry V's relations with his nobles were the key to his success.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: service, unity\nAgainst: money, France\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Henry V solved the problems that he had inherited from his father.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Wales, money, claim\nAgainst: 1415, debt\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Good government at home made victory in France possible.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: tax, order\nAgainst: French division, battle\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Henry V's achievements were bound to be lost after his death.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: scale, cost\nAgainst: Bedford, Burgundy, 1429\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Agincourt mattered less than the conquest of Normandy.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: land, siege\nAgainst: prestige, tax\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Henry V was a better soldier than a statesman.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Agincourt, sieges\nAgainst: diplomacy, justice, Troyes too\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a London chronicle, written in the 1420s. \"On the Wednesday after Twelfth Night word was brought to the King at Eltham that Sir John Oldcastle's people would gather by night in St Giles's Fields and kill him and his brothers. The King had the gates of London shut, and waited in the field with torches out. They came in small companies, asking for Sir John, and were taken as they came. New gallows were made for them. Many were weavers, and one was a brewer with gold spurs in his coat.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the threat from the Lollards and the way in which Henry V dealt with it. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Threat: plot against king and brothers, rising at night\nDealt: spies, gates shut, quick arrests, hanging\nOrigin: London writer with access to news\nLimits: written later, repeats royal story, numbers small\nKnowledge: Oldcastle escaped until 1417, Lollards lost gentry support\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a letter by a Norman notary to his cousin in Paris, March 1419. \"Rouen ate its horses, then its dogs, and still he would not let the poor pass through his ditch. Since then he has been strict and quiet. A soldier who robbed a church was hanged with the box round his neck. Those who swear to him keep their fields, and I have sworn. Those who will not have gone, and Englishmen have their houses. He writes to our bailiffs as if he had been our Duke since birth.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing how Henry V conquered Normandy and how he governed it. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Conquest: siege, hunger, no mercy\nGovernment: discipline, oaths, land grants, use of old offices\nOrigin: local who has given in\nLimits: may excuse his own choice\nKnowledge: Caen 1417, Burgundy's delay, settlers\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From notes by a member of the English Parliament, December 1420. \"It was read that our King is heir and regent of France, and that the murder of the Duke of Burgundy at the bridge had brought this about, since his son would now treat with none but us. There was cheering. Then a man of Kent asked if we were to be ruled from Paris, and another asked who was to pay to take the lands that the Dauphin still holds. We were told that the kingdoms will be kept apart. As to the money, we were told nothing.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the reasons for the Treaty of Troyes and the doubts that people had about it. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Reasons: murder at Montereau, Burgundian alliance\nDoubts: ruled from abroad, cost, Dauphin's lands\nOrigin: private notes, present\nLimits: one man's choice of points\nKnowledge: Catherine, Charles VI, Baugé 1421\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "30.5": {
+  "name": "Lancastrians to Henry VII: Losing France and Civil War, c1449–61",
+  "questions": [
+   {
+    "q": "Outline two reasons why York hated Somerset.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Normandy\nLost post\nDebts paid to Somerset first\nRival heir\nInfluence\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three ways in which the Yorkists justified their actions.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Bad advisers\nYork's descent\nAct of Accord\nLancastrian violence\nLoss of France\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three events from the Act of Accord to Towton.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Wakefield\nMortimer's Cross\nSecond St Albans\nLondon refuses Margaret\nEdward proclaimed\nTowton\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the Duke of Suffolk fell from power.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Normandy\nMarriage\nCommons\nGreed\nKing's weak protection\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Nevilles became allies of York.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Percies\nWarwick inheritance\nSomerset\nMarriage\nOffice\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Margaret of Anjou became York's enemy.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Son\nSomerset\nClaim to regency\nSt Albans\nFear\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Act of Accord failed to bring peace.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Margaret\nPrince's rights\nLoyal nobles\nYork still not king\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"The loss of France was the main cause of the crisis of the 1450s.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: blame, debt, York and Somerset\nAgainst: Henry, patronage, feuds\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Jack Cade's Rebellion was a serious threat to Henry VI's government.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: took London, killed ministers\nAgainst: loyal to king, brief, pardon\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The king's illness in 1453 was the turning point on the road to war.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: protectorate, power gap\nAgainst: 1450, St Albans, 1459\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Richard, Duke of York was motivated only by ambition.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: position, heir, force used\nAgainst: debts, reform programme, no claim until 1460\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Margaret of Anjou did more harm than good to the Lancastrian cause in the 1450s.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: partisan, moved the court\nAgainst: filled a gap, defended heir\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Warwick was the most important person in the Yorkist victory of 1461.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Calais, Northampton, London\nAgainst: lost at St Albans, Edward at Towton\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Parliament of 1459 made civil war certain.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: attainders, no way back\nAgainst: already at war, Calais\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"London decided the outcome of the war in 1461.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: refused Margaret, money, proclamation\nAgainst: Towton, leadership\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Henry VI was no longer important by 1460.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: captive, others ruled\nAgainst: loyalty to him shaped events, Accord\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Edward IV became king by force alone.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Mortimer's Cross, Towton\nAgainst: claim, Accord, London, support\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a report by a servant of a northern lord who was at Westminster, March 1454. \"The lords rode to Windsor and spoke to the King three times, and he gave them neither word nor sign. Without him no bishop can be named and no writ sealed. So they have chosen my lord of York to be Protector, because the Queen's bill for the whole rule was not liked. He asked them to set down in writing that it was their wish and not his. Somerset is in the Tower and has his spies out all the same.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the effect of the King's illness in 1453 to 1454 and the position of the Duke of York. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Effect: government could not work, rivalry with the Queen\nYork: chosen by lords, careful, rival in prison\nOrigin: well-placed servant writing for his master\nLimits: may favour York, some hearsay\nKnowledge: birth of Edward, Salisbury as Chancellor, end in 1455\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a letter by a Coventry draper, September 1457. \"The Queen came with great state and the mayor went before her with his mace, which he does for a king. She keeps the household here and gives the Prince's badge, the swan, to every gentleman who will have it. We sell much cloth, and nobody pays. In London the French have burned Sandwich, and men say that Warwick keeps the sea while the King keeps his bed. I count more harness in the streets than I did at the spring fair.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the role of Queen Margaret and the state of the kingdom in the late 1450s. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Role: rules from the Midlands, builds a party for the Prince\nState: debts, French raid, weapons, Warwick's fame\nOrigin: townsman close to the court\nLimits: repeats London talk, hopes for payment\nKnowledge: Loveday 1458, Blore Heath, attainders of 1459\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a letter by a London alderman, 8 March 1461. \"The Queen's northern men had robbed every town on the road, and we would not open the gates to them, though the mayor was half willing. The Earls of March and Warwick were let in on the Thursday. On the Sunday the soldiers in St John's Fields were asked if Henry was fit to reign, and cried no. On the Wednesday the Earl sat in the King's seat at Westminster. He is not yet nineteen, very tall, and has asked us for four thousand pounds.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the reasons why London accepted Edward of March in 1461 and the way in which he became king. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Reasons: fear of northern army, trust in Warwick\nWay: soldiers' shout, seat at Westminster, small group\nOrigin: city leader, days after\nLimits: justifies London's choice, says little of the lords\nKnowledge: Mortimer's Cross, second St Albans, Towton\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "30.6": {
+  "name": "Lancastrians to Henry VII: The Yorkists Divided, 1478–85",
+  "questions": [
+   {
+    "q": "Outline two possible reasons for the murder of the princes.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Threat to Richard\nFocus for plots\nIllegitimacy not believed\nOthers who might gain\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two supporters of Henry Tudor by 1485.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Jasper Tudor\nOxford\nDorset for a time\nYorkist exiles\nFrench crown\nWelsh gentry\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three ways in which Richard III tried to win support.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Progress\nLaws\nGifts to nobles\nCouncil of the North\nChurch\nPardon to queen\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three events between April and July 1483.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Edward IV dies\nRivers arrested\nProtector\nHastings executed\nDuke of York taken\nSermon at St Paul's\nCoronation\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why Lord Hastings was executed.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Loyalty to Edward V\nRumour of plot\nGloucester's plans\nFear in council\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Woodvilles failed to keep power in 1483.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Unpopular\nRivers trusted Gloucester\nHastings\nSpeed\nFew great lords\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Buckingham's Rebellion was important even though it failed.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Exiles\nHenry known\nNortherners in the south\nRichard's insecurity\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Stanleys did not support Richard III at Bosworth.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Family tie\nHostage son\nDistrust\nNorthern rivalry\nHope of reward\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Clarence was put to death in 1478.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Record\nDisrespect for law\nRumour\nWoodville hostility\nFamily danger\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"Richard III was a usurper, not a bad king.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: laws, justice, Council of the North\nAgainst: executions, princes, divisions\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Ambition was the main reason why Richard took the throne in 1483.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: speed, illegitimacy claim, Hastings\nAgainst: fear, instability, Woodvilles\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Edward IV's own mistakes caused the fall of his sons.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: factions, Gloucester's power\nAgainst: Gloucester's choice, early death\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Henry Tudor's victory in 1485 was a matter of luck.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: deaths, Stanleys\nAgainst: planning, promise of marriage, French aid\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The disappearance of the princes was the turning point of Richard III's reign.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: rebellion, Henry's chance\nAgainst: heir's death, Stanleys, France\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Richard III never had enough support to rule England.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: south, few nobles in 1485\nAgainst: north, crowned with full attendance\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Foreign help was the main reason for the fall of Richard III.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Brittany, France\nAgainst: English exiles, Stanleys, own errors\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Edward IV must be held responsible for the usurpation of 1483.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: left factions, power of Gloucester\nAgainst: sudden death, Gloucester's choices\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From notes by a clerk of the Parliament, February 1478. \"The King himself spoke against his brother, and no one else spoke but the Duke. It was said that he had judged a serving woman to death as if he were king, and had kept a paper from the time of Henry VI that made him heir. The Commons came twice to ask that it be ended. It was done in the Tower and not in the open. The Duke of Gloucester has some of the offices, and wept, I am told. The Queen's family did not.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the reasons for the fall of the Duke of Clarence and its effect on the royal family. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Reasons: took royal power, old treason, king's anger\nEffect: Gloucester gains, Woodvilles blamed\nOrigin: clerk present in Parliament\nLimits: reports gossip about grief, official charges only\nKnowledge: Ankarette Twynyho, Burgundy marriage refused, 1483\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a letter by a Wiltshire gentleman in hiding, November 1483. \"We were not Lancaster men. I carried King Edward's cup, and so did half of those who met at Salisbury. When it was put about that the children were dead we agreed upon the Earl of Richmond, so that he would marry their sister. The Duke of Buckingham was to come over the Severn. It rained ten days, the bridges went, and his Welshmen went home. King Richard was quicker than we had thought. I hope to find a boat at Poole.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the support for the rising of October 1483 and the reasons for its failure. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Support: Edward IV's household men, southern gentry, belief that princes were dead\nFailure: floods, Buckingham's men left, Richard's speed\nOrigin: rebel, private\nLimits: excuses himself, knows one county\nKnowledge: Margaret Beaufort, Rennes oath, attainders, northerners given lands\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From an account told by a Leicestershire farmer to his priest, written down in 1486. \"From the hill I saw three hosts, and one of them did nothing all morning. The King's banners went down on one side where the Earl of Oxford stood. Then the King himself came round with perhaps a hundred horse, straight at the Welshman's flag. He was so near that I shut my eyes. When I looked, the men in red coats had come in from the side, and it was over in the time of a short prayer. They hung the crown on Lord Stanley's stepson.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the course of the Battle of Bosworth and the part played by the Stanleys. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Course: Oxford holds, Richard's charge, quick end\nStanleys: stood aside, red coats decide\nOrigin: eyewitness at a distance\nLimits: told after a year under Henry, details may be shaped\nKnowledge: Northumberland did nothing, Norfolk killed, Lord Strange a hostage\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "30.7": {
+  "name": "Lancastrians to Henry VII: Henry VII and the Yorkist Threat, 1485–97",
+  "questions": [
+   {
+    "q": "Outline two results of the Battle of Stoke.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Lincoln killed\nLovell disappeared\nSimnel in the kitchens\nAttainders\nQueen crowned\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two features of the Cornish rebellion of 1497.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Scottish war tax\nAudley\nMarch to London\nBlackheath\nFines\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three stages in the career of Perkin Warbeck.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Ireland, 1491\nFrance\nBurgundy\nDeal\nScotland\nCornwall\nExecution\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three people who helped Henry VII to defeat the Yorkists.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Oxford\nJasper Tudor\nMargaret Beaufort\nSurrey\nElizabeth of York\nBray\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why Bosworth did not end the Wars of the Roses at once.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Yorkist claimants\nLovell\nBurgundy\nIreland\nStoke, 1487\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Henry VII moved to the north in the spring of 1486.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Richard's supporters\nLovell\nShow himself\nYork\nPardons\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Battle of Stoke was more dangerous than it looked.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Trained troops\nHeld-back reserves\nUncertain loyalty\nNew dynasty\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Margaret of Burgundy supported the pretenders.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Yorkist family\nLost trade rights\nHatred of Henry\nPower in Burgundy\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"Foreign support was the main reason why the pretenders were dangerous.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Burgundy, France, Scotland, Ireland\nAgainst: Yorkist feeling, weak claim\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Luck was the main reason for the survival of the Tudor dynasty in the years 1485 to 1509.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Bosworth, Stoke, one son lived\nAgainst: skill, money, diplomacy\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Battle of Stoke, not Bosworth, was the real end of the Wars of the Roses.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: last battle, Lincoln\nAgainst: Warbeck, or 1485 as change of dynasty\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Lambert Simnel was a greater threat to Henry VII than Perkin Warbeck.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: battle on English soil, Lincoln, timing\nAgainst: Warbeck's foreign help, length, Stanley\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Henry VII owed his survival to the weakness of his enemies.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: impostors, foreign self-interest\nAgainst: spies, mercy, marriage, money\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The marriage of Henry VII and Elizabeth of York did more than any battle to end the Wars of the Roses.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: united houses, heirs\nAgainst: Yorkist plots went on, Stoke\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Perkin Warbeck was the most serious threat to Henry VII.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: eight years, foreign rulers, Stanley\nAgainst: Simnel fought a battle, Cornish reached London, no English rising\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Henry VII's use of spies and bonds did more than his victories in battle to protect his throne in the years 1485 to 1497.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Stanley caught 1495, nobles controlled\nAgainst: Stoke, Blackheath, treaties, marriage\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Taxation was a greater danger to Henry VII than the Yorkists in the years 1485 to 1497.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1489, Cornish reached London\nAgainst: Stoke, Warbeck's foreign friends, Stanley\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by a Yorkshire priest, May 1489. \"The harvest was bad and now they ask a tenth of a man's goods for a war in Brittany, which most think is a town. They told my lord the Earl that they could not pay, and he told them that the King would have every penny. So they killed him. His own household stood by. I heard one of them say that my lord had stood by too, once, in a field in Leicestershire.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the causes of the Yorkshire rising of 1489 and the attitude of the people towards the Earl of Northumberland. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Causes: bad harvest, tax for a distant war, no compromise\nAttitude: blamed as tax collector and for Bosworth\nOrigin: local priest who hears talk\nLimits: one remark may not speak for all\nKnowledge: Surrey sent north, little tax collected\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a letter by an English cloth merchant in Antwerp, 1494. \"The Dowager calls him her nephew and has given him a guard in York's colours. He speaks well and has the manners for it, and there are gentlemen here from England who will not give me their names. The King has forbidden us to trade in this town, and I have three hundred cloths in a cellar. The Germans smile and buy from others. If he is false, he costs the King as much as a true one would.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the threat from Perkin Warbeck and the harm done to English trade. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Threat: Margaret's backing, secret English supporters\nHarm: embargo, unsold cloth, rivals gain\nOrigin: merchant on the spot\nLimits: worried by losses, cannot judge the claim\nKnowledge: Stanley executed 1495, Deal, Magnus Intercursus 1496\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From the diary of a London grocer, June 1497. \"They have walked from beyond Exeter and nobody stopped them. They say that they will not pay for the Scots, who never did them harm, and that the King's bishop and Bray have eaten the realm. They take nothing without paying. The Queen has gone into the Tower with her children. On Saturday the King's men went round Blackheath on both sides and it was finished by ten. A smith and a lawyer are to be hanged, and Lord Audley to lose his head.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the reasons for the Cornish rising of 1497 and the danger that it brought to Henry VII. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Reasons: tax for Scottish war, hatred of ministers\nDanger: long march unopposed, queen in the Tower\nOrigin: diary by a Londoner\nLimits: sees London's side, little on Cornwall\nKnowledge: army recalled from the Scottish border, Warbeck landed in September\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
  "34.2.1": {
   "name": "Poverty and Health: The Impetus for Public Health",
   "questions": [

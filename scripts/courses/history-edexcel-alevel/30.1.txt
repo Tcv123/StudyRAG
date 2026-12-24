@@ -1,0 +1,80 @@
+# The Crown and the nobility, 1399-1509
+## green
+@history-aqa-alevel/1C.1.green 9,12
+@history-ocr-alevel/Y105.1.green 10,11,18
+@history-ocr-alevel/Y105.4.green 18
+What was the main source of a nobleman's wealth? | Rents and produce from land | Fees from the royal mint | Profits from printing | Wages from the Exchequer
+What was the highest rank of nobleman below the king's own sons? | Duke | Baron | Viscount | Knight
+What does the term "bastard feudalism" describe? | Service to a lord in return for pay | Land held in return for prayers | Rule by nobles born illegitimate | A tax on the followers of a lord
+What was an "affinity"? | The network of men who served a lord | The list of lands held by a lord | A treaty between two noble families | A court for quarrels over marriage
+Which group stood just below the nobility in the counties? | The gentry | The friars | The villeins | The burgesses
+Which Norfolk family left a famous collection of letters? | The Pastons | The Percies | The Staffords | The Cliffords
+Which two families fought in Devon in the 1450s? | Bonvilles and Courtenays | Nevilles and Percies | Stanleys and Harringtons | Howards and Pastons
+Which king passed a law in 1468 against the giving of livery? | Edward IV | Henry VI | Richard III | Henry VII
+Which king passed the Statute of Liveries of 1504? | Henry VII | Henry VI | Edward IV | Richard III
+Which family were the leading lords of the north-east in 1399? | The Percies | The Beauforts | The Courtenays | The Tudors
+Which office gave a noble charge of defending the northern border? | Warden of the March | Lord Privy Seal | Steward of the Duchy | Master of the Wards
+Which private duchy belonged to every king from 1399? | Lancaster | Norfolk | Burgundy | Somerset
+What was a "recognisance"? | A formal promise to pay if a condition was broken | A list of all soldiers owed to the king | A pardon granted to a former rebel | A gift from the king to a loyal knight
+Which court did Henry VII's council use to judge powerful men? | Star Chamber | Common Pleas | The Court of Arches | The Court of Chivalry
+## amber
+@history-ocr-alevel/Y105.1.amber 8,17
+@history-ocr-alevel/Y106.1.amber 16,20
+@history-aqa-alevel/1C.1.amber 7,8
+@history-aqa-alevel/2B.4.amber 11,12
+@history-ocr-alevel/Y104.4.amber 17
+Why did a king need the nobility in the fifteenth century? | He had no police or standing army to enforce his will | He was bound by law to give them half of his income | He could not pass laws without a vote of all the dukes | He had to live in their castles for most of the year
+Why did gentlemen join a great lord's affinity? | They gained fees, protection and help in the law courts | They were freed for ever from paying taxes to the king | They were promised a noble title after ten years' service | They had to do so under the law passed by Henry V
+How could maintenance damage justice? | Lords bribed or frightened juries to help their men | Judges were chosen by the townspeople and not by the king | Trials were held only when the king was present in court | Fines were paid to the Church instead of to the victim
+What do the Paston Letters show about local power? | A gentry family could lose a house to a duke by force | The king's judges visited each village once a month | Most disputes over land were settled without any violence | Nobles took no interest in the property of the gentry
+Why did over-mighty subjects become a danger under Henry VI? | The king did not act as a fair judge between them | The king took away all of their lands and offices | The king led them on too many campaigns in France | The king refused to let them attend his council
+What did the statute of 1468 try to limit? | Giving badges to men who were not servants or advisers | Building new castles within ten miles of a royal town | Marrying into another noble family without royal consent | Holding more than one earldom at the same time
+How did marriage increase noble power? | An heiress brought lands that joined two estates together | A wedding cancelled any debts that were owed to the Crown | A noble wife had the right to sit in Parliament herself | The king had to give an earldom to each married couple
+Why did Henry VII create few new nobles? | A small nobility was easier to watch and to control | Parliament had banned him from granting any titles | There were no loyal men who wanted to be promoted | He had no land at all with which he could reward them
+How did attainders help a king to manage the nobility? | They punished rebels, and could be reversed to win loyalty | They raised a regular tax from every noble estate | They gave each lord a written list of his duties | They moved troublesome families to lands in Ireland
+Why did the wars reduce the number of great "super-nobles"? | Several lines died out and their lands came to the Crown | Edward IV made a law that divided all large estates | Most great families chose to move abroad after 1461 | The gentry bought up the greater part of noble land
+Why was a noble feud a problem for the king? | Rivals looked to different sides at court for support | The law said that the king must fight for one of them | Feuding lords stopped sending troops to the Crusades | The Church shut its doors in counties where they fought
+## red
+@history-aqa-alevel/1C.1.red 5
+@history-ocr-alevel/Y105.1.red 4,10
+Which best sums up relations between Crown and nobility from 1399 to 1509? | A partnership that worked when the king was firm and fair | A constant war in which each side tried to destroy the other | A steady rise in noble power until the Crown was helpless | A friendly alliance that was never broken by any serious revolt
+Why is "over-mighty subject" a phrase to use with care? | Great lords were normal, and became a threat only under weak kings | The phrase was used only for churchmen and not for lay lords | No nobleman in these years had more income than a knight | Every lord with a large estate rebelled at least once
+Which evidence best supports the view that bastard feudalism was useful? | Lords raised royal armies and kept order through their followers | Lords took over castles that belonged to their weaker neighbours | Lords paid juries to set guilty servants free from prison | Lords changed sides whenever they were offered more land
+Which was the more important change under Henry VII? | He used bonds and close watching, and leaned less on great lords | He banned all retaining and took away every private army at once | He took the nobility out of local government in every county | He replaced the old noble families with rich London merchants
+How far did Edward IV solve the problem of noble power? | He brought peace, but built up a few men whose rivalry was dangerous | He solved it fully, since no noble rebelled after his death | He made it worse at once, since he gave no rewards to anyone | He ignored it, since he spent most of his reign outside England
+What does Warwick's career suggest about noble power? | A great lord could make a king, but could not rule without one | A great lord could govern for ever if he held enough castles | A great lord had no influence unless he was of royal blood | A great lord could win only with the backing of the Church
+How should the laws against retaining be judged? | They set limits and brought in fines, but kings still needed retainers | They ended the practice completely from the moment they were passed | They were aimed at the gentry, and never touched any great lord | They were forced upon the king by nobles who wanted peace
+## w-green
+O4 | sources of a nobleman's power. | Land; Affinity; Royal office; Marriage; Local courts
+O4 | methods used by kings to control the nobility. | Patronage; Attainder; Bonds; Laws on retaining; Marriage
+O4 | noble feuds of the 1450s. | Neville and Percy; Bonville and Courtenay; York and Somerset; Norfolk gentry disputes
+O6 | great noble families between 1399 and 1509. | Percy; Neville; Beaufort; Mowbray; Stafford; Stanley; Howard; Woodville
+## w-amber
+P10 | Explain why kings depended on the nobility to govern England. | No army or police; Local knowledge; Troops; Offices; Example to gentry
+P10 | Explain why retaining was seen as a problem. | Private armies; Juries; Feuds; Weak king; Laws of 1468 and 1504
+P10 | Explain why noble feuds grew worse in the 1450s. | Weak king; Court faction; Inheritance; Returning soldiers; No justice
+@history-ocr-alevel/Y105.6.w-amber 4
+## w-red
+E25 | The power of the nobility depended more on land than on royal favour in the years 1399 to 1509. | For: rents, affinities, Percies in the north; Against: offices, attainder, Hastings, Gloucester; Judgement
+E25 | Retaining was the most serious threat to royal authority in the years 1399 to 1509. | For: private armies, juries, feuds; Against: weak kingship, dynastic claims, useful to Crown; Judgement
+## practice
+O4 | benefits that a retainer gained from his lord. | Fee; Protection; Help in court; Office; Status
+O4 | benefits that a lord gained from his retainers. | Soldiers; Influence; Local news; Prestige; Votes at elections
+O4 | features of the laws against retaining. | 1468; Badges limited; 1504 licences; Fines; Exceptions for servants
+O4 | ways in which land passed between noble families. | Inheritance; Marriage; Purchase; Attainder; Royal grant
+O6 | noblemen whose rise or fall shows the power of the king. | Hotspur; Suffolk; Warwick; Clarence; Hastings; Buckingham; Stanley
+O6 | people who served the king in a county. | Sheriff; JPs; Lord; Gentry; Bailiffs; Judges on circuit
+P10 | Explain why the Nevilles became so powerful by 1461. | Marriage; Warwick lands; Calais; Wardenship; York alliance
+P10 | Explain why the Readeption showed both the strength and the limits of noble power. | Warwick; Alliance; Few friends; Edward's return; Clarence
+P10 | Explain why Henry VII made so much use of bonds. | Weak claim; Money; Threat hung over families; Cheap; Experience of revolt
+P10 | Explain why some noble families died out. | No sons; Battle; Execution; Attainder; Marriage of heiresses
+E25 | Weak kings created over-mighty subjects in the years 1399 to 1509. | For: Henry VI, 1450s; Against: Percies in 1403, Warwick under Edward IV; Judgement
+E25 | The nobility did more to support the Crown than to threaten it in the years 1399 to 1509. | For: war in France, local rule; Against: 1403, 1455, 1469, 1483; Judgement
+E25 | Henry VII controlled the nobility more successfully than any other king in the years 1399 to 1509. | For: bonds, few new peers; Against: Henry V's leadership, 1487, hatred by 1509; Judgement
+E25 | Royal patronage was the main cause of trouble among the nobility in the years 1399 to 1509. | For: Suffolk, Woodvilles; Against: feuds, claims, inheritance; Judgement
+E25 | The Battle of Towton was the turning point in relations between Crown and nobility. | For: deaths, attainders; Against: 1469 revolt, 1485, bonds; Judgement
+E25 | Local quarrels mattered more than national politics to most of the nobility and gentry in the years 1399 to 1509. | For: Pastons, Devon, north; Against: court links, French war; Judgement
+E25 | The gentry grew more important to the Crown at the expense of the nobility in the years 1399 to 1509. | For: JPs, household men, Bray; Against: Gloucester, Stanley, Oxford; Judgement
+E25 | Edward IV failed to solve the problem of the over-mighty subject. | For: Warwick, Clarence, Gloucester; Against: peace after 1471, regional councils; Judgement
+E25 | The nobility was much weaker in 1509 than it had been in 1399. | For: fewer great lords, bonds; Against: land, office, retinues still needed; Judgement
+E25 | The dispute between the Nevilles and the Percies was the most damaging noble feud of the years 1399 to 1509. | For: north, St Albans; Against: York and Somerset, Woodvilles and Gloucester; Judgement

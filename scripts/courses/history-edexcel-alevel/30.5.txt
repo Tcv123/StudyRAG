@@ -1,0 +1,35 @@
+# Losing France and civil war, c1449-61
+## green
+@history-ocr-alevel/Y105.1.green 3-7,9,16
+@history-ocr-alevel/Y105.2.green 3,5,6,11,14
+@history-ocr-alevel/Y105.3.green 4,6-8,12-15
+## amber
+@history-ocr-alevel/Y105.1.amber 1,3,4,6,16
+@history-ocr-alevel/Y105.2.amber 1,3,6,7,11
+@history-ocr-alevel/Y105.3.amber 4-11,13,14
+## red
+@history-ocr-alevel/Y105.1.red 2,3
+@history-ocr-alevel/Y105.2.red 1,3,4
+@history-ocr-alevel/Y105.3.red 1,3,4,6,10
+## w-green
+@history-ocr-alevel/Y105.1.w-green 1,3
+@history-ocr-alevel/Y105.3.w-green 1,4
+## w-amber
+@history-ocr-alevel/Y105.1.w-amber 1
+@history-ocr-alevel/Y105.2.w-amber 2,3
+@history-ocr-alevel/Y105.3.w-amber 1
+## w-red
+@history-ocr-alevel/Y105.3.w-red 2
+V20 | the grievances of the Kentish rebels in 1450 and the weakness of the government. ~ From a letter by a merchant's clerk in Southwark, July 1450. "They came over Blackheath in good order, by hundreds, with their constables. They want Suffolk's friends put from the King, and say that the sheriff takes a man's goods first and tells him the reason after. The King had rode off to Kenilworth. My master says that a king who leaves the key in the door should not wonder at the company. By the third day they had begun to rob, and then London fought them on the bridge until morning." | Grievances: bad advisers, corrupt sheriffs; Weakness: king fled, London left open; Origin: eyewitness, close to events; Limits: London trader who feared for goods; Knowledge: Normandy lost, Lord Saye killed, pardons, Cade's death
+## practice
+@history-ocr-alevel/Y105.2.practice 3
+@history-ocr-alevel/Y105.3.practice 6,7
+@history-ocr-alevel/Y105.1.practice 7
+@history-ocr-alevel/Y105.2.practice 8,11
+@history-ocr-alevel/Y105.3.practice 9
+@history-ocr-alevel/Y105.1.practice 10,13,14
+@history-ocr-alevel/Y105.2.practice 12,13
+@history-ocr-alevel/Y105.3.practice 12-16
+V20 | the effect of the King's illness in 1453 to 1454 and the position of the Duke of York. ~ From a report by a servant of a northern lord who was at Westminster, March 1454. "The lords rode to Windsor and spoke to the King three times, and he gave them neither word nor sign. Without him no bishop can be named and no writ sealed. So they have chosen my lord of York to be Protector, because the Queen's bill for the whole rule was not liked. He asked them to set down in writing that it was their wish and not his. Somerset is in the Tower and has his spies out all the same." | Effect: government could not work, rivalry with the Queen; York: chosen by lords, careful, rival in prison; Origin: well-placed servant writing for his master; Limits: may favour York, some hearsay; Knowledge: birth of Edward, Salisbury as Chancellor, end in 1455
+V20 | the role of Queen Margaret and the state of the kingdom in the late 1450s. ~ From a letter by a Coventry draper, September 1457. "The Queen came with great state and the mayor went before her with his mace, which he does for a king. She keeps the household here and gives the Prince's badge, the swan, to every gentleman who will have it. We sell much cloth, and nobody pays. In London the French have burned Sandwich, and men say that Warwick keeps the sea while the King keeps his bed. I count more harness in the streets than I did at the spring fair." | Role: rules from the Midlands, builds a party for the Prince; State: debts, French raid, weapons, Warwick's fame; Origin: townsman close to the court; Limits: repeats London talk, hopes for payment; Knowledge: Loveday 1458, Blore Heath, attainders of 1459
+V20 | the reasons why London accepted Edward of March in 1461 and the way in which he became king. ~ From a letter by a London alderman, 8 March 1461. "The Queen's northern men had robbed every town on the road, and we would not open the gates to them, though the mayor was half willing. The Earls of March and Warwick were let in on the Thursday. On the Sunday the soldiers in St John's Fields were asked if Henry was fit to reign, and cried no. On the Wednesday the Earl sat in the King's seat at Westminster. He is not yet nineteen, very tall, and has asked us for four thousand pounds." | Reasons: fear of northern army, trust in Warwick; Way: soldiers' shout, seat at Westminster, small group; Origin: city leader, days after; Limits: justifies London's choice, says little of the lords; Knowledge: Mortimer's Cross, second St Albans, Towton

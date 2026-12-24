@@ -1,0 +1,23 @@
+# Henry V and the war with France, 1413-21
+## green
+@history-ocr-alevel/Y104.5.green 1-20
+## amber
+@history-ocr-alevel/Y104.5.amber 1-15,17-20
+Why was Harfleur worth taking in 1415? | It guarded the mouth of the Seine and gave a base in Normandy | It was the place where the kings of France were always crowned | It held the French royal treasure and the crown jewels | It was the home port of the whole Burgundian navy
+## red
+@history-ocr-alevel/Y104.5.red 1-10
+## w-green
+@history-ocr-alevel/Y104.5.w-green 1-4
+## w-amber
+@history-ocr-alevel/Y104.5.w-amber 1-4
+## w-red
+@history-ocr-alevel/Y104.5.w-red 1
+V20 | the condition of the English army in October 1415 and the reasons for its victory at Agincourt. ~ From a letter by a Lancashire archer, written for him by a priest at Calais, November 1415. "We had walked seventeen days and eaten nuts for the last four. Many had the flux and had cut away their hose. All night it rained. In the morning the French came through the ploughed land in such a press that they could not lift their arms. We shot until we had no arrows, and then went in among them with mallets. The King was on foot, as we were." | Condition: hungry, sick, wet; Reasons: mud, crowding, archers, king's example; Origin: took part, soon after; Limits: saw one part of the field, proud of the archers; Knowledge: French divisions, narrow field, French numbers
+## practice
+@history-ocr-alevel/Y104.5.practice 1,3,4
+O4 | results of the capture of Rouen in January 1419. | Normandy open; Prestige; Fear in Paris; Base for government; French talks
+@history-ocr-alevel/Y104.5.practice 5-8
+@history-ocr-alevel/Y104.5.practice 11-13,15-20
+V20 | the threat from the Lollards and the way in which Henry V dealt with it. ~ From a London chronicle, written in the 1420s. "On the Wednesday after Twelfth Night word was brought to the King at Eltham that Sir John Oldcastle's people would gather by night in St Giles's Fields and kill him and his brothers. The King had the gates of London shut, and waited in the field with torches out. They came in small companies, asking for Sir John, and were taken as they came. New gallows were made for them. Many were weavers, and one was a brewer with gold spurs in his coat." | Threat: plot against king and brothers, rising at night; Dealt: spies, gates shut, quick arrests, hanging; Origin: London writer with access to news; Limits: written later, repeats royal story, numbers small; Knowledge: Oldcastle escaped until 1417, Lollards lost gentry support
+V20 | how Henry V conquered Normandy and how he governed it. ~ From a letter by a Norman notary to his cousin in Paris, March 1419. "Rouen ate its horses, then its dogs, and still he would not let the poor pass through his ditch. Since then he has been strict and quiet. A soldier who robbed a church was hanged with the box round his neck. Those who swear to him keep their fields, and I have sworn. Those who will not have gone, and Englishmen have their houses. He writes to our bailiffs as if he had been our Duke since birth." | Conquest: siege, hunger, no mercy; Government: discipline, oaths, land grants, use of old offices; Origin: local who has given in; Limits: may excuse his own choice; Knowledge: Caen 1417, Burgundy's delay, settlers
+V20 | the reasons for the Treaty of Troyes and the doubts that people had about it. ~ From notes by a member of the English Parliament, December 1420. "It was read that our King is heir and regent of France, and that the murder of the Duke of Burgundy at the bridge had brought this about, since his son would now treat with none but us. There was cheering. Then a man of Kent asked if we were to be ruled from Paris, and another asked who was to pay to take the lands that the Dauphin still holds. We were told that the kingdoms will be kept apart. As to the money, we were told nothing." | Reasons: murder at Montereau, Burgundian alliance; Doubts: ruled from abroad, cost, Dauphin's lands; Origin: private notes, present; Limits: one man's choice of points; Knowledge: Catherine, Charles VI, Baugé 1421

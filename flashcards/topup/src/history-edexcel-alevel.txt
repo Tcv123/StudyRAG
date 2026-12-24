@@ -2,6 +2,230 @@ deck: History|Edexcel|alevel
 # Edexcel A-level History (9HI0).
 # Made by scripts/build-course.js from scripts/courses/history-edexcel-alevel/.
 
+## 30.1
+What was an Act of Attainder? ~~ A law that took land and titles from a traitor.
+What does "retaining" mean? ~~ Keeping armed followers who wore a lord's badge.
+Which two families fought a private war in the north in the 1450s? ~~ The Nevilles and the Percies.
+What was "livery and maintenance"? ~~ Giving followers badges and backing them in disputes.
+What is patronage? ~~ The giving of land, offices and favours by the king.
+What does "the Kingmaker" refer to? ~~ Warwick's part in putting two kings on the throne.
+What was the main source of a nobleman's wealth? ~~ Rents and produce from land.
+What was the highest rank of nobleman below the king's own sons? ~~ Duke.
+What does the term "bastard feudalism" describe? ~~ Service to a lord in return for pay.
+What was an "affinity"? ~~ The network of men who served a lord.
+Which group stood just below the nobility in the counties? ~~ The gentry.
+Which Norfolk family left a famous collection of letters? ~~ The Pastons.
+Which two families fought in Devon in the 1450s? ~~ Bonvilles and Courtenays.
+Which king passed a law in 1468 against the giving of livery? ~~ Edward IV.
+Which king passed the Statute of Liveries of 1504? ~~ Henry VII.
+Which family were the leading lords of the north-east in 1399? ~~ The Percies.
+Which office gave a noble charge of defending the northern border? ~~ Warden of the March.
+Which private duchy belonged to every king from 1399? ~~ Lancaster.
+What was a "recognisance"? ~~ A formal promise to pay if a condition was broken.
+Which court did Henry VII's council use to judge powerful men? ~~ Star Chamber.
+Why did the Nevilles join York by 1454? ~~ He could help them against the Percies and over the Warwick inheritance.
+How did the quarrel between Nevilles and Percies affect national politics? ~~ Each family looked for allies among the rival lords at court.
+What did the laws against retaining try to do? ~~ Stop nobles from building private armies.
+Why did Henry reverse some Acts of Attainder? ~~ To reward good service and to keep men hoping.
+Why did Henry use bonds and recognisances? ~~ To control nobles through fear of heavy debts.
+How did Henry use the nobility? ~~ He created few peers and made men earn his trust.
+What were the weaknesses of Edward's use of great lords? ~~ It depended on his own authority and left rivals with large powers when he died.
+Why did Gloucester become so powerful in the north? ~~ He held Warwick's old lands and offices and won the loyalty of the region.
+Why did Henry leave the great nobles largely in place? ~~ He needed their support, and rewarded loyalty rather than attacking the whole class.
+Why did a king need the nobility in the fifteenth century? ~~ He had no police or standing army to enforce his will.
+
+## 30.2
+Which country did Edward IV invade in 1475? ~~ France.
+Which treaty ended the invasion of 1475? ~~ Picquigny.
+How much a year did Louis XI promise to pay Edward in 1475? ~~ 50,000 crowns (10,000 pounds).
+What was a "benevolence"? ~~ A forced gift of money to the king.
+What was the "Chamber" in Edward IV's government? ~~ The part of the household that handled the king's money.
+Which treaty of 1489 planned a marriage with Spain? ~~ Medina del Campo.
+Which treaty of 1492 brought peace with France and a pension? ~~ Etaples.
+What was "ordinary" revenue? ~~ Regular income such as rents and customs.
+What was "extraordinary" revenue? ~~ Money raised for a special need such as war.
+Which body granted taxes to the king? ~~ Parliament.
+What was the usual tax granted by Parliament called? ~~ The fifteenth and tenth.
+What was tunnage and poundage? ~~ Customs duty on wine and other goods.
+What was the Exchequer? ~~ The old office that received and checked royal money.
+Which event of July 1453 ended the war in France? ~~ The Battle of Castillon.
+Which town served as the base for wool exports and had an English garrison? ~~ Calais.
+What was a forced loan? ~~ Money lent to the king that was hard to refuse.
+Which Spanish kingdom's marriage alliance did Henry VII seek for Prince Arthur? ~~ Castile and Aragon.
+What was "purveyance"? ~~ The king's right to buy goods cheaply for the household.
+Who was Henry VII's chief financial officer until 1503? ~~ Sir Reginald Bray.
+Why did Edward invade France in 1475? ~~ To punish Louis for backing Warwick and to unite the nobles behind him.
+Why did Edward make peace so quickly in 1475? ~~ Burgundy gave little help, and Louis offered good money.
+How did the Treaty of Picquigny help Edward at home? ~~ A yearly pension meant that he had less need of Parliament and its taxes.
+How did Edward improve the income from royal land? ~~ He used surveyors and receivers and had the money paid into the Chamber.
+Why was the Chamber preferred to the Exchequer? ~~ It was quicker and under the king's own control.
+Why was income from Crown lands important? ~~ It allowed the king to rule without asking Parliament often.
+How did Henry increase income from Crown lands? ~~ He took back lost land and managed it through the Chamber.
+Why did Henry rarely call Parliament? ~~ He avoided foreign wars and did not need many taxes.
+Why did Henry move control of money to the Chamber? ~~ He could check it himself and use it more quickly.
+Why was the Crown's income too small? ~~ Customs had fallen, land had been given away, and Parliament disliked taxes.
+Why did Parliament press Henry IV to "live of his own"? ~~ It wanted him to pay normal costs from his own lands.
+
+## 30.3
+Which two dukes quarrelled in 1398 and were sent into exile? ~~ Hereford and Norfolk.
+Whose death in February 1399 was followed by the seizure of the Lancaster lands? ~~ John of Gaunt's.
+Where did Bolingbroke land in July 1399? ~~ Ravenspur, in Yorkshire.
+Where was Richard when Bolingbroke landed? ~~ Ireland.
+Which northern family helped Bolingbroke? ~~ The Percies.
+Where did Richard die in early 1400? ~~ Pontefract Castle.
+Who was Henry IV's father? ~~ John of Gaunt.
+What name is given to the plot against Henry in January 1400? ~~ The Epiphany Rising.
+Who began a great revolt in Wales in September 1400? ~~ Owain Glyndŵr.
+Which lord's quarrel with the Welsh leader helped to spark the revolt? ~~ Lord Grey of Ruthin.
+What title did the Welsh leader claim? ~~ Prince of Wales.
+Which battle did the Percies win against the Scots in 1402? ~~ Homildon Hill.
+Which archbishop was executed in 1405 after rebellion? ~~ Richard Scrope.
+What was the Tripartite Indenture? ~~ A plan to divide England and Wales between three rebels.
+Which claimant to the throne was a child in Henry's custody? ~~ Edmund Mortimer, Earl of March.
+Why did the seizure of the Lancaster lands alarm all landowners? ~~ If the greatest inheritance was unsafe, no one's property was secure.
+Why was the timing of the second Irish expedition a mistake? ~~ It took the king and loyal troops away when Bolingbroke had a cause to return.
+What did Bolingbroke say at first that he had come for? ~~ His rightful inheritance as Duke of Lancaster.
+Why did Richard's support collapse so quickly in 1399? ~~ York gave way, nobles stood aside and his return from Ireland was slow.
+Why was Bolingbroke's claim to the throne open to question? ~~ The Mortimer earls of March descended from an older son of Edward III.
+What was the Epiphany Rising of January 1400? ~~ A plot by Richard's former friends that led to his death.
+Why was Henry's hold on the throne weak in 1399? ~~ He had taken it by force, and others had a claim that was arguably better.
+Why had Henry's promises of 1399 caused trouble? ~~ People believed that he would not ask for taxes, but he soon had to.
+What advantages did Henry have as king? ~~ Vast Lancastrian lands, loyal followers, four sons and military experience.
+Why did the Welsh revolt become so serious? ~~ Resentment of English rule, guerrilla war and help from France and English rebels.
+Why did the Percies turn against Henry? ~~ Money owed, quarrels over prisoners and ransom, and disappointed ambition.
+What did the Percies say about Henry's claim in 1403? ~~ That he had broken an oath to seek only his own inheritance.
+Why was the battle of Shrewsbury so important? ~~ Defeat might have ended the dynasty, but Henry destroyed Hotspur's army.
+Why did the execution of Archbishop Scrope cause shock? ~~ He was a leading churchman, killed without a proper trial by the Church.
+How did the threat from Wales fade? ~~ Prince Henry's campaigns, blockade and the capture of castles wore the rebels down.
+
+## 30.4
+Which Lollard knight, once the king's friend, led a rising in 1414? ~~ Sir John Oldcastle.
+What was the name of the plot found just before the French expedition of 1415? ~~ The Southampton Plot.
+Who revealed that plot to the king? ~~ Edmund Mortimer, Earl of March.
+Which earl was executed for his part in it? ~~ Richard, Earl of Cambridge.
+Which port did Henry capture in September 1415? ~~ Harfleur.
+What weapon was most used by the English at Agincourt? ~~ The longbow.
+Who commanded the English fleet that won in the Seine in 1416? ~~ John, Duke of Bedford.
+Which Norman capital fell after a siege in January 1419? ~~ Rouen.
+Which duke was murdered at Montereau in 1419? ~~ John the Fearless of Burgundy.
+Which treaty of May 1420 made Henry heir to the French throne? ~~ Troyes.
+Whom did Henry marry in 1420? ~~ Katherine of Valois.
+Which brother of the king was killed at Baugé in 1421? ~~ Thomas, Duke of Clarence.
+How old was his heir when Henry V died? ~~ Nine months.
+Which German ruler visited England in 1416 and made an alliance? ~~ Emperor Sigismund.
+Which bishop and half-uncle lent Henry large sums of money? ~~ Henry Beaufort.
+What was a double subsidy? ~~ A tax of two fifteenths and tenths granted by Parliament.
+Which language did Henry use more in his letters after 1417? ~~ English.
+How did Henry V seek unity at the start of his reign? ~~ He pardoned old opponents and restored the heirs of rebels.
+What was the purpose of reburying Richard II at Westminster in 1413? ~~ To heal old divisions and show respect for a rightful king.
+Why did Oldcastle's rising fail? ~~ It was betrayed, had few supporters and was scattered near St Giles's Fields.
+What did Oldcastle's rising do to the Lollards? ~~ It linked heresy with treason and lost them support among the gentry.
+What did the Southampton plotters want? ~~ To put the Earl of March on the throne in place of Henry.
+How did Henry deal with disorder in 1414? ~~ He brought the court of King's Bench to the Midlands and offered pardons for service.
+Why did Henry want war with France? ~~ To press a claim he believed in, unite his nobles and win honour for his house.
+Why was the moment favourable? ~~ Charles VI had bouts of madness, and French nobles were fighting each other.
+Why did the English win at Agincourt? ~~ Narrow, muddy ground, longbows and French disorder offset smaller numbers.
+Why did Henry order the killing of prisoners at Agincourt? ~~ He feared a new attack while his men were guarding so many captives.
+What was the effect of Agincourt in England? ~~ It raised the king's prestige and made Parliament generous.
+How did Henry's second campaign of 1417 differ from his first? ~~ It aimed at the systematic conquest and settlement of Normandy.
+How did the murder of the Duke of Burgundy help Henry? ~~ It drove the new duke into an alliance with the English.
+
+## 30.5
+Which favourite of the king was murdered at sea in May 1450? ~~ The Duke of Suffolk.
+Who led a rebellion in Kent in the summer of 1450? ~~ Jack Cade.
+Which French province did England lose in 1450? ~~ Normandy.
+What happened to Henry VI in August 1453? ~~ He had a mental collapse.
+Which royal minister was killed by Cade's rebels in London? ~~ Lord Saye.
+What title was York given in March 1454? ~~ Protector of the realm.
+Where was the first battle of the Wars of the Roses fought, in May 1455? ~~ St Albans.
+Which earl, known later as "the Kingmaker", supported York? ~~ The Earl of Warwick.
+Where was Somerset held during York's first protectorate? ~~ The Tower of London.
+What was the agreement of October 1460 called? ~~ The Act of Accord.
+Who lost his place as heir under the Act of Accord? ~~ Prince Edward, son of Henry VI.
+Where did Edward, Earl of March win a battle in February 1461? ~~ Mortimer's Cross.
+Who won the second Battle of St Albans in February 1461? ~~ Queen Margaret's army.
+Which battle of 29 March 1461 confirmed Edward IV as king? ~~ Towton.
+Why was Henry VI a poor king? ~~ He was generous, easily led and took little interest in war or government.
+Why was Suffolk so hated by 1450? ~~ He was blamed for loss of land in France and for profiting from royal favour.
+What did Cade's rebels demand? ~~ The removal of corrupt advisers and an end to abuses in Kent.
+Why did the loss of Normandy damage the government? ~~ It hurt national pride, ruined settlers and led to a search for someone to blame.
+Why did the king's collapse in 1453 create a political crisis? ~~ Only the king could make decisions, and nobody agreed on who should act for him.
+Why did York return from Ireland without leave in 1450? ~~ He feared being accused of treason and wanted his place as a chief adviser.
+What happened at Dartford in 1452? ~~ York gave way after promises were made, and was then forced to swear loyalty.
+What did York do as Protector in 1454 to 1455? ~~ He governed quite fairly, but put Somerset in prison and favoured the Nevilles.
+Why did fighting break out in May 1455? ~~ Henry had recovered, Somerset was back, and York feared arrest at a council.
+What happened at Ludford Bridge in October 1459? ~~ York's men would not fight the king, and the Yorkist leaders fled.
+What did the lords do when York laid his hand on the throne in October 1460? ~~ They were silent and shocked, and did not call on him to take it.
+What did the Act of Accord decide? ~~ Henry would stay king for life, and York and his heirs would follow him.
+Why did the Act of Accord lead to more fighting? ~~ Margaret would never accept the loss of her son's rights.
+Why did York lose at Wakefield? ~~ He left Sandal Castle with too few men against a larger army.
+Why did the queen's march south in 1461 harm her cause? ~~ Her troops looted towns, and this frightened the people of the south.
+Why did London refuse to let Margaret in after her victory at St Albans? ~~ Its people feared that her northern army would rob them.
+
+## 30.6
+Which brother of Edward IV was put to death in 1478? ~~ George, Duke of Clarence.
+How is Clarence said to have died? ~~ He was drowned in a barrel of wine.
+Which brother governed the north for Edward IV? ~~ Richard, Duke of Gloucester.
+When did Edward IV die? ~~ 9 April 1483.
+How old was Edward's heir when he became king in 1483? ~~ 12.
+Who was King of England from April to June 1483? ~~ Edward V.
+What title did Richard, Duke of Gloucester take in May 1483? ~~ Protector of the realm.
+Where did Gloucester seize the young Edward V? ~~ Stony Stratford.
+Which Woodville lord was arrested by Gloucester in April 1483? ~~ Anthony, Earl Rivers.
+Where did Queen Elizabeth Woodville take refuge in 1483? ~~ Westminster Abbey.
+Which lord was executed without trial on 13 June 1483? ~~ William, Lord Hastings.
+Where were the "Princes in the Tower" last seen? ~~ The Tower of London.
+Which duke rebelled against Richard III in October 1483? ~~ Buckingham.
+Whose son was Henry Tudor? ~~ Margaret Beaufort's.
+Where was Henry Tudor living in exile until 1484? ~~ Brittany.
+What did Henry Tudor promise at Rennes at Christmas 1483? ~~ To marry Elizabeth of York.
+Which child of Richard III died in April 1484? ~~ His only lawful son, Edward.
+Where did Henry Tudor land in August 1485? ~~ Milford Haven.
+When was the Battle of Bosworth? ~~ 22 August 1485.
+Which duke died fighting for Richard III at Bosworth? ~~ Norfolk.
+Why was Clarence executed? ~~ He had plotted, spread rumours and acted as if he were above the law.
+Who made up the factions at court by 1483? ~~ The queen's Woodville relatives and Lord Hastings and his friends.
+Why did Edward's early death cause a crisis? ~~ His son was a child, and the leading men did not trust one another.
+Why did Gloucester act against the Woodvilles in April 1483? ~~ He feared that they would control the king and leave him powerless or in danger.
+Why was Hastings killed in June 1483? ~~ He was loyal to Edward V and stood in the way of a seizure of the throne.
+How did Gloucester use his northern following in 1483? ~~ He called an army from York to come to London and frighten opponents.
+Why did people accept Richard as king in June 1483? ~~ Many were afraid or surprised, and others preferred an adult ruler.
+Why did the disappearance of the princes hurt Richard? ~~ It turned many Yorkists against him and gave Henry Tudor a chance.
+Why did Buckingham rebel? ~~ His motives are unclear, but may include ambition, fear or the fate of the princes.
+Why did Buckingham's Rebellion fail? ~~ Floods, bad planning and lack of support in Wales broke up his force.
+
+## 30.7
+Whom did Henry VII marry in January 1486? ~~ Elizabeth of York.
+Which pretender claimed to be the Earl of Warwick? ~~ Lambert Simnel.
+Which pretender claimed to be Richard, Duke of York? ~~ Perkin Warbeck.
+Which duchess in Burgundy gave help to the pretenders? ~~ Margaret, sister of Edward IV.
+Who was executed in 1495 for contact with Warbeck? ~~ Sir William Stanley.
+Which former friend of Richard III led a revolt in the spring of 1486? ~~ Viscount Lovell.
+Which Yorkist boy did Henry VII keep in the Tower from 1485? ~~ Edward, Earl of Warwick.
+Which Yorkist earl, once named as an heir by Richard III, was killed at Stoke? ~~ John de la Pole, Earl of Lincoln.
+Who commanded the German soldiers in Simnel's army? ~~ Martin Schwartz.
+Which Irish earl supported Lambert Simnel? ~~ The Earl of Kildare.
+Which earl was killed by tax rebels in Yorkshire in April 1489? ~~ Northumberland.
+Whom did Henry VII send to govern the north after 1489? ~~ The Earl of Surrey.
+Where did Warbeck try to land in July 1495? ~~ Deal in Kent.
+Whom did Warbeck marry in Scotland? ~~ Lady Catherine Gordon.
+Where was the Cornish rebel army beaten in June 1497? ~~ Blackheath.
+Who was Henry VII's mother? ~~ Margaret Beaufort.
+What was a bond? ~~ A promise to pay money if a person broke his word.
+What was the Council Learned in the Law? ~~ A small group of lawyers who collected the king's debts.
+How did marriage to Elizabeth of York help Henry? ~~ It joined the houses of Lancaster and York.
+Why was Perkin Warbeck a serious threat? ~~ He gained support from foreign rulers over several years.
+How did Henry deal with Lambert Simnel after his defeat? ~~ He gave him work in the royal kitchens.
+Why was Margaret of Burgundy a danger to Henry? ~~ As Edward IV's sister she supported Yorkist pretenders.
+Why did the Cornish rebel in 1497? ~~ They were asked to pay for a war against Scotland.
+Why was the Yorkshire rebellion of 1489 a problem for tax? ~~ It left most of the tax uncollected.
+Why did Lovell's revolt of 1486 fail? ~~ Henry offered pardons, and the rebels had no leader whom people would accept as king.
+Why did Ireland support Lambert Simnel? ~~ It had been loyal to the House of York, and Kildare wanted to keep his own power.
+How did Henry show that Simnel was a fraud? ~~ He paraded the real Earl of Warwick through the streets of London.
+Why was the Battle of Stoke a close call for Henry? ~~ He fought a strong army with trained German soldiers, and part of his own force held back.
+Why did few English people join Simnel in 1487? ~~ They were tired of war, and disliked an army of Irish and German soldiers.
+How did Henry treat those who had joined the Simnel plot? ~~ Mildly to most, with 28 attainders and many pardons and fines.
+
 ## 34.2.1
 What disease came to Britain in 1831 and killed thousands? ~~ Cholera.
 Who wrote the 1842 report on the health of poor workers? ~~ Edwin Chadwick.

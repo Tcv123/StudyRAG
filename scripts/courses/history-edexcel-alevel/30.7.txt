@@ -1,0 +1,27 @@
+# Henry VII and the Yorkist threat, 1485-97
+## green
+@history-aqa-alevel/2B.6.green 1-14,16-18
+@history-aqa-alevel/1C.1.green 4,8,10
+## amber
+@history-aqa-alevel/2B.6.amber 1-17,19
+@history-aqa-alevel/1C.1.amber 1,2
+## red
+@history-aqa-alevel/2B.6.red 1-6,8,10
+@history-aqa-alevel/1C.1.red 2,9
+## w-green
+@history-aqa-alevel/2B.6.w-green 1-4
+## w-amber
+@history-aqa-alevel/2B.6.w-amber 1-3
+@history-ocr-alevel/Y105.6.w-amber 1
+## w-red
+@history-aqa-alevel/2B.6.w-red 1
+V20 | the support for Lambert Simnel and the reasons for his defeat at Stoke. ~ From a letter by a Nottinghamshire squire, June 1487. "They came through here with Germans in front, very fine, and Irishmen behind with bare legs. My lord of Lincoln sent to ask for my help. I sent him a cheese. It was the same up and down the Trent. At Stoke the Germans stood like a wall, but the Irish had no coats of mail and were shot to pieces. Only the Earl of Oxford's battle fought. I have asked where the rest of the King's army was, and no one likes the question." | Support: Germans, Irish, Lincoln, few English; Defeat: no armour, Oxford's skill, lack of recruits; Origin: local gentleman, days after; Limits: excuses his own caution, tells it as a joke; Knowledge: Margaret of Burgundy, Dublin crowning, 28 attainders
+## practice
+@history-aqa-alevel/2B.6.practice 3,5-7,2,9-11
+@history-aqa-alevel/2B.6.practice 12,13,15-18
+@history-ocr-alevel/Y105.6.practice 17
+E25 | Henry VII's use of spies and bonds did more than his victories in battle to protect his throne in the years 1485 to 1497. | For: Stanley caught 1495, nobles controlled; Against: Stoke, Blackheath, treaties, marriage; Judgement
+E25 | Taxation was a greater danger to Henry VII than the Yorkists in the years 1485 to 1497. | For: 1489, Cornish reached London; Against: Stoke, Warbeck's foreign friends, Stanley; Judgement
+V20 | the causes of the Yorkshire rising of 1489 and the attitude of the people towards the Earl of Northumberland. ~ From a letter by a Yorkshire priest, May 1489. "The harvest was bad and now they ask a tenth of a man's goods for a war in Brittany, which most think is a town. They told my lord the Earl that they could not pay, and he told them that the King would have every penny. So they killed him. His own household stood by. I heard one of them say that my lord had stood by too, once, in a field in Leicestershire." | Causes: bad harvest, tax for a distant war, no compromise; Attitude: blamed as tax collector and for Bosworth; Origin: local priest who hears talk; Limits: one remark may not speak for all; Knowledge: Surrey sent north, little tax collected
+V20 | the threat from Perkin Warbeck and the harm done to English trade. ~ From a letter by an English cloth merchant in Antwerp, 1494. "The Dowager calls him her nephew and has given him a guard in York's colours. He speaks well and has the manners for it, and there are gentlemen here from England who will not give me their names. The King has forbidden us to trade in this town, and I have three hundred cloths in a cellar. The Germans smile and buy from others. If he is false, he costs the King as much as a true one would." | Threat: Margaret's backing, secret English supporters; Harm: embargo, unsold cloth, rivals gain; Origin: merchant on the spot; Limits: worried by losses, cannot judge the claim; Knowledge: Stanley executed 1495, Deal, Magnus Intercursus 1496
+V20 | the reasons for the Cornish rising of 1497 and the danger that it brought to Henry VII. ~ From the diary of a London grocer, June 1497. "They have walked from beyond Exeter and nobody stopped them. They say that they will not pay for the Scots, who never did them harm, and that the King's bishop and Bray have eaten the realm. They take nothing without paying. The Queen has gone into the Tower with her children. On Saturday the King's men went round Blackheath on both sides and it was finished by ten. A smith and a lawyer are to be hanged, and Lord Audley to lose his head." | Reasons: tax for Scottish war, hatred of ministers; Danger: long march unopposed, queen in the Tower; Origin: diary by a Londoner; Limits: sees London's side, little on Cornwall; Knowledge: army recalled from the Scottish border, Warbeck landed in September

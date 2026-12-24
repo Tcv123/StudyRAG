@@ -1,0 +1,45 @@
+# The crisis of 1399-1405
+## green
+@history-ocr-alevel/Y104.3.green 11,13-15,17-20
+@history-ocr-alevel/Y104.4.green 1-10,12,13
+## amber
+@history-ocr-alevel/Y104.3.amber 13-16,19,20
+@history-ocr-alevel/Y104.4.amber 1-9,20
+Why did the Percies expect rewards from Henry in 1399? | They had brought him men and support when he landed in the north | They had lent him the ships in which he crossed from France | They had captured Richard II's queen and handed her to him | They had persuaded the Pope to declare that Richard was unfit
+Why did Henry have to march so often in 1400 to 1405? | Risings broke out in regions that were far apart from one another | Parliament refused to meet unless he had won a battle that year | His nobles had voted that no one else could lead an English army | The French had landed in Kent and were moving towards London
+Why did the Tripartite Indenture of 1405 come to nothing? | The allies could not join their forces, and Henry moved too fast | The three men quarrelled over which one should marry the queen | The French king refused to allow any division of England | The Welsh made peace with Henry before it had been signed
+How did French involvement make the Welsh revolt more dangerous? | French troops landed in Wales in 1405 and marched towards Worcester | French bankers paid for new castles along the whole Welsh border | French bishops crowned the Welsh leader in the cathedral at Reims | French ships blocked the Thames and stopped trade for a year
+## red
+@history-ocr-alevel/Y104.3.red 5,6
+@history-ocr-alevel/Y104.4.red 3,4,6
+Why was the crisis of 1403 more dangerous than that of 1400? | The Percies had real armies and could have joined with the Welsh | The Percies had captured the king's eldest son before the battle | The rebels of 1403 had the support of the whole of Parliament | The rebels of 1403 were led by Richard II in person
+Which judgement on Henry's response to the rebels is best supported? | Speed in the field mattered most, backed by both mercy and severity | Severity alone kept him safe, since he never pardoned any opponent | Mercy alone kept him safe, since he never executed any nobleman | Luck alone kept him safe, since he took no part in the fighting
+What does the execution of Scrope suggest about Henry's position? | He felt so unsafe that he broke a powerful rule to frighten others | He felt so strong that he could now do without help from the Church | He had been ordered to act by a vote of the northern bishops | He wanted to replace the English Church with a new one of his own
+How should Bolingbroke's promises at Doncaster be treated by historians? | With care, since the accounts come from rivals writing after the event | As certain fact, since the original oath survives with his own seal | As pure invention, since he never passed through the town in 1399 | As unimportant, since no one at the time ever mentioned them again
+Which best sums up the years 1399 to 1405? | A usurper survived because his enemies were bold but rarely united | A usurper survived because no one with any power opposed him | A popular king was nearly destroyed by foreign armies alone | A popular king lost all support because he ruled without Parliament
+## w-green
+@history-ocr-alevel/Y104.4.w-green 1
+@history-ocr-alevel/Y104.4.practice 1
+@history-ocr-alevel/Y104.3.practice 6
+O6 | events between July 1399 and the summer of 1405. | Landing 1399; Deposition; Epiphany Rising 1400; Welsh revolt 1400; Homildon Hill 1402; Shrewsbury 1403; Scrope 1405
+## w-amber
+@history-ocr-alevel/Y104.3.w-amber 3,4
+@history-ocr-alevel/Y104.4.w-amber 1,2
+## w-red
+@history-ocr-alevel/Y104.4.w-red 1
+V20 | the reasons why the Percies rebelled and how strong their rising was. ~ From a letter by a Cheshire knight to his brother, July 1403. "Sir Henry Percy lay two nights at Chester and had it cried in the streets that King Richard lived. I did not believe it, yet I put on the white hart, and so did half the shire. His captains say that the King owes his father sixty thousand pounds and has kept back the Scottish prisoners besides. We go tomorrow to Shrewsbury, and look for the Welsh to meet us there." | Reasons: money owed, prisoners, use of Richard's name; Strength: Cheshire support, hope of the Welsh; Origin: joined the rising, private; Limits: one county, figure comes from Percy captains; Knowledge: Mortimer, Homildon Hill, Glyndŵr did not come, Hotspur killed
+## practice
+@history-ocr-alevel/Y104.4.practice 2
+O4 | reasons why Wales was hard to control between 1400 and 1405. | Mountains; Castles cut off; Grievances; Little money; French help
+@history-ocr-alevel/Y104.3.practice 8
+@history-ocr-alevel/Y104.4.practice 5-7
+@history-ocr-alevel/Y104.3.practice 10
+@history-ocr-alevel/Y104.3.practice 14,17,18
+@history-ocr-alevel/Y104.4.practice 11,13,14
+E25 | The support of the Percies was the main reason why Bolingbroke became king in 1399. | For: men, control of the north, Conway; Against: Richard's absence, seizure of Lancaster lands, York's surrender; Judgement
+E25 | The Battle of Shrewsbury saved the Lancastrian dynasty. | For: Hotspur killed, Welsh not joined; Against: 1405, Wales until 1408, Northumberland free; Judgement
+E25 | Henry IV was in greater danger in 1405 than in 1403. | For: Scrope, Indenture, French in Wales; Against: no great battle, Shrewsbury a near thing; Judgement
+E25 | The Epiphany Rising did Henry IV more good than harm. | For: enemies removed, Richard's death; Against: showed weakness, rumours, cost; Judgement
+V20 | how Richard II lost his throne and how willing people were to accept Henry. ~ From a chronicle by a monk of a house near London, written about 1401. "The Duke of Lancaster came with few, and before he reached Bristol he had more than he could feed. Men ran to him as to a father. The King, coming back out of Ireland, found that his army had melted in the night. When the lords were asked in Westminster Hall if they would have the Duke for king, all cried yes, though I was told that some cried it late." | How: absence, army lost, speed of the Duke; Willing: crowds, lords agreed, some slow; Origin: monk near events, writing under Henry IV; Limits: may flatter the new king, hearsay; Knowledge: Lancaster lands, Flint, Record and Process
+V20 | the causes of the Welsh revolt and the difficulty of defeating it. ~ From a report by the constable of a royal castle in north Wales, 1403. "The people say that they are taxed as subjects and judged as strangers, and that Lord Grey took land from Owain and was never called to answer. Every student and labourer has gone home to join him. I have in this castle eleven Englishmen and some boys. The watch is paid with promises. No cart has come by road since Easter, and we are fed from the sea." | Causes: tax, unequal law, Grey's quarrel; Difficulty: small garrisons, no pay, roads cut; Origin: official on the spot who needs help; Limits: may stress weakness to get men; Knowledge: penal laws of 1402, Harlech and Aberystwyth fell in 1404
+V20 | the aims of the Yorkshire rebels of 1405 and Henry's treatment of them. ~ From an account by a clerk of York, written a few years after 1405. "The Archbishop's bills were nailed to the church doors. They asked that the clergy and the merchants should not be crushed by taxes, and that the lords should be heard. He went out in armour, and trusted the Earl of Westmorland, and sent his men home to supper. Then he was taken. The judge would not sentence a bishop, so the King found another man who would. Now people leave candles at the tomb." | Aims: lower taxes, a voice for lords, clergy; Treatment: tricked, executed without a proper trial; Origin: local clerk with sympathy for Scrope; Limits: written later, when Scrope was seen as a martyr; Knowledge: Percy link, Mowbray, Church's anger
