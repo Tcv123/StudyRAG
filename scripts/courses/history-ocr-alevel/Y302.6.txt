@@ -1,0 +1,77 @@
+# The Danelaw
+## green
+@Y101.4.green 7,9,10,15
+@Y101.6.green 3,6
+@history-ocr-b-gcse/VE.2.green 3,13
+Which agreement set out a boundary between English and Danish land? | The treaty of Alfred and Guthrum | The treaty of Verdun | The Winchester agreement | The Regularis Concordia
+Along which old Roman road did part of that boundary run? | Watling Street | The Fosse Way | Ermine Street | Akeman Street
+In which century does the word "Danelaw" first appear in English laws? | The eleventh century | The eighth century | The ninth century | The thirteenth century
+What does a place name that ends in "-thorpe" usually mean? | An outlying farm or small settlement | A fort on top of a hill | A crossing over a wide river | A market with a royal charter
+What was a carucate? | A unit of land used for tax in the Danelaw | A boat used on the rivers of the north | A court held by the archbishop of York | A coin with a picture of a raven on it
+Which murdered East Anglian king was honoured on coins made under Danish rule? | Edmund | Alfred | Offa | Oswald
+Which huge silver hoard was buried in Lancashire in about 905 to 910? | The Cuerdale Hoard | The Staffordshire Hoard | The Hoxne Hoard | The Mildenhall Treasure
+Which carved cross in Cumbria shows both Norse and Christian scenes? | The Gosforth Cross | The Ruthwell Cross | The Bewcastle Cross | The Eleanor Cross
+Which of these towns was one of the Five Boroughs? | Stamford | Chester | Bristol | Durham
+Which Irish-Norse power had close links with York in the tenth century? | Dublin | Orkney | Man | Limerick
+Which later English archbishop came from a Danish family? | Oda of Canterbury | Lanfranc | Wulfstan I of York | Dunstan
+Which street in York has been a famous site for Viking remains? | Coppergate | Watling Street | Cheapside | Deansgate
+## amber
+@Y101.4.amber 5,7,8
+@Y101.6.amber 3,6,10
+@history-ocr-b-gcse/VE.2.amber 5-7
+Why is the word "Danelaw" difficult to define? | It could mean an area of law, of settlement or of rule, and its borders changed | It was the name of a single town, but no one knows in which county it lay | It was a tax with a fixed rate, but the records of payment have been lost | It was a language spoken by monks, but no texts in it have been found
+How did the Danelaw begin? | Members of the great army took land in the north and east between 876 and 880 | Alfred gave the north and east to his Danish wife as a wedding gift in 871 | Danish farmers bought the land from English monks before the first raids | Cnut created it by law in 1016 in order to reward the leaders of his fleet
+How was the Danelaw governed at first? | By several armies and leaders based on towns, and not by one ruler | By a single king in Lincoln, who chose all of the bishops and judges | By a parliament at Stamford, to which every village sent two members | By the king of Denmark, who sent new officials to York every year
+What was distinctive about Danelaw law? | It had its own terms, fines and use of sworn groups of leading men | It had no fines, courts or oaths, and all disputes were left to the Church | It was exactly the same as the law of Wessex in all of its words and rules | It was written in Latin and based on the laws of the Roman emperors
+Why were there so many free peasants in the Danelaw? | Historians link them with settlers, broken-up estates or older local conditions | Historians agree that they had been brought from Wessex as slaves by Alfred | They had been freed by the Church, which owned no land at all in the region | They had won their freedom in a great revolt against the king of Norway
+How did the economy of the Danelaw develop? | Towns, pottery, metalwork and coinage grew with links across the North Sea | Towns were given up, coinage ended and all links across the sea were cut | It depended only on tribute paid by Wessex and produced nothing itself | It was limited to fishing, since farming had been banned by the settlers
+How did settlers in the Danelaw become Christian? | Gradually, through English neighbours, kings, marriage and local churches | At once, through a law that had been passed by the king of Denmark in 876 | They never did, since the region stayed pagan until the arrival of the Normans | Through a crusade that had been led by the Pope and the archbishop of York
+What do hogback stones suggest? | Scandinavian taste and English Christian carving had mixed to form new styles | English Christians had destroyed every sign of Scandinavian taste in the north | Settlers had copied Roman tombs that they had seen on journeys to Italy | Settlers had no carving of their own and had imported stones from Ireland
+How did the Old Norse language influence English in the region? | It gave everyday words, place names and even words such as "they" | It gave only a few words for weapons, which soon fell out of use | It replaced English completely until the arrival of the Normans in 1066 | It had no influence, since settlers had been made to speak only Latin
+Why was York politically important? | Whoever held it could claim to rule the north and control its trade | It was the place at which every king of Wessex had to be crowned | It was the only town in the north and so had to be defended by all | It was the home of the Pope's legate, who chose the English kings
+How did Wessex win over the leaders of the Danelaw? | By force together with guarantees of land, law and position | By sending all of them back to Denmark with a gift of ships | By letting them choose a king of their own to rule at Lincoln | By promising that no English person would live in the region
+## red
+@history-ocr-b-gcse/VE.2.red 4
+@Y101.4.red 5
+@Y101.6.red 1
+How far was the Danelaw truly Danish? | It had strong Scandinavian features, but most people and much of the way of life were English | It was completely Danish, since all of the English had been driven out before the year 880 | It was not Danish at all, since the settlers had come from Ireland, Wales and northern France | It was Danish only in name, since no Scandinavian person had ever lived there before Cnut
+What is the main debate about the numbers of settlers? | Some see a small army elite, while others stress language and names as signs of mass migration | Some see no settlers at all, while others think that a million people had arrived in one year | Some think that they were all women, while others think that they had all been trained monks | There is no debate, since the exact number of settlers had been recorded in Domesday Book
+Was the Danelaw a political unit? | No, since several armies, towns and the kingdom of York acted separately | Yes, since one king had ruled the whole region from York from 876 to 1066 | Yes, since it had its own parliament, army and flag before the year 900 | No, since the whole area had been ruled directly from Winchester since 878
+How lasting was the effect of the Danelaw on England? | Its laws, names, words and free peasantry long outlived Danish political rule | It had no lasting effect, since Edward the Elder had removed every sign of it | Its lasting effect was political, since York had stayed a separate kingdom until 1200 | Its effect was limited to art, since law, names and language had not been changed
+How well do sources let us study relations between settlers and natives? | Written sources come mostly from Wessex, so archaeology, names and coins are needed | Written sources from the settlers are so full that no other evidence is needed | There are no sources of any kind, so nothing can be known about the region | The only source is a saga that had been written by Guthrum in his old age
+Why did the Danelaw not remain independent? | It lacked unity and met a well-organised Wessex that offered acceptable terms | It had been given to Mercia by the king of Denmark before Edward's reign | It had been destroyed by a plague that had killed all of its leaders in 910 | It had asked to join Wessex in 880 because it could not defend itself from Rome
+Which overall judgement on the Danelaw is best supported? | It was a region of mixed society where Scandinavian influence was deep but uneven | It was a foreign colony where English people had no place and no influence at all | It was a legal fiction where nothing differed in any way from the rest of England | It was a military camp where no families, farms, churches or markets had existed
+## w-green
+O4 | features of law and administration in the Danelaw. | Wapentakes; Carucates; Fines; Sworn men; Boroughs
+O4 | evidence for Scandinavian influence in the Danelaw. | Names; Words; Hogbacks; Coins; Finds
+O4 | reasons why York was important in the Danelaw. | Trade; Kings; Church; Crafts; Position
+O6 | people or places important in the history of the Danelaw. | Halfdan; Guthrum; Lincoln; Derby; Stamford; York; Eric Bloodaxe; Æthelflæd
+## w-amber
+P10 | Explain why the Danelaw came into being. | Army; Conquest; Land; Treaty; Settlement
+P10 | Explain why Scandinavian settlers and English people were able to live together. | Language; Marriage; Faith; Trade; Law
+P10 | Explain why the towns of the Danelaw grew. | Trade; Defence; Crafts; Coins; Silver
+P10 | Explain why the kings of Wessex wanted to control the Danelaw. | Security; Land; Trade; Claim; Church
+## w-red
+C30 | settlement in the Danelaw ~ The Danes did not come to rule only, they came to stay. In parts of Lincolnshire and Yorkshire every second village has a Danish name. The very words "law", "husband" and "they" came with them. No handful of warriors could have changed the speech of half of England. A people had crossed the sea. ~ Names tell us who owned a village, and not who ploughed it. An army took over estates that were already there, and gave them the names of its captains. The diggers have found remarkably few houses or graves that look Scandinavian. The faces in the fields were the same as before. Only the landlords had changed. | Passage A: mass migration; support: names, words, brooches; Passage B: elite takeover; support: few graves, estates; Judgement
+E25 | The most important impact of the Danelaw on northern and eastern England was economic. | For: York, Lincoln, coins, pottery; Against: law, society, language, politics, religion; weigh the debate; Judgement
+## practice
+C30 | York under Scandinavian rule ~ Jorvik was a boom town. Behind the narrow plots of Coppergate men and women turned wood, cut leather, worked amber and struck coins. Silk came from Byzantium and whetstones from Norway. Under its Viking kings York lived as it had not lived since the Romans left. ~ We should not be dazzled by Jorvik. Its best-known houses date from after Eric Bloodaxe, when English kings ruled the city. English archbishops had kept it alive through every change of ruler. Kings came and went, sometimes twice in a year, and it was peace under Edgar and not war under the Norse that made York rich. | Passage A: Viking achievement; support: Coppergate, coins; Passage B: wider causes; support: archbishops, dating, instability; Judgement
+C30 | the conversion of the Danelaw ~ The settlers were quick to change their gods. Guthrum was baptised within a year or so of attacking Alfred. Within thirty years Danish rulers were putting the name of St Edmund, whom their fathers had killed, on their coins. A man who wanted to be a lord in England had to be a Christian. ~ Baptism is not belief. Bishops vanished from East Anglia and Lincolnshire for most of a century. At Gosforth the crucified Christ stands beside scenes of the end of the gods. In the farmhouses Thor and Christ lived together for a long time, and no one at Winchester knew much about it. | Passage A: rapid conversion; support: Guthrum, Edmund coins, Oda; Passage B: slow; support: lost sees, Gosforth; Judgement
+C30 | the Danelaw and the English kings ~ The Danelaw was conquered. Fortress by fortress, Edward and his sister drove their burhs into the Midlands. Derby and Leicester fell, East Anglia gave in and Athelstan rode into York. Those who stood in the way were killed. The unity of England was made by the sword. ~ The Danelaw was won by promises. Edward let the Danes who bowed to him keep their lands, and Edgar told them to keep their laws. Northerners took southern kings when it suited them, and dropped them when it did not. They joined England on terms, and they never forgot what the terms were. | Passage A: conquest; support: 917, Tempsford, 927; Passage B: agreement; support: Edgar's law, submissions; Judgement
+O4 | ways in which the Danelaw differed from Wessex. | Law; Names; Freemen; Words; Units
+O4 | features of the economy of the Danelaw. | Pottery; Coins; Combs; Farms; Trade
+O4 | ways in which Edward the Elder and Æthelflæd won back the Danelaw. | Burhs; Alliance; Battles; Terms; Gifts
+O6 | events in the history of the Danelaw. | 876; 877; 880; 910; 917; 927; 939; 954
+P10 | Explain why place names are useful but difficult evidence for the Danelaw. | Number; Date; Owners; Language; Map
+P10 | Explain why the Five Boroughs were important. | Forts; Trade; Law; Army; Midlands
+P10 | Explain why there was no single ruler of the Danelaw. | Armies; Distance; Rivals; York; Leaders
+P10 | Explain why Edgar allowed the Danelaw to keep its laws. | Loyalty; Custom; Peace; Numbers; Fleet
+E25 | The Danelaw was the creation of the kings of Wessex and not of the Danes. | For: name; Against: settlement; Judgement
+E25 | Scandinavian settlers changed English society more than its economy. | For: freemen, law; Against: towns; Judgement
+E25 | Relations between settlers and the English in the Danelaw were mostly peaceful. | For: marriage; Against: war; Judgement
+E25 | York was the key to the control of northern England in the period c.866-954. | For: kings; Against: Bamburgh; Judgement
+E25 | The Danelaw delayed the unification of England. | For: York; Against: rivals gone; Judgement
+E25 | Religion was the area of life least affected by the Danelaw. | For: conversion; Against: sees; Judgement
+E25 | The Danelaw was a distinctive Viking society. | For: law; Against: English majority; Judgement
+E25 | The Danelaw had lost its importance by 954. | For: Eric; Against: 1013, law; Judgement
+E25 | Towns were the greatest legacy of the Danelaw. | For: Lincoln; Against: language; Judgement

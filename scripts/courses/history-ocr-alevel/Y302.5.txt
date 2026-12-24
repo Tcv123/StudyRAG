@@ -1,0 +1,73 @@
+# Raids on England in the late eighth and ninth centuries
+## green
+@Y101.1.green 3,5,6,8,9,11,13,18
+In which county did three ships of Northmen land in about 789 and kill a royal official? | Dorset | Kent | Yorkshire | Suffolk
+Which holy island was attacked in June 793? | Lindisfarne | Thanet | Sheppey | Anglesey
+Which English scholar at Charlemagne's court wrote letters about that attack? | Alcuin | Asser | Bede | Gildas
+Of which kingdom was that holy island a part? | Northumbria | Kent | Mercia | Wessex
+Which island in Kent was raided in 835? | Sheppey | Iona | Portland | Wight
+On which island did a Viking force first spend a winter in England, in about 851? | Thanet | Lindisfarne | Man | Portland
+Which city did the great army capture in 866? | York | Winchester | Exeter | Bath
+Which king of East Anglia was killed in 869? | Edmund | Offa | Aella | Burgred
+At which Mercian place did the army spend the winter of 873 to 874? | Repton | Chippenham | Athelney | Lindisfarne
+Which king of Mercia fled to Rome in 874? | Burgred | Ceolwulf | Offa | Edmund
+Which Viking leader shared out the lands of Northumbria in 876? | Halfdan | Guthrum | Rollo | Hastein
+Which king of Wessex died in April 871, just before Alfred took the throne? | Æthelred | Æthelwulf | Egbert | Edward
+## amber
+@Y101.1.amber 3,4,6,7,10,12,14
+Why did the attack of 793 shock educated people so much? | A famous holy place had been robbed and its community killed without warning | A royal palace had been burned after the king had made peace with the raiders | The city of London had been destroyed in a single night by a fleet of ships | The Pope had been staying there and had been taken away as a prisoner
+How did Alcuin explain the attack of 793? | As God's punishment for the sins of the Northumbrians and their king | As the result of bad weather, which had driven traders off their course | As the revenge of the Danes for a raid that Mercia had made on them | As a mistake that could have been avoided by paying a sum in silver
+Why were coastal monasteries easy targets? | They were rich, had few defenders and could be reached quickly by sea | They were poor, had large armies and stood on hills far from the sea | They were empty for most of the year and had no walls, doors or roofs | They were close to royal castles, which the raiders wished to attack
+How did the pattern of raids change after about 835? | Attacks became more frequent and larger, and reached trading towns and royal estates | Attacks became rarer and smaller, and were made only on churches in the far north | Attacks came to an end, and Danish farmers began to arrive in small family groups | Attacks were made only on Wales, since England had agreed to pay a yearly tribute
+Why did wintering in England matter? | Raiders could start fighting earlier in the year and hold bases inside the country | Raiders lost their ships in the ice and so had to ask the local people for help | Raiders gave up war during the winter and spent the time learning to read | Raiders were caught each year and sent back to Denmark before the spring
+What made the force of 865 different from earlier ones? | It stayed together for years, moved by land on horseback and aimed at whole kingdoms | It stayed for one summer, moved only by sea and aimed at a few small monasteries | It was made up of farmers and their families, who wished to buy land from the king | It had been hired by the king of Wessex to fight against the rulers of Mercia
+Why did Northumbria fall so quickly? | Two rival kings had been fighting each other, and York was poorly defended | Its king had already become a Viking, and he opened the gates of York | Its people had left for Ireland, and only a few monks remained in the city | Its army had gone to help Wessex, and it was destroyed at Edington
+How did Mercia lose its independence? | Its king fled, a more pliable ruler was put in place and then the land was divided | Its king won a great victory, but gave the kingdom to Wessex as a wedding gift | Its people voted to join with East Anglia under the rule of a Danish bishop | It was destroyed by the Welsh, who then sold the eastern half to the Vikings
+What happened to written culture in many areas? | Libraries and schools were lost, and knowledge of Latin declined | Libraries and schools grew, and every farmer learned to read Latin | It was not affected, since the Vikings had never touched a book | It moved to Denmark, where English monks set up new schools
+How did the raids affect trade? | Coastal trading places such as Hamwic declined, though silver and new contacts later revived trade | Coastal trading places such as Hamwic grew, since raiders paid high prices for all that they took | All trade ended for good, and no coins were made in England again until after the year 1066 | Trade was not affected, since merchants and raiders had agreed never to meet at the same port
+What did Viking raids do to the balance between English kingdoms? | They destroyed or broke up three and left Wessex as the main survivor | They made all four stronger and brought them together under Mercia | They destroyed Wessex and left Northumbria as the main survivor | They had no effect, since each kingdom had made peace before 866
+How did the first settlements come about? | Leaders of the great army shared out conquered land among their followers | Kings of Wessex sold empty land to Danish merchants in exchange for ships | Monks invited Danish farmers to live beside the ruins of their monasteries | Danish families arrived in large numbers before the first raids had begun
+How did English kings respond before Alfred? | With local armies, a few victories such as Aclea and sometimes payments | With a line of stone castles and a royal navy of three hundred ships | With an invasion of Denmark that forced the raiders to stay at home | With a treaty that gave the whole country to the Vikings in 851
+## red
+@Y101.1.red 1-3
+@history-ocr-b-gcse/VE.2.red 5
+What was the main reason for the early raids? | Portable wealth in poorly defended places, together with ambition at home and good ships, best explains them | Religious hatred, since the raiders had burned the treasures and had refused to carry any of them away | Overpopulation alone, since every family in Scandinavia had been forced to leave its farm before 793 | A royal plan, since the king of Denmark had ordered the conquest of England after the attack on Portland
+How significant were the 860s? | They changed the threat from raiding to conquest and altered the political map | They ended the threat, since the great army had been destroyed at York in 867 | They changed little, since the great army had stayed for only a few weeks | They mattered only for the Church, since no kingdom had been attacked
+How large was the "great heathen army"? | Historians disagree, with estimates from under a thousand to several thousand | It is known to have had one hundred thousand men, since a full list survives | It is known to have had thirty men, since all of them came on a single ship | It had no fighting men, since the word "army" had meant a group of settlers
+How destructive were the raids for the English Church? | Some houses vanished and learning suffered, but the damage varied and other causes played a part | Every church in England had been burned, and Christianity had ended until the arrival of Cnut | They caused no harm, since the raiders had been careful to pay for the food that they ate there | They helped it, since the raiders had brought books and gold from the monasteries of Ireland
+Was the survival of Wessex due mainly to geography? | Distance from the main Viking bases helped, but leadership, resources and reform mattered more | Geography was the only cause, since the Vikings had never been able to enter Wessex by land or sea | Geography was a weakness, since Wessex had been the first of the kingdoms to be conquered in full | Geography had no part, since Wessex had lain in the far north beside the rich lands of the Picts
+Which overall judgement on the raids of c.789-900 is best supported? | They began as plunder and ended as conquest and settlement, with lasting effects on politics and culture | They began as settlement and ended as small raids, with no lasting effects on either politics or culture | They were a single planned invasion, which had been completed within one year of the attack of 793 | They were mostly invented by monks, since no sign of them has been found by historians or archaeologists
+## w-green
+O4 | motives for raids on England before 865. | Silver; Slaves; Fame; Politics; Ease
+O4 | effects of the raids on the English Church. | Deaths; Books; Learning; Land; Relics
+O4 | kingdoms or places attacked by the great army. | York; East Anglia; Mercia; Repton; Wessex
+O6 | events in the story of the raids on England, c.789-900. | 789; 793; 835; 851; 865; 869; 874; 878; 892
+## w-amber
+P10 | Explain why the attack on Lindisfarne in 793 was so shocking. | Cuthbert; Monks; Sea; God; Fame
+P10 | Explain why the great army was so successful between 865 and 871. | Size; Horses; Winter; Rivals; Peace deals
+P10 | Explain why some of the great army settled in England. | Land; Halfdan; Fatigue; Power; Defeat
+P10 | Explain why learning declined in ninth-century England. | Monasteries; Books; Teachers; Poverty; Before raids
+## w-red
+C30 | the nature of the Viking raids ~ The Vikings were a scourge without equal. They came for gold and left behind ashes. Bishops were killed at their altars, books that had taken a lifetime to write were thrown into the sea, and whole communities were sold in foreign markets. In two generations they undid the work of two centuries. ~ The Vikings were no worse than their age. English kings had burned each other's churches and sold each other's people long before 793. What made the northmen different was that they were not Christians, and that their victims could write. They were traders and farmers too, and within a few years of settling they were being baptised beside their neighbours. | Passage A: destructive; support: Lindisfarne, learning, slaves; Passage B: exaggerated; support: English warfare, Guthrum, settlement; Judgement
+E25 | The most important consequence of the Viking raids on England before 900 was political. | For: kingdoms destroyed, Wessex; Against: learning, Church, economy, settlement; weigh the debate; Judgement
+## practice
+C30 | the size of the great army ~ When the chronicler wrote "great army" he meant it. This was a force that could take York, hold it against two kings, march across England and fight nine battles in one year. It filled the valley at Torksey with its tents. Such things are not done by a few boatloads of adventurers. ~ Armies were small in the ninth century. A law of King Ine calls anything over thirty-five men an army. Ships held thirty or forty at most, and men and horses had to be fed from the land. A few hundred hardened fighters, moving fast against kingdoms at war with themselves, could do all that the chronicler describes. | Passage A: large; support: Torksey, campaigns; Passage B: small; support: law of Ine, ships; Judgement
+C30 | the reasons for the raids ~ The cause of the raids must be looked for at home. Kings in Denmark were growing stronger, and those who lost had to leave. A young man without land or silver could not marry or win followers. A summer in England could give him all three. ~ The cause of the raids lay in England itself. Trade had made its coasts rich, and Scandinavian merchants had seen the wealth of ports and abbeys with their own eyes. Rival kings gave no help to each other. The door stood open, and the only surprise is that no one had walked in before. | Passage A: push factors; support: kings, exiles, bride price; Passage B: pull factors; support: monasteries, trade, division; Judgement
+C30 | the effects on culture ~ When Alfred became king, he could not remember one man south of the Thames who could read the Mass and understand it. The Vikings had done this. Northumbria, which had taught Europe in the days of Bede, fell silent. The golden age of English learning ended in fire. ~ Alfred himself said that learning had declined before everything was ravaged and burned. The great days of Northumbria were over by 780. Charters from Canterbury show bad Latin in places that no Viking had yet touched. The raiders kicked at a house that was already falling down. | Passage A: Vikings to blame; support: Lindisfarne, libraries; Passage B: earlier decline; support: Alfred's preface, Canterbury charters; Judgement
+O4 | features of the first raids on England. | Small; Sea; Monasteries; Summer; Surprise
+O4 | ways in which the great army fought. | Horses; Camps; Winter; Peace; Division
+O4 | effects of the raids on Wessex. | Alfred; Burhs; Army; Tax; Lead
+O6 | people important in the raids on England and the response. | Alcuin; Ivar; Halfdan; Edmund; Burgred; Guthrum; Alfred; Hastein
+P10 | Explain why Northumbria collapsed in 866 to 867. | Rivals; York; Winter; Army; Puppet
+P10 | Explain why paying the Vikings seemed sensible. | Time; Crops; Weakness; Custom; Failure
+P10 | Explain why Wessex survived when other kingdoms fell. | Alfred; Succession; Land; Reform; Luck
+P10 | Explain why the Anglo-Saxon Chronicle must be used with care for the raids. | Wessex; Date; Religion; Gaps; Purpose
+E25 | The search for silver was the only important motive for the raids on England before 900. | For: monasteries; Against: politics, land; Judgement
+E25 | The year 865 was a more important turning point than 793. | For: conquest; Against: shock; Judgement
+E25 | The Church suffered more than any other part of English society from the raids. | For: learning; Against: kings, slaves; Judgement
+E25 | English responses to the raids before Alfred were a failure. | For: fall; Against: Aclea; Judgement
+E25 | The raids changed English society very little before 900. | For: farms; Against: Danelaw; Judgement
+E25 | The Vikings succeeded because the English kingdoms were divided. | For: Northumbria; Against: tactics; Judgement
+E25 | The destruction caused by the Vikings has been exaggerated. | For: monks; Against: libraries; Judgement
+E25 | Without the raids Wessex would not have become the leading English kingdom. | For: rivals; Against: Egbert; Judgement
+E25 | The first settlements were a sign of Viking weakness and not of strength. | For: fatigue; Against: conquest; Judgement

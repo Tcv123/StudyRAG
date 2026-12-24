@@ -14356,6 +14356,552 @@ const HISTORY_OCR_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "Y302.1": {
+  "green": [
+   {
+    "q": "Outline two features of a Viking farm.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Longhouse\n• Animals\n• Barley\n• Women\n• Thralls",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of the thing.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Free men\n• Laws\n• Disputes\n• Kings\n• Speaker",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two goods traded by Scandinavians.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Furs\n• Amber\n• Slaves\n• Ivory\n• Iron",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three groups or roles in Viking society.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Kings\n• Jarls\n• Karls\n• Thralls\n• Women\n• Craftsmen\n• Merchants\n• Skalds",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the sea was so important to Scandinavian society.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Travel\n• Food\n• Trade\n• War\n• Land",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why kings needed wealth.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Gifts\n• Warriors\n• Ships\n• Status\n• Rivals",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why kinship mattered in Viking society.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Protection\n• Feud\n• Land\n• Marriage\n• Honour",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why royal power grew at different speeds in Denmark, Norway and Sweden.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Land\n• Size\n• Church\n• Trade\n• Rivals",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The growth of royal power was the most important change in Scandinavian society in the period c.790-1066.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Denmark, coins, Church\n• Against: trade, towns, conversion, settlement abroad\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Trade was more important than farming to the Scandinavian economy in the period c.790-1066.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: silver, towns, furs\n• Against: farms, food, land\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y302.2": {
+  "green": [
+   {
+    "q": "Outline two motives for Viking raids.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Silver\n• Slaves\n• Fame\n• Land\n• Politics",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two effects of Viking raids on monasteries.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Deaths\n• Treasure\n• Books\n• Moves\n• Fear",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons for the renewed attacks on England after 980.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Silver\n• Kings\n• Aethelred\n• Youth\n• Fleets",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three places outside Scandinavia reached by the Vikings.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• England\n• Ireland\n• Iona\n• Man\n• Normandy\n• Seville\n• Kiev\n• Iceland\n• Greenland",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Viking raids were so successful at first.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Ships\n• Surprise\n• Wealth\n• Division\n• Defence",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the 860s were a turning point in Viking attacks on England.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Army\n• Winter\n• Conquest\n• Settlement\n• Wessex",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Danegeld was paid.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Time\n• Weakness\n• Tradition\n• Wealth\n• Division",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Vikings attacked the Carolingian Empire.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Rivers\n• Wealth\n• Civil war\n• Markets\n• Pay",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The search for wealth was the main motive for Viking raids and expansion in the period c.790-1066.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: silver, slaves, Danegeld\n• Against: land, politics, fame, conquest\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The 860s were the most important turning point in Viking warfare in the period c.790-1066.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: great army, conquest\n• Against: 793, 980s, 1016, 1066\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y302.3": {
+  "green": [
+   {
+    "q": "Outline two features of Scandinavian settlement in the countryside.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Farms\n• Names\n• Longhouses\n• Animals\n• Assemblies",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of Viking York.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Crafts\n• Trade\n• Coins\n• Streets\n• Kings",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two evidence for Viking settlement in England.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Names\n• Words\n• Finds\n• Law\n• Sculpture",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three areas settled by Scandinavians.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Danelaw\n• Orkney\n• Man\n• Ireland\n• Iceland\n• Greenland\n• Normandy\n• Rus lands",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Scandinavians settled in England.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Land\n• Conquest\n• Wealth\n• Politics\n• Kin",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Iceland was settled.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Land\n• Kings\n• Skill\n• Empty\n• Freedom",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why settlers in Normandy adopted Frankish ways.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Marriage\n• Church\n• Lordship\n• Numbers\n• Language",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why York became such an important town.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• River\n• Trade\n• Kings\n• Church\n• Crafts",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The most important effect of Scandinavian settlement in the period c.790-1066 was economic.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: towns, trade, silver\n• Against: politics, law, language, unity\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Scandinavian settlers were quickly absorbed by the societies in which they lived in the period c.790-1066.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Normandy, Rus, conversion\n• Against: Danelaw, Iceland, Orkney\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y302.4": {
+  "green": [
+   {
+    "q": "Outline two features of pagan worship.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Gods\n• Sacrifice\n• Groves\n• Feasts\n• Offerings",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of Viking art.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Animals\n• Interlace\n• Wood\n• Metal\n• Stones",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two uses of runes.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Memorials\n• Names\n• Messages\n• Magic\n• Ownership",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three gods or beings in Norse belief.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Odin\n• Thor\n• Frey\n• Freyja\n• Loki\n• Norns\n• Valkyries\n• Balder",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Harald Bluetooth became a Christian.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Germany\n• Power\n• Poppo\n• Trade\n• Unity",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why poetry was important in Viking society.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Fame\n• Kings\n• Memory\n• Gods\n• Skill",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why burial customs are useful evidence for historians.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Belief\n• Status\n• Trade\n• Women\n• Change",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the old religion survived so long in some areas.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Farms\n• Kings\n• Distance\n• Custom\n• Family",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Christianisation was the most important change in Viking culture in the period c.790-1066.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: kings, burial, writing, conduct\n• Against: art, poetry, language, contact\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The conversion of Scandinavia was mainly a political process in the period c.790-1066.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Harald, the two Olafs, German pressure\n• Against: missionaries, trade, belief\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y302.5": {
+  "green": [
+   {
+    "q": "Outline two motives for raids on England before 865.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Silver\n• Slaves\n• Fame\n• Politics\n• Ease",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two effects of the raids on the English Church.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Deaths\n• Books\n• Learning\n• Land\n• Relics",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two kingdoms or places attacked by the great army.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• York\n• East Anglia\n• Mercia\n• Repton\n• Wessex",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three events in the story of the raids on England, c.789-900.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 789\n• 793\n• 835\n• 851\n• 865\n• 869\n• 874\n• 878\n• 892",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the attack on Lindisfarne in 793 was so shocking.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Cuthbert\n• Monks\n• Sea\n• God\n• Fame",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the great army was so successful between 865 and 871.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Size\n• Horses\n• Winter\n• Rivals\n• Peace deals",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why some of the great army settled in England.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Land\n• Halfdan\n• Fatigue\n• Power\n• Defeat",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why learning declined in ninth-century England.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Monasteries\n• Books\n• Teachers\n• Poverty\n• Before raids",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: The Vikings were a scourge without equal. They came for gold and left behind ashes. Bishops were killed at their altars, books that had taken a lifetime to write were thrown into the sea, and whole communities were sold in foreign markets. In two generations they undid the work of two centuries.\nPassage B: The Vikings were no worse than their age. English kings had burned each other's churches and sold each other's people long before 793. What made the northmen different was that they were not Christians, and that their victims could write. They were traders and farmers too, and within a few years of settling they were being baptised beside their neighbours.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the nature of the Viking raids",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: destructive\n• Support: Lindisfarne, learning, slaves\n• Passage B: exaggerated\n• Support: English warfare, Guthrum, settlement\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"The most important consequence of the Viking raids on England before 900 was political.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: kingdoms destroyed, Wessex\n• Against: learning, Church, economy, settlement\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
+ "Y302.6": {
+  "green": [
+   {
+    "q": "Outline two features of law and administration in the Danelaw.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Wapentakes\n• Carucates\n• Fines\n• Sworn men\n• Boroughs",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two evidence for Scandinavian influence in the Danelaw.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Names\n• Words\n• Hogbacks\n• Coins\n• Finds",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons why York was important in the Danelaw.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Trade\n• Kings\n• Church\n• Crafts\n• Position",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three people or places important in the history of the Danelaw.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Halfdan\n• Guthrum\n• Lincoln\n• Derby\n• Stamford\n• York\n• Eric Bloodaxe\n• Æthelflæd",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Danelaw came into being.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Army\n• Conquest\n• Land\n• Treaty\n• Settlement",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Scandinavian settlers and English people were able to live together.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Language\n• Marriage\n• Faith\n• Trade\n• Law",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the towns of the Danelaw grew.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Trade\n• Defence\n• Crafts\n• Coins\n• Silver",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the kings of Wessex wanted to control the Danelaw.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Security\n• Land\n• Trade\n• Claim\n• Church",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: The Danes did not come to rule only, they came to stay. In parts of Lincolnshire and Yorkshire every second village has a Danish name. The very words \"law\", \"husband\" and \"they\" came with them. No handful of warriors could have changed the speech of half of England. A people had crossed the sea.\nPassage B: Names tell us who owned a village, and not who ploughed it. An army took over estates that were already there, and gave them the names of its captains. The diggers have found remarkably few houses or graves that look Scandinavian. The faces in the fields were the same as before. Only the landlords had changed.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of settlement in the Danelaw",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: mass migration\n• Support: names, words, brooches\n• Passage B: elite takeover\n• Support: few graves, estates\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"The most important impact of the Danelaw on northern and eastern England was economic.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: York, Lincoln, coins, pottery\n• Against: law, society, language, politics, religion\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
+ "Y302.7": {
+  "green": [
+   {
+    "q": "Outline two reasons for Viking raids on Ireland.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Monasteries\n• Slaves\n• Sea routes\n• Division\n• Fame",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of Viking Dublin.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Longphort\n• Trade\n• Crafts\n• Kings\n• Slaves",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two effects of the Vikings on Irish society.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Towns\n• Silver\n• Words\n• Marriage\n• Slavery",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three people important in the history of the Vikings in Ireland.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Turgeis\n• Olaf\n• Ivar\n• Sitric\n• Niall\n• Máel Sechnaill\n• Brian Boru\n• Olaf Cuarán",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Dublin became the most important Viking base in Ireland.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• River\n• Sea\n• Trade\n• Leinster\n• Kings",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Irish kings used Vikings as allies.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Rivals\n• Ships\n• Fighters\n• Tribute\n• Custom",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Viking power in Ireland declined after 980.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Tara\n• Brian\n• Division\n• Tribute\n• Leaders",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why monasteries were the main targets of the early raids.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Treasure\n• People\n• Food\n• Sites\n• Defence",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: The Vikings gave Ireland its first towns. Dublin, Waterford, Wexford, Cork and Limerick are all their work. They brought coins, better ships and the markets of three seas. An island of farms and abbeys was joined to the trade of the world, and Irish kings grew rich on the tolls.\nPassage B: The Vikings brought Ireland two centuries of misery. Holy places that had lit up Europe were robbed again and again. Thousands were chained and sold in Dublin's slave market. As for towns, people already gathered around the great monasteries, and might have made towns of their own in peace.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the impact of the Vikings on Ireland",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: positive\n• Support: ports, coins, silver\n• Passage B: destructive\n• Support: Armagh, slave trade, monastic towns\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"Trade was the most important reason for Viking involvement in Ireland.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Dublin, slaves, silver\n• Against: raids, politics, York, settlement\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
  "Y303.1": {
   "green": [
    {

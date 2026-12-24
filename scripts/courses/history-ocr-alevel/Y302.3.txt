@@ -1,0 +1,72 @@
+# Viking settlements, c.790-1066
+## green
+@history-ocr-b-gcse/VE.2.green 2,14-19
+Which northern English city became a major Viking centre? | York | Exeter | Canterbury | Bath
+What does a place name that ends in "-by" usually mean? | A farm or village | A holy well | A royal palace | A battlefield
+What were the Five Boroughs? | Fortified towns in the Danish Midlands | Trading ports on the coast of Ireland | Provinces of the kingdom of Norway | Monasteries raided by the first Vikings
+What was a wapentake? | A local district in the Danelaw | A kind of Viking battle axe | A tax paid to the king of Norway | A trading ship with a square sail
+Which French region takes its name from the "Northmen"? | Normandy | Burgundy | Provence | Aquitaine
+Which river town in Russia was an early Rus centre in the north? | Novgorod | Venice | Hamburg | Seville
+Which group of islands became a Norse earldom? | Orkney | The Channel Islands | The Scilly Isles | The Balearics
+Who is said to have been invited to rule in the lands of the Rus? | Rurik | Rollo | Ragnar | Raymond
+Which language left words such as "egg", "sky" and "window" in English? | Old Norse | Old French | Latin | Welsh
+Who were the sokemen of the Danelaw? | Free peasants with their own land rights | Slaves captured in Irish raids | Priests who served a cathedral | Merchants who came from Byzantium
+Which kingdom led the move towards a united England? | Wessex | East Anglia | Kent | Northumbria
+What was the Tynwald? | An assembly on the Isle of Man | A Viking temple in Sweden | A trading ship from Norway | A fortress that guarded Dublin
+Where was the first Norse settlement of Iceland said to be? | Reykjavik | Dublin | Hedeby | Kiev
+## amber
+@history-ocr-b-gcse/VE.2.amber 2,4,14-19
+@history-ocr-b-gcse/VE.1.amber 15,19
+Why did rural settlement matter more than towns? | Most settlers were farmers who wanted land for their families | Most settlers were monks who wanted peace away from the coast | Towns had been banned by the kings of Denmark in the ninth century | Towns could be lived in only by those who had been born in England
+How did York change under Scandinavian rule? | It grew into a busy centre of crafts and long-distance trade | It was abandoned and its people were moved to London and Bath | It became a quiet monastery with no market, crafts or merchants | It was turned into a farm that supplied corn to the king of Norway
+How did Viking settlement affect English society in the Danelaw? | Free farmers were numerous, and local law, land and names showed Danish influence | All land was taken from local people, who were then sent abroad to live in Denmark | Every village was given a castle, and local people were no longer allowed to farm | Nothing changed, since settlers were made to use only English law, names and words
+How did settlers and local people come to live together? | Through marriage, trade, similar languages and conversion | Through a treaty that kept them apart in separate towns | Through the removal of all of the children to monasteries | Through a single great battle that ended all disagreement
+How did settlement help the move towards a united England? | It removed rival kingdoms and gave Wessex lands to win back | It created four new kingdoms that agreed to elect one king | It persuaded the Danes to hand over their lands to the Pope | It made Mercia the strongest kingdom in the whole of Europe
+How did Normandy become different from other settlements? | Settlers quickly adopted French language, Christianity and lordship | Settlers kept their own language, gods and laws until after 1066 | Settlers drove out the Franks and then returned home to Norway | Settlers became part of the kingdom of England from the beginning
+Why did settlement in Brittany not last? | Breton leaders came back and defeated the Vikings in the 930s | Breton leaders gave them land that turned out to be too good to farm | Vikings there became monks and gave the land to the Pope in 911 | Vikings there were called home to fight in the battle of Hastings
+Why were there no lasting Viking colonies in Iberia? | Muslim and Christian rulers there were strong enough to drive raiders away | Iberia had no coast or rivers, so Viking ships could not reach any of it | Vikings had never heard of the region and never sailed south of Paris | The rulers there paid them so much silver that they had no wish to stay
+How did the Rus settlers change over time? | They became part of the Slav population and took on its language and names | They stayed apart from the Slavs and kept to Swedish language and names | They destroyed all the Slav towns and lived in tents beside the rivers | They returned to Sweden in 988 and left the area with no ruler or towns
+What was similar about Viking settlements in many regions? | They used the sea, held assemblies and adapted to local conditions | They were all ruled from Denmark, and they all used the same coins | They all failed within ten years and left no traces in the ground | They were built only in the mountains and avoided rivers and coasts
+## red
+@history-ocr-b-gcse/VE.2.red 3,7,8
+How large was Viking settlement in England? | Historians disagree, but names, words and finds suggest more than a small ruling group | It was tiny, since only one Danish family had ever lived in England before the year 1016 | It was so large that every English person had left the north and east by the year 880 | It is known exactly, since the settlers had each been counted in the Anglo-Saxon Chronicle
+How far did settlement change the Vikings themselves? | It often changed them greatly, since they took on local faith, language and government | It never changed them, since the settlers had been forbidden to speak to local people | It changed only their food, since each settlement had stayed pagan until after 1066 | It changed them only in Iceland, where there had been a very large local population
+Were Viking settlements more important for trade or for politics? | They mattered for both, since towns such as York and Kiev were also centres of power | They mattered only for trade, since no Viking settlement had ever been ruled by a king | They mattered only for politics, since the settlers had been banned from buying or selling | They mattered for neither, since all settlements had been small farms with no contacts
+Did Viking settlement create a new society or join an old one? | In Iceland it created a new one, while in England, Normandy and Russia it mixed with old ones | It always created a new one, since local people had been removed from each of the regions | It always joined an old one, since Iceland had been the largest kingdom in the north | It did neither, since settlers had gone home as soon as they had collected a single harvest
+What is the main problem with place names as evidence? | They show influence but not exact dates, numbers or who lived there | They show exact dates and numbers but cannot show any influence | They were all invented by the Normans after the conquest of 1066 | They were written in runes that no one has ever been able to read
+How important was Scandinavian settlement for English unity? | It cleared away old kingdoms, but unity depended on the conquests of the kings of Wessex | It had no part, since England had been united by the Romans and had stayed so ever since | It was the only cause, since the settlers had asked the king of Wessex to rule them all | It prevented unity for good, since the Danelaw had stayed a separate kingdom until 1216
+Which overall judgement on Viking settlement is best supported? | Its lasting effects varied greatly with the numbers of settlers and the strength of local society | Its effects were the same in every region, since all of the settlers had followed one royal plan | It had no lasting effects, since each settlement had vanished without trace before the year 1000 | It mattered only in North America, where the settlers had founded a large and lasting kingdom
+## w-green
+O4 | features of Scandinavian settlement in the countryside. | Farms; Names; Longhouses; Animals; Assemblies
+O4 | features of Viking York. | Crafts; Trade; Coins; Streets; Kings
+O4 | evidence for Viking settlement in England. | Names; Words; Finds; Law; Sculpture
+O6 | areas settled by Scandinavians. | Danelaw; Orkney; Man; Ireland; Iceland; Greenland; Normandy; Rus lands
+## w-amber
+P10 | Explain why Scandinavians settled in England. | Land; Conquest; Wealth; Politics; Kin
+P10 | Explain why Iceland was settled. | Land; Kings; Skill; Empty; Freedom
+P10 | Explain why settlers in Normandy adopted Frankish ways. | Marriage; Church; Lordship; Numbers; Language
+P10 | Explain why York became such an important town. | River; Trade; Kings; Church; Crafts
+## w-red
+E25 | The most important effect of Scandinavian settlement in the period c.790-1066 was economic. | For: towns, trade, silver; Against: politics, law, language, unity; Judgement across the period
+E25 | Scandinavian settlers were quickly absorbed by the societies in which they lived in the period c.790-1066. | For: Normandy, Rus, conversion; Against: Danelaw, Iceland, Orkney; Judgement across the period
+## practice
+O4 | effects of Scandinavian settlement on farming. | Land; Sheep; Markets; Names; Freemen
+O4 | reasons why settlement in Greenland was difficult. | Cold; Distance; Wood; Trade; Numbers
+O4 | features of Scandinavian law and assemblies abroad. | Things; Wapentakes; Lawmen; Althing; Tynwald
+O4 | effects of Rus settlement in the east. | Kiev; Trade; Tribute; Byzantium; Faith
+O6 | towns founded or developed by Scandinavians. | York; Dublin; Waterford; Limerick; Lincoln; Hedeby; Birka; Novgorod; Kiev
+P10 | Explain why some Viking settlements failed. | Distance; Enemies; Numbers; Climate; Politics
+P10 | Explain why settlers became Christians. | Marriage; Kings; Trade; Neighbours; Peace
+P10 | Explain why the Danelaw kept its own customs. | Numbers; Law; Kings; Distance; Freemen
+P10 | Explain why settlements were linked by trade. | Sea; Silver; Goods; Kin; Towns
+P10 | Explain why Scandinavian kingship in York was unstable. | Dublin; Wessex; Rivals; Church; Distance
+E25 | The Danelaw was the most successful Scandinavian settlement in the period c.790-1066. | For: impact; Against: Iceland, Normandy; Judgement
+E25 | Scandinavian settlement was mostly peaceful in the period c.790-1066. | For: Iceland, names; Against: conquest; Judgement
+E25 | Towns were the main achievement of Scandinavian settlers. | For: Dublin, York; Against: farms, law; Judgement
+E25 | The need for land was the main reason for Scandinavian settlement in the period c.790-1066. | For: Iceland; Against: Rus, power; Judgement
+E25 | Scandinavian settlement did more than any other factor to unite England. | For: rivals gone; Against: Wessex; Judgement
+E25 | Settlement in the east was very different from settlement in the west. | For: rivers, tribute; Against: adaptation; Judgement
+E25 | Settlers changed Europe more than raiders did in the period c.790-1066. | For: law, towns; Against: kingdoms; Judgement
+E25 | Scandinavian settlers kept their own identity in the period c.790-1066. | For: names; Against: faith; Judgement
+E25 | Social structure in Scandinavian settlements copied that of the homelands. | For: assemblies; Against: Normandy; Judgement
+E25 | Kings played little part in Scandinavian settlement. | For: Iceland; Against: York, Halfdan; Judgement
