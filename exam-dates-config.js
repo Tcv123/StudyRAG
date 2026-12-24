@@ -126,10 +126,6 @@ const EXAM_DATES = {
     { paper: 'Component 3 — Power and Stratification', date: '2027-06-10', time: 'AM', duration: '2h 30m' },
   ],
   // AQA 7042, from AQA's key-dates page for the May/June 2027 series.
-  'History_AQA|alevel': [
-    { paper: 'Component 1 — Breadth Study', date: '2027-05-19', time: 'PM', duration: '2h 30m' },
-    { paper: 'Component 2 — Depth Study', date: '2027-05-26', time: 'AM', duration: '2h 30m' },
-  ],
   // AQA GCSE English Literature 8702, from AQA's June 2027 timetable.
   'English Literature_AQA|gcse': [
     { paper: 'Paper 1 — Shakespeare and the 19th-century Novel', date: '2027-05-12', time: 'AM', duration: '1h 45m' },
@@ -141,11 +137,6 @@ const EXAM_DATES = {
     { paper: 'Paper 2 — 19th-century Novel and Poetry since 1789', date: '2027-05-19', time: 'AM', duration: '2h 15m' },
   ],
   // OCR H505, from OCR's final June 2027 timetable.
-  'History_OCR|alevel': [
-    { paper: 'Unit 3 — Thematic Study and Historical Interpretations', date: '2027-05-19', time: 'PM', duration: '2h 30m' },
-    { paper: 'Unit 1 — British Period Study and Enquiry', date: '2027-05-26', time: 'AM', duration: '1h 30m' },
-    { paper: 'Unit 2 — Non-British Period Study', date: '2027-06-14', time: 'AM', duration: '1h' },
-  ],
   // OCR GCSE English Literature J352, from OCR's final June 2027 timetable.
   'English Literature_OCR|gcse': [
     { paper: 'Paper 1 — Exploring Modern and Literary Heritage Texts', date: '2027-05-12', time: 'AM', duration: '2h' },
@@ -157,11 +148,6 @@ const EXAM_DATES = {
     { paper: 'Component 2 — Post-1914 Prose/Drama, 19th-century Prose and Unseen Poetry', date: '2027-05-19', time: 'AM', duration: '2h 30m' },
   ],
   // Edexcel 9HI0, from Pearson's final June 2027 GCE timetable.
-  'History_Edexcel|alevel': [
-    { paper: 'Paper 1 — Breadth Study with Interpretations', date: '2027-05-19', time: 'PM', duration: '2h 15m' },
-    { paper: 'Paper 2 — Depth Study', date: '2027-05-26', time: 'AM', duration: '1h 30m' },
-    { paper: 'Paper 3 — Themes in Breadth with Aspects in Depth', date: '2027-06-14', time: 'AM', duration: '2h 15m' },
-  ],
   // AQA GCSE French 8652, from AQA's final June 2027 timetable. Speaking tests are held at school in April and May.
   'French_AQA|gcse': [
     { paper: 'Listening', date: '2027-05-26', time: 'AM', duration: '35m F / 45m H' },
@@ -278,6 +264,23 @@ const EXAM_DATES = {
   'English Language_Edexcel IGCSE|gcse': [
     { paper: 'Paper 1: Non-fiction Texts and Transactional Writing', date: '2027-05-24', time: 'AM', duration: '2h 15m' },
     { paper: 'Paper 2: Poetry and Prose Texts and Imaginative Writing', date: '2027-06-08', time: 'AM', duration: '1h 30m' },
+  ],
+  // Edexcel 9HI0, from Pearson's final June 2027 GCE timetable.
+  'History_Edexcel|alevel': [
+    { paper: 'Paper 1 — Breadth Study with Interpretations', date: '2027-05-19', time: 'PM', duration: '2h 15m' },
+    { paper: 'Paper 2 — Depth Study', date: '2027-05-26', time: 'AM', duration: '1h 30m' },
+    { paper: 'Paper 3 — Themes in Breadth with Aspects in Depth', date: '2027-06-14', time: 'AM', duration: '2h 15m' },
+  ],
+  // OCR H505, from OCR's final June 2027 timetable.
+  'History_OCR|alevel': [
+    { paper: 'Unit 3 — Thematic Study and Historical Interpretations', date: '2027-05-19', time: 'PM', duration: '2h 30m' },
+    { paper: 'Unit 1 — British Period Study and Enquiry', date: '2027-05-26', time: 'AM', duration: '1h 30m' },
+    { paper: 'Unit 2 — Non-British Period Study', date: '2027-06-14', time: 'AM', duration: '1h' },
+  ],
+  // AQA 7042, from AQA's key-dates page for the May/June 2027 series.
+  'History_AQA|alevel': [
+    { paper: 'Component 1 — Breadth Study', date: '2027-05-19', time: 'PM', duration: '2h 30m' },
+    { paper: 'Component 2 — Depth Study', date: '2027-05-26', time: 'AM', duration: '2h 30m' },
   ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
