@@ -22,6 +22,8 @@ const texts = {
   MEA: T('Measure for Measure', 'Shakespeare', 'shakespeare', 'comedy'),
   TEM: T('The Tempest', 'Shakespeare', 'shakespeare', 'comedy'),
   TN: T('Twelfth Night', 'Shakespeare', 'shakespeare', 'comedy'),
+  ANT: T('Antony and Cleopatra', 'Shakespeare', 'shakespeare', 'tragedy'),
+  WIN: T('The Winter’s Tale', 'Shakespeare', 'shakespeare', 'comedy'),
   SCD: T('A Streetcar Named Desire', 'Williams', 'drama', 'tragedy'),
   DOM: T('The Duchess of Malfi', 'Webster', 'drama', 'tragedy'),
   FAU: T('Doctor Faustus', 'Marlowe', 'drama', 'tragedy'),
@@ -41,11 +43,15 @@ const texts = {
   DOR: T('The Picture of Dorian Gray', 'Wilde', 'prose', 'Gothic story'),
   BCH: T('The Bloody Chamber', 'Angela Carter', 'prose', 'Gothic stories'),
   NEF: T('Nineteen Eighty-Four', 'Orwell', 'prose', 'dystopia'),
+  SEN: T('Sense and Sensibility', 'Austen', 'prose', 'comedy of manners'),
+  JEY: T('Jane Eyre', 'Charlotte Brontë', 'prose', 'love story'),
+  MRS: T('Mrs Dalloway', 'Woolf', 'prose', 'modernist novel'),
   APR: T('Love Poetry pre-1900', 'the poet', 'anthology', 'love poetry', ['Wyatt to Blake', 'Burns to Dowson']),
   APO: T('Love Poetry post-1900', 'the poet', 'anthology', 'love poetry', ['Frost to Larkin', 'Sexton to Cope']),
   POD: T('Poems of the Decade', 'the poet', 'decade', 'modern poetry', ['Agbabi to Feaver', 'Flynn to Turnbull']),
   ROS: T('Christina Rossetti', 'Rossetti', 'pre', 'Victorian poetry', POET),
   PLO: T('Paradise Lost, Book 9', 'Milton', 'pre', 'epic', ['The Story, Satan, Adam and Eve', 'Themes, Methods and Critics']),
+  MER: T('The Merchant’s Tale', 'Chaucer', 'pre', 'comic tale', ['The Story, Januarie, May and Damian', 'Themes, Context and Critics']),
   BLA: T('William Blake', 'Blake', 'pre', 'social protest', POET),
   DON: T('John Donne', 'Donne', 'pre', 'Metaphysical poetry', POET),
   KEA: T('John Keats', 'Keats', 'pre', 'tragedy', POET),
@@ -55,7 +61,7 @@ const texts = {
   UN: T('Unseen Texts', 'the writer', 'unseen', '', ['Unseen Poetry', 'Unseen Prose']),
 };
 const isPoetry = k => ['anthology', 'decade', 'pre', 'post'].includes(k);
-const place = t => (isPoetry(t.kind) ? 'collection' : t.kind === 'prose' ? (/stories/.test(t.genre) ? 'collection' : 'novel') : 'play');
+const place = t => (t.kind === 'pre' && t.parts !== POET ? 'poem' : isPoetry(t.kind) ? 'collection' : t.kind === 'prose' ? (/stories/.test(t.genre) ? 'collection' : 'novel') : 'play');
 
 const words = [
   'a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.',
@@ -117,8 +123,8 @@ const boards = {
     n: 5, marks: { shakespeare: { E: 15, all: 45 }, pre: { E: 20, P: 20, all: 40 }, unseen: { N: 50, all: 30 }, all: 60 },
     end: (k, c) => (k === 'unseen' ? (c === 'N' ? 'In the exam you also get short supporting extracts about the period and about other readings.' : 'Close analysis of how the poem makes its meaning matters most.') : /shakespeare|pre/.test(k) && /E|P/.test(c) ? 'This is part (i): argument and close analysis of language, form and structure.' : /shakespeare|pre/.test(k) ? 'This is part (ii): use context and different readings of the whole text.' : 'Links between the two texts, context and different readings all count.'),
     E: (t, m, f) => (t.kind === 'shakespeare' ? `${m}\n\nBy focusing closely on the language and imagery used, examine how Shakespeare presents ${f} in this passage.` : t.kind === 'pre' ? `${m}\n\nExamine ${t.author}’s use of poetic techniques to present ${f} here.` : `${m}\n\nStarting with this moment, compare how ${t.author} and the writer of your paired text present ${f}.`),
-    W: (t, v, f) => (/shakespeare|pre/.test(t.kind) ? `“${v}” How far would you agree with this view of ${f} in ${t.kind === 'pre' && t.title !== 'Paradise Lost, Book 9' ? `the poetry of ${t.title}` : t.title}?` : `“${v}” In the light of this view, compare the presentation of ${f} in ${t.title} and in your paired text.${isPoetry(t.kind) ? ' You must analyse at least two poems from each text.' : ''}`),
-    X: (t, f) => (/shakespeare|pre/.test(t.kind) ? `Discuss ${f} in ${t.kind === 'pre' && t.title !== 'Paradise Lost, Book 9' ? `the poetry of ${t.title}` : t.title}, considering relevant contexts and different readings.` : `Compare and contrast the presentation of ${f} in ${t.title} and in your paired text.${isPoetry(t.kind) ? ' You must analyse at least two poems from each text.' : ''}`),
+    W: (t, v, f) => (/shakespeare|pre/.test(t.kind) ? `“${v}” How far would you agree with this view of ${f} in ${t.kind === 'pre' && t.parts === POET ? `the poetry of ${t.title}` : t.title}?` : `“${v}” In the light of this view, compare the presentation of ${f} in ${t.title} and in your paired text.${isPoetry(t.kind) ? ' You must analyse at least two poems from each text.' : ''}`),
+    X: (t, f) => (/shakespeare|pre/.test(t.kind) ? `Discuss ${f} in ${t.kind === 'pre' && t.parts === POET ? `the poetry of ${t.title}` : t.title}, considering relevant contexts and different readings.` : `Compare and contrast the presentation of ${f} in ${t.title} and in your paired text.${isPoetry(t.kind) ? ' You must analyse at least two poems from each text.' : ''}`),
     P: (t, p, f) => (t.kind === 'pre' ? `Re-read ‘${p}’. Explore ${t.author}’s use of poetic techniques to present ${f} in this poem.` : `Starting with ‘${p}’, compare how ${t.author} and your paired poet present ${f}. You must analyse at least two poems from each text.`),
     U: (p, f) => `${p}\n\nAnalyse this poem, discussing in detail the ways in which meanings are shaped. Think about how it presents ${f}.`,
     V: (a, b, f) => `Poem 1:\n${a}\n\nPoem 2:\n${b}\n\nCompare how the two poets present ${f}. (In the exam you will write about one unseen poem.)`,

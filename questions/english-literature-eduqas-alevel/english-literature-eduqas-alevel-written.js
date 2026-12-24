@@ -472,6 +472,162 @@ const ENGLISH_LITERATURE_EDUQAS_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "ANT.1": {
+  "green": [
+   {
+    "q": "\"Let Rome in Tiber melt, and the wide arch / Of the rang'd empire fall! Here is my space\" (Antony, Act 1 Scene 1)\n\nHow does Shakespeare use language here to present love and duty?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Melting\n• Huge scale\n• \"Here\"\n• Rash",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"The barge she sat in, like a burnish'd throne, / Burn'd on the water\" (Enobarbus, Act 2 Scene 2)\n\nHow does Shakespeare use language here to present Cleopatra's power?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Simile\n• Fire and water\n• Alliteration\n• Royal",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"Give me my robe. Put on my crown. I have / Immortal longings in me.\" (Cleopatra, Act 5 Scene 2)\n\nHow does Shakespeare use language here to present Cleopatra's death?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Commands\n• Costume\n• \"Immortal\"\n• Performance",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"I am alone the villain of the earth\" (Enobarbus, Act 4 Scene 6)\n\nHow does Shakespeare use language here to present guilt?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• \"Alone\"\n• Exaggeration\n• Plain\n• After the treasure",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Read again Act 1 Scene 1, the opening.\n\"Nay, but this dotage of our general's / O'erflows the measure\"\n\nBy focusing closely on the language and imagery used, examine how Shakespeare presents Antony as a divided man in this passage.",
+    "marks": 15,
+    "tier": "amber",
+    "modelAnswer": "• \"Measure\"\n• Overflow\n• Roman view\n• Entrance\n• \"Here is my space\"\n• Messengers\n• Actor's choice",
+    "marks_scheme": "13 to 15 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n10 to 12 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n7 to 9 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n4 to 6 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 3 marks: a few simple points, or retells the text.\nThis is part (i): argument and close analysis of language, form and structure."
+   },
+   {
+    "q": "Read again Act 2 Scene 5, Cleopatra and the messenger.\n\nBy focusing closely on the language and imagery used, examine how Shakespeare presents Cleopatra's changing moods in this passage.",
+    "marks": 15,
+    "tier": "amber",
+    "modelAnswer": "• Gold and blows\n• Comedy\n• Jealousy\n• Power\n• Servants\n• Fear\n• Contrast with Octavia",
+    "marks_scheme": "13 to 15 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n10 to 12 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n7 to 9 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n4 to 6 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 3 marks: a few simple points, or retells the text.\nThis is part (i): argument and close analysis of language, form and structure."
+   },
+   {
+    "q": "“Antony is destroyed by his own choices and not by Cleopatra” How far would you agree with this view of responsibility in Antony and Cleopatra?",
+    "marks": 45,
+    "tier": "amber",
+    "modelAnswer": "• Marriage\n• Sea battle\n• Flight\n• Challenge\n• Caesar\n• Fate\n• Love\n• Judgement",
+    "marks_scheme": "37 to 45 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n28 to 36 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n19 to 27 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n10 to 18 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 9 marks: a few simple points, or retells the text.\nThis is part (ii): use context and different readings of the whole text."
+   },
+   {
+    "q": "“Octavius Caesar deserves to win” How far would you agree with this view of power and leadership in Antony and Cleopatra?",
+    "marks": 45,
+    "tier": "amber",
+    "modelAnswer": "• Discipline\n• Cold\n• Lepidus\n• Octavia\n• Last words\n• Audience's sympathy\n• Judgement",
+    "marks_scheme": "37 to 45 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n28 to 36 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n19 to 27 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n10 to 18 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 9 marks: a few simple points, or retells the text.\nThis is part (ii): use context and different readings of the whole text."
+   }
+  ],
+  "red": [
+   {
+    "q": "“The play ends in triumph and not in tragedy” How far would you agree with this view of the ending in Antony and Cleopatra?",
+    "marks": 45,
+    "tier": "red",
+    "modelAnswer": "• Suicide\n• Caesar outplayed\n• Love\n• Loss of Egypt\n• Poetry\n• Deaths\n• Judgement",
+    "marks_scheme": "37 to 45 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n28 to 36 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n19 to 27 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n10 to 18 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 9 marks: a few simple points, or retells the text.\nThis is part (ii): use context and different readings of the whole text."
+   },
+   {
+    "q": "Discuss the conflict between public duty and private desire in Antony and Cleopatra, considering relevant contexts and different readings.",
+    "marks": 45,
+    "tier": "red",
+    "modelAnswer": "• Place\n• Honour\n• Love\n• Choice\n• Cost\n• Other text\n• Judgement",
+    "marks_scheme": "37 to 45 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n28 to 36 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n19 to 27 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n10 to 18 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 9 marks: a few simple points, or retells the text.\nThis is part (ii): use context and different readings of the whole text."
+   }
+  ]
+ },
+ "ANT.2": {
+  "green": [
+   {
+    "q": "\"The triple pillar of the world transform'd / Into a strumpet's fool.\" (Philo, Act 1 Scene 1)\n\nHow does Shakespeare use language here to present Roman judgement?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Pillar\n• \"Transform'd\"\n• Insult\n• Fall",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"Eternity was in our lips and eyes\" (Cleopatra, Act 1 Scene 3)\n\nHow does Shakespeare use language here to present love as something sacred?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Abstract and physical\n• \"Our\"\n• Past tense\n• Gods",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"For his bounty, / There was no winter in 't\" (Cleopatra, Act 5 Scene 2)\n\nHow does Shakespeare use language here to present generosity?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Season\n• Harvest\n• Excess\n• Memory",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"I see / Some squeaking Cleopatra boy my greatness\" (Cleopatra, Act 5 Scene 2)\n\nHow does Shakespeare use language here to present acting and fame?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Boy as verb\n• Sound\n• Boy actor\n• Fear",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   }
+  ],
+  "amber": [
+   {
+    "q": "“The play shows Rome and Egypt as two halves of one whole” How far would you agree with this view of Rome and Egypt in Antony and Cleopatra?",
+    "marks": 45,
+    "tier": "amber",
+    "modelAnswer": "• Duty\n• Pleasure\n• Antony between\n• Caesar\n• Movement of scenes\n• What each lacks\n• Judgement",
+    "marks_scheme": "37 to 45 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n28 to 36 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n19 to 27 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n10 to 18 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 9 marks: a few simple points, or retells the text.\nThis is part (ii): use context and different readings of the whole text."
+   },
+   {
+    "q": "“Excess is presented as both magnificent and foolish” How far would you agree with this view of excess in Antony and Cleopatra?",
+    "marks": 45,
+    "tier": "amber",
+    "modelAnswer": "• \"Measure\"\n• Feasts\n• Treasure\n• Sea battle\n• Language\n• Ending\n• Judgement",
+    "marks_scheme": "37 to 45 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n28 to 36 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n19 to 27 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n10 to 18 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 9 marks: a few simple points, or retells the text.\nThis is part (ii): use context and different readings of the whole text."
+   },
+   {
+    "q": "Read again Act 5 Scene 2, Cleopatra's dream of Antony.\n\"His legs bestrid the ocean\"\n\nBy focusing closely on the language and imagery used, examine how Shakespeare presents memory and myth in this passage.",
+    "marks": 15,
+    "tier": "amber",
+    "modelAnswer": "• Giant\n• Bounty\n• Dolabella's \"no\"\n• Nature and imagination\n• Grief\n• Audience's knowledge",
+    "marks_scheme": "13 to 15 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n10 to 12 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n7 to 9 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n4 to 6 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 3 marks: a few simple points, or retells the text.\nThis is part (i): argument and close analysis of language, form and structure."
+   },
+   {
+    "q": "Read again Act 4 Scene 14, the changing clouds.\n\"That which is now a horse, even with a thought / The rack dislimns\"\n\nBy focusing closely on the language and imagery used, examine how Shakespeare presents identity in this passage.",
+    "marks": 15,
+    "tier": "amber",
+    "modelAnswer": "• Cloud shapes\n• Water in water\n• Eros\n• Shame\n• Name\n• Loss of self",
+    "marks_scheme": "13 to 15 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n10 to 12 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n7 to 9 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n4 to 6 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 3 marks: a few simple points, or retells the text.\nThis is part (i): argument and close analysis of language, form and structure."
+   }
+  ],
+  "red": [
+   {
+    "q": "“The play is more interested in how legends are made than in the truth about its lovers” How far would you agree with this view of legend in Antony and Cleopatra?",
+    "marks": 45,
+    "tier": "red",
+    "modelAnswer": "• Reports\n• Barge\n• Dream\n• Actors\n• Caesar's last words\n• Plutarch\n• Doubts\n• Judgement",
+    "marks_scheme": "37 to 45 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n28 to 36 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n19 to 27 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n10 to 18 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 9 marks: a few simple points, or retells the text.\nThis is part (ii): use context and different readings of the whole text."
+   },
+   {
+    "q": "Discuss time, ageing and mortality in Antony and Cleopatra, considering relevant contexts and different readings.",
+    "marks": 45,
+    "tier": "red",
+    "modelAnswer": "• Grey hair\n• Youth of Caesar\n• \"Salad days\"\n• Death\n• Fame\n• Other text\n• Judgement",
+    "marks_scheme": "37 to 45 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n28 to 36 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n19 to 27 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n10 to 18 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 9 marks: a few simple points, or retells the text.\nThis is part (ii): use context and different readings of the whole text."
+   }
+  ]
+ },
  "DOM.1": {
   "green": [
    {
@@ -1560,6 +1716,162 @@ const ENGLISH_LITERATURE_EDUQAS_ALEVEL_WRITTEN = {
     "marks": 40,
     "tier": "red",
     "modelAnswer": "• Rules\n• Shame\n• Voice\n• Rescue\n• Faith\n• Other text\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nThis is part (ii): use context and different readings of the whole text."
+   }
+  ]
+ },
+ "MER.1": {
+  "green": [
+   {
+    "q": "\"For wedlok is so esy and so clene, / That in this world it is a paradys.\" (Januarie)\n\nHow does Chaucer use language here to present illusions about marriage?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• \"Esy\"\n• Paradise\n• Certainty\n• Irony",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"Right as men may warm wex with handes plye\" (Januarie)\n\nHow does Chaucer use language here to present power over a wife?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Soft\n• Hands\n• Shaping\n• Key copied in wax later",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"The slakke skin aboute his nekke shaketh\" (the narrator)\n\nHow does Chaucer use language here to present old age and desire?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Alliteration\n• Movement\n• Disgust\n• May's view",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"Lo, pitee renneth sone in gentil herte.\" (the narrator)\n\nHow does Chaucer use language here to present irony?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• \"Lo\"\n• Courtly phrase\n• \"Sone\"\n• Real motive",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Read again the opening praise of marriage.\n\"A wyf wol laste, and in thyn hous endure, / Wel lenger than thee list, paraventure.\"\n\nExamine Chaucer’s use of poetic techniques to present marriage here.",
+    "marks": 20,
+    "tier": "amber",
+    "modelAnswer": "• Exaggeration\n• Turn in last line\n• Gift\n• Voice\n• Examples\n• Irony\n• Merchant's sore",
+    "marks_scheme": "17 to 20 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n13 to 16 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n9 to 12 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n5 to 8 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 4 marks: a few simple points, or retells the text.\nThis is part (i): argument and close analysis of language, form and structure."
+   },
+   {
+    "q": "Read again the first sight of the garden.\n\"He made a gardin, walled al with stoon\"\n\nExamine Chaucer’s use of poetic techniques to present possession and control here.",
+    "marks": 20,
+    "tier": "amber",
+    "modelAnswer": "• Walls\n• Key\n• Eden\n• Romance of the Rose\n• Priapus\n• Season\n• Pride",
+    "marks_scheme": "17 to 20 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n13 to 16 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n9 to 12 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n5 to 8 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 4 marks: a few simple points, or retells the text.\nThis is part (i): argument and close analysis of language, form and structure."
+   },
+   {
+    "q": "“May deserves our sympathy and not our blame” How far would you agree with this view of May in The Merchant’s Tale?",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Bargain\n• Wedding night\n• Silence\n• Letter\n• Key\n• Speech\n• Choice\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nThis is part (ii): use context and different readings of the whole text."
+   },
+   {
+    "q": "“Januarie is blind long before he loses his sight” How far would you agree with this view of blindness and self-deception in The Merchant’s Tale?",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Mirror\n• Advice\n• Wax\n• Garden\n• Jealousy\n• Ending\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nThis is part (ii): use context and different readings of the whole text."
+   }
+  ],
+  "red": [
+   {
+    "q": "“The tale is too bitter to be comic” How far would you agree with this view of comedy and bitterness in The Merchant’s Tale?",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• Prologue\n• Wedding night\n• Trick\n• Gods\n• Happy fool\n• Laughter\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nThis is part (ii): use context and different readings of the whole text."
+   },
+   {
+    "q": "Discuss marriage as a bargain in The Merchant’s Tale, considering relevant contexts and different readings.",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• Money\n• Age\n• Consent\n• Control\n• Betrayal\n• Other text\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nThis is part (ii): use context and different readings of the whole text."
+   }
+  ]
+ },
+ "MER.2": {
+  "green": [
+   {
+    "q": "\"O perilous fyr, that in the bedstraw bredeth!\" (the narrator)\n\nHow does Chaucer use language here to present hidden danger?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Fire\n• Domestic\n• Exclamation\n• Mock-heroic",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"O sodeyn hap, o thou fortune instable, / Lyk to the scorpion so deceivable\" (the narrator)\n\nHow does Chaucer use language here to present fortune?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Address\n• Scorpion\n• Sting\n• Grand style",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"A man may do no sinne with his wyf, / Ne hurte him-selven with his owene knyf\" (Januarie)\n\nHow does Chaucer use language here to present self-deception?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Proverb\n• Wrong teaching\n• Weapon\n• Comic rhyme",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"Rys up, my wyf, my love, my lady free\" (Januarie)\n\nHow does Chaucer use language here to present love and possession?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• \"My\" repeated\n• Bible\n• Beauty\n• Context spoils it",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   }
+  ],
+  "amber": [
+   {
+    "q": "“The tale is more critical of husbands than of wives” How far would you agree with this view of men and women in marriage in The Merchant’s Tale?",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Januarie\n• Justinus\n• Merchant\n• Pluto\n• May\n• Proserpina\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nThis is part (ii): use context and different readings of the whole text."
+   },
+   {
+    "q": "“Chaucer uses religion in the tale only in order to mock it” How far would you agree with this view of religion in The Merchant’s Tale?",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Sacrament\n• Eden\n• Song of Songs\n• Priest\n• Pluto\n• Real teaching\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nThis is part (ii): use context and different readings of the whole text."
+   },
+   {
+    "q": "Read again Justinus's reply to his brother.\n\"I wot best wher wringeth me my sho.\"\n\nExamine Chaucer’s use of poetic techniques to present experience against theory here.",
+    "marks": 20,
+    "tier": "amber",
+    "modelAnswer": "• Homely image\n• Neighbours\n• Purgatory\n• Contrast with Placebo\n• Wife of Bath\n• Limits",
+    "marks_scheme": "17 to 20 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n13 to 16 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n9 to 12 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n5 to 8 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 4 marks: a few simple points, or retells the text.\nThis is part (i): argument and close analysis of language, form and structure."
+   },
+   {
+    "q": "Read again the narrator's attack on fortune.\n\"Thy tayl is deeth, thurgh thyn enveniminge.\"\n\nExamine Chaucer’s use of poetic techniques to present fate and responsibility here.",
+    "marks": 20,
+    "tier": "amber",
+    "modelAnswer": "• Scorpion\n• Address\n• Blindness\n• Exaggeration\n• Who is to blame?\n• Tone",
+    "marks_scheme": "17 to 20 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n13 to 16 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n9 to 12 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n5 to 8 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 4 marks: a few simple points, or retells the text.\nThis is part (i): argument and close analysis of language, form and structure."
+   }
+  ],
+  "red": [
+   {
+    "q": "“The most frightening thing in the tale is that everyone gets what they want” How far would you agree with this view of desire in The Merchant’s Tale?",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• Januarie's belief\n• May\n• Damian\n• Gods\n• Garden\n• Cost\n• Merchant\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nThis is part (ii): use context and different readings of the whole text."
+   },
+   {
+    "q": "Discuss satire of the powerful in The Merchant’s Tale, considering relevant contexts and different readings.",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• Target\n• Method\n• Flattery\n• Blindness\n• Laughter\n• Limits\n• Other text\n• Judgement",
     "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nThis is part (ii): use context and different readings of the whole text."
    }
   ]

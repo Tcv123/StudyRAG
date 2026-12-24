@@ -1504,6 +1504,256 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_PRACTICE = {
    }
   ]
  },
+ "ANT.1": {
+  "name": "Antony and Cleopatra: Plot, Characters and Structure",
+  "questions": [
+   {
+    "q": "\"There's beggary in the love that can be reckon'd.\" (Antony, Act 1 Scene 1)\n\nHow does Shakespeare use language here to present love without limit?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Paradox\nMoney words\nExcess\nAgainst \"measure\"\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"Age cannot wither her, nor custom stale / Her infinite variety.\" (Enobarbus, Act 2 Scene 2)\n\nHow does Shakespeare use language here to present Cleopatra's attraction?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Negatives\nFood image\n\"Infinite\"\nFrom a sceptic\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"Unarm, Eros. The long day's task is done, / And we must sleep.\" (Antony, Act 4 Scene 14)\n\nHow does Shakespeare use language here to present defeat?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Armour\nDay as life\nCalm\nSleep\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"O, wither'd is the garland of the war\" (Cleopatra, Act 4 Scene 15)\n\nHow does Shakespeare use language here to present loss?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Flower\nDead glory\nExclamation\nGrief as poetry\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"I' th' East my pleasure lies.\" (Antony, Act 2 Scene 3)\n\nHow does Shakespeare use language here to present desire and place?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Plain\nAfter marriage\nDirection\nDecision\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"She shall be buried by her Antony.\" (Caesar, Act 5 Scene 2)\n\nHow does Shakespeare use language here to present respect?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "\"Her\"\nOrder\nJoined\nPublic use of love\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Explore how Shakespeare presents politics and marriage in Antony and Cleopatra. You could start with this moment.\nRead again Act 2 Scene 2, the marriage bargain.\n\nIn your answer you must consider relevant contextual factors and ideas from your critical reading.",
+    "marks": 35,
+    "command": "Explore",
+    "markScheme": "Agrippa's plan\nOctavia absent\nHandshake\n\"Sister\"\nBarge speech after\n\n29 to 35 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n22 to 28 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n15 to 21 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n8 to 14 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 7 marks: a few simple points, or retells the text.\nContext and critical reading both count here."
+   },
+   {
+    "q": "Explore how Shakespeare presents power and disorder in Antony and Cleopatra. You could start with this moment.\nRead again Act 2 Scene 7, the feast on the galley.\n\nIn your answer you must consider relevant contextual factors and ideas from your critical reading.",
+    "marks": 35,
+    "command": "Explore",
+    "markScheme": "Drink\nLepidus carried\nMenas\nPyramid talk\nCaesar's control\n\n29 to 35 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n22 to 28 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n15 to 21 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n8 to 14 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 7 marks: a few simple points, or retells the text.\nContext and critical reading both count here."
+   },
+   {
+    "q": "Explore how Shakespeare presents pride and jealousy in Antony and Cleopatra. You could start with this moment.\nRead again Act 3 Scene 13, Antony and Thidias.\n\nIn your answer you must consider relevant contextual factors and ideas from your critical reading.",
+    "marks": 35,
+    "command": "Explore",
+    "markScheme": "Hand kissed\nWhipping\n\"Boggler\" insult\nMaking up\n\"Gaudy night\"\n\n29 to 35 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n22 to 28 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n15 to 21 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n8 to 14 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 7 marks: a few simple points, or retells the text.\nContext and critical reading both count here."
+   },
+   {
+    "q": "Explore how Shakespeare presents love and death in Antony and Cleopatra. You could start with this moment.\nRead again Act 4 Scene 15, the monument.\n\nIn your answer you must consider relevant contextual factors and ideas from your critical reading.",
+    "marks": 35,
+    "command": "Explore",
+    "markScheme": "Lifting\nLast kiss\nAdvice about Caesar\nFaint\n\"Good, being gone\"?\n\n29 to 35 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n22 to 28 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n15 to 21 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n8 to 14 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 7 marks: a few simple points, or retells the text.\nContext and critical reading both count here."
+   },
+   {
+    "q": "Explore how Shakespeare presents loyalty in Antony and Cleopatra. Think about the view that “Enobarbus is the most honest character in the play”\n\nIn your answer you must consider relevant contextual factors and ideas from your critical reading.",
+    "marks": 35,
+    "command": "Discuss",
+    "markScheme": "Humour\nBarge\nLeaves\nTreasure\nDeath\nJudgement\n\n29 to 35 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n22 to 28 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n15 to 21 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n8 to 14 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 7 marks: a few simple points, or retells the text.\nContext and critical reading both count here."
+   },
+   {
+    "q": "Explore how Shakespeare presents women in Antony and Cleopatra. Think about the view that “Women in the play have influence but no real power”\n\nIn your answer you must consider relevant contextual factors and ideas from your critical reading.",
+    "marks": 35,
+    "command": "Discuss",
+    "markScheme": "Cleopatra\nOctavia\nFulvia\nCharmian\nBargains\nJudgement\n\n29 to 35 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n22 to 28 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n15 to 21 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n8 to 14 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 7 marks: a few simple points, or retells the text.\nContext and critical reading both count here."
+   },
+   {
+    "q": "Explore how Shakespeare presents performance in Antony and Cleopatra. Think about the view that “Cleopatra is always acting”\n\nIn your answer you must consider relevant contextual factors and ideas from your critical reading.",
+    "marks": 35,
+    "command": "Discuss",
+    "markScheme": "Moods\nFalse death\nSeleucus\nRobe\nSincere?\nJudgement\n\n29 to 35 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n22 to 28 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n15 to 21 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n8 to 14 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 7 marks: a few simple points, or retells the text.\nContext and critical reading both count here."
+   },
+   {
+    "q": "Explore how Shakespeare presents Rome and Egypt in Antony and Cleopatra. Think about the view that “The play is unfair to Rome”\n\nIn your answer you must consider relevant contextual factors and ideas from your critical reading.",
+    "marks": 35,
+    "command": "Discuss",
+    "markScheme": "Duty\nColdness\nPleasure\nWaste\nBalance\nJudgement\n\n29 to 35 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n22 to 28 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n15 to 21 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n8 to 14 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 7 marks: a few simple points, or retells the text.\nContext and critical reading both count here."
+   },
+   {
+    "q": "Explore how Shakespeare presents greatness in Antony and Cleopatra. Think about the view that “Antony is a great man only in other people's words”\n\nIn your answer you must consider relevant contextual factors and ideas from your critical reading.",
+    "marks": 35,
+    "command": "Discuss",
+    "markScheme": "Philo\nCaesar on hardship\nCleopatra's dream\nDeeds\nGenerosity\nJudgement\n\n29 to 35 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n22 to 28 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n15 to 21 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n8 to 14 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 7 marks: a few simple points, or retells the text.\nContext and critical reading both count here."
+   },
+   {
+    "q": "Explore how Shakespeare presents minor characters in Antony and Cleopatra. Think about the view that “The minor characters matter more than they seem to”\n\nIn your answer you must consider relevant contextual factors and ideas from your critical reading.",
+    "marks": 35,
+    "command": "Discuss",
+    "markScheme": "Eros\nCharmian\nMenas\nClown\nDolabella\nJudgement\n\n29 to 35 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n22 to 28 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n15 to 21 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n8 to 14 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 7 marks: a few simple points, or retells the text.\nContext and critical reading both count here."
+   },
+   {
+    "q": "Explore how Shakespeare presents control in Antony and Cleopatra. Think about the view that “Caesar is never truly in control of Cleopatra”\n\nIn your answer you must consider relevant contextual factors and ideas from your critical reading.",
+    "marks": 35,
+    "command": "Discuss",
+    "markScheme": "Messengers\nTriumph\nSeleucus\nAsps\nLast speech\nJudgement\n\n29 to 35 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n22 to 28 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n15 to 21 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n8 to 14 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 7 marks: a few simple points, or retells the text.\nContext and critical reading both count here."
+   },
+   {
+    "q": "Explore the ways in which Shakespeare makes use of lovers who defy society in Antony and Cleopatra. You must relate your discussion to relevant contextual factors.",
+    "marks": 35,
+    "command": "Discuss",
+    "markScheme": "Rules\nPlace\nLanguage\nPunishment\nOther text\n\n29 to 35 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n22 to 28 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n15 to 21 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n8 to 14 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 7 marks: a few simple points, or retells the text.\nContext and critical reading both count here."
+   },
+   {
+    "q": "Explore the ways in which Shakespeare makes use of the fall of a great figure in Antony and Cleopatra. You must relate your discussion to relevant contextual factors.",
+    "marks": 35,
+    "command": "Discuss",
+    "markScheme": "Height\nFlaw\nWarning\nFall\nOther text\n\n29 to 35 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n22 to 28 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n15 to 21 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n8 to 14 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 7 marks: a few simple points, or retells the text.\nContext and critical reading both count here."
+   },
+   {
+    "q": "Explore the ways in which Shakespeare makes use of loyalty and betrayal in Antony and Cleopatra. You must relate your discussion to relevant contextual factors.",
+    "marks": 35,
+    "command": "Discuss",
+    "markScheme": "Friend\nReason\nReward\nRegret\nOther text\n\n29 to 35 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n22 to 28 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n15 to 21 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n8 to 14 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 7 marks: a few simple points, or retells the text.\nContext and critical reading both count here."
+   }
+  ]
+ },
+ "ANT.2": {
+  "name": "Antony and Cleopatra: Themes, Context and Critics",
+  "questions": [
+   {
+    "q": "\"My salad days, / When I was green in judgment, cold in blood\" (Cleopatra, Act 1 Scene 5)\n\nHow does Shakespeare use language here to present youth and age?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Food\nColour\nJoke\nOlder self\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"Melt Egypt into Nile, and kindly creatures / Turn all to serpents!\" (Cleopatra, Act 2 Scene 5)\n\nHow does Shakespeare use language here to present anger?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Echo of Antony\nDissolving\nCommand\nSerpents to come\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"Authority melts from me.\" (Antony, Act 3 Scene 13)\n\nHow does Shakespeare use language here to present loss of power?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Melt\nShort\nContrast with orders\nSelf-knowledge\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"This grave charm, / Whose eye beck'd forth my wars and call'd them home\" (Antony, Act 4 Scene 12)\n\nHow does Shakespeare use language here to present blame?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Magic\nEye\nControl\nAnger and love\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"The breaking of so great a thing should make / A greater crack.\" (Caesar, Act 5 Scene 1)\n\nHow does Shakespeare use language here to present greatness?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Expected noise\nSurprise\nRespect\nPublic voice\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"Let's do it after the high Roman fashion / And make death proud to take us.\" (Cleopatra, Act 4 Scene 15)\n\nHow does Shakespeare use language here to present noble death?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "\"Roman\"\nPride\nPlural\nStyle\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Explore how Shakespeare presents manliness in Antony and Cleopatra. You could start with this moment.\nRead again Act 1 Scene 4, Caesar on Antony's old courage at Modena.\n\nIn your answer you must consider relevant contextual factors and ideas from your critical reading.",
+    "marks": 35,
+    "command": "Explore",
+    "markScheme": "Hardship\nDrink\n\"Like a soldier\"\nPraise as criticism\nYouth\n\n29 to 35 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n22 to 28 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n15 to 21 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n8 to 14 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 7 marks: a few simple points, or retells the text.\nContext and critical reading both count here."
+   },
+   {
+    "q": "Explore how Shakespeare presents fate in Antony and Cleopatra. You could start with this moment.\nRead again Act 2 Scene 3, the soothsayer's warning.\n\nIn your answer you must consider relevant contextual factors and ideas from your critical reading.",
+    "marks": 35,
+    "command": "Explore",
+    "markScheme": "Spirit\nCards and cocks\nCaesar near\nChoice of Egypt\nExcuse?\n\n29 to 35 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n22 to 28 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n15 to 21 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n8 to 14 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 7 marks: a few simple points, or retells the text.\nContext and critical reading both count here."
+   },
+   {
+    "q": "Explore how Shakespeare presents the supernatural in Antony and Cleopatra. You could start with this moment.\nRead again Act 4 Scene 3, the music under the stage.\n\nIn your answer you must consider relevant contextual factors and ideas from your critical reading.",
+    "marks": 35,
+    "command": "Explore",
+    "markScheme": "Night\nSoldiers\nHoboys\nHercules\nMood\n\n29 to 35 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n22 to 28 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n15 to 21 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n8 to 14 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 7 marks: a few simple points, or retells the text.\nContext and critical reading both count here."
+   },
+   {
+    "q": "Explore how Shakespeare presents comedy and death in Antony and Cleopatra. You could start with this moment.\nRead again Act 5 Scene 2, the countryman and the asps.\n\nIn your answer you must consider relevant contextual factors and ideas from your critical reading.",
+    "marks": 35,
+    "command": "Explore",
+    "markScheme": "\"Worm\"\nMistakes in words\nJoy\nPause\nCourage\n\n29 to 35 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n22 to 28 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n15 to 21 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n8 to 14 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 7 marks: a few simple points, or retells the text.\nContext and critical reading both count here."
+   },
+   {
+    "q": "Explore how Shakespeare presents gender in Antony and Cleopatra. Think about the view that “Cleopatra is punished for being a woman with power”\n\nIn your answer you must consider relevant contextual factors and ideas from your critical reading.",
+    "marks": 35,
+    "command": "Discuss",
+    "markScheme": "Insults\nRule\nBoy actor\nTriumph\nIsis\nJudgement\n\n29 to 35 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n22 to 28 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n15 to 21 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n8 to 14 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 7 marks: a few simple points, or retells the text.\nContext and critical reading both count here."
+   },
+   {
+    "q": "Explore how Shakespeare presents change in Antony and Cleopatra. Think about the view that “The play is about the end of an old heroic world”\n\nIn your answer you must consider relevant contextual factors and ideas from your critical reading.",
+    "marks": 35,
+    "command": "Discuss",
+    "markScheme": "Antony\nDuel refused\nCaesar's method\nHercules\nPeace\nJudgement\n\n29 to 35 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n22 to 28 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n15 to 21 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n8 to 14 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 7 marks: a few simple points, or retells the text.\nContext and critical reading both count here."
+   },
+   {
+    "q": "Explore how Shakespeare presents the East in Antony and Cleopatra. Think about the view that “Shakespeare's Egypt is a Roman fantasy”\n\nIn your answer you must consider relevant contextual factors and ideas from your critical reading.",
+    "marks": 35,
+    "command": "Discuss",
+    "markScheme": "Barge\nSoothsayer\n\"Gipsy\"\nCleopatra's own voice\nSaid\nJudgement\n\n29 to 35 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n22 to 28 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n15 to 21 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n8 to 14 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 7 marks: a few simple points, or retells the text.\nContext and critical reading both count here."
+   },
+   {
+    "q": "Explore how Shakespeare presents language in Antony and Cleopatra. Think about the view that “The greatest force in the play is its poetry”\n\nIn your answer you must consider relevant contextual factors and ideas from your critical reading.",
+    "marks": 35,
+    "command": "Discuss",
+    "markScheme": "Barge\nClouds\nDream\nPlain lines\nDoubt\nJudgement\n\n29 to 35 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n22 to 28 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n15 to 21 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n8 to 14 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 7 marks: a few simple points, or retells the text.\nContext and critical reading both count here."
+   },
+   {
+    "q": "Explore how Shakespeare presents politics in Antony and Cleopatra. Think about the view that “Politics matters more than love in this play”\n\nIn your answer you must consider relevant contextual factors and ideas from your critical reading.",
+    "marks": 35,
+    "command": "Discuss",
+    "markScheme": "Marriage\nLepidus\nTriumph\nChildren\nSuicide\nJudgement\n\n29 to 35 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n22 to 28 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n15 to 21 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n8 to 14 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 7 marks: a few simple points, or retells the text.\nContext and critical reading both count here."
+   },
+   {
+    "q": "Explore how Shakespeare presents blame in Antony and Cleopatra. Think about the view that “There is no villain in this tragedy”\n\nIn your answer you must consider relevant contextual factors and ideas from your critical reading.",
+    "marks": 35,
+    "command": "Discuss",
+    "markScheme": "Caesar\nLovers\nFate\nEmpire\nJudgement\n\n29 to 35 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n22 to 28 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n15 to 21 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n8 to 14 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 7 marks: a few simple points, or retells the text.\nContext and critical reading both count here."
+   },
+   {
+    "q": "Explore how Shakespeare presents sympathy in Antony and Cleopatra. Think about the view that “We admire the lovers more than we approve of them”\n\nIn your answer you must consider relevant contextual factors and ideas from your critical reading.",
+    "marks": 35,
+    "command": "Discuss",
+    "markScheme": "Waste\nWit\nLoyalty of servants\nDeaths\nJudgement\n\n29 to 35 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n22 to 28 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n15 to 21 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n8 to 14 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 7 marks: a few simple points, or retells the text.\nContext and critical reading both count here."
+   },
+   {
+    "q": "Explore the ways in which Shakespeare makes use of the clash of two cultures in Antony and Cleopatra. You must relate your discussion to relevant contextual factors.",
+    "marks": 35,
+    "command": "Discuss",
+    "markScheme": "Place\nValues\nLanguage\nOutsider\nOther text\n\n29 to 35 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n22 to 28 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n15 to 21 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n8 to 14 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 7 marks: a few simple points, or retells the text.\nContext and critical reading both count here."
+   },
+   {
+    "q": "Explore the ways in which Shakespeare makes use of the power of storytelling and reputation in Antony and Cleopatra. You must relate your discussion to relevant contextual factors.",
+    "marks": 35,
+    "command": "Discuss",
+    "markScheme": "Report\nImage\nTruth\nAfter death\nOther text\n\n29 to 35 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n22 to 28 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n15 to 21 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n8 to 14 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 7 marks: a few simple points, or retells the text.\nContext and critical reading both count here."
+   },
+   {
+    "q": "Explore the ways in which Shakespeare makes use of women and power in Antony and Cleopatra. You must relate your discussion to relevant contextual factors.",
+    "marks": 35,
+    "command": "Discuss",
+    "markScheme": "Ruler\nBody\nVoice\nJudged by men\nOther text\n\n29 to 35 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n22 to 28 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n15 to 21 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n8 to 14 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 7 marks: a few simple points, or retells the text.\nContext and critical reading both count here."
+   }
+  ]
+ },
  "SCD.1": {
   "name": "A Streetcar Named Desire: Plot, Characters and Structure",
   "questions": [
@@ -4251,6 +4501,506 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_PRACTICE = {
     "marks": 40,
     "command": "Compare",
     "markScheme": "Money\nChoice\nLaw\nUnhappiness\nOther text\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   }
+  ]
+ },
+ "MRS.1": {
+  "name": "Mrs Dalloway: Plot, Characters and Structure",
+  "questions": [
+   {
+    "q": "\"she always had the feeling that it was very, very dangerous to live even one day\" (Clarissa's thoughts)\n\nHow does Woolf use language here to present fear beneath the surface?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Repeated \"very\"\nContrast\nSea image\nSeptimus\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"he could not feel\" (the narrator on Septimus)\n\nHow does Woolf use language here to present shell shock?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Blunt\nRepeated\nIrony\nCrime\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"she felt like a nun who has left the world\" (the narrator on Clarissa)\n\nHow does Woolf use language here to present withdrawal?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Simile\nHome\nAttic bed\nMarriage\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"The coward!\" (Dr Holmes)\n\nHow does Woolf use language here to present misunderstanding?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Exclamation\nJudgement\nIrony\nWar hero\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"It was her punishment to see sink and disappear here a man, there a woman\" (Clarissa's thoughts)\n\nHow does Woolf use language here to present guilt?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "\"Punishment\"\nWater\nEvening dress\nSurvivor\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"She felt somehow very like him—the young man who had killed himself.\" (Clarissa's thoughts)\n\nHow does Woolf use language here to present connection?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "\"Somehow\"\nDash\nStranger\nDoubles\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present old love. Start with Mrs Dalloway.\nRead again Peter visits Clarissa in the morning.",
+    "marks": 40,
+    "command": "Explore",
+    "markScheme": "Knife\nScissors\nTears\nElizabeth\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present unspoken love. Start with Mrs Dalloway.\nRead again Richard brings roses.",
+    "marks": 40,
+    "command": "Explore",
+    "markScheme": "Roses\nSilence\nHand\nRest\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present isolation. Start with Mrs Dalloway.\nRead again Septimus and Rezia in Regent's Park.",
+    "marks": 40,
+    "command": "Explore",
+    "markScheme": "Evans\nTrees\nRezia\nPassers-by\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present need and power. Start with Mrs Dalloway.\nRead again Miss Kilman and Elizabeth have tea.",
+    "marks": 40,
+    "command": "Explore",
+    "markScheme": "Hunger\nÉclair\nReligion\nLeaving\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present Peter. Start with Mrs Dalloway, and think about the view that “Peter Walsh is a failure”",
+    "marks": 40,
+    "command": "Discuss",
+    "markScheme": "India\nLove\nKnife\nCritic\nFeeling\nJudgement\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present marriage. Start with Mrs Dalloway, and think about the view that “Clarissa was right to marry Richard”",
+    "marks": 40,
+    "command": "Discuss",
+    "markScheme": "Freedom\nSafety\nDistance\nPeter\nSally\nJudgement\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present Rezia. Start with Mrs Dalloway, and think about the view that “Rezia is the most sympathetic character in the novel”",
+    "marks": 40,
+    "command": "Discuss",
+    "markScheme": "Exile\nLove\nHats\nDoctors\nJudgement\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present doctors. Start with Mrs Dalloway, and think about the view that “The doctors are the villains of the novel”",
+    "marks": 40,
+    "command": "Discuss",
+    "markScheme": "Holmes\nBradshaw\nProportion\nSystem\nJudgement\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present the city. Start with Mrs Dalloway, and think about the view that “London is a character in the novel”",
+    "marks": 40,
+    "command": "Discuss",
+    "markScheme": "Sounds\nCrowds\nCar\nClass\nWar\nJudgement\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present the ending. Start with Mrs Dalloway, and think about the view that “The ending is hopeful”",
+    "marks": 40,
+    "command": "Discuss",
+    "markScheme": "Death\nParty\nOld lady\nPeter\nPresence\nJudgement\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present minor characters. Start with Mrs Dalloway, and think about the view that “The minor characters matter as much as Clarissa”",
+    "marks": 40,
+    "command": "Discuss",
+    "markScheme": "Kilman\nHugh\nBruton\nStrangers\nJudgement\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts make use of loneliness in company. You must relate your discussion to relevant contextual factors.",
+    "marks": 40,
+    "command": "Compare",
+    "markScheme": "Crowd\nSilence\nMarriage\nUnderstanding\nOther text\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts make use of choices not taken. You must relate your discussion to relevant contextual factors.",
+    "marks": 40,
+    "command": "Compare",
+    "markScheme": "Youth\nRegret\nImagination\nAcceptance\nOther text\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts make use of outsiders. You must relate your discussion to relevant contextual factors.",
+    "marks": 40,
+    "command": "Compare",
+    "markScheme": "Cause\nTreatment\nVoice\nEnd\nOther text\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   }
+  ]
+ },
+ "MRS.2": {
+  "name": "Mrs Dalloway: Themes, Context and Critics",
+  "questions": [
+   {
+    "q": "\"health is proportion\" (Sir William's belief)\n\nHow does Woolf use language here to present false science?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Equation\nShort\nPower\nIrony\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"For Heaven only knows why one loves it so, how one sees it so, making it up, building it round one\" (Clarissa's thoughts)\n\nHow does Woolf use language here to present love of life?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "\"One\"\nVerbs\nCreation\nFlow\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"The War was over\" (Clarissa's thoughts)\n\nHow does Woolf use language here to present the war's presence?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Past tense\nExceptions follow\nIrony\nSeptimus\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"And there is a dignity in people; a solitude; even between husband and wife a gulf\" (Clarissa's thoughts)\n\nHow does Woolf use language here to present privacy?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Semicolons\n\"Gulf\"\nRespect\nLoss\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"Death was an attempt to communicate\" (Clarissa's thoughts)\n\nHow does Woolf use language here to present isolation?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Paradox\nAbstract\nFailure of speech\nParty\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"human nature is on you\" (Septimus)\n\nHow does Woolf use language here to present persecution?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "\"Human nature\" as hunter\nHolmes\nIrony\nPostcard\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present authority. Start with Mrs Dalloway.\nRead again the crowd watches the royal car.",
+    "marks": 40,
+    "command": "Explore",
+    "markScheme": "Rumour\nRespect\nWar dead\nSatire\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present marriage and the body. Start with Mrs Dalloway.\nRead again Clarissa goes up to her narrow bed.",
+    "marks": 40,
+    "command": "Explore",
+    "markScheme": "Attic\nNun\nSheets\nSally\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present fantasy. Start with Mrs Dalloway.\nRead again Peter follows a young woman through London.",
+    "marks": 40,
+    "command": "Explore",
+    "markScheme": "Invented\nKnife\nAge\nMale gaze\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present power. Start with Mrs Dalloway.\nRead again Lady Bruton writes to The Times.",
+    "marks": 40,
+    "command": "Explore",
+    "markScheme": "Men help\nEmigration\nHugh's pen\nComedy\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present memory. Start with Mrs Dalloway, and think about the view that “The novel is more interested in the past than in the present”",
+    "marks": 40,
+    "command": "Discuss",
+    "markScheme": "Bourton\nClock\nPeter\nWar\nMoment\nJudgement\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present class. Start with Mrs Dalloway, and think about the view that “Woolf is as snobbish as her heroine”",
+    "marks": 40,
+    "command": "Discuss",
+    "markScheme": "Kilman\nSeptimus\nServants\nIrony\nJudgement\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present women's lives. Start with Mrs Dalloway, and think about the view that “The women in the novel are freer than their mothers were”",
+    "marks": 40,
+    "command": "Discuss",
+    "markScheme": "Vote\nElizabeth\nSally\nKilman\nMarriage\nJudgement\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present beauty. Start with Mrs Dalloway, and think about the view that “Beauty is the only answer to death that the novel offers”",
+    "marks": 40,
+    "command": "Discuss",
+    "markScheme": "Flowers\nParty\nShakespeare\nTrees\nLimits\nJudgement\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present style. Start with Mrs Dalloway, and think about the view that “The style is too difficult for the novel's social message to be clear”",
+    "marks": 40,
+    "command": "Discuss",
+    "markScheme": "Many minds\nBradshaw\nSatire\nReader's work\nJudgement\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present love. Start with Mrs Dalloway, and think about the view that “Love between women is the most truthful love in the novel”",
+    "marks": 40,
+    "command": "Discuss",
+    "markScheme": "Kiss\nKilman\nRichard\nPeter\nMemory\nJudgement\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present religion. Start with Mrs Dalloway, and think about the view that “Religion is treated as harshly as medicine”",
+    "marks": 40,
+    "command": "Discuss",
+    "markScheme": "Kilman\nConversion\nSeptimus's visions\nSoul\nJudgement\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts make use of war and its aftermath. You must relate your discussion to relevant contextual factors.",
+    "marks": 40,
+    "command": "Compare",
+    "markScheme": "Memory\nSilence\nGender\nHome\nOther text\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts make use of a woman's public and private selves. You must relate your discussion to relevant contextual factors.",
+    "marks": 40,
+    "command": "Compare",
+    "markScheme": "Name\nRole\nRoom\nSecret\nOther text\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts make use of time. You must relate your discussion to relevant contextual factors.",
+    "marks": 40,
+    "command": "Compare",
+    "markScheme": "Clock\nMemory\nAge\nMoment\nOther text\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   }
+  ]
+ },
+ "ATO.1": {
+  "name": "Atonement: Plot, Characters and Structure",
+  "questions": [
+   {
+    "q": "Look again at Briony's tidy bedroom and model farm. How does McEwan present order there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Animals facing one way\nControl\nAuthor\nComic\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the breaking of the vase. How does McEwan present class and desire there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Tug\nHeirloom\nCommand\nBlame\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the search for the twins by torchlight. How does McEwan present danger there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Dark\nVoices\nLost children\nCover for crime\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at Robbie's memory of teaching Briony to swim. How does McEwan present explaining the crime there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "River\nJump\nChildish love\nHis version\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the wounded soldier Luc Cornet's talk with Briony. How does McEwan present compassion there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Bandage\nMistaken identity\nFrench\nName spoken\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the initials and date that end Part Three. How does McEwan present authorship there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "\"BT\"\nSurprise\nManuscript\nTrust broken\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present fear and desire. Start with Atonement.\nRead again Part One, Chapter 10, the library scene from Briony's viewpoint.",
+    "marks": 40,
+    "command": "Explore",
+    "markScheme": "Dark shapes\n\"Attack\"\nCecilia's look\nEarlier letter\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present injustice. Start with Atonement.\nRead again Part One, Chapter 14, Robbie is taken away.",
+    "marks": 40,
+    "command": "Explore",
+    "markScheme": "Dawn\nTwins\nHandcuffs\nMother's umbrella\nWindow\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present chaos. Start with Atonement.\nRead again Part Two, the beach at Dunkirk.",
+    "marks": 40,
+    "command": "Explore",
+    "markScheme": "Crowds\nSea\nNo boats\nBar\nOrder lost\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present memory and endings. Start with Atonement.\nRead again London, 1999, the birthday party.",
+    "marks": 40,
+    "command": "Explore",
+    "markScheme": "Play\nCousins\nDementia\nDrafts\nLovers imagined\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present Cecilia. Start with Atonement, and think about the view that “Cecilia is the moral centre of the novel”",
+    "marks": 40,
+    "command": "Discuss",
+    "markScheme": "Boredom\nLetter\nLoyalty\nBreak with family\nDeath\nJudgement\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present Lola. Start with Atonement, and think about the view that “Lola is more victim than accomplice”",
+    "marks": 40,
+    "command": "Discuss",
+    "markScheme": "Age\nDivorce\nAttack\nSilence\nMarriage\nJudgement\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present parents and responsibility. Start with Atonement, and think about the view that “The adults are to blame”",
+    "marks": 40,
+    "command": "Discuss",
+    "markScheme": "Emily\nJack absent\nLeon\nPolice\nHermione\nJudgement\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present war. Start with Atonement, and think about the view that “Part Two is the best part of the novel”",
+    "marks": 40,
+    "command": "Discuss",
+    "markScheme": "Style\nLeg\nFarm\nCrowd\nRobbie's mind\nJudgement\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present love. Start with Atonement, and think about the view that “The love story moves us even though it is invented”",
+    "marks": 40,
+    "command": "Discuss",
+    "markScheme": "Library\nLetters\nBalham\nDeaths\nFiction\nJudgement\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present plot and fate. Start with Atonement, and think about the view that “Nothing in this novel happens by accident”",
+    "marks": 40,
+    "command": "Discuss",
+    "markScheme": "Vase\nLetter\nTwins\nWar\nAuthor\nJudgement\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts make use of the outsider. You must relate your discussion to relevant contextual factors.",
+    "marks": 40,
+    "command": "Compare",
+    "markScheme": "Class\nSuspicion\nLove\nPunishment\nOther text\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts make use of lovers separated. You must relate your discussion to relevant contextual factors.",
+    "marks": 40,
+    "command": "Compare",
+    "markScheme": "Barrier\nLetters\nHope\nDeath\nOther text\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts make use of a child's view of the adult world. You must relate your discussion to relevant contextual factors.",
+    "marks": 40,
+    "command": "Compare",
+    "markScheme": "Seeing\nMisreading\nHarm\nHindsight\nOther text\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts make use of unreliable storytelling. You must relate your discussion to relevant contextual factors.",
+    "marks": 40,
+    "command": "Compare",
+    "markScheme": "Gaps\nMotive\nClue\nReader\nOther text\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   }
+  ]
+ },
+ "ATO.2": {
+  "name": "Atonement: Themes, Context and Critics",
+  "questions": [
+   {
+    "q": "Look again at the word in Robbie's letter that shocks Briony. How does McEwan present language and desire there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Never quoted aloud in polite life\nBody\nChild's fear\nEvidence\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the island temple with its crumbling front. How does McEwan present appearance there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Copy\nOrphan image\nNeglect\nCrime scene\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the parrying of the word \"maniac\" between Briony and Lola. How does McEwan present labels there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Drama\nCertainty\nClass\nStory spreads\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the crowded road of refugees. How does McEwan present war and civilians there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Slow\nPossessions\nPlanes\nPity\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the Marshalls at the museum in 1999. How does McEwan present wealth and time there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Fit\nDonors\nCar\nUntouchable\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the family house turned into a hotel. How does McEwan present change there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Golf\nLake gone\nPast sold\nParty\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present empathy. Start with Atonement.\nRead again Part One, Chapter 3, Briony at the window thinks about other minds.",
+    "marks": 40,
+    "command": "Explore",
+    "markScheme": "Finger\nWill\n\"As real as\" idea\nThree viewpoints\nUnlearned\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present responsibility. Start with Atonement.\nRead again Part Three, the arrival of the wounded.",
+    "marks": 40,
+    "command": "Explore",
+    "markScheme": "Lorries\nSmell\nStretcher dropped\nObedience\nGrowing up\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present silence. Start with Atonement.\nRead again Part Three, the wedding of Lola and Marshall.",
+    "marks": 40,
+    "command": "Explore",
+    "markScheme": "Church\n\"Impediment\"\nBriony's chance\nEye contact\nSecret sealed\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present truth and fiction. Start with Atonement.\nRead again London, 1999, the closing reflections on the novel's drafts.",
+    "marks": 40,
+    "command": "Explore",
+    "markScheme": "Drafts\nLaw\nKindness\nGod\nSleep\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present women. Start with Atonement, and think about the view that “Women's lives are narrower than men's in the novel”",
+    "marks": 40,
+    "command": "Discuss",
+    "markScheme": "Cambridge\nEmily\nNursing\nLola\nWriting\nJudgement\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present love. Start with Atonement, and think about the view that “Love is only a story that people tell themselves”",
+    "marks": 40,
+    "command": "Discuss",
+    "markScheme": "Library\n\"Come back\" plea\nLetters\nEmily's marriage\nBriony\nJudgement\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present metafiction. Start with Atonement, and think about the view that “The novel is more interested in writing than in war”",
+    "marks": 40,
+    "command": "Discuss",
+    "markScheme": "Drafts\nDunkirk\nHospital\nConnolly\nRealism\nJudgement\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present innocence and experience. Start with Atonement, and think about the view that “Innocence is dangerous”",
+    "marks": 40,
+    "command": "Discuss",
+    "markScheme": "Briony\nTwins\nLola\nRobbie\nCatherine Morland\nJudgement\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present justice. Start with Atonement, and think about the view that “The law fails everyone in this novel”",
+    "marks": 40,
+    "command": "Discuss",
+    "markScheme": "Police\nTrial unseen\nMarshall\nLibel\nStatement\nJudgement\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present loss. Start with Atonement, and think about the view that “The past cannot be mended”",
+    "marks": 40,
+    "command": "Discuss",
+    "markScheme": "Vase\nHouse\nLovers\nNursing\nLast play\nJudgement\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts make use of the effects of war. You must relate your discussion to relevant contextual factors.",
+    "marks": 40,
+    "command": "Compare",
+    "markScheme": "Body\nHome\nLove\nMemory\nOther text\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts make use of houses and families. You must relate your discussion to relevant contextual factors.",
+    "marks": 40,
+    "command": "Compare",
+    "markScheme": "Class\nSecrets\nDecay\nLeaving\nOther text\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts make use of false accusation. You must relate your discussion to relevant contextual factors.",
+    "marks": 40,
+    "command": "Compare",
+    "markScheme": "Witness\nPrejudice\nSilence\nTruth\nOther text\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts make use of the writer inside the text. You must relate your discussion to relevant contextual factors.",
+    "marks": 40,
+    "command": "Compare",
+    "markScheme": "Pen\nPower\nLies\nReader\nOther text\n\n33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
    }
   ]
  },
