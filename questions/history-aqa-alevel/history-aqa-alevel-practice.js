@@ -3254,6 +3254,756 @@ const HISTORY_AQA_ALEVEL_PRACTICE = {
    }
   ]
  },
+ "2J.1": {
+  "name": "America: A Nation Divided: North and South, c1845",
+  "questions": [
+   {
+    "q": "Outline two powers of the federal government in 1845.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Foreign policy\nArmy and navy\nTariffs\nPost\nTrade between states\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two features of the southern economy.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Cotton\nPlantations\nFew towns\nLittle industry\nCapital held in slaves\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two reasons for the growth of the northern economy.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Canals and railways\nImmigration\nWater power\nBanks\nSchools\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two ways in which abolitionists spread their message.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "The Liberator\nSpeeches\nPetitions\nLife stories\nLiberty Party\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three events that had caused sectional tension before 1845.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Missouri, 1820\nNullification, 1832\nNat Turner, 1831\nGag rule\nTexas\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three features of life for enslaved people.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Long hours\nPunishment\nFamilies broken by sale\nReligion and song\nNo legal rights\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three differences between Democrats and Whigs.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Democrats: states' rights, low tariff, expansion\nWhigs: bank, tariff, roads and canals, moral reform\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why most southern whites supported slavery although most owned no slaves.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Status\nHopes of owning\nFear\nLinks to planters\nRacist belief\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the tariff divided the North and the South.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Protection for factories\nCost to buyers\nCotton exports\nNullification\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why abolitionists were hated in the South.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Fear of revolt\nAttack on honour\nProperty\nOutside interference\nNat Turner\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the balance between free and slave states mattered.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Senate\nLaws\nSupreme Court\nMissouri\nFast northern growth\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"The economies of the North and the South were more alike than different in 1845.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: farming, shared markets, cotton links\nAgainst: labour, towns, factories, immigrants\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Abolitionists were the main cause of tension between the North and the South before 1845.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: fear, petitions, newspapers\nAgainst: tariff, expansion, slavery itself, small numbers\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Slavery had become stronger, not weaker, by 1845.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: cotton, numbers, \"positive good\"\nAgainst: criticism, share of population, British abolition\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Politicians had managed the problem of slavery well in the years to 1845.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Missouri Compromise, parties\nAgainst: gag rule, delay, Nullification\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Manifest Destiny was a greater threat to the Union than abolitionism.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Texas, new territory\nAgainst: moral challenge, southern fear\nLinks between them\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Southern society was united by racism rather than by wealth.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: poor whites, slave patrols\nAgainst: planters' power, cotton, kin and church\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"States' rights mattered more than slavery to southern politicians.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Nullification, Calhoun\nAgainst: gag rule, demand for return of fugitives\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From a planter's advice in a farming magazine, 1846. \"Feed them well, work them early, and never threaten what you do not mean to do. A quiet quarter is worth ten bales.\"\nSource B: From an interview with a former slave, recorded in the 1930s. \"Master read us the part about servants obeying. We had our own meeting down by the creek, with a pot turned over to catch the sound.\"\nSource C: From a notice in a Virginia newspaper, 1845. \"Ran away, Isaac, about 30, scar on left cheek. He is thought to be going to Richmond, where his wife was sold in March.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying life under slavery..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: owner's view, shows control for profit, hides cruelty\nB: late memory, but shows a hidden religious life\nC: not meant as criticism, so its evidence of scars and family separation is strong\nKnowledge: slave trade, resistance, codes\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From a pamphlet by a factory owner in Massachusetts, 1845. \"Our girls have a library, a church and three meals. I am told that the English send people to admire them.\"\nSource B: From a letter by an Irish labourer in Boston to his family, 1847. \"They want us for the digging and not for the lodging. The notice in the window says so.\"\nSource C: From a southern newspaper, 1846. \"They weep for the African a thousand miles away, and step over the Irishman on the stairs.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying northern society in the 1840s..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: self-interested, shows the pride of industry\nB: private, shows prejudice and need for labour\nC: hostile propaganda, but points to real poverty\nKnowledge: Lowell mills, immigration, anti-Catholic feeling\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2J.2": {
+  "name": "America: A Nation Divided: Expansion and Compromise, 1845–54",
+  "questions": [
+   {
+    "q": "Outline two reasons why Americans supported expansion in the 1840s.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Manifest Destiny\nLand\nTrade with Asia\nFear of Britain\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two aims of the Free Soil Party.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "No slavery in the territories\nFree land\nFree labour\nBlock southern power\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two effects of the gold rush.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Population of California jumped\nStatehood\nViolence to Native Americans\nNew routes west\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two presidents from 1845 to 1854.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Polk\nTaylor\nFillmore\nPierce\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three events of the crisis of 1850.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "California applies\nClay's plan\nGreat debate\nTaylor's death\nDouglas's separate bills\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three results of the Kansas-Nebraska Act up to the end of 1854.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Missouri line ended\nWhigs collapsed\nNew party in the North\nRush to settle Kansas\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three attempts to expand US territory between 1845 and 1854.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Texas\nOregon\nMexican War\nGadsden Purchase, 1853\nCuba\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why the Wilmot Proviso was so significant.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Sectional vote\nFree soil idea\nSouthern alarm\nCalhoun's doctrine\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why California's application to join the Union caused a crisis.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Balance\nFree constitution\nTalk of secession\nOther issues tied to it\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Fugitive Slave Act was so controversial.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "No jury\nCitizens forced to help\nFree Black people at risk\nPersonal liberty laws\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Whig Party collapsed.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Split over slavery\nElection of 1852\nDeaths of Clay and Webster\nKansas-Nebraska\nKnow-Nothings\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"The Mexican War was the most important cause of sectional conflict in the years 1845 to 1854.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: land, Wilmot, 1850\nAgainst: Fugitive Slave Act, Kansas-Nebraska, abolitionism\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Stephen Douglas did more harm than good to the Union.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Kansas-Nebraska\nAgainst: Compromise of 1850, railway, democracy\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The South gained more than the North from the Compromise of 1850.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: fugitive law, no ban in Utah and New Mexico\nAgainst: California, Senate balance, slave trade ended\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Politicians rather than the people were to blame for sectional tension by 1854.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Douglas, Calhoun, Polk\nAgainst: settlers, abolitionists, readers of Stowe, mobs\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Kansas-Nebraska Act was the greatest mistake of the period.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: anger, party collapse, violence\nAgainst: Fugitive Slave Act, Mexican War\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Uncle Tom's Cabin had more impact than any politician in the years 1850 to 1854.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: sales, plays, moral feeling\nAgainst: Clay, Webster, Douglas shaped laws\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Compromise was still possible in 1854.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: moderates, party of Douglas, trade\nAgainst: Whigs gone, trust lost, Kansas\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From a poster in Boston, 1851 (adapted). \"Coloured people of Boston, you are warned to avoid talking with watchmen and police officers. They are acting as kidnappers and slave catchers.\"\nSource B: From an editorial in a Georgia newspaper, 1851. \"We ask for no favours. We ask only that a law be obeyed by those who are so fond of making them.\"\nSource C: From the diary of a federal official in Ohio, 1852. \"I took an oath, and I have a warrant. The whole street has come out to tell me that I have neither.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying reactions to the Fugitive Slave Act..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: made by abolitionists, shows fear and resistance\nB: shows the South's test of northern good faith\nC: private, shows how hard the law was to enforce\nKnowledge: fee of 10 dollars, Anthony Burns, liberty laws\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From a letter by Stephen Douglas, 1854 (adapted). \"I shall be told that I have raised a storm. I passed that way from Boston to Chicago by the light of my own burning effigies.\"\nSource B: From an appeal by antislavery members of Congress, January 1854 (adapted). \"We arraign this bill as a gross violation of a sacred pledge, as part of a plot to turn a vast land into a dreary region of despotism.\"\nSource C: From a letter by a Missouri slave owner, summer 1854. \"If they settle it with Yankees, my property will walk across the river. We must be there first, and we must vote early.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the Kansas-Nebraska Act..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: rueful and proud, shows scale of anger\nB: persuasive, shows the \"slave power\" idea\nC: private, shows why Missouri men crossed into Kansas\nKnowledge: Missouri line, railway, new party\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2J.3": {
+  "name": "America: A Nation Divided: The Outbreak of the Civil War, 1854–61",
+  "questions": [
+   {
+    "q": "Outline two results of the election of 1856.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Buchanan won\nRepublicans strong in the North\nKnow-Nothings beaten\nSectional pattern\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two candidates in the election of 1860.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Lincoln, Republican\nDouglas, northern Democrat\nBreckinridge, southern Democrat\nBell, Constitutional Union\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two consequences of John Brown's raid.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Brown hanged\nSeen as a martyr by some\nSouthern militias grew\nDemocrats divided\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two features of the Confederate constitution.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Slavery protected\nPresident for one six-year term\nNo protective tariffs\nStates' rights\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three leading figures in the crisis and their aims.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Lincoln: stop the spread, save the Union\nDouglas: popular sovereignty\nDavis: southern independence\nBuchanan: calm by favouring the South\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three events in Kansas between 1854 and 1858.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Rush of settlers\nIllegal votes\nSack of Lawrence\nPottawatomie\nLecompton rejected\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three reasons why compromise failed in 1860 to 1861.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Republicans' promise\nDeep South had left\nNo national parties\nWeak Buchanan\nDistrust\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why President Buchanan failed to calm the sectional crisis.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Dred Scott\nLecompton\nSouthern advisers\nSlump\nInaction in 1860\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Lincoln-Douglas debates were important.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Made Lincoln known\nFreeport\nMoral question\nSplit among Democrats\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Harpers Ferry had such an impact on the South.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Fear of revolt\nNorthern praise\nSecret backers\nLink to Republicans\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Upper South did not leave the Union until after Fort Sumter.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Fewer slaves\nTrade with the North\nHopes of compromise\nCall for troops changed this\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"The Republican Party was responsible for the break-up of the Union.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: sectional party, refused compromise\nAgainst: Democrats' split, southern extremists, slavery\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Popular sovereignty did more than any other idea to divide the nation.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Kansas, vague promise, Freeport\nAgainst: Calhoun's doctrine, free soil, Dred Scott\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Civil War was caused by extremists.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Brown, fire-eaters, Sumner and Brooks\nAgainst: ordinary voters, deep economic and moral division\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"War could have been avoided as late as January 1861.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Upper South still in, compromise plans\nAgainst: Confederacy forming, no common ground on expansion\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"President Buchanan must take most of the blame for the coming of war.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Lecompton, Dred Scott, weak response\nAgainst: Pierce, Douglas, long-term causes\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Economic differences between the North and the South made war certain.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: labour systems, tariff, growth\nAgainst: trade links, shared farming, slavery as a moral and political issue\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The South left the Union to defend slavery and for no other reason.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: declarations, speeches of Stephens\nAgainst: states' rights, honour, tariff, though linked to slavery\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From a speech by Senator Sumner, May 1856 (adapted). \"The senator has chosen a mistress who, though ugly to others, is always lovely to him. I mean the harlot, slavery.\"\nSource B: From a southern newspaper, June 1856 (adapted). \"We consider the act good in conception, better in execution, and best of all in consequence. These senators have been humoured until they forget their position.\"\nSource C: From a letter by a settler in Kansas, June 1856. \"They took five men from their beds along the creek. We used to know which side to fear. Now we bar the door to both.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the violence of 1856..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: shows insulting tone of debate\nB: shows southern approval of violence\nC: private, shows a cycle of revenge\nKnowledge: Brooks, Lawrence, Pottawatomie\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From John Brown's last note, December 1859 (adapted). \"I am now quite certain that the crimes of this guilty land will never be purged away but with blood.\"\nSource B: From a speech by a Republican leader, February 1860 (adapted). \"John Brown was no Republican, and you have failed to implicate a single Republican in his enterprise.\"\nSource C: From a letter by a Virginia farmer to his brother in Ohio, January 1860. \"You write that he was mad but meant well. I sat up three nights with a gun by the bed. Pray tell me what he meant.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying John Brown and his raid..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: shows belief in holy violence, written to be remembered\nB: political, aims to calm voters\nC: private, shows fear and the gap between families\nKnowledge: Harpers Ferry, trial, election of 1860\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2J.4": {
+  "name": "America: A Nation Divided: The Civil War, 1861–65",
+  "questions": [
+   {
+    "q": "Outline two features of the Anaconda Plan.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Blockade of ports\nControl of the Mississippi\nPressure on Richmond\nSlow squeeze\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two effects of the war on the northern economy.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Government orders\nTariffs\nHomestead Act\nNational banks\nPrices up faster than wages\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two reasons for the Union defeat at Bull Run in 1861.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Raw troops\nOverconfidence\nJackson's stand\nReinforcements by rail\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two ways in which Black Americans helped the Union.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Soldiers\nLabourers\nSpies and guides\nFled plantations\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three main Union commanders and what they did.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "McClellan: trained the army, too cautious\nGrant: Vicksburg, overall plan\nSherman: Georgia\nMeade: Gettysburg\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three ways in which the war was modern.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Railways\nTelegraph\nRifles and trenches\nIronclads\nConscription\nWar on supplies\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three opposition that Lincoln faced in the North.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Copperheads\nDraft riots\nRadical Republicans\nCritics of his use of power\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why the Union had so many difficulties in the East in 1861 to 1863.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "McClellan\nLee and Jackson\nChanges of command\nGround\nWashington to be guarded\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the war in the West was so important.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Rivers\nNew Orleans\nVicksburg\nRailways\nGrant and Sherman\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why foreign powers did not help the Confederacy.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Cotton surplus\nAntislavery feeling\nUnion navy\nAntietam\nRisk of war\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why there was opposition to the war in the North.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Losses\nConscription\nEmancipation\nCost\nCivil liberties\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"Abraham Lincoln was the main reason for Union victory.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: strategy, unity, emancipation, choice of Grant\nAgainst: resources, generals, southern failings\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Gettysburg was the turning point of the American Civil War.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Lee's losses, no more invasions\nAgainst: Vicksburg, Antietam, Atlanta\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Confederacy lost the war because of its own internal weaknesses.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: states' rights, inflation, class resentment\nAgainst: armies' endurance, Union pressure\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Robert E. Lee did more harm than good to the Confederate cause.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: attacks cost men, focus on Virginia\nAgainst: victories, morale, prolonged the war\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The slaves freed themselves.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: flight, soldiers\nAgainst: Lincoln, army, 13th Amendment\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The outcome of the war was still uncertain in the summer of 1864.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: losses, peace talk, election\nAgainst: territory lost, resources, Grant's grip on Lee\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The war changed the North more than the South.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: industry, federal power, banks\nAgainst: slavery ended, ruin, deaths in the South\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From a letter by a farmer's wife in North Carolina to the governor, 1863 (adapted). \"I have seven children and no bread but what I grind from my own planting. My husband has been gone two years. Send him home, or send us corn.\"\nSource B: From a speech by Jefferson Davis, February 1865 (adapted). \"Before another summer is over, it will be the enemy who will ask us for talks.\"\nSource C: From the diary of a clerk in the War Department in Richmond, April 1863. \"They broke the shop windows and shouted for bread. The President threw them the money in his pockets, and then he looked at his watch and spoke of the troops.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying life in the Confederacy during the war..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: private plea, shows hardship and the root of desertion\nB: public confidence, weeks before collapse\nC: insider, close to the bread riot, small details ring true\nKnowledge: inflation, tax in kind, desertion\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From a letter by General Sherman to the leaders of Atlanta, September 1864 (adapted). \"War is cruelty, and you cannot refine it. Those who brought war into our country deserve all the curses a people can pour out.\"\nSource B: From the diary of a girl in Georgia, December 1864. \"They took the hams, the hens and Father's boots. One of them gave me back my doll. I have not told Mother that he was polite.\"\nSource C: From an interview with a former slave, recorded in the 1930s. \"We heard that they were coming by the smoke. My mother put on both her dresses and said that we were going with the smoke.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying Sherman's campaign in Georgia..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: public defence of hard war\nB: eyewitness, shows looting, not massacre\nC: late memory, shows what the march meant to enslaved people\nKnowledge: 60-mile path, 100 million dollars of damage, Savannah\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2J.5": {
+  "name": "America: A Nation Divided: The Aftermath of War, 1865–67",
+  "questions": [
+   {
+    "q": "Outline two actions of the Freedmen's Bureau.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Food and medicine\nSchools\nLabour contracts\nHelp in court\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two reasons why the South was a tense society in 1865.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Defeat and ruin\nFour million freed people\nFear among whites\nNo agreed plan\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two actions taken by freed people in 1865 to 1866.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Looked for families\nLegal marriage\nChurches\nSchools\nLeft plantations\nPetitions\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two reasons why land was not given to freed people.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Johnson's pardons\nRespect for property\nNeed for cotton\nFew Radicals in favour\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three plans for Reconstruction from 1863 to 1866.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Ten Per Cent Plan\nWade-Davis\nJohnson's plan\n14th Amendment\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three groups with a view on how the South should be treated in 1865.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Radicals\nModerate Republicans\nDemocrats\nPlanters\nFreed people\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three ways in which life in the South stayed the same after 1865.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Planters kept land\nCotton\nWhite rule\nViolence\nDependence\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why Lincoln wanted to be generous to the South.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "End war sooner\nUnity\nWin southern support for his party\nUnion never broken in law\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Congress refused to seat the southern members in December 1865.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Former rebels\nBlack Codes\nExtra southern seats\nRepublican majority\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Freedmen's Bureau was important.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Food\nSchools\nContracts\nCourts\nFirst federal welfare agency\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the 14th Amendment was passed by Congress.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Black Codes\nProtect Civil Rights Act\nLimit ex-Confederates\nParty interest\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"Lincoln would have made a better job of Reconstruction than Johnson.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: skill, prestige, growth in views\nAgainst: mild plan, same problems, race attitudes\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The greatest failure of the years 1865 to 1867 was the refusal to give land to former slaves.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: dependence, sharecropping\nAgainst: lack of legal protection, violence, no vote\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The South had changed little by 1867.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: land, race attitudes, cotton\nAgainst: slavery gone, families, churches, federal role\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Radical Republicans wanted revenge more than justice.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Stevens's language, army rule\nAgainst: rights laws, long antislavery record\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"White southerners brought Radical Reconstruction on themselves.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: codes, riots, election of rebels\nAgainst: Johnson's encouragement, Radical aims since 1864\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The main problem facing the South in 1865 was economic.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: destruction, money, labour\nAgainst: race, politics, bitterness\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Freed people achieved more for themselves than the government did for them in the years 1865 to 1867.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: churches, schools, family, contracts\nAgainst: Bureau, 13th Amendment, Civil Rights Act\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From Johnson's message vetoing the Civil Rights Bill, March 1866 (adapted). \"The distinction of race and colour is by the bill made to operate in favour of the coloured and against the white race.\"\nSource B: From a speech by Thaddeus Stevens, December 1865 (adapted). \"We have turned loose four million slaves without a hut to shelter them or a cent in their pockets. If we leave them to their late masters, we had better have left them in bondage.\"\nSource C: From a letter by a Republican merchant in Ohio, September 1866. \"I am no Radical and I wanted the thing settled. But the President shouted at the crowd like a man in a tavern, and I shall vote for the Congress.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the quarrel between President Johnson and Congress..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: public reasons, shows racial argument\nB: Radical case, aims to persuade\nC: private, shows a moderate changing sides\nKnowledge: vetoes, riots, tour, elections\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From the Black Code of a southern state, 1865 (adapted). \"Every freedman shall have a written contract of labour by the second Monday of January. Any who quit before the end of the term shall forfeit their wages.\"\nSource B: From a southern newspaper, December 1865. \"Our legislature has done no more than any sensible people must. Without rules there will be no crop, and without a crop both races will starve.\"\nSource C: From a petition by freedmen in South Carolina, November 1865 (adapted). \"We ask only that the same laws which govern white men shall govern black men.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the Black Codes..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: law itself, strong evidence of aims, not of practice\nB: defends codes to local and northern readers\nC: collective Black voice, moderate in tone for its audience\nKnowledge: vagrancy, Bureau, Civil Rights Act\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2J.6": {
+  "name": "America: A Nation Divided: Radical Reconstruction, 1867–77",
+  "questions": [
+   {
+    "q": "Outline two achievements of Black politicians during Reconstruction.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Two senators\nMembers of the House\nPublic schools\nState laws against discrimination\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two terms of the Reconstruction Acts of 1867.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Five military districts\nNew constitutions\nBlack men vote\nMust accept the 14th Amendment\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two results of the Compromise of 1877.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Hayes President\nTroops withdrawn to barracks\nDemocrats control the South\nBlack rights left to the states\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three groups active in the South between 1865 and 1877.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Freed people\nCarpetbaggers\nScalawags\nKlan\nWhite League\nArmy\nFreedmen's Bureau\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three reasons why Reconstruction failed.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Violence\nNo land\nNorthern fatigue\nSlump of 1873\nSupreme Court\nCompromise\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three acts or amendments that affected freed people.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "13th\nCivil Rights Act 1866\n14th\n15th\nEnforcement Acts\nCivil Rights Act 1875\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why President Grant acted against the Klan.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Murders\nRepublican votes\nEnforcement Acts\nSouth Carolina 1871\nDuty to enforce the law\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Black representation grew after 1867.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Army\nVote\nChurches and Union Leagues\nWhite boycotts\nRepublican support\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Democrats won back control of the South.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Violence\nUnity of whites\nEconomic pressure\nWeak Northern will\nAttacks on corruption\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Civil Rights Act of 1875 had little effect.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Hard to enforce\nPeople had to sue\nHostile courts\nStruck down in 1883\nSchools left out\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"The lives of Black southerners were transformed in the years 1865 to 1877.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: family, church, school, vote\nAgainst: poverty, violence, work\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Violence was the main reason for the end of Reconstruction.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Klan, Mississippi Plan, Colfax\nAgainst: slump, politics, courts\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Radical Reconstruction asked too much of the South.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: resistance, speed\nAgainst: too little land and force\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The federal government did all that it could for the freed people.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: amendments, army, Bureau\nAgainst: land, few troops, 1877\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The vote was the most important gain made by Black Americans in this period.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: representation, laws\nAgainst: freedom, family, schools\nHow easily lost\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"President Grant was a failure.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: scandals, retreat after 1874, weak appointments\nAgainst: Klan crushed, 15th Amendment, stable currency\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Economic problems did more than racism to end Reconstruction.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: 1873, 1874 elections, cost\nAgainst: northern racism, southern violence, court rulings\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Radical Republicans failed to achieve their aims in the years 1867 to 1877.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: land, lasting votes, party in the South\nAgainst: amendments, schools, Black officials\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From a speech by a Black congressman, 1874 (adapted). \"I am here to demand, not to ask, for the rights that you enjoy yourselves. We fought for the flag. Let it cover us.\"\nSource B: From a northern magazine, 1873. \"In the chamber one sees the old order upside down. The field hand makes the laws, and his master sits outside and pays the tax.\"\nSource C: From evidence given to Congress by a Black farmer in Alabama, 1871. \"They said that I had voted the wrong way, and that I should be whipped until I could vote the right way.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying Black participation in politics..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: public, shows confidence and claims\nB: hostile journalist, reflects prejudice that shaped northern opinion\nC: sworn evidence, specific\nKnowledge: Revels, Klan, Enforcement Acts\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From a speech by a Radical congressman, February 1868 (adapted). \"He has been the great obstacle to peace. While he sits in that house, no loyal man in the South, white or black, is safe.\"\nSource B: From a statement by a Republican senator who voted not guilty, 1868 (adapted). \"I cannot agree to destroy the harmonious working of the Constitution for the sake of getting rid of an unacceptable President.\"\nSource C: From the diary of a clerk in Washington, May 1868. \"The gallery was so still that one heard the pens. When he said the words, a man near me began to weep, and I could not tell on which side.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the impeachment of President Johnson..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: partisan, gives political rather than legal grounds\nB: self-justification, but explains the result\nC: eyewitness mood, little on causes\nKnowledge: Tenure of Office Act, Stanton, one vote\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
  "2L.1": {
   "name": "Italy and Fascism: The Crisis of Liberal Italy, 1900–15",
   "questions": [
