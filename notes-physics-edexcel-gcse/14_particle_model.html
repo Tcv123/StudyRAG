@@ -7,32 +7,53 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>RAG Learning — Edexcel GCSE Physics — Topic 14: Particle Model</title>
   <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
-    .container { max-width: 820px; margin: 0 auto; }
-    h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
-    .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
-    h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
-    h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
-    p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
-    .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
-    .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
-    .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
-    .worked { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
-    .worked::before { content: "Worked Example: "; font-weight: 700; color: #0f5132; }
-    .eq { display: block; text-align: center; font-size: 1.1rem; padding: 10px 16px; margin: 10px 0; background: #f0f4ff; border-radius: 6px; border: 1px solid #cfd9ff; }
-    @media print { body { padding: 20px; font-size: 11pt; } }
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+.container { max-width: 820px; margin: 0 auto; }
+h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+.spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+strong { color: #1a1a2e; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95rem; }
+th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
+tr:nth-child(even) { background: #f9fafb; }
+.definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+.worked { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.worked::before { content: "Worked Example: "; font-weight: 700; color: #0f5132; }
+code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.95em; }
+.eq, .equation { display: block; text-align: center; font-size: 1.1rem; padding: 10px 16px; margin: 10px 0; background: #f0f4ff; border-radius: 6px; border: 1px solid #cfd9ff; }
+pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+sub, sup { font-size: 0.8em; }
+.case-study, .case { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus::before { content: "Apparatus: "; font-weight: 700; color: #1e40af; }
+.safety, .hazard, .risk { background: #fef2f2; border-left: 4px solid #dc2626; padding: 12px 18px; margin: 12px 0; border-radius: 0 8px 8px 0; }
+.safety::before, .hazard::before, .risk::before { content: "Safety: "; font-weight: 700; color: #991b1b; }
+.pag, .method { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.practical-card { border: 1px solid #d1d5db; border-radius: 12px; padding: 22px 26px; margin: 22px 0; }
+.techniques { font-size: 0.93rem; color: #374151; }
+.punnett { width: auto; margin: 16px auto; border-collapse: collapse; }
+.punnett th, .punnett td { border: 2px solid #374151; padding: 14px 20px; text-align: center; font-size: 1.1rem; font-weight: 600; min-width: 60px; }
+.punnett th { background: #1f2937; color: #fff; }
+.punnett td.parent { background: #fef3c7; color: #92400e; }
+.punnett td.offspring { background: #fff; color: #1a1a2e; }
+@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, .worked, .case-study, .eq, .equation, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
-  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
-  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
-  svg[viewBox], img { max-width: 100%; height: auto; }
-  .katex { position: relative; }
-  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
-  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
-  p, li, td { overflow-wrap: anywhere; }
+table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+svg[viewBox], img { max-width: 100%; height: auto; }
+.katex { position: relative; }
+p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+p, li, td { overflow-wrap: anywhere; }
 }
-  </style>
+</style>
 </head>
 <body>
 <div class="container">
@@ -46,63 +67,586 @@
 <h1>Topic 14 — Particle Model</h1>
 <p class="spec-ref">Edexcel GCSE (9-1) Physics (1PH0) &mdash; Paper 2</p>
 
-<h2>14.1 States of Matter</h2>
-
-<!-- 3-state diagram -->
-<svg viewBox="0 0 720 210" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
-  <text x="360" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Particle Arrangement in the Three States</text>
-  <rect x="40" y="50" width="180" height="120" fill="#e0e7ff" stroke="#1e40af"/>
-  <text x="130" y="40" text-anchor="middle" font-weight="bold" fill="#1e40af">Solid</text>
-  <g fill="#334155">
-    <circle cx="70" cy="80" r="7"/><circle cx="100" cy="80" r="7"/><circle cx="130" cy="80" r="7"/><circle cx="160" cy="80" r="7"/><circle cx="190" cy="80" r="7"/>
-    <circle cx="70" cy="110" r="7"/><circle cx="100" cy="110" r="7"/><circle cx="130" cy="110" r="7"/><circle cx="160" cy="110" r="7"/><circle cx="190" cy="110" r="7"/>
-    <circle cx="70" cy="140" r="7"/><circle cx="100" cy="140" r="7"/><circle cx="130" cy="140" r="7"/><circle cx="160" cy="140" r="7"/><circle cx="190" cy="140" r="7"/>
-  </g>
-  <text x="130" y="195" text-anchor="middle" font-size="11">Fixed positions, vibrating</text>
-
-  <rect x="250" y="50" width="180" height="120" fill="#e0e7ff" stroke="#1e40af"/>
-  <text x="340" y="40" text-anchor="middle" font-weight="bold" fill="#1e40af">Liquid</text>
-  <g fill="#334155">
-    <circle cx="275" cy="85" r="7"/><circle cx="303" cy="100" r="7"/><circle cx="330" cy="80" r="7"/>
-    <circle cx="360" cy="100" r="7"/><circle cx="390" cy="85" r="7"/><circle cx="415" cy="100" r="7"/>
-    <circle cx="280" cy="130" r="7"/><circle cx="315" cy="135" r="7"/><circle cx="345" cy="120" r="7"/>
-    <circle cx="375" cy="135" r="7"/><circle cx="410" cy="125" r="7"/>
-  </g>
-  <text x="340" y="195" text-anchor="middle" font-size="11">Close together, moving past one another</text>
-
-  <rect x="460" y="50" width="220" height="120" fill="#e0e7ff" stroke="#1e40af"/>
-  <text x="570" y="40" text-anchor="middle" font-weight="bold" fill="#1e40af">Gas</text>
-  <g fill="#334155">
-    <circle cx="480" cy="75" r="5"/><circle cx="560" cy="100" r="5"/><circle cx="630" cy="80" r="5"/>
-    <circle cx="500" cy="140" r="5"/><circle cx="590" cy="150" r="5"/><circle cx="660" cy="145" r="5"/>
-    <circle cx="520" cy="90" r="5"/><circle cx="605" cy="75" r="5"/>
-  </g>
-  <text x="570" y="195" text-anchor="middle" font-size="11">Far apart, moving rapidly, randomly</text>
-</svg>
-
-<h2>14.2 Density</h2>
-<span class="eq">ρ = m / V &nbsp; (kg/m³)</span>
-<p>Method for a solid regular shape: measure mass and volume directly. For irregular objects, use a eureka can to measure displaced water volume. For liquids: measure mass of a known volume.</p>
-
-<h2>14.3 Internal Energy and Changes of State</h2>
-<p>Internal energy = total kinetic + potential energy of particles. Heating can increase KE (temperature rises) <em>or</em> break bonds during a change of state (temperature stays constant).</p>
-
-<span class="eq">E = m × c × ΔT &nbsp; (specific heat capacity)</span>
-<span class="eq">E = m × L &nbsp; (specific latent heat)</span>
-
-<div class="worked">
-Heat 2 kg of water by 30 °C (c = 4200): E = 2 × 4200 × 30 = <strong>252 000 J</strong>.<br>
-Melt 0.5 kg of ice at 0 °C (L_f = 334 000): E = 0.5 × 334 000 = <strong>167 000 J</strong>.
+<h2>1. Density</h2>
+<div class="definition">
+    <strong>Density</strong> is the mass of a substance per unit volume. Symbol: <code>ρ</code> (rho).<br><br>
+    <code>ρ = m / V</code><br><br>
+    where <code>ρ</code> = density (kg/m³ or g/cm³), <code>m</code> = mass (kg or g), <code>V</code> = volume (m³ or cm³).
 </div>
 
-<h2>14.4 Gas Pressure and Temperature</h2>
-<p>Gas particles collide with container walls, exerting pressure. Heating → faster particles → more frequent and harder collisions → higher pressure (at constant V). Compressing at constant T → smaller volume → more collisions per area → higher pressure (<strong>pV = constant</strong>).</p>
+<p>Density tells us how tightly packed the particles of a substance are. A denser material has more mass squeezed into the same volume. Water has a density of 1000 kg/m³; iron is about 8 times denser at 7874 kg/m³, which is why iron sinks in water. Air at sea level has a density of only 1.2 kg/m³, which is why balloons filled with helium (0.18 kg/m³) float upward.</p>
 
-<span class="eq">p₁V₁ = p₂V₂ &nbsp; (for fixed mass, constant T)</span>
+<h3>Unit Conversion</h3>
+<p>Density is commonly expressed in two units:</p>
+<ul>
+    <li><strong>kg/m³</strong> — SI unit (used for most calculations)</li>
+    <li><strong>g/cm³</strong — metric unit (often used in labs for smaller objects)</li>
+</ul>
 
-<div class="exam-tip">Kelvin temperatures are essential for gas laws: 0 °C ≈ 273 K.</div>
+<p>Conversion: <code>1 g/cm³ = 1000 kg/m³</code></p>
 
-<h2>14.5 Absolute Zero and the Kelvin Scale</h2>
+<p>Example: The density of water is 1.0 g/cm³, which equals 1000 kg/m³. Aluminium is 2.7 g/cm³, which equals 2700 kg/m³.</p>
+
+<h3>Why Objects Float or Sink</h3>
+<p>An object floats in a fluid if its density is less than the density of that fluid. An object sinks if its density is greater than the fluid's density. This is why oil (density ≈ 900 kg/m³) floats on water (1000 kg/m³), but iron (7874 kg/m³) sinks. Even though iron is much denser, a steel ship with many air-filled chambers has an average density less than water, so it floats.</p>
+
+<!-- SVG 1: Density comparison blocks -->
+<svg viewBox="0 0 800 320" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:800px;margin:20px auto;display:block;">
+    <text x="400" y="25" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e40af">Density: Same volume, different masses (and therefore different densities)</text>
+
+    <!-- Aluminium block -->
+    <rect x="80" y="80" width="120" height="120" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <text x="140" y="145" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">Volume:</text>
+    <text x="140" y="165" text-anchor="middle" font-size="12" fill="#1e40af">0.001 m³</text>
+
+    <text x="140" y="220" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e3a5f">Aluminium</text>
+    <text x="140" y="240" text-anchor="middle" font-size="11" fill="#1e3a5f">m = 2.7 kg</text>
+    <text x="140" y="258" text-anchor="middle" font-size="11" fill="#1e3a5f">ρ = 2700 kg/m³</text>
+
+    <!-- Water block -->
+    <rect x="340" y="80" width="120" height="120" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <text x="400" y="145" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">Volume:</text>
+    <text x="400" y="165" text-anchor="middle" font-size="12" fill="#1e40af">0.001 m³</text>
+
+    <text x="400" y="220" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e3a5f">Water</text>
+    <text x="400" y="240" text-anchor="middle" font-size="11" fill="#1e3a5f">m = 1.0 kg</text>
+    <text x="400" y="258" text-anchor="middle" font-size="11" fill="#1e3a5f">ρ = 1000 kg/m³</text>
+
+    <!-- Lead block -->
+    <rect x="600" y="80" width="120" height="120" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <text x="660" y="145" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">Volume:</text>
+    <text x="660" y="165" text-anchor="middle" font-size="12" fill="#1e40af">0.001 m³</text>
+
+    <text x="660" y="220" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e3a5f">Lead</text>
+    <text x="660" y="240" text-anchor="middle" font-size="11" fill="#1e3a5f">m = 11.3 kg</text>
+    <text x="660" y="258" text-anchor="middle" font-size="11" fill="#1e3a5f">ρ = 11300 kg/m³</text>
+</svg>
+
+<h3>Common Densities (at room temperature and 1 atm pressure)</h3>
+<table>
+    <tr>
+        <th>Material</th>
+        <th>Density (kg/m³)</th>
+        <th>Density (g/cm³)</th>
+    </tr>
+    <tr>
+        <td>Air</td>
+        <td>1.2</td>
+        <td>0.0012</td>
+    </tr>
+    <tr>
+        <td>Wood (pine)</td>
+        <td>~700</td>
+        <td>~0.7</td>
+    </tr>
+    <tr>
+        <td>Water</td>
+        <td>1000</td>
+        <td>1.0</td>
+    </tr>
+    <tr>
+        <td>Aluminium</td>
+        <td>2710</td>
+        <td>2.71</td>
+    </tr>
+    <tr>
+        <td>Iron</td>
+        <td>7874</td>
+        <td>7.87</td>
+    </tr>
+    <tr>
+        <td>Lead</td>
+        <td>11340</td>
+        <td>11.34</td>
+    </tr>
+</table>
+
+<h3>Worked Example 1 — Calculating Density</h3>
+<pre>
+Question: A solid metal block has a mass of 2 kg and a volume of 0.005 m³.
+          Calculate its density.
+
+Given:   m = 2 kg,   V = 0.005 m³
+Formula: ρ = m / V
+Working: ρ = 2 / 0.005
+         = 400 kg/m³
+
+Answer:  The density is 400 kg/m³ (or 0.4 g/cm³)
+
+Interpretation: This material is less dense than water (1000 kg/m³),
+                so a block of it would float in water.
+</pre>
+
+<div class="exam-tip">When calculating density, always check your units. If mass is in grams and volume in cm³, you get g/cm³. If mass is in kg and volume in m³, you get kg/m³. Examiners often ask you to convert between these units.</div>
+
+<h2>2. Core Practical: Density of Solids and Liquids</h2>
+<div class="apparatus">Balance, vernier callipers (or ruler), measuring cylinder, eureka can, beaker, water, selection of regular and irregular solids.</div>
+
+<h3>Method (regular solid)</h3>
+<ol>
+  <li>Measure mass on a balance.</li>
+  <li>Measure dimensions (length × width × height) to find volume.</li>
+  <li>ρ = m / V.</li>
+</ol>
+
+<h3>Method (irregular solid)</h3>
+<ol>
+  <li>Measure mass.</li>
+  <li>Fill eureka can to spout with water; immerse the object fully; collect the displaced water in a measuring cylinder.</li>
+  <li>Volume displaced = volume of object; calculate ρ.</li>
+</ol>
+
+<h3>Method (liquid)</h3>
+<ol>
+  <li>Measure mass of empty measuring cylinder.</li>
+  <li>Add a known volume of liquid; measure new mass.</li>
+  <li>Mass of liquid ÷ volume = density.</li>
+</ol>
+
+<span class="eq">ρ = m / V</span>
+
+<div class="exam-tip">Take readings from the bottom of the water meniscus at eye level. Measure dimensions 3× and mean to reduce random error.</div>
+
+<!-- ─── CP7 ─── -->
+
+<h2>3. Changes of State</h2>
+<div class="definition">
+    Matter exists in three <strong>states of matter</strong>: solid, liquid, and gas. These states differ in the arrangement and motion of their particles.
+</div>
+
+<!-- SVG 2: Particle arrangement in three states -->
+<svg viewBox="0 0 800 380" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:800px;margin:20px auto;display:block;">
+    <text x="400" y="25" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e40af">Particle arrangement in the three states of matter</text>
+
+    <!-- SOLID -->
+    <rect x="40" y="60" width="220" height="200" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+    <text x="150" y="85" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e40af">SOLID</text>
+
+    <!-- Solid particles: regular lattice -->
+    <circle cx="80" cy="110" r="6" fill="#2563eb" stroke="#1e40af" stroke-width="1"/>
+    <circle cx="120" cy="110" r="6" fill="#2563eb" stroke="#1e40af" stroke-width="1"/>
+    <circle cx="160" cy="110" r="6" fill="#2563eb" stroke="#1e40af" stroke-width="1"/>
+    <circle cx="200" cy="110" r="6" fill="#2563eb" stroke="#1e40af" stroke-width="1"/>
+
+    <circle cx="80" cy="150" r="6" fill="#2563eb" stroke="#1e40af" stroke-width="1"/>
+    <circle cx="120" cy="150" r="6" fill="#2563eb" stroke="#1e40af" stroke-width="1"/>
+    <circle cx="160" cy="150" r="6" fill="#2563eb" stroke="#1e40af" stroke-width="1"/>
+    <circle cx="200" cy="150" r="6" fill="#2563eb" stroke="#1e40af" stroke-width="1"/>
+
+    <circle cx="80" cy="190" r="6" fill="#2563eb" stroke="#1e40af" stroke-width="1"/>
+    <circle cx="120" cy="190" r="6" fill="#2563eb" stroke="#1e40af" stroke-width="1"/>
+    <circle cx="160" cy="190" r="6" fill="#2563eb" stroke="#1e40af" stroke-width="1"/>
+    <circle cx="200" cy="190" r="6" fill="#2563eb" stroke="#1e40af" stroke-width="1"/>
+
+    <!-- Springs between particles (regular pattern) -->
+    <line x1="80" y1="110" x2="120" y2="110" stroke="#1e40af" stroke-width="1" opacity="0.5"/>
+    <line x1="120" y1="110" x2="160" y2="110" stroke="#1e40af" stroke-width="1" opacity="0.5"/>
+    <line x1="160" y1="110" x2="200" y2="110" stroke="#1e40af" stroke-width="1" opacity="0.5"/>
+
+    <text x="150" y="220" text-anchor="middle" font-size="10" fill="#1e3a5f"><tspan font-weight="bold">Particles:</tspan> vibrate in fixed positions</text>
+    <text x="150" y="235" text-anchor="middle" font-size="10" fill="#1e3a5f"><tspan font-weight="bold">Forces:</tspan> very strong</text>
+    <text x="150" y="250" text-anchor="middle" font-size="10" fill="#1e3a5f"><tspan font-weight="bold">Spacing:</tspan> close, regular lattice</text>
+
+    <!-- LIQUID -->
+    <rect x="290" y="60" width="220" height="200" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+    <text x="400" y="85" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e40af">LIQUID</text>
+
+    <!-- Liquid particles: close but random -->
+    <circle cx="330" cy="110" r="6" fill="#2563eb" stroke="#1e40af" stroke-width="1"/>
+    <circle cx="365" cy="125" r="6" fill="#2563eb" stroke="#1e40af" stroke-width="1"/>
+    <circle cx="400" cy="115" r="6" fill="#2563eb" stroke="#1e40af" stroke-width="1"/>
+    <circle cx="430" cy="135" r="6" fill="#2563eb" stroke="#1e40af" stroke-width="1"/>
+    <circle cx="340" cy="160" r="6" fill="#2563eb" stroke="#1e40af" stroke-width="1"/>
+    <circle cx="375" cy="170" r="6" fill="#2563eb" stroke="#1e40af" stroke-width="1"/>
+    <circle cx="410" cy="155" r="6" fill="#2563eb" stroke="#1e40af" stroke-width="1"/>
+    <circle cx="440" cy="180" r="6" fill="#2563eb" stroke="#1e40af" stroke-width="1"/>
+    <circle cx="360" cy="200" r="6" fill="#2563eb" stroke="#1e40af" stroke-width="1"/>
+    <circle cx="400" cy="195" r="6" fill="#2563eb" stroke="#1e40af" stroke-width="1"/>
+
+    <!-- Arrows showing motion -->
+    <path d="M 330 110 L 335 105 M 335 105 L 330 110" stroke="#16a34a" stroke-width="1.5" fill="none" marker-end="url(#s2-arrowGreen)"/>
+    <path d="M 400 115 L 405 120 M 405 120 L 400 115" stroke="#16a34a" stroke-width="1.5" fill="none"/>
+
+    <text x="400" y="220" text-anchor="middle" font-size="10" fill="#1e3a5f"><tspan font-weight="bold">Particles:</tspan> slide past each other</text>
+    <text x="400" y="235" text-anchor="middle" font-size="10" fill="#1e3a5f"><tspan font-weight="bold">Forces:</tspan> weaker than solids</text>
+    <text x="400" y="250" text-anchor="middle" font-size="10" fill="#1e3a5f"><tspan font-weight="bold">Spacing:</tspan> close, but random</text>
+
+    <!-- GAS -->
+    <rect x="540" y="60" width="220" height="200" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+    <text x="650" y="85" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e40af">GAS</text>
+
+    <!-- Gas particles: widely spaced, random -->
+    <circle cx="570" cy="100" r="5" fill="#2563eb" stroke="#1e40af" stroke-width="1"/>
+    <circle cx="620" cy="85" r="5" fill="#2563eb" stroke="#1e40af" stroke-width="1"/>
+    <circle cx="680" cy="120" r="5" fill="#2563eb" stroke="#1e40af" stroke-width="1"/>
+    <circle cx="600" cy="160" r="5" fill="#2563eb" stroke="#1e40af" stroke-width="1"/>
+    <circle cx="650" cy="175" r="5" fill="#2563eb" stroke="#1e40af" stroke-width="1"/>
+    <circle cx="710" cy="150" r="5" fill="#2563eb" stroke="#1e40af" stroke-width="1"/>
+    <circle cx="580" cy="210" r="5" fill="#2563eb" stroke="#1e40af" stroke-width="1"/>
+
+    <!-- Arrows showing rapid motion -->
+    <path d="M 570 100 L 575 95" stroke="#dc2626" stroke-width="2" fill="none" marker-end="url(#s2-arrowRed)"/>
+    <path d="M 620 85 L 635 75" stroke="#dc2626" stroke-width="2" fill="none" marker-end="url(#s2-arrowRed)"/>
+    <path d="M 680 120 L 700 135" stroke="#dc2626" stroke-width="2" fill="none" marker-end="url(#s2-arrowRed)"/>
+    <path d="M 650 175 L 665 190" stroke="#dc2626" stroke-width="2" fill="none" marker-end="url(#s2-arrowRed)"/>
+
+    <text x="650" y="220" text-anchor="middle" font-size="10" fill="#1e3a5f"><tspan font-weight="bold">Particles:</tspan> fly apart rapidly</text>
+    <text x="650" y="235" text-anchor="middle" font-size="10" fill="#1e3a5f"><tspan font-weight="bold">Forces:</tspan> almost none</text>
+    <text x="650" y="250" text-anchor="middle" font-size="10" fill="#1e3a5f"><tspan font-weight="bold">Spacing:</tspan> far apart, random</text>
+
+    <defs>
+        <marker id="s2-arrowGreen" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#16a34a"/></marker>
+        <marker id="s2-arrowRed" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#dc2626"/></marker>
+    </defs>
+</svg>
+
+<h3>Changes of State</h3>
+<div class="definition">
+    A <strong>change of state</strong> occurs when matter converts between solid, liquid, and gas. The six main changes are:
+</div>
+
+<!-- SVG 3: State change diagram -->
+<svg viewBox="0 0 640 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Changes of state" style="width:100%;max-width:640px;margin:20px auto;display:block;">
+<text x="320" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Changes of state</text>
+<rect x="20" y="90" width="120" height="60" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="80" y="126" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">SOLID</text>
+<rect x="260" y="90" width="120" height="60" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="320" y="126" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">LIQUID</text>
+<rect x="500" y="90" width="120" height="60" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="560" y="126" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">GAS</text>
+<line x1="142" y1="105" x2="251" y2="105" stroke="#dc2626" stroke-width="2.5"/><polygon points="258,105 248,100.5 248,109.5" fill="#dc2626"/>
+<line x1="382" y1="105" x2="491" y2="105" stroke="#dc2626" stroke-width="2.5"/><polygon points="498,105 488,100.5 488,109.5" fill="#dc2626"/>
+<line x1="258" y1="135" x2="149" y2="135" stroke="#2563eb" stroke-width="2.5"/><polygon points="142,135 152,139.5 152,130.5" fill="#2563eb"/>
+<line x1="498" y1="135" x2="389" y2="135" stroke="#2563eb" stroke-width="2.5"/><polygon points="382,135 392,139.5 392,130.5" fill="#2563eb"/>
+<text x="200" y="95" text-anchor="middle" font-size="14" fill="#dc2626">melting</text>
+<text x="440" y="95" text-anchor="middle" font-size="14" fill="#dc2626">boiling</text>
+<text x="200" y="156" text-anchor="middle" font-size="14" fill="#2563eb">freezing</text>
+<text x="440" y="156" text-anchor="middle" font-size="14" fill="#2563eb">condensing</text>
+<path d="M 80 88 C 80 40, 560 40, 560 80" fill="none" stroke="#b45309" stroke-width="2.5"/>
+<polygon points="560,88 564.5,78 555.5,78" fill="#b45309"/>
+<text x="320" y="45" text-anchor="middle" font-size="14" fill="#b45309">sublimating (straight from solid to gas)</text>
+<text x="320" y="195" text-anchor="middle" font-size="13" fill="#6b7280">Red and orange: energy is transferred to the substance</text>
+<text x="320" y="214" text-anchor="middle" font-size="13" fill="#6b7280">Blue: energy is transferred away from it</text>
+</svg>
+
+<p><strong>Melting:</strong> solid → liquid. Heat is absorbed; particles gain kinetic energy and break free from fixed positions. Temperature rises until melting point, then stays constant during melting.</p>
+
+<p><strong>Freezing:</strong> liquid → solid. Heat is released; particles slow down and lock into a regular lattice. Temperature falls until freezing point, then stays constant during freezing.</p>
+
+<p><strong>Boiling/Evaporation:</strong> liquid → gas. Heat is absorbed; particles escape into gas phase. Temperature stays constant during boiling until all liquid has turned to gas.</p>
+
+<p><strong>Condensation:</strong> gas → liquid. Heat is released; gas particles slow down and cluster together. Temperature stays constant during condensation.</p>
+
+<p><strong>Sublimation:</strong> solid → gas (without melting first). Occurs in a few substances, e.g., dry ice (solid CO₂) sublimates at −78 °C at normal atmospheric pressure.</p>
+
+<p><strong>Deposition:</strong> gas → solid. Occurs when a gas is cooled directly to a solid, e.g., frost forming from water vapour in air.</p>
+
+<h3>Key Facts About State Changes</h3>
+<div class="definition">
+    <strong>Mass is conserved during a change of state.</strong> If 100 g of ice melts to form water, the water still has a mass of 100 g. No mass is gained or lost during melting, freezing, boiling, or condensation.
+</div>
+
+<div class="definition">
+    <strong>A change of state is a physical change, not a chemical change.</strong> The substance's identity does not change. Water (H₂O) remains water whether it is ice, liquid, or steam. No new substances are formed. The change is <strong>reversible</strong>—you can melt ice back to liquid water, then freeze it again to ice.
+</div>
+
+<div class="exam-tip">Do not confuse changes of state with chemical reactions. Melting ice is physical; burning wood is chemical. In exams, always be clear: "This is a physical change because the substance's identity (e.g., H₂O) has not changed."</div>
+
+<h2>4. Heating a System</h2>
+<div class="definition">
+    <strong>Internal energy</strong> is the total energy stored in a substance due to the motion and arrangement of its particles. It is the sum of:
+    <ul style="margin: 10px 0;">
+        <li><strong>Kinetic energy:</strong> energy due to the motion (vibration, sliding, flying) of particles</li>
+        <li><strong>Potential energy:</strong> energy stored in the bonds between particles (due to their separation and the forces between them)</li>
+    </ul>
+</div>
+
+<p><strong>How internal energy changes with temperature:</strong> Heating a substance increases the average kinetic energy of its particles, so they move faster (or vibrate more vigorously). This raises the internal energy and the temperature. Cooling decreases it.</p>
+
+<p><strong>How internal energy changes during a state change:</strong> During melting, boiling, or sublimation, the temperature stays constant, so the average kinetic energy does not change. However, the absorbed heat energy goes into breaking bonds between particles (increasing potential energy). After the state change, further heating again raises kinetic energy and temperature.</p>
+
+<div class="exam-tip">A key exam concept: energy input during a state change does NOT raise temperature; it breaks bonds. Think of it as "energy being stored in the new arrangement of particles" rather than "making them move faster."</div>
+
+<h2>5. Specific Heat Capacity</h2>
+<div class="definition">
+    <strong>Specific heat capacity</strong> is the amount of energy required to raise the temperature of 1 kg of a substance by 1 °C (or equivalently, 1 K).<br><br>
+    Symbol: <code>c</code>, measured in <strong>J/(kg°C)</strong> or <strong>J/(kg·K)</strong>
+</div>
+
+<div class="definition">
+    The relationship between energy, mass, temperature change, and specific heat capacity is:<br><br>
+    <code>ΔE = m c Δθ</code><br><br>
+    where <code>ΔE</code> = energy transferred (J), <code>m</code> = mass (kg), <code>c</code> = specific heat capacity (J/(kg°C)), <code>Δθ</code> = temperature change (°C or K).
+</div>
+
+<p>Rearranged forms:</p>
+<ul>
+    <li><code>m = ΔE / (c Δθ)</code> — find mass if you know energy and temperature change</li>
+    <li><code>c = ΔE / (m Δθ)</code> — find specific heat capacity</li>
+    <li><code>Δθ = ΔE / (m c)</code> — find temperature change</li>
+</ul>
+
+<h3>Specific Heat Capacity Values (Common Substances)</h3>
+<table>
+    <tr>
+        <th>Substance</th>
+        <th>Specific Heat Capacity (J/(kg°C))</th>
+    </tr>
+    <tr>
+        <td>Water</td>
+        <td>4200</td>
+    </tr>
+    <tr>
+        <td>Concrete</td>
+        <td>800</td>
+    </tr>
+    <tr>
+        <td>Aluminium</td>
+        <td>900</td>
+    </tr>
+    <tr>
+        <td>Iron</td>
+        <td>450</td>
+    </tr>
+    <tr>
+        <td>Copper</td>
+        <td>385</td>
+    </tr>
+</table>
+
+<h3>Worked Example 2 — Specific Heat Capacity Calculation</h3>
+<pre>
+Question: Calculate the energy needed to raise the temperature of 0.5 kg
+          of water from 20 °C to 100 °C.
+
+Given:   m = 0.5 kg,   Δθ = 100 − 20 = 80 °C,   c = 4200 J/(kg°C)
+Formula: ΔE = m c Δθ
+Working: ΔE = 0.5 × 4200 × 80
+         = 168 000 J
+         = 168 kJ
+
+Answer:  168 kJ (or 1.68 × 10⁵ J)
+
+Interpretation: It takes 168 kilojoules of energy to heat half a litre
+                of water from room temperature to boiling point.
+</pre>
+
+
+
+<h2>6. Specific Latent Heat</h2>
+<div class="definition">
+    <strong>Specific latent heat</strong> is the energy required to change the state of 1 kg of a substance without a change in temperature.<br><br>
+    Symbol: <code>L</code>, measured in <strong>J/kg</strong><br><br>
+    Formula: <code>E = m L</code><br><br>
+    where <code>E</code> = energy transferred (J), <code>m</code> = mass (kg), <code>L</code> = specific latent heat (J/kg).
+</div>
+
+<h3>Two Types of Latent Heat</h3>
+<div class="definition">
+    <strong>Specific latent heat of fusion (L<sub>f</sub>):</strong> Energy needed to convert solid to liquid (or vice versa) at constant temperature. For water at 0 °C: L<sub>f</sub> = 334 000 J/kg.
+</div>
+
+<div class="definition">
+    <strong>Specific latent heat of vaporisation (L<sub>v</sub>):</strong> Energy needed to convert liquid to gas (or vice versa) at constant temperature. For water at 100 °C: L<sub>v</sub> = 2 260 000 J/kg.
+</div>
+
+<p><strong>Why is L<sub>v</sub> > L<sub>f</sub>?</strong> During melting, particles need enough energy to escape their rigid lattice and slide past each other—bonds are partially broken. During boiling, particles must escape completely from the liquid and become widely spaced in the gas phase—bonds are almost entirely broken. Breaking more bonds requires more energy, so L<sub>v</sub> is typically 5–10 times larger than L<sub>f</sub>.</p>
+
+<h3>The Heating Curve: Temperature vs Energy Input</h3>
+<!-- SVG 4: Heating curve with plateaus -->
+<svg viewBox="0 0 660 370" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Heating curve for water" style="width:100%;max-width:660px;margin:20px auto;display:block;">
+<text x="330" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Heating curve for water</text>
+<line x1="80" y1="310" x2="633" y2="310" stroke="#1f2937" stroke-width="2"/><polygon points="640,310 630,305.5 630,314.5" fill="#1f2937"/><line x1="80" y1="310" x2="80" y2="57" stroke="#1f2937" stroke-width="2"/><polygon points="80,50 75.5,60 84.5,60" fill="#1f2937"/><text x="360" y="352" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Energy supplied</text><text transform="translate(34,180) rotate(-90)" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Temperature (°C)</text>
+<polyline points="90,290 150,245 260,245 370,110 560,110 620,70" fill="none" stroke="#2563eb" stroke-width="3"/>
+<line x1="80" y1="245" x2="150" y2="245" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="80" y1="110" x2="370" y2="110" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="72" y="250" text-anchor="end" font-size="14" fill="#1f2937">0</text>
+<text x="72" y="115" text-anchor="end" font-size="14" fill="#1f2937">100</text>
+<text x="128" y="290" text-anchor="start" font-size="14" fill="#1f2937">ice</text>
+<text x="205" y="235" text-anchor="middle" font-size="14" font-weight="bold" fill="#dc2626">melting</text>
+<text x="330" y="190" text-anchor="start" font-size="14" fill="#1f2937">liquid water</text>
+<text x="465" y="100" text-anchor="middle" font-size="14" font-weight="bold" fill="#dc2626">boiling</text>
+<text x="612" y="104" text-anchor="start" font-size="14" fill="#1f2937">steam</text>
+<text x="205" y="264" text-anchor="middle" font-size="12" fill="#6b7280">temperature constant</text>
+<text x="465" y="129" text-anchor="middle" font-size="12" fill="#6b7280">temperature constant</text>
+</svg>
+
+<p><strong>Key observations from the heating curve:</strong></p>
+
+<ul>
+    <li><strong>Sloped sections (ice warming, water warming, steam warming):</strong> Temperature rises as energy is added. Slope shows the relationship: steep slope = low specific heat capacity (temperature rises quickly); shallow slope = high specific heat capacity (temperature rises slowly). On a real heating curve (same mass, constant heating rate), liquid water's section is the shallowest because water has the highest specific heat capacity (about 4200 J/kg °C, roughly double that of ice or steam) &mdash; the sketch above is not to scale.</li>
+    <li><strong>Flat sections (melting plateau, boiling plateau):</strong> Temperature stays constant even though energy is being supplied. All the energy goes into breaking bonds and changing the state, not into raising kinetic energy.</li>
+    <li><strong>Length of plateaus:</strong> The boiling plateau is much longer than the melting plateau because L<sub>v</sub> >> L<sub>f</sub>—it takes far more energy to boil all the water than to melt all the ice.</li>
+</ul>
+
+<h3>Worked Example 3 — Melting Ice</h3>
+<pre>
+Question: How much energy is required to melt 0.2 kg of ice at 0 °C?
+
+Given:   m = 0.2 kg,   L_f = 334 000 J/kg
+Formula: E = m L_f
+Working: E = 0.2 × 334 000
+         = 66 800 J
+         = 66.8 kJ
+
+Answer:  66.8 kJ (or approximately 67 kJ)
+
+Note:    This energy converts ice to liquid water at 0 °C. The
+         temperature does NOT rise during melting.
+</pre>
+
+<h3>Worked Example 4 — Boiling Water</h3>
+<pre>
+Question: How much energy is needed to boil away 0.5 kg of water
+          at 100 °C?
+
+Given:   m = 0.5 kg,   L_v = 2 260 000 J/kg
+Formula: E = m L_v
+Working: E = 0.5 × 2 260 000
+         = 1 130 000 J
+         = 1.13 MJ
+
+Answer:  1.13 MJ (or 1 130 kJ, or 1.13 × 10⁶ J)
+
+Note:    Compare to the melting example: boiling half a kilogram of
+         water requires about 17 times more energy than melting 0.2 kg
+         of ice. This is because L_v >> L_f.
+</pre>
+
+<div class="exam-tip">In exam questions, watch out for the difference between heating a substance and changing its state. Heating raises temperature (use <code>ΔE = m c Δθ</code>); changing state keeps temperature constant (use <code>E = m L</code>). Read carefully to identify which process is happening.</div>
+
+<h2>7. Core Practical: Specific Heat Capacity and Melting Ice</h2>
+<div class="apparatus">Beaker (insulated with a lid), water, balance, low-voltage immersion heater and power supply, joulemeter (or ammeter, voltmeter and stopwatch), thermometer; crushed ice, boiling tube or small beaker, larger beaker of water as a water bath, Bunsen burner, tripod and gauze, stopwatch.</div>
+
+<h3>Method — specific heat capacity of water</h3>
+<ol>
+  <li>Measure the mass <em>m</em> of the water: weigh the empty beaker, add water and weigh again.</li>
+  <li>Insulate the beaker and fit a lid. Put the immersion heater and thermometer into the water.</li>
+  <li>Record the initial temperature T₁ and zero the joulemeter.</li>
+  <li>Switch on the heater. Stir gently and heat until the temperature has risen by about 10&ndash;20 °C.</li>
+  <li>Switch off; the temperature may continue to rise briefly — record maximum T₂ and the joulemeter reading E.</li>
+  <li>Specific heat capacity c = E / (m × ΔT), where ΔT = T₂ − T₁.</li>
+</ol>
+
+<span class="eq">ΔQ = m × c × Δθ</span>
+
+<h3>Method — melting ice</h3>
+<ol>
+  <li>Put crushed ice in a boiling tube with a thermometer and record its starting temperature (below 0 °C if taken straight from a freezer).</li>
+  <li>Stand the tube in a beaker of water and heat the water bath gently with the Bunsen burner.</li>
+  <li>Stir and record the temperature every 30 s until all the ice has melted and the water has warmed for a few more minutes.</li>
+  <li>Plot temperature against time.</li>
+</ol>
+
+<h3>Analysis</h3>
+<ul>
+  <li>The accepted value for water is about 4200 J/kg °C.</li>
+  <li>The melting graph rises to 0 °C, stays flat while the ice melts, then rises again. On the flat section energy is still being supplied, but it breaks bonds between particles (latent heat of fusion) instead of raising the temperature.</li>
+</ul>
+
+<h3>Errors and Improvements</h3>
+<ul>
+  <li>Some energy is lost to the surroundings → calculated c is <strong>too high</strong>.</li>
+  <li>Improve with insulation, a lid, and a smaller ΔT rise.</li>
+  <li>Stir the water so the thermometer reads the average temperature, not a hot spot near the heater.</li>
+</ul>
+
+<div class="safety">Heater gets hot — don't touch it when live, and only switch it on when it is fully under water. Take care with the Bunsen burner and hot water bath; wear eye protection.</div>
+
+<!-- ─── CP8 ─── -->
+
+<h2>8. Gas Pressure and Temperature</h2>
+<div class="definition">
+    In a gas, particles are widely spaced and move rapidly in random directions. They collide with each other and with container walls. The temperature of a gas is directly related to the average kinetic energy of its particles.
+</div>
+
+<p><strong>Relationship between temperature and particle motion:</strong></p>
+<ul>
+    <li><strong>Higher temperature:</strong> Particles move faster; average kinetic energy is higher</li>
+    <li><strong>Lower temperature:</strong> Particles move slower; average kinetic energy is lower</li>
+    
+</ul>
+
+<h3>Gas Pressure</h3>
+<div class="definition">
+    <strong>Pressure</strong> in a gas is caused by particles colliding with the container walls and exerting a force on them. Higher frequency and harder collisions = higher pressure.
+</div>
+
+<!-- SVG 5: Gas pressure (particles hitting walls) -->
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:800px;margin:20px auto;display:block;">
+    <text x="400" y="25" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e40af">Gas pressure: particles colliding with container walls</text>
+
+    <!-- Container (box) -->
+    <rect x="100" y="60" width="600" height="280" fill="none" stroke="#1a1a2e" stroke-width="3"/>
+
+    <!-- Particles (circles) with random positions -->
+    <circle cx="180" cy="100" r="5" fill="#2563eb"/>
+    <circle cx="350" cy="80" r="5" fill="#2563eb"/>
+    <circle cx="620" cy="110" r="5" fill="#2563eb"/>
+    <circle cx="150" cy="200" r="5" fill="#2563eb"/>
+    <circle cx="400" cy="180" r="5" fill="#2563eb"/>
+    <circle cx="680" cy="220" r="5" fill="#2563eb"/>
+    <circle cx="250" cy="280" r="5" fill="#2563eb"/>
+    <circle cx="500" cy="300" r="5" fill="#2563eb"/>
+    <circle cx="120" cy="320" r="5" fill="#2563eb"/>
+    <circle cx="700" cy="280" r="5" fill="#2563eb"/>
+
+    <!-- Velocity vectors (arrows showing motion) -->
+    <path d="M 180 100 L 200 90" stroke="#dc2626" stroke-width="2" fill="none" marker-end="url(#s5-arrowRed)"/>
+    <path d="M 350 80 L 380 95" stroke="#dc2626" stroke-width="2" fill="none" marker-end="url(#s5-arrowRed)"/>
+    <path d="M 620 110 L 640 125" stroke="#dc2626" stroke-width="2" fill="none" marker-end="url(#s5-arrowRed)"/>
+    <path d="M 150 200 L 130 210" stroke="#dc2626" stroke-width="2" fill="none" marker-end="url(#s5-arrowRed)"/>
+    <path d="M 400 180 L 420 160" stroke="#dc2626" stroke-width="2" fill="none" marker-end="url(#s5-arrowRed)"/>
+    <path d="M 680 220 L 695 245" stroke="#dc2626" stroke-width="2" fill="none" marker-end="url(#s5-arrowRed)"/>
+    <path d="M 250 280 L 235 300" stroke="#dc2626" stroke-width="2" fill="none" marker-end="url(#s5-arrowRed)"/>
+    <path d="M 500 300 L 525 315" stroke="#dc2626" stroke-width="2" fill="none" marker-end="url(#s5-arrowRed)"/>
+    <path d="M 120 320 L 105 335" stroke="#dc2626" stroke-width="2" fill="none" marker-end="url(#s5-arrowRed)"/>
+    <path d="M 700 280 L 715 265" stroke="#dc2626" stroke-width="2" fill="none" marker-end="url(#s5-arrowRed)"/>
+
+    <!-- Collision indicators (on walls) -->
+    <!-- Left wall collisions -->
+    <circle cx="100" cy="140" r="6" fill="none" stroke="#f59e0b" stroke-width="2"/>
+    <text x="90" y="145" text-anchor="end" font-size="10" fill="#f59e0b" font-weight="bold">Collision</text>
+
+    <circle cx="100" cy="240" r="6" fill="none" stroke="#f59e0b" stroke-width="2"/>
+    <text x="75" y="245" text-anchor="end" font-size="10" fill="#f59e0b" font-weight="bold">Force on wall</text>
+
+    <!-- Right wall collision -->
+    <circle cx="700" cy="150" r="6" fill="none" stroke="#f59e0b" stroke-width="2"/>
+    <text x="720" y="155" text-anchor="start" font-size="10" fill="#f59e0b" font-weight="bold">Collision</text>
+
+    <!-- Top wall collision -->
+    <circle cx="350" cy="60" r="6" fill="none" stroke="#f59e0b" stroke-width="2"/>
+    <text x="350" y="45" text-anchor="middle" font-size="10" fill="#f59e0b" font-weight="bold">Force</text>
+
+    <!-- Labels -->
+    <text x="400" y="365" text-anchor="middle" font-size="11" fill="#1e3a5f">Pressure = total force / area = effect of particle collisions</text>
+    <text x="400" y="385" text-anchor="middle" font-size="10" fill="#666">More collisions (higher T or lower V) → higher pressure</text>
+
+    <defs>
+        <marker id="s5-arrowRed" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#dc2626"/></marker>
+    </defs>
+</svg>
+
+<h3>Effect of Temperature on Pressure (at Constant Volume)</h3>
+<p>If you heat a gas in a rigid container (constant volume):</p>
+
+<ul>
+    <li><strong>Temperature increases:</strong> Particles move faster</li>
+    <li><strong>More frequent collisions:</strong> Each particle hits the walls more often</li>
+    <li><strong>Harder collisions:</strong> Each impact transfers more momentum to the walls</li>
+    <li><strong>Result:</strong> Pressure increases</li>
+</ul>
+
+<div class="definition">
+    If the <strong>volume</strong> of a gas is kept the same, <strong>increasing its temperature increases its pressure</strong>.
+</div>
+
+<!-- SVG 6: P vs T graph (constant volume) -->
+
+
+<p><strong>Why does pressure increase with temperature?</strong> At a molecular level, higher temperature means faster particle motion. Faster particles hit the walls more frequently and with greater force, producing a higher pressure. This relationship only works if volume is held constant—if the container can expand, the volume change also affects pressure.</p>
+
+<div class="exam-tip">A question on this usually wants three linked points: the particles have <strong>more kinetic energy</strong> and move faster; they hit the walls <strong>more often</strong>; and each collision exerts a <strong>greater force</strong>. So the total force on the walls goes up, and pressure goes up. The volume must stay the same for this to be a fair explanation.</div>
+
+<h2>9. Absolute Zero and the Kelvin Scale</h2>
 <p>As a gas cools, its particles slow down and its pressure falls. <strong>Absolute zero</strong> is −273 °C, or 0 K, where the particles have the least possible energy and the gas would exert no pressure.</p>
 <ul>
   <li>Temperature in kelvin = temperature in °C + 273</li>
@@ -110,13 +654,14 @@ Melt 0.5 kg of ice at 0 °C (L_f = 334 000): E = 0.5 × 334 000 = <strong>167 00
 </ul>
 <p>A change of 1 K is the same size as a change of 1 °C. The average kinetic energy of the particles is directly proportional to the temperature in kelvin.</p>
 
-<h2>Key Points Summary</h2>
+<h2>10. Key Points Summary</h2>
 <ul>
-  <li>Solid → liquid → gas: particles spread out, move faster.</li>
-  <li>ρ = m/V — know a method for solids/liquids.</li>
-  <li>Specific heat (E = mcΔT) for temperature change.</li>
-  <li>Latent heat (E = mL) for change of state — no ΔT.</li>
-  <li>Boyle's law: pV = constant at constant T.</li>
+  <li>Density = mass ÷ volume.</li>
+  <li>Mass is conserved in a change of state, and the change is physical: it can be reversed.</li>
+  <li>ΔQ = m × c × Δθ when the temperature changes. Q = m × L when the state changes.</li>
+  <li>Temperature stays constant during a change of state.</li>
+  <li>Heating a gas at constant volume makes its particles faster, so the pressure rises.</li>
+  <li>Absolute zero is −273 °C or 0 K. Kelvin = °C + 273.</li>
 </ul>
 
 </div>
