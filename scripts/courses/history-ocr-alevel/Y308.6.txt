@@ -1,0 +1,55 @@
+# Philip II and Catholicism in Spain, 1556-1598
+## green
+@Y208.2.green 1-3,7-10,12,13,15-19
+Which rulers set up the Spanish Inquisition in 1478 to 1480? | Ferdinand and Isabella | Charles V and Isabella | Philip II and Mary I | Joanna and Philip I
+Who were conversos? | Christians of Jewish descent | Christians of Muslim descent | Protestants living in Seville | Priests who had left the Church
+Which group was expelled from Spain in 1492? | Jews who would not be baptised | Muslims who lived in Granada | Lutherans who lived in Seville | Gypsies who came from Navarre
+Who were the alumbrados? | Mystics who trusted inner light and were suspected of heresy | Officials who carried the torches at each auto de fe | Nobles who refused to pay the Church's new income tax | Soldiers who guarded the king at the palace of the Escorial
+What did Philip forbid most Spanish students to do in 1559? | Study at foreign universities | Read any book in Spanish | Learn Greek and Hebrew | Become a priest or monk
+Which revolt began in the mountains of Granada at the end of 1568? | The Morisco revolt | The Comuneros revolt | The Germanía | The Aragonese revolt
+## amber
+@Y208.2.amber 1-3,5,6,9-11,14-17,19,20
+Why did many Spaniards fear conversos? | They were suspected of keeping Jewish customs and resented for their success | They were known to be Lutherans and had been sent to Spain by the Germans | They were the poorest group and had caused most of the riots in the cities | They had fought for the king of Granada and had asked the Turks to invade
+Why did humanism come under suspicion in Spain after the 1520s? | Critics linked the ideas of Erasmus with Luther and with the alumbrados | Humanists had asked the crown to end the monarchy and to close the Cortes | Erasmus had visited Spain and had led an attack on the Inquisition there | Humanists had refused to learn Latin and wished to use Arabic in its place
+Why did the Pragmatic of 1567 anger the Moriscos? | It banned their language, dress and customs | It ordered them to leave Spain within a week | It made them serve in the army of Flanders | It forced them to move to the city of Madrid
+What happened to the Moriscos of Granada after the revolt? | Tens of thousands were moved to other parts of Castile | All of them were sent at once by ship to North Africa | They were allowed to return to the practice of Islam | They were given land and offices in the city of Toledo
+Why was the setting up of new bishoprics in the Netherlands in 1559 to 1561 opposed? | Nobles and abbots feared a loss of power and a harsher Inquisition | Nobles and abbots wanted more bishops than the king was ready to give | The people were mostly Muslims and wished to have no bishops at all | The Pope refused to agree, and he had threatened the king with war
+What did the title "Most Catholic King" imply for Philip? | A duty to defend the faith at home and abroad | A right to choose and to dismiss the Pope | A promise to live as a monk in his palace | A claim to be the head of a new Church
+## red
+@Y208.2.red 1-4,6-9
+How far did fear explain Philip's religious policy? | Fear of heresy and of rebellion was important, though sincere faith and royal control mattered too | Fear explained nothing, since there had been no Protestants or Moriscos in Spain during his reign | Fear was the only motive, since Philip himself had no interest in religion, prayer or the Church | Fear of the Pope explained everything, since Rome had chosen all of his ministers and bishops
+How far did Philip deserve to be called "the most Catholic monarch"? | His devotion was real, but he often served Church and crown together and resisted papal orders | He deserved it fully, since he had obeyed each order that was sent to him by every pope | He did not deserve it, since he had allowed Protestants to worship freely in Spanish cities | He did not deserve it, since he had closed the Inquisition and ended the work of the Jesuits
+## w-green
+O4 | groups investigated by the Inquisition in Spain. | Conversos; Moriscos; Protestants; Alumbrados; Old Christians
+O4 | actions taken by Philip II against heresy in 1558 to 1559. | Autos; Censorship; Students; Index; Carranza
+O4 | ways in which Philip II supported Catholic reform in Spain. | Trent; Bishops; Seminaries; Orders; Councils
+O6 | people important in Spanish religion under Philip II. | Valdés; Carranza; Quiroga; Teresa; John of the Cross; Pius V; Ribera
+## w-amber
+P10 | Explain why the Inquisition had wide support in Spain. | Unity; Fear; Crown; Custom; Outsiders
+P10 | Explain why the Moriscos revolted in 1568. | Pragmatic; Silk; Land; Inquisition; Clergy
+P10 | Explain why Philip II quarrelled with the papacy. | Appointments; Money; Carranza; Trent; War
+P10 | Explain why Protestantism made so little progress in Spain. | Inquisition; Cisneros; Isolation; Unity; Crown
+## w-red
+C30 | the Inquisition in the Spain of Philip II ~ The Inquisition closed the mind of Spain. A country that had welcomed Erasmus learned to look over its shoulder. Students were called home, books were burned and even an archbishop could vanish into a cell for seventeen years. Fear, and not faith, kept Spain Catholic. ~ Most Spaniards never saw an inquisitor. A few dozen judges had to cover the whole land, and they spent most of their time on swearing, bigamy and foolish talk in taverns. They sent far fewer people to the fire than secular courts did elsewhere. Spain stayed Catholic because its people wished to be. | Passage A: repression and fear; support: 1559, Index, Carranza; Passage B: limited and popular; support: numbers, types of case, familiars; Judgement
+E25 | Philip II's religious policies in Spain were driven by political needs more than by faith. | Politics: crown control, Moriscos, papal quarrels; Faith: Trent, devotion, autos; weigh the debate; Judgement
+## practice
+C30 | Philip II and the Moriscos ~ The war in the Alpujarras was a crime of policy. For forty years the Moriscos had paid for the right to be left in peace. Then in a single law the crown took away their speech, their dress and the names of their children. The revolt was the last answer of a people who had been given no other. ~ Philip had reason to be afraid. The Turkish fleet ruled half the sea, corsairs raided the coast and the Moriscos had cousins in Algiers. Fifty years of baptism had produced few true Christians. A king who had left such a people on his southern shore would have been thought a fool. | Passage A: cruel policy caused revolt; support: Pragmatic 1567, silk tax; Passage B: security; support: Ottoman threat, failed conversion; Judgement
+C30 | Philip II's personal faith ~ The Escorial tells the truth about its builder. At its heart is not a throne but an altar, and from his bed the king could see the priest at Mass. He said that he would lose all his states and a hundred lives rather than rule over heretics, and he lived as if he meant it. ~ Philip prayed like a monk and governed like a lawyer. He kept back papal letters, drew a fortune from the Church and let his own archbishop rot while Rome protested. When faith and interest pulled apart he always found that God was on the side of interest. | Passage A: sincere faith; support: Escorial, letter of 1566; Passage B: royal interest; support: Carranza, Church income, papal bulls; Judgement
+C30 | Catholic reform in Spain ~ Under Philip Spain became the model of Catholic renewal. Every bishop he named was learned, and most of them lived in their dioceses. More than twenty seminaries were opened, and local councils carried Trent to every province. No other king did so much. ~ Look beyond Toledo and the picture fades. In the hills of Galicia and Asturias Jesuits spoke of "the Indies of Spain", where people knew neither prayer nor priest. Reform was a thing of the cities. In 1598 it had hardly begun in thousands of villages. | Passage A: success; support: bishops, seminaries, synods; Passage B: limits; support: remote areas, ignorance; Judgement
+O4 | features of an auto de fe. | Procession; Sermon; Sentences; Penance; Crowd
+O4 | effects of the Morisco revolt. | Deaths; Removal; Land; Suspicion; Don John
+O4 | features of Spanish humanism before 1559. | Alcalá; Erasmus; Bible; Critics; Trials
+O6 | events in Spanish religious history from 1478 to 1598. | 1478; 1492; 1502; 1558; 1559; 1564; 1568; 1570
+P10 | Explain why purity of blood laws spread. | Conversos; Honour; Church; Jealousy; Toledo
+P10 | Explain why the Carranza case lasted so long. | Valdés; Rome; King; Pride; Income
+P10 | Explain why Philip II accepted the decrees of Trent with conditions. | Rights; Bishops; Pope; Faith; Law
+P10 | Explain why foreigners were often suspected of heresy in Spain. | Lutherans; Ports; Books; Sailors; War
+E25 | Protestantism was never a serious threat to Philip II in Spain. | For: numbers; Against: fear, status of suspects; Judgement
+E25 | The treatment of the Moriscos was Philip II's greatest failure in religious policy. | For: revolt; Against: Netherlands, ignorance; Judgement
+E25 | The Inquisition was the crown's most useful tool in Spain. | For: all kingdoms; Against: limits, Aragon; Judgement
+E25 | Philip II completed the work of Ferdinand and Isabella in religion. | For: unity; Against: Trent, Moriscos; Judgement
+E25 | Philip II did more for the Catholic Church than the Church did for him. | For: war, Trent; Against: money, unity; Judgement
+E25 | Spanish Catholicism was in good health by 1598. | For: bishops, mystics; Against: villages, Moriscos; Judgement
+E25 | Hostility to foreigners and outsiders shaped Spanish religion more than Catholic reform did. | For: conversos, 1559; Against: Trent, orders; Judgement
+E25 | Philip II was the leading champion of the Catholic Reformation. | For: Spain, Lepanto; Against: popes, own interest; Judgement
+E25 | Humanism had been destroyed in Spain by 1598. | For: Index; Against: scholars, Escorial library; Judgement

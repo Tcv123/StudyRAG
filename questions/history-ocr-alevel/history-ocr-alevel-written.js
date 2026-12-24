@@ -15448,6 +15448,552 @@ const HISTORY_OCR_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "Y308.1": {
+  "green": [
+   {
+    "q": "Outline two abuses in the Church in the 1490s.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Simony\n• Pluralism\n• Absenteeism\n• Nepotism\n• Ignorance",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two signs of Catholic reform before 1517.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Cisneros\n• Savonarola\n• Oratory\n• Observants\n• Humanists",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two methods used to revive Catholicism.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Schools\n• Preaching\n• Orders\n• Art\n• Missions",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three reformers or reforming groups before 1545.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Savonarola\n• Cisneros\n• Erasmus\n• Contarini\n• Theatines\n• Capuchins\n• Ursulines",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the papacy was slow to begin reform.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Politics\n• Money\n• Councils\n• Medici\n• Italy",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why reform began early in Spain.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Isabella\n• Cisneros\n• Crown rights\n• Friars\n• University",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why hopes of reunion with Protestants failed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Regensburg\n• Communion\n• Authority\n• Princes\n• Deaths",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the laity supported Catholic revival.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Devotion\n• Confraternities\n• Saints\n• Schools\n• Charity",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Catholic Reformation was mainly a reaction to the Protestant Reformation in the years 1492 to 1610.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Trent, Inquisition, Index\n• Against: Cisneros, orders, Erasmus\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The support of Catholic rulers was the most important factor in Catholic revival in the years 1492 to 1610.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Spain, Bavaria, Poland\n• Against: papacy, Trent, orders, laity\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y308.2": {
+  "green": [
+   {
+    "q": "Outline two features of the Society of Jesus.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Obedience\n• Schools\n• Missions\n• Exercises\n• General",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reforms of the papacy in the later sixteenth century.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Congregations\n• Nuncios\n• Catechism\n• Missal\n• Austerity",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of the Index and the Roman Inquisition.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• 1542\n• Cardinals\n• Books\n• Trials\n• Italy",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three religious orders or groups linked with Catholic reform.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Theatines\n• Capuchins\n• Ursulines\n• Jesuits\n• Oratorians\n• Carmelites\n• Barnabites",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Jesuits were so effective.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Training\n• Obedience\n• Schools\n• Elites\n• Flexibility",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Roman Inquisition was set up in 1542.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Protestants\n• Regensburg\n• Carafa\n• Italy\n• Spain",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why new religious orders appeared in the early sixteenth century.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Devotion\n• Poor\n• Clergy\n• Education\n• Example",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why papal authority was stronger by 1610 than in 1540.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Trent\n• Curia\n• Nuncios\n• Jesuits\n• Books",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Council of Trent was the most important institution in the reform of the Catholic Church in the years 1492 to 1610.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: doctrine, discipline\n• Against: papacy, Jesuits, orders, Inquisition\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The new religious orders did more than the papacy to reform the Church in the years 1492 to 1610.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Jesuits, Theatines, Capuchins\n• Against: Paul III, Pius V, Sixtus V\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y308.3": {
+  "green": [
+   {
+    "q": "Outline two contributions of Ignatius Loyola.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Exercises\n• Jesuits\n• Schools\n• Missions\n• Obedience",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two actions of Paul III in support of reform.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Consilium\n• Jesuits\n• Inquisition\n• Trent\n• Cardinals",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of Carlo Borromeo's work in Milan.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Residence\n• Visits\n• Seminaries\n• Synods\n• Plague",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three popes who took part in Catholic reform.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Paul III\n• Paul IV\n• Pius IV\n• Pius V\n• Gregory XIII\n• Sixtus V\n• Clement VIII",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Loyola was important to the Catholic revival.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Exercises\n• Order\n• Schools\n• Pope\n• Example",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Teresa of Ávila met opposition.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Women\n• Mysticism\n• Convents\n• Family\n• Inquisition",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Charles V wanted a general council.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Lutherans\n• Empire\n• Abuses\n• Unity\n• Power",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Pius V was an effective reformer.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Example\n• Trent\n• Missal\n• Curia\n• Discipline",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Ignatius Loyola did more than any other individual to revive the Catholic Church in the years 1492 to 1610.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Jesuits\n• Against: Paul III, Pius V, Borromeo, Philip II\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Popes were more important than other individuals in the Catholic Reformation in the years 1492 to 1610.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Paul III, Pius IV, Pius V, Sixtus V\n• Against: Loyola, Teresa, Cisneros, rulers\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y308.4": {
+  "green": [
+   {
+    "q": "Outline two regions won back or kept for Catholicism by 1610.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Poland\n• Bavaria\n• Southern Netherlands\n• Austria\n• France",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of Catholic art and music after Trent.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Emotion\n• Clarity\n• Saints\n• Baroque\n• Palestrina",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two obstacles to Catholic reform.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Rulers\n• Money\n• War\n• Clergy\n• Custom",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three places reached by Catholic missions.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Mexico\n• Peru\n• Brazil\n• India\n• Japan\n• China\n• Philippines",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Catholic revival succeeded in Poland.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Kings\n• Jesuits\n• Nobles\n• Divided Protestants\n• Toleration",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the decrees of Trent met opposition from Catholic rulers.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Rights\n• Appointments\n• Tax\n• Courts\n• France",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why missions overseas had limited success.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Language\n• Rulers\n• Force\n• Numbers\n• Old beliefs",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why art was important to Catholic revival.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Teach\n• Emotion\n• Saints\n• Rome\n• Trent",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Catholic Reformation had its greatest success in Spain in the years 1492 to 1610.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: bishops, orders, unity\n• Against: Italy, Poland, Bavaria\n• Limits\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The Catholic Reformation had little effect on the religious life of ordinary people in the years 1492 to 1610.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: visitations, ignorance\n• Against: catechism, confraternities, schools\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y308.5": {
+  "green": [
+   {
+    "q": "Outline two decrees on doctrine made at Trent.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Tradition\n• Justification\n• Sacraments\n• Mass\n• Purgatory",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two decrees on discipline made at Trent.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Residence\n• Seminaries\n• Visits\n• Preaching\n• Pluralism",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons why the Council was delayed.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Popes\n• War\n• France\n• Place\n• Germany",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three people who influenced the Council.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Paul III\n• Julius III\n• Pius IV\n• Morone\n• Pole\n• Charles V\n• Lorraine\n• Laínez",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Paul III called the Council of Trent.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Protestants\n• Charles V\n• Crépy\n• Reform\n• Regensburg",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Council met in three separate periods.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Plague\n• War\n• Paul IV\n• Politics\n• Pius IV",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Council nearly broke down in 1562 to 1563.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Residence\n• Spain\n• France\n• Pope\n• Vote",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the decrees were not put into effect everywhere at once.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Rulers\n• Money\n• Chapters\n• Priests\n• Distance",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: The Fathers of Trent saved the Catholic Church. When they met, no one could say for certain what a Catholic must believe about grace or the Mass. When they left, every bishop had an answer that he could teach and a list of duties that he had to perform. The seminary alone was worth the eighteen years. The confident Church of 1600 was their creation.\nPassage B: Paper decrees reform nobody. For decades after 1563 most dioceses had no seminary, and many bishops still found reasons to live elsewhere. Kings chose what suited them and forgot the rest. What revived the Church was a small army of Jesuits, friars and holy men and women, most of whom had begun their work without waiting for a council.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the achievement of the Council of Trent",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: Trent central\n• Support: doctrine, residence, seminaries, Catechism\n• Passage B: limited effect, orders mattered more\n• Support: slow seminaries, France, Jesuits 1540, Capuchins\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"Papal interests prevented the Council of Trent from bringing about real reform.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: legates, delay, unsettled power, Curia left alone\n• Against: residence, seminaries, enforcement by popes\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
+ "Y308.6": {
+  "green": [
+   {
+    "q": "Outline two groups investigated by the Inquisition in Spain.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Conversos\n• Moriscos\n• Protestants\n• Alumbrados\n• Old Christians",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two actions taken by Philip II against heresy in 1558 to 1559.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Autos\n• Censorship\n• Students\n• Index\n• Carranza",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two ways in which Philip II supported Catholic reform in Spain.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Trent\n• Bishops\n• Seminaries\n• Orders\n• Councils",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three people important in Spanish religion under Philip II.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Valdés\n• Carranza\n• Quiroga\n• Teresa\n• John of the Cross\n• Pius V\n• Ribera",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Inquisition had wide support in Spain.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Unity\n• Fear\n• Crown\n• Custom\n• Outsiders",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Moriscos revolted in 1568.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Pragmatic\n• Silk\n• Land\n• Inquisition\n• Clergy",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Philip II quarrelled with the papacy.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Appointments\n• Money\n• Carranza\n• Trent\n• War",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Protestantism made so little progress in Spain.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Inquisition\n• Cisneros\n• Isolation\n• Unity\n• Crown",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: The Inquisition closed the mind of Spain. A country that had welcomed Erasmus learned to look over its shoulder. Students were called home, books were burned and even an archbishop could vanish into a cell for seventeen years. Fear, and not faith, kept Spain Catholic.\nPassage B: Most Spaniards never saw an inquisitor. A few dozen judges had to cover the whole land, and they spent most of their time on swearing, bigamy and foolish talk in taverns. They sent far fewer people to the fire than secular courts did elsewhere. Spain stayed Catholic because its people wished to be.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the Inquisition in the Spain of Philip II",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: repression and fear\n• Support: 1559, Index, Carranza\n• Passage B: limited and popular\n• Support: numbers, types of case, familiars\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"Philip II's religious policies in Spain were driven by political needs more than by faith.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• Politics: crown control, Moriscos, papal quarrels\n• Faith: Trent, devotion, autos\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
+ "Y308.7": {
+  "green": [
+   {
+    "q": "Outline two reasons for religious tension in France before 1572.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Calvinism\n• Vassy\n• Preachers\n• Edicts\n• Images",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two Catholic reactions to the massacre.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Gregory\n• Medal\n• Philip\n• Vasari\n• Emperor",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two effects of the massacre on Protestants in Europe.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Fear\n• Refugees\n• Pamphlets\n• Alliances\n• Resistance",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three people or groups blamed for the massacre.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Catherine\n• Charles IX\n• Anjou\n• Guise\n• Spain\n• Preachers\n• Crowd",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Huguenots were feared by many French Catholics.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Nobles\n• Images\n• Armies\n• Foreigners\n• God",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the peace policy of the crown had failed by August 1572.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Trust\n• Guise\n• Marriage\n• Netherlands\n• Paris",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the massacre was welcomed in Rome and Madrid.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Heresy\n• Dutch\n• Coligny\n• Plot\n• Hope",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why ordinary Parisians took part in the killing.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Sermons\n• Prices\n• King\n• Militia\n• Greed",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: The people of Paris killed for God. They had been taught that heresy was a disease in the body of the city, and that God would strike the whole body unless it was cut out. When a dry hawthorn bush in a cemetery burst into flower on the day of the killing, crowds ran to see it, and took it as a sign that heaven was pleased.\nPassage B: It began in a council chamber and not in a church. A few frightened people around a weak king decided to be rid of their enemies before their enemies could be rid of them. Coligny died because of the Netherlands and because of a duke's murder nine years before. The mob came later, to a feast that politics had prepared.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of religion as the cause of the massacre",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: popular faith\n• Support: sermons, Gastines, hawthorn\n• Passage B: court politics\n• Support: council, Guise feud, war with Spain\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"The massacre was more important for its effects on Catholic Europe than for its effects on France.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• Europe: Rome, Spain, Dutch, propaganda\n• France: war, theory, crown, Huguenots\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
  "Y310.1": {
   "green": [
    {

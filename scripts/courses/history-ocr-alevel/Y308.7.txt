@@ -1,0 +1,51 @@
+# The St Bartholomew's Day Massacre and Catholic Europe, 1572
+## green
+@Y310.6.green 1-5,7-9,11-20
+Which Pope reigned when the massacre took place? | Gregory XIII | Paul III | Pius IV | Clement VIII
+Which artist painted frescoes of the massacre for the Vatican? | Giorgio Vasari | Michelangelo | Caravaggio | Raphael
+## amber
+@Y310.6.amber 1-6,8,10-13,15,17-19
+How had the crown treated the Huguenots between 1562 and 1570? | It moved between limited toleration and war, and pleased neither side | It had banned Catholic worship and given the Huguenots all of the main towns | It had ignored them, since the first Huguenots were found only in 1571 | It had driven every one of them out of France by the end of the first war
+How far had the Catholic Reformation reached Paris by 1572? | Preachers and confraternities had made devotion to the Mass more intense and more hostile to heresy | The city had rejected the Mass, and its preachers had asked for peace and friendship with heretics | Trent had been accepted as state law, and each parish already had a seminary and a Jesuit school | The city had no Catholic preachers, since they had all been sent to work in Spain and in Italy
+Why did processions and the Mass become points of conflict? | Catholics saw insults to the Host as attacks on God and on the whole community | Catholics had given up both, and were angry that Huguenots still kept them | Huguenots had copied both, and wished to use them in their own services | Both had been banned by the king, who had ordered soldiers to stop them
+Why did the Pope welcome the news from Paris? | He believed that a plot had been stopped and that a great blow had been struck against heresy | He believed that the king had become a Protestant and that a war with France could now begin | He believed that no one had been killed and that the Huguenots had returned to the Church by choice | He believed that Spain had been defeated and that the papacy could now rule in the Netherlands
+How did the massacre affect Catholic reform in France? | It brought conversions through fear, but led to more war, which slowed real reform | It brought peace to the Church, and so all of the decrees of Trent were accepted | It ended the power of preachers, and so the League was never able to win support | It closed the monasteries, and so the Jesuits and Capuchins had to leave France
+## red
+@Y310.6.red 1-4,6,7,10
+How important was religion as a motive for the killers in the streets? | Very important, since many thought heresy a pollution, though greed and private hatred also played a part | Of no importance, since the killers had included as many Huguenots as Catholics on the first day | It was the only motive, since nothing had been stolen and no private quarrel had been settled | Of little importance, since the people of Paris had been well known for tolerance before 1572
+Was the massacre part of the Counter-Reformation? | It grew from French politics and local hatred, though Catholic militancy shaped it and Rome praised it | It was planned at the Council of Trent, and orders for it had been sent out to the bishops of France | It had no link with religion, and no Catholic ruler or churchman had ever made any comment about it | It was carried out by the Roman Inquisition, whose judges had tried each of the victims in advance
+What does the reaction of Catholic Europe reveal? | Many saw violence against heresy as justified, though rulers also judged it by their own interests | All Catholics condemned it, and the Pope ordered Charles IX to do penance in Rome for his actions | No one outside France knew of it, since the king had managed to keep the news from every embassy | All Catholics welcomed it, and the Emperor at once ordered the same to be done in each German city
+## w-green
+O4 | reasons for religious tension in France before 1572. | Calvinism; Vassy; Preachers; Edicts; Images
+O4 | Catholic reactions to the massacre. | Gregory; Medal; Philip; Vasari; Emperor
+O4 | effects of the massacre on Protestants in Europe. | Fear; Refugees; Pamphlets; Alliances; Resistance
+O6 | people or groups blamed for the massacre. | Catherine; Charles IX; Anjou; Guise; Spain; Preachers; Crowd
+## w-amber
+P10 | Explain why the Huguenots were feared by many French Catholics. | Nobles; Images; Armies; Foreigners; God
+P10 | Explain why the peace policy of the crown had failed by August 1572. | Trust; Guise; Marriage; Netherlands; Paris
+P10 | Explain why the massacre was welcomed in Rome and Madrid. | Heresy; Dutch; Coligny; Plot; Hope
+P10 | Explain why ordinary Parisians took part in the killing. | Sermons; Prices; King; Militia; Greed
+## w-red
+C30 | religion as the cause of the massacre ~ The people of Paris killed for God. They had been taught that heresy was a disease in the body of the city, and that God would strike the whole body unless it was cut out. When a dry hawthorn bush in a cemetery burst into flower on the day of the killing, crowds ran to see it, and took it as a sign that heaven was pleased. ~ It began in a council chamber and not in a church. A few frightened people around a weak king decided to be rid of their enemies before their enemies could be rid of them. Coligny died because of the Netherlands and because of a duke's murder nine years before. The mob came later, to a feast that politics had prepared. | Passage A: popular faith; support: sermons, Gastines, hawthorn; Passage B: court politics; support: council, Guise feud, war with Spain; Judgement
+E25 | The massacre was more important for its effects on Catholic Europe than for its effects on France. | Europe: Rome, Spain, Dutch, propaganda; France: war, theory, crown, Huguenots; weigh the debate; Judgement
+## practice
+C30 | the massacre and Catholic revival in France ~ For Catholics the massacre was a victory, and it was soon clear that it was a real one. In Rouen and other northern towns thousands came back to Mass and never left it again. The Huguenot tide had been rising for fifteen years. After August 1572 it only went down. ~ No Church was ever truly built on terror. Those who came back to Mass came with fear in their hearts, and their children learned that Rome was the friend of murderers. The work of reform needed peace, and the massacre gave France twenty-five more years of war. The real Catholic revival had to wait for Henry IV. | Passage A: decline of Huguenots; support: Rouen conversions, emigration; Passage B: harm to reform; support: later wars, revival after 1598; Judgement
+C30 | Spain and the massacre ~ No one gained more than Philip II. In the spring of 1572 the Dutch rebels had taken Brill and a French army was gathering to join them. By the autumn Coligny was dead, the French king was at war with his own people and Alva had a free hand. Philip is said to have laughed when he heard. ~ To gain from an event is not to cause it. Spanish agents watched Coligny, and hated him, but they were as surprised as anyone by what took place on 24 August. The ambassador's letters show a man trying to find out what had happened, and not a man reporting success. | Passage A: benefit to Spain; support: Netherlands, reaction; Passage B: no proof of a plan; support: letters, French causes; Judgement
+C30 | the reactions of the papacy ~ The medal struck in Rome shows an angel with a cross and a sword standing over dead Huguenots. The Pope went in procession to give thanks. No clearer proof is needed that the Church of the Counter-Reformation had come to see murder as a tool of faith. ~ Rome was celebrating the news that it had been given. The first reports spoke of a plot to kill the king, crushed just in time. Gregory had not known of the killings in advance, and he is said to have wept over later reports. His joy was wrong, but he was cheering the rescue of a Catholic king, not the death of children. | Passage A: Church approved violence; support: medal, Vasari, procession; Passage B: false reports; support: Charles IX's plot story; Judgement
+O4 | features of the Peace of Saint-Germain, 1570. | Worship; Towns; Offices; Marriage plan; Anger
+O4 | forms of propaganda after the massacre. | Medal; Frescoes; Pamphlets; Sermons; Prints
+O4 | links between the massacre and the Dutch Revolt. | Coligny; Brill; Alva; Orange; Mons
+O6 | towns in which Huguenots were killed after 24 August. | Orléans; Lyon; Rouen; Bordeaux; Troyes; Meaux; Toulouse; Bourges
+P10 | Explain why the marriage of Henry and Marguerite was controversial for the Church. | Heretic; Pope; Permission; Paris; Children
+P10 | Explain why some governors refused to allow massacres. | Order; Honour; Doubt; Trade; Neighbours
+P10 | Explain why Protestant writers blamed Catherine de' Medici. | Woman; Italian; Machiavelli; Regent; Marriage
+P10 | Explain why the massacre strengthened ideas of resistance. | Tyranny; Oath; Hotman; Beza; Survival
+E25 | Religious hatred was the main cause of the St Bartholomew's Day Massacre. | For: crowds; Against: politics; Judgement
+E25 | The massacre was the greatest failure of Catherine de' Medici's policies. | For: peace lost; Against: earlier wars; Judgement
+E25 | The massacre helped the Catholic cause in France. | For: conversions; Against: war, Politiques; Judgement
+E25 | Foreign affairs were more important than religion in causing the massacre. | For: Netherlands; Against: Paris; Judgement
+E25 | The Catholic Church must bear a share of the blame for the massacre. | For: preachers; Against: court; Judgement
+E25 | The massacre changed the nature of the French Wars of Religion. | For: ideas, trust; Against: 1562; Judgement
+E25 | The massacre in Paris was an accident. | For: failed shot; Against: council order; Judgement
+E25 | The massacre harmed the reputation of the Catholic Church more than it harmed the Huguenots. | For: Protestant Europe; Against: deaths; Judgement
+E25 | The violence of 1572 owed more to local conditions than to orders from the crown. | For: provinces; Against: Paris; Judgement
