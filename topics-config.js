@@ -4457,7 +4457,7 @@
       emoji: '📜',
       page: 'diagnostics/history-ocr-alevel-diagnostic.html',
       examinedTotal: 18,
-      /* One unit from each of three groups, so 18 of these 190 topics are examined.
+      /* One unit from each of three groups, so 18 of these 194 topics are examined.
          Y106 and Y107 share the EQ enquiry, so a Unit 1 choice names what it hides.
          OCR has more units than these; they are added when their content is built. */
       optionGroups: [
@@ -4496,6 +4496,7 @@
             { value: 'Y219', label: 'Y219 Russia 1894–1941', prefix: 'Y219.' },
             { value: 'Y220', label: 'Y220 Italy 1896–1943', prefix: 'Y220.' },
             { value: 'Y221', label: 'Y221 Democracy and Dictatorships in Germany 1919–1963', prefix: 'Y221.' },
+            { value: 'Y222', label: 'Y222 The Cold War in Asia 1945–1993', prefix: 'Y222.' },
             { value: 'Y223', label: 'Y223 The Cold War in Europe 1941–1995', prefix: 'Y223.' },
             { value: 'Y224', label: 'Y224 Apartheid and Reconciliation: South African Politics 1948–1999', prefix: 'Y224.' },
           ],
@@ -4637,6 +4638,10 @@
         { id: 'Y221.2', name: 'Germany: The Nazi Dictatorship, 1933–39', sub: 'Terror, propaganda, economy, society' },
         { id: 'Y221.3', name: 'Germany: War and Defeat, 1939–49', sub: 'Home front, Holocaust, occupation, Berlin' },
         { id: 'Y221.4', name: 'Germany: Divided Germany, 1949–63', sub: 'Adenauer, the GDR, the Berlin Wall' },
+        { id: 'Y222.1', name: 'The Cold War in Asia: Western Policies in Post-War Asia, 1945–79', sub: 'Containment, Japan, China, Malaya' },
+        { id: 'Y222.2', name: 'The Cold War in Asia: The Korean War, 1950–53, and its Impact', sub: 'Kim, MacArthur, China, SEATO, Bandung' },
+        { id: 'Y222.3', name: 'The Cold War in Asia: Indochina, 1945–67', sub: 'Ho, Dien Bien Phu, Diem, Johnson' },
+        { id: 'Y222.4', name: 'The Cold War in Asia: Wars in Vietnam and Cambodia, 1968–93', sub: 'Tet, Nixon, Pol Pot, peace in 1991' },
         { id: 'Y223.1', name: 'Cold War in Europe: Origins to 1945', sub: 'The wartime alliance, Yalta, Potsdam' },
         { id: 'Y223.2', name: 'Cold War in Europe: Development, 1946–55', sub: 'Iron Curtain, Berlin, NATO, Warsaw Pact' },
         { id: 'Y223.3', name: 'Cold War in Europe: The Cold War, 1956–84', sub: 'Hungary, Berlin Wall, Prague, détente' },
