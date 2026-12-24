@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR Y212.1 — American Revolution: British Hegemony in America</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>Y212.1 American Revolution: British Hegemony in America</h1>
+<p class="spec-ref">OCR A-level History (H505) &mdash; Unit Y212, Key Topic 1</p>
+
+<h2>What this topic is about</h2>
+
+<p>In 1740 three European empires shared North America with many Indigenous nations. By 1763 Britain controlled almost everything east of the Mississippi. This topic asks how that happened and what problems it caused.</p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 111" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Timeline: Britain in America" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="hist_Y2121" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#92400e"/></marker></defs>
+<rect x="10" y="10" width="115.2" height="91" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/><text x="67.6" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">1745</text><text x="67.6" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Louisbourg</text><text x="67.6" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">taken</text><rect x="151.2" y="10" width="115.2" height="91" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/><text x="208.79999999999998" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">1754</text><text x="208.79999999999998" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">War in</text><text x="208.79999999999998" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Ohio</text><line x1="127.19999999999999" y1="55.5" x2="148.2" y2="55.5" stroke="#92400e" stroke-width="2" marker-end="url(#hist_Y2121)"/><rect x="292.4" y="10" width="115.2" height="91" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/><text x="350" y="52" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">1759</text><text x="350" y="69" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Quebec</text><line x1="268.4" y1="55.5" x2="289.4" y2="55.5" stroke="#92400e" stroke-width="2" marker-end="url(#hist_Y2121)"/><rect x="433.59999999999997" y="10" width="115.2" height="91" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/><text x="491.2" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">1763</text><text x="491.2" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Peace of</text><text x="491.2" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Paris</text><line x1="409.59999999999997" y1="55.5" x2="430.59999999999997" y2="55.5" stroke="#92400e" stroke-width="2" marker-end="url(#hist_Y2121)"/><rect x="574.8" y="10" width="115.2" height="91" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/><text x="632.4" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">1763</text><text x="632.4" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Pontiac;</text><text x="632.4" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Proclamation</text><line x1="550.8" y1="55.5" x2="571.8" y2="55.5" stroke="#92400e" stroke-width="2" marker-end="url(#hist_Y2121)"/>
+</svg></div>
+
+<h2>1. The thirteen colonies</h2>
+
+<p>About 1.6 million people lived in the British mainland colonies in 1760, and the number doubled every 25 years or so. Roughly one in five was enslaved.</p>
+
+<table>
+    <tr><th>Region</th><th>Economy</th><th>Society</th></tr>
+    <tr><td><strong>New England</strong></td><td>Small farms, fishing, shipbuilding, trade</td><td>Strong Puritan churches, towns, high literacy</td></tr>
+    <tr><td><strong>Middle colonies</strong></td><td>Grain, ports such as Philadelphia and New York</td><td>Mixed: English, Dutch, German, Scots-Irish; many churches</td></tr>
+    <tr><td><strong>Southern colonies</strong></td><td>Tobacco, rice and indigo grown by enslaved Africans</td><td>Rich planters, few towns, Anglican Church</td></tr>
+</table>
+
+<p>Most white families owned land. Far more white men could vote than in Britain. Even so, planters and merchants held most of the power, and women, the poor and enslaved people had no political voice.</p>
+
+<h2>2. How Britain governed</h2>
+
+<ul>
+    <li><strong>The Crown</strong> chose the governor in most colonies. <strong>Pennsylvania</strong> and <strong>Maryland</strong> belonged to families. <strong>Connecticut</strong> and <strong>Rhode Island</strong> chose their own governors.</li>
+    <li><strong>The assemblies</strong> were elected. They voted local taxes, and often the governor's salary, so they had real influence.</li>
+    <li><strong>Parliament</strong> controlled trade.</li>
+</ul>
+
+<p>The system followed <strong>mercantilism</strong>, the idea that colonies existed to make the mother country rich. The <strong>Navigation Acts</strong> said that goods had to travel in British or colonial ships, and that products such as tobacco had to go to Britain first. In return colonists had a safe market and the protection of the Royal Navy.</p>
+
+<p>Before 1760 the rules were not strictly enforced. Historians call this <strong>salutary neglect</strong>. Smuggling was common.</p>
+
+<h2>3. France and Spain in America, 1740</h2>
+
+<table>
+    <tr><th>Empire</th><th>Lands</th><th>Character</th></tr>
+    <tr><td><strong>France</strong></td><td>Canada, the Great Lakes, Louisiana</td><td>Perhaps 55,000 settlers by the 1750s; forts and fur trade; close ties with Indigenous nations</td></tr>
+    <tr><td><strong>Spain</strong></td><td>Florida, Mexico, the south-west</td><td>Missions, small garrisons, silver further south</td></tr>
+    <tr><td><strong>Britain</strong></td><td>The Atlantic coast</td><td>Over a million settlers by 1750</td></tr>
+</table>
+
+<h2>4. The War of the Austrian Succession, 1744 to 1748</h2>
+
+<p>This European war spread to America, where it was called <strong>King George's War</strong>. In 1745 New England troops captured the French fortress of <strong>Louisbourg</strong>. In the peace of 1748 Britain gave it back in return for Madras in India. New Englanders were furious.</p>
+
+<h2>5. The French and Indian War</h2>
+
+<p>In 1754 a congress at <strong>Albany</strong> discussed Benjamin Franklin's plan for a union of the colonies. No assembly accepted it. The colonies did not yet trust each other.</p>
+
+<h2>6. The peace of 1763</h2>
+
+<p>By the <strong>Peace of Paris</strong> Britain gained <strong>Canada</strong>, <strong>Florida</strong> and the land east of the Mississippi. The cost was high.</p>
+
+<ul>
+    <li>The national debt had almost doubled, to more than £130 million.</li>
+    <li>Britain decided to keep about 10,000 troops in America.</li>
+    <li>British officials complained that colonists had traded with the enemy and had been slow to help. Colonists felt that their part in the victory was ignored.</li>
+    <li>With France gone, colonists had less need of British protection.</li>
+</ul>
+
+<h2>7. The West</h2>
+
+<p>Settlers and land companies wanted the lands beyond the Appalachian Mountains. Indigenous nations lived there.</p>
+
+<h2>8. Why did Britain defeat France?</h2>
+
+<ul>
+    <li><strong>Sea power.</strong> The navy stopped French supplies and carried troops to Louisbourg and Quebec.</li>
+    <li><strong>Settlers.</strong> British colonists outnumbered the French by about twenty to one.</li>
+    <li><strong>William Pitt.</strong> From 1757 he sent more soldiers and paid the colonies back for their costs.</li>
+    <li><strong>Allies.</strong> Many Indigenous nations left the French side when French goods ran out.</li>
+</ul>
+
+<div class="answer">
+    <p><strong>Model judgement:</strong> Britain won America because it had more settlers, more ships and, after 1757, a minister who was ready to spend. But the victory of 1763 took away the enemy that had made the colonists feel British. It left a large debt and a long border, and a population that saw no reason to pay for either.</p>
+</div>
+
+<div class="exam-tip">The topic starts in 1740, so use King George's War as well as the Seven Years War.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you compare the British and French colonies?</li>
+    <li>Can you explain why Louisbourg mattered?</li>
+    <li>Can you give three problems that victory left for Britain?</li>
+</ul>
+
+</div>
+</body>
+</html>

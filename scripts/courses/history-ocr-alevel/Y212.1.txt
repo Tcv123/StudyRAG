@@ -1,0 +1,34 @@
+# British hegemony in America
+## green
+@history-aqa-alevel/2G.1.green 1-10,13-18
+Which war was fought in Europe and America between 1740 and 1748? | The War of the Austrian Succession | The War of the Spanish Succession | The Seven Years War | The War of Independence
+Which French fortress did New Englanders capture in 1745? | Louisbourg | Quebec | Fort Duquesne | Montreal
+What was the French territory along the St Lawrence called? | New France | Acadia Nova | Louisiana | New Orleans
+Which empire held Florida and Mexico in 1740? | Spain | France | Portugal | The Netherlands
+## amber
+@history-aqa-alevel/2G.1.amber 1-13,15,18
+Why did the peace of 1748 anger New Englanders? | Britain gave Louisbourg back to France in return for gains elsewhere | Britain gave Boston to the French and moved its people to New York | Britain gave the fur trade to Spain and closed the ports to fishermen | Britain gave Canada its freedom and ended all of the taxes paid there
+How did French colonies differ from British ones? | They had few settlers and depended on the fur trade and ties with Indigenous peoples | They had many settlers and depended on tobacco farms worked by enslaved Africans | They had elected assemblies and depended on trade with the ports of New England | They had no forts or soldiers and depended on food sent each month from Spain
+What was the main feature of Spain's lands in North America? | They were large but thinly settled, with missions and small garrisons | They were small but heavily settled, with factories and large ports | They were united with the French lands, with one governor for both | They were ruled by Britain, with Spanish law kept only in the churches
+Why was the defeat of General Braddock in 1755 important? | It showed that British methods could fail in forest warfare | It showed that the French had more soldiers than the British | It showed that the colonies wanted to be free from the king | It showed that Virginia had joined the side of the French
+Why did relations between settlers and Indigenous peoples break down? | Settlers took more and more land, and treaties were often broken or unfair | Settlers refused to trade, and Indigenous peoples had no use for their goods | Settlers all lived near the coast, and there was no contact between the two groups | Settlers had given back too much land, and there were quarrels over who should have it
+## red
+@history-aqa-alevel/2G.1.red 1-10
+## w-green
+@history-aqa-alevel/2G.1.w-green 1-3
+O6 | stages in the struggle between Britain and France in America, 1740 to 1763. | 1744; Louisbourg; 1748; Ohio; Braddock; Pitt; Quebec; Montreal; Paris
+## w-amber
+@history-aqa-alevel/2G.1.w-amber 1,3
+@history-aqa-alevel/2G.1.practice 9
+P10 | Explain why Britain defeated France in North America. | Navy; Pitt; Settlers; Money; Quebec
+## w-red
+E25 | By 1763 Britain's position in North America was strong. | For: France gone, trade, loyalty, land; Against: debt, Pontiac, assemblies, settlers; Judgement: Britain had no rival left, but the lack of a rival made control harder
+W10 | Which of the following was the more important reason for British victory over France in America? ~ Sea power ~ The number of British settlers | (i) Supplies cut, Quebec; (ii) Food, militia, bases; Judgement
+## practice
+@history-aqa-alevel/2G.1.practice 1-8,10,12,13,15,17,18
+O4 | European powers with land in North America in 1740 and where. | Britain; France; Spain; Russia later
+W10 | Which of the following had the greater effect on the American colonies? ~ The War of the Austrian Succession ~ The Seven Years War | (i) Louisbourg, resentment; (ii) France removed, debt; Judgement
+W10 | Which of the following was the greater threat to the British colonies before 1763? ~ France ~ Indigenous nations | (i) Forts, Ohio; (ii) Raids, Pontiac, allies of France; Judgement
+W10 | Which of the following did more to cause war in 1754? ~ Rivalry over the fur trade ~ Desire for land in the Ohio Valley | (i) Alliances, profit; (ii) Virginia, forts, settlers; Judgement
+W10 | Which of the following did more to tie the colonies to Britain by 1763? ~ Trade ~ Shared fear of France | (i) Market, goods, laws; (ii) War, protection; Judgement
+W10 | Which of the following shaped colonial society more? ~ Religion ~ The growth of trade and farming | (i) Puritans, Quakers, Awakening; (ii) Tobacco, ports, slavery; Judgement

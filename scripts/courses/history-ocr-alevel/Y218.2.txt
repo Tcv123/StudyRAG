@@ -1,0 +1,33 @@
+# The Paris Peace Conference, the League and diplomacy 1919-1935
+## green
+@history-aqa-alevel/2K.4.green 4,5,7-11,14,15,17,20
+@history-aqa-alevel/2K.5.green 2-6,12,13
+Which treaty of September 1919 dealt with Austria? | Saint-Germain | Trianon | Neuilly | Sèvres
+Who was the Italian leader in the "Big Four" at Paris? | Vittorio Orlando | Benito Mussolini | Antonio Salandra | Giovanni Giolitti
+## amber
+@history-aqa-alevel/2K.4.amber 1-3,5-8,11,12,20
+@history-aqa-alevel/2K.5.amber 1-3,7,9,10,13,15
+What did the Conference of Ambassadors do? | It settled disputes left by the treaties, outside the League | It chose the members of the League's Council every year | It collected reparations and sent them on to the USA | It met in Berlin to plan the return of German colonies
+Why was the League's handling of the Greek-Bulgarian dispute of 1925 a success? | Both sides were small, and the great powers agreed on what to do | Both sides were large, and the League sent its own army to stop them | Both sides were members of the Council, and they judged the case | Both sides had asked Mussolini to choose which of them was right
+## red
+@history-aqa-alevel/2K.4.red 1-5
+@history-aqa-alevel/2K.5.red 1-4,6
+## w-green
+@history-aqa-alevel/2K.4.w-green 2
+@history-aqa-alevel/2K.4.practice 4
+@history-aqa-alevel/2K.5.w-green 1
+@history-aqa-alevel/2K.5.w-green 4
+## w-amber
+@history-aqa-alevel/2K.4.w-amber 1,3
+@history-aqa-alevel/2K.5.w-amber 1,3
+## w-red
+E25 | The League of Nations was a failure in the years 1919 to 1935. | For: Corfu, Manchuria, Abyssinia, disarmament; Against: Greece and Bulgaria, Åland, refugees, health; Judgement: it could settle quarrels between small states, but never one in which a great power was the aggressor
+W10 | Which of the following did more to improve international relations? ~ The Locarno Treaties ~ The Kellogg-Briand Pact | (i) Borders, German entry to the League; (ii) Many states, no means to enforce; Judgement
+## practice
+@history-aqa-alevel/2K.4.practice 2,3,6,7,11-13,17
+@history-aqa-alevel/2K.5.practice 2,6,8,12,14,16,18
+W10 | Which of the following had the greater influence on the Treaty of Versailles? ~ Georges Clemenceau ~ Woodrow Wilson | (i) Reparations, army, Rhineland; (ii) League, self-determination; Judgement
+W10 | Which of the following did more to damage the League of Nations? ~ The crisis over Manchuria ~ The crisis over Abyssinia | (i) Distant, Japan leaves; (ii) Sanctions, Hoare-Laval; Judgement
+W10 | Which of the following was the greater weakness of the peace settlement? ~ The treatment of Germany ~ The settlement in eastern Europe | (i) Resentment; (ii) Minorities, weak states; Judgement
+W10 | Which of the following treaties was the harsher? ~ The Treaty of Versailles ~ The Treaty of Trianon | (i) Guilt, reparations, 13 per cent of land; (ii) Two thirds of land; Judgement
+W10 | Which of the following did more to limit the League's success? ~ The absence of the USA ~ The lack of an army | (i) Trade, prestige; (ii) Relied on Britain and France; Judgement

@@ -1,0 +1,30 @@
+# Italy 1915-1925
+## green
+@history-aqa-alevel/2L.1.green 7,8
+@history-aqa-alevel/2L.2.green 1-3,5-16
+@history-aqa-alevel/2L.3.green 6,7,9
+## amber
+@history-aqa-alevel/2L.1.amber 14
+@history-aqa-alevel/2L.2.amber 1,3,4,6-11,13-16,18-20
+@history-aqa-alevel/2L.3.amber 6,7,14
+## red
+@history-aqa-alevel/2L.2.red 1,3,5-10
+@history-aqa-alevel/2L.3.red 4,5
+## w-green
+@history-aqa-alevel/2L.2.w-green 2,3
+@history-aqa-alevel/2L.3.w-green 2
+@history-aqa-alevel/2L.2.w-green 4
+## w-amber
+@history-aqa-alevel/2L.2.w-amber 1,3,4
+@history-aqa-alevel/2L.3.w-amber 1
+## w-red
+E25 | The First World War was the main reason for Mussolini's rise to power. | For: debt, mutilated victory, violence, returning soldiers; Against: older weaknesses, fear of socialism, mistakes of 1922; Judgement: war turned weakness into crisis, but liberal leaders chose to let Mussolini use it
+W10 | Which of the following did more to bring Mussolini to power? ~ The fear of socialism ~ The weakness of liberal governments | (i) Red years, squads, landowners; (ii) Coalitions, Facta, king; Judgement
+## practice
+@history-aqa-alevel/2L.2.practice 2-5,7-15
+@history-aqa-alevel/2L.3.practice 4,12
+W10 | Which of the following had the greater effect on Italy? ~ The defeat at Caporetto ~ The "mutilated victory" | (i) 1917, new effort, promises; (ii) Anger, Fiume; Judgement
+W10 | Which of the following was more important in Mussolini's rise? ~ The squads ~ The March on Rome | (i) Violence, support; (ii) Bluff, office; Judgement
+W10 | Which of the following was more responsible for Mussolini's appointment in 1922? ~ King Victor Emmanuel III ~ Giovanni Giolitti | (i) Martial law refused; (ii) Lists of 1921; Judgement
+W10 | Which of the following did more to strengthen Mussolini's power by 1925? ~ The Acerbo Law ~ The Matteotti crisis | (i) Majority; (ii) Open dictatorship; Judgement
+W10 | Which of the following was the greater problem for Italy in 1919 to 1920? ~ Economic difficulties ~ Political divisions | (i) Prices, jobs, debt; (ii) PSI, Popolari, coalitions; Judgement

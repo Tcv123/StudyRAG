@@ -1,0 +1,25 @@
+# The causes of the American Revolution
+## green
+@history-aqa-alevel/2G.1.green 6
+@history-aqa-alevel/2G.2.green 1-12,14,15,17,18,20
+@history-aqa-alevel/2G.3.green 10,20
+## amber
+@history-aqa-alevel/2G.1.amber 7,14
+@history-aqa-alevel/2G.2.amber 1-9,11-18
+@history-aqa-alevel/2G.3.amber 8
+## red
+@history-aqa-alevel/2G.2.red 1-10
+## w-green
+@history-aqa-alevel/2G.2.w-green 1-4
+## w-amber
+@history-aqa-alevel/2G.2.w-amber 1-4
+## w-red
+@history-aqa-alevel/2G.2.w-red 1
+W10 | Which of the following did more to cause a breakdown in relations by 1774? ~ The Stamp Act ~ The Tea Act | (i) First direct tax, organised protest, principle; (ii) Tea Party, Intolerable Acts; The first set the argument and the second ended the talking
+## practice
+@history-aqa-alevel/2G.2.practice 1-10,12-15,17
+W10 | Which of the following did more to spread opposition to Britain? ~ Samuel Adams ~ John Dickinson | (i) Boston, committees, crowds; (ii) Letters from a Farmer, moderates; Judgement
+W10 | Which of the following had the greater effect on colonial opinion? ~ The Boston Massacre ~ The Intolerable Acts | (i) Print, martyrs, then calm; (ii) Unity, Congress; Judgement
+W10 | Which of the following caused more resentment in the colonies? ~ The Proclamation of 1763 ~ The Townshend duties | (i) Land, speculators, ignored; (ii) Revenue, customs men, boycott; Judgement
+W10 | Which of the following was the more important cause of the Revolution? ~ Ideas about liberty ~ Economic grievances | (i) Locke, English rights, pamphlets; (ii) Taxes, trade laws, debt; Judgement
+W10 | Which of the following was more to blame for the crisis? ~ George Grenville ~ Lord North | (i) Sugar and Stamp Acts; (ii) Tea Act, 1774 laws; Judgement

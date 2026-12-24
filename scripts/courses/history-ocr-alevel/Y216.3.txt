@@ -1,0 +1,29 @@
+# Sectional tension 1850-1861
+## green
+@history-aqa-alevel/2J.2.green 10-12,14,16,18
+@history-aqa-alevel/2J.3.green 1,3,4,6,7,10-13,15-19
+## amber
+@history-aqa-alevel/2J.2.amber 6,9,13,16-18
+@history-aqa-alevel/2J.3.amber 1,3-6,9,11-18
+## red
+@history-aqa-alevel/2J.2.red 1,5
+@history-aqa-alevel/2J.3.red 1-4,6,7,9,10
+## w-green
+@history-aqa-alevel/2J.2.w-green 1
+@history-aqa-alevel/2J.3.w-green 2,3
+@history-aqa-alevel/2J.3.w-green 4
+## w-amber
+@history-aqa-alevel/2J.2.w-amber 2
+@history-aqa-alevel/2J.3.w-amber 2-4
+## w-red
+@history-aqa-alevel/2J.3.practice 18
+W10 | Which of the following did more to increase sectional tension? ~ The Kansas-Nebraska Act ~ The Dred Scott ruling | (i) Missouri line ended, Kansas, Republicans; (ii) No limit on slavery, Democrats divided; Judgement
+## practice
+@history-aqa-alevel/2J.1.practice 9
+@history-aqa-alevel/2J.2.practice 5,6,10,14,16,17
+@history-aqa-alevel/2J.3.practice 2,3,5,7,9,10,12,15
+W10 | Which of the following was more responsible for the breakdown of compromise? ~ Stephen Douglas ~ James Buchanan | (i) Kansas-Nebraska; (ii) Lecompton, Dred Scott, inaction; Judgement
+W10 | Which of the following had the greater effect on the South? ~ John Brown's raid ~ The election of Abraham Lincoln | (i) Fear, militias; (ii) Secession; Judgement
+W10 | Which of the following had the greater effect on northern opinion? ~ Uncle Tom's Cabin ~ The Fugitive Slave Act | (i) Sales, feeling; (ii) Slave catchers in northern towns; Judgement
+W10 | Which of the following did more to divide North and South? ~ Economic differences ~ Slavery in the territories | (i) Tariff, industry; (ii) Every crisis from 1850; Judgement
+W10 | Which of the following did more to weaken the Union in the 1850s? ~ The end of the Whig Party ~ The violence in Kansas | (i) National parties gone; (ii) Bloodshed, propaganda; Judgement

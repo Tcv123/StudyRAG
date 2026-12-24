@@ -1,0 +1,27 @@
+# The Early Republic 1783-1796
+## green
+@history-aqa-alevel/2G.5.green 1,3-14,16
+@history-aqa-alevel/2G.6.green 1,3,4,8,9,17
+## amber
+@history-aqa-alevel/2G.5.amber 3-9,11,12,14-16,18
+@history-aqa-alevel/2G.6.amber 1,2,4,5,8-10
+## red
+@history-aqa-alevel/2G.5.red 1,2,5,7,8,10
+@history-aqa-alevel/2G.6.red 1,2,4,10
+## w-green
+@history-aqa-alevel/2G.5.w-green 1-3
+@history-aqa-alevel/2G.5.w-green 4
+## w-amber
+@history-aqa-alevel/2G.5.w-amber 1,2,4
+@history-aqa-alevel/2G.6.w-amber 1
+## w-red
+E25 | The government of the United States was strong and stable by 1796. | For: Constitution, finance, Washington, Whiskey Rebellion; Against: parties, debt disputes, Britain and France, slavery; Judgement: strong enough to last, though its unity owed much to one man
+W10 | Which of the following did more to bring about the Constitution of 1787? ~ Shays' Rebellion ~ Economic problems between the states | (i) Fear, property, Massachusetts; (ii) Trade, debt, Annapolis; Judgement
+## practice
+@history-aqa-alevel/2G.5.practice 1,3,4,5,6,8,10,12,14,17
+@history-aqa-alevel/2G.6.practice 1,2,5,8,9
+W10 | Which of the following had the greater influence on the new government? ~ Alexander Hamilton ~ Thomas Jefferson | (i) Debt, Bank, Federalists; (ii) Foreign affairs, opposition; Judgement
+W10 | Which of the following did more to win support for the Constitution? ~ The Federalist Papers ~ The promise of a Bill of Rights | (i) Arguments, New York; (ii) Massachusetts, Virginia; Judgement
+W10 | Which of the following was the greater weakness of the Articles of Confederation? ~ No power to tax ~ No power over trade | (i) Debts, army; (ii) Quarrels, British goods; Judgement
+W10 | Which of the following caused more division by 1796? ~ Hamilton's financial plans ~ The French Revolution | (i) Debts, Bank, whiskey tax; (ii) Genet, Jay's Treaty; Judgement
+W10 | Which of the following contributed more to the success of the new republic? ~ George Washington ~ James Madison | (i) Trust, precedents; (ii) Virginia Plan, Bill of Rights; Judgement

@@ -1,0 +1,28 @@
+# The German Reformation 1517-1529
+## green
+@history-aqa-alevel/2C.1.green 1,8
+@history-aqa-alevel/2C.2.green 1,2,5,9,10,14,15,17,19,20
+@history-aqa-alevel/2C.3.green 1,3,5-8,13,14
+## amber
+@history-aqa-alevel/2C.2.amber 1,3,4,10,13,15,16,18-20
+@history-aqa-alevel/2C.3.amber 1-8,13,14
+## red
+@history-aqa-alevel/2C.2.red 1,3,4,6,8,10
+@history-aqa-alevel/2C.3.red 1-3,5
+## w-green
+@history-aqa-alevel/2C.2.w-green 1-3
+@history-aqa-alevel/2C.2.w-green 4
+## w-amber
+@history-aqa-alevel/2C.2.w-amber 1,3,4
+@history-aqa-alevel/2C.3.w-amber 2
+## w-red
+@history-aqa-alevel/2C.2.w-red 1
+W10 | Which of the following did more to help the Reformation to spread by 1529? ~ The printing press ~ The support of princes and cities | (i) Pamphlets, New Testament, woodcuts; (ii) Saxony, Hesse, Nuremberg, Speyer 1526; Print spread the ideas and rulers protected them
+## practice
+@history-aqa-alevel/2C.2.practice 3-7,8,12,14,16,18
+@history-aqa-alevel/2C.3.practice 1,2,9,13,18
+W10 | Which of the following was the greater threat to Luther's Reformation? ~ The Knights' War ~ The Peasants' War | (i) Small, quickly beaten, Hutten and Sickingen; (ii) Vast rising, Luther's name used, princes take control; Judgement
+W10 | Which of the following was the more important turning point? ~ The Leipzig debate ~ The Diet of Worms | (i) Rejects popes and councils; (ii) Emperor, outlaw, public stand; Judgement
+W10 | Which of the following did more to protect Luther? ~ Frederick the Wise ~ The absence of Charles V | (i) Trial in Germany, Wartburg; (ii) Spain, France, Edict not enforced; Judgement
+W10 | Which of the following did more to cause the Reformation in Germany? ~ Indulgences ~ Resentment of the papacy | (i) Tetzel, Theses; (ii) Gravamina, money, foreign control; Judgement
+W10 | Which of the following had the greater effect on Lutheranism by 1529? ~ The Peasants' War ~ The Diets of Speyer | (i) Lost the poor, princes gain; (ii) 1526 freedom, 1529 protest; Judgement

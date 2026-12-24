@@ -20364,6 +20364,2042 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
    }
   ]
  },
+ "Y207.1": {
+  "name": "Charles V and the Reformation: The German Reformation, 1517–29",
+  "green": [
+   {
+    "q": "What was an indulgence?",
+    "options": [
+     "A grant by the Church that cut punishment for sin",
+     "A tax that peasants paid when their lord died",
+     "A feast at which the poor were given free food",
+     "A book of prayers that was written for monks"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who invented printing with movable metal type in Mainz around 1450?",
+    "options": [
+     "Albrecht Dürer",
+     "Lucas Cranach",
+     "Peter Henlein",
+     "Johannes Gutenberg"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Holy Roman Empire?",
+    "options": [
+     "The lands in Italy that were ruled by the Pope",
+     "A single kingdom that was ruled from Berlin",
+     "A loose union of hundreds of states in central Europe",
+     "A trading league of cities on the Baltic coast"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How many electors chose the Emperor?",
+    "options": [
+     "Three",
+     "Seven",
+     "Twelve",
+     "One hundred"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who sold indulgences near Wittenberg in 1517?",
+    "options": [
+     "Johann Tetzel",
+     "Johann Eck",
+     "Philip Melanchthon",
+     "Ulrich Zwingli"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was the ruler of Electoral Saxony who protected Luther?",
+    "options": [
+     "Philip of Hesse",
+     "George of Saxony",
+     "Albrecht of Mainz",
+     "Frederick the Wise"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "On which date is Luther said to have posted the Ninety-Five Theses?",
+    "options": [
+     "25 December 1520",
+     "1 January 1515",
+     "31 October 1517",
+     "18 April 1521"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who debated with Luther at Leipzig in 1519?",
+    "options": [
+     "Erasmus",
+     "Johann Eck",
+     "Ulrich Zwingli",
+     "Philip Melanchthon"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was elected Holy Roman Emperor in June 1519?",
+    "options": [
+     "Charles V",
+     "Francis I",
+     "Henry VIII",
+     "Frederick the Wise"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Luther do with the papal bull in December 1520?",
+    "options": [
+     "He translated it into German",
+     "He nailed it to a church door",
+     "He sent it to the Emperor",
+     "He burned it in public"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which city did Luther appear before the Emperor in April 1521?",
+    "options": [
+     "Speyer",
+     "Augsburg",
+     "Worms",
+     "Rome"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which castle was Luther hidden in 1521 to 1522?",
+    "options": [
+     "The Marienburg",
+     "The Wartburg",
+     "Heidelberg Castle",
+     "Coburg"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Luther translate while he was in hiding?",
+    "options": [
+     "The New Testament",
+     "The laws of the Church",
+     "The works of Aristotle",
+     "The letters of Erasmus"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who led radical changes in Wittenberg while Luther was away?",
+    "options": [
+     "Johann Eck",
+     "Martin Bucer",
+     "Johann von Staupitz",
+     "Andreas Carlstadt"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who led the Imperial Knights in the war of 1522 to 1523?",
+    "options": [
+     "Thomas Müntzer",
+     "Philip of Hesse",
+     "Franz von Sickingen",
+     "Götz the Younger"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which years saw the Peasants' War?",
+    "options": [
+     "1517–18",
+     "1524–25",
+     "1530–31",
+     "1546–47"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which preacher led peasants at Frankenhausen and was executed?",
+    "options": [
+     "Thomas Müntzer",
+     "Philip Melanchthon",
+     "Johannes Bugenhagen",
+     "Andreas Osiander"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the name of the peasants' list of demands from Memmingen?",
+    "options": [
+     "The Ninety-Five Theses",
+     "The Fifty Articles",
+     "The Augsburg Confession",
+     "The Twelve Articles"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Diet of Speyer of 1526 allow princes to do?",
+    "options": [
+     "Elect their own Pope for the whole of the Empire",
+     "Arrest Luther and send him to be tried in Rome",
+     "Act on religion as they could answer to God and Emperor",
+     "Take over the lands of any neighbour by force"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What event of 1529 gave Protestants their name?",
+    "options": [
+     "A march by peasants to the city of Rome",
+     "A formal protest at the Diet of Speyer",
+     "A letter that was signed by the electors",
+     "A sermon by Luther on the word \"protest\""
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why was the Emperor's power weak in practice?",
+    "options": [
+     "He had no regular taxes or army for the Empire and needed the princes to agree",
+     "He was chosen for one year only and had to leave Germany when his term ended",
+     "He was allowed to live only in Rome and could not enter any of the German cities",
+     "He was not permitted to own land or to pass any title on to his children"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Germany pay more to Rome than France or Spain did?",
+    "options": [
+     "It had asked the Pope to rule the Empire directly after 1495",
+     "It was the only country in which the people were Catholic",
+     "It had been fined for the sale of indulgences in Saxony",
+     "It had no strong central ruler to limit the demands of the Pope"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did people complain about in the \"Gravamina\"?",
+    "options": [
+     "The low price of bread and beer in the imperial cities",
+     "The refusal of the Emperor to go to war against Venice",
+     "The money, posts and legal cases that were taken by Rome",
+     "The new translation of the Bible that Luther had made"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the printing press help Luther?",
+    "options": [
+     "His theses were lost for years until a printer found them in 1530",
+     "His theses were translated and spread across Germany within weeks",
+     "It allowed the Pope to stop his books, since all printers were priests",
+     "It made his books so expensive that only the princes could own them"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Frederick the Wise protect Luther?",
+    "options": [
+     "He was proud of his university and thought that a German should have a fair hearing in Germany",
+     "He was a convinced follower who had given up all of his relics and left the Catholic Church",
+     "He had been promised the title of Emperor by Luther's friends if he kept him from harm",
+     "He owed money to Luther's father, who had threatened to take over the mines of Saxony"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Eck push Luther to say at Leipzig?",
+    "options": [
+     "That the Bible contained a number of mistakes",
+     "That the princes should elect the next Pope",
+     "That indulgences were useful for the dead",
+     "That popes and councils could both be wrong"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was the Leipzig debate a turning point?",
+    "options": [
+     "Luther now accepted that he had been wrong and offered to burn his own books",
+     "Eck now changed sides and became the main supporter of reform in the south",
+     "Luther now openly rejected the authority of the Church on the basis of scripture",
+     "The Emperor now gave Luther a promise that he would never be put on trial"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was the election of Charles V important to Luther?",
+    "options": [
+     "The new Emperor was a secret follower of Luther, but he had promised to obey the Pope",
+     "The new Emperor was a devout Catholic, but he had promised not to outlaw Germans unheard",
+     "The new Emperor was a child of five, so that Luther became one of his main advisers",
+     "The new Emperor was a Frenchman, who had no interest at all in German affairs"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did \"Exsurge Domine\" give Luther?",
+    "options": [
+     "Sixty days in which to take back his teaching",
+     "A post as papal legate for the whole of Germany",
+     "A free pass to travel to the Lateran Council",
+     "Permission to publish his books in Latin only"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Luther say at Worms when he was asked to take back his works?",
+    "options": [
+     "He would do so if the Emperor gave him a post at the University of Vienna",
+     "He would do so once the Pope had paid back all the money taken from Germany",
+     "He would do so for those written in German but not for those written in Latin",
+     "He would do so only if he was shown to be wrong by scripture or clear reason"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was the Edict of Worms not fully carried out?",
+    "options": [
+     "Charles cancelled it a week later, after he had read the New Testament in German",
+     "The Pope had refused to agree with it, since he thought the punishment too severe",
+     "Charles left Germany for years, and many princes and cities chose to ignore it",
+     "The Diet had voted against it, so that it never became part of the law of the Empire"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Luther react to the changes in Wittenberg in 1522?",
+    "options": [
+     "He stayed away and wrote to Carlstadt to tell him to destroy even more images",
+     "He returned, preached for a week and slowed the pace so that the weak could follow",
+     "He asked the Emperor to send troops and to put the whole city council in prison",
+     "He returned, gave up his own reforms and brought back the Latin Mass in full"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the revolt of the Imperial Knights show?",
+    "options": [
+     "Some used Luther's cause for their own ends, and princes could crush them easily",
+     "The knights were the most powerful group in Germany and controlled the Diet",
+     "Luther had asked the knights to fight and had led them in the attack on Trier",
+     "The Emperor was in Germany and used the knights to weaken the free cities"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Twelve Articles ask for?",
+    "options": [
+     "An end to all private property, the death of lords and a peasant Emperor",
+     "A return to the Catholic Church, higher tithes and a ban on Luther's books",
+     "A German Parliament, votes for all men and the end of the princely states",
+     "An end to serfdom, fairer dues, use of woods and the right to choose pastors"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How were the peasants influenced by Luther?",
+    "options": [
+     "They took his orders to rise and carried them out with weapons that he had supplied",
+     "They took nothing from him, as they had never heard of any of his ideas or writings",
+     "They took words such as \"Christian freedom\" and applied them to their social position",
+     "They took his advice to leave the land and to move to the cities to find other work"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Luther first tell lords and peasants in the \"Admonition to Peace\"?",
+    "options": [
+     "Peasants were right to rebel, and lords should give up their castles",
+     "Lords were to blame for injustice, but peasants had no right to rebel",
+     "Lords should kill the rebels at once, and God would reward them for it",
+     "Both should leave the matter to the Pope, who would send a judge"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Luther write so harshly against the peasants in May 1525?",
+    "options": [
+     "He believed that rebellion was a sin and feared that it would destroy his reform",
+     "He had been captured by them and forced to give up all his money and his books",
+     "He wished to please the Pope so that he could return to the Catholic Church",
+     "He had been asked to do so by Müntzer, who had changed sides during the war"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the result of the Peasants' War for the Lutheran movement?",
+    "options": [
+     "It gained the support of all peasants and broke its links with the princes",
+     "It ended in Germany and survived only in the kingdoms of Scandinavia",
+     "It joined with the Anabaptists and gave up the idea of a state Church",
+     "It lost some support among peasants and became more dependent on princes"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the Diet of Speyer of 1526 help the Lutherans?",
+    "options": [
+     "It accepted Luther's beliefs as the official religion of the whole Empire",
+     "It ordered all Catholic bishops to give up their lands to the free cities",
+     "It let each prince decide for the time being, so that reform could spread",
+     "It sent an army to protect Wittenberg from attack by the Turks"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did some princes protest at Speyer in 1529?",
+    "options": [
+     "The Emperor had asked them to pay for the building of St Peter's in Rome",
+     "The Catholic majority had cancelled the freedom that was given in 1526",
+     "The Lutheran majority had voted to expel all Catholics from the Empire",
+     "The Diet had refused to send any help to Vienna against the Turks"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "Which best explains why the structure of the Empire helped the Reformation?",
+    "options": [
+     "Real power lay with princes and cities, who could protect a reformer from Emperor and Pope",
+     "Real power lay with the Emperor, who wished to spread new religious ideas in all his lands",
+     "Real power lay with the peasants, who elected their own rulers and chose their own clergy",
+     "Real power lay with the Pope, who gave each prince the right to decide on matters of faith"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which best explains why a quarrel over indulgences became a break with Rome?",
+    "options": [
+     "Luther had planned the break since 1505 and used indulgences only as an excuse",
+     "The Pope wished to be free of Germany and refused to answer any of his letters",
+     "The German princes forced Luther to leave the Church although he wished to stay",
+     "Each attack pushed Luther to question who had authority, and he would not give way"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How important was the printing press to Luther's early success?",
+    "options": [
+     "The only cause, since any idea would have won support once it had been printed",
+     "Of no importance, since almost nobody in Germany was able to read or to hear books read",
+     "Essential to speed and scale, but the message and political protection mattered too",
+     "Harmful, because printers changed his words so that he seemed to support the Pope"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which is the best argument that Luther owed his survival to politics?",
+    "options": [
+     "Without the peasants' army, he could not have captured the towns of northern Germany",
+     "Without Frederick and the election of 1519, he might have been sent to Rome and burned",
+     "Without the King of France, he would not have had the money to print any of his books",
+     "Without the Pope's help, he would have been put to death by the monks of his own order"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How justified is the view that Leo X mishandled Luther?",
+    "options": [
+     "Largely, since he first ignored the matter and then relied on commands that Germans resented",
+     "Not at all, since he met Luther several times and accepted most of his criticisms of Rome",
+     "Largely, since he sent an army into Saxony in 1517 and destroyed the town of Wittenberg",
+     "Not at all, since the matter had been settled to everyone's satisfaction before he died"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How should Luther's stand at Worms be judged?",
+    "options": [
+     "It was a political deal that ended the quarrel between the princes and the Pope",
+     "It was a mistake, as he had agreed with the Emperor's demands and then forgot them",
+     "It was a small event that was not noticed by anyone in Germany or in Rome",
+     "It was a personal act of courage that became a symbol, though it settled nothing"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Was Luther a social revolutionary?",
+    "options": [
+     "Yes, he fought beside the peasants until they were defeated",
+     "No, he defended the authority of the Pope over all the princes",
+     "No, he changed religion but defended the authority of rulers",
+     "Yes, he abolished private property in the city of Wittenberg"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which is the best argument that the Peasants' War was caused by the Reformation?",
+    "options": [
+     "It was planned at Wittenberg by Luther and paid for by the Elector of Saxony",
+     "Its demands were backed by scripture and used the language of Christian freedom",
+     "There had been no peasant risings of any kind in Germany before the year 1524",
+     "Its only aim was to remove Catholic priests and to put Lutheran ones in their place"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which is the best argument that its causes were older?",
+    "options": [
+     "Risings over dues and lost rights had been common in the south since the 1490s",
+     "The peasants had not suffered from any change in dues or rights for centuries",
+     "The leaders were all Catholic priests who wanted to bring back papal control",
+     "The war took place only in areas that Luther's ideas had not been able to reach"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the Peasants' War change the Reformation?",
+    "options": [
+     "It became a movement of the poor led by village pastors",
+     "It returned to the Catholic Church in most of Germany",
+     "It ended completely in Saxony, but spread through Bavaria",
+     "It became more dependent on princes and city councils"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "Y207.2": {
+  "name": "Charles V and the Reformation: The Spread of Lutheranism, 1530–55",
+  "green": [
+   {
+    "q": "Who wrote most of the Augsburg Confession of 1530?",
+    "options": [
+     "Martin Luther",
+     "Philip Melanchthon",
+     "Johann Eck",
+     "Martin Bucer"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the Schmalkaldic League, formed in 1531?",
+    "options": [
+     "A defensive alliance of Lutheran princes and cities",
+     "A trading company that sold books and cloth",
+     "A group of Catholic bishops who opposed reform",
+     "A society of knights who fought against the Turks"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which two princes led the Schmalkaldic League?",
+    "options": [
+     "Maurice of Saxony and Albrecht of Mainz",
+     "George of Saxony and Joachim of Brandenburg",
+     "Ferdinand of Austria and William of Bavaria",
+     "John Frederick of Saxony and Philip of Hesse"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which elector of Saxony openly supported Lutheranism from 1525?",
+    "options": [
+     "Frederick the Wise",
+     "George the Bearded",
+     "John the Steadfast",
+     "Maurice"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "At which meeting of 1541 did Catholics and Lutherans come closest to agreement?",
+    "options": [
+     "Worms",
+     "Regensburg",
+     "Leipzig",
+     "Trent"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which cardinal worked for agreement with the Lutherans at Regensburg?",
+    "options": [
+     "Contarini",
+     "Cajetan",
+     "Caraffa",
+     "Wolsey"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which prince married a second wife with Luther's secret consent in 1540?",
+    "options": [
+     "John of Saxony",
+     "Albrecht of Prussia",
+     "Maurice of Saxony",
+     "Philip of Hesse"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which duchy in southern Germany became Lutheran in 1534?",
+    "options": [
+     "Bavaria",
+     "Austria",
+     "Württemberg",
+     "Lorraine"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which temporary peace did Charles V grant to Lutherans in 1532?",
+    "options": [
+     "The Peace of Augsburg",
+     "The Peace of Nuremberg",
+     "The Peace of Passau",
+     "The Peace of Kappel"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which articles did Luther write in 1537 as a firm statement of belief?",
+    "options": [
+     "The Schmalkaldic Articles",
+     "The Twelve Articles",
+     "The Schleitheim Articles",
+     "The Thirty-Nine Articles"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "At which battle did Charles V defeat the League in April 1547?",
+    "options": [
+     "Pavia",
+     "Mohács",
+     "Frankenhausen",
+     "Mühlberg"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Augsburg Interim of 1548?",
+    "options": [
+     "A break in the war that was arranged by the French king",
+     "A Lutheran statement of belief written by Melanchthon",
+     "Charles's religious settlement, which was mostly Catholic",
+     "A short period in which Germany had no Emperor"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which prince changed sides and attacked Charles V in 1552?",
+    "options": [
+     "John Frederick",
+     "Maurice of Saxony",
+     "Philip of Hesse",
+     "Albrecht of Mainz"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which treaty of 1552 gave Lutherans toleration for a time?",
+    "options": [
+     "Passau",
+     "Cateau-Cambrésis",
+     "Madrid",
+     "Crépy"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which settlement of 1555 ended the religious war in Germany?",
+    "options": [
+     "The Edict of Worms",
+     "The Peace of Westphalia",
+     "The Treaty of Cambrai",
+     "The Peace of Augsburg"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does \"cuius regio, eius religio\" mean?",
+    "options": [
+     "The people choose the religion of the ruler",
+     "The Pope is the ruler of all religions",
+     "The ruler decides the religion of the land",
+     "The religion of the city is that of the Emperor"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which town did the Protestant princes form their league in 1531?",
+    "options": [
+     "Wittenberg",
+     "Schmalkalden",
+     "Regensburg",
+     "Münster"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which elector of Saxony was captured in 1547?",
+    "options": [
+     "John Frederick",
+     "Frederick the Wise",
+     "Maurice",
+     "Augustus"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which year did Martin Luther die?",
+    "options": [
+     "1530",
+     "1555",
+     "1541",
+     "1546"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who made the settlement of 1555 on the Emperor's behalf?",
+    "options": [
+     "His son Philip",
+     "The Duke of Alba",
+     "His brother Ferdinand",
+     "Cardinal Granvelle"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "What was Melanchthon's importance to Lutheranism?",
+    "options": [
+     "He led its armies in the field and won the war against Charles V",
+     "He gave clear order to its beliefs and organised schools and universities",
+     "He took Luther's ideas to England and became Archbishop of Canterbury",
+     "He wrote the attacks on the Pope that Luther later signed as his own"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the tone of the Augsburg Confession?",
+    "options": [
+     "Moderate, so as to show how much was shared with the Catholic Church",
+     "Violent, so as to frighten the Emperor into a quick surrender",
+     "Humorous, so as to win the support of the students and the peasants",
+     "Secret, so that only the Schmalkaldic princes would know its contents"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the talks at Regensburg in 1541 fail?",
+    "options": [
+     "They agreed on the Eucharist and the Pope's authority, but not on the sale of indulgences",
+     "They were broken up by a peasant army that captured the Emperor and all his advisers",
+     "They were attended only by Lutherans, since all of the Catholics had been told to stay away",
+     "They agreed on justification for a time, but not on the Eucharist or the Pope's authority"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did some princes become Lutheran out of belief?",
+    "options": [
+     "They had been ordered to do so by the Emperor and by the Pope",
+     "They had been promised the kingdom of France by Philip of Hesse",
+     "They had read Luther, heard sermons and risked their lands for it",
+     "They had been told that Lutherans would never have to fight a war"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What material gains could a Lutheran prince make?",
+    "options": [
+     "A share of the gold that Spanish ships had brought from the Americas",
+     "Control of the Church, its land and income, and more power over subjects",
+     "The title of king and a place among the cardinals at the papal court",
+     "Freedom from all taxes for himself and also for his peasants and towns"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did imperial cities often accept the Reformation early?",
+    "options": [
+     "Printers, preachers and guilds pressed councils that already ran much of Church life",
+     "Bishops controlled all the councils and ordered the people to follow Luther",
+     "The Emperor gave a reward in gold to each city that closed its monasteries",
+     "They had no churches or clergy, so that there was nothing that had to be changed"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the Turks help the Lutherans?",
+    "options": [
+     "The Turks sent troops to Wittenberg and fought beside the Schmalkaldic League",
+     "The Turks captured the Pope, so that nobody was left to oppose Luther in Rome",
+     "Charles made peace with the Turks and gave them control of the Lutheran lands",
+     "Charles needed the princes' soldiers and money, so he had to make concessions"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Peace of Nuremberg of 1532?",
+    "options": [
+     "The end of the Peasants' War in the lands of southern Germany",
+     "An agreement between Charles and the Pope to call a council",
+     "A truce in religion in return for help against the Turks",
+     "A treaty by which France gave up all claims to land in Italy"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did German Catholic princes give Charles limited support?",
+    "options": [
+     "They had all become Lutherans by the time that war broke out in 1546",
+     "They feared that a strong Emperor would reduce their own liberty",
+     "They did not believe that Luther's teaching was against the Church",
+     "They were forbidden by the Pope to fight in any war inside Germany"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the Philip of Hesse affair do so much harm?",
+    "options": [
+     "A leading prince had broken the law, and Luther had advised him to lie about it",
+     "A leading prince had returned to Rome, and Luther had gone with him to the Pope",
+     "A leading prince had been killed by Luther's own followers at a wedding feast",
+     "A leading prince had given his land to Zwingli's followers and expelled Luther's"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the Schmalkaldic League formed in 1531?",
+    "options": [
+     "Protestant rulers wanted to conquer Italy and remove the Pope",
+     "Catholic rulers wished to defend Vienna against the Turks",
+     "Catholic cities wanted to trade without paying any taxes",
+     "Protestant rulers feared an attack after the Diet of Augsburg"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the League grow in the 1530s?",
+    "options": [
+     "It lost most of its members, and it had to ask the Emperor for protection",
+     "It was joined by the Pope, and it fought beside him against the king of France",
+     "More princes and cities joined, and it spoke to France, England and Denmark",
+     "It remained a group of two princes, and it had no contact with other states"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which topics did both sides nearly agree on at Regensburg?",
+    "options": [
+     "How the Pope should be chosen by the cardinals",
+     "How a person is made righteous before God",
+     "How the lands of the Church should be divided up",
+     "How priests should be paid for saying the Mass"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which topics proved impossible to settle at Regensburg?",
+    "options": [
+     "The Mass, transubstantiation and the authority of the Church",
+     "The Trinity, the Ten Commandments and the baptism of infants",
+     "The date of Easter, the number of the gospels and marriage",
+     "The war with the Turks, taxation and the role of the electors"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was Charles able to go to war in 1546?",
+    "options": [
+     "He had been given an army by the Schmalkaldic League itself",
+     "He had won the support of all the Lutheran cities and princes",
+     "He had inherited the kingdom of England from Henry VIII",
+     "He had made peace with France and had a truce with the Turks"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Maurice of Saxony first support Charles in 1546 to 1547?",
+    "options": [
+     "He had remained a strict Catholic and wanted to destroy Lutheranism",
+     "He owed his life to Charles, who had saved him from the Turks",
+     "He was promised the title of elector, which belonged to his cousin",
+     "He had been captured and was forced to fight as a common soldier"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the Augsburg Interim fail?",
+    "options": [
+     "It was too Lutheran for the Lutherans and too long for people to read",
+     "It was too Catholic for Lutherans and too soft for the Pope and Catholics",
+     "It was accepted by everybody, but Charles changed his mind a year later",
+     "It applied only to Spain, although it was written for the German princes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the treaty of Chambord in 1552 show?",
+    "options": [
+     "Lutheran princes would work with Catholic France to protect their liberty",
+     "Lutheran princes would work with the Turks to capture the city of Rome",
+     "Charles had given up his Italian lands in order to win the French as allies",
+     "The French king had become a Lutheran and wished to lead the League"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What were the limits of the Peace of Augsburg?",
+    "options": [
+     "It covered only Calvinists, and princes had to follow their subjects",
+     "It lasted for one year only, after which war broke out in all the states",
+     "It was never signed, because Ferdinand refused to accept any of its terms",
+     "It covered only Lutherans and Catholics, and subjects had no free choice"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was Calvinism left out of the Peace of Augsburg?",
+    "options": [
+     "The treaty recognised all faiths except for those that had begun in Germany",
+     "Calvin had asked to be left out because he refused to deal with the Emperor",
+     "The treaty recognised only Catholics and those who held the Augsburg Confession",
+     "Calvinism did not yet exist, since the Institutes had not been written"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "How far did princes support Lutheranism out of self-interest?",
+    "options": [
+     "Only money counted, since no prince had ever read or heard anything by Luther",
+     "Motives were mixed: gains were real, but so were the risks and beliefs of many",
+     "Only faith counted, since no prince took any land or income from the Church",
+     "They had no choice, as Luther had the power to remove them from their thrones"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which was the more important cause of Charles's difficulties?",
+    "options": [
+     "The constitution of the Empire, since princes of both faiths resisted central power",
+     "The climate of Germany, since long winters made it impossible for him to visit it",
+     "The lack of any army, since Spain and the Netherlands refused to help him at all",
+     "The strength of Luther's army, since it controlled the whole of southern Germany"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Was compromise ever likely between 1526 and 1541?",
+    "options": [
+     "It was certain, and it failed only because the letters were lost on the way to Rome",
+     "It was achieved in 1530, but both sides then forgot what had been agreed at Augsburg",
+     "It was never tried, since the two sides refused to meet in the same room or city",
+     "It was not impossible among moderates, but leaders on both sides would have rejected it"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How far had Lutheranism become a political movement by 1541?",
+    "options": [
+     "It had no links with any ruler, and it survived only because of popular riots",
+     "It had given up all of its beliefs, and the princes used only its name for war",
+     "It had an armed league and depended on rulers, but belief still gave it purpose",
+     "It had become a secret society, and no ruler would admit to being a member"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Was the Schmalkaldic League strong or weak by 1541?",
+    "options": [
+     "Strong in every way, since it had beaten the Emperor in three great battles",
+     "Strong in numbers, but weakened by divided leaders and by Philip's bigamy",
+     "Weak in numbers, but it was led by the most able general in the Empire",
+     "Weak in every way, since France and England had both declared war on it"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How should Charles V's policy in the 1530s be judged?",
+    "options": [
+     "He preferred talks to force because he had wars with France and the Turks",
+     "He preferred force to talks because he had no other enemies to deal with",
+     "He supported the Lutherans in secret because he disliked the Catholic faith",
+     "He took no interest in religion because he never once visited Germany"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which is the best explanation for the survival of Lutheranism to 1555?",
+    "options": [
+     "Luther led an army that defeated the Emperor in each battle that was fought",
+     "The Pope supported it in secret, because he feared the growing power of Spain",
+     "It was accepted by all Germans, so that nobody wished to fight against it",
+     "Princes and cities protected it while Charles was distracted by other enemies"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which best describes Charles V's failure in Germany?",
+    "options": [
+     "He never fought the Lutherans, and so he lost control without a single battle",
+     "He destroyed Lutheranism, but he lost his crown to the leaders of the peasants",
+     "He won the war of 1547, but could not turn a military victory into a political one",
+     "He gained the support of the princes, but he was defeated by them at Mühlberg"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Maurice of Saxony's career suggest?",
+    "options": [
+     "Religious loyalty always came before political advantage among the princes",
+     "Political advantage could count for more than loyalty to a religious cause",
+     "A minor prince could have no influence on the course of events in Germany",
+     "The Emperor could rely on the princes once he had given them what they wanted"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which is the best judgement on the Peace of Augsburg?",
+    "options": [
+     "It accepted division as the price of order and confirmed the power of the princes",
+     "It restored one Church for all and confirmed the power of the Emperor and Pope",
+     "It gave each person freedom of religion and ended the power of the princes",
+     "It ended Lutheranism, which was allowed only in the kingdom of Denmark"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "Y207.3": {
+  "name": "Charles V and the Reformation: Charles V and the Ottoman Empire",
+  "green": [
+   {
+    "q": "Who became Ottoman sultan in 1520?",
+    "options": [
+     "Mehmed II",
+     "Selim I",
+     "Suleiman",
+     "Murad III"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which city on the Danube did the Ottomans capture in 1521?",
+    "options": [
+     "Vienna",
+     "Belgrade",
+     "Prague",
+     "Budapest"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which island was taken from the Knights of St John in 1522?",
+    "options": [
+     "Rhodes",
+     "Malta",
+     "Cyprus",
+     "Sicily"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "At which battle in August 1526 was the king of Hungary killed?",
+    "options": [
+     "Pavia",
+     "Mühlberg",
+     "Lepanto",
+     "Mohács"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was the king of Hungary who died in 1526?",
+    "options": [
+     "John Zápolya",
+     "Ferdinand",
+     "Louis II",
+     "Matthias Corvinus"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which brother of Charles V claimed the crowns of Hungary and Bohemia?",
+    "options": [
+     "Philip",
+     "Ferdinand",
+     "Maximilian",
+     "Louis"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which noble was supported by the sultan as king of Hungary?",
+    "options": [
+     "John Zápolya",
+     "John Frederick",
+     "Maurice of Saxony",
+     "Francis Sickingen"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which city was besieged by the Ottomans in autumn 1529?",
+    "options": [
+     "Rome",
+     "Milan",
+     "Venice",
+     "Vienna"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which small town held up the Ottoman army in 1532?",
+    "options": [
+     "Wittenberg",
+     "Speyer",
+     "Güns",
+     "Worms"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was Hayreddin, the Ottoman admiral?",
+    "options": [
+     "Andrea Doria",
+     "Barbarossa",
+     "Dragut",
+     "Zápolya"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Genoese admiral served Charles from 1528?",
+    "options": [
+     "Andrea Doria",
+     "Barbarossa",
+     "Alvise Gritti",
+     "Don John"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which city did Charles capture in June 1535?",
+    "options": [
+     "Algiers",
+     "Tripoli",
+     "Rhodes",
+     "Tunis"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Where did a storm destroy Charles's expedition in October 1541?",
+    "options": [
+     "Tunis",
+     "Preveza",
+     "Algiers",
+     "Malta"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "At which sea battle in 1538 did Barbarossa beat a Christian fleet?",
+    "options": [
+     "Lepanto",
+     "Preveza",
+     "Djerba",
+     "Hangö"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which French port was lent to the Ottoman fleet in the winter of 1543 to 1544?",
+    "options": [
+     "Toulon",
+     "Calais",
+     "Marseille",
+     "Bordeaux"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which city became the centre of Ottoman rule in Hungary in 1541?",
+    "options": [
+     "Vienna",
+     "Pressburg",
+     "Zagreb",
+     "Buda"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Ferdinand agree to pay in the truce of 1547?",
+    "options": [
+     "The full cost of the siege of Vienna",
+     "A ransom for the city of Tunis",
+     "A yearly tribute to the sultan",
+     "A pension to the king of France"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which order did Charles settle on Malta in 1530?",
+    "options": [
+     "The Teutonic Knights",
+     "The Knights of St John",
+     "The Jesuits",
+     "The Templars"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who were the janissaries?",
+    "options": [
+     "The sultan's trained foot soldiers",
+     "Christian pirates based on Malta",
+     "Nobles who governed Hungary",
+     "Judges in the Ottoman courts"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which North African port was lost by the Knights in 1551?",
+    "options": [
+     "Oran",
+     "Tunis",
+     "Algiers",
+     "Tripoli"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why was the Ottoman Empire so strong in 1520?",
+    "options": [
+     "It had a small army, but it controlled all of the trade with the New World",
+     "It had made an alliance with Spain and could use the ports of southern Italy",
+     "It had great wealth, a large trained army and had just won Syria and Egypt",
+     "It had an elected ruler and had ended all the differences between its peoples"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Charles think was his duty towards the Ottomans?",
+    "options": [
+     "As king of Spain he should trade with them and avoid all conflict",
+     "As Emperor he should defend Christendom against Muslim advance",
+     "As a prince of Germany he should leave the matter to the Pope",
+     "As a cousin of the sultan he should act as a judge in their disputes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the death of Louis II matter to the Habsburgs?",
+    "options": [
+     "Ferdinand gained a claim to Hungary and a long border with the Ottomans",
+     "Charles lost his best general and had to give up his claim to Milan",
+     "Ferdinand lost his lands in Austria and had to go and live in Spain",
+     "Charles gained the crown of Poland and an ally against the Lutherans"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the siege of Vienna fail?",
+    "options": [
+     "A great army led by Charles arrived in time and destroyed the Ottoman camp",
+     "The French attacked the Ottomans from the south and cut off all their supplies",
+     "A plague killed the sultan and the soldiers were ordered to return to Egypt",
+     "Heavy rain delayed the big guns, winter was near and the city was well defended"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Charles do in 1532?",
+    "options": [
+     "He led a small Spanish army to Hungary, where it was beaten by Zápolya's men",
+     "He stayed in Spain and sent the Schmalkaldic League to fight without support",
+     "He led a large imperial army to Vienna, but the sultan did not risk a battle",
+     "He made an alliance with the sultan and returned the city of Belgrade to him"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the threat of 1532 help the Lutherans?",
+    "options": [
+     "Charles needed their prayers and songs, so he became a Lutheran for a year",
+     "Charles needed their soldiers and money, so he granted a truce at Nuremberg",
+     "Charles lost all his Catholic soldiers, so he gave up the title of Emperor",
+     "Charles won a great victory, so he forgave all of his enemies in the Empire"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was Barbarossa such a serious danger?",
+    "options": [
+     "He used North African bases to attack Spain and Italy with the sultan's support",
+     "He led the Ottoman army in Hungary and had captured the city of Vienna",
+     "He controlled the silver fleets and had set up a base in the Caribbean Sea",
+     "He had joined the Lutherans and was giving them guns through Danish ports"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the capture of Tunis achieve?",
+    "options": [
+     "It ended piracy for ever, and Barbarossa agreed to serve in the Spanish fleet",
+     "It gave Charles control of Egypt and cut off the sultan from his grain",
+     "It was a failure, and Charles lost half of his army on the way home",
+     "It won Charles fame and freed Christian captives, but Barbarossa escaped"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the Algiers expedition of 1541 fail?",
+    "options": [
+     "It was betrayed by the Genoese, and the fleet was handed to Barbarossa",
+     "It was attacked by a French army, and the soldiers had to flee inland",
+     "It set out too late in the year, and a storm wrecked ships and supplies",
+     "It was too small to land, and the city had been strengthened by Venice"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What link was there between France and the Ottomans?",
+    "options": [
+     "They signed a treaty that divided Italy between them for ever",
+     "They agreed trade terms and at times fought together against Charles",
+     "They were united by marriage after the sultan's daughter came to Paris",
+     "They had no contact, since Francis I refused to deal with Muslims"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the Franco-Ottoman alliance shock Europe?",
+    "options": [
+     "A Christian king was helping Muslims against a Christian emperor",
+     "A Muslim ruler had been made a member of the College of Cardinals",
+     "A Christian king had promised to convert and to give up his throne",
+     "A Muslim ruler had been invited to vote in the imperial election"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How were Ferdinand and Charles divided over the Ottomans?",
+    "options": [
+     "Ferdinand wanted peace with everyone, but Charles wanted to conquer Istanbul",
+     "Ferdinand wanted to rule Spain, but Charles wanted him to become the Pope",
+     "Ferdinand wanted to join the sultan, but Charles wanted to divide Hungary",
+     "Ferdinand wanted help for Hungary, but Charles often put Italy and France first"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How was Hungary divided after 1541?",
+    "options": [
+     "Between the Lutherans in the west, the Pope in the centre and the king of Poland in the east",
+     "Between France in the north, Venice in the south and Saxony in the centre of the country",
+     "Between the Habsburgs in the west, the Ottomans in the centre and Transylvania in the east",
+     "Between Ferdinand and Charles, who each ruled half and paid no tribute to anybody"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the truce of 1547 allow Charles to do?",
+    "options": [
+     "Send all his troops to the New World to deal with the rebels in Peru",
+     "Turn his attention to the war against the Schmalkaldic League",
+     "Take back the island of Rhodes and the city of Belgrade",
+     "Give up his title and return to live in the Netherlands"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What limited Ottoman attacks on central Europe?",
+    "options": [
+     "The long march from Istanbul meant that each campaign lasted only a few months",
+     "The sultan's soldiers refused to fight against any army that was led by an emperor",
+     "The Danube flooded each summer and made it impossible to move any soldiers",
+     "The Ottomans had no heavy guns and could never capture a town with stone walls"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What else drew Suleiman away from Europe?",
+    "options": [
+     "A series of wars against China for its silk trade",
+     "A civil war in Spain that he had promised to join",
+     "A crusade that had been led to Egypt by the Pope",
+     "Long wars against Persia on his eastern border"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the German princes react to calls for help against the Turks?",
+    "options": [
+     "They always refused, since they were paid by the sultan to stay at home",
+     "They always agreed, since they had elected Charles to lead a crusade",
+     "They often gave help only after Charles had met some of their demands",
+     "They sent money to the Pope and asked him to lead the army himself"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Charles give Malta and Tripoli to the Knights of St John?",
+    "options": [
+     "They could stop Venice from trading with the New World",
+     "They could guard the sea route between Sicily and North Africa",
+     "They could spy on the Spanish governors of Naples",
+     "They could prepare for an attack on the king of Portugal"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How were the coasts of Spain and Italy affected by raids?",
+    "options": [
+     "People were carried off into slavery and some areas near the sea were left empty",
+     "People grew rich from trade and most of the fishing towns doubled in size",
+     "People converted to Islam and many ports chose to join the Ottoman Empire",
+     "People took no notice and the government saw no need to build any defences"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the situation in the Mediterranean by the 1550s?",
+    "options": [
+     "The Spanish had driven the Ottomans from the sea and controlled all of North Africa",
+     "The Venetians had defeated both sides and allowed nobody else to use the main ports",
+     "The French had taken over the Ottoman fleet and blocked the coast of southern Spain",
+     "The Ottomans and their allies were stronger than ever, with Tripoli in their hands"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "Was the Ottoman threat to Germany real or exaggerated?",
+    "options": [
+     "Real for the whole of Germany, since Vienna and Augsburg had both been captured",
+     "Exaggerated completely, since no Ottoman army ever crossed the borders of Greece",
+     "Real for Austria and Hungary, but distance made the conquest of Germany unlikely",
+     "Exaggerated completely, since the sultan had signed a permanent peace in the year 1521"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which was the greatest effect of the Ottomans on the Reformation?",
+    "options": [
+     "They supplied the Lutherans with money and with soldiers for the war of 1546",
+     "They forced Charles to delay action and to bargain with the Lutheran princes",
+     "They made Luther change his teaching and accept the authority of the Pope",
+     "They persuaded Catholics and Lutherans to form one Church by the year 1532"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How successful was Charles against the Ottomans overall?",
+    "options": [
+     "He held Vienna and southern Italy, but lost ground in Hungary and North Africa",
+     "He won every battle, but gave back all that he had gained in return for money",
+     "He lost Vienna and southern Italy, but gained Hungary and most of North Africa",
+     "He never fought them, but his generals captured Istanbul for a short time"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why could Charles not concentrate on the Ottoman war?",
+    "options": [
+     "Spain and the Netherlands refused to let him leave their lands after 1530",
+     "The Pope had banned him from fighting anyone except the Lutheran princes",
+     "The New World took most of his soldiers and nearly all of his ships",
+     "France and the German princes demanded his attention, often at the same time"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Was Tunis in 1535 a turning point?",
+    "options": [
+     "Yes, since the Ottomans gave up the western Mediterranean and never came back to it",
+     "No, since the city was lost within a few days and none of the captives had been freed",
+     "No, since its fame was greater than its effects and Algiers remained a base for raids",
+     "Yes, since it persuaded Francis I to break off all contact with the sultan for good"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Did Charles or Suleiman achieve more by 1555?",
+    "options": [
+     "Charles gained more land, but he failed to hold Spain or to defend southern Italy",
+     "Suleiman gained more land, but he failed to take Vienna or break Habsburg power",
+     "Suleiman gained nothing, since all his victories were lost in the truce of 1547",
+     "Charles and Suleiman both lost their thrones as a result of the war in Hungary"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How important was the French alliance to the Ottomans?",
+    "options": [
+     "Useful for ports, trade and dividing enemies, but it brought little lasting military gain",
+     "Vital in every campaign, since the sultan had no fleet or guns apart from French ones",
+     "Harmful, since it led to a united Christian army that captured Belgrade and Buda",
+     "Of no interest, since Suleiman refused to accept any letters or gifts from Francis I"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the interests of Charles's lands differ on this question?",
+    "options": [
+     "Spain and Italy feared attack by land, while Austria feared raids by sea",
+     "Only the Netherlands were threatened, and the other lands were quite safe",
+     "All of his lands were equally threatened and gave him equal amounts of help",
+     "Spain and Italy feared raids by sea, while Austria feared attack by land"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which view of Charles as defender of Christendom is best supported?",
+    "options": [
+     "He had no interest in the role and allowed the sultan to rule over Austria",
+     "He fulfilled it completely and had driven the Ottomans from Europe by 1555",
+     "He believed in the role, but he fulfilled it only when his other problems allowed",
+     "He gave the role to the Lutheran princes, who fought the war in his place"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which statement best describes the balance of power in 1555?",
+    "options": [
+     "A Habsburg victory, with a united Hungary and a Mediterranean free from all Muslim ships",
+     "A stalemate, with a divided Hungary and a Mediterranean that neither side fully controlled",
+     "An Ottoman victory, with all of Austria and the whole of Italy under the sultan's rule",
+     "A French victory, with both empires paying tribute to Henry II for the right to trade"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "Y207.4": {
+  "name": "Charles V and the Reformation: Charles V and the Wars with France",
+  "green": [
+   {
+    "q": "Which French royal family fought the Habsburgs?",
+    "options": [
+     "Bourbon",
+     "Guise",
+     "Capet",
+     "Valois"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was king of France from 1515 to 1547?",
+    "options": [
+     "Henry II",
+     "Louis XII",
+     "Francis I",
+     "Charles VIII"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was king of France from 1547 to 1559?",
+    "options": [
+     "Francis I",
+     "Henry II",
+     "Francis II",
+     "Charles IX"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which duchy in northern Italy did both rulers claim?",
+    "options": [
+     "Milan",
+     "Savoy",
+     "Florence",
+     "Urbino"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which duchy had Charles lost to France through his ancestors and wanted back?",
+    "options": [
+     "Normandy",
+     "Brittany",
+     "Lorraine",
+     "Burgundy"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "At which battle in February 1525 was Francis captured?",
+    "options": [
+     "Marignano",
+     "Bicocca",
+     "Pavia",
+     "Landriano"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which treaty did Francis sign in January 1526 to gain his freedom?",
+    "options": [
+     "Cambrai",
+     "Madrid",
+     "Crépy",
+     "Noyon"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the anti-Habsburg league of 1526 called?",
+    "options": [
+     "The League of Cognac",
+     "The League of Cambrai",
+     "The Schmalkaldic League",
+     "The Holy Union"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which city was sacked by Charles's unpaid troops in May 1527?",
+    "options": [
+     "Milan",
+     "Florence",
+     "Naples",
+     "Rome"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which treaty of 1529 is called the \"Ladies' Peace\"?",
+    "options": [
+     "Madrid",
+     "Nice",
+     "Cambrai",
+     "Crépy"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who negotiated the peace of 1529 for Charles?",
+    "options": [
+     "His wife, Isabella of Portugal",
+     "His aunt, Margaret of Austria",
+     "His mother, Joanna of Castile",
+     "His sister, Mary of Hungary"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Where was Charles crowned Emperor by the Pope in February 1530?",
+    "options": [
+     "Bologna",
+     "Rome",
+     "Aachen",
+     "Milan"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which duchy did France occupy in 1536?",
+    "options": [
+     "Milan",
+     "Lorraine",
+     "Parma",
+     "Savoy"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which truce was made in 1538?",
+    "options": [
+     "Cambrai",
+     "Vaucelles",
+     "Nice",
+     "Passau"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which peace ended the war of 1542 to 1544?",
+    "options": [
+     "Madrid",
+     "Crépy",
+     "Augsburg",
+     "Chambord"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which three cities did Henry II take in 1552?",
+    "options": [
+     "Metz, Toul and Verdun",
+     "Milan, Parma and Pavia",
+     "Calais, Lille and Arras",
+     "Trier, Mainz and Worms"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which city did Charles fail to win back in the winter of 1552 to 1553?",
+    "options": [
+     "Milan",
+     "Paris",
+     "Vienna",
+     "Metz"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which truce of 1556 gave a short break in the wars?",
+    "options": [
+     "Nice",
+     "Nuremberg",
+     "Vaucelles",
+     "Crépy"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "At which battle in 1557 did Philip II's army defeat France?",
+    "options": [
+     "Pavia",
+     "Saint-Quentin",
+     "Gravelines",
+     "Mühlberg"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which treaty of April 1559 ended the wars?",
+    "options": [
+     "Cateau-Cambrésis",
+     "Augsburg",
+     "Vervins",
+     "Cambrai"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did France feel threatened in 1519 to 1520?",
+    "options": [
+     "Charles's army had captured Paris, and he had named himself as king of France",
+     "Charles's fleet controlled the Channel, and he had married the queen of England",
+     "Charles's subjects had moved into Burgundy, and he had refused to call them back",
+     "Charles's lands lay on almost every side, and he had won the imperial title"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was Milan so important to Charles?",
+    "options": [
+     "It was the home of the Pope and the place where every emperor had to live",
+     "It was the only port through which silver could be sent to pay his German troops",
+     "It linked his lands in Italy and Spain with those in Austria and the Netherlands",
+     "It was the birthplace of his mother and the place where the family was buried"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What strengths did France have?",
+    "options": [
+     "A small population, a strong navy and a parliament that voted money for each war",
+     "A large population, a central position and a king who controlled taxes and the Church",
+     "A united empire, a rich colony in Peru and an army made up only of volunteers",
+     "A long frontier, a weak king and the full support of every other country in Europe"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What strengths did Charles have?",
+    "options": [
+     "Wide lands, fine Spanish soldiers, American silver and loans from great bankers",
+     "One compact kingdom, a single language and a tax that was the same everywhere",
+     "A standing navy, the friendship of the sultan and the support of every German prince",
+     "A long period of peace, no debts and the freedom to choose when to fight a war"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was Charles's main weakness?",
+    "options": [
+     "His lands were small and he had too few soldiers to guard their borders",
+     "His lands were too poor to pay taxes and he could not borrow any money",
+     "His lands were all controlled by the Pope, who would not let him go to war",
+     "His lands were scattered and each had its own needs, laws and enemies"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was Pavia such a complete victory?",
+    "options": [
+     "Imperial ships blocked the River Po and starved the French army into surrender",
+     "Imperial knights charged at night and drove the Swiss soldiers out of Italy",
+     "Imperial foot soldiers with handguns broke the French attack and captured the king",
+     "Imperial agents bribed the French generals and paid them to give up their king"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Francis promise in the Treaty of Madrid?",
+    "options": [
+     "To become a Protestant and to marry in Spain",
+     "To give up Burgundy and his claims in Italy",
+     "To pay for a crusade and to lead it himself",
+     "To hand over Paris and to live in the Netherlands"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the Treaty of Madrid fail?",
+    "options": [
+     "Francis said that promises made in prison did not count, and he formed a new league",
+     "Francis kept his word, but the people of Burgundy asked Charles to leave them alone",
+     "Charles changed his mind and gave back Milan in return for the friendship of the Pope",
+     "Charles had asked for too little, and his own generals refused to accept the terms"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the Sack of Rome embarrass Charles?",
+    "options": [
+     "His army had been beaten by monks and had lost all of its guns and money",
+     "His army had joined the Lutherans and had chosen a new Pope of its own",
+     "His army had been sent by Francis and had destroyed the palace of the Emperor",
+     "His army had attacked the Pope and looted the centre of the Catholic world"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the Sack of Rome help him in the end?",
+    "options": [
+     "Clement VII gave up his office and made Charles head of the Church",
+     "Clement VII paid his debts and gave him all the treasure of the Vatican",
+     "Clement VII was in his power and later made peace and crowned him",
+     "Clement VII declared war on France and led an army into Burgundy himself"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was agreed at Cambrai in 1529?",
+    "options": [
+     "France kept Milan and Naples, and Charles gave up his title of Emperor",
+     "France gave up its claims in Italy, and Charles did not insist on Burgundy",
+     "France won the Netherlands, and Charles received the whole of Brittany",
+     "France and Spain agreed to share Milan, and England was given Calais"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did war begin again in 1536?",
+    "options": [
+     "The Duke of Milan died without an heir in 1535, and both rulers wanted the duchy",
+     "The Pope died without an heir in 1535, and both rulers wanted to choose the next one",
+     "The king of England had attacked Paris, and both rulers wanted to take part in the war",
+     "The sultan had offered peace, and both rulers wanted to be the first to accept it"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did France use Charles's other enemies?",
+    "options": [
+     "It gave support to the Pope and to the nobles of Castile in 1520",
+     "It gave support to the Jesuits and to the Knights of St John",
+     "It gave support to the Inquisition and to the bankers of Augsburg",
+     "It gave support to the sultan and to the German Lutheran princes"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Henry II support the German princes in 1552?",
+    "options": [
+     "He wanted to become a Lutheran and to be elected as the next Emperor",
+     "He wanted to free Luther from prison and to bring him to live in Paris",
+     "He wanted to weaken Charles and to gain cities on his eastern border",
+     "He wanted to repay the princes for their help at the battle of Pavia"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the \"Italian system\" of fortress building?",
+    "options": [
+     "Tall, thin towers with large windows that were easy to defend",
+     "Low, thick walls with angled bastions that could resist cannon",
+     "Wooden walls on wheels that could be moved during a battle",
+     "Deep tunnels under a city that let soldiers escape by night"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did warfare change during these years?",
+    "options": [
+     "Handguns, pikes and long sieges mattered more, and costs rose sharply",
+     "Knights and bows mattered more, and armies became smaller and cheaper",
+     "Battles at sea decided each war, and land armies were no longer needed",
+     "Volunteers replaced paid soldiers, and wars were shorter than before"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What effect did the wars have on Italy?",
+    "options": [
+     "Towns grew rich, and the states joined to form a single kingdom",
+     "Trade was not affected, and all foreign soldiers had left by 1530",
+     "France took control, and Naples and Sicily became French provinces",
+     "Towns were looted, and most states fell under Spanish influence"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why were both sides ready for peace by 1559?",
+    "options": [
+     "Both had lost their kings in battle and were ruled by regents who hated war",
+     "Both had been defeated by the Ottomans and needed to save their capital cities",
+     "Both had stopped payments to lenders and feared the spread of heresy at home",
+     "Both had won everything they wanted and had no more reason to go on fighting"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did France gain or keep in 1559?",
+    "options": [
+     "Milan and Naples, as well as Sicily",
+     "Metz, Toul and Verdun, as well as Calais",
+     "Burgundy and the Netherlands, as well as Genoa",
+     "Rome and Florence, as well as Savoy"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Spain gain by the settlement of 1559?",
+    "options": [
+     "Control of Milan, Naples and Sicily was accepted by France",
+     "Control of Paris and the title of king of France for Philip II",
+     "Control of the German princes and the end of the Lutheran Church",
+     "Control of England through a marriage between Philip and Elizabeth"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "What was the main cause of the Habsburg-Valois wars?",
+    "options": [
+     "Religious differences divided the two rulers, above all after the year 1517",
+     "Trade with the New World divided the two rulers, above all after the fall of Mexico",
+     "Personal insults were the only cause, since neither side had any claim to land",
+     "Dynastic claims and security were tied together, above all in Italy and Burgundy"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Charles not make more of the victory at Pavia?",
+    "options": [
+     "He had promised the Pope that he would not fight, and he had already sent his army to Mexico",
+     "He wanted to be kind to Francis, and he had offered him the crown of the Netherlands as well",
+     "He had no money for an invasion, and other states joined against him because he seemed too strong",
+     "He did not hear of the victory for a year, and Francis had already escaped from prison by then"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How far did the wars with France help the Reformation?",
+    "options": [
+     "They made Francis a Lutheran and brought French preachers into every German town",
+     "They kept Charles out of Germany and gave the princes a foreign ally at key moments",
+     "They had no effect, since Charles had left the war entirely to his generals in Italy",
+     "They slowed it down, since the Lutheran princes had to fight in Italy for ten years"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who came out better from the wars by 1559?",
+    "options": [
+     "Spain held Italy, but France had kept its independence and gained on its eastern border",
+     "France held Italy, but Spain had kept its independence and gained on its northern border",
+     "Neither gained anything, since the treaty returned every place to its ruler of 1494",
+     "England gained most, since it had won back Normandy and kept hold of Calais"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Was Charles aiming at a \"universal monarchy\"?",
+    "options": [
+     "His own letters prove it, since he had planned to conquer France in 1519",
+     "It was never suggested, since he ruled only over Spain and southern Italy",
+     "The Pope had ordered it, since he wanted one ruler for the whole of Europe",
+     "His enemies feared so, but he mostly defended rights that he had inherited"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the wars last so long?",
+    "options": [
+     "Neither side wanted to fight, and each campaign ended before any battle took place",
+     "Each side was paid by the Pope to go on, and he wanted to keep both of them weak",
+     "Neither side could win a final victory, and each peace left some claims unsettled",
+     "Each side had unlimited money, and the cost of war had fallen since the year 1500"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the most serious effect of the wars on Charles?",
+    "options": [
+     "They cost him the kingdom of Naples and his family's lands in Austria",
+     "They used up money and time that he needed for Germany and the Mediterranean",
+     "They turned Spain against him and led to the revolt of the towns in 1552",
+     "They made the Pope his enemy for good and led to his loss of the imperial title"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How important was Metz?",
+    "options": [
+     "Its loss and failed siege broke Charles's health and prestige and helped to end his reign",
+     "Its capture gave Charles control of Lorraine and allowed him to march on Paris in 1553",
+     "It was a small town of no value, and Charles had given it to Henry as a sign of friendship",
+     "It was the place where peace was made, and it was then shared by both rulers until 1559"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Did Francis I or Henry II do more damage to Charles?",
+    "options": [
+     "Francis won every war, but Henry gave back most of what his father had gained",
+     "Henry fought longer, but Francis died before he could take part in any battle",
+     "Neither did any damage, since France had been an ally of Charles after 1529",
+     "Francis fought longer, but Henry struck at the moment when Charles was weakest"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which judgement on Charles's wars with France is best supported?",
+    "options": [
+     "He broke the power of France but lost Italy, and the victory made him the ruler of Europe",
+     "He avoided a costly war by careful talks, and he left his son with a full treasury",
+     "He secured Italy but could not break France, and the effort weakened everything else",
+     "He lost every important battle, and he was driven from both Italy and the Netherlands"
+    ],
+    "answer": 2
+   }
+  ]
+ },
  "Y208.1": {
   "name": "Philip II: Political Authority",
   "green": [
@@ -24436,6 +26472,2042 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
    }
   ]
  },
+ "Y212.1": {
+  "name": "American Revolution: British Hegemony in America",
+  "green": [
+   {
+    "q": "When did the French and Indian War begin and end?",
+    "options": [
+     "1754 to 1763",
+     "1744 to 1748",
+     "1713 to 1741",
+     "1775 to 1783"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which young officer from Virginia was at Fort Necessity in 1754?",
+    "options": [
+     "James Wolfe",
+     "Benjamin Franklin",
+     "Thomas Jefferson",
+     "George Washington"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which British general captured Quebec in 1759?",
+    "options": [
+     "Edward Braddock",
+     "William Howe",
+     "James Wolfe",
+     "John Burgoyne"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the name of the battle for Quebec?",
+    "options": [
+     "Bunker Hill",
+     "The Plains of Abraham",
+     "Yorktown",
+     "Saratoga"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which treaty ended the war in 1763?",
+    "options": [
+     "The Treaty of Paris",
+     "The Treaty of Utrecht",
+     "The Treaty of London",
+     "The Treaty of Versailles"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Proclamation of 1763 do?",
+    "options": [
+     "Ended slavery in the northern colonies",
+     "Gave the colonies seats in Parliament",
+     "Let settlers trade with France",
+     "Stopped settlers from moving west of the Appalachians"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who led Indigenous peoples in a war against the British in 1763?",
+    "options": [
+     "Blackbeard",
+     "Tecumseh",
+     "Pontiac",
+     "Crazy Horse"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which land did France give up to Britain in 1763?",
+    "options": [
+     "Georgia",
+     "Canada",
+     "Mexico",
+     "Cuba"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the Ohio Valley?",
+    "options": [
+     "An area that both Britain and France wanted",
+     "A colony that had been founded by Spain",
+     "A port that was used by pirates",
+     "A plantation that grew rice"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which British leader put more men and money into the war after 1757?",
+    "options": [
+     "Lord North",
+     "George Grenville",
+     "Robert Walpole",
+     "William Pitt"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was mercantilism?",
+    "options": [
+     "The belief that every country should trade freely with all of the others",
+     "The belief that merchants should choose the members of each assembly",
+     "The belief that colonies should trade so as to enrich the mother country",
+     "The belief that colonies should pay for the wars of their neighbours"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What were the Navigation Acts?",
+    "options": [
+     "Laws that set the borders between the colonies",
+     "Laws that controlled colonial trade and shipping",
+     "Laws that paid for lighthouses and new harbours",
+     "Laws that forced colonists to join the Royal Navy"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was a colonial assembly?",
+    "options": [
+     "An elected house that made local laws and voted taxes",
+     "A yearly meeting of all the governors in London",
+     "A church council that chose ministers for each town",
+     "A company that sold land to the new settlers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who represented the Crown in most of the colonies?",
+    "options": [
+     "A bishop",
+     "A lord lieutenant",
+     "A viceroy",
+     "A royal governor"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which colony had been founded by Quakers?",
+    "options": [
+     "Virginia",
+     "Georgia",
+     "Pennsylvania",
+     "Massachusetts"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which crop made Virginia's planters rich?",
+    "options": [
+     "Cotton",
+     "Tobacco",
+     "Sugar",
+     "Rice"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which war was fought in Europe and America between 1740 and 1748?",
+    "options": [
+     "The War of the Austrian Succession",
+     "The War of the Spanish Succession",
+     "The Seven Years War",
+     "The War of Independence"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which French fortress did New Englanders capture in 1745?",
+    "options": [
+     "Quebec",
+     "Fort Duquesne",
+     "Montreal",
+     "Louisbourg"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the French territory along the St Lawrence called?",
+    "options": [
+     "Acadia Nova",
+     "Louisiana",
+     "New France",
+     "New Orleans"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which empire held Florida and Mexico in 1740?",
+    "options": [
+     "France",
+     "Spain",
+     "Portugal",
+     "The Netherlands"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "What was the main cause of the French and Indian War?",
+    "options": [
+     "Rivalry between Britain and France over the Ohio Valley",
+     "Rivalry between Britain and Spain over the gold of Mexico",
+     "A quarrel between colonists and Britain over the tax on tea",
+     "A quarrel between planters over the price of tobacco"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did many Indigenous nations side with the French?",
+    "options": [
+     "The French promised to give them all of the British ports",
+     "The French had more settlers and could protect them better",
+     "The French had banned the fur trade, which they disliked",
+     "The French traded with them and took less of their land"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Britain begin to win the war after 1757?",
+    "options": [
+     "France left the war and went home",
+     "The colonies gave up trade with Britain",
+     "Pitt sent more troops, ships and money",
+     "Spain joined the war on Britain's side"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Britain gain from the Treaty of Paris?",
+    "options": [
+     "Mexico, Cuba and land west of the Mississippi",
+     "Canada, Florida and land east of the Mississippi",
+     "Ireland, Scotland and land in the north of France",
+     "India, China and islands in the Pacific Ocean"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What problem did the war leave for Britain?",
+    "options": [
+     "A huge debt and a larger empire to defend",
+     "A small army and no ships for its trade",
+     "A shortage of land for settlers to use",
+     "A new king who did not speak English"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Pontiac lead a war against the British?",
+    "options": [
+     "The British had asked him to become a Christian",
+     "The British had joined with France against his people",
+     "The British had closed the ports to his ships",
+     "The British were taking land and had stopped giving gifts"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Britain issue the Proclamation of 1763?",
+    "options": [
+     "To punish colonists for refusing to pay for the war",
+     "To give the western lands back to the French",
+     "To avoid more costly wars with Indigenous peoples",
+     "To stop enslaved people from running to Florida"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did colonists dislike the Proclamation of 1763?",
+    "options": [
+     "They had hoped to go back to live in Britain",
+     "They had hoped to settle on the western land",
+     "They wanted Indigenous peoples to have more land",
+     "They wanted France to go back to Canada"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the war change how colonists saw themselves?",
+    "options": [
+     "They had fought together and felt less need for British protection",
+     "They had been beaten and felt that they were weaker than France",
+     "They had seen no fighting and were not interested in the results",
+     "They had joined the French side and wanted to become French"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did many colonists see themselves as British in 1760?",
+    "options": [
+     "They had all been born in Britain and planned to go back there when they had grown rich",
+     "They were forced to swear an oath each year that they would never call themselves American",
+     "They paid heavy taxes to Parliament and were allowed to choose members to sit in it",
+     "They shared a king, laws, trade and language, and were proud of victory over France"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did New England differ from the southern colonies?",
+    "options": [
+     "It had huge plantations, many enslaved workers and very few towns",
+     "It had no churches or schools, and most of its people were French",
+     "It had towns, small farms and shipping, and few large plantations",
+     "It had a much warmer climate, and it sold tobacco and rice abroad"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the assemblies have so much influence?",
+    "options": [
+     "They commanded the royal troops and the navy in all of the colonies",
+     "They controlled local taxes and the governor's salary in many colonies",
+     "They were chosen by the king and answered only to the Privy Council",
+     "They were allowed to make treaties with France without asking London"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why had plans for union between the colonies failed in 1754?",
+    "options": [
+     "Each colony guarded its own powers, and London was not keen either",
+     "Each colony wanted to join France, and London had sent troops to stop it",
+     "Each colony had already joined, and a new union seemed to be pointless",
+     "Each colony wanted a king of its own, and London had refused to pick one"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did colonists see their own part in the war?",
+    "options": [
+     "They had taken no part in it and wished it had never been fought",
+     "They had been forced to fight and hoped that France would return",
+     "They had led the British army and expected to govern Canada alone",
+     "They had fought and died beside the British and deserved respect"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was land in the West so important to colonists?",
+    "options": [
+     "A falling population had left most of the farms in the East empty",
+     "A gold rush had begun there, and miners needed new ports and roads",
+     "A fast-growing population and land companies wanted room to expand",
+     "A royal order had told all of the towns to move away from the coast"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the peace of 1748 anger New Englanders?",
+    "options": [
+     "Britain gave Boston to the French and moved its people to New York",
+     "Britain gave Louisbourg back to France in return for gains elsewhere",
+     "Britain gave the fur trade to Spain and closed the ports to fishermen",
+     "Britain gave Canada its freedom and ended all of the taxes paid there"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did French colonies differ from British ones?",
+    "options": [
+     "They had few settlers and depended on the fur trade and ties with Indigenous peoples",
+     "They had many settlers and depended on tobacco farms worked by enslaved Africans",
+     "They had elected assemblies and depended on trade with the ports of New England",
+     "They had no forts or soldiers and depended on food sent each month from Spain"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the main feature of Spain's lands in North America?",
+    "options": [
+     "They were small but heavily settled, with factories and large ports",
+     "They were united with the French lands, with one governor for both",
+     "They were ruled by Britain, with Spanish law kept only in the churches",
+     "They were large but thinly settled, with missions and small garrisons"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was the defeat of General Braddock in 1755 important?",
+    "options": [
+     "It showed that the French had more soldiers than the British",
+     "It showed that the colonies wanted to be free from the king",
+     "It showed that British methods could fail in forest warfare",
+     "It showed that Virginia had joined the side of the French"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did relations between settlers and Indigenous peoples break down?",
+    "options": [
+     "Settlers refused to trade, and Indigenous peoples had no use for their goods",
+     "Settlers took more and more land, and treaties were often broken or unfair",
+     "Settlers all lived near the coast, and there was no contact between the two groups",
+     "Settlers had given back too much land, and there were quarrels over who should have it"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "Why was the French and Indian War a turning point in relations between Britain and the colonies?",
+    "options": [
+     "France was gone, and Britain began to tax and control the colonies",
+     "France had won, and Britain had to give the colonies their freedom",
+     "Britain had lost all of its money and could no longer send any troops",
+     "Britain gave the colonists all that they wanted, and they became loyal"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the Proclamation of 1763 hard to enforce?",
+    "options": [
+     "Settlers had all agreed to move, but there were no roads to use",
+     "Indigenous peoples had asked settlers to stay and share the land",
+     "Britain had not told anyone in the colonies about the new rule",
+     "Settlers were already living in the west, and there were few soldiers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which was the most important result of the fall of Quebec?",
+    "options": [
+     "It led to the end of slavery in the British Empire",
+     "It made George Washington governor of Canada",
+     "It led to the end of French power in North America",
+     "It made the French send a larger army to Boston"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What made the colonies more united by 1763 than in 1741?",
+    "options": [
+     "A shared king who lived in Philadelphia and ruled all of them",
+     "Shared war, newspapers and religious ideas that crossed borders",
+     "A law that joined all the colonies together into a single one",
+     "A victory over the British army at the Battle of Yorktown"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the end of the French threat cause problems for Britain?",
+    "options": [
+     "Colonists no longer needed British soldiers to protect them",
+     "Colonists wanted France to come back and lower the taxes",
+     "Britain no longer had any reason to keep its empire",
+     "Britain gave its army to the colonies, who then used it against France"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How strong was the link between Britain and the colonies in 1763?",
+    "options": [
+     "Cold and hostile, since the colonists had already set up a Congress",
+     "Strong and clear, since both sides had agreed on who could raise taxes",
+     "Broken, since the colonists had fought for the French in the late war",
+     "Warm in feeling, but untested, since each side saw the empire differently"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why is it wrong to speak of \"America\" as one society in 1760?",
+    "options": [
+     "Colonies had different kings, languages and laws, and never traded at all",
+     "Colonies had all been founded in the same year by people from one town",
+     "Colonies differed in religion, economy and people, and were often rivals",
+     "Colonies had been united since 1754 and had forgotten their differences"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the term \"salutary neglect\" help to explain?",
+    "options": [
+     "Why colonists had asked Parliament to send them more royal officials",
+     "Why colonists saw new taxes and controls as an attack on normal life",
+     "Why Britain had lost the French and Indian War by the end of 1763",
+     "Why Britain had refused to send any soldiers at all to North America"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which best explains why victory in 1763 led to trouble?",
+    "options": [
+     "It removed a shared enemy and left Britain with debts and land to defend",
+     "It gave the French new bases and left Britain with no friends in Europe",
+     "It made the colonists poorer and left them unable to feed their families",
+     "It ended the rule of the king and left Parliament in control of the army"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How democratic were the colonies in 1760?",
+    "options": [
+     "Every adult could vote, and no country in the world had given its people more freedom",
+     "Nobody could vote, since all officials were chosen by the king and sent from London",
+     "Only the clergy could vote, since each of the colonies was run by its own Church",
+     "More white men could vote than in Britain, but women, the poor and the enslaved could not"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "Y212.2": {
+  "name": "American Revolution: The Causes of the American Revolution",
+  "green": [
+   {
+    "q": "What did the Proclamation of 1763 do?",
+    "options": [
+     "Ended slavery in the northern colonies",
+     "Stopped settlers from moving west of the Appalachians",
+     "Gave the colonies seats in Parliament",
+     "Let settlers trade with France"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Sugar Act of 1764 tax?",
+    "options": [
+     "Molasses and other goods brought into the colonies",
+     "Paper, newspapers and playing cards",
+     "Tea, glass and paint",
+     "Land in the west"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Stamp Act of 1765 tax?",
+    "options": [
+     "Tea and coffee",
+     "Land in the west",
+     "Sugar and molasses",
+     "Printed paper, such as newspapers and legal papers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who were the Sons of Liberty?",
+    "options": [
+     "Soldiers who fought for King George III",
+     "Enslaved people who had escaped to Canada",
+     "Colonists who protested against British taxes",
+     "French officers who trained the army"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How many people were killed in the Boston Massacre of 1770?",
+    "options": [
+     "Fifty",
+     "Five",
+     "Five hundred",
+     "None"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What happened at the Boston Tea Party in December 1773?",
+    "options": [
+     "Colonists threw tea into the harbour",
+     "Soldiers drank tea with the governor",
+     "British ships attacked the port",
+     "A new tax on tea was agreed"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did colonists call the harsh laws of 1774?",
+    "options": [
+     "The Stamp Acts",
+     "The Navigation Acts",
+     "The Poor Laws",
+     "The Intolerable Acts"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which Prime Minister introduced the Stamp Act?",
+    "options": [
+     "Lord North",
+     "Lord Rockingham",
+     "George Grenville",
+     "William Pitt"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Declaratory Act of 1766 say?",
+    "options": [
+     "Parliament would never again tax the American colonies",
+     "Parliament could make laws for the colonies in all cases",
+     "The colonies could send members to the House of Commons",
+     "The colonies had to pay for the damage done in the riots"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which minister put duties on glass, paper, paint, lead and tea in 1767?",
+    "options": [
+     "Charles Townshend",
+     "Lord North",
+     "George Grenville",
+     "Lord Bute"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which duty was kept when the others were removed in 1770?",
+    "options": [
+     "Glass",
+     "Paper",
+     "Lead",
+     "Tea"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who wrote \"Letters from a Farmer in Pennsylvania\"?",
+    "options": [
+     "Thomas Paine",
+     "Patrick Henry",
+     "John Dickinson",
+     "Benjamin Franklin"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which Virginian led the attack on the Stamp Act in his colony's assembly?",
+    "options": [
+     "Thomas Jefferson",
+     "Patrick Henry",
+     "George Mason",
+     "James Madison"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Boston leader set up the first committee of correspondence in 1772?",
+    "options": [
+     "Samuel Adams",
+     "John Adams",
+     "Paul Revere",
+     "Thomas Hutchinson"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which customs ship was burned by colonists off Rhode Island in 1772?",
+    "options": [
+     "The Dartmouth",
+     "The Liberty",
+     "The Beaver",
+     "The Gaspee"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which nine-colony meeting protested in New York in October 1765?",
+    "options": [
+     "The Continental Congress",
+     "The Albany Congress",
+     "The Stamp Act Congress",
+     "The Annapolis Convention"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was Prime Minister from 1770 to 1782?",
+    "options": [
+     "Lord Rockingham",
+     "Lord North",
+     "William Pitt",
+     "Lord Bute"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which company was the Tea Act of 1773 meant to help?",
+    "options": [
+     "The East India Company",
+     "The Hudson's Bay Company",
+     "The Ohio Company",
+     "The Royal African Company"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Quebec Act of 1774 do?",
+    "options": [
+     "It gave Quebec to the thirteen colonies as a reward for loyalty",
+     "It banned the French language and closed all the Catholic churches",
+     "It sent the French settlers of Quebec to live in Louisiana",
+     "It protected the Catholic Church in Quebec and extended its borders"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which thinker's ideas on natural rights influenced Jefferson?",
+    "options": [
+     "Thomas Hobbes",
+     "Karl Marx",
+     "John Locke",
+     "Adam Smith"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did Britain issue the Proclamation of 1763?",
+    "options": [
+     "To punish colonists for refusing to pay for the war",
+     "To avoid more costly wars with Indigenous peoples",
+     "To give the western lands back to the French",
+     "To stop enslaved people from running to Florida"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did British ministers complain about after the French and Indian War?",
+    "options": [
+     "Colonists had traded with the enemy and had been slow to pay for defence",
+     "Colonists had won the war alone and had refused to let British troops land",
+     "Colonists had paid too much in tax and had left London with nothing to do",
+     "Colonists had made peace with Spain and had given Florida away for nothing"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Britain pass the Sugar Act in 1764?",
+    "options": [
+     "To help people in the colonies to buy sugar",
+     "To punish France for starting the war",
+     "To make colonists grow their own sugar",
+     "To raise money and to stop smuggling"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How was the Sugar Act different from earlier taxes on trade?",
+    "options": [
+     "It was much higher than any tax before it",
+     "It was agreed by all of the colonies first",
+     "It was meant to be properly enforced",
+     "It was paid only by people in Britain"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did \"no taxation without representation\" mean?",
+    "options": [
+     "Colonists should pay tax only when the king came to see them in America",
+     "Colonists should not be taxed by a Parliament in which they had no MPs",
+     "Colonists should be taxed only if they had fought in the war with France",
+     "Colonists should not pay tax until each colony had its own king"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Britain end the Stamp Act in 1766?",
+    "options": [
+     "Boycotts hurt British merchants, and officials were attacked",
+     "Boycotts helped British merchants, and officials were pleased",
+     "France had offered to pay the money in its place",
+     "George III had promised the colonies their freedom"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did colonists protest against the Stamp Act?",
+    "options": [
+     "They asked France to invade and burned their own farms",
+     "They stopped paying their own workers and closed all schools",
+     "They sent an army to London and attacked Parliament",
+     "They refused to buy British goods and threatened stamp officers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What led to the Boston Massacre?",
+    "options": [
+     "A crowd attacked a ship full of tea, and sailors opened fire",
+     "Soldiers entered a church on a Sunday and arrested the priest",
+     "A crowd threw snowballs and stones at soldiers, who opened fire",
+     "Soldiers tried to arrest Washington, and he fought back"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was Paul Revere's picture of the Boston Massacre important?",
+    "options": [
+     "It made it look as if the crowd had attacked first and killed the soldiers",
+     "It made it look as if soldiers had fired on peaceful people in cold blood",
+     "It showed that the event had never happened and was a British story",
+     "It showed that the soldiers were French and wanted to start a war"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why were colonists angry about the Tea Act of 1773?",
+    "options": [
+     "It helped the East India Company to undersell local merchants",
+     "It made tea so expensive that only the rich could drink it",
+     "It banned the drinking of tea in Boston and New York",
+     "It gave all of the profits from tea to the king of France"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Intolerable Acts do?",
+    "options": [
+     "They ended all of the taxes and took British soldiers out of Massachusetts",
+     "They gave each of the colonies two members in the Parliament in London",
+     "They let settlers move west and gave them land for free in Ohio",
+     "They closed Boston's port and cut the power of Massachusetts to govern itself"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did ministers answer the claim about representation?",
+    "options": [
+     "They said that the colonies had chosen their own members of Parliament in 1763",
+     "They said that only those who paid a land tax had a right to be represented",
+     "They said that Parliament represented all British subjects, wherever they lived",
+     "They said that the king and not Parliament had passed each of the new taxes"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was non-importation such an effective weapon?",
+    "options": [
+     "British soldiers lost their supplies and had to leave the colonies",
+     "British merchants lost trade and pressed Parliament to give way",
+     "Colonial ports grew richer and could pay for an army of their own",
+     "Colonial farmers sold all their crops to France at higher prices"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the Townshend duties cause anger although they were taxes on trade?",
+    "options": [
+     "They were meant to raise money, and to pay governors and judges",
+     "They were meant to stop all trade between Britain and America",
+     "They were to be paid only by the poor and not by the merchants",
+     "They were to be collected by the Church and not by the Crown"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why were troops sent to Boston in 1768?",
+    "options": [
+     "The French had landed nearby and were marching on the town",
+     "The assembly had asked for help against Indigenous raids",
+     "The harbour had to be cleared so that a new fort could be built",
+     "Customs officers had been attacked and could not do their work"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was there a period of calm between 1770 and 1772?",
+    "options": [
+     "All duties had gone, and Parliament had promised never to tax America again",
+     "Leaders such as Samuel Adams had been put in prison and could not speak",
+     "Most duties had gone, trade revived and many merchants were tired of protest",
+     "War with France had begun again and had brought both of the sides together"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did committees of correspondence help the opposition?",
+    "options": [
+     "They gave secret information to the governors about local unrest",
+     "They spread news quickly and helped the colonies to act together",
+     "They raised money to pay for the tea that had been thrown away",
+     "They wrote to the king each month to express their full support"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did North's government react so harshly to the Tea Party?",
+    "options": [
+     "It believed that giving way before had only encouraged more defiance",
+     "It believed that the French had paid for it and would soon invade",
+     "It believed that most colonists would be pleased to see Boston gain",
+     "It believed that the East India Company had planned it from the start"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Massachusetts Government Act of 1774 do?",
+    "options": [
+     "It gave the vote to every man and moved the assembly to New York",
+     "It ended the post of governor and let the town meetings run the colony",
+     "It joined Massachusetts to Quebec and gave it a French system of law",
+     "It limited town meetings and let the governor or king choose more officials"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the Quebec Act alarm Protestant colonists?",
+    "options": [
+     "It seemed to favour Quakers and closed the port of Philadelphia",
+     "It gave Quebec the right to tax the thirteen colonies for its army",
+     "It seemed to favour Catholics and blocked their claims to western land",
+     "It gave all of the French settlers seats in the House of Commons"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "How did each British action make the crisis worse between 1765 and 1774?",
+    "options": [
+     "New taxes were accepted, but gifts from Britain made people suspicious",
+     "New taxes led to protest, and punishment then united the colonies",
+     "New taxes ended protest, but France then persuaded people to rebel",
+     "New taxes were paid by France, so Britain had no reason to end them"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the heart of the dispute between 1765 and 1774?",
+    "options": [
+     "Whether Parliament had the right to tax and make laws for the colonies",
+     "Whether the king had the right to choose the governor of each colony",
+     "Whether the colonies had the right to trade with the empire at all",
+     "Whether British troops had the right to fight against the French"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Were British policies unreasonable?",
+    "options": [
+     "The sums were huge and the need was invented, and ministers wanted to ruin the colonies",
+     "The sums were fair and all the colonists agreed, but the French persuaded them to protest",
+     "The sums were never collected, so it does not matter what ministers said about them",
+     "The sums were small and the need was real, but ministers ignored how colonists saw their rights"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who led the protest movement?",
+    "options": [
+     "A small group of French agents who worked with the royal governors of each colony",
+     "A movement of enslaved people and women who had no help from any wealthy men",
+     "An uneasy alliance of merchants, lawyers and planters with craftsmen and crowds",
+     "The colonial army, whose officers had planned a republic since the war of 1754"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did repeal in 1766 affect later events?",
+    "options": [
+     "It taught colonists that protest was useless, and ministers that they could do as they liked",
+     "It taught colonists that protest worked, and ministers that weakness was dangerous",
+     "It ended the quarrel for good, and later disputes had nothing to do with the earlier ones",
+     "It made the colonists loyal once more, and nobody opposed Parliament again until the year 1776"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the Boston Massacre show about propaganda?",
+    "options": [
+     "A confused street fight was turned into a story of planned murder",
+     "A planned murder was hidden from the public for more than ten years",
+     "A battle between two armies was reported as if it had been a dance",
+     "An attack by the French was blamed on the soldiers by the governor"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the Tea Act, which made tea cheaper, cause such anger?",
+    "options": [
+     "Buying the tea meant paying a higher price than ever before",
+     "Buying the tea meant that the French merchants would be ruined",
+     "Buying the tea meant accepting the rule of the Church of England",
+     "Buying the tea meant accepting Parliament's right to tax"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was Massachusetts at the centre of the crisis?",
+    "options": [
+     "It had the largest plantations, the fewest towns and no newspapers",
+     "It had the most loyalists, the lowest taxes and a popular governor",
+     "It had a busy port, active town meetings, troops and radical leaders",
+     "It had been French until 1763, and most of its people wanted revenge"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How united were the colonies by early 1774?",
+    "options": [
+     "They had formed a single government and had chosen George Washington as its head",
+     "They had learned to act together, but still thought first of their own interests",
+     "They had become more divided than ever before and had stopped all contact",
+     "They were united in wanting independence, and only waited for France to join"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which event made compromise hardest?",
+    "options": [
+     "The Coercive Acts, because they punished a whole colony and frightened the rest",
+     "The Sugar Act, because it was the first law on trade that had ever been passed",
+     "The repeal of the Stamp Act, because it took away the colonists' main complaint",
+     "The burning of the Gaspee, because hundreds of British sailors had been killed"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "Y212.3": {
+  "name": "American Revolution: The Revolution, 1774–83",
+  "green": [
+   {
+    "q": "Where did the Continental Congresses meet?",
+    "options": [
+     "Boston",
+     "New York",
+     "Philadelphia",
+     "Quebec"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which year did the War of Independence begin?",
+    "options": [
+     "1765",
+     "1775",
+     "1783",
+     "1754"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Where were the first shots of the war fired?",
+    "options": [
+     "Lexington",
+     "Yorktown",
+     "Saratoga",
+     "Quebec"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who wrote Common Sense?",
+    "options": [
+     "Thomas Jefferson",
+     "John Adams",
+     "Benjamin Franklin",
+     "Thomas Paine"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "On which date was the Declaration of Independence agreed?",
+    "options": [
+     "5 March 1770",
+     "19 October 1781",
+     "4 July 1776",
+     "16 December 1773"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was the main writer of the Declaration of Independence?",
+    "options": [
+     "George Washington",
+     "Thomas Jefferson",
+     "Thomas Paine",
+     "Samuel Adams"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who commanded the Continental Army?",
+    "options": [
+     "George Washington",
+     "Thomas Jefferson",
+     "John Burgoyne",
+     "Charles Cornwallis"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "On which date did Congress vote for independence?",
+    "options": [
+     "4 July 1775",
+     "19 April 1775",
+     "5 September 1774",
+     "2 July 1776"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who were the Hessians?",
+    "options": [
+     "French officers who trained rebels",
+     "Settlers who lived in the West",
+     "German soldiers hired by Britain",
+     "Printers who published pamphlets"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "At which battle in 1777 did a British army surrender?",
+    "options": [
+     "Bunker Hill",
+     "Saratoga",
+     "Yorktown",
+     "Brandywine"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which country joined the war on the American side in 1778?",
+    "options": [
+     "France",
+     "Portugal",
+     "Russia",
+     "Austria"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which British general surrendered at Yorktown?",
+    "options": [
+     "Burgoyne",
+     "Howe",
+     "Wolfe",
+     "Cornwallis"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which year was the battle at Yorktown?",
+    "options": [
+     "1776",
+     "1777",
+     "1781",
+     "1783"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which treaty ended the war?",
+    "options": [
+     "The Treaty of Utrecht, 1713",
+     "The Peace of Paris, 1783",
+     "The Treaty of London, 1518",
+     "The Treaty of Vienna, 1815"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which city did the British capture in September 1776 and hold until 1783?",
+    "options": [
+     "New York",
+     "Boston",
+     "Richmond",
+     "Charleston"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which battle did Washington win after crossing the Delaware in December 1776?",
+    "options": [
+     "Brandywine",
+     "Saratoga",
+     "Camden",
+     "Trenton"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Where did Washington's army spend the hard winter of 1777 to 1778?",
+    "options": [
+     "Bunker Hill",
+     "Ticonderoga",
+     "Valley Forge",
+     "Yorktown"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who represented America in Paris and won French support?",
+    "options": [
+     "Alexander Hamilton",
+     "Benjamin Franklin",
+     "Samuel Adams",
+     "James Madison"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which French admiral blocked Chesapeake Bay in September 1781?",
+    "options": [
+     "De Grasse",
+     "Lafayette",
+     "Rochambeau",
+     "Vergennes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which river became the western border of the United States in 1783?",
+    "options": [
+     "The Ohio",
+     "The Missouri",
+     "The Hudson",
+     "The Mississippi"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "What did the First Continental Congress agree to do in 1774?",
+    "options": [
+     "Declare independence and choose Washington as president",
+     "Send an army to Canada and capture the city of Quebec",
+     "Boycott British goods and ask the king to end the Acts",
+     "Pay for the tea and say sorry to the British government"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Common Sense argue?",
+    "options": [
+     "It made no sense for the colonies to fight against the best army in Europe",
+     "It made no sense for a continent to be ruled by an island and a king",
+     "The colonies should ask for MPs in London and stay loyal to the king",
+     "The colonies should join with France and accept the French king"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the main idea of the Declaration of Independence?",
+    "options": [
+     "All men have rights, and people can remove a government that takes them away",
+     "All kings have rights, and people must obey them even if they are unfair",
+     "All land belongs to the king, and people must pay rent for its use",
+     "All countries are equal, and none of them should ever go to war"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the Continental Association of 1774?",
+    "options": [
+     "An agreement to share the cost of the tea destroyed in Boston harbour",
+     "A union of the colonies under a president chosen by the assemblies",
+     "A company that had been formed to sell land on the western frontier",
+     "An agreement to stop trade with Britain, enforced by local committees"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Lexington and Concord change the crisis?",
+    "options": [
+     "Peace had been made, and the British army agreed to leave Boston",
+     "Congress had been destroyed, and its leaders had been taken to London",
+     "Blood had been shed, and thousands of militia surrounded Boston",
+     "France had entered the war, and its fleet had closed the port of Boston"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Congress choose Washington as commander?",
+    "options": [
+     "He had won the French war alone, and as a Bostonian he knew the area very well",
+     "He had military experience, and as a Virginian he would tie the South to the war",
+     "He had asked for independence since 1765, and he had written the Declaration",
+     "He was the oldest man in Congress, and he had been a general in the royal army"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Congress delay independence until July 1776?",
+    "options": [
+     "Several colonies were not ready, and many still hoped that the king would act",
+     "Several colonies had already left the union, and Congress could not meet",
+     "The French king had to sign the Declaration first, and he was away at war",
+     "The army had asked Congress to wait until all British troops had gone home"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the need for allies affect the decision?",
+    "options": [
+     "France had promised to help only if the colonies stayed loyal to the king",
+     "Spain had offered to help if the colonies agreed to become Catholic",
+     "Russia had offered an army if the colonies gave up the western lands",
+     "France was unlikely to help rebels who still called themselves British subjects"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was the victory at Saratoga so important?",
+    "options": [
+     "It led Britain to give up at once",
+     "It gave the Americans control of Canada",
+     "It persuaded France to join the war",
+     "It ended the need for an American army"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did France help the Americans?",
+    "options": [
+     "It sent food, tea and new settlers",
+     "It sent soldiers, money and a navy",
+     "It closed its ports to American ships",
+     "It captured London and held the king"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Cornwallis surrender at Yorktown?",
+    "options": [
+     "He was trapped by American and French troops and the French navy",
+     "He was ordered to do so by George III in a letter from London",
+     "He had run out of men after a march through the snow to Canada",
+     "He had been captured while he was asleep in his camp in Boston"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What strengths did Washington bring as a leader?",
+    "options": [
+     "He won every battle that he fought from the start",
+     "He was the only general with a large and rich army",
+     "He had been trained in France and knew its generals well",
+     "He kept the army together through defeats and hardship"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was a British weakness in the war?",
+    "options": [
+     "It had no trained soldiers and had to use farmers in every battle",
+     "It had no ships and could not reach the coast of America",
+     "It had to send men and supplies about 5,000 km across the sea",
+     "It had no support from anyone living in the colonies"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What advantages did Britain have in 1776?",
+    "options": [
+     "A short supply line, good maps and the support of France",
+     "A large navy, trained troops, money and hired soldiers",
+     "A larger population in America and control of every port",
+     "A single united plan and generals who knew the country well"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were the main problems of the Continental Army?",
+    "options": [
+     "Short service, little pay, poor supplies and disease",
+     "Too many soldiers, too much money and too few battles",
+     "No leaders, no weapons and no support from the states",
+     "Too many foreign officers, who had taken over command"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the British plan of 1777 go wrong?",
+    "options": [
+     "Burgoyne marched on Philadelphia while Howe was trapped by snow in the north",
+     "Both armies met at Albany but could not agree on which general was in command",
+     "Both armies were sent to Canada to stop an invasion by the French and Spanish",
+     "Howe marched on Philadelphia while Burgoyne was left without help in the north"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the British turn to the South after 1778?",
+    "options": [
+     "They hoped to find gold there to pay for the cost of the war",
+     "They had been driven out of New York by a large French army",
+     "They hoped that loyalists there would rise and help them",
+     "They had been invited there by the governors of the new states"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the southern strategy fail?",
+    "options": [
+     "Greene surrendered at once, but the French then took his place",
+     "Harsh fighting drove people away, and Greene wore the British down",
+     "Loyalists were so many that the British could not feed them all",
+     "The British were not allowed to fight there under the treaty with Spain"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the entry of France and Spain change the war for Britain?",
+    "options": [
+     "It became a world war, with threats to the Caribbean, Gibraltar and Britain itself",
+     "It became a small war, since France and Spain agreed to fight only at sea near Canada",
+     "It became easier, since the colonists disliked Catholics and began to surrender",
+     "It made no difference, since neither country had ships or troops to send abroad"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Peace of Paris of 1783 give to the United States?",
+    "options": [
+     "Independence and all of the land of Canada and Florida",
+     "Self-government under the king and free trade with Britain",
+     "Independence for the north but not for the southern states",
+     "Independence and land as far west as the Mississippi"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "Why did it take until July 1776 to declare independence?",
+    "options": [
+     "Many people did not know that a war had been going on for a year",
+     "The king had agreed to give independence but had asked them to wait",
+     "Many people were still loyal to the king and hoped for a settlement",
+     "The French had told them that they would be attacked if they did so"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which best explains the move from protest to independence?",
+    "options": [
+     "A secret plan of 1763 was at last carried out by the leaders of Congress",
+     "Fighting in 1775 and the king's refusal to talk ended hopes of a settlement",
+     "A French invasion in 1775 forced the colonies to choose a new ruler",
+     "A vote by all colonists in 1774 gave Congress a clear order to leave"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How important was Thomas Paine?",
+    "options": [
+     "He turned anger at Parliament into a case against monarchy at the right moment",
+     "He wrote the Declaration of Independence and led the army at Bunker Hill",
+     "He persuaded the king to accept independence without the need for a war",
+     "He had little effect, since his pamphlet was not printed until the war had ended"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Was Saratoga or Yorktown the more important battle?",
+    "options": [
+     "Saratoga ended the war at once, and Yorktown was fought after the peace",
+     "Yorktown brought France into the war, and Saratoga captured Cornwallis",
+     "Neither had any effect, because Britain had already agreed to leave",
+     "Saratoga made victory possible, and Yorktown brought the fighting to an end"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Britain lose the war?",
+    "options": [
+     "It had fewer trained soldiers and ships than the Americans had",
+     "It had promised not to use its navy in the war with the colonies",
+     "Distance, French help and Washington's leadership wore it down",
+     "It won every battle but gave up because of a change of king"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did foreign help change the war?",
+    "options": [
+     "It turned a world war into a small rebellion that Britain could ignore",
+     "It turned a colonial rebellion into a world war that Britain could not win",
+     "It ended the need for Washington's army, which was then sent home",
+     "It made the colonies a part of the French empire for the next ten years"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How should Washington's generalship be judged?",
+    "options": [
+     "He lost more battles than he won, but he kept his army and the cause alive",
+     "He won every battle that he fought, and he never had to retreat from the enemy",
+     "He took no part in the war after 1777, when he had gone home to his farm",
+     "He was a poor leader, and Congress replaced him with a French general in 1778"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Did America win the war or did Britain lose it?",
+    "options": [
+     "America alone, as the British made no errors and the French sent neither money nor men",
+     "Britain alone, as the Americans never won a battle and had almost no army in the field",
+     "Neither, as the war ended without any result and both sides kept the land they had held",
+     "Both, as British mistakes were turned into defeat by American endurance and French power"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why could Britain not win by capturing cities?",
+    "options": [
+     "There were no cities in America before the end of the war",
+     "The cities were moved inland each time that the British came near",
+     "There was no single capital whose loss would end resistance",
+     "The French navy had captured each city before the British arrived"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who gained least from the peace of 1783?",
+    "options": [
+     "New England merchants, whose ships were all handed over to Britain",
+     "Indigenous nations, whose land was given away without their consent",
+     "French ministers, whose king was made to give up his throne to Spain",
+     "Virginian planters, whose property was given to their former servants"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "Y212.4": {
+  "name": "American Revolution: The Early Republic, 1783–96",
+  "green": [
+   {
+    "q": "What was the first constitution of the United States called?",
+    "options": [
+     "The Bill of Rights",
+     "The Virginia Plan",
+     "The Federalist Papers",
+     "The Articles of Confederation"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How many votes did each state have in the Congress of the Confederation?",
+    "options": [
+     "Two",
+     "Five",
+     "One",
+     "It depended on population"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What could Congress not do under the Articles?",
+    "options": [
+     "Make treaties",
+     "Raise taxes",
+     "Declare war",
+     "Run the post"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which rebellion of 1786 to 1787 was led by a farmer from Massachusetts?",
+    "options": [
+     "Shays' Rebellion",
+     "The Whiskey Rebellion",
+     "Bacon's Rebellion",
+     "Fries's Rebellion"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where did the Constitutional Convention meet in 1787?",
+    "options": [
+     "New York",
+     "Boston",
+     "Annapolis",
+     "Philadelphia"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was the president of the Constitutional Convention?",
+    "options": [
+     "Benjamin Franklin",
+     "James Madison",
+     "George Washington",
+     "Thomas Jefferson"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who is often called the \"Father of the Constitution\"?",
+    "options": [
+     "John Adams",
+     "James Madison",
+     "Patrick Henry",
+     "John Jay"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which two houses make up Congress under the Constitution?",
+    "options": [
+     "The Senate and the House of Representatives",
+     "The Lords and the Commons",
+     "The Cabinet and the Supreme Court",
+     "The Convention and the Assembly"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How many senators does each state have?",
+    "options": [
+     "One",
+     "Three",
+     "It depends on population",
+     "Two"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the \"three-fifths\" clause about?",
+    "options": [
+     "The number of states that had to approve a new law",
+     "The share of land that was to be kept for schools",
+     "Counting enslaved people when seats and taxes were shared out",
+     "The votes needed in Congress to remove a president"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which three men wrote the Federalist Papers?",
+    "options": [
+     "Washington, Adams and Jefferson",
+     "Hamilton, Madison and Jay",
+     "Henry, Mason and Lee",
+     "Franklin, Paine and Dickinson"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were opponents of the new Constitution called?",
+    "options": [
+     "Anti-Federalists",
+     "Loyalists",
+     "Republicans",
+     "Whigs"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How many states had to approve the Constitution before it took effect?",
+    "options": [
+     "Seven",
+     "Eleven",
+     "Thirteen",
+     "Nine"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What are the first ten amendments to the Constitution called?",
+    "options": [
+     "The Great Compromise",
+     "The Articles",
+     "The Bill of Rights",
+     "The Federalist Papers"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was the first president of the United States?",
+    "options": [
+     "John Adams",
+     "George Washington",
+     "Thomas Jefferson",
+     "James Madison"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was Washington's Secretary of the Treasury?",
+    "options": [
+     "Alexander Hamilton",
+     "Thomas Jefferson",
+     "Henry Knox",
+     "John Jay"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was Washington's Secretary of State?",
+    "options": [
+     "Alexander Hamilton",
+     "James Madison",
+     "Edmund Burke",
+     "Thomas Jefferson"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which treaty of 1794 settled some quarrels with Britain?",
+    "options": [
+     "Pinckney's Treaty",
+     "The Treaty of Greenville",
+     "Jay's Treaty",
+     "The Treaty of Ghent"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What were Hamilton's supporters called?",
+    "options": [
+     "Whigs",
+     "Federalists",
+     "Republicans",
+     "Loyalists"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Washington warn against in his Farewell Address of 1796?",
+    "options": [
+     "Political parties and permanent foreign alliances",
+     "Free trade and the growth of large cities",
+     "The power of Congress and of the courts",
+     "The spread of religion and of education"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "What problem did Congress face after the war?",
+    "options": [
+     "It had too much money but could not agree on how to spend it",
+     "It had no soldiers left but was at war with both France and Spain",
+     "It had been elected for life but nobody trusted its members",
+     "It owed large debts but could only ask the states for money"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did states quarrel over trade?",
+    "options": [
+     "They refused to use money and would exchange only tobacco and rice",
+     "They all wanted to trade with Canada and had closed their own ports",
+     "They set their own duties on goods from other states and from abroad",
+     "They had sold their ships to Britain and could not reach each other"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Britain and Spain take advantage of American weakness?",
+    "options": [
+     "Britain took back New York, and Spain captured the city of Philadelphia",
+     "Britain kept its forts in the north-west, and Spain closed the Mississippi",
+     "Britain ended all of its trade, and Spain sent an army to help Shays",
+     "Britain set up a rival Congress, and Spain bought the state of Georgia"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What caused Shays' Rebellion?",
+    "options": [
+     "Farmers faced high taxes, debts and the loss of their land",
+     "Farmers wanted to return to British rule under George III",
+     "Merchants had refused to pay for the army of Congress",
+     "Soldiers had been ordered to march against the Cherokee"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Shays' Rebellion frighten property owners?",
+    "options": [
+     "Congress had joined the rebels, and property was about to be shared out",
+     "The rebels had captured Boston, and had arrested the state's governor",
+     "The rebels were led by Washington, and he had the support of the army",
+     "Congress could not raise troops, and private money had to pay a militia"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Annapolis meeting of 1786 achieve?",
+    "options": [
+     "All states came, and they wrote a complete constitution",
+     "It ended the rebellion led by Shays in Massachusetts",
+     "Few states came, but it called for a wider convention",
+     "It gave Congress the power to tax each of the states"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the Great Compromise at Philadelphia?",
+    "options": [
+     "Equal numbers of northern and southern judges sitting in the Supreme Court",
+     "Equal votes for states in the Senate and votes by population in the House",
+     "A president for the north and another president for the southern states",
+     "A ban on slavery in the south in return for higher taxes in the north"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does \"separation of powers\" mean?",
+    "options": [
+     "Law-making, government and the courts are kept in different hands",
+     "Each state has its own army, money and foreign policy",
+     "The north and the south are ruled by two separate governments",
+     "The Church and the army are both controlled by the president"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does \"checks and balances\" mean?",
+    "options": [
+     "Each state must keep its income and spending equal",
+     "Each voter must have the same amount of property",
+     "Each law must be approved by the king and by Congress",
+     "Each branch of government can limit what the others do"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Anti-Federalists oppose the Constitution?",
+    "options": [
+     "They feared that the states would become far too powerful",
+     "They wanted a king and thought that a president was too weak",
+     "They feared a strong centre, high taxes and the loss of rights",
+     "They wanted to return to British rule and to end the war"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Madison argue in the Federalist Papers about large republics?",
+    "options": [
+     "Many different interests would make it impossible to pass any law at all",
+     "Many different interests would stop any one group from ruling unfairly",
+     "One strong group would always rule, and so elections had no real purpose",
+     "One strong leader was needed, and he should be chosen for his whole life"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Federalists promise a Bill of Rights?",
+    "options": [
+     "To win over doubtful states such as Virginia and New York",
+     "To please the British, who had asked for it in the peace treaty",
+     "To stop the southern states from importing any more slaves",
+     "To give the president the power to close Congress at any time"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the Northwest Ordinance important?",
+    "options": [
+     "It gave all the western land to the Indigenous nations",
+     "It let the original states rule the West as colonies for ever",
+     "It made the West part of Canada until the debt had been paid",
+     "It set out how new territories could become equal states"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Washington shape the office of president?",
+    "options": [
+     "He made it hereditary, and he prepared his son to take over from him",
+     "He gave most of its powers to the Senate, and he rarely made a decision",
+     "He set examples, such as a Cabinet and serving no more than two terms",
+     "He moved it to London, and he kept close links with the British king"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Hamilton propose about the debts of the states?",
+    "options": [
+     "The states should cancel them and begin again without money",
+     "The federal government should take them over and pay them",
+     "The French government should pay them, as it had caused the war",
+     "The richest states should pay for all of the poorest ones"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How was the quarrel over state debts settled in 1790?",
+    "options": [
+     "Southern leaders agreed, and the capital was to be placed in the South",
+     "Southern leaders left Congress, and the plan was passed without them",
+     "Northern leaders gave up the plan, and the debts were never paid back",
+     "Northern leaders agreed to end slavery, and the South paid all debts"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Jefferson oppose the Bank?",
+    "options": [
+     "He said that the Constitution required a bank in each of the states",
+     "He said that it would be too weak to help merchants and factories",
+     "He said that it should be placed in Paris and run by the French",
+     "He said that the Constitution gave Congress no power to create it"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the French Revolution divide Americans?",
+    "options": [
+     "Republicans feared its violence, and Federalists sent an army to support it",
+     "Both of the parties opposed it, and all trade with France was stopped in 1789",
+     "Republicans welcomed it as a fight for liberty, and Federalists feared its violence",
+     "Both of the parties supported it, and the United States joined the war in 1793"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Washington declare neutrality in 1793?",
+    "options": [
+     "The new nation had promised Spain that it would never fight again",
+     "The new nation was too weak for war and needed trade with Britain",
+     "The French had refused American help and asked him to stay out",
+     "The Senate had been closed and he could not ask it to declare war"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was Jay's Treaty so unpopular with Republicans?",
+    "options": [
+     "It seemed to give way to Britain and to betray France",
+     "It gave Canada to France and closed the port of New York",
+     "It forced the president to resign and to hold new elections",
+     "It ended the slave trade and freed all of the slaves in Virginia"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "How should the Articles of Confederation be judged?",
+    "options": [
+     "They were a complete failure, since nothing was achieved while they were in force",
+     "They were a great success, since every state paid its taxes in full and on time",
+     "They were too strong, since Congress had used them to take over the state governments",
+     "They won the war and organised the West, but were too weak for peacetime problems"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Was there a \"critical period\" in the 1780s?",
+    "options": [
+     "There were no problems at all, since trade and wages rose quickly in every state",
+     "There was a complete collapse, since the United States had ceased to exist by 1786",
+     "There were real problems, though Federalists stressed them to win support for change",
+     "There was a new war with Britain, since the peace treaty had never been signed"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How democratic was the Constitution of 1787?",
+    "options": [
+     "Every office was directly elected, and all adults in each state could vote",
+     "Only the House was directly elected, and each state decided who could vote",
+     "Nobody was elected, since all of the posts were handed down in families",
+     "Only the president was directly elected, and he chose all of the others"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who had the stronger case in the debate over ratification?",
+    "options": [
+     "Federalists had a plan for real problems, but their critics won the Bill of Rights",
+     "Anti-Federalists had a full plan of their own, and the Federalists accepted it",
+     "Federalists had no arguments, but they won because the army supported them",
+     "Neither had a case, since the voters had already chosen to return to the king"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How far was the Constitution a break with the Revolution?",
+    "options": [
+     "It brought back the monarchy, and the ideas of 1776 were forgotten",
+     "It gave far more power to crowds, and all property was abolished",
+     "It made no change, since it copied the Articles word for word",
+     "It limited popular power, but rested on the consent of the people"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which best explains why the Constitution was approved?",
+    "options": [
+     "French pressure, British gold and the threat of another war",
+     "The votes of women, loyalists and enslaved people in the South",
+     "Skilful Federalists, Washington's name and fear of disorder",
+     "The absence of any opponents and a direct order from Congress"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How should Hamilton's financial policy be judged?",
+    "options": [
+     "It ruined the nation's credit, but united the country behind a single party",
+     "It gave the nation sound credit, but favoured the wealthy and divided the country",
+     "It helped only the farmers of the South, and it was opposed by the merchants",
+     "It was never put into effect, since Congress had rejected all of his plans"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did political parties appear although nobody had planned for them?",
+    "options": [
+     "Leaders disagreed over money, the Constitution and foreign policy",
+     "The Constitution had ordered that there should be exactly two parties",
+     "The British had set them up in order to divide the new nation",
+     "Washington had created them so that he would face no opposition"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Was Washington above party politics?",
+    "options": [
+     "He was, since both of the parties had voted against all his decisions",
+     "He was not, since he had founded the Republican Party with Jefferson",
+     "He tried to be, but his decisions always supported the French cause",
+     "He tried to be, but his decisions usually supported the Federalists"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which best explains the success of the new government in its first years?",
+    "options": [
+     "French soldiers, British loans and a lack of any opposition",
+     "A large army, high taxes and the closing of the newspapers",
+     "Washington's authority, sound finance and growing trade",
+     "Weak states, a weak Congress and an absence of political debate"
+    ],
+    "answer": 2
+   }
+  ]
+ },
  "Y213.1": {
   "name": "French Revolution and Napoleon: Causes and the Events of 1789",
   "green": [
@@ -26472,6 +30544,4078 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
    }
   ]
  },
+ "Y216.1": {
+  "name": "USA in the 19th Century: Westward Expansion, 1803–c.1890",
+  "green": [
+   {
+    "q": "What was Manifest Destiny?",
+    "options": [
+     "The belief that God wanted white Americans to settle the whole continent",
+     "The belief that Native Americans should own all of the land in the West",
+     "A law that gave free land to every family that moved to California",
+     "A plan to build a railway from the east coast to the west coast"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who led the Mormons to Salt Lake?",
+    "options": [
+     "Joseph Smith",
+     "George Custer",
+     "Horace Greeley",
+     "Brigham Young"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Oregon Trail?",
+    "options": [
+     "A railway through the mountains",
+     "A river that ran to California",
+     "A route used by pioneers going west",
+     "A line of army forts in the south"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What were the people called who rushed to California in 1849?",
+    "options": [
+     "Sooners",
+     "Forty-niners",
+     "Carpetbaggers",
+     "Exodusters"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Homestead Act of 1862 offer?",
+    "options": [
+     "160 acres of land to people who farmed it for five years",
+     "$160 to people who moved to the South for five years",
+     "160 miles of railway to companies that built stations",
+     "160 cattle to people who had fought in the Civil War"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When was the first railway across America completed?",
+    "options": [
+     "1840",
+     "1895",
+     "1861",
+     "1869"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which town did Joseph McCoy turn into the first cow town?",
+    "options": [
+     "Dodge City",
+     "Tombstone",
+     "Abilene",
+     "Laramie"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the open range?",
+    "options": [
+     "A line of forts across the Plains",
+     "Land with no fences where cattle grazed",
+     "A mountain pass used by wagon trains",
+     "A type of rifle carried by cowboys"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "From which country did the USA buy Louisiana in 1803?",
+    "options": [
+     "France",
+     "Spain",
+     "Britain",
+     "Russia"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which treaty ended the war with Mexico?",
+    "options": [
+     "Ghent",
+     "Paris",
+     "Washington",
+     "Guadalupe Hidalgo"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which territory did Britain and the USA divide by treaty in 1846?",
+    "options": [
+     "Alaska",
+     "Maine",
+     "Oregon",
+     "Louisiana"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which two explorers crossed the continent between 1804 and 1806?",
+    "options": [
+     "Daniel Boone and Davy Crockett",
+     "Meriwether Lewis and William Clark",
+     "John Frémont and Kit Carson",
+     "Zebulon Pike and James Bowie"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was President at the time of the Louisiana Purchase?",
+    "options": [
+     "Thomas Jefferson",
+     "George Washington",
+     "James Monroe",
+     "Andrew Jackson"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "From which country did the USA gain Florida by the treaty of 1819?",
+    "options": [
+     "France",
+     "Britain",
+     "Mexico",
+     "Spain"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "At which mission did Texan rebels die in March 1836?",
+    "options": [
+     "San Jacinto",
+     "Santa Fe",
+     "The Alamo",
+     "Goliad"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was bought from Mexico in the Gadsden Purchase of 1853?",
+    "options": [
+     "The port and harbour of San Francisco",
+     "A strip of land for a southern railway",
+     "The whole of Texas north of the Rio Grande",
+     "The gold mines of California"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the Cumberland Road?",
+    "options": [
+     "A road to the west paid for by the federal government",
+     "A trail used to drive cattle from Texas into Kansas",
+     "A path that the Mormons built across the desert to Utah",
+     "A route for wagons between Boston and New York"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which canal, opened in 1825, linked New York with the Great Lakes?",
+    "options": [
+     "The Ohio Canal",
+     "The Panama Canal",
+     "The Potomac Canal",
+     "The Erie Canal"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Morrill Act of 1862 give to the states?",
+    "options": [
+     "Money to pay for the wages of soldiers in the West",
+     "Soldiers to protect the railway workers from attack",
+     "Land to pay for colleges of farming and engineering",
+     "Seeds and tools for each new homestead family"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which area became the world's first national park in 1872?",
+    "options": [
+     "Yosemite",
+     "Yellowstone",
+     "The Grand Canyon",
+     "The Black Hills"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did many farmers in the Midwest want to leave in the early 1840s?",
+    "options": [
+     "An economic crisis had lowered prices and closed banks",
+     "A flood had destroyed their homes and drowned their animals",
+     "The government had raised taxes to pay for a war with Britain",
+     "The Plains Indians had taken back the land that they had lost"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Brigham Young choose the area around the Great Salt Lake?",
+    "options": [
+     "It was rich in gold, and nobody else knew of it",
+     "It was close to cities, so goods could be sold easily",
+     "It had a warm climate, so no work was needed on farms",
+     "It was remote, and nobody else seemed to want it"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did miners change California?",
+    "options": [
+     "Towns became smaller, because people left to look for gold",
+     "Farming ended, because all of the land had been dug up",
+     "Towns grew quickly, and crime and racism were common",
+     "Laws were strict, because the army had arrived first"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did people from Europe come to farm on the Plains?",
+    "options": [
+     "They had been sent by their governments to fight the tribes",
+     "They wanted land and freedom from poverty or persecution",
+     "They wanted to work as slaves on the cotton plantations",
+     "They had been promised gold by the Mormon church in Utah"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the cattle industry grow after the Civil War?",
+    "options": [
+     "Beef was cheap in Texas but in demand in the northern cities",
+     "Cattle had to be moved because Texas had been sold to Mexico",
+     "The government had banned people from hunting any buffalo",
+     "Settlers on the Plains had been told that they must eat beef"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did many homesteaders fail to complete their claim?",
+    "options": [
+     "The army threw them out after only a few weeks",
+     "They were not allowed to live on the land they claimed",
+     "The railway companies took back all of their homes",
+     "The land was dry and 160 acres was often too little"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the open range come to an end?",
+    "options": [
+     "Too few cattle, rising prices and very mild winters",
+     "A law that banned people from eating any beef",
+     "Too many cattle, falling prices and terrible winters",
+     "A war between cowboys and the railway companies"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the USA gain from the war with Mexico?",
+    "options": [
+     "All of Mexico, which was then divided into six new slave states",
+     "About a third of Mexico's land in 1845, including California",
+     "A small strip of land along the coast of the Gulf of Mexico",
+     "The right to trade in Mexico, but no land of any kind"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Napoleon sell Louisiana in 1803?",
+    "options": [
+     "He had lost control of Saint-Domingue and needed money for war with Britain",
+     "He had been defeated by the United States and had to accept its peace terms",
+     "He wanted to reward the Americans for their help during the French Revolution",
+     "He thought that the land had no rivers and could never be used by farmers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was New Orleans so important to western farmers?",
+    "options": [
+     "Their enslaved workers were freed as soon as they reached the port",
+     "Their land claims had to be signed there by the French governor",
+     "Their cattle were driven there each year to be sold to Mexico",
+     "Their goods were sent down the Mississippi and out through the port"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Lewis and Clark expedition achieve?",
+    "options": [
+     "It conquered the peoples of the Plains and opened the land to cotton farming",
+     "It discovered gold in California and started a rush of settlers to the coast",
+     "It mapped a route to the Pacific and strengthened the American claim to Oregon",
+     "It built a chain of forts and ended the British fur trade in North America"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did fur trappers help later settlers?",
+    "options": [
+     "They built towns along the coast and gave free homes to new families",
+     "They found passes such as South Pass and spread news about the land",
+     "They cleared the forests of Oregon and planted the first crops of wheat",
+     "They signed treaties with Britain and fixed the border with Canada"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did steamboats change the West?",
+    "options": [
+     "They made it quick and cheap to travel up the great rivers as well as down",
+     "They made it possible to cross the Rocky Mountains without using a wagon",
+     "They made the railways useless and forced most of the companies to close",
+     "They made it easy to travel in winter and ended the need for local trade"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Americans in Texas rebel against Mexico in 1835 to 1836?",
+    "options": [
+     "They wanted to be ruled by Britain, and Mexico had banned all trade with London",
+     "They had been refused land, and Mexico had moved its capital to San Antonio",
+     "They wanted to end slavery, and Mexico had forced them to grow cotton",
+     "They disliked rule from Mexico City, limits on settlers and attempts to end slavery"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was Texas not admitted to the Union until 1845?",
+    "options": [
+     "It had too few people and could not pay for its own debts",
+     "It wanted to stay independent and had an alliance with Spain",
+     "It would add a slave state and could bring war with Mexico",
+     "It had been promised to Britain in return for land in Oregon"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How was the Oregon question settled in 1846?",
+    "options": [
+     "Britain gave up all its land after a short war at sea",
+     "Britain and the USA divided the land at the 49th parallel",
+     "The USA gave up all its land in return for California",
+     "Russia chose the border after a meeting in Alaska"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the telegraph help western expansion?",
+    "options": [
+     "News and orders could cross the continent in minutes from 1861",
+     "News and orders could be sent only by riders until about 1890",
+     "Farmers could use it to buy land without having to pay for it",
+     "Soldiers could use it to talk to the peoples of the Plains"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the federal government help to build the railway to the Pacific?",
+    "options": [
+     "It built the track itself and then sold tickets at low prices",
+     "It ordered each state to send workers and iron for the track",
+     "It taxed cattle farmers and gave the money to the engineers",
+     "It gave the companies land and loans for each mile of track"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What were the main push factors that sent people west?",
+    "options": [
+     "High wages, cheap land, good schools and religious freedom",
+     "The end of slavery, a war with Britain and a shortage of cotton",
+     "Debt, low prices, crowded land and religious persecution",
+     "Strict laws, a lack of railways and the closing of the ports"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the first aim of the conservation movement?",
+    "options": [
+     "To protect the hunting lands of the Plains peoples from settlers",
+     "To protect areas of natural beauty and forests from private use",
+     "To protect small farmers from the high prices of the railways",
+     "To protect the open range from sheep, fences and new towns"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "Which was the most important reason why homesteaders were able to survive on the Plains?",
+    "options": [
+     "New technology and farming methods solved problems of water and soil",
+     "Large sums of money from the government paid for all of their needs",
+     "The weather became wetter and warmer and there were no more insects",
+     "The Plains Indians taught them how to live from hunting the buffalo"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the main limit of the Homestead Act?",
+    "options": [
+     "It was open only to people who had fought for the South in the war",
+     "It gave each family so much land that they could not farm any of it",
+     "It had no effect, because nobody was ever told that it had been passed",
+     "Much of the land went to railways and speculators, not to poor farmers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does the closing of the frontier in 1890 show?",
+    "options": [
+     "Settlers had left the Plains, so the land was empty once more",
+     "The border with Canada had been closed to stop people escaping",
+     "Settlement had spread so far that there was no longer a clear line",
+     "The government had given up on filling the West with settlers"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How important was government action in westward expansion?",
+    "options": [
+     "Limited, since it played no part until the Homestead Act had been passed in 1862",
+     "Vital, since it bought or took the land, moved its owners and paid for transport",
+     "Harmful, since it tried throughout to stop settlers from crossing the Mississippi",
+     "Unimportant, since private companies had bought the whole of the West by 1820"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the phrase Manifest Destiny hide?",
+    "options": [
+     "Conquest, slavery and the removal of peoples who already lived on the land",
+     "Failure, since almost no settlers chose to go further than the Mississippi",
+     "Agreement, since Mexico and the Native nations had asked for American rule",
+     "Poverty, since the government had no money to spend on the purchase of land"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which was the greatest single step in expansion?",
+    "options": [
+     "The Gadsden Purchase, which added the largest area and opened the port of Seattle",
+     "The purchase of Florida, which gave control of the Mississippi and the fur trade",
+     "The Oregon Treaty, which gave the USA all of the coast from Alaska to California",
+     "The Louisiana Purchase, which doubled the country and opened the rest of the West"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the pace of settlement rise so sharply after 1862?",
+    "options": [
+     "Gold ran out, and the miners were ordered to become farmers",
+     "The Plains became wetter, and crops grew without any new tools",
+     "Free land, railways and the end of the Civil War came together",
+     "Mexico gave back Texas, and cattle could be sold for the first time"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Was the frontier a land of opportunity?",
+    "options": [
+     "For all, since every settler who claimed land became a rich farmer",
+     "For some, but many failed, and gains came at the expense of others",
+     "For none, since the railway companies took all the land for themselves",
+     "For Mexicans above all, since they gained land under the treaty of 1848"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which best explains why the Mexican War was fought?",
+    "options": [
+     "A wish for land in the south-west, with the Texas border as the occasion",
+     "A wish to free enslaved people in Mexico, with Texas as the main ally",
+     "A wish to defend Mexico from France, with California as the first base",
+     "A wish to punish Spain for its past rule, with Florida as the reason"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How far did westward expansion strengthen the USA by 1890?",
+    "options": [
+     "It made the country poor and weak, since the West used up all the public money",
+     "It had no effect, since most of the new land was still empty and without law",
+     "It united the country, since the West had never been part of any political quarrel",
+     "It made the country rich and vast, though it had also brought it to civil war"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "Y216.2": {
+  "name": "USA in the 19th Century: Native Americans",
+  "green": [
+   {
+    "q": "Which animal was most important to the Plains Indians?",
+    "options": [
+     "The cow",
+     "The buffalo",
+     "The bear",
+     "The sheep"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Plains Indians live in?",
+    "options": [
+     "Tipis",
+     "Log cabins",
+     "Sod houses",
+     "Stone castles"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Fort Laramie Treaty of 1851 do?",
+    "options": [
+     "It gave the Plains tribes the right to vote in elections",
+     "It gave the Mormons their own state in the desert",
+     "It gave the southern states the right to leave the USA",
+     "It gave each Plains tribe its own area of hunting land"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What happened at Sand Creek in 1864?",
+    "options": [
+     "Warriors killed 80 soldiers in a trap",
+     "Mormons killed a group of settlers",
+     "Soldiers killed a peaceful group of Cheyenne",
+     "Miners found gold in a river"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who led the Lakota in the war of 1866 to 1868?",
+    "options": [
+     "Black Kettle",
+     "Red Cloud",
+     "Little Crow",
+     "Geronimo"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was a reservation?",
+    "options": [
+     "An area of land where Native Americans were made to live",
+     "A seat that was booked on the new railway to California",
+     "A farm that was owned by several families of settlers",
+     "A fort where soldiers kept food for the winter"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who led US soldiers at the Battle of the Little Big Horn?",
+    "options": [
+     "Andrew Johnson",
+     "Red Cloud",
+     "William Fetterman",
+     "George Custer"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which two leaders are linked with the Native American victory at Little Big Horn?",
+    "options": [
+     "Black Kettle and Little Crow",
+     "Red Cloud and Geronimo",
+     "Sitting Bull and Crazy Horse",
+     "Brigham Young and John Brown"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Dawes Act of 1887 do?",
+    "options": [
+     "It gave all reservations back to the tribes",
+     "It split reservations into plots for families",
+     "It ended the building of railways on the Plains",
+     "It gave Native Americans the right to hunt buffalo"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What happened at Wounded Knee in December 1890?",
+    "options": [
+     "Soldiers killed about 250 or more Lakota people",
+     "Lakota warriors defeated General Custer's army",
+     "Homesteaders fought with cattle ranchers over land",
+     "A treaty gave the Black Hills back to the Lakota"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the Ghost Dance?",
+    "options": [
+     "A dance that settlers held on the last night of the harvest",
+     "A trick that the army used to frighten Lakota warriors",
+     "A play about Custer that was performed in eastern cities",
+     "A religious dance that people believed would bring back the old life"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which president pushed hard for the removal of Native Americans?",
+    "options": [
+     "George Washington",
+     "Abraham Lincoln",
+     "Andrew Jackson",
+     "Ulysses S. Grant"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the forced journey of the Cherokee called?",
+    "options": [
+     "The Oregon Trail",
+     "The Trail of Tears",
+     "The Long Drive",
+     "The Underground Railroad"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Shawnee leader tried to unite Native peoples before 1813?",
+    "options": [
+     "Tecumseh",
+     "Red Cloud",
+     "Osceola",
+     "Sequoyah"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "At which battle of 1811 was the Prophet's town destroyed?",
+    "options": [
+     "Horseshoe Bend",
+     "Little Bighorn",
+     "The Alamo",
+     "Tippecanoe"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who led the American invasion of Florida in the First Seminole War?",
+    "options": [
+     "William Henry Harrison",
+     "George Custer",
+     "Andrew Jackson",
+     "Winfield Scott"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which office was set up in 1824 to deal with Native peoples?",
+    "options": [
+     "The Freedmen's Bureau",
+     "The Bureau of Indian Affairs",
+     "The Department of War",
+     "The General Land Office"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who invented a way of writing the Cherokee language?",
+    "options": [
+     "Sequoyah",
+     "Tecumseh",
+     "Black Kettle",
+     "John Ross"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the government stop making with tribes in 1871?",
+    "options": [
+     "Roads",
+     "Payments",
+     "Forts",
+     "Treaties"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which Nez Perce leader surrendered in 1877 after a long retreat?",
+    "options": [
+     "Sitting Bull",
+     "Geronimo",
+     "Chief Joseph",
+     "Little Crow"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "How did the Plains Indians use the buffalo?",
+    "options": [
+     "For meat only, and the rest was thrown away",
+     "For food, clothing, homes, tools and fuel",
+     "For pulling wagons and for ploughing the land",
+     "For trade with miners, who paid for them in gold"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did most Plains Indians believe about land?",
+    "options": [
+     "Nobody could own it, because it was sacred",
+     "Each family should own a farm of the same size",
+     "It belonged to the chief who had won it in war",
+     "It could be sold to anyone who had enough money"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the US government make the Fort Laramie Treaty?",
+    "options": [
+     "To give the whole of the Plains back to Mexico",
+     "To help the Plains Indians to become miners",
+     "To end the war between the North and the South",
+     "To protect travellers and stop fights between tribes"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the Fort Laramie Treaty fail?",
+    "options": [
+     "Plains Indians refused to sign it, because they had not been invited",
+     "The government gave them far more money than it had agreed to pay",
+     "Settlers and miners kept coming onto the land that had been promised",
+     "The buffalo moved to Mexico, so the land was not needed any more"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Red Cloud achieve in the Fort Laramie Treaty of 1868?",
+    "options": [
+     "The army gave the Lakota its forts, and they were allowed to live in them",
+     "The army left its forts, and the Lakota were given a large reservation",
+     "The government gave the Lakota control of the gold mines in Montana",
+     "The government agreed to remove all settlers from the Great Plains"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What led to the Great Sioux War of 1876?",
+    "options": [
+     "Gold was found in the Black Hills, and miners came in",
+     "Red Cloud attacked a railway that carried settlers to Oregon",
+     "The Lakota refused to sell their buffalo to the US army",
+     "Custer gave the Black Hills to the Cheyenne as a gift"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the effect of the destruction of the buffalo?",
+    "options": [
+     "Plains Indians became rich by selling skins to factories in the East",
+     "Homesteaders had to leave the Plains because they had no meat",
+     "Railways were closed because trains had no goods to carry",
+     "Plains Indians could not feed themselves and had to move to reservations"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did boarding schools treat Native American children?",
+    "options": [
+     "They taught them their tribe's history and how to hunt buffalo",
+     "They trained them to become chiefs and to lead their own people",
+     "They cut their hair and punished them for using their own language",
+     "They let them live at home and learn from their grandparents"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What happened to Native American land as a result of the Dawes Act?",
+    "options": [
+     "They gained about half of it back, as white settlers moved away",
+     "They lost about half of it, as extra land was sold to white settlers",
+     "It stayed the same, because nobody wanted to buy land there",
+     "It was turned into parks where nobody was allowed to live"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was Tecumseh's main idea?",
+    "options": [
+     "Land belonged to all Native peoples together, so no single tribe could sell it",
+     "Land belonged to the first settlers, so all the tribes should move to Canada",
+     "Land belonged to the chiefs, so each of them should sell it for the best price",
+     "Land belonged to the British king, so the tribes should pay their taxes to him"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Tecumseh support Britain in the War of 1812?",
+    "options": [
+     "He hoped that a British victory would restore the king in Boston",
+     "He hoped to gain a seat in Parliament and a pension for his family",
+     "He hoped to win control of the trade in furs with France and Spain",
+     "He hoped that a British victory would stop American settlement"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the USA fight the First Seminole War?",
+    "options": [
+     "To protect the Seminole from Spanish attacks and to give them their own state",
+     "To punish the Seminole for helping France and to open the port of New Orleans",
+     "To stop raids and to recover enslaved people who had escaped to Florida",
+     "To force the Seminole to grow cotton and to sell it only to northern factories"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did white settlers want the lands of the south-eastern tribes?",
+    "options": [
+     "It was good land for cattle, and oil had been found in Alabama",
+     "It was good land for cotton, and gold had been found in Georgia",
+     "It was needed for a railway, and coal had been found in Florida",
+     "It was needed for an army base, and silver had been found in Texas"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Jackson claim was the purpose of removal?",
+    "options": [
+     "It would protect Native peoples from destruction and allow them to live in their own way",
+     "It would punish Native peoples for the War of 1812 and force them to leave the continent",
+     "It would bring Native peoples into the cities and give them the vote in the next election",
+     "It would teach Native peoples to farm and allow them to keep the land of their ancestors"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Chief Justice Marshall decide in Worcester v. Georgia, 1832?",
+    "options": [
+     "The laws of the Cherokee had no force in any state",
+     "The Cherokee had to leave Georgia within two years",
+     "The Cherokee had to be given the vote in Georgia",
+     "The laws of Georgia had no force on Cherokee land"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the ruling of 1832 not save the Cherokee?",
+    "options": [
+     "Jackson agreed with it, but the Cherokee had already chosen to move to Canada",
+     "Congress cancelled it, and the Supreme Court was closed for the next ten years",
+     "Jackson did not enforce it, and a small group signed a removal treaty in 1835",
+     "The Cherokee ignored it, and their leaders asked for land in California instead"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was Grant's \"Peace Policy\" a failure?",
+    "options": [
+     "It gave land back to the tribes, but they refused to sign any agreement",
+     "It used church agents and reservations, but corruption and war went on",
+     "It ended the army's work in the West, but settlers took over the forts",
+     "It moved all the tribes to Canada, but the British sent them back again"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the Red River War of 1874 to 1875?",
+    "options": [
+     "A war that forced the Comanche and Kiowa on to reservations",
+     "A war that forced the Cherokee and Creek to leave Georgia",
+     "A war between cattle ranchers and farmers on the Texas border",
+     "A war between the USA and Britain about the border of Canada"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was meant by \"Americanisation\"?",
+    "options": [
+     "Making settlers learn Native languages and respect the older customs",
+     "Making new immigrants serve in the army before they could be citizens",
+     "Making the states of the West use the same laws as those of the East",
+     "Making Native Americans give up their language, beliefs and shared land"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did reformers support the Dawes Act?",
+    "options": [
+     "They believed that reservations were too small to feed the buffalo herds",
+     "They believed that tribal government was working well and should expand",
+     "They believed that private farms would help Native Americans to survive",
+     "They believed that railway companies should be made to give back the land"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "Why was the idea of Manifest Destiny so harmful to Native Americans?",
+    "options": [
+     "It made settlers want to live as Native Americans did",
+     "It made taking their land seem right and natural",
+     "It made the government protect their hunting grounds",
+     "It made the army leave the Great Plains to the tribes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which argument best supports the view that the Dawes Act was meant to destroy tribal culture?",
+    "options": [
+     "It broke up shared land and tried to turn people into farmers",
+     "It gave tribes money to build their own schools and temples",
+     "It let chiefs keep their power over people on the reservations",
+     "It protected the Ghost Dance and other religious customs by law"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which statement best explains why the way of life of the Plains peoples had ended by 1890?",
+    "options": [
+     "Defeat in one single battle in 1876 destroyed every tribe on the Plains",
+     "Most people chose to give up hunting and move to the cities of the East",
+     "The government kept its promises, so there was no need for them to hunt",
+     "Loss of the buffalo, loss of land and government policy worked together"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Was removal in the 1830s simply the work of Andrew Jackson?",
+    "options": [
+     "Yes, since no other politician had ever suggested that Native peoples should be moved",
+     "No, since he had opposed it and was forced to sign the Act by the Supreme Court",
+     "No, since states, settlers and Congress all pressed for it, though he drove it through",
+     "Yes, since he had bought all of the land in Georgia for himself and his own family"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Native resistance fail in the long run?",
+    "options": [
+     "Lack of courage, poor leaders and a wish to join white society were all against them",
+     "Numbers, disease, railways and divisions between tribes were all against them",
+     "The army never lost a battle, and each tribe surrendered as soon as soldiers arrived",
+     "Britain and Mexico refused to trade with them, and they had never used any guns"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Did good intentions make a difference to Native Americans?",
+    "options": [
+     "Little, since reformers and enemies alike wanted to end tribal life",
+     "A great deal, since reformers won back most of the land that was lost",
+     "None, since nobody outside the tribes had ever spoken in their favour",
+     "A great deal, since reformers had stopped the use of boarding schools"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the most important cause of the destruction of Native American society?",
+    "options": [
+     "Loss of the vote, because tribes could not elect members of Congress",
+     "Defeat in battle, because the population had mostly died as soldiers",
+     "The trade in furs, because it had made the tribes too rich to hunt",
+     "Loss of land, because food, religion and government all depended on it"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the Cherokee case challenge the idea of \"civilisation\"?",
+    "options": [
+     "They had refused every change, but they were allowed to stay on all of their land",
+     "They had become Mormons, but they were still sent to live in the desert of Utah",
+     "They had a written constitution, farms and a newspaper, but they were still removed",
+     "They had joined the US army, but they were moved to protect the northern border"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What changed in US policy between 1830 and 1887?",
+    "options": [
+     "It moved from war against all tribes to a full return of their land and then to independence",
+     "It moved from separation beyond a frontier to small reservations and then to breaking up tribes",
+     "It moved from support for tribal schools to a ban on settlers and then to payment for lost land",
+     "It did not change, since the same law was in force and the same frontier was kept throughout"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which statement about the wars of the 1860s and 1870s is best supported?",
+    "options": [
+     "Native victories were real, but the USA could replace its losses and the tribes could not",
+     "Native victories were invented by newspapers, since the army never lost any of its men",
+     "Native victories were final, since most of the tribes kept their hunting lands until 1900",
+     "Native victories were the work of the British, since they had supplied officers and guns"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "Y216.3": {
+  "name": "USA in the 19th Century: Sectional Tension, 1850–61",
+  "green": [
+   {
+    "q": "Which senator first put forward the plan for compromise in January 1850?",
+    "options": [
+     "John C. Calhoun",
+     "William Seward",
+     "Henry Clay",
+     "Jefferson Davis"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which senator steered the measures of 1850 through Congress one by one?",
+    "options": [
+     "Daniel Webster",
+     "Stephen Douglas",
+     "Henry Clay",
+     "Charles Sumner"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which President signed the Compromise of 1850?",
+    "options": [
+     "Millard Fillmore",
+     "Zachary Taylor",
+     "James Polk",
+     "Franklin Pierce"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Fugitive Slave Act of 1850 do?",
+    "options": [
+     "Set free any slave who could reach the North",
+     "Banned the use of dogs to hunt for escaped slaves",
+     "Paid owners who agreed to set their slaves free",
+     "Forced northerners to help return escaped slaves"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who wrote Uncle Tom's Cabin?",
+    "options": [
+     "Harriet Tubman",
+     "Sojourner Truth",
+     "Harriet Beecher Stowe",
+     "Louisa May Alcott"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which Act of 1854 ended the Missouri Compromise line?",
+    "options": [
+     "The Homestead Act",
+     "The Kansas-Nebraska Act",
+     "The Fugitive Slave Act",
+     "The Morrill Act"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What name was given to the violence in Kansas after 1854?",
+    "options": [
+     "Bleeding Kansas",
+     "The Kansas Crusade",
+     "The Border Wars of Ohio",
+     "The Lawrence Rising"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which abolitionist led the killings at Pottawatomie Creek?",
+    "options": [
+     "William Lloyd Garrison",
+     "Charles Sumner",
+     "Frederick Douglass",
+     "John Brown"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which senator was beaten with a cane in the Senate in May 1856?",
+    "options": [
+     "Stephen Douglas",
+     "William Seward",
+     "Charles Sumner",
+     "Preston Brooks"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which new party was formed in 1854 to stop the spread of slavery?",
+    "options": [
+     "The Free Soil Party",
+     "The Republican Party",
+     "The Constitutional Union Party",
+     "The Know-Nothing Party"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who won the presidential election of 1856?",
+    "options": [
+     "James Buchanan",
+     "John C. Frémont",
+     "Millard Fillmore",
+     "Franklin Pierce"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the Dred Scott case of 1857 about?",
+    "options": [
+     "Whether a state could leave the Union by a vote",
+     "Whether a territory could set its own tariff",
+     "Whether a senator could be beaten in debate",
+     "Whether a slave who had lived on free soil was free"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which Chief Justice gave the ruling in the Dred Scott case?",
+    "options": [
+     "John Marshall",
+     "Salmon Chase",
+     "Roger Taney",
+     "Joseph Story"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the Lecompton Constitution of 1857?",
+    "options": [
+     "A plan to unite Texas and Mexico",
+     "A proslavery constitution for Kansas",
+     "A treaty with the Plains nations",
+     "A new set of rules for Congress"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who debated with Stephen Douglas in Illinois in 1858?",
+    "options": [
+     "Abraham Lincoln",
+     "William Seward",
+     "John Bell",
+     "James Buchanan"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who won the presidential election of November 1860?",
+    "options": [
+     "Stephen Douglas",
+     "John Breckinridge",
+     "John Bell",
+     "Abraham Lincoln"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which was the first state to leave the Union, in December 1860?",
+    "options": [
+     "Mississippi",
+     "Virginia",
+     "South Carolina",
+     "Texas"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the new southern country called?",
+    "options": [
+     "The United States of the South",
+     "The Confederate States of America",
+     "The Southern Union of America",
+     "The Free Republic of the South"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who became President of the Confederacy?",
+    "options": [
+     "Jefferson Davis",
+     "Alexander Stephens",
+     "Robert E. Lee",
+     "John Breckinridge"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where were the first shots of the Civil War fired in April 1861?",
+    "options": [
+     "Bull Run",
+     "Harpers Ferry",
+     "Richmond",
+     "Fort Sumter"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "What was attractive about popular sovereignty?",
+    "options": [
+     "It sounded strict, and it was clear about when settlers would decide",
+     "It gave the final choice to Congress, which was trusted by both sides",
+     "It sounded democratic, and it was vague about when settlers would decide",
+     "It banned slavery from the West, which was the wish of both sides"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the South gain most from the Compromise of 1850?",
+    "options": [
+     "A promise that California would be divided in two",
+     "A strong federal law on the return of runaway slaves",
+     "An end to all debates about slavery in Congress",
+     "A new tariff that protected the price of cotton"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did many northern states react to the Fugitive Slave Act?",
+    "options": [
+     "They passed \"personal liberty laws\" to make it hard to enforce",
+     "They passed \"black codes\" to help the owners to enforce it",
+     "They asked the federal army to help them to carry it out",
+     "They paid owners a fee for each slave who had escaped"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the Second Party System under strain by 1852?",
+    "options": [
+     "The Democrats had agreed to join with the Free Soil Party",
+     "Both parties had been banned from standing in the southern states",
+     "Neither party had been able to find a man to stand for President",
+     "The Whigs were split between their northern and southern wings"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Douglas propose the Kansas-Nebraska Bill?",
+    "options": [
+     "He wanted a railway from New Orleans to the West and needed northern votes",
+     "He wanted slavery to be banned from the West and hoped to become a judge",
+     "He wanted a railway from Chicago to the West and needed southern votes",
+     "He wanted land for Native Americans and hoped to stop all new settlement"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the Kansas-Nebraska Act cause such anger in the North?",
+    "options": [
+     "It closed land to slavery that had been open to it since 1820",
+     "It opened land to slavery that had been closed to it since 1820",
+     "It gave the South a new tariff that harmed northern factories",
+     "It gave free land in the West to Catholic immigrants from Ireland"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did popular sovereignty fail in Kansas?",
+    "options": [
+     "Each side sent in settlers, Missouri men voted illegally, and two rival governments were set up",
+     "Nobody wanted to settle there, so no votes were held and the army had to run the territory",
+     "All the settlers wanted slavery, so there was no need to hold any votes in the territory",
+     "Congress banned the settlers from voting, so the President had to choose a governor"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the Republicans win support in the North so fast?",
+    "options": [
+     "They stood for ending slavery in the South at once and for racial equality",
+     "They stood for low tariffs and states' rights and against the railways",
+     "They stood for a war with Britain and for bringing in more immigrants",
+     "They stood for free soil and free labour and against the \"slave power\""
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Republican position on slavery in the South?",
+    "options": [
+     "It should be ended at once by an order of the federal government",
+     "It should be allowed to spread to any land where it would make a profit",
+     "It would be left alone where it already existed, but should not spread",
+     "It should be put to a vote of all the people in the southern states"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Supreme Court decide in the Dred Scott case?",
+    "options": [
+     "Black people were citizens, and Congress had to ban slavery from the territories",
+     "Black people were not citizens, and Congress could not ban slavery from the territories",
+     "Scott was free, but all other slaves on free soil had to be returned to their owners",
+     "Scott was free, and each territory could decide on slavery in any way that it wished"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the Dred Scott ruling harm Douglas?",
+    "options": [
+     "It made popular sovereignty look impossible, as settlers might not be able to ban slavery",
+     "It made popular sovereignty look certain, as settlers could now ban slavery at any time",
+     "It showed that he had bribed the judges to support the southern side in the case",
+     "It took away his right to stand as a candidate in the next presidential election"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Lincoln mean by \"a house divided against itself cannot stand\"?",
+    "options": [
+     "The North should leave the Union before the South could do so",
+     "The two houses of Congress should be joined into a single one",
+     "The Republican Party would lose if its members disagreed",
+     "The nation would in time have to be all slave or all free"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the South react to John Brown's raid?",
+    "options": [
+     "With calm, as it trusted the northern police to stop such raids",
+     "With sympathy, as it understood that Brown had good motives",
+     "With panic, as it feared slave revolts backed by northerners",
+     "With laughter, as Brown had only a few men and no weapons"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the Democratic Party split in 1860?",
+    "options": [
+     "Northern delegates walked out when Douglas's supporters demanded a slave code for the territories",
+     "Southern delegates walked out when Douglas's supporters refused a slave code for the territories",
+     "Southern delegates walked out because Douglas had promised to end slavery in the next ten years",
+     "Northern delegates walked out because Douglas had agreed to support Lincoln as the candidate"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Lincoln win in 1860 with only about 40 per cent of the vote?",
+    "options": [
+     "He won almost every northern state, and these had enough electoral votes",
+     "He won almost every southern state, and these had enough electoral votes",
+     "He won because the other candidates had all withdrawn before the election",
+     "He won because the Supreme Court gave him the votes of three states"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Lincoln's victory lead to secession in the Deep South?",
+    "options": [
+     "He had won because of the South, which now expected him to protect slavery for good",
+     "He had promised to end slavery at once, and he had sent troops to the South to do so",
+     "He had promised to raise the tariff, and this was the only complaint of the South",
+     "He had won without the South, which now saw no way to protect slavery inside the Union"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which states left the Union by February 1861?",
+    "options": [
+     "Eleven states of the Upper South, from Virginia to Delaware",
+     "Four border states, including Kentucky and also Maryland",
+     "Seven states of the Deep South, from South Carolina to Texas",
+     "All fifteen slave states, including Missouri and Delaware"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Crittenden Compromise propose in December 1860?",
+    "options": [
+     "To end slavery over thirty years and pay all of the owners for their loss",
+     "To extend the Missouri line to the Pacific and protect slavery south of it",
+     "To divide the United States into two countries with free trade between them",
+     "To hold the presidential election again with only two candidates on the list"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the Republicans refuse the Crittenden Compromise?",
+    "options": [
+     "It would have allowed slavery to spread, which broke their main promise",
+     "It would have ended slavery at once, which was more than they wanted",
+     "It would have made Douglas the President in the place of Lincoln",
+     "It would have given the vote to women and to free Black men"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Lincoln say in his first inaugural address?",
+    "options": [
+     "He would end slavery in the South, but the states were free to leave",
+     "He would send troops to the South at once to punish those who had left",
+     "He would step down if the southern states agreed to return to the Union",
+     "He would not touch slavery in the South, but the Union could not be broken"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "How successful was the Compromise of 1850?",
+    "options": [
+     "It solved the problem of slavery, but was later broken by the courts",
+     "It failed at once, and several southern states left the Union that year",
+     "It bought ten years of time, but settled none of the basic questions",
+     "It pleased the abolitionists, but was rejected by most moderate voters"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How far was Douglas to blame for the collapse of compromise?",
+    "options": [
+     "He wanted to break up the Union, and he had planned the crisis for several years",
+     "He misjudged northern feeling, though the pressures he released were already there",
+     "He had no part in it, since the bill was written by President Pierce on his own",
+     "He tried to stop the bill, but southern members forced it through against his will"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which is the best explanation of why the war came?",
+    "options": [
+     "Slavery and its expansion divided the sections until neither would give way on the Union",
+     "Tariffs and banks divided the sections until neither would trade with the other any longer",
+     "A few extremists on both sides caused a war which had no connection with slavery",
+     "European powers divided the sections in order to weaken their most dangerous rival"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How far was the war caused by the \"blundering generation\" of politicians?",
+    "options": [
+     "Leaders made no errors, as each decision was forced on them by the Supreme Court of the day",
+     "Leaders alone caused the war, since ordinary people had shown no interest in the slavery issue",
+     "Leaders wanted the war from the start, since it gave them the chance to become generals",
+     "Leaders made errors, but they faced a conflict of interests and beliefs that was hard to settle"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does the breakdown of the national parties explain?",
+    "options": [
+     "Why both sections agreed to support a single candidate in the year 1860",
+     "Why the Supreme Court had to take over the government in the late 1850s",
+     "Why no organisation was left by 1860 that needed voters in both sections",
+     "Why the army had to be used to hold the elections in the northern states"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did many northerners fear a \"slave power\" conspiracy?",
+    "options": [
+     "Slaves had risen in several states and seemed ready to march on the North",
+     "Kansas-Nebraska, Dred Scott and Lecompton all seemed to favour the planters",
+     "Planters had bought most of the factories and railways in the northern states",
+     "The British and French governments were known to own plantations in the South"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the Confederate constitution show about the reasons for secession?",
+    "options": [
+     "It copied the US Constitution, but protected slavery by name",
+     "It was wholly new, and it promised to end slavery in ten years",
+     "It copied the US Constitution, but did not mention slavery",
+     "It gave each state its own president, army and foreign policy"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How important was John Brown's raid?",
+    "options": [
+     "It succeeded as a revolt, and freed most of the slaves in the state of Virginia",
+     "It had no effect, since news of it did not reach the southern states until 1861",
+     "It united the sections, since everyone in the North and the South condemned it",
+     "It failed as a revolt, but destroyed much of what trust remained between the sections"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Was Lincoln responsible for the outbreak of war?",
+    "options": [
+     "He fired the first shot, although the Confederates had offered to return to the Union",
+     "He wanted peace at any price, and offered to recognise the Confederacy in April 1861",
+     "He refused to let the Union be broken, but he left the first shot to the Confederates",
+     "He took no part in events, since Buchanan was still President when the war began"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which best sums up the years 1854 to 1861?",
+    "options": [
+     "Each crisis was solved in full, until an unexpected accident set off a war",
+     "Each crisis destroyed a piece of the middle ground, until only two sides were left",
+     "Each crisis brought the sections closer, until a foreign war divided them",
+     "Each crisis was caused by economic problems, until a slump ended the Union"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "Y216.4": {
+  "name": "USA in the 19th Century: The Civil War, 1861–65",
+  "green": [
+   {
+    "q": "Which was the first major battle of the war, in July 1861?",
+    "options": [
+     "Gettysburg",
+     "Antietam",
+     "Shiloh",
+     "Bull Run"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Confederate capital for most of the war?",
+    "options": [
+     "Atlanta",
+     "Charleston",
+     "Richmond",
+     "Montgomery"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who commanded the Confederate Army of Northern Virginia from June 1862?",
+    "options": [
+     "Stonewall Jackson",
+     "Robert E. Lee",
+     "James Longstreet",
+     "Joseph Johnston"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Union general did Lincoln put in overall command in March 1864?",
+    "options": [
+     "Ulysses S. Grant",
+     "George McClellan",
+     "William Sherman",
+     "George Meade"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which Union plan aimed to blockade the South and take the Mississippi?",
+    "options": [
+     "The Peninsula Plan",
+     "The Overland Plan",
+     "The Crittenden Plan",
+     "The Anaconda Plan"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the bloodiest single day of the war, in September 1862?",
+    "options": [
+     "Gettysburg",
+     "Fredericksburg",
+     "Antietam",
+     "Cold Harbor"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Lincoln announce five days after Antietam?",
+    "options": [
+     "The Gettysburg Address",
+     "The Emancipation Proclamation",
+     "The Homestead Act",
+     "The Conscription Act"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "When did the Emancipation Proclamation take effect?",
+    "options": [
+     "1 January 1863",
+     "4 July 1863",
+     "22 September 1862",
+     "9 April 1865"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which battle of July 1863 ended Lee's second invasion of the North?",
+    "options": [
+     "Antietam",
+     "Chancellorsville",
+     "Vicksburg",
+     "Gettysburg"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which city on the Mississippi surrendered to Grant on 4 July 1863?",
+    "options": [
+     "New Orleans",
+     "Memphis",
+     "Vicksburg",
+     "Baton Rouge"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which general marched through Georgia to the sea in 1864?",
+    "options": [
+     "Philip Sheridan",
+     "William Sherman",
+     "George Thomas",
+     "George Meade"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which southern city fell to Sherman in September 1864?",
+    "options": [
+     "Atlanta",
+     "Richmond",
+     "Charleston",
+     "Savannah"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who stood against Lincoln in the election of 1864?",
+    "options": [
+     "Stephen Douglas",
+     "John Breckinridge",
+     "Horatio Seymour",
+     "George McClellan"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Where did Lee surrender to Grant on 9 April 1865?",
+    "options": [
+     "Harpers Ferry",
+     "Fort Sumter",
+     "Appomattox Court House",
+     "Gettysburg"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who shot President Lincoln?",
+    "options": [
+     "Lewis Powell",
+     "John Wilkes Booth",
+     "Jefferson Davis",
+     "Preston Brooks"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who were the \"Copperheads\"?",
+    "options": [
+     "Northern Democrats who wanted peace with the South",
+     "Southern officers who had changed sides during the war",
+     "Union troops who were recruited in the western states",
+     "Miners who went on strike against the military draft"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "At which battle in Tennessee in April 1862 did Grant suffer heavy losses but hold his ground?",
+    "options": [
+     "Antietam",
+     "Bull Run",
+     "Chickamauga",
+     "Shiloh"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which British ship was stopped by the US Navy in 1861 to seize two Confederate agents?",
+    "options": [
+     "The Alabama",
+     "The Merrimack",
+     "The Trent",
+     "The Monitor"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Where did Grant and Lee fight in dense woods in May 1864?",
+    "options": [
+     "Cemetery Ridge",
+     "The Wilderness",
+     "Seminary Hill",
+     "The Shenandoah Valley"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Confederate general, known as \"Stonewall\", died after Chancellorsville?",
+    "options": [
+     "Thomas Jackson",
+     "Robert E. Lee",
+     "James Longstreet",
+     "Jeb Stuart"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "What advantages did the Union have in 1861?",
+    "options": [
+     "More land, more slaves, more cotton and better generals",
+     "More allies, more gold, more horses and shorter borders",
+     "More soldiers in training, more forts and more ports",
+     "More people, more factories, more railways and a navy"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What advantages did the Confederacy have in 1861?",
+    "options": [
+     "It could fight an attacking war with a large navy and many modern gun factories",
+     "It had the support of Britain and France and a large supply of money and grain",
+     "It could fight a defensive war on its own land with high morale and able officers",
+     "It had more men of military age and a better railway network than the Union"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the Confederacy hope for help from Britain and France?",
+    "options": [
+     "They needed its iron for their railways",
+     "They needed its cotton for their mills",
+     "They had signed a treaty with it in 1860",
+     "They wanted to protect slavery in Europe"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Britain not recognise the Confederacy?",
+    "options": [
+     "It had other cotton supplies, disliked slavery and did not want war with the Union",
+     "It had no cotton mills, approved of slavery and had already joined the Union side",
+     "It had been asked not to do so by France, which had taken control of the South",
+     "It had been defeated by the Union navy and had no ships left to break the blockade"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Lincoln dismiss McClellan in November 1862?",
+    "options": [
+     "He was too bold and lost most of his men at Antietam",
+     "He had refused to accept the election result of 1860",
+     "He had freed slaves in Virginia without permission",
+     "He was too slow and failed to pursue Lee after Antietam"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Emancipation Proclamation do?",
+    "options": [
+     "It declared slaves free in every state of the Union and gave Black men the right to vote",
+     "It offered money to any slave owner in the South who agreed to stop fighting by 1863",
+     "It declared slaves free in areas still in rebellion and let Black men join the Union army",
+     "It ended the slave trade between the states, but left slavery itself as it had been"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Lincoln wait until 1862 to act against slavery?",
+    "options": [
+     "He feared losing the abolitionists and the Republican Party",
+     "He feared losing the border states and northern Democrats",
+     "He believed that slavery was right and should be protected",
+     "He was waiting for the Supreme Court to give a ruling on it"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Lee's plan to invade the North in 1863 aim to win the war?",
+    "options": [
+     "A victory on northern soil might break Union morale and bring foreign help",
+     "A victory on northern soil might free enough slaves to work in the South",
+     "It would allow him to capture the Union navy and to end the blockade",
+     "It would allow him to join with the Confederate army at Vicksburg"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the fall of Vicksburg so important?",
+    "options": [
+     "It gave the Union the capital and ended the Confederate government",
+     "It gave the Confederacy a port from which it could sell its cotton",
+     "It gave the Confederacy a victory that delayed Grant for two years",
+     "It gave the Union the whole Mississippi and split the Confederacy"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Grant's strategy in 1864 differ from earlier Union plans?",
+    "options": [
+     "He attacked on one front only and retreated after each battle to save lives",
+     "He avoided all battles and waited for the blockade to starve the South",
+     "He attacked on several fronts at once and kept up the pressure despite losses",
+     "He tried to make peace with each of the southern states in turn"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the purpose of Sherman's March to the Sea?",
+    "options": [
+     "To free the prisoners who were held in Virginia",
+     "To destroy the South's supplies and its will to fight",
+     "To reach the coast and return his army to the North",
+     "To protect farms in Georgia from Confederate raids"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was the fall of Atlanta important for politics?",
+    "options": [
+     "It raised northern morale and helped Lincoln to win the election of 1864",
+     "It lowered northern morale and led McClellan to win the election of 1864",
+     "It led the Confederate Congress to vote for peace and to dismiss Davis",
+     "It persuaded Britain to recognise the Union and to end its trade with Texas"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Lincoln limit civil liberties during the war?",
+    "options": [
+     "He cancelled the election of 1864 and closed Congress for a year",
+     "He banned the Democratic Party and put all of its leaders on trial",
+     "He placed every newspaper in the North under the army's control",
+     "He suspended habeas corpus and thousands were held without trial"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the Union pay for the war?",
+    "options": [
+     "Loans from Britain and from France, paid back in cotton",
+     "Gold taken from the southern banks and from the planters",
+     "Bonds, new taxes, including one on incomes, and paper money",
+     "A tariff on cotton exports and the sale of western forts"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the Confederate economy collapse?",
+    "options": [
+     "Too few people, too much gold and high wages led to a fall in the price of all goods",
+     "Blockade, too much paper money and lost land led to inflation of about 9,000 per cent",
+     "It refused to print any money, so nobody could buy food, weapons or cloth for the army",
+     "It sold all its cotton to the Union in 1861, so there was nothing left to trade with"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did states' rights weaken the Confederate war effort?",
+    "options": [
+     "Some governors resisted conscription and kept men and supplies for their own states",
+     "Some governors gave all their men and supplies to Davis and left themselves undefended",
+     "Some states joined the Union in 1862 and sent troops to fight against Virginia",
+     "Some states refused to accept slavery and closed their ports to Confederate ships"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How many soldiers died in the Civil War?",
+    "options": [
+     "About 62,000, most of them in battle",
+     "About 6 million, most of them from hunger",
+     "About 200,000, all of them from the South",
+     "At least 620,000, most of them from disease"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was the Trent affair of 1861 dangerous for the Union?",
+    "options": [
+     "It could have ended the blockade until France sent a fleet to the Gulf coast",
+     "It could have cost Lincoln the election until he dismissed his chief admiral",
+     "It could have brought Britain into the war until Lincoln let the agents go",
+     "It could have led Canada to join the South until its border had been closed"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the blockade matter more as the war went on?",
+    "options": [
+     "The Union navy shrank, but southern ships refused to leave their ports",
+     "The Union navy grew, southern ports were taken and trade fell sharply",
+     "The Confederate navy won control of the coast but had no cotton to sell",
+     "The Confederate ports were moved inland and could not be used by Britain"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was shown by the fighting in the Wilderness in 1864?",
+    "options": [
+     "Grant would go on attacking despite his losses, which Lee could not replace",
+     "Grant would retreat after each defeat, just as earlier generals had done",
+     "Lee could still invade the North, since his army had doubled in its size",
+     "Lee had lost the wish to fight, since he offered to surrender after a day"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "Which is the best explanation of why the North won?",
+    "options": [
+     "Its greater resources won the war at once, so leaders on both sides made no difference",
+     "Its soldiers were braver, so the difference in numbers and factories did not matter",
+     "Its foreign allies did most of the fighting, so its own resources were not needed",
+     "Its greater resources told in a long war, once it had leaders who knew how to use them"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why is \"overwhelming numbers\" not a complete answer to why the South lost?",
+    "options": [
+     "The South had the larger population, so numbers cannot explain anything about the war",
+     "The two sides had the same number of men, factories and miles of railway line",
+     "Weaker sides have won wars before, and the Union came close to giving up in 1862 and 1864",
+     "The South did not in fact lose the war, but made peace on equal terms in 1865"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How should Lincoln be judged as a war leader?",
+    "options": [
+     "He never took an interest in the army, and left every decision to his Cabinet",
+     "He learned fast, kept the North together and found the generals who could win",
+     "He was a trained soldier, and he led the Army of the Potomac in most battles",
+     "He was a poor speaker, and he lost the trust of the Republican Party in 1862"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How should Jefferson Davis be judged as a war leader?",
+    "options": [
+     "Hard-working and devoted, but he quarrelled with others and was slow to delegate",
+     "Lazy and uninterested, but he was loved by the governors and by his generals",
+     "Brilliant with people, but he had no experience of the army or of politics",
+     "Weak and afraid, and he fled to Britain in the first year of the war"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Did Lee's generalship help or harm the Confederate cause?",
+    "options": [
+     "He refused to fight any battles, and so gave the North the time to build up",
+     "He won every battle he fought, and was defeated only by a shortage of maps",
+     "He fought only in the West, and so left Virginia without an army to defend it",
+     "He won great victories, but at a cost in men that the South could not afford"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was 1863 a turning point rather than the end?",
+    "options": [
+     "Gettysburg and Vicksburg destroyed both Confederate armies, but the news took two years to spread",
+     "Gettysburg and Vicksburg were southern victories, but they came too late to win foreign support",
+     "Gettysburg and Vicksburg ended southern hopes of victory by attack, but not the power to resist",
+     "Gettysburg and Vicksburg were small battles, but they led to a truce that lasted until 1865"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the Emancipation Proclamation change the war?",
+    "options": [
+     "It made the end of slavery less likely and made foreign support for the South easier",
+     "It made the end of slavery a war aim and made foreign support for the South harder",
+     "It ended the war in the West and allowed the Union to send troops home to their farms",
+     "It turned the border states against the Union and led all of them to join the South"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What part did enslaved people play in ending slavery?",
+    "options": [
+     "By running to Union lines in huge numbers they forced the government to act",
+     "By staying loyal to their owners they gave the government no reason to act",
+     "By writing to the Supreme Court they won their freedom in the year 1862",
+     "By refusing to join the Union army they made emancipation much harder"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How far was the Civil War a \"total war\"?",
+    "options": [
+     "It was fought by small professional armies, and civilians and their property were never affected",
+     "It was a war of extermination, in which whole cities were killed on the orders of both leaders",
+     "It was a naval war, in which almost all of the fighting took place far from any towns or farms",
+     "It drew in whole societies and property was destroyed, but civilians were rarely killed on purpose"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which best sums up the results of the war by April 1865?",
+    "options": [
+     "The Union had won, but slavery had been restored as the price of peace",
+     "The South had won, but it had chosen to return to the Union for its own reasons",
+     "The Union and freedom had won, but the place of freed people was undecided",
+     "Neither side had won, and the country was divided by a new border treaty"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "Y218.1": {
+  "name": "International Relations: The Causes and Nature of the First World War",
+  "green": [
+   {
+    "q": "Which three countries were in the Triple Entente?",
+    "options": [
+     "Britain, France and Russia",
+     "Germany, Austria-Hungary and Italy",
+     "Britain, Belgium and the USA",
+     "France, Serbia and Italy"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the name of the new type of British battleship launched in 1906?",
+    "options": [
+     "Lusitania",
+     "Panther",
+     "Titanic",
+     "Dreadnought"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which German ship was sent to Agadir in 1911?",
+    "options": [
+     "The Dreadnought",
+     "The Bismarck",
+     "The Panther",
+     "The Emden"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which country took over Bosnia in 1908?",
+    "options": [
+     "Serbia",
+     "Austria-Hungary",
+     "Russia",
+     "Turkey"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which German chief of staff drew up the plan to attack France first?",
+    "options": [
+     "Schlieffen",
+     "Tirpitz",
+     "Falkenhayn",
+     "Bülow"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was murdered in Sarajevo on 28 June 1914?",
+    "options": [
+     "Kaiser Wilhelm II",
+     "Tsar Nicholas II",
+     "Gavrilo Princip",
+     "Archduke Franz Ferdinand"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who shot Archduke Franz Ferdinand?",
+    "options": [
+     "Alfred von Schlieffen",
+     "Helmuth von Moltke",
+     "Gavrilo Princip",
+     "Edward Grey"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the \"blank cheque\"?",
+    "options": [
+     "Britain's promise to pay for the army of France in case of war",
+     "Germany's promise to support Austria-Hungary in whatever it did",
+     "Russia's gift of money to Serbia to buy weapons and food",
+     "France's offer to pay for the damage that was done in Sarajevo"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "When did Britain declare war on Germany?",
+    "options": [
+     "4 August 1914",
+     "28 June 1914",
+     "11 November 1918",
+     "1 September 1914"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What stopped the German advance on Paris in September 1914?",
+    "options": [
+     "The Battle of the Somme",
+     "The Battle of Jutland",
+     "The Battle of Verdun",
+     "The Battle of the Marne"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which country did the Allies invade at Gallipoli?",
+    "options": [
+     "Bulgaria",
+     "Greece",
+     "Turkey",
+     "Egypt"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "When did the USA declare war on Germany?",
+    "options": [
+     "August 1914",
+     "April 1917",
+     "May 1915",
+     "November 1918"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Balkan states attacked the Ottoman Empire in October 1912?",
+    "options": [
+     "Serbia, Bulgaria, Greece and Montenegro",
+     "Serbia, Romania, Albania and Turkey",
+     "Austria, Bosnia, Greece and Croatia",
+     "Bulgaria, Hungary, Russia and Italy"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which treaty ended Russia's part in the war?",
+    "options": [
+     "Versailles",
+     "London",
+     "Locarno",
+     "Brest-Litovsk"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "When was the armistice signed?",
+    "options": [
+     "28 June 1919",
+     "4 August 1914",
+     "11 November 1918",
+     "3 March 1918"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which battle of 1916 was meant to \"bleed France white\"?",
+    "options": [
+     "The Marne",
+     "Verdun",
+     "Ypres",
+     "Cambrai"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which general commanded the British army in France from December 1915?",
+    "options": [
+     "Douglas Haig",
+     "John French",
+     "Ferdinand Foch",
+     "Edmund Allenby"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "At which battle of August 1914 did Germany crush a Russian army?",
+    "options": [
+     "Gorlice",
+     "Lodz",
+     "Riga",
+     "Tannenberg"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who became supreme commander of the Allied armies in 1918?",
+    "options": [
+     "Philippe Pétain",
+     "Douglas Haig",
+     "Ferdinand Foch",
+     "Joseph Joffre"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which new weapon did Britain first use on the Somme in September 1916?",
+    "options": [
+     "Poison gas",
+     "The tank",
+     "The submarine",
+     "The machine gun"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why was Britain so worried by the growth of the German navy?",
+    "options": [
+     "Britain was an island that depended on its navy for trade and safety",
+     "Britain had no colonies and hoped to win some by using its own ships",
+     "Britain had promised the Belgians that they would have a larger navy",
+     "Britain had a larger army than Germany but had very few sailors"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the Dreadnought make the naval race worse?",
+    "options": [
+     "It was so expensive that Britain had to stop building any more ships",
+     "It was sold to Germany, which used it to attack the British fleet",
+     "It sank on its first voyage, so Britain had to begin its navy again",
+     "It made older battleships out of date, so Germany could try to catch up"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the Agadir Crisis of 1911 affect Britain and France?",
+    "options": [
+     "It broke the Entente and led to a trade war",
+     "It made them ask Germany to join the Entente",
+     "It brought them closer and led to military talks",
+     "It made them agree to leave Morocco to the Kaiser"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was Russia forced to back down over Bosnia?",
+    "options": [
+     "Britain threatened to attack Russia, and France refused to buy its grain",
+     "Germany supported Austria-Hungary, and Russia was still weak after 1905",
+     "Serbia had already agreed to give up its claim to land with Slav people",
+     "Turkey had joined Russia's enemies, and Russia had no way to feed its army"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the Balkan Wars of 1912 and 1913 affect Serbia?",
+    "options": [
+     "It became larger and more confident",
+     "It was defeated and lost most of its land",
+     "It became a part of the Turkish Empire",
+     "It gave up its claims to Bosnia for ever"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Austria-Hungary's ultimatum to Serbia demand?",
+    "options": [
+     "That the Serbian king should give up his throne and go to live in Russia",
+     "That Serbia should pay a large sum of money to the Archduke's family each year",
+     "That Serbia should leave the Triple Alliance and join the Entente powers",
+     "That Austrian officials should take part in the search for the killers in Serbia"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Serbia answer the ultimatum?",
+    "options": [
+     "It refused every point and declared war at once",
+     "It agreed to every point and handed over the killers",
+     "It accepted almost all of the points but not all of them",
+     "It gave no answer, because it had not received it"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the main idea of the Schlieffen Plan?",
+    "options": [
+     "To beat Russia in six weeks and then turn to fight France",
+     "To beat France in six weeks and then turn to fight Russia",
+     "To attack Britain by sea and then make peace with Belgium",
+     "To defend both borders and wait for Austria to win the war"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the plan depend on Russia being slow?",
+    "options": [
+     "Germany needed time to win in the west before moving troops east",
+     "Germany needed to buy food from Russia before the fighting began",
+     "Germany expected Russia to join its side after France was beaten",
+     "Germany wanted Russia to attack Austria-Hungary and not Germany"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the main reason for US entry in 1917?",
+    "options": [
+     "Germany had landed troops on the coast of Florida",
+     "Britain had promised to give it colonies in Africa",
+     "France had asked it to pay for the war in Russia",
+     "Germany was sinking American ships without warning"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Austria decide to act against Serbia in July 1914?",
+    "options": [
+     "It wished to help Serbia against Russia and had been promised French support",
+     "It had lost a war to Serbia in 1913 and wanted to win back its capital city",
+     "It saw Serbia as a threat to the survival of the empire and had German support",
+     "It believed that Britain would help it to gain control of the Black Sea trade"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was Russian mobilisation so important?",
+    "options": [
+     "The British plan needed a quick start, so Britain invaded Belgium",
+     "The German plan needed a quick start, so Germany could not wait",
+     "It broke a treaty with France, which then left the Entente at once",
+     "It persuaded Austria to accept the Serbian reply and call off the war"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Zimmermann Telegram offer Mexico?",
+    "options": [
+     "Help to win back land lost to the USA",
+     "Money to build a canal through Panama",
+     "A share of German colonies in Africa",
+     "A place in the government of Germany"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the war in the west become a stalemate?",
+    "options": [
+     "Both armies ran out of men and agreed to stay in their camps until spring",
+     "The generals had no plans and left all decisions to the ordinary soldiers",
+     "Heavy tanks blocked the roads and stopped supplies from getting through",
+     "Machine guns, artillery and trenches gave the advantage to the defender"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How was the Eastern Front different from the Western Front?",
+    "options": [
+     "It was much shorter, so more men were killed in each mile",
+     "It was fought at sea, so few soldiers were needed on land",
+     "It was much longer, so armies moved over great distances",
+     "It was held by volunteers, so there were no large battles"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the aim of the Battle of the Somme?",
+    "options": [
+     "To capture the German fleet and to stop the submarines from leaving port",
+     "To break the German line and to take pressure off the French at Verdun",
+     "To drive the Germans out of Russia and to open a new route for supplies",
+     "To test the first aircraft and to train soldiers for an attack in Italy"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did attrition mean?",
+    "options": [
+     "Wearing down the enemy until it could not replace its losses",
+     "Attacking the enemy by night and leaving before the morning",
+     "Starving the enemy by burning all the crops in its own path",
+     "Avoiding the enemy until one large battle could be fought"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did artillery change the war?",
+    "options": [
+     "It caused few of the casualties and had been given up by 1916",
+     "It was used only by the Germans and was banned by the Allies",
+     "It was used only against ships and played no part in the trenches",
+     "It caused most of the casualties and was used more skilfully by 1918"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Germany attack in spring 1918?",
+    "options": [
+     "It wanted to capture Moscow before the Tsar could return to power",
+     "It wanted to save Austria before Italian troops reached Vienna",
+     "It wanted to win before American troops arrived in large numbers",
+     "It wanted to show its strength before a planned peace conference"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Allies do better in 1918 than in 1916?",
+    "options": [
+     "They used cavalry, bayonets, flags and drums together",
+     "They used tanks, aircraft, guns and infantry together",
+     "They used larger attacks with longer warnings each time",
+     "They used only fresh troops who had never fought before"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "How far was the naval race a cause of Anglo-German hostility?",
+    "options": [
+     "It did more than trade or colonies to turn British opinion, though Britain kept its lead",
+     "It had no effect, since the British public supported the growth of the German navy",
+     "It was the only cause, since the two countries agreed about every other question",
+     "It mattered only to Germany, since Britain had stopped building warships in 1906"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Were war plans a cause of tension?",
+    "options": [
+     "No, since they had been published and every power had agreed to them",
+     "Yes, since they ordered every power to begin a war by the summer of 1911",
+     "No, since only one of the powers had made any plans for a future war",
+     "Yes, since they relied on speed and left leaders with less time to negotiate"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which view of German policy in these years is best supported?",
+    "options": [
+     "It was careful and modest, and it won the trust of all of its neighbours",
+     "It was controlled by Austria, and Germany had no aims apart from peace",
+     "It was clumsy and restless, and it created the encirclement that it feared",
+     "It was popular in Britain, and it led to a new alliance between the two"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why might a historian say that Germany was mainly to blame?",
+    "options": [
+     "It was the first country to declare war on Serbia and to shell its capital",
+     "It gave the blank cheque and had a plan that needed an attack on Belgium",
+     "It had killed the Archduke in order to have an excuse for a European war",
+     "It had refused to join any alliance and so had nobody to hold it back"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was the assassination a trigger and not a deep cause?",
+    "options": [
+     "It set off a crisis among powers that were already hostile",
+     "It began the rivalry between Britain and Germany at sea",
+     "It created the alliances that divided Europe into two sides",
+     "It made Slav peoples want to be free for the first time"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the historian Fritz Fischer argue?",
+    "options": [
+     "German leaders had no part in the crisis and were surprised by the war in 1914",
+     "British leaders had planned the war since 1904 in order to destroy German trade",
+     "Austrian leaders had tried to stop the war but were overruled by Italy and France",
+     "German leaders were ready to risk or even wanted war to gain power in Europe"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Christopher Clark describe the leaders of 1914 in his book title?",
+    "options": [
+     "As lions",
+     "As donkeys",
+     "As sleepwalkers",
+     "As gamblers"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which was the main reason for the German defeat?",
+    "options": [
+     "A stab in the back by politicians at home while the army was still winning its battles",
+     "The combined weight of the Allies, with US help, after the failure of the 1918 attacks",
+     "The loss of the fleet in one great sea battle that left the coast open to invasion",
+     "A revolt by the generals, who had refused to carry out the orders of the government"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How fair is the view that the generals were \"donkeys\"?",
+    "options": [
+     "It ignores the new problems they faced and how much they had learned by 1918",
+     "It is completely fair, since tactics did not change at all between 1914 and 1918",
+     "It is fair for France alone, since British generals had won every battle they fought",
+     "It was a view that nobody held until it was proved false by records opened in 2010"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How important was technology in the course of the war?",
+    "options": [
+     "It had no effect until aircraft ended the war in one day",
+     "It helped only Germany, which alone had modern industry",
+     "It made the war shorter than anyone had expected in 1914",
+     "It first caused stalemate and later helped to break it"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "Y218.2": {
+  "name": "International Relations: The Paris Peace Conference and the League, 1919–35",
+  "green": [
+   {
+    "q": "Who were the \"Big Three\" at the Paris Peace Conference?",
+    "options": [
+     "Wilson, Stalin and Churchill",
+     "Wilson, Clemenceau and Lloyd George",
+     "Hitler, Mussolini and Franco",
+     "Orlando, Ebert and Lenin"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the name of Wilson's plan for peace?",
+    "options": [
+     "The Fourteen Points",
+     "The Dawes Plan",
+     "The Covenant",
+     "The Kellogg-Briand Pact"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When was the Treaty of Versailles signed?",
+    "options": [
+     "November 1918",
+     "January 1923",
+     "March 1921",
+     "June 1919"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which clause of the treaty dealt with war guilt?",
+    "options": [
+     "Article 10",
+     "Article 48",
+     "Article 231",
+     "Article 16"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How many soldiers was Germany allowed to have?",
+    "options": [
+     "10,000",
+     "100,000",
+     "500,000",
+     "1 million"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which area next to France was demilitarised?",
+    "options": [
+     "The Rhineland",
+     "The Sudetenland",
+     "East Prussia",
+     "Upper Silesia"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which year did the League of Nations begin work?",
+    "options": [
+     "1914",
+     "1933",
+     "1945",
+     "1920"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which treaty dealt with Hungary in 1920?",
+    "options": [
+     "Saint-Germain",
+     "Neuilly",
+     "Trianon",
+     "Sèvres"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which treaty dealt with Bulgaria in 1919?",
+    "options": [
+     "Trianon",
+     "Neuilly",
+     "Lausanne",
+     "Sèvres"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which area did French and Belgian troops occupy in January 1923?",
+    "options": [
+     "The Ruhr",
+     "The Saar",
+     "Upper Silesia",
+     "The Rhineland bridgeheads"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which conference of 1921 to 1922 limited the size of navies?",
+    "options": [
+     "Geneva",
+     "Genoa",
+     "London",
+     "Washington"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which year were the Locarno treaties signed?",
+    "options": [
+     "1919",
+     "1929",
+     "1925",
+     "1935"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did countries promise in the Kellogg-Briand Pact of 1928?",
+    "options": [
+     "To pay all of their reparations",
+     "Not to use war to settle disputes",
+     "To join the League of Nations",
+     "To lower taxes on imports"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which country invaded Manchuria in 1931?",
+    "options": [
+     "Japan",
+     "China",
+     "Russia",
+     "Italy"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who wrote the League's report on Manchuria?",
+    "options": [
+     "Samuel Hoare",
+     "Pierre Laval",
+     "Anthony Eden",
+     "Lord Lytton"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which country did Italy invade in October 1935?",
+    "options": [
+     "Albania",
+     "Libya",
+     "Abyssinia",
+     "Greece"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which French foreign minister was Stresemann's partner at Locarno?",
+    "options": [
+     "Raymond Poincaré",
+     "Aristide Briand",
+     "Georges Clemenceau",
+     "Pierre Laval"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "When did Germany join the League of Nations?",
+    "options": [
+     "1926",
+     "1920",
+     "1933",
+     "1923"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which treaty of September 1919 dealt with Austria?",
+    "options": [
+     "Trianon",
+     "Neuilly",
+     "Sèvres",
+     "Saint-Germain"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was the Italian leader in the \"Big Four\" at Paris?",
+    "options": [
+     "Benito Mussolini",
+     "Antonio Salandra",
+     "Vittorio Orlando",
+     "Giovanni Giolitti"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did Clemenceau want to punish Germany?",
+    "options": [
+     "France had lost its empire to Germany during the war",
+     "France had suffered huge losses and feared another attack",
+     "France wanted Germany to be a strong trading partner",
+     "France had promised Wilson that it would be harsh"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was Lloyd George's main aim?",
+    "options": [
+     "A fair peace that punished Germany but kept trade going",
+     "A harsh peace that broke Germany up into small states",
+     "A quick peace that left Germany's navy and colonies alone",
+     "A soft peace that made Germany pay nothing at all"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Wilson oppose a very harsh treaty?",
+    "options": [
+     "He thought that Germany had not lost the war",
+     "He wanted Germany to join the USA in an alliance",
+     "He believed that France had started the war",
+     "He thought that it would make Germany want revenge"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the loss of the Polish Corridor anger Germans?",
+    "options": [
+     "It took away the country's only coal mines",
+     "It gave the city of Berlin to the Polish army",
+     "It cut East Prussia off from the rest of Germany",
+     "It let French troops march across to Russia"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Germans say that self-determination was not applied fairly?",
+    "options": [
+     "Poland and Czechoslovakia were given back to Germany",
+     "Millions of Germans now lived under foreign rule",
+     "German colonies were given the vote on their future",
+     "Austria was forced to become a part of Germany"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which treaty did Turkey fight against and have replaced?",
+    "options": [
+     "Sèvres",
+     "Neuilly",
+     "Trianon",
+     "St Germain"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What replaced the Treaty of Sèvres in 1923?",
+    "options": [
+     "The Treaty of Locarno",
+     "The Treaty of Rapallo",
+     "The Treaty of Trianon",
+     "The Treaty of Lausanne"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the USA not sign the Treaty of Versailles?",
+    "options": [
+     "Wilson refused to put his name to it",
+     "The American people had never heard of it",
+     "The Senate voted against it",
+     "Clemenceau would not let the USA sign"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was the League slow to make decisions?",
+    "options": [
+     "It met only once every ten years",
+     "Most votes had to be unanimous",
+     "The USA could block every decision",
+     "Only the smallest members could vote"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was Italy disappointed by the peace?",
+    "options": [
+     "It did not get all the land that it had been promised in 1915",
+     "It was made to pay reparations to the government in Vienna",
+     "It lost Rome and had to choose a new capital in the north",
+     "It was not invited to send anyone to the talks in Paris"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Corfu incident show?",
+    "options": [
+     "The League had a large and powerful army",
+     "Greece was the strongest power in Europe",
+     "Small countries always got their own way",
+     "A strong country could ignore the League"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Germany accept at Locarno?",
+    "options": [
+     "Its eastern borders",
+     "Its loss of the Sudetenland",
+     "Its western borders",
+     "Its ban on having an army"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was a weakness of the Kellogg-Briand Pact?",
+    "options": [
+     "It was signed by only two countries, both small",
+     "It did not say what would happen if it was broken",
+     "It allowed all countries to use war at any time",
+     "It was kept secret from the people of Europe"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Japan do when the League told it to leave Manchuria?",
+    "options": [
+     "It left the League and stayed in Manchuria",
+     "It gave Manchuria back to China at once",
+     "It asked the USA to judge the dispute",
+     "It handed the area to the Soviet Union"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which important product was left out of the sanctions on Italy?",
+    "options": [
+     "Rubber",
+     "Tin",
+     "Weapons",
+     "Oil"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Hoare-Laval Pact?",
+    "options": [
+     "A public promise to go to war to help Abyssinia",
+     "An agreement to close the Suez Canal to Italy",
+     "A secret plan to give Italy much of Abyssinia",
+     "A treaty to bring Japan back into the League"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the Geneva Protocol fail?",
+    "options": [
+     "France refused to sign it, as it did not want any form of security",
+     "Britain's new government rejected it, as it feared wide commitments",
+     "Germany rejected it, as the leading member of the League Council",
+     "The USA vetoed it, as it had the final say on all League treaties"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the \"spirit of Locarno\"?",
+    "options": [
+     "A mood of trust and co-operation in the later 1920s",
+     "A secret plan to change the borders of western Europe",
+     "A religious movement against war that began in Italy",
+     "A trade agreement between Switzerland and Germany"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Conference of Ambassadors do?",
+    "options": [
+     "It chose the members of the League's Council every year",
+     "It collected reparations and sent them on to the USA",
+     "It met in Berlin to plan the return of German colonies",
+     "It settled disputes left by the treaties, outside the League"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was the League's handling of the Greek-Bulgarian dispute of 1925 a success?",
+    "options": [
+     "Both sides were large, and the League sent its own army to stop them",
+     "Both sides were members of the Council, and they judged the case",
+     "Both sides were small, and the great powers agreed on what to do",
+     "Both sides had asked Mussolini to choose which of them was right"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "Which of the Big Three was closest to getting what he wanted?",
+    "options": [
+     "Wilson, because all of his Fourteen Points were accepted",
+     "Lloyd George, though he feared the treaty was too harsh",
+     "Clemenceau, because Germany was broken up into small states",
+     "Orlando, because Italy was given all of the land it was promised"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which statement best explains why the peace was a compromise?",
+    "options": [
+     "The Big Three had different aims, so none got all he wanted",
+     "The Big Three shared one aim, so they agreed within a week",
+     "The Big Three let Germany choose, so each term was softened",
+     "The Big Three let smaller powers decide, so terms were vague"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the strongest argument that Versailles was NOT the direct cause of war in 1939?",
+    "options": [
+     "The treaty gave Germany back all of the land it had lost",
+     "The treaty was popular with most Germans in the 1920s",
+     "Every country had carried out its terms in full by 1930",
+     "Later events, such as the Depression, brought Hitler to power"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the settlement leave eastern Europe unstable?",
+    "options": [
+     "New states were strong and had very large armies",
+     "New states were ruled directly by France and Britain",
+     "New states were weak and had unhappy minorities",
+     "New states had no farmland and no access to trade"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was Wilson's position weak by 1919?",
+    "options": [
+     "He had never travelled outside the USA",
+     "His opponents controlled the US Senate",
+     "He had promised Germany a share of the Saar",
+     "He had opposed the setting up of the League"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why were the crises of the 1930s harder for the League than those of the 1920s?",
+    "options": [
+     "They involved great powers that were ready to use force",
+     "They took place in Europe, where the League had no members",
+     "They involved small states that did not know the rules",
+     "They were about land, while the earlier ones were about trade"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why might a historian call the 1920s agreements a sign of the League's weakness?",
+    "options": [
+     "They were forced on countries by the League's own army",
+     "They were signed only by countries that had left the League",
+     "They ended the League's work on health and refugees",
+     "They were made by countries outside the League's own machinery"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the key difference between the Manchurian and Abyssinian crises for the League?",
+    "options": [
+     "Manchuria was close to Europe, so Britain could have acted easily",
+     "Abyssinia was not a member of the League, so it had no right to help",
+     "Abyssinia was close to Europe, so excuses about distance did not work",
+     "Manchuria was invaded by a country that was not a member at the time"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which reason best explains why Britain and France were soft on Mussolini in 1935?",
+    "options": [
+     "They wanted him to take over the League",
+     "They wanted him as an ally against Hitler",
+     "They believed that he had a legal claim",
+     "They were allies of the Emperor of Abyssinia"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How real was the peace of the later 1920s?",
+    "options": [
+     "Real in mood, but it rested on American loans and avoided the hardest questions",
+     "Real in every way, since all of the disputes about borders had been settled",
+     "Completely false, since the powers had fought several wars in western Europe",
+     "Real only in the East, since France and Germany had refused to meet"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "Y218.3": {
+  "name": "International Relations: Dictators and Appeasers, 1929–41",
+  "green": [
+   {
+    "q": "Who was Emperor of Abyssinia?",
+    "options": [
+     "Victor Emmanuel",
+     "Hirohito",
+     "Haile Selassie",
+     "Chiang Kai-shek"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "When did Germany leave the League and the Disarmament Conference?",
+    "options": [
+     "March 1935",
+     "October 1933",
+     "January 1930",
+     "September 1926"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which country did France sign a pact with in May 1935, out of fear of Germany?",
+    "options": [
+     "The USSR",
+     "The USA",
+     "Japan",
+     "Austria"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Hitler bring back in March 1935?",
+    "options": [
+     "Reparations",
+     "The monarchy",
+     "The Weimar flag",
+     "Conscription"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "When did German troops enter the Rhineland?",
+    "options": [
+     "March 1938",
+     "September 1939",
+     "March 1936",
+     "January 1935"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the Rome-Berlin Axis?",
+    "options": [
+     "A railway between Italy and Germany",
+     "An agreement between Mussolini and Hitler",
+     "A plan to share out Poland",
+     "A trade deal between France and Italy"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the Anti-Comintern Pact directed against?",
+    "options": [
+     "The Soviet Union and communism",
+     "The USA and big business",
+     "Britain and its empire",
+     "Austria and the Catholic Church"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the Anschluss of March 1938?",
+    "options": [
+     "The invasion of Poland",
+     "The handover of the Sudetenland",
+     "The bombing of Guernica",
+     "The union of Germany and Austria"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which country was the Sudetenland?",
+    "options": [
+     "Austria",
+     "Poland",
+     "Czechoslovakia",
+     "Hungary"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which four countries signed the Munich Agreement?",
+    "options": [
+     "Britain, Germany, Poland and Austria",
+     "Britain, France, Germany and Italy",
+     "France, Germany, Italy and the USSR",
+     "Germany, Italy, Hungary and Britain"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "When was the Nazi-Soviet Pact signed?",
+    "options": [
+     "August 1939",
+     "March 1936",
+     "September 1938",
+     "June 1941"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which country did Germany invade on 1 September 1939?",
+    "options": [
+     "France",
+     "Belgium",
+     "Norway",
+     "Poland"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which country did Italy invade in April 1939?",
+    "options": [
+     "Greece",
+     "Austria",
+     "Albania",
+     "Yugoslavia"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "When was the Pact of Steel signed?",
+    "options": [
+     "October 1936",
+     "May 1939",
+     "September 1938",
+     "June 1940"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which general led the Nationalists in the Spanish Civil War?",
+    "options": [
+     "Franco",
+     "Mola",
+     "Azaña",
+     "Salazar"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the German attack on the USSR in June 1941 called?",
+    "options": [
+     "Operation Sea Lion",
+     "Operation Overlord",
+     "Operation Torch",
+     "Operation Barbarossa"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which pact did Germany, Italy and Japan sign in September 1940?",
+    "options": [
+     "The Pact of Steel",
+     "The Anti-Comintern Pact",
+     "The Tripartite Pact",
+     "The Kellogg-Briand Pact"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which British prime minister is most closely linked with appeasement?",
+    "options": [
+     "Winston Churchill",
+     "Neville Chamberlain",
+     "Clement Attlee",
+     "David Lloyd George"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which French prime minister signed the Munich Agreement?",
+    "options": [
+     "Édouard Daladier",
+     "Léon Blum",
+     "Pierre Laval",
+     "Paul Reynaud"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which British foreign secretary resigned in February 1938?",
+    "options": [
+     "Lord Halifax",
+     "Samuel Hoare",
+     "John Simon",
+     "Anthony Eden"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "How did the Depression make the League's work harder?",
+    "options": [
+     "Countries gave more money to the League",
+     "Countries traded more with each other",
+     "Countries put their own interests first",
+     "Countries cut their taxes on imports"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the Depression make governments more aggressive or selfish?",
+    "options": [
+     "They had more money to spend, and most of them gave it to the League",
+     "They protected their own trade, and some looked for land and raw materials",
+     "They opened their markets to all, and most cut the size of their armies",
+     "They lost interest in trade, and most of them gave up their colonies"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Mussolini do when Nazis tried to take over in Austria in July 1934?",
+    "options": [
+     "He moved troops to the border",
+     "He sent troops to help the Nazis",
+     "He asked the League to step in",
+     "He offered Hitler an alliance"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the Stresa Front weak?",
+    "options": [
+     "Its members were all controlled by the League",
+     "Its members had no armies because of Versailles",
+     "Its members would not criticise German rearmament",
+     "Its members had different aims and it soon broke up"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the Naval Agreement of 1935 anger France?",
+    "options": [
+     "Britain had promised to give its navy to Germany",
+     "Britain had asked Italy to attack the French coast",
+     "Britain had accepted that Germany could break Versailles",
+     "Britain had refused to build any more ships"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did France not act over the Rhineland?",
+    "options": [
+     "It had already agreed to leave Alsace-Lorraine",
+     "It faced an election and would not act without Britain",
+     "It had no soldiers left near the German border",
+     "It believed that the move would help the League"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Germany gain from the Spanish Civil War?",
+    "options": [
+     "Practice for its air force",
+     "Control of Gibraltar",
+     "New land in the east",
+     "An alliance with France"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Mussolini not stop the Anschluss in 1938?",
+    "options": [
+     "He had lost power in Italy",
+     "He was at war with Austria",
+     "He had never heard of the plan",
+     "He was now Hitler's ally"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which of these was an argument for appeasement?",
+    "options": [
+     "Britain wanted Hitler to rule Europe",
+     "Britain had more planes than Germany",
+     "Britain was not ready for war",
+     "Britain wanted Poland to be divided"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the events of March 1939 end appeasement?",
+    "options": [
+     "Hitler took land that belonged to Britain",
+     "Hitler took land where most people were not German",
+     "Hitler broke his alliance with Mussolini",
+     "Hitler attacked French troops in the Rhineland"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Britain promise Poland in March 1939?",
+    "options": [
+     "Help if its independence was threatened",
+     "A large loan to build a new navy",
+     "Land from the Soviet Union",
+     "A seat on the League's Council"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Stalin sign a pact with Hitler?",
+    "options": [
+     "He agreed with Nazi ideas about race and living space",
+     "He had been defeated by the German army in Poland",
+     "He wanted Germany to take control of the whole of Poland",
+     "He did not trust Britain and France, and needed time"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was secretly agreed in the Nazi-Soviet Pact?",
+    "options": [
+     "Britain would be invaded by both armies",
+     "Japan would join the League of Nations",
+     "Poland would be divided between them",
+     "Austria would be given its freedom back"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the talks between Britain, France and the USSR fail in 1939?",
+    "options": [
+     "Stalin wanted Britain to become a communist country",
+     "Neither side trusted the other, and Britain was slow",
+     "Hitler was present and refused to let them agree",
+     "Poland had already been invaded by the Red Army"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Mussolini enter the war in June 1940?",
+    "options": [
+     "France was about to fall and he wanted a share of the gains",
+     "Britain had bombed Rome and he had to defend it",
+     "Hitler had threatened to invade Italy if he did not",
+     "The Italian people had voted for war in a plebiscite"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Hossbach memorandum of November 1937 record?",
+    "options": [
+     "Mussolini telling his ministers that he would leave the Axis",
+     "Chamberlain telling his Cabinet that he would fight for Austria",
+     "Stalin telling his generals that he wished to join the Allies",
+     "Hitler telling his commanders about his plans for expansion"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What happened to Czechoslovakia between October 1938 and March 1939?",
+    "options": [
+     "It gained land from Germany and Poland, and then joined the Axis",
+     "It fought a long war against Germany, and was then freed by France",
+     "It lost land to Germany, Poland and Hungary, and was then broken up",
+     "It became part of the USSR, and was then handed over to Germany"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Hitler attack the USSR in 1941?",
+    "options": [
+     "He wanted to help Finland and Poland, and hoped to win the support of Britain",
+     "He wanted living space and resources, hated communism and expected a quick win",
+     "He had been attacked by Stalin's army first, and had to defend East Prussia",
+     "He had been asked by Japan to do so, in return for an attack on the USA"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the policy of \"non-intervention\" in Spain mean?",
+    "options": [
+     "Britain and France sent no arms, while Germany, Italy and the USSR did",
+     "Britain and France sent soldiers, while Germany, Italy and the USSR did not",
+     "Every power agreed to stay out, and all of them kept to the agreement",
+     "Every power agreed to join in, but none of them could agree on a plan"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was French policy so cautious in the 1930s?",
+    "options": [
+     "Governments were stable, but the army had been closed down after the Locarno talks",
+     "It had an alliance with Italy, and it hoped that Hitler would attack the British",
+     "It had moved its army to Indochina, and it had no troops at all on its own border",
+     "Governments changed often, memories of war were strong and it relied on Britain"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "Which event did most to show Hitler that he could take risks?",
+    "options": [
+     "The death of Chancellor Dollfuss",
+     "The vote in the Saar",
+     "The remilitarisation of the Rhineland",
+     "The meeting at Stresa"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which statement gives the best defence of appeasement?",
+    "options": [
+     "It persuaded Hitler to give up his aims in the east",
+     "It gave Britain a year to build planes and radar",
+     "It kept Czechoslovakia safe from German control",
+     "It made Stalin a firm ally of Britain and France"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why can the Munich Agreement be seen as a defeat for Stalin as well as for the Czechs?",
+    "options": [
+     "It suggested that the West would let Hitler expand to the east",
+     "It forced the USSR to give up land along the Baltic Sea",
+     "It made the USSR pay for the German occupation of Prague",
+     "It banned communist parties in Britain and in France"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the best evidence that Hitler planned a war of conquest?",
+    "options": [
+     "He had signed a naval agreement with Britain in 1935",
+     "He had held a vote in the Saar as the treaty required",
+     "He had told Chamberlain that he wanted no more land",
+     "He had written about winning land in the east in Mein Kampf"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was the occupation of Prague a more serious step than the Anschluss?",
+    "options": [
+     "It was the first time that Hitler had used his army",
+     "It broke the terms of the Nazi-Soviet Pact",
+     "It could not be justified by self-determination",
+     "It was opposed by Mussolini, who sent in troops"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the historian A. J. P. Taylor argue about Hitler?",
+    "options": [
+     "He was the only person to blame, and he had followed a fixed timetable",
+     "He was an opportunist, and other leaders' mistakes helped to cause the war",
+     "He never wanted to change the Treaty of Versailles, and wished for peace",
+     "He was controlled by his generals, and he had no influence on foreign policy"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which best explains why Italy joined Germany?",
+    "options": [
+     "Quarrels over Abyssinia and Spain pushed it away from Britain and France",
+     "An invasion by Austria in 1935 left it in need of a strong protector",
+     "A promise of land in Poland persuaded Mussolini to leave the League",
+     "A vote by the Italian people in 1936 ordered him to join Hitler's side"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How important was the Nazi-Soviet Pact in causing war in 1939?",
+    "options": [
+     "It delayed the war by two years, since Hitler gave up his claims to Danzig",
+     "It had no importance, since Poland had already been defeated in the spring",
+     "It brought the USSR into the war against Britain and France the next day",
+     "It removed the danger of a war on two fronts and sealed the fate of Poland"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which was the greater turning point for international peace?",
+    "options": [
+     "The Dawes Plan, since it ended all American lending to the countries of Europe",
+     "The Kellogg-Briand Pact, since it was the first treaty to allow wars of conquest",
+     "The Depression, since it changed governments, aims and the will to co-operate",
+     "The Geneva Protocol, since it gave the League a large and well-trained army"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Was there an alternative to appeasement in 1938?",
+    "options": [
+     "A quick attack on Berlin had been agreed, but bad weather forced the generals to cancel it",
+     "An alliance with France and the USSR was possible, but distrust and weakness stood in its way",
+     "American troops had been offered, but Chamberlain refused to let them land in Britain",
+     "There was a League army ready to fight, but the Czechs had asked it to stay at home"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "Y218.4": {
+  "name": "International Relations: The Far East, 1918–41",
+  "green": [
+   {
+    "q": "Which country invaded Manchuria in 1931?",
+    "options": [
+     "China",
+     "Russia",
+     "Italy",
+     "Japan"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who wrote the League's report on Manchuria?",
+    "options": [
+     "Samuel Hoare",
+     "Pierre Laval",
+     "Lord Lytton",
+     "Anthony Eden"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What name did Japan give to the state that it set up in Manchuria?",
+    "options": [
+     "Mongolia",
+     "Manchukuo",
+     "Formosa",
+     "Port Arthur"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which country did Japan invade in full in July 1937?",
+    "options": [
+     "China",
+     "India",
+     "Korea",
+     "Thailand"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "On which date did Japan attack Pearl Harbor?",
+    "options": [
+     "22 June 1941",
+     "10 June 1940",
+     "3 September 1939",
+     "7 December 1941"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Lend-Lease Act of March 1941 allow?",
+    "options": [
+     "The USA could borrow ships and soldiers from the Royal Navy",
+     "Britain could rent factories in America for a single dollar",
+     "The USA could send arms and goods to countries fighting the Axis",
+     "Japan could buy as much American oil as it needed on credit"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which former German area in China was given to Japan in 1919?",
+    "options": [
+     "Hong Kong",
+     "Shandong",
+     "Manchuria",
+     "Taiwan"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What principle did Japan ask the peacemakers to include in the League's Covenant?",
+    "options": [
+     "Racial equality",
+     "Free trade",
+     "Religious freedom",
+     "Votes for women"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which protest movement began in Beijing on 4 May 1919?",
+    "options": [
+     "A movement for the return of the last emperor",
+     "A movement against the opening of new railways",
+     "A movement for a closer alliance with Japan",
+     "A movement against the treaty terms on Shandong"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which alliance came to an end after the Washington Conference?",
+    "options": [
+     "The Franco-Russian alliance",
+     "The Sino-Soviet alliance",
+     "The Anglo-Japanese alliance",
+     "The Tripartite alliance"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who led the Chinese Nationalists from the mid 1920s?",
+    "options": [
+     "Mao Zedong",
+     "Chiang Kai-shek",
+     "Sun Yat-sen",
+     "Puyi"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which railway did Japan control in southern Manchuria?",
+    "options": [
+     "The South Manchurian Railway",
+     "The Trans-Siberian Railway",
+     "The Burma Railway",
+     "The Shanghai Railway"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the name of the Japanese army in Manchuria?",
+    "options": [
+     "The Imperial Guard",
+     "The Red Army",
+     "The Black Dragons",
+     "The Kwantung Army"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was Emperor of Japan from 1926?",
+    "options": [
+     "Meiji",
+     "Taisho",
+     "Hirohito",
+     "Puyi"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Near which city was the Marco Polo Bridge incident of July 1937?",
+    "options": [
+     "Shanghai",
+     "Beijing",
+     "Nanjing",
+     "Mukden"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which Chinese capital did Japanese troops carry out a massacre from December 1937?",
+    "options": [
+     "Nanjing",
+     "Chongqing",
+     "Beijing",
+     "Guangzhou"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which pact did Japan join with Germany in November 1936?",
+    "options": [
+     "The Pact of Steel",
+     "The Locarno Pact",
+     "The Four-Power Pact",
+     "The Anti-Comintern Pact"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who became prime minister of Japan in October 1941?",
+    "options": [
+     "Fumimaro Konoe",
+     "Isoroku Yamamoto",
+     "Hideki Tojo",
+     "Yosuke Matsuoka"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which US naval base in Hawaii was attacked in December 1941?",
+    "options": [
+     "Midway",
+     "Pearl Harbor",
+     "Guam",
+     "Wake Island"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the \"Greater East Asia Co-Prosperity Sphere\"?",
+    "options": [
+     "Japan's name for an Asia under its own leadership",
+     "China's name for its union with the Soviet republics",
+     "Britain's name for its colonies in south-east Asia",
+     "America's name for its trade treaty with the Philippines"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did Japan want Manchuria?",
+    "options": [
+     "It had once been the capital of Japan",
+     "It was a base for the American navy",
+     "It had asked to be ruled by Japan",
+     "It had raw materials and room for expansion"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Mukden Incident?",
+    "options": [
+     "A battle between Japan and Russia at sea",
+     "A vote in the Council against Japan",
+     "An explosion on a railway, blamed on China",
+     "A murder of a Japanese prince in Geneva"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the Depression affect Japan?",
+    "options": [
+     "Its silk exports doubled, and it lost interest in the lands of China",
+     "Its silk exports collapsed, and support grew for expansion by the army",
+     "Its government fell to the communists, who then left the League",
+     "Its army was cut in half, and it gave Korea its independence"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Britain and France not act against Japan over Manchuria?",
+    "options": [
+     "It was far away, they were weak in Asia, and the USA would not join in",
+     "It was very near, but they had been told to stay out by the German army",
+     "They had promised in 1902 that they would always support Japan in a war",
+     "They had agreed with Japan to divide up Manchuria between the three states"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Japan move into French Indochina?",
+    "options": [
+     "To protect the French from an invasion by the Dutch and British",
+     "To help the local people to set up a new communist republic",
+     "To build a base from which its army could attack Australia first",
+     "To cut supplies to China and to get closer to oil and rubber"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the USA respond when Japan took southern Indochina in July 1941?",
+    "options": [
+     "It sent an army to China and declared war on Japan",
+     "It offered Japan a loan and a new treaty of friendship",
+     "It froze Japanese money and stopped the sale of oil",
+     "It moved its Pacific Fleet back to ports in the Atlantic"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Japan decide to attack Pearl Harbor?",
+    "options": [
+     "To force the USA to join the Axis and share its oil with Germany and Italy",
+     "To cripple the US fleet while Japan seized the resources of South-East Asia",
+     "To capture Hawaii and use it as a base for a full invasion of California",
+     "To take revenge for a US attack on Tokyo during the previous month"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did US opinion slowly move away from isolation in 1940 to 1941?",
+    "options": [
+     "The fall of France and the bombing of Britain made Germany seem a real threat",
+     "The Neutrality Acts had failed, and American cities had been bombed by Germany",
+     "The British had threatened to make peace unless the USA joined the war at once",
+     "The League of Nations had voted to ask the USA for a large army in Europe"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Japan gain from the First World War?",
+    "options": [
+     "Control of Korea and Taiwan, a border with India and a large debt to Britain",
+     "A share of German reparations, land in Siberia and the port of Hong Kong",
+     "An alliance with the USA, control of Burma and a seat in the British Cabinet",
+     "German islands in the Pacific, a stronger place in China and new markets"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was Japan disappointed at Paris in 1919?",
+    "options": [
+     "The other powers refused to let it keep any of the German islands",
+     "The other powers forced it to pay reparations to China and Korea",
+     "The other powers refused to accept a statement of racial equality",
+     "The other powers would not allow it to become a League member"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Washington treaties try to do in the Pacific?",
+    "options": [
+     "Divide China into zones and give each power a port",
+     "Limit navies and keep China open to trade by all",
+     "Unite Japan and China against the Soviet Union",
+     "Remove all European colonies within ten years"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the naval ratio of 5:5:3 anger Japanese nationalists?",
+    "options": [
+     "It seemed to mark Japan as less than equal to Britain and the USA",
+     "It seemed to give China a bigger navy than either Japan or Russia",
+     "It forced Japan to sink all its ships and to close its naval bases",
+     "It let Germany build a new fleet in the waters close to Japan"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the London Naval Treaty of 1930 cause trouble in Japan?",
+    "options": [
+     "Nationalists said that the navy had betrayed the government, and the Emperor was arrested",
+     "Socialists said that the navy was too large, and they took control of the port of Tokyo",
+     "Farmers said that ships cost too much, and they refused to pay taxes until the year 1935",
+     "Nationalists said that the government had betrayed the navy, and the prime minister was shot"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was China weak in the 1920s?",
+    "options": [
+     "Drought, plague and Russian rule had emptied the country",
+     "The Emperor had returned, and he refused to raise an army",
+     "Warlords, civil war and foreign privileges divided the country",
+     "The Nationalists and Communists had both been banned by Japan"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Chinese nationalism threaten Japan?",
+    "options": [
+     "A united China might invade Japan and remove the Emperor",
+     "A united China might take back Japan's rights in Manchuria",
+     "A united China might join the League and expel the Japanese",
+     "A united China might buy more goods from Japan than from the USA"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did army officers gain power in Japan in the 1930s?",
+    "options": [
+     "They acted without orders, and politicians who opposed them were murdered",
+     "They won free elections, and politicians who opposed them were sent abroad",
+     "They were chosen by the Diet, and they ruled under a new written constitution",
+     "They were trained by Britain, and they had promised to reduce military spending"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the USA say about Manchukuo in 1932?",
+    "options": [
+     "It would recognise the new state in return for trading rights",
+     "It would send its fleet to remove the new government at once",
+     "It would leave the decision to the government of China alone",
+     "It would not recognise changes that had been made by force"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What brought about full war between Japan and China in 1937?",
+    "options": [
+     "A Chinese attack on Tokyo forced the Japanese to defend their capital",
+     "A quarrel over Korea led both sides to declare war on the same day",
+     "A small clash near Beijing grew because neither side would back down",
+     "A Soviet plan to divide China led Japan to act before it was too late"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Britain respond to Japanese expansion?",
+    "options": [
+     "Firmly, since it sent a large fleet to defend Shanghai in the year 1937",
+     "Cautiously, since it feared for its empire while facing threats in Europe",
+     "Kindly, since it had renewed its alliance with Japan after Manchuria",
+     "It took no interest, since it had no colonies or trade in East Asia"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the fall of France in 1940 affect the Far East?",
+    "options": [
+     "It left Indochina weak, and Japan moved troops into the north",
+     "It left China weak, and France gave Shanghai to the Germans",
+     "It left Japan weak, and it had to ask for peace with China",
+     "It left Britain strong, and it took control of all of Indochina"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "Which was the most important reason for Japanese expansion?",
+    "options": [
+     "A wish to spread democracy, made urgent by the League and driven by Japan's trade unions",
+     "A fear of invasion by China, made urgent by the civil war and driven by the Emperor alone",
+     "A plan agreed with Germany, made urgent by the Axis and driven by advisers from Berlin",
+     "A search for resources and security, made urgent by the Depression and driven by the army"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Was the Depression more important than nationalism in Japan?",
+    "options": [
+     "It was the only cause, since nobody in Japan had wanted an empire before 1929",
+     "It had no effect, since Japan's trade had grown in each year from 1929 to 1932",
+     "It gave nationalists their chance, but their aims were older than the slump",
+     "It weakened nationalism, since the army lost its money and most of its support"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the war in China lead to war with the USA?",
+    "options": [
+     "Japan had asked the USA to join it, and Roosevelt had agreed and then changed his mind",
+     "Japan needed oil and other resources to win it, and the USA refused to supply them",
+     "The USA had sent an army to defend Beijing, and it had been defeated by the Japanese",
+     "The USA had a treaty to defend China, and it declared war as soon as Nanjing had fallen"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How far was US policy responsible for war in 1941?",
+    "options": [
+     "The oil embargo forced a choice on Japan, but Japan's expansion had caused the embargo",
+     "The USA had planned an attack on Tokyo, and Japan had acted only in its own defence",
+     "The USA had no policy at all, and Roosevelt had never spoken to a Japanese minister",
+     "The USA had offered Japan the whole of China, and Tojo had refused it out of pride"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Was Pearl Harbor a success for Japan?",
+    "options": [
+     "Yes, since the US fleet was destroyed and never returned to fight in the Pacific",
+     "No, since most of the attacking aircraft were shot down before reaching Hawaii",
+     "Yes, since the USA made peace and gave Japan the oil that it had asked for",
+     "In the short term only, since it united the USA and missed the aircraft carriers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the League fail in Manchuria?",
+    "options": [
+     "No report was ever written, so the members did not know what had happened",
+     "China refused to complain, so the Council could not discuss the invasion",
+     "No power was ready to use force or give up trade for the sake of China",
+     "Japan was not a member, so the League had no right to give a judgement"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How united was the Japanese government in the 1930s?",
+    "options": [
+     "Army, navy and ministers all agreed on a single plan that was written in 1931",
+     "Army, navy and ministers often disagreed about the aim and direction of expansion",
+     "The Emperor took each decision alone, and nobody else was allowed to comment",
+     "The Diet controlled the armed forces, and officers always obeyed its members"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Did Britain's policy make war in the Far East more likely?",
+    "options": [
+     "Its weakness encouraged Japan, but it could not fight in Europe and Asia at once",
+     "Its strength provoked Japan, since it had moved its main fleet to Singapore in 1931",
+     "It had no policy, since the area was governed by France and the Netherlands alone",
+     "Its support for Japan was open, since the two countries were still allies until 1941"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was 1931 a turning point in the Far East?",
+    "options": [
+     "It showed that China could defend itself without the help of any of the great powers",
+     "It showed that the USA was ready to go to war to protect the borders of other states",
+     "It showed that Japan had given up its empire in return for a place on the Council",
+     "It showed that the army could defy its own government and the world without punishment"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which view of the road to Pearl Harbor is best supported?",
+    "options": [
+     "A secret plan of 1919 had fixed the date, and every later step had been taken to hide it",
+     "A mistake by one pilot began the war, and both sides had been close to a full agreement",
+     "A series of choices narrowed the options until Japan's leaders saw only war or retreat",
+     "A demand from Hitler led to the attack, and Japan's leaders had wished to stay neutral"
+    ],
+    "answer": 2
+   }
+  ]
+ },
  "Y219.1": {
   "name": "Russia: The Rule of Nicholas II",
   "green": [
@@ -28503,6 +36647,2032 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
      "Weak, as the republics ignored all orders sent from Moscow",
      "Very great in politics, but people still found ways to evade it",
      "Shared, as the NKVD and the army could overrule his decisions"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "Y220.1": {
+  "name": "Italy: Italy, 1896–1915",
+  "green": [
+   {
+    "q": "Who was the leading politician of Liberal Italy before 1914?",
+    "options": [
+     "Giovanni Giolitti",
+     "Benito Mussolini",
+     "Vittorio Orlando",
+     "Luigi Sturzo"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was king of Italy from 1900 to 1946?",
+    "options": [
+     "Umberto II",
+     "Charles Albert",
+     "Victor Emmanuel II",
+     "Victor Emmanuel III"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which year did Italy invade Libya?",
+    "options": [
+     "1896",
+     "1914",
+     "1911",
+     "1908"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "From which empire did Italy take Libya?",
+    "options": [
+     "The French Empire",
+     "The Ottoman Empire",
+     "The Austrian Empire",
+     "The British Empire"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which alliance was Italy a member of before 1914?",
+    "options": [
+     "The Triple Alliance",
+     "The Triple Entente",
+     "The Holy Alliance",
+     "The Balkan League"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Italy declare in August 1914?",
+    "options": [
+     "War on Serbia",
+     "War on Austria",
+     "An alliance with Russia",
+     "Neutrality"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which month and year did Italy enter the First World War?",
+    "options": [
+     "August 1914",
+     "April 1917",
+     "May 1915",
+     "January 1916"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which secret agreement brought Italy into the war?",
+    "options": [
+     "The Lateran Pacts",
+     "The Treaty of London",
+     "The Treaty of Rapallo",
+     "The Pact of Steel"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which prime minister took Italy into the war?",
+    "options": [
+     "Antonio Salandra",
+     "Giovanni Giolitti",
+     "Francesco Nitti",
+     "Vittorio Orlando"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who led the Italian Nationalist Association (ANI)?",
+    "options": [
+     "Filippo Turati",
+     "Luigi Sturzo",
+     "Antonio Gramsci",
+     "Enrico Corradini"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does \"irredentism\" mean?",
+    "options": [
+     "The wish to give the Pope control of Rome again",
+     "The refusal to take part in any foreign war",
+     "The wish to gain Italian-speaking lands under foreign rule",
+     "The belief that the south should be a separate state"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the PSI?",
+    "options": [
+     "The Italian Nationalist Party",
+     "The Italian Socialist Party",
+     "The Italian Catholic Party",
+     "The Italian Liberal Party"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was \"trasformismo\"?",
+    "options": [
+     "Building majorities by deals and favours to deputies",
+     "Changing farms in the south into factories",
+     "Moving the capital of Italy from Turin to Rome",
+     "Training workers for new jobs in the army"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the Gentiloni Pact of 1913?",
+    "options": [
+     "A treaty that ended the war against the Turks in Libya",
+     "A pay agreement between factory owners and trade unions",
+     "A promise by socialists not to strike in wartime",
+     "A deal for Catholics to vote for liberals who met their terms"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the \"interventionist crisis\" of 1914 to 1915?",
+    "options": [
+     "The strike by troops who refused to fight in Libya",
+     "The fall in the value of the lira after 1914",
+     "The bitter argument over whether to join the war",
+     "The attempt by the Pope to stop the war"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was assassinated by an anarchist in July 1900?",
+    "options": [
+     "Pope Leo XIII",
+     "King Umberto I",
+     "Giovanni Giolitti",
+     "Francesco Crispi"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Where was an Italian army defeated by the Abyssinians in 1896?",
+    "options": [
+     "Adowa",
+     "Caporetto",
+     "Tripoli",
+     "Addis Ababa"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which prime minister fell from power after the defeat at Adowa?",
+    "options": [
+     "Giovanni Giolitti",
+     "Antonio Salandra",
+     "Agostino Depretis",
+     "Francesco Crispi"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which city did soldiers fire on crowds during the bread riots of 1898?",
+    "options": [
+     "Naples",
+     "Palermo",
+     "Milan",
+     "Venice"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which northern city became the home of the car company Fiat in 1899?",
+    "options": [
+     "Milan",
+     "Turin",
+     "Genoa",
+     "Bologna"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why was Italy only partly a democracy in 1911?",
+    "options": [
+     "Most men could not vote, and governments were made by deals",
+     "The king ruled alone and there was no parliament at all",
+     "Only members of the Catholic Church could vote",
+     "Only people living in Rome could stand for election"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What change did the electoral law of 1912 make?",
+    "options": [
+     "The vote went to all men and women over the age of 21",
+     "The vote was taken away from all who could not read",
+     "The vote was limited to those who paid income tax",
+     "The vote went to nearly all men over 30 and to ex-soldiers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the size of the electorate change after 1912?",
+    "options": [
+     "It fell from about 8.5 million to about 3 million",
+     "It rose from about 8 million to about 20 million",
+     "It rose from about 3 million to about 8.5 million",
+     "It stayed the same at about 5 million"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did northern and southern Italy differ in 1911?",
+    "options": [
+     "The south had growing industry, and the north had poor farms and low literacy",
+     "The north had growing industry, and the south had poor farms and low literacy",
+     "The north was ruled by the Church, and the south by the king alone",
+     "The south had large cities, and the north had only small villages"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did many poor southerners do in the years before 1914?",
+    "options": [
+     "They emigrated, mostly to the Americas",
+     "They moved to Libya to work on farms",
+     "They took jobs in the factories of Rome",
+     "They joined the army for life"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Giolitti try to win over the workers?",
+    "options": [
+     "He used the army to break every strike",
+     "He gave trade unions seats in his cabinet",
+     "He banned private firms from cutting wages",
+     "He stayed neutral in many strikes and passed social laws"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Giolitti invade Libya?",
+    "options": [
+     "To gain oil fields that had been found near Tripoli",
+     "To please the socialists, who had asked for more land",
+     "To win over nationalists and to stop France from taking it",
+     "To help his ally Austria fight against the Turks"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the Libyan War affect the Socialist Party?",
+    "options": [
+     "It joined the government and backed the war",
+     "It moved to the left and broke off work with Giolitti",
+     "It broke up and lost all its seats in 1913",
+     "It won control of the army through its new recruits"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the Libyan War affect the nationalists?",
+    "options": [
+     "They took credit for it and complained that Giolitti had fought it badly",
+     "They opposed it as a waste of money and lost much of their support",
+     "They joined the socialists in a general strike against it",
+     "They left politics because Italy now had enough colonies"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Giolitti resign in March 1914?",
+    "options": [
+     "He had lost a general election to the Socialist Party",
+     "The king dismissed him for losing the war in Libya",
+     "He was too ill to go on after an attack on his life",
+     "The Radicals left his coalition over his deal with the Catholics"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was \"Red Week\" in June 1914?",
+    "options": [
+     "A festival held by socialists after they had won the election",
+     "A week in which nationalists attacked Austrian shops in Rome",
+     "Days of strikes and riots after police shot demonstrators in Ancona",
+     "A mutiny by soldiers who had been told to return to Libya"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Italy stay out of the war in August 1914?",
+    "options": [
+     "France had paid it to stay out until the spring of 1915",
+     "Austria had attacked without consulting it, and the army was weak",
+     "The king was married to the sister of the Serbian king",
+     "Parliament had voted to leave the Triple Alliance in July"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Treaty of London promise to Italy?",
+    "options": [
+     "Trentino, South Tyrol, Istria and part of Dalmatia",
+     "Corsica, Nice, Savoy and part of Tunisia",
+     "Albania, Greece, Cyprus and part of Egypt",
+     "Malta, Switzerland and all of Austria"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did most deputies feel about joining the war in spring 1915?",
+    "options": [
+     "Almost all of them had wanted war from the first day",
+     "They had no view, because parliament had been closed",
+     "They wanted to fight on the side of Germany and Austria",
+     "A majority was against it until street protests and the king's stand"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was \"non expedit\"?",
+    "options": [
+     "The King's instruction that generals should not take part in national politics",
+     "A law that stopped people who could not read from joining a trade union",
+     "The Pope's instruction that Catholics should not take part in national politics",
+     "A law that stopped the Church from running any schools or hospitals"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did industry grow fast in the \"industrial triangle\" from about 1896?",
+    "options": [
+     "Colonies in Africa supplied cheap coal and iron to the new factories",
+     "Banks, state orders and hydroelectric power supported new factories",
+     "The Church lent money and gave up its land to the new factories",
+     "High wages brought in thousands of skilled workers from Germany"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the General Strike of September 1904 do little for the socialists?",
+    "options": [
+     "Giolitti waited for it to fade, then called an election and won",
+     "Giolitti sent in the army at once, and the leaders were all shot",
+     "The King gave way to all the demands, so the party was not needed",
+     "The strikers refused to stop, and the party had to ask for help"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the defeat at Adowa matter so much?",
+    "options": [
+     "A large colony had been lost to the British, and Italian trade was badly hurt",
+     "A peace treaty gave Tripoli to Abyssinia, and thousands of settlers had to leave",
+     "A royal prince had been captured, and the king had to give up his throne to free him",
+     "A European army had been beaten by Africans, and Italian pride was badly hurt"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did governments face a crisis in the years 1896 to 1900?",
+    "options": [
+     "Low bread prices, empty factories and a strike by soldiers brought the state close to ruin",
+     "A war with Austria, a new tax and a quarrel with the Pope had led to the loss of Rome",
+     "High bread prices, riots and harsh laws brought conflict in the streets and in parliament",
+     "A plan to give land to peasants had failed, and the south had left the kingdom"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "Which evidence best supports the view that Liberal Italy was failing before 1914?",
+    "options": [
+     "Red Week, mass emigration and a gap between \"legal\" and \"real\" Italy",
+     "Growth of industry in the triangle of Milan, Turin and Genoa",
+     "A wider vote, state insurance and shorter hours for some workers",
+     "Balanced budgets and a rise in the average wage before 1911"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which evidence best supports the view that Giolitti's system was working?",
+    "options": [
+     "The south stayed poor while money was spent on the north",
+     "Socialists and nationalists both turned against him after 1911",
+     "Elections in the south were often fixed by local prefects",
+     "Industry grew quickly and the vote was widened without a revolution"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the vote of 1912 weaken the liberals in the long term?",
+    "options": [
+     "They lost the right to stand for election in the south",
+     "They could no longer choose the prime minister in parliament",
+     "They had no mass party to compete for millions of new voters",
+     "They had to share power with the Pope in Rome"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was the way in which Italy entered the war as important as the war itself?",
+    "options": [
+     "It broke a treaty that all parties had signed in 1911",
+     "It divided the country and made parliament look weak",
+     "It forced the king to give up most of his powers",
+     "It was decided by a popular vote that was later ignored"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "A nationalist speech of May 1915 calls neutral deputies \"traitors who smell of Vienna\". What is it most useful for?",
+    "options": [
+     "The angry methods used to push Italy into war",
+     "The number of deputies who took money from Austria",
+     "The military plans of the Italian high command",
+     "The views of peasants in the southern provinces"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which statement about Italy as a \"great power\" in 1914 is best supported?",
+    "options": [
+     "It was the strongest state in Europe after Germany in arms and coal",
+     "It had no ambitions abroad and kept only a small police force",
+     "It had a large empire that brought in most of its wealth",
+     "It had the ambitions of a great power without the industry or army to match"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How far had Italy been united by 1900?",
+    "options": [
+     "United in language and faith, but still divided into several states with their own kings",
+     "United in every way, since the Church and the state had worked together from the start",
+     "United in law and on the map, but divided by region, class, language and faith",
+     "Not united at all, since Rome and Venice were still ruled by the Austrian Empire"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which is the best criticism of Giolitti's rule?",
+    "options": [
+     "He refused to make any deals, and so was never able to form a government that lasted",
+     "He managed interests through deals and corrupt elections, and won few loyal supporters",
+     "He ruled by military force, and closed parliament for most of the years that he served",
+     "He gave way to the socialists on every point, and so lost the trust of the trade unions"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which is the best defence of Giolitti's rule?",
+    "options": [
+     "He tried to draw new groups into the state while the economy grew faster than ever",
+     "He kept the vote for the rich, and so protected the state from any popular pressure",
+     "He ended the poverty of the south, and so stopped the flow of people to America",
+     "He kept Italy out of all foreign wars, and so saved the money needed for reforms"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did membership of the Triple Alliance cause difficulty for Italy?",
+    "options": [
+     "Britain was an ally, but it also ruled lands that Italians claimed",
+     "It forced Italy to fight in Africa at the side of the French army",
+     "It banned Italy from building a navy or having any colonies",
+     "Austria was an ally, but it also ruled lands that Italians claimed"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "Y220.2": {
+  "name": "Italy: Italy, 1915–25",
+  "green": [
+   {
+    "q": "In which month and year did Italy enter the First World War?",
+    "options": [
+     "August 1914",
+     "May 1915",
+     "April 1917",
+     "January 1916"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which secret agreement brought Italy into the war?",
+    "options": [
+     "The Treaty of London",
+     "The Lateran Pacts",
+     "The Treaty of Rapallo",
+     "The Pact of Steel"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "At which battle was the Italian army routed in autumn 1917?",
+    "options": [
+     "Vittorio Veneto",
+     "Adowa",
+     "Gorizia",
+     "Caporetto"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which general commanded the Italian army until late 1917?",
+    "options": [
+     "Armando Diaz",
+     "Pietro Badoglio",
+     "Luigi Cadorna",
+     "Rodolfo Graziani"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which battle in October 1918 ended the war for Italy?",
+    "options": [
+     "Caporetto",
+     "Vittorio Veneto",
+     "Asiago",
+     "Custoza"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which phrase was used for Italy's disappointment with the peace of 1919?",
+    "options": [
+     "The mutilated victory",
+     "The stab in the back",
+     "The empty chair",
+     "The lost generation"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who seized the port of Fiume in September 1919?",
+    "options": [
+     "Benito Mussolini",
+     "Italo Balbo",
+     "Pietro Badoglio",
+     "Gabriele D'Annunzio"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Fasci di Combattimento?",
+    "options": [
+     "The army unit that Cadorna led on the Isonzo front",
+     "The trade union for workers in the car industry",
+     "The fighting group founded by Mussolini in Milan in 1919",
+     "The Catholic party founded by Luigi Sturzo"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What were the fascist squads known as?",
+    "options": [
+     "Brownshirts",
+     "Blackshirts",
+     "Redshirts",
+     "Blueshirts"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the name of the Catholic party founded in 1919?",
+    "options": [
+     "The Popolari (PPI)",
+     "The Arditi",
+     "The Aventine",
+     "The Carabinieri"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who founded the Popolari?",
+    "options": [
+     "Pope Pius XI",
+     "Giacomo Matteotti",
+     "Dino Grandi",
+     "Luigi Sturzo"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What name is given to the years 1919 and 1920 in Italy?",
+    "options": [
+     "The two black years",
+     "The years of lead",
+     "The two red years (biennio rosso)",
+     "The hungry years"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did workers do in September 1920?",
+    "options": [
+     "Marched on Rome with weapons",
+     "Occupied factories in the north",
+     "Elected a new king",
+     "Set fire to the port of Genoa"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "When was the PNF (National Fascist Party) founded?",
+    "options": [
+     "November 1921",
+     "March 1919",
+     "October 1922",
+     "January 1925"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When did the March on Rome take place?",
+    "options": [
+     "March 1919",
+     "June 1924",
+     "May 1921",
+     "October 1922"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which prime minister asked the king to declare martial law in October 1922?",
+    "options": [
+     "Giovanni Giolitti",
+     "Francesco Nitti",
+     "Luigi Facta",
+     "Ivanoe Bonomi"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who asked Mussolini to become prime minister?",
+    "options": [
+     "Pope Benedict XV",
+     "King Victor Emmanuel III",
+     "The Chamber of Deputies",
+     "General Diaz"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Acerbo Law of 1923 do?",
+    "options": [
+     "Gave two thirds of seats to the largest list with a quarter of the votes",
+     "Gave the vote to all women over 25 who had children",
+     "Made Mussolini head of state in place of the king",
+     "Banned all parties except the PNF and sent their leaders to prison"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which socialist deputy was murdered in June 1924?",
+    "options": [
+     "Filippo Turati",
+     "Antonio Gramsci",
+     "Pietro Nenni",
+     "Giacomo Matteotti"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "When did Mussolini tell parliament that he took responsibility for fascist violence?",
+    "options": [
+     "30 October 1922",
+     "10 June 1924",
+     "3 January 1925",
+     "11 February 1929"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "What did the Treaty of London promise to Italy?",
+    "options": [
+     "Corsica, Nice, Savoy and part of Tunisia",
+     "Trentino, South Tyrol, Istria and part of Dalmatia",
+     "Albania, Greece, Cyprus and part of Egypt",
+     "Malta, Switzerland and all of Austria"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was the fighting on the Italian front a stalemate until 1917?",
+    "options": [
+     "Attacks were made uphill in mountains against strong defences",
+     "Both sides had agreed not to fight during the winter months",
+     "Neither side had any artillery or machine guns",
+     "The Italian army was used mainly to guard the coast"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What happened to the army after Caporetto?",
+    "options": [
+     "Cadorna took over, shot deserters and marched on to Vienna",
+     "It surrendered, and Italy left the war until October 1918",
+     "It mutinied, and socialists took control of the northern front",
+     "Diaz took over, treated soldiers better and held the line at the Piave"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the government pay for most of the war?",
+    "options": [
+     "It sold its colonies in Africa",
+     "It taxed the Church and its lands",
+     "It borrowed heavily and printed money",
+     "It took gold from Austria"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did many Italians feel cheated by the peace settlement?",
+    "options": [
+     "Italy had to pay reparations to Austria and give up Libya",
+     "Italy did not get Fiume or Dalmatia, which nationalists had expected",
+     "Italy was not invited to the peace talks in Paris",
+     "Italy lost Trentino and Trieste, which it had held since 1870"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Fiume help Mussolini in the long run?",
+    "options": [
+     "It showed that the government was weak and that force could work",
+     "It gave him an army, which he used in the March on Rome",
+     "It made him a friend of D'Annunzio, who joined his cabinet",
+     "It won him the votes of people in the city in 1919"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What economic problems did Italy face after the war?",
+    "options": [
+     "Falling prices, a shortage of workers and empty farms",
+     "A flood of cheap goods from its new colonies",
+     "High taxes on factory owners and no loans at all",
+     "Inflation, unemployment and a large budget deficit"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the result of the elections of November 1919?",
+    "options": [
+     "The fascists became the largest party and the liberals came second",
+     "The liberals won a clear majority under Giolitti",
+     "The PSI became the largest party and the Popolari came second",
+     "The nationalists and fascists won half of the seats"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did proportional representation make government harder?",
+    "options": [
+     "It gave all of the seats in each region to the largest party",
+     "No party had a majority and the PSI and Popolari would not work together",
+     "It took the vote away from people living in the south",
+     "It let the king choose half of the members, who then blocked all laws"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Mussolini do in the 1919 elections?",
+    "options": [
+     "He won no seats at all",
+     "He won 35 seats",
+     "He won 107 seats",
+     "He became a senator"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the programme of 1921 differ from that of 1919?",
+    "options": [
+     "It added a promise to give land to all peasants",
+     "It called for a workers' revolution like that in Russia",
+     "It said that violence would never be used again",
+     "It dropped attacks on the king, the Church and business"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was squadrismo?",
+    "options": [
+     "Fascist training camps for boys under the age of 14",
+     "The use of army officers to run local government",
+     "Violent raids by fascist squads on socialists and unions",
+     "Night flights by D'Annunzio to drop leaflets over Vienna"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who paid for and helped many of the squads in 1920 to 1922?",
+    "options": [
+     "The Pope, the bishops and Catholic trade unions",
+     "Landowners, some businessmen, and police who looked away",
+     "The British and French embassies in Rome",
+     "The peasants who had taken over land in the south"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Giolitti include fascists in his electoral list of May 1921?",
+    "options": [
+     "He thought that he could tame them and use them against the left",
+     "He had been ordered to do so by the king and the Pope",
+     "He had joined the Fascist Party himself in 1920",
+     "He wanted them to lose votes to the Popolari"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the general strike of August 1922 help the fascists?",
+    "options": [
+     "It succeeded, and the government gave way to all of its demands",
+     "It was led by fascists, who won the support of most of the railway workers",
+     "It closed the newspapers, so no one heard of fascist violence",
+     "It failed, and fascists ran services and looked like defenders of order"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the king refuse to sign the order for martial law?",
+    "options": [
+     "He had secretly been a member of the Fascist Party since 1919",
+     "He had been taken prisoner by Blackshirts outside Rome",
+     "He feared civil war, doubted the army and worried about his cousin",
+     "He had been told by the Pope that he must appoint Mussolini"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was the March on Rome partly a bluff?",
+    "options": [
+     "No fascists had left their homes until Mussolini was in office",
+     "About 30,000 poorly armed men could have been stopped by the army",
+     "Mussolini led the march in person but carried no weapon",
+     "It took place a year after Mussolini had become prime minister"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the Matteotti murder threaten Mussolini?",
+    "options": [
+     "It was traced to men close to him and support fell away",
+     "It was seen by the king, who called for his arrest",
+     "It led the army to occupy the offices of the PNF",
+     "It made fascist deputies join the Aventine Secession"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Mussolini survive the Matteotti crisis?",
+    "options": [
+     "The murderers were never found, so nobody could link the crime to the party",
+     "He resigned for six months and then came back with the help of the army",
+     "He called a free election at once and won two thirds of the votes",
+     "The king, the Pope and liberals feared the left more, and the opposition had walked out"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why were the elections of April 1924 not fair?",
+    "options": [
+     "Only members of the Fascist Party were given a vote in the northern provinces",
+     "The King had already chosen the deputies before any of the votes were counted",
+     "Violence and fraud were used alongside a new law that favoured the largest list",
+     "The ballot was cancelled in the south, where the fascists had very little support"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "What made Caporetto both a disaster and a turning point?",
+    "options": [
+     "It lost Rome to the enemy, but led to an alliance with Germany",
+     "About 300,000 men were captured, but the shock led to a new national effort",
+     "It destroyed the navy, but left the army stronger than before",
+     "It ended the war, but gave Italy the land that it wanted"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the war change the economy?",
+    "options": [
+     "Heavy industry grew very fast but depended on state orders",
+     "Farming became modern, and industry closed for lack of coal",
+     "The south became richer than the north for the first time",
+     "Foreign debts were paid off and prices fell by half"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which was the most important long-term weakness of the Liberal State?",
+    "options": [
+     "It had too many colonies to defend",
+     "It had no written constitution of any kind",
+     "It had relied on German money since 1870",
+     "It had never won the loyalty of the masses"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which evidence best supports the view that fear of communism brought Mussolini to power?",
+    "options": [
+     "The PSI split and lost members in January 1921",
+     "The fascists won no seats in November 1919",
+     "Squads grew fastest after the factory occupations of 1920",
+     "D'Annunzio was removed from Fiume by the navy"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which evidence best challenges that view?",
+    "options": [
+     "The PSI was the largest party in 1919",
+     "The left was already in decline by 1922",
+     "Landowners gave money to the squads",
+     "Many shopkeepers joined the PNF"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How far did Mussolini \"seize\" power in 1922?",
+    "options": [
+     "He used the threat of force, but was appointed legally by the king",
+     "He took Rome by force and made the king sign an order",
+     "He won it through a clear majority in a free election",
+     "He was chosen by a vote of the whole Fascist Party"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the king's decision in October 1922 so important?",
+    "options": [
+     "He alone had the right to vote in the Chamber of Deputies",
+     "He had promised the post to Mussolini when he was crowned",
+     "He could have asked Britain to send troops to Rome",
+     "The army would probably have obeyed him and stopped the march"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which best describes fascist support by 1922?",
+    "options": [
+     "Mainly factory workers and landless peasants from the south",
+     "Mainly priests, bishops and members of Catholic unions",
+     "Mainly lower middle class, landowners, ex-soldiers and students",
+     "Mainly members of the royal family and the high command"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the Acerbo Law help to destroy democracy by legal means?",
+    "options": [
+     "Deputies voted to close the Chamber for ten years",
+     "Deputies voted for a system that would give fascists a huge majority",
+     "The king used it to dismiss all judges and prefects",
+     "It allowed Mussolini to choose who could vote"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was the speech of 3 January 1925 a turning point?",
+    "options": [
+     "After it Mussolini moved from coalition politics to open dictatorship",
+     "In it he resigned as leader of the PNF and became head of state",
+     "It was the first time that he had spoken in parliament as a deputy",
+     "It ended violence and brought socialists into the government"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "Y220.3": {
+  "name": "Italy: Fascist Domestic Policy, 1925–43",
+  "green": [
+   {
+    "q": "What did the Rocco Law of 1926 do?",
+    "options": [
+     "It gave the vote to women in all local elections",
+     "It ended the monarchy's control of the armed forces",
+     "It banned strikes and recognised only fascist unions",
+     "It gave state money to all of the Catholic schools"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What title did Mussolini use as leader?",
+    "options": [
+     "Il Re",
+     "Il Duce",
+     "Il Conte",
+     "Il Presidente"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the Opera Nazionale Dopolavoro (OND)?",
+    "options": [
+     "The fascist leisure organisation for workers",
+     "The fascist organisation for mothers and babies",
+     "The secret police of the fascist state",
+     "The state company that ran the railways"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the Balilla?",
+    "options": [
+     "The fascist women's league",
+     "A daily newspaper of the party",
+     "A type of fighter plane",
+     "The youth organisation for boys"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the OVRA?",
+    "options": [
+     "The official news agency",
+     "A state bank",
+     "The secret police",
+     "The farmers' union"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the \"Battle for Grain\", started in 1925?",
+    "options": [
+     "A fight between squads over food supplies",
+     "A campaign to make Italy grow all its own wheat",
+     "A law that fixed the price of bread",
+     "A plan to sell wheat to Germany"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the aim of the \"Battle for Births\"?",
+    "options": [
+     "To raise the population to 60 million by 1950",
+     "To cut the number of babies who died in the south",
+     "To give mothers paid work in factories",
+     "To limit families to two children each"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When did the Battle for Births begin?",
+    "options": [
+     "1922",
+     "1933",
+     "1938",
+     "1927"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the \"Battle for the Lira\" (1926 to 1927)?",
+    "options": [
+     "A plan to replace the lira with a new currency",
+     "A campaign to make Italians save in state banks",
+     "A move to raise the value of the currency to 90 to the pound",
+     "A law against taking money out of Italy"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What were the Lateran Pacts of 1929?",
+    "options": [
+     "Agreements between Italy, Britain and France",
+     "Agreements between the Pope and the Italian state",
+     "Agreements between workers and employers",
+     "Agreements between the king and the PNF"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What new state was created in 1929?",
+    "options": [
+     "Vatican City",
+     "San Marino",
+     "The Republic of Salò",
+     "Albania"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does \"autarky\" mean?",
+    "options": [
+     "Rule by one person",
+     "State control of the Church",
+     "Free trade between allies",
+     "Economic self-sufficiency"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was a corporation in the Corporate State?",
+    "options": [
+     "A large private company that was free of state control",
+     "A unit of the fascist militia in each city",
+     "A body of employers and workers for one part of the economy",
+     "A council of priests that advised the government"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the IRI, set up in 1933?",
+    "options": [
+     "An institute that trained fascist teachers",
+     "A state body that took over failing banks and firms",
+     "A committee that chose members of parliament",
+     "An office that planned the invasion of Abyssinia"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which marshes near Rome were drained as a show project?",
+    "options": [
+     "The Pontine Marshes",
+     "The Po Marshes",
+     "The Isonzo Marshes",
+     "The Romagna Marshes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which year were the main antisemitic laws passed?",
+    "options": [
+     "1922",
+     "1929",
+     "1943",
+     "1938"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who ran the propaganda ministry in the mid 1930s and married Mussolini's daughter?",
+    "options": [
+     "Italo Balbo",
+     "Dino Grandi",
+     "Galeazzo Ciano",
+     "Achille Starace"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which party secretary promoted the cult of the Duce in the 1930s?",
+    "options": [
+     "Roberto Farinacci",
+     "Achille Starace",
+     "Pietro Badoglio",
+     "Alfredo Rocco"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which body voted against Mussolini on 24 to 25 July 1943?",
+    "options": [
+     "The Fascist Grand Council",
+     "The Italian Senate",
+     "The army high command",
+     "The Council of Bishops"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who became prime minister after Mussolini fell?",
+    "options": [
+     "Dino Grandi",
+     "Alcide De Gasperi",
+     "General Graziani",
+     "Marshal Badoglio"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "What did the laws of 1925 and 1926 do?",
+    "options": [
+     "Gave parliament the power to dismiss the prime minister and his cabinet",
+     "Made the king commander of the Blackshirts and the police",
+     "Banned other parties, ended press freedom and let him rule by decree",
+     "Gave trade unions the right to choose half the cabinet"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the law of December 1925 on the head of government do?",
+    "options": [
+     "It made Mussolini responsible to parliament alone and not to the King",
+     "It made Mussolini responsible to the King alone and not to parliament",
+     "It gave the Fascist Grand Council the right to choose each new king",
+     "It gave the King the right to run foreign policy without any ministers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the regime change education?",
+    "options": [
+     "One state textbook, an oath for teachers and fascist lessons",
+     "Free choice of books, new universities and more science",
+     "Schools were handed to the Church and closed to girls",
+     "Lessons were given only in Latin and military drill"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the OND popular?",
+    "options": [
+     "It gave its members higher wages and longer holidays by law",
+     "It was the only place in Italy where workers could still join a free union",
+     "It gave each family a new house in the countryside",
+     "It offered cheap trips, sport, films and clubs with little open politics"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Mussolini control the press?",
+    "options": [
+     "All private newspapers were closed in 1922",
+     "Journalists were elected by members of the PNF",
+     "Editors needed approval and were told what to print",
+     "The Church checked every article before it was printed"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How harsh was fascist repression compared with that of Nazi Germany?",
+    "options": [
+     "It was much worse, with millions of people held in camps in the south by 1930",
+     "Far fewer were executed, but thousands were sent to live in remote places",
+     "There was no secret police and no political court at all",
+     "It was limited to members of the king's own family"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Mussolini deal with the PNF after 1925?",
+    "options": [
+     "He purged it and made it obey the state",
+     "He let the ras run each region as they wished",
+     "He closed it down and ruled through the army",
+     "He gave it control over the police and the king"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What power did the king keep under fascism?",
+    "options": [
+     "He could choose the members of the Grand Council",
+     "He could stop any law by asking the Pope",
+     "He could lead the Fascist Party in wartime",
+     "He was head of state and could still dismiss Mussolini"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did industrialists mostly accept the regime?",
+    "options": [
+     "They were given seats in the Senate and did not have to pay any taxes",
+     "Their firms were bought by the state at a very high price",
+     "Free unions and strikes were banned and they kept control of their firms",
+     "They were allowed to choose the prime minister"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the Corporate State work in practice?",
+    "options": [
+     "Workers ran their factories and chose their managers",
+     "Employers and officials had the real say and workers had little",
+     "Parliament set wages after free debate each year",
+     "It replaced all private firms with state farms"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the effect of the high value of the lira after 1927?",
+    "options": [
+     "Exports became dearer and wages were cut",
+     "Exports became cheaper and wages rose",
+     "Tourists came in large numbers and prices doubled",
+     "The state paid off all its war debts"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the Battle for Grain affect farming?",
+    "options": [
+     "Wheat output fell, but fruit and wine exports doubled",
+     "All farming became modern, above all in the south",
+     "It had no effect on what farmers chose to grow",
+     "Wheat output rose, but fruit, wine and cattle farming suffered"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How successful was the Battle for Births?",
+    "options": [
+     "The population reached 60 million by 1940",
+     "The birth rate doubled within five years",
+     "The birth rate went on falling for most of the period",
+     "The population fell because young people left"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the state respond to the Depression?",
+    "options": [
+     "It cut all spending and left banks to fail",
+     "It bought up failing firms and spent money on public works",
+     "It went back to free trade with Britain and France",
+     "It borrowed from the USA to pay unemployed workers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Church gain from the Lateran Pacts?",
+    "options": [
+     "Its own state, money, and Catholicism as the official religion",
+     "Control over the police, the courts and the army",
+     "The return of all the lands that it had held before 1860",
+     "The right to choose the king and the prime minister"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Mussolini gain from the Lateran Pacts?",
+    "options": [
+     "The right to choose the next Pope and all bishops",
+     "An army of priests to teach fascist doctrine",
+     "The money that he needed to pay for public works",
+     "Great prestige and the support of many Catholics"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What caused the quarrel between Church and state in 1931?",
+    "options": [
+     "The Pope had refused to recognise the Italian king",
+     "Priests had joined the banned Socialist Party",
+     "Mussolini tried to close Catholic Action's youth groups",
+     "The state had taken back the Vatican's land"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the antisemitic laws of 1938 do?",
+    "options": [
+     "Sent all Jews to camps in Germany within a year",
+     "Barred Jews from state schools, many jobs and marriage to \"Aryans\"",
+     "Gave Jews one year to change their religion",
+     "Took the vote away from Jews but left their jobs alone"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was the war economy weak?",
+    "options": [
+     "Shortages of coal, oil and steel, and low output of tanks and planes",
+     "Too many workers and not enough jobs for them in the arms factories",
+     "A refusal by firms such as Fiat to accept state orders",
+     "Strikes that had closed every factory since 1939"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the strikes of March 1943 show?",
+    "options": [
+     "Workers wanted Italy to fight on until victory",
+     "Workers had been paid by the Germans to stop work",
+     "Workers supported the king against the Allies",
+     "Workers were ready to defy the regime over food and pay"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "How far was fascist Italy a totalitarian state?",
+    "options": [
+     "It had total control over every part of life in Italy by the year 1929",
+     "It never tried to control anything beyond the economy",
+     "It aimed at total control, but king, Church and elites kept some power",
+     "It gave all real power to the Church and the army"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which evidence best supports the view that Mussolini won real consent?",
+    "options": [
+     "A secret police with thousands of paid informers",
+     "Large crowds and little open opposition, above all in 1929 and 1936",
+     "Laws that banned strikes and free trade unions",
+     "An oath of loyalty that teachers had to take"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why should the results of the plebiscite of 1929 be used with care?",
+    "options": [
+     "Voters had one list, and voting was watched",
+     "Only members of the PNF were allowed to vote",
+     "The votes were counted by the Pope's officials",
+     "It was held after the fall of the regime"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which best sums up Mussolini's economic policies?",
+    "options": [
+     "Living standards always came before national prestige",
+     "They were planned by the PSI and followed Soviet methods",
+     "They made Italy the leading industrial power in Europe",
+     "Political aims and prestige often came before living standards"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the cult of the Duce also weaken the regime?",
+    "options": [
+     "It made the king more popular than the Fascist Party",
+     "It cost so much that the army had no money left for weapons",
+     "It depended on one man and hid his mistakes even from himself",
+     "It turned Catholics against the state from the start"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why is it misleading to say that the Church and the regime were simply allies?",
+    "options": [
+     "They were at war with each other from 1922 to 1943",
+     "They shared some enemies but competed for the young",
+     "The Pope was a member of the Fascist Grand Council",
+     "The Church had no contact with the government after 1929"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the survival of large estates in the south suggest?",
+    "options": [
+     "The regime would not challenge its conservative supporters",
+     "The regime had carried out a full social revolution",
+     "Peasants had been given most of the land by 1930",
+     "The Church owned all of the land in the south"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which best explains the antisemitic laws of 1938?",
+    "options": [
+     "A direct order from Hitler backed by German troops",
+     "A long tradition of racial laws in Liberal Italy",
+     "Pressure from the king and the Pope in Rome",
+     "A turn towards Germany and a wish to make fascism more radical"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which group had lost most by 1939?",
+    "options": [
+     "Large landowners, who had lost their estates",
+     "Heads of big firms, who had lost state orders",
+     "Farm labourers, whose wages had fallen sharply",
+     "State officials, whose numbers had been cut"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Mussolini's fall reveal about his dictatorship?",
+    "options": [
+     "The people had always had the right to vote him out",
+     "The king and the elites had kept the power to remove him",
+     "The Fascist Party had more power than the state",
+     "The army had been abolished before the war began"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "Y220.4": {
+  "name": "Italy: Fascist Foreign Policy, 1922–43",
+  "green": [
+   {
+    "q": "What did Britain, France and Italy form in April 1935?",
+    "options": [
+     "The Pact of Steel",
+     "The Four-Power Pact",
+     "The Triple Entente",
+     "The Stresa Front"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which African country did Italy invade in October 1935?",
+    "options": [
+     "Libya",
+     "Somalia",
+     "Abyssinia (Ethiopia)",
+     "Eritrea"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was the emperor of Abyssinia?",
+    "options": [
+     "Menelik II",
+     "Haile Selassie",
+     "King Zog",
+     "Omar Mukhtar"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which organisation placed sanctions on Italy in 1935?",
+    "options": [
+     "The League of Nations",
+     "The United Nations",
+     "The Stresa Front",
+     "The Vatican"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which side did Italy help in the Spanish Civil War?",
+    "options": [
+     "The Republican government",
+     "The Basque separatists",
+     "The International Brigades",
+     "Franco's Nationalists"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the agreement between Italy and Germany of October 1936 called?",
+    "options": [
+     "The Pact of Steel",
+     "The Steel Triangle",
+     "The Rome-Berlin Axis",
+     "The Anti-Comintern Pact"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which country did Italy invade in April 1939?",
+    "options": [
+     "Greece",
+     "Albania",
+     "Austria",
+     "Yugoslavia"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "When was the Pact of Steel signed?",
+    "options": [
+     "May 1939",
+     "October 1936",
+     "September 1938",
+     "June 1940"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was \"non-belligerence\"?",
+    "options": [
+     "A promise made by Hitler to respect Italy's borders",
+     "The Pope's offer to lead peace talks in 1943",
+     "A law that let workers refuse to join the army",
+     "Mussolini's term for staying out of war in 1939"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which Austrian chancellor, a friend of Mussolini, was murdered by Nazis in July 1934?",
+    "options": [
+     "Kurt Schuschnigg",
+     "Karl Renner",
+     "Engelbert Dollfuss",
+     "Arthur Seyss-Inquart"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which 1925 agreement on Germany's western borders was Italy a guarantor of?",
+    "options": [
+     "The Kellogg-Briand Pact",
+     "The Locarno Treaties",
+     "The Lausanne Treaty",
+     "The Rapallo Treaty"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was Italy's Foreign Minister from 1936 to 1943?",
+    "options": [
+     "Galeazzo Ciano",
+     "Dino Grandi",
+     "Italo Balbo",
+     "Pietro Badoglio"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the Hoare-Laval Pact of December 1935?",
+    "options": [
+     "A British and French plan to close the Suez Canal to Italy",
+     "An Italian and German plan to divide the state of Austria",
+     "An Italian and Spanish plan to take the port of Gibraltar",
+     "A British and French plan to give Italy much of Abyssinia"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Where did the four powers meet over Czechoslovakia in September 1938?",
+    "options": [
+     "Berlin",
+     "Rome",
+     "Munich",
+     "Geneva"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "When did Italy enter the Second World War?",
+    "options": [
+     "September 1939",
+     "June 1940",
+     "May 1940",
+     "December 1941"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which country did Italy invade in October 1940 and fail to defeat?",
+    "options": [
+     "Greece",
+     "Turkey",
+     "Egypt",
+     "Malta"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which island did the Allies invade in July 1943?",
+    "options": [
+     "Sardinia",
+     "Corsica",
+     "Crete",
+     "Sicily"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which naval base was hit by British aircraft in November 1940?",
+    "options": [
+     "Naples",
+     "Genoa",
+     "Taranto",
+     "La Spezia"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which German general was sent to help the Italians in North Africa in 1941?",
+    "options": [
+     "Albert Kesselring",
+     "Erwin Rommel",
+     "Erich von Manstein",
+     "Friedrich Paulus"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Where did the last Axis forces in Africa surrender in May 1943?",
+    "options": [
+     "Tunisia",
+     "Libya",
+     "Egypt",
+     "Morocco"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "What were Mussolini's main foreign policy aims?",
+    "options": [
+     "Peace in Europe, free trade and fewer weapons",
+     "A union with Austria and land in Poland",
+     "The return of Savoy to France and of Libya to Turkey",
+     "Control of the Mediterranean, an empire and prestige"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Corfu incident of 1923 show?",
+    "options": [
+     "He could defeat the British navy in the Mediterranean",
+     "He believed that the League of Nations should settle all disputes",
+     "He was ready to bully small states but backed down under pressure",
+     "He wanted a close alliance with Greece"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was Mussolini hostile to Hitler in 1934?",
+    "options": [
+     "Hitler had refused to visit Italy or to meet him",
+     "Hitler's supporters had tried to take over Austria",
+     "Hitler had sent arms to the emperor of Abyssinia",
+     "Hitler had signed a treaty of friendship with France"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Mussolini invade Abyssinia?",
+    "options": [
+     "For prestige, empire and revenge for the defeat of 1896",
+     "To find new markets for Italian wine and cars",
+     "To protect Italians who had been attacked in the capital",
+     "To stop Germany from taking it for its own empire"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the Abyssinian war affect Mussolini's support at home?",
+    "options": [
+     "It fell at once, as thousands of soldiers were killed in weeks",
+     "It did not change, because the war was kept secret",
+     "It rose in the north but led to revolts in the south",
+     "It rose to its peak as sanctions made people rally behind him"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the Abyssinian war change relations with Britain and France?",
+    "options": [
+     "It led to a new alliance that lasted until 1940",
+     "It had no effect, because both had approved of the war",
+     "It broke the Stresa Front and pushed Italy towards Germany",
+     "It led them to declare war on Italy in 1936"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What methods did Italian forces use in Abyssinia?",
+    "options": [
+     "A naval blockade without fighting on land",
+     "Poison gas and bombing of civilians",
+     "Talks with local leaders and gifts of land",
+     "Trench warfare with few losses on either side"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the Spanish Civil War harm Italy?",
+    "options": [
+     "It cost billions of lire, many weapons and brought no real gain",
+     "It led to the loss of Sardinia and of the great port of Naples",
+     "It caused the king to dismiss the army command",
+     "It forced Italy to leave the League of Nations"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the Anschluss of 1938 embarrass Mussolini?",
+    "options": [
+     "He had promised to give Austria's land to Yugoslavia",
+     "He had told the Pope that Hitler would never dare to invade",
+     "He had sent troops who were beaten by the Germans",
+     "He had once defended Austria and could now only accept its loss"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What part did Mussolini play at Munich in September 1938?",
+    "options": [
+     "He refused to attend and called for war at once",
+     "He led the defence of Czechoslovakia against Hitler",
+     "He seemed to be the peacemaker but put forward German proposals",
+     "He was not invited and heard the news on the radio"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Italy stay out of the war in September 1939?",
+    "options": [
+     "It had promised Britain that it would never fight",
+     "It was not ready, as Mussolini had told Hitler before the Pact",
+     "The king had dismissed Mussolini in August 1939",
+     "It had signed a treaty of friendship with Poland"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Mussolini enter the war in June 1940?",
+    "options": [
+     "France was about to fall and he wanted a share of the gains",
+     "Britain had bombed Rome and he had to defend it",
+     "Hitler had threatened to invade Italy if he did not",
+     "The Italian people had voted for war in a plebiscite"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Mussolini keep good relations with Britain in the 1920s?",
+    "options": [
+     "Britain's army was the largest in Europe, and London had threatened to attack him",
+     "Britain had promised to give Malta and Gibraltar to Italy after ten years",
+     "Britain had joined with Italy to share control of the French colonies",
+     "Britain's navy controlled the Mediterranean, and London was friendly to him"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was France Italy's main rival in the 1920s?",
+    "options": [
+     "It dominated the Baltic and East Asia and sheltered the exiled King",
+     "It had refused to pay for its share of the fighting in Libya",
+     "It dominated the Balkans and North Africa and sheltered anti-fascists",
+     "It had signed a secret treaty with the Pope against the regime"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was the Stresa Front weak from the start?",
+    "options": [
+     "Members had the same aims, but none of them had any navy or air force at all",
+     "Members had different aims, and Britain made its own naval deal with Germany",
+     "It had been formed to attack Germany, but none of them would pay for the war",
+     "It had been formed against Italy, but Mussolini found out about the plan in time"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why were the League's sanctions on Italy ineffective?",
+    "options": [
+     "They left out oil, and the Suez Canal stayed open to Italian ships",
+     "They included oil, but Italy had large supplies of its own in Libya",
+     "They were agreed only after the war had already been over for a year",
+     "They were applied to Abyssinia as well, so neither side could fight"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Pact of Steel commit Italy to do?",
+    "options": [
+     "Support Germany only if it was attacked by the Soviet Union",
+     "Remain neutral if Germany went to war with Britain or France",
+     "Give up its claims to Albania in return for German coal",
+     "Support Germany in any war, even one that Germany had started"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What went wrong in Greece?",
+    "options": [
+     "The Greek navy sank the invasion fleet before it could land",
+     "Italian troops refused to leave their bases in Albania",
+     "Poor planning and winter weather led to retreat, and Germany had to help",
+     "Britain captured Rome while the army was away"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the result of the fighting in North Africa?",
+    "options": [
+     "Italy took Egypt and held on to the Suez Canal until the war ended in 1945",
+     "Italy lost its empire and about 250,000 Axis troops surrendered in 1943",
+     "Italy made peace with Britain and kept control of Libya",
+     "Italy won at El Alamein but lost its navy"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the failure in Greece change Italy's position in the Axis?",
+    "options": [
+     "It ended the idea of a separate war and made Italy depend on Germany",
+     "It gave Italy control of the Balkans and made Germany depend on it",
+     "It led to the end of the alliance and to a peace treaty with Britain",
+     "It made Hitler give up his plans for a war against the Soviet Union"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "Which was the most important turning point in Mussolini's foreign policy?",
+    "options": [
+     "Corfu, because it gave Italy control of the Greek islands",
+     "Munich, because it made Italy the leading power in all of Europe",
+     "Locarno, because it bound Italy to defend Germany",
+     "Abyssinia, because it broke ties with the West and led to the Axis"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which evidence best supports the view that Mussolini was an opportunist?",
+    "options": [
+     "He spoke of a new Roman Empire from the 1920s",
+     "He sent aid to Franco for almost three years",
+     "He joined the war only when France was close to defeat",
+     "He signed the Pact of Steel in May 1939"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did foreign policy weaken the regime at home after 1936?",
+    "options": [
+     "It brought in so much wealth that the lira lost most of its value",
+     "It brought debt, shortages and an unpopular alliance with Germany",
+     "It gave too much power to parliament and the League",
+     "It led to a socialist revolt in the army in 1937"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How different were the foreign policies of the 1920s and the 1930s?",
+    "options": [
+     "The aims were much the same, but isolation and a stronger Germany changed the means",
+     "The means were much the same, but Mussolini gave up all of his aims after 1933",
+     "They were opposite, since Mussolini had been a pacifist until Hitler came to power",
+     "They were identical, since Italy had been an ally of Germany from the year 1922"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was Austria so important to Italian policy before 1936?",
+    "options": [
+     "An independent Austria gave Italy a base from which to invade the Soviet Union",
+     "Austria still held Venice, which Mussolini had promised to win back for Italy",
+     "Austria had the only port through which Italy could receive its supplies of coal",
+     "An independent Austria kept a strong Germany away from Italy's northern border"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Britain and France handle the Abyssinian crisis badly?",
+    "options": [
+     "They supported Italy without limits, and so lost the trust of Germany and of Japan",
+     "They stopped Italy at once by force, and so made Mussolini look for revenge in Spain",
+     "They annoyed Italy without stopping it, and so lost an ally and the League's good name",
+     "They took no interest, and so were surprised to learn that a war had been fought there"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which best sums up fascist foreign policy to June 1940?",
+    "options": [
+     "A search for peace that ended in an alliance with the western democracies",
+     "A search for prestige that ended in dependence on a much stronger partner",
+     "A search for land in the Alps that ended in a union with Austria",
+     "A search for trade that ended in Italy becoming the richest state in Europe"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which best explains why fascism fell so quickly in July 1943?",
+    "options": [
+     "Its support had rested on success, and the elites now withdrew",
+     "A mass rising by armed peasants had taken over the city of Rome",
+     "The Allies had captured Mussolini in Sicily",
+     "The Germans had asked the king to remove him"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which best explains why military failure was so damaging to fascism?",
+    "options": [
+     "It had based its right to rule on free elections and the rule of law",
+     "It had always said that war was wrong and that empires brought shame",
+     "It had promised to protect the League of Nations and its small members",
+     "It had based its right to rule on strength, discipline and glory in war"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How far was Italy's defeat caused by poor preparation?",
+    "options": [
+     "Hardly at all, as it had the most modern army and the largest reserves of oil",
+     "Not at all, as it lost only because the Germans refused to give any help",
+     "Greatly, as it lacked fuel, steel, modern tanks and planning for a long war",
+     "Partly, as it had good weapons but not enough men of the right age to use them"
     ],
     "answer": 2
    }

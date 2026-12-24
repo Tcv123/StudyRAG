@@ -1,0 +1,47 @@
+# The causes and nature of the First World War
+## green
+@history-aqa-alevel/2K.2.green 1,2,4,5,14
+@history-aqa-alevel/2K.3.green 1-3,5,7,8,11,13
+@history-aqa-alevel/2K.4.green 1,2
+Which battle of 1916 was meant to "bleed France white"? | Verdun | The Marne | Ypres | Cambrai
+Which general commanded the British army in France from December 1915? | Douglas Haig | John French | Ferdinand Foch | Edmund Allenby
+At which battle of August 1914 did Germany crush a Russian army? | Tannenberg | Gorlice | Lodz | Riga
+Who became supreme commander of the Allied armies in 1918? | Ferdinand Foch | Philippe Pétain | Douglas Haig | Joseph Joffre
+Which new weapon did Britain first use on the Somme in September 1916? | The tank | Poison gas | The submarine | The machine gun
+## amber
+@history-aqa-alevel/2K.2.amber 3,4,7,9
+@history-aqa-alevel/2K.3.amber 1-5,8,13,15,20
+Why did the war in the west become a stalemate? | Machine guns, artillery and trenches gave the advantage to the defender | Both armies ran out of men and agreed to stay in their camps until spring | The generals had no plans and left all decisions to the ordinary soldiers | Heavy tanks blocked the roads and stopped supplies from getting through
+How was the Eastern Front different from the Western Front? | It was much longer, so armies moved over great distances | It was much shorter, so more men were killed in each mile | It was fought at sea, so few soldiers were needed on land | It was held by volunteers, so there were no large battles
+What was the aim of the Battle of the Somme? | To break the German line and to take pressure off the French at Verdun | To capture the German fleet and to stop the submarines from leaving port | To drive the Germans out of Russia and to open a new route for supplies | To test the first aircraft and to train soldiers for an attack in Italy
+What did attrition mean? | Wearing down the enemy until it could not replace its losses | Attacking the enemy by night and leaving before the morning | Starving the enemy by burning all the crops in its own path | Avoiding the enemy until one large battle could be fought
+How did artillery change the war? | It caused most of the casualties and was used more skilfully by 1918 | It caused few of the casualties and had been given up by 1916 | It was used only by the Germans and was banned by the Allies | It was used only against ships and played no part in the trenches
+Why did Germany attack in spring 1918? | It wanted to win before American troops arrived in large numbers | It wanted to capture Moscow before the Tsar could return to power | It wanted to save Austria before Italian troops reached Vienna | It wanted to show its strength before a planned peace conference
+What did the Allies do better in 1918 than in 1916? | They used tanks, aircraft, guns and infantry together | They used cavalry, bayonets, flags and drums together | They used larger attacks with longer warnings each time | They used only fresh troops who had never fought before
+## red
+@history-aqa-alevel/2K.2.red 5,7,10
+@history-aqa-alevel/2K.3.red 1,3,6,7
+Which was the main reason for the German defeat? | The combined weight of the Allies, with US help, after the failure of the 1918 attacks | A stab in the back by politicians at home while the army was still winning its battles | The loss of the fleet in one great sea battle that left the coast open to invasion | A revolt by the generals, who had refused to carry out the orders of the government
+How fair is the view that the generals were "donkeys"? | It ignores the new problems they faced and how much they had learned by 1918 | It is completely fair, since tactics did not change at all between 1914 and 1918 | It is fair for France alone, since British generals had won every battle they fought | It was a view that nobody held until it was proved false by records opened in 2010
+How important was technology in the course of the war? | It first caused stalemate and later helped to break it | It had no effect until aircraft ended the war in one day | It helped only Germany, which alone had modern industry | It made the war shorter than anyone had expected in 1914
+## w-green
+@history-aqa-alevel/2K.2.w-green 2
+@history-aqa-alevel/2K.3.w-green 1,2
+O6 | main events of the fighting from 1914 to 1918. | Marne; Tannenberg; Gallipoli; Verdun; Somme; Passchendaele; Brest-Litovsk; Spring Offensive; Hundred Days
+## w-amber
+@history-aqa-alevel/2K.2.w-amber 2
+@history-aqa-alevel/2K.3.w-amber 1,2
+P10 | Explain why there was stalemate on the Western Front. | Trenches; Machine guns; Artillery; Supply; Equal numbers
+## w-red
+E25 | Germany was responsible for the outbreak of war in 1914. | For: blank cheque, Schlieffen, Weltpolitik; Against: Austria, Russia, Serbia, alliances; Judgement: others took risks too, but Germany gave support without limits and had a plan that made any war general
+W10 | Which of the following was the more important cause of the First World War? ~ Militarism ~ Nationalism in the Balkans | (i) Navies, plans, mobilisation; (ii) Serbia, Bosnia, Sarajevo; Judgement
+## practice
+@history-aqa-alevel/2K.2.practice 5,6,12-15
+@history-aqa-alevel/2K.3.practice 3,5,6,8,9,13,14
+O4 | new weapons used in the war. | Gas; Tanks; Aircraft; Submarines; Heavy guns
+E25 | The entry of the USA was the main reason for Allied victory. | For: men, money, morale; Against: blockade, 1918 tactics, German exhaustion; Judgement
+W10 | Which of the following did more to cause war in 1914? ~ The alliance system ~ The naval race | (i) Blocs, blank cheque; (ii) Britain against Germany, over by 1912; Judgement
+W10 | Which of the following had the greater effect on the outcome of the war? ~ The Western Front ~ The Eastern Front | (i) Decision in 1918; (ii) Drain on Germany, Russia leaves; Judgement
+W10 | Which of the following was the more dangerous crisis? ~ The Bosnian Crisis of 1908 to 1909 ~ The Agadir Crisis of 1911 | (i) Russia humiliated; (ii) Britain and France closer; Judgement
+W10 | Which of the following did more to defeat Germany? ~ The Allied blockade ~ American entry | (i) Hunger, morale; (ii) Troops, loans; Judgement
+W10 | Which of the following did more to prevent a quick victory in the west? ~ Technology ~ Poor generalship | (i) Guns, wire; (ii) Somme, Passchendaele, learning; Judgement

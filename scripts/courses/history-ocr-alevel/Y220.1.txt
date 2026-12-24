@@ -1,0 +1,29 @@
+# Italy 1896-1915
+## green
+@history-aqa-alevel/2L.1.green 1-13,15,16,19,20
+Which prime minister fell from power after the defeat at Adowa? | Francesco Crispi | Giovanni Giolitti | Antonio Salandra | Agostino Depretis
+In which city did soldiers fire on crowds during the bread riots of 1898? | Milan | Naples | Palermo | Venice
+Which northern city became the home of the car company Fiat in 1899? | Turin | Milan | Genoa | Bologna
+## amber
+@history-aqa-alevel/2L.1.amber 1-15,17-19
+Why did the defeat at Adowa matter so much? | A European army had been beaten by Africans, and Italian pride was badly hurt | A large colony had been lost to the British, and Italian trade was badly hurt | A peace treaty gave Tripoli to Abyssinia, and thousands of settlers had to leave | A royal prince had been captured, and the king had to give up his throne to free him
+Why did governments face a crisis in the years 1896 to 1900? | High bread prices, riots and harsh laws brought conflict in the streets and in parliament | Low bread prices, empty factories and a strike by soldiers brought the state close to ruin | A war with Austria, a new tax and a quarrel with the Pope had led to the loss of Rome | A plan to give land to peasants had failed, and the south had left the kingdom
+## red
+@history-aqa-alevel/2L.1.red 1-5,6-10
+## w-green
+@history-aqa-alevel/2L.1.w-green 1-2
+O4 | signs of industrial growth in Italy from 1896 to 1914. | Fiat; Steel; Electricity; Railways; Industrial triangle
+O6 | problems faced by Italian governments from 1896 to 1915. | Adowa; Riots; Strikes; South; Church; Socialists; Nationalists; War debate
+## w-amber
+@history-aqa-alevel/2L.1.w-amber 1-4
+## w-red
+@history-aqa-alevel/2L.1.practice 17
+W10 | Which of the following was the greater threat to Liberal Italy by 1915? ~ Socialism ~ Nationalism | (i) Strikes, Red Week, split; (ii) Libya, intervention, contempt for parliament; Judgement
+## practice
+@history-aqa-alevel/2L.1.practice 1-6,8,10-15,18
+O4 | areas that irredentists wanted to win for Italy. | Trentino; Trieste; Istria; Dalmatia
+W10 | Which of the following did more to weaken Giolitti? ~ The invasion of Libya ~ The extension of the vote in 1912 | (i) Socialists split off, nationalists grow; (ii) Mass parties; Judgement
+W10 | Which of the following was the more important problem for Italy before 1915? ~ The poverty of the south ~ The quarrel with the Church | (i) Emigration, illiteracy; (ii) Loyalty, Catholics in politics; Judgement
+W10 | Which of the following had the greater effect on Italian politics? ~ The defeat at Adowa ~ The conquest of Libya | (i) Crispi falls, shame; (ii) End of Giolitti's system; Judgement
+W10 | Which of the following did more to change Italy in the years 1896 to 1914? ~ Industrial growth ~ Giolitti's reforms | (i) North, workers; (ii) Vote, strikes, insurance; Judgement
+W10 | Which of the following did more to bring Italy into the war in 1915? ~ The Treaty of London ~ Demonstrations in the streets | (i) Land promised, king and ministers; (ii) D'Annunzio, pressure on deputies; Judgement

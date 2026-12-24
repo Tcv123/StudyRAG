@@ -1,0 +1,37 @@
+# The spread of Lutheranism 1530-1555
+## green
+@history-aqa-alevel/2C.3.green 10
+@history-aqa-alevel/2C.4.green 1,2,4,7,8,10,17,19,20
+@history-aqa-alevel/2C.5.green 15-20
+In which town did the Protestant princes form their league in 1531? | Schmalkalden | Wittenberg | Regensburg | Münster
+Which elector of Saxony was captured in 1547? | John Frederick | Frederick the Wise | Maurice | Augustus
+In which year did Martin Luther die? | 1546 | 1530 | 1555 | 1541
+Who made the settlement of 1555 on the Emperor's behalf? | His brother Ferdinand | His son Philip | The Duke of Alba | Cardinal Granvelle
+## amber
+@history-aqa-alevel/2C.3.amber 11,12
+@history-aqa-alevel/2C.4.amber 1-4,6-8,10,12,13,18,19
+@history-aqa-alevel/2C.5.amber 14-18,20
+## red
+@history-aqa-alevel/2C.4.red 1-4,7,9
+@history-aqa-alevel/2C.5.red 1-4
+## w-green
+@history-aqa-alevel/2C.4.w-green 1,3
+@history-aqa-alevel/2C.5.w-green 3
+@history-aqa-alevel/2C.5.practice 6
+## w-amber
+@history-aqa-alevel/2C.4.w-amber 1,3
+@history-aqa-alevel/2C.5.w-amber 4
+@history-aqa-alevel/2C.5.practice 11
+## w-red
+E25 | Charles V was responsible for his own failure to defeat Lutheranism in the years 1530 to 1555. | For: Interim, treatment of princes, plan for Philip; Against: France, Turks, structure of the Empire, belief; Judgement: his position was always difficult, but after 1547 he turned victory into isolation
+W10 | Which of the following did more to help Lutheranism to survive to 1555? ~ The Schmalkaldic League ~ Charles V's wars outside Germany | (i) Defence, growth in 1530s, beaten in 1547; (ii) Truces of 1532 and 1544, France in 1552; Judgement
+## practice
+@history-aqa-alevel/2C.4.practice 1,2,5,6,8,9,10,14,16,18
+@history-aqa-alevel/2C.5.practice 4,14,15
+@history-aqa-alevel/2C.3.practice 3
+@history-aqa-alevel/2C.4.practice 12
+W10 | Which of the following was the more important reason for the failure of talks in 1541? ~ Differences of belief ~ Political rivalry | (i) Eucharist, authority; (ii) Bavaria, France, Pope; Judgement
+W10 | Which of the following had the greater effect on Germany? ~ The Battle of Mühlberg ~ The revolt of the princes in 1552 | (i) Victory, Interim; (ii) Flight from Innsbruck, Passau; Judgement
+W10 | Which of the following was more important to the spread of Lutheranism? ~ Philip of Hesse ~ Philip Melanchthon | (i) League, Württemberg, bigamy; (ii) Augsburg Confession, schools; Judgement
+W10 | Which of the following gained more from the Peace of Augsburg? ~ The princes ~ The Lutheran Church | (i) Choice of faith, Church land; (ii) Legal status, no Calvinists; Judgement
+W10 | Which of the following did more to cause Charles V's defeat in 1552? ~ Maurice of Saxony ~ Henry II of France | (i) Changed sides, surprise; (ii) Money, Metz; Judgement

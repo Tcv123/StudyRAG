@@ -3124,6 +3124,318 @@ const HISTORY_OCR_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "Y207.1": {
+  "green": [
+   {
+    "q": "Outline two features of the Holy Roman Empire.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Emperor\n• Seven electors\n• Diet\n• Princes\n• Free cities",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two beliefs that Luther had formed by 1520.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Faith alone\n• Scripture\n• Priesthood of all\n• Two or three sacraments",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two ways in which Luther's ideas spread.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Print\n• Sermons\n• Woodcuts\n• Students\n• Humanists",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three events from the Theses to the Diet of Worms.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• October 1517\n• Heidelberg\n• Augsburg\n• Leipzig\n• Pamphlets\n• Bull\n• Burning\n• Worms",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Luther attacked indulgences in 1517.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Tetzel\n• Faith\n• False comfort\n• Money\n• Pastoral duty",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Frederick the Wise protected Luther.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• University\n• Justice\n• Rivalry\n• Elector\n• Spalatin",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Edict of Worms was hard to enforce.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Charles leaves\n• Princes\n• Popularity\n• Wartburg\n• Drafted late",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the peasants revolted in 1524 to 1525.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Rents\n• Serfdom\n• Gospel\n• Courts\n• Weak emperor",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Luther's challenge succeeded in the years 1517 to 1521 because of the weakness of his opponents.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: slow pope, busy emperor, Eck\n• Against: ideas, print, Frederick, German anger\n• Judgement: his enemies gave him time, but it was his writing that filled it",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following did more to help the Reformation to spread by 1529?\n(i) The printing press\n(ii) The support of princes and cities\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Pamphlets, New Testament, woodcuts\n• (ii) Saxony, Hesse, Nuremberg, Speyer 1526\n• Print spread the ideas and rulers protected them",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y207.2": {
+  "green": [
+   {
+    "q": "Outline two rulers who adopted Lutheranism and their motives.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Hesse\n• Saxony\n• Württemberg\n• Denmark\n• Sweden\n• Belief\n• Land",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons why Regensburg failed.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Mass\n• Authority\n• Luther\n• Pope\n• France",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two terms of the Peace of Augsburg.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Ruler chooses\n• Lutherans only\n• Right to leave\n• Church land\n• Cities",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three events that led from war to peace in Germany, 1546 to 1555.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Luther dies\n• War\n• Mühlberg\n• Interim\n• Maurice\n• Passau\n• Augsburg",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Schmalkaldic League was important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Defence\n• Allies\n• Emperor\n• Confidence\n• Cities",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Charles V agreed to talks at Regensburg.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Turks\n• France\n• Unity\n• Contarini\n• Money",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Charles V failed to defeat Protestantism after his victory of 1547.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Interim\n• Princes\n• Maurice\n• France\n• Pope",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Peace of Augsburg did not bring full toleration.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Princes\n• Calvinists\n• Bishops' lands\n• Subjects",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Charles V was responsible for his own failure to defeat Lutheranism in the years 1530 to 1555.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Interim, treatment of princes, plan for Philip\n• Against: France, Turks, structure of the Empire, belief\n• Judgement: his position was always difficult, but after 1547 he turned victory into isolation",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following did more to help Lutheranism to survive to 1555?\n(i) The Schmalkaldic League\n(ii) Charles V's wars outside Germany\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Defence, growth in 1530s, beaten in 1547\n• (ii) Truces of 1532 and 1544, France in 1552\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y207.3": {
+  "green": [
+   {
+    "q": "Outline two reasons why the Ottoman Empire was so powerful.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Army\n• Wealth\n• Suleiman\n• Navy\n• Conquests",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two places captured by the Ottomans between 1521 and 1541.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Belgrade\n• Rhodes\n• Mohács\n• Buda",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two ways in which Charles V tried to defend the Mediterranean.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Doria\n• Malta\n• Tunis\n• Algiers",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three events in the struggle between Charles V and the Ottomans.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Belgrade\n• Rhodes\n• Mohács\n• Vienna\n• Güns\n• Tunis\n• Preveza\n• Algiers\n• Truce",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Ottomans failed to capture Vienna in 1529.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Rain\n• Guns\n• Distance\n• Season\n• Defence",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Charles V attacked Tunis in 1535.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Barbarossa\n• Sicily\n• Prestige\n• Peace with France\n• Crusade",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Hungary was so important to the Habsburgs.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Ferdinand\n• Crown\n• Border\n• Austria\n• Zápolya",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Francis I made an alliance with the Ottomans.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Pavia\n• Encirclement\n• Fleet\n• Trade",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Charles V failed to deal with the Ottoman threat.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Hungary, Algiers, Preveza, Tripoli\n• Against: Vienna, 1532, Tunis, Italy safe\n• Judgement: he prevented disaster, but he never took control because the Ottomans were rarely his first concern",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following was the greater threat to Charles V?\n(i) Ottoman power in the Balkans\n(ii) Ottoman power in the Mediterranean\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Mohács, Vienna, Ferdinand\n• (ii) Barbarossa, Spain and Italy, supply routes\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y207.4": {
+  "green": [
+   {
+    "q": "Outline two causes of the Habsburg-Valois wars.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Milan\n• Naples\n• Burgundy\n• Election\n• Encirclement",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two treaties between Charles V and France.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Madrid\n• Cambrai\n• Nice\n• Crépy",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two allies that France used against Charles V.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Pope\n• Ottomans\n• German princes\n• Venice\n• England",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three stages of the Habsburg-Valois wars between 1521 and 1559.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Bicocca\n• Pavia\n• Cognac\n• Rome\n• Cambrai\n• 1536\n• Crépy\n• Metz\n• Saint-Quentin\n• Peace",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Charles V won the Battle of Pavia.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Handguns\n• Garrison\n• Terrain\n• French mistakes",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Treaty of Madrid did not bring peace.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Burgundy\n• Prison\n• League\n• Pope",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Italy was the main battlefield of the wars.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Claims\n• Wealth\n• Weak states\n• Route\n• Papacy",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why peace was made in 1559.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Money\n• Heresy\n• New rulers\n• Balance",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Charles V was more successful than unsuccessful in his wars with France.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Pavia, Milan, Naples, Cambrai\n• Against: Burgundy, Metz, cost, time\n• Judgement: he won the struggle for Italy, but he paid for it with failure in Germany",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following did more to prevent Charles V from defeating France?\n(i) His commitments elsewhere\n(ii) The strength of France\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Germany, Ottomans, money\n• (ii) Population, taxes, position, allies\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
  "Y208.1": {
   "green": [
    {
@@ -3748,6 +4060,318 @@ const HISTORY_OCR_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "Y212.1": {
+  "green": [
+   {
+    "q": "Outline two gains that Britain made from the peace of 1763.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Canada\n• Florida\n• Land to the Mississippi\n• Control of trade",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two differences between the northern and southern colonies.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Farms\n• Towns\n• Slavery\n• Religion\n• Exports",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two ways in which Britain controlled the colonies before 1763.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Governors\n• Navigation Acts\n• Veto on laws\n• Customs officers",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three stages in the struggle between Britain and France in America, 1740 to 1763.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 1744\n• Louisbourg\n• 1748\n• Ohio\n• Braddock\n• Pitt\n• Quebec\n• Montreal\n• Paris",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the colonies valued their link with Britain in 1760.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Defence\n• Trade\n• Rights\n• King\n• Shared victory",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the removal of France changed relations between Britain and the colonies.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• No shared enemy\n• Troops\n• Land\n• Cost",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Pontiac's War alarmed the British government.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Forts lost\n• Cost\n• Settlers\n• Need for troops",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Britain defeated France in North America.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Navy\n• Pitt\n• Settlers\n• Money\n• Quebec",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"By 1763 Britain's position in North America was strong.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: France gone, trade, loyalty, land\n• Against: debt, Pontiac, assemblies, settlers\n• Judgement: Britain had no rival left, but the lack of a rival made control harder",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following was the more important reason for British victory over France in America?\n(i) Sea power\n(ii) The number of British settlers\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Supplies cut, Quebec\n• (ii) Food, militia, bases\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y212.2": {
+  "green": [
+   {
+    "q": "Outline two methods used by colonists to oppose British taxes.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Petitions\n• Boycotts\n• Riots\n• Pamphlets\n• Congress of 1765",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two taxes or duties that caused protest between 1764 and 1773.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Sugar\n• Stamps\n• Townshend duties\n• Tea",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two results of the Boston Massacre.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Troops moved\n• Trial\n• Engraving\n• Martyrs",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three Acts of 1774 that colonists called \"intolerable\" and what they did.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Boston Port\n• Massachusetts Government\n• Justice\n• Quartering\n• Quebec",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Stamp Act caused such strong opposition.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Direct tax\n• Lawyers and printers\n• No consent\n• Post-war slump\n• Organisation",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Stamp Act was repealed in 1766.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Boycott\n• Merchants\n• No collectors\n• New ministry\n• Pitt",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Boston Tea Party took place.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Tea Act\n• Monopoly\n• Principle\n• Governor\n• Sons of Liberty",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Coercive Acts united many colonists.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Fear for charters\n• Sympathy\n• Port closed\n• Committees\n• Quebec Act",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"British governments were to blame for the breakdown of relations with the colonies in the years 1763 to 1774.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Stamp Act, Townshend, Coercive Acts, no understanding\n• Against: radicals, smuggling, Tea Party, real debts\n• Judgement: each Act could be defended, but the changes of policy taught the colonists both to fear Parliament and to resist it",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following did more to cause a breakdown in relations by 1774?\n(i) The Stamp Act\n(ii) The Tea Act\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) First direct tax, organised protest, principle\n• (ii) Tea Party, Intolerable Acts\n• The first set the argument and the second ended the talking",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y212.3": {
+  "green": [
+   {
+    "q": "Outline two decisions of the First Continental Congress.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Boycott\n• Declaration of rights\n• Committees\n• Meet again in 1775",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two battles that the Americans won and why they mattered.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Trenton, morale\n• Saratoga, France\n• Cowpens, South\n• Yorktown, end",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two British mistakes in the war.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Howe's delay\n• 1777 plan\n• Loyalists misjudged\n• Cornwallis at Yorktown",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three steps from the Coercive Acts to independence.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Congress\n• Lexington\n• Bunker Hill\n• Petition\n• Common Sense\n• State constitutions\n• Lee's motion\n• Declaration",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why \"Common Sense\" had such a great effect.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Style\n• Timing\n• King\n• Copies\n• War",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Congress issued the Declaration of Independence.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Allies\n• Unity\n• Justify war\n• King's actions\n• States",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Battle of Saratoga was a turning point.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Army lost\n• France\n• Morale\n• British plans changed",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the British government gave up the war in 1782.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Yorktown\n• Cost\n• Commons\n• Other enemies\n• North's fall",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"French help was the main reason why the Americans won their independence.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: money, Yorktown, world war\n• Against: Saratoga before treaty, Washington, British errors, distance\n• Judgement: the Americans had shown that they could not easily be beaten, but without France they could not have won so completely",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following was the more important reason for American victory?\n(i) The leadership of George Washington\n(ii) The mistakes of British commanders\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Army kept alive, Trenton, Yorktown\n• (ii) Howe, Burgoyne, Cornwallis\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y212.4": {
+  "green": [
+   {
+    "q": "Outline two weaknesses of the Articles of Confederation.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• No taxes\n• No president\n• No courts\n• Nine votes\n• All to agree to changes",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two compromises made at Philadelphia.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Two houses\n• Three-fifths\n• Slave trade\n• Electors",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two arguments of the Anti-Federalists.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• No rights listed\n• Distance\n• Taxes\n• Rule by the rich",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three stages in the making of the Constitution.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Annapolis\n• Shays\n• Convention\n• Virginia Plan\n• Compromise\n• Signing\n• Ratification",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the government of the Confederation was so weak.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Fear of tyranny\n• States\n• Money\n• Unanimity\n• Absences",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Shays' Rebellion helped the supporters of a stronger union.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Fear\n• Weak Congress\n• Washington\n• Property",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Constitution was ratified.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Federalist organisation\n• Washington\n• Papers\n• Bill of Rights\n• Small states",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Washington was chosen as the first president.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• War hero\n• Trust\n• Virginia\n• Gave up power\n• Unity",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The government of the United States was strong and stable by 1796.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Constitution, finance, Washington, Whiskey Rebellion\n• Against: parties, debt disputes, Britain and France, slavery\n• Judgement: strong enough to last, though its unity owed much to one man",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following did more to bring about the Constitution of 1787?\n(i) Shays' Rebellion\n(ii) Economic problems between the states\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Fear, property, Massachusetts\n• (ii) Trade, debt, Annapolis\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
  "Y213.1": {
   "green": [
    {
@@ -4060,6 +4684,630 @@ const HISTORY_OCR_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "Y216.1": {
+  "green": [
+   {
+    "q": "Outline two reasons why Americans supported expansion in the 1840s.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Manifest Destiny\n• Land\n• Trade with Asia\n• Fear of Britain",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two types of people who went west.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Trappers\n• Farmers\n• Miners\n• Mormons\n• Cowboys",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two improvements in transport and communication.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Cumberland Road\n• Canals\n• Steamboats\n• Railways\n• Telegraph",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three stages in the territorial growth of the USA from 1803 to 1853.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Louisiana\n• Florida\n• Texas\n• Oregon\n• California\n• Gadsden",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Louisiana Purchase was so important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Size\n• Mississippi\n• France\n• Route west\n• Slavery",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Mormons went west.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Persecution\n• Smith\n• Utah\n• Leadership",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why railways were so important to the West.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Settlers\n• Markets\n• Cattle\n• Time\n• Army",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Homestead Act was passed in 1862.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Republicans\n• South absent\n• Free labour\n• Settlement",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The federal government was the main reason for westward expansion.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: purchases, war, Homestead, railways, army\n• Against: gold, hope of land, technology, belief\n• Judgement: settlers made the choice to go, but the government made the journey possible and permanent",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following was more important in encouraging westward expansion?\n(i) The discovery of gold\n(ii) The building of railways\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Speed, California, Colorado, short booms\n• (ii) Farmers, cattle, markets, permanent settlement\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y216.2": {
+  "green": [
+   {
+    "q": "Outline two features of Native American societies before white settlement.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Variety\n• Shared land\n• Religion\n• Hunting\n• Farming",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two the five south-eastern tribes affected by removal.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Cherokee\n• Creek\n• Choctaw\n• Chickasaw\n• Seminole",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two terms or results of the Dawes Act.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• 160 acres\n• Surplus sold\n• Citizenship\n• Land lost",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three conflicts between the USA and Native Americans from 1811 to 1890.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Tippecanoe\n• Seminole\n• Sand Creek\n• Red Cloud\n• Red River\n• Little Bighorn\n• Nez Perce\n• Wounded Knee",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Indian Removal Act was passed in 1830.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Cotton\n• Georgia\n• Jackson\n• Race\n• Gold",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the treaties made with the Plains tribes failed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Gold\n• Settlers\n• Chiefs\n• Railways\n• Payments",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the buffalo was so important to the Plains peoples.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Food\n• Shelter\n• Religion\n• Movement",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Dawes Act was so harmful.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Land\n• Tribe\n• Poor plots\n• Sale",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The destruction of Native American society was the result of deliberate government policy.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Removal, reservations, Dawes, schools, army\n• Against: settlers, gold, railways, disease\n• Judgement: settlers created the pressure, but at each stage the government chose their side",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following had the more damaging effect on Native Americans?\n(i) The Indian Removal Act, 1830\n(ii) The Dawes Act, 1887\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Thousands dead, eastern lands lost\n• (ii) About 90 million acres lost by 1934, tribes broken\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y216.3": {
+  "green": [
+   {
+    "q": "Outline two terms of the Compromise of 1850.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• California free\n• Utah and New Mexico to decide\n• Fugitive Slave Act\n• Slave trade ended in Washington DC\n• Texas debt paid",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two beliefs of the Republican Party.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• No spread of slavery\n• Free labour\n• Free land\n• Tariff\n• Dislike of the \"slave power\"",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two attempts at compromise in the winter of 1860 to 1861.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Crittenden plan\n• Peace convention\n• Constitutional amendment to protect slavery in the states",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three steps to war between November 1860 and April 1861.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Lincoln elected\n• South Carolina secedes\n• Confederacy set up\n• Compromise fails\n• Fort Sumter\n• Upper South leaves",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why a compromise was reached in 1850.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Clay and Webster\n• Douglas's tactics\n• Death of Taylor\n• Fear of secession\n• Moderate opinion",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Republican Party grew so quickly after 1854.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Kansas-Nebraska\n• Fall of the Whigs\n• Sumner\n• Free labour\n• Fear of the slave power",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Dred Scott ruling was so controversial.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Citizenship\n• Territories\n• Southern judges\n• Republican platform\n• Douglas's position",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why southern states left the Union after Lincoln's election.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Slavery\n• Loss of power\n• Fear of revolt\n• John Brown\n• Extremists\n• Belief in the right to leave",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The South left the Union to defend slavery and for no other reason.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: declarations, speeches of Stephens\n• Against: states' rights, honour, tariff, though linked to slavery\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following did more to increase sectional tension?\n(i) The Kansas-Nebraska Act\n(ii) The Dred Scott ruling\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Missouri line ended, Kansas, Republicans\n• (ii) No limit on slavery, Democrats divided\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y216.4": {
+  "green": [
+   {
+    "q": "Outline two advantages of the Union in 1861.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• 22 million people against 9 million\n• Industry\n• Railways\n• Navy\n• Government in place",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons for issuing the Emancipation Proclamation.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Weaken the South\n• Black recruits\n• Keep Britain out\n• Moral belief\n• Pressure from Radicals",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two problems on the Confederate home front.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Inflation\n• Food riots\n• Conscription\n• Loss of slaves\n• Quarrels over states' rights",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three turning points of the war.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Antietam, 1862\n• Emancipation, 1863\n• Gettysburg\n• Vicksburg\n• Atlanta and the election of 1864",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the war was not over quickly.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Size of the South\n• Defensive weapons\n• Poor Union generals\n• Southern morale\n• Untrained armies",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Lincoln issued the Emancipation Proclamation.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Military need\n• Slaves fleeing\n• Britain\n• Antietam\n• Belief",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Lincoln was re-elected in 1864.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Atlanta\n• Soldiers' votes\n• Divided Democrats\n• Union Party\n• Farragut and Sheridan",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Confederacy collapsed in the spring of 1865.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Losses\n• Desertion\n• Sherman\n• Blockade\n• Hunger\n• Fall of Richmond",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The North won the Civil War because of its greater resources.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: people, railways, factories, navy\n• Against: Lincoln, Grant, southern divisions, emancipation\n• Judgement: resources made victory possible, but only leadership and will turned them into victory",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following was the better war leader?\n(i) Abraham Lincoln\n(ii) Jefferson Davis\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Aims, generals, politics\n• (ii) Quarrels, no currency, states' rights\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y218.1": {
+  "green": [
+   {
+    "q": "Outline two features of the naval race.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Navy Laws\n• Dreadnought\n• Cost\n• Public feeling",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two results of the Balkan Wars.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Serbia bigger\n• Ottomans lose land\n• Albania\n• Bulgaria bitter",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two steps from the murder at Sarajevo to a European war.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Blank cheque\n• Ultimatum\n• Mobilisation\n• Belgium",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three main events of the fighting from 1914 to 1918.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Marne\n• Tannenberg\n• Gallipoli\n• Verdun\n• Somme\n• Passchendaele\n• Brest-Litovsk\n• Spring Offensive\n• Hundred Days",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Bosnian Crisis was so serious.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Serbia\n• Russia\n• Germany\n• Turkey\n• Humiliation",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the assassination of Franz Ferdinand led to war.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Austria\n• Germany\n• Russia\n• Alliances\n• Plans",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Germany gave Austria-Hungary a \"blank cheque\".",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Only ally\n• Hope for local war\n• Fear of Russia\n• Moment",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why there was stalemate on the Western Front.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Trenches\n• Machine guns\n• Artillery\n• Supply\n• Equal numbers",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Germany was responsible for the outbreak of war in 1914.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: blank cheque, Schlieffen, Weltpolitik\n• Against: Austria, Russia, Serbia, alliances\n• Judgement: others took risks too, but Germany gave support without limits and had a plan that made any war general",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following was the more important cause of the First World War?\n(i) Militarism\n(ii) Nationalism in the Balkans\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Navies, plans, mobilisation\n• (ii) Serbia, Bosnia, Sarajevo\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y218.2": {
+  "green": [
+   {
+    "q": "Outline two terms of the Treaty of Versailles.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Army\n• Land\n• Guilt\n• Reparations\n• League",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of the League of Nations in 1920.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Council\n• Assembly\n• Secretariat\n• Article 10\n• Agencies",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two terms of the Locarno Treaties.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Western borders\n• Rhineland\n• Britain and Italy guarantee\n• League entry",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three attempts to keep the peace in the years 1923 to 1935.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Dawes\n• Geneva Protocol\n• Locarno\n• Kellogg-Briand\n• Young\n• Disarmament Conference\n• Stresa",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Big Three disagreed in 1919.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• France\n• Security\n• Trade\n• Fourteen Points\n• Voters",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the League of Nations was weak from the start.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• USA\n• No army\n• Unanimity\n• Germany and Russia\n• Self-interest",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why relations between France and Germany improved after 1924.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Dawes\n• Stresemann\n• Briand\n• Locarno\n• Ruhr evacuated",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the League failed to act effectively over Manchuria.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Distance\n• USA\n• Slow report\n• Depression\n• Trade",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The League of Nations was a failure in the years 1919 to 1935.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Corfu, Manchuria, Abyssinia, disarmament\n• Against: Greece and Bulgaria, Åland, refugees, health\n• Judgement: it could settle quarrels between small states, but never one in which a great power was the aggressor",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following did more to improve international relations?\n(i) The Locarno Treaties\n(ii) The Kellogg-Briand Pact\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Borders, German entry to the League\n• (ii) Many states, no means to enforce\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y218.3": {
+  "green": [
+   {
+    "q": "Outline two steps by which Hitler broke the Treaty of Versailles.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Conscription\n• Rhineland\n• Anschluss\n• Navy\n• Poland",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two arguments for appeasement.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Fear of war\n• Rearmament\n• Empire\n• Fair claims\n• Communism",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two aims of Italian foreign policy under Mussolini.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Empire\n• Mediterranean\n• Prestige\n• Revenge for Adowa\n• Danube",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three events that led from the Rhineland to war in Europe.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 1936\n• Spain\n• Anschluss\n• Munich\n• Prague\n• Guarantee\n• Pact\n• Poland",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Britain followed a policy of appeasement.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• War memories\n• Weakness\n• Empire\n• Economy\n• Opinion",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the policy of appeasement ended in 1939.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Prague\n• Broken word\n• Poland\n• Rearmament\n• Opinion",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Nazi-Soviet Pact was signed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Stalin's fears\n• Munich\n• Poland\n• Time\n• Trade",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Stresa Front collapsed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Naval Agreement\n• Abyssinia\n• Sanctions\n• Different aims",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Appeasement was the right policy for Britain in the years 1936 to 1938.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: time, opinion\n• Against: Czechs, Rhineland, trust\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following did more to bring about war in 1939?\n(i) The Munich Agreement\n(ii) The Nazi-Soviet Pact\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Czech defences lost, Hitler encouraged\n• (ii) Two-front war avoided, Poland isolated\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y218.4": {
+  "green": [
+   {
+    "q": "Outline two reasons why Japan invaded Manchuria.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Raw materials\n• Markets\n• Army\n• Railway\n• Depression",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons why the USA and Japan came into conflict.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• China\n• Oil\n• Indochina\n• Philippines\n• Axis",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons why China was weak in the 1920s and 1930s.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Warlords\n• Civil war\n• Foreign rights\n• Poverty",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three stages of Japanese expansion from 1931 to 1941.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Mukden\n• Manchukuo\n• Leaves League\n• Beijing\n• Nanjing\n• North Indochina\n• South Indochina\n• Pearl Harbor",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why nationalism grew in Japan in the 1920s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Racial equality\n• Navy ratio\n• US immigration law\n• China\n• Economy",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why war broke out between Japan and China in 1937.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Marco Polo Bridge\n• Army\n• Chinese unity\n• Resources",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the western powers did not stop Japan before 1941.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Depression\n• Europe\n• Trade\n• Isolation\n• Navy",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Japan attacked Pearl Harbor.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Oil\n• China\n• Fleet\n• Resources\n• Failed talks",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Economic problems were the main cause of Japanese expansion in the years 1931 to 1941.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: silk, unemployment, oil, markets\n• Against: army, nationalism, weak China, weak response\n• Judgement: the slump opened the door, but the army had already chosen the direction",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following did more to bring about war between Japan and the USA?\n(i) The Japanese invasion of China\n(ii) The Japanese move into Indochina\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Long war, US sympathy\n• (ii) Oil embargo, direct threat\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
  "Y219.1": {
   "green": [
    {
@@ -4368,6 +5616,318 @@ const HISTORY_OCR_ALEVEL_WRITTEN = {
     "marks": 10,
     "tier": "red",
     "modelAnswer": "• (i) Appointments, votes at Party Congresses\n• (ii) Trotsky's pride, late alliances, silence on the Testament\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y220.1": {
+  "green": [
+   {
+    "q": "Outline two problems facing Liberal Italy in 1911.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Poverty in the south\n• Quarrel with the Church\n• Low turnout and few voters\n• Weak sense of being Italian",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two results of the invasion of Libya.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Italy gained a colony\n• High cost and long fighting with local people\n• Socialists turned to the left\n• Nationalists grew stronger",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two signs of industrial growth in Italy from 1896 to 1914.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Fiat\n• Steel\n• Electricity\n• Railways\n• Industrial triangle",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three problems faced by Italian governments from 1896 to 1915.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Adowa\n• Riots\n• Strikes\n• South\n• Church\n• Socialists\n• Nationalists\n• War debate",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Giolitti found it hard to win over the socialists.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Libya in 1911\n• Party split between reformers and revolutionaries\n• Poverty in the south\n• Troops still shot strikers",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why there was political instability in Italy in the years 1912 to 1914.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Wider vote\n• Effects of Libya\n• Gentiloni Pact\n• Giolitti's resignation\n• Red Week",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Italy joined the First World War in 1915.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Treaty of London\n• Hope of land\n• Salandra and the king\n• Street pressure\n• Fear of being left out of a peace",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why nationalism grew in Italy in the years 1911 to 1914.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Libya\n• Shame over Adowa in 1896\n• Italian speakers under Austria\n• Dislike of liberal deals\n• Business support",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Liberal State had failed to win the loyalty of the Italian people by 1914.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Church, socialists, south, emigration, Red Week\n• Against: wider vote, growth, reform, war fever for Libya\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following was the greater threat to Liberal Italy by 1915?\n(i) Socialism\n(ii) Nationalism\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Strikes, Red Week, split\n• (ii) Libya, intervention, contempt for parliament\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y220.2": {
+  "green": [
+   {
+    "q": "Outline two reasons for social discontent in Italy in 1919 and 1920.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• High prices\n• Unemployed ex-soldiers\n• Peasants wanted the land that they had been promised\n• Strikes and occupations",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two weaknesses of Italian governments from 1919 to 1922.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Short-lived coalitions\n• PSI would not take part\n• Failure to act against violence\n• Loss of face over Fiume",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two effects of the Acerbo Law.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Largest list gained two thirds of seats\n• Fascists and allies won 374 seats in 1924\n• Opposition too small to matter",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three groups that supported fascism by 1922.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Landowners\n• Shopkeepers and clerks\n• Ex-soldiers\n• Students\n• Some industrialists",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Italian army was defeated at Caporetto.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• German help for Austria and new tactics\n• Tired and badly treated soldiers\n• Cadorna's poor planning\n• No reserves",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why fascism grew quickly in the years 1920 to 1922.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Fear of the left\n• Money from landowners\n• Squadrismo\n• Move to the right\n• Giolitti's list",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Mussolini was appointed prime minister in October 1922.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Threat of the March\n• King's decision\n• Weak liberals\n• Support from elites\n• Failure of the August strike",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Matteotti crisis did not bring Mussolini down.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Aventine Secession left parliament\n• King did not act\n• Fear of socialism\n• Pope's attitude\n• Pressure from the ras for tougher action",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The First World War was the main reason for Mussolini's rise to power.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: debt, mutilated victory, violence, returning soldiers\n• Against: older weaknesses, fear of socialism, mistakes of 1922\n• Judgement: war turned weakness into crisis, but liberal leaders chose to let Mussolini use it",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following did more to bring Mussolini to power?\n(i) The fear of socialism\n(ii) The weakness of liberal governments\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Red years, squads, landowners\n• (ii) Coalitions, Facta, king\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y220.3": {
+  "green": [
+   {
+    "q": "Outline two methods of propaganda used by the fascist regime.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Radio and newsreels\n• Control of the press\n• Rallies and sport\n• Posters and slogans about the Duce",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two terms of the Lateran Pacts.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Vatican City became independent\n• Money paid to the Pope\n• Catholicism the state religion\n• Religious teaching in schools",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two groups that kept some independence under fascism.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• The monarchy\n• The Church\n• The army\n• Large industrialists",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three economic \"battles\" and policies of the regime.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Battle for the Lira\n• Battle for Grain\n• Battle for Births\n• Draining marshes\n• Autarky after 1935",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why most Italians accepted the fascist regime by 1929.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Propaganda\n• Repression\n• Lateran Pacts\n• OND\n• Order after years of unrest",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Battle for Grain had mixed results.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Imports of wheat cut by three quarters\n• Higher bread prices\n• Wrong land used\n• Loss of exports\n• Prestige",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Mussolini wanted good relations with the Church.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Catholic majority\n• Prestige\n• End of the quarrel since 1870\n• Weaken the Popolari\n• Support from conservatives",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why conservative elites supported the regime.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Order and no strikes\n• Kept land and firms\n• King kept his throne\n• Fear of socialism\n• Prestige abroad",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Fascist Italy was a totalitarian state.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: one party, youth, press, police\n• Against: king, Church, elites, private life\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following did more to keep Mussolini in power?\n(i) Propaganda\n(ii) Repression\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Cult, radio, youth\n• (ii) OVRA, Tribunal, confino\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y220.4": {
+  "green": [
+   {
+    "q": "Outline two foreign policy successes of Mussolini before 1934.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Fiume gained in 1924\n• Influence over Albania\n• Locarno in 1925\n• Seen as a statesman",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two results of the invasion of Abyssinia.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Italian empire declared in May 1936\n• League sanctions\n• Stresa Front broken\n• Closer links with Germany",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two military failures of Italy in 1940 and 1941.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Poor attack on France\n• Defeat in Greece\n• Losses in North Africa\n• Ships sunk at Taranto",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three stages in the growth of the alliance between Italy and Germany.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Abyssinia\n• Axis, 1936\n• Anti-Comintern Pact, 1937\n• Anschluss accepted, 1938\n• Pact of Steel, 1939",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Stresa Front collapsed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Invasion of Abyssinia\n• Anglo-German Naval Agreement\n• Sanctions\n• Italy's turn to Germany",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Italy moved closer to Germany in the years 1936 to 1939.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Isolation after Abyssinia\n• Spain\n• Shared ideas\n• Trade in coal\n• Belief that the West was weak",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Mussolini invaded Abyssinia in 1935.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Prestige\n• Adowa\n• Settlers and raw materials\n• Belief that Britain and France agreed\n• Depression at home",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Mussolini did not enter the war in 1939.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Army not ready\n• Lack of raw materials\n• Public against it\n• King and Ciano against it",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Mussolini's foreign policy was a complete failure in the years 1922 to 1943.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Spain, Axis, Greece, Africa, loss of empire\n• Against: Corfu, Fiume, Locarno, Stresa, Abyssinia at home\n• Judgement: early gains in prestige were real, but they encouraged ambitions that Italy could not afford",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following did more to push Italy towards Germany?\n(i) The invasion of Abyssinia\n(ii) The Spanish Civil War\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Sanctions, Stresa broken\n• (ii) Fighting side by side, cost\n• Judgement",
     "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
    }
   ]

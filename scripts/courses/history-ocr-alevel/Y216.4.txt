@@ -1,0 +1,28 @@
+# The Civil War
+## green
+@history-aqa-alevel/2J.4.green 1-15,18
+At which battle in Tennessee in April 1862 did Grant suffer heavy losses but hold his ground? | Shiloh | Antietam | Bull Run | Chickamauga
+Which British ship was stopped by the US Navy in 1861 to seize two Confederate agents? | The Trent | The Alabama | The Merrimack | The Monitor
+Where did Grant and Lee fight in dense woods in May 1864? | The Wilderness | Cemetery Ridge | Seminary Hill | The Shenandoah Valley
+Which Confederate general, known as "Stonewall", died after Chancellorsville? | Thomas Jackson | Robert E. Lee | James Longstreet | Jeb Stuart
+## amber
+@history-aqa-alevel/2J.4.amber 1-7,9-17,20
+Why was the Trent affair of 1861 dangerous for the Union? | It could have brought Britain into the war until Lincoln let the agents go | It could have ended the blockade until France sent a fleet to the Gulf coast | It could have cost Lincoln the election until he dismissed his chief admiral | It could have led Canada to join the South until its border had been closed
+Why did the blockade matter more as the war went on? | The Union navy grew, southern ports were taken and trade fell sharply | The Union navy shrank, but southern ships refused to leave their ports | The Confederate navy won control of the coast but had no cotton to sell | The Confederate ports were moved inland and could not be used by Britain
+What was shown by the fighting in the Wilderness in 1864? | Grant would go on attacking despite his losses, which Lee could not replace | Grant would retreat after each defeat, just as earlier generals had done | Lee could still invade the North, since his army had doubled in its size | Lee had lost the wish to fight, since he offered to surrender after a day
+## red
+@history-aqa-alevel/2J.4.red 1-10
+## w-green
+@history-aqa-alevel/2J.4.w-green 1-4
+## w-amber
+@history-aqa-alevel/2J.4.w-amber 1-4
+## w-red
+E25 | The North won the Civil War because of its greater resources. | For: people, railways, factories, navy; Against: Lincoln, Grant, southern divisions, emancipation; Judgement: resources made victory possible, but only leadership and will turned them into victory
+W10 | Which of the following was the better war leader? ~ Abraham Lincoln ~ Jefferson Davis | (i) Aims, generals, politics; (ii) Quarrels, no currency, states' rights; Judgement
+## practice
+@history-aqa-alevel/2J.4.practice 1-3,5,7-11,12-17
+W10 | Which of the following was the more important Union victory? ~ Gettysburg ~ Vicksburg | (i) Lee stopped; (ii) Mississippi, South divided; Judgement
+W10 | Which of the following was the better general? ~ Robert E. Lee ~ Ulysses S. Grant | (i) Chancellorsville, losses; (ii) Vicksburg, 1864 strategy; Judgement
+W10 | Which of the following did more to defeat the South? ~ The naval blockade ~ Sherman's march through Georgia | (i) Trade, prices; (ii) Railways, morale; Judgement
+W10 | Which of the following had the greater effect on the war? ~ The Battle of Antietam ~ The election of 1864 | (i) Proclamation, Britain stays out; (ii) War to the end; Judgement
+W10 | Which of the following did more to help the Union? ~ The Emancipation Proclamation ~ The neutrality of Britain and France | (i) Soldiers, moral cause; (ii) No recognition, blockade holds; Judgement
