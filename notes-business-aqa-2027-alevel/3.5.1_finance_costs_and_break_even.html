@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 3.5.1 — Finance, Costs and Break-even</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.5.1 Finance, Costs and Break-even</h1>
+<p class="spec-ref">AQA A-level Business Studies (7132, exams in 2027) &mdash; Papers 1, 2 and 3 (spec sections 3.5.1 to 3.5.3)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know where businesses get money from, how costs behave, and how to use <strong>break-even analysis</strong> to make decisions.</p>
+
+<h2>1. Financial objectives</h2>
+
+<p>A <strong>financial objective</strong> is a target for money, such as:</p>
+
+<ul>
+    <li>a level of revenue, cost or profit</li>
+    <li>a level of cash</li>
+    <li>a limit on borrowing</li>
+    <li>a <strong>return on investment</strong>: profit from an investment ÷ its cost × 100</li>
+</ul>
+
+<p>Targets give the business focus and let it compare results with plans. They depend on what the owners want, the state of the economy, what rivals do and how much money the business has.</p>
+
+<h2>2. Sources of finance</h2>
+
+<h3>Internal sources</h3>
+
+<table>
+    <tr><th>Source</th><th>Benefits</th><th>Drawbacks</th></tr>
+    <tr><td><strong>Owners' money</strong></td><td>No interest, keeps control</td><td>Limited, and puts savings at risk</td></tr>
+    <tr><td><strong>Retained profit</strong></td><td>No interest, no repayment</td><td>Less for dividends, and new firms have none</td></tr>
+    <tr><td><strong>Sale of assets</strong></td><td>Turns unused items into cash</td><td>The asset is gone, and it may sell cheaply</td></tr>
+</table>
+
+<h3>External sources</h3>
+
+<table>
+    <tr><th>Source</th><th>Best for</th><th>Benefits</th><th>Drawbacks</th></tr>
+    <tr><td><strong>Overdraft</strong></td><td>A few weeks</td><td>Flexible</td><td>High interest, and can be withdrawn at any time</td></tr>
+    <tr><td><strong>Trade credit</strong></td><td>Buying stock</td><td>Often free</td><td>Miss a payment and trust is lost</td></tr>
+    <tr><td><strong>Bank loan</strong></td><td>Assets that last</td><td>Fixed payments, keeps control</td><td>Interest, and may need security</td></tr>
+    <tr><td><strong>Share capital</strong></td><td>Large, long-term plans</td><td>No repayment</td><td>Shares profit and control</td></tr>
+    <tr><td><strong>Venture capital</strong></td><td>Risky firms that may grow fast</td><td>Large sums and advice</td><td>Investors want a large share</td></tr>
+    <tr><td><strong>Crowdfunding</strong></td><td>New ideas with public appeal</td><td>Tests demand and builds support</td><td>May fail to reach the target</td></tr>
+    <tr><td><strong>Debt factoring</strong></td><td>Firms that sell on credit</td><td>Quick cash from unpaid invoices</td><td>The factor keeps a fee</td></tr>
+</table>
+
+<h3>How to choose</h3>
+
+<p>Match the source to the use. Short-term needs suit short-term finance. Then ask about <strong>cost, control, risk, amount</strong> and <strong>time</strong>. A new firm with no assets has fewer choices than an old one with a building.</p>
+
+<div class="exam-tip">In an exam, reject the unsuitable sources quickly and compare the two that are realistic for this business.</div>
+
+<h2>3. Costs</h2>
+
+<ul>
+    <li><strong>Fixed costs</strong> stay the same when output changes, such as rent and managers' salaries.</li>
+    <li><strong>Variable costs</strong> change with output, such as materials.</li>
+    <li><strong>Total costs</strong> = fixed costs + variable costs</li>
+    <li><strong>Unit cost</strong> = total costs ÷ output</li>
+</ul>
+
+<p>Unit cost falls as output rises, because fixed costs are spread over more units.</p>
+
+<h2>4. Contribution and break-even</h2>
+
+<div class="definition">
+    <strong>Contribution</strong> is what each sale adds towards fixed costs, and then towards profit.
+</div>
+
+<ul>
+    <li>Contribution per unit = selling price − variable cost per unit</li>
+    <li>Total contribution = contribution per unit × units sold</li>
+    <li>Profit = total contribution − fixed costs</li>
+    <li><strong>Break-even output</strong> = fixed costs ÷ contribution per unit</li>
+    <li><strong>Margin of safety</strong> = actual output − break-even output</li>
+</ul>
+
+<p><strong>Worked example.</strong> <em>A mug maker has fixed costs of £24,000. Mugs sell for £10 and have a variable cost of £4. It sells 5,000 a year.</em></p>
+
+<div class="answer">
+    <p>Contribution per unit = £10 − £4 = £6</p>
+    <p>Break-even output = £24,000 ÷ £6 = 4,000 mugs</p>
+    <p>Margin of safety = 5,000 − 4,000 = 1,000 mugs</p>
+    <p>Profit = (5,000 × £6) − £24,000 = £6,000</p>
+</div>
+
+<p>Check: 1,000 mugs above break-even × £6 = £6,000. The two answers agree.</p>
+
+<p>For a <strong>target profit</strong>, add it to fixed costs. A profit of £12,000 needs (£24,000 + £12,000) ÷ £6 = 6,000 mugs.</p>
+
+<h3>The chart</h3>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 620 380" style="width:100%;max-width:620px;height:auto" role="img" aria-label="A break-even chart" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<line x1="60" y1="20" x2="60" y2="335" stroke="#1f2937" stroke-width="2"/><line x1="60" y1="335" x2="600" y2="335" stroke="#1f2937" stroke-width="2"/><text x="330" y="370" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Output (units)</text><text transform="translate(22 177.5) rotate(-90)" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Costs and revenue (£)</text><line x1="60" y1="235" x2="560" y2="235" stroke="#9ca3af" stroke-width="2.5"/><line x1="60" y1="235" x2="560" y2="110" stroke="#b91c1c" stroke-width="2.5"/><line x1="60" y1="335" x2="560" y2="35" stroke="#1e40af" stroke-width="2.5"/><text x="566" y="228" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937">Fixed costs</text><text x="566" y="150" text-anchor="end" font-size="13" font-weight="700" fill="#b91c1c">Total costs</text><text x="500" y="45" text-anchor="middle" font-size="13" font-weight="700" fill="#1e40af">Revenue</text><circle cx="346" cy="163.5" r="5" fill="#1f2937"/><line x1="346" y1="163" x2="346" y2="335" stroke="#1f2937" stroke-width="1.5" stroke-dasharray="5 4"/><line x1="470" y1="89" x2="470" y2="335" stroke="#1f2937" stroke-width="1.5" stroke-dasharray="5 4"/><text x="346" y="350" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2937">Break-even</text><text x="470" y="350" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2937">Actual output</text><line x1="350" y1="315" x2="466" y2="315" stroke="#15803d" stroke-width="2"/><text x="408" y="308" text-anchor="middle" font-size="12" font-weight="700" fill="#15803d">Margin of safety</text><text x="180" y="295" text-anchor="middle" font-size="13" font-weight="700" fill="#b91c1c">Loss</text><text x="512" y="102" text-anchor="middle" font-size="13" font-weight="700" fill="#15803d">Profit</text>
+</svg></div>
+
+<p>To draw it: start revenue at zero, draw fixed costs as a flat line, and start total costs from the fixed cost level. Break-even is where total costs and revenue cross.</p>
+
+<table>
+    <tr><th>Change</th><th>Effect on the chart</th><th>Break-even output</th></tr>
+    <tr><td>Price rises</td><td>Revenue line is steeper</td><td>Falls</td></tr>
+    <tr><td>Variable cost rises</td><td>Total cost line is steeper</td><td>Rises</td></tr>
+    <tr><td>Fixed costs rise</td><td>Both cost lines move up</td><td>Rises</td></tr>
+</table>
+
+<h3>How useful is it?</h3>
+
+<p><strong>Strengths:</strong> it is quick and clear, it lets managers ask "what if?", and lenders like to see it.</p>
+
+<p><strong>Limits:</strong></p>
+
+<ul>
+    <li>It assumes that everything made is sold, at one price.</li>
+    <li>Costs may not be straight lines. Bulk buying can cut variable cost.</li>
+    <li>It is hard to use when a firm has many products.</li>
+    <li>It is only as good as its figures, and it does not predict demand.</li>
+</ul>
+
+<h2>5. Weighing up a decision</h2>
+
+<p><em>A café breaks even at 420 customers a week and now serves 450. The owner wants to move to a larger site, where break-even would be 700. Should the owner move?</em></p>
+
+<p><strong>For:</strong> If the café is often full, it is turning people away. A larger site could serve more customers and earn a higher profit once it passes 700.</p>
+
+<p><strong>Against:</strong> The present margin of safety is only 30 customers, or under 7%. The move needs 250 more customers a week just to stop making a loss. Higher fixed costs must be paid even in a quiet month.</p>
+
+<p><strong>Judgement:</strong> The owner should not move until there is clear evidence of demand, such as queues or orders that have to be refused. Longer opening hours or takeaway orders could raise sales at the present site first. Break-even shows how large the risk is, but it can't say how many customers will come.</p>
+
+<h2>6. Common mistakes</h2>
+
+<ul>
+    <li>Dividing by price and not by contribution when you work out break-even.</li>
+    <li>Giving break-even as a sum of money when the question asks for units.</li>
+    <li>Rounding down. If the answer is 437.5 units, the firm needs 438.</li>
+    <li>Suggesting retained profit for a business that has only just started.</li>
+    <li>Forgetting that a firm may use more than one source of finance at once, such as a loan for a van and an overdraft for daily bills.</li>
+    <li>Leaving out units. Write "500 meals a week" and not only "500".</li>
+    <li>Saying that a lower break-even point means a higher profit. It means that fewer sales are needed before profit starts, but profit still depends on how much is sold.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you match three sources of finance to three different needs?</li>
+    <li>Can you calculate contribution, break-even, margin of safety and profit?</li>
+    <li>Can you say what happens to break-even when price or costs change?</li>
+    <li>Can you give three limits of break-even analysis?</li>
+</ul>
+
+</div>
+</body>
+</html>

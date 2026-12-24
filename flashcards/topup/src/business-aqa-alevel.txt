@@ -1,0 +1,739 @@
+deck: Business Studies|AQA|alevel
+# AQA A-level Business Studies (7138, exams from 2028).
+# Made by scripts/build-course.js from scripts/courses/business-aqa-alevel/.
+
+## 3.1.1
+What is the formula for profit? ~~ Total revenue − total costs.
+What is the formula for total revenue? ~~ Selling price × quantity sold.
+What is the formula for added value? ~~ Selling price − cost of bought-in inputs.
+What does SMART stand for? ~~ Specific, measurable, achievable (or agreed), realistic and time-specific.
+Give four common business objectives. ~~ Any four of: survival, profit, growth, cash flow, market share, social and ethical objectives.
+What is the difference between a mission and an objective? ~~ A mission is the overall purpose; an objective is a measurable target that helps to achieve it.
+What is "opportunity cost"? ~~ The next best option given up when a choice is made.
+What is a "non-financial motive" for starting a business? ~~ Wanting independence.
+What is "competitiveness"? ~~ How well a business does against its rivals.
+What is an entrepreneur? ~~ Someone who takes a risk to start and run a business.
+What is a "mission statement"? ~~ A short statement of why the business exists.
+What is a business "objective"? ~~ A target that the business aims to reach.
+What does the "M" in SMART stand for? ~~ Measurable.
+What does the "T" in SMART stand for? ~~ Time-specific.
+How is profit calculated? ~~ Total revenue minus total costs.
+What is "revenue"? ~~ Income from selling goods or services.
+What is a "fixed cost"? ~~ A cost that does not change with output.
+Which objective matters most to many new businesses in their first year? ~~ Survival.
+What is a "social objective"? ~~ An aim to benefit people or the community.
+What is the main purpose of a business plan? ~~ To set out how the business will meet its aims.
+What is a "financial motive" for starting a business? ~~ Wanting to earn a higher income.
+What does "growth" mean as a business objective? ~~ Increasing the size of the business.
+What is meant by "added value"? ~~ The difference between the price and the cost of bought-in inputs.
+What is a "business opportunity"? ~~ A chance to meet a need that customers have.
+What are "total costs"? ~~ Fixed costs plus variable costs.
+Why might a new restaurant put cash flow ahead of profit as an objective? ~~ It must pay its bills now, even if profit comes later.
+Which decision shows opportunity cost? ~~ A shop buys a van, so it can't afford a new till.
+How might a mission statement help a business? ~~ It gives staff a shared sense of purpose.
+Why might a bank ask to see a business plan before giving a loan? ~~ To judge whether the loan can be repaid.
+Why can objectives change over time? ~~ Conditions such as the economy or rivals change.
+
+## 3.1.2
+What is the formula for market capitalisation? ~~ Current share price × number of shares issued.
+What is the formula for dividend per share? ~~ Total dividends ÷ number of shares issued.
+What is the difference between Ltd and plc? ~~ An Ltd sells shares privately; a plc can sell shares to the public on a stock exchange. Both have limited liability.
+Name five external stakeholder groups. ~~ Any five of: customers, suppliers, lenders, government, local community, pressure groups.
+How should a business treat a stakeholder with high power and high interest? ~~ Manage closely: involve them in decisions.
+How should a business treat a stakeholder with high power and low interest? ~~ Keep satisfied: meet their needs without too much detail.
+What do the two axes of a stakeholder map show? ~~ Power and interest.
+What is a "worker co-operative"? ~~ A business owned and run by its employees.
+How is dividend yield calculated? ~~ Dividend per share ÷ share price × 100.
+What is a "sole trader"? ~~ A business owned by one person.
+What does "unlimited liability" mean? ~~ Owners are personally responsible for business debts.
+What does "limited liability" mean? ~~ Owners can lose only what they have invested.
+What does "Ltd" after a name show? ~~ It is a private limited company.
+Where can shares in a public limited company be bought? ~~ On a stock exchange.
+What is a "dividend"? ~~ A share of profit paid to shareholders.
+What is a "shareholder"? ~~ A part owner of a company.
+How is market capitalisation calculated? ~~ Share price × number of shares.
+What is a "social enterprise"? ~~ A business that trades to meet a social aim.
+What is the "public sector"? ~~ Organisations owned and run by the state.
+What is a "stakeholder"? ~~ Anyone with an interest in a business.
+What do suppliers usually want from a business? ~~ To be paid on time.
+What do customers usually want from a business? ~~ Good quality at a fair price.
+What is "ordinary share capital"? ~~ Money raised by selling shares.
+What does "stakeholder conflict" mean? ~~ Groups want different things from a business.
+Why might a sole trader change to a private limited company? ~~ To protect personal possessions from business debts.
+Why might a family firm avoid becoming a plc? ~~ It could lose control to outside shareholders.
+Which event is most likely to make a company's share price fall? ~~ It warns that profit will be lower than expected.
+Why might a falling share price matter to managers? ~~ The company is easier for a rival to take over.
+Why do people buy shares? ~~ To receive dividends and gain if the price rises.
+Which group would gain most from a decision to build a new factory in a town with high unemployment? ~~ Local job seekers.
+
+## 3.1.3A
+Give three methods of primary research. ~~ Any three of: surveys, interviews, focus groups, observation, product trials.
+Give three sources of secondary research. ~~ Any three of: government statistics, market reports, newspapers, rivals' websites, the firm's own past records.
+What is the difference between random and stratified sampling? ~~ Random: everyone has an equal chance. Stratified: the sample keeps the same proportions of groups as the population.
+What does correlation NOT prove? ~~ That one variable causes the other.
+Primary or secondary: a firm runs its own survey. ~~ Primary research.
+What is "market mapping" used for? ~~ Showing how brands compare on two features.
+What does a "positive correlation" mean? ~~ Two variables rise together.
+What is "primary research"? ~~ Collecting new data for a specific purpose.
+What is "secondary research"? ~~ Using data that already exists.
+What is "quantitative data"? ~~ Data in the form of numbers.
+What is "qualitative data"? ~~ Data about opinions and reasons.
+What is a "sample"? ~~ A small group chosen to represent a larger one.
+What is a "random sample"? ~~ Everyone has an equal chance of being chosen.
+What is a "focus group"? ~~ A small group that discusses a product in depth.
+What is "sample bias"? ~~ The sample does not represent the population.
+What is the main purpose of market research? ~~ To find out what customers need and want.
+What is a "population" in market research? ~~ All the people that the research is about.
+Which is a common drawback of secondary research? ~~ It may be out of date.
+Which is a common drawback of primary research? ~~ It can be slow and costly.
+What is an "open question" in a survey? ~~ One that people answer in their own words.
+What is "observation" as a research method? ~~ Watching how customers behave.
+What is a "questionnaire"? ~~ A set of questions given to many people.
+What is a "market report"? ~~ A published study of a whole market.
+What does a wide confidence interval suggest? ~~ The estimate is not very precise.
+Why would a larger sample usually give better results? ~~ It is more likely to represent the population.
+Why might customers give untrue answers in a survey about healthy eating? ~~ They want to give a good impression.
+What is the main benefit of testing a product in one town first? ~~ Problems can be found before a costly full launch.
+Which is an advantage of using loyalty card data? ~~ It shows what customers actually buy.
+Which business would gain most from primary research? ~~ One that is launching a completely new product.
+Why might a business use both primary and secondary research? ~~ Existing data gives background, and new data fills the gaps.
+
+## 3.1.3B
+What is the formula for price elasticity of demand? ~~ % change in quantity demanded ÷ % change in price.
+What is the formula for income elasticity of demand? ~~ % change in quantity demanded ÷ % change in income.
+What is the formula for market share? ~~ Sales of one business ÷ total market sales × 100.
+What is the formula for market growth? ~~ Change in the size of the market ÷ original size × 100.
+What happens to revenue if price rises and demand is inelastic? ~~ Revenue rises.
+What happens to revenue if price rises and demand is elastic? ~~ Revenue falls.
+Elastic or inelastic: demand for a product with many close substitutes. ~~ Elastic.
+What is a "marketing objective"? ~~ A target for the marketing function.
+What is "brand loyalty"? ~~ Customers keep buying the same brand.
+What is a "C2C" market? ~~ Consumers sell to other consumers.
+What is a "market"? ~~ Where buyers and sellers of a product meet.
+What is "market share"? ~~ One firm's sales as a percentage of the total market.
+What is "market size"? ~~ The total sales of all firms in a market.
+What is "market growth"? ~~ The percentage change in the size of a market.
+What is "demand"? ~~ The amount customers are willing and able to buy.
+What does price elasticity of demand (PED) measure? ~~ How demand responds to a change in price.
+What does income elasticity of demand (YED) measure? ~~ How demand responds to a change in income.
+Which product is likely to have the most price inelastic demand? ~~ Petrol.
+What does "B2B" mean? ~~ A business sells to other businesses.
+What does "B2C" mean? ~~ A business sells to consumers.
+What is the difference between sales volume and sales value? ~~ Volume is units sold, and value is money received.
+What is "seasonal demand"? ~~ Demand that changes at certain times of the year.
+What is a "luxury good" in terms of income elasticity? ~~ Demand rises faster than income.
+What is an "inferior good"? ~~ One that people buy less of as incomes rise.
+What is "competition" in a market? ~~ Rivalry between firms for the same customers.
+Which change would make demand for a brand more price inelastic? ~~ Building strong customer loyalty.
+Why does it matter to a firm that its market is shrinking? ~~ It can grow only by taking sales from rivals.
+Which product is likely to have a negative income elasticity? ~~ Supermarket basic noodles.
+Which is the best example of a marketing objective? ~~ Raise market share from 8% to 10% in two years.
+Why is a fast-growing market attractive to a business? ~~ Sales can rise without taking them from rivals.
+
+## 3.1.3C
+Name the stages of the product life cycle in order. ~~ Development, introduction, growth, maturity and decline.
+Name the four parts of the Boston Matrix. ~~ Stars, cash cows, question marks and dogs.
+Give three extension strategies. ~~ Any three of: rebranding, new features, new advertising, a lower price, new uses, new markets.
+Name four ways to segment a market. ~~ Demographic, geographic, behavioural, and by income or lifestyle.
+What is the difference between niche and mass markets? ~~ Niche: small, special needs, higher price. Mass: large, similar needs, lower price and unit cost.
+What is a "question mark" in the Boston Matrix? ~~ Low share in a fast-growing market.
+What is "positioning"? ~~ How customers see a product compared with rivals.
+What is "psychographic segmentation"? ~~ Grouping customers by values and lifestyle.
+What is "market segmentation"? ~~ Dividing a market into groups of similar customers.
+Which is an example of demographic segmentation? ~~ By age.
+Which is an example of geographic segmentation? ~~ By region.
+What is a "target market"? ~~ The group of customers that a product is aimed at.
+What is a "niche market"? ~~ A small part of a market with special needs.
+What is a "mass market"? ~~ A large market for products with wide appeal.
+What does "USP" stand for? ~~ Unique selling point.
+What is the first stage of the product life cycle after launch? ~~ Introduction.
+What is an "extension strategy"? ~~ Action to keep a product's sales from falling.
+What is a "product portfolio"? ~~ All the products that a business sells.
+What is "product differentiation"? ~~ Making a product stand out from its rivals.
+What is "new product development"? ~~ Creating a product and bringing it to market.
+What usually happens to sales in the decline stage? ~~ They fall.
+Why can a niche business often charge a high price? ~~ It has few rivals that meet the same need.
+What is the main danger of depending on one niche product? ~~ A fall in demand could end the business.
+Why is cash flow often negative in the introduction stage? ~~ Launch costs are high while sales are still low.
+Which action would best suit a product in the growth stage? ~~ Make sure that there is enough stock to meet demand.
+Which is the best reason to segment a market? ~~ Marketing can be matched to each group's needs.
+Why might a mass-market firm have lower unit costs than a niche firm? ~~ It produces on a much larger scale.
+Why do many new products fail? ~~ They do not offer enough that customers value.
+Which product is most likely to have a short life cycle? ~~ A toy linked to a new film.
+Which is an example of targeting by income? ~~ A supermarket offers a "finest" range and a value range.
+
+## 3.1.3D
+What is the formula for conversion rate? ~~ Number of buyers ÷ number of visitors × 100.
+Name the elements of the 4Ps. ~~ Product, price, place and promotion.
+What is the difference between skimming and penetration? ~~ Skimming starts high and falls later. Penetration starts low to win share.
+What is the formula for a cost-plus price? ~~ Unit cost × (1 + mark-up %).
+Give four methods of promotion. ~~ Any four of: advertising, social media, sales promotion, sponsorship, personal selling, public relations.
+What does "SEO" aim to do? ~~ Move a website higher in search results.
+What is "click-through rate"? ~~ The share of people who see a link and click it.
+What is "price skimming"? ~~ Launching at a high price and lowering it later.
+What is "penetration pricing"? ~~ Launching at a low price to win market share.
+What is "dynamic pricing"? ~~ Changing prices as demand changes.
+What is "cost-plus pricing"? ~~ Adding a mark-up to the cost of each unit.
+What is the "promotional mix"? ~~ The range of methods used to promote a product.
+What is a "brand"? ~~ A name or image that sets a product apart.
+What is "sponsorship"? ~~ Paying to link a brand with an event or team.
+What is a "distribution channel"? ~~ The route a product takes to reach the customer.
+What does a wholesaler do? ~~ Buys in bulk and sells smaller amounts to shops.
+What is "e-commerce"? ~~ Buying and selling online.
+What is "multi-channel distribution"? ~~ Selling through more than one route.
+What is "viral marketing"? ~~ Content that people share quickly with others.
+What are the four Ps? ~~ Product, price, place, promotion.
+What is an "influencer"? ~~ Someone whose followers trust their opinions.
+What is "direct selling"? ~~ A maker sells straight to its customers.
+What is a "sales promotion"? ~~ A short-term offer to encourage buying.
+What is an "own-label" product? ~~ One sold under the retailer's own brand.
+What is "personal selling"? ~~ Staff deal face to face with possible buyers.
+What is a business most likely to gain from a CRM system? ~~ A record of each customer's contacts and orders.
+Which product best suits price skimming? ~~ A games console with new technology.
+Why might penetration pricing fail? ~~ Customers may leave when the price goes up.
+Why is cost-plus pricing sometimes a poor choice? ~~ It ignores what customers are willing to pay.
+Why might a small firm sell through a large online marketplace? ~~ It reaches many customers without building its own site.
+
+## 3.1.4A
+What is the formula for contribution per unit? ~~ Selling price − variable cost per unit.
+What is the formula for break-even output? ~~ Fixed costs ÷ contribution per unit.
+What is the formula for the margin of safety? ~~ Actual output − break-even output.
+What is the formula for total contribution? ~~ Contribution per unit × units sold (or revenue − total variable costs).
+What is the formula for the output needed for a target profit? ~~ (Fixed costs + target profit) ÷ contribution per unit.
+Give three internal sources of finance. ~~ Retained profit, sale of assets and the owners' own money.
+Give four external sources of finance. ~~ Any four of: loan, overdraft, share capital, venture capital, crowdfunding, trade credit.
+What is a "business angel"? ~~ A wealthy person who invests their own money in a business.
+What is an "overdraft"? ~~ Taking more from a bank account than is in it, up to a limit.
+What is "retained profit"? ~~ Profit kept in the business for future use.
+What is "trade credit"? ~~ Buying from a supplier now and paying later.
+What is "venture capital"? ~~ Investment in a growing, risky business in return for shares.
+What is "crowdfunding"? ~~ Raising small amounts from many people online.
+What is an "internal source of finance"? ~~ Money that comes from within the business.
+What is the "break-even point"? ~~ The output where total revenue equals total costs.
+How is contribution per unit calculated? ~~ Selling price − variable cost per unit.
+How is break-even output calculated? ~~ Fixed costs ÷ contribution per unit.
+What is the "margin of safety"? ~~ Actual output minus break-even output.
+How is total contribution calculated? ~~ Contribution per unit × units sold.
+How can profit be found from total contribution? ~~ Total contribution − fixed costs.
+What is "share capital"? ~~ Money raised by selling part-ownership of a company.
+What is a benefit of a loan compared with selling shares? ~~ The owners keep full control.
+Which cost will rise most directly when output rises? ~~ Raw materials.
+What is "sale of assets" as a source of finance? ~~ Selling things that the business owns.
+What happens to break-even output if price rises and costs stay the same? ~~ It falls.
+What happens to break-even output if rent goes up? ~~ It rises.
+What happens to the total revenue line on a break-even chart if price rises? ~~ It becomes steeper.
+Which source best suits a business that needs £500 for ten days? ~~ An overdraft.
+Which source best suits buying a building for £2m? ~~ A long-term loan.
+Why might a new business find it hard to get a bank loan? ~~ It has no trading record to show.
+
+## 3.1.4B
+What is the formula for net cash flow? ~~ Cash inflows − cash outflows.
+What is the formula for the closing balance? ~~ Opening balance + net cash flow.
+What is the formula for gross profit margin? ~~ Gross profit ÷ revenue × 100.
+What is the formula for operating profit margin? ~~ Operating profit ÷ revenue × 100.
+What is the formula for the profit for the year margin? ~~ Profit for the year ÷ revenue × 100.
+Is spending less than budgeted favourable or adverse? ~~ Favourable, because it raises profit.
+Give four ways to improve cash flow. ~~ Any four of: chase late payers, offer early payment discounts, delay paying suppliers, arrange an overdraft, use debt factoring, hold less stock, lease and do not buy.
+What is "zero-based budgeting"? ~~ Every item of spending must be justified from scratch.
+What is a "budget"? ~~ A financial plan for a future period.
+What is a "variance"? ~~ The difference between a budgeted and an actual figure.
+What is a "favourable variance"? ~~ One that makes profit higher than planned.
+What is an "adverse variance"? ~~ One that makes profit lower than planned.
+What is "cash flow"? ~~ Money moving into and out of a business.
+What is "net cash flow"? ~~ Cash inflows minus cash outflows.
+What is the "closing balance" in a cash flow forecast? ~~ Opening balance plus net cash flow.
+What is a "cash flow forecast"? ~~ A prediction of money coming in and going out.
+What are "receivables"? ~~ Money owed to the business by customers.
+What are "payables"? ~~ Money owed by the business to suppliers.
+How is gross profit calculated? ~~ Revenue − cost of sales.
+How is operating profit calculated? ~~ Gross profit − operating expenses.
+How is gross profit margin calculated? ~~ Gross profit ÷ revenue × 100.
+What is the difference between profit and profitability? ~~ Profit is a sum of money, and profitability compares it with sales.
+What is "profit for the year"? ~~ Profit after all costs, interest and tax.
+What does "liquidity" mean? ~~ The ability to pay short-term debts.
+Why do businesses set budgets? ~~ To control spending and plan ahead.
+Which action would improve cash flow most quickly? ~~ Asking customers to pay on delivery.
+Why might giving longer credit to customers raise profit but harm cash flow? ~~ Sales rise, but the money arrives later.
+Why might a budget demotivate staff? ~~ It was set at a level that they can't reach.
+Which business is most likely to have uneven cash flow over a year? ~~ A firework shop.
+Which would raise profitability without changing sales? ~~ Finding a cheaper supplier of the same quality.
+
+## 3.1.4C
+What is the formula for the acid test ratio? ~~ (Current assets − inventory) ÷ current liabilities.
+What is the formula for the current ratio? ~~ Current assets ÷ current liabilities.
+What is the formula for ROCE? ~~ Operating profit ÷ capital employed × 100.
+What is the formula for capital employed? ~~ Total equity + non-current liabilities.
+What is the formula for gearing? ~~ Non-current liabilities ÷ capital employed × 100.
+What is the formula for receivables days? ~~ Receivables ÷ revenue × 365.
+What is the formula for payables days? ~~ Payables ÷ cost of sales × 365.
+What is the formula for inventory turnover? ~~ Cost of sales ÷ average inventory held.
+Income statement or balance sheet: which shows a position on one date? ~~ The balance sheet.
+How is the acid test ratio calculated? ~~ (Current assets − inventory) ÷ current liabilities.
+What does an income statement show? ~~ Revenue, costs and profit over a period.
+What does a balance sheet show? ~~ What a business owns and owes on a certain date.
+What is an "asset"? ~~ Something that the business owns.
+What is a "liability"? ~~ Something that the business owes.
+How is the current ratio calculated? ~~ Current assets ÷ current liabilities.
+How is return on capital employed (ROCE) calculated? ~~ Operating profit ÷ capital employed × 100.
+How is capital employed calculated? ~~ Total equity + non-current liabilities.
+How is gearing calculated? ~~ Non-current liabilities ÷ capital employed × 100.
+What does gearing measure? ~~ How far a business relies on long-term debt.
+How are receivables days calculated? ~~ Receivables ÷ revenue × 365.
+How are payables days calculated? ~~ Payables ÷ cost of sales × 365.
+How is inventory turnover calculated? ~~ Cost of sales ÷ average inventory.
+What does ROCE measure? ~~ How well the business turns long-term money into profit.
+What kind of ratio is the current ratio? ~~ Liquidity.
+What are "reserves" or "retained earnings" on a balance sheet? ~~ Profit from past years kept in the business.
+Why might a current ratio of 4 be a concern? ~~ Too much money may be tied up in stock or cash.
+Which industry would you expect to have the highest inventory turnover? ~~ Fresh food.
+Which comparison tells you most about a supermarket's profit margin? ~~ The margins of other supermarkets.
+How could a firm raise its ROCE? ~~ Increase profit from the same assets.
+Why might high gearing be a sensible choice? ~~ Interest rates are low and profits are steady.
+
+## 3.2.1A
+Give three leadership styles. ~~ Any three of: autocratic, democratic, transformational, laissez-faire.
+What is the formula for labour turnover? ~~ Number of staff leaving ÷ average number of staff employed × 100.
+What is the formula for labour productivity? ~~ Output per time period ÷ number of employees.
+What is the formula for labour cost per unit? ~~ Labour costs ÷ units of output.
+What is the formula for employee costs as a percentage of turnover? ~~ Employee costs ÷ sales revenue × 100.
+Tall or flat: which structure has narrow spans of control? ~~ A tall structure.
+Give four ways to group staff in a structure. ~~ By function, by product, by region, or in a matrix.
+What does an autocratic leader do? ~~ Makes decisions alone and tells staff what to do.
+What does a democratic leader do? ~~ Involves staff in making decisions.
+What is a "job description"? ~~ A list of the duties and responsibilities of a job.
+What is human resource (workforce) planning? ~~ Working out how many staff, with which skills, a business will need.
+What is "labour turnover"? ~~ The percentage of staff who leave in a period.
+How is labour turnover calculated? ~~ Number leaving ÷ average number employed × 100.
+How is labour productivity calculated? ~~ Output ÷ number of employees.
+What is "span of control"? ~~ The number of people who report directly to a manager.
+What is an organisation's "hierarchy"? ~~ Its levels of authority from top to bottom.
+What is the "chain of command"? ~~ The path along which orders and reports pass.
+What is "delegation"? ~~ Passing authority for a task to someone lower down.
+What is "delayering"? ~~ Removing one or more levels of management.
+What is a "centralised" business? ~~ Most decisions are made at head office.
+What is a "decentralised" business? ~~ Local managers can make many decisions.
+What is "redundancy"? ~~ Losing a job because the job is no longer needed.
+What is "internal recruitment"? ~~ Filling a job with someone already in the business.
+What is "external recruitment"? ~~ Filling a job with someone from outside the business.
+What is "on-the-job training"? ~~ Learning while doing the work.
+What is "induction training"? ~~ Training given to new staff when they start.
+How does a functional structure group staff? ~~ By department, such as finance or marketing.
+Why might a firm use both an interview and a work trial to choose staff? ~~ To see what candidates can do as well as what they say.
+Why might a wide span of control be hard to manage? ~~ Each manager has less time for each person.
+Which business most needs a narrow span of control? ~~ One where new staff do risky work.
+
+## 3.2.1B
+What is the order of Maslow's hierarchy, from bottom to top? ~~ Physiological, safety, social, esteem, self-actualisation.
+Give three of Herzberg's motivators. ~~ Any three of: achievement, recognition, responsibility, promotion, the work itself.
+Give three of Herzberg's hygiene factors. ~~ Any three of: pay, working conditions, company policy, supervision, relations with others.
+Give four financial methods of motivation. ~~ Any four of: piece rate, commission, bonus, salary, profit sharing, performance-related pay.
+Give four non-financial methods of motivation. ~~ Any four of: job enrichment, job rotation, empowerment, teamworking, praise, training.
+What did Hackman study? ~~ What makes a team work effectively.
+What is "motivation"? ~~ The desire to do something well.
+What did F. W. Taylor believe motivates workers most? ~~ Money.
+What is "piece rate"? ~~ Pay for each item that is made.
+What is "commission"? ~~ Pay based on the value of sales made.
+What is at the bottom of Maslow's hierarchy? ~~ Physiological needs.
+What is at the top of Maslow's hierarchy? ~~ Self-actualisation.
+Which of Maslow's needs is met by praise and status at work? ~~ Esteem.
+Which of Maslow's needs is met by working in a friendly team? ~~ Social.
+What do Herzberg's hygiene factors do? ~~ Prevent dissatisfaction but do not motivate.
+What is "job enrichment"? ~~ Giving staff more challenging and responsible work.
+What is "job rotation"? ~~ Moving staff between tasks to add variety.
+What is "empowerment"? ~~ Giving staff control over how they do their work.
+What is "profit sharing"? ~~ Staff receive part of the firm's profit.
+What is a "trade union"? ~~ An organisation that represents workers.
+What is a "works council"? ~~ A group of managers and staff who discuss workplace issues.
+What is a "strike"? ~~ Staff refuse to work.
+Which job is best suited to piece rate? ~~ Picking fruit.
+What is the main risk of paying piece rate? ~~ Staff may rush, and quality may fall.
+Why might a team bonus fail to motivate? ~~ Some members may let others do the work.
+Which benefit can a union bring to an employer? ~~ It can agree pay with one body and not with each worker.
+Why might motivated staff lower a firm's costs? ~~ They are absent less and stay longer.
+Which method would Taylor support? ~~ Timing each task and paying by results.
+What do Maslow and Herzberg agree on? ~~ Pay alone is not enough to motivate people.
+Why might a firm involve staff in decisions about new machines? ~~ They know the job and may accept change better.
+
+## 3.2.2A
+What is the formula for capacity utilisation? ~~ Actual output ÷ maximum possible output × 100.
+What is the formula for unit cost? ~~ Total cost ÷ units of output.
+Give three lean production methods. ~~ Just-in-time, kaizen, and cutting waste by doing work right the first time.
+Give two ways to raise capacity utilisation. ~~ Increase demand (promotion, new markets, making for others) or reduce capacity (sell or rent out space).
+Quality control or quality assurance: which one inspects at the end? ~~ Quality control.
+What is one benefit of high efficiency? ~~ Lower unit costs.
+What is "operations management"? ~~ Managing how inputs are turned into goods or services.
+What is "labour productivity"? ~~ Output per worker in a period.
+How is unit cost calculated? ~~ Total cost ÷ units of output.
+What is "capacity"? ~~ The most a business can produce in a period.
+How is capacity utilisation calculated? ~~ Actual output ÷ maximum output × 100.
+What is "lean production"? ~~ Using fewer resources by cutting out waste.
+What does "kaizen" mean? ~~ Continuous small improvements.
+What is "just-in-time" production? ~~ Materials arrive only when they are needed.
+What does "labour intensive" mean? ~~ Using a lot of labour compared with machinery.
+What does "capital intensive" mean? ~~ Using a lot of machinery compared with labour.
+What is "quality control"? ~~ Checking products to find faults.
+What is "quality assurance"? ~~ Checking and preventing faults at every stage.
+What is "total quality management" (TQM)? ~~ Everyone in the firm is responsible for quality.
+What is "benchmarking"? ~~ Comparing your methods with those of the best firms.
+What is a "quality circle"? ~~ A small group of staff who meet to solve problems.
+What is "automation"? ~~ Using machines to do work with little human help.
+What does a business with 100% capacity utilisation have? ~~ No spare capacity.
+What is "excess capacity"? ~~ Being able to make more than is being sold.
+Which measure would best show whether a call centre is efficient? ~~ Calls answered per worker per hour.
+Which problem is most likely at 98% capacity utilisation? ~~ No time to repair machines.
+Which action would best help a gym that is half empty on weekday mornings? ~~ Cheaper membership for mornings.
+Why might replacing workers with machines lower unit cost? ~~ Machines can work for longer with fewer errors.
+Which business is most likely to be labour intensive? ~~ A hairdresser.
+Why might a small tailor not automate? ~~ Each suit is different and needs skill.
+
+## 3.2.2B
+What is the formula for the re-order level? ~~ Lead time × usage + buffer stock.
+Give three factors when choosing a supplier. ~~ Any three of: price, quality, reliability, lead time, flexibility, payment terms, ethics.
+Give three ways to match supply to demand. ~~ Any three of: outsourcing, temporary or part-time staff, overtime, making to order, holding stock, changing price.
+On a stock chart, what is the gap between placing an order and its arrival called? ~~ The lead time.
+Just in time or just in case: which holds more stock? ~~ Just in case.
+Give one benefit and one risk of outsourcing. ~~ Benefit: lower cost or expert skill. Risk: less control over quality and delivery.
+What are the two main reasons for holding buffer stock? ~~ Late deliveries and sudden rises in demand.
+Which stock should be used first in stock rotation? ~~ The oldest stock.
+What does "location" decide for a business? ~~ Where it is based.
+What is "inventory"? ~~ Stock of materials, part-finished goods and finished goods.
+What is "buffer inventory"? ~~ Extra stock kept in case of delays or sudden demand.
+What is "lead time"? ~~ The time between placing an order and receiving it.
+What is the "re-order level"? ~~ The amount of stock at which a new order is placed.
+What is the "re-order quantity"? ~~ The amount of stock ordered each time.
+How is the re-order level calculated? ~~ Lead time × daily usage + buffer stock.
+What is a "supply chain"? ~~ All the steps that take a product from raw materials to the customer.
+What is "outsourcing"? ~~ Paying another business to do some of the work.
+What does "just in case" mean in stock control? ~~ Holding extra stock to avoid running out.
+What does "just in time" mean in stock control? ~~ Stock arrives as it is needed.
+What is "stock rotation"? ~~ Using the oldest stock first.
+What is one reason to use a supplier who is close by? ~~ Deliveries are quicker.
+What is one factor when choosing a supplier? ~~ Reliability.
+What is "mass customisation"? ~~ Making large amounts of goods that can be adapted to each buyer.
+Which location factor matters most to a coffee shop? ~~ Passing customers.
+Why might a data centre be placed in a cool region with cheap power? ~~ To cut the cost of running and cooling it.
+Which business has the best reason to hold very little stock? ~~ A sandwich shop.
+Which business has the best reason to hold a large buffer stock? ~~ A hospital blood bank.
+Why might a firm use two suppliers for the same part? ~~ If one fails, the other can still deliver.
+Why might a firm use only one supplier for a part? ~~ Larger orders may earn a lower price.
+Which is the clearest risk of outsourcing? ~~ Quality is in the hands of another firm.
+
+## 3.2.2C
+What is the formula for total float? ~~ Latest finish time − duration − earliest start time.
+How do you find the length of a project from a network? ~~ Add up the times on the longest path from start to finish.
+Give three benefits of critical path analysis. ~~ Any three of: shows which tasks are critical, helps to plan resources, helps cash flow, warns of delays early.
+Give three drawbacks of critical path analysis. ~~ Any three of: relies on estimates, complex for large projects, needs updating, does not make sure work is done well.
+Patent, copyright or trade mark: which protects a logo? ~~ A trade mark.
+Product or process innovation: a firm uses robots to pack orders. ~~ Process innovation.
+What is "innovation"? ~~ Turning new ideas into products or processes that are used.
+What is "product innovation"? ~~ Bringing a new or improved product to market.
+What is "process innovation"? ~~ Finding a new or better way of making or delivering a product.
+What does R&D stand for? ~~ Research and development.
+What does a "patent" protect? ~~ An invention.
+What does "copyright" protect? ~~ Creative work such as books and music.
+What does a "trade mark" protect? ~~ A brand name or logo.
+What is "intrapreneurship"? ~~ Staff acting like entrepreneurs inside a business.
+What is "critical path analysis" used for? ~~ Planning the order and timing of the tasks in a project.
+What is the "critical path"? ~~ The longest path through a project, which sets its length.
+What happens if a critical activity is delayed? ~~ The whole project is delayed.
+What is "float time"? ~~ Spare time by which an activity can be delayed.
+How much float does a critical activity have? ~~ None.
+What is a "network diagram"? ~~ A diagram of the activities in a project and their order.
+What does EST stand for in a network diagram? ~~ Earliest start time.
+What does LFT stand for in a network diagram? ~~ Latest finish time.
+What does "activity B depends on activity A" mean? ~~ B can't start until A is finished.
+What is one benefit of being first to the market with a new product? ~~ A firm can charge more before rivals arrive.
+What is one risk of innovation? ~~ The new product may fail.
+What is "benchmarking"? ~~ Comparing your methods with those of the best firms.
+Why might a firm use a cross-functional team to develop a product? ~~ It brings together people with different skills.
+Which firm most needs to spend heavily on R&D? ~~ A maker of electric car batteries.
+Why might a firm choose to follow and not lead in innovation? ~~ It can learn from the leader's mistakes.
+Why might critical path analysis fail to help in a project? ~~ The estimates of time were wrong.
+
+## 3.3.1
+What are the four levels of Carroll's pyramid, from bottom to top? ~~ Economic, legal, ethical, philanthropic.
+What are the three Ps of the triple bottom line? ~~ People, planet, profit.
+Give four non-financial measures of performance. ~~ Any four of: customer satisfaction, labour turnover, accidents, waste, emissions, on-time delivery, market share.
+Give two arguments against CSR. ~~ It adds costs, and it spends money that belongs to the owners.
+Give three ways a pressure group can influence a business. ~~ Any three of: boycotts, petitions, social media, protests, asking the government for new laws.
+What does ESG stand for? ~~ Environmental, social and governance.
+What is "corporate social responsibility" (CSR)? ~~ Taking account of the effects of a business on society.
+What are the three parts of Elkington's triple bottom line? ~~ People, planet, profit.
+Which level is at the bottom of Carroll's CSR pyramid? ~~ Economic.
+Which level is at the top of Carroll's CSR pyramid? ~~ Philanthropic.
+What are "business ethics"? ~~ Ideas of right and wrong that guide how a business acts.
+What is the "shareholder" view of business? ~~ The main duty is to earn profit for the owners.
+What is the "stakeholder" view of business? ~~ It should consider everyone affected by what it does.
+What does "sustainability" mean? ~~ Meeting needs now without harming future generations.
+What is "greenwashing"? ~~ Making false or exaggerated claims about being green.
+What is a "carbon footprint"? ~~ The total greenhouse gases caused by an activity or business.
+What is "philanthropy" in business? ~~ Giving money or time to good causes.
+Which level of Carroll's pyramid includes paying the minimum wage? ~~ Legal.
+Which level of Carroll's pyramid includes paying more than the law requires because it is fair? ~~ Ethical.
+What does "fair trade" aim to do? ~~ Give producers in poorer countries a better deal.
+What is "recycling"? ~~ Turning used materials into something new.
+What is a "renewable" source of energy? ~~ Wind.
+What is a "pressure group"? ~~ People who join together to influence firms or government.
+Why might an investor look at a firm's ESG record? ~~ To judge long-term risk as well as profit.
+Why might CSR help a firm to recruit? ~~ Many people want to work for a firm they respect.
+Why might a small firm struggle to invest in solar panels? ~~ The cost comes now, but the savings come later.
+Which stakeholder conflict is most likely when a factory adds a night shift? ~~ Owners gain output, but neighbours suffer noise.
+What did Elkington mean by "planet" in the triple bottom line? ~~ The effect that a firm has on the environment.
+Why might a firm go further than environmental law requires? ~~ To be ready before tougher laws arrive.
+Why might shareholders support spending on CSR? ~~ It may protect long-term profit and reduce risk.
+
+## 3.3.2A
+Strong pound: are exports cheaper or dearer for foreign buyers? ~~ Dearer. Imports become cheaper for UK buyers.
+Give the two main types of economic policy. ~~ Fiscal policy (tax and spending) and monetary policy (interest rates and money supply).
+How do you turn pounds into dollars when £1 = $1.30? ~~ Multiply the pounds by 1.30. To turn dollars into pounds, divide by 1.30.
+Give four areas of law that affect business. ~~ Any four of: employment, competition, consumer protection, health and safety, environment, data protection.
+Give three effects of a recession on a business. ~~ Any three of: lower sales, pressure on prices, job cuts, easier recruitment, less investment.
+Fiscal or monetary: which policy uses interest rates? ~~ Monetary policy.
+Tariff or quota: which one is a tax? ~~ A tariff. A quota is a limit on quantity.
+Give three types of business that suffer most when interest rates rise. ~~ Firms with high debt, house builders, and sellers of goods bought on credit such as cars.
+Weak pound: who gains, a UK exporter or a UK importer? ~~ A UK exporter, as its goods are cheaper abroad.
+What does equality law aim to prevent? ~~ Unfair treatment because of a person's characteristics.
+What is GDP? ~~ The value of goods and services produced in a country in a period.
+What is "inflation"? ~~ A general rise in prices over time.
+What is an "interest rate"? ~~ The cost of borrowing and the reward for saving.
+What is an "exchange rate"? ~~ The price of one currency in terms of another.
+What is a "recession"? ~~ A period when the economy shrinks.
+What is "unemployment"? ~~ When people who want to work can't find a job.
+What is "fiscal policy"? ~~ Government decisions on tax and spending.
+What is "monetary policy"? ~~ The use of interest rates and money supply to affect the economy.
+What is a "tariff"? ~~ A tax on imported goods.
+What is an import "quota"? ~~ A limit on the amount of a good that can be imported.
+What is "protectionism"? ~~ Government action to limit imports and help home firms.
+What does competition law aim to stop? ~~ Firms from fixing prices with rivals.
+What does a regulator do? ~~ Makes sure that firms in an industry follow the rules.
+Which law area protects workers from being hurt at work? ~~ Health and safety.
+Which tax is charged on the profits of companies? ~~ Corporation tax.
+Which tax is added to the price of many goods and services? ~~ Value added tax.
+What is "disposable income"? ~~ Income left after direct taxes.
+What is an "export"? ~~ A good or service sold to another country.
+Why might a firm welcome tougher safety laws? ~~ Rivals who cut corners must now spend more too.
+Why does high inflation make planning harder? ~~ Future costs and prices are difficult to predict.
+
+## 3.3.2B
+What are Porter's five forces? ~~ New entrants, substitutes, buyer power, supplier power, rivalry.
+Give four barriers to entry. ~~ Any four of: high set-up costs, strong brands, patents, economies of scale, laws or licences, control of suppliers.
+Give three social changes that affect firms. ~~ Any three of: ageing population, migration, more people living alone, healthier eating, working from home, concern for the environment.
+Give three uses of big data. ~~ Any three of: targeted marketing, forecasting demand, setting prices, spotting fraud, improving products.
+A strong force does what to profit in an industry? ~~ It pushes profit down.
+Give three risks of using new technology. ~~ Any three of: high cost, staff resistance, cyber attacks, faults, loss of customers' trust.
+How can a firm reduce buyer power? ~~ Find more customers, or make its product hard to replace.
+Give two effects of an ageing population. ~~ More demand for health care and leisure, and fewer young workers.
+Give two limits of Porter's five forces. ~~ It is a snapshot of a changing market, and it ignores the firm's own strengths.
+What is "activism"? ~~ Taking action to push for social or political change.
+What is "demography"? ~~ The study of the size and structure of a population.
+What is an "ageing population"? ~~ One in which the share of older people is rising.
+What is "migration"? ~~ The movement of people from one place to another.
+What is "e-commerce"? ~~ Buying and selling online.
+What is "big data"? ~~ Very large sets of information that can be studied for patterns.
+What is "data mining"? ~~ Searching large sets of data for useful patterns.
+How many forces are in Porter's model of an industry? ~~ Five.
+What are "barriers to entry"? ~~ Things that make it hard for new firms to join a market.
+What is a "substitute" in Porter's model? ~~ A different product that meets the same need.
+What does "buyer power" mean? ~~ How strongly customers can push for lower prices or better terms.
+What does "supplier power" mean? ~~ How strongly suppliers can raise prices or limit supply.
+What is "artificial intelligence" (AI)? ~~ Computer systems that do tasks which normally need human thinking.
+What is "automation"? ~~ Using machines to do tasks with little human input.
+What is a "social change"? ~~ A change in how people live, think or behave.
+What is "disruptive" technology? ~~ Technology that changes how a whole market works.
+What is "cyber security"? ~~ Protecting computer systems and data from attack.
+Which industry has high barriers to entry? ~~ Making aircraft.
+How could a firm lower the threat of new entrants? ~~ Build strong customer loyalty.
+How could a firm lower the power of its suppliers? ~~ Find more suppliers to choose from.
+Why might a small firm benefit from selling online? ~~ It can reach customers far away at a low cost.
+
+## 3.3.3A
+What does PEST stand for? ~~ Political, economic, social, technological.
+What are Ansoff's four strategies? ~~ Market penetration, market development, product development, diversification.
+What are Porter's three generic strategies? ~~ Low cost, differentiation, focus.
+Is a new rival a weakness or a threat in SWOT? ~~ A threat, because it is external.
+Give three internal influences on strategy. ~~ Any three of: finance, skills of staff, leadership, culture, capacity, brand.
+Give three external influences on strategy. ~~ Any three of: rivals, the economy, the law, technology, social change.
+What does PEST analysis study? ~~ The external environment.
+What is a "vision statement"? ~~ A picture of what a business wants to become.
+What is a "mission statement"? ~~ A short statement of why a business exists.
+What is a "corporate objective"? ~~ A target for the whole business.
+What is a "functional objective"? ~~ A target for one department.
+What is a "strategy"? ~~ A long-term plan to reach objectives.
+What is a "tactic"? ~~ A short-term action that supports a strategy.
+What does SWOT stand for? ~~ Strengths, weaknesses, opportunities, threats.
+What are the two sides of the Ansoff matrix? ~~ Products and markets.
+What is "market penetration" in the Ansoff matrix? ~~ Selling more of an existing product in an existing market.
+What is "market development" in the Ansoff matrix? ~~ Selling an existing product in a new market.
+What is "product development" in the Ansoff matrix? ~~ Selling a new product in an existing market.
+What is "diversification" in the Ansoff matrix? ~~ Selling a new product in a new market.
+Which Ansoff strategy usually has the highest risk? ~~ Diversification.
+What is "competitive advantage"? ~~ Something that makes a firm better than its rivals.
+What is Porter's "low cost" strategy? ~~ Having the lowest costs in the industry.
+What is Porter's "differentiation" strategy? ~~ Offering something that buyers see as unique.
+What is Porter's "focus" strategy? ~~ Aiming at a small part of the market.
+What does a PEST analysis place ageing populations under? ~~ Social.
+Which business follows a low cost strategy? ~~ An airline with basic seats and very low fares.
+Which business follows a focus strategy? ~~ A shop that sells only to rock climbers.
+What is the main danger for a firm that tries to be both cheapest and best quality? ~~ It may end up not standing out at all.
+Why might a mission statement have little effect? ~~ Staff do not see managers act on it.
+Why is market penetration seen as the lowest risk? ~~ The firm knows both the product and the customers.
+
+## 3.3.3B
+How do you find the extra months in a payback period? ~~ Amount still to recover ÷ net cash flow in the next year × 12.
+What is the formula for the average rate of return? ~~ Average annual return ÷ initial cost × 100.
+How do you find the average annual return? ~~ (Total net cash flows − initial cost) ÷ number of years.
+What is the formula for net present value? ~~ Total of (net cash flow × discount factor) − initial cost.
+Give one strength and one weakness of payback. ~~ Strength: simple and shows how soon cash returns. Weakness: ignores what happens after payback.
+Give one strength and one weakness of net present value. ~~ Strength: takes account of the time value of money. Weakness: harder to work out and depends on the discount rate.
+What is "investment appraisal"? ~~ Judging whether a project is worth its cost.
+What does the payback period measure? ~~ How long an investment takes to earn back its cost.
+What does the average rate of return (ARR) measure? ~~ Average yearly profit as a percentage of the initial cost.
+What does net present value (NPV) measure? ~~ The value today of future cash flows, less the initial cost.
+What is a "discount factor" used for? ~~ To turn future money into its present value.
+Why is money received in the future worth less than money received today? ~~ Money today can be invested to earn a return.
+What does a positive NPV mean? ~~ The project is worth more than it costs in today's money.
+What does a negative NPV mean? ~~ On financial grounds, the project should be rejected.
+Which method takes the timing of cash flows into account by discounting them? ~~ Net present value.
+Which method is quickest and simplest to use? ~~ Payback.
+Which method ignores what happens after the cost is recovered? ~~ Payback.
+What is the first step in calculating ARR? ~~ Find the total net return over the project's life.
+What is an "investment criterion"? ~~ A level that a project must reach to be accepted.
+Which project would be preferred on payback alone? ~~ One that pays back in 2 years.
+Which project would be preferred on ARR alone? ~~ One with an ARR of 18%.
+What is a "net cash flow" for a project in one year? ~~ Cash coming in minus cash going out that year.
+What is the discount factor for year 0? ~~ 1.
+What happens to discount factors as time goes on? ~~ They get smaller.
+What is the present value of £10,000 received when the discount factor is 0.83? ~~ £8,300.
+Which project suits a fast-changing technology market? ~~ One with a quick payback.
+Why is ARR easier to compare with interest rates than payback is? ~~ It is given as a yearly percentage.
+What might make a forecast for a ten-year project less reliable? ~~ Tastes and costs can change a lot in that time.
+Which factor would lead a firm to reject a project with a high NPV? ~~ It would break the firm's ethical policy.
+In year 0, what does a project usually have? ~~ A cash outflow for its initial cost.
+
+## 3.3.3C
+Give four economies of scale. ~~ Any four of: purchasing, technical, managerial, financial, marketing.
+Give three causes of diseconomies of scale. ~~ Poor communication, poor coordination, low motivation.
+Forward or backward: a bakery buys a flour mill. ~~ Backward vertical integration.
+What is the difference between a merger and a takeover? ~~ In a merger, two firms agree to join. In a takeover, one firm buys control of the other.
+Give two benefits and two drawbacks of franchising for the franchisor. ~~ Benefits: fast growth, franchisees provide the money. Drawbacks: less control, shares the profit.
+Give two ways to avoid overtrading. ~~ Grow more slowly, and arrange enough long-term finance first.
+What is an "SME"? ~~ A small or medium-sized enterprise.
+What is "organic growth"? ~~ Growing from within by selling more or opening new sites.
+What is "external growth"? ~~ Growing by joining with or buying another business.
+What is a "merger"? ~~ Two businesses agree to join together as one.
+What is a "takeover"? ~~ One business buys control of another business.
+What is a "joint venture"? ~~ Two or more businesses set up a project together.
+What is a "franchise"? ~~ The right to use another firm's name and methods for a fee.
+What are "economies of scale"? ~~ Falls in unit cost as a business grows.
+What are "diseconomies of scale"? ~~ Rises in unit cost as a business grows too large.
+What is a "purchasing" economy of scale? ~~ Lower prices for buying in bulk.
+What is a "technical" economy of scale? ~~ Lower unit cost from using larger or better machines.
+What is a "managerial" economy of scale? ~~ Large firms can afford specialist managers.
+What is "horizontal integration"? ~~ Joining with a firm at the same stage of the same industry.
+What is "backward vertical integration"? ~~ Joining with a supplier.
+What is "forward vertical integration"? ~~ Joining with a firm nearer to the final customer.
+What is "conglomerate" integration? ~~ Joining with a firm in an unrelated industry.
+What is "retrenchment"? ~~ Reducing the size or scope of a business.
+What is "synergy"? ~~ When two firms are worth more together than apart.
+What is "overtrading"? ~~ Growing too fast for the money available.
+Why might a chocolate maker buy a cocoa farm? ~~ To be sure of its supply.
+Why might a clothing maker buy a chain of shops? ~~ To control how its clothes are sold.
+Why might organic growth be safer than a takeover? ~~ It is slower, and the culture stays the same.
+Why might a firm choose a takeover over organic growth? ~~ It gains market share quickly.
+What is the main drawback of franchising for the franchisor? ~~ A poor franchisee can harm the whole brand.
+
+## 3.3.3D
+Give four ways to enter a foreign market. ~~ Exporting, licensing (or franchising), joint ventures or alliances, direct investment.
+Give three reasons to produce abroad. ~~ Any three of: lower costs, closer to customers, avoid tariffs, access to materials or skills, spread risk.
+Give two benefits and two drawbacks of multinationals for a host country. ~~ Benefits: jobs, skills, taxes. Drawbacks: pressure on local firms, pollution, profit sent abroad.
+What two pressures does a global firm have to balance? ~~ Pressure to cut costs (standardise) and pressure to suit local tastes (adapt).
+Give three factors when choosing a foreign market. ~~ Any three of: size, income, growth, competition, culture, laws, political stability, transport.
+Offshoring or outsourcing: which means moving work to another country? ~~ Offshoring. Outsourcing means giving the work to another firm, at home or abroad.
+What is "globalisation"? ~~ The growing links between countries through trade, travel and investment.
+What is an "emerging economy"? ~~ A country with fast growth that is becoming more developed.
+What is a "multinational company"? ~~ One that has operations in more than one country.
+What is "exporting"? ~~ Making goods in one country and selling them in another.
+What is "licensing" in international trade? ~~ Letting a foreign firm make or sell your product for a fee.
+What is "direct investment" abroad? ~~ Buying or building business facilities in another country.
+What is "offshoring"? ~~ Moving work to another country.
+What is "reshoring"? ~~ Bringing work back to the home country.
+What is a "strategic alliance"? ~~ Two firms work together but stay separate.
+What is a "trading bloc"? ~~ A group of countries that agree to trade more freely.
+What is a "tariff"? ~~ A tax on goods that come from another country.
+What does "local responsiveness" mean? ~~ Adapting products to suit customers in each country.
+What does "standardisation" mean for a global firm? ~~ Selling the same product in every market.
+What is "glocalisation"? ~~ Combining a global brand with changes for local tastes.
+What is one reason why firms sell abroad? ~~ To find new customers.
+What is one risk of selling abroad? ~~ The exchange rate may change.
+What is one reason why firms produce abroad? ~~ Lower labour costs.
+What is an "import"? ~~ A good or service bought from another country.
+Which entry method usually has the lowest risk? ~~ Exporting.
+Why might a firm choose a joint venture to enter China? ~~ A local partner knows the market and the rules.
+Why might wages in an emerging economy not stay low? ~~ Demand for workers grows as more firms arrive.
+Why might a trading bloc be a problem for a firm outside it? ~~ Its goods face tariffs that members do not pay.
+Which product most needs to be changed for local markets? ~~ Ready meals.
+What is a drawback of managing teams in many countries? ~~ Time zones and languages slow communication.
+
+## 3.3.4A
+What are Kotter and Schlesinger's four reasons for resisting change? ~~ Self-interest, misunderstanding and lack of trust, different assessments, low tolerance for change.
+What are Kotter and Schlesinger's six ways to deal with resistance? ~~ Education, participation, support, negotiation, manipulation, coercion.
+Mechanistic or organic: which suits a fast-changing market? ~~ Organic.
+Give three benefits of being a flexible organisation. ~~ Any three of: quick response, lower costs in quiet times, more ideas, better use of skills.
+Driving or restraining force: staff fear losing their jobs. ~~ A restraining force.
+Give three causes of external change. ~~ Any three of: new rivals, technology, new laws, the economy, social trends.
+What is "business culture"? ~~ The values and ways of behaving shared in a business.
+What is "internal change"? ~~ Change that comes from inside the business.
+What is "external change"? ~~ Change that comes from outside the business.
+What is "incremental change"? ~~ Change that takes place in small steps.
+What is "disruptive change"? ~~ Sudden change that transforms a market or firm.
+What does Lewin's force field analysis compare? ~~ Forces for a change and forces against it.
+What are "driving forces" in Lewin's model? ~~ Forces that push for change.
+What are "restraining forces" in Lewin's model? ~~ Forces that resist change.
+Who wrote about why people resist change and six ways to deal with it? ~~ Kotter and Schlesinger.
+What is "parochial self-interest" as a reason to resist change? ~~ Caring more about what you will lose than about the firm.
+What does "participation" mean as a way to manage change? ~~ Involving staff in planning the change.
+What does "coercion" mean as a way to manage change? ~~ Using threats to make people accept change.
+What is a "flexible organisation"? ~~ One that can adapt quickly to change.
+What is a "mechanistic" structure? ~~ One with strict rules and many levels.
+What is an "organic" structure? ~~ One with few rules and shared decisions.
+What is "knowledge management"? ~~ Collecting and sharing what people in a business know.
+What often shapes the culture of a new business? ~~ The values of its founder.
+Why might a business want to change its culture? ~~ Its present way of working is harming results.
+What does "unfreezing" mean in managing change? ~~ Helping people to see why change is needed.
+How could a manager reduce a restraining force? ~~ Offer training to staff who fear new software.
+Which business most needs an organic structure? ~~ A start-up in a fast-changing market.
+Which business may work best with a mechanistic structure? ~~ A nuclear power station.
+Why might small, steady changes be easier to manage than one large one? ~~ Staff have time to adjust and learn.
+Why might a strong culture be a problem? ~~ It can make people blind to the need for change.
+
+## 3.3.4B
+Give five types of risk. ~~ Any five of: financial, strategic, operational, compliance, reputational, cyber.
+What are the four steps in managing risk? ~~ Identify, assess (likelihood and impact), reduce, plan a response.
+How do you calculate the expected cost of a risk? ~~ Probability × cost if it happens.
+What does a strategy need if it is to be carried out well? ~~ Leadership, communication, resources, skilled people and a suitable structure.
+Planned or emergent: which strategy develops as events unfold? ~~ An emergent strategy.
+Give four ways to reduce risk. ~~ Any four of: insurance, more customers or suppliers, back-up systems, training, cash reserves, research.
+Contingency planning or crisis management: which happens before the event? ~~ Contingency planning.
+What are the steps of good crisis management? ~~ Protect people, act fast, be honest, put it right, learn from it.
+Give two risks that can usually be insured and two that can't. ~~ Can: fire, theft. Can't: a fall in demand, a change in fashion.
+Give two drawbacks of contingency planning. ~~ It takes time and money, and it can't cover every event.
+What is a "contingency plan"? ~~ A plan for what to do if something goes wrong.
+What is "crisis management"? ~~ Dealing with a sudden event that threatens the business.
+What is "risk" in business? ~~ The chance that something will go wrong.
+What does "strategic implementation" mean? ~~ Putting a strategy into practice.
+What is a "planned" strategy? ~~ One that is decided in advance and then followed.
+What is an "emergent" strategy? ~~ One that develops over time as events unfold.
+What is "strategic drift"? ~~ When a firm's strategy no longer fits its environment.
+What is "scenario planning"? ~~ Thinking through different possible futures.
+What is "insurance"? ~~ Paying a fee so that certain losses will be covered.
+What is a "risk assessment"? ~~ A study of what could go wrong and how likely it is.
+What does "liquidity risk" mean? ~~ The risk of not having enough cash to pay bills.
+What is "succession planning"? ~~ Preparing people to take over key roles.
+What is a "reputational" risk? ~~ The risk of harm to a firm's good name.
+Why is leadership important in carrying out a strategy? ~~ It gives direction and keeps people committed.
+Why is communication important in carrying out a strategy? ~~ Staff need to know what to do and why.
+What should a firm do first in a crisis that puts people in danger? ~~ Make sure that people are safe.
+Which structure would best help a firm to launch five different products for five markets? ~~ A structure based on products.
+Why might a firm accept some risk and not try to remove it all? ~~ Removing it may cost more than the likely loss.
+How can a business tell if its strategy is working? ~~ Compare results with its objectives.
+Which risk rises most when staff work from home on their own laptops? ~~ A cyber attack.

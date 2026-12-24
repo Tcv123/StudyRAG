@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 6.1 — Markets, Demand and Supply</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>6.1 Markets, Demand and Supply</h1>
+<p class="spec-ref">OCR A-level Business Studies (H436, exams from 2028) &mdash; Paper 2 (spec section 6.1), with elasticity from Paper 1 (2.4)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know how to describe a market in numbers, what makes demand change, and how a business can use <strong>elasticity</strong> to choose prices and plan output. You also need to use demand and supply diagrams.</p>
+
+<h2>1. Types of market</h2>
+
+<div class="definition">
+    A <strong>market</strong> is any place, real or online, where buyers and sellers meet.
+</div>
+
+<ul>
+    <li><strong>B2C:</strong> a business sells to consumers, such as a clothes shop.</li>
+    <li><strong>B2B:</strong> a business sells to other businesses, such as a flour mill that sells to bakeries. Orders are larger, there are fewer buyers and personal contact matters more.</li>
+    <li><strong>Goods and services:</strong> goods can be touched and stored, but services can't.</li>
+</ul>
+
+<p>Market <strong>conditions</strong> include how many rivals there are, how they behave and whether the market is growing. In a growing market, a firm can sell more without taking sales from rivals. In a shrinking one, its gain is a rival's loss, so prices are often cut.</p>
+
+<h2>2. Measuring a market</h2>
+
+<ul>
+    <li><strong>Market size</strong> = total sales of all firms, by <strong>volume</strong> (units) or <strong>value</strong> (£)</li>
+    <li><strong>Market growth (%)</strong> = change in market size ÷ original size × 100</li>
+    <li><strong>Market share (%)</strong> = one firm's sales ÷ total market sales × 100</li>
+</ul>
+
+<p><strong>Worked example.</strong> <em>A market grew from £80m to £92m. A firm's sales grew from £8m to £8.4m. Comment on its performance.</em></p>
+
+<div class="answer">
+    <p>Market growth = £12m ÷ £80m × 100 = 15%</p>
+    <p>The firm's growth = £0.4m ÷ £8m × 100 = 5%</p>
+    <p>Its share fell from 10% to £8.4m ÷ £92m × 100 = 9.1%</p>
+</div>
+
+<p>So sales rose, but the firm did worse than its rivals. Always compare a firm's growth with the growth of its market.</p>
+
+<h2>3. Marketing objectives</h2>
+
+<p>A <strong>marketing objective</strong> is a target for the marketing function, such as:</p>
+
+<ul>
+    <li>higher sales volume or value</li>
+    <li>a larger market share</li>
+    <li>stronger brand awareness or loyalty</li>
+</ul>
+
+<p>They should follow from the corporate objectives. They give focus and allow progress to be checked. They are affected by the budget, rivals, the economy and what other departments can do: there is no point in doubling demand if operations can't make more.</p>
+
+<h2>4. Demand</h2>
+
+<div class="definition">
+    <strong>Demand</strong> is the quantity that customers are willing and able to buy at a given price.
+</div>
+
+<p>It depends on price, incomes, tastes, the price of other products, advertising, the season and the size of the population.</p>
+
+<ul>
+    <li><strong>Substitutes</strong> can replace each other, such as tea and coffee. If the price of one rises, demand for the other rises.</li>
+    <li><strong>Complements</strong> are used together, such as printers and ink. If the price of one rises, demand for the other falls.</li>
+</ul>
+
+<h2>5. Demand, supply and price</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 520 330" style="width:100%;max-width:520px;height:auto" role="img" aria-label="A demand and supply diagram showing demand shifting right" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<line x1="60" y1="20" x2="60" y2="285" stroke="#1f2937" stroke-width="2"/><line x1="60" y1="285" x2="500" y2="285" stroke="#1f2937" stroke-width="2"/><text x="280" y="320" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Quantity</text><text transform="translate(22 152.5) rotate(-90)" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Price</text><line x1="100" y1="60" x2="340" y2="260" stroke="#1e40af" stroke-width="2.5"/><line x1="190" y1="60" x2="430" y2="260" stroke="#1e40af" stroke-width="2.5" stroke-dasharray="7 5"/><line x1="110" y1="260" x2="400" y2="50" stroke="#b91c1c" stroke-width="2.5"/><text x="352" y="272" text-anchor="middle" font-size="13" font-weight="700" fill="#1e40af">D1</text><text x="446" y="272" text-anchor="middle" font-size="13" font-weight="700" fill="#1e40af">D2</text><text x="414" y="50" text-anchor="middle" font-size="13" font-weight="700" fill="#b91c1c">S</text><line x1="60" y1="172" x2="230" y2="172" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="4 4"/><line x1="230" y1="172" x2="230" y2="285" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="4 4"/><circle cx="230" cy="172" r="4" fill="#1f2937"/><text x="47" y="177" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">P1</text><text x="230" y="301" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Q1</text><line x1="60" y1="138" x2="277" y2="138" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="4 4"/><line x1="277" y1="138" x2="277" y2="285" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="4 4"/><circle cx="277" cy="138" r="4" fill="#1f2937"/><text x="47" y="143" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">P2</text><text x="277" y="301" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Q2</text>
+</svg></div>
+
+<p><strong>Supply</strong> is the quantity that firms are willing and able to sell. It depends on costs, technology, taxes, subsidies, the weather and the number of firms.</p>
+
+<p>The <strong>equilibrium</strong> is where the two lines cross. In the diagram, demand rises from D1 to D2, perhaps because the product is in fashion. Price rises from P1 to P2, and quantity from Q1 to Q2.</p>
+
+<table>
+    <tr><th>Change</th><th>Shift</th><th>Price</th><th>Quantity</th></tr>
+    <tr><td>Demand rises</td><td>Demand moves right</td><td>Up</td><td>Up</td></tr>
+    <tr><td>Demand falls</td><td>Demand moves left</td><td>Down</td><td>Down</td></tr>
+    <tr><td>Supply rises</td><td>Supply moves right</td><td>Down</td><td>Up</td></tr>
+    <tr><td>Supply falls</td><td>Supply moves left</td><td>Up</td><td>Down</td></tr>
+</table>
+
+<p>If the price is above equilibrium, there is <strong>excess supply</strong> and stock builds up. If it is below, there is a <strong>shortage</strong>. A change in the product's own price is a movement along the curve and not a shift.</p>
+
+<h2>6. Price elasticity of demand (PED)</h2>
+
+<div class="definition">
+    <strong>PED</strong> measures how much demand changes when price changes.
+</div>
+
+<p>PED = % change in quantity demanded ÷ % change in price</p>
+
+<p>PED is normally negative, because demand falls when price rises. Look at the size of the number.</p>
+
+<table>
+    <tr><th></th><th>Inelastic (0 to −1)</th><th>Elastic (beyond −1)</th></tr>
+    <tr><td>Response of demand</td><td>Smaller % than price</td><td>Larger % than price</td></tr>
+    <tr><td>Price rise</td><td>Revenue <strong>rises</strong></td><td>Revenue <strong>falls</strong></td></tr>
+    <tr><td>Price cut</td><td>Revenue <strong>falls</strong></td><td>Revenue <strong>rises</strong></td></tr>
+    <tr><td>Typical products</td><td>Petrol, medicines, strong brands</td><td>Goods with many substitutes</td></tr>
+</table>
+
+<p><strong>Worked example.</strong> <em>A café raises the price of a muffin from £2.00 to £2.20. Weekly sales fall from 400 to 380. Calculate PED and the change in revenue.</em></p>
+
+<div class="answer">
+    <p>% change in price = 0.20 ÷ 2.00 × 100 = 10%</p>
+    <p>% change in demand = −20 ÷ 400 × 100 = −5%</p>
+    <p>PED = −5 ÷ 10 = −0.5, so demand is inelastic</p>
+    <p>Revenue rises from £800 to 380 × £2.20 = £836</p>
+</div>
+
+<p>Demand is more inelastic when there are few substitutes, the product is a necessity, it costs little compared with income, or customers are loyal. This is why firms spend money on branding.</p>
+
+<h2>7. Income elasticity of demand (YED)</h2>
+
+<p>YED = % change in quantity demanded ÷ % change in income</p>
+
+<table>
+    <tr><th>Type</th><th>YED</th><th>Example</th><th>In a recession</th></tr>
+    <tr><td><strong>Luxury</strong></td><td>More than 1</td><td>Cruises</td><td>Demand falls a lot</td></tr>
+    <tr><td><strong>Necessity</strong> or normal good</td><td>0 to 1</td><td>Bread</td><td>Demand falls a little</td></tr>
+    <tr><td><strong>Inferior good</strong></td><td>Below 0</td><td>Basic noodles</td><td>Demand rises</td></tr>
+</table>
+
+<p>A business with luxury products should expect big swings with the economy. It might add a cheaper range to spread the risk.</p>
+
+<p><strong>Worked example.</strong> <em>A travel firm sells package holidays with a YED of about 2. Incomes are expected to fall by 3%. Analyse one effect on the firm.</em></p>
+
+<div class="answer">
+    <p>A YED of 2 means that demand changes by twice as much as income, so bookings could fall by about 6%. The firm has to agree flights and hotel rooms months ahead, so many of its costs are fixed. If it keeps its usual number of rooms, it will have empty places and may have to sell them cheaply. Cutting the number booked now would protect its profit.</p>
+</div>
+
+<h2>8. How useful is elasticity?</h2>
+
+<p>It helps a business to set prices, forecast sales and plan stock. But be careful:</p>
+
+<ul>
+    <li>It is an <strong>estimate</strong> based on the past.</li>
+    <li><strong>Other things change</strong> at the same time, such as rivals' prices and the weather.</li>
+    <li>It differs between customers. Commuters may accept a fare rise that tourists refuse.</li>
+    <li>Higher <strong>revenue</strong> is not the same as higher <strong>profit</strong>. Costs matter too.</li>
+</ul>
+
+<div class="exam-tip">When you use elasticity, finish the chain: price change, effect on quantity, effect on revenue, and then what that means for profit or objectives.</div>
+
+<h2>9. Changes in demand over time</h2>
+
+<ul>
+    <li><strong>Rising demand:</strong> the firm may raise prices or output. It needs enough capacity, or customers will go elsewhere.</li>
+    <li><strong>Falling demand:</strong> it may cut costs, change the product or find new markets.</li>
+    <li><strong>Seasonal demand:</strong> it may offer off-peak prices or sell other products in quiet months.</li>
+    <li><strong>Cyclical demand:</strong> this moves with the economy, so the firm watches forecasts of income and jobs.</li>
+</ul>
+
+<p>Each of these changes the marketing mix, and also affects staffing, stock and cash.</p>
+
+<h2>10. Weighing up a decision</h2>
+
+<p><em>A train company's revenue is falling. It wants to raise fares by 10%. Is this a good idea?</em></p>
+
+<p><strong>For:</strong> Many commuters have no other way to get to work, so their demand is likely to be price inelastic. If only a few stop travelling, revenue will rise, and there is no extra cost.</p>
+
+<p><strong>Against:</strong> Leisure travellers can drive, take a coach or stay at home. Their demand is more elastic, so a 10% rise could cut revenue from this group. Falling revenue may also mean that people now work from home, and dearer tickets would speed this up.</p>
+
+<p><strong>Judgement:</strong> One rise for everybody is too simple. The company should raise peak fares a little and offer cheaper off-peak tickets. This uses the difference in elasticity between the two groups. It depends on how reliable the company's data is, because elasticity from past years may not hold today.</p>
+
+<h2>11. Common mistakes</h2>
+
+<ul>
+    <li>Saying that inelastic demand "does not change". It changes, but by a smaller percentage.</li>
+    <li>Forgetting the minus sign in PED.</li>
+    <li>Mixing up a rise in <strong>sales</strong> with a rise in <strong>share</strong>.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you calculate market share, size and growth?</li>
+    <li>Can you say what happens to revenue when price rises and demand is elastic?</li>
+    <li>Can you name a luxury, a necessity and an inferior good?</li>
+    <li>Can you give two reasons why an elasticity figure may mislead?</li>
+</ul>
+
+</div>
+</body>
+</html>

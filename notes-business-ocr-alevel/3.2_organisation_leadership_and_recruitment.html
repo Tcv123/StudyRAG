@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 3.2 — Organisation, Leadership and Recruitment</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.2 Organisation, Leadership and Recruitment</h1>
+<p class="spec-ref">OCR A-level Business Studies (H436, exams from 2028) &mdash; Paper 1 (spec sections 3.1, 3.2, 3.4 and 3.6 to 3.8)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know how a business plans its workforce, organises its people, recruits and trains them, and uses data to judge how well this is working.</p>
+
+<h2>1. Human resource objectives</h2>
+
+<p>HR objectives must support the aims of the whole business. Common ones are:</p>
+
+<ul>
+    <li>the right <strong>number, skills and location</strong> of staff</li>
+    <li>higher <strong>labour productivity</strong></li>
+    <li>lower <strong>labour turnover</strong> and absence</li>
+    <li>good <strong>training</strong> and use of talent</li>
+    <li><strong>diversity</strong> and equal treatment</li>
+    <li>staff whose values match those of the business</li>
+</ul>
+
+<p>They are influenced by the firm's own plans and finances, and by outside factors such as the job market, the law and technology.</p>
+
+<h2>2. Measuring people performance</h2>
+
+<table>
+    <tr><th>Measure</th><th>Formula</th><th>What to look for</th></tr>
+    <tr><td><strong>Labour turnover</strong></td><td>Leavers ÷ average staff × 100</td><td>High means more hiring and training</td></tr>
+    <tr><td><strong>Labour productivity</strong></td><td>Output ÷ number of staff</td><td>Higher usually cuts unit cost</td></tr>
+    <tr><td><strong>Labour cost per unit</strong></td><td>Labour costs ÷ output</td><td>Lower helps the firm to compete</td></tr>
+    <tr><td><strong>Employee costs as % of turnover</strong></td><td>Employee costs ÷ revenue × 100</td><td>Compare with firms in the same industry</td></tr>
+    <tr><td><strong>Absenteeism</strong></td><td>Days lost ÷ days available × 100</td><td>High may mean low morale or poor health</td></tr>
+</table>
+
+<p><strong>Worked example.</strong> <em>A firm has 160 staff on average. 24 left. They made 480,000 units and cost £4.8m.</em></p>
+
+<div class="answer">
+    <p>Labour turnover = 24 ÷ 160 × 100 = 15%</p>
+    <p>Labour productivity = 480,000 ÷ 160 = 3,000 units each</p>
+    <p>Labour cost per unit = £4.8m ÷ 480,000 = £10</p>
+</div>
+
+<p>Some labour turnover is healthy, because new people bring new ideas. Always ask <strong>why</strong> a figure has changed.</p>
+
+<h2>3. Workforce planning</h2>
+
+<div class="definition">
+    A <strong>workforce plan</strong> compares the staff a business has with the staff it will need.
+</div>
+
+<ol>
+    <li>Forecast demand for the product.</li>
+    <li>Work out the number and skills of staff needed.</li>
+    <li>Compare this with current staff and with those who may leave.</li>
+    <li>Fill the gap by recruiting, training, moving or losing staff.</li>
+</ol>
+
+<p>Plans must change when sales, technology or the law changes.</p>
+
+<h3>Ways to lose staff</h3>
+
+<ul>
+    <li><strong>Natural wastage:</strong> do not replace people who leave.</li>
+    <li><strong>Redeployment:</strong> move people to other jobs in the business.</li>
+    <li><strong>Redundancy:</strong> the job is no longer needed. It costs money and can harm the morale of those who stay.</li>
+    <li><strong>Dismissal:</strong> ending a contract because of poor conduct or ability. If the reason or the process is unfair, the worker can take the case to an <strong>employment tribunal</strong>.</li>
+</ul>
+
+<h2>4. Recruitment and selection</h2>
+
+<table>
+    <tr><th></th><th>Benefits</th><th>Drawbacks</th></tr>
+    <tr><td><strong>Internal</strong></td><td>Quick, cheap, motivates staff, person is known</td><td>Few to choose from, leaves another gap</td></tr>
+    <tr><td><strong>External</strong></td><td>New ideas and skills, wide choice</td><td>Slow, costly, harder to judge</td></tr>
+</table>
+
+<p>The usual steps are:</p>
+
+<ol>
+    <li><strong>Job analysis:</strong> what does the job involve?</li>
+    <li><strong>Job description</strong> (the duties) and <strong>person specification</strong> (the skills and qualities needed)</li>
+    <li><strong>Advertise</strong> the job.</li>
+    <li><strong>Shortlist</strong> from application forms or CVs.</li>
+    <li><strong>Select</strong> by interview, tests, a work trial or an assessment centre.</li>
+</ol>
+
+<p>Interviews are common, but can be affected by bias. Tests and trials show what people can really do.</p>
+
+<h2>5. Training</h2>
+
+<ul>
+    <li><strong>Induction</strong> helps new staff to settle in.</li>
+    <li><strong>On-the-job</strong> training takes place at work. It is cheap and relevant, but bad habits can be passed on.</li>
+    <li><strong>Off-the-job</strong> training is away from the work, such as at a college. It brings new ideas, but costs more and takes people away from work.</li>
+</ul>
+
+<p>Training raises skill, quality and motivation. The risk is that trained staff may leave for a rival.</p>
+
+<h2>6. Organisational structure</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 250" style="width:100%;max-width:700px;height:auto" role="img" aria-label="A tall and a flat organisation" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<text x="170" y="18" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Tall: narrow span of control</text><text x="520" y="18" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Flat: wide span of control</text><rect x="159" y="35" width="22" height="20" rx="4" fill="#dbeafe" stroke="#1e40af"/><rect x="99" y="95" width="22" height="20" rx="4" fill="#dbeafe" stroke="#1e40af"/><rect x="219" y="95" width="22" height="20" rx="4" fill="#dbeafe" stroke="#1e40af"/><rect x="69" y="155" width="22" height="20" rx="4" fill="#dbeafe" stroke="#1e40af"/><rect x="129" y="155" width="22" height="20" rx="4" fill="#dbeafe" stroke="#1e40af"/><rect x="189" y="155" width="22" height="20" rx="4" fill="#dbeafe" stroke="#1e40af"/><rect x="249" y="155" width="22" height="20" rx="4" fill="#dbeafe" stroke="#1e40af"/><rect x="54" y="215" width="22" height="20" rx="4" fill="#dbeafe" stroke="#1e40af"/><rect x="84" y="215" width="22" height="20" rx="4" fill="#dbeafe" stroke="#1e40af"/><rect x="114" y="215" width="22" height="20" rx="4" fill="#dbeafe" stroke="#1e40af"/><rect x="144" y="215" width="22" height="20" rx="4" fill="#dbeafe" stroke="#1e40af"/><rect x="174" y="215" width="22" height="20" rx="4" fill="#dbeafe" stroke="#1e40af"/><rect x="204" y="215" width="22" height="20" rx="4" fill="#dbeafe" stroke="#1e40af"/><rect x="234" y="215" width="22" height="20" rx="4" fill="#dbeafe" stroke="#1e40af"/><rect x="264" y="215" width="22" height="20" rx="4" fill="#dbeafe" stroke="#1e40af"/><line x1="170" y1="55" x2="110" y2="95" stroke="#1f2937" stroke-width="1.2"/><line x1="170" y1="55" x2="230" y2="95" stroke="#1f2937" stroke-width="1.2"/><line x1="110" y1="115" x2="80" y2="155" stroke="#1f2937" stroke-width="1.2"/><line x1="110" y1="115" x2="140" y2="155" stroke="#1f2937" stroke-width="1.2"/><line x1="230" y1="115" x2="200" y2="155" stroke="#1f2937" stroke-width="1.2"/><line x1="230" y1="115" x2="260" y2="155" stroke="#1f2937" stroke-width="1.2"/><line x1="80" y1="175" x2="65" y2="215" stroke="#1f2937" stroke-width="1.2"/><line x1="80" y1="175" x2="95" y2="215" stroke="#1f2937" stroke-width="1.2"/><line x1="140" y1="175" x2="125" y2="215" stroke="#1f2937" stroke-width="1.2"/><line x1="140" y1="175" x2="155" y2="215" stroke="#1f2937" stroke-width="1.2"/><line x1="200" y1="175" x2="185" y2="215" stroke="#1f2937" stroke-width="1.2"/><line x1="200" y1="175" x2="215" y2="215" stroke="#1f2937" stroke-width="1.2"/><line x1="260" y1="175" x2="245" y2="215" stroke="#1f2937" stroke-width="1.2"/><line x1="260" y1="175" x2="275" y2="215" stroke="#1f2937" stroke-width="1.2"/><rect x="509" y="80" width="22" height="20" rx="4" fill="#dbeafe" stroke="#1e40af"/><line x1="520" y1="100" x2="380" y2="160" stroke="#1f2937" stroke-width="1.2"/><rect x="369" y="160" width="22" height="20" rx="4" fill="#dbeafe" stroke="#1e40af"/><line x1="520" y1="100" x2="420" y2="160" stroke="#1f2937" stroke-width="1.2"/><rect x="409" y="160" width="22" height="20" rx="4" fill="#dbeafe" stroke="#1e40af"/><line x1="520" y1="100" x2="460" y2="160" stroke="#1f2937" stroke-width="1.2"/><rect x="449" y="160" width="22" height="20" rx="4" fill="#dbeafe" stroke="#1e40af"/><line x1="520" y1="100" x2="500" y2="160" stroke="#1f2937" stroke-width="1.2"/><rect x="489" y="160" width="22" height="20" rx="4" fill="#dbeafe" stroke="#1e40af"/><line x1="520" y1="100" x2="540" y2="160" stroke="#1f2937" stroke-width="1.2"/><rect x="529" y="160" width="22" height="20" rx="4" fill="#dbeafe" stroke="#1e40af"/><line x1="520" y1="100" x2="580" y2="160" stroke="#1f2937" stroke-width="1.2"/><rect x="569" y="160" width="22" height="20" rx="4" fill="#dbeafe" stroke="#1e40af"/><line x1="520" y1="100" x2="620" y2="160" stroke="#1f2937" stroke-width="1.2"/><rect x="609" y="160" width="22" height="20" rx="4" fill="#dbeafe" stroke="#1e40af"/><line x1="520" y1="100" x2="660" y2="160" stroke="#1f2937" stroke-width="1.2"/><rect x="649" y="160" width="22" height="20" rx="4" fill="#dbeafe" stroke="#1e40af"/>
+</svg></div>
+
+<ul>
+    <li><strong>Hierarchy:</strong> the levels of authority.</li>
+    <li><strong>Span of control:</strong> how many people report to one manager.</li>
+    <li><strong>Chain of command:</strong> the path that orders follow.</li>
+    <li><strong>Delegation:</strong> passing authority for a task down. The manager still answers for the result.</li>
+</ul>
+
+<table>
+    <tr><th></th><th>Tall structure</th><th>Flat structure</th></tr>
+    <tr><td>Span of control</td><td>Narrow</td><td>Wide</td></tr>
+    <tr><td>Control</td><td>Close</td><td>Looser</td></tr>
+    <tr><td>Communication</td><td>Slow, many levels</td><td>Faster</td></tr>
+    <tr><td>Promotion</td><td>Many steps</td><td>Few steps</td></tr>
+</table>
+
+<p><strong>Delayering</strong> removes levels. It cuts costs and can speed up decisions, but it gives the managers who are left more to do.</p>
+
+<h3>Ways to group staff</h3>
+
+<ul>
+    <li><strong>Functional:</strong> by department. Experts work together, but departments may not talk.</li>
+    <li><strong>Product:</strong> by product line. Each team knows its product, but work is repeated.</li>
+    <li><strong>Regional:</strong> by area. It suits local needs, but costs more.</li>
+    <li><strong>Matrix:</strong> project teams from different departments. It shares skills, but staff have two bosses.</li>
+</ul>
+
+<h3>Centralised or decentralised?</h3>
+
+<p><strong>Centralised</strong> firms make most decisions at head office. This gives consistency, control and bulk buying. <strong>Decentralised</strong> firms let local managers decide. This is quicker, suits local needs and motivates managers, but standards may vary. The choice depends on size, technology, the skill of local managers and how much customers differ.</p>
+
+<h2>7. Flexible ways of working</h2>
+
+<p>Firms may use <strong>part-time, temporary, zero-hours</strong> and <strong>home working</strong>, job shares or outside contractors. This lets them match staff to demand and attract people who need flexible hours. But staff may feel less secure, and it can be harder to build a team.</p>
+
+<h2>8. Leadership styles</h2>
+
+<table>
+    <tr><th>Style</th><th>What the leader does</th><th>Works well when</th></tr>
+    <tr><td><strong>Autocratic</strong></td><td>Decides alone and gives orders</td><td>There is a crisis or staff are new</td></tr>
+    <tr><td><strong>Democratic</strong></td><td>Asks for views and shares decisions</td><td>Staff are skilled and time allows</td></tr>
+    <tr><td><strong>Transformational</strong></td><td>Inspires people with a clear vision</td><td>The business must change</td></tr>
+    <tr><td><strong>Paternalistic</strong></td><td>Decides for staff but with their welfare in mind</td><td>Loyalty matters</td></tr>
+    <tr><td><strong>Laissez-faire</strong></td><td>Leaves staff to get on with the work</td><td>Staff are experts who need freedom</td></tr>
+</table>
+
+<p>No style is always best. It depends on the task, the team, the time and the leader's own skills.</p>
+
+<div class="exam-tip">Structure questions need context. Do not say "a flat structure is better". Say "because its designers are skilled and markets change fast, a flat structure suits this firm".</div>
+
+<h2>9. Weighing up a decision</h2>
+
+<p><em>A retailer with 40 shops has seven levels of management. It plans to remove three. Should it?</em></p>
+
+<p><strong>For:</strong> Fewer levels cut salary costs and shorten the chain of command, so decisions reach shops faster. Shop managers gain more responsibility, which may motivate them.</p>
+
+<p><strong>Against:</strong> The managers who stay will have wider spans of control and more work. Redundancy payments are costly, and experience is lost. Shop managers may not have the skills to take new decisions, and those who hoped for promotion now see fewer steps ahead.</p>
+
+<p><strong>Judgement:</strong> Seven levels seem a lot for 40 shops, so some delayering is sensible. Removing three at once is risky. The retailer should first train shop managers and agree what they may decide alone. Success depends less on the number of levels than on whether power is really passed down.</p>
+
+<h2>10. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up redundancy and dismissal. Redundancy is about the job and not the person.</li>
+    <li>Saying that a firm should delegate and forget about the task. The manager is still responsible.</li>
+    <li>Treating all labour turnover as bad. Compare it with the industry average.</li>
+    <li>Writing about one figure alone. Productivity may rise while quality falls.</li>
+    <li>Forgetting the cost and time needed to recruit and train staff.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you calculate labour turnover, productivity and labour cost per unit?</li>
+    <li>Can you compare internal and external recruitment?</li>
+    <li>Can you explain one benefit and one problem of delayering?</li>
+    <li>Can you say when centralisation works best?</li>
+    <li>Can you suggest how a firm could deal with having too many staff?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 3.9.1 — Growth, Scale and Retrenchment</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.9.1 Growth, Scale and Retrenchment</h1>
+<p class="spec-ref">AQA A-level Business Studies (7132, exams in 2027) &mdash; Papers 1, 2 and 3 (spec section 3.9.1)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know why and how businesses grow, why growth can cut or raise unit costs, and why some businesses choose to shrink or stay small.</p>
+
+<h2>1. Why grow?</h2>
+
+<ul>
+    <li>higher <strong>sales, profit and market share</strong></li>
+    <li>lower <strong>unit cost</strong> through economies of scale</li>
+    <li>more <strong>power</strong> over suppliers and customers</li>
+    <li><strong>safety:</strong> a spread of products and markets</li>
+    <li><strong>ambition</strong> of owners and managers</li>
+</ul>
+
+<p>Not every owner wants growth. Some prefer to keep control, give a personal service or have more free time.</p>
+
+<h2>2. Economies of scale</h2>
+
+<div class="definition">
+    <strong>Economies of scale</strong> are falls in unit cost as output rises.
+</div>
+
+<table>
+    <tr><th>Type</th><th>How it cuts unit cost</th></tr>
+    <tr><td><strong>Purchasing</strong></td><td>Discounts for bulk orders</td></tr>
+    <tr><td><strong>Technical</strong></td><td>Larger, faster machines used fully</td></tr>
+    <tr><td><strong>Managerial</strong></td><td>Specialists in finance, HR and marketing</td></tr>
+    <tr><td><strong>Financial</strong></td><td>Lower interest, as large firms seem less risky</td></tr>
+    <tr><td><strong>Marketing</strong></td><td>One advert covers many shops</td></tr>
+</table>
+
+<p><strong>Worked example.</strong> <em>A firm makes 5,000 units for £40,000. After it grows, it makes 12,000 units for £72,000.</em></p>
+
+<div class="answer">
+    <p>Before: £40,000 ÷ 5,000 = £8 a unit</p>
+    <p>After: £72,000 ÷ 12,000 = £6 a unit</p>
+    <p>Unit cost has fallen by £2, or 25%</p>
+</div>
+
+<p><strong>Economies of scope</strong> are savings from making a <strong>range</strong> of products together. A firm that makes shampoo can use the same factory and sales team for soap.</p>
+
+<h2>3. Diseconomies of scale</h2>
+
+<div class="definition">
+    <strong>Diseconomies of scale</strong> are rises in unit cost when a business gets too large.
+</div>
+
+<ul>
+    <li><strong>Communication:</strong> messages pass through many levels and get lost.</li>
+    <li><strong>Coordination:</strong> departments do not work together.</li>
+    <li><strong>Motivation:</strong> staff feel that they do not matter.</li>
+</ul>
+
+<p>They are not certain. Good managers can split a firm into smaller units, delegate and use technology.</p>
+
+<h2>4. How do businesses grow?</h2>
+
+<h3>Organic growth</h3>
+
+<p>A business grows from within: new shops, new products, new markets or <strong>franchising</strong>. It is slower, but easier to control and finance, and the culture stays the same.</p>
+
+<p><strong>Franchising</strong> lets others use the firm's name and methods for a fee.</p>
+
+<table>
+    <tr><th></th><th>Benefits</th><th>Drawbacks</th></tr>
+    <tr><td><strong>Franchisor</strong></td><td>Quick growth, others pay most of the cost</td><td>Less control, shares profit</td></tr>
+    <tr><td><strong>Franchisee</strong></td><td>Known brand, training and support</td><td>Fees, little freedom</td></tr>
+</table>
+
+<h3>External growth</h3>
+
+<ul>
+    <li><strong>Merger:</strong> two firms agree to become one.</li>
+    <li><strong>Takeover:</strong> one firm buys control of another.</li>
+    <li><strong>Joint venture:</strong> firms work together on one project but stay separate.</li>
+</ul>
+
+<p>It is fast, and brings new customers, brands and skills. But it is costly, and many deals disappoint.</p>
+
+<h3>Directions of integration</h3>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 640 300" style="width:100%;max-width:640px;height:auto" role="img" aria-label="Directions of integration for a bakery" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<rect x="235" y="115" width="170" height="62" rx="8" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/><text x="320" y="142" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">The bakery</text><text x="320" y="160" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">makes bread</text><rect x="235" y="10" width="170" height="62" rx="8" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/><text x="320" y="37" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Buys a flour mill</text><text x="320" y="55" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">backward vertical</text><rect x="235" y="225" width="170" height="62" rx="8" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/><text x="320" y="252" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Buys a café chain</text><text x="320" y="270" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">forward vertical</text><rect x="10" y="115" width="170" height="62" rx="8" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/><text x="95" y="142" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Buys a rival bakery</text><text x="95" y="160" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">horizontal</text><rect x="460" y="115" width="170" height="62" rx="8" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/><text x="545" y="142" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Buys a gym</text><text x="545" y="160" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">conglomerate</text><line x1="320" y1="72" x2="320" y2="113" stroke="#1f2937" stroke-width="2"/><line x1="320" y1="177" x2="320" y2="223" stroke="#1f2937" stroke-width="2"/><line x1="180" y1="146" x2="233" y2="146" stroke="#1f2937" stroke-width="2"/><line x1="405" y1="146" x2="458" y2="146" stroke="#1f2937" stroke-width="2"/>
+</svg></div>
+
+<table>
+    <tr><th>Type</th><th>Benefit</th><th>Risk</th></tr>
+    <tr><td><strong>Horizontal</strong></td><td>Market share, economies of scale</td><td>Blocked by regulators</td></tr>
+    <tr><td><strong>Backward vertical</strong></td><td>Secure supply</td><td>No experience of that stage</td></tr>
+    <tr><td><strong>Forward vertical</strong></td><td>Control of sales, contact with customers</td><td>Shops may stop selling rivals' goods</td></tr>
+    <tr><td><strong>Conglomerate</strong></td><td>Spreads risk</td><td>No shared knowledge</td></tr>
+</table>
+
+<h3>Why do mergers and takeovers fail?</h3>
+
+<ul>
+    <li>a <strong>clash of cultures</strong></li>
+    <li>paying too much, often with borrowed money</li>
+    <li><strong>synergy</strong> is overestimated. Synergy means that two firms are worth more together than apart.</li>
+    <li>key staff and customers leave</li>
+    <li>managers are distracted from the main business</li>
+</ul>
+
+<p><strong>Competition regulators</strong> can block a deal that would leave customers with too little choice.</p>
+
+<h2>5. Problems of growing fast</h2>
+
+<ul>
+    <li><strong>Overtrading:</strong> the firm runs out of cash because it must pay for stock and staff before customers pay. It can fail while its order book is full.</li>
+    <li><strong>Quality</strong> drops as new staff are hired in a hurry.</li>
+    <li><strong>Structure</strong> no longer fits. A founder can't make every decision for 300 staff.</li>
+</ul>
+
+<p>A firm can reduce the risk by growing at a steady speed, raising long-term finance first and hiring good managers.</p>
+
+<h2>6. Retrenchment</h2>
+
+<div class="definition">
+    <strong>Retrenchment</strong> means making a business smaller, for example by closing sites, selling divisions or cutting products.
+</div>
+
+<p>It may be needed when demand falls, when costs are too high or when a firm has moved too far from what it does best. It brings in cash and focus, but may mean redundancy, lower morale and lost sales.</p>
+
+<h2>7. Why do small businesses survive?</h2>
+
+<ul>
+    <li>They serve a <strong>niche</strong> that is too small for large firms.</li>
+    <li>They give <strong>personal service</strong> and know their customers.</li>
+    <li>They can <strong>change quickly</strong>.</li>
+    <li>They supply large firms.</li>
+    <li>Online selling gives them a wide reach at low cost.</li>
+</ul>
+
+<p><strong>Worked example.</strong> <em>A brewery buys a chain of 40 pubs. Analyse one benefit.</em></p>
+
+<div class="answer">
+    <p>This is forward vertical integration. The brewery can make sure that its beers are sold in all 40 pubs, and it learns directly what customers like. It keeps the profit that the pub owners used to make on each pint. However, it must now manage property and bar staff, which needs different skills, so the gain depends on keeping good pub managers.</p>
+</div>
+
+<div class="exam-tip">In a takeover question, use the numbers: compare the price with yearly profit, look at gearing, and ask how much of the expected saving is realistic.</div>
+
+<h2>8. Weighing up a decision</h2>
+
+<p><em>A bakery group with 60 shops can open 10 new shops a year or buy a rival with 50 shops. Which is the better way to grow?</em></p>
+
+<p><strong>Own shops:</strong> Growth is slow but controlled. The culture, recipes and standards stay the same, and it can stop if results are poor.</p>
+
+<p><strong>The rival:</strong> It almost doubles in size at once, removes a competitor and gains bulk-buying power. But it must pay a large sum, some shops may be close to its own, and staff may not work well together.</p>
+
+<p><strong>Judgement:</strong> If good sites are easy to find and no other firm wants the rival, its own shops are safer. If the market is full, buying is the only way to grow quickly. The group should pay for the rival only if realistic savings, and not hopeful ones, cover the cost of finance. Its gearing and its experience of takeovers matter most.</p>
+
+<h2>9. Common mistakes</h2>
+
+<ul>
+    <li>Saying that total cost falls with economies of scale. <strong>Unit</strong> cost falls, and total cost usually rises.</li>
+    <li>Mixing up forward (towards the customer) and backward (towards raw materials).</li>
+    <li>Assuming that every merger brings savings.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain four economies and three diseconomies of scale?</li>
+    <li>Can you compare organic and external growth?</li>
+    <li>Can you name the four directions of integration with examples?</li>
+    <li>Can you explain overtrading?</li>
+    <li>Can you give two reasons why a business may shrink on purpose?</li>
+</ul>
+
+</div>
+</body>
+</html>

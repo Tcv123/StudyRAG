@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 4.1 — Productivity, Quality and Capacity</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>4.1 Productivity, Quality and Capacity</h1>
+<p class="spec-ref">OCR A-level Business Studies (H436, exams from 2028) &mdash; Paper 2 (spec sections 4.1 to 4.4)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know how a business turns inputs into goods or services efficiently, how it uses its capacity, and how it manages quality.</p>
+
+<h2>1. Operational objectives</h2>
+
+<p><strong>Operations</strong> turns inputs, such as materials, labour and machines, into goods or services. Its objectives usually cover:</p>
+
+<ul>
+    <li><strong>cost:</strong> a lower cost per unit</li>
+    <li><strong>quality:</strong> fewer faults, happy customers</li>
+    <li><strong>speed and dependability:</strong> fast, on-time delivery</li>
+    <li><strong>flexibility:</strong> able to change the product or amount</li>
+    <li><strong>environment:</strong> less waste, energy and pollution</li>
+</ul>
+
+<p>They can conflict. For example, very fast delivery may raise costs. The right mix depends on what customers want, what rivals do and what the firm can afford.</p>
+
+<p><strong>Added value</strong> = selling price − cost of bought-in materials and services. A baker who buys £1 of ingredients and sells a cake for £4 adds £3. Design, quality, brand and convenience all help to add value. It must cover wages and other costs before there is any profit.</p>
+
+<h2>2. Methods of production</h2>
+
+<table>
+    <tr><th>Method</th><th>What it is</th><th>Good for</th><th>Drawbacks</th></tr>
+    <tr><td><strong>Job</strong></td><td>One item at a time to order</td><td>Bridges, wedding dresses</td><td>Slow, high unit cost, needs skill</td></tr>
+    <tr><td><strong>Batch</strong></td><td>Groups of the same item</td><td>Bread, clothes</td><td>Time is lost when switching batches</td></tr>
+    <tr><td><strong>Flow</strong></td><td>Identical items in a continuous process</td><td>Cans, cars</td><td>High set-up cost, not flexible, dull work</td></tr>
+    <tr><td><strong>Cell</strong></td><td>Teams each make a complete part</td><td>Electronics</td><td>Needs trained, cooperative teams</td></tr>
+</table>
+
+<p>The choice depends on demand, on how much each customer's needs differ, on finance and on the skills of staff.</p>
+
+<h2>3. Efficiency and productivity</h2>
+
+<ul>
+    <li><strong>Labour productivity</strong> = output ÷ number of workers</li>
+    <li><strong>Unit cost</strong> = total cost ÷ output</li>
+</ul>
+
+<p><strong>Worked example.</strong> <em>Last year 40 workers made 100,000 units at a cost of £500,000. This year 40 workers made 120,000 units at a cost of £540,000.</em></p>
+
+<div class="answer">
+    <p>Productivity: 2,500, then 3,000 units per worker, a rise of 20%</p>
+    <p>Unit cost: £5.00, then £4.50, a fall of 10%</p>
+</div>
+
+<p>Higher efficiency means that a firm can cut its price or keep more profit.</p>
+
+<p><strong>Ways to raise productivity:</strong> training, better machines, motivation, better layout, less waste. <strong>Problems:</strong> the cost, staff resistance, and the danger that quality falls if people are rushed.</p>
+
+<h2>4. Labour or capital intensive?</h2>
+
+<table>
+    <tr><th></th><th>Labour intensive</th><th>Capital intensive</th></tr>
+    <tr><td>Uses more</td><td>People</td><td>Machines</td></tr>
+    <tr><td>Strengths</td><td>Flexible, personal, low set-up cost</td><td>Fast, consistent, low unit cost at high output</td></tr>
+    <tr><td>Weaknesses</td><td>Wages, absence, varied quality</td><td>High fixed cost, breakdowns, less flexible</td></tr>
+    <tr><td>Example</td><td>Care home</td><td>Car plant</td></tr>
+</table>
+
+<p><strong>Technology</strong> in operations includes robots, computer-aided design (<strong>CAD</strong>), computer-aided manufacture (<strong>CAM</strong>) and stock control systems. It can cut cost and improve quality, but it needs money, training and careful handling of job losses.</p>
+
+<h2>5. Capacity</h2>
+
+<div class="definition">
+    <strong>Capacity utilisation (%)</strong> = actual output ÷ maximum output × 100
+</div>
+
+<p>A factory that makes 42,000 units and could make 60,000 has utilisation of 70%.</p>
+
+<table>
+    <tr><th></th><th>Low utilisation</th><th>Very high utilisation</th></tr>
+    <tr><td>Unit cost</td><td>High, as fixed costs are spread over few units</td><td>Low</td></tr>
+    <tr><td>Staff</td><td>May fear for their jobs</td><td>May be stressed</td></tr>
+    <tr><td>Quality</td><td>Time for care</td><td>Risk of mistakes</td></tr>
+    <tr><td>New orders</td><td>Easy to accept</td><td>May be turned away</td></tr>
+</table>
+
+<p>Many firms aim for a high level, such as 85 to 90%, with a little time for repairs and sudden orders.</p>
+
+<ul>
+    <li><strong>Too much capacity:</strong> promote more, find new markets, make goods for other firms, or sell a site.</li>
+    <li><strong>Too little capacity:</strong> overtime, a second shift, temporary staff, outsourcing or expansion.</li>
+</ul>
+
+<p>First ask whether the change in demand will <strong>last</strong>. Do not build a factory for one busy summer.</p>
+
+<h2>6. Lean production</h2>
+
+<div class="definition">
+    <strong>Lean production</strong> means cutting out waste: of materials, time, movement, space, stock and effort.
+</div>
+
+<h3>Just-in-time (JIT)</h3>
+
+<p>Materials arrive just when they are needed, and goods are made to order. This cuts storage costs, waste and cash tied up in stock. But it needs very reliable suppliers. One late lorry can stop the line. It also loses some bulk-buying discounts.</p>
+
+<h3>Kaizen</h3>
+
+<p><strong>Kaizen</strong> means small, continuous improvements suggested by all staff. It is cheap and motivating. It fails if managers do not listen, and it may not be enough when a firm needs a big change.</p>
+
+<h2>7. Quality</h2>
+
+<p>A quality product meets customers' needs every time. Quality matters because it builds loyalty, supports a higher price and cuts the cost of refunds and waste.</p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 111" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Where each quality method acts" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="biz_quality" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#1e40af"/></marker></defs>
+<rect x="10" y="10" width="209.33333333333334" height="91" rx="8" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/><text x="114.66666666666667" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Quality control</text><text x="114.66666666666667" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Inspect at the end,</text><text x="114.66666666666667" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">reject faults</text><rect x="245.33333333333334" y="10" width="209.33333333333334" height="91" rx="8" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/><text x="350" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Quality assurance</text><text x="350" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Check at every</text><text x="350" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">stage</text><line x1="221.33333333333334" y1="55.5" x2="242.33333333333334" y2="55.5" stroke="#1e40af" stroke-width="2" marker-end="url(#biz_quality)"/><rect x="480.6666666666667" y="10" width="209.33333333333334" height="91" rx="8" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/><text x="585.3333333333334" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Total quality</text><text x="585.3333333333334" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Everyone aims for</text><text x="585.3333333333334" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">no faults</text><line x1="456.6666666666667" y1="55.5" x2="477.6666666666667" y2="55.5" stroke="#1e40af" stroke-width="2" marker-end="url(#biz_quality)"/>
+</svg></div>
+
+<table>
+    <tr><th></th><th>How it works</th><th>Drawback</th></tr>
+    <tr><td><strong>Quality control</strong></td><td>Inspectors find faults at the end</td><td>Waste has already happened</td></tr>
+    <tr><td><strong>Quality assurance</strong></td><td>Every worker checks at each stage</td><td>Needs training and trust</td></tr>
+    <tr><td><strong>Total quality management</strong></td><td>A culture in which everyone aims for no faults</td><td>Takes years and full support from managers</td></tr>
+</table>
+
+<p>Other methods:</p>
+
+<ul>
+    <li><strong>Quality circles:</strong> small groups of staff who meet to solve problems.</li>
+    <li><strong>Benchmarking:</strong> comparing your methods with the best and learning from them.</li>
+    <li><strong>Standards:</strong> marks, such as ISO 9001, that show a firm has a sound quality system.</li>
+</ul>
+
+<p>Improving quality costs money at first. Poor quality costs money for longer: scrap, repairs, refunds and lost customers.</p>
+
+<h2>8. Measuring operations</h2>
+
+<p>Key measures include productivity, capacity utilisation, unit cost, <strong>defect rate</strong> (faulty items ÷ total made × 100), <strong>downtime</strong> (when machines are not working) and on-time delivery. A firm should track several of them, because improving one may harm another.</p>
+
+<div class="exam-tip">Use the numbers. If a question gives fixed costs and output, work out fixed cost per unit before and after. It shows exactly why capacity utilisation matters.</div>
+
+<h2>9. Worked example: analysing a capacity problem</h2>
+
+<p><em>A cinema fills 35% of its seats from Monday to Thursday and 95% at weekends. Analyse one way to use its capacity better.</em></p>
+
+<div class="answer">
+    <p>The cinema could sell cheap weekday tickets to students and retired people, who are free at those times. Most of its costs, such as rent and staff, are fixed, so nearly all of each extra ticket is contribution. Some weekend customers may switch, which makes busy nights more pleasant. It should check that the lower price brings enough new customers and does not simply give a discount to people who would have come anyway.</p>
+</div>
+
+<h2>10. Weighing up a decision</h2>
+
+<p><em>A maker of school bags has a unit cost of £9. A rival's is £7. Its factory uses 62% of capacity, and 6% of its bags are faulty. What should it do first?</em></p>
+
+<p><strong>Raise capacity utilisation:</strong> Fixed costs are spread over too few bags. Making bags for a supermarket would use spare capacity, but the price may be low.</p>
+
+<p><strong>Improve quality:</strong> With 6% faulty, it pays for materials and labour that bring in no income. Checking at every stage would cut waste, and fewer unhappy schools would mean more orders.</p>
+
+<p><strong>Judgement:</strong> Quality should come first. If the firm fills its factory while 6% of bags are faulty, it will only make more faulty bags and risk losing a large new customer. Better quality also makes it easier to win orders, which then raises capacity utilisation. If cash is very short, a quick contract may have to come first.</p>
+
+<h2>11. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up production and productivity. Production is total output, and productivity is output per worker.</li>
+    <li>Saying that 100% capacity utilisation is always best.</li>
+    <li>Saying that quality always means expensive. A cheap pen that always works has good quality.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you calculate productivity, unit cost and capacity utilisation?</li>
+    <li>Can you give two ways to deal with too much capacity?</li>
+    <li>Can you explain one benefit and one risk of JIT?</li>
+    <li>Can you compare quality control with quality assurance?</li>
+</ul>
+
+</div>
+</body>
+</html>

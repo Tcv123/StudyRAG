@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 2.3 — Targeting Customers and Product</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.3 Targeting Customers and Product</h1>
+<p class="spec-ref">OCR A-level Business Studies (H436, exams from 2028) &mdash; Paper 1 (spec sections 1.6, 2.1, 2.3 and 2.4)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know how a business divides its market, chooses which customers to aim at, and manages its products over time.</p>
+
+<h2>1. Market or product orientation?</h2>
+
+<ul>
+    <li>A <strong>market-oriented</strong> business starts with what customers want and then makes it. This lowers the risk of failure, but research costs money.</li>
+    <li>A <strong>product-oriented</strong> business starts with what it can make well and then looks for buyers. This can lead to real breakthroughs, but also to products that nobody wants.</li>
+</ul>
+
+<p>Most successful firms mix them: they use their skills to meet a real need.</p>
+
+<h2>2. The customer journey</h2>
+
+<table>
+    <tr><th>Stage</th><th>What the customer does</th><th>How the business can help</th></tr>
+    <tr><td><strong>Awareness</strong></td><td>Hears about the product</td><td>Advertising, social media</td></tr>
+    <tr><td><strong>Consideration</strong></td><td>Compares it with others</td><td>Clear information, reviews</td></tr>
+    <tr><td><strong>Purchase</strong></td><td>Buys it</td><td>Easy payment, quick service</td></tr>
+    <tr><td><strong>Retention</strong></td><td>Comes back</td><td>After-sales service, loyalty offers</td></tr>
+    <tr><td><strong>Advocacy</strong></td><td>Tells other people</td><td>Great experience, rewards for sharing</td></tr>
+</table>
+
+<p>Good <strong>customer experience</strong> depends on speed, quality, staff who know the product and a personal touch. Keeping a customer is usually cheaper than finding a new one.</p>
+
+<h2>3. Segmentation</h2>
+
+<div class="definition">
+    <strong>Segmentation</strong> means dividing a market into groups of customers with similar features or needs.
+</div>
+
+<table>
+    <tr><th>Method</th><th>Groups by</th><th>Example</th></tr>
+    <tr><td><strong>Demographic</strong></td><td>Age, gender, family size</td><td>Toys for ages 3 to 5</td></tr>
+    <tr><td><strong>Geographic</strong></td><td>Where people live</td><td>Warmer coats for colder regions</td></tr>
+    <tr><td><strong>Income</strong></td><td>How much people earn</td><td>Value and premium ranges</td></tr>
+    <tr><td><strong>Psychographic</strong></td><td>Values, interests, lifestyle</td><td>Clothes for keen climbers</td></tr>
+</table>
+
+<p><strong>Benefits:</strong> the firm understands its customers better, wastes less on promotion and can charge the right price. <strong>Drawbacks:</strong> extra versions cost money, groups can be too small, and people do not always fit a neat box.</p>
+
+<h2>4. Targeting</h2>
+
+<p>A business then picks the segment, or segments, to aim at. A good target is large enough, growing, within reach and a good match for the firm's strengths.</p>
+
+<table>
+    <tr><th></th><th>Niche market</th><th>Mass market</th></tr>
+    <tr><td>Size</td><td>Small, special needs</td><td>Large, similar needs</td></tr>
+    <tr><td>Price</td><td>Often high</td><td>Often low</td></tr>
+    <tr><td>Unit cost</td><td>Higher</td><td>Lower, because of scale</td></tr>
+    <tr><td>Rivals</td><td>Few at first</td><td>Many, and often large</td></tr>
+    <tr><td>Main risk</td><td>Demand may dry up, or a big firm may enter</td><td>Strong price competition</td></tr>
+</table>
+
+<h2>5. Positioning</h2>
+
+<div class="definition">
+    <strong>Positioning</strong> is how customers see a product compared with its rivals.
+</div>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 520 330" style="width:100%;max-width:520px;height:auto" role="img" aria-label="A market map for coffee shops" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<line x1="260" y1="25" x2="260" y2="305" stroke="#1f2937" stroke-width="2"/><line x1="40" y1="165" x2="480" y2="165" stroke="#1f2937" stroke-width="2"/><text x="260" y="18" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">High price</text><text x="260" y="323" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Low price</text><text x="42" y="155" text-anchor="start" font-size="13" font-weight="700" fill="#1f2937">Quick</text><text x="478" y="155" text-anchor="end" font-size="13" font-weight="700" fill="#1f2937">Relaxed</text><circle cx="380" cy="70" r="17" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/><text x="380" y="75" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">A</text><circle cx="340" cy="110" r="17" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/><text x="340" y="115" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">B</text><circle cx="420" cy="115" r="17" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/><text x="420" y="120" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">C</text><circle cx="130" cy="235" r="17" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/><text x="130" y="240" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">D</text><circle cx="175" cy="265" r="17" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/><text x="175" y="270" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">E</text><circle cx="150" cy="110" r="17" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/><text x="150" y="115" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">F</text><ellipse cx="375" cy="240" rx="80" ry="45" fill="none" stroke="#b91c1c" stroke-width="2" stroke-dasharray="6 5"/><text x="375" y="245" text-anchor="middle" font-size="13" font-weight="700" fill="#b91c1c">A gap?</text>
+</svg></div>
+
+<p>A <strong>market map</strong> shows this on two scales, such as price and speed of service. A gap may be a chance to stand out. It may also be empty for a good reason, so check demand and costs.</p>
+
+<p>A <strong>unique selling point (USP)</strong> is a feature that rivals do not offer. <strong>Differentiation</strong> means being different in a way that customers value. It allows a higher price and builds loyalty, but rivals will try to copy it.</p>
+
+<h2>6. The product life cycle</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 320" style="width:100%;max-width:700px;height:auto" role="img" aria-label="The product life cycle" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<line x1="60" y1="20" x2="60" y2="275" stroke="#1f2937" stroke-width="2"/><line x1="60" y1="275" x2="680" y2="275" stroke="#1f2937" stroke-width="2"/><text x="370" y="310" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Time</text><text transform="translate(22 147.5) rotate(-90)" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Sales</text><path d="M65,270 C120,268 160,262 200,240 C260,205 300,90 380,80 C440,74 480,80 520,110 C570,150 610,190 660,215" fill="none" stroke="#1e40af" stroke-width="2.5"/><path d="M480,82 C530,60 590,58 660,70" fill="none" stroke="#b91c1c" stroke-width="2.5"/><text x="620" y="48" text-anchor="middle" font-size="12" font-weight="700" fill="#b91c1c">Extension strategy</text><line x1="180" y1="30" x2="180" y2="275" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 4"/><line x1="330" y1="30" x2="330" y2="275" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 4"/><line x1="500" y1="30" x2="500" y2="275" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 4"/><text x="120" y="200" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Introduction</text><text x="255" y="60" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Growth</text><text x="415" y="60" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Maturity</text><text x="600" y="250" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Decline</text>
+</svg></div>
+
+<table>
+    <tr><th>Stage</th><th>Sales</th><th>Cash flow</th><th>Typical actions</th></tr>
+    <tr><td><strong>Development</strong></td><td>None</td><td>Negative</td><td>Research, design, testing</td></tr>
+    <tr><td><strong>Introduction</strong></td><td>Low</td><td>Often negative</td><td>Build awareness</td></tr>
+    <tr><td><strong>Growth</strong></td><td>Rising fast</td><td>Improving</td><td>Widen distribution, raise capacity</td></tr>
+    <tr><td><strong>Maturity</strong></td><td>At their peak</td><td>Strong</td><td>Defend share, extend the life</td></tr>
+    <tr><td><strong>Decline</strong></td><td>Falling</td><td>Weakening</td><td>Cut costs, extend or withdraw</td></tr>
+</table>
+
+<p><strong>Extension strategies</strong> delay decline. They include new features, new packaging, a lower price, new uses, new markets and fresh advertising.</p>
+
+<p><strong>How useful is it?</strong> It reminds managers to plan replacements and to match their marketing to the stage. But it does not predict how long a stage will last. If managers think that a product is in decline and cut its advertising, they may <em>cause</em> the fall.</p>
+
+<h2>7. The Boston Matrix</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 520 330" style="width:100%;max-width:520px;height:auto" role="img" aria-label="The Boston Matrix" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<line x1="60" y1="20" x2="60" y2="285" stroke="#1f2937" stroke-width="2"/><line x1="60" y1="285" x2="500" y2="285" stroke="#1f2937" stroke-width="2"/><text x="280" y="320" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Market share: high on the left, low on the right</text><text transform="translate(22 152.5) rotate(-90)" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Market growth</text><rect x="70" y="25" width="205" height="122" rx="8" fill="#dbeafe" stroke="#1e40af"/><text x="172" y="83" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2937">Star</text><text x="172" y="105" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">High share, fast growth</text><rect x="285" y="25" width="205" height="122" rx="8" fill="#dbeafe" stroke="#1e40af"/><text x="387" y="83" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2937">Question mark</text><text x="387" y="105" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Low share, fast growth</text><rect x="70" y="155" width="205" height="122" rx="8" fill="#dbeafe" stroke="#1e40af"/><text x="172" y="213" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2937">Cash cow</text><text x="172" y="235" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">High share, slow growth</text><rect x="285" y="155" width="205" height="122" rx="8" fill="#dbeafe" stroke="#1e40af"/><text x="387" y="213" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2937">Dog</text><text x="387" y="235" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Low share, slow growth</text>
+</svg></div>
+
+<div class="definition">
+    A <strong>product portfolio</strong> is the range of products that a business sells. The <strong>Boston Matrix</strong> sorts them by market share and market growth.
+</div>
+
+<ul>
+    <li><strong>Stars</strong> need money to keep up with growth. They may become the next cash cows.</li>
+    <li><strong>Cash cows</strong> bring in more cash than they need. Use it to support others.</li>
+    <li><strong>Question marks</strong> could go either way. Invest in the best and drop the rest.</li>
+    <li><strong>Dogs</strong> may be dropped, unless they still make a profit or support other products.</li>
+</ul>
+
+<p>A balanced portfolio has products at different stages, so that there is always something to replace those in decline.</p>
+
+<p><strong>Limits:</strong> share and growth are not the same as profit, the lines between boxes are a matter of opinion, and it shows only one moment.</p>
+
+<h2>8. New product development</h2>
+
+<p>New products replace old ones, answer rivals and open new markets. The usual steps are ideas, screening, design, testing and launch. It is costly, and many new products fail. Success is more likely when the product meets a real need, is tested early and has enough money behind it.</p>
+
+<p><strong>Worked example.</strong> <em>A crisp maker has one product, which is in the maturity stage. Analyse one benefit of launching a baked, low-fat crisp.</em></p>
+
+<div class="answer">
+    <p>The product is mature, so its sales are likely to fall in time, and the firm has nothing else to rely on. A baked crisp appeals to health-conscious buyers, a segment that it does not serve now. Launching while the original still brings in cash means that the firm can pay for promotion without a large loan. If the new product grows, revenue is protected when the first one declines.</p>
+</div>
+
+<div class="exam-tip">Link the two models: "This cash cow is mature, so its cash should support a question mark now, before sales fall." That is stronger than describing each one.</div>
+
+<h2>9. Weighing up a decision</h2>
+
+<p><em>A shampoo company has one cash cow and three question marks. It can afford to support only one new product. How useful is the Boston Matrix in choosing?</em></p>
+
+<p><strong>Useful:</strong> It reminds managers that the cash cow pays for the others and must be protected. It also shows which question mark is in the market that is growing fastest, so the money can be aimed there.</p>
+
+<p><strong>Not enough:</strong> It looks at only market share and growth. It does not show which product has the best margin, what rivals are planning or what customers think. A product in a slow market could still earn more.</p>
+
+<p><strong>Judgement:</strong> The matrix is a good way to start the discussion. The final choice should also use market research, forecast profit and the fit with the brand. The smaller the budget, the more evidence the company needs, because it has only one chance to choose well.</p>
+
+<h2>10. Common mistakes</h2>
+
+<ul>
+    <li>Saying that all dogs should be dropped. Check their contribution and their links with other products.</li>
+    <li>Saying that a niche is a type of product. It is a small part of a market.</li>
+    <li>Describing a model without using the firm's own figures.</li>
+    <li>Treating the life cycle as a timetable. A product can go back to growth after a good extension strategy, and some never leave the introduction stage.</li>
+    <li>Forgetting costs. A new segment or product needs research, promotion and staff before it earns anything.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give four ways to segment a market?</li>
+    <li>Can you compare niche and mass marketing?</li>
+    <li>Can you draw the product life cycle and add an extension strategy?</li>
+    <li>Can you explain how cash moves between products in the Boston Matrix?</li>
+    <li>Can you give two limits of each model?</li>
+</ul>
+
+</div>
+</body>
+</html>

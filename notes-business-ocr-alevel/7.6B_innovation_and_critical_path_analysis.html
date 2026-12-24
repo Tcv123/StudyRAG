@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 7.6B — Innovation and Critical Path Analysis</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>7.6B Innovation and Critical Path Analysis</h1>
+<p class="spec-ref">OCR A-level Business Studies (H436, exams from 2028) &mdash; Paper 3 (spec section 7.6), and innovation from Paper 1 (2.4)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know why businesses innovate, how they encourage and protect new ideas, and how to plan a project with a <strong>network diagram</strong>.</p>
+
+<h2>1. Innovation</h2>
+
+<div class="definition">
+    <strong>Innovation</strong> means turning new ideas into products or processes that are used.
+</div>
+
+<ul>
+    <li><strong>Product innovation:</strong> a new or better product, such as a foldable phone.</li>
+    <li><strong>Process innovation:</strong> a new or better way of making or delivering it, such as robot packing.</li>
+</ul>
+
+<table>
+    <tr><th>Why innovate?</th><th>Why is it hard?</th></tr>
+    <tr><td>Stand out and charge more</td><td>Costly, with no certain result</td></tr>
+    <tr><td>Cut unit cost</td><td>Takes time before any income</td></tr>
+    <tr><td>Keep up with customers and rivals</td><td>Rivals may copy it</td></tr>
+    <tr><td>Enter new markets</td><td>Staff may resist change</td></tr>
+</table>
+
+<p><strong>Pressure to innovate</strong> is greatest where technology and tastes change fast. A maker of phones must innovate or fall behind. A maker of nails may gain more from cheaper processes.</p>
+
+<h3>First or second?</h3>
+
+<p>The <strong>first</strong> firm in a market can charge a high price, build a brand and set the standard. The firm that <strong>follows</strong> can learn from mistakes and spend less on research. Neither is always better.</p>
+
+<h3>Ways to become more innovative</h3>
+
+<ul>
+    <li><strong>Research and development (R&amp;D):</strong> a team that creates and tests ideas. It needs money, skills and patience.</li>
+    <li><strong>Kaizen:</strong> small improvements from all staff, all the time.</li>
+    <li><strong>Intrapreneurship:</strong> staff are given time and freedom to develop ideas inside the firm.</li>
+    <li><strong>Benchmarking:</strong> learn from the best firms, even in other industries.</li>
+</ul>
+
+<p>Culture matters most. If people are punished when ideas fail, they will stop having them.</p>
+
+<h3>Protecting ideas</h3>
+
+<table>
+    <tr><th>Right</th><th>Protects</th><th>Example</th></tr>
+    <tr><td><strong>Patent</strong></td><td>Inventions</td><td>A new engine</td></tr>
+    <tr><td><strong>Copyright</strong></td><td>Creative work</td><td>A song, a book, software</td></tr>
+    <tr><td><strong>Trade mark</strong></td><td>Names and logos</td><td>A brand's symbol</td></tr>
+</table>
+
+<p>A patent stops others from copying for a set time. This rewards the inventor. But it costs money, makes the details public and must be defended in court.</p>
+
+<h2>2. Critical path analysis</h2>
+
+<div class="definition">
+    <strong>Critical path analysis</strong> plans a project by showing the order of activities, how long each takes and which ones must not be late.
+</div>
+
+<h3>Reading a network</h3>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 290" style="width:100%;max-width:700px;height:auto" role="img" aria-label="A network diagram with the critical path in red" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<line x1="85" y1="140" x2="174" y2="140" stroke="#b91c1c" stroke-width="3"/><path d="M174,140 L164,135 L164,145 Z" fill="#b91c1c"/><text x="130" y="132" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2937">A 4</text><line x1="222.05882352941177" y1="128.23529411764707" x2="327.05882352941177" y2="72.23529411764706" stroke="#b91c1c" stroke-width="3"/><path d="M327.05882352941177,72.23529411764706 L315.88235294117646,72.52941176470588 L320.5882352941177,81.35294117647058 Z" fill="#b91c1c"/><text x="275" y="92" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2937">B 6</text><line x1="222.05882352941177" y1="151.76470588235293" x2="327.05882352941177" y2="207.76470588235293" stroke="#1f2937" stroke-width="2"/><path d="M327.05882352941177,207.76470588235293 L320.5882352941177,198.6470588235294 L315.88235294117646,207.4705882352941 Z" fill="#1f2937"/><text x="275" y="202" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2937">C 3</text><line x1="372.05882352941177" y1="71.76470588235294" x2="477.05882352941177" y2="127.76470588235294" stroke="#b91c1c" stroke-width="3"/><path d="M477.05882352941177,127.76470588235294 L470.5882352941177,118.64705882352942 L465.88235294117646,127.47058823529412 Z" fill="#b91c1c"/><text x="425" y="92" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2937">D 5</text><line x1="372.05882352941177" y1="208.23529411764707" x2="477.05882352941177" y2="152.23529411764707" stroke="#1f2937" stroke-width="2"/><path d="M477.05882352941177,152.23529411764707 L465.88235294117646,152.5294117647059 L470.5882352941177,161.3529411764706 Z" fill="#1f2937"/><text x="425" y="202" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2937">E 4</text><line x1="525" y1="140" x2="614" y2="140" stroke="#b91c1c" stroke-width="3"/><path d="M614,140 L604,135 L604,145 Z" fill="#b91c1c"/><text x="570" y="132" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2937">F 2</text><circle cx="60" cy="140" r="24" fill="#fff" stroke="#1f2937" stroke-width="2"/><line x1="60" y1="116" x2="60" y2="164" stroke="#1f2937" stroke-width="1.2"/><line x1="60" y1="140" x2="84" y2="140" stroke="#1f2937" stroke-width="1.2"/><text x="49" y="145" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">1</text><text x="71" y="134" text-anchor="middle" font-size="12" font-weight="400" fill="#1e40af">0</text><text x="71" y="156" text-anchor="middle" font-size="12" font-weight="400" fill="#b91c1c">0</text><circle cx="200" cy="140" r="24" fill="#fff" stroke="#1f2937" stroke-width="2"/><line x1="200" y1="116" x2="200" y2="164" stroke="#1f2937" stroke-width="1.2"/><line x1="200" y1="140" x2="224" y2="140" stroke="#1f2937" stroke-width="1.2"/><text x="189" y="145" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">2</text><text x="211" y="134" text-anchor="middle" font-size="12" font-weight="400" fill="#1e40af">4</text><text x="211" y="156" text-anchor="middle" font-size="12" font-weight="400" fill="#b91c1c">4</text><circle cx="350" cy="60" r="24" fill="#fff" stroke="#1f2937" stroke-width="2"/><line x1="350" y1="36" x2="350" y2="84" stroke="#1f2937" stroke-width="1.2"/><line x1="350" y1="60" x2="374" y2="60" stroke="#1f2937" stroke-width="1.2"/><text x="339" y="65" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">3</text><text x="361" y="54" text-anchor="middle" font-size="12" font-weight="400" fill="#1e40af">10</text><text x="361" y="76" text-anchor="middle" font-size="12" font-weight="400" fill="#b91c1c">10</text><circle cx="350" cy="220" r="24" fill="#fff" stroke="#1f2937" stroke-width="2"/><line x1="350" y1="196" x2="350" y2="244" stroke="#1f2937" stroke-width="1.2"/><line x1="350" y1="220" x2="374" y2="220" stroke="#1f2937" stroke-width="1.2"/><text x="339" y="225" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">4</text><text x="361" y="214" text-anchor="middle" font-size="12" font-weight="400" fill="#1e40af">7</text><text x="361" y="236" text-anchor="middle" font-size="12" font-weight="400" fill="#b91c1c">11</text><circle cx="500" cy="140" r="24" fill="#fff" stroke="#1f2937" stroke-width="2"/><line x1="500" y1="116" x2="500" y2="164" stroke="#1f2937" stroke-width="1.2"/><line x1="500" y1="140" x2="524" y2="140" stroke="#1f2937" stroke-width="1.2"/><text x="489" y="145" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">5</text><text x="511" y="134" text-anchor="middle" font-size="12" font-weight="400" fill="#1e40af">15</text><text x="511" y="156" text-anchor="middle" font-size="12" font-weight="400" fill="#b91c1c">15</text><circle cx="640" cy="140" r="24" fill="#fff" stroke="#1f2937" stroke-width="2"/><line x1="640" y1="116" x2="640" y2="164" stroke="#1f2937" stroke-width="1.2"/><line x1="640" y1="140" x2="664" y2="140" stroke="#1f2937" stroke-width="1.2"/><text x="629" y="145" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">6</text><text x="651" y="134" text-anchor="middle" font-size="12" font-weight="400" fill="#1e40af">17</text><text x="651" y="156" text-anchor="middle" font-size="12" font-weight="400" fill="#b91c1c">17</text><text x="350" y="280" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Top right: earliest start time. Bottom right: latest finish time.</text>
+</svg></div>
+
+<p><em>A project has six activities.</em></p>
+
+<table>
+    <tr><th>Activity</th><th>Days</th><th>Comes after</th></tr>
+    <tr><td>A</td><td>4</td><td>–</td></tr>
+    <tr><td>B</td><td>6</td><td>A</td></tr>
+    <tr><td>C</td><td>3</td><td>A</td></tr>
+    <tr><td>D</td><td>5</td><td>B</td></tr>
+    <tr><td>E</td><td>4</td><td>C</td></tr>
+    <tr><td>F</td><td>2</td><td>D and E</td></tr>
+</table>
+
+<p>There are two paths:</p>
+
+<div class="answer">
+    <p>A–B–D–F = 4 + 6 + 5 + 2 = 17 days</p>
+    <p>A–C–E–F = 4 + 3 + 4 + 2 = 13 days</p>
+</div>
+
+<p>The <strong>critical path</strong> is the <strong>longest</strong>: A–B–D–F. The project takes <strong>17 days</strong>. A delay to A, B, D or F makes it late.</p>
+
+<h3>Earliest start and latest finish</h3>
+
+<ul>
+    <li><strong>Earliest start time (EST):</strong> work from left to right. Where paths meet, use the <strong>higher</strong> number. F can't start until both D and E are done, so its EST is day 15.</li>
+    <li><strong>Latest finish time (LFT):</strong> work from right to left. Where paths meet, use the <strong>lower</strong> number. It is the latest that an activity can end without delaying the project.</li>
+</ul>
+
+<h3>Float</h3>
+
+<div class="definition">
+    <strong>Total float</strong> = LFT − duration − EST
+</div>
+
+<div class="answer">
+    <p>Activity C: LFT 11, duration 3, EST 4</p>
+    <p>Total float = 11 − 3 − 4 = 4 days</p>
+</div>
+
+<p>So C can be up to four days late. Critical activities have <strong>no float</strong>. C and E share these four days: if C uses all of them, E has none left.</p>
+
+<p><strong>Free float</strong> = EST of the next activity − duration − EST of this one. It is the time an activity can be delayed without affecting the <strong>next</strong> activity. For C: 7 − 3 − 4 = 0. For E: 15 − 4 − 7 = 4 days.</p>
+
+<p>A <strong>Gantt chart</strong> shows the same project as bars on a calendar. It is easy to read and shows progress, but does not show so clearly how a delay to one task affects the others.</p>
+
+<h3>How it helps managers</h3>
+
+<ul>
+    <li><strong>Focus:</strong> they know which tasks to watch.</li>
+    <li><strong>Resources:</strong> staff can be moved from tasks with float to critical ones.</li>
+    <li><strong>Cash flow:</strong> materials can be ordered just before they are needed.</li>
+    <li><strong>Speed:</strong> tasks that can be done at the same time are clear.</li>
+    <li><strong>What if?</strong> Managers can see the effect of a delay.</li>
+</ul>
+
+<h3>Limits</h3>
+
+<ul>
+    <li>Times are <strong>estimates</strong>. New kinds of project are hard to judge.</li>
+    <li>Large networks are complex and must be updated.</li>
+    <li>It does not make sure that work is done well.</li>
+    <li>Staff may feel rushed, and quality may fall.</li>
+</ul>
+
+<p><strong>Worked example.</strong> <em>Activity E is 6 days late. What is the effect on the project?</em></p>
+
+<div class="answer">
+    <p>E has a total float of 4 days. A delay of 6 days uses up all of it and adds 2 more, so the project takes 19 days. If C had also been late, the delay would be greater.</p>
+</div>
+
+<div class="exam-tip">Always write down <strong>every path</strong> with its total before you name the critical one. This shows your method and avoids mistakes.</div>
+
+<h2>3. Weighing up a decision</h2>
+
+<p><em>A company must launch a new phone by 1 November. The critical path has no spare days. A critical test will take five days longer than planned. Should it skip the test?</em></p>
+
+<p><strong>Skip it:</strong> The launch date is kept, and sales before Christmas are vital. Adverts have already been paid for.</p>
+
+<p><strong>Do the test:</strong> A fault found by customers would lead to a recall, refunds and lasting harm to the brand. The test was planned for a reason.</p>
+
+<p><strong>Judgement:</strong> It should not skip the test. It should use the network to find time elsewhere: move staff from tasks that have float, pay overtime on other critical tasks, or do two tasks at the same time. If five days still can't be found, a short delay costs less than a recall. The decision depends on what the test checks. A test of battery safety matters far more than one of the colour of the box.</p>
+
+<h2>4. Common mistakes</h2>
+
+<ul>
+    <li>Choosing the shortest path. The critical path is the longest.</li>
+    <li>Saying that a task with float is not important. If the float is used up, it becomes critical.</li>
+    <li>Mixing up invention (a new idea) and innovation (putting it to use).</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you compare product and process innovation?</li>
+    <li>Can you give three ways to encourage innovation?</li>
+    <li>Can you find the critical path and the length of a project?</li>
+    <li>Can you calculate total float?</li>
+    <li>Can you give two benefits and two limits of critical path analysis?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 1.5 — Risk, Uncertainty and Contingency</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.5 Risk, Uncertainty and Contingency</h1>
+<p class="spec-ref">OCR A-level Business Studies (H431, exams in 2027) &mdash; Papers 1, 2 and 3 (all content can be tested on every paper)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know why strategies succeed or fail when they are put into practice, how businesses deal with risk, and how they plan for and respond to a crisis.</p>
+
+<h2>1. Putting strategy into practice</h2>
+
+<p>A good strategy on paper is worth little until it is carried out. <strong>Implementation</strong> needs:</p>
+
+<ul>
+    <li><strong>Leadership:</strong> someone who sets the direction, keeps people committed and is responsible for results.</li>
+    <li><strong>Communication:</strong> staff must know what will change, why, and what they must do.</li>
+    <li><strong>Resources:</strong> enough money, people, skills and time.</li>
+    <li><strong>Structure:</strong> one that suits the strategy. A firm with very different products may need product divisions.</li>
+    <li><strong>Culture:</strong> staff who believe in the aim.</li>
+    <li><strong>Checks:</strong> targets and dates, so that managers can see problems and adjust.</li>
+</ul>
+
+<p><strong>Network analysis</strong> (critical path analysis) helps with implementation, because it shows the order of tasks and which ones must not be late.</p>
+
+<h3>Planned or emergent?</h3>
+
+<table>
+    <tr><th><strong>Planned strategy</strong></th><th><strong>Emergent strategy</strong></th></tr>
+    <tr><td>Decided in advance</td><td>Develops as events unfold</td></tr>
+    <tr><td>Clear direction, easy to share</td><td>Flexible, uses new chances</td></tr>
+    <tr><td>Can go out of date</td><td>Can lack direction</td></tr>
+    <tr><td>Suits stable markets and long projects</td><td>Suits fast-changing markets</td></tr>
+</table>
+
+<p>Most real strategies are a mix. Managers start with a plan and change it as they learn.</p>
+
+<h3>Strategic drift</h3>
+
+<div class="definition">
+    <strong>Strategic drift</strong> is when a firm's strategy slowly stops fitting its environment.
+</div>
+
+<p>It is dangerous because results may stay good for a while. Managers trust what worked before and miss signs of change. When the problem is clear, the firm may need sudden and painful change. Regular reviews, listening to customers and fresh ideas from outside can prevent it.</p>
+
+<h2>2. Risk</h2>
+
+<div class="definition">
+    <strong>Risk</strong> is the chance that something will go wrong.
+</div>
+
+<table>
+    <tr><th>Type</th><th>Example</th></tr>
+    <tr><td><strong>Financial</strong></td><td>A large customer does not pay</td></tr>
+    <tr><td><strong>Strategic</strong></td><td>A rival launches a better product</td></tr>
+    <tr><td><strong>Operational</strong></td><td>A machine or supplier fails</td></tr>
+    <tr><td><strong>Compliance</strong></td><td>A law on data is broken</td></tr>
+    <tr><td><strong>Reputational</strong></td><td>A scandal harms the brand</td></tr>
+    <tr><td><strong>Cyber</strong></td><td>Hackers steal customer data</td></tr>
+</table>
+
+<p>Risk is not always bad. Without some risk, there are few rewards. <strong>Uncertainty</strong> is different. It is about events that can't be predicted or measured.</p>
+
+<p><strong>Quantifiable</strong> risks can be given a number, such as the chance of a machine failing. <strong>Unquantifiable</strong> risks, such as a sudden change in taste, can't.</p>
+
+<h3>Managing risk</h3>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 111" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Steps in managing risk" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="biz_risk" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#1e40af"/></marker></defs>
+<rect x="10" y="10" width="150.5" height="91" rx="8" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/><text x="85.25" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Identify</text><text x="85.25" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">What could</text><text x="85.25" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">go wrong?</text><rect x="186.5" y="10" width="150.5" height="91" rx="8" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/><text x="261.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Assess</text><text x="261.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">How likely, and</text><text x="261.75" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">how serious?</text><line x1="162.5" y1="55.5" x2="183.5" y2="55.5" stroke="#1e40af" stroke-width="2" marker-end="url(#biz_risk)"/><rect x="363" y="10" width="150.5" height="91" rx="8" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/><text x="438.25" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Reduce</text><text x="438.25" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Insure, spread</text><text x="438.25" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">or prevent</text><line x1="339" y1="55.5" x2="360" y2="55.5" stroke="#1e40af" stroke-width="2" marker-end="url(#biz_risk)"/><rect x="539.5" y="10" width="150.5" height="91" rx="8" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/><text x="614.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Plan</text><text x="614.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Have a response</text><text x="614.75" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">ready</text><line x1="515.5" y1="55.5" x2="536.5" y2="55.5" stroke="#1e40af" stroke-width="2" marker-end="url(#biz_risk)"/>
+</svg></div>
+
+<p>Look at both <strong>how likely</strong> a risk is and <strong>how serious</strong> it would be. A rare event that could close the firm needs a plan. A common but tiny problem may just be accepted.</p>
+
+<p><strong>Worked example.</strong> <em>A flood has a 3% chance each year and would cost £500,000. A barrier costs £8,000 a year and would cut the chance to 0.5%.</em></p>
+
+<div class="answer">
+    <p>Expected loss now = 3% × £500,000 = £15,000 a year</p>
+    <p>With the barrier = 0.5% × £500,000 = £2,500 a year</p>
+    <p>Saving = £12,500, less £8,000 = £4,500 a year</p>
+</div>
+
+<p>The barrier is worth buying on these figures. It also protects jobs and customers.</p>
+
+<p><strong>Ways to reduce risk:</strong></p>
+
+<ul>
+    <li><strong>insurance</strong></li>
+    <li>more customers, products or suppliers</li>
+    <li>back-up systems and copies of data</li>
+    <li>training and safety checks</li>
+    <li>a cash reserve</li>
+    <li>research and small trials</li>
+</ul>
+
+<h3>Insurance</h3>
+
+<p>A firm pays a <strong>premium</strong>, and the insurer covers certain losses. It swaps a large, uncertain loss for a small, certain cost. Fire, theft and accidents can usually be insured. A fall in demand, poor decisions or a change in fashion usually can't.</p>
+
+<h2>3. Contingency planning</h2>
+
+<div class="definition">
+    A <strong>contingency plan</strong> says what a firm will do if a certain problem occurs.
+</div>
+
+<p>A plan for a power cut might name who is in charge, where the back-up generator is, who to call and how to tell customers.</p>
+
+<table>
+    <tr><th>Benefits</th><th>Drawbacks</th></tr>
+    <tr><td>Quick response</td><td>Takes time and money</td></tr>
+    <tr><td>Finds weaknesses early</td><td>Can't cover everything</td></tr>
+    <tr><td>Reassures customers, staff and insurers</td><td>Goes out of date if not reviewed</td></tr>
+</table>
+
+<p><strong>Scenario planning</strong> goes further. Managers imagine several futures, such as "What if our main market shrinks by half?", and think about how they would respond.</p>
+
+<h2>4. Crisis management</h2>
+
+<p>A <strong>crisis</strong> is a sudden event that threatens the business, such as an unsafe product, a fire or a data leak.</p>
+
+<p><strong>Good crisis management:</strong></p>
+
+<ol>
+    <li>Protect <strong>people</strong> first.</li>
+    <li>Act <strong>fast</strong>, with one leader in charge.</li>
+    <li>Be <strong>open and honest</strong>. If you do not give the facts, others will guess.</li>
+    <li>Put it right: recall, repair or refund.</li>
+    <li><strong>Learn</strong>, so that it does not happen again.</li>
+</ol>
+
+<p>A crisis that is handled well can even build trust. One that is hidden can destroy a brand.</p>
+
+<div class="exam-tip">In a judgement, compare the <strong>cost of preparing</strong> with the <strong>cost of not preparing</strong>, and think about the size of the firm. A small shop needs a page, not a book.</div>
+
+<h2>5. Weighing up a decision</h2>
+
+<p><em>A food delivery firm depends on one app company for all its orders. A director says that a back-up system costing £70,000 a year is "money for nothing". Is the director right?</em></p>
+
+<p><strong>Yes:</strong> The app may never fail, and £70,000 could be spent on winning customers.</p>
+
+<p><strong>No:</strong> All the firm's orders come through one system. If it fails for even a few days, there is no income, and customers will try rivals. Some may never return.</p>
+
+<p><strong>Judgement:</strong> The director is wrong if a failure would threaten the firm's survival. The firm should estimate the chance and the cost of a failure and compare these with £70,000. A cheaper option, such as taking orders by phone or through a second app, might give enough protection. The smaller the firm's cash reserve, the more it needs a plan, because it could not live through a long gap in income.</p>
+
+<h2>6. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up contingency planning (before) and crisis management (during).</li>
+    <li>Saying that insurance prevents risk. It only covers some of the cost.</li>
+    <li>Saying that firms should avoid all risk.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give four things that a strategy needs to succeed?</li>
+    <li>Can you compare planned and emergent strategy?</li>
+    <li>Can you explain strategic drift with an example?</li>
+    <li>Can you calculate the expected cost of a risk?</li>
+    <li>Can you describe the steps of good crisis management?</li>
+</ul>
+
+</div>
+</body>
+</html>

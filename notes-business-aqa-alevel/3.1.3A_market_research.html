@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 3.1.3A — Market Research</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.1.3A Market Research</h1>
+<p class="spec-ref">AQA A-level Business Studies (7138, exams from 2028) &mdash; Paper 1 (spec section 3.1.3)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know how a business finds out about its customers and market, how far it can trust what it finds, and how it uses the results. </p>
+
+<h2>1. Why do market research?</h2>
+
+<div class="definition">
+    <strong>Market research</strong> is the collection and analysis of information about customers, rivals and the market.
+</div>
+
+<p>It helps a business to:</p>
+
+<ul>
+    <li>find out what customers need, and spot gaps in the market</li>
+    <li>lower the risk of a failed launch</li>
+    <li>decide on price, promotion and place</li>
+    <li>see how it compares with rivals</li>
+</ul>
+
+<p>It costs time and money, and it can be wrong. So the question is always whether the information is worth more than it costs.</p>
+
+<h2>2. Primary and secondary research</h2>
+
+<table>
+    <tr><th></th><th>Primary</th><th>Secondary</th></tr>
+    <tr><td>What it is</td><td>New data collected first-hand</td><td>Data that already exists</td></tr>
+    <tr><td>Examples</td><td>Surveys, interviews, focus groups, observation, trials</td><td>Government statistics, market reports, news, the firm's own records</td></tr>
+    <tr><td>Benefits</td><td>Fits the exact question, up to date, private</td><td>Quick, often free, can cover a whole market</td></tr>
+    <tr><td>Drawbacks</td><td>Slow and costly, risk of bias</td><td>May be old, too general, or seen by rivals too</td></tr>
+</table>
+
+<p>Most businesses start with secondary research for background and then use primary research to fill the gaps.</p>
+
+<h2>3. Quantitative and qualitative data</h2>
+
+<ul>
+    <li><strong>Quantitative</strong> data is in numbers: "62% prefer the blue design". It is easy to compare and put on a graph, but it does not say why.</li>
+    <li><strong>Qualitative</strong> data is about opinions and reasons: "The blue one looks cheap". It gives depth but comes from few people and is hard to summarise.</li>
+</ul>
+
+<h2>4. Sampling</h2>
+
+<p>A business can rarely ask everyone. It asks a <strong>sample</strong> and hopes that it represents the whole <strong>population</strong>, which means everyone it wants to know about.</p>
+
+<table>
+    <tr><th>Method</th><th>How it works</th><th>Good and bad points</th></tr>
+    <tr><td><strong>Random</strong></td><td>Everyone has an equal chance</td><td>Little bias, but it needs a full list and may miss small groups</td></tr>
+    <tr><td><strong>Stratified</strong></td><td>Groups are included in proportion to their size</td><td>Represents the population well, but takes time</td></tr>
+</table>
+
+<p><strong>Worked example.</strong> <em>A club has 300 adult and 200 junior members. How many juniors should be in a stratified sample of 50?</em></p>
+
+<div class="answer">
+    <p>Total members = 500</p>
+    <p>Juniors = 200 ÷ 500 × 50 = 20</p>
+</div>
+
+<p><strong>Bias</strong> means that results lean one way. Causes include a sample that is not typical, leading questions, and people who say what they think you want to hear. A bigger sample helps only if it is chosen well.</p>
+
+<h2>5. Market mapping</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 520 330" style="width:100%;max-width:520px;height:auto" role="img" aria-label="A market map for coffee shops" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<line x1="260" y1="25" x2="260" y2="305" stroke="#1f2937" stroke-width="2"/><line x1="40" y1="165" x2="480" y2="165" stroke="#1f2937" stroke-width="2"/><text x="260" y="18" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">High price</text><text x="260" y="323" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Low price</text><text x="42" y="155" text-anchor="start" font-size="13" font-weight="700" fill="#1f2937">Quick</text><text x="478" y="155" text-anchor="end" font-size="13" font-weight="700" fill="#1f2937">Relaxed</text><circle cx="380" cy="70" r="17" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/><text x="380" y="75" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">A</text><circle cx="340" cy="110" r="17" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/><text x="340" y="115" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">B</text><circle cx="420" cy="115" r="17" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/><text x="420" y="120" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">C</text><circle cx="130" cy="235" r="17" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/><text x="130" y="240" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">D</text><circle cx="175" cy="265" r="17" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/><text x="175" y="270" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">E</text><circle cx="150" cy="110" r="17" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/><text x="150" y="115" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">F</text><ellipse cx="375" cy="240" rx="80" ry="45" fill="none" stroke="#b91c1c" stroke-width="2" stroke-dasharray="6 5"/><text x="375" y="245" text-anchor="middle" font-size="13" font-weight="700" fill="#b91c1c">A gap?</text>
+</svg></div>
+
+<p>A <strong>market map</strong> places brands on two features, such as price and speed of service. An empty area may be a gap in the market. It may also be empty because nobody wants it, so more research is needed.</p>
+
+<h2>6. Using marketing data</h2>
+
+<h3>Correlation</h3>
+
+<p><strong>Correlation</strong> is a link between two variables.</p>
+
+<ul>
+    <li><strong>Positive:</strong> both rise together, such as temperature and ice cream sales.</li>
+    <li><strong>Negative:</strong> one rises as the other falls, such as price and quantity sold.</li>
+    <li><strong>Strong or weak:</strong> on a graph, a strong correlation has points close to a line.</li>
+</ul>
+
+<p>Correlation does <strong>not</strong> prove cause. A third factor, such as the season, may explain both.</p>
+
+<h3>Confidence</h3>
+
+<p>A survey gives an estimate. A <strong>confidence interval</strong> is the range in which the true figure probably lies. A <strong>confidence level</strong> says how sure we can be. "Between 38% and 44%, at a 95% confidence level" means that we can be 95% sure that the range holds the true value. A larger sample gives a narrower range, but it costs more.</p>
+
+<h2>7. From data to decisions</h2>
+
+<p>Data is only useful if someone acts on it. Three questions help:</p>
+
+<ol>
+    <li><strong>Is it reliable?</strong> Check the sample, the date and the source.</li>
+    <li><strong>What does it mean?</strong> Look for the size of a change and the trend, not only one figure.</li>
+    <li><strong>What should we do?</strong> Link it to the firm's objectives and to what it can afford.</li>
+</ol>
+
+<p>Technology has changed research. Tills, loyalty cards and websites record what customers do every day. This data is large, cheap and up to date. It shows <strong>what</strong> people buy but not <strong>why</strong>, and it leaves out people who never visit. Firms must also protect personal data and use it lawfully.</p>
+
+<h2>8. How should a business choose its methods?</h2>
+
+<ul>
+    <li><strong>Cost:</strong> a start-up may only afford online surveys and free data.</li>
+    <li><strong>Time:</strong> if a rival is about to launch, a quick answer may beat a perfect one.</li>
+    <li><strong>Risk:</strong> the more money at stake, the more research is worthwhile.</li>
+    <li><strong>Purpose:</strong> to learn <em>why</em>, use interviews. To learn <em>how many</em>, use a survey.</li>
+</ul>
+
+<div class="exam-tip">Examiners reward you for questioning data. Ask who collected it, when, how many people were asked and whether they are like the firm's customers.</div>
+
+<p><strong>Worked example.</strong> <em>Analyse one benefit to a new smoothie bar of doing its own survey.</em></p>
+
+<div class="answer">
+    <p>A survey lets the owner ask local people about the exact flavours and prices planned. Published reports cover the whole country, so they can't show that people in this town want cheaper drinks. If the survey finds this, the owner can choose a lower-cost recipe before buying equipment. The menu then matches local demand, so early sales are more likely to cover the rent.</p>
+</div>
+
+<h2>9. Weighing up a decision</h2>
+
+<p><em>A snack company surveyed 60 students outside one college. 75% said that they would buy its new seaweed crisps. Should it launch nationwide?</em></p>
+
+<p><strong>For:</strong> Three in four is a strong result. The survey was quick and cheap, and young people may be the target market.</p>
+
+<p><strong>Against:</strong> Sixty people at one college are a small sample and may not be like buyers elsewhere. People often say that they would buy and then do not. The survey does not show what price they would pay or how often they would buy.</p>
+
+<p><strong>Judgement:</strong> The result is a reason to go on, but not a reason to launch nationwide. The company should test the crisps in one region, where it can count real sales. This costs more and warns rivals, but it is far cheaper than a failed national launch. How large the test should be depends on the cost of the launch.</p>
+
+<h2>10. Common mistakes</h2>
+
+<ul>
+    <li>Saying that primary research is always better. For the size of a market, secondary is best.</li>
+    <li>Thinking that a large sample is always a good one.</li>
+    <li>Writing "research guarantees success". It lowers risk.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give two benefits and two drawbacks of primary research?</li>
+    <li>Can you work out the numbers in a stratified sample?</li>
+    <li>Can you explain why correlation is not the same as cause?</li>
+    <li>Can you suggest the best method for a firm with little time and money?</li>
+</ul>
+
+</div>
+</body>
+</html>

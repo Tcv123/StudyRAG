@@ -580,6 +580,7 @@
 
       <div class="subjects-grid" id="subjectsGrid"></div>
       <p id="combinedSciNote" hidden style="font-size:13px;color:var(--muted);line-height:1.6;margin-top:12px;"><strong>Taking Combined Science?</strong> Choose it above if your exam board is AQA (Trilogy), Edexcel, OCR A (Gateway) or OCR B (Twenty First Century). On AQA Synergy, choose Biology, Chemistry and Physics instead. They cover the Combined Science content plus some separate-science extras, so check topics against your specification.</p>
+      <p id="businessNote" hidden style="font-size:13px;color:var(--muted);line-height:1.6;margin-top:12px;"><strong>Taking Business with AQA or OCR?</strong> Both boards changed their course in September 2026. If your exams are in 2027 (Year 13 now), choose <strong>AQA 2027</strong> or <strong>OCR 2027</strong>. If they are in 2028 or later, choose <strong>AQA</strong> or <strong>OCR</strong>.</p>
 
       <div id="selectedSection"></div>
 
@@ -969,6 +970,7 @@ function setOption(name, groupKey, value) {
 }
 
 function renderSelected() {
+  document.getElementById('businessNote').hidden = selectedLevel === 'gcse' || !selectedSubjects.some(s => s.name === 'Business Studies');
   const sec = document.getElementById('selectedSection');
 
   if (!selectedSubjects.length) {

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.6 — Marketing: Price, Promotion and Place</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.6 Marketing: Price, Promotion and Place</h1>
+<p class="spec-ref">Eduqas A-level Business Studies (A510) &mdash; Component 1 (Marketing)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know how a business sets its prices, tells customers about its products and gets them to customers, and how the parts of the <strong>marketing mix</strong> work together.</p>
+
+<div class="definition">
+    The <strong>marketing mix</strong> is the set of decisions a business makes to sell its product: <strong>product, price, place</strong> and <strong>promotion</strong>.
+</div>
+
+<p>For services, three more Ps are added: <strong>people, process</strong> and <strong>physical environment</strong>.</p>
+
+<h2>1. Price</h2>
+
+<p>Price decides how much revenue each sale brings, and it sends a message about quality.</p>
+
+<h3>What affects price?</h3>
+
+<ul>
+    <li><strong>Costs.</strong> In the long run, price must cover them.</li>
+    <li><strong>Demand.</strong> How sensitive are customers to price?</li>
+    <li><strong>Rivals.</strong> Can customers easily compare?</li>
+    <li><strong>Objectives.</strong> Growth may need a low price, and profit a higher one.</li>
+    <li><strong>The rest of the mix.</strong> A luxury product with a very low price looks suspicious.</li>
+</ul>
+
+<h3>Pricing methods</h3>
+
+<table>
+    <tr><th>Method</th><th>How it works</th><th>Works best when</th></tr>
+    <tr><td><strong>Cost-plus</strong></td><td>Add a percentage to unit cost</td><td>Costs are known and rivals are few</td></tr>
+    <tr><td><strong>Skimming</strong></td><td>Start high, lower later</td><td>The product is new, with no close rivals</td></tr>
+    <tr><td><strong>Penetration</strong></td><td>Start low to win share</td><td>Demand is price elastic and the market is large</td></tr>
+    <tr><td><strong>Competitive</strong></td><td>Set a price near rivals' prices</td><td>Products are similar</td></tr>
+    <tr><td><strong>Dynamic</strong></td><td>Change price with demand</td><td>Capacity is fixed, as with flights</td></tr>
+    <tr><td><strong>Psychological</strong></td><td>Use prices such as £4.99</td><td>Customers buy quickly</td></tr>
+    <tr><td><strong>Contribution</strong></td><td>Cover variable cost and some fixed costs</td><td>There is spare capacity</td></tr>
+</table>
+
+<p><strong>Worked example.</strong> <em>A bag costs £18 to make and the mark-up is 50%. The price is then cut by 10%. Calculate the final price.</em></p>
+
+<div class="answer">
+    <p>Price = £18 × 1.5 = £27</p>
+    <p>After the cut = £27 × 0.9 = £24.30</p>
+</div>
+
+<p><strong>Risks:</strong> skimming attracts rivals. Penetration can give a cheap image and leave customers unwilling to pay more later. Cost-plus ignores what customers think the product is worth.</p>
+
+<h2>2. Promotion</h2>
+
+<p>Promotion informs people, persuades them and reminds them. The methods a firm chooses are its <strong>promotional mix</strong>.</p>
+
+<table>
+    <tr><th>Method</th><th>Strength</th><th>Weakness</th></tr>
+    <tr><td><strong>Advertising</strong></td><td>Reaches many people</td><td>Costly, and hard to measure on TV or posters</td></tr>
+    <tr><td><strong>Social media and influencers</strong></td><td>Cheap, targeted, easy to share</td><td>Little control over comments</td></tr>
+    <tr><td><strong>Sales promotions</strong></td><td>Quick boost to sales</td><td>Profit per item falls, and the effect may not last</td></tr>
+    <tr><td><strong>Sponsorship</strong></td><td>Builds image and awareness</td><td>Linked to the event or person, good or bad</td></tr>
+    <tr><td><strong>Personal selling</strong></td><td>Can answer questions, good for costly items</td><td>Expensive for each customer</td></tr>
+    <tr><td><strong>Public relations</strong></td><td>Seen as more believable</td><td>The media decide what to say</td></tr>
+</table>
+
+<p><strong>Above-the-line</strong> promotion uses paid mass media, such as television. <strong>Below-the-line</strong> promotion is more direct, such as offers, mailings and personal selling.</p>
+
+<h3>Branding</h3>
+
+<div class="definition">
+    A <strong>brand</strong> is a name, design or image that sets a product apart from its rivals.
+</div>
+
+<p>A strong brand brings loyalty, a higher price and an easier launch for new products. It takes years to build and can be damaged in a day. Shops also sell <strong>own-label</strong> goods, which are usually cheaper and give the shop a better margin.</p>
+
+<p>What decides the mix? The budget, the target market, the type of product, the stage of its life cycle and what rivals do.</p>
+
+<h2>3. Place</h2>
+
+<div class="definition">
+    <strong>Place</strong>, or distribution, is how a product gets from the producer to the customer.
+</div>
+
+<ul>
+    <li><strong>Direct:</strong> producer to customer, for example through the firm's own website. It keeps the profit and the control, but has to handle delivery and returns.</li>
+    <li><strong>Through a retailer:</strong> customers can see the product and buy it nearby. The retailer takes a share of the profit.</li>
+    <li><strong>Through a wholesaler:</strong> it buys in bulk and supplies many small shops. This is easy for the producer but adds another firm to pay.</li>
+</ul>
+
+<p><strong>Multi-channel distribution</strong> means using several routes, such as shops and a website. It reaches more customers. It costs more to run, and channels may compete with each other.</p>
+
+<h2>4. Digital marketing and technology</h2>
+
+<p>Technology has changed every part of the mix.</p>
+
+<ul>
+    <li><strong>Data:</strong> firms can see what customers look at and offer them something suitable.</li>
+    <li><strong>Price:</strong> it can change in seconds.</li>
+    <li><strong>Promotion:</strong> adverts can be shown only to people who are likely to buy.</li>
+    <li><strong>Place:</strong> a small firm can sell worldwide.</li>
+</ul>
+
+<p><strong>M-commerce</strong>, which is buying by phone, and online shopping have taken sales from high street shops. Many have closed. Others have survived by offering advice, events or collection of online orders.</p>
+
+<p>The drawbacks are the cost of skills and systems, strong price comparison, bad reviews, and customers' worries about their data.</p>
+
+<h2>5. An integrated mix</h2>
+
+<p>The parts must support each other. A premium product needs a premium price, stylish promotion and smart shops. The right mix also depends on the stage of the life cycle, the target market, the position in the market and the competition.</p>
+
+<div class="exam-tip">In a 12-mark "evaluate" question, compare the element in the question with others. "Price matters most here because petrol is the same everywhere" is a judgement with a reason.</div>
+
+<p><strong>Worked example.</strong> <em>Analyse one drawback to a luxury chocolate brand of selling in a discount supermarket.</em></p>
+
+<div class="answer">
+    <p>Customers pay a high price for a luxury brand partly because it feels special. If it is on the shelf next to cheap sweets, that image weakens. Smart department stores may then stop stocking it. The brand would lose sales at a high margin and be left with sales at a low one, so total profit may fall even though more bars are sold.</p>
+</div>
+
+<h2>6. Weighing up a decision</h2>
+
+<p><em>A small brand of luxury candles sells only from its own website. A supermarket offers to stock them if the price is cut from £28 to £16. Should it accept?</em></p>
+
+<p><strong>For:</strong> The supermarket has hundreds of shops, so sales volume could jump. New buyers may discover the brand, and larger output could lower unit cost.</p>
+
+<p><strong>Against:</strong> At £16 the contribution on each candle is much smaller. Customers who paid £28 may feel cheated. A luxury image depends on price, packaging and place working together, and a supermarket shelf does not fit it.</p>
+
+<p><strong>Judgement:</strong> It should refuse the offer for its main candles. It could make a simpler range under another name for the supermarket. This wins volume and protects the brand. The decision would change if the website's sales were too low to survive, because then cash would matter more than image.</p>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you choose a pricing method for a new smartphone and for a new shampoo, and say why?</li>
+    <li>Can you compare selling direct with using a wholesaler?</li>
+    <li>Can you give two strengths and two risks of influencers?</li>
+    <li>Can you explain why the parts of the mix must fit together?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -52,9 +52,9 @@
     // Add a board here only when its content is built.
     'Psychology':          ['AQA', 'Edexcel', 'OCR', 'Eduqas'],
     'Sociology':           ['AQA', 'OCR', 'Eduqas'],
-    // Only Edexcel (9BS0) is built. Add a board here when its content exists,
-    // or students can pick a board whose diagnostics and notes are empty.
-    'Business Studies':    ['Edexcel'],
+    // AQA is 7138 and OCR is H436 (first exams 2028). AQA 2027 (7132) and OCR 2027
+    // (H431) are the old courses, last sat in summer 2027: remove them after that.
+    'Business Studies':    ['AQA', 'AQA 2027', 'Edexcel', 'OCR', 'OCR 2027', 'Eduqas'],
     // GCSE only. AQA is A (8062), Edexcel is B (1RB0), OCR is J625, Eduqas is C120 Route A.
     'Religious Studies':   ['AQA', 'Edexcel', 'OCR', 'Eduqas'],
     // Eduqas does not offer GCSE French, German or Spanish in England.

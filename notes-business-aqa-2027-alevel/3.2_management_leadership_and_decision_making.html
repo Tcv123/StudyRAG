@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 3.2 — Management, Leadership and Decision Making</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.2 Management, Leadership and Decision Making</h1>
+<p class="spec-ref">AQA A-level Business Studies (7132, exams in 2027) &mdash; Papers 1, 2 and 3 (spec sections 3.2.1 and 3.2.2)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know what managers and leaders do, the main styles, how decisions are made, and how to build and judge a <strong>decision tree</strong>.</p>
+
+<h2>1. Managers and leaders</h2>
+
+<p><strong>Managers</strong> set objectives, analyse, make decisions, organise people and check results. They get things done.</p>
+
+<p><strong>Leaders</strong> set a direction and inspire people to follow it.</p>
+
+<p>A good business needs both. One person can do both jobs, but some people are much better at one than the other.</p>
+
+<h2>2. Leadership styles</h2>
+
+<table>
+    <tr><th>Style</th><th>How it works</th><th>Strength</th><th>Weakness</th></tr>
+    <tr><td><strong>Autocratic</strong></td><td>Decides alone and gives orders</td><td>Quick and clear</td><td>Can demotivate skilled staff</td></tr>
+    <tr><td><strong>Paternalistic</strong></td><td>Decides for staff but cares about their welfare</td><td>Builds loyalty</td><td>Staff still have little say</td></tr>
+    <tr><td><strong>Democratic</strong></td><td>Involves staff in decisions</td><td>More ideas, better morale</td><td>Slow</td></tr>
+    <tr><td><strong>Laissez-faire</strong></td><td>Leaves staff to decide</td><td>Suits experts</td><td>Can lack direction</td></tr>
+</table>
+
+<h3>The Tannenbaum Schmidt continuum</h3>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 111" style="width:100%;max-width:700px;height:auto" role="img" aria-label="The Tannenbaum Schmidt continuum, from manager control to team freedom" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="biz_tann" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#1e40af"/></marker></defs>
+<rect x="10" y="10" width="150.5" height="91" rx="8" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/><text x="85.25" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Tells</text><text x="85.25" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Manager decides</text><text x="85.25" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">and announces</text><rect x="186.5" y="10" width="150.5" height="91" rx="8" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/><text x="261.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Sells</text><text x="261.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Manager explains</text><text x="261.75" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">the decision</text><line x1="162.5" y1="55.5" x2="183.5" y2="55.5" stroke="#1e40af" stroke-width="2" marker-end="url(#biz_tann)"/><rect x="363" y="10" width="150.5" height="91" rx="8" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/><text x="438.25" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Consults</text><text x="438.25" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Asks for views,</text><text x="438.25" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">then decides</text><line x1="339" y1="55.5" x2="360" y2="55.5" stroke="#1e40af" stroke-width="2" marker-end="url(#biz_tann)"/><rect x="539.5" y="10" width="150.5" height="91" rx="8" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/><text x="614.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Joins</text><text x="614.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Team decides</text><text x="614.75" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">within limits</text><line x1="515.5" y1="55.5" x2="536.5" y2="55.5" stroke="#1e40af" stroke-width="2" marker-end="url(#biz_tann)"/>
+</svg></div>
+
+<p>This model shows a <strong>range</strong> of styles, from full control by the manager to a lot of freedom for the team. A manager can move along it. The right point depends on the <strong>manager</strong> (values, trust in staff), the <strong>team</strong> (skill, wish for responsibility) and the <strong>situation</strong> (time, risk, importance).</p>
+
+<h3>The Blake Mouton grid</h3>
+
+<p>This model compares <strong>concern for people</strong> with <strong>concern for production</strong>. High concern for both is called <strong>team management</strong> and is seen as the best. High concern for production alone may give quick results, but staff may leave. High concern for people alone may be pleasant, but targets are missed.</p>
+
+<p><strong>Which style is best?</strong> None is always best. A fire needs an autocratic leader. A design team may need freedom.</p>
+
+<h2>3. Types of decision</h2>
+
+<ul>
+    <li><strong>Strategic:</strong> long-term, high risk, made by senior managers. Example: enter a new country.</li>
+    <li><strong>Tactical:</strong> medium-term, to carry out the strategy. Example: run a promotion.</li>
+    <li><strong>Operational:</strong> daily and routine. Example: change a rota.</li>
+</ul>
+
+<p>Every decision has an <strong>opportunity cost</strong>: the value of the next best choice given up. Every decision also has some <strong>risk</strong> and some possible <strong>reward</strong>.</p>
+
+<h2>4. How are decisions made?</h2>
+
+<p><strong>Scientific decision making</strong> follows steps: set an objective, gather data, analyse it, choose, carry out and review. It is logical and easy to defend, but takes time and money, and data may be out of date.</p>
+
+<p><strong>Intuition</strong> relies on instinct and experience. It is quick and useful when there is little data, but is open to bias and hard to explain.</p>
+
+<p>Most good decisions use both.</p>
+
+<p><strong>Influences on decisions</strong> include the firm's mission and objectives, ethics, the resources available, the risk, the external environment (rivals, law, economy) and the views of stakeholders.</p>
+
+<h2>5. Decision trees</h2>
+
+<div class="definition">
+    A <strong>decision tree</strong> shows options, the chance of each result and its value.
+</div>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 260" style="width:100%;max-width:700px;height:auto" role="img" aria-label="A decision tree with two options" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<rect x="15" y="105" width="40" height="40" fill="#dbeafe" stroke="#1f2937" stroke-width="2"/><line x1="55" y1="115" x2="270" y2="60" stroke="#1f2937" stroke-width="2"/><line x1="55" y1="135" x2="270" y2="200" stroke="#1f2937" stroke-width="2"/><circle cx="290" cy="60" r="20" fill="#dbeafe" stroke="#1f2937" stroke-width="2"/><circle cx="290" cy="200" r="20" fill="#dbeafe" stroke="#1f2937" stroke-width="2"/><text x="130" y="60" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">New shop: cost £200,000</text><text x="130" y="207" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Website: cost £50,000</text><line x1="310" y1="55" x2="520" y2="25" stroke="#1f2937" stroke-width="2"/><line x1="310" y1="65" x2="520" y2="95" stroke="#1f2937" stroke-width="2"/><line x1="310" y1="195" x2="520" y2="165" stroke="#1f2937" stroke-width="2"/><line x1="310" y1="205" x2="520" y2="235" stroke="#1f2937" stroke-width="2"/><text x="415" y="28" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2937">Success 0.6</text><text x="415" y="98" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2937">Failure 0.4</text><text x="415" y="168" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2937">Success 0.7</text><text x="415" y="238" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2937">Failure 0.3</text><text x="530" y="30" text-anchor="start" font-size="13" font-weight="400" fill="#1f2937">£500,000</text><text x="530" y="100" text-anchor="start" font-size="13" font-weight="400" fill="#1f2937">£100,000</text><text x="530" y="170" text-anchor="start" font-size="13" font-weight="400" fill="#1f2937">£200,000</text><text x="530" y="240" text-anchor="start" font-size="13" font-weight="400" fill="#1f2937">£40,000</text>
+</svg></div>
+
+<ul>
+    <li>A <strong>square</strong> is a decision. A <strong>circle</strong> is a chance event.</li>
+    <li>Probabilities from one circle add up to <strong>1</strong>.</li>
+    <li><strong>Expected value</strong> = the sum of each result × its probability</li>
+    <li><strong>Net gain</strong> = expected value − cost</li>
+</ul>
+
+<p><strong>Worked example</strong> (from the diagram)</p>
+
+<p><em>A new shop costs £200,000. There is a 0.6 chance of £500,000 and a 0.4 chance of £100,000. A website costs £50,000. There is a 0.7 chance of £200,000 and a 0.3 chance of £40,000.</em></p>
+
+<div class="answer">
+    <p>Shop: 0.6 × £500,000 + 0.4 × £100,000 = £340,000</p>
+    <p>Shop net gain: £340,000 − £200,000 = £140,000</p>
+    <p>Website: 0.7 × £200,000 + 0.3 × £40,000 = £152,000</p>
+    <p>Website net gain: £152,000 − £50,000 = £102,000</p>
+</div>
+
+<p>The shop has the higher net gain. But in the worst case the shop loses £100,000, while the website loses only £10,000. A cautious firm might choose the website.</p>
+
+<table>
+    <tr><th>Benefits</th><th>Drawbacks</th></tr>
+    <tr><td>Clear and logical</td><td>Probabilities are often guesses</td></tr>
+    <tr><td>Takes risk into account</td><td>Managers may be biased</td></tr>
+    <tr><td>Uses numbers that can be compared</td><td>Leaves out morale, image and ethics</td></tr>
+    <tr><td>Makes managers think of options</td><td>Can go out of date quickly</td></tr>
+</table>
+
+<div class="exam-tip">After you calculate, comment on the numbers. How big is the gap? How reliable are the chances? What is the worst case, and could the firm survive it?</div>
+
+<h2>6. Risk and uncertainty</h2>
+
+<p><strong>Risk</strong> can be estimated, for example from past results. <strong>Uncertainty</strong> can't, because no one knows what may happen. Managers can lower risk by doing research, running a small trial, sharing the cost with a partner or choosing options that can be reversed. A large firm can survive a failed project that would close a small one, so the same option may suit one firm and not another.</p>
+
+<p><strong>Worked example.</strong> <em>A hospital manager must decide whether to buy a new scanner. Analyse one benefit of using data.</em></p>
+
+<div class="answer">
+    <p>The manager can use records of how many patients needed a scan and how long they waited. This shows whether the scanner would be used enough to be worth its cost. The choice is easier to defend to the board than a feeling that "we need one". It lowers the risk of spending a large sum on a machine that stands idle.</p>
+</div>
+
+<h2>7. Weighing up a decision</h2>
+
+<p><em>A board must choose between two new products. The decision tree favours product A by £30,000. The marketing director has a "strong feeling" that product B will do better. Which should guide the board?</em></p>
+
+<p><strong>The tree:</strong> It uses the same method for both products and takes account of cost, value and chance. It is easy to explain to investors.</p>
+
+<p><strong>The director's feeling:</strong> If the director has launched many products, this feeling may come from real experience. The tree is only as good as its probabilities, which may be guesses.</p>
+
+<p><strong>Judgement:</strong> The board should not simply choose one or the other. It should ask the director <em>why</em> and use the answer to test the probabilities. If a small change in them reverses the result, a gap of £30,000 is not a strong reason. More research on both products may then be worth its cost. The larger the investment, the more evidence the board should ask for.</p>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Forgetting to take off the cost of the option.</li>
+    <li>Treating the expected value as what will actually happen. It is an average.</li>
+    <li>Saying that democratic leadership is always best. Match the style to the situation.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you describe four leadership styles and say when each works?</li>
+    <li>Can you compare data with intuition?</li>
+    <li>Can you calculate expected value and net gain?</li>
+    <li>Can you give three limits of a decision tree?</li>
+</ul>
+
+</div>
+</body>
+</html>

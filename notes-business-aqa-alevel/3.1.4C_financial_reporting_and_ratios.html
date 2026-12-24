@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 3.1.4C — Financial Reporting and Ratios</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.1.4C Financial Reporting and Ratios</h1>
+<p class="spec-ref">AQA A-level Business Studies (7138, exams from 2028) &mdash; Paper 1 (spec section 3.1.4)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know how to read a company's main financial statements, calculate <strong>ratios</strong> from them, and judge what the results mean and what they leave out.</p>
+
+<h2>1. The income statement</h2>
+
+<div class="definition">
+    An <strong>income statement</strong> shows revenue, costs and profit over a period, usually a year.
+</div>
+
+<table>
+    <tr><th>£000</th><th>This year</th><th>Last year</th></tr>
+    <tr><td>Revenue</td><td>800</td><td>750</td></tr>
+    <tr><td>Cost of sales</td><td>480</td><td>435</td></tr>
+    <tr><td><strong>Gross profit</strong></td><td>320</td><td>315</td></tr>
+    <tr><td>Operating expenses</td><td>240</td><td>220</td></tr>
+    <tr><td><strong>Operating profit</strong></td><td>80</td><td>95</td></tr>
+    <tr><td>Interest and tax</td><td>24</td><td>25</td></tr>
+    <tr><td><strong>Profit for the year</strong></td><td>56</td><td>70</td></tr>
+</table>
+
+<p>Sales are up, but profit is down, because costs grew faster than sales. Profit for the year is either paid out as <strong>dividends</strong> or kept as <strong>retained profit</strong>.</p>
+
+<h2>2. The balance sheet</h2>
+
+<div class="definition">
+    A <strong>balance sheet</strong>, or <strong>statement of financial position</strong>, shows what a business owns and owes on one date.
+</div>
+
+<table>
+    <tr><th>£000</th><th></th></tr>
+    <tr><td><strong>Non-current assets</strong> (buildings, machines)</td><td>500</td></tr>
+    <tr><td><strong>Current assets</strong> (inventory 60, receivables 70, cash 20)</td><td>150</td></tr>
+    <tr><td><strong>Current liabilities</strong> (payables, overdraft)</td><td>100</td></tr>
+    <tr><td><strong>Net current assets</strong> (150 − 100)</td><td>50</td></tr>
+    <tr><td><strong>Non-current liabilities</strong> (long-term loans)</td><td>150</td></tr>
+    <tr><td><strong>Net assets</strong> (500 + 50 − 150)</td><td>400</td></tr>
+    <tr><td><strong>Total equity</strong> (share capital + reserves)</td><td>400</td></tr>
+</table>
+
+<p>It is called a balance sheet because net assets always equal total equity.</p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 109" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Three questions that ratios answer" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="biz_ratios" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#1e40af"/></marker></defs>
+<rect x="10" y="10" width="217.33333333333334" height="85" rx="8" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/><text x="118.66666666666667" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Profitability</text><text x="118.66666666666667" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Is it earning enough?</text><text x="118.66666666666667" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Margins, ROCE</text><rect x="241.33333333333334" y="10" width="217.33333333333334" height="85" rx="8" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/><text x="350" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Liquidity</text><text x="350" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Can it pay its bills?</text><text x="350" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Current ratio</text><rect x="472.6666666666667" y="10" width="217.33333333333334" height="85" rx="8" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/><text x="581.3333333333334" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Efficiency and gearing</text><text x="581.3333333333334" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Is money used well,</text><text x="581.3333333333334" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">and is debt safe?</text>
+</svg></div>
+
+<h2>3. Profitability: ROCE</h2>
+
+<p><strong>Return on capital employed (%)</strong> = operating profit ÷ capital employed × 100</p>
+
+<p><strong>Capital employed</strong> = total equity + non-current liabilities. It is the long-term money in the business.</p>
+
+<div class="answer">
+    <p>From the tables: capital employed = £400,000 + £150,000 = £550,000</p>
+    <p>ROCE = £80,000 ÷ £550,000 × 100 = 14.5%</p>
+</div>
+
+<p>So each £100 of long-term money earns £14.50 a year. Compare this with past years, rivals and the interest that a bank would pay. ROCE rises if profit goes up or if the same profit is earned with less capital.</p>
+
+<h2>4. Liquidity: can it pay its bills?</h2>
+
+<ul>
+    <li><strong>Current ratio</strong> = current assets ÷ current liabilities</li>
+    <li><strong>Acid test ratio</strong> = (current assets − inventory) ÷ current liabilities</li>
+</ul>
+
+<div class="answer">
+    <p>Current ratio = £150,000 ÷ £100,000 = 1.5</p>
+    <p>Acid test = (£150,000 − £60,000) ÷ £100,000 = 0.9</p>
+</div>
+
+<p>A current ratio of about 1.5 to 2 is often seen as safe, but it depends on the industry. A supermarket is paid at once and pays suppliers later, so it can manage with less than 1. A very high figure may mean unsold stock or idle cash.</p>
+
+<p>The acid test leaves out inventory, because it may be slow to sell.</p>
+
+<h2>5. Gearing: how risky is its debt?</h2>
+
+<p><strong>Gearing (%)</strong> = non-current liabilities ÷ capital employed × 100</p>
+
+<div class="answer">
+    <p>Gearing = £150,000 ÷ £550,000 × 100 = 27.3%</p>
+</div>
+
+<p>Above 50% is often called <strong>high</strong>. High gearing means more interest to pay, whatever happens to sales. This is a danger if interest rates rise or profit falls. But borrowing lets owners grow without giving up control, so high gearing can suit a firm with steady income.</p>
+
+<h2>6. Efficiency: how well does it use its money?</h2>
+
+<table>
+    <tr><th>Ratio</th><th>Formula</th><th>Good sign</th></tr>
+    <tr><td><strong>Receivables days</strong></td><td>Receivables ÷ revenue × 365</td><td>Lower: customers pay sooner</td></tr>
+    <tr><td><strong>Payables days</strong></td><td>Payables ÷ cost of sales × 365</td><td>Higher helps cash, but suppliers may object</td></tr>
+    <tr><td><strong>Inventory turnover</strong></td><td>Cost of sales ÷ average inventory</td><td>Higher: goods sell faster</td></tr>
+</table>
+
+<div class="answer">
+    <p>Receivables days = £70,000 ÷ £800,000 × 365 = 32 days</p>
+    <p>Inventory turnover = £480,000 ÷ £60,000 = 8 times a year</p>
+</div>
+
+<p>If a firm waits 60 days for its money but pays suppliers in 30, it has to find the cash for the gap.</p>
+
+<h2>7. Ratios for shareholders</h2>
+
+<ul>
+    <li><strong>Dividend per share</strong> = total dividends ÷ number of shares</li>
+    <li><strong>Dividend yield (%)</strong> = dividend per share ÷ share price × 100</li>
+</ul>
+
+<h2>8. Using ratios well</h2>
+
+<p>A ratio means little by itself. Compare it:</p>
+
+<ol>
+    <li><strong>over time</strong>, to see a trend</li>
+    <li><strong>with rivals</strong> in the same industry</li>
+    <li><strong>with the firm's own target</strong></li>
+</ol>
+
+<p>Then ask <strong>why</strong> it changed.</p>
+
+<p><strong>Limits of ratios</strong></p>
+
+<ul>
+    <li>They use <strong>past</strong> figures. Things may have changed.</li>
+    <li>Firms may value assets in different ways.</li>
+    <li>Accounts can be made to look better on one day, which is called <strong>window dressing</strong>.</li>
+    <li>They leave out <strong>people, quality, reputation</strong> and the environment.</li>
+    <li>They ignore the wider economy.</li>
+</ul>
+
+<p>Investors may also look at <strong>return on investment</strong>, break-even and budget variances. Together with ratios, these show both past results and how safe the business is.</p>
+
+<div class="exam-tip">Link ratios together. "ROCE is falling <em>and</em> inventory turnover has halved, so the firm is holding stock that it can't sell" is much stronger than a list of ratios.</div>
+
+<p><strong>Worked example.</strong> <em>A firm's receivables days have risen from 30 to 58. Analyse one effect on the firm.</em></p>
+
+<div class="answer">
+    <p>Customers now take almost twice as long to pay. The firm must still pay wages and suppliers on time, so it has to find cash for an extra 28 days of sales. It may use an overdraft, which adds interest and cuts profit. If one large customer never pays, the firm could be unable to meet its own bills.</p>
+</div>
+
+<h2>9. Weighing up a decision</h2>
+
+<p><em>A tool-hire firm has ROCE of 18% (industry average 11%), a current ratio of 0.7 (average 1.5) and gearing of 61% (average 40%). Is it performing well?</em></p>
+
+<p><strong>Yes:</strong> ROCE is well above average, so it uses its long-term money very profitably.</p>
+
+<p><strong>No:</strong> With a current ratio of 0.7, it may struggle to pay its short-term debts. Gearing of 61% means high interest payments whatever happens to sales. A fall in demand or a rise in interest rates could hurt it quickly.</p>
+
+<p><strong>Judgement:</strong> It is performing well but taking a lot of risk. High ROCE may even be the <em>result</em> of using debt and little cash. It should use some profit to repay loans and build up cash. The trend matters too: if the current ratio was 1.4 last year, the danger is growing, but if it has been 0.7 for years, the firm may manage well at that level.</p>
+
+<h2>10. Common mistakes</h2>
+
+<ul>
+    <li>Using total assets as capital employed. It is total equity plus non-current liabilities.</li>
+    <li>Using revenue for payables days. Payables days use cost of sales.</li>
+    <li>Writing the current ratio as a percentage. It is a number, such as 1.5.</li>
+    <li>Calling a ratio "good" or "bad" without comparing it with anything.</li>
+    <li>Forgetting that a rise in receivables days is usually bad for cash flow.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you say what an income statement and a balance sheet show?</li>
+    <li>Can you calculate ROCE, gearing and the current ratio?</li>
+    <li>Can you calculate receivables days, payables days and inventory turnover?</li>
+    <li>Can you explain why two firms with the same ratio may face different risks?</li>
+    <li>Can you give four limits of ratios?</li>
+</ul>
+
+</div>
+</body>
+</html>

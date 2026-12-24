@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 3.4.5 — Inventory and Supply Chains</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.4.5 Inventory and Supply Chains</h1>
+<p class="spec-ref">AQA A-level Business Studies (7132, exams in 2027) &mdash; Papers 1, 2 and 3 (spec section 3.4.5)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know how a business decides how much stock to hold, how it reads an inventory control chart, how it chooses and works with suppliers, and how it matches supply to demand.</p>
+
+<h2>1. What is inventory?</h2>
+
+<div class="definition">
+    <strong>Inventory</strong>, or stock, is the goods a business holds: <strong>raw materials</strong>, <strong>work in progress</strong> and <strong>finished goods</strong>.
+</div>
+
+<p>Holding stock is a balance.</p>
+
+<table>
+    <tr><th>Too much stock</th><th>Too little stock</th></tr>
+    <tr><td>Pays for space, insurance and staff</td><td>May run out and lose sales</td></tr>
+    <tr><td>Cash is tied up</td><td>Production may stop</td></tr>
+    <tr><td>May go out of date or be damaged</td><td>Small orders lose bulk discounts</td></tr>
+    <tr><td></td><td>More deliveries to manage</td></tr>
+</table>
+
+<p>The right amount depends on the product, on demand, on the lead time, on storage space and on cash.</p>
+
+<h2>2. Inventory control charts</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 340" style="width:100%;max-width:700px;height:auto" role="img" aria-label="An inventory control chart" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<line x1="60" y1="20" x2="60" y2="295" stroke="#1f2937" stroke-width="2"/><line x1="60" y1="295" x2="680" y2="295" stroke="#1f2937" stroke-width="2"/><text x="370" y="330" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Time (weeks)</text><text transform="translate(22 157.5) rotate(-90)" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Units held</text><line x1="60" y1="60" x2="660" y2="60" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="6 5"/><line x1="60" y1="160" x2="660" y2="160" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="6 5"/><line x1="60" y1="235" x2="660" y2="235" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="6 5"/><text x="655" y="52" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937">Maximum level 500</text><text x="655" y="152" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937">Re-order level 250</text><text x="655" y="252" text-anchor="end" font-size="12" font-weight="400" fill="#b91c1c">Buffer level 100</text><path d="M60,60 L210,235 L210,60 L360,235 L360,60 L510,235 L510,60 L560,118" fill="none" stroke="#1e40af" stroke-width="2.5"/><line x1="146" y1="160" x2="146" y2="295" stroke="#1f2937" stroke-width="1.2" stroke-dasharray="3 4"/><line x1="210" y1="235" x2="210" y2="295" stroke="#1f2937" stroke-width="1.2" stroke-dasharray="3 4"/><line x1="148" y1="282" x2="208" y2="282" stroke="#15803d" stroke-width="2"/><text x="178" y="276" text-anchor="middle" font-size="11" font-weight="700" fill="#15803d">Lead time</text>
+</svg></div>
+
+<ul>
+    <li><strong>Maximum level:</strong> the most the firm wants to hold.</li>
+    <li><strong>Re-order level:</strong> when stock falls to here, an order is placed.</li>
+    <li><strong>Lead time:</strong> the time from order to delivery.</li>
+    <li><strong>Buffer level:</strong> the minimum stock, kept in case of problems.</li>
+    <li><strong>Re-order quantity:</strong> the amount ordered each time.</li>
+</ul>
+
+<p><strong>Re-order level = lead time × usage + buffer stock</strong></p>
+
+<p><strong>Worked example.</strong> <em>A shop sells 50 lamps a day. Lead time is 3 days, and buffer stock is 100. The maximum is 500.</em></p>
+
+<div class="answer">
+    <p>Re-order level = 3 × 50 + 100 = 250 lamps</p>
+    <p>Re-order quantity = 500 − 100 = 400 lamps</p>
+    <p>Each delivery lasts 400 ÷ 50 = 8 days</p>
+</div>
+
+<p>If daily sales rise, or if deliveries take longer, stock falls below the buffer. The firm should then raise its re-order level.</p>
+
+<p><strong>Inventory turnover</strong> = cost of sales ÷ average inventory. It shows how many times a year stock is sold and replaced. A greengrocer needs a high figure. A jeweller can live with a low one.</p>
+
+<h2>3. Just in time or just in case?</h2>
+
+<ul>
+    <li><strong>Just in time (JIT):</strong> stock arrives as it is needed. It saves cash and space, but relies on perfect deliveries.</li>
+    <li><strong>Just in case (JIC):</strong> a firm holds extra stock. It is safer, but costs more.</li>
+</ul>
+
+<p>Many firms use a mix: JIT for bulky or fresh items with local suppliers, and JIC for vital parts that come from far away.</p>
+
+<h2>4. Matching supply to demand</h2>
+
+<p>Demand often changes by season, day or hour. A firm can change <strong>supply</strong>:</p>
+
+<ul>
+    <li><strong>Outsourcing:</strong> pay another firm to do some of the work.</li>
+    <li><strong>Temporary, part-time or zero-hours staff</strong>, and overtime.</li>
+    <li><strong>Making to order:</strong> no unsold goods, but customers must wait.</li>
+    <li><strong>Building up stock</strong> in quiet months.</li>
+</ul>
+
+<p>Or it can shift <strong>demand</strong>, for example with lower prices at quiet times.</p>
+
+<p><strong>Mass customisation</strong> gives buyers a choice within a standard product, such as trainers in their own colours. It uses flexible machines, so unit cost stays fairly low.</p>
+
+<h3>Outsourcing</h3>
+
+<table>
+    <tr><th>Benefits</th><th>Drawbacks</th></tr>
+    <tr><td>Uses an expert's skills</td><td>Less control over quality</td></tr>
+    <tr><td>Turns fixed costs into variable ones</td><td>The supplier must make a profit too</td></tr>
+    <tr><td>Lets the firm focus on what it does best</td><td>Secrets may be shared</td></tr>
+    <tr><td>Extra capacity in busy times</td><td>Risk of bad publicity if the supplier behaves badly</td></tr>
+</table>
+
+<h2>5. The supply chain</h2>
+
+<div class="definition">
+    A <strong>supply chain</strong> is every step from raw materials to the final customer.
+</div>
+
+<p>For a cotton shirt: farm, cloth mill, factory, warehouse, shop, customer.</p>
+
+<h3>Choosing suppliers</h3>
+
+<p>Look at <strong>price, quality, reliability, lead time, flexibility, payment terms and ethics</strong>. The cheapest is not always best. A part that saves 5p but arrives late can stop a whole factory.</p>
+
+<p><strong>One supplier or several?</strong> One can bring discounts and a close relationship. Several reduce the risk of failure and keep prices keen.</p>
+
+<h3>Working with suppliers</h3>
+
+<p>A firm can fight for the lowest price each time, or build long-term <strong>partnerships</strong>. Partners share data, solve problems and develop products together. This takes trust, and the firm may miss a cheaper deal elsewhere.</p>
+
+<p><strong>Worked example.</strong> <em>A garden centre's sales of barbecues depend on the weather. Analyse one benefit of a supplier with a two-day lead time.</em></p>
+
+<div class="answer">
+    <p>With a two-day lead time, the garden centre can wait for the forecast before it orders. It needs only a few barbecues in stock, so little cash or space is tied up. If a hot weekend is coming, it can still meet demand. This cuts the risk of having unsold barbecues in autumn, so its profit is protected.</p>
+</div>
+
+<div class="exam-tip">When you read a chart, quote the levels and dates that you can see. "Stock fell to 40 in week 6, below the buffer of 100" shows the examiner that you have used the data.</div>
+
+<h2>6. Weighing up a decision</h2>
+
+<p><em>A bicycle maker buys frames from abroad with a ten-week lead time. A local supplier charges 12% more but can deliver in five days. Which should it use?</em></p>
+
+<p><strong>The supplier abroad:</strong> The frame is a large part of total cost, so 12% matters. If demand is steady, the long lead time can be planned for.</p>
+
+<p><strong>The local supplier:</strong> With five days' notice, the firm can hold much less stock and react to a sudden rise in demand. There is less risk from ports and exchange rates, and faults can be dealt with quickly.</p>
+
+<p><strong>Judgement:</strong> The total cost should be compared, including storage, cash tied up and lost sales, and not only the price. The maker could buy its basic frames from abroad and its fast-changing models locally. This also gives it a second supplier if one fails. If bikes sell mainly on price, the cheaper supplier should have the larger share.</p>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Judging a supplier on price alone. A late or faulty delivery can cost more than the saving.</li>
+    <li>Forgetting that a change in demand changes how fast stock is used, so the re-order level must be checked often.</li>
+    <li>Mixing up the re-order <strong>level</strong> (when to order) and the re-order <strong>quantity</strong> (how much to order).</li>
+    <li>Forgetting to add the buffer when you work out the re-order level.</li>
+    <li>Saying that JIT means no stock at all. It means as little as possible.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you label an inventory control chart?</li>
+    <li>Can you calculate a re-order level?</li>
+    <li>Can you give two benefits and two risks of JIT?</li>
+    <li>Can you explain when a firm should outsource?</li>
+    <li>Can you list five factors in choosing a supplier?</li>
+</ul>
+
+</div>
+</body>
+</html>

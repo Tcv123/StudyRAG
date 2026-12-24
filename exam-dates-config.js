@@ -282,6 +282,24 @@ const EXAM_DATES = {
     { paper: 'Component 1 — Breadth Study', date: '2027-05-19', time: 'PM', duration: '2h 30m' },
     { paper: 'Component 2 — Depth Study', date: '2027-05-26', time: 'AM', duration: '2h 30m' },
   ],
+  // AQA 7132 (last sat in 2027), from AQA's key-dates page for the May/June 2027 series.
+  'Business Studies_AQA 2027|alevel': [
+    { paper: 'Paper 1 — Business 1', date: '2027-05-13', time: 'PM', duration: '2h' },
+    { paper: 'Paper 2 — Business 2', date: '2027-05-19', time: 'AM', duration: '2h' },
+    { paper: 'Paper 3 — Business 3', date: '2027-06-08', time: 'PM', duration: '2h' },
+  ],
+  // OCR H431 (last sat in 2027), from OCR's final June 2027 timetable.
+  'Business Studies_OCR 2027|alevel': [
+    { paper: 'Paper 1 — Operating in a Local Business Environment', date: '2027-05-13', time: 'PM', duration: '2h' },
+    { paper: 'Paper 2 — The UK Business Environment', date: '2027-05-19', time: 'AM', duration: '2h' },
+    { paper: 'Paper 3 — The Global Business Environment', date: '2027-06-08', time: 'PM', duration: '2h' },
+  ],
+  // Eduqas A510, from Eduqas's final summer 2027 timetable.
+  'Business Studies_Eduqas|alevel': [
+    { paper: 'Component 1 — Business Opportunities and Functions', date: '2027-05-13', time: 'PM', duration: '2h 15m' },
+    { paper: 'Component 2 — Business Analysis and Strategy', date: '2027-05-19', time: 'AM', duration: '2h 15m' },
+    { paper: 'Component 3 — Business in a Changing World', date: '2027-06-08', time: 'PM', duration: '2h 15m' },
+  ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Government and Politics of the USA & Comparative', date: '2027-05-24', time: 'PM', duration: '2h' },

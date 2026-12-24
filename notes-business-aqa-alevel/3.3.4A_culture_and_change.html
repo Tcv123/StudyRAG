@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 3.3.4A — Culture and Change</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.3.4A Culture and Change</h1>
+<p class="spec-ref">AQA A-level Business Studies (7138, exams from 2028) &mdash; Papers 2 and 3 (spec sections 3.2.3 and 3.3.4)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know what causes change, why people resist it, how managers can deal with this, and how the <strong>culture</strong> of a business helps or harms change.</p>
+
+<h2>1. What causes change?</h2>
+
+<table>
+    <tr><th>Internal causes</th><th>External causes</th></tr>
+    <tr><td>A new leader or owner</td><td>New competitors</td></tr>
+    <tr><td>Poor results</td><td>New technology</td></tr>
+    <tr><td>Growth or a merger</td><td>New laws or taxes</td></tr>
+    <tr><td>New objectives</td><td>Changes in the economy</td></tr>
+    <tr><td>Staff ideas</td><td>Social trends</td></tr>
+</table>
+
+<ul>
+    <li><strong>Incremental change</strong> comes in small steps. It is easier to manage, but may be too slow.</li>
+    <li><strong>Disruptive change</strong> is sudden and transforms a market or firm. It can destroy businesses that do not adapt.</li>
+</ul>
+
+<p>Change can bring new products, lower costs and growth. It also brings cost, risk and worry.</p>
+
+<h2>2. Lewin's force field analysis</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 640 230" style="width:100%;max-width:640px;height:auto" role="img" aria-label="A force field analysis" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<rect x="290" y="15" width="60" height="200" rx="6" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/><text x="320" y="108" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Change</text><text x="320" y="126" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">to robots</text><line x1="20" y1="57" x2="278" y2="57" stroke="#15803d" stroke-width="3"/><path d="M288,57 l-12,-6 v12 Z" fill="#15803d"/><text x="145" y="45" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2937">Rising wage costs</text><line x1="20" y1="117" x2="278" y2="117" stroke="#15803d" stroke-width="3"/><path d="M288,117 l-12,-6 v12 Z" fill="#15803d"/><text x="145" y="105" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2937">Rivals are faster</text><line x1="20" y1="177" x2="278" y2="177" stroke="#15803d" stroke-width="3"/><path d="M288,177 l-12,-6 v12 Z" fill="#15803d"/><text x="145" y="165" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2937">Better quality</text><line x1="362" y1="57" x2="620" y2="57" stroke="#b91c1c" stroke-width="3"/><path d="M352,57 l12,-6 v12 Z" fill="#b91c1c"/><text x="495" y="45" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2937">Fear of job losses</text><line x1="362" y1="117" x2="620" y2="117" stroke="#b91c1c" stroke-width="3"/><path d="M352,117 l12,-6 v12 Z" fill="#b91c1c"/><text x="495" y="105" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2937">High cost</text><line x1="362" y1="177" x2="620" y2="177" stroke="#b91c1c" stroke-width="3"/><path d="M352,177 l12,-6 v12 Z" fill="#b91c1c"/><text x="495" y="165" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2937">Lack of skills</text><text x="145" y="222" text-anchor="middle" font-size="13" font-weight="700" fill="#15803d">Driving forces</text><text x="495" y="222" text-anchor="middle" font-size="13" font-weight="700" fill="#b91c1c">Restraining forces</text>
+</svg></div>
+
+<ul>
+    <li><strong>Driving forces</strong> push for change, such as falling sales or new technology.</li>
+    <li><strong>Restraining forces</strong> hold it back, such as cost or fear.</li>
+</ul>
+
+<p>Change happens when the driving forces are stronger. A manager can add to the driving forces or <strong>reduce the restraining forces</strong>. The second is often better, because pushing harder can make people resist more.</p>
+
+<p><strong>Benefit:</strong> it makes managers think about resistance in advance. <strong>Limit:</strong> the scores are opinions.</p>
+
+<h2>3. Why do people resist change?</h2>
+
+<p>Kotter and Schlesinger gave four reasons:</p>
+
+<ol>
+    <li><strong>Self-interest:</strong> "I will lose my status, pay or friends."</li>
+    <li><strong>Misunderstanding and lack of trust:</strong> "They are not telling us everything."</li>
+    <li><strong>Different assessments:</strong> "I know this won't work." They may be right.</li>
+    <li><strong>Low tolerance for change:</strong> "I'm not sure that I can cope."</li>
+</ol>
+
+<h2>4. Six ways to deal with resistance</h2>
+
+<table>
+    <tr><th>Method</th><th>Works best when</th><th>Problem</th></tr>
+    <tr><td><strong>Education and communication</strong></td><td>People lack facts</td><td>Takes time</td></tr>
+    <tr><td><strong>Participation and involvement</strong></td><td>Staff have useful knowledge</td><td>Slow, may lead to compromise</td></tr>
+    <tr><td><strong>Facilitation and support</strong></td><td>People are afraid</td><td>Costs time and money</td></tr>
+    <tr><td><strong>Negotiation and agreement</strong></td><td>A group will lose out and has power</td><td>Expensive</td></tr>
+    <tr><td><strong>Manipulation</strong></td><td>Other methods are too slow or costly</td><td>Destroys trust if found out</td></tr>
+    <tr><td><strong>Coercion</strong></td><td>Speed is vital, and managers have power</td><td>Causes anger</td></tr>
+</table>
+
+<p>The best choice depends on the <strong>cause</strong> of the resistance, on the <strong>time</strong> and on who has <strong>power</strong>. Most managers use a mix.</p>
+
+<h2>5. Making a business flexible</h2>
+
+<p>A <strong>flexible organisation</strong> can respond quickly. It may use:</p>
+
+<ul>
+    <li><strong>restructuring and delayering:</strong> fewer levels, faster decisions</li>
+    <li><strong>flexible contracts:</strong> part-time, temporary or home working</li>
+    <li>an <strong>organic structure:</strong> few rules, shared decisions, mixed teams</li>
+    <li><strong>knowledge management:</strong> collecting and sharing what people know, so that it is not lost when they leave</li>
+</ul>
+
+<p>A <strong>mechanistic</strong> structure has strict rules, clear roles and many levels. It is slower to change, but can be right where safety and accuracy matter, such as in a power station.</p>
+
+<p>Flexibility has costs: staff may feel less secure, and skills may be lost when short contracts end.</p>
+
+<h2>6. Business culture</h2>
+
+<div class="definition">
+    <strong>Culture</strong> is the shared values and ways of behaving in a business: "the way we do things here".
+</div>
+
+<p>You can see it in how people talk to customers, how decisions are made, what is rewarded and what happens when someone makes a mistake.</p>
+
+<h3>Types of culture</h3>
+
+<p>Cultures differ in several ways. Some are <strong>autocratic</strong>, and others let staff take part. Some focus on <strong>people</strong>, some on <strong>results</strong> and some on <strong>rules</strong>. Some take <strong>risks</strong>, and others avoid them. No type is always best. It must fit the strategy, the market and the staff.</p>
+
+<h3>What shapes culture?</h3>
+
+<ul>
+    <li>the <strong>founder</strong> and leaders</li>
+    <li>the <strong>history</strong> and size of the firm</li>
+    <li>its <strong>industry</strong> and the risks in it</li>
+    <li>its <strong>structure</strong> and reward system</li>
+    <li>the <strong>national culture</strong> where it works</li>
+</ul>
+
+<p>A <strong>strong</strong> culture guides staff without many rules. But it can also make people blind to the need for change.</p>
+
+<h3>Changing culture</h3>
+
+<p>A firm may want a new culture after poor results, a scandal, a merger or a change in its market. It is hard, because beliefs and habits are deep. Leaders must <strong>act</strong> in the new way, change what is <strong>rewarded</strong>, hire people who fit and explain why. It can take years.</p>
+
+<p><strong>Worked example.</strong> <em>A bank wants staff to focus on service, but pays bonuses for the number of loans sold. Analyse one problem.</em></p>
+
+<div class="answer">
+    <p>Staff do what is rewarded. If bonuses depend on loans, they will push loans even when these do not suit the customer. They will see the words about service as empty, so trust in managers falls. The culture will not change until the bonus depends on service too, for example on customer ratings.</p>
+</div>
+
+<div class="exam-tip">Name the <strong>reason</strong> for resistance in the case and match the <strong>method</strong> to it. If staff lack skills, offer support. If staff will lose pay, negotiate.</div>
+
+<h2>7. Weighing up a decision</h2>
+
+<p><em>A hospital wants its nurses to replace paper notes with tablets. Many of them object. Should managers simply order them to change?</em></p>
+
+<p><strong>For:</strong> Orders are quick, and having two systems at once could put patients at risk. Managers have the right to decide.</p>
+
+<p><strong>Against:</strong> Nurses may know of real problems, such as weak signal or lack of time. Forced change could harm trust and lead to mistakes or resignations.</p>
+
+<p><strong>Judgement:</strong> Managers should first find out why nurses object. If they lack confidence, training and support will help. If the system has faults, nurses should help to improve it. A trial on two wards would show what works. A fixed final date is still needed, so that the change does not drift. Coercion should be kept for the very end, because the hospital needs its nurses' goodwill for the next change as well.</p>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Saying that all resistance is bad. Staff may see a real problem.</li>
+    <li>Suggesting participation when a firm has only days to survive.</li>
+    <li>Saying that a new slogan changes the culture.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give two internal and two external causes of change?</li>
+    <li>Can you explain Lewin's force field analysis?</li>
+    <li>Can you list four reasons why people resist change?</li>
+    <li>Can you match a method to each reason?</li>
+    <li>Can you explain why culture is hard to change?</li>
+</ul>
+
+</div>
+</body>
+</html>
