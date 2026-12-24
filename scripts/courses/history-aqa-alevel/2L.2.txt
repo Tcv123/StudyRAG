@@ -1,0 +1,29 @@
+# The collapse of Liberal Italy and the rise of Mussolini, 1915-22
+## green
+@history-edexcel-alevel/2G.1.1.green 9-12
+@history-edexcel-alevel/2G.1.2.green 1-12,19,20
+How many Italian soldiers died in the First World War? | About 600,000 | About 60,000 | About 6,000 | About 6 million
+Which prime minister walked out of the peace talks in April 1919? | Vittorio Orlando | Giovanni Giolitti | Luigi Facta | Ivanoe Bonomi
+## amber
+@history-edexcel-alevel/2G.1.1.amber 16-20
+@history-edexcel-alevel/2G.1.2.amber 1-15
+## red
+@history-edexcel-alevel/2G.1.1.red 5-7,9
+@history-edexcel-alevel/2G.1.2.red 1-5,8
+## w-green
+@history-edexcel-alevel/2G.1.1.w-green 4
+@history-edexcel-alevel/2G.1.2.w-green 1,2,4
+## w-amber
+@history-edexcel-alevel/2G.1.1.w-amber 4
+@history-edexcel-alevel/2G.1.2.w-amber 1-3
+## w-red
+@history-edexcel-alevel/2G.1.2.w-red 1
+V30 | the reasons for the growth of fascism. ~ From the programme of the Fasci di Combattimento, 1919 (adapted). "We demand the vote for women, the eight-hour day, and a heavy tax on capital." ~ From a letter by a landowner near Bologna to his brother, May 1921. "The League told me whom to hire and when to cut. Now young men come in lorries at night, and in the morning the League has closed its office. I pay for the petrol." ~ From the memoirs of a socialist mayor, written in exile in 1930. "I telephoned the police. The sergeant told me that his bicycle was broken. I could see him from the window. He was lending his rifle to the fascists." | A: official, shows early left-wing ideas that were soon dropped; B: private and frank, shows who paid; C: victim, later, supports evidence of police help; Knowledge: squadrismo, red years, programme of 1921; Judge each
+## practice
+@history-edexcel-alevel/2G.1.1.practice 6,7,10,11,14,18
+@history-edexcel-alevel/2G.1.2.practice 1,2,5,8,9,10,13,14,18
+@history-edexcel-alevel/2G.1.2.w-green 3
+E25 | The First World War destroyed Liberal Italy. | For: debts, divisions, mutilated victory, ex-soldiers; Against: weak before 1914, political choices of 1919 to 1922, king; Judgement
+E25 | The liberals and not the fascists were to blame for the events of October 1922. | For: Giolitti's list of 1921, weak cabinets, deals; Against: squads, March, king; Judgement
+V30 | the effects of the war on Italy. ~ From a bulletin by the army's commander, October 1917 (adapted). "Units of the Second Army, having failed to resist, have retreated like cowards or have shamefully surrendered to the enemy." ~ From the diary of a woman working in an arms factory in Milan, 1917. "I earn more than Father. He does not say so, but he now passes me the wine first." ~ From a report by a prefect in the south, 1919. "The men have come home with a medal and a promise of land. They have hung up the medal, and are walking about in the marquis's fields with string and pegs." | A: official excuse, hides poor command; B: private, shows social change; C: official, shows land seizures and hopes raised; Knowledge: Caporetto, Cadorna, land promises; Judge each
+V30 | the March on Rome. ~ From a speech by Mussolini in Naples, 24 October 1922 (adapted). "Either they will give us the government, or we shall take it by falling on Rome." ~ From a report by the commander of the Rome garrison, 27 October 1922. "They are wet, badly armed and short of food. Four hundred policemen stopped the trains. I await orders." ~ From the diary of a liberal senator, 30 October 1922. "He came to the palace in a black shirt and has gone out to buy a white one. My friends say that office will tame him. I have kept lions, and I am less sure." | A: public threat, part of the bluff; B: professional, shows that the army could have stopped it; C: private, shows liberal hopes and doubts; Knowledge: Facta, martial law, king; Judge each

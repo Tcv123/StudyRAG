@@ -1,0 +1,18 @@
+# Fascist society, 1926-40
+## green
+@history-edexcel-alevel/2G.1.3.green 1-20
+## amber
+@history-edexcel-alevel/2G.1.3.amber 1-20
+## red
+@history-edexcel-alevel/2G.1.3.red 1-10
+## w-green
+@history-edexcel-alevel/2G.1.3.w-green 1-4
+## w-amber
+@history-edexcel-alevel/2G.1.3.w-amber 1-4
+## w-red
+@history-edexcel-alevel/2G.1.3.w-red 1
+V30 | the success of fascist social policy. ~ From an oath sworn by boys in the Balilla, 1930s (adapted). "In the name of God and of Italy, I swear to carry out the orders of the Duce and to serve the cause of the fascist revolution with all my strength and, if need be, with my blood." ~ From a report by a police informer in Milan, 1937. "At the lathe they grumble about bread at two lire and the hours lost to parades. On Saturday they take the cheap train to the lake, and are quite content until Monday." ~ From the memoirs of a woman teacher from Naples, published in 1979. "I taught that the Duce never slept. A girl of nine said that he must be very tired, then, and that perhaps this was why the bread was so small." | A: official, shows aims for the young, not results; B: secret and practical, shows grumbling and the pull of leisure; C: later, warm, shows how children mixed belief and doubt; Knowledge: OND, ONB, wages in the 1930s; Judge each
+## practice
+@history-edexcel-alevel/2G.1.3.practice 1-18
+V30 | the relationship between the Church and the fascist regime. ~ From a speech by Pope Pius XI, February 1929 (adapted). "Perhaps there was needed also a man like him whom Providence has caused us to meet, a man without the prejudices of the liberal school." ~ From a fascist newspaper, June 1931. "The youth of Italy has one general. We do not need a second one in a white coat." ~ From a private note by a Vatican official, September 1938. "The Holy Father wept over the new laws. 'We are all Semites in spirit,' he told the pilgrims. The newspapers have not printed it." | A: public thanks for the Pacts, high point of agreement; B: party attack in the quarrel over Catholic Action; C: private, shows a breach over race and censorship of the Pope; Knowledge: Lateran Pacts, 1931 settlement, race laws; Judge each
+V30 | the economic policies of the regime. ~ From a speech by Mussolini at Pesaro, August 1926 (adapted). "I shall defend the lira to my last breath, to my last drop of blood." ~ From a letter by an exporter of cloth in Biella, 1928. "The lira is as strong as the Duce, and my warehouse is as full as his speeches. No one abroad can afford us." ~ From a report by a party official in Sicily, 1936. "Wheat is sown where there were vines and goats. The Duce's prize was given to Baron C., who owns most of the valley." | A: public, shows prestige put before trade; B: private, informed, shows damage of quota 90; C: internal, shows how the grain battle helped big landowners; Knowledge: quota 90, Battle for Grain, wages; Judge each

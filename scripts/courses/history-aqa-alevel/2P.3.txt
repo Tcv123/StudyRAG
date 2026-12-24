@@ -1,0 +1,31 @@
+# The transition to socialism, 1952-62
+## green
+@history-edexcel-gcse/32.2.green 3-15,17,19,20
+@history-edexcel-gcse/32.1.green 15,16
+@history-edexcel-alevel/2E.1.2.green 17,18
+## amber
+@history-edexcel-alevel/2E.1.2.amber 3,5,7,10-13,15-19
+@history-edexcel-gcse/32.1.amber 13-15
+@history-edexcel-gcse/32.2.amber 4,5,8,11
+@history-edexcel-alevel/2E.1.1.amber 19
+## red
+@history-edexcel-alevel/2E.1.2.red 2-5,7,9,10
+@history-edexcel-gcse/32.1.red 4,9
+Why did China's leaders move away from the Soviet model after 1956? | It suited an industrial state better than a poor country with a huge rural population | It had failed at once and no factories at all had been built with Soviet help | It gave too much power to peasants and too little to the planners in Beijing | It had been banned by Khrushchev, who asked the Chinese to find another way
+## w-green
+@history-edexcel-alevel/2E.1.2.w-green 1-4
+## w-amber
+@history-edexcel-alevel/2E.1.2.w-amber 2,3
+@history-edexcel-alevel/2E.1.1.w-amber 4
+@history-edexcel-alevel/2E.1.2.practice 9
+## w-red
+@history-edexcel-alevel/2E.1.2.w-red 1
+V30 | the Great Leap Forward. ~ From an article in a party newspaper, September 1958 (adapted). "A field in Hubei has produced sixty tonnes to the hectare. Children stood on top of the growing wheat and did not sink." ~ From a private letter by a defence minister to Mao, July 1959 (adapted). "The habit of exaggeration has spread everywhere. We were dizzy with success, and thought that we could enter communism in one step." ~ From an interview with a villager from Anhui, recorded in 1998. "The canteen bell rang and there was nothing in the pot. In the spring we stopped burying people one at a time." | A: propaganda, shows pressure to exaggerate; B: insider who had visited villages, careful tone, and he was dismissed for it; C: late memory, one place, but supported by death rates; Knowledge: Lushan, grain quotas, Lysenko; Judge each
+## practice
+@history-edexcel-alevel/2E.1.2.practice 2,3,5,6,7,8,10-15,17,18
+@history-edexcel-alevel/2E.1.1.practice 13
+O4 | effects of the Hundred Flowers campaign. | Wave of criticism; Anti-Rightist campaign; Half a million or more punished; Experts silenced
+E25 | The failure of the Great Leap Forward left Mao with little real power by 1962. | For: no longer Head of State, Liu and Deng in charge, self-criticism in 1962; Against: party Chairman, Peng dismissed, cult in the army; Judgement
+E25 | Collectivisation was a disaster for the Chinese countryside in the years 1952 to 1962. | For: loss of land, communes, famine; Against: larger projects, early cooperatives, health and schools; Judgement
+V30 | the Hundred Flowers and Anti-Rightist campaigns. ~ From a speech by Mao, February 1957 (adapted). "Let a hundred flowers bloom, let a hundred schools of thought contend. We should not use force to settle questions of right and wrong in the arts." ~ From a wall poster at a Beijing university, May 1957. "Party members have become a race apart. They have the best rooms and the shortest answers." ~ From the memoirs of an engineer, published in 1996. "My office had to find five per cent. We found four Rightists easily. Then I went to the toilet, and when I came back I was the fifth." | A: public, sounds open, can be read as sincere or as bait; B: shows the depth of criticism of party privilege; C: later, shows quotas in action, a story told by many; Knowledge: Hungary 1956, Deng's role, numbers; Judge each
+V30 | the First Five-Year Plan and collectivisation. ~ From a speech by Mao, July 1955 (adapted). "Some of our comrades are tottering along like a woman with bound feet, always complaining that others are going too fast." ~ From a report by a Soviet adviser, 1955. "The bridge at Wuhan will be a wonder. The town beside it has one shop, which sells enamel basins." ~ From a complaint by peasants in Zhejiang province to local officials, 1956. "Our ox went into the cooperative fat and is now thin. It belongs to everyone, so no one feeds it." | A: shows impatience and pressure on cautious leaders; B: expert, shows growth and neglect of consumers; C: local, shows loss of care once property was shared; Knowledge: APCs, growth of 9 per cent, killing of animals; Judge each

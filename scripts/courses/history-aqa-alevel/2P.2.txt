@@ -1,0 +1,45 @@
+# Communist victory and consolidation of power, 1946-52
+## green
+@history-edexcel-gcse/32.1.green 5-14
+@history-edexcel-gcse/32.2.green 1,2
+@history-edexcel-alevel/2E.1.1.green 13-18
+Which battle of 1948 to 1949 destroyed the main GMD armies in central China? | Huaihai | Taierzhuang | Pingxingguan | Lushan
+What was introduced in August 1948 in a failed attempt to stop inflation? | The gold yuan | The people's dollar | The silver tael | The red yen
+## amber
+@history-edexcel-gcse/32.1.amber 1-6,8-11,20
+@history-edexcel-gcse/32.2.amber 1,2
+@history-edexcel-alevel/2E.1.1.amber 9-13,15,16
+## red
+@history-edexcel-gcse/32.1.red 1,2,5,8
+@history-edexcel-alevel/2E.1.1.red 4,5,10
+How did the PLA's way of fighting change between 1946 and 1949? | It moved from guerrilla war to large battles with captured heavy weapons | It moved from large battles to guerrilla war as it lost its heavy weapons | It stayed with guerrilla war throughout and never tried to hold any city | It moved from land battles to a war at sea with ships from the USSR
+Why was the GMD's occupation of Manchurian cities in 1946 a mistake? | It stretched supply lines, so garrisons could be cut off one by one | It shortened supply lines, so its troops had no reason to advance | It gave the USSR a legal reason to declare war on the side of Mao | It left the coast to the Japanese, who had not yet surrendered
+Which is the best judgement on the first years of the People's Republic? | Order and reform won wide support, while terror removed those who might resist | Order and reform were promised, but nothing was done until the end of the Korean War | Terror alone kept the CCP in power, since no reform was tried in town or country | Free elections kept the CCP in power, since it had banned the use of any force
+## w-green
+O4 | reasons for the GMD's defeat in the Civil War. | Corruption; Inflation; Poor strategy in Manchuria; Low morale; Loss of peasant support
+O4 | strengths of the PLA by 1948. | Discipline and morale; Captured weapons; Able commanders such as Lin Biao; Peasant support
+@history-edexcel-alevel/2E.1.1.w-green 1
+O6 | methods used by the CCP to strengthen its control in the years 1949 to 1952. | Mass campaigns; Regional bureaux and the PLA; Land reform; Registration and work units; Terror
+## w-amber
+P10 | Explain why the CCP won the Civil War by 1949. | Peasant support; Manchuria; Lin Biao and strategy; GMD corruption and inflation; US aid wasted
+P10 | Explain why the CCP carried out land reform in the years 1950 to 1952. | Promises to peasants; Destroy landlords; Tie villages to the party; More food; Belief
+@history-edexcel-alevel/2E.1.1.w-amber 2,3
+## w-red
+E25 | The Communist victory of 1949 owed more to the mistakes of the Nationalists than to the strengths of the Communists. | For: inflation, Manchuria, corruption, conscripts; Against: PLA discipline, strategy, land policy, Mao's leadership; Judgement: GMD failings opened the way, but only an organised rival could use them
+V30 | the reasons for Communist victory in the Civil War. ~ From a letter by an American diplomat in Nanjing, November 1948 (adapted). "No battle has been lost for want of ammunition. The leadership is the worst that I have seen, and the troops know it." ~ From an article by a CCP writer, October 1949. "The people pushed the wheelbarrows of victory. Without two million carts of grain there would have been no Huaihai." ~ From the memoirs of a GMD general, published in Taiwan in 1968. "We held the cities like beads and had lost the string. Then our friends abroad counted the cost and closed the purse." | A: well placed and critical, reflects US frustration; B: victor's claim, but civilian help at Huaihai was real; C: later, admits the strategic error and blames the USA; Knowledge: Manchuria, gold yuan, Lin Biao; Judge each
+## practice
+O4 | features of Lin Biao's campaign in Manchuria. | Held the countryside; Cut railways; Isolated cities; Captured Shenyang, November 1948
+O4 | results of hyperinflation for the GMD. | Savings lost; Strikes; Black market; Middle class turned away; Soldiers unpaid
+@history-edexcel-alevel/2E.1.1.practice 1,2,4
+O6 | main campaigns of the Civil War from 1948 to 1949. | Liaoshen in Manchuria; Huaihai; Pingjin: Tianjin and Beijing; Crossing of the Yangtze
+O6 | groups that the CCP attacked in the years 1950 to 1952. | Landlords; Former Nationalists; Business owners; Corrupt officials; Foreign missionaries
+@history-edexcel-alevel/2E.1.1.practice 6,7
+P10 | Explain why the USA failed to save the GMD. | Corruption; Poor use of weapons; Focus on Europe; Doubts about Jiang; No troops sent
+@history-edexcel-alevel/2E.1.1.practice 8,9
+E25 | The loss of Manchuria decided the outcome of the Chinese Civil War. | For: best troops, industry, weapons; Against: inflation, Huaihai, peasants; Judgement
+E25 | Lin Biao did more than Mao Zedong to win the Civil War. | For: Manchuria, new tactics; Against: overall plan, politics, land policy; Judgement
+E25 | Land reform was the CCP's most effective way of gaining control in the years 1949 to 1952. | For: villages, landlords destroyed, support; Against: antis, PLA, end of inflation; Judgement
+@history-edexcel-alevel/2E.1.1.practice 12,14
+E25 | The CCP's rule in the years 1949 to 1952 was based on consent and not on terror. | For: end of war and inflation, land, marriage law; Against: executions, laogai, struggle meetings; Judgement
+V30 | the impact of land reform in the years 1950 to 1952. ~ From a handbook for land reform teams, 1950 (adapted). "Do not do the work for the masses. Let them speak, let them weep, let them strike the first blow." ~ From an interview with a poor peasant in Shanxi, 1951, printed in a party newspaper. "I had a field at last. I went out at night to touch the soil and see if it was still there." ~ From the memoirs of a landlord's daughter, published in 1994. "Father owned eleven mu and one mule. They needed two landlords from our village, and we had only one." | A: official, shows that violence was planned to bind people to the party; B: chosen by the party, but the joy is likely to be real; C: later, victim, shows quotas; Knowledge: speak bitterness, share of land, deaths; Judge each
+V30 | the effects of the Korean War on China. ~ From a poster campaign text, 1951. "Resist America, Aid Korea, protect our homes. A plane from every city, a bullet from every purse." ~ From a letter by a soldier in Korea, winter 1950, found by UN troops. "We carry seven days' flour and it is the ninth day. My feet have gone black. Tell Mother that we are winning." ~ From a report by an Indian diplomat in Beijing, 1953. "They have fought the strongest power on earth and are still standing. One sees it in the way they walk." | A: propaganda, shows how war was used for unity; B: private, real suffering; C: neutral observer, shows gain in prestige; Knowledge: Peng Dehuai, losses, budget; Judge each

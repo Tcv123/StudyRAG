@@ -13238,512 +13238,3566 @@ const HISTORY_AQA_ALEVEL_QUESTIONS = {
    }
   ]
  },
- "2N.1": {
-  "name": "Revolution and Dictatorship: Dissent and Revolution, 1917",
+ "2L.1": {
+  "name": "Italy and Fascism: The Crisis of Liberal Italy, 1900–15",
   "green": [
    {
-    "q": "What decision did the Tsar make in August 1915?",
+    "q": "Who was the leading politician of Liberal Italy before 1914?",
     "options": [
-     "To give up his throne to his son",
-     "To close all of the factories",
-     "To take personal command of the army",
-     "To make peace with Germany"
+     "Benito Mussolini",
+     "Vittorio Orlando",
+     "Giovanni Giolitti",
+     "Luigi Sturzo"
     ],
     "answer": 2
    },
    {
-    "q": "Who ruled Russia after the Tsar abdicated?",
+    "q": "Who was king of Italy from 1900 to 1946?",
     "options": [
-     "The Bolshevik Party",
-     "The Provisional Government",
-     "The German army",
-     "Rasputin"
+     "Umberto II",
+     "Victor Emmanuel III",
+     "Charles Albert",
+     "Victor Emmanuel II"
     ],
     "answer": 1
    },
    {
-    "q": "Who was the leader of the Provisional Government from July 1917?",
+    "q": "In which year did Italy invade Libya?",
     "options": [
-     "Alexander Kerensky",
-     "Leon Trotsky",
-     "Vladimir Lenin",
-     "Lavr Kornilov"
+     "1911",
+     "1896",
+     "1914",
+     "1908"
     ],
     "answer": 0
    },
    {
-    "q": "What was a soviet?",
+    "q": "From which empire did Italy take Libya?",
     "options": [
-     "A type of Russian farm",
-     "A palace of the Tsar",
-     "A unit of Russian money",
-     "A council of workers, soldiers or peasants"
+     "The French Empire",
+     "The Austrian Empire",
+     "The British Empire",
+     "The Ottoman Empire"
     ],
     "answer": 3
    },
    {
-    "q": "What did the Bolsheviks promise in 1917?",
+    "q": "Which alliance was Italy a member of before 1914?",
     "options": [
-     "Work, home and family",
-     "Power to the Duma",
-     "Peace, land and bread",
-     "War until victory"
+     "The Triple Entente",
+     "The Holy Alliance",
+     "The Triple Alliance",
+     "The Balkan League"
     ],
     "answer": 2
    },
    {
-    "q": "What did Lenin call his demands of April 1917?",
+    "q": "What did Italy declare in August 1914?",
     "options": [
-     "The October Manifesto",
-     "The April Theses",
-     "The Fundamental Laws",
-     "The Five Year Plan"
+     "War on Serbia",
+     "Neutrality",
+     "War on Austria",
+     "An alliance with Russia"
     ],
     "answer": 1
    },
    {
-    "q": "Which building was attacked in the October/November Revolution?",
+    "q": "In which month and year did Italy enter the First World War?",
     "options": [
-     "The Winter Palace",
-     "The Kremlin",
-     "The Duma building",
-     "The Summer Palace"
+     "May 1915",
+     "August 1914",
+     "April 1917",
+     "January 1916"
     ],
     "answer": 0
    },
    {
-    "q": "Which order said that soldiers should obey only the Soviet on army matters?",
+    "q": "Which secret agreement brought Italy into the war?",
     "options": [
-     "The April Theses",
-     "The Decree on Peace",
-     "The October Manifesto",
-     "Soviet Order No. 1"
+     "The Lateran Pacts",
+     "The Treaty of Rapallo",
+     "The Pact of Steel",
+     "The Treaty of London"
     ],
     "answer": 3
    },
    {
-    "q": "Which general marched towards Petrograd in August 1917?",
+    "q": "Which prime minister took Italy into the war?",
     "options": [
-     "Kolchak",
-     "Denikin",
-     "Kornilov",
-     "Yudenich"
+     "Giovanni Giolitti",
+     "Francesco Nitti",
+     "Antonio Salandra",
+     "Vittorio Orlando"
     ],
     "answer": 2
    },
    {
-    "q": "What was the Military Revolutionary Committee?",
+    "q": "Who led the Italian Nationalist Association (ANI)?",
     "options": [
-     "The Tsar's group of generals",
-     "The group that organised the takeover",
-     "A court that tried soldiers",
-     "The government after February"
+     "Filippo Turati",
+     "Enrico Corradini",
+     "Luigi Sturzo",
+     "Antonio Gramsci"
     ],
     "answer": 1
    },
    {
-    "q": "What was the Duma in tsarist Russia?",
+    "q": "What does \"irredentism\" mean?",
     "options": [
-     "The elected parliament",
-     "The secret police",
-     "The council of priests",
-     "The land bank"
+     "The wish to gain Italian-speaking lands under foreign rule",
+     "The wish to give the Pope control of Rome again",
+     "The refusal to take part in any foreign war",
+     "The belief that the south should be a separate state"
     ],
     "answer": 0
    },
    {
-    "q": "Which party had the most support among peasants in 1917?",
+    "q": "What was the PSI?",
     "options": [
-     "Bolsheviks",
-     "Kadets",
-     "Mensheviks",
-     "Socialist Revolutionaries"
+     "The Italian Nationalist Party",
+     "The Italian Catholic Party",
+     "The Italian Liberal Party",
+     "The Italian Socialist Party"
     ],
     "answer": 3
    },
    {
-    "q": "Who was the first head of the Provisional Government?",
+    "q": "What was \"trasformismo\"?",
     "options": [
-     "Milyukov",
-     "Guchkov",
-     "Prince Lvov",
-     "Kornilov"
+     "Changing farms in the south into factories",
+     "Moving the capital of Italy from Turin to Rome",
+     "Building majorities by deals and favours to deputies",
+     "Training workers for new jobs in the army"
     ],
     "answer": 2
    },
    {
-    "q": "Which liberal party was led by Milyukov?",
+    "q": "What was the \"Southern Question\"?",
     "options": [
-     "The Octobrists",
-     "The Kadets",
-     "The Trudoviks",
-     "The Mensheviks"
+     "How to defend the south from attack by sea",
+     "How to deal with the poverty of the south",
+     "How to win back lands to the south of Austria",
+     "How to stop the Pope from ruling the south"
     ],
     "answer": 1
    },
    {
-    "q": "What was the Progressive Bloc of 1915?",
+    "q": "What was the Gentiloni Pact of 1913?",
     "options": [
-     "Duma members who wanted a trusted government",
-     "Generals who wanted the Tsar to lead the army",
-     "Workers who wanted factory councils",
-     "Nobles who wanted to end the Duma"
+     "A deal for Catholics to vote for liberals who met their terms",
+     "A treaty that ended the war against the Turks in Libya",
+     "A pay agreement between factory owners and trade unions",
+     "A promise by socialists not to strike in wartime"
     ],
     "answer": 0
    },
    {
-    "q": "On what date did Nicholas II abdicate (old calendar)?",
+    "q": "What was the \"interventionist crisis\" of 1914 to 1915?",
     "options": [
-     "23 February 1917",
-     "5 January 1917",
-     "25 October 1917",
-     "2 March 1917"
+     "The strike by troops who refused to fight in Libya",
+     "The fall in the value of the lira after 1914",
+     "The attempt by the Pope to stop the war",
+     "The bitter argument over whether to join the war"
     ],
     "answer": 3
    },
    {
-    "q": "Who refused the throne after Nicholas II gave it up?",
+    "q": "When had most of Italy been united as one kingdom?",
     "options": [
-     "Grand Duke Nikolai",
-     "Prince Lvov",
-     "Grand Duke Michael",
-     "Prince Yusupov"
+     "1815",
+     "1900",
+     "1861",
+     "1789"
     ],
     "answer": 2
    },
    {
-    "q": "Who murdered Rasputin in December 1916?",
+    "q": "When did Rome become the capital of Italy?",
     "options": [
-     "A group of Bolshevik workers",
-     "A group led by Prince Yusupov",
-     "Guards sent by the Tsarina",
-     "Soldiers from the Petrograd garrison"
+     "1815",
+     "1871",
+     "1848",
+     "1911"
     ],
     "answer": 1
    },
    {
-    "q": "What was Sovnarkom?",
+    "q": "Who was assassinated by an anarchist in July 1900?",
     "options": [
-     "The new Bolshevik government",
-     "The Petrograd Soviet's newspaper",
-     "The Bolshevik secret police",
-     "The committee that planned the rising"
+     "King Umberto I",
+     "Pope Leo XIII",
+     "Giovanni Giolitti",
+     "Francesco Crispi"
     ],
     "answer": 0
    },
    {
-    "q": "What was the name of the Bolshevik newspaper?",
+    "q": "Where was an Italian army defeated by the Abyssinians in 1896?",
     "options": [
-     "Izvestia",
-     "Iskra",
-     "Rech",
-     "Pravda"
+     "Caporetto",
+     "Tripoli",
+     "Addis Ababa",
+     "Adowa"
     ],
     "answer": 3
    }
   ],
   "amber": [
    {
-    "q": "Why did the war harm the Tsar's authority after August 1915?",
+    "q": "Why was Italy only partly a democracy in 1911?",
     "options": [
-     "He gave command to a hated foreign general",
-     "He signed a separate peace with Germany",
-     "As commander he was blamed for each defeat",
-     "He moved the capital away from Petrograd"
+     "The king ruled alone and there was no parliament at all",
+     "Only members of the Catholic Church could vote",
+     "Most men could not vote, and governments were made by deals",
+     "Only people living in Rome could stand for election"
     ],
     "answer": 2
    },
    {
-    "q": "Why did food run short in Petrograd by early 1917?",
+    "q": "What change did the electoral law of 1912 make?",
     "options": [
-     "Germany had captured all of the grain lands",
-     "Railways broke down and peasants held grain back",
-     "The Duma had banned the sale of bread",
-     "Peasants had moved to the cities in search of work"
+     "The vote went to all men and women over the age of 21",
+     "The vote went to nearly all men over 30 and to ex-soldiers",
+     "The vote was taken away from all who could not read",
+     "The vote was limited to those who paid income tax"
     ],
     "answer": 1
    },
    {
-    "q": "What made the strikes of late February 1917 so dangerous?",
+    "q": "How did the size of the electorate change after 1912?",
     "options": [
-     "The Petrograd garrison joined the crowds",
-     "Lenin was there to lead the crowds",
-     "The Duma ordered the police to strike",
-     "German troops had reached the city"
+     "It rose from about 3 million to about 8.5 million",
+     "It fell from about 8.5 million to about 3 million",
+     "It rose from about 8 million to about 20 million",
+     "It stayed the same at about 5 million"
     ],
     "answer": 0
    },
    {
-    "q": "Why did Nicholas II abdicate?",
+    "q": "Why was there bad feeling between the Church and the Italian state?",
     "options": [
-     "The Bolsheviks had taken him prisoner",
-     "The Duma had voted to put him on trial",
-     "The Germans demanded it as a peace term",
-     "His generals told him that he had lost the army"
+     "The Pope had fought for Austria in the war of 1866",
+     "The state had closed every church in the south",
+     "The Pope had asked France to invade Italy in 1911",
+     "The state had taken Rome from the Pope in 1870"
     ],
     "answer": 3
    },
    {
-    "q": "What was the \"dual authority\" of 1917?",
+    "q": "How did northern and southern Italy differ in 1911?",
     "options": [
-     "Lenin and Trotsky shared the Bolshevik leadership",
-     "The Tsar and the Duma shared the right to make law",
-     "The Provisional Government and the Soviet shared power",
-     "Kerensky and Kornilov shared command of the army"
+     "The south had growing industry, and the north had poor farms and low literacy",
+     "The north was ruled by the Church, and the south by the king alone",
+     "The north had growing industry, and the south had poor farms and low literacy",
+     "The south had large cities, and the north had only small villages"
     ],
     "answer": 2
    },
    {
-    "q": "Why did the Petrograd Soviet not take power in February 1917?",
+    "q": "What did many poor southerners do in the years before 1914?",
     "options": [
-     "Its leaders had all been arrested by the Tsar's police",
-     "Its leaders thought a middle-class stage must come first",
-     "The army was loyal to the Provisional Government alone",
-     "Lenin had ordered it to wait until the war was won"
+     "They moved to Libya to work on farms",
+     "They emigrated, mostly to the Americas",
+     "They took jobs in the factories of Rome",
+     "They joined the army for life"
     ],
     "answer": 1
    },
    {
-    "q": "Which claim did Lenin make in the April Theses?",
+    "q": "How did Giolitti try to win over the workers?",
     "options": [
-     "Power should pass to the soviets at once",
-     "Bolsheviks should join the government",
-     "The war should go on until victory",
-     "Land reform should wait for an assembly"
+     "He stayed neutral in many strikes and passed social laws",
+     "He used the army to break every strike",
+     "He gave trade unions seats in his cabinet",
+     "He banned private firms from cutting wages"
     ],
     "answer": 0
    },
    {
-    "q": "Why did Milyukov resign in May 1917?",
+    "q": "Why did Giolitti invade Libya?",
     "options": [
-     "His plan for land reform was rejected",
-     "He had supported the Bolsheviks in secret",
-     "He had lost an election to the Kadets",
-     "His note promised to fight on to victory"
+     "To gain oil fields that had been found near Tripoli",
+     "To please the socialists, who had asked for more land",
+     "To help his ally Austria fight against the Turks",
+     "To win over nationalists and to stop France from taking it"
     ],
     "answer": 3
    },
    {
-    "q": "What was the effect of the June offensive?",
+    "q": "How did the Libyan War affect the Socialist Party?",
     "options": [
-     "Victory saved Kerensky for a time",
-     "Germany asked Russia for peace terms",
-     "Defeat led to mass desertion",
-     "The army took control of the capital"
+     "It joined the government and backed the war",
+     "It broke up and lost all its seats in 1913",
+     "It moved to the left and broke off work with Giolitti",
+     "It won control of the army through its new recruits"
     ],
     "answer": 2
    },
    {
-    "q": "How did the July Days end for the Bolsheviks?",
+    "q": "How did the Libyan War affect the nationalists?",
     "options": [
-     "Lenin was arrested and Trotsky fled to Finland",
-     "Trotsky was arrested and Lenin fled to Finland",
-     "They took over the Petrograd Soviet at once",
-     "They were invited to join the government"
+     "They opposed it as a waste of money and lost much of their support",
+     "They took credit for it and complained that Giolitti had fought it badly",
+     "They joined the socialists in a general strike against it",
+     "They left politics because Italy now had enough colonies"
     ],
     "answer": 1
    },
    {
-    "q": "Why did the Kornilov affair weaken Kerensky?",
+    "q": "Why did Giolitti resign in March 1914?",
     "options": [
-     "He armed the Red Guards and lost the army's trust",
-     "He had to give the army control over Petrograd",
-     "He had to call off the elections to the Duma",
-     "He lost the support of France and Britain"
+     "The Radicals left his coalition over his deal with the Catholics",
+     "He had lost a general election to the Socialist Party",
+     "The king dismissed him for losing the war in Libya",
+     "He was too ill to go on after an attack on his life"
     ],
     "answer": 0
    },
    {
-    "q": "What happened in the Petrograd Soviet in September 1917?",
+    "q": "What was \"Red Week\" in June 1914?",
     "options": [
-     "The Mensheviks won a majority and Lenin left",
-     "It voted to close itself down after Kornilov",
-     "It elected Kerensky as its chairman for life",
-     "The Bolsheviks won a majority and Trotsky led it"
+     "A festival held by socialists after they had won the election",
+     "A week in which nationalists attacked Austrian shops in Rome",
+     "A mutiny by soldiers who had been told to return to Libya",
+     "Days of strikes and riots after police shot demonstrators in Ancona"
     ],
     "answer": 3
    },
    {
-    "q": "Why did Zinoviev and Kamenev oppose a rising in October 1917?",
+    "q": "Why did Italy stay out of the war in August 1914?",
     "options": [
-     "They wanted to bring back the Tsar and the Duma",
-     "They thought that Germany would win the war",
-     "They thought that it was too early and could fail",
-     "They wanted Kornilov to act before they did"
+     "France had paid it to stay out until the spring of 1915",
+     "The king was married to the sister of the Serbian king",
+     "Austria had attacked without consulting it, and the army was weak",
+     "Parliament had voted to leave the Triple Alliance in July"
     ],
     "answer": 2
    },
    {
-    "q": "What did Trotsky use to organise the October rising?",
+    "q": "What did the Treaty of London promise to Italy?",
     "options": [
-     "The Constituent Assembly's guards",
-     "The Military Revolutionary Committee",
-     "The Progressive Bloc in the Duma",
-     "The Union of Towns and Zemstva"
+     "Corsica, Nice, Savoy and part of Tunisia",
+     "Trentino, South Tyrol, Istria and part of Dalmatia",
+     "Albania, Greece, Cyprus and part of Egypt",
+     "Malta, Switzerland and all of Austria"
     ],
     "answer": 1
    },
    {
-    "q": "What did the Second Congress of Soviets do in October 1917?",
+    "q": "How did most deputies feel about joining the war in spring 1915?",
     "options": [
-     "Approved the takeover after other socialists walked out",
-     "Voted to put the Provisional Government back in power",
-     "Asked the Germans to send troops into the capital",
-     "Refused to let Lenin set up a new government"
+     "A majority was against it until street protests and the king's stand",
+     "Almost all of them had wanted war from the first day",
+     "They had no view, because parliament had been closed",
+     "They wanted to fight on the side of Germany and Austria"
     ],
     "answer": 0
    },
    {
-    "q": "What did the Decree on Peace call for?",
+    "q": "What did the phrase \"We have made Italy, now we must make Italians\" mean?",
     "options": [
-     "A new alliance with Germany",
-     "A last great attack in the east",
-     "Payment of all the Tsar's debts",
-     "An end to war without annexations"
+     "Few people had been born in Italy and most had come from abroad",
+     "The population was too small to provide enough men for the army",
+     "The new state had banned all of the old regional foods and songs",
+     "Few people felt loyal to the new state or shared a common language"
     ],
     "answer": 3
    },
    {
-    "q": "What did the Decree on Land of October 1917 allow?",
+    "q": "What was \"non expedit\"?",
     "options": [
-     "Nobles to sell their land to the state at a profit",
-     "The state to set up large collective farms at once",
-     "Peasants to take land from nobles and the Church",
-     "Factory workers to own farms outside the cities"
+     "The King's instruction that generals should not take part in national politics",
+     "A law that stopped people who could not read from joining a trade union",
+     "The Pope's instruction that Catholics should not take part in national politics",
+     "A law that stopped the Church from running any schools or hospitals"
     ],
     "answer": 2
    },
    {
-    "q": "What was the Duma's Provisional Committee of February 1917?",
+    "q": "Why did industry grow fast in the \"industrial triangle\" from about 1896?",
     "options": [
-     "The group that ran the Bolshevik rising in October",
-     "The group that became the Provisional Government",
-     "A body of generals who kept the war effort going",
-     "A council of workers and soldiers in Petrograd"
+     "Colonies in Africa supplied cheap coal and iron to the new factories",
+     "Banks, state orders and hydroelectric power supported new factories",
+     "The Church lent money and gave up its land to the new factories",
+     "High wages brought in thousands of skilled workers from Germany"
     ],
     "answer": 1
    },
    {
-    "q": "Why did many soldiers support the Bolsheviks by autumn 1917?",
+    "q": "Why did the General Strike of September 1904 do little for the socialists?",
     "options": [
-     "They promised peace and land straight away",
-     "They promised better officers and more pay",
-     "They promised a quick victory over Germany",
-     "They promised to bring back the old discipline"
+     "Giolitti waited for it to fade, then called an election and won",
+     "Giolitti sent in the army at once, and the leaders were all shot",
+     "The King gave way to all the demands, so the party was not needed",
+     "The strikers refused to stop, and the party had to ask for help"
     ],
     "answer": 0
    },
    {
-    "q": "How far did power change hands outside Petrograd in October 1917?",
+    "q": "What were the \"maximalists\" in the Socialist Party?",
     "options": [
-     "At once: all towns accepted Lenin the same day",
-     "Not at all: the Tsar still ruled the provinces",
-     "Slowly: Moscow held out until the end of 1918",
-     "Unevenly: Moscow saw about a week of fighting"
+     "Members who wanted reform and were ready to work with liberals",
+     "Members who wanted Italy to build up the largest navy in Europe",
+     "Members who wanted the party to join with the Catholic Church",
+     "Members who wanted revolution and refused to work with liberals"
     ],
     "answer": 3
    }
   ],
   "red": [
    {
-    "q": "Which evidence best challenges the view that February was led by revolutionary parties?",
+    "q": "Which evidence best supports the view that Liberal Italy was failing before 1914?",
     "options": [
-     "The Petrograd garrison went over to the crowds",
-     "The Soviet was set up within a few days",
-     "Their main leaders were abroad or in exile at the time",
-     "Workers from the Putilov works were locked out"
+     "Growth of industry in the triangle of Milan, Turin and Genoa",
+     "A wider vote, state insurance and shorter hours for some workers",
+     "Red Week, mass emigration and a gap between \"legal\" and \"real\" Italy",
+     "Balanced budgets and a rise in the average wage before 1911"
     ],
     "answer": 2
+   },
+   {
+    "q": "Which evidence best supports the view that Giolitti's system was working?",
+    "options": [
+     "The south stayed poor while money was spent on the north",
+     "Industry grew quickly and the vote was widened without a revolution",
+     "Socialists and nationalists both turned against him after 1911",
+     "Elections in the south were often fixed by local prefects"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the vote of 1912 weaken the liberals in the long term?",
+    "options": [
+     "They had no mass party to compete for millions of new voters",
+     "They lost the right to stand for election in the south",
+     "They could no longer choose the prime minister in parliament",
+     "They had to share power with the Pope in Rome"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the way in which Italy entered the war as important as the war itself?",
+    "options": [
+     "It broke a treaty that all parties had signed in 1911",
+     "It forced the king to give up most of his powers",
+     "It was decided by a popular vote that was later ignored",
+     "It divided the country and made parliament look weak"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "A nationalist speech of May 1915 calls neutral deputies \"traitors who smell of Vienna\". What is it most useful for?",
+    "options": [
+     "The number of deputies who took money from Austria",
+     "The military plans of the Italian high command",
+     "The angry methods used to push Italy into war",
+     "The views of peasants in the southern provinces"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which statement about Italy as a \"great power\" in 1914 is best supported?",
+    "options": [
+     "It was the strongest state in Europe after Germany in arms and coal",
+     "It had the ambitions of a great power without the industry or army to match",
+     "It had no ambitions abroad and kept only a small police force",
+     "It had a large empire that brought in most of its wealth"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How far had Italy been united by 1900?",
+    "options": [
+     "United in law and on the map, but divided by region, class, language and faith",
+     "United in language and faith, but still divided into several states with their own kings",
+     "United in every way, since the Church and the state had worked together from the start",
+     "Not united at all, since Rome and Venice were still ruled by the Austrian Empire"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which is the best criticism of Giolitti's rule?",
+    "options": [
+     "He refused to make any deals, and so was never able to form a government that lasted",
+     "He ruled by military force, and closed parliament for most of the years that he served",
+     "He gave way to the socialists on every point, and so lost the trust of the trade unions",
+     "He managed interests through deals and corrupt elections, and won few loyal supporters"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which is the best defence of Giolitti's rule?",
+    "options": [
+     "He kept the vote for the rich, and so protected the state from any popular pressure",
+     "He ended the poverty of the south, and so stopped the flow of people to America",
+     "He tried to draw new groups into the state while the economy grew faster than ever",
+     "He kept Italy out of all foreign wars, and so saved the money needed for reforms"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did membership of the Triple Alliance cause difficulty for Italy?",
+    "options": [
+     "Britain was an ally, but it also ruled lands that Italians claimed",
+     "Austria was an ally, but it also ruled lands that Italians claimed",
+     "It forced Italy to fight in Africa at the side of the French army",
+     "It banned Italy from building a navy or having any colonies"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "2L.2": {
+  "name": "Italy and Fascism: Collapse of Liberal Italy, 1915–22",
+  "green": [
+   {
+    "q": "At which battle was the Italian army routed in autumn 1917?",
+    "options": [
+     "Vittorio Veneto",
+     "Adowa",
+     "Gorizia",
+     "Caporetto"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which general commanded the Italian army until late 1917?",
+    "options": [
+     "Armando Diaz",
+     "Pietro Badoglio",
+     "Luigi Cadorna",
+     "Rodolfo Graziani"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which battle in October 1918 ended the war for Italy?",
+    "options": [
+     "Caporetto",
+     "Vittorio Veneto",
+     "Asiago",
+     "Custoza"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was prime minister at the end of the war in 1918?",
+    "options": [
+     "Vittorio Orlando",
+     "Giovanni Giolitti",
+     "Antonio Salandra",
+     "Luigi Facta"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which phrase was used for Italy's disappointment with the peace of 1919?",
+    "options": [
+     "The stab in the back",
+     "The empty chair",
+     "The lost generation",
+     "The mutilated victory"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who seized the port of Fiume in September 1919?",
+    "options": [
+     "Benito Mussolini",
+     "Italo Balbo",
+     "Gabriele D'Annunzio",
+     "Pietro Badoglio"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the Fasci di Combattimento?",
+    "options": [
+     "The army unit that Cadorna led on the Isonzo front",
+     "The fighting group founded by Mussolini in Milan in 1919",
+     "The trade union for workers in the car industry",
+     "The Catholic party founded by Luigi Sturzo"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were the fascist squads known as?",
+    "options": [
+     "Blackshirts",
+     "Brownshirts",
+     "Redshirts",
+     "Blueshirts"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the name of the Catholic party founded in 1919?",
+    "options": [
+     "The Arditi",
+     "The Aventine",
+     "The Carabinieri",
+     "The Popolari (PPI)"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who founded the Popolari?",
+    "options": [
+     "Pope Pius XI",
+     "Giacomo Matteotti",
+     "Luigi Sturzo",
+     "Dino Grandi"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What name is given to the years 1919 and 1920 in Italy?",
+    "options": [
+     "The two black years",
+     "The two red years (biennio rosso)",
+     "The years of lead",
+     "The hungry years"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did workers do in September 1920?",
+    "options": [
+     "Occupied factories in the north",
+     "Marched on Rome with weapons",
+     "Elected a new king",
+     "Set fire to the port of Genoa"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When was the PNF (National Fascist Party) founded?",
+    "options": [
+     "March 1919",
+     "October 1922",
+     "January 1925",
+     "November 1921"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "When did the March on Rome take place?",
+    "options": [
+     "March 1919",
+     "June 1924",
+     "October 1922",
+     "May 1921"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which prime minister asked the king to declare martial law in October 1922?",
+    "options": [
+     "Giovanni Giolitti",
+     "Luigi Facta",
+     "Francesco Nitti",
+     "Ivanoe Bonomi"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who asked Mussolini to become prime minister?",
+    "options": [
+     "King Victor Emmanuel III",
+     "Pope Benedict XV",
+     "The Chamber of Deputies",
+     "General Diaz"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was a ras?",
+    "options": [
+     "A member of the royal guard",
+     "A landlord in the south",
+     "A priest who backed fascism",
+     "A local fascist boss"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was Mussolini's job before the war?",
+    "options": [
+     "Army officer",
+     "Lawyer",
+     "Journalist and editor",
+     "Factory owner"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How many Italian soldiers died in the First World War?",
+    "options": [
+     "About 60,000",
+     "About 600,000",
+     "About 6,000",
+     "About 6 million"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which prime minister walked out of the peace talks in April 1919?",
+    "options": [
+     "Vittorio Orlando",
+     "Giovanni Giolitti",
+     "Luigi Facta",
+     "Ivanoe Bonomi"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why was the fighting on the Italian front a stalemate until 1917?",
+    "options": [
+     "Both sides had agreed not to fight during the winter months",
+     "Neither side had any artillery or machine guns",
+     "The Italian army was used mainly to guard the coast",
+     "Attacks were made uphill in mountains against strong defences"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the socialists mean by \"neither support nor sabotage\"?",
+    "options": [
+     "They would not join a strike or work in any arms factory",
+     "They would not vote for the king or for the prime minister",
+     "They would not back the war or try to wreck the war effort",
+     "They would not fight Austria but would fight Germany"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What happened to the army after Caporetto?",
+    "options": [
+     "Cadorna took over, shot deserters and marched on to Vienna",
+     "Diaz took over, treated soldiers better and held the line at the Piave",
+     "It surrendered, and Italy left the war until October 1918",
+     "It mutinied, and socialists took control of the northern front"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the government pay for most of the war?",
+    "options": [
+     "It borrowed heavily and printed money",
+     "It sold its colonies in Africa",
+     "It taxed the Church and its lands",
+     "It took gold from Austria"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was promised to peasant soldiers after Caporetto?",
+    "options": [
+     "A pension equal to an officer's pay",
+     "Free travel to the USA",
+     "A share in the arms factories",
+     "Land when the war was over"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did many Italians feel cheated by the peace settlement?",
+    "options": [
+     "Italy had to pay reparations to Austria and give up Libya",
+     "Italy was not invited to the peace talks in Paris",
+     "Italy did not get Fiume or Dalmatia, which nationalists had expected",
+     "Italy lost Trentino and Trieste, which it had held since 1870"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Fiume help Mussolini in the long run?",
+    "options": [
+     "It gave him an army, which he used in the March on Rome",
+     "It showed that the government was weak and that force could work",
+     "It made him a friend of D'Annunzio, who joined his cabinet",
+     "It won him the votes of people in the city in 1919"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What economic problems did Italy face after the war?",
+    "options": [
+     "Inflation, unemployment and a large budget deficit",
+     "Falling prices, a shortage of workers and empty farms",
+     "A flood of cheap goods from its new colonies",
+     "High taxes on factory owners and no loans at all"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the result of the elections of November 1919?",
+    "options": [
+     "The fascists became the largest party and the liberals came second",
+     "The liberals won a clear majority under Giolitti",
+     "The nationalists and fascists won half of the seats",
+     "The PSI became the largest party and the Popolari came second"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did proportional representation make government harder?",
+    "options": [
+     "It gave all of the seats in each region to the largest party",
+     "It took the vote away from people living in the south",
+     "No party had a majority and the PSI and Popolari would not work together",
+     "It let the king choose half of the members, who then blocked all laws"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Mussolini do in the 1919 elections?",
+    "options": [
+     "He won 35 seats",
+     "He won no seats at all",
+     "He won 107 seats",
+     "He became a senator"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the first fascist programme of 1919 include?",
+    "options": [
+     "Votes for women, an eight-hour day and seizure of Church property",
+     "Defence of the king, the Church and the rights of landowners",
+     "A return to the Triple Alliance and war against France",
+     "State ownership of all farms and an end to private property"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the programme of 1921 differ from that of 1919?",
+    "options": [
+     "It added a promise to give land to all peasants",
+     "It called for a workers' revolution like that in Russia",
+     "It said that violence would never be used again",
+     "It dropped attacks on the king, the Church and business"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was squadrismo?",
+    "options": [
+     "Fascist training camps for boys under the age of 14",
+     "The use of army officers to run local government",
+     "Violent raids by fascist squads on socialists and unions",
+     "Night flights by D'Annunzio to drop leaflets over Vienna"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who paid for and helped many of the squads in 1920 to 1922?",
+    "options": [
+     "The Pope, the bishops and Catholic trade unions",
+     "Landowners, some businessmen, and police who looked away",
+     "The British and French embassies in Rome",
+     "The peasants who had taken over land in the south"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Giolitti include fascists in his electoral list of May 1921?",
+    "options": [
+     "He thought that he could tame them and use them against the left",
+     "He had been ordered to do so by the king and the Pope",
+     "He had joined the Fascist Party himself in 1920",
+     "He wanted them to lose votes to the Popolari"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was Mussolini's \"dual policy\" in 1922?",
+    "options": [
+     "Asking for help from both Germany and France at once",
+     "Attacking both the socialists and the king in his speeches",
+     "Leading the PNF and the PSI at the same time",
+     "Seeking power through parliament while the squads threatened force"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the general strike of August 1922 help the fascists?",
+    "options": [
+     "It succeeded, and the government gave way to all of its demands",
+     "It was led by fascists, who won the support of most of the railway workers",
+     "It failed, and fascists ran services and looked like defenders of order",
+     "It closed the newspapers, so no one heard of fascist violence"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the king refuse to sign the order for martial law?",
+    "options": [
+     "He had secretly been a member of the Fascist Party since 1919",
+     "He feared civil war, doubted the army and worried about his cousin",
+     "He had been taken prisoner by Blackshirts outside Rome",
+     "He had been told by the Pope that he must appoint Mussolini"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was the March on Rome partly a bluff?",
+    "options": [
+     "About 30,000 poorly armed men could have been stopped by the army",
+     "No fascists had left their homes until Mussolini was in office",
+     "Mussolini led the march in person but carried no weapon",
+     "It took place a year after Mussolini had become prime minister"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "What made Caporetto both a disaster and a turning point?",
+    "options": [
+     "It lost Rome to the enemy, but led to an alliance with Germany",
+     "It destroyed the navy, but left the army stronger than before",
+     "It ended the war, but gave Italy the land that it wanted",
+     "About 300,000 men were captured, but the shock led to a new national effort"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which best describes the effect of the war on Italian politics by 1918?",
+    "options": [
+     "It united all parties behind Giolitti and his reforms",
+     "It gave power to the Church and ended the split with the state",
+     "It made both left and right more extreme and left liberals in the middle",
+     "It changed very little, since the same men had the same support"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the war change the economy?",
+    "options": [
+     "Farming became modern, and industry closed for lack of coal",
+     "Heavy industry grew very fast but depended on state orders",
+     "The south became richer than the north for the first time",
+     "Foreign debts were paid off and prices fell by half"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why is 1918 best seen as a costly victory for Italy?",
+    "options": [
+     "It won, but with over 600,000 dead, huge debts and high hopes",
+     "It won with few losses, but gained no land at all",
+     "It lost the final battle, but was given land by its allies",
+     "It won, but at once lost Libya and its other colonies"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which was the most important long-term weakness of the Liberal State?",
+    "options": [
+     "It had too many colonies to defend",
+     "It had no written constitution of any kind",
+     "It had relied on German money since 1870",
+     "It had never won the loyalty of the masses"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which evidence best supports the view that fear of communism brought Mussolini to power?",
+    "options": [
+     "The PSI split and lost members in January 1921",
+     "The fascists won no seats in November 1919",
+     "Squads grew fastest after the factory occupations of 1920",
+     "D'Annunzio was removed from Fiume by the navy"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which evidence best challenges that view?",
+    "options": [
+     "The PSI was the largest party in 1919",
+     "The left was already in decline by 1922",
+     "Landowners gave money to the squads",
+     "Many shopkeepers joined the PNF"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How far did Mussolini \"seize\" power in 1922?",
+    "options": [
+     "He used the threat of force, but was appointed legally by the king",
+     "He took Rome by force and made the king sign an order",
+     "He won it through a clear majority in a free election",
+     "He was chosen by a vote of the whole Fascist Party"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the king's decision in October 1922 so important?",
+    "options": [
+     "He alone had the right to vote in the Chamber of Deputies",
+     "He had promised the post to Mussolini when he was crowned",
+     "He could have asked Britain to send troops to Rome",
+     "The army would probably have obeyed him and stopped the march"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which best describes fascist support by 1922?",
+    "options": [
+     "Mainly factory workers and landless peasants from the south",
+     "Mainly priests, bishops and members of Catholic unions",
+     "Mainly lower middle class, landowners, ex-soldiers and students",
+     "Mainly members of the royal family and the high command"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "2L.3": {
+  "name": "Italy and Fascism: Establishment of Fascist Italy, 1922–26",
+  "green": [
+   {
+    "q": "When was the PNF (National Fascist Party) founded?",
+    "options": [
+     "November 1921",
+     "March 1919",
+     "October 1922",
+     "January 1925"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When did the March on Rome take place?",
+    "options": [
+     "March 1919",
+     "June 1924",
+     "May 1921",
+     "October 1922"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which prime minister asked the king to declare martial law in October 1922?",
+    "options": [
+     "Giovanni Giolitti",
+     "Francesco Nitti",
+     "Luigi Facta",
+     "Ivanoe Bonomi"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who asked Mussolini to become prime minister?",
+    "options": [
+     "Pope Benedict XV",
+     "King Victor Emmanuel III",
+     "The Chamber of Deputies",
+     "General Diaz"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the MVSN?",
+    "options": [
+     "The fascist militia",
+     "The fascist youth movement",
+     "The fascist secret police",
+     "The fascist trade union"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Acerbo Law of 1923 do?",
+    "options": [
+     "Gave the vote to all women over 25 who had children",
+     "Made Mussolini head of state in place of the king",
+     "Banned all parties except the PNF and sent their leaders to prison",
+     "Gave two thirds of seats to the largest list with a quarter of the votes"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which socialist deputy was murdered in June 1924?",
+    "options": [
+     "Filippo Turati",
+     "Antonio Gramsci",
+     "Giacomo Matteotti",
+     "Pietro Nenni"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the Aventine Secession?",
+    "options": [
+     "Fascist leaders left the party to form a new one",
+     "Opposition deputies walked out of parliament in protest",
+     "Southern provinces asked for independence",
+     "Bishops refused to hold services for fascists"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "When did Mussolini tell parliament that he took responsibility for fascist violence?",
+    "options": [
+     "3 January 1925",
+     "30 October 1922",
+     "10 June 1924",
+     "11 February 1929"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the Fascist Grand Council?",
+    "options": [
+     "A court that tried enemies of the state",
+     "A group of bankers who gave advice to Mussolini",
+     "The upper house of the Italian parliament",
+     "The top body of the Fascist Party, set up in 1922"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was a ras?",
+    "options": [
+     "A member of the royal guard",
+     "A landlord in the south",
+     "A local fascist boss",
+     "A priest who backed fascism"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was King of Italy during Mussolini's rise?",
+    "options": [
+     "Umberto II",
+     "Victor Emmanuel III",
+     "Victor Emmanuel II",
+     "Charles Albert"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How old was Mussolini when he became prime minister?",
+    "options": [
+     "39",
+     "29",
+     "55",
+     "62"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which philosopher helped to write \"The Doctrine of Fascism\"?",
+    "options": [
+     "Benedetto Croce",
+     "Antonio Gramsci",
+     "Gaetano Salvemini",
+     "Giovanni Gentile"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which party joined with the PNF in 1923?",
+    "options": [
+     "The Italian Socialist Party",
+     "The Popolari",
+     "The Nationalist Association (ANI)",
+     "The Communist Party"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which Greek island did Mussolini occupy in 1923?",
+    "options": [
+     "Crete",
+     "Corfu",
+     "Rhodes",
+     "Lesbos"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did fascists call themselves because of their uniform?",
+    "options": [
+     "Blackshirts",
+     "Brownshirts",
+     "Redshirts",
+     "Greenshirts"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which hard-line fascist became party secretary in February 1925?",
+    "options": [
+     "Dino Grandi",
+     "Italo Balbo",
+     "Achille Starace",
+     "Roberto Farinacci"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the podestà, introduced in 1926?",
+    "options": [
+     "A fascist judge who tried members of the opposition",
+     "A regional council that was elected by the trade unions",
+     "An appointed official who replaced the elected mayor",
+     "A youth leader who ran the sports clubs for boys"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Rocco Law of 1926 do?",
+    "options": [
+     "It gave the vote to women in all local elections",
+     "It banned strikes and recognised only fascist unions",
+     "It ended the monarchy's control of the armed forces",
+     "It gave state money to all of the Catholic schools"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "What was Mussolini's \"dual policy\" in 1922?",
+    "options": [
+     "Seeking power through parliament while the squads threatened force",
+     "Asking for help from both Germany and France at once",
+     "Attacking both the socialists and the king in his speeches",
+     "Leading the PNF and the PSI at the same time"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the king refuse to sign the order for martial law?",
+    "options": [
+     "He had secretly been a member of the Fascist Party since 1919",
+     "He had been taken prisoner by Blackshirts outside Rome",
+     "He had been told by the Pope that he must appoint Mussolini",
+     "He feared civil war, doubted the army and worried about his cousin"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was the March on Rome partly a bluff?",
+    "options": [
+     "No fascists had left their homes until Mussolini was in office",
+     "Mussolini led the march in person but carried no weapon",
+     "About 30,000 poorly armed men could have been stopped by the army",
+     "It took place a year after Mussolini had become prime minister"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How many fascists were in Mussolini's first cabinet?",
+    "options": [
+     "All of them, as no other party would work with him",
+     "Four, including himself, in a coalition with other parties",
+     "None, because the king insisted on liberals only",
+     "Ten, with two seats kept for the socialists"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the Fascist Grand Council and MVSN help Mussolini?",
+    "options": [
+     "They gave him control over the ras and their squads",
+     "They gave him control over the king and the army",
+     "They let the party choose a new leader each year",
+     "They brought socialists and Catholics into the party"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the Matteotti murder threaten Mussolini?",
+    "options": [
+     "It was seen by the king, who called for his arrest",
+     "It led the army to occupy the offices of the PNF",
+     "It made fascist deputies join the Aventine Secession",
+     "It was traced to men close to him and support fell away"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Mussolini survive the Matteotti crisis?",
+    "options": [
+     "The murderers were never found, so nobody could link the crime to the party",
+     "He resigned for six months and then came back with the help of the army",
+     "The king, the Pope and liberals feared the left more, and the opposition had walked out",
+     "He called a free election at once and won two thirds of the votes"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the laws of 1925 and 1926 do?",
+    "options": [
+     "Gave parliament the power to dismiss the prime minister and his cabinet",
+     "Banned other parties, ended press freedom and let him rule by decree",
+     "Made the king commander of the Blackshirts and the police",
+     "Gave trade unions the right to choose half the cabinet"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was Mussolini given by parliament in November 1922?",
+    "options": [
+     "Emergency powers for one year",
+     "The title of President of Italy",
+     "Command of the army for life",
+     "A pension and a house in Rome"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What were the main ideas of fascism by the mid 1920s?",
+    "options": [
+     "Weak state, class above nation, elected councils, and a wish for lasting peace",
+     "Free trade, rights for the individual, an elected president, and a small army",
+     "Common ownership, an end to religion, workers' councils, and world revolution",
+     "Strong state, nation above class, a leader to be obeyed, and glory in action"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Mussolini mean by \"Everything within the state, nothing outside the state\"?",
+    "options": [
+     "No Italian should be allowed to travel or to trade in another country",
+     "All land and factories should be taken from their owners by the state",
+     "No part of life should be free from the control of the nation's rulers",
+     "All other political parties should be invited to join the government"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Mussolini drop many of fascism's early demands?",
+    "options": [
+     "He had been ordered to do so by the ras and by the trade unions",
+     "He needed the support of business, the Church, the King and the army",
+     "He had carried them all out in the first year and needed new ones",
+     "He had lost interest in politics after he became the prime minister"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did De Stefani's policies as finance minister please business?",
+    "options": [
+     "He cut spending and taxes on profits, and sold some state services",
+     "He raised spending and taxes on profits, and bought private services",
+     "He printed money and gave higher wages to all of the state's workers",
+     "He closed the stock market and put price controls on every product"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why were the elections of April 1924 not fair?",
+    "options": [
+     "Only members of the Fascist Party were given a vote in the northern provinces",
+     "The King had already chosen the deputies before any of the votes were counted",
+     "The ballot was cancelled in the south, where the fascists had very little support",
+     "Violence and fraud were used alongside a new law that favoured the largest list"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the ras cause trouble for Mussolini after 1922?",
+    "options": [
+     "They wanted him to restore free elections and to disband the militia",
+     "They had joined the Popolari and voted against all of his new laws",
+     "They wanted a second wave of violence and resented control from Rome",
+     "They had been paid by the socialists to remove him from his office"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the crisis of December 1924 push Mussolini to act?",
+    "options": [
+     "Militia leaders came to demand that he should resign and allow the socialists to govern",
+     "Militia leaders came to demand that he should move to a dictatorship or lose their backing",
+     "The King told him that he would be arrested if he did not hold a new general election",
+     "The Pope told him that the Church would ask all Catholics to vote against his party"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the law of December 1925 on the head of government do?",
+    "options": [
+     "It made Mussolini responsible to the King alone and not to parliament",
+     "It made Mussolini responsible to parliament alone and not to the King",
+     "It gave the Fascist Grand Council the right to choose each new king",
+     "It gave the King the right to run foreign policy without any ministers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What reason did the regime give for the special laws of late 1926?",
+    "options": [
+     "A plan by the Pope to leave Rome",
+     "A strike by the officers of the navy",
+     "The failure of the wheat harvest",
+     "Several attempts to kill Mussolini"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Special Tribunal for the Defence of the State?",
+    "options": [
+     "A council of judges that protected newspapers from the government",
+     "A group of deputies that checked how the militia spent its money",
+     "A court of militia and army officers that tried political opponents",
+     "A school for the training of prefects and of senior policemen"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Farinacci's removal in 1926 strengthen Mussolini?",
+    "options": [
+     "It ended the challenge of the Catholic trade union leaders",
+     "It ended the challenge of the hard-line provincial leaders",
+     "It gave the King a loyal friend at the head of the party",
+     "It gave the party control over the prefects and the police"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "How far did Mussolini \"seize\" power in 1922?",
+    "options": [
+     "He used the threat of force, but was appointed legally by the king",
+     "He took Rome by force and made the king sign an order",
+     "He won it through a clear majority in a free election",
+     "He was chosen by a vote of the whole Fascist Party"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the king's decision in October 1922 so important?",
+    "options": [
+     "He alone had the right to vote in the Chamber of Deputies",
+     "He had promised the post to Mussolini when he was crowned",
+     "He could have asked Britain to send troops to Rome",
+     "The army would probably have obeyed him and stopped the march"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is the best explanation for the liberals' support for Mussolini in 1922 to 1924?",
+    "options": [
+     "They believed in fascism and had written most of its programme",
+     "They had been paid by the king to vote for him",
+     "They thought that office would tame him and that he would restore order",
+     "They wanted a one-party state led by the PNF"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the Acerbo Law help to destroy democracy by legal means?",
+    "options": [
+     "Deputies voted to close the Chamber for ten years",
+     "Deputies voted for a system that would give fascists a huge majority",
+     "The king used it to dismiss all judges and prefects",
+     "It allowed Mussolini to choose who could vote"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was the speech of 3 January 1925 a turning point?",
+    "options": [
+     "After it Mussolini moved from coalition politics to open dictatorship",
+     "In it he resigned as leader of the PNF and became head of state",
+     "It was the first time that he had spoken in parliament as a deputy",
+     "It ended violence and brought socialists into the government"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A liberal newspaper of November 1922 says \"Let us give this vigorous man his chance\". What does it best show?",
+    "options": [
+     "How many votes Mussolini had won in Rome",
+     "How the Pope felt about the March on Rome",
+     "How strong the socialists had become in 1922",
+     "How far liberals underrated the danger of fascism"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How consistent was fascist ideology by 1926?",
+    "options": [
+     "It had a complete theory from 1919, and none of its policies was ever changed after that",
+     "It had been taken word for word from the writings of Marx, with the nation added to it",
+     "It had clear enemies and a cult of action, but its policies bent to suit those in power",
+     "It had no ideas at all, and Mussolini never wrote or spoke about what fascism meant"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which factor best explains the slow pace of the move to dictatorship?",
+    "options": [
+     "Mussolini wanted to keep democracy, and was forced to end it by foreign governments",
+     "Mussolini had to keep conservative allies on side until he was sure of his strength",
+     "Mussolini did not have the support of any deputies, so he could pass no laws until 1926",
+     "Mussolini had been told by the King to wait for exactly four years before any change"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the significance of making the PNF obey the prefects?",
+    "options": [
+     "The state, and not the party, was to be the main tool of Mussolini's power",
+     "The party, and not the state, was to be the main tool of Mussolini's power",
+     "The King had taken back control of the regions and had weakened Mussolini",
+     "The ras had won their struggle and now chose all of the local officials"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which institution most limited Mussolini's power in 1926?",
+    "options": [
+     "The Chamber of Deputies, which still had a majority of opposition members",
+     "The Socialist Party, which still ran most of the towns in the north",
+     "The free press, which went on printing attacks on him every day",
+     "The monarchy, which kept the loyalty of the army and could dismiss him"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "2L.4": {
+  "name": "Italy and Fascism: Fascist Society, 1926–40",
+  "green": [
+   {
+    "q": "What title did Mussolini use as leader?",
+    "options": [
+     "Il Re",
+     "Il Duce",
+     "Il Conte",
+     "Il Presidente"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the Opera Nazionale Dopolavoro (OND)?",
+    "options": [
+     "The fascist leisure organisation for workers",
+     "The fascist organisation for mothers and babies",
+     "The secret police of the fascist state",
+     "The state company that ran the railways"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the Balilla?",
+    "options": [
+     "The fascist women's league",
+     "A daily newspaper of the party",
+     "A type of fighter plane",
+     "The youth organisation for boys"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the OVRA?",
+    "options": [
+     "The official news agency",
+     "A state bank",
+     "The secret police",
+     "The farmers' union"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the \"Battle for Grain\", started in 1925?",
+    "options": [
+     "A fight between squads over food supplies",
+     "A campaign to make Italy grow all its own wheat",
+     "A law that fixed the price of bread",
+     "A plan to sell wheat to Germany"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the aim of the \"Battle for Births\"?",
+    "options": [
+     "To raise the population to 60 million by 1950",
+     "To cut the number of babies who died in the south",
+     "To give mothers paid work in factories",
+     "To limit families to two children each"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When did the Battle for Births begin?",
+    "options": [
+     "1922",
+     "1933",
+     "1938",
+     "1927"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the \"Battle for the Lira\" (1926 to 1927)?",
+    "options": [
+     "A plan to replace the lira with a new currency",
+     "A campaign to make Italians save in state banks",
+     "A move to raise the value of the currency to 90 to the pound",
+     "A law against taking money out of Italy"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What were the Lateran Pacts of 1929?",
+    "options": [
+     "Agreements between Italy, Britain and France",
+     "Agreements between the Pope and the Italian state",
+     "Agreements between workers and employers",
+     "Agreements between the king and the PNF"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What new state was created in 1929?",
+    "options": [
+     "Vatican City",
+     "San Marino",
+     "The Republic of Salò",
+     "Albania"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was Pope from 1922 to 1939?",
+    "options": [
+     "Pius XII",
+     "Benedict XV",
+     "Leo XIII",
+     "Pius XI"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does \"autarky\" mean?",
+    "options": [
+     "Rule by one person",
+     "State control of the Church",
+     "Economic self-sufficiency",
+     "Free trade between allies"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was a corporation in the Corporate State?",
+    "options": [
+     "A large private company that was free of state control",
+     "A body of employers and workers for one part of the economy",
+     "A unit of the fascist militia in each city",
+     "A council of priests that advised the government"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the IRI, set up in 1933?",
+    "options": [
+     "A state body that took over failing banks and firms",
+     "An institute that trained fascist teachers",
+     "A committee that chose members of parliament",
+     "An office that planned the invasion of Abyssinia"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which marshes near Rome were drained as a show project?",
+    "options": [
+     "The Po Marshes",
+     "The Isonzo Marshes",
+     "The Romagna Marshes",
+     "The Pontine Marshes"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which year were the main antisemitic laws passed?",
+    "options": [
+     "1922",
+     "1929",
+     "1938",
+     "1943"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was Catholic Action?",
+    "options": [
+     "A Catholic political party led by Sturzo",
+     "A lay Catholic organisation with a large youth wing",
+     "A fascist unit that attacked priests",
+     "A charity that ran the OND"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who ran the propaganda ministry in the mid 1930s and married Mussolini's daughter?",
+    "options": [
+     "Galeazzo Ciano",
+     "Italo Balbo",
+     "Dino Grandi",
+     "Achille Starace"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which party secretary promoted the cult of the Duce in the 1930s?",
+    "options": [
+     "Roberto Farinacci",
+     "Pietro Badoglio",
+     "Alfredo Rocco",
+     "Achille Starace"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the slogan \"Mussolini is always right\" support?",
+    "options": [
+     "The Battle for Grain",
+     "The Lateran Pacts",
+     "The cult of the Duce",
+     "The Rome-Berlin Axis"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "How did the regime change education?",
+    "options": [
+     "Free choice of books, new universities and more science",
+     "One state textbook, an oath for teachers and fascist lessons",
+     "Schools were handed to the Church and closed to girls",
+     "Lessons were given only in Latin and military drill"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How effective were the fascist youth groups?",
+    "options": [
+     "Membership was high, but many joined for sport or because they had to",
+     "Almost no one joined, because the Church had forbidden it",
+     "They reached all girls and boys and made each of them loyal for life",
+     "They were closed in 1931 after a quarrel with the army"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the OND popular?",
+    "options": [
+     "It gave its members higher wages and longer holidays by law",
+     "It was the only place in Italy where workers could still join a free union",
+     "It gave each family a new house in the countryside",
+     "It offered cheap trips, sport, films and clubs with little open politics"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Mussolini control the press?",
+    "options": [
+     "All private newspapers were closed in 1922",
+     "Journalists were elected by members of the PNF",
+     "Editors needed approval and were told what to print",
+     "The Church checked every article before it was printed"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How harsh was fascist repression compared with that of Nazi Germany?",
+    "options": [
+     "It was much worse, with millions of people held in camps in the south by 1930",
+     "Far fewer were executed, but thousands were sent to live in remote places",
+     "There was no secret police and no political court at all",
+     "It was limited to members of the king's own family"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was \"confino\"?",
+    "options": [
+     "Being sent to live under guard in a remote village or island",
+     "Being made to work without pay for a landowner",
+     "Being barred from holding a passport or a driving licence",
+     "Being kept in school until the age of 18"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Mussolini deal with the PNF after 1925?",
+    "options": [
+     "He let the ras run each region as they wished",
+     "He closed it down and ruled through the army",
+     "He gave it control over the police and the king",
+     "He purged it and made it obey the state"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the role of prefects under fascism?",
+    "options": [
+     "They were elected by the people to defend local rights",
+     "They led the fascist militia in time of war",
+     "They ran the provinces for the government and ranked above party bosses",
+     "They were priests who worked for the Ministry of Education"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What power did the king keep under fascism?",
+    "options": [
+     "He could choose the members of the Grand Council",
+     "He was head of state and could still dismiss Mussolini",
+     "He could stop any law by asking the Pope",
+     "He could lead the Fascist Party in wartime"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did industrialists mostly accept the regime?",
+    "options": [
+     "Free unions and strikes were banned and they kept control of their firms",
+     "They were given seats in the Senate and did not have to pay any taxes",
+     "Their firms were bought by the state at a very high price",
+     "They were allowed to choose the prime minister"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the Corporate State work in practice?",
+    "options": [
+     "Workers ran their factories and chose their managers",
+     "Parliament set wages after free debate each year",
+     "It replaced all private firms with state farms",
+     "Employers and officials had the real say and workers had little"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the effect of the high value of the lira after 1927?",
+    "options": [
+     "Exports became cheaper and wages rose",
+     "Tourists came in large numbers and prices doubled",
+     "Exports became dearer and wages were cut",
+     "The state paid off all its war debts"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the Battle for Grain affect farming?",
+    "options": [
+     "Wheat output fell, but fruit and wine exports doubled",
+     "Wheat output rose, but fruit, wine and cattle farming suffered",
+     "All farming became modern, above all in the south",
+     "It had no effect on what farmers chose to grow"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How successful was the Battle for Births?",
+    "options": [
+     "The birth rate went on falling for most of the period",
+     "The population reached 60 million by 1940",
+     "The birth rate doubled within five years",
+     "The population fell because young people left"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the state respond to the Depression?",
+    "options": [
+     "It cut all spending and left banks to fail",
+     "It went back to free trade with Britain and France",
+     "It borrowed from the USA to pay unemployed workers",
+     "It bought up failing firms and spent money on public works"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Church gain from the Lateran Pacts?",
+    "options": [
+     "Control over the police, the courts and the army",
+     "The return of all the lands that it had held before 1860",
+     "Its own state, money, and Catholicism as the official religion",
+     "The right to choose the king and the prime minister"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Mussolini gain from the Lateran Pacts?",
+    "options": [
+     "The right to choose the next Pope and all bishops",
+     "Great prestige and the support of many Catholics",
+     "An army of priests to teach fascist doctrine",
+     "The money that he needed to pay for public works"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What caused the quarrel between Church and state in 1931?",
+    "options": [
+     "Mussolini tried to close Catholic Action's youth groups",
+     "The Pope had refused to recognise the Italian king",
+     "Priests had joined the banned Socialist Party",
+     "The state had taken back the Vatican's land"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the antisemitic laws of 1938 do?",
+    "options": [
+     "Sent all Jews to camps in Germany within a year",
+     "Gave Jews one year to change their religion",
+     "Took the vote away from Jews but left their jobs alone",
+     "Barred Jews from state schools, many jobs and marriage to \"Aryans\""
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did women's place in the workforce become an issue?",
+    "options": [
+     "The regime wanted them in factories, but they refused to go",
+     "The Church ordered employers to replace men with women",
+     "The regime wanted them at home, but many families needed their pay",
+     "The law gave them equal pay and men went on strike"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "How far was fascist Italy a totalitarian state?",
+    "options": [
+     "It had total control over every part of life in Italy by the year 1929",
+     "It aimed at total control, but king, Church and elites kept some power",
+     "It never tried to control anything beyond the economy",
+     "It gave all real power to the Church and the army"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which evidence best supports the view that Mussolini won real consent?",
+    "options": [
+     "Large crowds and little open opposition, above all in 1929 and 1936",
+     "A secret police with thousands of paid informers",
+     "Laws that banned strikes and free trade unions",
+     "An oath of loyalty that teachers had to take"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why should the results of the plebiscite of 1929 be used with care?",
+    "options": [
+     "Only members of the PNF were allowed to vote",
+     "The votes were counted by the Pope's officials",
+     "It was held after the fall of the regime",
+     "Voters had one list, and voting was watched"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which best sums up Mussolini's economic policies?",
+    "options": [
+     "Living standards always came before national prestige",
+     "They were planned by the PSI and followed Soviet methods",
+     "Political aims and prestige often came before living standards",
+     "They made Italy the leading industrial power in Europe"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the cult of the Duce also weaken the regime?",
+    "options": [
+     "It made the king more popular than the Fascist Party",
+     "It depended on one man and hid his mistakes even from himself",
+     "It cost so much that the army had no money left for weapons",
+     "It turned Catholics against the state from the start"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why is it misleading to say that the Church and the regime were simply allies?",
+    "options": [
+     "They shared some enemies but competed for the young",
+     "They were at war with each other from 1922 to 1943",
+     "The Pope was a member of the Fascist Grand Council",
+     "The Church had no contact with the government after 1929"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the survival of large estates in the south suggest?",
+    "options": [
+     "The regime had carried out a full social revolution",
+     "Peasants had been given most of the land by 1930",
+     "The Church owned all of the land in the south",
+     "The regime would not challenge its conservative supporters"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which best explains the antisemitic laws of 1938?",
+    "options": [
+     "A direct order from Hitler backed by German troops",
+     "A long tradition of racial laws in Liberal Italy",
+     "A turn towards Germany and a wish to make fascism more radical",
+     "Pressure from the king and the Pope in Rome"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which group had lost most by 1939?",
+    "options": [
+     "Large landowners, who had lost their estates",
+     "Farm labourers, whose wages had fallen sharply",
+     "Heads of big firms, who had lost state orders",
+     "State officials, whose numbers had been cut"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "A 1930s postcard shows Mussolini harvesting wheat with his shirt off. What does it best reveal?",
+    "options": [
+     "The image of a strong leader close to the people",
+     "The real amount of time that he spent on farms",
+     "The rise in the wages of farm workers",
+     "The dislike of peasants for the Battle for Grain"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "2L.5": {
+  "name": "Italy and Fascism: Fascist Foreign Policy, 1926–40",
+  "green": [
+   {
+    "q": "What did Britain, France and Italy form in April 1935?",
+    "options": [
+     "The Pact of Steel",
+     "The Four-Power Pact",
+     "The Stresa Front",
+     "The Triple Entente"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which African country did Italy invade in October 1935?",
+    "options": [
+     "Libya",
+     "Abyssinia (Ethiopia)",
+     "Somalia",
+     "Eritrea"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was the emperor of Abyssinia?",
+    "options": [
+     "Haile Selassie",
+     "Menelik II",
+     "King Zog",
+     "Omar Mukhtar"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which organisation placed sanctions on Italy in 1935?",
+    "options": [
+     "The United Nations",
+     "The Stresa Front",
+     "The Vatican",
+     "The League of Nations"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which side did Italy help in the Spanish Civil War?",
+    "options": [
+     "The Republican government",
+     "The Basque separatists",
+     "Franco's Nationalists",
+     "The International Brigades"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the agreement between Italy and Germany of October 1936 called?",
+    "options": [
+     "The Pact of Steel",
+     "The Rome-Berlin Axis",
+     "The Steel Triangle",
+     "The Anti-Comintern Pact"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which country did Italy invade in April 1939?",
+    "options": [
+     "Albania",
+     "Greece",
+     "Austria",
+     "Yugoslavia"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When was the Pact of Steel signed?",
+    "options": [
+     "October 1936",
+     "September 1938",
+     "June 1940",
+     "May 1939"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was \"non-belligerence\"?",
+    "options": [
+     "A promise made by Hitler to respect Italy's borders",
+     "The Pope's offer to lead peace talks in 1943",
+     "Mussolini's term for staying out of war in 1939",
+     "A law that let workers refuse to join the army"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does \"Mare Nostrum\" mean?",
+    "options": [
+     "Our land, the Alps",
+     "Our sea, the Mediterranean",
+     "Our empire in East Africa",
+     "Our city, the port of Fiume"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Austrian chancellor, a friend of Mussolini, was murdered by Nazis in July 1934?",
+    "options": [
+     "Engelbert Dollfuss",
+     "Kurt Schuschnigg",
+     "Karl Renner",
+     "Arthur Seyss-Inquart"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which 1925 agreement on Germany's western borders was Italy a guarantor of?",
+    "options": [
+     "The Kellogg-Briand Pact",
+     "The Lausanne Treaty",
+     "The Rapallo Treaty",
+     "The Locarno Treaties"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which pact of 1928 renounced war as a tool of policy?",
+    "options": [
+     "The Four Power Pact",
+     "The Pact of Steel",
+     "The Kellogg-Briand Pact",
+     "The Anti-Comintern Pact"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which pact did Mussolini propose to Britain, France and Germany in 1933?",
+    "options": [
+     "The Pact of Steel",
+     "The Four Power Pact",
+     "The Tripartite Pact",
+     "The Balkan Pact"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was Italy's Foreign Minister from 1936 to 1943?",
+    "options": [
+     "Galeazzo Ciano",
+     "Dino Grandi",
+     "Italo Balbo",
+     "Pietro Badoglio"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the Hoare-Laval Pact of December 1935?",
+    "options": [
+     "A British and French plan to close the Suez Canal to Italy",
+     "An Italian and German plan to divide the state of Austria",
+     "An Italian and Spanish plan to take the port of Gibraltar",
+     "A British and French plan to give Italy much of Abyssinia"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which pact against communism did Italy join in November 1937?",
+    "options": [
+     "The Pact of Steel",
+     "The Locarno Pact",
+     "The Anti-Comintern Pact",
+     "The Stresa Pact"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which organisation did Italy leave in December 1937?",
+    "options": [
+     "The Red Cross",
+     "The League of Nations",
+     "The Triple Alliance",
+     "The Danube Commission"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Where did the four powers meet over Czechoslovakia in September 1938?",
+    "options": [
+     "Munich",
+     "Berlin",
+     "Rome",
+     "Geneva"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where were Italian troops beaten in Spain in March 1937?",
+    "options": [
+     "Guernica",
+     "Barcelona",
+     "Seville",
+     "Guadalajara"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "What were Mussolini's main foreign policy aims?",
+    "options": [
+     "Peace in Europe, free trade and fewer weapons",
+     "A union with Austria and land in Poland",
+     "Control of the Mediterranean, an empire and prestige",
+     "The return of Savoy to France and of Libya to Turkey"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Corfu incident of 1923 show?",
+    "options": [
+     "He could defeat the British navy in the Mediterranean",
+     "He was ready to bully small states but backed down under pressure",
+     "He believed that the League of Nations should settle all disputes",
+     "He wanted a close alliance with Greece"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was Mussolini hostile to Hitler in 1934?",
+    "options": [
+     "Hitler's supporters had tried to take over Austria",
+     "Hitler had refused to visit Italy or to meet him",
+     "Hitler had sent arms to the emperor of Abyssinia",
+     "Hitler had signed a treaty of friendship with France"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Mussolini invade Abyssinia?",
+    "options": [
+     "To find new markets for Italian wine and cars",
+     "To protect Italians who had been attacked in the capital",
+     "To stop Germany from taking it for its own empire",
+     "For prestige, empire and revenge for the defeat of 1896"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the Abyssinian war affect Mussolini's support at home?",
+    "options": [
+     "It fell at once, as thousands of soldiers were killed in weeks",
+     "It did not change, because the war was kept secret",
+     "It rose to its peak as sanctions made people rally behind him",
+     "It rose in the north but led to revolts in the south"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the Abyssinian war change relations with Britain and France?",
+    "options": [
+     "It led to a new alliance that lasted until 1940",
+     "It broke the Stresa Front and pushed Italy towards Germany",
+     "It had no effect, because both had approved of the war",
+     "It led them to declare war on Italy in 1936"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What methods did Italian forces use in Abyssinia?",
+    "options": [
+     "Poison gas and bombing of civilians",
+     "A naval blockade without fighting on land",
+     "Talks with local leaders and gifts of land",
+     "Trench warfare with few losses on either side"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the Spanish Civil War harm Italy?",
+    "options": [
+     "It led to the loss of Sardinia and of the great port of Naples",
+     "It caused the king to dismiss the army command",
+     "It forced Italy to leave the League of Nations",
+     "It cost billions of lire, many weapons and brought no real gain"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the Anschluss of 1938 embarrass Mussolini?",
+    "options": [
+     "He had promised to give Austria's land to Yugoslavia",
+     "He had told the Pope that Hitler would never dare to invade",
+     "He had once defended Austria and could now only accept its loss",
+     "He had sent troops who were beaten by the Germans"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What part did Mussolini play at Munich in September 1938?",
+    "options": [
+     "He refused to attend and called for war at once",
+     "He seemed to be the peacemaker but put forward German proposals",
+     "He led the defence of Czechoslovakia against Hitler",
+     "He was not invited and heard the news on the radio"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Italy stay out of the war in September 1939?",
+    "options": [
+     "It was not ready, as Mussolini had told Hitler before the Pact",
+     "It had promised Britain that it would never fight",
+     "The king had dismissed Mussolini in August 1939",
+     "It had signed a treaty of friendship with Poland"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Mussolini enter the war in June 1940?",
+    "options": [
+     "Britain had bombed Rome and he had to defend it",
+     "Hitler had threatened to invade Italy if he did not",
+     "The Italian people had voted for war in a plebiscite",
+     "France was about to fall and he wanted a share of the gains"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Mussolini keep good relations with Britain in the 1920s?",
+    "options": [
+     "Britain's army was the largest in Europe, and London had threatened to attack him",
+     "Britain had promised to give Malta and Gibraltar to Italy after ten years",
+     "Britain's navy controlled the Mediterranean, and London was friendly to him",
+     "Britain had joined with Italy to share control of the French colonies"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was France Italy's main rival in the 1920s?",
+    "options": [
+     "It dominated the Baltic and East Asia and sheltered the exiled King",
+     "It dominated the Balkans and North Africa and sheltered anti-fascists",
+     "It had refused to pay for its share of the fighting in Libya",
+     "It had signed a secret treaty with the Pope against the regime"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Italy treat Albania in the 1920s?",
+    "options": [
+     "It made it a client state through loans and treaties in 1926 and 1927",
+     "It gave it full independence and withdrew all of its officials in 1922",
+     "It handed it to Yugoslavia in return for the port of Fiume in 1924",
+     "It ruled it as a colony with an Italian governor from the year 1919"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Italians do in Libya up to 1932?",
+    "options": [
+     "They gave the people the vote and a parliament in Tripoli",
+     "They withdrew to the coast and left the desert to France",
+     "They sold the colony's oil fields to a group of British firms",
+     "They crushed resistance with camps, deportations and executions"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was the Stresa Front weak from the start?",
+    "options": [
+     "Members had the same aims, but none of them had any navy or air force at all",
+     "It had been formed to attack Germany, but none of them would pay for the war",
+     "Members had different aims, and Britain made its own naval deal with Germany",
+     "It had been formed against Italy, but Mussolini found out about the plan in time"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why were the League's sanctions on Italy ineffective?",
+    "options": [
+     "They included oil, but Italy had large supplies of its own in Libya",
+     "They left out oil, and the Suez Canal stayed open to Italian ships",
+     "They were agreed only after the war had already been over for a year",
+     "They were applied to Abyssinia as well, so neither side could fight"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Pact of Steel commit Italy to do?",
+    "options": [
+     "Support Germany in any war, even one that Germany had started",
+     "Support Germany only if it was attacked by the Soviet Union",
+     "Remain neutral if Germany went to war with Britain or France",
+     "Give up its claims to Albania in return for German coal"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the regime try to change its people for war in the late 1930s?",
+    "options": [
+     "Free elections, higher wages and a campaign for peace and friendship",
+     "More church schools, shorter army service and a ban on public marches",
+     "More foreign holidays, English lessons and a campaign for modern art",
+     "Goose-step marching, race laws and a campaign against \"bourgeois\" habits"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "Which was the most important turning point in Mussolini's foreign policy?",
+    "options": [
+     "Corfu, because it gave Italy control of the Greek islands",
+     "Munich, because it made Italy the leading power in all of Europe",
+     "Abyssinia, because it broke ties with the West and led to the Axis",
+     "Locarno, because it bound Italy to defend Germany"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which evidence best supports the view that Mussolini was an opportunist?",
+    "options": [
+     "He spoke of a new Roman Empire from the 1920s",
+     "He joined the war only when France was close to defeat",
+     "He sent aid to Franco for almost three years",
+     "He signed the Pact of Steel in May 1939"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did foreign policy weaken the regime at home after 1936?",
+    "options": [
+     "It brought debt, shortages and an unpopular alliance with Germany",
+     "It brought in so much wealth that the lira lost most of its value",
+     "It gave too much power to parliament and the League",
+     "It led to a socialist revolt in the army in 1937"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why should Mussolini's boast of \"eight million bayonets\" be doubted?",
+    "options": [
+     "It was taken from a secret report by the War Ministry",
+     "It was too low, as the army had twenty million men",
+     "It was made after Italy had already surrendered",
+     "It was propaganda, since few divisions were fully equipped"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How different were the foreign policies of the 1920s and the 1930s?",
+    "options": [
+     "The means were much the same, but Mussolini gave up all of his aims after 1933",
+     "They were opposite, since Mussolini had been a pacifist until Hitler came to power",
+     "The aims were much the same, but isolation and a stronger Germany changed the means",
+     "They were identical, since Italy had been an ally of Germany from the year 1922"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was Austria so important to Italian policy before 1936?",
+    "options": [
+     "An independent Austria gave Italy a base from which to invade the Soviet Union",
+     "An independent Austria kept a strong Germany away from Italy's northern border",
+     "Austria still held Venice, which Mussolini had promised to win back for Italy",
+     "Austria had the only port through which Italy could receive its supplies of coal"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which is the strongest evidence that the Axis was not inevitable in 1935?",
+    "options": [
+     "Italy had moved troops to the Brenner in 1934 and joined the front at Stresa",
+     "Italy had signed the Pact of Steel in 1934 and sent troops to help in the Rhineland",
+     "Germany had supported the sanctions and had sent weapons to the Abyssinians",
+     "Germany had promised to leave Austria alone for ever in a treaty with France"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Britain and France handle the Abyssinian crisis badly?",
+    "options": [
+     "They supported Italy without limits, and so lost the trust of Germany and of Japan",
+     "They stopped Italy at once by force, and so made Mussolini look for revenge in Spain",
+     "They took no interest, and so were surprised to learn that a war had been fought there",
+     "They annoyed Italy without stopping it, and so lost an ally and the League's good name"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does the period of non-belligerence help historians to judge Mussolini?",
+    "options": [
+     "It shows his satisfaction at having planned for a long peace with Britain",
+     "It shows that the King had taken over the control of foreign policy",
+     "It shows his embarrassment at being unready after years of warlike talk",
+     "It shows that Hitler had refused to allow Italy to take part in the war"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which best sums up fascist foreign policy to June 1940?",
+    "options": [
+     "A search for peace that ended in an alliance with the western democracies",
+     "A search for prestige that ended in dependence on a much stronger partner",
+     "A search for land in the Alps that ended in a union with Austria",
+     "A search for trade that ended in Italy becoming the richest state in Europe"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "2L.6": {
+  "name": "Italy and Fascism: Fascist Italy and War, 1940–45",
+  "green": [
+   {
+    "q": "When did Italy enter the Second World War?",
+    "options": [
+     "September 1939",
+     "May 1940",
+     "December 1941",
+     "June 1940"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which country did Italy invade in October 1940 and fail to defeat?",
+    "options": [
+     "Turkey",
+     "Egypt",
+     "Greece",
+     "Malta"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which island did the Allies invade in July 1943?",
+    "options": [
+     "Sardinia",
+     "Sicily",
+     "Corsica",
+     "Crete"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which body voted against Mussolini on 24 to 25 July 1943?",
+    "options": [
+     "The Fascist Grand Council",
+     "The Italian Senate",
+     "The army high command",
+     "The Council of Bishops"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who proposed the motion against Mussolini in July 1943?",
+    "options": [
+     "Pietro Badoglio",
+     "Galeazzo Ciano",
+     "Roberto Farinacci",
+     "Dino Grandi"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who became prime minister after Mussolini fell?",
+    "options": [
+     "Dino Grandi",
+     "Alcide De Gasperi",
+     "Marshal Badoglio",
+     "General Graziani"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the name of Mussolini's puppet state in the north?",
+    "options": [
+     "The Republic of Fiume",
+     "The Republic of Salò",
+     "The Kingdom of Lombardy",
+     "The Free State of Milan"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who killed Mussolini in April 1945?",
+    "options": [
+     "Italian partisans",
+     "American soldiers",
+     "German guards",
+     "British agents"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which naval base was hit by British aircraft in November 1940?",
+    "options": [
+     "Naples",
+     "Genoa",
+     "La Spezia",
+     "Taranto"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which German general was sent to help the Italians in North Africa in 1941?",
+    "options": [
+     "Albert Kesselring",
+     "Erich von Manstein",
+     "Erwin Rommel",
+     "Friedrich Paulus"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Where did the last Axis forces in Africa surrender in May 1943?",
+    "options": [
+     "Libya",
+     "Tunisia",
+     "Egypt",
+     "Morocco"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "On which Russian river was the Italian Eighth Army destroyed in the winter of 1942 to 1943?",
+    "options": [
+     "The Don",
+     "The Volga",
+     "The Dnieper",
+     "The Neva"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the period between 25 July and 8 September 1943 known as?",
+    "options": [
+     "The Hundred Days",
+     "The Red Years",
+     "The Radiant May",
+     "The Forty-five Days"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who announced the armistice on 8 September 1943?",
+    "options": [
+     "King Umberto II",
+     "Count Ciano",
+     "Marshal Badoglio",
+     "Dino Grandi"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who rescued Mussolini from a mountain hotel in September 1943?",
+    "options": [
+     "Italian partisans",
+     "German airborne troops",
+     "British commandos",
+     "Loyal Blackshirts"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which son-in-law of Mussolini was shot by the Salò regime in January 1944?",
+    "options": [
+     "Galeazzo Ciano",
+     "Italo Balbo",
+     "Achille Starace",
+     "Roberto Farinacci"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the CLN?",
+    "options": [
+     "A police force that worked for the Republic of Salò",
+     "A bank that paid for the war in the south",
+     "A group of officers that was loyal to the King",
+     "A committee that joined the anti-fascist parties"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Where did more than 330 Italians die in a German massacre in Rome in March 1944?",
+    "options": [
+     "The Piazza Venezia",
+     "Monte Cassino",
+     "The Ardeatine Caves",
+     "The Appian Way"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who were the partisans?",
+    "options": [
+     "Peasants who refused to sell grain to the towns",
+     "Armed resisters who fought the Germans and the fascists",
+     "Soldiers who had joined the German army by choice",
+     "Party members who had voted against Mussolini in 1943"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "When did the Allies enter Rome?",
+    "options": [
+     "June 1944",
+     "July 1943",
+     "September 1943",
+     "April 1945"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did Mussolini enter the war in June 1940?",
+    "options": [
+     "Britain had bombed Rome and he had to defend it",
+     "Hitler had threatened to invade Italy if he did not",
+     "The Italian people had voted for war in a plebiscite",
+     "France was about to fall and he wanted a share of the gains"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What went wrong in Greece?",
+    "options": [
+     "The Greek navy sank the invasion fleet before it could land",
+     "Italian troops refused to leave their bases in Albania",
+     "Poor planning and winter weather led to retreat, and Germany had to help",
+     "Britain captured Rome while the army was away"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the result of the fighting in North Africa?",
+    "options": [
+     "Italy took Egypt and held on to the Suez Canal until the war ended in 1945",
+     "Italy lost its empire and about 250,000 Axis troops surrendered in 1943",
+     "Italy made peace with Britain and kept control of Libya",
+     "Italy won at El Alamein but lost its navy"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was the war economy weak?",
+    "options": [
+     "Shortages of coal, oil and steel, and low output of tanks and planes",
+     "Too many workers and not enough jobs for them in the arms factories",
+     "A refusal by firms such as Fiat to accept state orders",
+     "Strikes that had closed every factory since 1939"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the strikes of March 1943 show?",
+    "options": [
+     "Workers wanted Italy to fight on until victory",
+     "Workers had been paid by the Germans to stop work",
+     "Workers supported the king against the Allies",
+     "Workers were ready to defy the regime over food and pay"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the Grand Council turn against Mussolini?",
+    "options": [
+     "He had refused to allow the race laws of 1938",
+     "He had promised to give power to the Communists",
+     "Defeat was certain and they hoped to save themselves and Italy",
+     "The Pope had offered them seats in a new government"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What happened after the armistice of 8 September 1943?",
+    "options": [
+     "The Allies took the whole country without any fighting",
+     "Germany occupied the north and centre and rescued Mussolini",
+     "The king led the army north to fight in Berlin",
+     "Italy became a neutral state for the rest of the war"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the nature of the war in Italy from 1943 to 1945?",
+    "options": [
+     "A war between Allies and Germans and a civil war between Italians",
+     "A war between France and Italy over their border in the Alps",
+     "A naval war with no fighting on the mainland",
+     "A peaceful occupation ruled by the League of Nations"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Mussolini mean by a \"parallel war\"?",
+    "options": [
+     "Italy would fight Britain on land while Germany fought it at sea",
+     "Italy would fight two wars at once, against Britain and the USSR",
+     "Italy would keep its army at home while Germany fought in Africa",
+     "Italy would fight for its own aims beside Germany and not under it"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the failure in Greece change Italy's position in the Axis?",
+    "options": [
+     "It gave Italy control of the Balkans and made Germany depend on it",
+     "It led to the end of the alliance and to a peace treaty with Britain",
+     "It ended the idea of a separate war and made Italy depend on Germany",
+     "It made Hitler give up his plans for a war against the Soviet Union"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the war affect food supplies in Italy?",
+    "options": [
+     "Rations were never needed, since the Battle for Grain had been a success",
+     "Rations fell to about 150 grams of bread a day, and the black market grew",
+     "Rations rose each year, as grain came in from Greece and from Ukraine",
+     "Rations were given only to party members, and the rest had to grow food"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Allied bombing affect Italian morale?",
+    "options": [
+     "It drove people from the northern cities and showed that the state could not protect them",
+     "It hardly touched the northern cities and showed how strong the state's defences were",
+     "It made people more loyal to Mussolini, and thousands joined the Blackshirts in response",
+     "It hit only military targets, so most people did not know that the raids were happening"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the king act against Mussolini in July 1943?",
+    "options": [
+     "He wanted to take Mussolini's place as party leader",
+     "He had been ordered to do so by the American commander",
+     "He had learned that Mussolini planned to make peace",
+     "He wanted to save the monarchy by leaving a lost war"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why were the Forty-five Days a failure for Badoglio's government?",
+    "options": [
+     "It announced peace on the first day, and so gave the Allies no time to land in the south",
+     "It kept the Fascist Party in power, and so the workers refused to return to their factories",
+     "It said that the war went on while it talked in secret, and so gave Germany time to act",
+     "It asked the partisans to form a government, and so lost the support of the King's officers"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What happened to Italian soldiers after the armistice?",
+    "options": [
+     "Hundreds of thousands were sent home by the Germans with money and new clothes",
+     "Hundreds of thousands were disarmed by the Germans and sent to labour camps",
+     "Nearly all of them joined the Germans and fought on until the end of the war",
+     "Nearly all of them were moved to Britain and trained for the landings in France"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Verona Manifesto of November 1943 promise?",
+    "options": [
+     "A republic with workers' rights, a return to fascism's radical beginnings",
+     "A monarchy with a free parliament, a return to the system of Giolitti",
+     "A union with Germany, with one army and one leader for both countries",
+     "A peace treaty with the Allies, with free elections in the next spring"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was fighting in Italy from 1943 to 1945 also called a civil war?",
+    "options": [
+     "Italian workers fought the farmers for control of the food supply",
+     "The armies of the King and of the Pope fought for control of Rome",
+     "Northern cities fought one another over the division of the land",
+     "Italian partisans fought the Italian forces of the Salò Republic"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the Salò regime treat Jews?",
+    "options": [
+     "It ended the race laws of 1938 and gave back their property",
+     "It refused to hand over any of them and hid them in churches",
+     "It declared them enemy foreigners and helped to round them up",
+     "It sent them to the south to be exchanged for prisoners"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the \"Salerno turn\" of 1944?",
+    "options": [
+     "The communists agreed to work with the Salò government until the war was won",
+     "The communists agreed to work with the King's government until the war was won",
+     "The King agreed to hand power to the partisans as soon as Rome had been taken",
+     "The Allies agreed to stop their advance and to let the Germans leave the north"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the main legacy of the war years for Italians?",
+    "options": [
+     "Damaged cities, a bitter memory of occupation and a strong anti-fascist idea of the nation",
+     "Wealthy cities, a happy memory of victory and a strong wish to bring back the empire",
+     "A united south and north, with no quarrels about what had been done in the war years",
+     "A stronger monarchy, with the King praised by all sides for his part in the war"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "Which best explains why fascism fell so quickly in July 1943?",
+    "options": [
+     "A mass rising by armed peasants had taken over the city of Rome",
+     "The Allies had captured Mussolini in Sicily",
+     "The Germans had asked the king to remove him",
+     "Its support had rested on success, and the elites now withdrew"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does Mussolini's fall reveal about his dictatorship?",
+    "options": [
+     "The people had always had the right to vote him out",
+     "The Fascist Party had more power than the state",
+     "The king and the elites had kept the power to remove him",
+     "The army had been abolished before the war began"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How independent was the Republic of Salò?",
+    "options": [
+     "It was a free state with its own policy towards Germany",
+     "It was controlled by the Germans, who made the main decisions",
+     "It was run by the king's ministers from Brindisi",
+     "It was controlled by the partisans from the first day"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which best describes the part of the Resistance in the fall of fascism?",
+    "options": [
+     "It helped to free the north and gave Italy new political leaders",
+     "It defeated the German army without any Allied help",
+     "It played no part, as it was formed after the war",
+     "It fought mainly to bring back the king"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why should Mussolini's boast of \"eight million bayonets\" be doubted?",
+    "options": [
+     "It was taken from a secret report by the War Ministry",
+     "It was too low, as the army had twenty million men",
+     "It was made after Italy had already surrendered",
+     "It was propaganda, since few divisions were fully equipped"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which best explains why military failure was so damaging to fascism?",
+    "options": [
+     "It had based its right to rule on free elections and the rule of law",
+     "It had always said that war was wrong and that empires brought shame",
+     "It had based its right to rule on strength, discipline and glory in war",
+     "It had promised to protect the League of Nations and its small members"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How far was Italy's defeat caused by poor preparation?",
+    "options": [
+     "Hardly at all, as it had the most modern army and the largest reserves of oil",
+     "Greatly, as it lacked fuel, steel, modern tanks and planning for a long war",
+     "Not at all, as it lost only because the Germans refused to give any help",
+     "Partly, as it had good weapons but not enough men of the right age to use them"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the events of 1943 repeat those of 1922?",
+    "options": [
+     "The King, not a popular vote or rising, decided who would lead the government",
+     "The people, by a vote and not by royal choice, decided who would lead the government",
+     "The squads marched on Rome, and the army refused to fire on them once again",
+     "The Church called for a new leader, and parliament accepted its choice again"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why should claims that \"all Italians resisted\" be treated with care?",
+    "options": [
+     "Active partisans were a majority, and hardly any Italians served Salò",
+     "No Italians resisted at all, and the Germans were defeated by the Allies alone",
+     "Resistance took place only in the south, where there were no German troops",
+     "Active partisans were a minority, and thousands of Italians served Salò"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which best sums up Italy in 1945?",
+    "options": [
+     "Freed from fascism, and also rich, united and proud of its part in the war",
+     "Still a fascist state, but with the King as leader in the place of Mussolini",
+     "Freed from fascism, but poor, divided and unsure what to do about its past",
+     "A communist state, with the partisans in control of both army and government"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "2N.1": {
+  "name": "Revolution and Dictatorship: Dissent and Revolution, 1917",
+  "green": [
+   {
+    "q": "What decision did the Tsar make in August 1915?",
+    "options": [
+     "To take personal command of the army",
+     "To give up his throne to his son",
+     "To close all of the factories",
+     "To make peace with Germany"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who ruled Russia after the Tsar abdicated?",
+    "options": [
+     "The Bolshevik Party",
+     "The German army",
+     "Rasputin",
+     "The Provisional Government"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was the leader of the Provisional Government from July 1917?",
+    "options": [
+     "Leon Trotsky",
+     "Vladimir Lenin",
+     "Alexander Kerensky",
+     "Lavr Kornilov"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was a soviet?",
+    "options": [
+     "A type of Russian farm",
+     "A council of workers, soldiers or peasants",
+     "A palace of the Tsar",
+     "A unit of Russian money"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Bolsheviks promise in 1917?",
+    "options": [
+     "Peace, land and bread",
+     "Work, home and family",
+     "Power to the Duma",
+     "War until victory"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Lenin call his demands of April 1917?",
+    "options": [
+     "The October Manifesto",
+     "The Fundamental Laws",
+     "The Five Year Plan",
+     "The April Theses"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which building was attacked in the October/November Revolution?",
+    "options": [
+     "The Kremlin",
+     "The Duma building",
+     "The Winter Palace",
+     "The Summer Palace"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which order said that soldiers should obey only the Soviet on army matters?",
+    "options": [
+     "The April Theses",
+     "Soviet Order No. 1",
+     "The Decree on Peace",
+     "The October Manifesto"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which general marched towards Petrograd in August 1917?",
+    "options": [
+     "Kornilov",
+     "Kolchak",
+     "Denikin",
+     "Yudenich"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the Military Revolutionary Committee?",
+    "options": [
+     "The Tsar's group of generals",
+     "A court that tried soldiers",
+     "The government after February",
+     "The group that organised the takeover"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Duma in tsarist Russia?",
+    "options": [
+     "The secret police",
+     "The council of priests",
+     "The elected parliament",
+     "The land bank"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which party had the most support among peasants in 1917?",
+    "options": [
+     "Bolsheviks",
+     "Socialist Revolutionaries",
+     "Kadets",
+     "Mensheviks"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was the first head of the Provisional Government?",
+    "options": [
+     "Prince Lvov",
+     "Milyukov",
+     "Guchkov",
+     "Kornilov"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which liberal party was led by Milyukov?",
+    "options": [
+     "The Octobrists",
+     "The Trudoviks",
+     "The Mensheviks",
+     "The Kadets"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Progressive Bloc of 1915?",
+    "options": [
+     "Generals who wanted the Tsar to lead the army",
+     "Workers who wanted factory councils",
+     "Duma members who wanted a trusted government",
+     "Nobles who wanted to end the Duma"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "On what date did Nicholas II abdicate (old calendar)?",
+    "options": [
+     "23 February 1917",
+     "2 March 1917",
+     "5 January 1917",
+     "25 October 1917"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who refused the throne after Nicholas II gave it up?",
+    "options": [
+     "Grand Duke Michael",
+     "Grand Duke Nikolai",
+     "Prince Lvov",
+     "Prince Yusupov"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who murdered Rasputin in December 1916?",
+    "options": [
+     "A group of Bolshevik workers",
+     "Guards sent by the Tsarina",
+     "Soldiers from the Petrograd garrison",
+     "A group led by Prince Yusupov"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was Sovnarkom?",
+    "options": [
+     "The Petrograd Soviet's newspaper",
+     "The Bolshevik secret police",
+     "The new Bolshevik government",
+     "The committee that planned the rising"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the name of the Bolshevik newspaper?",
+    "options": [
+     "Izvestia",
+     "Pravda",
+     "Iskra",
+     "Rech"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did the war harm the Tsar's authority after August 1915?",
+    "options": [
+     "As commander he was blamed for each defeat",
+     "He gave command to a hated foreign general",
+     "He signed a separate peace with Germany",
+     "He moved the capital away from Petrograd"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did food run short in Petrograd by early 1917?",
+    "options": [
+     "Germany had captured all of the grain lands",
+     "The Duma had banned the sale of bread",
+     "Peasants had moved to the cities in search of work",
+     "Railways broke down and peasants held grain back"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What made the strikes of late February 1917 so dangerous?",
+    "options": [
+     "Lenin was there to lead the crowds",
+     "The Duma ordered the police to strike",
+     "The Petrograd garrison joined the crowds",
+     "German troops had reached the city"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Nicholas II abdicate?",
+    "options": [
+     "The Bolsheviks had taken him prisoner",
+     "His generals told him that he had lost the army",
+     "The Duma had voted to put him on trial",
+     "The Germans demanded it as a peace term"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the \"dual authority\" of 1917?",
+    "options": [
+     "The Provisional Government and the Soviet shared power",
+     "Lenin and Trotsky shared the Bolshevik leadership",
+     "The Tsar and the Duma shared the right to make law",
+     "Kerensky and Kornilov shared command of the army"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the Petrograd Soviet not take power in February 1917?",
+    "options": [
+     "Its leaders had all been arrested by the Tsar's police",
+     "The army was loyal to the Provisional Government alone",
+     "Lenin had ordered it to wait until the war was won",
+     "Its leaders thought a middle-class stage must come first"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which claim did Lenin make in the April Theses?",
+    "options": [
+     "Bolsheviks should join the government",
+     "The war should go on until victory",
+     "Power should pass to the soviets at once",
+     "Land reform should wait for an assembly"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Milyukov resign in May 1917?",
+    "options": [
+     "His plan for land reform was rejected",
+     "His note promised to fight on to victory",
+     "He had supported the Bolsheviks in secret",
+     "He had lost an election to the Kadets"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the effect of the June offensive?",
+    "options": [
+     "Defeat led to mass desertion",
+     "Victory saved Kerensky for a time",
+     "Germany asked Russia for peace terms",
+     "The army took control of the capital"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the July Days end for the Bolsheviks?",
+    "options": [
+     "Lenin was arrested and Trotsky fled to Finland",
+     "They took over the Petrograd Soviet at once",
+     "They were invited to join the government",
+     "Trotsky was arrested and Lenin fled to Finland"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the Kornilov affair weaken Kerensky?",
+    "options": [
+     "He had to give the army control over Petrograd",
+     "He had to call off the elections to the Duma",
+     "He armed the Red Guards and lost the army's trust",
+     "He lost the support of France and Britain"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What happened in the Petrograd Soviet in September 1917?",
+    "options": [
+     "The Mensheviks won a majority and Lenin left",
+     "The Bolsheviks won a majority and Trotsky led it",
+     "It voted to close itself down after Kornilov",
+     "It elected Kerensky as its chairman for life"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Zinoviev and Kamenev oppose a rising in October 1917?",
+    "options": [
+     "They thought that it was too early and could fail",
+     "They wanted to bring back the Tsar and the Duma",
+     "They thought that Germany would win the war",
+     "They wanted Kornilov to act before they did"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Trotsky use to organise the October rising?",
+    "options": [
+     "The Constituent Assembly's guards",
+     "The Progressive Bloc in the Duma",
+     "The Union of Towns and Zemstva",
+     "The Military Revolutionary Committee"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Second Congress of Soviets do in October 1917?",
+    "options": [
+     "Voted to put the Provisional Government back in power",
+     "Asked the Germans to send troops into the capital",
+     "Approved the takeover after other socialists walked out",
+     "Refused to let Lenin set up a new government"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Decree on Peace call for?",
+    "options": [
+     "A new alliance with Germany",
+     "An end to war without annexations",
+     "A last great attack in the east",
+     "Payment of all the Tsar's debts"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Decree on Land of October 1917 allow?",
+    "options": [
+     "Peasants to take land from nobles and the Church",
+     "Nobles to sell their land to the state at a profit",
+     "The state to set up large collective farms at once",
+     "Factory workers to own farms outside the cities"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the Duma's Provisional Committee of February 1917?",
+    "options": [
+     "The group that ran the Bolshevik rising in October",
+     "A body of generals who kept the war effort going",
+     "A council of workers and soldiers in Petrograd",
+     "The group that became the Provisional Government"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did many soldiers support the Bolsheviks by autumn 1917?",
+    "options": [
+     "They promised better officers and more pay",
+     "They promised a quick victory over Germany",
+     "They promised peace and land straight away",
+     "They promised to bring back the old discipline"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How far did power change hands outside Petrograd in October 1917?",
+    "options": [
+     "At once: all towns accepted Lenin the same day",
+     "Unevenly: Moscow saw about a week of fighting",
+     "Not at all: the Tsar still ruled the provinces",
+     "Slowly: Moscow held out until the end of 1918"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "Which evidence best challenges the view that February was led by revolutionary parties?",
+    "options": [
+     "Their main leaders were abroad or in exile at the time",
+     "The Petrograd garrison went over to the crowds",
+     "The Soviet was set up within a few days",
+     "Workers from the Putilov works were locked out"
+    ],
+    "answer": 0
    },
    {
     "q": "Which judgement about the Tsar and the war is best supported?",
     "options": [
      "War created all of the discontent, as Russia had been calm before 1914",
-     "War turned long-standing discontent into a crisis that he handled badly",
      "War had little effect, since the army was still winning in early 1917",
-     "War strengthened him until the Bolsheviks turned the army against him"
+     "War strengthened him until the Bolsheviks turned the army against him",
+     "War turned long-standing discontent into a crisis that he handled badly"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Why was the Provisional Government's delay over land so costly?",
     "options": [
-     "Peasants seized land anyway, so it lost control and support",
      "Peasants stopped caring about land and joined the Kadets",
      "Nobles used the delay to give their land to the soldiers",
+     "Peasants seized land anyway, so it lost control and support",
      "The Soviet used the delay to bring back the monarchy"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which fact best supports the view that October was a coup?",
     "options": [
      "Bolshevik votes rose in both Petrograd and Moscow",
+     "It was timed to come before the Congress of Soviets met",
      "Peasants were already seizing land for themselves",
-     "Soldiers were deserting from the front in large numbers",
-     "It was timed to come before the Congress of Soviets met"
+     "Soldiers were deserting from the front in large numbers"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which fact best supports the view that October had popular support?",
     "options": [
+     "Bolsheviks had won majorities in the main city soviets",
      "Only small numbers took part in the attack in Petrograd",
      "Zinoviev and Kamenev spoke out against the rising",
-     "Bolsheviks had won majorities in the main city soviets",
      "Trams and theatres in Petrograd ran as normal"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How did the Kornilov affair link to the success of October?",
     "options": [
      "It gave Lenin command of the regular army in Petrograd",
-     "It made the Bolsheviks look like defenders of the revolution",
      "It ended the war, so soldiers were free to go home",
-     "It forced the Provisional Government to hold elections"
+     "It forced the Provisional Government to hold elections",
+     "It made the Bolsheviks look like defenders of the revolution"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which is the best argument that Trotsky mattered as much as Lenin?",
     "options": [
-     "He turned the decision to act into a workable plan",
      "He wrote the April Theses that changed the party",
      "He had led the Bolsheviks since the split of 1903",
+     "He turned the decision to act into a workable plan",
      "He persuaded Germany to let Lenin go home by train"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Why did liberals fail to hold power in 1917?",
     "options": [
      "They had no experience of politics of any kind",
+     "They put the law and the war before urgent demands",
      "They wanted the Tsar back and said so in public",
-     "They refused to let the Soviet meet in the capital",
-     "They put the law and the war before urgent demands"
+     "They refused to let the Soviet meet in the capital"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "A letter by a Petrograd factory owner in October 1917 calls the Bolsheviks \"a handful of bandits\". What is its main value?",
     "options": [
+     "It shows the fear and contempt of the property-owning class",
      "It proves that the Bolsheviks had very few supporters",
      "It gives a neutral count of those who took part",
-     "It shows the fear and contempt of the property-owning class",
      "It shows what most workers thought about the party"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which is the best overall judgement on 1917?",
     "options": [
      "Bolshevik strength alone would have won, whatever others did",
-     "The government's failures created a chance that the Bolsheviks took",
      "The October Revolution was certain once the Tsar had gone",
-     "The war had been lost before 1917 and so it did not matter"
+     "The war had been lost before 1917 and so it did not matter",
+     "The government's failures created a chance that the Bolsheviks took"
     ],
-    "answer": 1
+    "answer": 3
    }
   ]
  },
@@ -13754,201 +16808,201 @@ const HISTORY_AQA_ALEVEL_QUESTIONS = {
     "q": "What was the Cheka?",
     "options": [
      "A type of Russian coin",
+     "The Bolshevik secret police",
      "A new parliament",
-     "A peasant army",
-     "The Bolshevik secret police"
+     "A peasant army"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What happened to the Constituent Assembly in January 1918?",
     "options": [
+     "Lenin closed it after one day",
      "It elected Kerensky as president",
      "It gave power back to the Tsar",
-     "Lenin closed it after one day",
      "It declared war on Germany"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which treaty took Russia out of the First World War?",
     "options": [
      "Versailles",
-     "Brest-Litovsk",
      "Trianon",
-     "Rapallo"
+     "Rapallo",
+     "Brest-Litovsk"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which two main sides fought in the Russian Civil War?",
     "options": [
-     "Reds and Whites",
      "Reds and Blues",
      "Greens and Blacks",
+     "Reds and Whites",
      "North and South"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Who led the Red Army?",
     "options": [
      "Lenin",
+     "Trotsky",
      "Kolchak",
-     "Kerensky",
-     "Trotsky"
+     "Kerensky"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Where did sailors rebel against the Bolsheviks in 1921?",
     "options": [
+     "Kronstadt",
      "Odessa",
      "Moscow",
-     "Kronstadt",
      "Vladivostok"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What did the NEP allow peasants to do?",
     "options": [
      "Vote for the Tsar's return",
-     "Sell extra grain for profit",
      "Leave Russia with their gold",
-     "Own factories with thousands of workers"
+     "Own factories with thousands of workers",
+     "Sell extra grain for profit"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Who led White forces in Siberia?",
     "options": [
-     "Admiral Kolchak",
      "General Yudenich",
      "General Denikin",
+     "Admiral Kolchak",
      "General Kornilov"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What does \"nationalisation\" mean?",
     "options": [
      "A factory is sold to its workers",
+     "The state takes over an industry",
      "A country leaves an empire",
-     "An army is made larger",
-     "The state takes over an industry"
+     "An army is made larger"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What were people who traded for profit under the NEP called?",
     "options": [
+     "Nepmen",
      "Kulaks",
      "Cossacks",
-     "Nepmen",
      "Mensheviks"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What was Sovnarkom?",
     "options": [
      "The committee of army officers",
-     "The Council of People's Commissars",
      "The workers' trade union council",
-     "The league of peasant villages"
+     "The league of peasant villages",
+     "The Council of People's Commissars"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What was the Politburo?",
     "options": [
-     "The small group at the top of the party",
      "The army's planning staff",
      "The office for foreign trade",
+     "The small group at the top of the party",
      "The parliament of the soviets"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What was grain requisitioning?",
     "options": [
      "Selling grain abroad for gold",
+     "Taking grain from peasants by force",
      "Storing grain in case of war",
-     "Sharing grain with the poor",
-     "Taking grain from peasants by force"
+     "Sharing grain with the poor"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What was the Comintern, set up in 1919?",
     "options": [
+     "A body to spread communism abroad",
      "A committee to run Soviet trade",
      "A union of communist writers",
-     "A body to spread communism abroad",
      "A secret police force for spies"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which general led White forces in the south in 1919?",
     "options": [
      "Kolchak",
-     "Denikin",
      "Yudenich",
-     "Makhno"
+     "Makhno",
+     "Denikin"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which country fought Russia in 1920 to 1921?",
     "options": [
-     "Poland",
      "Finland",
      "Turkey",
+     "Poland",
      "China"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Who shot and wounded Lenin in August 1918?",
     "options": [
      "Boris Savinkov",
+     "Fanny Kaplan",
      "Felix Dzerzhinsky",
-     "Maria Spiridonova",
-     "Fanny Kaplan"
+     "Maria Spiridonova"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Who was the first head of the Cheka?",
     "options": [
+     "Felix Dzerzhinsky",
      "Genrikh Yagoda",
      "Leon Trotsky",
-     "Felix Dzerzhinsky",
      "Lavrenty Beria"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which decree of 1921 banned organised groups inside the party?",
     "options": [
      "The Decree on Unity",
-     "The ban on factions",
      "Order No. 1",
-     "The Party Purge Act"
+     "The Party Purge Act",
+     "The ban on factions"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which 1922 treaty linked Soviet Russia with Germany?",
     "options": [
-     "The Treaty of Rapallo",
      "The Treaty of Riga",
      "The Treaty of Locarno",
+     "The Treaty of Rapallo",
      "The Treaty of Berlin"
     ],
-    "answer": 0
+    "answer": 2
    }
   ],
   "amber": [
@@ -13956,201 +17010,201 @@ const HISTORY_AQA_ALEVEL_QUESTIONS = {
     "q": "Why did Lenin close the Constituent Assembly?",
     "options": [
      "The SRs had refused to take up the seats they had won",
+     "The Bolsheviks had won only about a quarter of the seats",
      "The Germans demanded that Russia should have no parliament",
-     "The army would not guard the building in which it met",
-     "The Bolsheviks had won only about a quarter of the seats"
+     "The army would not guard the building in which it met"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What did Russia lose under the Treaty of Brest-Litovsk?",
     "options": [
+     "Large western lands with much of its coal and iron",
      "Its navy and all of its land in the Far East",
      "Only Finland, which had already left the empire",
-     "Large western lands with much of its coal and iron",
      "Siberia and the Trans-Siberian railway"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why did Lenin insist on accepting Brest-Litovsk?",
     "options": [
      "He trusted Germany to give the land back soon",
-     "The new regime could not survive more war",
      "He wanted to please the Allies and get loans",
-     "The Left SRs had refused to go on fighting"
+     "The Left SRs had refused to go on fighting",
+     "The new regime could not survive more war"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How did the Left SRs react to Brest-Litovsk?",
     "options": [
-     "They left the government in protest",
      "They joined the Bolshevik Party",
      "They took over the peace talks",
+     "They left the government in protest",
      "They supported it to end the war"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What gave the Reds an advantage in the Civil War?",
     "options": [
      "They had more help from foreign armies than the Whites",
+     "They held the centre with its railways and factories",
      "They held the coast and all of the grain lands",
-     "They had far more experienced generals at the start",
-     "They held the centre with its railways and factories"
+     "They had far more experienced generals at the start"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Why did Trotsky use former tsarist officers?",
     "options": [
+     "The Red Army needed their training and experience",
      "Lenin had promised them their land back",
      "The Whites had refused to let them serve",
-     "The Red Army needed their training and experience",
      "They were the only men who knew how to read"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why were the Whites divided?",
     "options": [
      "They could not agree on how to share the factories",
-     "They had different aims, from monarchy to democracy",
      "They were led by one general whom no one trusted",
-     "They were mostly foreign troops who spoke no Russian"
+     "They were mostly foreign troops who spoke no Russian",
+     "They had different aims, from monarchy to democracy"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Why did foreign powers send troops in 1918 to 1919?",
     "options": [
-     "To support the Whites and protect their interests",
      "To help the Bolsheviks build a stronger state",
      "To take the Tsar and his family out of Russia",
+     "To support the Whites and protect their interests",
      "To force Russia to pay money to Germany"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What did War Communism do to industry?",
     "options": [
      "Gave it back to the owners, who paid a tax in goods",
+     "Nationalised it, and put workers under strict discipline",
      "Left it to the trade unions, which could set wages",
-     "Sold it to foreign firms in return for loans and food",
-     "Nationalised it, and put workers under strict discipline"
+     "Sold it to foreign firms in return for loans and food"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What was the effect of War Communism on farming by 1921?",
     "options": [
+     "Peasants grew less, and famine killed millions",
      "Peasants grew more, and grain was sold abroad",
      "Farms were joined together into large collectives",
-     "Peasants grew less, and famine killed millions",
      "Landlords returned and took their estates back"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What did the Kronstadt sailors demand in 1921?",
     "options": [
      "A return to the rule of the Tsar and the Church",
-     "New soviets elected without Bolshevik control",
      "A new war against Germany and its allies",
-     "Higher rewards for their help in the Civil War"
+     "Higher rewards for their help in the Civil War",
+     "New soviets elected without Bolshevik control"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What was the Tambov rising?",
     "options": [
-     "A large peasant revolt against grain seizures",
      "A mutiny by sailors in the Black Sea fleet",
      "A strike by railway workers in Moscow",
+     "A large peasant revolt against grain seizures",
      "A plot by officers to free the Tsar's family"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What replaced grain requisitioning under the NEP?",
     "options": [
      "A fixed price at which all grain was sold",
+     "A tax in kind, which left peasants a surplus",
      "Free gifts of grain to the towns and army",
-     "Collective farms that shared all their grain",
-     "A tax in kind, which left peasants a surplus"
+     "Collective farms that shared all their grain"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What did the state keep control of under the NEP?",
     "options": [
+     "Heavy industry, banks and foreign trade",
      "Small shops, cafes and market stalls",
      "All farms and all peasant households",
-     "Heavy industry, banks and foreign trade",
      "Private firms with under twenty workers"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why did some Bolsheviks dislike the NEP?",
     "options": [
      "It gave too much power to the unions",
-     "It looked like a retreat to capitalism",
      "It took too much grain from the peasants",
-     "It closed all private shops and markets"
+     "It closed all private shops and markets",
+     "It looked like a retreat to capitalism"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What was the \"scissors crisis\" of 1923?",
     "options": [
-     "Industrial prices rose while farm prices fell",
      "Farm prices rose while industrial prices fell",
      "A shortage of tools stopped work in factories",
+     "Industrial prices rose while farm prices fell",
      "Two groups split the party into equal halves"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How did the 1921 ban on factions strengthen the leadership?",
     "options": [
      "Critics could be shot without any trial",
+     "Critics could be expelled for forming groups",
      "Members had to vote on each policy in secret",
-     "Members could join only one trade union",
-     "Critics could be expelled for forming groups"
+     "Members could join only one trade union"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What did the show trial of the SRs in 1922 achieve?",
     "options": [
+     "It ended open opposition from other parties",
      "It proved that the SRs had killed the Tsar",
      "It led to elections for a new assembly",
-     "It ended open opposition from other parties",
      "It forced Lenin to give up the Red Terror"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why was the nationalities question difficult in 1922?",
     "options": [
      "Lenin wanted to give the republics back to Poland",
-     "Stalin wanted less freedom for republics than Lenin did",
      "Trotsky wanted to rule Georgia as a separate country",
-     "The republics all refused to join the new union"
+     "The republics all refused to join the new union",
+     "Stalin wanted less freedom for republics than Lenin did"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How did other countries treat Soviet Russia by 1924?",
     "options": [
-     "Britain and others began to recognise it",
      "All European states still refused to trade",
      "The USA gave it a seat at the League",
+     "Britain and others began to recognise it",
      "Germany and France had joined its alliance"
     ],
-    "answer": 0
+    "answer": 2
    }
   ],
   "red": [
@@ -14158,101 +17212,101 @@ const HISTORY_AQA_ALEVEL_QUESTIONS = {
     "q": "Which argument best explains the Red victory?",
     "options": [
      "Foreign armies gave the Reds the weapons that they needed",
+     "Unity, position and ruthless organisation beat divided enemies",
      "Most peasants loved the Reds and hated all that the Whites did",
-     "White generals gave up early because they had no weapons",
-     "Unity, position and ruthless organisation beat divided enemies"
+     "White generals gave up early because they had no weapons"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which statement best describes peasant attitudes in the Civil War?",
     "options": [
+     "They disliked both sides but feared that the Whites would take the land back",
      "They backed the Whites, as the Reds had refused to let them have any land",
      "They took no notice of the war, as it did not reach the countryside",
-     "They disliked both sides but feared that the Whites would take the land back",
      "They backed the Reds fully, as requisitioning paid them well for grain"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Was War Communism ideology or necessity?",
     "options": [
      "Purely ideology, as there was plenty of food when it began",
-     "Mainly a response to war, though it also suited Bolshevik ideas",
      "Purely necessity, as no Bolshevik liked the end of private trade",
-     "Neither, as it had been planned by the Provisional Government"
+     "Neither, as it had been planned by the Provisional Government",
+     "Mainly a response to war, though it also suited Bolshevik ideas"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which evidence best shows that force alone could not keep power in 1921?",
     "options": [
-     "The NEP came at the same time as Kronstadt was crushed",
      "The Cheka was made larger during the Civil War",
      "The Constituent Assembly was closed by armed guards",
+     "The NEP came at the same time as Kronstadt was crushed",
      "The SR leaders were put on trial in public in 1922"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How did political and economic policy differ after March 1921?",
     "options": [
      "Economic controls tightened while party control loosened",
+     "Economic controls loosened while party control tightened",
      "Both were loosened, so that other parties could return",
-     "Both were tightened, so that private trade was ended",
-     "Economic controls loosened while party control tightened"
+     "Both were tightened, so that private trade was ended"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which was the most important long-term result of the Civil War for the party?",
     "options": [
+     "It became used to command, terror and central control",
      "It learned to share power with other socialist parties",
      "It lost all interest in spreading revolution abroad",
-     "It became used to command, terror and central control",
      "It gave up its hopes of building a socialist state"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why was Kronstadt so shocking to the Bolsheviks?",
     "options": [
      "The sailors were paid by the British to rebel",
-     "The sailors had been heroes of the 1917 revolution",
      "It was the first time that peasants had rebelled",
-     "It was led by Trotsky against Lenin's policies"
+     "It was led by Trotsky against Lenin's policies",
+     "The sailors had been heroes of the 1917 revolution"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "A Cheka report of 1920 says that peasants are \"calm except where bandits mislead them\". Why should it be used with care?",
     "options": [
-     "Officials might play down real opposition to please their leaders",
      "Officials always made peasant risings sound larger than they were",
      "The Cheka had no agents outside Petrograd and Moscow",
+     "Officials might play down real opposition to please their leaders",
      "The Cheka supported the peasants against the government"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which best describes the government of the USSR by 1924?",
     "options": [
      "Rule by soviets, in which many parties shared power",
+     "Soviets in theory, with real power held by the party",
      "Rule by the army, with the party giving advice",
-     "A democracy, in which the Assembly made the laws",
-     "Soviets in theory, with real power held by the party"
+     "A democracy, in which the Assembly made the laws"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which judgement on the NEP by 1924 is best supported?",
     "options": [
+     "It brought recovery, but left deep doubts about the future",
      "It failed at once, as farm output fell even lower than before",
      "It created full socialism, as private trade had disappeared",
-     "It brought recovery, but left deep doubts about the future",
      "It had little effect, as peasants had already recovered"
     ],
-    "answer": 2
+    "answer": 0
    }
   ]
  },
@@ -14262,506 +17316,506 @@ const HISTORY_AQA_ALEVEL_QUESTIONS = {
    {
     "q": "Who won the struggle to lead the USSR after Lenin's death?",
     "options": [
-     "Stalin",
      "Trotsky",
      "Kamenev",
+     "Stalin",
      "Bukharin"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What post did Stalin hold in the Communist Party from 1922?",
     "options": [
      "Commander of the army",
+     "General Secretary",
      "Foreign minister",
-     "Head of the Cheka",
-     "General Secretary"
+     "Head of the Cheka"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What did Lenin say about Stalin in his Testament?",
     "options": [
+     "He was too rude and should be removed",
      "He was the best man to lead the party",
      "He was too young to be a leader",
-     "He was too rude and should be removed",
      "He was a spy for the Germans"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What was \"socialism in one country\"?",
     "options": [
      "Trotsky's idea of spreading revolution abroad",
-     "Stalin's idea of making the USSR strong first",
      "Lenin's plan to end the Civil War",
-     "Kerensky's plan to hold elections"
+     "Kerensky's plan to hold elections",
+     "Stalin's idea of making the USSR strong first"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which two leaders joined Stalin against Trotsky in 1923 and 1924?",
     "options": [
-     "Zinoviev and Kamenev",
      "Bukharin and Rykov",
      "Kirov and Yezhov",
+     "Zinoviev and Kamenev",
      "Kolchak and Denikin"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Who supported keeping the NEP and was defeated by Stalin in 1928 and 1929?",
     "options": [
      "Kerensky",
+     "Bukharin",
      "Kirov",
-     "Beria",
-     "Bukharin"
+     "Beria"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What was Trotsky's main idea about the future of communism?",
     "options": [
+     "Permanent revolution",
      "Socialism in one country",
      "Dual Control",
-     "Permanent revolution",
      "Collective security"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "When did Lenin die?",
     "options": [
      "March 1922",
-     "January 1924",
      "October 1925",
-     "December 1927"
+     "December 1927",
+     "January 1924"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which three leaders formed the Triumvirate against Trotsky?",
     "options": [
-     "Stalin, Zinoviev and Kamenev",
      "Stalin, Bukharin and Rykov",
      "Bukharin, Rykov and Tomsky",
+     "Stalin, Zinoviev and Kamenev",
      "Zinoviev, Kamenev and Bukharin"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which job did Trotsky lose in January 1925?",
     "options": [
      "Commissar for Foreign Affairs",
+     "Commissar for War",
      "Head of the Comintern",
-     "Chairman of Sovnarkom",
-     "Commissar for War"
+     "Chairman of Sovnarkom"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Who led the party in Leningrad until 1926?",
     "options": [
+     "Zinoviev",
      "Kamenev",
      "Bukharin",
-     "Zinoviev",
      "Tomsky"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Who made up the Right Opposition with Bukharin?",
     "options": [
      "Zinoviev and Kamenev",
-     "Rykov and Tomsky",
      "Kirov and Molotov",
-     "Trotsky and Radek"
+     "Trotsky and Radek",
+     "Rykov and Tomsky"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What was the United Opposition of 1926?",
     "options": [
-     "Trotsky, Zinoviev and Kamenev",
      "Bukharin, Rykov and Tomsky",
      "Stalin, Molotov and Kirov",
+     "Trotsky, Zinoviev and Kamenev",
      "Lenin, Trotsky and Stalin"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What was the Lenin Enrolment of 1924?",
     "options": [
      "A list of books that all members had to read",
+     "A drive that brought in many new party members",
      "A plan to train peasants as army officers",
-     "A vote on who should be the next leader",
-     "A drive that brought in many new party members"
+     "A vote on who should be the next leader"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What was the Orgburo?",
     "options": [
+     "The party office that ran staff and organisation",
      "The committee that planned heavy industry",
      "The court that tried enemies of the party",
-     "The party office that ran staff and organisation",
      "The bureau that spread revolution abroad"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which newspaper did Bukharin edit?",
     "options": [
      "Izvestia",
-     "Pravda",
      "Iskra",
-     "Krasnaya Zvezda"
+     "Krasnaya Zvezda",
+     "Pravda"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Where was Trotsky sent in January 1928?",
     "options": [
-     "Alma-Ata in Kazakhstan",
      "The Solovetsky Islands",
      "Mexico City",
+     "Alma-Ata in Kazakhstan",
      "Vladivostok"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "When was Trotsky expelled from the USSR?",
     "options": [
      "1925",
+     "1929",
      "1933",
-     "1940",
-     "1929"
+     "1940"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What was the Shakhty trial of 1928 about?",
     "options": [
+     "Engineers accused of wrecking mines",
      "Doctors accused of killing leaders",
      "Generals accused of spying",
-     "Engineers accused of wrecking mines",
      "Priests accused of hiding gold"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which policy did Stalin turn against in 1928?",
     "options": [
      "Industrial growth",
-     "The NEP",
      "Party discipline",
-     "The Comintern"
+     "The Comintern",
+     "The NEP"
     ],
-    "answer": 1
+    "answer": 3
    }
   ],
   "amber": [
    {
     "q": "Why was Lenin's Testament not made public in 1924?",
     "options": [
-     "It criticised all of the main leaders",
      "It had been lost during his last illness",
      "It named Trotsky as the next leader",
+     "It criticised all of the main leaders",
      "It called for free elections in Russia"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What did Lenin's postscript of January 1923 advise?",
     "options": [
      "Making Stalin the only head of the party and state",
+     "Removing Stalin from the post of General Secretary",
      "Sending Trotsky abroad to lead the Comintern",
-     "Ending the NEP and starting collective farms",
-     "Removing Stalin from the post of General Secretary"
+     "Ending the NEP and starting collective farms"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Why was the post of General Secretary so useful to Stalin?",
     "options": [
+     "He could appoint loyal people across the party",
      "He could command the army without a vote",
      "He could pass laws without the Politburo",
-     "He could appoint loyal people across the party",
      "He could write all of the news in Pravda"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why did some leaders fear Trotsky more than Stalin?",
     "options": [
      "He had the backing of most of the peasants",
-     "He controlled the Red Army and seemed arrogant",
      "He had been named as leader in the Testament",
-     "He controlled the party's membership lists"
+     "He controlled the party's membership lists",
+     "He controlled the Red Army and seemed arrogant"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How did Trotsky's past harm him?",
     "options": [
-     "He had joined the Bolsheviks only in 1917",
      "He had fought for the Whites in 1919",
      "He had voted against the October rising",
+     "He had joined the Bolsheviks only in 1917",
      "He had supported the Provisional Government"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What mistake did Trotsky make at the time of Lenin's funeral?",
     "options": [
      "He gave a speech that attacked Lenin's memory",
+     "He was away, and later blamed Stalin for the wrong date",
      "He refused to let the body be put on show",
-     "He sent the army into the streets of Moscow",
-     "He was away, and later blamed Stalin for the wrong date"
+     "He sent the army into the streets of Moscow"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How did Stalin use Lenin's funeral?",
     "options": [
+     "He presented himself as Lenin's faithful pupil",
      "He read out the whole of Lenin's Testament",
      "He announced an end to the ban on factions",
-     "He presented himself as Lenin's faithful pupil",
      "He asked the crowd to vote for a new leader"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why did \"socialism in one country\" appeal to party members?",
     "options": [
      "It promised help from richer countries abroad",
-     "It was hopeful and patriotic after years of war",
      "It offered a quick return to private farming",
-     "It put an end to all plans for heavy industry"
+     "It put an end to all plans for heavy industry",
+     "It was hopeful and patriotic after years of war"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Why was \"permanent revolution\" easy to attack?",
     "options": [
-     "It seemed to doubt that Russia could succeed alone",
      "It seemed to accept capitalism for good",
      "It asked for an end to the party's control",
+     "It seemed to doubt that Russia could succeed alone",
      "It had been written by a foreign thinker"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What did Trotsky and the Left want for the economy?",
     "options": [
      "A slower pace, with peasants free to grow rich",
+     "Faster industrial growth, paid for by the peasants",
      "More private trade and more foreign owners",
-     "An end to state planning in heavy industry",
-     "Faster industrial growth, paid for by the peasants"
+     "An end to state planning in heavy industry"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What did Bukharin say to the peasants in 1925?",
     "options": [
+     "Enrich yourselves",
      "Join the collectives",
      "Hand over your grain",
-     "Enrich yourselves",
      "Move to the towns"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why did Zinoviev and Kamenev turn against Stalin in 1925?",
     "options": [
      "They wanted peasants to have even more freedom to trade",
-     "They feared his power and disliked his support for the NEP",
      "They were angry that he had brought Trotsky back",
-     "They wanted to share power with the Mensheviks"
+     "They wanted to share power with the Mensheviks",
+     "They feared his power and disliked his support for the NEP"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Why did the New Opposition lose at the Party Congress in 1925?",
     "options": [
-     "Stalin's supporters filled the seats of the delegates",
      "Trotsky led the attack on them at the Congress",
      "Lenin's Testament was read out to condemn them",
+     "Stalin's supporters filled the seats of the delegates",
      "The army stopped their delegates from voting"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Why was the United Opposition weak?",
     "options": [
      "It had no well-known leaders, and it had no ideas of its own",
+     "It broke the ban on factions, and its members had attacked each other",
      "It wanted to end the revolution, and it was paid from abroad",
-     "It was led by army officers, and it had no members in the cities",
-     "It broke the ban on factions, and its members had attacked each other"
+     "It was led by army officers, and it had no members in the cities"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What happened to the United Opposition in 1927?",
     "options": [
+     "Its leaders were expelled from the party",
      "Its leaders took over the Politburo",
      "Its leaders were shot after a show trial",
-     "Its leaders were expelled from the party",
      "Its leaders fled to Germany together"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What caused the grain crisis of 1927 to 1928?",
     "options": [
      "Farmers grew too much, so prices fell to nothing",
-     "Peasants held back grain because prices were low",
      "Exports to Germany used up all of the harvest",
-     "Collective farms had failed to deliver grain"
+     "Collective farms had failed to deliver grain",
+     "Peasants held back grain because prices were low"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What was the \"Ural-Siberian method\"?",
     "options": [
-     "Seizing grain from peasants with police help",
      "Moving factories to the east of the country",
      "Paying peasants high prices for their grain",
+     "Seizing grain from peasants with police help",
      "Teaching peasants to use modern machinery"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Why did Bukharin oppose Stalin in 1928?",
     "options": [
      "Industry was growing too slowly for his liking",
+     "Force would break the bond with the peasants",
      "He wanted Trotsky to return to the leadership",
-     "He thought that the NEP had never worked",
-     "Force would break the bond with the peasants"
+     "He thought that the NEP had never worked"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What was Bukharin's main weakness against Stalin?",
     "options": [
+     "He had ideas but no organisation behind him",
      "He had a strong army but few new ideas",
      "He had joined the party only after 1920",
-     "He had ideas but no organisation behind him",
      "He was disliked by all of the peasants"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What did Stalin's fiftieth birthday in December 1929 show?",
     "options": [
      "The party's anger at his rapid rise",
-     "The start of his public cult as leader",
      "His wish to retire from public life",
-     "His peace with Trotsky and the Left"
+     "His peace with Trotsky and the Left",
+     "The start of his public cult as leader"
     ],
-    "answer": 1
+    "answer": 3
    }
   ],
   "red": [
    {
     "q": "Which argument best explains Stalin's victory?",
     "options": [
-     "He used his post, shifting alliances and rivals' errors together",
      "He was the most gifted speaker and thinker in the Politburo",
      "He was the leader that Lenin had chosen in his Testament",
+     "He used his post, shifting alliances and rivals' errors together",
      "He had the army arrest each of his rivals between 1924 and 1926"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which evidence best supports the view that policy mattered in the struggle?",
     "options": [
      "Stalin chose many of the local party secretaries",
+     "Many members truly wanted faster industry by 1928",
      "Trotsky was ill at several key moments in the struggle",
-     "Kamenev and Zinoviev had opposed the October rising",
-     "Many members truly wanted faster industry by 1928"
+     "Kamenev and Zinoviev had opposed the October rising"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Why was the decision of May 1924 on the Testament a turning point?",
     "options": [
+     "It saved Stalin when he was at his weakest",
      "It gave Trotsky the leadership for a year",
      "It ended the Triumvirate before it had begun",
-     "It saved Stalin when he was at his weakest",
      "It made the public aware of Stalin's faults"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How did the ban on factions of 1921 help Stalin?",
     "options": [
      "He could ban the Politburo from holding meetings",
-     "Any open opposition could be called disloyal",
      "It let him shoot his critics without a trial",
-     "It stopped new members from joining the party"
+     "It stopped new members from joining the party",
+     "Any open opposition could be called disloyal"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which best describes Stalin's changes of policy between 1924 and 1929?",
     "options": [
-     "They fitted both his beliefs and the needs of the struggle",
      "They were always forced on him by the Politburo's majority",
      "They followed the Right in everything he did up to 1929",
+     "They fitted both his beliefs and the needs of the struggle",
      "They were the same as Trotsky's from the very beginning"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Why did Trotsky fail to use the Red Army against his rivals?",
     "options": [
      "He had already lost control of the army by 1921",
+     "He feared becoming a Bonaparte and splitting the party",
      "He believed that the army supported the Whites",
-     "He had promised Lenin's widow to disband the army",
-     "He feared becoming a Bonaparte and splitting the party"
+     "He had promised Lenin's widow to disband the army"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "A colleague of Trotsky wrote that Stalin was \"a grey blur\". What does this best show?",
     "options": [
+     "Rivals underrated him until it was too late",
      "Stalin took no part in the events of 1917",
      "Stalin was hated by all of the party's members",
-     "Rivals underrated him until it was too late",
      "Rivals knew that he would win from the start"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which factor links Zinoviev's defeat with Bukharin's?",
     "options": [
      "Both had supported Trotsky from the beginning",
-     "Neither could match Stalin's control of delegates",
      "Both had called for an end to the one-party state",
-     "Neither had any supporters outside of Moscow"
+     "Neither had any supporters outside of Moscow",
+     "Neither could match Stalin's control of delegates"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What is the best reason to be careful with Trotsky's own writings on Stalin?",
     "options": [
-     "He wrote in exile, with a wish to explain his defeat",
      "He had never met Stalin or worked in the Politburo",
      "He wrote before Stalin had become a powerful man",
+     "He wrote in exile, with a wish to explain his defeat",
      "He agreed with Stalin and so hid his mistakes"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which statement about the position in 1929 is best supported?",
     "options": [
      "Stalin was already an absolute ruler whom no one dared doubt",
+     "Stalin was the leading figure, but could still be questioned",
      "Stalin was one of several equal leaders in the Politburo",
-     "Stalin was still weaker than Bukharin among party members",
-     "Stalin was the leading figure, but could still be questioned"
+     "Stalin was still weaker than Bukharin among party members"
     ],
-    "answer": 3
+    "answer": 1
    }
   ]
  },
@@ -14772,201 +17826,201 @@ const HISTORY_AQA_ALEVEL_QUESTIONS = {
     "q": "What was collectivisation?",
     "options": [
      "Collecting taxes from factory workers",
-     "Joining small farms into large ones run together",
      "Moving factories into the countryside",
-     "Sharing out land to individual peasants"
+     "Sharing out land to individual peasants",
+     "Joining small farms into large ones run together"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What was a kolkhoz?",
     "options": [
-     "A collective farm",
      "A labour camp",
      "A secret policeman",
+     "A collective farm",
      "A block of flats"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Who were the kulaks?",
     "options": [
      "Factory managers",
+     "Richer peasants",
      "Army officers",
-     "Party leaders",
-     "Richer peasants"
+     "Party leaders"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "When did the first Five Year Plan begin?",
     "options": [
+     "1928",
      "1917",
      "1936",
-     "1928",
      "1941"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What was Gosplan?",
     "options": [
      "The secret police in the countryside",
-     "The state planning body that set targets",
      "The newspaper for factory workers",
-     "A bank that lent money to peasants"
+     "A bank that lent money to peasants",
+     "The state planning body that set targets"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What did the government use to supply farms with tractors?",
     "options": [
-     "Machine and Tractor Stations",
      "Red Guard Units",
      "State Banks",
+     "Machine and Tractor Stations",
      "Labour Exchanges"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What was a sovkhoz?",
     "options": [
      "A small farm owned by one family",
+     "A farm owned and run by the state",
      "A council of workers and soldiers",
-     "A shop for party members only",
-     "A farm owned and run by the state"
+     "A shop for party members only"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which area suffered most in the famine of 1932 to 1933?",
     "options": [
+     "Ukraine",
      "Leningrad",
      "Finland",
-     "Ukraine",
      "Moscow"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What was opened in Moscow in 1935?",
     "options": [
      "The Winter Palace",
-     "The Metro",
      "The first airport",
-     "The stock market"
+     "The stock market",
+     "The Metro"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What was the Zhenotdel?",
     "options": [
-     "The women's section of the Communist Party",
      "A labour camp for the wives of kulaks",
      "A newspaper for young communists",
+     "The women's section of the Communist Party",
      "A type of collective farm"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What was an internal passport used for from 1932?",
     "options": [
      "Allowing people to travel to other countries",
+     "Controlling where people could live and move",
      "Buying goods in special shops for foreigners",
-     "Proving that someone was a party member",
-     "Controlling where people could live and move"
+     "Proving that someone was a party member"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What was Russification?",
     "options": [
+     "Making other nationalities use Russian language and ways",
      "Moving all Russians out of the other republics",
      "Giving each republic its own army and laws",
-     "Making other nationalities use Russian language and ways",
      "Teaching Russians the languages of the republics"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "When did the third Five-Year Plan begin?",
     "options": [
      "1928",
-     "1938",
      "1933",
-     "1945"
+     "1945",
+     "1938"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What was dekulakisation?",
     "options": [
-     "Removing richer peasants from the villages",
      "Giving richer peasants more land",
      "Teaching peasants to read and write",
+     "Removing richer peasants from the villages",
      "Paying peasants for their animals"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which new steel city was built in the Ural Mountains?",
     "options": [
      "Leningrad",
+     "Magnitogorsk",
      "Baku",
-     "Smolensk",
-     "Magnitogorsk"
+     "Smolensk"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What was a shock brigade?",
     "options": [
+     "A group of workers who beat their targets",
      "A police unit that guarded the factories",
      "An army unit that used new tanks",
-     "A group of workers who beat their targets",
      "A team that taught peasants about farming"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which law of 1932 punished theft of farm goods with death or ten years?",
     "options": [
      "The Law on Kulaks",
-     "The Law of Spikelets",
      "The Family Code",
-     "The Bread Decree"
+     "The Bread Decree",
+     "The Law of Spikelets"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How much did Stalin say that the USSR lagged behind advanced countries?",
     "options": [
-     "50 to 100 years",
      "5 to 10 years",
      "20 to 25 years",
+     "50 to 100 years",
      "150 to 200 years"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What was the \"Great Retreat\" of the 1930s?",
     "options": [
      "The army's withdrawal from Poland",
+     "A return to more traditional social values",
      "The end of collective farms in Ukraine",
-     "The movement of people out of the cities",
-     "A return to more traditional social values"
+     "The movement of people out of the cities"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What did the Family Code of 1936 ban?",
     "options": [
+     "Abortion",
      "Marriage",
      "Divorce",
-     "Abortion",
      "Nurseries"
     ],
-    "answer": 2
+    "answer": 0
    }
   ],
   "amber": [
@@ -14974,201 +18028,201 @@ const HISTORY_AQA_ALEVEL_QUESTIONS = {
     "q": "Why did Stalin want collective farms?",
     "options": [
      "To give each peasant a bigger share of land",
-     "To control grain and pay for industry",
      "To repay debts owed to foreign banks",
-     "To win back the support of the kulaks"
+     "To win back the support of the kulaks",
+     "To control grain and pay for industry"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Why did Stalin see collectivisation as an ideological need?",
     "options": [
-     "Private farms kept capitalism alive in the villages",
      "Peasants had been the leaders of the 1917 revolution",
      "Marx had written that villages mattered more than towns",
+     "Private farms kept capitalism alive in the villages",
      "Lenin had ordered it to begin on the day of his death"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How did many peasants resist collectivisation?",
     "options": [
      "They went on strike for higher wages",
+     "They killed their animals and hid their grain",
      "They voted against it in local elections",
-     "They moved to Poland and Germany together",
-     "They killed their animals and hid their grain"
+     "They moved to Poland and Germany together"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Why did Stalin write \"Dizzy with Success\" in March 1930?",
     "options": [
+     "Chaos in the villages put the spring sowing at risk",
      "He wanted to celebrate the end of the first plan",
      "He thought that collectivisation had been a mistake",
-     "Chaos in the villages put the spring sowing at risk",
      "Foreign countries had asked him to stop the process"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What happened soon after \"Dizzy with Success\"?",
     "options": [
      "All collective farms were closed, and never opened again",
-     "About half of the families left, and were later forced back",
      "All kulaks were allowed to come home to their old farms",
-     "Peasants joined freely, and no more force was needed"
+     "Peasants joined freely, and no more force was needed",
+     "About half of the families left, and were later forced back"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What caused the famine of 1932 to 1933?",
     "options": [
-     "High state grain demands after falling harvests",
      "A long war with Poland that burned the crops",
      "A ban on selling grain to foreign countries",
+     "High state grain demands after falling harvests",
      "Too many workers moving back to the villages"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What do some historians and Ukraine's government argue about the Holodomor?",
     "options": [
      "It was caused by drought and nothing else",
+     "It was a deliberate attack on Ukrainians",
      "It killed only a few thousand people",
-     "It was the result of foreign grain blockades",
-     "It was a deliberate attack on Ukrainians"
+     "It was the result of foreign grain blockades"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What were private plots, allowed from 1935?",
     "options": [
+     "Small areas where peasants grew food for themselves",
      "Large estates that were given to loyal party members",
      "Fields kept for growing cotton in the Asian republics",
-     "Small areas where peasants grew food for themselves",
      "Land that foreign companies could rent from the state"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What was the main focus of the first Five-Year Plan?",
     "options": [
      "Consumer goods such as clothes and shoes",
-     "Heavy industry such as coal, iron and steel",
      "Housing and schools in the growing cities",
-     "Better roads and shops in the villages"
+     "Better roads and shops in the villages",
+     "Heavy industry such as coal, iron and steel"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How did the second plan differ from the first?",
     "options": [
-     "It had more realistic targets and better training",
      "It gave up on heavy industry in favour of farming",
      "It let private owners run the largest factories",
+     "It had more realistic targets and better training",
      "It aimed only at building weapons and tanks"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What limited the third plan?",
     "options": [
      "A new famine that emptied the cities",
+     "Spending on arms, the purges and then war",
      "A shortage of workers after the Civil War",
-     "The end of all state planning in 1939",
-     "Spending on arms, the purges and then war"
+     "The end of all state planning in 1939"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Why did managers give false figures?",
     "options": [
+     "Missing a target could be treated as sabotage",
      "They were paid more for making fewer goods",
      "The state did not want to know real output",
-     "Missing a target could be treated as sabotage",
      "They wanted foreign firms to buy the goods"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How did Stakhanovites affect other workers?",
     "options": [
      "Many joined them because targets were cut for all",
-     "Many resented them because their own targets rose",
      "Many ignored them because they worked only on farms",
-     "Many liked them because they shared their bonuses"
+     "Many liked them because they shared their bonuses",
+     "Many resented them because their own targets rose"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Why did wage differences grow in the 1930s?",
     "options": [
-     "Skilled workers were paid more to keep them in their jobs",
      "The state wanted all workers to earn the same amount",
      "Peasants were paid more than any workers in the cities",
+     "Skilled workers were paid more to keep them in their jobs",
      "Trade unions had won a long series of strikes over pay"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How did the state try to control workers?",
     "options": [
      "Free votes on targets in every large factory",
+     "Labour books, passports and fines for lateness",
      "Longer holidays for those who joined a union",
-     "The right to choose any job in any city",
-     "Labour books, passports and fines for lateness"
+     "The right to choose any job in any city"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How did women's lives change in the 1930s?",
     "options": [
+     "Many more worked, but still did most of the housework",
      "Most gave up work, as wages for men had doubled",
      "Most became managers, as men had joined the army",
-     "Many more worked, but still did most of the housework",
      "Few worked, as the law kept them at home"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How did schools change under Stalin?",
     "options": [
      "An end to exams and to teachers' authority",
-     "A return to discipline, exams and a set curriculum",
      "A stronger role for the Church in lessons",
-     "A move to let pupils choose what they studied"
+     "A move to let pupils choose what they studied",
+     "A return to discipline, exams and a set curriculum"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What happened to literacy in the 1930s?",
     "options": [
-     "It rose sharply, to over 80 per cent by 1939",
      "It fell, because most schools were closed",
      "It stayed at about the level of 1917",
+     "It rose sharply, to over 80 per cent by 1939",
      "It rose in the cities but fell in villages"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What was life like in the new industrial cities?",
     "options": [
      "Spacious flats and plenty of goods",
+     "Crowded housing, queues and shortages",
      "Empty streets and many unused homes",
-     "Small towns with little new building",
-     "Crowded housing, queues and shortages"
+     "Small towns with little new building"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How did the state treat religion in the 1930s?",
     "options": [
+     "Most churches were closed and many priests arrested",
      "The Church was given back its old lands",
      "Church schools were opened in each district",
-     "Most churches were closed and many priests arrested",
      "The state left religion alone until 1941"
     ],
-    "answer": 2
+    "answer": 0
    }
   ],
   "red": [
@@ -15176,101 +18230,101 @@ const HISTORY_AQA_ALEVEL_QUESTIONS = {
     "q": "Which statement best sums up collectivisation?",
     "options": [
      "A farming success that was paid for by foreign loans",
-     "A political success, but a human and farming disaster",
      "A failure in every way, as the state got no more grain",
-     "A popular policy that most peasants had asked for"
+     "A popular policy that most peasants had asked for",
+     "A political success, but a human and farming disaster"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Why are official Soviet production figures hard to use?",
     "options": [
-     "Officials at each level had reasons to exaggerate",
      "No figures of any kind were kept before 1937",
      "The figures were written by foreign enemies",
+     "Officials at each level had reasons to exaggerate",
      "They were always lower than the real amounts"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which evidence best supports the view that industrialisation succeeded?",
     "options": [
      "Quality was often poor, and many goods could not be used",
+     "By 1940 the USSR was second only to the USA in industry",
      "Real wages for most workers fell in the early 1930s",
-     "Prisoners built the White Sea Canal at great human cost",
-     "By 1940 the USSR was second only to the USA in industry"
+     "Prisoners built the White Sea Canal at great human cost"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How were collectivisation and industrialisation linked?",
     "options": [
+     "Grain and labour from the villages fed the growth of industry",
      "Industry was slowed so that farms could have more workers",
      "Factories were moved into villages to serve collective farms",
-     "Grain and labour from the villages fed the growth of industry",
      "Farms were sold to pay for the building of new factories"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which is the best argument that the \"Great Turn\" was a revolution from above?",
     "options": [
      "Workers chose to volunteer to build new cities",
-     "The state forced a new way of life on the population",
      "Peasants had already begun to share their land in 1927",
-     "Party members had elected Stalin to the post of leader"
+     "Party members had elected Stalin to the post of leader",
+     "The state forced a new way of life on the population"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which is the best argument against seeing workers only as victims?",
     "options": [
-     "Many took chances to train and be promoted",
      "Many were sent to camps for being late",
      "Most lived in one room with their family",
+     "Many took chances to train and be promoted",
      "Most saw their real wages fall by 1933"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Why did the \"Great Retreat\" happen?",
     "options": [
      "The party had lost all interest in changing society",
+     "Stable families and order suited the needs of the state",
      "The Church had won back its influence over the law",
-     "Women had voted against easy divorce and abortion",
-     "Stable families and order suited the needs of the state"
+     "Women had voted against easy divorce and abortion"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How should an historian treat an official poster of smiling collective farmers?",
     "options": [
+     "As evidence of the state's message, not of village life",
      "As proof that most peasants welcomed the new farms",
      "As useless, since it is propaganda and cannot be trusted",
-     "As evidence of the state's message, not of village life",
      "As a fair record of a farm that the artist had seen"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which group gained most from the economic changes by 1941?",
     "options": [
      "Peasants who had joined collective farms",
-     "Skilled workers, managers and party officials",
      "Unskilled workers who had just left the villages",
-     "Former kulaks who had been moved to Siberia"
+     "Former kulaks who had been moved to Siberia",
+     "Skilled workers, managers and party officials"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which best judges Soviet readiness for war by 1941?",
     "options": [
-     "A strong industrial base, but still with serious weak points",
      "No better prepared than Russia had been in 1914",
      "Fully ready, as the third plan had met all of its targets",
+     "A strong industrial base, but still with serious weak points",
      "Weaker than in 1928, because heavy industry had shrunk"
     ],
-    "answer": 0
+    "answer": 2
    }
   ]
  },
@@ -15280,506 +18334,506 @@ const HISTORY_AQA_ALEVEL_QUESTIONS = {
    {
     "q": "What was the Gulag?",
     "options": [
+     "The system of labour camps",
      "The secret police headquarters",
      "The Soviet parliament",
-     "The system of labour camps",
      "A new industrial city"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What was the name of Stalin's secret police in the 1930s?",
     "options": [
      "KKK",
-     "NKVD",
      "Gestapo",
-     "Okhrana"
+     "Okhrana",
+     "NKVD"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What were the show trials?",
     "options": [
-     "Public trials of leading communists who confessed to false crimes",
      "Plays that were put on in theatres to entertain factory workers",
      "Tests to choose the best students to go to university in Moscow",
+     "Public trials of leading communists who confessed to false crimes",
      "Meetings at which peasants chose the leaders of their farms"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Whose murder in 1934 helped to start the Purges?",
     "options": [
      "Trotsky",
-     "Lenin",
-     "Bukharin",
-     "Kirov"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "What is a cult of personality?",
-    "options": [
-     "Choosing a leader by a free vote",
-     "Punishing a leader for his mistakes",
-     "Making a leader seem like a god or hero",
-     "Giving power to several leaders at once"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "In which country was Trotsky murdered in 1940?",
-    "options": [
-     "France",
-     "Mexico",
-     "Germany",
-     "Turkey"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Who led the NKVD at the height of the Purges?",
-    "options": [
-     "Yezhov",
-     "Molotov",
-     "Stakhanov",
-     "Gorky"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which style of art had to be used under Stalin?",
-    "options": [
-     "The Bauhaus",
-     "Cubism",
-     "Impressionism",
-     "Socialist Realism"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "In which year was a new Soviet Constitution introduced?",
-    "options": [
-     "1924",
-     "1929",
-     "1936",
-     "1941"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What was Pravda?",
-    "options": [
-     "The secret police of the Soviet Union",
-     "The newspaper of the Communist Party",
-     "A camp for prisoners in the far north",
-     "The parliament set up by Stalin"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What was the Great Terror?",
-    "options": [
-     "The mass arrests and killings of 1936 to 1938",
-     "The forced farming campaign of 1929 to 1930",
-     "The Civil War violence of 1918 to 1920",
-     "The German attack on the USSR in 1941"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Who led the NKVD before Yezhov?",
-    "options": [
-     "Beria",
-     "Dzerzhinsky",
-     "Molotov",
-     "Yagoda"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Who took over the NKVD from Yezhov in 1938?",
-    "options": [
-     "Yagoda",
      "Kirov",
-     "Beria",
-     "Zhdanov"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Who was the chief prosecutor at the show trials?",
-    "options": [
-     "Litvinov",
-     "Vyshinsky",
-     "Voroshilov",
+     "Lenin",
      "Bukharin"
     ],
     "answer": 1
    },
    {
-    "q": "Which marshal of the Red Army was shot in 1937?",
+    "q": "What is a cult of personality?",
     "options": [
-     "Tukhachevsky",
-     "Voroshilov",
-     "Budyonny",
-     "Zhukov"
+     "Making a leader seem like a god or hero",
+     "Choosing a leader by a free vote",
+     "Punishing a leader for his mistakes",
+     "Giving power to several leaders at once"
     ],
     "answer": 0
+   },
+   {
+    "q": "In which country was Trotsky murdered in 1940?",
+    "options": [
+     "France",
+     "Germany",
+     "Turkey",
+     "Mexico"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who led the NKVD at the height of the Purges?",
+    "options": [
+     "Molotov",
+     "Stakhanov",
+     "Yezhov",
+     "Gorky"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which style of art had to be used under Stalin?",
+    "options": [
+     "The Bauhaus",
+     "Socialist Realism",
+     "Cubism",
+     "Impressionism"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which year was a new Soviet Constitution introduced?",
+    "options": [
+     "1936",
+     "1924",
+     "1929",
+     "1941"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was Pravda?",
+    "options": [
+     "The secret police of the Soviet Union",
+     "A camp for prisoners in the far north",
+     "The parliament set up by Stalin",
+     "The newspaper of the Communist Party"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Great Terror?",
+    "options": [
+     "The forced farming campaign of 1929 to 1930",
+     "The Civil War violence of 1918 to 1920",
+     "The mass arrests and killings of 1936 to 1938",
+     "The German attack on the USSR in 1941"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who led the NKVD before Yezhov?",
+    "options": [
+     "Beria",
+     "Yagoda",
+     "Dzerzhinsky",
+     "Molotov"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who took over the NKVD from Yezhov in 1938?",
+    "options": [
+     "Beria",
+     "Yagoda",
+     "Kirov",
+     "Zhdanov"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was the chief prosecutor at the show trials?",
+    "options": [
+     "Litvinov",
+     "Voroshilov",
+     "Bukharin",
+     "Vyshinsky"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which marshal of the Red Army was shot in 1937?",
+    "options": [
+     "Voroshilov",
+     "Budyonny",
+     "Tukhachevsky",
+     "Zhukov"
+    ],
+    "answer": 2
    },
    {
     "q": "Which two former leaders were shot after the trial of August 1936?",
     "options": [
      "Bukharin and Rykov",
+     "Zinoviev and Kamenev",
      "Tomsky and Trotsky",
-     "Yagoda and Yezhov",
-     "Zinoviev and Kamenev"
+     "Yagoda and Yezhov"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which former leader was shot after the trial of March 1938?",
     "options": [
+     "Bukharin",
      "Molotov",
      "Kaganovich",
-     "Bukharin",
      "Trotsky"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What was the name of Stalin's official history book of 1938?",
     "options": [
      "The Little Red Book",
-     "The Short Course",
      "The April Theses",
-     "What Is to Be Done?"
+     "What Is to Be Done?",
+     "The Short Course"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Who wrote a paper in 1932 that called for Stalin's removal?",
     "options": [
-     "Ryutin",
      "Radek",
      "Pyatakov",
+     "Ryutin",
      "Ordzhonikidze"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What did the Nazi-Soviet Pact of August 1939 divide in secret?",
     "options": [
      "The Balkans only",
+     "Eastern Europe",
      "China and Japan",
-     "North Africa",
-     "Eastern Europe"
+     "North Africa"
     ],
-    "answer": 3
+    "answer": 1
    }
   ],
   "amber": [
    {
     "q": "What did the Ryutin affair of 1932 show?",
     "options": [
+     "The Politburo could still refuse Stalin's wishes",
      "The army was ready to remove Stalin by force",
      "The peasants had begun to organise a new party",
-     "The Politburo could still refuse Stalin's wishes",
      "The NKVD was already free of the party's control"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What worried Stalin at the Party Congress of 1934?",
     "options": [
      "Trotsky had returned, and he spoke to the delegates",
-     "Kirov was popular, and some votes were cast against Stalin",
      "The delegates chose Bukharin to lead the party",
-     "The army refused to send any delegates to Moscow"
+     "The army refused to send any delegates to Moscow",
+     "Kirov was popular, and some votes were cast against Stalin"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How did Stalin use the murder of Kirov?",
     "options": [
-     "As the reason for a law that sped up trials and executions",
      "As the reason to end the work of the secret police",
      "As a chance to bring back his old rivals to help him",
+     "As the reason for a law that sped up trials and executions",
      "As proof that the kulaks had been treated too harshly"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Why did the accused confess at the show trials?",
     "options": [
      "Promises that they would be sent to live abroad",
+     "Torture, threats to families and loyalty to the party",
      "They had been caught with weapons and German money",
-     "They wanted to start a revolt against the government",
-     "Torture, threats to families and loyalty to the party"
+     "They wanted to start a revolt against the government"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What was the Yezhovshchina?",
     "options": [
+     "The worst phase of the terror, from 1937 to 1938",
      "A plan to teach communist ideas in the villages",
      "The movement to beat targets in the coal mines",
-     "The worst phase of the terror, from 1937 to 1938",
      "The campaign to build the Moscow Metro on time"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What did NKVD Order 00447 set out?",
     "options": [
      "Targets for coal, iron and steel in each region",
-     "Quotas of people to be shot or sent to camps",
      "Rules for elections under the new constitution",
-     "Limits on the powers of the secret police"
+     "Limits on the powers of the secret police",
+     "Quotas of people to be shot or sent to camps"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Why was the Red Army purged from 1937?",
     "options": [
-     "Stalin feared that the officers could act against him",
      "The officers had asked to join the war in Spain",
      "The army had lost a war against Japan in that year",
+     "Stalin feared that the officers could act against him",
      "The officers had refused to wear new uniforms"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What was the effect of the army purge by 1941?",
     "options": [
      "The army had been cut to half its size",
+     "Many experienced commanders had been lost",
      "The officers had taken control of the party",
-     "The army had only new and better weapons",
-     "Many experienced commanders had been lost"
+     "The army had only new and better weapons"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Why did Stalin end the mass terror in late 1938?",
     "options": [
+     "It was harming the economy and the army",
      "The League of Nations had asked him to stop",
      "All of the camps in Siberia were full",
-     "It was harming the economy and the army",
      "Beria had refused to sign any more orders"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What happened to Yezhov?",
     "options": [
      "He became head of the Red Army",
-     "He was blamed for excesses and shot",
      "He fled to Germany and wrote a book",
-     "He retired and lived in Leningrad"
+     "He retired and lived in Leningrad",
+     "He was blamed for excesses and shot"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What did the 1936 Constitution promise?",
     "options": [
-     "Voting rights and freedoms for all citizens",
      "A choice between several political parties",
      "The return of land to private owners",
+     "Voting rights and freedoms for all citizens",
      "The right of the army to choose the leader"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Why did the 1936 Constitution mean little in practice?",
     "options": [
      "Only men over thirty were allowed to vote",
+     "Only party-approved candidates could stand",
      "It was never published in the Soviet press",
-     "It applied only to the city of Moscow",
-     "Only party-approved candidates could stand"
+     "It applied only to the city of Moscow"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How were history and photographs used in the cult of Stalin?",
     "options": [
+     "Rivals were cut out and his role was made larger",
      "Rivals were praised so that he would seem modest",
      "All mention of Lenin and October was removed",
-     "Rivals were cut out and his role was made larger",
      "They were left to scholars outside party control"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What was \"Socialist Realism\"?",
     "options": [
      "Art that showed the real hunger of the Soviet villages",
-     "Art that showed a bright socialist future in a clear style",
      "Art that used abstract shapes to express new ideas",
-     "Art that copied the religious pictures of old Russia"
+     "Art that copied the religious pictures of old Russia",
+     "Art that showed a bright socialist future in a clear style"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How did policy towards the non-Russian peoples change in the 1930s?",
     "options": [
-     "More stress on Russian language and leadership",
      "More freedom to leave the USSR at any time",
      "More power for local parties to make laws",
+     "More stress on Russian language and leadership",
      "More use of local languages in the Red Army"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Why did the USSR join the League of Nations in 1934?",
     "options": [
      "It wanted to win new colonies in Africa and Asia",
+     "It feared Germany and wanted collective security",
      "It had been defeated by Japan and needed help",
-     "It had given up on communism as an idea",
-     "It feared Germany and wanted collective security"
+     "It had given up on communism as an idea"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Why did Stalin sign a pact with Hitler in 1939?",
     "options": [
+     "To gain time and land after talks with the West failed",
      "To gain German help for the third Five-Year Plan only",
      "To start a war against Britain at the same time",
-     "To gain time and land after talks with the West failed",
      "To save Czechoslovakia from a German attack"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What did the war with Finland in 1939 to 1940 show?",
     "options": [
      "The Red Army was the best in Europe",
-     "The Red Army had serious weaknesses",
      "Finland was ready to join the USSR",
-     "Germany would keep to its promises"
+     "Germany would keep to its promises",
+     "The Red Army had serious weaknesses"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What did the USSR do in the Baltic states in 1940?",
     "options": [
-     "Occupied them and made them Soviet republics",
      "Gave them to Germany in return for oil",
      "Signed treaties that left them fully free",
+     "Occupied them and made them Soviet republics",
      "Helped them to build armies of their own"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Who suffered in the terror apart from party members?",
     "options": [
      "Only officers, scientists and foreign diplomats",
+     "Ordinary people, former kulaks, priests and minorities",
      "Only workers who had failed to meet their targets",
-     "Mainly people who had left the USSR for good",
-     "Ordinary people, former kulaks, priests and minorities"
+     "Mainly people who had left the USSR for good"
     ],
-    "answer": 3
+    "answer": 1
    }
   ],
   "red": [
    {
     "q": "Which argument best supports the view that Stalin planned the terror?",
     "options": [
+     "He signed hundreds of lists that sent people to be shot",
      "Local officials went beyond the quotas that they were given",
      "Neighbours reported each other to gain a better flat",
-     "He signed hundreds of lists that sent people to be shot",
      "The NKVD had its own reasons to find more enemies"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which argument best supports the view that terror also came \"from below\"?",
     "options": [
      "The Politburo approved the quotas for each region",
-     "People denounced others out of fear, envy or ambition",
      "Vyshinsky wrote the script of the show trials",
-     "Stalin edited the confessions of the main accused"
+     "Stalin edited the confessions of the main accused",
+     "People denounced others out of fear, envy or ambition"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which judgement on the reasons for the terror is best supported?",
     "options": [
-     "Stalin's fears, the system and the threat of war combined",
      "It was caused by one murder, which was solved in a few days",
      "It was forced on Stalin by an NKVD that he did not control",
+     "Stalin's fears, the system and the threat of war combined",
      "It was a response to a real plot led by the army and Trotsky"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What was the main political result of the terror?",
     "options": [
      "The party became more open, as members could speak freely",
+     "Old Bolsheviks were replaced by people who owed all to Stalin",
      "The army gained a larger share of power in the Politburo",
-     "The Politburo was able to limit what Stalin did for the first time",
-     "Old Bolsheviks were replaced by people who owed all to Stalin"
+     "The Politburo was able to limit what Stalin did for the first time"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Why does the vote at the 1934 Congress matter to historians?",
     "options": [
+     "It may explain why Stalin came to distrust the party elite",
      "It proves that Kirov had agreed to replace Stalin",
      "It shows that Stalin had already lost his main posts",
-     "It may explain why Stalin came to distrust the party elite",
      "It proves that party votes were always free and fair"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How is Kirov's murder best judged?",
     "options": [
      "It was certainly ordered by Stalin, as papers have proved",
-     "It was used by Stalin, but his part in it is unproven",
      "It had no effect on policy until the end of the decade",
-     "It was carried out by Germany to weaken the USSR"
+     "It was carried out by Germany to weaken the USSR",
+     "It was used by Stalin, but his part in it is unproven"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "A diary from 1937 says \"We all clap, and nobody dares to stop first\". What does it suggest about the cult?",
     "options": [
-     "Public support could hide private fear",
      "Everyone truly loved Stalin at that time",
      "People were free to criticise Stalin in public",
+     "Public support could hide private fear",
      "The cult had been invented by foreign writers"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How far was Stalin's control total by 1941?",
     "options": [
      "Total, as there was no corruption or complaint of any kind",
+     "Very great in politics, but people still found ways to evade it",
      "Weak, as the republics ignored all orders sent from Moscow",
-     "Shared, as the NKVD and the army could overrule his decisions",
-     "Very great in politics, but people still found ways to evade it"
+     "Shared, as the NKVD and the army could overrule his decisions"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which best explains the link between terror and economic failure?",
     "options": [
+     "\"Wreckers\" could be blamed for problems in the plans",
      "Terror gave factories more skilled managers and engineers",
      "Terror was used only after all of the plans had been met",
-     "\"Wreckers\" could be blamed for problems in the plans",
      "Economic failure ended the terror before it had begun"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why was the Nazi-Soviet Pact both a gain and a danger?",
     "options": [
      "It won allies in the West but lost land to Germany at once",
-     "It won time and land but led Stalin to trust Hitler too long",
      "It ended the arms programme but made the army more modern",
-     "It brought peace with Japan but war with Finland and Britain"
+     "It brought peace with Japan but war with Finland and Britain",
+     "It won time and land but led Stalin to trust Hitler too long"
     ],
-    "answer": 1
+    "answer": 3
    }
   ]
  },
@@ -15790,201 +18844,201 @@ const HISTORY_AQA_ALEVEL_QUESTIONS = {
     "q": "What was the code name of the German attack on the USSR in June 1941?",
     "options": [
      "Operation Typhoon",
+     "Operation Barbarossa",
      "Operation Citadel",
-     "Operation Overlord",
-     "Operation Barbarossa"
+     "Operation Overlord"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What did Soviet people call the war of 1941 to 1945?",
     "options": [
+     "The Great Patriotic War",
      "The War of Liberation",
      "The People's Civil War",
-     "The Great Patriotic War",
      "The Second Eastern War"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which city was under siege for almost 900 days?",
     "options": [
      "Moscow",
-     "Leningrad",
      "Stalingrad",
-     "Kiev"
+     "Kiev",
+     "Leningrad"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which battle ended in February 1943 with the surrender of a German army?",
     "options": [
-     "Stalingrad",
      "Kursk",
      "Smolensk",
+     "Stalingrad",
      "Berlin"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which great tank battle took place in July 1943?",
     "options": [
      "Rostov",
+     "Kursk",
      "Minsk",
-     "Kharkov",
-     "Kursk"
+     "Kharkov"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which Soviet general led the defence of Moscow and the attack on Berlin?",
     "options": [
+     "Zhukov",
      "Tukhachevsky",
      "Vlasov",
-     "Zhukov",
      "Budyonny"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What was the State Defence Committee (GKO)?",
     "options": [
      "The group that led the partisans",
-     "The small body that ran the war effort",
      "The party's youth section in wartime",
-     "The office that dealt with refugees"
+     "The office that dealt with refugees",
+     "The small body that ran the war effort"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What was Order No. 227 of July 1942 known as?",
     "options": [
-     "Not a step back",
      "Peace, land and bread",
      "Scorched earth",
+     "Not a step back",
      "Workers of the world"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What was Lend-Lease?",
     "options": [
      "Soviet loans to Eastern Europe",
+     "US supplies sent to the Allies",
      "Land rented to German farmers",
-     "British help for Poland only",
-     "US supplies sent to the Allies"
+     "British help for Poland only"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What were partisans?",
     "options": [
+     "Fighters behind enemy lines",
      "Officials who chose new officers",
      "Workers who moved the factories",
-     "Fighters behind enemy lines",
      "Soldiers who had changed sides"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What was the Zhdanovshchina?",
     "options": [
      "A plan to rebuild the coal mines",
-     "A campaign against Western influence in culture",
      "A drive to win back Finland",
-     "A trial of Jewish doctors"
+     "A trial of Jewish doctors",
+     "A campaign against Western influence in culture"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What was the Leningrad Affair of 1949?",
     "options": [
-     "A purge of party leaders from that city",
      "The end of the German siege of the city",
      "A strike by workers in the docks",
+     "A purge of party leaders from that city",
      "A dispute over who had won the war"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What was the Doctors' Plot of 1953?",
     "options": [
      "A plan by doctors to take Stalin to hospital",
+     "A false claim that doctors planned to kill leaders",
      "A real attempt to poison the Politburo",
-     "A strike by doctors over low pay",
-     "A false claim that doctors planned to kill leaders"
+     "A strike by doctors over low pay"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "In which year did the USSR test its first atomic bomb?",
     "options": [
+     "1949",
      "1945",
      "1953",
-     "1949",
      "1957"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What did the fourth Five-Year Plan (1946 to 1950) aim to do?",
     "options": [
      "Prepare the USSR for war with Germany",
-     "Rebuild the economy after the war",
      "Give peasants their land back",
-     "Produce mainly consumer goods"
+     "Produce mainly consumer goods",
+     "Rebuild the economy after the war"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "When did Stalin die?",
     "options": [
-     "March 1953",
      "May 1945",
      "January 1949",
+     "March 1953",
      "October 1956"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which German general surrendered at Stalingrad?",
     "options": [
      "Rommel",
+     "Paulus",
      "Guderian",
-     "Manstein",
-     "Paulus"
+     "Manstein"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which Soviet leader made the first radio broadcast about the invasion?",
     "options": [
+     "Molotov",
      "Stalin",
      "Beria",
-     "Molotov",
      "Zhukov"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What was SMERSH?",
     "options": [
      "A new type of heavy Soviet tank",
-     "An army unit that hunted spies and traitors",
      "The council of Orthodox bishops",
-     "A party newspaper for soldiers"
+     "A party newspaper for soldiers",
+     "An army unit that hunted spies and traitors"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What was \"scorched earth\"?",
     "options": [
-     "Destroying anything that the enemy could use",
      "Bombing German cities by night",
      "Building new farms in the east",
+     "Destroying anything that the enemy could use",
      "Burning books by banned writers"
     ],
-    "answer": 0
+    "answer": 2
    }
   ],
   "amber": [
@@ -15992,201 +19046,201 @@ const HISTORY_AQA_ALEVEL_QUESTIONS = {
     "q": "Why was the USSR taken by surprise in June 1941?",
     "options": [
      "Stalin had no agents abroad and so he had received no warnings",
+     "Stalin ignored warnings and forbade steps that might provoke Hitler",
      "The army had moved to the east to fight a war with Japan",
-     "The Germans had destroyed all Soviet radio links in the spring",
-     "Stalin ignored warnings and forbade steps that might provoke Hitler"
+     "The Germans had destroyed all Soviet radio links in the spring"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Why did the Germans fail to take Moscow in 1941?",
     "options": [
+     "Winter, long supply lines and fresh Siberian troops",
      "An American landing in the west of Europe",
      "A revolt by German soldiers outside the city",
-     "Winter, long supply lines and fresh Siberian troops",
      "A peace offer that Stalin made in November"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How did Stalin respond in the first days of the invasion?",
     "options": [
      "He left Moscow for good and handed power to Zhukov",
-     "He withdrew for a time, then spoke to the people on 3 July",
      "He asked Britain to send an army to defend Moscow",
-     "He gave a radio speech within an hour of the attack"
+     "He gave a radio speech within an hour of the attack",
+     "He withdrew for a time, then spoke to the people on 3 July"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Why were factories moved east in 1941?",
     "options": [
-     "To keep up arms production out of German reach",
      "To be nearer to supplies sent by the Japanese",
      "To make room for refugees in the western cities",
+     "To keep up arms production out of German reach",
      "To punish workers who had supported Germany"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Why did Stalin ease the attack on the Church during the war?",
     "options": [
      "To meet a demand made by Hitler in the pact of 1939",
+     "To use patriotic and religious feeling for the war effort",
      "To thank the bishops for their help in the revolution",
-     "To win back the support of Trotsky's followers",
-     "To use patriotic and religious feeling for the war effort"
+     "To win back the support of Trotsky's followers"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How did propaganda change during the war?",
     "options": [
+     "It stressed love of the motherland more than communism",
      "It stressed world revolution more than Russia's past",
      "It stopped, as there was no paper or radio left",
-     "It stressed love of the motherland more than communism",
      "It praised the Germans as fellow workers"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why did some people in Ukraine and the Baltic states first welcome the Germans?",
     "options": [
      "They wanted to join the German army's leaders",
-     "They hoped to be freed from Stalin's rule",
      "They had been promised land in Germany",
-     "They had never been part of the USSR before"
+     "They had never been part of the USSR before",
+     "They hoped to be freed from Stalin's rule"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Why did German rule lose the support of local people?",
     "options": [
-     "It was brutal and treated Slavs as less than human",
      "It gave all the land to the Church and to nobles",
      "It forced everyone to join the Communist Party",
+     "It was brutal and treated Slavs as less than human",
      "It moved German factories into every village"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What happened to the Chechens and Crimean Tatars in 1944?",
     "options": [
      "They were given republics as a reward for loyalty",
+     "They were deported and accused of helping Germany",
      "They were made the leaders of the partisans",
-     "They were moved to Moscow to work in factories",
-     "They were deported and accused of helping Germany"
+     "They were moved to Moscow to work in factories"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How did the war affect women?",
     "options": [
+     "They ran farms and factories, and many also fought",
      "They were kept at home and forbidden to work",
      "They led most of the armies and the war council",
-     "They ran farms and factories, and many also fought",
      "They were sent abroad to be safe from attack"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What happened to many Soviet prisoners of war who returned home?",
     "options": [
      "They were given medals and the best new flats",
-     "They were treated as traitors and sent to camps",
      "They were made officers in the secret police",
-     "They were sent back to work in Germany"
+     "They were sent back to work in Germany",
+     "They were treated as traitors and sent to camps"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "About how many Soviet people died in the war?",
     "options": [
-     "About 27 million",
      "About 7 million",
      "About 2 million",
+     "About 27 million",
      "About 50 million"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What was the state of farming after the war?",
     "options": [
      "Strong, with record harvests in 1946",
+     "Weak, with a famine in 1946 to 1947",
      "Private, as collectives had been closed",
-     "Modern, with more tractors than workers",
-     "Weak, with a famine in 1946 to 1947"
+     "Modern, with more tractors than workers"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What did the fourth Five-Year Plan achieve?",
     "options": [
+     "Heavy industry passed its pre-war level",
      "Consumer goods became cheap and common",
      "Farming overtook heavy industry in value",
-     "Heavy industry passed its pre-war level",
      "Housing shortages in the cities were ended"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why did Stalin move Zhukov to a minor post in 1946?",
     "options": [
      "He blamed Zhukov for the loss of Berlin",
-     "He saw the popular general as a possible rival",
      "He wanted Zhukov to lead the party in Leningrad",
-     "He believed that Zhukov had aided the Germans"
+     "He believed that Zhukov had aided the Germans",
+     "He saw the popular general as a possible rival"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Why did Stalin attack \"cosmopolitans\" after 1948?",
     "options": [
-     "To cut out foreign influence, with Jews as the main target",
      "To bring foreign tourists and trade back to the USSR",
      "To punish those who had refused to fight in the war",
+     "To cut out foreign influence, with Jews as the main target",
      "To remove Russian nationalists from the party"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How did high Stalinism differ from the years before the war?",
     "options": [
      "The army took over the running of the state from the party",
+     "Party bodies hardly met and Stalin ruled through a small circle",
      "Several parties were allowed to stand in local elections",
-     "The secret police was closed and the camps were emptied",
-     "Party bodies hardly met and Stalin ruled through a small circle"
+     "The secret police was closed and the camps were emptied"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Why did the USSR take control of Eastern Europe after 1945?",
     "options": [
+     "To build a buffer against another attack from the west",
      "To give its people new homes in richer countries",
      "To meet promises that had been made to Britain in 1939",
-     "To build a buffer against another attack from the west",
      "To help the USA to rebuild the cities of Europe"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why did the war make Stalin's position stronger?",
     "options": [
      "He gave more power to the party and to the soviets",
-     "He was seen as the leader who had saved the country",
      "He had brought about victory with very few losses",
-     "He had led his troops into battle in person"
+     "He had led his troops into battle in person",
+     "He was seen as the leader who had saved the country"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What was the position at the top when Stalin died?",
     "options": [
-     "There was no agreed heir, and leaders shared power at first",
      "Khrushchev had already been named as the next leader",
      "Beria took over with the full support of the army",
+     "There was no agreed heir, and leaders shared power at first",
      "The Politburo called an election to choose a leader"
     ],
-    "answer": 0
+    "answer": 2
    }
   ],
   "red": [
@@ -16194,101 +19248,101 @@ const HISTORY_AQA_ALEVEL_QUESTIONS = {
     "q": "Which judgement about the Soviet victory is best supported?",
     "options": [
      "Winter alone defeated Germany, as the Red Army hardly fought",
+     "Soviet strength decided it, helped by German errors and Allied aid",
      "Allied aid alone decided it, as Soviet factories had been lost",
-     "Stalin's leadership alone decided it, as he made no mistakes",
-     "Soviet strength decided it, helped by German errors and Allied aid"
+     "Stalin's leadership alone decided it, as he made no mistakes"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is the strongest evidence of the strength of the Soviet economy in the war?",
     "options": [
+     "It made more tanks and aircraft than Germany from 1943",
      "It received trucks, food and boots from the USA",
      "It lost its richest farm lands in the first months",
-     "It made more tanks and aircraft than Germany from 1943",
      "It had to use women and teenagers in its factories"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How did the war change the link between Stalin and the people?",
     "options": [
      "Defeat in 1941 ended his control over the party",
-     "Patriotism gave his rule a new and wider support",
      "People gained free speech, which they kept after 1945",
-     "Soldiers became the leading group in the government"
+     "Soldiers became the leading group in the government",
+     "Patriotism gave his rule a new and wider support"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which is the best argument that Stalin was a poor war leader?",
     "options": [
-     "His refusal to retreat in 1941 lost whole armies",
      "He let his generals plan the attack at Stalingrad",
      "He stayed in Moscow when others left the city",
+     "His refusal to retreat in 1941 lost whole armies",
      "He met Allied leaders at Tehran and Yalta"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which is the best argument that he was a good war leader by 1943?",
     "options": [
      "He had kept the pact with Hitler for as long as he could",
+     "He had learned to trust skilled generals such as Zhukov",
      "He had removed most experienced officers before the war",
-     "He had ordered that no soldier should ever be captured",
-     "He had learned to trust skilled generals such as Zhukov"
+     "He had ordered that no soldier should ever be captured"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Why were hopes of a freer life after 1945 disappointed?",
     "options": [
+     "Stalin feared that contact with the West had weakened control",
      "The Allies had insisted that he should keep strict controls",
      "People had asked for a return to the terror of the 1930s",
-     "Stalin feared that contact with the West had weakened control",
      "The army had taken power and closed the Communist Party"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How were the Leningrad Affair and the Doctors' Plot alike?",
     "options": [
      "Both were real plots that the secret police had uncovered",
-     "Both used false charges that could have led to a wider purge",
      "Both were aimed at the leaders of the Red Army",
-     "Both took place in the first months after the war"
+     "Both took place in the first months after the war",
+     "Both used false charges that could have led to a wider purge"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "A soldier's letter of 1943 has black lines through some words. What does this show an historian?",
     "options": [
-     "Letters were censored, so soldiers may have written with care",
      "The soldier was a spy who used a code in his letters",
      "Soldiers were free to say all that they wished to say",
+     "Letters were censored, so soldiers may have written with care",
      "The letter must be a forgery made after the war"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which best describes Stalin's legacy in 1953?",
     "options": [
      "A weak state that had lost its place in the world",
+     "A superpower built at a terrible human cost",
      "A democracy with a strong consumer economy",
-     "A poor farming country with little industry",
-     "A superpower built at a terrible human cost"
+     "A poor farming country with little industry"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How far was the period 1945 to 1953 a return to the 1930s?",
     "options": [
+     "Tight control returned, but without terror on the same scale",
      "It was worse, as even more people were shot than in 1937",
      "It was much freer, as private farms and shops came back",
-     "Tight control returned, but without terror on the same scale",
      "It was the same, with new show trials of the party's leaders"
     ],
-    "answer": 2
+    "answer": 0
    }
   ]
  },
@@ -16298,506 +19352,506 @@ const HISTORY_AQA_ALEVEL_QUESTIONS = {
    {
     "q": "Who was the first President of the Weimar Republic?",
     "options": [
-     "Friedrich Ebert",
      "Gustav Stresemann",
      "Adolf Hitler",
+     "Friedrich Ebert",
      "Wolfgang Kapp"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What were reparations?",
     "options": [
      "Loans from American banks",
+     "Payments for war damage",
      "Taxes on German farmers",
-     "Fines for missing an election",
-     "Payments for war damage"
+     "Fines for missing an election"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What was hyperinflation?",
     "options": [
+     "Prices rising out of control",
      "Prices falling month after month",
      "A shortage of people to work",
-     "Prices rising out of control",
      "A tax on goods from abroad"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which countries sent troops into the Ruhr in January 1923?",
     "options": [
      "Britain and the USA",
-     "France and Belgium",
      "Russia and Poland",
-     "Italy and Austria"
+     "Italy and Austria",
+     "France and Belgium"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Who led the Spartacist revolt?",
     "options": [
-     "Rosa Luxemburg and Karl Liebknecht",
      "Wolfgang Kapp and Walther von Lüttwitz",
      "Adolf Hitler and Erich Ludendorff",
+     "Rosa Luxemburg and Karl Liebknecht",
      "Gustav Stresemann and Hans Luther"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What were the Freikorps?",
     "options": [
      "Trade unions for miners",
+     "Groups of armed ex-soldiers",
      "Schools for army officers",
-     "Foreign troops in the Ruhr",
-     "Groups of armed ex-soldiers"
+     "Foreign troops in the Ruhr"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What was the new currency of November 1923 called?",
     "options": [
+     "The Rentenmark",
      "The Reichstag",
      "The Dawes mark",
-     "The Rentenmark",
      "The Bauhaus"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What was proportional representation?",
     "options": [
      "Seats given only to the largest party",
-     "Seats shared out by share of the vote",
      "Votes given only to men with property",
-     "Laws made by the president alone"
+     "Laws made by the president alone",
+     "Seats shared out by share of the vote"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What was the \"stab in the back\" myth?",
     "options": [
-     "That politicians had betrayed the army",
      "That generals had betrayed the Kaiser",
      "That France had broken the armistice",
+     "That politicians had betrayed the army",
      "That workers had murdered soldiers"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "To how many men did the treaty limit the German army?",
     "options": [
      "10,000",
+     "100,000",
      "500,000",
-     "1 million",
-     "100,000"
+     "1 million"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "When did Kaiser Wilhelm II abdicate?",
     "options": [
+     "9 November 1918",
      "28 June 1919",
      "11 August 1918",
-     "9 November 1918",
      "30 January 1919"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What did Article 48 of the constitution allow?",
     "options": [
      "The Reichstag to choose the President",
-     "The President to rule by emergency decree",
      "The states to leave the Republic freely",
-     "The army to choose the Chancellor"
+     "The army to choose the Chancellor",
+     "The President to rule by emergency decree"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What was the lower, elected house of parliament called?",
     "options": [
-     "The Reichstag",
      "The Reichsrat",
      "The Landtag",
+     "The Reichstag",
      "The Bundestag"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which party did Friedrich Ebert lead?",
     "options": [
      "The Communists (KPD)",
+     "The Social Democrats (SPD)",
      "The Centre Party (Z)",
-     "The Nationalists (DNVP)",
-     "The Social Democrats (SPD)"
+     "The Nationalists (DNVP)"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Who led the army in the early 1920s?",
     "options": [
+     "Hans von Seeckt",
      "Wolfgang Kapp",
      "Walter Rathenau",
-     "Hans von Seeckt",
      "Matthias Erzberger"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What was the Kapp Putsch of March 1920?",
     "options": [
      "A communist rising in the coal fields",
-     "A right-wing attempt to seize power in Berlin",
      "A French attempt to take over the Rhineland",
-     "A mutiny by sailors in the port of Kiel"
+     "A mutiny by sailors in the port of Kiel",
+     "A right-wing attempt to seize power in Berlin"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which foreign minister was murdered by the far right in June 1922?",
     "options": [
-     "Walther Rathenau",
      "Gustav Stresemann",
      "Philipp Scheidemann",
+     "Walther Rathenau",
      "Hugo Preuss"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Who drew up most of the Weimar constitution?",
     "options": [
      "Max Weber",
+     "Hugo Preuss",
      "Hermann Müller",
-     "Kurt Eisner",
-     "Hugo Preuss"
+     "Kurt Eisner"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which part of Germany was placed under League control for 15 years?",
     "options": [
+     "The Saar",
      "Bavaria",
      "Saxony",
-     "The Saar",
      "East Prussia"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which three parties made up the first Weimar Coalition?",
     "options": [
      "KPD, SPD and USPD",
-     "SPD, Centre and DDP",
      "DNVP, DVP and Centre",
-     "NSDAP, DNVP and DVP"
+     "NSDAP, DNVP and DVP",
+     "SPD, Centre and DDP"
     ],
-    "answer": 1
+    "answer": 3
    }
   ],
   "amber": [
    {
     "q": "Why did a revolution break out in Germany in autumn 1918?",
     "options": [
-     "News of defeat turned hunger and war-weariness into revolt",
      "Russian troops had crossed the border and armed the workers",
      "The Kaiser had closed the Reichstag and arrested its members",
+     "News of defeat turned hunger and war-weariness into revolt",
      "The Allies had taken Berlin and set up a new government there"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What was the \"revolution from above\" of October 1918?",
     "options": [
      "Ebert ordered the workers to take over the factories and town councils",
+     "Ludendorff passed power to politicians so that they would take the blame",
      "The Kaiser gave the throne to his son in the hope of saving the monarchy",
-     "Sailors in Kiel refused orders and set up a council to run the port",
-     "Ludendorff passed power to politicians so that they would take the blame"
+     "Sailors in Kiel refused orders and set up a council to run the port"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What was agreed in the Ebert-Groener Pact?",
     "options": [
+     "The army would support the government if it opposed communism",
      "The army would leave politics if its leaders were not put on trial",
      "The unions would end strikes if the working day was cut to eight hours",
-     "The army would support the government if it opposed communism",
      "The communists would join the government if elections were delayed"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why did the pact with the army cause problems later?",
     "options": [
      "It gave communists control of the army's weapons",
-     "It left the old anti-democratic officers in place",
      "It broke the peace terms and brought French troops",
-     "It made the army larger than the state could pay for"
+     "It made the army larger than the state could pay for",
+     "It left the old anti-democratic officers in place"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Why was the Spartacist rising easy to defeat?",
     "options": [
-     "It was badly planned and had little support",
      "It was led by army officers without any troops",
      "It took place in small villages in the south",
+     "It was badly planned and had little support",
      "It was called off by Moscow after one day"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What was a drawback of proportional representation in Weimar Germany?",
     "options": [
      "Two large parties shared all of the power",
+     "Many parties won seats, so coalitions were weak",
      "Small parties could never win any seats",
-     "Only the rich had a vote that counted",
-     "Many parties won seats, so coalitions were weak"
+     "Only the rich had a vote that counted"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Why did many Germans call the peace treaty a \"diktat\"?",
     "options": [
+     "Germany had not been allowed to take part in the talks",
      "Germany had written it, and the Allies had then changed it",
      "The Kaiser had signed it without asking the Reichstag",
-     "Germany had not been allowed to take part in the talks",
      "It had been written in French and never translated"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which terms of the treaty did most to harm national pride?",
     "options": [
      "The League of Nations and the ban on war",
-     "War guilt and the loss of land to Poland",
      "The return of prisoners and lost ships",
-     "The new borders of Austria and Hungary"
+     "The new borders of Austria and Hungary",
+     "War guilt and the loss of land to Poland"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Why did the \"stab in the back\" myth spread so easily?",
     "options": [
-     "Germany had not been invaded when the war ended",
      "Germany had won the war in the west by August 1918",
      "The army leaders had admitted that they were to blame",
+     "Germany had not been invaded when the war ended",
      "The Allies had said that German workers ended the war"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Why did the Kapp Putsch fail?",
     "options": [
      "The army attacked the rebels and drove them out",
+     "A general strike stopped the city from working",
      "French troops marched in to protect Ebert",
-     "The rebels accepted posts in the government",
-     "A general strike stopped the city from working"
+     "The rebels accepted posts in the government"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What did the Kapp Putsch show about the army?",
     "options": [
+     "It would not fire on right-wing rebels",
      "It was ready to die for the Republic",
      "It was controlled by the Communist Party",
-     "It would not fire on right-wing rebels",
      "It was too weak to defend its own barracks"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What do the light sentences for right-wing killers show?",
     "options": [
      "Judges were afraid of the trade unions",
-     "Judges were often hostile to the Republic",
      "Judges were chosen by the Nazi Party",
-     "Judges had no power to send men to prison"
+     "Judges had no power to send men to prison",
+     "Judges were often hostile to the Republic"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Why did France and Belgium occupy the Ruhr in 1923?",
     "options": [
-     "Germany had fallen behind with reparations in goods",
      "Germany had begun to build up its army in the area",
      "Workers in the Ruhr had asked for their protection",
+     "Germany had fallen behind with reparations in goods",
      "The League had given them control of the coal mines"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What was passive resistance?",
     "options": [
      "Soldiers fired over the heads of the French troops",
+     "Workers in the Ruhr refused to work for the occupiers",
      "Shops in the Ruhr were made to accept French money",
-     "Farmers refused to send food to the cities",
-     "Workers in the Ruhr refused to work for the occupiers"
+     "Farmers refused to send food to the cities"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How did passive resistance make inflation worse?",
     "options": [
+     "The state printed money to pay workers who were on strike",
      "The state raised taxes so high that people stopped buying",
      "The banks refused to lend money to foreign companies",
-     "The state printed money to pay workers who were on strike",
      "The workers asked to be paid in gold instead of paper"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Who lost most from hyperinflation?",
     "options": [
      "People with large debts or mortgages",
-     "People with savings or fixed pensions",
      "Owners of land and factories",
-     "Traders with foreign money"
+     "Traders with foreign money",
+     "People with savings or fixed pensions"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Who gained from hyperinflation?",
     "options": [
-     "People who had borrowed a lot of money",
      "People who had lent money to the state",
      "People who lived on a fixed pension",
+     "People who had borrowed a lot of money",
      "People who had saved for their old age"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How did Stresemann end the crisis of 1923?",
     "options": [
      "He sent the army to drive the French out of the Ruhr",
+     "He ended passive resistance and brought in a new currency",
      "He refused to pay any more and left the League of Nations",
-     "He raised the wages of workers to match the rise in prices",
-     "He ended passive resistance and brought in a new currency"
+     "He raised the wages of workers to match the rise in prices"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Why did the Munich Putsch fail?",
     "options": [
+     "The Bavarian leaders and police did not support it",
      "The French army marched in from the Rhineland",
      "Hitler called it off before it had begun",
-     "The Bavarian leaders and police did not support it",
      "Workers in Munich held a general strike"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What did Hitler gain from his trial in 1924?",
     "options": [
      "A seat in the Reichstag and a place in the cabinet",
-     "Publicity across the country and a short sentence",
      "A pardon from the President and money from the state",
-     "Support from the army and the police in Bavaria"
+     "Support from the army and the police in Bavaria",
+     "Publicity across the country and a short sentence"
     ],
-    "answer": 1
+    "answer": 3
    }
   ],
   "red": [
    {
     "q": "Which is the best argument that the Republic was weak from birth?",
     "options": [
-     "It relied on an army and judges who did not believe in it",
      "It gave votes to women and a bill of rights to all",
      "It won over three-quarters of the votes in January 1919",
+     "It relied on an army and judges who did not believe in it",
      "It defeated all of the risings against it up to 1924"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which is the best evidence of early support for the Republic?",
     "options": [
      "The coalition parties lost their majority in the election of June 1920",
+     "The democratic parties won about 76 per cent of the vote in January 1919",
      "The army refused to take action against Kapp and his Freikorps in 1920",
-     "The law courts gave Hitler the lightest sentence that they could give",
-     "The democratic parties won about 76 per cent of the vote in January 1919"
+     "The law courts gave Hitler the lightest sentence that they could give"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How fair is it to say that the treaty doomed Weimar democracy?",
     "options": [
+     "It gave enemies a weapon, but the Republic survived its worst years",
      "It ruined Germany's economy for good, so that recovery never came",
      "It had no effect, as most Germans did not know what was in it",
-     "It gave enemies a weapon, but the Republic survived its worst years",
      "It helped democracy, as it united all parties behind the government"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which threat was more serious in the years 1919 to 1923?",
     "options": [
      "The left, which had friends in the army, courts and civil service",
-     "The right, which had friends in the army, courts and civil service",
      "The left, as it had come close to taking power in Berlin in 1920",
-     "The right, as it had won a majority in the Reichstag in 1920"
+     "The right, as it had won a majority in the Reichstag in 1920",
+     "The right, which had friends in the army, courts and civil service"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Was hyperinflation caused by reparations alone?",
     "options": [
-     "No, as the state had borrowed heavily for war and then printed money",
      "Yes, as prices had been stable from 1914 until the end of 1922",
      "No, as reparations were not demanded until after 1924",
+     "No, as the state had borrowed heavily for war and then printed money",
      "Yes, as the state had paid all of its other debts by 1919"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Why did the Republic survive 1923?",
     "options": [
      "Its enemies had joined together, but the Allies sent an army",
+     "Its enemies were divided, and Stresemann acted with firmness",
      "Its people had grown richer, so few wanted a change",
-     "Its President had given all of his powers to the army",
-     "Its enemies were divided, and Stresemann acted with firmness"
+     "Its President had given all of his powers to the army"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What was the most lasting effect of the 1923 crisis?",
     "options": [
+     "Many in the middle class lost trust in the Republic",
      "The Ruhr was lost to France for the next ten years",
      "The Communist Party was banned until 1933",
-     "Many in the middle class lost trust in the Republic",
      "The army took control of the government's budget"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How should the constitution of 1919 be judged?",
     "options": [
      "Undemocratic, as only men who owned property could vote",
-     "Democratic for its time, though it needed goodwill to work",
      "Badly flawed, as it gave the President no powers at all",
-     "Perfect, as its rules made extremist parties impossible"
+     "Perfect, as its rules made extremist parties impossible",
+     "Democratic for its time, though it needed goodwill to work"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "A nationalist newspaper of 1919 says \"Today German honour is carried to its grave\". What is it best evidence of?",
     "options": [
-     "How the right used the treaty to stir up anger",
      "How the treaty's money terms were worked out",
      "How the Allies saw the treaty's effects in Germany",
+     "How the right used the treaty to stir up anger",
      "How most socialist voters felt about the war"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which best explains Ebert's choice to use the Freikorps?",
     "options": [
      "He hoped to bring back the Kaiser as soon as he could",
+     "He feared a Russian-style revolution more than the old right",
      "He wanted to help the Spartacists to win the elections",
-     "He had no idea that the Freikorps opposed democracy",
-     "He feared a Russian-style revolution more than the old right"
+     "He had no idea that the Freikorps opposed democracy"
     ],
-    "answer": 3
+    "answer": 1
    }
   ]
  },
@@ -16808,201 +19862,201 @@ const HISTORY_AQA_ALEVEL_QUESTIONS = {
     "q": "Which plan of 1924 brought American loans to Germany?",
     "options": [
      "The Young Plan",
-     "The Dawes Plan",
      "The Schlieffen Plan",
-     "The Marshall Plan"
+     "The Marshall Plan",
+     "The Dawes Plan"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which organisation did Germany join in 1926?",
     "options": [
-     "The League of Nations",
      "The Triple Entente",
      "The Warsaw Pact",
+     "The League of Nations",
      "The European Union"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What was the Bauhaus?",
     "options": [
      "A private army of workers",
+     "A school of modern design",
      "A plan to cut reparations",
-     "A nightclub in Berlin",
-     "A school of modern design"
+     "A nightclub in Berlin"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Who became Chancellor in August 1923 and later Foreign Minister?",
     "options": [
+     "Gustav Stresemann",
      "Wolfgang Kapp",
      "Karl Liebknecht",
-     "Gustav Stresemann",
      "Paul von Hindenburg"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "In which treaties of 1925 did Germany accept its border with France?",
     "options": [
      "The Versailles treaties",
-     "The Locarno treaties",
      "The Rapallo treaties",
-     "The Dawes treaties"
+     "The Dawes treaties",
+     "The Locarno treaties"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which plan of 1929 cut the total of reparations?",
     "options": [
-     "The Young Plan",
      "The Dawes Plan",
      "The Schlieffen Plan",
+     "The Young Plan",
      "The Marshall Plan"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Who was elected President in 1925?",
     "options": [
      "Stresemann",
+     "Hindenburg",
      "Ebert",
-     "Ludendorff",
-     "Hindenburg"
+     "Ludendorff"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which country gave Germany most of its loans after 1924?",
     "options": [
+     "The USA",
      "Britain",
      "France",
-     "The USA",
      "The USSR"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "In which year did Stresemann die?",
     "options": [
      "1924",
-     "1929",
      "1926",
-     "1932"
+     "1932",
+     "1929"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Who made the film \"Metropolis\"?",
     "options": [
-     "Fritz Lang",
      "Otto Dix",
      "Walter Gropius",
+     "Fritz Lang",
      "Bertolt Brecht"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Who founded the Bauhaus?",
     "options": [
      "George Grosz",
+     "Walter Gropius",
      "Kurt Weill",
-     "Thomas Mann",
-     "Walter Gropius"
+     "Thomas Mann"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which 1928 pact said that war should not be used to settle disputes?",
     "options": [
+     "The Kellogg-Briand Pact",
      "The Treaty of Rapallo",
      "The Locarno Pact",
-     "The Kellogg-Briand Pact",
      "The Anti-Comintern Pact"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What was the Treaty of Berlin of 1926?",
     "options": [
      "A trade treaty with the United States",
-     "A treaty of friendship with the USSR",
      "A border treaty with France and Belgium",
-     "A naval treaty with Great Britain"
+     "A naval treaty with Great Britain",
+     "A treaty of friendship with the USSR"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What was \"New Objectivity\"?",
     "options": [
-     "Art that showed life as it really was",
      "Nazi rules about paintings",
      "A plan for cheap factory goods",
+     "Art that showed life as it really was",
      "A new way of teaching history"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which social benefit was brought in for workers in 1927?",
     "options": [
      "Free holidays",
+     "Unemployment insurance",
      "Paid maternity leave for all",
-     "Free housing for the poor",
-     "Unemployment insurance"
+     "Free housing for the poor"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Who was head of the Reichsbank after 1923?",
     "options": [
+     "Hjalmar Schacht",
      "Heinrich Brüning",
      "Alfred Hugenberg",
-     "Hjalmar Schacht",
      "Wilhelm Marx"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which right-wing party was the largest in the mid-1920s?",
     "options": [
      "The NSDAP",
-     "The DNVP",
      "The DVP",
-     "The BVP"
+     "The BVP",
+     "The DNVP"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Who wrote \"All Quiet on the Western Front\"?",
     "options": [
-     "Erich Maria Remarque",
      "Thomas Mann",
      "Bertolt Brecht",
+     "Erich Maria Remarque",
      "Ernst Jünger"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which party won most seats in the election of May 1928?",
     "options": [
      "The NSDAP",
+     "The SPD",
      "The Centre Party",
-     "The KPD",
-     "The SPD"
+     "The KPD"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Who led the \"Grand Coalition\" formed in 1928?",
     "options": [
+     "Hermann Müller",
      "Gustav Stresemann",
      "Franz von Papen",
-     "Hermann Müller",
      "Hans Luther"
     ],
-    "answer": 2
+    "answer": 0
    }
   ],
   "amber": [
@@ -17010,201 +20064,201 @@ const HISTORY_AQA_ALEVEL_QUESTIONS = {
     "q": "What did the Dawes Plan do?",
     "options": [
      "It ended reparations and gave Germany back its colonies",
-     "It spread payments out and brought in foreign loans",
      "It let Germany build a larger army in return for coal",
-     "It put French officials in charge of German industry"
+     "It put French officials in charge of German industry",
+     "It spread payments out and brought in foreign loans"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Why was the recovery after 1924 described as \"dancing on a volcano\"?",
     "options": [
-     "It depended on short-term loans that could be called back",
      "It was based on gold found in the hills of Bavaria",
      "It happened while the Ruhr was still under French control",
+     "It depended on short-term loans that could be called back",
      "It took place in a time of open civil war in the cities"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which part of the economy did badly even in the \"Golden\" years?",
     "options": [
      "Chemicals, as foreign firms took over the trade",
+     "Farming, as food prices fell and debts grew",
      "Steel, as the Ruhr stayed in French hands",
-     "Cars, as the state banned private owners",
-     "Farming, as food prices fell and debts grew"
+     "Cars, as the state banned private owners"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What does \"rationalisation\" of industry mean?",
     "options": [
+     "Using new machines and methods to raise output",
      "Giving each worker an equal share of the profits",
      "Moving factories into state ownership",
-     "Using new machines and methods to raise output",
      "Cutting the amount of food that workers could buy"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why did Germany sign the Locarno treaties?",
     "options": [
      "To accept its new borders with Poland for good",
-     "To win trust and get troops out of the Rhineland early",
      "To form an alliance with France against Britain",
-     "To get back Alsace-Lorraine by peaceful means"
+     "To get back Alsace-Lorraine by peaceful means",
+     "To win trust and get troops out of the Rhineland early"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What did Germany not accept at Locarno?",
     "options": [
-     "Its eastern borders as final",
      "Its western borders as final",
      "The demilitarised Rhineland",
+     "Its eastern borders as final",
      "Talks to settle disputes"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How did Germany's place in the world change in 1926?",
     "options": [
      "It left the League after a quarrel with Poland",
+     "It joined the League with a permanent seat on the Council",
      "It became the leader of a new pact with Italy",
-     "It took back control of its lost colonies in Africa",
-     "It joined the League with a permanent seat on the Council"
+     "It took back control of its lost colonies in Africa"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Why did nationalists attack Stresemann's foreign policy?",
     "options": [
+     "They said that he worked with the treaty instead of ending it",
      "They said that he had refused to pay any reparations at all",
      "They said that he had broken off all links with the West",
-     "They said that he worked with the treaty instead of ending it",
      "They said that he wanted to start another war too early"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why was the election of Hindenburg in 1925 a mixed sign?",
     "options": [
      "A communist led the Republic, but this won over some on the left",
-     "A monarchist led the Republic, but this won over some on the right",
      "A Nazi led the Republic, but he had promised to obey the law",
-     "A socialist led the Republic, but he had fought for the Kaiser"
+     "A socialist led the Republic, but he had fought for the Kaiser",
+     "A monarchist led the Republic, but this won over some on the right"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What was a sign of political weakness in the years 1924 to 1928?",
     "options": [
-     "There were several short-lived coalition governments",
      "There were armed risings in Berlin every single year",
      "The President ruled without the Reichstag throughout",
+     "There were several short-lived coalition governments",
      "The Nazis won over a hundred seats in each election"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What was a sign of political stability in these years?",
     "options": [
      "One party held a clear majority of seats",
+     "There were no major risings after 1923",
      "The KPD joined the government in 1925",
-     "All of the parties supported the constitution",
-     "There were no major risings after 1923"
+     "All of the parties supported the constitution"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Why did the Nazis do badly in the election of May 1928?",
     "options": [
+     "Better times meant that few people wanted extreme parties",
      "They had been banned from taking part by the courts",
      "Hitler was still in prison and could not lead them",
-     "Better times meant that few people wanted extreme parties",
      "They had split into two parties after the Putsch"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How did Hitler change Nazi tactics after 1924?",
     "options": [
      "He planned a second putsch in Berlin",
-     "He aimed to win power through elections",
      "He joined his party to the DNVP",
-     "He gave up on winning new members"
+     "He gave up on winning new members",
+     "He aimed to win power through elections"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How did life improve for many workers in the late 1920s?",
     "options": [
-     "Real wages rose and housing got better",
      "Hours were cut to 20 a week for all",
      "Food was given out free in the cities",
+     "Real wages rose and housing got better",
      "Taxes on workers were ended in 1925"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What was the \"new woman\" of the 1920s?",
     "options": [
      "A law that made women equal in marriage",
+     "An image of young, working, independent women",
      "A nationalist group for mothers of soldiers",
-     "A magazine for women on the land",
-     "An image of young, working, independent women"
+     "A magazine for women on the land"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How far did most women's lives really change?",
     "options": [
+     "Less than the image suggested, as pay was low and marriage expected",
      "More than the image suggested, as most became doctors and lawyers",
      "Not at all, as women could not vote or sit in the Reichstag",
-     "Less than the image suggested, as pay was low and marriage expected",
      "Completely, as women held half of the seats in the Reichstag"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why did many conservatives dislike Weimar culture?",
     "options": [
      "They thought that it was too old-fashioned",
-     "They saw it as immoral, foreign and un-German",
      "They felt that it praised the Kaiser too much",
-     "They thought that it was aimed only at farmers"
+     "They thought that it was aimed only at farmers",
+     "They saw it as immoral, foreign and un-German"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Why was Berlin important in Weimar culture?",
     "options": [
-     "It was the centre of theatre, clubs and film",
      "It was the only city that allowed cinemas",
      "It was the home of the largest farming shows",
+     "It was the centre of theatre, clubs and film",
      "It was the city where the constitution was written"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How were Jews treated in the Weimar Republic?",
     "options": [
      "They had no right to vote or hold office",
+     "They had equal rights but still met prejudice",
      "They were made to live in separate areas",
-     "They were forbidden to work as lawyers or doctors",
-     "They had equal rights but still met prejudice"
+     "They were forbidden to work as lawyers or doctors"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What did employers in the Ruhr do in the dispute of 1928?",
     "options": [
+     "Locked out about 250,000 steel workers",
      "Doubled the wages of all steel workers",
      "Asked the army to run the steelworks",
-     "Locked out about 250,000 steel workers",
      "Handed their factories to the unions"
     ],
-    "answer": 2
+    "answer": 0
    }
   ],
   "red": [
@@ -17212,101 +20266,101 @@ const HISTORY_AQA_ALEVEL_QUESTIONS = {
     "q": "Which best sums up the economy in the years 1924 to 1929?",
     "options": [
      "A complete return to pre-war wealth",
-     "Real growth on weak foundations",
      "A steady fall hidden by false figures",
-     "Strong farming but no industrial growth"
+     "Strong farming but no industrial growth",
+     "Real growth on weak foundations"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which evidence best challenges the idea of a \"Golden Age\"?",
     "options": [
-     "Unemployment never fell below about a million in these years",
      "Exports rose by about 40 per cent in the years 1925 to 1929",
      "The Nazis won only 2.6 per cent of the vote in May 1928",
+     "Unemployment never fell below about a million in these years",
      "Germany was given a permanent seat on the League's Council"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How successful was Stresemann as Foreign Minister?",
     "options": [
      "He ended all parts of the treaty before his death in 1929",
+     "He won trust and concessions, but key treaty terms stayed",
      "He won back the Polish Corridor by talks with Warsaw",
-     "He failed in all that he tried, as France refused to talk",
-     "He won trust and concessions, but key treaty terms stayed"
+     "He failed in all that he tried, as France refused to talk"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Was Stresemann a \"good European\" or a German nationalist?",
     "options": [
+     "Both: he used co-operation to serve German interests",
      "Neither: he took little interest in foreign affairs at all",
      "Only a nationalist: he refused to deal with France or Britain",
-     "Both: he used co-operation to serve German interests",
      "Only a European: he accepted all of the borders of 1919"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why does the end of the Grand Coalition in 1930 matter for judging the 1920s?",
     "options": [
      "It showed that the Nazis had already joined the government",
-     "It showed that parties still found it hard to compromise",
      "It showed that the constitution had been changed in 1928",
-     "It showed that Hindenburg had always ruled by decree"
+     "It showed that Hindenburg had always ruled by decree",
+     "It showed that parties still found it hard to compromise"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What links economic and foreign policy in these years?",
     "options": [
-     "Better relations brought loans, and loans brought recovery",
      "Better relations ended trade, so Germany grew its own food",
      "War with Poland raised output in the coal and steel industries",
+     "Better relations brought loans, and loans brought recovery",
      "Loans from Russia let Germany refuse all contact with the West"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which best explains the culture clash of the 1920s?",
     "options": [
      "Artists wanted censorship while the public wanted freedom",
+     "Freedom in the cities alarmed people who valued tradition",
      "The state had banned all modern art, which led to protests",
-     "People in the villages wanted more jazz clubs and cinemas",
-     "Freedom in the cities alarmed people who valued tradition"
+     "People in the villages wanted more jazz clubs and cinemas"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which statement best describes the Nazi Party in 1928?",
     "options": [
+     "Small in votes, but well organised and ready to grow",
      "Large in votes, but badly organised and out of money",
      "Banned by law, with all of its leaders still in prison",
-     "Small in votes, but well organised and ready to grow",
      "Part of the government, with two seats in the cabinet"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "A foreign banker wrote in 1928 \"Germany builds swimming baths with borrowed money\". What is he suggesting?",
     "options": [
      "Germany had become too rich to need any more foreign loans",
-     "Loans were being spent in ways that would not pay them back",
      "German towns had refused to spend money on public buildings",
-     "Loans were being used in secret to build up the armed forces"
+     "Loans were being used in secret to build up the armed forces",
+     "Loans were being spent in ways that would not pay them back"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What is the best overall judgement on Weimar in 1928?",
     "options": [
-     "More stable than in 1923, but not yet secure",
      "Less stable than in 1923, with revolt close at hand",
      "Fully secure, as all parties now accepted it",
+     "More stable than in 1923, but not yet secure",
      "On the edge of collapse, as the economy had failed"
     ],
-    "answer": 0
+    "answer": 2
    }
   ]
  },
@@ -17316,506 +20370,506 @@ const HISTORY_AQA_ALEVEL_QUESTIONS = {
    {
     "q": "What happened in New York in October 1929?",
     "options": [
+     "The Wall Street Crash",
      "The signing of the Young Plan",
      "A meeting of the League of Nations",
-     "The Wall Street Crash",
      "The first Nazi rally"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "About how many Germans were unemployed by early 1932?",
     "options": [
      "600,000",
-     "6 million",
      "1 million",
-     "16 million"
+     "16 million",
+     "6 million"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "On what date did Hitler become Chancellor?",
     "options": [
-     "30 January 1933",
      "9 November 1923",
      "27 February 1933",
+     "30 January 1933",
      "2 August 1934"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How many seats did the Nazis win in the Reichstag in May 1928?",
     "options": [
      "32",
+     "12",
      "107",
-     "230",
-     "12"
+     "230"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which party gained most from workers' anger in the Depression, apart from the Nazis?",
     "options": [
+     "The Communists",
      "The Centre Party",
      "The SPD",
-     "The Communists",
      "The German National Party"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Who beat Hitler in the election for president in 1932?",
     "options": [
      "Ernst Thälmann",
-     "Paul von Hindenburg",
      "Franz von Papen",
-     "Heinrich Brüning"
+     "Heinrich Brüning",
+     "Paul von Hindenburg"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Who was Chancellor just before Hitler?",
     "options": [
-     "Kurt von Schleicher",
      "Heinrich Brüning",
      "Gustav Stresemann",
+     "Kurt von Schleicher",
      "Friedrich Ebert"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which coalition fell in March 1930 over unemployment benefit?",
     "options": [
      "The Weimar Coalition",
+     "The Grand Coalition",
      "The Harzburg Front",
-     "The Cabinet of Barons",
-     "The Grand Coalition"
+     "The Cabinet of Barons"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Who became Chancellor in March 1930?",
     "options": [
+     "Heinrich Brüning",
      "Franz von Papen",
      "Hermann Müller",
-     "Heinrich Brüning",
      "Kurt von Schleicher"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What was Brüning's nickname?",
     "options": [
      "The Iron Chancellor",
-     "The Hunger Chancellor",
      "The Red Baron",
-     "The Old Fox"
+     "The Old Fox",
+     "The Hunger Chancellor"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How many seats did the Nazis win in September 1930?",
     "options": [
-     "107",
      "12",
      "230",
+     "107",
      "288"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How many seats did the Nazis win in July 1932?",
     "options": [
      "107",
+     "230",
      "196",
-     "12",
-     "230"
+     "12"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which Chancellor led the \"Cabinet of Barons\"?",
     "options": [
+     "Franz von Papen",
      "Heinrich Brüning",
      "Kurt von Schleicher",
-     "Franz von Papen",
      "Adolf Hitler"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What was the Harzburg Front of October 1931?",
     "options": [
      "An alliance of the SPD and trade unions",
-     "An alliance of Nazis and other nationalists",
      "A plan to defend the border with Poland",
-     "A communist group that fought the SA"
+     "A communist group that fought the SA",
+     "An alliance of Nazis and other nationalists"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Who ran Nazi propaganda from 1930?",
     "options": [
-     "Joseph Goebbels",
      "Heinrich Himmler",
      "Ernst Röhm",
+     "Joseph Goebbels",
      "Gregor Strasser"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Who led the German Communist Party (KPD)?",
     "options": [
      "Rosa Luxemburg",
+     "Ernst Thälmann",
      "Otto Wels",
-     "Karl Liebknecht",
-     "Ernst Thälmann"
+     "Karl Liebknecht"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which government did Papen remove in July 1932?",
     "options": [
+     "The SPD-led government of Prussia",
      "The Centre-led government of Bavaria",
      "The Nazi-led government of Saxony",
-     "The SPD-led government of Prussia",
      "The KPD-led government of Berlin"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which Nazi did Schleicher try to win over in December 1932?",
     "options": [
      "Hermann Göring",
-     "Gregor Strasser",
      "Rudolf Hess",
-     "Wilhelm Frick"
+     "Wilhelm Frick",
+     "Gregor Strasser"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which post did Papen take in Hitler's first cabinet?",
     "options": [
-     "Vice-Chancellor",
      "Foreign Minister",
      "Minister of War",
+     "Vice-Chancellor",
      "President"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which paper group did Alfred Hugenberg own?",
     "options": [
      "The main socialist newspaper in Berlin",
+     "A large nationalist press and film business",
      "A chain of Catholic weekly papers",
-     "The official paper of the Nazi Party",
-     "A large nationalist press and film business"
+     "The official paper of the Nazi Party"
     ],
-    "answer": 3
+    "answer": 1
    }
   ],
   "amber": [
    {
     "q": "Why did the Wall Street Crash hit Germany so hard?",
     "options": [
+     "American banks called back their short-term loans",
      "Germany had bought most of the shares in New York",
      "The mark was replaced by the dollar in all shops",
-     "American banks called back their short-term loans",
      "Germany had stopped trading with other countries"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why did the Grand Coalition fall apart in 1930?",
     "options": [
      "The Nazis had won enough seats to block all new laws",
-     "The SPD and DVP could not agree on unemployment insurance",
      "The Centre Party wanted to end reparations by force",
-     "The KPD walked out after a quarrel about the army"
+     "The KPD walked out after a quarrel about the army",
+     "The SPD and DVP could not agree on unemployment insurance"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How did government change after March 1930?",
     "options": [
-     "Chancellors relied on the President's decrees, not the Reichstag",
      "Chancellors relied on the Reichstag, not the President's decrees",
      "The states took over most of the powers of the government",
+     "Chancellors relied on the President's decrees, not the Reichstag",
      "The army took over the government and closed the Reichstag"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What did Brüning do about the Depression?",
     "options": [
      "He borrowed money for public works",
+     "He cut spending and raised taxes",
      "He printed money to pay for benefits",
-     "He cut taxes and raised state wages",
-     "He cut spending and raised taxes"
+     "He cut taxes and raised state wages"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Why did Brüning keep to such harsh policies?",
     "options": [
+     "He feared inflation and wanted to end reparations",
      "He wanted workers to vote for the Communists",
      "He had been ordered to do so by the Reichstag",
-     "He feared inflation and wanted to end reparations",
      "He hoped to raise wages in the public services"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why did Hindenburg dismiss Brüning in May 1932?",
     "options": [
      "He disliked the plan to bring the Nazis into the government",
-     "He disliked the plan to give bankrupt estates to the unemployed",
      "He thought that Brüning had been too kind to the communists",
-     "He was angry that Brüning had refused to use Article 48"
+     "He was angry that Brüning had refused to use Article 48",
+     "He disliked the plan to give bankrupt estates to the unemployed"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Why did many middle-class voters turn to the Nazis?",
     "options": [
-     "They feared losing their status and feared communism",
      "They hoped that the Nazis would raise taxes on savings",
      "They wanted the unions to have more power in the state",
+     "They feared losing their status and feared communism",
      "They had always voted for the most extreme party"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which group was least likely to vote Nazi?",
     "options": [
      "Protestant farmers in the north",
+     "Catholics who supported the Centre Party",
      "Shopkeepers in small towns",
-     "People who had not voted before",
-     "Catholics who supported the Centre Party"
+     "People who had not voted before"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What did Goebbels do that was new in German elections?",
     "options": [
+     "Used aeroplanes, film and mass rallies together",
      "Sent the same single leaflet to every home",
      "Refused to hold meetings outside of Berlin",
-     "Used aeroplanes, film and mass rallies together",
      "Let each speaker choose the party's policies"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What was the role of the SA in the rise of the Nazis?",
     "options": [
      "It wrote policy papers and advised members of the Reichstag",
-     "It showed strength, broke up meetings and fought communists",
      "It raised money from rich industrialists and foreign banks",
-     "It trained Nazi members to work as teachers and judges"
+     "It trained Nazi members to work as teachers and judges",
+     "It showed strength, broke up meetings and fought communists"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How did the Nazis appeal to so many groups?",
     "options": [
-     "They made different promises to different people",
      "They promised higher taxes to pay for schools",
      "They promised to keep the Weimar constitution",
+     "They made different promises to different people",
      "They copied the policies of the Social Democrats"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Why did the left fail to stop Hitler?",
     "options": [
      "The KPD and SPD had joined the Nazis",
+     "The KPD and SPD fought each other",
      "The KPD had been banned since 1923",
-     "The SPD had no voters left by 1930",
-     "The KPD and SPD fought each other"
+     "The SPD had no voters left by 1930"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What did the KPD call the Social Democrats?",
     "options": [
+     "Social fascists",
      "Fellow comrades",
      "Red patriots",
-     "Social fascists",
      "Red traders"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What happened to the Nazi vote in November 1932?",
     "options": [
      "It rose, and the party won a majority",
-     "It fell, and the party lost 34 seats",
      "It stayed the same as it was in July",
-     "It fell to the level of May 1928"
+     "It fell to the level of May 1928",
+     "It fell, and the party lost 34 seats"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Why did Hitler refuse to be Vice-Chancellor in August 1932?",
     "options": [
-     "He wanted the post of Chancellor or nothing",
      "He was too ill to take on a government post",
      "He had promised to retire if he lost votes",
+     "He wanted the post of Chancellor or nothing",
      "He wanted to be President before anything else"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Why did Schleicher fail as Chancellor?",
     "options": [
      "He lost the support of the army after a mutiny",
+     "He could not split the Nazis or win a majority",
      "He tried to bring back the Kaiser from exile",
-     "He refused to meet any of the party leaders",
-     "He could not split the Nazis or win a majority"
+     "He refused to meet any of the party leaders"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Why did Papen want Hitler as Chancellor?",
     "options": [
+     "He wanted revenge on Schleicher and thought he could control Hitler",
      "He had joined the Nazi Party and believed in all of its ideas",
      "He thought that Hitler would bring the Communists into the cabinet",
-     "He wanted revenge on Schleicher and thought he could control Hitler",
      "He had been told to do so by the leaders of France and Britain"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How many Nazis were in the cabinet of January 1933?",
     "options": [
      "Eight, including Hitler",
-     "Three, including Hitler",
      "Eleven, all of them Nazis",
-     "One, as only Hitler joined"
+     "One, as only Hitler joined",
+     "Three, including Hitler"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What part did Hugenberg play in Hitler's rise?",
     "options": [
-     "He gave him publicity and shared a platform with him",
      "He led the police force that broke up the Nazi rallies",
      "He warned Hindenburg not to give Hitler any power",
+     "He gave him publicity and shared a platform with him",
      "He gave up his newspapers so that Goebbels could run them"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How did unemployment help the communists as well as the Nazis?",
     "options": [
      "The KPD won control of the government of Prussia in 1932",
+     "The KPD vote rose to about 17 per cent in November 1932",
      "The KPD had more seats than the Nazis from 1930 onwards",
-     "The KPD's leader was elected President of the Republic",
-     "The KPD vote rose to about 17 per cent in November 1932"
+     "The KPD's leader was elected President of the Republic"
     ],
-    "answer": 3
+    "answer": 1
    }
   ],
   "red": [
    {
     "q": "Which statement about Hitler's appointment is best supported?",
     "options": [
+     "He was given power by a small group when his vote was falling",
      "He was elected with a majority of the votes of the German people",
      "He took power by force after a march by the SA on Berlin",
-     "He was given power by a small group when his vote was falling",
      "He was chosen by the Reichstag in a free and open vote"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "When did parliamentary democracy really end?",
     "options": [
      "In 1928, when the Grand Coalition was formed",
-     "In 1930, when rule by decree became normal",
      "In 1925, when Hindenburg became President",
-     "In 1932, when Hitler lost the presidential vote"
+     "In 1932, when Hitler lost the presidential vote",
+     "In 1930, when rule by decree became normal"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which is the best argument that the Depression was the key factor?",
     "options": [
-     "Nazi votes rose and fell with the level of the crisis",
      "Nazi ideas had changed completely between 1928 and 1930",
      "Nazi leaders had better posters than any other party",
+     "Nazi votes rose and fell with the level of the crisis",
      "Nazi voters were nearly all people without a job"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which fact challenges the view that the unemployed put Hitler in power?",
     "options": [
      "Unemployment had been solved by the start of 1932",
+     "Jobless workers were more likely to vote for the KPD",
      "People without a job had lost their right to vote",
-     "Nazi support was strongest in the largest industrial cities",
-     "Jobless workers were more likely to vote for the KPD"
+     "Nazi support was strongest in the largest industrial cities"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What does the Nazi vote in July 1932 show?",
     "options": [
+     "They were the largest party, but over 60 per cent did not vote for them",
      "They had won most of the votes, but were kept out by the President",
      "They were still a small party, but had won over all of the farmers",
-     "They were the largest party, but over 60 per cent did not vote for them",
      "They had won over the Catholics, but had lost the Protestant vote"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why did Papen's removal of the Prussian government matter?",
     "options": [
      "It gave the Communists control of the largest police force",
-     "It weakened the strongest defender of democracy left in Germany",
      "It led to a general strike that brought down his cabinet",
-     "It broke the link between Hindenburg and the old elites"
+     "It broke the link between Hindenburg and the old elites",
+     "It weakened the strongest defender of democracy left in Germany"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which is the best explanation of the elites' actions in January 1933?",
     "options": [
-     "They wanted Nazi voters to support their own kind of rule",
      "They wanted to protect the constitution against the army",
      "They wanted to stop the SPD from winning the next election",
+     "They wanted Nazi voters to support their own kind of rule",
      "They wanted to pay back the loans that Hitler had given them"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How important was Hitler himself?",
     "options": [
      "He mattered little, as others wrote and gave all his speeches",
+     "He gave the party unity and appeal, but needed the crisis",
      "He was the only cause, as conditions in Germany were normal",
-     "He mattered only after 1933, as few had heard of him before",
-     "He gave the party unity and appeal, but needed the crisis"
+     "He mattered only after 1933, as few had heard of him before"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "A Nazi poster of 1932 reads \"Our last hope: Hitler\". What does it tell an historian?",
     "options": [
+     "How the party used despair to win votes",
      "How the party planned to end unemployment",
      "How many of the jobless had joined the party",
-     "How the party used despair to win votes",
      "How the government viewed the Nazi threat"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which best sums up the collapse of the Republic?",
     "options": [
      "A well-planned Nazi revolution that no one could have stopped",
-     "Economic crisis, weak support for democracy and elite intrigue combined",
      "The unavoidable result of the Treaty of Versailles alone",
-     "The choice of most Germans in a free vote in January 1933"
+     "The choice of most Germans in a free vote in January 1933",
+     "Economic crisis, weak support for democracy and elite intrigue combined"
     ],
-    "answer": 1
+    "answer": 3
    }
   ]
  },
@@ -17826,201 +20880,201 @@ const HISTORY_AQA_ALEVEL_QUESTIONS = {
     "q": "Which building burned down on 27 February 1933?",
     "options": [
      "The Bauhaus",
+     "The Reichstag",
      "The Chancellery",
-     "The Munich beer hall",
-     "The Reichstag"
+     "The Munich beer hall"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Who was found guilty of starting the Reichstag Fire?",
     "options": [
+     "Marinus van der Lubbe",
      "Ernst Thälmann",
      "Ernst Röhm",
-     "Marinus van der Lubbe",
      "Joseph Goebbels"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What did the Enabling Act allow Hitler to do?",
     "options": [
      "Change the borders of Germany",
-     "Make laws without the Reichstag",
      "Take command of the French army",
-     "End all reparations payments"
+     "End all reparations payments",
+     "Make laws without the Reichstag"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What replaced trade unions?",
     "options": [
-     "The German Labour Front",
      "The Hitler Youth",
      "The Gestapo",
+     "The German Labour Front",
      "The Reich Church"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "In which year was the Night of the Long Knives?",
     "options": [
      "1932",
+     "1934",
      "1936",
-     "1938",
-     "1934"
+     "1938"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "When did Hindenburg die?",
     "options": [
+     "August 1934",
      "January 1933",
      "March 1933",
-     "August 1934",
      "June 1934"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Who was in charge of Nazi propaganda?",
     "options": [
      "Ernst Röhm",
-     "Joseph Goebbels",
      "Franz von Papen",
-     "Alfred Hugenberg"
+     "Alfred Hugenberg",
+     "Joseph Goebbels"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What was the agreement of 1933 between Hitler and the Pope called?",
     "options": [
-     "The Concordat",
      "The Locarno treaty",
      "The Enabling Act",
+     "The Concordat",
      "The Dawes Plan"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which pastor set up the Confessing Church?",
     "options": [
      "Ludwig Müller",
+     "Martin Niemöller",
      "Claus von Stauffenberg",
-     "Albert Speer",
-     "Martin Niemöller"
+     "Albert Speer"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What was the Gestapo?",
     "options": [
+     "The secret police",
      "The Nazi youth movement",
      "The state church",
-     "The secret police",
      "The Nazi trade union"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What was autarky?",
     "options": [
      "Making Germany a democracy",
-     "Making Germany self-sufficient",
      "Buying more goods from abroad",
-     "Sharing land between farmers"
+     "Sharing land between farmers",
+     "Making Germany self-sufficient"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which organisation arranged cheap holidays and trips for workers?",
     "options": [
-     "Strength through Joy",
      "The White Rose",
      "The Confessing Church",
+     "Strength through Joy",
      "The SA"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Who took charge of the Four Year Plan in 1936?",
     "options": [
      "Hjalmar Schacht",
+     "Hermann Göring",
      "Martin Niemöller",
-     "Heinrich Himmler",
-     "Hermann Göring"
+     "Heinrich Himmler"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which election followed the Reichstag Fire?",
     "options": [
+     "March 1933",
      "November 1932",
      "July 1934",
-     "March 1933",
      "September 1930"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Where was the first main concentration camp opened in 1933?",
     "options": [
      "Auschwitz",
-     "Dachau",
      "Belsen",
-     "Treblinka"
+     "Treblinka",
+     "Dachau"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does Gleichschaltung mean?",
     "options": [
-     "Bringing all areas of life under Nazi control",
      "Building up the army in secret",
      "Sharing land with German farmers",
+     "Bringing all areas of life under Nazi control",
      "Living space in the east"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What was the New Plan of 1934?",
     "options": [
      "Göring's plan to make synthetic oil",
+     "Schacht's system to control imports and trade",
      "Goebbels's plan for a national film studio",
-     "Hitler's plan to join Austria to Germany",
-     "Schacht's system to control imports and trade"
+     "Hitler's plan to join Austria to Germany"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What was the Volksgerichtshof, or People's Court?",
     "options": [
+     "A court that tried people for treason",
      "A meeting place for local farmers",
      "A court that settled wage disputes",
-     "A court that tried people for treason",
      "A council chosen by Nazi voters"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Who was in charge of the German Labour Front?",
     "options": [
      "Hjalmar Schacht",
-     "Robert Ley",
      "Heinrich Himmler",
-     "Bernhard Rust"
+     "Bernhard Rust",
+     "Robert Ley"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which Catholic letter, read in churches in 1937, criticised the Nazis?",
     "options": [
-     "With Burning Concern",
      "The Great Falsehood",
      "Peace on Earth",
+     "With Burning Concern",
      "The Barmen Declaration"
     ],
-    "answer": 0
+    "answer": 2
    }
   ],
   "amber": [
@@ -18028,201 +21082,201 @@ const HISTORY_AQA_ALEVEL_QUESTIONS = {
     "q": "How did the Reichstag Fire help Hitler?",
     "options": [
      "It gave him a reason to end the war guilt payments",
+     "It gave him a reason to suspend civil rights by decree",
      "It let him close all of the churches in the capital",
-     "It let him take over as President of the Republic",
-     "It gave him a reason to suspend civil rights by decree"
+     "It let him take over as President of the Republic"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How did Hitler get the Enabling Act passed?",
     "options": [
+     "He banned the KPD and won over the Centre Party with promises",
      "He waited until the Nazis had won two-thirds of the seats",
      "He asked the people to accept it in a national vote",
-     "He banned the KPD and won over the Centre Party with promises",
      "He let the SPD write most of the wording of the law"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which party voted against the Enabling Act?",
     "options": [
      "The DNVP",
-     "The SPD",
      "The Centre Party",
-     "The BVP"
+     "The BVP",
+     "The SPD"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What did the law of July 1933 say about parties?",
     "options": [
-     "The Nazi Party was the only legal party",
      "Parties could exist if they did not campaign",
      "Parties had to share seats in equal numbers",
+     "The Nazi Party was the only legal party",
      "Catholic parties could go on as before"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Why did Hitler act against the SA in 1934?",
     "options": [
      "Its members had begun to join the Communist Party in large numbers",
+     "Its wish for a \"second revolution\" alarmed the army and business",
      "It had refused to fight against the unions and the socialists",
-     "It had lost most of its members, so it was no longer of any use",
-     "Its wish for a \"second revolution\" alarmed the army and business"
+     "It had lost most of its members, so it was no longer of any use"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What did Hitler gain from the Night of the Long Knives?",
     "options": [
+     "The support of the army and the end of a rival",
      "The support of the unions and an end to strikes",
      "The support of the churches and a new treaty",
-     "The support of the army and the end of a rival",
      "The support of the SA and a larger bodyguard"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why was the oath of August 1934 so important?",
     "options": [
      "Judges swore to protect the constitution",
-     "Soldiers swore loyalty to Hitler himself",
      "Workers swore never to go on strike again",
-     "Priests swore to stay out of politics"
+     "Priests swore to stay out of politics",
+     "Soldiers swore loyalty to Hitler himself"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does \"working towards the Führer\" mean?",
     "options": [
-     "Officials tried to guess and carry out Hitler's wishes",
      "Officials were given clear written orders for each task",
      "Workers gave a day's pay each month to the Nazi Party",
+     "Officials tried to guess and carry out Hitler's wishes",
      "Schools made pupils write letters to thank Hitler"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Why do some historians describe Nazi government as chaotic?",
     "options": [
      "Hitler wrote so many orders that no one could read them",
+     "Party and state bodies had the same tasks and competed",
      "The Reichstag still met daily and blocked new laws",
-     "The states kept the power to refuse any law from Berlin",
-     "Party and state bodies had the same tasks and competed"
+     "The states kept the power to refuse any law from Berlin"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How did the Gestapo manage with so few officers?",
     "options": [
+     "It relied on reports from ordinary people",
      "It had cameras in most German homes",
      "It used the army to arrest suspects",
-     "It relied on reports from ordinary people",
      "It employed one person in every five"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why did the churches rarely oppose the regime as a whole?",
     "options": [
      "They agreed with every part of Nazi teaching",
-     "They wanted to protect their own organisations",
      "They had been closed by law in the year 1933",
-     "They were run by the Ministry of Propaganda"
+     "They were run by the Ministry of Propaganda",
+     "They wanted to protect their own organisations"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What did Martin Niemöller do?",
     "options": [
-     "He helped to lead Protestants who rejected Nazi control",
      "He led the German Christians and became Reich Bishop",
      "He signed the agreement with the Pope in July 1933",
+     "He helped to lead Protestants who rejected Nazi control",
      "He ran the Faith Movement for pagan worship"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How did unemployment fall so quickly after 1933?",
     "options": [
      "Large loans from America and the end of tariffs on foreign trade",
+     "Public works, rearmament and leaving some people off the count",
      "Higher wages, which led people to buy more goods made abroad",
-     "The return of the lost lands, which had many empty factories",
-     "Public works, rearmament and leaving some people off the count"
+     "The return of the lost lands, which had many empty factories"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Why did Schacht and Göring disagree in 1936?",
     "options": [
+     "Schacht wanted to slow rearmament to protect the economy",
      "Schacht wanted to speed up rearmament and ignore the cost",
      "Göring wanted to spend more on homes and consumer goods",
-     "Schacht wanted to slow rearmament to protect the economy",
      "Göring wanted to cut the size of the air force"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What was the aim of the Four-Year Plan?",
     "options": [
      "To make consumer goods cheap for all homes",
-     "To make the army and economy ready for war",
      "To repay all foreign loans within four years",
-     "To give each farmer enough land to live on"
+     "To give each farmer enough land to live on",
+     "To make the army and economy ready for war"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How far did the Four-Year Plan make Germany self-sufficient?",
     "options": [
-     "Not fully: it still imported about a third of its raw materials",
      "Fully: it imported no raw materials at all by the year 1938",
      "Hardly at all: imports had doubled in all goods since 1936",
+     "Not fully: it still imported about a third of its raw materials",
      "Almost fully: only food and coal still came from abroad"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How did real wages change for most workers by 1938?",
     "options": [
      "They doubled, as unions had won better pay for all their members",
+     "They rose little, though people had more work and longer hours",
      "They fell to half of their level in the worst year of the slump",
-     "They were replaced by food cards and free housing for workers",
-     "They rose little, though people had more work and longer hours"
+     "They were replaced by food cards and free housing for workers"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What did Strength through Joy offer?",
     "options": [
+     "Cheap trips, sport and theatre",
      "Free land in the countryside",
      "Higher pay for hard work",
-     "Cheap trips, sport and theatre",
      "Training as army officers"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How was the press controlled?",
     "options": [
      "All newspapers were closed except for one",
-     "Editors were told each day what to print",
      "Papers could print only local news and sport",
-     "Only foreign papers were allowed to be sold"
+     "Only foreign papers were allowed to be sold",
+     "Editors were told each day what to print"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What did the Reich Food Estate do?",
     "options": [
-     "Controlled farm prices and production",
      "Gave free meals to schools in cities",
      "Bought food from abroad for the army",
+     "Controlled farm prices and production",
      "Shared out large estates among peasants"
     ],
-    "answer": 0
+    "answer": 2
    }
   ],
   "red": [
@@ -18230,101 +21284,101 @@ const HISTORY_AQA_ALEVEL_QUESTIONS = {
     "q": "How legal was the Nazi takeover of 1933?",
     "options": [
      "It broke no rules, as it was supported by all of the parties",
+     "It used legal forms, backed by violence and threats",
      "It ignored the law, as Hitler had begun with a military coup",
-     "It was fully legal, as the constitution had been abolished in 1932",
-     "It used legal forms, backed by violence and threats"
+     "It was fully legal, as the constitution had been abolished in 1932"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which event did most to complete Hitler's power?",
     "options": [
+     "The merging of the posts of President and Chancellor in August 1934",
      "The setting up of the Ministry of Propaganda in March 1933",
      "The signing of the Concordat with the Catholic Church in July 1933",
-     "The merging of the posts of President and Chancellor in August 1934",
      "The burning of books by students in May 1933"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which argument best supports the \"weak dictator\" view?",
     "options": [
      "Hitler set the main aims of foreign and racial policy",
-     "Hitler avoided decisions and let his followers compete",
      "Hitler could remove any minister at any time he wished",
-     "Hitler was the only leader to whom the army swore loyalty"
+     "Hitler was the only leader to whom the army swore loyalty",
+     "Hitler avoided decisions and let his followers compete"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which argument best supports the \"strong dictator\" view?",
     "options": [
-     "Nothing of importance happened against his known wishes",
      "Party and state offices often did the same work twice",
      "He rarely held meetings of the cabinet after 1937",
+     "Nothing of importance happened against his known wishes",
      "Local party leaders ran their areas as they pleased"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which mattered more in keeping control, terror or consent?",
     "options": [
      "Terror alone: almost every family had a member in a camp",
+     "Both: terror for enemies, benefits and pride for the majority",
      "Consent alone: there was no need for police or prisons",
-     "Neither: most Germans openly opposed the regime",
-     "Both: terror for enemies, benefits and pride for the majority"
+     "Neither: most Germans openly opposed the regime"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which is the best evidence of limits to Nazi control?",
     "options": [
+     "Catholics in Oldenburg forced local Nazis to give back crucifixes",
      "Over 90 per cent voted for Hitler in the vote of August 1934",
      "Youth groups that were not Nazi had been banned by 1936",
-     "Catholics in Oldenburg forced local Nazis to give back crucifixes",
      "Judges had to join a Nazi organisation to keep their posts"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How should the 99 per cent vote of March 1936 be used by an historian?",
     "options": [
      "As proof that nearly all Germans supported Hitler",
-     "With care, as there was pressure and no real choice",
      "As worthless, as no one took part in the vote at all",
-     "As proof that the count was free and checked abroad"
+     "As proof that the count was free and checked abroad",
+     "With care, as there was pressure and no real choice"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which best judges Nazi economic policy up to 1939?",
     "options": [
-     "It ended mass unemployment but was driven by plans for war",
      "It gave the highest living standards in Europe to all workers",
      "It failed to reduce unemployment but made farming very rich",
+     "It ended mass unemployment but was driven by plans for war",
      "It was a free market in which the state played no part"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What was the main reason for the lack of effective opposition?",
     "options": [
      "Lack of any people who disliked the regime after 1934",
+     "Fear, division and the appeal of the regime's successes",
      "Laws that made it a duty to vote in free elections",
-     "The support that the Allies gave to Hitler's government",
-     "Fear, division and the appeal of the regime's successes"
+     "The support that the Allies gave to Hitler's government"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Why were the army leaders willing to support Hitler in 1934?",
     "options": [
+     "They wanted rearmament and the SA kept in its place",
      "They wanted to bring back the Weimar constitution",
      "They were afraid that he would close the SS and Gestapo",
-     "They wanted rearmament and the SA kept in its place",
      "They had been promised seats in the Reichstag"
     ],
-    "answer": 2
+    "answer": 0
    }
   ]
  },
@@ -18334,506 +21388,506 @@ const HISTORY_AQA_ALEVEL_QUESTIONS = {
    {
     "q": "What were the \"three Ks\" for women?",
     "options": [
-     "Children, kitchen, church",
      "Culture, king, country",
      "Cooking, cleaning, cash",
+     "Children, kitchen, church",
      "Camps, clubs, classes"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What was awarded to mothers of large families?",
     "options": [
      "The Iron Cross",
+     "The Mother's Cross",
      "The Labour Medal",
-     "The Führer's Ring",
-     "The Mother's Cross"
+     "The Führer's Ring"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which group did boys aged 14 to 18 join?",
     "options": [
+     "The Hitler Youth",
      "The Edelweiss Pirates",
      "The League of German Maidens",
-     "The Hitler Youth",
      "The SS"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which group did girls aged 14 to 18 join?",
     "options": [
      "The Swing Youth",
-     "The League of German Maidens",
      "The White Rose",
-     "The Labour Front"
+     "The Labour Front",
+     "The League of German Maidens"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which school subject was changed to teach ideas about race?",
     "options": [
-     "Biology",
      "Music",
      "Cookery",
+     "Biology",
      "Swimming"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What did the Nuremberg Laws of 1935 do?",
     "options": [
      "Ended the Hitler Youth",
+     "Took German citizenship from Jews",
      "Gave Jews the right to vote",
-     "Made all Germans join a church",
-     "Took German citizenship from Jews"
+     "Made all Germans join a church"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What happened on Kristallnacht in November 1938?",
     "options": [
+     "Jewish shops and synagogues were attacked",
      "The Reichstag was burned down",
      "A bomb exploded in Hitler's headquarters",
-     "Jewish shops and synagogues were attacked",
      "Berlin was bombed for the first time"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What did the Nazis call people whom they thought were inferior?",
     "options": [
      "Herrenvolk",
-     "Untermenschen",
      "Gauleiter",
-     "Lebensborn"
+     "Lebensborn",
+     "Untermenschen"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What did Jews have to wear or carry from 1938 to 1939?",
     "options": [
-     "An identity card stamped with a \"J\"",
      "A blue armband with a number",
      "A badge given by the Labour Front",
+     "An identity card stamped with a \"J\"",
      "A copy of the Nuremberg Laws"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What was the Lebensborn programme meant to do?",
     "options": [
      "Train boys to become army officers",
+     "Increase the number of \"Aryan\" babies",
      "Find new jobs for women who were teachers",
-     "Help farmers to grow more food",
-     "Increase the number of \"Aryan\" babies"
+     "Help farmers to grow more food"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What did the boycott of 1 April 1933 target?",
     "options": [
+     "Jewish shops and businesses",
      "Foreign newspapers",
      "Catholic schools",
-     "Jewish shops and businesses",
      "Trade union banks"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What was eugenics?",
     "options": [
      "The idea that all races have the same rights and abilities",
-     "The idea of improving a population by controlling who has children",
      "The study of how plants and animals change over long periods",
-     "The belief that religion should guide the law of the state"
+     "The belief that religion should guide the law of the state",
+     "The idea of improving a population by controlling who has children"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What did the sterilisation law of July 1933 allow?",
     "options": [
-     "People with certain illnesses to be sterilised by force",
      "Women to choose to have fewer children",
      "Doctors to refuse to treat Jewish patients",
+     "People with certain illnesses to be sterilised by force",
      "Families to ask for help with adoption"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What was \"Aryanisation\"?",
     "options": [
      "Teaching German to people in Austria",
+     "Taking over Jewish businesses and property",
      "Marrying members of the SS to farmers",
-     "Changing the names of German streets",
-     "Taking over Jewish businesses and property"
+     "Changing the names of German streets"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What does Anschluss mean?",
     "options": [
+     "The union of Germany and Austria in 1938",
      "The attack on Jewish property in 1938",
      "The occupation of the Rhineland in 1936",
-     "The union of Germany and Austria in 1938",
      "The agreement about the Sudetenland in 1938"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What was the T4 programme?",
     "options": [
      "The plan to build tanks and aircraft",
-     "The secret killing of disabled people",
      "The transport of children to the country",
-     "The training of teachers in Nazi ideas"
+     "The training of teachers in Nazi ideas",
+     "The secret killing of disabled people"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What were the Einsatzgruppen?",
     "options": [
-     "SS killing squads",
      "Youth work camps",
      "Radio propaganda units",
+     "SS killing squads",
      "Army supply teams"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What was a ghetto in occupied Poland?",
     "options": [
      "A camp for captured Soviet soldiers",
+     "A closed area where Jews were forced to live",
      "A farm run by the SS for German settlers",
-     "A factory town built by the army",
-     "A closed area where Jews were forced to live"
+     "A factory town built by the army"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which Nazi office, set up in 1939, tried to speed up Jewish emigration?",
     "options": [
+     "The Reich Central Office for Jewish Emigration",
      "The Reich Labour Service",
      "The Reich Chamber of Culture",
-     "The Reich Central Office for Jewish Emigration",
      "The Reich Food Estate"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Who was the leader of the Hitler Youth from 1933?",
     "options": [
      "Bernhard Rust",
-     "Baldur von Schirach",
      "Robert Ley",
-     "Julius Streicher"
+     "Julius Streicher",
+     "Baldur von Schirach"
     ],
-    "answer": 1
+    "answer": 3
    }
   ],
   "amber": [
    {
     "q": "What did the Nazis mean by the Volksgemeinschaft?",
     "options": [
-     "A national community that shut out \"racial enemies\"",
      "A community of all people who lived in Germany",
      "A union of European states under one president",
+     "A national community that shut out \"racial enemies\"",
      "A group of villages that shared land and tools"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What was Social Darwinism?",
     "options": [
      "The idea that society improves when all people co-operate",
+     "The false idea that races compete and the strongest should win",
      "The theory that all people come from the same ancestors",
-     "The belief that the weak should be protected by law",
-     "The false idea that races compete and the strongest should win"
+     "The belief that the weak should be protected by law"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Why did the regime act against people it called \"asocial\"?",
     "options": [
+     "It said that they were useless to the national community",
      "It said that they were spies who worked for France",
      "It feared that they would win seats in the Reichstag",
-     "It said that they were useless to the national community",
      "It wanted to give their homes to Jewish families"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How did the Nazis treat Roma and Sinti people?",
     "options": [
      "They were given land in the east in return for service in the army",
-     "They were classed as racially inferior, held in camps and later murdered",
      "They were left alone, as they were thought to be of German origin",
-     "They were made to join the Labour Front and work on the autobahns"
+     "They were made to join the Labour Front and work on the autobahns",
+     "They were classed as racially inferior, held in camps and later murdered"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Why did the boycott of April 1933 last only a day?",
     "options": [
-     "It had little public support and worried people abroad",
      "It was so successful that all Jewish shops had closed",
      "It was ended by the army, which arrested the SA leaders",
+     "It had little public support and worried people abroad",
      "It had been planned as a test for a later attack on churches"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What did the Reich Citizenship Law of 1935 do?",
     "options": [
      "Made all people born in Germany full citizens",
+     "Made Jews \"subjects\" without the rights of citizens",
      "Gave the vote to Germans who lived in Austria",
-     "Took citizenship away from members of the SPD",
-     "Made Jews \"subjects\" without the rights of citizens"
+     "Took citizenship away from members of the SPD"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What did the Law for the Protection of German Blood ban?",
     "options": [
+     "Marriage and sex between Jews and other Germans",
      "Jews from owning a radio, a car or a bicycle",
      "Jewish children from going to state schools",
-     "Marriage and sex between Jews and other Germans",
      "Jewish doctors from treating Jewish patients"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why was persecution less open in 1936?",
     "options": [
      "Hitler had decided to end all anti-Jewish policy",
-     "The Olympic Games brought foreign visitors to Berlin",
      "The courts had declared the Nuremberg Laws illegal",
-     "Most Jews had already left Germany by that year"
+     "Most Jews had already left Germany by that year",
+     "The Olympic Games brought foreign visitors to Berlin"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Why did persecution become harsher in 1938?",
     "options": [
-     "War was nearer and moderate voices had lost influence",
      "The economy had failed and people were starving",
      "Jewish groups had begun an armed revolt in Berlin",
+     "War was nearer and moderate voices had lost influence",
      "The Pope had asked Hitler to take stronger action"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What was the excuse given for Kristallnacht?",
     "options": [
      "A fire had been started in the Reichstag by a communist",
+     "A Jewish teenager shot a German diplomat in Paris",
      "A bomb had gone off near Hitler in a Munich beer hall",
-     "A Jewish banker had refused to lend money to the state",
-     "A Jewish teenager shot a German diplomat in Paris"
+     "A Jewish banker had refused to lend money to the state"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which happened just after Kristallnacht?",
     "options": [
+     "Jews were fined one billion marks and shut out of business",
      "Jews were given help to rebuild their shops and homes",
      "The SA was banned from taking part in any more attacks",
-     "Jews were fined one billion marks and shut out of business",
      "About half of all the synagogues were bought by the state"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why did many German Jews not leave before 1938?",
     "options": [
      "They had been forbidden by law to leave Germany from the year 1933",
-     "They hoped that it would pass, and it was costly and hard to find a country",
      "They had been promised full protection under the Nuremberg Laws",
-     "They were given jobs in the civil service if they agreed to stay"
+     "They were given jobs in the civil service if they agreed to stay",
+     "They hoped that it would pass, and it was costly and hard to find a country"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What did the Evian Conference of July 1938 show?",
     "options": [
-     "Few countries were willing to take in more Jewish refugees",
      "All countries agreed to share the refugees in equal numbers",
      "Germany was ready to stop its attacks on Jews in return for trade",
+     "Few countries were willing to take in more Jewish refugees",
      "Britain and France were ready to go to war to protect the Jews"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How did the war change the lives of Polish Jews from 1939?",
     "options": [
      "They were allowed to move freely to Palestine",
+     "They were forced into ghettos with little food",
      "They were made to serve in the German army",
-     "They were left alone until the end of 1942",
-     "They were forced into ghettos with little food"
+     "They were left alone until the end of 1942"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Why was the T4 programme officially stopped in August 1941?",
     "options": [
+     "Public protest, above all by Bishop Galen",
      "Lack of doctors who were willing to take part",
      "Orders from the army leaders on the eastern front",
-     "Public protest, above all by Bishop Galen",
      "A decision by the German courts that it was illegal"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How is T4 linked to the Holocaust?",
     "options": [
      "Its victims were all Jews from the ghettos in Poland",
-     "Its staff and gas methods were later used in the death camps",
      "It was run by the same army generals who invaded the USSR",
-     "It was the first time that ghettos had been used in Germany"
+     "It was the first time that ghettos had been used in Germany",
+     "Its staff and gas methods were later used in the death camps"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Why did the invasion of the USSR change Nazi policy towards Jews?",
     "options": [
-     "Mass shooting of whole communities began behind the front",
      "It ended the idea of living space and so stopped the killing",
      "It let the Nazis send all Jews to live beyond the Urals at once",
+     "Mass shooting of whole communities began behind the front",
      "It gave Jews in the east the chance to escape in large numbers"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What was the aim of Nazi education?",
     "options": [
      "To raise the number of students at universities",
+     "To create fit, loyal and race-conscious Germans",
      "To teach children to question what they were told",
-     "To give girls the same training for work as boys",
-     "To create fit, loyal and race-conscious Germans"
+     "To give girls the same training for work as boys"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How did membership of the Hitler Youth change in 1936 and 1939?",
     "options": [
+     "It became expected, and was then made fully compulsory",
      "It was limited to the best pupils, and was then closed",
      "It was opened to all races, and was then limited to boys",
-     "It became expected, and was then made fully compulsory",
      "It was made part of the army, and then of the churches"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How successful was Nazi policy towards women by 1939?",
     "options": [
      "Complete: no married women had paid jobs by that time",
-     "Limited: more women worked, as industry needed them",
      "Complete: the average family had more than five children",
-     "Limited: women had refused to accept any marriage loans"
+     "Limited: women had refused to accept any marriage loans",
+     "Limited: more women worked, as industry needed them"
     ],
-    "answer": 1
+    "answer": 3
    }
   ],
   "red": [
    {
     "q": "Which argument best supports the \"intentionalist\" view of the Holocaust?",
     "options": [
-     "Hitler had long spoken of removing the Jews and drove policy towards it",
      "Policy changed in steps as officials faced problems that they had made",
      "Local leaders in the east began killings before any order had been given",
+     "Hitler had long spoken of removing the Jews and drove policy towards it",
      "Plans for Madagascar show that murder was not the first idea considered"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which argument best supports the \"functionalist\" view?",
     "options": [
      "Hitler set out a plan for mass murder in his first book and followed it exactly",
+     "Policy grew more radical as rival offices competed and war changed conditions",
      "A written order by Hitler for the murder of all Jews has been found in Berlin",
-     "The Nuremberg Laws of 1935 already included plans for the building of camps",
-     "Policy grew more radical as rival offices competed and war changed conditions"
+     "The Nuremberg Laws of 1935 already included plans for the building of camps"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How far did ordinary Germans support anti-Jewish policy by 1938?",
     "options": [
+     "Many accepted legal discrimination but disliked open violence",
      "Nearly all took part in the attacks on Jewish shops and homes",
      "Nearly all protested in public against the Nuremberg Laws",
-     "Many accepted legal discrimination but disliked open violence",
      "Many hid Jewish families, so few were found by the police"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which was the most important turning point in anti-Jewish policy up to 1939?",
     "options": [
      "April 1933, when the boycott drove most Jewish families out of the country",
-     "November 1938, when violence and removal from the economy came together",
      "August 1936, when the Olympic Games led to a stricter set of racial laws",
-     "July 1938, when the Evian Conference agreed on a plan to end the violence"
+     "July 1938, when the Evian Conference agreed on a plan to end the violence",
+     "November 1938, when violence and removal from the economy came together"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What links the treatment of Jews, disabled people and Roma?",
     "options": [
-     "All were seen as a threat to the health of the \"race\"",
      "All were seen as political enemies who had voted for the KPD",
      "All were protected by law until the war began in 1939",
+     "All were seen as a threat to the health of the \"race\"",
      "All were treated in the same way from the very start of the regime"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Why is it wrong to say that all young people were won over?",
     "options": [
      "Most joined the Communist Party's youth section before the war",
+     "Some skipped meetings or joined groups such as the Edelweiss Pirates",
      "Most refused to go to school after the curriculum had been changed",
-     "Some had been told by the state that they need not take part",
-     "Some skipped meetings or joined groups such as the Edelweiss Pirates"
+     "Some had been told by the state that they need not take part"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which statement best judges the Volksgemeinschaft?",
     "options": [
+     "It gave many people a sense of belonging, but class differences stayed",
      "It removed all class differences, as wages were made equal for everybody",
      "It had no appeal, as no one took part in rallies, camps or charity drives",
-     "It gave many people a sense of belonging, but class differences stayed",
      "It brought in all people in Germany, whatever their religion or race"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What does the use of the law against Jews suggest?",
     "options": [
      "The courts tried hard to protect Jews from the Nazi Party",
-     "Discrimination was made to look normal and respectable",
      "The Nazis had to wait for public votes before they could act",
-     "Lawyers and judges had refused to work with the regime"
+     "Lawyers and judges had refused to work with the regime",
+     "Discrimination was made to look normal and respectable"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "A school textbook of 1937 asks pupils to add up the cost of caring for disabled people. What is it best evidence of?",
     "options": [
-     "How prejudice was built into ordinary lessons",
      "How much the state really spent on health care",
      "How well pupils did in their arithmetic tests",
+     "How prejudice was built into ordinary lessons",
      "How parents felt about the T4 killings"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How did war change racial policy between 1939 and 1941?",
     "options": [
      "It slowed policy down, as the SS was sent to fight at the front",
+     "It brought millions more Jews under Nazi rule and hid extreme acts",
      "It ended emigration at once, as all borders had been closed in 1938",
-     "It moved control of policy from the SS to the German courts",
-     "It brought millions more Jews under Nazi rule and hid extreme acts"
+     "It moved control of policy from the SS to the German courts"
     ],
-    "answer": 3
+    "answer": 1
    }
   ]
  },
@@ -18844,201 +21898,201 @@ const HISTORY_AQA_ALEVEL_QUESTIONS = {
     "q": "What was the Wannsee Conference of January 1942?",
     "options": [
      "A meeting to plan the invasion of the USSR",
-     "A meeting to organise the murder of Europe's Jews",
      "A meeting to agree peace terms with Britain",
-     "A meeting to choose Hitler's successor"
+     "A meeting to choose Hitler's successor",
+     "A meeting to organise the murder of Europe's Jews"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Who led the Wannsee Conference?",
     "options": [
-     "Reinhard Heydrich",
      "Joseph Goebbels",
      "Albert Speer",
+     "Reinhard Heydrich",
      "Hermann Göring"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which was the largest death camp?",
     "options": [
      "Dachau",
+     "Auschwitz-Birkenau",
      "Buchenwald",
-     "Theresienstadt",
-     "Auschwitz-Birkenau"
+     "Theresienstadt"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "About how many Jews were murdered in the Holocaust?",
     "options": [
+     "About six million",
      "About one million",
      "About two million",
-     "About six million",
      "About twelve million"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Who became Minister of Armaments in February 1942?",
     "options": [
      "Fritz Todt",
-     "Albert Speer",
      "Robert Ley",
-     "Karl Dönitz"
+     "Karl Dönitz",
+     "Albert Speer"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Who gave the \"Total War\" speech in February 1943?",
     "options": [
-     "Joseph Goebbels",
      "Adolf Hitler",
      "Heinrich Himmler",
+     "Joseph Goebbels",
      "Albert Speer"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What was the White Rose?",
     "options": [
      "A plan to protect Germany from air raids",
+     "A student group that printed anti-Nazi leaflets",
      "A medal given to women in arms factories",
-     "A Catholic youth club closed by the Gestapo",
-     "A student group that printed anti-Nazi leaflets"
+     "A Catholic youth club closed by the Gestapo"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which brother and sister were executed for their part in the White Rose?",
     "options": [
+     "Hans and Sophie Scholl",
      "Claus and Nina Stauffenberg",
      "Dietrich and Sabine Bonhoeffer",
-     "Hans and Sophie Scholl",
      "Kurt and Else Huber"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Who placed the bomb in the July Plot of 1944?",
     "options": [
      "Erwin Rommel",
-     "Claus von Stauffenberg",
      "Ludwig Beck",
-     "Martin Bormann"
+     "Martin Bormann",
+     "Claus von Stauffenberg"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What was the Kreisau Circle?",
     "options": [
-     "A group that discussed a Germany after Hitler",
      "A ring of forts around the city of Berlin",
      "A team that planned air raids on Britain",
+     "A group that discussed a Germany after Hitler",
      "A group of SS officers who ran the camps"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which German city was destroyed by a firestorm in July 1943?",
     "options": [
      "Munich",
+     "Hamburg",
      "Leipzig",
-     "Vienna",
-     "Hamburg"
+     "Vienna"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What was the Volkssturm of 1944?",
     "options": [
+     "A home guard of older men and boys",
      "A new type of long-range rocket",
      "A youth protest against the war",
-     "A home guard of older men and boys",
      "A women's group that made uniforms"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which bishop spoke out against the killing of disabled people?",
     "options": [
      "Ludwig Müller",
-     "Clemens von Galen",
      "Martin Niemöller",
-     "Michael von Faulhaber"
+     "Michael von Faulhaber",
+     "Clemens von Galen"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which code name was given to the camps built to murder the Jews of Poland?",
     "options": [
-     "Operation Reinhard",
      "Operation Sea Lion",
      "Operation Typhoon",
+     "Operation Reinhard",
      "Operation Citadel"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "When did Hitler kill himself?",
     "options": [
      "8 May 1945",
+     "30 April 1945",
      "20 July 1944",
-     "2 February 1943",
-     "30 April 1945"
+     "2 February 1943"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Who became head of state after Hitler's death?",
     "options": [
+     "Karl Dönitz",
      "Hermann Göring",
      "Martin Bormann",
-     "Karl Dönitz",
      "Heinrich Himmler"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "On which date did Germany surrender to the Allies?",
     "options": [
      "30 April 1945",
-     "7 to 8 May 1945",
      "6 June 1944",
-     "2 September 1945"
+     "2 September 1945",
+     "7 to 8 May 1945"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What were \"wonder weapons\"?",
     "options": [
-     "New arms, such as rockets, that were meant to win the war",
      "Old guns that had been kept from the First World War",
      "Weapons that had been captured from the Red Army",
+     "New arms, such as rockets, that were meant to win the war",
      "Medals given to soldiers who destroyed enemy tanks"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What was rationed in Germany from the start of the war?",
     "options": [
      "Only petrol",
+     "Food and clothing",
      "Newspapers",
-     "Coal for factories only",
-     "Food and clothing"
+     "Coal for factories only"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Who was Hitler's powerful secretary in the later years of the war?",
     "options": [
+     "Martin Bormann",
      "Rudolf Hess",
      "Albert Speer",
-     "Martin Bormann",
      "Hans Frank"
     ],
-    "answer": 2
+    "answer": 0
    }
   ],
   "amber": [
@@ -19046,201 +22100,201 @@ const HISTORY_AQA_ALEVEL_QUESTIONS = {
     "q": "How did most Germans react to the outbreak of war in 1939?",
     "options": [
      "With wild joy in the streets of every city",
-     "With quiet acceptance and some worry",
      "With large protests led by the churches",
-     "With strikes in most of the arms factories"
+     "With strikes in most of the arms factories",
+     "With quiet acceptance and some worry"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What effect did victory over France have on opinion?",
     "options": [
-     "It took Hitler's popularity to its highest point",
      "It led to demands that the war should end at once",
      "It made people fear that food would run short",
+     "It took Hitler's popularity to its highest point",
      "It had no effect, as it was kept out of the news"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Why was Stalingrad a turning point at home?",
     "options": [
      "It brought the first bombing of German cities",
+     "It broke the belief that Hitler could not fail",
      "It caused the army to remove Hitler from power",
-     "It led to the first rationing of bread and meat",
-     "It broke the belief that Hitler could not fail"
+     "It led to the first rationing of bread and meat"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Why was food supply better in this war than in the First World War?",
     "options": [
+     "Food was taken from the lands that Germany occupied",
      "German farms had doubled their output since 1933",
      "Britain had decided not to use a naval blockade",
-     "Food was taken from the lands that Germany occupied",
      "People were allowed to buy as much as they wanted"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why was the war economy not very efficient before 1942?",
     "options": [
      "There were not enough factories left in the west of Germany",
-     "Rival bodies competed, and arms were built in too many types",
      "All workers had been called up to serve in the armed forces",
-     "Hitler had ordered that no new weapons should be produced"
+     "Hitler had ordered that no new weapons should be produced",
+     "Rival bodies competed, and arms were built in too many types"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What did Speer do to raise arms production?",
     "options": [
-     "He used mass production and gave firms more freedom under central control",
      "He gave all factories to the SS and ended the use of private firms",
      "He cut the number of hours that workers spent on each shift to eight",
+     "He used mass production and gave firms more freedom under central control",
      "He moved all arms factories to France and the Low Countries by 1943"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How did arms production change between 1942 and 1944?",
     "options": [
      "It fell by a half",
+     "It rose about three times",
      "It stayed about the same",
-     "It rose about twenty times",
-     "It rose about three times"
+     "It rose about twenty times"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Who made up about a quarter of the workforce by 1944?",
     "options": [
+     "Foreign workers and prisoners",
      "Retired men and schoolchildren",
      "Volunteers from neutral states",
-     "Foreign workers and prisoners",
      "Women who had never worked before"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How were workers from Poland and the USSR treated?",
     "options": [
      "The same as Germans, with equal pay and paid holidays",
-     "Harshly, with low pay, poor food and marked clothing",
      "Better than Germans, as their skills were badly needed",
-     "Kindly, as they were seen as allies against Britain"
+     "Kindly, as they were seen as allies against Britain",
+     "Harshly, with low pay, poor food and marked clothing"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Why was the regime slow to conscript women?",
     "options": [
-     "Hitler feared harm to morale and to his ideal of motherhood",
      "Women had refused to register when the war began",
      "There were no jobs that women were trained to do",
+     "Hitler feared harm to morale and to his ideal of motherhood",
      "The army had enough soldiers and did not need more"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What did the Allied bombing campaign do to Germany?",
     "options": [
      "It ended all arms production by the summer of 1943",
+     "It killed around 400,000 people and limited production",
      "It led to a revolt against the Nazis in most large cities",
-     "It had little effect, as most bombs fell on open country",
-     "It killed around 400,000 people and limited production"
+     "It had little effect, as most bombs fell on open country"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How did the regime react to growing criticism after 1943?",
     "options": [
+     "It used far more executions, even for jokes and rumours",
      "It allowed free newspapers and new political parties",
      "It closed the People's Court and freed its prisoners",
-     "It used far more executions, even for jokes and rumours",
      "It asked the churches to join the government"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What was discussed at Wannsee?",
     "options": [
      "Whether Jews should be allowed to leave for other countries",
-     "How offices would work together on a genocide already under way",
      "How to improve the living conditions in the Polish ghettos",
-     "Whether the army should stop the shootings in the USSR"
+     "Whether the army should stop the shootings in the USSR",
+     "How offices would work together on a genocide already under way"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How did death camps differ from concentration camps?",
     "options": [
-     "They were built mainly to kill people soon after arrival",
      "They were built to hold political prisoners for short terms",
      "They were run by the army and not by the SS",
+     "They were built mainly to kill people soon after arrival",
      "They were used only for captured Soviet soldiers"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Why did the Nazis move from shooting to gas?",
     "options": [
      "It was ordered by the courts as a more legal method",
+     "It killed more people and spared the killers the strain",
      "It kept the victims alive for longer so that they could work",
-     "It was asked for by the leaders of the Jewish councils",
-     "It killed more people and spared the killers the strain"
+     "It was asked for by the leaders of the Jewish councils"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How did Jews resist the Nazis?",
     "options": [
+     "Through risings such as Warsaw in 1943, hiding and escape",
      "Through a legal party that sat in the Reichstag until 1944",
      "Through strikes that closed the arms factories in Berlin",
-     "Through risings such as Warsaw in 1943, hiding and escape",
      "Through talks that brought the killing to an end in 1943"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why did the July Plot fail?",
     "options": [
      "The bomb killed Hitler, but the SS chose a new leader at once",
-     "The bomb did not kill Hitler, and the plotters acted too slowly",
      "The plotters were found by the Gestapo before they could act",
-     "The plotters had changed their minds and warned Hitler"
+     "The plotters had changed their minds and warned Hitler",
+     "The bomb did not kill Hitler, and the plotters acted too slowly"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Why was there no wide support for the army plotters?",
     "options": [
-     "Many Germans still felt loyalty, and saw it as treason in war",
      "Many Germans had already joined a communist revolt in the cities",
      "Most Germans thought that the war had been won by that time",
+     "Many Germans still felt loyalty, and saw it as treason in war",
      "Most Germans wanted the plotters to act through the courts"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How did young people resist during the war?",
     "options": [
      "Hitler Youth leaders refused to fight in 1945",
+     "Edelweiss Pirates attacked Hitler Youth patrols",
      "School pupils went on strike across the country",
-     "Students at all universities refused to enrol",
-     "Edelweiss Pirates attacked Hitler Youth patrols"
+     "Students at all universities refused to enrol"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Why did Germany fight on until May 1945?",
     "options": [
+     "Terror, fear of the Red Army and Hitler's refusal to surrender",
      "Hopes of help from Japan, which had sent troops to Berlin",
      "Success on the western front in the last months of the war",
-     "Terror, fear of the Red Army and Hitler's refusal to surrender",
      "An Allied promise that Germany would keep its government"
     ],
-    "answer": 2
+    "answer": 0
    }
   ],
   "red": [
@@ -19248,99 +22302,3153 @@ const HISTORY_AQA_ALEVEL_QUESTIONS = {
     "q": "Which best explains why the Holocaust took place when it did?",
     "options": [
      "The German public had voted for it in a referendum in 1941",
-     "War against the USSR joined Nazi racial aims with the chance to act",
      "The Allies had refused all German offers to end the war in 1940",
-     "The economy needed fewer workers after the victory over France"
+     "The economy needed fewer workers after the victory over France",
+     "War against the USSR joined Nazi racial aims with the chance to act"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does the use of Jewish slave labour show?",
     "options": [
-     "Economic needs and racial murder worked together and against each other",
      "Economic needs always came before racial aims for the SS",
      "Racial aims had been dropped by the time that Speer took over",
+     "Economic needs and racial murder worked together and against each other",
      "The camps were first built to make a profit for private firms"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How far did ordinary Germans know about the Holocaust?",
     "options": [
      "None knew anything until the camps were freed by the Allies",
+     "Many knew something of mass killings, though details were hidden",
      "All knew the exact numbers from reports in the newspapers",
-     "Only the members of Hitler's cabinet knew that Jews had been moved",
-     "Many knew something of mass killings, though details were hidden"
+     "Only the members of Hitler's cabinet knew that Jews had been moved"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How effective was opposition during the war?",
     "options": [
+     "Brave, but too divided and isolated to threaten the regime",
      "Strong, as it forced Hitler to share power after Stalingrad",
      "Of no importance, as nobody opposed the regime after 1939",
-     "Brave, but too divided and isolated to threaten the regime",
      "Well organised, with a single leader and Allied support"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which is the best judgement on Speer's \"miracle\"?",
     "options": [
      "Output rose only on paper, as no more weapons were produced",
-     "Output rose a great deal, but some gains had begun before him",
      "Output rose because he ended the use of any forced workers",
-     "Output rose because the Allies had stopped their bombing"
+     "Output rose because the Allies had stopped their bombing",
+     "Output rose a great deal, but some gains had begun before him"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How did the war affect Hitler's style of rule?",
     "options": [
-     "He grew more distant, and Bormann controlled who could see him",
      "He met his cabinet each day and listened to its advice",
      "He gave command of the army back to the generals after 1941",
+     "He grew more distant, and Bormann controlled who could see him",
      "He spoke in public more often as the news became worse"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which statement about morale is best supported?",
     "options": [
      "It rose after 1943, as the bombing had come to an end",
+     "It fell after 1943, but did not lead to a collapse as in 1918",
      "It was low from 1939, and strikes slowed the arms industry",
-     "It did not change at all, as people knew nothing of the war",
-     "It fell after 1943, but did not lead to a collapse as in 1918"
+     "It did not change at all, as people knew nothing of the war"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Why is it hard to measure opposition in wartime Germany?",
     "options": [
+     "People hid their views, and records come mostly from the police",
      "Most records are kept in languages that no one can now read",
      "The Gestapo recorded only the views of those who supported it",
-     "People hid their views, and records come mostly from the police",
      "There were free opinion polls, but they all gave different results"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why did conservative elites act against Hitler only by 1944?",
     "options": [
      "They had not been in Germany during the years before 1944",
-     "Defeat was near, though some also had moral reasons",
      "They had been told to wait by the leaders of the Allies",
-     "They were angry that the war had not been started earlier"
+     "They were angry that the war had not been started earlier",
+     "Defeat was near, though some also had moral reasons"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Himmler told SS officers in 1943 that the murder of the Jews was \"a page of glory never to be written\". What does this show?",
     "options": [
-     "The killers knew that it had to be kept secret",
      "The killers were proud and wished all to know",
      "The killings had not yet begun by that date",
+     "The killers knew that it had to be kept secret",
      "The killings were being done against his wishes"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "2P.1": {
+  "name": "Transformation of China: Origins of the Civil War, 1936–46",
+  "green": [
+   {
+    "q": "What was the other name for the Nationalist Party?",
+    "options": [
+     "Guomindang (GMD)",
+     "Politburo",
+     "People's Liberation Army",
+     "The Red Guards"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who led the Nationalists?",
+    "options": [
+     "Mao Zedong",
+     "Zhou Enlai",
+     "Deng Xiaoping",
+     "Jiang Jieshi (Chiang Kai-shek)"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who led the Chinese Communist Party?",
+    "options": [
+     "Jiang Jieshi",
+     "Liu Shaoqi",
+     "Mao Zedong",
+     "Lin Biao"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which party did Mao Zedong lead?",
+    "options": [
+     "The Guomindang (GMD)",
+     "The Chinese Communist Party (CCP)",
+     "The Democratic League of China",
+     "The Imperial Reform Party"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which country invaded China in July 1937?",
+    "options": [
+     "Japan",
+     "Britain",
+     "Russia",
+     "France"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where did fighting break out near Beijing in July 1937?",
+    "options": [
+     "The Luding Bridge",
+     "The Yalu River",
+     "The Shanhai Pass",
+     "The Marco Polo Bridge"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Long March of 1934 to 1935?",
+    "options": [
+     "The GMD's retreat from Nanjing to the south-west",
+     "The Japanese advance from Manchuria to Shanghai",
+     "The CCP's retreat from Jiangxi to the north-west",
+     "The movement of factories from the coast to Sichuan"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Where was the CCP's main base from 1936 to 1947?",
+    "options": [
+     "Chongqing",
+     "Yan'an",
+     "Nanjing",
+     "Harbin"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was the \"Young Marshal\" who kidnapped Jiang Jieshi in 1936?",
+    "options": [
+     "Zhang Xueliang",
+     "Zhu De",
+     "Lin Biao",
+     "Wang Jingwei"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where was Jiang Jieshi kidnapped in December 1936?",
+    "options": [
+     "Shanghai",
+     "Guangzhou",
+     "Wuhan",
+     "Xi'an"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Second United Front?",
+    "options": [
+     "A treaty between the GMD and Japan to crush the CCP",
+     "An alliance between China and the USA to invade Japan",
+     "An agreement between the GMD and the CCP to resist Japan",
+     "A pact between the CCP and warlords to remove Jiang"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which city became the GMD's wartime capital from 1938?",
+    "options": [
+     "Yan'an",
+     "Chongqing",
+     "Beijing",
+     "Shenyang"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which city suffered a terrible massacre by Japanese troops from December 1937?",
+    "options": [
+     "Nanjing",
+     "Tianjin",
+     "Chengdu",
+     "Canton"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who led the pro-Japanese government set up in Nanjing in 1940?",
+    "options": [
+     "Zhang Xueliang",
+     "Hu Hanmin",
+     "Puyi",
+     "Wang Jingwei"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Japanese call their puppet state in Manchuria?",
+    "options": [
+     "Mengjiang",
+     "Formosa",
+     "Manchukuo",
+     "Kwantung"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the CCP's main army in the north called after 1937?",
+    "options": [
+     "The Fourth Field Army",
+     "The Eighth Route Army",
+     "The Flying Tigers",
+     "The Green Gang"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was the CCP's most senior military commander in the Yan'an years?",
+    "options": [
+     "Zhu De",
+     "Chen Yi",
+     "Peng Zhen",
+     "Bo Gu"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the Rectification Campaign of 1942 to 1944?",
+    "options": [
+     "A drive to remove corrupt officers from the GMD",
+     "A drive to teach peasants to read simple characters",
+     "A drive to rebuild cities that had been bombed",
+     "A drive to make CCP members accept Mao's ideas"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "When did Japan surrender?",
+    "options": [
+     "May 1945",
+     "July 1937",
+     "August 1945",
+     "December 1941"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was the American general sent to China to arrange a peace in December 1945?",
+    "options": [
+     "Joseph Stilwell",
+     "George Marshall",
+     "Douglas MacArthur",
+     "Patrick Hurley"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "How did the Long March help Mao?",
+    "options": [
+     "It made him a leading figure and gave the CCP a heroic story",
+     "It gave him control of the richest cities on the south coast",
+     "It brought him a large army of soldiers who had left the GMD",
+     "It won him the full support of Stalin and of Soviet advisers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Zhang Xueliang kidnap Jiang Jieshi?",
+    "options": [
+     "To make him step down and hand power to Mao",
+     "To force him to accept Japanese rule in Manchuria",
+     "To collect a ransom to pay his unpaid troops",
+     "To make him stop fighting the CCP and resist Japan"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was Jiang's policy before 1936?",
+    "options": [
+     "Defeat the Japanese first, and then face the communists",
+     "Fight neither, and wait for help from the League of Nations",
+     "Defeat the communists first, and then face the Japanese",
+     "Fight both, with the help of a large Soviet army"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Stalin want Jiang to be released at Xi'an?",
+    "options": [
+     "He thought that Jiang would soon join the Communist Party",
+     "He thought that only Jiang could lead China against Japan",
+     "He thought that Jiang had promised him land in the north",
+     "He thought that Mao was working with the Japanese army"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the CCP agree to under the Second United Front?",
+    "options": [
+     "To put its army under GMD command in name and stop seizing land",
+     "To give up its base at Yan'an and to move its troops to the south",
+     "To dissolve the party and allow its members to join the government",
+     "To let GMD officials run its schools, courts and newspapers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the war with Japan weaken the GMD?",
+    "options": [
+     "It lost its peasant bases and all of its foreign support",
+     "It gained so much land that it could not be governed",
+     "It gained Soviet advisers who took over its leadership",
+     "It lost its best troops and the rich cities of the coast"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the war with Japan help the CCP?",
+    "options": [
+     "It captured the great ports and used their trade to buy new weapons",
+     "It stayed neutral and was paid by both sides for food and transport",
+     "It spread its bases behind Japanese lines and won patriotic support",
+     "It won the main battles and marched its armies into Tokyo"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was the Hundred Regiments Offensive of 1940 costly?",
+    "options": [
+     "Jiang struck back by cutting off all food supplies to Chongqing",
+     "Japan struck back with the \"kill all, burn all, loot all\" policy",
+     "Stalin struck back by stopping the payment of money to Yan'an",
+     "The USA struck back by refusing to send any aid to the Chinese"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the New Fourth Army Incident of January 1941?",
+    "options": [
+     "GMD troops attacked a communist army, which wrecked the United Front",
+     "Japanese troops attacked a GMD army, which created the United Front",
+     "Communist troops attacked Yan'an, which was held by a rival leader",
+     "American planes attacked a GMD army by mistake during a night raid"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the CCP win over peasants in its base areas?",
+    "options": [
+     "It gave every family a new house and a large tractor",
+     "It paid high wages and ended all taxes on land for good",
+     "It let landlords keep all rents and kept its troops away",
+     "It cut rents and interest and made its troops behave well"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the CCP limit land reform during the war with Japan?",
+    "options": [
+     "To obey a direct order from the Japanese commanders",
+     "To punish the poor peasants for joining the GMD army",
+     "To keep richer peasants and some landlords on its side",
+     "To save land for the return of soldiers from the south"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the purpose of self-criticism at Yan'an?",
+    "options": [
+     "To allow members to vote for a new leader at the end of every year",
+     "To break down doubts and tie members to Mao's version of communism",
+     "To find mistakes in the army's maps and in its supply of weapons",
+     "To prepare members for jobs in the universities of the large cities"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which rival did Mao defeat through the Rectification Campaign?",
+    "options": [
+     "Wang Ming, who was close to Moscow",
+     "Lin Biao, who was close to the GMD",
+     "Zhou Enlai, who was close to Tokyo",
+     "Zhu De, who was close to Washington"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was \"Mao Zedong Thought\", adopted by the party in 1945?",
+    "options": [
+     "Marxism as taught in Moscow, with city workers as the only leaders",
+     "A mix of Confucian ideas and democracy, taken from Sun Yat-sen",
+     "A set of rules on health and diet that all soldiers had to follow",
+     "Marxism adapted to China, with peasants at the heart of revolution"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did General Stilwell complain about?",
+    "options": [
+     "Jiang risked his troops too often and refused to retreat",
+     "Mao had asked for more weapons than he could ever use",
+     "Jiang kept his troops back and his officers were corrupt",
+     "Mao had sent his men to fight without any training"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did inflation rise so sharply under the GMD in the war years?",
+    "options": [
+     "It refused to print money, so goods were sold for gold",
+     "It printed money, having lost the tax income of the coast",
+     "It had too much tax income and spent it all on land",
+     "It had fixed prices for food, so shops had to close"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the effect of the Ichigo Offensive of 1944?",
+    "options": [
+     "It broke more GMD armies and shook American trust in Jiang",
+     "It drove the Japanese out of China and made Jiang a hero",
+     "It destroyed the CCP's bases and forced Mao to leave Yan'an",
+     "It ended the war in Asia and led to peace talks in Chongqing"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the \"Dixie Mission\" of 1944?",
+    "options": [
+     "American pilots who bombed Yan'an and were taken prisoner",
+     "Soviet officers who trained the GMD in the south-west",
+     "British traders who sold weapons to the CCP in the north",
+     "American observers who visited Yan'an and were impressed"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the USSR do in Manchuria after August 1945?",
+    "options": [
+     "It gave all of the machinery to Jiang and drove the CCP away",
+     "It stayed for ten years and made Manchuria a Soviet republic",
+     "It removed machinery and let the CCP move into the countryside",
+     "It handed the area back to Japan in return for a peace treaty"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the Marshall talks fail?",
+    "options": [
+     "Both sides wanted peace, but the USA refused to allow it",
+     "Neither side trusted the other enough to share power",
+     "The talks were held in secret, so neither army knew of them",
+     "Stalin ordered Mao to surrender, but Jiang refused to accept"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "Which argument best explains why the CCP was stronger in 1945 than in 1936?",
+    "options": [
+     "It had used the war to build bases, an army of about 900,000 and a clear set of beliefs",
+     "It had used the war to win the big cities, a modern navy and a large supply of gold",
+     "It had avoided all fighting and had been given control of the north by the Japanese",
+     "It had joined with the GMD to form one party and had taken over its army of millions"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How far was the Xi'an Incident a turning point?",
+    "options": [
+     "It destroyed the CCP's main army, and made a lasting peace between Jiang and Japan more likely",
+     "It had no effect, since Jiang went on with his campaign against the CCP as soon as he was released",
+     "It gave the CCP control of the government, since Jiang had to resign in return for his freedom",
+     "It saved the CCP from a campaign that might have destroyed it, and made war with Japan more likely"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was the United Front always fragile?",
+    "options": [
+     "Each side had agreed to merge its party with the other after the war",
+     "Both sides were paid by Japan to keep the alliance going until 1945",
+     "Each side saw the other as its real enemy once Japan was beaten",
+     "Both sides shared the same aims but could not agree on a capital city"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the strongest evidence for GMD claims that it carried the main burden of the war?",
+    "options": [
+     "GMD armies held Yan'an and captured most of the Japanese prisoners taken in China",
+     "GMD armies fought most of the big battles and suffered most of the military deaths",
+     "GMD newspapers reported that the CCP had no soldiers in the northern provinces",
+     "GMD leaders kept their best troops back to watch the communist base in the north"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How should Yan'an be judged?",
+    "options": [
+     "A place of real reform and equality for some, and also of fear and forced obedience",
+     "A place of complete freedom, where every member could criticise Mao without any risk",
+     "A place of luxury and corruption, which had very little contact with the local peasants",
+     "A place of no importance, since the party's leaders spent the war years in Moscow"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why might Edgar Snow's account of Mao, \"Red Star over China\", need care?",
+    "options": [
+     "Snow had never been to China, so it was put together from old newspaper reports",
+     "Snow was an agent of the GMD, so it set out to show Mao in the worst possible light",
+     "It was written in the 1970s, so it could not have had any effect on opinion abroad",
+     "Mao chose what to tell him and checked the story, so it shows the image he wanted"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which best explains the GMD's failure to win over peasants?",
+    "options": [
+     "It attacked landlords, gave away grain and land, and tried to carry out too much reform",
+     "It had no contact with peasants, since all of its land was in the cities of the coast",
+     "It depended on landlords, took grain and conscripts by force, and offered little reform",
+     "It banned peasants from its army, and so they had no chance to show their loyalty"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the end of the war with Japan make civil war more likely?",
+    "options": [
+     "The slow surrender left the Japanese in control of the north and of Manchuria until 1949",
+     "The sudden surrender left a race for land and weapons in the north and in Manchuria",
+     "The surrender gave both parties an equal share of land, which neither wanted to change",
+     "The surrender led the USA to leave Asia, so that Jiang and Mao had no foreign contacts"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which view of the USA's role from 1944 to 1946 is best supported?",
+    "options": [
+     "It tried to act as an honest broker while it also armed and moved GMD troops",
+     "It took no part, since President Truman had refused to send anyone to China",
+     "It armed both sides equally, since it wanted a long war to weaken the USSR",
+     "It backed the CCP openly, since Marshall thought that Jiang could not win"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which best sums up the position in the summer of 1946?",
+    "options": [
+     "The CCP was larger and better armed, but the GMD had better morale and rural support",
+     "The two sides had equal armies, and each had the full support of one of the superpowers",
+     "The two sides had agreed to share power, and most troops had been sent back to their homes",
+     "The GMD was larger and better armed, but the CCP had better morale and rural support"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "2P.2": {
+  "name": "Transformation of China: Communist Victory and Consolidation, 1946–52",
+  "green": [
+   {
+    "q": "When was the People's Republic of China declared?",
+    "options": [
+     "4 May 1919",
+     "1 October 1949",
+     "9 September 1976",
+     "1 January 1945"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Where did the Nationalists flee in 1949?",
+    "options": [
+     "Taiwan",
+     "Japan",
+     "Korea",
+     "Tibet"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does PLA stand for?",
+    "options": [
+     "Party of Labour and Agriculture",
+     "People's Land Act",
+     "Political League of Asia",
+     "People's Liberation Army"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which country gave most help to the Nationalists in the Civil War?",
+    "options": [
+     "The USSR",
+     "Japan",
+     "The USA",
+     "Britain"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which area did the communists win important victories in 1948?",
+    "options": [
+     "Taiwan",
+     "Manchuria",
+     "Tibet",
+     "Hong Kong"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is hyperinflation?",
+    "options": [
+     "Prices rising so fast that money loses its value",
+     "A shortage of workers in the cities",
+     "A tax on goods from abroad",
+     "A rise in the number of births"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which city did Mao declare the new republic?",
+    "options": [
+     "Shanghai",
+     "Nanjing",
+     "Guangzhou",
+     "Beijing"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What were cadres?",
+    "options": [
+     "Soldiers who had fought for Japan",
+     "Landlords who had lost their land",
+     "Party workers who carried out its policies",
+     "Foreign experts in factories"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which campaign of 1951 was aimed at corrupt officials?",
+    "options": [
+     "The Five Antis",
+     "The Three Antis",
+     "The Hundred Flowers",
+     "The Four Olds"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which campaign of 1952 was aimed at business people?",
+    "options": [
+     "The Five Antis",
+     "The Three Antis",
+     "The Great Leap Forward",
+     "The Hundred Flowers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Agrarian Reform Law of 1950 do?",
+    "options": [
+     "Gave land to officers of the army",
+     "Joined all farms into huge communes",
+     "Sold land to foreign companies",
+     "Took land from landlords and gave it to peasants"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What were \"speak bitterness\" meetings?",
+    "options": [
+     "Meetings where students criticised Mao",
+     "Meetings where workers asked for higher pay",
+     "Meetings where peasants accused their landlords",
+     "Meetings where soldiers told war stories"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the Common Programme of 1949?",
+    "options": [
+     "A plan to share land among the peasants",
+     "A temporary constitution for the new state",
+     "A treaty of friendship with the USSR",
+     "A list of heavy industry targets"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the Politburo?",
+    "options": [
+     "The small group of top CCP leaders",
+     "The main law court in Beijing",
+     "The parliament elected by the people",
+     "The high command of the PLA"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What post did Zhou Enlai hold from 1949?",
+    "options": [
+     "Commander of the PLA",
+     "Head of the secret police",
+     "Governor of Tibet",
+     "Premier of the government"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which river did UN troops approach before China entered the Korean War?",
+    "options": [
+     "The Yangtze",
+     "The Yellow River",
+     "The Yalu",
+     "The Mekong"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who commanded the Chinese forces in Korea?",
+    "options": [
+     "Lin Biao",
+     "Peng Dehuai",
+     "Zhou Enlai",
+     "Deng Xiaoping"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Chinese call the troops they sent to Korea?",
+    "options": [
+     "The People's Volunteers",
+     "The Red Guards",
+     "The Eighth Route Army",
+     "The Workers' Militia"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which battle of 1948 to 1949 destroyed the main GMD armies in central China?",
+    "options": [
+     "Taierzhuang",
+     "Pingxingguan",
+     "Lushan",
+     "Huaihai"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was introduced in August 1948 in a failed attempt to stop inflation?",
+    "options": [
+     "The people's dollar",
+     "The silver tael",
+     "The gold yuan",
+     "The red yen"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did many peasants support the communists in the Civil War?",
+    "options": [
+     "They were promised jobs in the cities and paid by the USA",
+     "They were promised land and were treated well by the PLA",
+     "They were forced to join by Japanese soldiers",
+     "They wanted to bring back the emperor"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the Nationalists lose support in the cities?",
+    "options": [
+     "Corruption and rising prices ruined ordinary people",
+     "They gave all the factories to the workers",
+     "They closed the ports and stopped all trade",
+     "They made peace with the communists too soon"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the behaviour of the two armies differ?",
+    "options": [
+     "The PLA often stole from people, but Nationalist soldiers had strict rules",
+     "Both armies were made up only of volunteers and were well paid",
+     "Both armies stayed in the cities and never went near a village",
+     "The PLA had strict rules, but Nationalist soldiers often stole from people"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was the communist victory in Manchuria so important?",
+    "options": [
+     "They captured Jiang Jieshi and made him sign a peace treaty",
+     "They gained a port from which they could attack Japan",
+     "They captured many soldiers, weapons and an industrial area",
+     "They gained control of the capital city of the Nationalists"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What mistake did Jiang Jieshi make in the Civil War?",
+    "options": [
+     "He refused any help from the USA and sent back its weapons",
+     "He kept troops in cities that could be cut off and surrounded",
+     "He moved his army to Tibet and left the cities without defence",
+     "He gave land to peasants and lost the support of the PLA"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did US help not save the Nationalists?",
+    "options": [
+     "Much of it was wasted, stolen or captured by the communists",
+     "It arrived only after the war had come to an end",
+     "It was made up of food and not of money or weapons",
+     "It was sent by mistake to the communists in Beijing"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the party divide China into six regions at first?",
+    "options": [
+     "To give land to six different leaders",
+     "To let each region leave China if it wished",
+     "To prepare for elections in each region",
+     "To make a huge country easier to control"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did mass campaigns help the party?",
+    "options": [
+     "They let ordinary people choose who should lead the party",
+     "They raised money for the party by selling newspapers",
+     "They involved ordinary people in finding and shaming its enemies",
+     "They gave jobs to people who had fought for Jiang Jieshi"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What happened to people accused in the Three and Five Antis campaigns?",
+    "options": [
+     "They were given time to leave China with their money",
+     "They were shamed in public, fined or sent to labour camps",
+     "They were promoted so that they would support the party",
+     "They were asked to become teachers in the villages"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the effect of the Five Antis on private business?",
+    "options": [
+     "Many owners were ruined, and the state gained control",
+     "Many owners became richer, and the state lost control",
+     "Many foreign owners moved their factories to China",
+     "Many owners were made leaders of the Communist Party"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the communists win support in their first years in power?",
+    "options": [
+     "They let the Nationalists share power in a joint government",
+     "They gave everyone the right to vote for any party they liked",
+     "They ended taxes and gave free houses to people in the cities",
+     "They ended inflation and brought order after years of war"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the communists begin with land reform?",
+    "options": [
+     "It gave the party large farms that could use tractors at once",
+     "It was asked for by the USA in return for food and money",
+     "It won peasant support and destroyed the power of landlords",
+     "It let landlords keep their land if they joined the party"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What happened to many landlords during land reform?",
+    "options": [
+     "They were paid a fair price and moved to the cities",
+     "They were beaten or killed after public meetings",
+     "They were made leaders of the new mutual aid teams",
+     "They were sent to the USSR to learn about farming"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the state of the Chinese economy in 1949?",
+    "options": [
+     "Industry was at a fraction of its best level and inflation was out of control",
+     "Industry was growing fast and prices were falling in every city",
+     "Farming had recovered from the war but the ports were all closed",
+     "Factories were untouched by war but there was no money to pay for food"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the CCP work with other parties and business owners in 1949?",
+    "options": [
+     "It was ordered to do so by the United Nations and the USA",
+     "It had promised to hold free elections with them in 1950",
+     "It had too few party members to control Beijing",
+     "It needed their skills and wanted a broad base of support at first"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the CCP control the government in practice?",
+    "options": [
+     "The army chose all officials and reported only to the head of state",
+     "The people elected each official after open debate between the parties",
+     "Party members held the key posts at every level and passed on party orders",
+     "Local leaders were free to follow or ignore decisions from Beijing"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the danwei (work unit) help the CCP?",
+    "options": [
+     "It let workers choose their own bosses and set their pay",
+     "It gave out housing, food and permits, so people had to obey",
+     "It was a secret police unit that hunted foreign spies",
+     "It trained young people to fight in the Korean War"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What happened during the reunification campaigns of 1950 and 1951?",
+    "options": [
+     "PLA troops brought Tibet, Xinjiang and Guangdong under control",
+     "China took back Taiwan and Hong Kong by force",
+     "Local leaders voted to join the new state in free elections",
+     "Soviet troops helped to occupy the far west of China"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the Campaign to Suppress Counter-revolutionaries (1950 to 1951)?",
+    "options": [
+     "A plan to win over old enemies with jobs and housing",
+     "A series of talks between the CCP and the Nationalists",
+     "A drive to reduce the size of the army after the war",
+     "Mass arrests and executions of people linked to the Nationalists"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the Korean War affect the Chinese economy?",
+    "options": [
+     "It brought large payments from the USA after the ceasefire",
+     "It ended the need for any help from the USSR",
+     "It took up about half of the budget and delayed recovery",
+     "It gave China control over the coal mines of Korea"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "Which was the most important reason for the communist victory in 1949?",
+    "options": [
+     "They had more soldiers and weapons than the Nationalists from the start of the war",
+     "They won the support of peasants while the Nationalists lost the trust of the people",
+     "They were given an army by the USSR that did almost all of the fighting for them",
+     "They persuaded the USA to change sides and to send its air force to help them"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Was the communist victory due more to communist strengths or to Nationalist weaknesses?",
+    "options": [
+     "Both were linked, because the PLA gained the support that corruption had lost",
+     "Only to strengths, because the Nationalists had governed China very well",
+     "Only to weaknesses, because the PLA hardly took part in any of the battles",
+     "Neither, because the war was decided by the armies of Japan and the USA"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the campaigns of 1951–57 have in common?",
+    "options": [
+     "They used elections and debate to win people over",
+     "They were aimed only at peasants who owned no land",
+     "They were led by the Nationalists from Taiwan",
+     "They used public shame and fear to make people obey"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the early success of the party make later campaigns possible?",
+    "options": [
+     "People had become rich and were able to pay for the campaigns",
+     "People had left the villages and could no longer grow their own food",
+     "People had come to trust or fear it and had been organised into groups",
+     "People had been given weapons and could defend themselves"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which best explains why terror and consent went together in the early 1950s?",
+    "options": [
+     "Everyone in China supported each of the campaigns",
+     "Campaigns gave many people a part in punishing the few",
+     "Terror was used only against foreigners living in China",
+     "People were free to stay out of campaigns if they wished"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which evidence best supports the view that the Korean War helped Mao at home?",
+    "options": [
+     "Mass campaigns used the war to unite people and find \"enemies\"",
+     "China lost hundreds of thousands of men in the fighting",
+     "The USSR charged China for the weapons that it sent",
+     "The war ended close to where it had begun"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why should figures for deaths in the campaigns of 1950 to 1952 be used with care?",
+    "options": [
+     "No Chinese records from before 1960 exist in any form",
+     "All of the figures were made up by Western newspapers",
+     "The campaigns took place outside the borders of China",
+     "Records were partial, and local officials had targets to meet"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the PLA's way of fighting change between 1946 and 1949?",
+    "options": [
+     "It moved from large battles to guerrilla war as it lost its heavy weapons",
+     "It stayed with guerrilla war throughout and never tried to hold any city",
+     "It moved from guerrilla war to large battles with captured heavy weapons",
+     "It moved from land battles to a war at sea with ships from the USSR"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was the GMD's occupation of Manchurian cities in 1946 a mistake?",
+    "options": [
+     "It shortened supply lines, so its troops had no reason to advance",
+     "It stretched supply lines, so garrisons could be cut off one by one",
+     "It gave the USSR a legal reason to declare war on the side of Mao",
+     "It left the coast to the Japanese, who had not yet surrendered"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which is the best judgement on the first years of the People's Republic?",
+    "options": [
+     "Order and reform won wide support, while terror removed those who might resist",
+     "Order and reform were promised, but nothing was done until the end of the Korean War",
+     "Terror alone kept the CCP in power, since no reform was tried in town or country",
+     "Free elections kept the CCP in power, since it had banned the use of any force"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "2P.3": {
+  "name": "Transformation of China: The Transition to Socialism, 1952–62",
+  "green": [
+   {
+    "q": "What was a mutual aid team?",
+    "options": [
+     "A group of doctors who visited villages",
+     "A party committee that ran a factory",
+     "A small group of families who shared tools and animals",
+     "A band of soldiers who guarded crops"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was a commune?",
+    "options": [
+     "A small shop run by one family",
+     "A very large group of households that farmed and lived together",
+     "A camp for prisoners in the north",
+     "A school for party members"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "When did the first Five-Year Plan begin?",
+    "options": [
+     "1953",
+     "1949",
+     "1958",
+     "1966"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which country helped China with its first Five-Year Plan?",
+    "options": [
+     "The USA",
+     "Japan",
+     "Britain",
+     "The USSR"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the first Five-Year Plan concentrate on?",
+    "options": [
+     "Toys and clothes for export",
+     "Farming and fishing",
+     "Heavy industry such as coal and steel",
+     "Hotels and tourism"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which year was the Great Leap Forward launched?",
+    "options": [
+     "1953",
+     "1958",
+     "1949",
+     "1966"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were backyard furnaces used for?",
+    "options": [
+     "Making steel",
+     "Cooking for the commune",
+     "Burning books",
+     "Heating homes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was Trofim Lysenko?",
+    "options": [
+     "A Chinese general who criticised Mao",
+     "A Soviet leader who visited Beijing",
+     "A Chinese engineer who designed dams",
+     "A Soviet scientist whose ideas on farming were wrong"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What were the \"four pests\" that people were told to kill?",
+    "options": [
+     "Snakes, wolves, foxes and crows",
+     "Landlords, spies, monks and traders",
+     "Rats, flies, mosquitoes and sparrows",
+     "Mice, ants, bees and rabbits"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Where did party leaders meet in 1959, when Mao was criticised?",
+    "options": [
+     "Beijing",
+     "Lushan",
+     "Shanghai",
+     "Yan'an"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which marshal criticised the Great Leap Forward in 1959?",
+    "options": [
+     "Peng Dehuai",
+     "Lin Biao",
+     "Zhou Enlai",
+     "Deng Xiaoping"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Between which years was the great famine?",
+    "options": [
+     "1949 and 1951",
+     "1965 and 1968",
+     "1953 and 1955",
+     "1958 and 1962"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which two leaders brought in reforms after the famine?",
+    "options": [
+     "Mao and Lin Biao",
+     "Jiang Qing and Kang Sheng",
+     "Liu Shaoqi and Deng Xiaoping",
+     "Peng Dehuai and Jiang Jieshi"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What post did Mao give up in 1959?",
+    "options": [
+     "Chairman of the party",
+     "Head of State",
+     "Leader of the PLA",
+     "Prime Minister"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was decentralisation in the Great Leap Forward?",
+    "options": [
+     "Giving local party leaders more control over production",
+     "Giving factories to private owners",
+     "Moving the capital from Beijing",
+     "Ending the control of the party"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What happened to Soviet experts in 1960?",
+    "options": [
+     "They took over the Chinese army",
+     "They were put on trial for spying",
+     "They were given farms in China",
+     "They were called home by Khrushchev"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Hundred Flowers campaign invite people to do?",
+    "options": [
+     "Plant trees in the cities",
+     "Join the army in Korea",
+     "Criticise the party and offer ideas",
+     "Grow more flowers for sale"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which campaign followed the Hundred Flowers?",
+    "options": [
+     "The Three Antis",
+     "The Anti-Rightist campaign",
+     "The Five Antis",
+     "The Marriage campaign"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was a higher-level cooperative (APC)?",
+    "options": [
+     "200 to 300 families farming land that they no longer owned",
+     "Ten families who shared their tools at harvest time",
+     "A state farm run by paid workers from the city",
+     "A market where peasants sold spare crops"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What were state-owned enterprises (SOEs)?",
+    "options": [
+     "Farms owned by groups of peasant families",
+     "Factories owned jointly with Soviet firms",
+     "Shops run by the army for its soldiers",
+     "Businesses owned and run by the government"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did Mao launch the Great Leap Forward?",
+    "options": [
+     "He wanted China to slow down so that peasants could rest after the first plan",
+     "He wanted China to copy the USA by letting private firms run the economy",
+     "He wanted China to catch up with the West quickly by using its huge population",
+     "He wanted China to give up industry and to live by farming alone"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did officials report false harvest figures?",
+    "options": [
+     "They wanted to hide food for themselves and their families",
+     "They wanted to please Mao and were afraid of punishment",
+     "They could not count, because they had never been to school",
+     "They wanted to persuade the USA to send more grain to China"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Liu and Deng help farming to recover?",
+    "options": [
+     "They allowed private plots and markets and made communes smaller",
+     "They ended private plots and markets and made communes larger",
+     "They gave the land back to the landlords who had lost it in 1950",
+     "They sent all of the city workers back to live in the villages for good"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the party move from voluntary to enforced collectivisation in 1955?",
+    "options": [
+     "The peasants had asked for it at meetings all over China",
+     "The USSR made it a condition of its loans to China",
+     "A flood had destroyed most of the private farms",
+     "Mao thought that the pace was too slow and overruled his colleagues"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the state use collective farms to help industry?",
+    "options": [
+     "It moved most factories into the villages to save on transport",
+     "It paid peasants high prices so that they could buy city goods",
+     "It took grain at low prices to feed cities and pay for machines",
+     "It gave peasants shares in the profits of the new steel works"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the scale of Soviet help in the First Five-Year Plan?",
+    "options": [
+     "A gift of all the steel that China needed for five years",
+     "About 10,000 advisers and help with over 150 projects",
+     "A few engineers who stayed for less than one year",
+     "A large army that built roads across the west of China"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was a weakness of the First Five-Year Plan?",
+    "options": [
+     "Consumer goods and farming were neglected",
+     "Heavy industry did not grow at all",
+     "China refused every kind of outside help",
+     "Targets for coal and steel were missed by half"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was close planting?",
+    "options": [
+     "Planting crops near rivers to make watering easier",
+     "Growing vegetables between rows of fruit trees",
+     "Putting farms close to factories to save fuel",
+     "Sowing seeds so thickly that plants choked each other"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did many large projects of the Great Leap fail?",
+    "options": [
+     "They were held up by strikes in most of the cities",
+     "They were too small to make any difference to output",
+     "They were rushed, and ideology counted for more than skill",
+     "They were planned by Soviet experts who knew little of China"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did inefficiency grow in state-owned enterprises?",
+    "options": [
+     "Managers were free to sack workers and close the plant",
+     "Jobs and wages were guaranteed, so there was little reward for effort",
+     "Workers were paid only by results and ruined the machines",
+     "Goods were sold at whatever price buyers offered"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which areas suffered the worst famine?",
+    "options": [
+     "Poor inland provinces with keen party leaders, such as Anhui",
+     "Coastal cities such as Shanghai, where grain was stored",
+     "The capital, Beijing, and the villages around it",
+     "Border areas in the north-east near the USSR"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Liu Shaoqi say in 1962 about the causes of the famine?",
+    "options": [
+     "It was caused only by three years of bad weather",
+     "It was the fault of the Soviet Union alone",
+     "It had been made up by enemies of the party",
+     "It was three parts nature and seven parts human error"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Mao start the Hundred Flowers campaign?",
+    "options": [
+     "He wanted to make the cities look better for visitors from the USSR",
+     "He had been told to do so by Jiang Jieshi and the United Nations",
+     "He may have wanted ideas, or he may have wanted to find his critics",
+     "He wanted the party to give up power and to hold free elections"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Mao end the Hundred Flowers campaign so quickly?",
+    "options": [
+     "Nobody had dared to say anything, and it was a failure",
+     "The criticism was much stronger than he had expected",
+     "The USSR had threatened to invade unless it was stopped",
+     "The party had run out of paper and could not print posters"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What happened to those who were labelled as \"Rightists\"?",
+    "options": [
+     "Up to half a million or more lost jobs or were sent to work in the country",
+     "Up to half a million or more were given better jobs in the government",
+     "They were allowed to leave for Taiwan with their families and savings",
+     "They were asked to write a new constitution for the People's Republic"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did higher-stage cooperatives differ from earlier ones?",
+    "options": [
+     "Families gained more land and could sell all that they produced",
+     "Families could leave whenever they liked and take their land back",
+     "Families were joined with factories and made goods for export",
+     "Families lost ownership of land and were paid only for their work"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How successful was the first Five-Year Plan?",
+    "options": [
+     "Heavy industry failed, but there were plenty of goods for ordinary people",
+     "Neither heavy industry nor farming grew at all during those five years",
+     "Heavy industry grew fast, but few goods were made for ordinary people",
+     "Farming grew much faster than industry, so food was sent to the USSR"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was the steel from backyard furnaces a failure?",
+    "options": [
+     "Much of it was too good to use, and other countries would not buy it",
+     "Much of it was too poor to use, and tools had been melted to make it",
+     "It was all sent to the USSR to pay for the war in Korea",
+     "It was stolen by officials and sold to factories in Taiwan"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did killing sparrows make things worse?",
+    "options": [
+     "Insects that the birds had eaten destroyed the crops",
+     "Farmers had used the birds to pull their ploughs",
+     "The birds had been the main food of the villages",
+     "The birds had been sold abroad to pay for steel"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did wall posters at Beijing University attack in spring 1957?",
+    "options": [
+     "The slow pace of the move to communes",
+     "The decision to break with the USSR",
+     "The poor treatment of former landlords",
+     "Party privilege and the lack of free speech"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "How did the political system help to cause the famine?",
+    "options": [
+     "Free elections had chosen leaders who knew nothing about farming",
+     "Newspapers had warned of the danger, but peasants did not read them",
+     "Fear of being called a Rightist stopped people from telling the truth",
+     "The army had taken over the government and kept all of the food"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the main argument between Mao and Liu by 1962?",
+    "options": [
+     "Whether China should fight a new war in Korea or in Vietnam",
+     "Whether communist ideas or practical results should come first",
+     "Whether the capital should be in Beijing or in Shanghai",
+     "Whether the emperor should be allowed to return to power"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which evidence best supports the view that collectivisation was driven by ideology?",
+    "options": [
+     "It was speeded up although farm output was growing under cooperatives",
+     "It was slowed down whenever the harvest was poor",
+     "It was brought in only after peasants had asked for it",
+     "It copied farming methods used in the USA"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the Lushan Conference make the famine worse?",
+    "options": [
+     "Mao resigned from all posts, and no one was left in charge",
+     "Peng took power and ordered grain to be sent to the USSR",
+     "The leaders agreed to end the communes far too quickly",
+     "Mao took criticism as treason, and officials pushed on with the Leap"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which best explains why China exported grain during the famine?",
+    "options": [
+     "Leaders had no use for grain because the cities grew their own",
+     "Other countries had offered to return twice as much the next year",
+     "Leaders believed false figures and wanted to keep up payments and pride",
+     "Peasants had voted to give their spare grain to poor nations"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which best compares the two Five-Year Plans?",
+    "options": [
+     "The first used mass effort and local zeal, the second experts and central plans",
+     "The first used experts and central plans, the second mass effort and local zeal",
+     "Both relied on private business and foreign trade to pay for growth",
+     "Both put farming and consumer goods before heavy industry"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What makes a glowing newspaper report on a commune in 1958 useful?",
+    "options": [
+     "It shows the pressure on officials to report miracles",
+     "It gives a reliable figure for the size of the harvest",
+     "It proves that all the peasants wanted to join",
+     "It shows that reporters were free to criticise the party"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why do historians disagree about the Hundred Flowers?",
+    "options": [
+     "There is no evidence that the campaign ever took place in any part of China",
+     "Mao wrote that it was a success, and no one has ever found any other source",
+     "Everyone in China spoke in favour of the party, so there is nothing to explain",
+     "There is evidence that it was a trap and evidence that Mao was taken by surprise"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the long-term danger of the Anti-Rightist campaign?",
+    "options": [
+     "Experts were promoted, so Mao had to follow their advice from then on",
+     "Experts left the party, so Jiang Jieshi was able to return to Beijing",
+     "Experts were silenced, so no one dared to warn Mao about mistakes",
+     "Experts joined the army, so there were no more soldiers from the villages"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did China's leaders move away from the Soviet model after 1956?",
+    "options": [
+     "It had failed at once and no factories at all had been built with Soviet help",
+     "It suited an industrial state better than a poor country with a huge rural population",
+     "It gave too much power to peasants and too little to the planners in Beijing",
+     "It had been banned by Khrushchev, who asked the Chinese to find another way"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "2P.4": {
+  "name": "Transformation of China: Reform and Control, 1962–66",
+  "green": [
+   {
+    "q": "Which two leaders brought in reforms after the famine?",
+    "options": [
+     "Mao and Lin Biao",
+     "Jiang Qing and Kang Sheng",
+     "Peng Dehuai and Jiang Jieshi",
+     "Liu Shaoqi and Deng Xiaoping"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What were private plots?",
+    "options": [
+     "Secret plans to remove Mao",
+     "Land that was owned by foreigners",
+     "Small pieces of land that families could farm for themselves",
+     "Fields that were used by the army"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What post did Mao give up in 1959?",
+    "options": [
+     "Chairman of the party",
+     "Head of State",
+     "Leader of the PLA",
+     "Prime Minister"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was \"Learn from Dazhai\"?",
+    "options": [
+     "A campaign that praised a hard-working village",
+     "A course for students of foreign languages",
+     "A slogan used by landlords",
+     "A book that criticised the communes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who replaced Mao as Head of State in 1959?",
+    "options": [
+     "Zhou Enlai",
+     "Deng Xiaoping",
+     "Peng Zhen",
+     "Liu Shaoqi"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was the party's General Secretary in the early 1960s?",
+    "options": [
+     "Lin Biao",
+     "Chen Yun",
+     "Deng Xiaoping",
+     "Kang Sheng"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which economist helped to plan the recovery after the famine?",
+    "options": [
+     "Hu Feng",
+     "Chen Yun",
+     "Wang Ming",
+     "Wu Han"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which meeting of January 1962 looked at the causes of the famine?",
+    "options": [
+     "The Seven Thousand Cadres Conference",
+     "The Second Lushan Conference",
+     "The Ninth Party Congress",
+     "The Bandung Conference"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who became Minister of Defence in 1959?",
+    "options": [
+     "Zhu De",
+     "He Long",
+     "Luo Ruiqing",
+     "Lin Biao"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the \"Little Red Book\"?",
+    "options": [
+     "A list of banned party members",
+     "A guide to growing better rice",
+     "A pocket book of Mao's sayings",
+     "A record of an army unit's battles"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "When did China test its first atomic bomb?",
+    "options": [
+     "August 1949",
+     "October 1964",
+     "July 1960",
+     "May 1966"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which country did China fight in a short border war in 1962?",
+    "options": [
+     "India",
+     "Vietnam",
+     "Japan",
+     "Mongolia"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the Socialist Education Movement?",
+    "options": [
+     "A scheme to build new universities in the largest cities",
+     "A course in farming that was taught by Soviet experts",
+     "A youth club that trained athletes for the Olympic Games",
+     "A campaign against corruption and capitalism in the villages"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What were the \"Four Clean-ups\" meant to clean up?",
+    "options": [
+     "Streets, schools, hospitals and temples",
+     "Rivers, forests, factories and mines",
+     "Politics, economy, organisation and ideas",
+     "Films, operas, novels and newspapers"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was Lei Feng?",
+    "options": [
+     "A general dismissed for criticising Mao",
+     "A model soldier praised for devotion to Mao",
+     "A writer who wrote plays about the Ming",
+     "A scientist who built the first atomic bomb"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which village was held up as a model for farming from 1964?",
+    "options": [
+     "Dazhai",
+     "Daqing",
+     "Yan'an",
+     "Shaoshan"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which oilfield was held up as a model for industry?",
+    "options": [
+     "Dazhai",
+     "Anshan",
+     "Lushan",
+     "Daqing"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who wrote the play \"Hai Rui Dismissed from Office\"?",
+    "options": [
+     "Yao Wenyuan",
+     "Lao She",
+     "Wu Han",
+     "Deng Tuo"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who wrote the newspaper attack on the Hai Rui play in November 1965?",
+    "options": [
+     "Wu Han",
+     "Yao Wenyuan",
+     "Peng Zhen",
+     "Lu Dingyi"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which mayor of Beijing tried to protect the author of the Hai Rui play?",
+    "options": [
+     "Peng Zhen",
+     "Peng Dehuai",
+     "Chen Boda",
+     "Lin Biao"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "How did Liu and Deng help farming to recover?",
+    "options": [
+     "They ended private plots and markets and made communes larger",
+     "They gave the land back to the landlords who had lost it in 1950",
+     "They sent all of the city workers back to live in the villages for good",
+     "They allowed private plots and markets and made communes smaller"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Deng mean by \"It does not matter if a cat is black or white, as long as it catches mice\"?",
+    "options": [
+     "Strict communist ideas matter more than results",
+     "Farmers should keep cats to protect the grain",
+     "Results matter more than strict communist ideas",
+     "All people in the party should be treated in the same way"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Mao dislike the reforms of Liu and Deng?",
+    "options": [
+     "He thought that they were not giving peasants enough freedom",
+     "He thought that they were taking China back towards capitalism",
+     "He thought that they had been ordered to do this by the USSR",
+     "He thought that they would make another famine more likely"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the economy change between 1962 and 1965?",
+    "options": [
+     "Food production recovered, and industry began to grow again",
+     "Food production fell further, and the famine became worse",
+     "Industry was closed down, and all workers became farmers",
+     "Trade with the USA grew, and most factories became private"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which areas suffered the worst famine?",
+    "options": [
+     "Coastal cities such as Shanghai, where grain was stored",
+     "The capital, Beijing, and the villages around it",
+     "Border areas in the north-east near the USSR",
+     "Poor inland provinces with keen party leaders, such as Anhui"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Socialist Education Movement of the early 1960s?",
+    "options": [
+     "A plan to build a secondary school in each commune",
+     "A scheme to teach peasants to read with the new Pinyin",
+     "A campaign against corruption and capitalist habits in the villages",
+     "A campaign to bring back students who were living abroad"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did a play about Hai Rui help to start the Cultural Revolution?",
+    "options": [
+     "It praised the Red Guards and was shown in every city",
+     "It was attacked as a hidden criticism of Mao's treatment of Peng Dehuai",
+     "It was written by Jiang Qing to attack the memory of Stalin",
+     "It called on workers to strike against the party's rule"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Mao do at the Seven Thousand Cadres Conference?",
+    "options": [
+     "He made a short self-criticism, but resented the attack on the Leap",
+     "He refused to attend, but sent a letter that blamed the weather",
+     "He gave up all of his posts and left politics for the next ten years",
+     "He defended the Leap and had Liu Shaoqi arrested at the end of it"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the \"household responsibility\" idea tried in Anhui after 1961?",
+    "options": [
+     "Families gave up their homes and lived together in barracks",
+     "Families were paid the same wage, whatever they had grown",
+     "Families were moved to the cities to work in the steel mills",
+     "Families farmed plots by contract and kept what was left over"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Mao mean when he said in 1962 \"Never forget class struggle\"?",
+    "options": [
+     "Workers should go on strike for higher pay in state factories",
+     "Peasants should be free to buy and sell land as they wished",
+     "Enemies could appear even inside the party and must be fought",
+     "Soldiers should no longer be allowed to join the party at all"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the Socialist Education Movement reveal a split among the leaders?",
+    "options": [
+     "Mao used party work teams, while Liu wanted the masses to criticise the party",
+     "Liu used party work teams, while Mao wanted the masses to criticise the party",
+     "Liu wanted to use the army, while Mao wanted to stop the movement at once",
+     "Mao wanted Soviet advisers, while Liu wanted to train Chinese teachers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Lin Biao make the army more political?",
+    "options": [
+     "He made soldiers study Mao's works and ended the use of ranks",
+     "He made soldiers vote for their officers and join a trade union",
+     "He made soldiers read Western books and take exams in English",
+     "He made soldiers leave politics alone and train only for war"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Mao rely on the army in these years?",
+    "options": [
+     "He feared an invasion by the armies of Taiwan alone",
+     "He wanted to replace the farmers who had left the land",
+     "He had been elected as its commander in a secret vote",
+     "He felt that he had lost control of the party machine"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did China and the USSR quarrel in public by 1963?",
+    "options": [
+     "China called Khrushchev a \"Stalinist\" who had gone too far in the arms race",
+     "The USSR refused to accept China's plan to open the coast to foreign firms",
+     "China called Khrushchev a \"revisionist\" who had gone soft on the West",
+     "The USSR asked for the return of Mongolia and of the port at Shanghai"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the fall of Khrushchev in 1964 worry Mao?",
+    "options": [
+     "It showed that the USSR was ready to invade China by the spring",
+     "It showed that a party leader could be removed by his colleagues",
+     "It meant that the USSR would stop its attacks on Chinese policy",
+     "It meant that the USA had won control of the Soviet Communist Party"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was the atomic test of 1964 important to China?",
+    "options": [
+     "It raised national pride and showed that China could manage without Soviet help",
+     "It proved that the alliance with the USSR was still strong and still useful",
+     "It ended the need for a large army and allowed millions of men to go home",
+     "It led the USA to recognise the People's Republic and to open an embassy"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why could a play about a Ming official be seen as an attack on Mao?",
+    "options": [
+     "It praised a cruel emperor who had burned all the books in his empire",
+     "It showed a peasant who became emperor and then lost the war with Japan",
+     "It showed a general who led a revolt and then made himself the emperor",
+     "It praised an honest man who was dismissed for criticising his emperor"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the February Outline of 1966 try to do?",
+    "options": [
+     "Make the argument about the play into a mass campaign",
+     "Give Mao full power to dismiss any member of the Politburo",
+     "Keep the argument about the play as an academic debate",
+     "Give the army full power to close schools and newspapers"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the \"16 May Circular\" of 1966 warn about?",
+    "options": [
+     "Enemies of the revolution hidden inside Taiwan",
+     "Enemies of the revolution hidden inside the party",
+     "A shortage of grain in the northern provinces",
+     "A plan by students to attack foreign embassies"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Mao dislike about schools and hospitals by 1965?",
+    "options": [
+     "They served the cities and educated families better than the peasants",
+     "They served the villages better than the educated families of the cities",
+     "They were run by the army and took no notice of the party's officials",
+     "They were free to all and cost more than the whole of the defence budget"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "What was the main argument between Mao and Liu by 1962?",
+    "options": [
+     "Whether China should fight a new war in Korea or in Vietnam",
+     "Whether the capital should be in Beijing or in Shanghai",
+     "Whether the emperor should be allowed to return to power",
+     "Whether communist ideas or practical results should come first"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the recovery of 1962 to 1965 lead to political trouble?",
+    "options": [
+     "It failed so badly that a second famine began in 1965",
+     "It gave the army control over all of the farms",
+     "It relied on methods that Mao saw as a step towards capitalism",
+     "It was paid for by loans from the USA"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which best describes the split among leaders in the years 1962 to 1965?",
+    "options": [
+     "It was about democracy, since Liu and Deng wanted free elections to be held",
+     "It was about means and pace within a one-party state, not about democracy",
+     "It was about foreign policy alone, since all of them agreed about the economy",
+     "It was about personal habits, since they shared the same view on all policies"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How strong was Mao's position by 1964?",
+    "options": [
+     "He had less control of daily policy, but no one dared to challenge his standing",
+     "He had lost all of his posts, and most people had begun to forget who he was",
+     "He had more control of daily policy than ever, but his standing had collapsed",
+     "He shared power equally with Liu, and both of them were happy with the result"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the cult of Mao rebuilt in the army first?",
+    "options": [
+     "Liu Shaoqi controlled it, so it could be done without the knowledge of Mao",
+     "Soldiers had asked for it, since they had no other books to read in camp",
+     "It was the smallest group in China, so the idea could be tested in secret",
+     "Lin Biao controlled it, so it could be done without the party leaders"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What makes the Socialist Education Movement important for explaining 1966?",
+    "options": [
+     "It convinced Mao that the party had already reformed itself with success",
+     "It removed Liu and Deng, so that the Cultural Revolution was not needed",
+     "It convinced Mao that the party could not be trusted to reform itself",
+     "It ended class struggle, so that the Cultural Revolution came as a surprise"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the recovery of 1962 to 1965 suggest about the Great Leap?",
+    "options": [
+     "When communes were made larger, output came back quickly in most areas",
+     "When families had some control over their work, output came back quickly",
+     "When the USSR sent new experts, output came back quickly in all areas",
+     "When class struggle was increased, output came back quickly on the farms"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which is the best evidence that Mao was preparing for a struggle before 1966?",
+    "options": [
+     "He had the attack on the Hai Rui play written in secret in Shanghai",
+     "He had told Liu in public that he would be removed in the next year",
+     "He had asked the Politburo to vote for a new General Secretary",
+     "He had moved the capital to Shanghai to be nearer to his supporters"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did foreign policy feed into politics at home?",
+    "options": [
+     "The USSR became a model for the changes that Mao wished to see in China",
+     "The USA became an ally, so that leaders no longer needed to fear a war",
+     "India became an ally, so that leaders could cut the size of the army",
+     "The USSR became a warning of what \"revisionists\" could do to a revolution"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which best sums up the years 1962 to 1966?",
+    "options": [
+     "Economic collapse under Liu and Deng led to demands for the return of the Nationalists",
+     "Political calm under Mao and Liu allowed both of them to retire with their aims achieved",
+     "Economic recovery under Liu and Deng hid a growing struggle over the revolution's future",
+     "Political reform under Lin Biao brought free debate back to the party and the newspapers"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "2P.5": {
+  "name": "Transformation of China: The Cultural Revolution, 1966–76",
+  "green": [
+   {
+    "q": "In which year did the Cultural Revolution begin?",
+    "options": [
+     "1966",
+     "1949",
+     "1958",
+     "1976"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who were the Red Guards?",
+    "options": [
+     "Soldiers of the USSR",
+     "Guards at the emperor's palace",
+     "Workers from Taiwan",
+     "Young people who supported Mao"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Little Red Book?",
+    "options": [
+     "A list of enemies of the party",
+     "A school history book",
+     "A book of Mao's sayings",
+     "A novel about the Civil War"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What were the \"four olds\"?",
+    "options": [
+     "Old men, women, soldiers and leaders",
+     "Old ideas, culture, customs and habits",
+     "Old temples, books, songs and food",
+     "Old laws, taxes, coins and maps"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was Mao's wife, who led attacks on old culture?",
+    "options": [
+     "Jiang Qing",
+     "Soong Mei-ling",
+     "Wang Guangmei",
+     "Deng Yingchao"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which head of state was removed in the Cultural Revolution and died in prison in 1969?",
+    "options": [
+     "Zhou Enlai",
+     "Lin Biao",
+     "Peng Zhen",
+     "Liu Shaoqi"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was named as Mao's successor in 1969?",
+    "options": [
+     "Deng Xiaoping",
+     "Liu Shaoqi",
+     "Lin Biao",
+     "Zhou Enlai"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Lin Biao die in 1971?",
+    "options": [
+     "In a prison in Beijing",
+     "In a plane crash in Mongolia",
+     "In a battle in Korea",
+     "In hospital in Moscow"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was \"Up to the mountains and down to the villages\"?",
+    "options": [
+     "A campaign that sent city youths to the countryside",
+     "A plan to build roads in Tibet",
+     "A march by the PLA in the Civil War",
+     "A holiday scheme for workers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who took over from Mao in 1976?",
+    "options": [
+     "Lin Biao",
+     "Jiang Qing",
+     "Liu Shaoqi",
+     "Hua Guofeng"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How many people were in the \"Gang\" arrested in October 1976?",
+    "options": [
+     "Two",
+     "Ten",
+     "Four",
+     "Seven"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Mao do in July 1966 to show that he was fit and strong?",
+    "options": [
+     "He climbed the Great Wall",
+     "He swam in the Yangtze River",
+     "He rode a horse to Beijing",
+     "He ran in a race"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Where did Mao greet huge rallies of Red Guards in 1966?",
+    "options": [
+     "Tiananmen Square",
+     "The Summer Palace",
+     "The port of Shanghai",
+     "Lushan"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was a struggle session?",
+    "options": [
+     "A training exercise for the PLA",
+     "A lesson in farming for students",
+     "A debate between party leaders",
+     "A meeting where a person was accused and humiliated"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Mao call people in the party who wanted capitalism?",
+    "options": [
+     "Red Guards",
+     "Barefoot doctors",
+     "Capitalist roaders",
+     "Speak bitterness men"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What happened to schools and universities in 1966?",
+    "options": [
+     "Most of them were made larger",
+     "Most of them were closed",
+     "They were given to the Church",
+     "They were opened to foreigners"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which group did Mao use to bring back order in 1967–68?",
+    "options": [
+     "The PLA",
+     "The Red Guards",
+     "The Nationalists",
+     "The Soviet army"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which leader was sent to work in a tractor factory and later returned to power?",
+    "options": [
+     "Liu Shaoqi",
+     "Lin Biao",
+     "Peng Dehuai",
+     "Deng Xiaoping"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which US President visited China in February 1972?",
+    "options": [
+     "Lyndon Johnson",
+     "Gerald Ford",
+     "Richard Nixon",
+     "John F. Kennedy"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does \"ping-pong diplomacy\" refer to?",
+    "options": [
+     "A set of secret talks held during the Olympic Games of 1972",
+     "A visit by American table tennis players that helped relations",
+     "A quarrel with the USSR over who should host a sports event",
+     "A plan to trade sports goods with Japan in return for steel"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "How did Lin Biao help Mao?",
+    "options": [
+     "He used the PLA to spread Mao's ideas and support him",
+     "He used the PLA to protect Liu and Deng from attack",
+     "He wrote to the USSR to ask for help against Mao",
+     "He closed the newspapers that printed Mao's speeches"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Mao end the Red Guard movement in 1968?",
+    "options": [
+     "They had lost all interest in politics and gone back to school",
+     "They had joined with Liu Shaoqi and planned to attack Mao",
+     "They had been beaten by the army of the Soviet Union in the north",
+     "Rival groups were fighting each other, and China was in chaos"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the effect of the Cultural Revolution on industry?",
+    "options": [
+     "Output doubled in 1967–68, as workers and experts worked together",
+     "There was no effect, as the factories were all in private hands",
+     "Output fell in 1967–68, as workers fought and experts were removed",
+     "All of the factories were closed, and none of them opened again"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Mao turn against Lin Biao?",
+    "options": [
+     "He found that Lin had been working for the USA",
+     "He feared that Lin was becoming too powerful",
+     "He was angry that Lin had lost the war in Vietnam",
+     "He wanted Lin to lead the Red Guards, but he refused"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Lin Biao's death affect ordinary people?",
+    "options": [
+     "Many began to doubt Mao, who had chosen him as his successor",
+     "Many became more loyal to Mao, who had captured him himself",
+     "Many joined Lin's army and marched on Beijing to protest",
+     "Many did not believe it, because he was seen alive in public"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the Gang of Four dislike Zhou and Deng?",
+    "options": [
+     "They were strict communists who wanted more violence",
+     "They were generals who wanted a war with the USSR",
+     "They were students who wanted to close the universities",
+     "They were practical leaders who wanted to rebuild the economy"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What happened in Tiananmen Square in April 1976?",
+    "options": [
+     "People celebrated the victory of the Gang of Four over Zhou",
+     "The Red Guards were formed again and marched past Mao",
+     "People mourned Zhou and protested against the Gang of Four",
+     "The PLA declared that Hua Guofeng was the new leader"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why were the Gang of Four arrested?",
+    "options": [
+     "Mao had left a letter that asked for them to be put on trial",
+     "Hua and the army feared that they would seize power",
+     "They had tried to escape to Taiwan with secret papers",
+     "They had asked for free elections and the end of the party"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did \"permanent revolution\" mean to Mao?",
+    "options": [
+     "Class struggle must go on or the party would grow soft and corrupt",
+     "China must send troops to support revolts in other countries",
+     "Leaders should be changed by election every four years",
+     "The economy should be rebuilt from the start in each plan"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the message of Mao's poster \"Bombard the Headquarters\"?",
+    "options": [
+     "Attack the offices of foreign firms",
+     "Attack the army's main base in Beijing",
+     "Attack the Nationalists on Taiwan",
+     "Attack leaders in the party itself"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why were the police told not to stop the Red Guards in 1966?",
+    "options": [
+     "The police had all been sent to the border with the USSR",
+     "The courts had ruled that the attacks were legal",
+     "Mao wanted the attacks to spread without limits",
+     "The Red Guards had promised not to use violence"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How was Liu Shaoqi treated?",
+    "options": [
+     "He was sent abroad as an ambassador and never came home",
+     "He was beaten, expelled from the party and died in prison in 1969",
+     "He was tried in public and shot in Tiananmen Square in 1966",
+     "He was sent to a factory and later returned to power"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Deng Xiaoping survive when Liu did not?",
+    "options": [
+     "Mao saw him as useful and did not expel him from the party",
+     "He had left China for Moscow before the attacks began",
+     "He had led the Red Guards against Liu in 1966",
+     "The PLA hid him in Tibet until the death of Mao"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What happened in Wuhan in July 1967?",
+    "options": [
+     "The Red Guards of the city gave up their weapons to the police",
+     "Mao announced the end of the Cultural Revolution to a rally",
+     "Foreign diplomats were expelled after a fire at their embassy",
+     "Local army units backed one faction and seized men sent from Beijing"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the \"Cleansing of the Class Ranks\" (1968 to 1971)?",
+    "options": [
+     "A campaign to improve public health in the villages",
+     "A plan to let the children of landlords join the party",
+     "An army-led purge in which hundreds of thousands died",
+     "A new exam system for entry to the universities"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How were foreigners in China treated in 1967?",
+    "options": [
+     "All were ordered to join a Red Guard unit",
+     "Some were attacked, and the British embassy was burned",
+     "They were given protection and kept their schools",
+     "None were left, as all had gone home in 1949"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How many young people were sent to the countryside between 1967 and 1972?",
+    "options": [
+     "More than 12 million",
+     "About 100,000",
+     "Fewer than one million",
+     "Around 50 million"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the \"Criticise Lin Biao and Confucius\" campaign of 1973 to 1974?",
+    "options": [
+     "A plan by Zhou Enlai to bring the Gang of Four to trial",
+     "A campaign by the army to restore the name of Lin Biao",
+     "A return to the study of old books in universities",
+     "An indirect attack by the Gang of Four on Zhou Enlai"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did China improve its relations with the USA after 1969?",
+    "options": [
+     "It wanted American troops to help to defeat the Red Guards",
+     "It had agreed to give up its claim to rule over Taiwan",
+     "It feared war with the USSR after fighting on their border",
+     "It needed American help to end the war with Japan"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What change took place at the United Nations in October 1971?",
+    "options": [
+     "China was expelled for sending troops into Vietnam",
+     "The People's Republic took China's seat from Taiwan",
+     "China lost its veto as a result of its atomic tests",
+     "Taiwan and the People's Republic were given one seat each"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "Which was Mao's most important motive for the Cultural Revolution?",
+    "options": [
+     "He wanted to regain power, and his ideas gave him a reason to attack his rivals",
+     "He wanted to improve schools, and the Red Guards gave him a way to train teachers",
+     "He wanted to save old culture, and the party gave him the money that he needed",
+     "He wanted to end communism, and young people gave him the support to do this"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Mao need the PLA both to start and to end the Cultural Revolution?",
+    "options": [
+     "It fought the Red Guards at first and then helped them to take over the cities",
+     "It stayed out of politics at first and then removed Mao from his post as leader",
+     "It was led by Liu at first and then by the Gang of Four after a vote in the party",
+     "It supported the Red Guards at first and then crushed them when they went too far"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which statement about the number of victims is best supported?",
+    "options": [
+     "Exact records show that fewer than one hundred people died in all",
+     "No one died, because the Red Guards attacked only buildings and books",
+     "Estimates vary widely, but at least several hundred thousand people died",
+     "Everyone agrees that 45 million people died in the cities of China"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Was Zhou Enlai an opponent or a supporter of the Cultural Revolution?",
+    "options": [
+     "He led the attack on Mao and was put in prison for it",
+     "He stayed loyal to Mao but tried to limit the damage",
+     "He was the leader of the Red Guards in Shanghai",
+     "He had left politics and played no part in events"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which evidence best supports the view that power was Mao's main motive?",
+    "options": [
+     "Those he blamed for his loss of influence were removed first",
+     "He wrote many articles about the ideas of Marx",
+     "Schools and universities were closed for several years",
+     "He feared that the young had never known revolution"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which evidence best supports the view that ideas mattered to Mao?",
+    "options": [
+     "He appeared at eight mass rallies in Beijing in 1966",
+     "He let the PLA restore order once Liu had fallen",
+     "He allowed Deng to return to office in 1973",
+     "He had warned since 1957 that the party was becoming a new ruling class"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the terror of 1968 to 1971 kill more people than the Red Guards did?",
+    "options": [
+     "It was carried out by foreign troops with modern weapons",
+     "It was limited to a few schools and offices in Beijing",
+     "It was organised by the army and new committees across the whole country",
+     "It was ordered by courts that followed strict new laws"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How far had Mao achieved his aims by 1969?",
+    "options": [
+     "He had failed completely, as Liu and Deng still ran the party",
+     "His rivals were gone, but the party was damaged and the revolution had stalled",
+     "He had won everything, since China was rich, calm and equal",
+     "He had achieved nothing, because no one had joined the campaign"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was the fall of Lin Biao a political disaster for Mao?",
+    "options": [
+     "His chosen heir was called a traitor, so Mao's judgement looked poor",
+     "It led to a war with the USSR that China quickly lost",
+     "It handed control of the army to the Nationalists",
+     "It made the Gang of Four leave politics for good"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A Red Guard diary of 1966 says \"today we smashed the old world\". What is it most useful for?",
+    "options": [
+     "The number of temples that were destroyed in China",
+     "The private aims of Mao and Lin Biao",
+     "The views of teachers who were attacked",
+     "The excitement and beliefs of young people who took part"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "2P.6": {
+  "name": "Transformation of China: China under Deng, 1976–97",
+  "green": [
+   {
+    "q": "Who became leader of China straight after Mao's death?",
+    "options": [
+     "Deng Xiaoping",
+     "Hua Guofeng",
+     "Zhao Ziyang",
+     "Jiang Zemin"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was arrested in October 1976?",
+    "options": [
+     "The Gang of Four",
+     "The Red Guards",
+     "The Young Marshal",
+     "The Democracy Wall group"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What were the Four Modernisations?",
+    "options": [
+     "Agriculture, religion, defence, and free elections",
+     "Industry, education, tourism, and private housing",
+     "Industry, health, transport, and women's rights",
+     "Agriculture, industry, defence, and science and technology"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which party meeting of December 1978 marked the start of reform?",
+    "options": [
+     "The Ninth Congress",
+     "The Lushan Conference",
+     "The Third Plenum",
+     "The Seventh Congress"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the household responsibility system?",
+    "options": [
+     "Families shared canteens and nurseries in a large commune",
+     "Families farmed land by contract and sold what was left over",
+     "Families were made to report on their neighbours each week",
+     "Families were moved to the towns and given jobs in factories"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were Special Economic Zones?",
+    "options": [
+     "Areas opened to foreign investment with lower taxes",
+     "Areas closed to foreigners because of atomic tests",
+     "Areas where communes were kept to feed the army",
+     "Areas set aside for minorities to rule themselves"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which small town next to Hong Kong became the best known Special Economic Zone?",
+    "options": [
+     "Shanghai",
+     "Harbin",
+     "Lhasa",
+     "Shenzhen"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Democracy Wall?",
+    "options": [
+     "A border fence built to keep people from leaving for Hong Kong",
+     "A monument to those who died in the war against the Japanese",
+     "A wall in Beijing where people put up posters calling for change",
+     "A hall in Shanghai where the new parliament was going to meet"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who called for a \"fifth modernisation\", democracy?",
+    "options": [
+     "Hu Yaobang",
+     "Wei Jingsheng",
+     "Li Peng",
+     "Chen Yun"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the one-child policy?",
+    "options": [
+     "Rules from about 1980 that limited most couples to one child",
+     "Rules from 1950 that let each couple choose the number of children",
+     "A plan to send one child from every family to work in the country",
+     "A law that gave a free education to the first child in each family"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which reforming party leader was forced to resign in January 1987?",
+    "options": [
+     "Zhao Ziyang",
+     "Hua Guofeng",
+     "Li Peng",
+     "Hu Yaobang"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Whose death in April 1989 led to student protests?",
+    "options": [
+     "Zhou Enlai",
+     "Deng Xiaoping",
+     "Hu Yaobang",
+     "Liu Shaoqi"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Where did students protest in Beijing in spring 1989?",
+    "options": [
+     "The Summer Palace",
+     "Tiananmen Square",
+     "The Forbidden City",
+     "The Great Hall"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "When did troops clear the protesters from the centre of Beijing?",
+    "options": [
+     "3 to 4 June 1989",
+     "5 to 6 April 1976",
+     "1 to 2 October 1984",
+     "18 to 19 December 1978"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which Soviet leader visited Beijing in May 1989?",
+    "options": [
+     "Leonid Brezhnev",
+     "Boris Yeltsin",
+     "Yuri Andropov",
+     "Mikhail Gorbachev"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which prime minister announced martial law in May 1989?",
+    "options": [
+     "Zhao Ziyang",
+     "Hu Yaobang",
+     "Li Peng",
+     "Zhu Rongji"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who became General Secretary of the party in June 1989?",
+    "options": [
+     "Li Peng",
+     "Jiang Zemin",
+     "Hu Jintao",
+     "Zhao Ziyang"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was Deng's Southern Tour of 1992?",
+    "options": [
+     "A trip on which he called for faster economic reform",
+     "A trip on which he apologised for the events of 1989",
+     "A march by the army to take control of the south coast",
+     "A visit to Vietnam to sign a treaty about the border"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When did Deng Xiaoping die?",
+    "options": [
+     "June 1989",
+     "September 1976",
+     "October 1992",
+     "February 1997"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which territory returned from Britain to China in July 1997?",
+    "options": [
+     "Macau",
+     "Taiwan",
+     "Hong Kong",
+     "Singapore"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did Hua Guofeng lose power to Deng?",
+    "options": [
+     "He attacked Mao's name and had little support among ordinary people",
+     "He relied on Mao's name and had little support among senior leaders",
+     "He gave up his posts because of illness and named Deng as his heir",
+     "He lost an election that had been called by the army and the unions"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were the \"Two Whatevers\"?",
+    "options": [
+     "Hua's promise to keep all of Mao's decisions and instructions",
+     "Deng's promise to end all of Mao's decisions and instructions",
+     "A slogan of the Red Guards about old customs and old ideas",
+     "A rule that every family should have two plots of private land"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Deng mean by \"Seek truth from facts\"?",
+    "options": [
+     "Policies should be judged by the party's past and by Mao's words",
+     "Newspapers should be free to print any story that they could prove",
+     "Schools should teach only science and should give up all politics",
+     "Policies should be judged by results and not by Mao's words"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the party decide about Mao in 1981?",
+    "options": [
+     "He had made no mistakes, and all criticism of him was a crime",
+     "He had done nothing of value, and his portrait had to come down",
+     "He had made serious mistakes, but his achievements came first",
+     "He had been misled by Deng, who was asked to make an apology"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the result of the household responsibility system?",
+    "options": [
+     "Grain output and farm incomes fell sharply in the early 1980s",
+     "Grain output and farm incomes rose sharply in the early 1980s",
+     "Communes grew larger and took over most of the private markets",
+     "Families lost their land to the state and moved to the cities"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were Township and Village Enterprises?",
+    "options": [
+     "Local businesses that gave work to millions in the countryside",
+     "Large state steelworks that were moved from the coast inland",
+     "Foreign banks that lent money to farmers in the poorer areas",
+     "Party schools that trained the leaders of the village councils"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why were Special Economic Zones placed on the south coast?",
+    "options": [
+     "They were close to the Soviet border and to its heavy industry",
+     "They were far from the sea, so that they would be safe in a war",
+     "They were in areas where most of the people were not Chinese",
+     "They were close to Hong Kong and to overseas Chinese investors"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Deng mean by \"socialism with Chinese characteristics\"?",
+    "options": [
+     "Free elections and a free press under the control of the courts",
+     "A return to communes and mass campaigns under the army",
+     "Markets and foreign money under firm control by the party",
+     "A return to the Soviet model of plans and heavy industry"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What were Deng's Four Cardinal Principles of 1979?",
+    "options": [
+     "Rights that protected free speech and independent courts",
+     "Limits on debate that protected socialism and party rule",
+     "Targets for grain, steel, coal and oil in the next plan",
+     "Rules on how foreign companies should pay their workers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was Wei Jingsheng jailed in 1979?",
+    "options": [
+     "He had said that Deng could become a dictator unless there was democracy",
+     "He had said that Mao should be put on trial for the deaths in the famine",
+     "He had led a strike of steelworkers against the plans for new factories",
+     "He had sold plans of the army's new weapons to a newspaper in Taiwan"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What problems did reform bring by 1988?",
+    "options": [
+     "Falling prices, honest officials and a smaller gap between rich and poor",
+     "A shortage of foreign goods and a complete stop to trade with the West",
+     "A return to famine and the closing of the markets in most large cities",
+     "High inflation, corruption and a growing gap between rich and poor"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the students of 1989 ask for?",
+    "options": [
+     "The return of Mao's policies and the end of private farming",
+     "The break-up of the party and a new war against Vietnam",
+     "Talks with leaders, action on corruption and more freedom",
+     "The return of the Nationalists and the removal of all foreigners"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Zhao Ziyang fall from power?",
+    "options": [
+     "He wanted to use the army at once and opposed any talks",
+     "He wanted to talk to the students and opposed martial law",
+     "He had led the students into the square and stayed with them",
+     "He had blamed Deng for the famine in an interview abroad"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Deng order the use of force in June 1989?",
+    "options": [
+     "He feared chaos and the end of party rule",
+     "He had been told to do so by Gorbachev",
+     "He wanted to stop a revolt within the army",
+     "He wanted to please investors in Hong Kong"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the effect of 1989 on reform?",
+    "options": [
+     "Political reform began, and economic reform stopped until 1997",
+     "Both political and economic reform were given up for good",
+     "Both political and economic reform went on much faster than before",
+     "Political reform stopped, and economic reform slowed until 1992"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did \"one country, two systems\" promise Hong Kong?",
+    "options": [
+     "It could keep its British governor and army for another 50 years",
+     "It could become an independent state after a vote of its people",
+     "It could keep its economic system and way of life for 50 years",
+     "It could take over the running of the Special Economic Zones"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the one-child policy cause harm?",
+    "options": [
+     "It led to food shortages, and many boys were not educated",
+     "It led to forced abortions, and many girls were not wanted",
+     "It led to higher birth rates, and schools were overcrowded",
+     "It led to empty villages, and the army had to bring in crops"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did relations with the USA change in 1979?",
+    "options": [
+     "The two countries opened full diplomatic relations",
+     "The two countries went to war over Taiwan's future",
+     "The two countries ended the trade begun by Nixon",
+     "The two countries signed a treaty to share the bomb"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did China do in February 1979 that did little for its reputation?",
+    "options": [
+     "It invaded Taiwan and was driven back at sea",
+     "It invaded India and lost control of Tibet",
+     "It invaded Korea and broke the ceasefire of 1953",
+     "It invaded Vietnam and met strong resistance"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who gained least from Deng's reforms?",
+    "options": [
+     "Business owners on the coast and officials with good contacts",
+     "Skilled workers in Shenzhen and traders in the coastal cities",
+     "Farmers in poor inland areas and workers in failing state firms",
+     "Overseas Chinese investors and managers of township businesses"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "Which is the best explanation of why Deng could change policy so fast after 1978?",
+    "options": [
+     "The Cultural Revolution had discredited Deng and left people eager for more struggle",
+     "The Cultural Revolution had discredited the radicals and left people tired of struggle",
+     "The party had been abolished, so there was nobody left who could oppose his new plans",
+     "The people had voted for him, so he had a clear mandate to change the constitution"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the party stop short of condemning Mao completely?",
+    "options": [
+     "To attack him would have undermined the party's own right to rule",
+     "To attack him would have broken the terms of a treaty with the USSR",
+     "His family still held most of the posts at the top of the government",
+     "His policies were still being followed in all of the country's farms"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the central tension in Deng's rule?",
+    "options": [
+     "He opened politics while he refused to open the economy",
+     "He opened both politics and the economy, but too slowly",
+     "He closed the economy to the world and opened it to debate",
+     "He opened the economy while he refused to open politics"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How far were farmers themselves the authors of reform?",
+    "options": [
+     "Household farming was refused by farmers until the army forced it on them",
+     "Household farming was invented in Beijing and tested first in the cities",
+     "Household farming began in places such as Anhui before Beijing approved it",
+     "Household farming was copied from the USSR, where it had been a success"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How should the death toll of June 1989 be treated?",
+    "options": [
+     "The figure is known exactly, because the state published a full list of the names",
+     "Estimates run from hundreds to thousands, because the state has blocked open research",
+     "No one died, because the troops had been ordered not to carry any live ammunition",
+     "It is known to be over a million, because the hospitals kept careful records of it"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the party survive in 1989 when others in Eastern Europe fell?",
+    "options": [
+     "It had its own revolution, a loyal army, growing incomes and leaders ready to use force",
+     "It had Soviet troops, a new constitution, falling incomes and leaders ready to step down",
+     "It held free elections, which it won easily with the support of the students and workers",
+     "It gave way to all of the main demands, so that the protests ended before the summer"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the best evidence of Deng's economic success?",
+    "options": [
+     "Average incomes stayed the same, but the output of steel was the highest in the world",
+     "State firms all became profitable, and no worker lost a job in the years to 1997",
+     "The gap between the coast and the inland areas had disappeared by the year 1997",
+     "Average incomes rose several times over, and huge numbers left extreme poverty"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How different was Deng's China from Mao's?",
+    "options": [
+     "Different in its refusal to share power, but the same in economic life and daily freedom",
+     "The same in every way, since Deng had always been the most loyal of Mao's followers",
+     "Different in economic life and daily freedom, but the same in its refusal to share power",
+     "Different in every way, since Deng had replaced the party with an elected government"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why might an official Chinese history of 1989 be useful in spite of its bias?",
+    "options": [
+     "It gives a fair account of what the students were asking for",
+     "It shows how the party justified force and what it feared",
+     "It has the most reliable figures for the numbers of dead",
+     "It was written by people who had not been in China at the time"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which best sums up the China that Deng left in 1997?",
+    "options": [
+     "A fast-growing economic power, ruled by one party and divided by new inequalities",
+     "A slow-growing farm economy, ruled by one party and equal in its shared poverty",
+     "A fast-growing economic power, ruled by many parties and with an independent press",
+     "A military power with a weak economy, ruled by generals and cut off from the world"
     ],
     "answer": 0
    }

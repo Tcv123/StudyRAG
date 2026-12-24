@@ -3254,6 +3254,756 @@ const HISTORY_AQA_ALEVEL_PRACTICE = {
    }
   ]
  },
+ "2L.1": {
+  "name": "Italy and Fascism: The Crisis of Liberal Italy, 1900–15",
+  "questions": [
+   {
+    "q": "Outline two reforms made by Giolitti.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Wider vote in 1912\nNational insurance\nLimits on hours for women and children\nState control of railways\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two features of the Italian political system in 1911.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "King who chose the prime minister\nElected Chamber and appointed Senate\nFew voters\nDeals between groups of deputies\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two differences between the north and the south of Italy.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Industry in the north\nLarge estates and poor peasants in the south\nLower literacy in the south\nMore emigration from the south\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two reasons why Italy was neutral in 1914.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Austria had not consulted it\nArmy weak after Libya\nHostility to Austria\nMost people wanted peace\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "\"The Libyan War was the turning point for Liberal Italy.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: PSI to the left, nationalists stronger, end of Giolitti's balance\nAgainst: vote of 1912, older problems, 1915 and war\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The main weakness of Italy in 1911 was the divide between north and south.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: poverty, emigration, sense of nation\nAgainst: Church, political system, foreign weakness\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Italy entered the First World War because of the ambitions of a small group of politicians.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Salandra, Sonnino, the king, secret treaty\nAgainst: nationalist crowds, irredentism, fear of isolation\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The socialists were a greater threat to Liberal Italy than the nationalists in the years 1911 to 1914.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "Socialists: Red Week, 1913 votes\nNationalists: few seats but influence\nSplit in PSI\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Outline two groups that wanted Italy to join the war in 1914 and 1915.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Nationalists\nSome liberals such as Salandra\nFuturists and D'Annunzio\nMussolini and a few on the left\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three groups that rejected the Liberal State before 1915.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Socialists: wanted revolution\nNationalists: wanted empire and strong rule\nCatholics: kept away until 1913\nAnarchists\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three events that show Italy's search for great power status.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Triple Alliance, 1882\nAdowa, 1896\nLibya, 1911 to 1912\nTreaty of London, 1915\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three results of the intervention crisis of 1914 to 1915.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Split among liberals\nMussolini expelled from the PSI\n\"Radiant May\" crowds\nParliament ignored\nWar\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why the south remained poor in the years to 1915.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Large estates\nPoor soil and malaria\nLittle industry\nTaxes\nCorrupt politics\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Catholic Church became more involved in politics before 1914.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Fear of socialism\nWider vote\nPius X relaxed the ban\nGentiloni Pact to protect Catholic interests\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why millions of Italians left the country between 1900 and 1914.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Land hunger\nLow wages\nJobs in America\nCheap travel\nMoney sent home\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"Giolitti was mainly responsible for the instability of Italy in the years 1911 to 1914.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Libya, Gentiloni Pact, deals\nAgainst: poverty, Church, rise of mass politics, reforms helped\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Liberal State had failed to win the loyalty of the Italian people by 1914.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Church, socialists, south, emigration, Red Week\nAgainst: wider vote, growth, reform, war fever for Libya\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Giolitti was a successful prime minister.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: growth, reforms, votes, handling of strikes\nAgainst: south, corruption, Libya, rise of the extremes\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From a speech by a well-known poet, November 1911 (adapted). \"The great proletarian nation has stirred. It has found a place for its workers at its own door.\"\nSource B: From an editorial in a socialist newspaper, October 1911. \"They will bring bread to the desert, having failed to bring it to Calabria.\"\nSource C: From a letter by a soldier in Tripoli to his father, December 1911. \"The sand is in the bread, the coffee and the rifle. They told us that the Arabs would come out to cheer.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the invasion of Libya in 1911..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: public, shows how empire was sold as help for the poor\nB: opposition case, sharp but fair on the south\nC: private, shows the gap between hopes and events\nKnowledge: cost, Dodecanese, effect on socialists and nationalists\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From a speech by a deputy who backed neutrality, May 1915. \"Three hundred of us left our cards at Giolitti's door. Thirty thousand broke our windows. I leave it to you which vote was counted.\"\nSource B: From a private note by the prime minister, October 1914 (adapted). \"What is needed is a mind free from every sentiment except that of sacred egoism for Italy.\"\nSource C: From an article by Mussolini, November 1914 (adapted). \"Do we wish to be, as men and as socialists, spectators of this grand drama? Or do we wish to take part?\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the decision to enter the war in 1915..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: shows parliament overruled by the street, partisan\nB: insider, shows motive of gain\nC: persuasive, shows his break with the socialists\nKnowledge: Treaty of London, Radiant May\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2L.2": {
+  "name": "Italy and Fascism: Collapse of Liberal Italy, 1915–22",
+  "questions": [
+   {
+    "q": "Outline three reasons for discontent in the Italian army before Caporetto.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Harsh discipline and executions\nPoor food and pay\nEleven costly battles on the Isonzo\nLittle leave\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three ways in which the state ran the war economy.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Dallolio's ministry of arms\nOrders to large firms\nWorkers under military discipline\nLoans from the Allies\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why the war was unpopular with many Italians.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "No attack on Italy\nPeasants did the fighting\nLosses for little gain\nSocialists and the Pope against it\nFood shortages, Turin riots in 1917\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Italy recovered after Caporetto.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Diaz replaced Cadorna\nBetter food and leave\nPromise of land\nOrlando's national unity\nAllied troops and Austrian exhaustion\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"The First World War did more harm than good to Italy.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "Harm: dead, debt, division\nGood: Austria beaten, land, industry, national effort\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Poor leadership was the main reason for Italy's difficulties in the First World War.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Cadorna, Salandra\nAgainst: terrain, industry, strength of Austria, divided nation\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Outline two demands of the fascist programme of 1919.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Votes for women\nEight-hour day\nEnd of the Senate\nTax on war profits\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two things that happened during the red years.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Waves of strikes\nPeasants took over land\nFactories occupied in 1920\nSocialists won control of many towns\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three stages of the March on Rome.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Plan made in Naples\nSquads seized buildings in the north\nFacta asked for martial law\nKing refused\nMussolini came by train and was appointed\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why the elections of 1919 weakened the Liberal State.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "PR\nPSI and Popolari largest\nNeither would join a stable coalition\nLiberals lost control\nNo strong prime minister\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Mussolini moved fascism to the right after 1919.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "No seats in 1919\nNeed for money and votes\nFear of the left\nSupport of king and Church needed\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the seizure of Fiume was important.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Government looked weak for over a year\nModel of style and force\nKept anger over the peace alive\nBut D'Annunzio became a rival\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"Violence was the main reason for Mussolini's rise to power.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: squads, March\nAgainst: deals, propaganda, weak opponents, elite support\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The mutilated victory was the most serious problem facing Italy in 1919.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Fiume, nationalists\nAgainst: economy, red years, politics\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The economic crisis did more than political weakness to destroy the Liberal State.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "Economic: inflation, 2 million unemployed by 1921\nPolitical: coalitions, Fiume\nLinks\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Outline two steps by which Mussolini gained control of the PNF.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Founded the party in 1921\nGrand Council in 1922\nMVSN in 1923 to control the squads\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "\"The First World War destroyed Liberal Italy.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: debts, divisions, mutilated victory, ex-soldiers\nAgainst: weak before 1914, political choices of 1919 to 1922, king\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The liberals and not the fascists were to blame for the events of October 1922.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Giolitti's list of 1921, weak cabinets, deals\nAgainst: squads, March, king\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From a bulletin by the army's commander, October 1917 (adapted). \"Units of the Second Army, having failed to resist, have retreated like cowards or have shamefully surrendered to the enemy.\"\nSource B: From the diary of a woman working in an arms factory in Milan, 1917. \"I earn more than Father. He does not say so, but he now passes me the wine first.\"\nSource C: From a report by a prefect in the south, 1919. \"The men have come home with a medal and a promise of land. They have hung up the medal, and are walking about in the marquis's fields with string and pegs.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the effects of the war on Italy..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: official excuse, hides poor command\nB: private, shows social change\nC: official, shows land seizures and hopes raised\nKnowledge: Caporetto, Cadorna, land promises\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From a speech by Mussolini in Naples, 24 October 1922 (adapted). \"Either they will give us the government, or we shall take it by falling on Rome.\"\nSource B: From a report by the commander of the Rome garrison, 27 October 1922. \"They are wet, badly armed and short of food. Four hundred policemen stopped the trains. I await orders.\"\nSource C: From the diary of a liberal senator, 30 October 1922. \"He came to the palace in a black shirt and has gone out to buy a white one. My friends say that office will tame him. I have kept lions, and I am less sure.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the March on Rome..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: public threat, part of the bluff\nB: professional, shows that the army could have stopped it\nC: private, shows liberal hopes and doubts\nKnowledge: Facta, martial law, king\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2L.3": {
+  "name": "Italy and Fascism: Establishment of Fascist Italy, 1922–26",
+  "questions": [
+   {
+    "q": "Outline three reasons why the opposition to Mussolini failed.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "PSI and Communists split\nPopolari lost the support of the Pope\nAventine Secession\nViolence and censorship\nKing passive\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "\"Victor Emmanuel III was responsible for the collapse of democracy in Italy.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: refused martial law, silent in 1924\nAgainst: liberals, squads, PSI, war\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Mussolini's opponents were to blame for his success in the years 1922 to 1926.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: divided, Aventine\nAgainst: violence, law, king, Church\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Matteotti crisis was the turning point in the creation of a dictatorship.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: speech of 1925, laws after\nAgainst: Acerbo Law, 1922 decree powers, 1926\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Outline two concessions made by Mussolini to big business by 1926.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Lower taxes\nStrikes banned\nPrivatised services\nPalazzo Vidoni Pact, 1925\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two powers that the King still held in 1926.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Head of state\nArmy's oath\nCould dismiss the prime minister\nSigned laws\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two reasons why the opposition failed to stop Mussolini in 1924.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Aventine Secession\nDivisions\nKing would not act\nFear of socialism\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two features of the state in Italy by the end of 1926.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "One party\nCensored press\nSpecial Tribunal\nAppointed mayors\nNo free unions\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three groups within fascism and what they wanted.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Ras and squads: more violence\nFormer Nationalists: strong state\nSyndicalists: power for fascist unions\nModerates: order\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three laws that ended democracy in Italy between 1923 and 1926.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Acerbo Law\nPress laws\nHead of Government law\nPodestà\nBan on parties and Special Tribunal\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why the Acerbo Law was accepted by parliament.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Fear of violence\nBlackshirts in the galleries\nLiberal support\nPopolari split\nWish for stable government\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the King did not dismiss Mussolini in 1924.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Fear of socialism\nAsked for a vote by parliament\nDislike of risk\nArmy's position\nMussolini's concessions\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Mussolini brought the PNF under tighter control by 1926.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Ras\nViolence upset allies\nWanted personal power\nFarinacci\nPrefects first\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"Mussolini had no clear plan for a dictatorship when he took office in 1922.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: coalition, slow pace, response to crisis\nAgainst: threats, MVSN, Acerbo Law\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Legal methods were more important than violence in the creation of the fascist dictatorship.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Acerbo, votes, king's approval\nAgainst: squads, elections of 1924, Matteotti\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Fascist ideology had little influence on what Mussolini did in the years 1922 to 1926.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: deals with elites, dropped radical aims\nAgainst: attack on liberalism, cult of the leader, unions\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Fear of socialism was the main reason why Mussolini came to power in 1922.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: red years, landowners, elites\nAgainst: weak governments, king, mutilated victory, tactics\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The King was the only person who could have stopped Mussolini in the years 1922 to 1926.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: army's loyalty, martial law, 1924\nAgainst: divided opposition, liberals, Church, squads\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From a speech by a Catholic deputy, July 1923. \"We are asked to vote for our own funeral. I note that the undertakers are sitting above us with their clubs on their knees.\"\nSource B: From a telegram by Mussolini to a prefect, April 1924. \"The result in your province must be worthy of the government. I am sure that you understand me.\"\nSource C: From a report by a British observer, April 1924. \"In the cities the voting was orderly. In the villages one old man told me that he had been spared the trouble, as it had been done for him.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the Acerbo Law and the elections of 1924..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: hostile, eyewitness of pressure in the Chamber\nB: private order, shows official fraud without naming it\nC: outsider, balanced between city and village\nKnowledge: two-thirds of seats, Popolari, Matteotti's speech\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From a letter by a ras in Tuscany to a friend, December 1924. \"We carried him to Rome. If he wishes to sit there among the frock coats, we can carry him back.\"\nSource B: From a circular by Mussolini to the prefects, January 1927 (adapted). \"The prefect is the highest authority of the state in the province. All citizens, and first of all those who have the privilege of serving fascism, owe him obedience.\"\nSource C: From the memoirs of a former party official, published in 1947. \"He was afraid of us until he had shaken the King's hand often enough. Then we became a parade.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying relations between Mussolini and the fascist movement..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: private threat, shows real tension\nB: official, shows who won\nC: later, resentful, supports B\nKnowledge: Farinacci, MVSN, party purge\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2L.4": {
+  "name": "Italy and Fascism: Fascist Society, 1926–40",
+  "questions": [
+   {
+    "q": "Outline two aims of fascist education.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Loyalty to the Duce\nReady boys for war\nTeach girls to be mothers\nSpread pride in ancient Rome\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two features of the cult of the Duce.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Shown as strong and tireless\nCompared with Roman emperors\nSlogans on walls\nMistakes blamed on others\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two effects of fascist policies on workers.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Lost free unions and strikes\nWages cut in 1927 to 1934\nOND activities\nSome insurance benefits\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two tensions between the Church and the state in the 1930s.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Youth groups in 1931\nPope's letter against worship of the state\nRace laws of 1938\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three ways in which the regime used repression.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "OVRA\nSpecial Tribunal\nConfino\nSpies and phone tapping\nBeatings\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three weaknesses of the Corporate State.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Employers held power\nSlow and costly\nCorruption\nMany decisions made outside it\nWorkers' leaders chosen by the party\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three results of autarky.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "More steel, chemicals and electricity\nHigh costs\nStill short of oil and coal\nCloser trade with Germany\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why the Battle for Births failed.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Low wages\nMove to towns\nWomen needed to work\nBenefits too small\nLate marriages\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the PNF did not control the state.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Mussolini distrusted the ras\nPrefects above party\nKing and army\nParty filled with career seekers\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Depression led to more state control.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Bank failures\nIRI\nPublic works\nBy 1939 large share of heavy industry owned by the state\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the race laws of 1938 were unpopular.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Few Jews and well integrated\nSome were fascists\nChurch objected on marriage\nSeen as copying Hitler\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"Fascist Italy was a totalitarian state.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: one party, youth, press, police\nAgainst: king, Church, elites, private life\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Lateran Pacts were Mussolini's greatest success at home.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: solved a quarrel of 59 years, votes in 1929\nAgainst: gave Church a rival role, grain, OND, order\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Fascist economic policy was a failure.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: wages, south, lira, births\nAgainst: IRI, grain, survived Depression\nAims\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Repression mattered more than consent in keeping Mussolini in power.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "Repression: OVRA, 5,000 jailed\nConsent: OND, Church, empire\nPassive support\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Fascism changed little for ordinary Italians.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: poverty, south, family, Church\nAgainst: schools, leisure, army, wages, race laws\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Conservative elites benefited more than any other group from fascist rule.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: land, no strikes, contracts\nAgainst: state officials, party men\nLosses after 1935\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Mussolini's power depended on compromise.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: king, Church, industry\nAgainst: dictatorship laws, cult, police\nChange over time\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From a speech by Pope Pius XI, February 1929 (adapted). \"Perhaps there was needed also a man like him whom Providence has caused us to meet, a man without the prejudices of the liberal school.\"\nSource B: From a fascist newspaper, June 1931. \"The youth of Italy has one general. We do not need a second one in a white coat.\"\nSource C: From a private note by a Vatican official, September 1938. \"The Holy Father wept over the new laws. 'We are all Semites in spirit,' he told the pilgrims. The newspapers have not printed it.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the relationship between the Church and the fascist regime..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: public thanks for the Pacts, high point of agreement\nB: party attack in the quarrel over Catholic Action\nC: private, shows a breach over race and censorship of the Pope\nKnowledge: Lateran Pacts, 1931 settlement, race laws\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From a speech by Mussolini at Pesaro, August 1926 (adapted). \"I shall defend the lira to my last breath, to my last drop of blood.\"\nSource B: From a letter by an exporter of cloth in Biella, 1928. \"The lira is as strong as the Duce, and my warehouse is as full as his speeches. No one abroad can afford us.\"\nSource C: From a report by a party official in Sicily, 1936. \"Wheat is sown where there were vines and goats. The Duce's prize was given to Baron C., who owns most of the valley.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the economic policies of the regime..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: public, shows prestige put before trade\nB: private, informed, shows damage of quota 90\nC: internal, shows how the grain battle helped big landowners\nKnowledge: quota 90, Battle for Grain, wages\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2L.5": {
+  "name": "Italy and Fascism: Fascist Foreign Policy, 1926–40",
+  "questions": [
+   {
+    "q": "Outline two ways in which Mussolini used foreign policy to win support at home.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Crowds and speeches\nNewsreels\nEmpire declared, May 1936\nGold for the fatherland\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "\"Mussolini's foreign policy was a failure by June 1940.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: debts, isolation, dependence on Germany, unready army\nAgainst: empire, Albania, great power status, stayed out in 1939\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Outline three effects of intervention in Spain.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "About 4,000 dead\nHigh cost\nDefeat at Guadalajara\nLoss of equipment\nDependence on Germany\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why the war in Abyssinia was popular in Italy.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Revenge for Adowa\nSanctions seen as unfair\nQuick victory\nPropaganda and gold rings\nChurch support\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"The invasion of Abyssinia was the beginning of the end for fascist Italy.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: isolation, cost, Germany\nAgainst: peak of support, choices still open to 1939\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Mussolini's foreign policy was driven by prestige alone.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: speeches, Corfu, Albania\nAgainst: Mediterranean aims, empire, ideology, security\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Outline two aims of Mussolini's foreign policy.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Prestige\nControl of the Mediterranean\nEmpire in Africa\nInfluence in the Balkans\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two actions of Italy in the Balkans before 1935.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Corfu, 1923\nFiume, 1924\nHold on Albania\nHelp for Croat extremists\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two reasons why the Stresa Front was formed in 1935.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "German rearmament\nThreat to Austria\nDollfuss murder\nHopes of a free hand in Africa\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three effects of the Abyssinian war on Italy.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Popularity\nCost\nIsolation\nMove to Germany\nRacial laws in the colony\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three signs that Italy was the weaker partner in the Axis by 1939.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Anschluss without warning\nPrague\nPact of Steel's terms\nNazi-Soviet Pact\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why Italy opposed German plans for Austria in 1934.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Border\nDollfuss\nSouth Tyrol\nRivalry with Hitler\nPride\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Mussolini intervened in the Spanish Civil War.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Anti-communism\nMediterranean bases\nWeaken France\nPrestige\nQuick win expected\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Italy invaded Albania in April 1939.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Match Hitler's move into Prague\nPrestige\nControl of the Adriatic\nEasy target\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"Mussolini's foreign policy in the years 1926 to 1935 was cautious and responsible.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Locarno, Kellogg-Briand, Stresa, Austria\nAgainst: Libya, Balkans, aims of empire, speeches\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Britain and France pushed Mussolini into the arms of Hitler.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: sanctions, mixed messages\nAgainst: Spain, shared ideas, Mussolini's own choices\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Spanish Civil War damaged Italy more than the Abyssinian war did.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: no gains, losses of arms, Guadalajara\nAgainst: cost, isolation, long guerrilla war\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Italy had become a satellite of Germany by June 1940.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Anschluss, race laws, Pact of Steel\nAgainst: stayed out in 1939, own aims, Greece planned alone\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From a speech by Mussolini from the balcony in Rome, October 1935 (adapted). \"With Abyssinia we have been patient for forty years. Now, enough!\"\nSource B: From a speech by the Emperor of Abyssinia to the League of Nations, June 1936 (adapted). \"It is not only a question of my country. It is collective security. God and history will remember your judgement.\"\nSource C: From a letter by an Italian lorry driver in Africa, spring 1936. \"They dropped the yellow rain by the river. We were told not to drink there and not to write about it.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the Abyssinian crisis..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: propaganda, plays on Adowa\nB: victim's plea, partisan but accurate on the League's failure\nC: private, evidence of gas, risky to write\nKnowledge: sanctions, Hoare-Laval, gas\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From a letter by Marshal Badoglio to Mussolini, spring 1940 (adapted). \"We have no shirts for our soldiers. How can we go to war? It is suicide.\"\nSource B: From a remark by Mussolini recorded by a general, May 1940 (adapted). \"I need only a few thousand dead so that I can sit at the peace conference as a man who has fought.\"\nSource C: From a police report on the crowd in Rome, 10 June 1940. \"They clapped in the front rows. At the edges the women had begun to cry before he had finished.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying Italy's decision for war in 1940..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: expert warning, though later used to clear his own name\nB: shows motive of opportunism, reported by others\nC: official and secret, shows lack of enthusiasm\nKnowledge: fall of France, military weakness\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2L.6": {
+  "name": "Italy and Fascism: Fascist Italy and War, 1940–45",
+  "questions": [
+   {
+    "q": "Outline two features of the Republic of Salò.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Under German control\nMussolini a weak leader\nTook part in round-ups of Jews\nFought partisans\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three groups in the Resistance.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Communists\nAction Party\nSocialists\nChristian Democrats\nFormer soldiers\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "\"The alliance with Germany was the main cause of Mussolini's downfall.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: war, race laws, dependence\nAgainst: own ambition, weak economy, elites\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The king did more than the Allies to bring about the fall of Mussolini.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "King: arrest, Badoglio\nAllies: defeats, Sicily, bombs\nLinks\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Italian economy was the main reason for military failure in the years 1940 to 1943.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: steel, tanks, oil\nAgainst: strategy, leaders, morale, Spain and Africa\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Outline two results of the armistice of September 1943.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "German occupation\nKing fled\nArmy disarmed\nCountry split in two\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two reasons why the partisans grew in number in 1944.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Escape from conscription by Salò\nReprisals\nAllied advance\nParty organisation\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three campaigns in which Italian forces took part from 1940 to 1943.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "France\nGreece\nEast Africa\nNorth Africa\nRussia\nSicily\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three stages in the end of fascism from 1943 to 1945.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Strikes\nSicily\nGrand Council\nSalò\nRising of April 1945 and death of Mussolini\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why Italy's \"parallel war\" had ended by 1941.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Greece\nTaranto\nEast Africa\nRommel in Libya\nGermans in the Balkans\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Grand Council voted against Mussolini.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "War lost\nHope of saving themselves\nGerman alliance\nKing's position\nMussolini's failure to act\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Republic of Salò had so little support.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "German control\nViolence\nConscription\nWar already lost\nFailure of its reforms\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the fighting in Italy lasted until 1945.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Mountains\nGerman defence lines\nTroops moved to France\nWinter\nSplit country\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"Mussolini's decision to enter the war in June 1940 was his greatest mistake.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: led directly to the fall\nAgainst: Abyssinia, Pact of Steel, Greece, logic of the regime\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Italian people brought down fascism.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: strikes, partisans, loss of consent\nAgainst: King, Grand Council, Allies\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The years 1943 to 1945 were a war of liberation and not a civil war.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Germans as occupiers, Allies, patriotic aims\nAgainst: Salò forces, reprisals among Italians, class conflict\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Fascism had lost its hold on Italians before the Second World War began.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: race laws, Axis, party campaigns\nAgainst: no open opposition, peace of Munich, king's support\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Fascist state collapsed in 1943 because it had never been truly totalitarian.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: King, army, Church\nAgainst: defeat, hunger, invasion\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From a poster issued by the Ministry of Popular Culture, 1941. \"Keep silent! The enemy is listening. Eat less, waste nothing, win.\"\nSource B: From a report by a prefect in Turin, March 1943 (adapted). \"The women in the queues say aloud what the men wrote on the walls last year. At ten o'clock the machines stopped.\"\nSource C: From a letter by a girl moved from Milan to a farm, 1942. \"The farmer's wife has eggs, but not for the ration card. Mother gave her the clock.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying life in Italy during the war..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: official, shows demands on civilians\nB: informed and worried, shows open protest\nC: private, shows evacuation and black market\nKnowledge: bread ration, bombing, March strikes\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From a leaflet of the Committee of National Liberation in the north, 1944. \"There is no room for those who wait. Every bridge that is broken brings the peace nearer.\"\nSource B: From an order by the Salò defence minister, February 1944 (adapted). \"Young men who do not report for service will be treated as deserters and shot.\"\nSource C: From the memoirs of a village priest near Bologna, published in 1970. \"The partisans came for bread at night, and the others came by day to ask who had been fed. I buried people for both.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the Resistance and the Salò Republic..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: appeal, shows aims, may overstate support\nB: official, shows why many fled to the hills\nC: later, local, shows civilians caught between two sides\nKnowledge: CLN, Marzabotto, April 1945\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
  "2N.1": {
   "name": "Revolution and Dictatorship: Dissent and Revolution, 1917",
   "questions": [
@@ -4751,6 +5501,756 @@ const HISTORY_AQA_ALEVEL_PRACTICE = {
     "marks": 30,
     "command": "Assess the value of the sources",
     "markScheme": "A: public, boastful, but the rise was real\nLeaves out forced labour\nB: victim, shows its human cost\nC: inside view of waste before Speer\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2P.1": {
+  "name": "Transformation of China: Origins of the Civil War, 1936–46",
+  "questions": [
+   {
+    "q": "Outline two aims of the GMD in 1936.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Unite China\nDestroy the CCP\nModernise\nDelay war with Japan\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two features of life at Yan'an.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Simple living in caves\nStudy and self-criticism\nProduction campaigns\nParty control of art\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two effects of the Japanese occupation on Chinese people.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Massacres\nRefugees\nForced labour\nFamine and loss of trade\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two foreign powers that influenced China in the years 1936 to 1946.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Japan\nUSSR\nUSA\nBritain\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three reasons why the CCP survived until 1937.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Long March\nRemote base\nXi'an\nDiscipline\nJiang's other enemies\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three steps by which Mao strengthened his control of the CCP.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Zunyi, 1935\nWritings at Yan'an\nRectification\nChairman of the Politburo, 1943\nSeventh Congress, 1945\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three events that led to open civil war in 1946.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Japanese surrender\nChongqing talks\nMarshall mission\nSoviet withdrawal from Manchuria\nGMD attack in summer 1946\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why Zhang Xueliang kidnapped Jiang Jieshi in December 1936.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Loss of Manchuria\nAnger at fighting other Chinese\nContacts with the CCP\nPublic protest\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the GMD lost popular support during the war years.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Inflation\nCorruption\nTaxes and conscripts\nDefeats\nHenan famine of 1942 to 1943\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the USA became frustrated with Jiang Jieshi.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Stilwell\nTroops held back\nCorruption\nIchigo\nDixie Mission's view of the CCP\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Manchuria was so important in 1945 to 1946.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Industry\nJapanese weapons\nSoviet presence\nLink to the USSR\nRace to occupy\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"The Rectification Campaign was the most important reason for the strength of the CCP by 1945.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: unity, discipline, Mao's control\nAgainst: peasant policy, war, army\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The GMD was defeated by its own failings and not by the Japanese in the years 1937 to 1945.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: corruption, inflation, conscription\nAgainst: loss of cities, best troops, Ichigo\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Second United Front was a failure.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: New Fourth Army Incident, little cooperation\nAgainst: Xi'an, survival, Japan tied down\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Jiang Jieshi was right to see the communists as a greater danger than the Japanese.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: outcome of 1949, Japan beaten by others\nAgainst: public opinion, losses, chances missed\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Peasant support was the main strength of the CCP in the years 1936 to 1946.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: rent cuts, recruits, guerrillas\nAgainst: leadership, war, terror in the party\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Foreign powers did more than the Chinese to shape events in China in the years 1936 to 1946.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Japan, USSR in Manchuria, USA\nAgainst: Xi'an, CCP bases, GMD choices\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Civil war was unavoidable by August 1945.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: distrust, two armies, race for the north\nAgainst: talks, war-weary people, US and Soviet pressure for a deal\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From a telegram sent to the nation by the leaders of the revolt, December 1936 (adapted). \"We have kept the Generalissimo here in order to give him time to think again. Stop all civil war at once.\"\nSource B: From a message from Moscow to the CCP, December 1936 (adapted). \"The act can only harm the common front against Japan. It must be settled without violence.\"\nSource C: From an account by a servant at Jiang's lodge, recorded in the 1950s. \"He went over the wall without his teeth. They found him on the hill, asking for a horse.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the Xi'an Incident of December 1936..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: public case for the act, aims at national support\nB: shows Stalin's priorities, surprised the CCP\nC: later, taken down under communist rule, colourful but broadly true\nKnowledge: Zhou Enlai at Xi'an, Second United Front\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From the diary of a senior American officer in Chongqing, 1943. \"The government rests on fear and favours. The soldier starves while his colonel sells the rice.\"\nSource B: From a speech by Jiang Jieshi, July 1941 (adapted). \"The Japanese are a disease of the skin. The communists are a disease of the heart.\"\nSource C: From a report by an aid worker in Henan province, 1943. \"They have eaten the bark off the elms. The tax collector came on Monday as usual.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the condition of the GMD during the war with Japan..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: informed, but personally hostile to Jiang\nB: official, shows his priorities\nC: eyewitness, neutral, shows famine and tax\nKnowledge: Stilwell, blockade of Yan'an, inflation\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2P.2": {
+  "name": "Transformation of China: Communist Victory and Consolidation, 1946–52",
+  "questions": [
+   {
+    "q": "Outline two features of Lin Biao's campaign in Manchuria.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Held the countryside\nCut railways\nIsolated cities\nCaptured Shenyang, November 1948\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two results of hyperinflation for the GMD.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Savings lost\nStrikes\nBlack market\nMiddle class turned away\nSoldiers unpaid\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two groups that made up the new power structure in China.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "The CCP\nThe government and its officials\nThe People's Liberation Army\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two ways in which work units controlled people.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Gave out housing and rations\nKept files on each person\nHeld political study meetings\nPermission needed to marry or travel\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two features of the laogai.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Prison camps with forced labour\nPolitical \"re-education\"\nHarsh conditions and little food\nAdded to the economy\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three main campaigns of the Civil War from 1948 to 1949.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Liaoshen in Manchuria\nHuaihai\nPingjin: Tianjin and Beijing\nCrossing of the Yangtze\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three groups that the CCP attacked in the years 1950 to 1952.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Landlords\nFormer Nationalists\nBusiness owners\nCorrupt officials\nForeign missionaries\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three costs of the Korean War to China.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Hundreds of thousands killed or wounded\nAbout half of the state budget\nDebt to the USSR\nLoss of a chance to take Taiwan\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three steps taken to bring the regions under control.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "PLA sent to Tibet and Xinjiang\nResistance crushed in Guangdong\nSix military regions\nParty officials put in charge\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why the USA failed to save the GMD.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Corruption\nPoor use of weapons\nFocus on Europe\nDoubts about Jiang\nNo troops sent\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why many Chinese people welcomed the CCP in 1949.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "End of war\nHatred of Nationalist corruption\nPromise of land\nGood behaviour of the PLA\nNational pride\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the CCP kept some non-communists in posts at first.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Shortage of skilled people\nReassure business\nSeem united\nLater removed in 1951 to 1957\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"The loss of Manchuria decided the outcome of the Chinese Civil War.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: best troops, industry, weapons\nAgainst: inflation, Huaihai, peasants\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Lin Biao did more than Mao Zedong to win the Civil War.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Manchuria, new tactics\nAgainst: overall plan, politics, land policy\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Land reform was the CCP's most effective way of gaining control in the years 1949 to 1952.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: villages, landlords destroyed, support\nAgainst: antis, PLA, end of inflation\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The CCP controlled China mainly by terror in the years 1949 to 1957.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: executions, camps, antis\nAgainst: land reform, order, propaganda, women's rights\nLinks\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Korean War did China more harm than good.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "Harm: losses, cost, Taiwan, US hostility\nGood: unity, prestige, control\nShort and long term\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The CCP's rule in the years 1949 to 1952 was based on consent and not on terror.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: end of war and inflation, land, marriage law\nAgainst: executions, laogai, struggle meetings\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From a handbook for land reform teams, 1950 (adapted). \"Do not do the work for the masses. Let them speak, let them weep, let them strike the first blow.\"\nSource B: From an interview with a poor peasant in Shanxi, 1951, printed in a party newspaper. \"I had a field at last. I went out at night to touch the soil and see if it was still there.\"\nSource C: From the memoirs of a landlord's daughter, published in 1994. \"Father owned eleven mu and one mule. They needed two landlords from our village, and we had only one.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the impact of land reform in the years 1950 to 1952..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: official, shows that violence was planned to bind people to the party\nB: chosen by the party, but the joy is likely to be real\nC: later, victim, shows quotas\nKnowledge: speak bitterness, share of land, deaths\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From a poster campaign text, 1951. \"Resist America, Aid Korea, protect our homes. A plane from every city, a bullet from every purse.\"\nSource B: From a letter by a soldier in Korea, winter 1950, found by UN troops. \"We carry seven days' flour and it is the ninth day. My feet have gone black. Tell Mother that we are winning.\"\nSource C: From a report by an Indian diplomat in Beijing, 1953. \"They have fought the strongest power on earth and are still standing. One sees it in the way they walk.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the effects of the Korean War on China..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: propaganda, shows how war was used for unity\nB: private, real suffering\nC: neutral observer, shows gain in prestige\nKnowledge: Peng Dehuai, losses, budget\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2P.3": {
+  "name": "Transformation of China: The Transition to Socialism, 1952–62",
+  "questions": [
+   {
+    "q": "Outline two problems caused by backyard furnaces.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Useless metal\nTrees cut down for fuel\nTools and pots melted\nHarvest left in the fields\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two ideas of Lysenko that were used in China.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Close planting\nDeep ploughing\nNew \"super\" crops\nLittle use of chemical fertiliser\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three ways in which the USSR helped the First Five-Year Plan.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Loans\nTechnical advisers\nDesigns for factories\nTraining for Chinese students\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three results of the Lushan Conference.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Peng Dehuai dismissed\nLin Biao became defence minister\nNew attack on \"Rightists\"\nGreat Leap went on for another year\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three reasons why officials lied about the harvest.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Fear of being called Rightists\nWish for promotion\nTargets that could not be met\nCompetition between communes\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why the First Five-Year Plan put heavy industry first.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Soviet model\nNeeds of defence after Korea\nBase for later growth\nNational pride\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Peng Dehuai criticised the Great Leap at Lushan.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Visits to hungry villages\nPeasant background\nWorry for the army\nOld quarrels with Mao\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Second Five-Year Plan failed in industry.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Poor quality steel\nWithdrawal of Soviet experts in 1960\nLack of planning\nWorkers weakened by hunger\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"The First Five-Year Plan was a great success.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: growth of about 9 per cent a year, steel, coal\nAgainst: Soviet debt, consumer goods, farming, quality\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Land reform brought more harm than benefit to the peasants.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "Harm: violence, perhaps a million or more landlords killed, small plots\nBenefit: land, status, output\nLater loss of land\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Great Leap Forward failed because it ignored experts.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Lysenko, furnaces, dams\nAgainst: politics after Lushan, Soviet withdrawal, weather\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Ideology mattered more than economic need in CCP farming policy in the years 1949 to 1962.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: class struggle, 1955, communes\nAgainst: feeding cities, paying for industry, retreat in 1961\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Chinese people gained little from economic change in the years 1949 to 1965.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: famine, low wages, loss of land\nAgainst: jobs, health, land at first\nTown and country\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Industry changed more than agriculture in China in the years 1949 to 1965.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "Industry: state ownership, plans, output\nAgriculture: landlords gone, communes, partial return to private plots\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Hundred Flowers campaign was a deliberate trap.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Mao's later words, speed of the crackdown\nAgainst: he pushed the idea for a year, need for ideas, fear after Hungary\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Outline two effects of the Hundred Flowers campaign.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Wave of criticism\nAnti-Rightist campaign\nHalf a million or more punished\nExperts silenced\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "\"The failure of the Great Leap Forward left Mao with little real power by 1962.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: no longer Head of State, Liu and Deng in charge, self-criticism in 1962\nAgainst: party Chairman, Peng dismissed, cult in the army\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Collectivisation was a disaster for the Chinese countryside in the years 1952 to 1962.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: loss of land, communes, famine\nAgainst: larger projects, early cooperatives, health and schools\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From a speech by Mao, February 1957 (adapted). \"Let a hundred flowers bloom, let a hundred schools of thought contend. We should not use force to settle questions of right and wrong in the arts.\"\nSource B: From a wall poster at a Beijing university, May 1957. \"Party members have become a race apart. They have the best rooms and the shortest answers.\"\nSource C: From the memoirs of an engineer, published in 1996. \"My office had to find five per cent. We found four Rightists easily. Then I went to the toilet, and when I came back I was the fifth.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the Hundred Flowers and Anti-Rightist campaigns..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: public, sounds open, can be read as sincere or as bait\nB: shows the depth of criticism of party privilege\nC: later, shows quotas in action, a story told by many\nKnowledge: Hungary 1956, Deng's role, numbers\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From a speech by Mao, July 1955 (adapted). \"Some of our comrades are tottering along like a woman with bound feet, always complaining that others are going too fast.\"\nSource B: From a report by a Soviet adviser, 1955. \"The bridge at Wuhan will be a wonder. The town beside it has one shop, which sells enamel basins.\"\nSource C: From a complaint by peasants in Zhejiang province to local officials, 1956. \"Our ox went into the cooperative fat and is now thin. It belongs to everyone, so no one feeds it.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the First Five-Year Plan and collectivisation..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: shows impatience and pressure on cautious leaders\nB: expert, shows growth and neglect of consumers\nC: local, shows loss of care once property was shared\nKnowledge: APCs, growth of 9 per cent, killing of animals\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2P.4": {
+  "name": "Transformation of China: Reform and Control, 1962–66",
+  "questions": [
+   {
+    "q": "Outline two features of the Socialist Education Movement.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Four Clean-ups\nWork teams\nStudy of Mao\nTargets: corrupt officials and private trade\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two reasons why Dazhai and Daqing were praised.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Self-reliance\nHard work\nLoyalty to Mao\nLittle state help\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two beliefs of the \"pragmatists\" in the CCP.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Results first\nUse of experts\nPay and bonuses\nOrder and planning\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two features of the cult of Mao by 1966.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Portraits\nLittle Red Book\nSongs\nStories of heroes\nHis words quoted as law\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three leading figures in Chinese politics in the years 1962 to 1966 and their aims.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Liu: recovery and party control\nDeng: results\nLin: rise through Mao\nJiang Qing: control of culture\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three foreign events that influenced Chinese politics in these years.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "War with India, 1962\nSplit with the USSR\nUS bombing of Vietnam\nAtomic bomb\nFall of Khrushchev\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three complaints that Mao had about Chinese society by 1965.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Officials as a new class\nEducation for the few\nCity hospitals\n\"Feudal\" arts\nPrivate farming\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why the Socialist Education Movement did not satisfy Mao.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Run by the party\nLiu's work teams\nOfficials protected each other\nLittle spirit of revolt\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Liu Shaoqi and Deng Xiaoping had such influence after 1961.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Posts\nSuccess of recovery\nMao's retreat\nSupport of officials\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Mao saw the USSR as a warning.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Privileged officials\nKhrushchev's reforms\nRemoval of a leader\nPeace with the West\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the attack on Wu Han's play was so significant.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Link to Peng Dehuai\nPeng Zhen's position\nTest of loyalty\nFirst step to the purge\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"Liu Shaoqi and Deng Xiaoping were the real rulers of China in the years 1962 to 1966.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: economy, party machine\nAgainst: Mao as Chairman, army, class struggle, foreign policy\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Mao had lost faith in the Chinese Communist Party by 1966.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Clean-ups, use of the army, Shanghai group\nAgainst: he led it, wanted it purged and not ended\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"China was a more stable country in 1965 than in 1959.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: food, industry, bomb\nAgainst: split leaders, cult, Soviet threat\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Lin Biao did more than any other leader to prepare the way for the Cultural Revolution.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: PLA, Little Red Book, support\nAgainst: Mao himself, Jiang Qing, party policy\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The reforms of 1962 to 1965 were a rejection of communism.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: markets, plots, bonuses\nAgainst: state ownership, party rule, communes kept\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The break with the USSR strengthened China.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: pride, bomb, independence\nAgainst: lost aid, danger, isolation\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Cultural Revolution was the result of Mao's defeats and not of his ideas.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: famine, Liu's rise\nAgainst: class struggle since 1962, Soviet warning, youth\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From the diary of the model soldier Lei Feng, published by the army in 1963 (adapted). \"I will be a screw that never rusts, wherever the party places me.\"\nSource B: From an order by Lin Biao to the army, 1961 (adapted). \"Everyone must study Chairman Mao's works, learn his sayings by heart, and use them when they are needed.\"\nSource C: From the memoirs of a regular officer, published in 1989. \"We had an hour for shooting and three for reading. The recruits could quote him on every subject except the rifle.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the role of the PLA before the Cultural Revolution..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: probably written or improved by propagandists, useful for ideals\nB: official, shows the plan behind the cult\nC: later and critical, shows the effect on training\nKnowledge: Little Red Book, end of ranks in 1965, \"Learn from the PLA\"\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From a report by officials in Anhui to Beijing, 1961. \"Where the fields are farmed by households under contract, the old men are weeding by moonlight.\"\nSource B: From a speech by Deng Xiaoping, July 1962 (adapted). \"Yellow or black, a cat that catches mice is a good cat.\"\nSource C: From an article in the journal of the party's ideas department, 1964. \"A private pig is a small thing, but it has a capitalist's snout.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the recovery of the countryside after 1961..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: local officials with something to defend, but output figures support them\nB: speech to party members, practical attitude, later used against him\nC: ideological attack, shows the change of mood\nKnowledge: private plots, 1965 output, Four Clean-ups\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2P.5": {
+  "name": "Transformation of China: The Cultural Revolution, 1966–76",
+  "questions": [
+   {
+    "q": "Outline two the \"four olds\".",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Old customs\nOld culture\nOld habits\nOld ideas\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two groups in the CCP who disagreed in the early 1960s.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Ideologues around Mao who put class struggle first\nPragmatists such as Liu and Deng who put output first\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two ways in which the PLA restored order after 1967.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Took control of schools and factories\nJoined revolutionary committees\nBroke up Red Guard groups\nSent young people to the countryside\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two members of the Gang of Four.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Jiang Qing\nZhang Chunqiao\nYao Wenyuan\nWang Hongwen\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three events that led to the outbreak of the Cultural Revolution.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Attack on the Hai Rui play\n16 May circular\nMao's swim in the Yangtze\nSixteen Points in August 1966\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three effects of \"up to the mountains and down to the villages\".",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Cities calmer\nMillions lost their education\nHard life and homesickness\nPeasants had extra mouths to feed\nLoss of faith in Mao\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three events in the struggle for power between 1971 and 1976.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Lin Biao's death\nDeng's return\nAnti-Confucius campaign\nZhou's death and Tiananmen protest\nArrest of the Gang of Four\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why the Cultural Revolution became so violent.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Police held back\nMao's praise\nClass labels\nRival factions\nWeapons taken from army stores\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Lin Biao fell from power.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Mao feared a rival\nRow over the post of head of state\nArmy influence too great\nAlleged plot\nFlight and crash in 1971\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Gang of Four failed to take power in 1976.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Hated by many\nNo army support\nHua Guofeng acted first\nDeath of Mao removed their protector\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the party was purged so widely.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Mao saw officials as a new class\nRivals had supporters at all levels\nLocal scores settled\nRebuild with loyal people\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"The Red Guards were responsible for most of the suffering in the Cultural Revolution.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: 1966 to 1968 violence, culture\nAgainst: army, committees, class ranks campaign, Mao\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Cultural Revolution left Mao stronger than ever.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: rivals gone, cult\nAgainst: Lin affair, disorder, need for Zhou and Deng\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The economic effects of the Cultural Revolution were more damaging than its social effects.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "Economic: output fell in 1967 and 1968, then recovered\nSocial: education, trust, families, culture\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Zhou Enlai did more than Mao to bring the Cultural Revolution under control.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "Zhou: protected some people, economy, Deng\nMao: ordered the army in, sent youths away\nLimits of Zhou\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The PLA gained more than any other group from the Cultural Revolution.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: committees, Central Committee seats in 1969\nAgainst: Lin's fall, later cuts, Gang of Four\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Young people were victims rather than makers of the Cultural Revolution.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "Makers: Red Guards, attacks\nVictims: used by Mao, sent away, lost education\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Cultural Revolution ended in 1969.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Ninth Congress, Red Guards gone\nAgainst: purges, culture, Gang of Four until 1976\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From a document sent to party officials, early 1972 (adapted). \"Lin Biao planned an armed rising and tried to murder our great leader. When he failed he fled to the enemy, and died a traitor's death.\"\nSource B: From the memoirs of a woman who was then working in a village, published in 1991. \"They read it to us in the cowshed. The day before we had wished him good health for ever. No one spoke, and then someone asked whether we should take down the picture.\"\nSource C: From a report by a British diplomat in Beijing, November 1971. \"He is absent from the photographs. In this city, that is an obituary.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the fall of Lin Biao..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: official case, much of it unproved, useful for what the party wanted people to believe\nB: later memory, shows the loss of belief\nC: contemporary outsider, shows how little was known\nKnowledge: Ninth Congress, post of Head of State, plane crash\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From an article by supporters of the Gang of Four, 1975 (adapted). \"Better a socialist train that is late than a capitalist train that is on time.\"\nSource B: From a speech by Deng Xiaoping to railway officials, March 1975 (adapted). \"Some comrades dare to make revolution but do not dare to grasp production. This is quite wrong.\"\nSource C: From a poem left in Tiananmen Square, April 1976 (adapted). \"I weep, and the jackals laugh. We bring our wine for the dead, and lift our heads as the sword is drawn.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying power and policy in the years 1971 to 1976..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: propaganda, shows the radicals' case in their own terms\nB: official, shows the practical side and Deng's return\nC: anonymous, public grief for Zhou used as protest\nKnowledge: Four Modernisations, April 1976, Deng's second fall\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2P.6": {
+  "name": "Transformation of China: China under Deng, 1976–97",
+  "questions": [
+   {
+    "q": "Outline two features of the Democracy Wall movement.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Posters in Beijing\nWinter 1978 to 1979\nCalls for rights\nClosed in December 1979\nWei jailed\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two the party's verdict on Mao in 1981.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "\"70 per cent good, 30 per cent bad\"\nCultural Revolution blamed on him\nThought still a guide\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two effects of the one-child policy.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Lower birth rate\nForced abortions\nMore boys than girls\nAgeing population\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two results of the events of June 1989.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Zhao removed\nArrests and executions\nSanctions from the West\nJiang Zemin promoted\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three stages in economic reform from 1978 to 1997.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Household farming\nSpecial Economic Zones, 1980\nFourteen coastal cities, 1984\nUrban price reform\nSouthern Tour, 1992\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three groups who gained and lost from Deng's reforms.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Gained: coastal business, many farmers, consumers\nLost: workers in state firms, poor inland areas, migrants with few rights\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three changes in China's foreign relations between 1976 and 1997.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "US recognition, 1979\nWar with Vietnam, 1979\nGorbachev's visit, 1989\nSanctions\nHong Kong\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why the Gang of Four fell so quickly after Mao's death.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "No army support\nHated\nHua and senior leaders acted\nMao no longer there to protect them\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Deng allowed and then closed the Democracy Wall.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Useful against Hua\nCriticism of the Cultural Revolution\nTurned on Deng\nFour Cardinal Principles\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why farming improved after 1978.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Contracts\nHigher state prices\nMarkets\nFertiliser\nChoice of crops\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why many Chinese people were discontented by 1988.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Inflation\nCorruption\nJobs of students\nInequality\nHu's removal\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"Deng Xiaoping was more important than Mao Zedong in shaping modern China.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: economy, world role\nAgainst: unity, party state, land reform, base in industry and health\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The events of 1989 were a turning point in the history of the People's Republic.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: end of political reform, isolation, new leaders\nAgainst: reform continued by 1992, party rule had never been in doubt\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Agricultural reform was the most successful part of Deng's programme.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: grain, incomes, poverty\nAgainst: zones, trade, slower farm growth after 1985\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Deng's reforms benefited only the cities of the coast.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: zones, investment, inequality\nAgainst: household farming, village businesses, national growth\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Chinese government brought the crisis of 1989 upon itself.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: April editorial, corruption, inflation, split\nAgainst: student tactics, world events, press\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Deng Xiaoping had abandoned communism by 1997.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: markets, private business, foreign firms\nAgainst: party rule, state ownership of land and key firms, Four Principles\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Foreign policy was the area of least change in China in the years 1976 to 1997.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Taiwan, sovereignty\nAgainst: USA, trade, Hong Kong, USSR\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From an interview with a farmer in Anhui, in an official magazine, 1984. \"In the commune I had three hats and no pig. Now I have one hat and nine pigs, and I know each of them by name.\"\nSource B: From a letter by a steelworker in the north-east to a newspaper, 1988, not printed. \"They say that some must get rich first. I have looked, and it is the manager's cousin.\"\nSource C: From a speech by Deng Xiaoping in Shenzhen, 1992 (adapted). \"Development is the only hard truth. Do not act like women with bound feet.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the effects of economic reform..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: chosen by the state, but supported by farm incomes\nB: private anger at corruption, censored, so all the more useful\nC: leader's aims, designed to push cautious officials\nKnowledge: contracts, inflation, zones\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From a wall poster by Wei Jingsheng, December 1978 (adapted). \"We want no more gods and emperors. Without democracy, the four modernisations are only another lie.\"\nSource B: From a speech by Deng Xiaoping, March 1979 (adapted). \"To carry out modernisation we must keep to the socialist road and uphold the leadership of the party.\"\nSource C: From the party's Resolution on history, June 1981 (adapted). \"His merits are primary and his errors secondary.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying political debate after the death of Mao..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: bold and public, but one man's voice\nB: official limits on debate, reply to the Wall\nC: agreed after long argument, shows a balance between criticism and loyalty\nKnowledge: arrest of Wei, Four Cardinal Principles, Hua's fall\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
    }
   ]
  },
