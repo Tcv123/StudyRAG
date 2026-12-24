@@ -55,7 +55,7 @@ const levels = {
     'copies or rewords parts of the passages.'], 'All 30 marks are for AO3. Judge the argument, not who might have written it.'),
 };
 const LETTERS = 'ABCD';
-const zone = id => (/^(EQ|Y1(05|12|13)\.[123]$|Y1(08|10|11)\.[567]$)/.test(id) ? 'enquiry' : /^Y3/.test(id) ? (/\.[1-4]$/.test(id) ? 'theme' : 'depth') : 'period');
+const zone = id => (/^(EQ|Y1(03|05|09|12|13)\.[123]$|Y1(08|10|11)\.[567]$)/.test(id) ? 'enquiry' : /^Y3/.test(id) ? (/\.[1-4]$/.test(id) ? 'theme' : 'depth') : 'period');
 function practice(c, id) {
   if (c.length !== 3) return c;
   const [code, text, points] = c;
@@ -88,11 +88,13 @@ module.exports = {
   subject: 'History', board: 'OCR', level: 'alevel', levelName: 'A-level', code: 'H505',
   colours: ['#b45309', '#92400e', '#78350f', '#fef3c7', '#fffbeb'],
   topics: {
+    ...list('Y103', 'England 1199–1272', ['John and the Loss of Normandy', 'The Baronial Rebellion of 1215', 'John and the Church', 'The Minority of Henry III, 1216–32', 'Henry III’s Rule, 1232–58', 'Reform and Crisis, 1258–63', 'Simon de Montfort and Recovery, 1263–72']),
     ...list('Y105', 'England 1445–1509', ['The Outbreak of the Wars of the Roses', 'The Early Actions of Richard, Duke of York', 'War and the Defeat of York, 1455–61', 'Edward IV’s First Rule and the Crisis of 1470–71', 'Edward IV and Richard III, 1471–85', 'Henry VII’s Rule in England', 'Henry VII’s Foreign Policy']),
     ...list('Y106', 'Early Tudors', ['Henry VII’s Government', 'Henry VII’s Foreign Policy', 'Henry VIII and Wolsey', 'Henry VIII after 1529']),
     ...list('Y107', 'Later Tudors', ['Elizabeth and Religion', 'Monarchy, Government and Parliament', 'Finance, Trade and Social Policy', 'The Later Years, 1588–1603']),
     ...list('EQ', 'Mid Tudor Crises', ['The Stability of the Monarchy', 'Religious Changes', 'Rebellion and Unrest']),
     ...list('Y108', 'Early Stuarts', ['James I and Parliament', 'James I and Religion', 'Charles I, 1625–40', 'Charles I and Parliament’s Victory, 1640–46', 'The Execution of Charles I, 1646–49', 'The Commonwealth and Protectorate, 1649–58', 'The Restoration, 1658–60']),
+    ...list('Y109', 'The Making of Georgian Britain', ['The Last Years of Charles II, 1678–85', 'James II, 1685–88', 'The Glorious Revolution, 1688–89', 'The Revolutionary Settlement, 1689–1714', 'Politics, 1714–60', 'Society and the Economy, 1714–60', 'Foreign Policy, 1689–1763']),
     ...list('Y110', 'Pitt to Peel', ['Pitt the Younger, 1783–1801', 'Lord Liverpool and the Tories, 1812–30', 'British Foreign Policy, 1783–1830', 'Parliamentary Reform, 1785–1832', 'Peel and the Conservative Party, 1832–46', 'Peel and Social Reform, 1832–46', 'Peel and Pressure Groups, 1832–48']),
     ...list('Y111', 'Britain 1846–1918', ['From Whigs to Liberals, 1846–68', 'Gladstonian Liberalism, 1868–74', 'Disraelian Conservatism, 1846–80', 'Late Victorian Politics, 1880–1902', 'Political Issues, c1900–14', 'Social Issues, 1900–18', 'Britain at War, 1914–18']),
     ...list('Y112', 'Britain 1900–1951', ['Political Issues, c1900–14', 'Social Issues, 1900–18', 'Britain at War, 1914–18', 'British Politics, 1918–29', 'British Domestic Politics, 1929–39', 'Economic Issues, 1918–39', 'Domestic Politics, 1940–51']),

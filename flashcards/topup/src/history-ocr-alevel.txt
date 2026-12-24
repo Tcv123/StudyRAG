@@ -2,6 +2,230 @@ deck: History|OCR|alevel
 # OCR A-level History (H505).
 # Made by scripts/build-course.js from scripts/courses/history-ocr-alevel/.
 
+## Y103.1
+Who was the rival who also claimed the throne in 1199? ~~ Arthur of Brittany.
+When did Château Gaillard fall to the French? ~~ March 1204.
+Which land did John lose to Philip II in 1204? ~~ Normandy.
+Whom did John marry in 1200? ~~ Isabella of Angoulême.
+Which French king took Normandy from John? ~~ Philip II.
+Whom did John defeat and capture at Mirebeau in 1202? ~~ Arthur of Brittany.
+Which treaty of 1200 settled John's position in France for a time? ~~ Le Goulet.
+Who was John's mother and the ruler of Aquitaine? ~~ Eleanor of Aquitaine.
+Which king had built Château Gaillard? ~~ Richard I.
+Which French lord did Isabella of Angoulême leave to marry John? ~~ Hugh de Lusignan.
+Which court ordered John to give up his lands in France in 1202? ~~ The court of the king of France.
+What was John to Philip II for his French lands? ~~ A vassal.
+Which capital city of Normandy surrendered in June 1204? ~~ Rouen.
+Which part of the French lands did John still hold after 1206? ~~ Gascony and some of Poitou.
+What nickname was John given after losing castles and land? ~~ Softsword.
+Which islands stayed with the English Crown when Normandy was lost? ~~ The Channel Islands.
+Why did John have a problem with the succession in 1199? ~~ It was not clear if a brother or a nephew had the better claim.
+How did Arthur's disappearance harm John? ~~ People believed that he had murdered his nephew.
+How did John's marriage lead to war with Philip? ~~ The Lusignan family complained, and Philip took their side.
+Why did John's treatment of prisoners in 1202 harm him? ~~ He starved some of them, so lords in France turned against him.
+Why did Château Gaillard fall? ~~ The French starved the defenders and broke in after about six months.
+How did John respond to the siege of Château Gaillard? ~~ A rescue attempt failed, and he went back to England.
+What was one advantage that Philip II had over John by 1203? ~~ He had more money and the support of local lords.
+What was one result of the loss of Normandy for barons? ~~ Many had to choose between land in England and land in France.
+What did John have to give Philip at Le Goulet in 1200? ~~ Land in Normandy and 20,000 marks as the price of recognition.
+Why did some English writers see Le Goulet as weakness? ~~ John accepted Philip clearly as his lord and paid him, which Richard had avoided.
+Why was Philip II richer than earlier French kings? ~~ He had gained new lands and reformed the way that his officials collected money.
+Why had Normandy become hard to defend by 1199? ~~ Years of war under Richard had drained its money and tired its people.
+What happened to the coalition that Richard had built against Philip? ~~ Its members made peace or went on crusade, which left John without allies.
+Why did William des Roches matter? ~~ This leading lord of Anjou left John when he was not consulted about the prisoners.
+
+## Y103.2
+Who were two of the leaders of the plot against John in 1212? ~~ Eustace de Vesci and Robert FitzWalter.
+Where did King John meet the barons to agree Magna Carta? ~~ Runnymede.
+What does Magna Carta mean? ~~ Great Charter.
+Which city did the rebel barons enter in May 1215? ~~ London.
+What was the civil war that followed Magna Carta called? ~~ The First Barons' War.
+Which castle did John capture from the rebels in late 1215? ~~ Rochester.
+Which French prince did the rebels invite to be king? ~~ Louis.
+When did John die? ~~ October 1216.
+Who was the leader of the rebel barons called "Marshal of the Army of God"? ~~ Robert Fitzwalter.
+Which German emperor fought on John's side at Bouvines? ~~ Otto IV.
+Which archbishop helped to bring the two sides together in 1215? ~~ Stephen Langton.
+What was a "relief"? ~~ A payment by an heir to receive an inheritance.
+Whose coronation charter did the barons use as a model for their demands? ~~ Henry I's.
+Which abbey town is linked in later stories with a meeting of the barons in 1214? ~~ Bury St Edmunds.
+How many barons were to enforce Magna Carta under its security clause? ~~ Twenty-five.
+Why did John's use of scutage make barons angry? ~~ He asked for it often, even when there was no war to fight.
+How did John use fines against the barons? ~~ He charged huge sums for his goodwill and kept barons in debt.
+Why did the treatment of William de Braose shock barons? ~~ His wife and son were starved to death in a royal castle.
+Why did the barons rebel against King John? ~~ He raised heavy taxes and lost wars in France.
+Why did the defeat at Bouvines in 1214 matter? ~~ It ended John's hope of winning back Normandy after heavy taxes.
+What did Clause 39 of Magna Carta promise? ~~ No free man would be imprisoned without a lawful judgement.
+What was Magna Carta's Clause 61? ~~ A council of 25 barons could force the king to keep his promises.
+What happened soon after Magna Carta was agreed? ~~ John got the Pope to cancel it and civil war began.
+Who gained least from Magna Carta in 1215? ~~ Villeins.
+Why did northern barons refuse to pay the scutage of 1214? ~~ They said that they did not owe service in Poitou.
+Why was the capture of London in May 1215 so important? ~~ It gave the rebels the richest city and made John agree to talks.
+Why did the barons turn to Prince Louis? ~~ They wanted a new king with an army to help them to beat John.
+What was John's plan for the campaign of 1214? ~~ He would attack from the west while his allies attacked France from the north.
+Why did John's own army fail in the west in 1214? ~~ Barons of Poitou would not fight against the French king's son, and John had to retreat.
+What truce did John make with Philip in September 1214? ~~ A truce of five years, for which he is said to have paid a large sum.
+
+## Y103.3
+Who became Archbishop of Canterbury against John's wishes? ~~ Stephen Langton.
+Which Pope quarrelled with John? ~~ Innocent III.
+What was the Interdict? ~~ A ban on most church services in England.
+What does "excommunicated" mean? ~~ Cut off from the Church.
+Which archbishop's death in 1205 began the quarrel? ~~ Hubert Walter.
+Who was John's choice for the archbishopric? ~~ John de Gray, Bishop of Norwich.
+Whom did a group of Canterbury monks secretly elect first? ~~ Reginald, their sub-prior.
+Which papal envoy received John's submission in May 1213? ~~ Pandulf.
+How much was the yearly tribute that John promised to the Pope? ~~ 1,000 marks.
+Which religious order did John tax very heavily during the Interdict? ~~ The Cistercians.
+What did John found at Beaulieu in 1204? ~~ An abbey.
+Which service was still allowed for babies during the Interdict? ~~ Baptism.
+Which French king planned to invade England in 1213 with the Pope's approval? ~~ Philip II.
+Which council of the Church did Innocent III hold in Rome in 1215? ~~ The Fourth Lateran Council.
+How did John's quarrel with the Pope make him weaker? ~~ Church services were stopped and he was cut off from the Church.
+Why did John refuse to accept Stephen Langton? ~~ He wanted to choose the archbishop himself.
+How did John gain money during the Interdict? ~~ He took the income and land of the Church.
+Why did John make peace with the Pope in 1213? ~~ He feared a French invasion that had the Pope's support.
+What did John agree to do in 1213? ~~ Accept Langton and hold England as a vassal of the Pope.
+Why did the king care so much about who became archbishop? ~~ He was a great landholder and royal adviser as well as head of the English Church.
+Who claimed a right to choose the archbishop in 1205? ~~ The monks of Canterbury, the bishops of the province and the king.
+Why did Innocent III set aside both candidates? ~~ He found that the elections had not been properly held and wanted a man of his own choice.
+How did John act towards the monks of Canterbury in 1207? ~~ He drove them out of the country and took their property.
+What happened to most of the bishops during the quarrel? ~~ They went into exile, until very few were left in England.
+How did John treat Church property in 1208? ~~ He took it into royal hands and let many clergy buy back the right to use it.
+How did he use the clergy's concubines and "hearth-mates"? ~~ He had them seized and made the clergy pay to have them back.
+How did the Interdict affect ordinary people? ~~ There were no public Masses or church burials, although baptism and confession went on.
+Why did excommunication matter politically? ~~ It cut John off from the Church and gave enemies an excuse to disobey him.
+How much did John gain from the Church in money? ~~ Tens of thousands of pounds, perhaps more than £60,000.
+Why did John settle in 1213 and not earlier? ~~ He now faced a French invasion, a baronial plot and Welsh revolt all at once.
+
+## Y103.4
+Who became king after John? ~~ Henry III.
+How old was Henry III when he became king? ~~ Nine.
+Who was made Protector for the young king? ~~ William Marshal.
+Which was the great castle on the south coast that held out for John against Louis? ~~ Dover.
+Where was Henry III first crowned in October 1216? ~~ Gloucester.
+Which papal legate helped to protect the young king? ~~ Guala.
+Which treaty of September 1217 ended the war with Louis? ~~ Kingston, often called Lambeth.
+Which new charter was issued in 1217 beside Magna Carta? ~~ The Charter of the Forest.
+Who was justiciar and the most powerful minister of the 1220s? ~~ Hubert de Burgh.
+Which bishop of Winchester was the king's tutor and Hubert's rival? ~~ Peter des Roches.
+Which castle was taken by the king's army in 1224 after a long siege? ~~ Bedford.
+Whose brother's crime led to that siege? ~~ Falkes de Bréauté's.
+Which French region did Louis VIII take from Henry in 1224? ~~ Poitou.
+Which part of France did Henry visit with an army in 1230? ~~ Brittany.
+Why did many barons go back to supporting the crown after John's death? ~~ They had no quarrel with a nine-year-old boy, and Magna Carta was reissued.
+Why was William Marshal a good choice as Protector? ~~ He was loyal, respected and an experienced soldier.
+What happened to John's treasure in October 1216? ~~ Part of it was lost when his baggage crossed the Wash.
+Why was the Battle of Lincoln in 1217 so important? ~~ It broke the rebel army and led to the capture of many of its leaders.
+What part did Hubert de Burgh play in 1217? ~~ He held Dover and led ships that destroyed French reinforcements.
+Why were the terms given to Louis and the rebels generous? ~~ The regents wanted a quick end to war and a return of rebels to loyalty.
+What did the Charter of the Forest do? ~~ It cut back the royal forest and ended the harshest punishments under forest law.
+What problems did the government face in 1217? ~~ Empty treasury, lost records, and castles in the hands of men who would not give them up.
+How was government carried on after the Marshal's death in 1219? ~~ The legate Pandulf, Hubert de Burgh and Peter des Roches shared power.
+Why was the recovery of royal castles so important? ~~ Men who held them could ignore the king and keep his local income.
+Why was Henry crowned a second time in 1220? ~~ The ceremony of 1216 had been hurried and was not held at Westminster.
+Why did Falkes de Bréauté fall? ~~ He defied the courts, and his brother seized a royal judge.
+What did the siege of Bedford show? ~~ The Crown could now punish a mighty captain, and the garrison was hanged.
+Why was the Magna Carta of 1225 especially important? ~~ It was granted freely in return for a tax and became the lasting legal text.
+What principle did the bargain of 1225 suggest? ~~ That general taxes needed consent and might be given in return for redress.
+Why was Poitou lost in 1224? ~~ There was no money for its defence, and local lords made terms with Louis VIII.
+
+## Y103.5
+Whom did Henry III marry in 1236? ~~ Eleanor of Provence.
+Which bishop dominated the government from 1232 to 1234? ~~ Peter des Roches.
+Which great baron led a revolt against that government in 1233? ~~ Richard Marshal.
+Which archbishop persuaded Henry to dismiss Peter's party in 1234? ~~ Edmund of Abingdon.
+Which uncle of the queen became archbishop of Canterbury? ~~ Boniface.
+Who were the Lusignans? ~~ Henry's half-brothers from Poitou.
+Which Lusignan became Earl of Pembroke in practice through marriage? ~~ William de Valence.
+Which Lusignan was chosen as bishop of Winchester? ~~ Aymer.
+Whom did the king's sister Eleanor marry in 1238? ~~ Simon de Montfort.
+Which great church did Henry begin to rebuild in 1245? ~~ Westminster Abbey.
+Which royal saint did Henry honour above all others? ~~ Edward the Confessor.
+Who was the king's younger brother and one of the richest men in Europe? ~~ Richard of Cornwall.
+Which title did the king's brother win in 1257? ~~ King of the Romans.
+Which crown did the Pope offer to Henry's son Edmund in 1254? ~~ Sicily.
+Where did Henry lose a campaign against Louis IX in 1242? ~~ Poitou.
+Which land did Simon de Montfort govern for the king from 1248? ~~ Gascony.
+Which Welsh prince had become the most powerful ruler in Wales by 1258? ~~ Llywelyn ap Gruffudd.
+Which chronicler of St Albans wrote a lively account of Henry's reign? ~~ Matthew Paris.
+Which community was taxed so harshly by Henry that many were ruined? ~~ The Jewish community.
+Why was the government of Peter des Roches unpopular? ~~ He put his followers in office and took land from men without a proper judgement.
+Why was the crisis of 1234 important? ~~ The king had to admit that he was bound by law and restore those he had wronged.
+How did Henry rule after 1234? ~~ Without a justiciar or great chancellor, through household officials and favourites.
+Why did the Savoyards cause resentment? ~~ They were given castles, marriages and offices, though several served the king well.
+Why were the Lusignans even less popular? ~~ They were proud and violent, and the king protected them from the law.
+Why did Henry spend so much on Westminster Abbey? ~~ It showed his piety and joined his monarchy to Edward the Confessor.
+What went wrong in Poitou in 1242? ~~ Henry trusted unreliable allies, had too little money and had to retreat before Louis IX.
+What did the "Paper Constitution" of 1244 suggest? ~~ That four councillors chosen by common consent should watch over the king's government.
+Why did parliaments refuse to grant Henry taxes in the 1240s and 1250s? ~~ They thought that he wasted money and would not let them influence his ministers.
+How did Henry raise money without parliament? ~~ He used fines, forest courts, sheriffs' payments and heavy taxes on Jewish people.
+Why did sheriffs become so unpopular? ~~ They had to pay more to the Exchequer and squeezed it out of local people.
+
+## Y103.6
+What were the reforms of June 1258 called? ~~ The Provisions of Oxford.
+How many men drew up the reforms in 1258? ~~ Twenty-four.
+How many members sat on the new council that would guide the king? ~~ Fifteen.
+Who became justiciar in 1258? ~~ Hugh Bigod.
+How often was parliament to meet each year under the plan of 1258? ~~ Three times.
+What happened to the Lusignan brothers in the summer of 1258? ~~ They were driven out of England.
+Which second set of reforms was issued in October 1259? ~~ The Provisions of Westminster.
+Which treaty did Henry make with Louis IX in 1259? ~~ The Treaty of Paris.
+Which lands did Henry give up for good in 1259? ~~ Normandy, Anjou and Poitou.
+Who was the king's eldest son, who for a time supported the reformers? ~~ Edward.
+Which great earl quarrelled with Simon in 1259 over the pace of reform? ~~ Richard de Clare, Earl of Gloucester.
+What did the Pope do for Henry in 1261? ~~ He freed him from his oath to the Provisions.
+Where did Simon de Montfort go when the reform movement collapsed in 1261? ~~ France.
+Which town gave its support to Simon in 1263 and attacked the queen's boat? ~~ London.
+What had each county to choose in 1258 in order to collect complaints? ~~ Four knights.
+What happened in Westminster Hall on 30 April 1258? ~~ Armed lords confronted Henry and made him agree to reform.
+Why did Henry agree to the demands of 1258? ~~ He needed money for Sicily, faced war in Wales and had lost the support of the great lords.
+What was the main aim of the Provisions of Oxford? ~~ To make the king govern with a council chosen by agreement and with regular parliaments.
+How did the Provisions go further than Magna Carta? ~~ They controlled how the king governed from day to day and not only what he must not do.
+How did the reformers deal with local complaints? ~~ Hugh Bigod toured the counties and heard cases without the usual costly writs.
+How were sheriffs reformed in 1258? ~~ They were to be local knights, serve for one year and be paid.
+What was new about the Provisions of Westminster? ~~ They applied to the lords' own courts and officials as well as to the king's.
+Why did some barons cool towards reform in 1259? ~~ It had begun to limit their own power over tenants.
+Why did Henry make the Treaty of Paris? ~~ To gain peace, money and recognition of Gascony, and to stop France from helping his enemies.
+Why did Simon and his wife delay the Treaty of Paris? ~~ Eleanor would not give up her claims until her dower was settled.
+Why was the treaty important for later history? ~~ The English king did homage for Gascony, which led to later quarrels.
+What divided the reformers in 1259 to 1260? ~~ Gloucester wanted to stop at control of the king, while Simon pressed on with wider reform.
+Why was Edward's position important? ~~ As heir his support for Simon in 1259 to 1260 split the royal family.
+How did Henry win back power in 1261? ~~ He gained the Pope's support, held the Tower, dismissed the officials and paid off opponents.
+Why did the barons fail to resist in 1261? ~~ They were divided, and Gloucester made terms with the king.
+
+## Y103.7
+What was the judgement of Louis IX in January 1264 called? ~~ The Mise of Amiens.
+Whose side did Louis IX take? ~~ Henry III's.
+Which town did the king capture in April 1264, taking many rebels prisoner? ~~ Northampton.
+Who was handed over as a hostage after the battle, together with his cousin Henry? ~~ Edward.
+How many councillors were to rule with Simon and his two fellow electors? ~~ Nine.
+When did Simon's famous parliament meet? ~~ January 1265.
+Which new group was called to that parliament beside the knights? ~~ Representatives of towns.
+Which young earl left Simon in 1265? ~~ Gilbert de Clare, Earl of Gloucester.
+Which castle held out for six months against the royal army in 1266? ~~ Kenilworth.
+Which settlement let rebels buy back their lands? ~~ The Dictum of Kenilworth.
+What were rebels who had lost their lands called? ~~ The Disinherited.
+Which treaty of 1267 recognised Llywelyn as Prince of Wales? ~~ Montgomery.
+Which statute of 1267 repeated many of the reforms of 1259? ~~ Marlborough.
+Why did Louis IX decide for Henry? ~~ He believed that a king had the right to choose his own ministers and the Pope agreed.
+Why did the Mise of Amiens lead to war? ~~ It cancelled the Provisions completely, which Simon's side would not accept.
+How did Simon win at Lewes with a smaller army? ~~ He took the high ground by night, and Edward chased the Londoners off the field for too long.
+What was the Mise of Lewes? ~~ An agreement that kept the Provisions, held Edward hostage and promised new talks.
+How did Simon govern in 1264 to 1265? ~~ Three electors chose nine councillors, who controlled the captive king's government.
+Why did Simon call townsmen to parliament in 1265? ~~ He needed support beyond the great lords, many of whom were against him.
+What were the limits of the parliament of 1265? ~~ It was a meeting of his supporters, and few earls and barons were called.
+Why did Gilbert de Clare turn against Simon? ~~ He resented the wealth and power taken by Simon and his sons.
+How did Edward escape? ~~ He tried out horses while riding with his guards and galloped off on the freshest.
+Why was the raid on Kenilworth important? ~~ Edward surprised the younger Simon's army and stopped it from joining his father.
+How was Simon trapped at Evesham? ~~ Edward's army closed the neck of land in a loop of the river Avon.
+What was shocking about the Battle of Evesham? ~~ Many nobles were killed without mercy, and Simon's body was cut to pieces.
+Why did fighting go on after Evesham? ~~ Rebels' lands had been taken and given away, so they had nothing to lose.
+What did the Dictum of Kenilworth allow? ~~ Rebels could recover their lands by paying fines of up to several years' value.
+What part did the Earl of Gloucester play in 1267? ~~ He occupied London and won better terms for the disinherited.
+Why did Henry make the Treaty of Montgomery? ~~ He wanted peace after civil war, and Llywelyn was too strong to be driven back at once.
+Why was the Statute of Marlborough important? ~~ It turned much of the reform of 1259 into permanent law, now with the king's agreement.
+
 ## Y105.1
 Who was King of England in 1450? ~~ Henry VI.
 Who was Henry VI's queen? ~~ Margaret of Anjou.
@@ -801,6 +1025,230 @@ Why did Monck oppose the army leaders in London? ~~ He believed that soldiers sh
 How did Monck keep his plans secret? ~~ He declared support for Parliament and said nothing about the king.
 Why did Lambert's forces melt away in the winter of 1659 to 1660? ~~ They had not been paid, and many did not want to fight Monck's men.
 Why was public opinion ready for change by early 1660? ~~ Trade was poor, taxes were high and three governments had fallen in a year.
+
+## Y109.1
+Who invented the story of the Popish Plot? ~~ Titus Oates.
+What did the Popish Plot claim that Catholics would do? ~~ Kill Charles and make James king.
+What was the aim of the Exclusion Bill? ~~ To stop James from becoming king.
+What was the Rye House Plot of 1683? ~~ A plan to kill Charles and James on their way from the races.
+Which party supported the Exclusion of James? ~~ The Whigs.
+Which party supported the right of James to be king? ~~ The Tories.
+What relation was James, Duke of York, to Charles II? ~~ His brother.
+Which law of 1673 had kept Catholics out of public office? ~~ The Test Act.
+Which chief minister fell from power in the winter of 1678 to 1679? ~~ The Earl of Danby.
+Which magistrate was found dead soon after he had heard Titus Oates's story? ~~ Sir Edmund Berry Godfrey.
+Which earl led the campaign for Exclusion? ~~ Shaftesbury.
+Whom did many Exclusionists hope to see as heir instead of James? ~~ The Duke of Monmouth.
+Which law of 1679 protected people from being held in prison without a trial? ~~ The Habeas Corpus Act.
+Which king paid secret subsidies to Charles II? ~~ Louis XIV of France.
+What did the word "Tory" first mean? ~~ An Irish outlaw.
+What did the word "Whig" first refer to? ~~ Scottish Presbyterian rebels.
+Which Whig lord was executed in 1683 after the Rye House Plot? ~~ Lord William Russell.
+Which process did Charles use to take away the old charters of towns? ~~ Quo warranto.
+Why did so many people believe Titus Oates? ~~ There was strong fear of Catholics and of the heir, James.
+Why did the Exclusion Bills fail? ~~ Charles closed Parliament, and the Lords rejected the Bill of 1680.
+How did Charles II defeat the Whigs after 1681? ~~ He ruled without Parliament and removed Whigs from local office.
+How did French money help Charles after 1681? ~~ It meant that he did not need to call Parliament.
+Why was Danby impeached? ~~ His letters asking France for money were revealed to the Commons.
+Why did Charles dissolve the Cavalier Parliament in January 1679? ~~ To protect Danby and to stop awkward questions about dealings with France.
+How did the lapse of the Licensing Act in 1679 affect the crisis? ~~ Pamphlets and newspapers could spread attacks on the court with less control.
+What methods did the Whigs use to win support? ~~ Petitions, clubs, elections, pamphlets and Pope-burning processions.
+Why did Charles offer "limitations" on a Catholic successor? ~~ He hoped to win moderate opinion without changing the line of succession.
+What was the Earl of Halifax's part in the crisis? ~~ He argued against Exclusion and helped to defeat the Bill in the Lords.
+Why did memories of the 1640s help the king? ~~ Tories warned that Whig methods would lead to another civil war.
+Why did Charles call Parliament to Oxford in 1681? ~~ It was away from the London crowds and was loyal to the Crown.
+
+## Y109.2
+Who was the Duke of Monmouth? ~~ Charles's illegitimate son, who was a Protestant.
+Who became king in February 1685? ~~ James II.
+Where was the Duke of Monmouth defeated in July 1685? ~~ Sedgemoor.
+Which judge punished Monmouth's rebels in the "Bloody Assizes"? ~~ George Jeffreys.
+What was James II's religion? ~~ Catholic.
+Who was James II's second wife? ~~ Mary of Modena.
+Which Scottish earl led a rising in 1685 at the same time as Monmouth? ~~ The Earl of Argyll.
+Which court case of 1686 decided that the king could excuse a man from the Test Act? ~~ Godden v Hales.
+What was the king's right to excuse one person from a law called? ~~ The dispensing power.
+Which new body did James set up in 1686 to control the Church? ~~ The Ecclesiastical Commission.
+Which bishop was suspended for refusing to punish an anti-Catholic preacher? ~~ Compton, Bishop of London.
+Which Oxford college lost its fellows when it refused James's choice of president? ~~ Magdalen.
+Which minister became a Catholic in 1688 and was a close adviser of James? ~~ The Earl of Sunderland.
+Which Catholic earl was given command in Ireland? ~~ Tyrconnel.
+Who was archbishop of Canterbury and one of the Seven Bishops? ~~ William Sancroft.
+What was the baby born in June 1688 called? ~~ James Francis Edward.
+What false story spread about the birth of the prince? ~~ He had been brought in secretly in a warming pan.
+Which Protestant refugees arrived from France after October 1685? ~~ Huguenots.
+What was James II's position in 1685? ~~ Strong, with a loyal Parliament and a good income.
+Why did James lose the support of the Tories? ~~ He gave posts to Catholics and attacked the Church of England.
+What was the "suspending power"? ~~ A king's claim that he could set aside a law.
+Why was the trial of the Seven Bishops in June 1688 important? ~~ They were found not guilty, and crowds celebrated the king's defeat.
+Why was the Parliament of 1685 so friendly to James? ~~ Remodelled charters and Tory feeling had returned very few Whigs.
+What did Parliament give James in 1685? ~~ A revenue for life, with extra customs, that made him richer than Charles.
+What did Monmouth's rebellion show? ~~ Few gentry would join him, although many clothworkers and dissenters did.
+What were the effects of the Bloody Assizes? ~~ Order was restored, but the cruelty was remembered and used against James.
+Why did James keep a larger army after 1685? ~~ The rebellion had shown the militia to be weak, and he wanted a force loyal to him.
+Why did Parliament turn against James in November 1685? ~~ He asked it to accept Catholic officers, and it had just heard of the Revocation in France.
+What did James say that he wanted for Catholics? ~~ The right to worship freely and to hold public office.
+Why did James turn to the dissenters in 1687? ~~ He needed allies to repeal the Test Acts after the Tories had refused to help him.
+
+## Y109.3
+Who invited William of Orange to come to England in 1688? ~~ Seven leading politicians and nobles.
+Where did William of Orange land in November 1688? ~~ Torbay in Devon.
+Who was Mary II? ~~ The daughter of James II and wife of William.
+What did the Bill of Rights of 1689 do? ~~ Limited what the monarch could do without Parliament.
+How many leading men signed the invitation to William in June 1688? ~~ Seven.
+What office did William hold in the Dutch Republic? ~~ Stadtholder.
+What was the wind that carried William down the Channel called by his supporters? ~~ The Protestant wind.
+Which leading general left James and joined William? ~~ John Churchill.
+Which of James's daughters fled from London to join his opponents? ~~ Anne.
+Where did James's army gather to face William? ~~ Salisbury.
+What did James throw into the Thames when he fled? ~~ The Great Seal.
+Which country gave James a home in exile? ~~ France.
+What was the assembly that met in January 1689 called? ~~ The Convention.
+What word did the Commons use for James's departure? ~~ Abdicated.
+Which document was read to William and Mary before they accepted the crown? ~~ The Declaration of Rights.
+Who came next in the succession after William, Mary and any children of Mary? ~~ Anne.
+Why did the birth of James's son in June 1688 cause a crisis? ~~ It meant that a Catholic line of kings might follow.
+Why did William of Orange invade? ~~ He wanted English help against Louis XIV and to protect his wife's claim.
+Why did James lose his throne so easily? ~~ Key officers left him, he lost his nerve, and he fled.
+What did the invitation tell William? ~~ That most people wanted a change and that many would join him if he came.
+What did William say in his Declaration of October 1688? ~~ He came to secure a free and lawful Parliament and to look into the prince's birth.
+Why was it safe for William to leave the Netherlands in autumn 1688? ~~ Louis XIV had sent his army to the Rhineland instead of threatening the Dutch.
+What did James do when he learned that William was coming? ~~ He gave back charters, restored the bishops' favour and closed his Commission.
+Why did the English fleet fail to stop William? ~~ The wind held it in the Thames estuary, and some of its officers were hostile to James.
+Why did James not fight at Salisbury? ~~ Officers were deserting, his health failed and he lost faith in his army.
+What were the risings in the north in November 1688? ~~ Lords such as Danby and Devonshire took York and Nottingham for William.
+How did ordinary people take part in the Revolution? ~~ Crowds attacked Catholic chapels and houses, and panic spread on the "Irish Night".
+Why did William let James escape? ~~ A dead or captive king would be an embarrassment, while flight looked like giving up.
+What did Tories suggest in place of making William king? ~~ A regency, or Mary ruling alone as the next heir.
+Why did William reject those ideas? ~~ He said that he would not be his wife's servant and would go home if not made king.
+
+## Y109.4
+Which bank was founded in 1694 to lend money to the government? ~~ The Bank of England.
+What did the Act of Settlement of 1701 say about the next rulers? ~~ They must be Protestant, from the House of Hanover.
+What was the massacre of Glencoe in 1692? ~~ The killing of members of a Scottish clan by soldiers.
+Who became queen in March 1702? ~~ Anne.
+Which law of 1689 made the army depend on Parliament's yearly approval? ~~ The Mutiny Act.
+Which act of 1707 joined England and Scotland? ~~ The Act of Union.
+Which electress was named as heir in the Act of Settlement? ~~ Sophia of Hanover.
+Which close friend of Queen Anne was married to the Duke of Marlborough? ~~ Sarah Churchill.
+Which favourite took Sarah's place in Anne's affections? ~~ Abigail Masham.
+What was the group of powerful Whig lords under William and Anne called? ~~ The Junto.
+Which clergyman was tried in 1710 for a sermon against the Revolution's principles? ~~ Henry Sacheverell.
+Which Tory leader became Earl of Oxford and chief minister to Anne? ~~ Robert Harley.
+Which minister ran the Treasury for most of the war from 1702 to 1710? ~~ Sidney Godolphin.
+What does "occasional conformity" mean? ~~ Dissenters taking Anglican communion now and then so as to hold office.
+Which act of 1711 stopped dissenters from using that practice? ~~ The Occasional Conformity Act.
+Which failed Scottish colony in Central America caused anger against England? ~~ Darien.
+How many of Queen Anne's children were alive when she became queen? ~~ None.
+Which tax, first raised in the 1690s, fell mainly on country gentlemen? ~~ The Land Tax.
+What did the Toleration Act of 1689 allow? ~~ Most Protestant dissenters could worship freely.
+Why did Parliament meet every year after 1689? ~~ William needed money for his wars against France.
+What was the Triennial Act of 1694? ~~ A law that new elections must be held at least every three years.
+What is meant by the "Financial Revolution"? ~~ New ways to borrow, such as the Bank of England and national debt.
+Why was the Civil List of 1698 important? ~~ It gave the king money for his household, but not for war.
+Why did Ireland suffer after 1691? ~~ Penal laws took away Catholic rights to land and office.
+Who were the Jacobites? ~~ Supporters of James II and his heirs.
+Why was the Act of Settlement needed in 1701? ~~ Anne's last surviving child had died, so there was no clear Protestant heir.
+Why were general elections so frequent and bitter between 1694 and 1715? ~~ The Triennial Act meant ten of them, and Whigs and Tories fought hard for each seat.
+Why did the English want union with Scotland by 1707? ~~ They feared that Scotland would choose another monarch when Anne died.
+Why did the Scottish Parliament agree to union? ~~ Free trade, compensation for Darien, pressure from England and gifts to some members.
+What did Scotland keep after 1707? ~~ Its own Church and its own legal system.
+
+## Y109.5
+Who became king in August 1714? ~~ George I.
+Which earl led the Jacobite rising of 1715 in Scotland? ~~ The Earl of Mar.
+Which battle of November 1715 stopped the Jacobite advance in Scotland? ~~ Sheriffmuir.
+Which law of 1716 set the longest life of a Parliament at seven years? ~~ The Septennial Act.
+Which law of 1715 let magistrates order crowds of twelve or more to break up? ~~ The Riot Act.
+What was the financial crash of 1720 called? ~~ The South Sea Bubble.
+Who is often called the first Prime Minister? ~~ Sir Robert Walpole.
+Which plot of 1722 did Walpole use against the Tories? ~~ The Atterbury Plot.
+Who became king in 1727? ~~ George II.
+Which queen was a powerful friend of Walpole? ~~ Caroline.
+Which scheme of 1733 did Walpole have to withdraw? ~~ The Excise scheme.
+Which writer and former minister led the opposition with a journal called The Craftsman? ~~ Viscount Bolingbroke.
+Who led the Jacobite rising of 1745? ~~ Charles Edward Stuart.
+Which town in the English Midlands did the Jacobites reach in December 1745? ~~ Derby.
+Where was the Jacobite army destroyed in April 1746? ~~ Culloden.
+Who was the leading minister from 1743 to 1754? ~~ Henry Pelham.
+Which two men led the successful wartime ministry from 1757? ~~ Pitt and Newcastle.
+Why did George I favour the Whigs? ~~ They had supported his succession and the war, while some Tories had favoured the Stuarts.
+Why did the Jacobite rising of 1715 fail? ~~ It was badly led, had little French help and gained few supporters in England.
+Why was the Septennial Act important? ~~ Fewer elections made politics calmer and let the Whigs settle into power.
+What happened in the South Sea Bubble? ~~ Shares in a company that took over government debt soared and then collapsed.
+How did the Bubble help Walpole? ~~ He restored confidence and shielded the court, while his rivals were ruined or died.
+How did Walpole keep the support of the Commons? ~~ He stayed in the Commons, spoke plainly, used patronage and kept taxes low.
+What was a "placeman"? ~~ An MP who held a paid post from the government.
+What did Walpole mean by "let sleeping dogs lie"? ~~ Avoid changes that would stir up trouble, above all over religion and taxes.
+Why did the Excise scheme cause such an outcry? ~~ People feared higher prices, inspectors entering homes and a more powerful state.
+What did the Excise Crisis show about Walpole? ~~ He could be forced to retreat, but knew when to do so and kept the king's trust.
+Why were the "Patriots" unable to remove Walpole for so long? ~~ They joined Tories with unhappy Whigs, who agreed on little except their dislike of him.
+Why did Walpole fall in 1742? ~~ War with Spain went badly, he did poorly in the 1741 election and lost his majority.
+Why did the Tories stay out of office from 1714 to 1760? ~~ Kings and Whigs linked them with Jacobitism, whether or not it was fair.
+
+## Y109.6
+What was the largest city in Britain in this period? ~~ London.
+What did most people in Britain work in? ~~ Farming.
+Which cheap spirit caused alarm in London between the 1720s and 1751? ~~ Gin.
+Which artist drew Gin Lane and Beer Street? ~~ William Hogarth.
+Which brothers led the early Methodist movement? ~~ John and Charles Wesley.
+Which preacher drew huge open-air crowds beside the Wesleys? ~~ George Whitefield.
+Who set up the Foundling Hospital in London? ~~ Thomas Coram.
+Which law let parishes refuse poor relief to those who would not enter a workhouse? ~~ The Workhouse Test Act of 1723.
+Which roads charged users a toll to pay for repairs? ~~ Turnpikes.
+Which nobleman promoted turnips and crop rotation in Norfolk? ~~ Viscount Townshend.
+Who used coke in place of charcoal to smelt iron at Coalbrookdale? ~~ Abraham Darby.
+What did Thomas Newcomen's engine do? ~~ Pumped water out of mines.
+Which invention by John Kay in 1733 made weaving faster? ~~ The flying shuttle.
+What was enclosure? ~~ Turning open fields and commons into separate private farms.
+Which ports grew rich on Atlantic trade, including the slave trade? ~~ Bristol and Liverpool.
+Which goods, grown by enslaved people, were imported in large amounts? ~~ Sugar and tobacco.
+Which police-like group was started by Henry Fielding in about 1749? ~~ The Bow Street Runners.
+What were the grand visits of young gentlemen to France and Italy called? ~~ The Grand Tour.
+Which city became the most fashionable spa? ~~ Bath.
+What change was made to the calendar in September 1752? ~~ Eleven days were left out.
+Why did the population grow slowly before about 1740? ~~ High death rates from disease and gin balanced a steady number of births.
+How did farming improve in this period? ~~ New crops, rotation, better breeding and enclosure raised output in some regions.
+What were the effects of low grain prices from the 1730s to the 1750s? ~~ Bread was cheap and wages went further, but some farmers struggled to pay rent.
+Why was enclosure resented by some villagers? ~~ They lost common land where they had grazed animals and gathered fuel.
+Why did London grow so much? ~~ It was the centre of government, trade and finance, and migrants replaced its many dead.
+What was the domestic system? ~~ Merchants supplied materials to families, who made cloth at home and were paid for it.
+Why did overseas trade expand? ~~ Colonies, a strong navy and Navigation Acts gave British merchants protected markets.
+What was the slave trade's place in the British economy? ~~ It brought profit to merchants, planters and ports, at a terrible human cost.
+What was the "middling sort"? ~~ Merchants, shopkeepers, professionals and richer farmers with growing spending power.
+Why did the government encourage gin at first? ~~ Distilling used up surplus grain, which helped landowners, and it could be taxed.
+
+## Y109.7
+Which war is also called the War of the League of Augsburg? ~~ The Nine Years War.
+Which years did the Nine Years War cover? ~~ 1688 to 1697.
+Where was the French fleet badly damaged in 1692? ~~ La Hogue.
+Which treaty ended the Nine Years War in 1697? ~~ Ryswick.
+Who led the allied army with Prince Eugene at Blenheim? ~~ The Duke of Marlborough.
+Which rock at the entrance to the Mediterranean did the British capture in 1704? ~~ Gibraltar.
+Which treaties of 1713 to 1714 ended the war? ~~ Utrecht and Rastatt.
+Which war began in 1739 after quarrels over trade in Spanish America? ~~ The War of Jenkins' Ear.
+Which British king was the last to lead his army in battle, at Dettingen in 1743? ~~ George II.
+Which peace of 1748 ended the War of the Austrian Succession? ~~ Aix-la-Chapelle.
+Which admiral captured Porto Bello in 1739? ~~ Edward Vernon.
+Which admiral was shot in 1757 after the loss of Minorca? ~~ John Byng.
+Which general died in winning Quebec in 1759? ~~ James Wolfe.
+Who won the Battle of Plassey in 1757? ~~ Robert Clive.
+Which naval victory of November 1759 ended the French plan to invade? ~~ Quiberon Bay.
+Which German state was Britain's ally in the Seven Years War? ~~ Prussia.
+Which treaty ended the Seven Years War in 1763? ~~ The Treaty of Paris.
+Which year of victories was called the "annus mirabilis"? ~~ 1759.
+Why did England go to war with France in 1689? ~~ Louis XIV supported James, and William wanted to limit French power.
+How did the Glorious Revolution change the balance of power? ~~ It brought English money and sea power into the war against France.
+Why did William of Orange accept the English throne? ~~ He wanted England's resources for his struggle against Louis XIV.
+How did England pay for the war? ~~ Parliament agreed taxes, and the Bank of England was set up in 1694.
+Why was the Battle of Blenheim so important? ~~ It saved Vienna, knocked Bavaria out and broke the reputation of French arms.
+How did politics in Britain help France after 1710? ~~ A Tory government wanted peace and opened secret talks.
+What did Britain gain at Utrecht? ~~ Gibraltar, Minorca, Newfoundland, Acadia, Hudson Bay and the asiento.
+What was the asiento? ~~ The contract to supply enslaved Africans to Spanish America.
+Why did Britain make an alliance with France after 1716? ~~ Both had uncertain successions and wanted peace while they recovered from war.
+How did Hanover affect British foreign policy? ~~ Kings wanted to protect it, and critics said that British money was being spent for it.
+Why did Walpole stay out of the War of the Polish Succession in 1733? ~~ War would raise taxes, harm trade and give the Jacobites a chance.
+What caused the war with Spain in 1739? ~~ Spanish searches of British ships, merchant anger and pressure from the opposition.
 
 ## Y110.1
 Which Prime Minister proposed a small reform of Parliament in 1785? ~~ William Pitt the Younger.

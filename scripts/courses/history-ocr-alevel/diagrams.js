@@ -3,6 +3,20 @@ const { chain } = require('../sociology-aqa-alevel/diagrams.js');
 const recolour = svg => svg.replace(/#115e59/g, '#92400e').replace(/#ccfbf1/g, '#fef3c7');
 const line = (key, title, items) => [key, recolour(chain(`hist_${key}`, `Timeline: ${title}`, items))];
 module.exports = Object.fromEntries([
+  line('Y1031', 'the loss of Normandy', [['1200', 'Le Goulet'], ['1202', 'Mirebeau'], ['1203', 'Arthur', 'disappears'], ['Mar 1204', 'Gaillard', 'falls'], ['June 1204', 'Rouen', 'falls']]),
+  line('Y1032', 'the road to civil war', [['1212', 'Plot against', 'John'], ['July 1214', 'Bouvines'], ['June 1215', 'Magna Carta'], ['Aug 1215', 'Charter', 'annulled'], ['Oct 1216', 'John dies']]),
+  line('Y1033', 'John and the Pope', [['1205', 'Hubert Walter', 'dies'], ['1207', 'Langton'], ['1208', 'Interdict'], ['1209', 'John', 'excommunicated'], ['1213', 'John', 'submits']]),
+  line('Y1034', 'the minority', [['1217', 'Lincoln'], ['1219', 'Marshal', 'dies'], ['1224', 'Siege of', 'Bedford'], ['1225', 'Charter for', 'a tax'], ['1232', 'Hubert', 'falls']]),
+  line('Y1035', 'Henry III\'s rule', [['1234', 'Des Roches', 'dismissed'], ['1236', 'Marriage'], ['1242', 'Defeat in', 'Poitou'], ['1247', 'Lusignans', 'arrive'], ['1254', 'Sicily']]),
+  line('Y1036', 'reform and reaction', [['June 1258', 'Provisions', 'of Oxford'], ['Oct 1259', 'Provisions of', 'Westminster'], ['Dec 1259', 'Treaty of', 'Paris'], ['1261', 'King takes', 'back power'], ['1263', 'Simon', 'returns']]),
+  line('Y1037', 'war and recovery', [['May 1264', 'Lewes'], ['Jan 1265', 'Parliament'], ['Aug 1265', 'Evesham'], ['Oct 1266', 'Dictum of', 'Kenilworth'], ['1267', 'Marlborough']]),
+  line('Y1091', 'Charles II\'s last years', [['1678', 'Popish', 'Plot'], ['1680', 'Lords reject', 'Exclusion'], ['1681', 'Oxford', 'Parliament'], ['1683', 'Rye House', 'Plot'], ['1685', 'Charles', 'dies']]),
+  line('Y1092', 'the reign of James II', [['July 1685', 'Sedgemoor'], ['1686', 'Godden v', 'Hales'], ['1687', 'Indulgence'], ['June 1688', 'Prince born'], ['30 June', 'Bishops', 'freed']]),
+  line('Y1093', 'the Glorious Revolution', [['June 1688', 'Invitation'], ['5 Nov', 'Torbay'], ['Dec 1688', 'James', 'flees'], ['Jan 1689', 'Convention'], ['Feb 1689', 'Crown', 'offered']]),
+  line('Y1094', 'the settlement', [['1689', 'Bill of', 'Rights'], ['1694', 'Bank of', 'England'], ['1701', 'Act of', 'Settlement'], ['1707', 'Union'], ['1714', 'George I']]),
+  line('Y1095', 'politics after 1714', [['1715', 'Jacobite', 'rising'], ['1720', 'South Sea', 'Bubble'], ['1733', 'Excise', 'Crisis'], ['1742', 'Walpole', 'falls'], ['1746', 'Culloden']]),
+  line('Y1096', 'society and the economy', [['1712', 'Newcomen', 'engine'], ['1723', 'Workhouse', 'Test Act'], ['1733', 'Flying', 'shuttle'], ['1739', 'Methodists', 'outdoors'], ['1751', 'Gin Act']]),
+  line('Y1097', 'Britain and Europe', [['1692', 'La Hogue'], ['1713', 'Utrecht'], ['1739', 'War with', 'Spain'], ['1759', 'Quebec'], ['1763', 'Peace of', 'Paris']]),
   line('Y2194', 'Stalin’s rule to 1941', [['1924', 'Lenin dies'], ['1928–29', 'Rivals beaten;', 'first plan'], ['1932–33', 'Famine'], ['1936–38', 'Great Terror'], ['1941', 'German', 'invasion']]),
   line('Y2161', 'westward expansion', [['1803', 'Louisiana'], ['1848', 'Mexican', 'lands; gold'], ['1862', 'Homestead', 'Act'], ['1869', 'Railway', 'complete'], ['1890', 'Frontier', 'closed']]),
   line('Y2162', 'Native Americans', [['1813', 'Tecumseh', 'killed'], ['1830', 'Removal', 'Act'], ['1851', 'Fort', 'Laramie'], ['1876', 'Little', 'Bighorn'], ['1887', 'Dawes', 'Act']]),
