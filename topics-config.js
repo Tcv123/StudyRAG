@@ -4339,8 +4339,8 @@
       emoji: '📜',
       page: 'diagnostics/history-edexcel-alevel-diagnostic.html',
       examinedTotal: 16,
-      /* One option from each of three papers, so 16 of these 80 topics are examined.
-         Pearson links the papers: 1B goes with 2B, 1C with 2C, 1E with 2E, 1F with 2F, 1G with 2G and 1H with 2H.
+      /* One option from each of three papers, so 16 of these 93 topics are examined.
+         Pearson links the papers: 1B goes with 2B, 1C with 2C, 1D with 2D, 1E with 2E, 1F with 2F, 1G with 2G and 1H with 2H.
          Pearson has more options than these; they are added when their content is built. */
       optionGroups: [
         {
@@ -4350,6 +4350,7 @@
           choices: [
             { value: '1B', label: '1B England 1509–1603: authority, nation and religion', prefix: '1B.' },
             { value: '1C', label: '1C Britain 1625–1701: conflict, revolution and settlement', prefix: '1C.' },
+            { value: '1D', label: '1D Britain c1785–c1870: democracy, protest and reform', prefix: '1D.' },
             { value: '1E', label: '1E Russia 1917–91: from Lenin to Yeltsin', prefix: '1E.' },
             { value: '1F', label: '1F In search of the American Dream: the USA c1917–96', prefix: '1F.' },
             { value: '1G', label: '1G Germany and West Germany 1918–89', prefix: '1G.' },
@@ -4364,6 +4365,8 @@
             { value: '2B.1', label: '2B.1 Luther and the German Reformation c1515–55', prefix: '2B.1.' },
             { value: '2C.1', label: '2C.1 France in Revolution 1774–99', prefix: '2C.1.' },
             { value: '2C.2', label: '2C.2 Russia in Revolution 1894–1924', prefix: '2C.2.' },
+            { value: '2D.1', label: '2D.1 The Unification of Italy c1830–70', prefix: '2D.1.' },
+            { value: '2D.2', label: '2D.2 The Unification of Germany c1840–71', prefix: '2D.2.' },
             { value: '2E.1', label: '2E.1 Mao’s China 1949–76', prefix: '2E.1.' },
             { value: '2F.1', label: '2F.1 India c1914–48: the road to independence', prefix: '2F.1.' },
             { value: '2F.2', label: '2F.2 South Africa 1948–94: from apartheid state to rainbow nation', prefix: '2F.2.' },
@@ -4393,6 +4396,11 @@
         { id: '1C.3', name: 'Britain 1625–1701: Society and Ideas', sub: 'Population, gentry, women, new ideas' },
         { id: '1C.4', name: 'Britain 1625–1701: Economy, Trade and Empire', sub: 'Farming, trade, London, the empire' },
         { id: '1C.5', name: 'Britain 1625–1701: How Revolutionary was 1688–89?', sub: 'Interpretations: the Revolution of 1688–89' },
+        { id: '1D.1', name: 'Britain 1785–1870: Parliamentary Democracy', sub: '1832, Chartism, 1867' },
+        { id: '1D.2', name: 'Britain 1785–1870: Industrialisation and Protest', sub: 'Factories, Luddites, Swing, Ten Hours' },
+        { id: '1D.3', name: 'Britain 1785–1870: Unionism and Cooperation', sub: 'GNCTU, ASE, TUC, Rochdale' },
+        { id: '1D.4', name: 'Britain 1785–1870: Poverty and Pauperism', sub: 'Speenhamland, 1834, workhouses, self-help' },
+        { id: '1D.5', name: 'Britain 1785–1870: Why Was the Slave Trade Abolished?', sub: 'Wilberforce, Clarkson, Equiano, economics' },
         { id: '1E.1', name: 'Russia 1917–91: Communist Government', sub: 'Lenin, Stalin, Khrushchev, Brezhnev' },
         { id: '1E.2', name: 'Russia 1917–91: Industry and Agriculture', sub: 'War Communism, NEP, plans, collectives' },
         { id: '1E.3', name: 'Russia 1917–91: Control of the People', sub: 'Media, secret police, religion, culture' },
@@ -4425,6 +4433,14 @@
         { id: '2C.2.2', name: 'Russia in Revolution: The End of Romanov Rule, 1906–17', sub: '1905, the Dumas, Stolypin, war' },
         { id: '2C.2.3', name: 'Russia in Revolution: The Provisional Government, 1917', sub: 'Dual power, the July Days, October' },
         { id: '2C.2.4', name: 'Russia in Revolution: Defending the Revolution, 1917–24', sub: 'Civil war, War Communism, NEP' },
+        { id: '2D.1.1', name: 'Unification of Italy: Challenges to the Restored Order, 1830–49', sub: 'Mazzini, Pius IX, 1848–49' },
+        { id: '2D.1.2', name: 'Unification of Italy: The Rise of Piedmont, 1849–56', sub: 'Statuto, Cavour, Crimean War' },
+        { id: '2D.1.3', name: 'Unification of Italy: Creating the Kingdom, 1856–61', sub: 'Plombières, 1859, Garibaldi' },
+        { id: '2D.1.4', name: 'Unification of Italy: Unifying the Kingdom, 1861–70', sub: 'The South, Venetia, Rome' },
+        { id: '2D.2.1', name: 'Unification of Germany: Causes of Revolution, 1840–48', sub: 'Zollverein, distress, liberalism' },
+        { id: '2D.2.2', name: 'Unification of Germany: Failure of Revolution, 1848–51', sub: 'Frankfurt Parliament, Erfurt, Olmütz' },
+        { id: '2D.2.3', name: 'Unification of Germany: Austria and Prussia, 1852–66', sub: 'Economy, Bismarck, Denmark, 1866' },
+        { id: '2D.2.4', name: 'Unification of Germany: The Kleindeutschland Solution, 1866–71', sub: 'North German Confederation, Ems, 1871' },
         { id: '2E.1.1', name: 'Mao’s China: Establishing Communist Rule', sub: '1949, the anti campaigns, the Korean War' },
         { id: '2E.1.2', name: 'Mao’s China: Agriculture and Industry, 1949–65', sub: 'Land reform, communes, the Great Leap' },
         { id: '2E.1.3', name: 'Mao’s China: The Cultural Revolution, 1966–76', sub: 'Red Guards, terror, Lin Biao, the end' },
