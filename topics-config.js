@@ -4457,7 +4457,7 @@
       emoji: '📜',
       page: 'diagnostics/history-ocr-alevel-diagnostic.html',
       examinedTotal: 18,
-      /* One unit from each of three groups, so 18 of these 161 topics are examined.
+      /* One unit from each of three groups, so 18 of these 176 topics are examined.
          Y106 and Y107 share the EQ enquiry, so a Unit 1 choice names what it hides.
          OCR has more units than these; they are added when their content is built. */
       optionGroups: [
@@ -4490,12 +4490,14 @@
             { value: 'Y210', label: 'Y210 Russia 1645–1741', prefix: 'Y210.' },
             { value: 'Y212', label: 'Y212 The American Revolution 1740–1796', prefix: 'Y212.' },
             { value: 'Y213', label: 'Y213 The French Revolution and the Rule of Napoleon 1774–1815', prefix: 'Y213.' },
+            { value: 'Y215', label: 'Y215 Italy and Unification 1789–1896', prefix: 'Y215.' },
             { value: 'Y216', label: 'Y216 The USA in the 19th Century 1803–c.1890', prefix: 'Y216.' },
             { value: 'Y218', label: 'Y218 International Relations 1890–1941', prefix: 'Y218.' },
             { value: 'Y219', label: 'Y219 Russia 1894–1941', prefix: 'Y219.' },
             { value: 'Y220', label: 'Y220 Italy 1896–1943', prefix: 'Y220.' },
             { value: 'Y221', label: 'Y221 Democracy and Dictatorships in Germany 1919–1963', prefix: 'Y221.' },
             { value: 'Y223', label: 'Y223 The Cold War in Europe 1941–1995', prefix: 'Y223.' },
+            { value: 'Y224', label: 'Y224 Apartheid and Reconciliation: South African Politics 1948–1999', prefix: 'Y224.' },
           ],
         },
         {
@@ -4505,6 +4507,7 @@
           choices: [
             { value: 'Y306', label: 'Y306 Rebellion and Disorder under the Tudors 1485–1603', prefix: 'Y306.' },
             { value: 'Y313', label: 'Y313 The Ascendancy of France 1610–1715', prefix: 'Y313.' },
+            { value: 'Y314', label: 'Y314 The Challenge of German Nationalism 1789–1919', prefix: 'Y314.' },
             { value: 'Y317', label: 'Y317 China and its Rulers 1839–1989', prefix: 'Y317.' },
             { value: 'Y318', label: 'Y318 Russia and its Rulers 1855–1964', prefix: 'Y318.' },
             { value: 'Y319', label: 'Y319 Civil Rights in the USA 1865–1992', prefix: 'Y319.' },
@@ -4608,6 +4611,10 @@
         { id: 'Y213.2', name: 'French Revolution and Napoleon: October 1789 to the Directory, 1795', sub: 'Varennes, the Republic, the Terror' },
         { id: 'Y213.3', name: 'French Revolution and Napoleon: Napoleon Bonaparte to 1807', sub: 'Brumaire, Civil Code, Austerlitz' },
         { id: 'Y213.4', name: 'French Revolution and Napoleon: Decline and Fall, 1807–15', sub: 'Spain, Russia, Leipzig, Waterloo' },
+        { id: 'Y215.1', name: 'Italy and Unification: Italy, 1789–1847', sub: 'Napoleon, Vienna, Mazzini, the Carbonari' },
+        { id: 'Y215.2', name: 'Italy and Unification: The Revolutions of 1848–49 and their Aftermath', sub: 'Pius IX, Charles Albert, Rome, Cavour' },
+        { id: 'Y215.3', name: 'Italy and Unification: The Kingdom of Italy, 1850–61', sub: 'Plombières, Villafranca, the Thousand' },
+        { id: 'Y215.4', name: 'Italy and Unification: Italy, 1861–96', sub: 'The South, Rome, trasformismo, Adowa' },
         { id: 'Y216.1', name: 'USA in the 19th Century: Westward Expansion, 1803–c.1890', sub: 'Louisiana, trails, gold, railways, homesteads' },
         { id: 'Y216.2', name: 'USA in the 19th Century: Native Americans', sub: 'Tecumseh, removal, the Plains, the Dawes Act' },
         { id: 'Y216.3', name: 'USA in the 19th Century: Sectional Tension, 1850–61', sub: '1850, Kansas, Dred Scott, secession' },
@@ -4632,6 +4639,10 @@
         { id: 'Y223.2', name: 'Cold War in Europe: Development, 1946–55', sub: 'Iron Curtain, Berlin, NATO, Warsaw Pact' },
         { id: 'Y223.3', name: 'Cold War in Europe: The Cold War, 1956–84', sub: 'Hungary, Berlin Wall, Prague, détente' },
         { id: 'Y223.4', name: 'Cold War in Europe: The End, 1984–95', sub: 'Gorbachev, 1989, the USSR, Yugoslavia' },
+        { id: 'Y224.1', name: 'Apartheid and Reconciliation: Establishing Apartheid, 1948–54', sub: 'The 1948 election, the laws, defiance' },
+        { id: 'Y224.2', name: 'Apartheid and Reconciliation: Apartheid and Growing Resistance, 1955–78', sub: 'Verwoerd, Sharpeville, Rivonia, Soweto' },
+        { id: 'Y224.3', name: 'Apartheid and Reconciliation: The Collapse of Apartheid, 1978–89', sub: 'Botha, the UDF, sanctions, de Klerk' },
+        { id: 'Y224.4', name: 'Apartheid and Reconciliation: A New South Africa, 1989–99', sub: 'The 1994 election, Mandela, truth and rights' },
         { id: 'Y306.1', name: 'Tudor Rebellions: Causes', sub: 'Dynasty, religion, tax, faction, Ireland' },
         { id: 'Y306.2', name: 'Tudor Rebellions: Frequency and Nature', sub: 'Size, leaders, aims, organisation, regions' },
         { id: 'Y306.3', name: 'Tudor Rebellions: Impact on Government', sub: 'Reactions, punishment, changes in policy' },
@@ -4646,6 +4657,13 @@
         { id: 'Y313.5', name: 'The Ascendancy of France: Depth Study: Richelieu, Court and Nobility', sub: 'Louis XIII, the Day of Dupes, plots' },
         { id: 'Y313.6', name: 'The Ascendancy of France: Depth Study: The Fronde', sub: 'Paris, the princes, Mazarin, 1648–53' },
         { id: 'Y313.7', name: 'The Ascendancy of France: Depth Study: Versailles and Image-Making', sub: 'The palace, the court, the Sun King' },
+        { id: 'Y314.1', name: 'German Nationalism: Social and Intellectual Forces, 1789–1919', sub: 'Fichte, 1848, the Kulturkampf, the leagues' },
+        { id: 'Y314.2', name: 'German Nationalism: Economic Forces, 1789–1919', sub: 'The Zollverein, railways, tariffs, socialism' },
+        { id: 'Y314.3', name: 'German Nationalism: Political and Military Forces, 1789–1919', sub: 'Napoleon, Metternich, Bismarck, Wilhelm II' },
+        { id: 'Y314.4', name: 'German Nationalism: The Extent of Unification, 1789–1919', sub: 'Prussia, regions, religion, minorities' },
+        { id: 'Y314.5', name: 'German Nationalism: The 1848–49 Revolutions in Germany', sub: 'The March days, Frankfurt, why it failed' },
+        { id: 'Y314.6', name: 'German Nationalism: Nationalism and Unification, 1867–71', sub: 'The North, the Ems telegram, war, Empire' },
+        { id: 'Y314.7', name: 'German Nationalism: Wilhelmine Germany and the Growth of Nationalism, 1884–1914', sub: 'The Kaiser, the navy, the army, 1914' },
         { id: 'Y317.1', name: 'China and its Rulers: Government and Rulers', sub: 'Qing, Republic, Guomindang, Communists' },
         { id: 'Y317.2', name: 'China and its Rulers: The Economy', sub: 'Ports, plans, the Great Leap, Deng' },
         { id: 'Y317.3', name: 'China and its Rulers: Society', sub: 'Confucius, women, peasants, protest' },
