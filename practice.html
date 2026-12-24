@@ -23,6 +23,7 @@
   <script src="practice-bank-config.js"></script>
   <script src="topics-config.js"></script>
   <script src="mark-points.js"></script>
+  <script src="pretty-text.js"></script>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -5559,16 +5560,22 @@ function escQ(s) {
   return String(s ?? '').replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
 }
 
+// Question and mark-scheme text with cm^2, 3 x 10^5 and -> shown as symbols.
+function questionTextHtml(s) {
+  const safe = escQ(s);
+  return window.prettyText ? prettyText(safe, activeSubjectKey) : safe;
+}
+
 // English Language questions carry their reading passage in front of the
 // question. Show it as body text, with the question itself in bold underneath.
 function questionHtml(text) {
   const cut = text.lastIndexOf('\n\n');
-  if (cut < 0 || !/^(Passage|Source A|Text A)(:| \([^\n]*\):)\n/.test(text)) return `<div class="q-text">${escQ(text)}</div>`;
+  if (cut < 0 || !/^(Passage|Source A|Text A)(:| \([^\n]*\):)\n/.test(text)) return `<div class="q-text">${questionTextHtml(text)}</div>`;
   const passages = text.slice(0, cut).split('\n\n').map(p => {
     const nl = p.indexOf('\n');
     return `<div class="q-passage"><div class="q-passage-label">${escQ(p.slice(0, nl))}</div>${escQ(p.slice(nl + 1))}</div>`;
   }).join('');
-  return `${passages}<div class="q-text">${escQ(text.slice(cut + 2))}</div>`;
+  return `${passages}<div class="q-text">${questionTextHtml(text.slice(cut + 2))}</div>`;
 }
 
 // Recordings for language questions. The model answer's recording stays hidden with the mark scheme.
@@ -5803,10 +5810,10 @@ function markPoints(q) {
 
 function markSchemeHtml(q) {
   const points = markPoints(q);
-  if (!points) return `<div class="mark-scheme-text">${escQ(q.markScheme)}</div>`;
+  if (!points) return `<div class="mark-scheme-text">${questionTextHtml(q.markScheme)}</div>`;
   return `<div class="mark-points">${points.map(p => p.marks
-    ? `<label class="mark-point"><input type="checkbox" data-marks="${p.marks}" onchange="countTicks()"><span>${escQ(p.text)}</span></label>`
-    : `<div class="mark-note">${escQ(p.text)}</div>`).join('')}</div>`;
+    ? `<label class="mark-point"><input type="checkbox" data-marks="${p.marks}" onchange="countTicks()"><span>${questionTextHtml(p.text)}</span></label>`
+    : `<div class="mark-note">${questionTextHtml(p.text)}</div>`).join('')}</div>`;
 }
 
 function revealMarkScheme() {

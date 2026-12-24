@@ -19,10 +19,14 @@
    * Question text on its way into the page. The banks use <em>, <strong>,
    * <sub>, <sup> and <br> for formatting; any other "<" is part of the
    * question (−5 < x < −2, a BNF rule <digit>), and left alone the browser
-   * reads it as a tag and hides everything after it.
+   * reads it as a tag and hides everything after it. Symbols typed out on a
+   * keyboard (cm^2, 3 x 10^5, ->) are then shown properly, see pretty-text.js.
    */
   root.qText = function (text) {
-    return String(text ?? '').replace(/<(?!\/?(?:em|strong|sub|sup|br)\s*\/?>)/gi, '&lt;');
+    const safe = String(text ?? '').replace(/<(?!\/?(?:em|strong|sub|sup|br)\s*\/?>)/gi, '&lt;');
+    try {
+      return root.prettyText ? root.prettyText(safe, root.location.pathname.split('/').pop()) : safe;
+    } catch (e) { return safe; }
   };
 
   const STOP = new Set(('a an the of to in on for and or is are was were be been being by with as at from that this these those it its '
