@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel FRA.2 — Frankenstein: Themes, Context and Critics</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #5b21b6; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #5b21b6; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>FRA.2 Frankenstein: Themes, Context and Critics</h1>
+<p class="spec-ref">Edexcel A-level English Literature (9ET0) &mdash; Paper 2: Prose, Science and Society</p>
+
+<h2>What this topic is about</h2>
+
+<p>This page covers the <strong>ideas</strong> in <em>Frankenstein</em>, the age of <strong>revolution</strong> and new science that produced it, and the many readings that a book by a nineteen-year-old has gathered.</p>
+
+<h2>1. Themes</h2>
+
+<h3>Creation and responsibility</h3>
+
+<div class="definition">
+    "Did I <strong>request</strong> thee, Maker, from my clay To mould me man?"
+</div>
+
+<p>These lines from <em>Paradise Lost</em> stand on the title page. Nobody asks to be made. So what does a maker owe?</p>
+
+<h3>Knowledge and ambition</h3>
+
+<p>Victor wants to "pour a torrent of <strong>light</strong> into our dark world". The subtitle, <em><strong>The Modern Prometheus</strong></em>, recalls the Titan who stole fire. But the creature's learning is also a kind of light, and the novel does not mock it.</p>
+
+<h3>Nature and nurture</h3>
+
+<p>The creature is born open to everything. Blows teach him to strike. This follows <strong>Locke</strong> and <strong>Rousseau</strong>: society makes what it fears.</p>
+
+<h3>Prejudice</h3>
+
+<p>Only a <strong>blind</strong> man listens to him.</p>
+
+<h3>Isolation</h3>
+
+<p>Victor cuts himself off by choice. The creature is cut off by others. "Satan had his <strong>companions</strong>… but I am solitary and abhorred."</p>
+
+<h2>2. Context</h2>
+
+<ul>
+    <li><strong>1816.</strong> The "year without a summer". By <strong>Lake Geneva</strong> Mary Godwin, Percy <strong>Shelley</strong>, Lord <strong>Byron</strong> and John Polidori held a ghost-story contest. The novel appeared without her name in <strong>1818</strong> and was revised in <strong>1831</strong>.</li>
+    <li><strong>Her parents.</strong> <strong>Mary Wollstonecraft</strong> wrote <em>A Vindication of the Rights of Woman</em> and died days after her daughter's birth. <strong>William Godwin</strong> wrote <em>Political Justice</em>. The novel is dedicated to him.</li>
+    <li><strong>Loss.</strong> In 1815 her first baby died. She dreamed that it came to life again.</li>
+    <li><strong>Science.</strong> <strong>Galvani</strong> made frogs' legs jump with electricity. In 1803 his nephew <strong>Aldini</strong> tried it in public on the body of a hanged man in London.</li>
+    <li><strong>Revolution.</strong> Writers against the French Revolution called the crowd a <strong>monster</strong> that turned on its parents.</li>
+    <li><strong>Slavery.</strong> The trade had been banned in 1807, but slavery continued. Sugar boycotts were part of the Shelleys' world.</li>
+</ul>
+
+<h2>3. Genre</h2>
+
+<p>It is <strong>Gothic</strong> (graves, murder, a double), <strong>Romantic</strong> (mountains, feeling, the child) and often called the first <strong>science fiction</strong> novel. Its horror needs no ghost.</p>
+
+<h2>4. Critics</h2>
+
+<table>
+    <tr><th>Voice</th><th>View</th></tr>
+    <tr><td><strong>Percy Shelley</strong></td><td>Its moral: "Treat a person <strong>ill</strong>, and he will become wicked"</td></tr>
+    <tr><td><strong>Ellen Moers</strong> (1976)</td><td>A <strong>birth myth</strong> about fear and guilt after birth</td></tr>
+    <tr><td><strong>Gilbert and Gubar</strong> (1979)</td><td>A woman's reading of <strong>Milton</strong>: the creature is Eve as well as Adam</td></tr>
+    <tr><td><strong>Anne K. Mellor</strong> (1988)</td><td>Victor's science is an attack on a <strong>female</strong> nature</td></tr>
+    <tr><td><strong>Chris Baldick</strong> (1987)</td><td>"Monster" was a <strong>political</strong> word before it was a film</td></tr>
+    <tr><td><strong>Gayatri Spivak</strong> (1985)</td><td>The novel looks critically at <strong>empire</strong>, but Safie is allowed a place that the creature is not</td></tr>
+</table>
+
+<h2>5. Comparing it</h2>
+
+<ul>
+    <li><strong>Science and society.</strong> Who is made, for whose good, and who decides?</li>
+    <li><strong>The Gothic.</strong> Compare its outsider with vampires, ghosts and doubles.</li>
+    <li><strong>Women's writing.</strong> Whose silence does the novel notice?</li>
+</ul>
+
+<h2>6. Arguments to know</h2>
+
+<ul>
+    <li><strong>Against science?</strong> Victor's fault is less the discovery than the <strong>secrecy</strong> and the desertion.</li>
+    <li><strong>Radical or conservative?</strong> The creature's speeches demand rights. His actions confirm the fears of those who refuse them.</li>
+    <li><strong>1818 or 1831?</strong> The later text speaks more of <strong>fate</strong>, which makes Victor less to blame.</li>
+</ul>
+
+<div class="answer">
+    <p>Mellor points to Victor's boast that he "pursued <strong>nature to her hiding-places</strong>". The image is of a hunt, and the prey is female. It fits a man who makes a child without a mother and later tears a half-made woman to pieces. The novel seems to answer him in its own terms: nature denies him sleep, health and, on the wedding night, a family. Yet we should be careful. Nature also comforts Victor in the Alps, and it is not nature but the creature, a thing made by art, who kills Elizabeth. The punishment comes less from an angry goddess than from a son. Mellor explains the crime very well, and the creature's own story explains the revenge.</p>
+</div>
+
+<div class="exam-tip">If you use Mary Shelley's life, link it with a <strong>pattern</strong> in the text (birth, desertion, dead mothers), and avoid claiming that a character "is" someone she knew.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain what the epigraph and the subtitle each suggest?</li>
+    <li>Can you link galvanism, Locke and the French Revolution to one scene each?</li>
+    <li>Can you compare a feminist and a political reading?</li>
+    <li>Can you argue that the novel is, or is not, against science?</li>
+</ul>
+
+</div>
+</body>
+</html>

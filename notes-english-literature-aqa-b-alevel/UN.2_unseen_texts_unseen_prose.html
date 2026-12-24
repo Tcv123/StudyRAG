@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA B UN.2 — Unseen Texts: Unseen Prose</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #5b21b6; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #5b21b6; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>UN.2 Unseen Texts: Unseen Prose</h1>
+<p class="spec-ref">AQA B A-level English Literature (7717) &mdash; Paper 2, Section A: the unseen passage</p>
+
+<h2>What this topic is about</h2>
+
+<p>A page from a story, with no beginning and no end. This page shows you how to read it slowly, how to use its <strong>period</strong> and <strong>genre</strong>, and how to turn what you notice into an argument.</p>
+
+<p>All the unseen extracts on this site were written for it, in the manner of different times and kinds of story. Read real ones too: one page a week from any novel on your board's reading list is enough.</p>
+
+<h2>1. The first fifteen minutes</h2>
+
+<ul>
+    <li><strong>Read once for the story.</strong> Who is there? What happens? What is <strong>not said</strong>?</li>
+    <li><strong>Read again for the voice.</strong> Who tells it, and how much do they understand?</li>
+    <li><strong>Draw a line at each change</strong> of time, place, focus or tone.</li>
+    <li><strong>Underline ten short phrases</strong>, from the beginning, the middle and the end.</li>
+    <li><strong>Write one sentence</strong> that gives the extract's central tension. That is your argument.</li>
+</ul>
+
+<h2>2. What to look at</h2>
+
+<table>
+    <tr><th>Look at</th><th>Ask</th></tr>
+    <tr><td><strong>Narrator</strong></td><td>Inside or outside? Honest? Too calm?</td></tr>
+    <tr><td><strong>Order</strong></td><td>What are we told late, or by accident?</td></tr>
+    <tr><td><strong>Setting</strong></td><td>What do the objects know that the people do not say?</td></tr>
+    <tr><td><strong>Dialogue</strong></td><td>Who asks, who answers something else, who is silent?</td></tr>
+    <tr><td><strong>Sentences</strong></td><td>Where do they run on? Where do they stop dead?</td></tr>
+    <tr><td><strong>Comparisons</strong></td><td>What world do they come from: farm, church, machine?</td></tr>
+    <tr><td><strong>Ending</strong></td><td>What question is left lying there?</td></tr>
+</table>
+
+<h2>3. Using the period</h2>
+
+<p>Period is useful when it <strong>explains a detail</strong>.</p>
+
+<ul>
+    <li><strong>1880 to 1910</strong>: respectability, class, empire, doubt about religion, crowded cities, the "New Woman", fear of decline.</li>
+    <li><strong>1918 to 1939</strong>: grief, shell shock, votes and work for women, unemployment, broken trust in old men, new ways to write thought.</li>
+    <li><strong>After 1945</strong>: the Cold War, the end of empire, migration, changing families, civil rights.</li>
+</ul>
+
+<div class="exam-tip">Do not begin with a paragraph of history. Begin with the passage. Bring in the period when a word on the page asks for it.</div>
+
+<h2>4. Using the genre</h2>
+
+<ul>
+    <li><strong>Gothic</strong>: thresholds, secrets, the past that will not stay shut, fear with a touch of longing.</li>
+    <li><strong>Dystopian</strong>: a calm voice for dreadful things, official words, one person who still notices.</li>
+    <li><strong>American, 1880 to 1940</strong>: money and its outsiders, the promise and the bill, the city and the land.</li>
+    <li><strong>Crime</strong>: who knows what, and when. Neatness. Motive.</li>
+    <li><strong>Social protest</strong>: who is thanked, who pays, and what "everybody knows".</li>
+    <li><strong>War and its aftermath</strong>: jokes, waiting, rooms kept as they were.</li>
+</ul>
+
+<p>A good answer also says where the extract <strong>plays with</strong> its genre.</p>
+
+<h2>5. An example</h2>
+
+<div class="definition">
+    "Mind the <strong>slipper</strong>," said Mr Osei pleasantly.
+</div>
+
+<ul>
+    <li><strong>Spotting:</strong> "The writer uses dialogue."</li>
+    <li><strong>Explaining:</strong> "It shows that people ignore the dead body."</li>
+    <li><strong>Analysing:</strong> "Everyone passes on a warning, and it is the wrong one. <em>Pleasantly</em> shows how well they have learnt to be kind about a slipper and silent about a man."</li>
+</ul>
+
+<h2>6. Different readings</h2>
+
+<ul>
+    <li>Take <strong>one detail</strong> and show two ways to see it. Is Mrs Hallam cold, or is she holding on?</li>
+    <li>Say what each reading <strong>depends on</strong>: her words, her actions, or what the narrator thinks of her.</li>
+    <li>If you are given a critic's comment, use it to <strong>test</strong> the passage, and let the passage answer back.</li>
+</ul>
+
+<h2>7. Arguments to know</h2>
+
+<ul>
+    <li><strong>"Nothing happens."</strong> Then look at what is being avoided.</li>
+    <li><strong>"The narrator is the author."</strong> Hardly ever. The gap between them is your subject.</li>
+    <li><strong>"I do not know the novel."</strong> Nobody expects you to. You are marked on this page.</li>
+</ul>
+
+<div class="answer">
+    <p>The first sentence tells us everything about Mrs Hallam, and she has no idea that it has done so. She has kept the room "exactly as it was, which is to say that she had <strong>improved</strong> it." The narrator borrows her voice for half the sentence and then turns it gently inside out. What she has kept is not Edward but a better behaved boy. The oiled bat, the made bed and the correct clock are all victories over the real son who argued. So when the young soldier says that Edward was <strong>sick</strong> into his hat, he is not being cruel. He is the only person who brings Edward into the room. In a country that had filled its villages with clean stone names, that is an offence. Mrs Hallam answers with tea and a warning about the stairs. We may laugh. But "rather <strong>steep</strong>" is as near as she can come to saying that she has nearly fallen.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you describe a narrator's voice in three exact words?</li>
+    <li>Can you link one detail to its period in a single sentence?</li>
+    <li>Can you name the genre of an extract, and one way in which it breaks the rules?</li>
+    <li>Can you write a paragraph about an ending?</li>
+</ul>
+
+</div>
+</body>
+</html>

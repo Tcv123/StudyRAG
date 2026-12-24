@@ -56,6 +56,8 @@ const SPECS = [
   aqa('Economics',           'AQA', 'alevel', [['Paper 1 — Markets & Market Failure', '7136/1'], ['Paper 2 — National & International', '7136/2'], ['Paper 3 — Economic Principles', '7136/3']]),
   aqa('Geography',           'AQA', 'alevel', [['Paper 1 — Physical Geography', '7037/1'], ['Paper 2 — Human Geography', '7037/2']]),
   aqa('English Language',    'AQA', 'alevel', [['Paper 1 — Language, the Individual and Society', '7702/1'], ['Paper 2 — Language Diversity and Change', '7702/2']]),
+  aqa('English Literature',  'AQA A', 'alevel', [['Paper 1 — Love through the Ages', '7712/1'], ['Paper 2 — Texts in Shared Contexts', '7712/2A', '7712/2B']]),
+  aqa('English Literature',  'AQA B', 'alevel', [['Paper 1 — Literary Genres', '7717/1A', '7717/1B'], ['Paper 2 — Texts and Genres', '7717/2A', '7717/2B']]),
   aqa('Politics',            'AQA', 'alevel', [['Paper 1 — Government and Politics of the UK', '7152/1'], ['Paper 2 — Government and Politics of the USA & Comparative', '7152/2'], ['Paper 3 — Political Ideas', '7152/3']]),
   aqa('Sociology',           'AQA', 'alevel', [['Paper 1 — Education with Theory and Methods', '7192/1'], ['Paper 2 — Topics in Sociology', '7192/2'], ['Paper 3 — Crime and Deviance with Theory and Methods', '7192/3']]),
   aqa('History',             'AQA', 'alevel', [['Component 1 — Breadth Study', '7042/1A', '7042/1B', '7042/1C', '7042/1D', '7042/1E', '7042/1F', '7042/1G', '7042/1H', '7042/1J', '7042/1K', '7042/1L'],
@@ -112,6 +114,7 @@ const SPECS = [
   ocr('Computer Science',    'OCR', 'alevel', [['Paper 1 — Computer Systems', 'H446/01'], ['Paper 2 — Algorithms & Programming', 'H446/02']]),
   ocr('Economics',           'OCR', 'alevel', [['Paper 1 — Microeconomics', 'H460/01'], ['Paper 2 — Macroeconomics', 'H460/02'], ['Paper 3 — Themes in Economics', 'H460/03']]),
   ocr('Geography',           'OCR', 'alevel', [['Paper 1 — Physical Systems', 'H481/01'], ['Paper 2 — Human Interactions', 'H481/02'], ['Paper 3 — Geographical Debates', 'H481/03']]),
+  ocr('English Literature',  'OCR', 'alevel', [['Component 01 — Drama and Poetry pre-1900', 'H472/01'], ['Component 02 — Comparative and Contextual Study', 'H472/02']]),
   ocr('English Language',    'OCR', 'alevel', [['Paper 1 — Exploring Language', 'H470/01'], ['Paper 2 — Dimensions of Linguistic Variation', 'H470/02']]),
 
   /* ── OCR GCSE ──
@@ -155,6 +158,7 @@ const SPECS = [
   eduqas('Sociology',        'Eduqas', 'alevel', [['Component 1 — Socialisation and Culture', 'A200U10-1'], ['Component 2 — Methods of Sociological Enquiry', 'A200U20-1'], ['Component 3 — Power and Stratification', 'A200U30-1']]),
   eduqas('Geography',        'Eduqas', 'alevel', [['Component 1 — Changing Landscapes & Changing Places', 'A110U10-1'], ['Component 2 — Global Systems & Global Governance', 'A110U20-1'], ['Component 3 — Contemporary Themes', 'A110U30-1']]),
   eduqas('Geography',        'Eduqas', 'gcse',   [['Component 1 — Investigating Geographical Issues', 'C112U10-1'], ['Component 2 — Problem Solving Geography', 'C112U20-1'], ['Component 3 — Applied Fieldwork Enquiry', 'C112U30-1']]),
+  eduqas('English Literature', 'Eduqas', 'alevel', [['Component 1 — Poetry', 'A720U10-1'], ['Component 2 — Drama', 'A720U20-1'], ['Component 3 — Unseen Texts', 'A720U30-1']]),
   eduqas('English Language', 'Eduqas', 'alevel', [['Component 1', 'A700U10-1'], ['Component 2', 'A700U20-1'], ['Component 3', 'A700U30-1']]),
   eduqas('English Language', 'Eduqas', 'gcse',   [['Component 1', 'C700U10-1'], ['Component 2', 'C700U20-1']]),
   eduqas('English Literature', 'Eduqas', 'gcse', [['Component 1 — Shakespeare and Poetry', 'C720U10-1'], ['Component 2 — Post-1914 Prose/Drama, 19th-century Prose and Unseen Poetry', 'C720U20-1']]),
@@ -182,6 +186,7 @@ const SPECS = [
   edexcel('Economics',           'Edexcel A', 'alevel', [['Paper 1 — Markets & Business Behaviour', '9EC0/01'], ['Paper 2 — The National & Global Economy', '9EC0/02'], ['Paper 3 — Microeconomics & Macroeconomics', '9EC0/03']]),
   edexcel('Economics',           'Edexcel B', 'alevel', [['Paper 1 — Markets and How They Work', '9EB0/01'], ['Paper 2 — Competing in the Global Economy', '9EB0/02'], ['Paper 3 — The Economic Environment & Business', '9EB0/03']]),
   edexcel('Geography',           'Edexcel',   'alevel', [['Paper 1', '9GE0/01'], ['Paper 2', '9GE0/02'], ['Paper 3', '9GE0/03']]),
+  edexcel('English Literature',  'Edexcel',   'alevel', [['Paper 1 — Drama', '9ET0/01'], ['Paper 2 — Prose', '9ET0/02'], ['Paper 3 — Poetry', '9ET0/03']]),
   edexcel('English Language',    'Edexcel',   'alevel', [['Paper 1 — Language Variation', '9EN0/01'], ['Paper 2 — Child Language', '9EN0/02'], ['Paper 3 — Investigating Language', '9EN0/03']]),
   edexcel('Psychology',          'Edexcel',   'alevel', [['Paper 1 — Foundations in Psychology', '9PS0/01'], ['Paper 2 — Applications of Psychology', '9PS0/02'], ['Paper 3 — Psychological Skills', '9PS0/03']]),
   edexcel('Politics',            'Edexcel',   'alevel', [['Paper 1 — UK Politics and Core Political Ideas', '9PL0/01'], ['Paper 2 — UK Government and Non-core Political Ideas', '9PL0/02'],

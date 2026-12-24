@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA A APR.2 — Love Poetry pre-1900: Burns to Dowson</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #5b21b6; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #5b21b6; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>APR.2 Love Poetry pre-1900: Burns to Dowson</h1>
+<p class="spec-ref">AQA A A-level English Literature (7712) &mdash; Paper 1, Section C: comparing texts</p>
+
+<h2>What this topic is about</h2>
+
+<p>Seven more poems, from a farewell in <strong>Scots</strong> to a hangover in <strong>Latin</strong>. This page covers the second half of the <strong>pre-1900 anthology</strong>, from <strong>Burns</strong> to <strong>Dowson</strong>.</p>
+
+<h2>1. The poems at a glance</h2>
+
+<table>
+    <tr><th>Poem</th><th>Date</th><th>Love is…</th></tr>
+    <tr><td><strong>Ae Fond Kiss</strong>, Burns</td><td>1791</td><td>a wound worth having</td></tr>
+    <tr><td><strong>She Walks in Beauty</strong>, Byron</td><td>1814</td><td>something seen across a room</td></tr>
+    <tr><td><strong>La Belle Dame sans Merci</strong>, Keats</td><td>1819</td><td>a spell</td></tr>
+    <tr><td><strong>Remember</strong>, Rossetti</td><td>written 1849</td><td>letting go</td></tr>
+    <tr><td><strong>The Ruined Maid</strong>, Hardy</td><td>written 1866</td><td>a trade</td></tr>
+    <tr><td><strong>At an Inn</strong>, Hardy</td><td>1898</td><td>a chance that has gone</td></tr>
+    <tr><td><strong>Non sum qualis eram</strong>, Dowson</td><td>1891</td><td>a ghost at the party</td></tr>
+</table>
+
+<h2>2. Farewells</h2>
+
+<h3>Ae Fond Kiss</h3>
+
+<div class="definition">
+    "Had we never loved sae <strong>kindly</strong>,
+</div>
+
+<div class="definition">
+    Had we never loved sae <strong>blindly</strong>"
+</div>
+
+<p>Burns wrote it for <strong>Agnes McLehose</strong>, who was married and about to sail to Jamaica. He blames nobody. The first lines return at the end, so that the parting seems to go on.</p>
+
+<h3>Remember</h3>
+
+<p>A sonnet with a change of heart. "<strong>Remember</strong> me" becomes "Better by far you should <strong>forget</strong>".</p>
+
+<h2>3. Looking and being caught</h2>
+
+<h3>She Walks in Beauty</h3>
+
+<p>She is a "<strong>night</strong>", not a day. All is balance: "One shade the <strong>more</strong>, one ray the <strong>less</strong>". The poem praises her mind, which it can only guess at from her face.</p>
+
+<h3>La Belle Dame sans Merci</h3>
+
+<p>A knight, a "faery's child", a cave, a dream. "And <strong>no birds sing</strong>." He says that he set her on his horse. He also says that she lulled him to sleep. Who was in charge?</p>
+
+<h2>4. Hardy</h2>
+
+<h3>The Ruined Maid</h3>
+
+<p>A country girl meets <strong>'Melia</strong> in town. What clothes! What gloves! Each stanza ends with the same cheerful word. Hard work and virtue had given her bare feet.</p>
+
+<h3>At an Inn</h3>
+
+<p>The staff smiled at two lovers who were not lovers. "<strong>Love lingered numb</strong>." Now they love, and are kept apart by "<strong>laws of men</strong>". The poem is often linked with Hardy's friendship with <strong>Florence Henniker</strong>.</p>
+
+<h2>5. Dowson</h2>
+
+<p>"Last night, ah, <strong>yesternight</strong>, betwixt her lips and mine / There fell thy <strong>shadow</strong>, Cynara!" He has bought one woman and is thinking of another. He drinks, dances and flings roses. "I have been <strong>faithful</strong> to thee, Cynara! <strong>in my fashion</strong>."</p>
+
+<h2>6. Links to look for</h2>
+
+<ul>
+    <li><strong>Memory</strong>: Dowson, Hardy, Rossetti.</li>
+    <li><strong>The ideal woman</strong>: Byron's angel, Keats's enchantress, Dowson's lost lily.</li>
+    <li><strong>Society's rules</strong>: ruin, marriage law, a married Nancy.</li>
+    <li><strong>Repetition</strong> as obsession, as grief, as satire.</li>
+</ul>
+
+<h2>7. Arguments to know</h2>
+
+<ul>
+    <li><strong>Is love better lost?</strong> These poets write best about what they have not got.</li>
+    <li><strong>Is Melia happy?</strong> She has gloves. She also has a bitter little answer for everything.</li>
+    <li><strong>Is Dowson's faithfulness a joke?</strong> He means it. That is what is wrong with him.</li>
+</ul>
+
+<div class="answer">
+    <p>Dowson's refrain can be read as a man lying to himself, and as a man telling the truth in the only way left to him. The word "faithful" belongs to the marriage service, and the scene is a bed that he has paid for. "In my fashion" lets the two stand side by side. Each time that the line returns, the party has grown louder and the claim quieter. It is useful to set this beside "Sonnet 116", which would not allow it for a moment. For Shakespeare, love that bends is not love. Dowson's speaker has bent in every direction, and is still, helplessly, pointing the same way. A novel whose hero gives parties for the sake of someone who is not there may come to mind.</p>
+</div>
+
+<div class="exam-tip">In the comparison, choose the poems that <strong>disagree</strong> with your novel as well as those that agree. Difference gives you more to say.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you say who speaks, to whom and why in each poem?</li>
+    <li>Can you explain the irony of "At an Inn" in two sentences?</li>
+    <li>Can you compare two poems about memory?</li>
+    <li>Can you connect "The Ruined Maid" with a novel about a "fallen" woman?</li>
+</ul>
+
+</div>
+</body>
+</html>

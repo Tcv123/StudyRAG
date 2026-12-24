@@ -45,7 +45,8 @@
     'Geography':           ['AQA', 'Edexcel', 'Eduqas', 'OCR'],
     'Politics':            ['AQA', 'Edexcel'],
     'English Language':    ['AQA', 'Edexcel', 'OCR', 'Eduqas'],
-    'English Literature':  ['AQA', 'Edexcel', 'OCR', 'Eduqas'],
+    // At A-level AQA has two English Literature courses: A (7712) and B (7717).
+    'English Literature':  ['AQA', 'AQA A', 'AQA B', 'Edexcel', 'OCR', 'Eduqas'],
     // Add a board here only when its content is built.
     'History':             ['AQA', 'Edexcel', 'OCR', 'OCR A', 'OCR B', 'Eduqas'],
     // Add a board here only when its content is built.
@@ -73,6 +74,7 @@
     'Biology': ['Edexcel IGCSE'],
     // Eduqas has no A-level History; OCR's A-level is listed as plain "OCR".
     'History': ['OCR A', 'OCR B', 'Eduqas'],
+    'English Literature': ['AQA'],
   };
 
   // Boards that are A-Level-only for a given subject (hidden at GCSE).
@@ -83,6 +85,7 @@
     'Mathematics': ['OCR B'],
     // A-level History is one OCR course (H505); at GCSE it is OCR A and OCR B.
     'History':     ['OCR'],
+    'English Literature': ['AQA A', 'AQA B'],
   };
 
   // Subjects that are visible at A-Level / AS but not yet ready — render
@@ -105,7 +108,7 @@
   }
 
   // Subject set restricted to GCSE. Further Maths and Economics are not
-  // offered at GCSE on this platform; English Literature, Religious
+  // offered at GCSE on this platform; Religious
   // Studies and the MFL subjects are GCSE-only for now (no A-Level content yet).
   const gcseSubjectNames = [
     'Mathematics',
@@ -127,7 +130,6 @@
   // Subjects that only have GCSE content — hidden at AS / A-Level.
   const gcseOnlySubjectNames = [
     'Combined Science',
-    'English Literature',
     'Religious Studies',
     'French',
     'German',

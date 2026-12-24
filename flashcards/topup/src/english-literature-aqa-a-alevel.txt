@@ -1,0 +1,899 @@
+deck: English Literature|AQA A|alevel
+# AQA A A-level English Literature (7712).
+# Made by scripts/build-course.js from scripts/courses/english-literature-aqa-a-alevel/.
+
+## OTH.1
+Who loves Desdemona and gives Iago money? ~~ Roderigo.
+Which enemy does Venice fear? ~~ The Turks.
+What pattern is on the handkerchief? ~~ Strawberries.
+Who reveals the truth about the handkerchief? ~~ Emilia.
+Why does Iago say that he hates Othello? ~~ Cassio was given the job that he wanted.
+Why is Brabantio angry in Act 1? ~~ His daughter has married Othello in secret.
+How does Othello say that he won Desdemona? ~~ He told her the story of his life.
+How does Desdemona show courage in front of the Senate? ~~ She speaks for herself and chooses her husband.
+How does Iago make Cassio lose his job? ~~ He gets him drunk and starts a fight.
+What advice does Iago give to Cassio? ~~ Ask Desdemona to speak to Othello for him.
+Why does Desdemona's kindness to Cassio harm her? ~~ Iago makes it look like a sign of love.
+How does Iago make Othello suspicious? ~~ He hints, pauses and pretends not to want to speak.
+What does Iago do with the handkerchief? ~~ He leaves it in Cassio's room.
+What does Othello believe when he watches Cassio laugh? ~~ That Cassio is laughing about Desdemona.
+What does Othello do in front of Lodovico? ~~ He hits Desdemona.
+What is Emilia like? ~~ Practical, loyal in the end and brave.
+What does Iago plan for Roderigo and Cassio? ~~ That one or both of them will be killed.
+How does Desdemona behave as she is dying? ~~ She tries to protect Othello from blame.
+What is the role of Bianca? ~~ She loves Cassio and is treated badly by him.
+Who governs Cyprus at the end? ~~ Cassio.
+How does Iago control people? ~~ He studies what each one wants or fears and uses it.
+How far is Othello to blame for the tragedy? ~~ Iago tricks him, but he chooses to believe and to kill.
+Why are Iago's reasons hard to accept? ~~ He gives several, but none explains such great cruelty.
+How does Othello's language change in the play? ~~ Noble, flowing verse breaks into short, violent outbursts.
+What does the storm add to the plot? ~~ It ends the war, so that the danger moves inside the marriage.
+How are Desdemona and Emilia different about marriage? ~~ Desdemona sees it as total faith, while Emilia sees men's faults.
+Why does Shakespeare let the audience know Iago's plans? ~~ Dramatic irony makes us fear for people who trust him.
+How does Othello begin to accept racist ideas about himself? ~~ He names his colour and age as reasons why his wife may leave him.
+How does Shakespeare make Iago theatrical? ~~ He plans scenes, gives out roles and watches like a director.
+How does Shakespeare delay our view of Othello in Act 1? ~~ Iago and Roderigo insult him before he appears, so his calm dignity surprises us.
+
+## OTH.2
+What kind of images does Iago often use? ~~ Animals.
+What does the handkerchief stand for? ~~ Love and trust.
+What does "reputation" mean? ~~ What others think of you.
+How does jealousy work in the play? ~~ It grows from small doubts until it destroys reason.
+How is jealousy like the monster that Iago describes? ~~ It feeds on the person who feels it.
+How do some characters show racism in Act 1? ~~ They insult Othello by his looks and compare him with animals.
+Why is Othello both respected and an outsider? ~~ Venice needs his skill but does not fully accept him.
+What does the Duke's attitude to Othello show? ~~ The state values him as a soldier.
+How does the move from Venice to Cyprus matter? ~~ Law and order are left behind, and private feelings take over.
+How is appearance different from reality? ~~ The man who seems honest is the most false.
+How are women treated by men in the play? ~~ As property whose honour belongs to a father or husband.
+How does Emilia question men's power? ~~ She says that wives have feelings and faults as husbands do.
+How does Othello's use of heaven and hell matter? ~~ He sees Desdemona as an angel and then as a devil.
+How does Shakespeare use light and dark? ~~ They link with life, death, innocence and race.
+What does the handkerchief show about proof? ~~ Othello trusts a small object more than his wife.
+How does Iago's prose affect his character? ~~ It sounds plain and friendly, so people trust him.
+What is the effect of the Willow song? ~~ It creates sadness and hints at her death.
+How is honour important to Othello? ~~ He believes that his wife's behaviour can destroy his own name.
+What did people in 1603 think about a daughter who married in secret? ~~ She had disobeyed and shamed her father.
+What feelings should a tragedy create in the audience? ~~ Pity and fear.
+How does Shakespeare challenge racist ideas of his time? ~~ The Black hero is noble, while a white soldier is the real villain.
+What is the significance of "nature" in Brabantio's and Iago's arguments? ~~ They claim that the marriage is unnatural in order to hide prejudice.
+How does the play show the danger of male friendship? ~~ Othello trusts a fellow soldier's word above his wife's.
+How do the sea and storm images link with Othello's feelings? ~~ Powerful water suggests a passion that cannot be turned back.
+What is the effect of legal words such as "cause", "proof" and "justice"? ~~ Othello pretends that murder is a fair judgement.
+How does silence matter at the end? ~~ Iago's refusal to explain leaves evil as a disturbing mystery.
+What did A. C. Bradley argue about Othello in 1904? ~~ He is a noble and trusting hero, destroyed by a devilishly clever enemy.
+How did F. R. Leavis answer Bradley in 1937? ~~ He said that Othello's own pride and self-regard make him give way quickly.
+What did Coleridge mean by Iago's "motiveless malignity"? ~~ His many reasons are excuses found for a cruelty that comes first.
+What did Thomas Rymer complain about in 1693? ~~ The plot seemed absurd to him, a tragedy about a handkerchief.
+
+## SHR.1
+Which drunken tinker watches the play? ~~ Christopher Sly.
+Who plays the trick on the drunken man? ~~ A lord.
+Who is the father of Katherina and Bianca? ~~ Baptista.
+Which daughter must marry first? ~~ Katherina.
+Who comes to Padua to find a rich wife? ~~ Petruchio.
+Who falls in love with Bianca at first sight? ~~ Lucentio.
+Who changes places with Lucentio? ~~ Tranio, his servant.
+What disguise does Lucentio use to get near Bianca? ~~ A teacher of Latin.
+What does Hortensio pretend to teach? ~~ Music.
+What does Katherina break over Hortensio's head? ~~ A lute.
+How does Petruchio dress for his wedding? ~~ In old, ridiculous clothes.
+What does he do after the wedding? ~~ He leaves before the feast with his bride.
+What does he keep from Katherina at his house? ~~ Food and sleep.
+What does he say the sun is, as a test? ~~ The moon.
+Which old man do they meet on the road? ~~ Vincentio.
+Who pretends to be Lucentio's father? ~~ A Pedant.
+Whom does Hortensio marry in the end? ~~ A rich widow.
+What is the bet at the end of the play about? ~~ Whose wife is the most obedient.
+What is the purpose of the Induction? ~~ It frames the story as a play performed for a man who has been tricked about who he is.
+How does the trick on Sly prepare for the main plot? ~~ A person is told a false story about himself until he begins to act it.
+What happens to Sly in the 1623 text? ~~ He is forgotten after the first scenes, and the frame is never closed.
+Why is Katherina angry in her first scene? ~~ Her father offers her in public to men who insult her.
+How does Baptista treat his daughters' marriages? ~~ As business deals, in which the richest offer wins.
+What is notable about the first meeting of Petruchio and Katherina? ~~ They match each other in quick, bawdy wordplay.
+How does Petruchio plan to win Katherina? ~~ He will say that she is the opposite of what she does.
+How does Petruchio persuade the others that Katherina has agreed to marry him? ~~ He claims that she is loving in private and only pretends to be curst in public.
+What image does Petruchio use for his method of taming? ~~ Training a falcon by keeping it hungry and awake.
+How does he say that he will "kill a wife with kindness"? ~~ He pretends that nothing is good enough for her, so that she gets nothing.
+What is the point of the scene with the tailor? ~~ She learns that she may have nice things only when he agrees.
+What change takes place on the road to Padua? ~~ Katherina agrees that the sun is the moon and begins to join in the game.
+
+## SHR.2
+What kind of play is it? ~~ A comedy.
+What was a "shrew" in Shakespeare's time? ~~ A woman thought to be bad-tempered and too talkative.
+What is a dowry? ~~ Money or land that a bride brings to her husband.
+What was a scold's bridle? ~~ A metal frame used to punish a woman for talking.
+What did the law call a married woman's position under her husband? ~~ Coverture.
+Which Italian comedy, translated by Gascoigne, gave Shakespeare the sub-plot? ~~ Supposes.
+Which similar anonymous play was printed in 1594? ~~ The Taming of a Shrew.
+Which later play by John Fletcher shows Petruchio tamed by a second wife? ~~ The Woman's Prize, or The Tamer Tamed.
+Which musical is based on the play? ~~ Kiss Me, Kate.
+Which teen film of 1999 is based on it? ~~ 10 Things I Hate About You.
+What is farce? ~~ Comedy that uses wild situations and physical action.
+What is a pun? ~~ A joke that plays on two meanings of a word.
+Who played Katherina when the play was first performed? ~~ A boy or young man.
+What is patriarchy? ~~ A society in which men hold power.
+Which sport gives Petruchio his main image for taming? ~~ Falconry.
+What is an "induction" in drama? ~~ An opening scene that leads into the main play.
+What do we call a play inside another play? ~~ Metatheatre.
+Which queen ruled England when the play was written? ~~ Elizabeth I.
+Which part of the Bible did writers quote to support a wife's obedience? ~~ St Paul's letters.
+How did popular tales treat "shrews" before Shakespeare? ~~ They showed wives beaten into obedience, sometimes with great cruelty.
+How is Petruchio's method different from that in older tales? ~~ He uses play, hunger and reversal of words, and does not beat her.
+What did the homily on marriage, read in churches, teach? ~~ Wives should obey, and husbands should be gentle and not violent.
+How does the play link clothes and identity? ~~ Sly, Tranio and Petruchio show that dress can make or mock a social role.
+How does naming work as a form of power? ~~ Petruchio insists on "Kate", which she has not chosen.
+Why does the setting in Padua suit the play? ~~ It is a university city, where the only real lessons are in love and control.
+How is education used as a theme? ~~ Lessons in Latin and music hide courtship, while Katherina gets a harsher schooling.
+What did George Bernard Shaw say about the last scene? ~~ It is "altogether disgusting to modern sensibility".
+What did Germaine Greer argue in The Female Eunuch (1970)? ~~ Kate is lucky to find a man who wants her spirit and energy.
+What does Coppélia Kahn suggest about Petruchio? ~~ He is a caricature that shows how absurd male dominance is.
+Why has Kate's last speech been acted in so many ways? ~~ The text gives the words but hardly any directions for tone.
+
+## MEA.1
+Who leaves his city in the charge of a deputy? ~~ Duke Vincentio.
+Who is the deputy with full power? ~~ Angelo.
+Who is the older, milder lord who advises the deputy? ~~ Escalus.
+What disguise does the Duke wear? ~~ A friar's habit.
+Why is Claudio arrested? ~~ He has made Juliet pregnant before their marriage is complete.
+Who is Claudio's sister? ~~ Isabella.
+What is Isabella about to become? ~~ A nun.
+What does Angelo ask of Isabella? ~~ To sleep with him in exchange for her brother's life.
+Who was once engaged to Angelo? ~~ Mariana.
+Why did Angelo leave the woman he had promised to marry? ~~ Her dowry was lost at sea.
+What is the bed trick? ~~ Mariana secretly takes Isabella's place in the dark.
+What does Angelo order after he believes that Isabella has slept with him? ~~ That Claudio should be beheaded early.
+Whose head is sent to Angelo? ~~ That of Ragozine, a pirate who has died of fever.
+Which prisoner refuses to be executed because he is drunk? ~~ Barnardine.
+Who tells lies about the Duke to the "friar"? ~~ Lucio.
+What is Mistress Overdone's trade? ~~ She runs a brothel.
+What new job does Pompey take in prison? ~~ Helper to the executioner.
+What does Isabella do for Angelo at the end? ~~ She kneels and asks for his life to be spared.
+What does the Duke offer Isabella in the final scene? ~~ Marriage.
+What reason does the Duke give the Friar for leaving Angelo in charge? ~~ The laws have slept for years, and he fears to seem a tyrant if he now wakes them.
+What second reason does he hint at? ~~ He wants to see whether Angelo is as pure as he seems.
+What does Claudio say has led to his arrest? ~~ "Too much liberty".
+How does Shakespeare first present Isabella? ~~ She asks if the nuns could have stricter rules.
+What role does Lucio play in Isabella's first meeting with Angelo? ~~ He urges her on from the side when she is about to give up.
+What surprises Angelo about his desire for Isabella? ~~ It is her goodness, not any wish to tempt him, that attracts him.
+How does Angelo first put his demand to Isabella? ~~ As a general question about sin and charity, which she does not understand.
+What does Angelo reply when she threatens to tell the world? ~~ "Who will believe thee, Isabel?".
+How does Claudio react when he hears the terms? ~~ He agrees at first with his sister, then begs her to save his life.
+How does Isabella answer Claudio's plea? ~~ She calls him a beast and a coward and says that he should die.
+What changes in the play after Act 3 Scene 1? ~~ Verse and moral debate give way to prose and to the Duke's plots.
+
+## MEA.2
+Which king had just come to the English throne? ~~ James I.
+Where was the play performed on 26 December 1604? ~~ At court, before the King.
+Where does the title come from? ~~ The Bible.
+Which part of the Bible contains "with what measure ye mete, it shall be measured to you again"? ~~ The Sermon on the Mount in Matthew.
+What does "mercy" mean? ~~ Kindness shown to someone whom you could punish.
+What do critics often call plays like this, which do not fit comedy or tragedy? ~~ Problem plays.
+What was a pre-contract, or "handfasting"? ~~ A promise to marry that could be nearly as binding as a wedding.
+What are the "suburbs" in the play known for? ~~ Brothels.
+What is a novice? ~~ A person who is training to become a nun or monk.
+What does "chastity" mean? ~~ Not having sex outside marriage.
+What does "tyranny" mean? ~~ Cruel and unfair use of power.
+What is hypocrisy? ~~ Pretending to have virtues that you do not have.
+What does "to dissemble" mean? ~~ To hide your real feelings or identity.
+What do we call a figure in drama who secretly controls the action? ~~ A stage manager or puppet-master figure.
+Whose play Promos and Cassandra was a main source? ~~ George Whetstone.
+Which group wanted the death penalty for adultery? ~~ Some strict Puritans.
+Which disease is joked about in the opening tavern scene? ~~ Syphilis.
+What is a "corrupt" official? ~~ One who uses his office for his own gain or pleasure.
+How does the title set up the central debate? ~~ It can mean strict repayment or a warning not to judge others harshly.
+How might the Duke have reminded people of James I? ~~ Both dislike crowds and are sensitive to slander.
+What had James I written that is relevant to the play? ~~ Basilikon Doron, advice to his son on how to rule.
+Why does the Catholic setting matter for a Protestant audience? ~~ Friars, convents and confession could seem suspicious, or at least strange.
+What is Isabella's religious argument for mercy? ~~ All souls were lost once, and God, who could have judged them, found the remedy.
+What is Angelo's argument for strictness? ~~ The law must not be a scarecrow on which birds learn to sit.
+How does the play treat the difference between law and justice? ~~ Claudio is guilty in law, but the penalty seems far beyond his fault.
+Why is Pompey's question about whether they will "geld and splay all the youth of the city" important? ~~ It suggests that desire cannot be removed by law.
+How does the play use images of coins and stamping? ~~ Angelo is a coin to be tested, and unlawful children are like false money.
+What is the effect of the language of commerce in the brothel scenes? ~~ Sex is a trade, which mirrors the bargain that Angelo offers upstairs.
+How does disguise work differently here from in the comedies? ~~ A ruler uses it to watch and test his people, and not a heroine to survive.
+What does "Man, proud man, Drest in a little brief authority" suggest? ~~ Human power is short and small, and it makes people ridiculous before heaven.
+
+## APR.1
+Who wrote "Whoso list to hunt"? ~~ Sir Thomas Wyatt.
+Who is thought to be the woman behind that poem? ~~ Anne Boleyn.
+Who wrote "Sonnet 116"? ~~ William Shakespeare.
+What does "Sonnet 116" say that love is not? ~~ Time's fool.
+Who wrote "The Flea"? ~~ John Donne.
+What does the speaker of "The Flea" want? ~~ The woman to sleep with him.
+Who wrote "To His Coy Mistress"? ~~ Andrew Marvell.
+What does the speaker of "To His Coy Mistress" hear at his back? ~~ Time's wingèd chariot.
+What does "coy" mean in that title? ~~ Shy or reluctant.
+Who wrote "The Scrutiny"? ~~ Richard Lovelace.
+How long has the speaker of "The Scrutiny" loved the lady? ~~ Twelve hours.
+What does he plan to do next? ~~ Try other women.
+Who wrote "Absent from Thee"? ~~ John Wilmot, Earl of Rochester.
+What does the speaker of "Absent from Thee" ask for? ~~ To be allowed to leave his lover.
+Who wrote "The Garden of Love"? ~~ William Blake.
+What has been built where the speaker used to play? ~~ A chapel.
+What form are "Whoso list to hunt" and "Sonnet 116"? ~~ Sonnets.
+What does "carpe diem" poetry urge? ~~ Enjoying life now, before it is too late.
+Why does the speaker of "Whoso list to hunt" give up the chase? ~~ She belongs to a more powerful man, and pursuing her is hopeless.
+What does the line "Since in a net I seek to hold the wind" suggest? ~~ His effort is impossible and foolish.
+What does "Noli me tangere, for Caesar's I am" mean in the poem? ~~ Do not touch me, for I belong to the king.
+How does the last line, "And wild for to hold, though I seem tame", complicate the picture? ~~ She is not simply possessed but dangerous and hard to keep.
+What kind of love does "Sonnet 116" define? ~~ A union of minds that does not change when circumstances or looks change.
+How does the couplet of "Sonnet 116" work? ~~ He stakes his own writing, and all human love, on being right.
+How does "The Flea" use religious language? ~~ It calls killing the insect a sacrilege and the insect a temple.
+What is the structure of the argument in "To His Coy Mistress"? ~~ If we had time; but we have not; therefore let us love now.
+How does Marvell mock romantic patience in the first section? ~~ With absurd exaggeration of time and distance, from the Flood to the Ganges.
+What is the effect of the images of death in the second section? ~~ Worms, dust and a marble vault shock her into thinking of wasted beauty.
+What do the "amorous birds of prey" and the ball suggest at the end of the poem? ~~ Love as energy, even violence, that seizes time.
+What is the tone of the opening of "The Scrutiny": "Why should you swear I am forsworn"? ~~ Mock-innocent, as if breaking a vow by morning were perfectly reasonable.
+
+## APR.2
+Who wrote "Ae Fond Kiss"? ~~ Robert Burns.
+What is happening in "Ae Fond Kiss"? ~~ Two lovers are parting for ever.
+Who wrote "She Walks in Beauty"? ~~ Lord Byron.
+Who wrote "Remember"? ~~ Christina Rossetti.
+What does the speaker of "Remember" imagine? ~~ Her own death.
+Who wrote "The Ruined Maid"? ~~ Thomas Hardy.
+Who meet in "The Ruined Maid"? ~~ Two women from the same village.
+What does "ruined" mean in that poem's society? ~~ Having lost one's sexual reputation.
+Who wrote "At an Inn"? ~~ Thomas Hardy.
+What do the people at the inn believe about the pair? ~~ That they are lovers.
+Who wrote "La Belle Dame sans Merci"? ~~ John Keats.
+What does the title "La Belle Dame sans Merci" mean? ~~ The beautiful lady without mercy.
+Who wrote "Non sum qualis eram"? ~~ Ernest Dowson.
+What is the name of the lost love in Dowson's poem? ~~ Cynara.
+What is the refrain of Dowson's poem? ~~ "I have been faithful to thee, Cynara! in my fashion.".
+What do the villagers' words and the city manners show in "The Ruined Maid"? ~~ How Melia's speech and life have changed.
+What does the verse "Had we never loved sae kindly, / Had we never loved sae blindly" suggest? ~~ Such grief is the price of having loved so well.
+How does "Ae Fond Kiss" treat blame? ~~ The speaker refuses to blame either his feelings or the woman.
+What is unusual about "She Walks in Beauty" as a love poem? ~~ It never says that the speaker loves her or that she belongs to him.
+How does balance work in "She Walks in Beauty"? ~~ Dark and bright, body and mind meet in perfect harmony.
+Why is there an irony in Byron's stress on her "innocent" love? ~~ The poet was notorious for scandal, and the purity may be what the observer wants to see.
+What change of heart takes place in "Remember"? ~~ She moves from asking to be remembered to preferring that he should be happy.
+How does dialogue create satire in "The Ruined Maid"? ~~ The friend's admiration of clothes, gloves and leisure exposes how little virtue pays.
+What had Melia's life been like before? ~~ Ragged clothes, bare feet and heavy work in the fields.
+How does the last line of "The Ruined Maid" work? ~~ "You ain't ruined" shows that her new polish slips, and turns shame into a joke of status.
+What is the central irony of "At an Inn"? ~~ Strangers saw love where there was none, and now that there is love the pair are kept apart.
+What do "severing sea and land" and "laws of men" stand for in that poem? ~~ Distance and marriage laws that keep the two apart.
+How does "La Belle Dame sans Merci" frame its story? ~~ A questioner finds the knight and hears his tale, which then returns to the opening scene.
+What warning does the knight's dream contain? ~~ Pale kings and warriors cry that the lady has him in thrall.
+How do music, wine and dancing work in Dowson's poem? ~~ They fail to drive away the shadow of a lost, pale, ideal love.
+
+## APO.1
+Who wrote "Love and a Question"? ~~ Robert Frost.
+Who comes to the door in "Love and a Question"? ~~ A stranger with a stick.
+What does the stranger ask for in that poem? ~~ Shelter for the night.
+Who wrote "À quoi bon dire"? ~~ Charlotte Mew.
+What does the French title "À quoi bon dire" mean? ~~ What is the good of saying?.
+How long ago did the lover say something like goodbye in Mew's poem? ~~ Seventeen years.
+Who wrote "I, being born a woman and distressed"? ~~ Edna St Vincent Millay.
+What form does "I, being born a woman and distressed" take? ~~ A sonnet.
+Who wrote "Meeting Point"? ~~ Louis MacNeice.
+Where do the lovers sit in "Meeting Point"? ~~ At a table in a café.
+What seems to stop in "Meeting Point"? ~~ Time.
+Who wrote "Vergissmeinnicht"? ~~ Keith Douglas.
+What does the German title "Vergissmeinnicht" mean? ~~ Forget me not.
+What do the soldiers find beside the body in "Vergissmeinnicht"? ~~ A photograph of the dead man's girl.
+What is the name of the girl in that photograph? ~~ Steffi.
+Who wrote "Wild Oats" and "Talking in Bed"? ~~ Philip Larkin.
+What does "to sow wild oats" mean? ~~ To have many love affairs when young.
+What is hard to find in "Talking in Bed"? ~~ Words that are true and kind.
+What dilemma does the bridegroom face in "Love and a Question"? ~~ Whether to let another's sorrow into the house of a new marriage.
+What does the bridegroom find it easy to offer in that poem? ~~ Bread, money and a prayer.
+How does Frost use the traditional ballad in "Love and a Question"? ~~ Simple rhymes, a stranger and a bridal house give a modern doubt the feel of an old tale.
+How do the speaker's beliefs differ from everyone else's in "À quoi bon dire"? ~~ Others think that he is dead and that she is old, but the lovers know otherwise.
+What is the effect of the short lines "But I" and "But you" in "À quoi bon dire"? ~~ They set two private minds against the whole world.
+What does the final stanza of "À quoi bon dire" imagine? ~~ A young couple who believe that nobody has loved as they do.
+How does Millay's speaker explain her desire? ~~ As a physical effect of nearness on her kind, not as love.
+What does the speaker of "I, being born a woman" tell the man at the end? ~~ That this frenzy is not enough reason for them to talk when they next meet.
+Why is Millay's use of the sonnet so pointed? ~~ A form in which men had praised women is used by a woman to dismiss a man.
+How does MacNeice make time stop in "Meeting Point"? ~~ Lines and images return, as a bell hangs silent and the stairs stop moving.
+What do the camels and desert do in a café in "Meeting Point"? ~~ They show love's power to turn an ordinary place into anywhere at all.
+How does repetition frame the stanzas of "Meeting Point"? ~~ Each stanza begins and ends with the same line, like a closed circle.
+
+## APO.2
+Who wrote "For My Lover, Returning to His Wife"? ~~ Anne Sexton.
+Who is the speaker of "For My Lover, Returning to His Wife"? ~~ The mistress.
+Who wrote "One Flesh"? ~~ Elizabeth Jennings.
+Who are the couple in "One Flesh"? ~~ The speaker's parents.
+How do the couple in "One Flesh" sleep? ~~ In separate beds.
+Who wrote "Punishment"? ~~ Seamus Heaney.
+What has been found in "Punishment"? ~~ The body of a girl preserved in a bog.
+Who wrote "Timer"? ~~ Tony Harrison.
+What survives the fire in "Timer"? ~~ A wedding ring.
+Whose ring is it in "Timer"? ~~ The speaker's mother's.
+Who wrote "The Love Poem"? ~~ Carol Ann Duffy.
+What is "The Love Poem" made from? ~~ Fragments of famous love poems.
+Who wrote "Long Finish"? ~~ Paul Muldoon.
+What occasion does "Long Finish" celebrate? ~~ A tenth wedding anniversary.
+Which poem by John Donne does "To John Donne" answer? ~~ To His Mistress Going to Bed.
+Who wrote "To John Donne"? ~~ Michael Symmons Roberts.
+What modern science does "To John Donne" refer to? ~~ The mapping and patenting of genes.
+Who wrote "After the Lunch"? ~~ Wendy Cope.
+Where does the speaker of "After the Lunch" realise that she is in love? ~~ On Waterloo Bridge.
+How does Sexton's speaker describe the wife? ~~ As solid, permanent and made from the husband's own history.
+How does Sexton's speaker describe herself? ~~ As a luxury and something that will wash away.
+What tone does Sexton's speaker use as she sends her lover back? ~~ Generous, bitter and hurt by turns.
+What does the title "One Flesh" recall? ~~ The words about marriage in the Bible.
+How is the title "One Flesh" ironic? ~~ The couple now lie apart, touched only by silence and time.
+What thought ends "One Flesh"? ~~ That the passion from which the speaker was born has gone cold.
+How does the speaker of "Punishment" first respond to the body? ~~ With tender, sensuous attention to neck, ribs, hair and ring.
+What does the speaker of "Punishment" admit about himself? ~~ He would have cast the stones of silence and is a voyeur.
+Which modern events does "Punishment" connect with the girl? ~~ Women in Northern Ireland who were tarred for going out with British soldiers.
+What objects does the speaker collect in "Timer"? ~~ His mother's clothes and ring in an envelope from the crematorium.
+How does the title "Timer" work? ~~ The ring becomes an egg timer, with ashes running through it as sand.
+
+## GAT.1
+Who wrote The Great Gatsby? ~~ F. Scott Fitzgerald.
+Who tells the story? ~~ Nick Carraway.
+Where does Gatsby live? ~~ West Egg.
+Where do Tom and Daisy live? ~~ East Egg.
+How is Nick related to Daisy? ~~ He is her second cousin once removed.
+What does Gatsby reach towards at the end of Chapter 1? ~~ A green light.
+Who is Tom's mistress? ~~ Myrtle Wilson.
+What is George Wilson's work? ~~ He runs a garage.
+What is Jordan Baker known for? ~~ Playing golf.
+What was Gatsby's name at birth? ~~ James Gatz.
+Where did Gatsby and Daisy first meet? ~~ Louisville.
+What did the man who fixed the World Series wear as cuff buttons? ~~ Human teeth.
+What does Gatsby throw in front of Daisy, which makes her cry? ~~ His shirts.
+What advertisement looks over the Valley of Ashes? ~~ The eyes of Doctor T. J. Eckleburg.
+Who is driving the car that kills Myrtle? ~~ Daisy.
+Who shoots Gatsby? ~~ George Wilson.
+Where is Gatsby killed? ~~ In his swimming pool.
+Who comes from Minnesota for the funeral? ~~ Gatsby's father.
+What does Nick decide to do at the end? ~~ Go back to the Midwest.
+What does Nick claim about himself at the start? ~~ That he is inclined to reserve judgement.
+What is suspicious about that claim? ~~ He goes on to judge almost everyone in the book.
+How is Tom first presented? ~~ As a strong, arrogant man with a cruel body and racist ideas.
+What does Daisy say that she hopes for her daughter? ~~ That she will be a beautiful little fool.
+How is Gatsby's first appearance to Nick at the party handled? ~~ Nick talks to him without knowing who he is.
+Why does Gatsby hold his great parties? ~~ He hopes that Daisy will wander in one night.
+What does the owl-eyed man discover in the library? ~~ The books are real, but their pages have not been cut.
+What does Jordan tell Nick about Gatsby and Daisy? ~~ They had been in love five years before, when he was a young officer.
+How is the reunion in Chapter 5 made both comic and tender? ~~ Rain, a falling clock and Gatsby's panic give way to joy when they are left alone.
+What did Dan Cody give the young Gatz? ~~ A model of wealth and a new way of being.
+Why does Gatsby end his parties and dismiss his servants? ~~ Daisy disapproves, and he wants people who will not gossip about her visits.
+
+## GAT.2
+When was the novel published? ~~ 1925.
+What was Prohibition? ~~ A ban on making and selling alcohol.
+What is a bootlegger? ~~ A person who sells alcohol illegally.
+What name did Fitzgerald give to the 1920s? ~~ The Jazz Age.
+What was a "flapper"? ~~ A modern young woman with short hair and free manners.
+What does "old money" mean? ~~ Wealth passed down through families.
+Which grey, dusty place lies between West Egg and New York? ~~ The Valley of Ashes.
+What had women in the United States won in 1920? ~~ The right to vote.
+What is the American Dream? ~~ The belief that anyone can succeed by effort.
+What colour is Gatsby's famous car? ~~ Yellow.
+What colour do Daisy and Jordan wear when we first see them? ~~ White.
+Which season does the main story cover? ~~ Summer.
+What does "materialism" mean? ~~ Caring too much about possessions.
+Which war had Gatsby and Nick fought in? ~~ The First World War.
+What is an unreliable narrator? ~~ A storyteller whose account we cannot fully trust.
+What is modernism? ~~ Writing that breaks old forms to capture a changed world.
+What did Fitzgerald's wife, Zelda, do before she would marry him? ~~ Broke off the engagement until he had money and success.
+What does "nouveau riche" mean? ~~ People who have become rich only recently.
+Which year brought the crash that ended the boom? ~~ 1929.
+Which writer's poem The Waste Land is often compared with the ash heaps? ~~ T. S. Eliot.
+How does the geography of the novel carry meaning? ~~ East Egg, West Egg, the city and the ashes map old money, new money, pleasure and waste.
+How do the eyes of Doctor Eckleburg work as a symbol? ~~ A faded advertisement is taken for God, which suggests a world without real moral vision.
+How does the green light change its meaning? ~~ It moves from Gatsby's private hope to an image of everyone's receding future.
+What does colour do in the novel? ~~ White, gold, yellow and grey set an appearance of purity or wealth against corruption and dust.
+How is Tom's talk of the book by "this man Goddard" used? ~~ It exposes the racist fears of the ruling class behind his claims to be civilised.
+What does the car stand for in the novel? ~~ Freedom, status and careless destruction.
+How does the novel treat the idea of the West and the East? ~~ Nick calls it a story of the West, since all of them were Westerners unsuited to Eastern life.
+How does Prohibition matter to the plot? ~~ It is the source of Gatsby's money and shows a society that breaks its own laws for pleasure.
+How is time made visible in the novel? ~~ Clocks, seasons and repeated words about the past press on Gatsby's wish to undo five years.
+What does Nick mean by Gatsby's "Platonic conception of himself"? ~~ He invented an ideal self and stayed faithful to it.
+
+## TES.1
+Who wrote Tess of the d'Urbervilles? ~~ Thomas Hardy.
+Who tells John Durbeyfield about his noble ancestors? ~~ Parson Tringham.
+What is the name of the family's horse that is killed? ~~ Prince.
+Who seduces or rapes Tess? ~~ Alec.
+What name does Tess give her baby? ~~ Sorrow.
+What does Tess do for the baby, because no one else will? ~~ She baptises him herself.
+What is Angel Clare's father? ~~ A clergyman.
+Which instrument does Angel play in the garden? ~~ A harp.
+Where does Tess put her letter of confession? ~~ Under Angel's door, where it slips beneath the carpet.
+Where do Tess and Angel go on their wedding night? ~~ Wellbridge.
+What has Alec become when Tess meets him again? ~~ A preacher.
+How does Tess kill Alec? ~~ She stabs him with a carving knife.
+Where is Tess arrested? ~~ At Stonehenge.
+Whom does Tess ask Angel to marry after her death? ~~ Her sister, 'Liza-Lu.
+What is the effect of the first chapter's news about the family name? ~~ An idle piece of history sets a chain of disasters in motion.
+What happens, or fails to happen, at the May dance? ~~ Angel dances with others and notices Tess only as he leaves.
+Why does Tess feel that she must go to the d'Urbervilles? ~~ She blames herself for the death of the horse, which was the family's living.
+What is false about the d'Urbervilles of Trantridge? ~~ Their name was bought or borrowed by a rich merchant called Stoke.
+How does Alec behave when he drives Tess to Trantridge? ~~ He frightens her with speed until she lets him kiss her.
+How does Hardy describe what happens in the wood? ~~ Indirectly, through mist, sleep and the narrator's questions about fate.
+Why did Tess not know the danger she was in? ~~ Her mother had not warned her about men.
+How does the Vicar respond to the baptism and burial? ~~ He says that the baptism is as good as his own, but refuses a Christian burial.
+How is Phase the Third, "The Rally", different in mood? ~~ Rich summer meadows match Tess's recovery and growing love.
+How does Angel think of Tess at the dairy? ~~ As a fresh child of nature, and as goddesses such as Artemis and Demeter.
+How does Angel react when Tess tells him her story on their wedding night? ~~ He says that she is not the woman he has been loving, though he has confessed a similar fault.
+What does Angel do in his sleep? ~~ He carries Tess to an empty stone coffin in the abbey.
+Which offer does Angel make and then take back? ~~ He asks Izz Huett to go to Brazil with him.
+How does life at Flintcomb-Ash contrast with Talbothays? ~~ Cold, stony fields and a threshing machine replace warmth, milk and friendship.
+Why does Tess fail to ask Angel's parents for help? ~~ She overhears his brothers, loses courage and has her boots taken away.
+How does Alec win Tess back? ~~ He helps her homeless family after her father dies, and says that Angel will never return.
+
+## TES.2
+When was the novel published as a book? ~~ 1891.
+What is the novel's subtitle? ~~ A Pure Woman.
+What name does Hardy give to his fictional south-west of England? ~~ Wessex.
+Which real county is at its centre? ~~ Dorset.
+What was a "fallen woman" in Victorian language? ~~ A woman who had lost her sexual reputation.
+What is fatalism? ~~ The belief that events are decided and cannot be changed.
+What does "agrarian" mean? ~~ To do with farming and land.
+Which scientist's ideas about nature influenced Hardy? ~~ Charles Darwin.
+What does "pagan" mean? ~~ Belonging to religions older than Christianity.
+What is the club-walking dance at Marlott a trace of? ~~ An ancient festival of spring.
+What colour keeps returning as a sign of danger, blood and passion? ~~ Red.
+What new machine drives the workers without rest at Flintcomb-Ash? ~~ A steam threshing machine.
+What carries the milk to London? ~~ The train.
+What was Lady Day known for in farming life? ~~ The day when workers moved to new farms.
+What was changed for the first version in a magazine? ~~ The seduction and the baptism were removed.
+What did Hardy mainly write after that? ~~ Poetry.
+Which Greek writer is echoed in "the President of the Immortals"? ~~ Aeschylus.
+What is an omniscient narrator? ~~ One who knows and can comment on everything.
+What is the "double standard" in this novel? ~~ Men are forgiven for what women are condemned for.
+Why was the subtitle a provocation in 1891? ~~ It called pure a woman who had borne a child outside marriage and killed a man.
+What is the "Immanent Will" that is often linked with Hardy? ~~ A blind force that moves the world without caring for people.
+How does the famous last paragraph present justice? ~~ It puts the word in inverted commas and speaks of a god who has finished his sport.
+How does the novel treat the Church? ~~ Kind individuals exist, but its rules fail Tess when she most needs mercy.
+What does the sign-painter's red text on the stile do? ~~ It accuses Tess of sin in words that make her feel crushed.
+How are the d'Urberville portraits and tombs used? ~~ They suggest that the past weighs on Tess and that her noble blood is a curse, not a gift.
+How is rural England changing in the novel? ~~ Machines, railways and short contracts are breaking up old communities.
+How does Hardy link Tess with animals? ~~ Trapped birds, a hunted creature and dying pheasants show her as prey.
+How is light, especially the sun, presented? ~~ Now as a kind god over the fields, now as an indifferent witness.
+What does Angel's enlightened thinking turn out to be? ~~ Freer in theory than in feeling, since he is still a slave to custom.
+How does Tess's education affect her position? ~~ She speaks two languages, dialect at home and ordinary English outside, and belongs fully to neither world.
+
+## WUT.1
+Who wrote Wuthering Heights? ~~ Emily Brontë.
+Who is the tenant to whom the story is told? ~~ Lockwood.
+Who tells most of the story? ~~ Nelly Dean.
+Where did Mr Earnshaw find Heathcliff? ~~ In the streets of Liverpool.
+Who is Catherine's brother? ~~ Hindley.
+What is the name of the Lintons' house? ~~ Thrushcross Grange.
+Whom does Catherine marry? ~~ Edgar Linton.
+Who is Edgar's sister? ~~ Isabella.
+What bites Catherine when she and Heathcliff spy on the Grange? ~~ A bulldog.
+Who is Hindley's son? ~~ Hareton.
+Whom does Heathcliff marry out of revenge? ~~ Isabella.
+What is the name of Heathcliff's sickly son? ~~ Linton.
+How does Heathcliff gain the Heights from Hindley? ~~ Through gambling and lending him money.
+What does Lockwood hear at the window in his dream? ~~ The ghost of Catherine asking to come in.
+When does Catherine die? ~~ Soon after her daughter is born.
+Whom is young Cathy forced to marry? ~~ Linton Heathcliff.
+What does Cathy teach Hareton at the end? ~~ To read.
+What does Heathcliff do to Catherine's grave? ~~ He has it opened so that he can see her face.
+Who are to be married on New Year's Day at the end? ~~ Cathy and Hareton.
+What do local people say about Heathcliff and Catherine at the end? ~~ That their ghosts walk on the moors.
+What is the effect of opening with Lockwood? ~~ A polite outsider misreads everyone, so we enter a strange world through a poor guide.
+Why does Lockwood rub the ghost's wrist on the broken glass? ~~ Terror makes a civilised man cruel.
+What does Catherine's old diary do for the reader? ~~ It gives her own angry young voice before Nelly's story begins.
+How does Hindley treat Heathcliff after old Mr Earnshaw dies? ~~ He makes him work as a servant and stops his education.
+What changes in Catherine after five weeks at the Grange? ~~ She returns dressed and behaving as a young lady.
+Which part of Catherine's talk with Nelly does Heathcliff overhear? ~~ That it would degrade her to marry him.
+What does he miss by leaving at that moment? ~~ Her claim that he is more herself than she is.
+How has Heathcliff changed when he comes back after three years? ~~ He is well dressed, upright and rich, but nobody knows how he did it.
+What makes Catherine fall ill in Edgar's house? ~~ A violent quarrel over Heathcliff, after which she shuts herself in and starves.
+What happens in the last meeting of Catherine and Heathcliff? ~~ They embrace and accuse each other of having broken her heart.
+
+## WUT.2
+When was the novel published? ~~ 1847.
+What name did Emily Brontë use as an author? ~~ Ellis Bell.
+Where did the Brontë family live? ~~ Haworth.
+What does the narrator say "wuthering" describes? ~~ The wild weather around the house.
+What is the Gothic? ~~ Writing with mystery, terror, old houses and the supernatural.
+What is a Byronic hero? ~~ A dark, proud, brooding outsider.
+What does "the sublime" mean? ~~ Greatness in nature that causes awe and fear.
+Which movement in the arts valued nature, feeling and the individual? ~~ Romanticism.
+What usually happened to a wife's property at that time? ~~ It passed to her husband.
+What is a frame narrative? ~~ A story that contains another story.
+What is a foil? ~~ A character who shows up another by contrast.
+What do people call feelings that a landscape or the weather seems to share? ~~ Pathetic fallacy.
+How soon after publication did Emily Brontë die? ~~ About one year.
+Which sister wrote a preface to the edition of 1850? ~~ Charlotte.
+Which sister wrote The Tenant of Wildfell Hall? ~~ Anne.
+What is a "foundling"? ~~ A child found without known parents.
+What do we call the way property goes to the next generation? ~~ Inheritance.
+What do dogs often signal in the novel? ~~ Danger and hostility.
+How does Brontë change the Gothic tradition? ~~ She brings its ghosts, tyrants and imprisonment into an ordinary Yorkshire farm.
+What do the moors represent? ~~ Freedom from social rules, but also danger and death.
+What does the contrast between Heights and Grange suggest? ~~ Nature, energy and passion are set against culture, comfort and restraint.
+How does class shape Catherine's decision? ~~ Marriage to Edgar offers rank and money, with which she says she can help Heathcliff.
+What does Hindley's treatment of Heathcliff suggest about evil? ~~ Cruelty grows from being humiliated and shut out.
+How does the law of property help Heathcliff? ~~ As husband, father and lender he can control women's and children's land.
+How do Joseph's sermons and Catherine's dream question religion? ~~ One is joyless and cruel, while the other finds heaven a place of exile.
+What does Catherine's dream of heaven tell us? ~~ She would be miserable there and longs to be thrown back on to the heath.
+How does imprisonment work as a pattern? ~~ Locked rooms, windows and marriages hold women and children in.
+What does the novel suggest about education and books? ~~ They can be weapons of class shame or a means of love and equality.
+How did many first reviewers respond? ~~ They were impressed by its power but shocked by its brutality and lack of moral.
+How did Charlotte Brontë explain the novel in her preface? ~~ She presented her sister as a child of the moors who hardly knew what she had made.
+
+## ATO.1
+Who wrote Atonement? ~~ Ian McEwan.
+How old is Briony Tallis at the start? ~~ Thirteen.
+What play has she written at the start? ~~ The Trials of Arabella.
+Who is Briony's elder sister? ~~ Cecilia.
+Who is Robbie Turner's mother? ~~ Grace Turner, the family's cleaner.
+What breaks at the fountain? ~~ A valuable vase.
+What does Robbie send by mistake? ~~ The wrong version of a letter.
+Where does Briony find Cecilia and Robbie together? ~~ In the library.
+Who is attacked in the grounds at night? ~~ Lola.
+Whom does Briony accuse? ~~ Robbie.
+Who really attacked Lola? ~~ Paul Marshall.
+How does Paul Marshall make his fortune? ~~ From chocolate bars.
+What are the names of the twins? ~~ Jackson and Pierrot.
+What happens to the twins that evening? ~~ They run away.
+Where is Part Two mainly set? ~~ In northern France during the retreat to Dunkirk.
+Who are the two corporals with Robbie? ~~ Mace and Nettle.
+What work does Briony do in Part Three? ~~ She trains as a nurse.
+Whose wedding does Briony watch? ~~ Lola and Paul Marshall's.
+What illness does the old Briony have? ~~ Vascular dementia.
+What does Briony's love of order tell us about her? ~~ She wants a world that can be controlled and tidied, as a story can.
+Why is the play not performed as planned? ~~ The cousins spoil it and Briony loses interest after what she sees from the window.
+How does Briony misread the scene at the fountain? ~~ She thinks that Robbie has some power to command her sister to undress.
+What really happens there? ~~ Cecilia goes into the water for the broken pieces, partly to punish Robbie.
+Why is Robbie's position in the household awkward? ~~ He is the cleaner's son whose education has been paid for by Mr Tallis.
+What is Robbie planning to do before his arrest? ~~ To study medicine.
+What do we learn about Emily Tallis during the evening? ~~ She lies in the dark with migraines and believes that she knows all that goes on.
+Why does Lola not correct Briony's story? ~~ It protects her from having to say what she knows about the attacker.
+How does Robbie come back to the house that night? ~~ Carrying one of the twins, having found them both.
+How does Cecilia respond to the arrest? ~~ She believes in Robbie, cuts herself off from her family and becomes a nurse.
+Why is Robbie in the army? ~~ It let him leave prison early.
+
+## ATO.2
+What was Dunkirk? ~~ The evacuation of Allied troops from France in 1940.
+Which novelist provides the epigraph? ~~ Jane Austen.
+Which novel does the epigraph come from? ~~ Northanger Abbey.
+Who is the heroine of that novel, who also imagines crimes? ~~ Catherine Morland.
+What does "atonement" mean? ~~ Making amends for a wrong.
+What is metafiction? ~~ Fiction that draws attention to being fiction.
+What is a country-house novel? ~~ A story set among a family and guests in a large rural home.
+Which style of writing did Briony admire as a young woman? ~~ Modernism, as in Virginia Woolf.
+Which real writer and editor sends Briony the letter from the magazine Horizon? ~~ Cyril Connolly.
+Which university did Robbie and Cecilia attend? ~~ Cambridge.
+What did women at Cambridge not receive in the 1930s? ~~ Full degrees.
+What was the Blitz? ~~ The bombing of British cities in 1940 and 1941.
+Which London hospital does Briony train at? ~~ St Thomas's.
+What is a "narrator who cannot be fully trusted" called? ~~ Unreliable.
+What is dramatic irony? ~~ When readers know more than a character does.
+Which real place collects letters and diaries that McEwan used for research? ~~ The Imperial War Museum.
+Who directed the film version of 2007? ~~ Joe Wright.
+Why is the epigraph from Austen so apt? ~~ It rebukes a girl whose reading has led her to suspect an innocent man.
+What does the novel suggest about imagination? ~~ It can create sympathy, but it can also force a false pattern on other people.
+How does class shape the accusation? ~~ A charlady's son is easier for the family and police to believe guilty than a rich guest.
+What does the Tallis house itself suggest? ~~ An ugly, recent building with a copied past hints at false grandeur.
+How does heat work in Part One? ~~ It loosens behaviour and builds pressure, as Leon and Emily both suggest.
+How does McEwan present Dunkirk? ~~ As confusion, cruelty and exhaustion as well as moments of comradeship.
+What does the attack on the RAF man in the bar show? ~~ Frightened men can turn on a scapegoat, as the family had turned on Robbie.
+How does the hospital change Briony's idea of herself? ~~ Her name is taken away and she learns obedience, blood and other people's pain.
+What does the novel say about forgiveness? ~~ It cannot be given by an author to herself, however she arranges the story.
+How is letter writing important to the plot? ~~ Letters reveal desire, condemn Robbie, keep love alive and carry the past into the present.
+Which literary echoes does McEwan include through Cecilia and Robbie's reading? ~~ Clarissa and Lady Chatterley's Lover, books about sexual danger, class and desire.
+What controversy arose about McEwan's sources in 2006? ~~ He was criticised for using details from the nurse Lucilla Andrews's memoir, which he had acknowledged.
+Why does Briony make Robbie and Cecilia survive in her last version? ~~ She sees it as a final act of kindness and a stand against despair.
+
+## HMT.1
+Who wrote The Handmaid's Tale? ~~ Margaret Atwood.
+What is the name of the country in which it is set? ~~ Gilead.
+What is the narrator called in that society? ~~ Offred.
+What is a Handmaid's duty? ~~ To bear children for important men.
+What colour do Handmaids wear? ~~ Red.
+What colour do the Wives wear? ~~ Blue.
+Who is the Wife in Offred's household? ~~ Serena Joy.
+What did she do before the new regime? ~~ She sang and spoke on television.
+Who trains the Handmaids at the Red Centre? ~~ The Aunts.
+What is a Martha? ~~ A household servant.
+Who is Offred's rebellious friend from before? ~~ Moira.
+Who was Offred's husband? ~~ Luke.
+What game does the Commander ask Offred to play? ~~ Scrabble.
+Who is the driver with whom Offred has an affair? ~~ Nick.
+What is Jezebel's? ~~ A secret club where officials meet women.
+What does Offred find scratched inside her cupboard? ~~ A joke in mock Latin about not being ground down.
+Where are the bodies of executed people hung? ~~ On the Wall.
+What is the secret resistance called? ~~ Mayday.
+How does Offred leave the house at the end? ~~ In a black van, which may mean rescue or arrest.
+What are the "Historical Notes"? ~~ A lecture given at a conference long after Gilead has fallen.
+Where does the novel open? ~~ In a former school gymnasium where the Handmaids sleep.
+What is the Ceremony? ~~ A monthly ritual in which the Commander tries to make the Handmaid pregnant in front of his Wife.
+How does Offred describe her state during the Ceremony? ~~ She separates her mind from her body and refuses to call it either love or rape in simple terms.
+How did women lose their independence in the takeover? ~~ Their bank accounts were frozen and their jobs ended in one day.
+How did Luke react when Offred lost her job and money? ~~ He promised to look after her, which made her feel that something had shifted between them.
+What does the shopping walk with Ofglen show? ~~ Handmaids are kept in pairs so that each will spy on the other.
+What does Offred learn about Ofglen? ~~ She belongs to the resistance.
+Why does the Commander's request for Scrabble feel so forbidden? ~~ Reading and writing are illegal for women, so words themselves are a pleasure.
+What does Serena Joy arrange for Offred? ~~ To sleep with Nick in the hope of a pregnancy.
+What does she give Offred as a reward? ~~ A photograph of her daughter.
+
+## HMT.2
+What nationality is Margaret Atwood? ~~ Canadian.
+Which city's streets does the setting closely resemble? ~~ Cambridge, Massachusetts.
+What is a theocracy? ~~ Government in the name of God.
+Which Bible story supplies the idea of the Handmaid? ~~ Rachel and Bilhah.
+Which book of the Bible does that story come from? ~~ Genesis.
+Which English collection of tales does the title echo? ~~ The Canterbury Tales.
+Which satire by Swift is quoted at the start? ~~ A Modest Proposal.
+Who was President of the United States when it was published? ~~ Ronald Reagan.
+What does "patriarchy" mean? ~~ A society run by and for men.
+What name does Atwood prefer for fiction about things that could really happen? ~~ Speculative fiction.
+What is propaganda? ~~ Information spread to control opinion.
+What does "fertility" mean? ~~ The ability to have children.
+What are the "Colonies"? ~~ Places where people are sent to clean up toxic waste.
+What are the "Eyes"? ~~ Secret police.
+What are the women who will not fit in called by the regime? ~~ Unwomen.
+What is the epilogue in this novel set as? ~~ A university conference in 2195.
+Which sequel did Atwood publish in 2019? ~~ The Testaments.
+What is a feminist? ~~ A person who believes in equal rights for women.
+What rule did Atwood set herself about the events in the book? ~~ Nothing would be included that had not already happened somewhere in history.
+How does the name "Offred" express her position? ~~ It marks her as the property of Fred, and also suggests "offered" and "off red".
+How does Gilead use the Bible? ~~ It quotes selected or altered texts and does not let women read them for themselves.
+What does Aunt Lydia's distinction between freedom to and freedom from suggest? ~~ Safety can be used as an argument for giving up choice.
+How do clothes function in Gilead? ~~ Colour marks a woman's use, hides her body and makes her visible to the state.
+Which American history lies behind the regime? ~~ The Puritans of seventeenth-century New England, with their strict religious rule.
+What events of the 1970s and 1980s made the story seem possible? ~~ The rise of the religious right, the Iranian revolution and falling birth rates or pollution.
+What other real policies did Atwood have in mind? ~~ Romania's ban on contraception and the theft of children in Argentina.
+Why is language so important to Offred? ~~ Playing with words and their histories keeps her mind her own.
+How does Gilead corrupt language? ~~ New terms such as Salvaging hide violence behind words that suggest saving.
+How does the novel show women taking part in oppression? ~~ Aunts and Wives gain small powers over other women in return for serving the system.
+What did Mary McCarthy complain about in her review of 1986? ~~ She was not convinced that such a future was likely.
+
+## SCD.1
+Who wrote A Streetcar Named Desire? ~~ Tennessee Williams.
+What is the name of the street where the Kowalskis live? ~~ Elysian Fields.
+Who comes to stay with the Kowalskis? ~~ Blanche DuBois.
+How are Blanche and Stella related? ~~ They are sisters.
+What was the name of the family estate? ~~ Belle Reve.
+What job did Blanche have? ~~ English teacher.
+Who is Stella's husband? ~~ Stanley.
+What nationality was Stanley's family background? ~~ Polish.
+What does Stanley bring to Stella in the first scene? ~~ A package of meat.
+What does Blanche often do to calm her nerves? ~~ Take hot baths.
+What does Blanche buy to cover the light bulb? ~~ A paper lantern.
+Whom does Blanche hope to marry? ~~ Mitch.
+Who was Allan Grey? ~~ Blanche's young husband, who shot himself.
+What tune does Blanche hear in her head? ~~ The Varsouviana, a polka.
+What does Stanley give Blanche for her birthday? ~~ A bus ticket back to Laurel.
+What game do the men play in Scene 3? ~~ Poker.
+Where is Stella during Scene 10? ~~ In hospital, about to have her baby.
+Who comes to take Blanche away in the last scene? ~~ A doctor and a nurse, or matron.
+How many scenes are there in the play? ~~ Eleven.
+What is the effect of Blanche's first appearance? ~~ Her white, delicate clothes look out of place in the poor, noisy street.
+What does Blanche's secret drink in the opening scene tell us? ~~ She hides her needs, and we know more about her than Stella does.
+Why does Stanley go through Blanche's trunk? ~~ He suspects that she has sold Belle Reve and kept the money.
+What does Stanley mean when he talks about the Napoleonic code? ~~ He believes that his wife's property is his as well.
+How does the poker night scene end? ~~ Stella returns to Stanley after he has hit her.
+What does Stella tell Blanche the next morning about her marriage? ~~ What happens between a man and woman in the dark makes the rest seem unimportant.
+Who overhears Blanche's attack on Stanley in Scene 4? ~~ Stanley himself.
+How does Stanley respond after overhearing it? ~~ He says nothing, grins and lets Stella run to him.
+What does the scene with the young collector reveal? ~~ Blanche's desire for youth repeats a dangerous pattern from her past.
+What does Blanche tell Mitch at the end of Scene 6? ~~ How she found her husband with a man, and how he killed himself after she spoke of her disgust.
+What does Stanley find out about Blanche in Laurel? ~~ She had lived at a cheap hotel and lost her job over a seventeen-year-old pupil.
+
+## SCD.2
+When was the play first performed? ~~ 1947.
+Who directed the first Broadway production? ~~ Elia Kazan.
+Which actor became famous as Stanley on stage and in the film? ~~ Marlon Brando.
+Who played Blanche in the 1951 film? ~~ Vivien Leigh.
+Which prize did the play win? ~~ The Pulitzer Prize.
+What was a plantation in the American South? ~~ A large farm once worked by slaves.
+What does Belle Reve suggest in French? ~~ Beautiful dream.
+What was the "Southern belle"? ~~ An ideal of a charming, protected upper-class young woman.
+What were the Elysian Fields in Greek myth? ~~ The home of the blessed dead.
+What is plastic theatre? ~~ Using light, sound and setting to express inner truth.
+What is expressionism? ~~ Showing feelings through distorted sights and sounds.
+What music is heard from the bar round the corner? ~~ Blue piano.
+What animal is Blanche compared with in the stage directions? ~~ A moth.
+What is "the American Dream"? ~~ The belief that anyone can succeed through hard work.
+What had Stanley done in the Second World War? ~~ Served as a master sergeant in the Engineers.
+What happened to Williams's sister Rose? ~~ She had a brain operation called a lobotomy.
+What is a motif? ~~ An image or sound that keeps returning.
+What do Blanche's white clothes seem to suggest, though the truth is different? ~~ Purity.
+How does Blanche feel about strong light? ~~ She avoids it.
+How can the play be read as a clash between Old South and New America? ~~ Blanche brings faded land, manners and race pride, and Stanley brings energy, work and equality among men.
+Why does it matter that Belle Reve was a plantation? ~~ The beauty that Blanche mourns was built on slavery, so its loss cannot be simply sad.
+How does Williams use light as a symbol? ~~ It stands for truth and the exposure of age, which Blanche tries to soften.
+What does the polka tune do for the audience? ~~ It lets us hear inside Blanche's mind, since the others cannot hear it.
+What do the shadows and jungle cries in Scene 10 show? ~~ Expressionist staging makes Blanche's terror visible and audible.
+What does the bathing suggest? ~~ A wish to wash away guilt and the past.
+How does the play present masculinity after the war? ~~ Men bond through cards, drink, bowling and sport, and expect to rule at home.
+How does the play explore women's dependence? ~~ Both sisters rely on men for safety, though they do so in different ways.
+Why was the subject of Allan's homosexuality risky in 1947? ~~ It was illegal and rarely spoken of, and the film had to hide it.
+How did the 1951 film change the ending? ~~ Stella seems to leave Stanley, because the censors wanted him punished.
+How is death linked with desire in the play? ~~ Blanche says that desire is the opposite of death, yet it leads her towards ruin.
+
+## FEM.1
+What does the Long Queen refuse to do? ~~ Marry.
+What covers the body of the Map-Woman? ~~ A map of the town where she grew up.
+Which four famous women can be recognised in "Beautiful"? ~~ Helen of Troy, Cleopatra, Marilyn Monroe and Princess Diana.
+What happens to the woman in "The Diet"? ~~ She starves until she is tiny.
+Where does the woman in "The Diet" end up? ~~ Inside a fat woman.
+What does the woman who shopped turn into? ~~ A department store.
+What happens to the woman in "Work"? ~~ She works to feed more and more mouths until she dies.
+What change does the woman in "Tall" undergo? ~~ She grows higher and higher.
+What becomes extraordinary in "Loud"? ~~ A woman's voice.
+Who is the figure in "History"? ~~ An old woman who has seen all the great events.
+Who writes a memo in "The Virgin's Memo"? ~~ Mary, to her son.
+Who is "Anon"? ~~ The unnamed women who wrote.
+What starts the events in "The Laughter of Stafford Girls' High"? ~~ A note passed in class.
+What happens to the school in that poem? ~~ It closes.
+What do Miss Batt and Miss Fife discover? ~~ They love each other.
+What happens to Mrs Mackay? ~~ She leaves her husband and walks into the sea.
+Whose birth and childhood does "The Light Gatherer" celebrate? ~~ The poet's daughter's.
+What does the child look for in "The Cord"? ~~ The cord that had joined her to her mother.
+How does the Long Queen make her laws? ~~ From childhood, blood, tears and childbirth, the shared facts of women's lives.
+What does the Map-Woman do to hide the map? ~~ She covers it with clothes, gloves and make-up.
+What happens after the Map-Woman sheds her skin? ~~ She is free of the map, but deep in her bones old streets still look for home.
+What does "Beautiful" suggest about beauty and power? ~~ Beauty gives women influence, but the world that worships them also consumes them.
+How is Marilyn Monroe's story presented in "Beautiful"? ~~ As that of a body used and worked by an industry until it is dead.
+What is suggested by the ending of the Diana section of "Beautiful"? ~~ The crowd that adored her also wanted to see her suffer.
+How does "The Diet" use comic exaggeration? ~~ A familiar wish to be thin is followed to the point where the self disappears.
+How does "The Woman Who Shopped" change in the middle? ~~ Buying things turns into being a thing that others enter and use.
+How is "Work" a history as well as a story? ~~ One mother's labour moves from farming to factories to the global internet age.
+What does the woman in "Tall" see and do at the end? ~~ She sees disaster far below and stoops to catch the souls that fall.
+What makes the woman in "Loud" change? ~~ The news, at which her private scream becomes a voice that shakes the world.
+What is ironic about the figure in "History"? ~~ She has witnessed everything but is alone, sick and unnoticed.
+
+## FEM.2
+Which collection of Duffy's, published in 1999, gives voices to the wives of famous men? ~~ The World's Wife.
+What is a gospel in the Christian Bible? ~~ An account of the life and teaching of Jesus.
+How many Gospels are there in the New Testament? ~~ Four.
+What does the word "gospel" literally mean? ~~ Good news.
+What is a "tall story"? ~~ A tale so exaggerated that it is hard to believe.
+What is magic realism? ~~ Writing in which impossible events are told as if normal.
+What is the "canon" in literature? ~~ The works thought to be most important.
+Which school in the title of a poem recalls the town of Duffy's youth? ~~ Stafford Girls' High.
+What is internal rhyme? ~~ Rhyme within a line.
+What does "patriarchy" mean? ~~ A system in which men hold power.
+What is satire? ~~ Humour used to criticise society.
+What is an "allegory"? ~~ A story that stands for a deeper meaning.
+Which queen does the Long Queen partly recall? ~~ Elizabeth I.
+What is an elegy? ~~ A poem that mourns the dead.
+Which event of 2001 is often heard in the end of "Tall"? ~~ The attacks on the Twin Towers in New York.
+What does "commodification" mean? ~~ Treating something or someone as goods to be sold.
+What is a "matriarch"? ~~ A woman who is head of a family or group.
+What is a "myth"? ~~ A traditional story that explains or explores big ideas.
+What does "liberation" mean? ~~ Being set free.
+What does the title Feminine Gospels claim? ~~ Women's stories deserve the authority of scripture.
+How does this collection differ from The World's Wife? ~~ It invents representative women and myths rather than speaking for known men's wives.
+How does Duffy use lists in these poems? ~~ Piled-up nouns imitate excess, work, desire or the sweep of history.
+What does the third-person telling of many of the poems do? ~~ It gives them the feel of legend or fable, with women as types as well as persons.
+How does Duffy treat consumer culture? ~~ Shopping, slimming and fame promise identity but swallow the self.
+What does "the feminine" seem to include in this collection? ~~ Queens, workers, schoolgirls, mothers, icons, the old and the unnamed.
+How does the collection revise history? ~~ It sets the bodies and labour of women at the centre of events recorded without them.
+How do sound patterns shape the longer poems? ~~ Assonance and internal rhyme push the lines on, close to a storyteller's or a rapper's flow.
+What criticism did some reviewers make of Feminine Gospels? ~~ Some of the tall tales seemed too long, or their messages too plain.
+What defence can be made against that criticism? ~~ Exaggeration and repetition are the point, as they are in myth, satire and advertising.
+How does the theme of voice develop in the collection? ~~ From silence and whispers to loudness, laughter and naming.
+
+## JNE.1
+How does Osborne defend Stanhope to Hardy? ~~ He says that Stanhope is the best company commander they have.
+Why is Stanhope upset when Raleigh arrives? ~~ He fears that Raleigh will write home about his drinking.
+What does Raleigh think of Stanhope before they meet again? ~~ He sees him as a hero from school.
+What does Raleigh's letter turn out to say? ~~ It is full of praise for Stanhope.
+How does Stanhope behave about the letter? ~~ He takes it by force and then feels ashamed.
+How does Osborne calm people? ~~ He listens, jokes gently and talks of ordinary things.
+How does Stanhope stop Hibbert from leaving? ~~ He threatens to shoot him and then admits his own fear.
+What do we learn about Trotter? ~~ He seems simple but hides his fear behind jokes and food.
+Why does Stanhope think that the raid is wrong? ~~ The Germans have seen the hole in the wire and will be ready.
+What do Osborne and Raleigh talk about before the raid? ~~ Home, rugby and the New Forest.
+What does Osborne leave behind for Stanhope to look after? ~~ His ring, watch and a letter for his wife.
+How does the Colonel react to the raid? ~~ He is pleased with the prisoner's information.
+Why does Raleigh not go to the dinner? ~~ He cannot celebrate when Osborne has just died.
+Why does Stanhope shout at Raleigh after the dinner? ~~ He is hurt, as he had drunk in order to forget his friend's death.
+How does Stanhope treat Raleigh when he is dying? ~~ He is gentle, uses his first name and stays with him.
+What does Hardy show us in the first scene? ~~ How people joke and avoid the truth to get through.
+How does Mason bring humour? ~~ He apologises for strange food and tea that tastes of onions.
+What does Raleigh learn during the play? ~~ War is not the exciting adventure that he expected.
+Why do the men share stories about the enemy? ~~ They see that Germans are ordinary, decent people too.
+What does Stanhope fear about sleep and thinking? ~~ He cannot stop imagining things if he is sober.
+How does Sherriff show two sides of Stanhope? ~~ He is a brave, caring leader and also a man close to breaking down.
+How does Osborne act as a father figure? ~~ He cares for Stanhope and steadies him without judging him.
+What does Hibbert add to the play's view of courage? ~~ Everyone is afraid, and courage is going on in spite of it.
+Why is Osborne's death off stage effective? ~~ The empty bed and Raleigh's silence show the loss.
+How does Raleigh's death change Stanhope for a moment? ~~ The hard officer becomes the older school friend again.
+What does class show in the company? ~~ Trotter and Mason are kept slightly apart, but all share danger.
+What is the tragedy of Stanhope and Raleigh's friendship? ~~ War will not let them be friends until it is too late.
+What does the Colonel stand for? ~~ Distant leaders who plan with little thought for lives.
+How does Trotter's response to danger compare with Stanhope's? ~~ Trotter hides his feelings, while Stanhope drowns them.
+What is the effect of opening with Hardy drying a sock over a candle? ~~ A small comic detail shows how war has shrunk life to the ordinary and the absurd.
+
+## JNE.2
+Why did many managers not want to stage the play at first? ~~ It had no women, no heroes and an unhappy ending.
+What does the audience of 1928 know that the men do not? ~~ The attack will come and will kill huge numbers.
+How does the single setting affect the play? ~~ We feel trapped with the men as they wait.
+How does Sherriff use sound? ~~ Quiet and distant guns build to a loud final attack.
+How does he use light? ~~ Candles, sunset and dawn suggest hope and death.
+What is the effect of waiting? ~~ Tension grows, and small things become important.
+Why do the men talk so much about food? ~~ It is safe to talk about and helps them to forget.
+How is the language of the officers typical of the time? ~~ They play down horror with words such as "rather nasty".
+What does the title suggest? ~~ Both the end of life and the end of a journey to war.
+What does Raleigh's view of war as a game come from? ~~ School ideas of sport, honour and playing for the team.
+How does Sherriff criticise the high command? ~~ The raid is timed to suit dinner and not the men's safety.
+How is the German soldier presented? ~~ He is a frightened boy who cries, much like the British.
+What does alcohol show in the play? ~~ How men try to numb fear that they cannot speak about.
+How does the mixture of comedy and tragedy work? ~~ Laughter gives relief and makes the deaths more painful.
+What is the effect of the final image? ~~ The empty, ruined dugout shows how war swallows people.
+How does the play present masculinity? ~~ Men feel that they must hide fear, tears and tenderness.
+What does the talk about nature and home bring to the play? ~~ A reminder of peace that war is destroying.
+What does time do in the play? ~~ Watches, circles and hours count down to disaster.
+How are rank and class linked? ~~ Most officers come from public schools, while Trotter does not.
+How does Sherriff show that war destroys youth? ~~ Men of twenty-one seem old, and boys die in days.
+How does Sherriff use the pattern of the acts? ~~ Waiting, hope and loss repeat until the final attack ends all.
+What does the Alice in Wonderland reference suggest? ~~ The war itself is a world of nonsense and upside-down rules.
+Why is understatement more powerful than open emotion here? ~~ The gap between words and feelings lets us sense the horror.
+How does the ending refuse comfort? ~~ Stanhope goes to almost certain death and his care is buried.
+How does the play treat duty? ~~ Duty holds men together but also sends them to die.
+What is the effect of the ordinary objects left behind? ~~ A ring, a sock or a letter makes each lost life real.
+How does the relationship of outside and inside work? ~~ Death is outside, but fear lives inside the dugout too.
+Why did the play speak strongly to people in 1928? ~~ Many had lost people and had never heard the truth told.
+When and where exactly is the action set? ~~ Near St Quentin in March 1918, just before a great German attack.
+What was Operation Michael? ~~ The opening of the German Spring Offensive on 21 March 1918.
+
+## UN.1
+What is a sonnet? ~~ A poem of fourteen lines.
+What is iambic pentameter? ~~ Five pairs of unstressed and stressed beats in a line.
+What is a volta? ~~ A turn in the thought of a poem.
+What is a quatrain? ~~ A stanza of four lines.
+What is half-rhyme? ~~ Words with sounds that almost match.
+What is enjambment? ~~ A sentence that runs over the end of a line.
+What is caesura? ~~ A pause within a line.
+What is an elegy? ~~ A poem of mourning.
+What is an ode? ~~ A poem that addresses and praises its subject.
+What is a dramatic monologue? ~~ A poem in the voice of a character who speaks to a listener.
+What is apostrophe in poetry? ~~ Speaking directly to an absent person or thing.
+What is an extended metaphor? ~~ One comparison developed through several lines.
+What is a conceit? ~~ An elaborate and surprising comparison.
+What is a refrain? ~~ A line or phrase that comes back at intervals.
+What is sibilance? ~~ Repeated "s" sounds.
+What is assonance? ~~ Repeated vowel sounds in nearby words.
+What is juxtaposition? ~~ Placing two different things side by side.
+What is anaphora? ~~ Repeating words at the start of lines or clauses.
+Who is the "I" of a poem? ~~ A speaker, who may not be the poet.
+What should an answer on an unseen poem be based on? ~~ The words on the page.
+What is the most useful question to ask after a first reading? ~~ What changes between the beginning and the end?.
+What makes a strong opening to an unseen answer? ~~ A short statement of the poem's central idea and its tensions.
+Why is "tension" a helpful idea when you analyse a poem? ~~ Many poems hold two feelings or ideas against each other.
+What does the simile "as if she listened at a door" suggest about a farmer helping at a birth? ~~ She is patient and alert at the threshold of a life.
+How might regular quatrains work in a poem about parting? ~~ Order and politeness may be holding strong feeling in.
+What can a half-rhyme do in a love poem? ~~ Suggest that two people or feelings do not quite fit.
+Why look closely at pronouns in a love poem? ~~ A move from "we" to "I" and "you" can tell the story of a relationship.
+What is the effect of the plain words "Go now" in the same poem? ~~ Two ordinary words carry the whole weight of a lasting rejection.
+How does Anne Bradstreet argue in "To My Dear and Loving Husband"? ~~ Through a chain of "if" clauses, comparisons and couplets that reach towards eternity.
+How should you use context in an unseen poetry answer? ~~ Lightly, only where the poem itself or the date invites it.
+
+## UN.2
+What is a first-person narrator? ~~ A narrator who tells the story as "I".
+What is an omniscient narrator? ~~ One who can see into every character's mind.
+What is an unreliable narrator? ~~ One whose account we have reason to doubt.
+What is free indirect style? ~~ Third-person narration coloured by a character's own words and thoughts.
+What is stream of consciousness? ~~ Writing that follows the flow of a character's thoughts.
+What is foreshadowing? ~~ A hint of what will happen later.
+What is a flashback? ~~ A move to an earlier time in the story.
+What does "in medias res" mean? ~~ Beginning in the middle of events.
+What is dramatic irony? ~~ When readers know something that a character does not.
+What is pathetic fallacy? ~~ Giving weather or nature human feelings that match the mood.
+What is a motif? ~~ An image or idea that keeps returning.
+What is an epistolary novel? ~~ One told through letters or documents.
+What is a frame narrative? ~~ A story that contains another story.
+What is a syndetic list? ~~ A list joined with words such as "and".
+What is an asyndetic list? ~~ A list without "and" between its items.
+What is the setting of a story? ~~ Its place and time.
+What is dialogue? ~~ Speech between characters.
+What is a simple sentence? ~~ A sentence with one main clause.
+What is a symbol? ~~ A thing that also stands for an idea.
+What does "narrative perspective" mean? ~~ The point of view from which a story is told.
+What is the best first question to ask about a prose extract? ~~ Who sees and who tells, and what do they not notice?.
+Why should you watch for shifts in an extract? ~~ A change of focus, time or tone usually marks where its meaning turns.
+What can long, winding sentences suggest? ~~ A mind that hesitates, qualifies or cannot stop.
+What can a one-sentence paragraph do? ~~ Isolate a fact or shock so that the reader has to pause on it.
+What is the effect of describing a room before the person who lives in it? ~~ The objects judge or explain the person before they can speak.
+What is the effect of free indirect style on the reader's judgement? ~~ We are inside a character's view and yet able to see its limits.
+How should you use period in an unseen prose answer? ~~ Connect a detail in the passage with attitudes or conditions of the time.
+What attitudes might you look for in prose of 1880 to 1910? ~~ Duty, class, faith under strain and unease about cities, science and women's freedom.
+What often marks prose written between 1918 and 1939? ~~ Shell shock, loosened manners, broken faith in leaders and experiments with inner thought.
+Which features suggest that an extract is Gothic? ~~ Old buildings, secrets, boundaries crossed and fear mixed with attraction.

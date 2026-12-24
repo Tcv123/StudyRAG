@@ -125,7 +125,7 @@ function load(files, level) {
       if (!v || typeof v !== 'object') return;
       if (typeof v.markScheme === 'string' && v.q) {
         // Levels-marked essays are never split, on purpose, so they don't count here.
-        if (/\blevel ([1-5]|guide)\b/i.test(v.markScheme)) { essays++; return; }
+        if (/\blevel ([1-5]|guide)\b|^\d+ to \d+ marks:/im.test(v.markScheme)) { essays++; return; }
         total++;
         const p = parse(v.markScheme, v.marks);
         if (!p) return;
