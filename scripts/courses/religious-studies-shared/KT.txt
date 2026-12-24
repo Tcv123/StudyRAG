@@ -1,0 +1,87 @@
+# Catholic: the Trinity
+## green
+@religious-studies-shared/K1.green 5
+@religious-studies-shared/C1.green 2,4,5,6,7
+What is a creed? | A statement of belief | A book of songs | A church leader | A kind of prayer bead
+When do Catholics say the Nicene Creed? | At Sunday Mass | At breakfast | Only at funerals | Only at Christmas
+What is the first Person of the Trinity called? | The Father | The Son | The Spirit | The Lord Mayor
+What is the second Person of the Trinity called? | The Son | The Father | The Spirit | The Angel
+What is the third Person of the Trinity called? | The Holy Spirit | The Father | The Son | The Prophet
+Which sign do Catholics make in the name of the Trinity? | The sign of the cross | The sign of the fish | A bow to the east | A raised hand
+In whose name are Catholics baptised? | The Father, the Son and the Holy Spirit | Mary, Joseph and the saints | Peter, Paul and John | The Pope and all the bishops
+What does the Holy Spirit look like at the baptism of Jesus? | A dove | An eagle | A lamb | A lion
+Who baptised Jesus? | John the Baptist | St Peter | St Paul | The prophet Elijah
+In which river was Jesus baptised? | The Jordan | The Nile | The Thames | The Tiber
+What did the voice from heaven call Jesus? | My beloved Son | My chosen priest | My faithful servant Moses | My lost sheep
+What did the disciples receive at Pentecost? | The Holy Spirit | The Ten Commandments | The Nicene Creed | The Holy Grail
+What does “oneness of God” mean? | There is only one God | There is one church in each town | There is one way to pray | There is one book in the Bible
+What is the Gloria? | A hymn of praise sung at Mass | A letter from the Pope | A picture of the Trinity | A prayer for the dead
+## amber
+@religious-studies-shared/K1.amber 1,4
+@religious-studies-shared/C1.red 1
+@religious-studies-shared/C1.amber 1,2
+What does Deuteronomy 6:4 teach? | The Lord is one | The Lord is three | The Lord is a shepherd | The Lord is far away
+What did the Council of Nicaea say about Jesus? | He is of the same being as the Father | He was the first creature God made | He was an ordinary man who became holy | He was one of the angels
+What did the Council of Constantinople in 381 add to belief? | Clear teaching that the Holy Spirit is God | A new list of books for the Bible | The rule that priests should not marry | The date on which Christmas is held
+Why was the Council of Nicaea called? | Arius said that the Son was not fully God | Peter said that the Church should move | Mary's feast days had been forgotten | The Bible had been lost in a fire
+What does Galatians 4:6 say about the Spirit? | God sent the Spirit of his Son into our hearts | The Spirit came down to build the Temple | The Spirit was given only to the kings | God took the Spirit away from the world
+Which part of Genesis 1 do Christians link to the Holy Spirit? | The Spirit of God over the waters | The snake in the garden | The making of the stars | The resting on the last day
+What does Pope Benedict XVI say in Deus Caritas Est 19? | Showing love shows people the Trinity | The Trinity should not be discussed | Only priests can understand the Trinity | The Trinity was taught first by Moses
+What does “consubstantial” mean in the Creed? | Of the same being | Of a lower rank | Born at the same time | Living in the same place
+What is the “economic” Trinity? | How God acts in the world to save people | How the Church spends its money | How three gods share out their work | How the Bible was put together
+What is the “immanent” Trinity? | God as he is in himself | God as he looked to Moses | God before the Bible was written | God as shown in paintings
+What did Catherine LaCugna stress about the Trinity? | God is love in relationship with us | God cannot be known in any way | God stopped acting after creation | God has one Person and three names
+What do Catholics believe the Holy Spirit does now? | Guides the Church and gives gifts | Judges people at the end of time | Rests until Christ comes again | Writes new books of the Bible
+Why do Catholics begin prayers with the sign of the cross? | It shows faith in the Trinity and in the cross | It keeps bad luck away from the house | It tells others that they are the leader | It counts the number of prayers said
+What does Matthew 28:19 tell the disciples to do? | Baptise in the name of the Trinity | Build a temple with three doors | Pray three times every night | Choose three new leaders
+What does the word “Person” mean in teaching on the Trinity? | A distinct someone who is fully God | A human being with a body | A separate god with a separate will | A mask that God wears for a time
+## red
+Why is the Trinity called a mystery? | It is a truth that people can know in part but never fully explain | It is a secret that the Church hides from ordinary believers | It is an idea that contradicts everything in the Bible | It is a puzzle that will be solved when a new text is found
+Why does the Church reject the idea that Father, Son and Spirit are just three roles? | At the baptism of Jesus all three are present at the same time | The Bible says that God has many more than three roles | The three Persons do not all exist at the present time | A role is the same thing as a Person in the Creed
+How does the Trinity support the belief that “God is love”? | Love needs a relationship, and there is love between the Persons | Love is one of the three Persons, along with faith and hope | Love was made by God on the sixth day of creation | Love means that God needed humans in order to be complete
+How could a Muslim or a Jew challenge the Trinity? | They could say that it does not fit with belief that God is one | They could say that it gives too little importance to Jesus | They could say that Christians should have a fourth Person | They could say that God cannot be called powerful or just
+What is the weakness of comparing the Trinity to water, ice and steam? | The same water is not all three at once, but God is always all three | Water is useful to people, but the Trinity has no effect on life | Ice is cold, but the Bible says that God the Father is warm | Steam disappears, but the Holy Spirit can be seen by everyone
+Why did early councils matter for belief in the Trinity? | The Bible shows the Trinity, but councils put it into clear words | The Bible denies the Trinity, so councils had to change the text | The councils proved the Trinity by using science and maths | The councils let each church choose its own number of Persons
+How does belief in the Trinity shape Catholic mission? | The Father sent the Son and the Spirit, so the Church is sent too | The three Persons work alone, so each Catholic should work alone | God is complete in himself, so the Church has no need of others | The Trinity is hard to explain, so it should be kept from people
+How does Augustine's idea of love help to explain the Trinity? | One love includes a lover, the one who is loved and the love itself | Three people can love the same thing for different reasons | God loves only those who can explain the three Persons | Love begins with the Father and then slowly fades away
+Which is the best reason for calling the Nicene Creed important? | It unites Christians in one clear statement of what they believe | It is the only text that Catholics are allowed to read at home | It was written by Jesus and given to Peter before he died | It replaced the Gospels when they became hard to understand
+Why is prayer described as “to the Father, through the Son, in the Holy Spirit”? | All three Persons are involved when Christians pray | Prayers must be repeated three times to be heard | Only the Father is God, and the others pass on messages | Different prayers go to different gods
+## cards
+@religious-studies-shared/C1.cards 1
+Where is the Trinity shown in the Gospels? ~~ At the baptism of Jesus (Matthew 3:16–17): the Son is in the water, the Spirit comes like a dove and the Father speaks.
+What did the first councils decide? ~~ Nicaea (325): the Son is of one being with the Father. Constantinople (381): the Holy Spirit is God too.
+How did St Augustine explain the Trinity? ~~ As love: the Father is the lover, the Son is the beloved and the Spirit is the love between them.
+What does “consubstantial” mean? ~~ Of the same being. The Creed uses it to say that the Son is God, just as the Father is.
+How does the Trinity influence Catholic life? ~~ Baptism, the sign of the cross and Mass are all in the name of the Trinity. Catholics try to live in love, because God is love.
+What does Deus Caritas Est 19 say? ~~ When people see true charity, they see the Trinity, because God is love.
+## w-green
+@religious-studies-shared/K1.w-green 1
+@religious-studies-shared/C1.w-green 2
+O | Catholic beliefs about God the Father | he is the first Person of the Trinity; he created heaven and earth; he is all-powerful; he sent his Son to save people; he loves people as a parent does
+O | ways in which Catholics show belief in the Trinity | they make the sign of the cross; they are baptised in the name of the Trinity; they say the Nicene Creed; they sing the Gloria; they keep Trinity Sunday
+## w-amber
+@religious-studies-shared/K1.w-amber 2
+@religious-studies-shared/C1.w-amber 1
+X | ways in which the baptism of Jesus shows the Trinity | Jesus, the Son, is in the water; the Holy Spirit comes down like a dove; the Father speaks from heaven and calls Jesus his Son; all three are present at the same time, so they are distinct Persons
+T | reasons why the Nicene Creed is important to Catholics | it sums up belief in the Father, the Son and the Holy Spirit; the Council of Nicaea agreed it in 325, so it has the authority of the Church; it says that the Son is “consubstantial with the Father”; saying it at Mass unites Catholics
+## w-red
+@religious-studies-shared/C1.practice 19
+V | The Nicene Creed is the best way to understand the Trinity. | for: it is a clear statement that was agreed by the whole Church; for: Catholics say it every Sunday, so they know it well; against: the baptism of Jesus in the Bible shows the Trinity in action; against: words such as “consubstantial” are hard to understand; against: people may know God better through prayer and love; conclusion: the Creed is a reliable summary, but it is based on the Bible and needs to be lived
+## practice
+@religious-studies-shared/C1.practice 4,8,13,16
+D | Trinity | one God in three Persons: Father, Son and Holy Spirit
+D | consubstantial | of the same being, used in the Creed about the Son and the Father
+D | creed | a statement of religious beliefs
+O | gifts and work of the Holy Spirit | guides the Church; inspired the writers of the Bible; gives strength at confirmation; came at Pentecost; helps people to pray
+O | Catholic beliefs about God the Son | he is the second Person of the Trinity; he became human as Jesus; he died and rose again; he will judge the living and the dead; he is of one being with the Father
+O | beliefs about God that are in the Bible | God is one; God is the creator; God is love; God is just; God is eternal
+X | reasons why the Church held councils about the Trinity | some people taught that Jesus was not fully God; Christians needed to agree on what they believed; the Bible does not use the word Trinity, so it had to be explained; the councils gave clear words for the Creed
+X | ways in which belief in the Holy Spirit influences Catholics | they pray for guidance; they receive the Spirit at confirmation; they trust the teaching of the Church, because the Spirit guides it; they use their gifts to help others
+X | ways in which the Trinity is a model of love | the Father, Son and Spirit give themselves to each other; Augustine described the Trinity as lover, beloved and love; Catholics try to copy this love in families; they show it by helping people in need
+T | Catholic teachings about the Holy Spirit | the Creed calls the Spirit “the Lord, the giver of life”; Genesis 1:2 says that the Spirit moved over the waters; Galatians 4:6 says that God sent the Spirit into our hearts; the Spirit came to the disciples at Pentecost in Acts 2
+T | Catholic teachings about the oneness of God | Deuteronomy 6:4 says that the Lord is one; the Creed begins “I believe in one God”; the first commandment says that people must have no other gods; the three Persons share one being
+T | Catholic teachings about how the Trinity acts in the world | the Father creates, as Genesis 1 shows; the Son saves people by his death and resurrection; the Spirit guides the Church; Deus Caritas Est 19 says that acts of love show the Trinity
+V | The Holy Spirit is the most important Person of the Trinity today. | for: the Spirit is active in the Church now; for: Catholics receive the Spirit in baptism and confirmation; against: all three Persons are equal and are one God; against: without the Son there would be no salvation; conclusion: Catholics may feel close to the Spirit, but they should not rank the Persons
+V | Christians do not need to understand the Trinity to live a good life. | for: Jesus told people to love God and their neighbour; for: many good people cannot explain it; against: it is the central belief about who God is; against: it shows that God is love, which guides how to live; conclusion: full understanding is not needed, but the belief can shape a Christian life
+V | The Trinity is clearly taught in the Bible. | for: all three Persons appear at the baptism of Jesus; for: Matthew 28:19 names the three together; against: the word Trinity is not in the Bible; against: the councils had to explain it later; conclusion: the Bible shows the Trinity, but the Church put it into words
+V | Actions show belief in the Trinity better than words. | for: Deus Caritas Est 19 says that charity shows the Trinity; for: the sign of the cross and baptism are actions; against: the Creed says exactly what is believed; against: actions can be misunderstood; conclusion: Catholics need both the words of the Creed and a life of love

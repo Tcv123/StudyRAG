@@ -1,0 +1,57 @@
+# Catholic: the sacraments and the Mass
+## green
+@religious-studies-shared/K2.green 1,2,3,4,5,8,9,16,18
+@religious-studies-shared/C3.green 8,9,10,19
+What is the first Eucharist of a child called? | First Holy Communion | First Reading | First Friday | First Blessing
+What is the priest's talk at Mass called? | The homily | The creed | The collection | The psalm
+What does “Eucharist” mean? | Thanksgiving | Sacrifice | Silence | Forgiveness
+Who can be ordained as a Catholic priest? | A baptised man | Any adult | A married couple | A nun
+What does a godparent promise to do? | Help the child to grow in faith | Pay for the child's school | Choose the child's job | Teach the child to read
+What is the bread used at Mass called? | A host | A chalice | A paten | A pall
+What is grace received in the sacraments? | God's free gift of his life and love | A prayer said before a meal | A certificate from the bishop | A blessing that must be paid for
+## amber
+@religious-studies-shared/K2.amber 1,2,3,4,5,6,7,8,9,10
+@religious-studies-shared/C3.amber 7,10,11,12
+What are the Words of Institution? | The words of Jesus at the Last Supper | The words said when a pope is chosen | The words of the angel to Mary | The words written on a tombstone
+What happens at the epiclesis in Mass? | The priest asks the Holy Spirit to bless the gifts | The people share a sign of peace with each other | The choir sings a psalm between the two readings | The deacon tells everyone to go out in peace
+How do the Orthodox Churches compare with Catholics on sacraments? | They also have seven | They have only two | They have none at all | They have more than twenty
+Why does the Mass end with a dismissal? | Catholics are sent out to serve and share the faith | The priest is too tired to go on any longer | The church must be locked straight after Mass | People are not allowed to talk after Mass
+What do Catholics mean by the “sacrifice of the Mass”? | The one sacrifice of Jesus is made present | Jesus is killed again at every Mass | People give up food for the whole day | An animal is offered on the altar
+What does confirmation strengthen? | The gifts given at baptism | The promises made at a wedding | The powers of a priest | The health of a sick person
+## red
+@religious-studies-shared/K2.red 1,2,7,8,9
+@religious-studies-shared/C3.red 4
+How does the Eucharist make the Church? | Sharing one bread joins people to Christ and to each other | Selling bread and wine gives the Church the money it needs | Only people who go to Mass each day are counted as members | The bishops choose new members by watching who goes to Mass
+Why do many Protestants accept only two sacraments? | They find a clear command of Jesus only for baptism and Communion | They believe that Jesus never took part in any ceremony himself | They think that each sacrament can be given only by the Pope | They say that the other five were added to the Bible by mistake
+How do the sacraments mark the whole of a Catholic's life? | They bring God's grace at birth, growth, sickness, love and service | They must all be received again in each new year of a person's life | They are given once at birth and then never needed again after that | They are given only to people who are about to die or to be married
+What is the best reply to the claim that sacraments are empty rituals? | God really acts through them, so they give the grace that they show | They are very old, so nobody has the right to ask what they mean | They are only symbols, so what people believe about them is not important | They are required by law, so people have to take part in them anyway
+## cards
+@religious-studies-shared/K2.cards 1,2,4
+What is the Real Presence? ~~ The belief that Jesus is truly present in the bread and wine after they are consecrated.
+What are the four parts of the Mass? ~~ Introductory Rites, Liturgy of the Word, Liturgy of the Eucharist, and Concluding Rites.
+How do other Christians view the sacraments? ~~ Orthodox: seven, like Catholics. Many Protestants: only baptism and Holy Communion. Quakers and the Salvation Army: none.
+What is the sacrifice of the Mass? ~~ The one sacrifice of Jesus on the cross is made present at each Mass. He is not killed again.
+## w-green
+@religious-studies-shared/K2.w-green 1,2
+O | effects of the sacrament of confirmation | it strengthens the gifts given in baptism; it gives the gifts of the Holy Spirit; it joins the person more closely to the Church; it helps them to speak about their faith; it completes initiation with the Eucharist
+O | parts of the Mass | the Introductory Rites; the Liturgy of the Word; the homily; the Liturgy of the Eucharist; the Concluding Rites
+## w-amber
+@religious-studies-shared/K2.w-amber 1,2
+X | ways in which belief in the Real Presence influences Catholics | they genuflect to the tabernacle; they receive Communion with respect; they spend time in Eucharistic adoration; they fast for an hour before Communion
+T | Catholic teachings about the sacraments | the Catechism 1210 says that Christ gave the Church seven sacraments; they touch all the important moments of life; Jesus said “This is my body” at the Last Supper; Jesus told his disciples to baptise people in Matthew 28
+## w-red
+@religious-studies-shared/K2.w-red 1,2
+## practice
+@religious-studies-shared/K2.practice 3,4,5,9,13,15,17
+@religious-studies-shared/C3.practice 11,19
+D | Eucharist | the sacrament in which bread and wine become the body and blood of Christ
+D | transubstantiation | the change of the bread and wine into the body and blood of Christ
+O | things that happen in the Liturgy of the Eucharist | bread and wine are brought to the altar; the priest says the words of Jesus; the bread and wine are consecrated; the Lord's Prayer is said; people receive Communion
+O | things that happen at a Catholic wedding | the couple say that they are free to marry; they make vows; they exchange rings; the priest gives a blessing; there may be a Mass
+X | effects of the sacrament of baptism | original sin is washed away; the person becomes a child of God; they join the Church; they receive the Holy Spirit
+X | different Christian views about the sacraments | Catholics and Orthodox Christians have seven; many Protestants accept only two, because Jesus commanded them; Quakers have none, because they believe that all of life is holy; Catholics say that sacraments give grace, but some others see them as symbols
+X | ways in which holy orders helps the Church | deacons help with baptisms, weddings and funerals; priests celebrate Mass and hear confessions; bishops lead a diocese and pass on the teaching of the apostles; all three serve God's people
+T | Catholic teachings about the Eucharist as the “source and summit” | Lumen Gentium calls the Eucharist the source and summit of Christian life; Jesus said “Do this in memory of me”; it gives grace for daily life; all the other sacraments lead to it
+T | Catholic teachings about reconciliation | Jesus gave the apostles power to forgive sins in John 20:23; the parable of the Lost Son shows a father who forgives; the priest acts in the person of Christ; people must be sorry and do penance
+V | All Christians should celebrate seven sacraments. | for: Catholics and Orthodox Christians believe that all seven come from Christ; for: they bring grace at each stage of life; against: many Protestants find only two in the teaching of Jesus; against: Quakers say that rituals are not needed to meet God; conclusion: Catholics value all seven, but other Christians can live a full faith without them
+V | It is better to help others than to go to Mass. | for: Jesus said that helping people in need is helping him; for: some people go to Mass but do not show love; against: Mass gives Catholics the strength to help others; against: Catholics have a duty to go to Mass on Sunday; conclusion: the two belong together, because the Mass sends people out to serve

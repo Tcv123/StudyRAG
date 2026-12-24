@@ -1,0 +1,81 @@
+# Catholic: the Church, the Magisterium and Mary
+## green
+@religious-studies-shared/K1.green 1,2,3,8,16
+@religious-studies-shared/C4.green 1,2,17
+Who chooses a new pope? | The cardinals | All Catholics by vote | The King of Italy | The parish priests
+Who leads a diocese? | A bishop | A deacon | A nun | A teacher
+What is a council of the Church? | A meeting of bishops | A choir of priests | A group of schools | A type of prayer
+When was the Second Vatican Council? | 1962 to 1965 | 1914 to 1918 | 1545 to 1563 | 1999 to 2002
+Which pope called the Second Vatican Council? | John XXIII | John Paul II | Francis | Benedict XVI
+Which disciple is seen as the first pope? | Peter | John | Judas | Thomas
+What is a vocation? | A call from God | A holiday | A kind of Mass | A church law
+What is the Magnificat? | Mary's song of praise | A letter by St Peter | A church in Rome | A set of prayer beads
+What does “laity” mean? | Church members who are not ordained | Bishops who live in Rome | People who are not baptised | Teachers of Church law
+Who is the head of the Body of Christ? | Jesus | The Pope | St Paul | Mary
+What is a nun? | A woman who lives under religious vows | A woman who leads a diocese | A woman who is preparing for marriage | A woman who writes Church laws
+What does the Assumption celebrate? | Mary being taken up to heaven | Jesus being taken up to heaven | Peter being made the first pope | The Spirit coming to the disciples
+## amber
+@religious-studies-shared/K1.amber 2,10,15,16,17,20
+What is the ordinary Magisterium? | The everyday teaching of the Pope and bishops | The decisions of a school's governors | The laws made by a government | The words spoken only at Easter
+What is the extraordinary Magisterium? | Solemn teaching by a council or by the Pope | A miracle that is seen by many people | A Mass said outside a church building | Teaching that nobody has to believe
+What does papal infallibility mean? | The Pope cannot err in certain solemn teachings | The Pope never makes a mistake in daily life | The Pope can change what the Gospels say | The Pope can never be replaced or retire
+Which four documents are the main ones of Vatican II? | Dei Verbum, Lumen Gentium, Sacrosanctum Concilium and Gaudium et Spes | Genesis, Exodus, Leviticus and Numbers | Laudato Si', Humanae Vitae, Evangelium Vitae and Rerum Novarum | Matthew, Mark, Luke and John
+What is Lumen Gentium about? | The Church | Marriage | The environment | War
+What did Sacrosanctum Concilium change? | Mass could be said in people's own languages | Priests were allowed to choose their own creeds | Women could be ordained as bishops | Churches no longer needed an altar
+What is Dei Verbum about? | God's revelation and the Bible | The Church and modern life | The way that popes are chosen | The rules for Catholic schools
+How does Paul describe the Church in 1 Corinthians 12? | One body with many parts | A house that is built on sand | A ship in a storm | An army that is ready for war
+What does “People of God” show about the Church? | All the baptised belong and have a part | Only priests and bishops really matter | Only one nation is chosen by God | People do not need God or each other
+What is apostolic succession? | Bishops passing on authority from the apostles | Children taking over the jobs of their parents | Popes choosing who will lead after them | Saints being named in the order that they died
+Why is Mary called a model of the Church? | She trusted God and did what he asked | She led the first council of the Church | She was the richest woman in Nazareth | She wrote down the teaching of Jesus
+What does the Magnificat say that God does? | Lifts up the lowly and fills the hungry | Rewards the strong and sends away the weak | Gives power to kings and wealth to rulers | Hides himself from people who are humble
+How does the Church show that it is holy? | It is joined to Christ and gives his grace | Every one of its members is free from sin | It owns many old and beautiful buildings | It has existed for longer than any country
+What did Pope Paul VI do for the Second Vatican Council? | He continued it and brought it to an end | He called it in 1962 and then closed it | He refused to accept what it had decided | He wrote all of its documents by himself
+## red
+@religious-studies-shared/K1.red 1,9
+How did Vatican II change the Church's relationship with the world? | It asked Catholics to work with others and read the signs of the times | It told Catholics to keep away from people who have different beliefs | It said that the Church should be governed by the leaders of countries | It decided that the Church had nothing to say about problems in society
+What does “outside the Church there is no salvation” mean today? | Salvation comes from Christ through the Church, but others may be saved | Only Catholics who attend Mass every day can hope to enter heaven | Nobody who was born before the time of Jesus can ever be saved by God | People are saved by living near a church, whatever they may believe
+What is the best argument that the Magisterium is needed? | It gives one clear reading of the Bible for new questions | It lets bishops add their own new books to the Bible | It means that Catholics never need to think for themselves | It stops people from reading the Bible in their own homes
+Why might some Christians reject the authority of the Pope? | They believe that the Bible alone has the final authority | They believe that Peter was never a disciple of Jesus | They believe that the Church should have no leaders at all | They believe that the Pope is chosen by the Italian state
+How does the image of the Body of Christ challenge Catholics? | Each person has gifts that the others need, so nobody is unimportant | Each person must do the same job in the same way as all the others | Each person should put their own needs before those of the whole body | Each person is separate, so the pain of one does not matter to others
+Why did Catholics and other Christians welcome the Second Vatican Council? | It called for unity among Christians and respect for other faiths | It ended the differences between all of the Christian Churches | It allowed each parish to decide which beliefs it would keep | It gave other Churches the right to choose the next pope
+How is Mary both a disciple and a model for the Church? | She heard God's word, accepted it and stayed with Jesus to the cross | She was the first to leave Jesus, but she later came back to the Church | She gave orders to the apostles and decided what they should teach | She was so different from others that nobody could ever copy her
+How can the Church be called holy when its members sin? | Its holiness comes from Christ and not from its members being perfect | Its holiness was lost when the first members of the Church had died | Its holiness is only about its buildings and not about its people | Its holiness means that the sins of its members are not real sins
+## cards
+@religious-studies-shared/K1.cards 1,3
+Name the four key documents of Vatican II. ~~ Dei Verbum (the Bible), Lumen Gentium (the Church), Sacrosanctum Concilium (the liturgy) and Gaudium et Spes (the Church in the modern world).
+Ordinary or extraordinary Magisterium? ~~ Ordinary: everyday teaching of the Pope and bishops. Extraordinary: solemn teaching by a council or by the Pope speaking infallibly.
+What does the Body of Christ mean? ~~ The Church is like one body with many parts. Christ is the head, and every member matters (1 Corinthians 12).
+Why is Mary a model for the Church? ~~ She said yes to God (Luke 1), praised him in the Magnificat and stayed with Jesus at the cross.
+What did Vatican II change? ~~ Mass in people's own languages, a bigger part for lay people, better links with other Christians and other faiths, and more reading of the Bible.
+## w-green
+@religious-studies-shared/K1.w-green 3
+D | Magisterium | the teaching authority of the Church, held by the Pope and the bishops
+O | key documents of the Second Vatican Council | Dei Verbum; Lumen Gentium; Sacrosanctum Concilium; Gaudium et Spes; Nostra Aetate
+O | people who lead or serve in the Catholic Church | the Pope; cardinals; bishops; priests; deacons
+## w-amber
+@religious-studies-shared/K1.w-amber 3
+X | ways in which the Second Vatican Council changed the Church | Mass could be said in local languages; lay people were given more to do; Catholics were asked to work with other Christians; people were encouraged to read the Bible
+T | Catholic teachings about the Church as the Body of Christ | Paul says in 1 Corinthians 12 that the body has many parts; Romans 12 says that people have different gifts; Christ is the head of the body; when one part suffers, every part suffers with it
+T | Catholic teachings about Mary as a model of the Church | in Luke 1:38 she accepts what God asks; the Magnificat praises God for lifting up the lowly; she stayed with Jesus at the cross; the Catechism calls her Mother of the Church
+## w-red
+@religious-studies-shared/K1.w-red 1
+V | The Second Vatican Council was the most important event in the modern Church. | for: it changed how Catholics worship; for: it opened the Church to the world and to other faiths; against: the main beliefs of the Church did not change; against: some Catholics think that it lost good traditions; conclusion: it had a great effect on daily Catholic life, but it built on earlier teaching
+## practice
+@religious-studies-shared/K1.practice 5,8,20
+D | Second Vatican Council | the meeting of Catholic bishops from 1962 to 1965 that renewed the Church
+D | apostolic succession | the passing on of the apostles' authority to the bishops
+D | laity | members of the Church who are not ordained
+D | vocation | a call from God to live and serve in a certain way
+O | roles of the Pope | he is the Bishop of Rome; he is the successor of St Peter; he teaches the whole Church; he appoints bishops; he writes letters to guide Catholics
+O | things that the Second Vatican Council focused on | the liturgy; the Bible; the nature of the Church; the Church in the modern world; relations with other faiths
+X | reasons why the Church is described as catholic | catholic means universal; the Church is found all over the world; it is for people of every race and nation; it teaches the whole of the faith
+X | reasons why the Church is described as apostolic | it is built on the faith of the apostles; bishops are their successors; it teaches what the apostles taught; it is sent out to share the Gospel, as they were
+X | ways in which the Magnificat influences Catholics | they praise God in prayer; they trust that God keeps his promises; they work for people who are hungry or poor; they try to be humble like Mary
+X | ways in which Catholics can live out their vocation | as a priest, monk or nun; as a married person and parent; through a job that helps others; by using their gifts in the parish
+T | Catholic teachings about the authority of the Pope and bishops | in Matthew 16 Jesus gave Peter the keys of the kingdom; bishops are the successors of the apostles; the Catechism 100 says that the Magisterium explains the word of God; the Holy Spirit guides the Church
+T | Catholic teachings about the four marks of the Church | the Nicene Creed says “one, holy, catholic and apostolic Church”; Jesus prayed in John 17 that his followers would be one; Jesus sent the apostles to all nations; the Church is holy because Christ is holy
+T | Catholic teachings about the Church and the modern world | Gaudium et Spes 1 says that the joys and hopes of all people are shared by followers of Christ; the Church should read the signs of the times; Evangelii Gaudium criticises an economy that leaves people out; Catholics should work for the good of all
+V | Catholics today need the Magisterium more than ever. | for: new questions, such as those about medicine, are not in the Bible; for: it keeps Catholics united; against: people can use their own reason and conscience; against: some Catholics disagree with its teaching on family life; conclusion: it gives important guidance, but each person must also form their conscience
+V | Mary is the best example for Christians to follow. | for: she trusted God completely; for: she stayed with Jesus to the end; against: Jesus himself is the perfect example; against: some Protestants think that Catholics give her too much attention; conclusion: she is a great model, because she points to her Son
+V | The Church should be led by all its members, not just by the clergy. | for: all the baptised are the People of God; for: lay people have knowledge and gifts; against: Jesus gave Peter and the apostles authority; against: clear leaders keep the Church united; conclusion: bishops lead, but Vatican II asked lay people to take a full part
+V | The Church is not really one. | for: Christians are split into many Churches; for: Catholics disagree about some teachings; against: Catholics share one faith, one baptism and one Pope; against: all Christians believe in Jesus; conclusion: the Church is one in its faith, but Christians must still work for full unity

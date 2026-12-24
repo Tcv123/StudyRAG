@@ -56,7 +56,8 @@
     // (H431) are the old courses, last sat in summer 2027: remove them after that.
     'Business Studies':    ['AQA', 'AQA 2027', 'Edexcel', 'OCR', 'OCR 2027', 'Eduqas'],
     // GCSE only. AQA is A (8062), Edexcel is B (1RB0), OCR is J625, Eduqas is C120 Route A.
-    'Religious Studies':   ['AQA', 'Edexcel', 'OCR', 'Eduqas'],
+    // The Catholic boards are separate courses: AQA B (8063), Edexcel A (1RA0) and Eduqas C120 Route B.
+    'Religious Studies':   ['AQA', 'AQA Catholic', 'Edexcel', 'Edexcel Catholic', 'OCR', 'Eduqas', 'Eduqas Catholic'],
     // Eduqas does not offer GCSE French, German or Spanish in England.
     'French':              ['AQA', 'Edexcel'],
     'German':              ['AQA', 'Edexcel'],

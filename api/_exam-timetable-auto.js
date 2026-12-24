@@ -79,6 +79,8 @@ const SPECS = [
   aqa('English Literature',  'AQA', 'gcse', [['Paper 1 — Shakespeare and the 19th-century Novel', '8702/1'], ['Paper 2 — Modern Texts and Poetry', '8702/2']]),
   /* Every religion in Paper 1 is one sitting, and so are 2A and 2B. */
   aqa('Religious Studies',   'AQA', 'gcse', [['Paper 1 — The Study of Religions', '8062/11', '8062/12', '8062/13', '8062/14', '8062/15', '8062/16', '8062/17'], ['Paper 2 — Thematic Studies', '8062/2A', '8062/2B']]),
+  /* Spec B. The Paper 2 booklets are sat together. */
+  aqa('Religious Studies',   'AQA Catholic', 'gcse', [['Paper 1 — Catholic Christianity', '8063/1'], ['Paper 2 — Perspectives on Faith', '8063/2A', '8063/2B', '8063/2X', '8063/2Y']]),
   /* Every History option in a paper is one sitting. Only the options whose
    * line carries the date are listed — the ones with a wrapped title (1B/C,
    * 1B/E, 2A/*) print it on the next baseline, so they never come back as
@@ -166,8 +168,9 @@ const SPECS = [
   eduqas('English Language', 'Eduqas', 'alevel', [['Component 1', 'A700U10-1'], ['Component 2', 'A700U20-1'], ['Component 3', 'A700U30-1']]),
   eduqas('English Language', 'Eduqas', 'gcse',   [['Component 1', 'C700U10-1'], ['Component 2', 'C700U20-1']]),
   eduqas('English Literature', 'Eduqas', 'gcse', [['Component 1 — Shakespeare and Poetry', 'C720U10-1'], ['Component 2 — Post-1914 Prose/Drama, 19th-century Prose and Unseen Poetry', 'C720U20-1']]),
-  /* Route A. Route B is C120U80-1 and C120U90-1. */
+  /* The first is Route A and the second is Route B (Catholic). */
   eduqas('Religious Studies', 'Eduqas', 'gcse',  [['Component 1 — Religious, Philosophical and Ethical Studies', 'C120U10-1'], ['Component 2 — Study of Christianity', 'C120U20-1'], ['Component 3 — Study of a World Faith', 'C120U30-1', 'C120U40-1', 'C120U50-1', 'C120U60-1', 'C120U70-1']]),
+  eduqas('Religious Studies', 'Eduqas Catholic', 'gcse',  [['Component 1 — Foundational Catholic Theology', 'C120U80-1'], ['Component 2 — Applied Catholic Theology', 'C120U90-1'], ['Component 3 — Study of Judaism', 'C120U60-1']]),
   /* Studies A–H of each component are one sitting. Eduqas does not
    * timetable GCSE French, German or Spanish in England, so those are not
    * here — there is nothing in its PDF to find. */
@@ -210,6 +213,7 @@ const SPECS = [
   edexcel('English Language',    'Edexcel',       'gcse', [['Paper 1 — Fiction and Imaginative Writing', '1EN0/01'], ['Paper 2 — Non-fiction and Transactional Writing', '1EN0/02']]),
   edexcel('English Literature',  'Edexcel',       'gcse', [['Paper 1 — Shakespeare and Post-1914 Literature', '1ET0/01'], ['Paper 2 — 19th-century Novel and Poetry since 1789', '1ET0/02']]),
   edexcel('Religious Studies',   'Edexcel',       'gcse', [['Paper 1 — Religion and Ethics', '1RB0/1A', '1RB0/1B', '1RB0/1C', '1RB0/1D', '1RB0/1E', '1RB0/1F', '1RB0/1G'], ['Paper 2 — Religion, Peace and Conflict', '1RB0/2A', '1RB0/2B', '1RB0/2C', '1RB0/2D', '1RB0/2E', '1RB0/2F', '1RB0/2G'], ['Paper 3 — Religion, Philosophy and Social Justice', '1RB0/3A', '1RB0/3B', '1RB0/3C', '1RB0/3D', '1RB0/3E', '1RB0/3F', '1RB0/3G']]),
+  edexcel('Religious Studies',   'Edexcel Catholic', 'gcse', [['Paper 1 — Catholic Christianity', '1RA0/1A'], ['Paper 2 — Second Religion', '1RA0/2C', '1RA0/2D', '1RA0/2E', '1RA0/2F', '1RA0/2G'], ['Paper 3 or 4 — Philosophy and Ethics, or Textual Studies', '1RA0/3A', '1RA0/4A']]),
   edexcel('History',             'Edexcel',       'gcse', [['Paper 1 — Thematic Study and Historic Environment', '1HI0/10-13'],
                                                            ['Paper 2 — Period Study and British Depth Study', '1HI0/2A-2W'],
                                                            ['Paper 3 — Modern Depth Study', '1HI0/30-33']]),

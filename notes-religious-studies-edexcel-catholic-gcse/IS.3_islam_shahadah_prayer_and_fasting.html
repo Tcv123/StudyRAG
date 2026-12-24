@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel Catholic IS.3 — Islam: Shahadah, Prayer and Fasting</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>IS.3 Islam: Shahadah, Prayer and Fasting</h1>
+<p class="spec-ref">Edexcel Catholic GCSE Religious Studies (1RA0) &mdash; Paper 2: Second religion</p>
+
+<h2>What this topic covers</h2>
+
+<p>The Muslim <strong>duties</strong>, starting with the statement of <strong>faith</strong>, daily <strong>prayer</strong> and <strong>fasting</strong> in Ramadan.</p>
+
+<h2>1. The Five Pillars and the Ten Obligatory Acts</h2>
+
+<table>
+    <tr><th>Five Pillars (Sunni)</th><th>Ten Obligatory Acts (Shi'a)</th></tr>
+    <tr><td><strong>Shahadah</strong>: faith</td><td><strong>Salah</strong>: prayer</td></tr>
+    <tr><td><strong>Salah</strong>: prayer</td><td><strong>Sawm</strong>: fasting</td></tr>
+    <tr><td><strong>Zakah</strong>: charity</td><td><strong>Zakah</strong>: charity</td></tr>
+    <tr><td><strong>Sawm</strong>: fasting</td><td><strong>Khums</strong>: a 20% tax on some savings</td></tr>
+    <tr><td><strong>Hajj</strong>: pilgrimage</td><td><strong>Hajj</strong>: pilgrimage</td></tr>
+    <tr><td></td><td><strong>Jihad</strong>: struggle for God</td></tr>
+    <tr><td></td><td>Encouraging <strong>good</strong></td></tr>
+    <tr><td></td><td>Forbidding <strong>evil</strong></td></tr>
+    <tr><td></td><td>Loving the <strong>friends</strong> of God</td></tr>
+    <tr><td></td><td>Turning away from the <strong>enemies</strong> of God</td></tr>
+</table>
+
+<h2>2. Shahadah</h2>
+
+<div class="definition">
+    “There is no god but Allah, and Muhammad is the messenger of Allah.”
+</div>
+
+<ul>
+    <li>It is said in the <strong>call to prayer</strong>, to a <strong>new baby</strong> and at <strong>death</strong>.</li>
+    <li>Saying it with true belief makes a person a <strong>Muslim</strong>.</li>
+    <li>Many <strong>Shi'as</strong> add: “and Ali is the friend of God.”</li>
+</ul>
+
+<h2>3. Salah (prayer)</h2>
+
+<table>
+    <tr><th>Prayer</th><th>When</th></tr>
+    <tr><td><strong>Fajr</strong></td><td>before sunrise</td></tr>
+    <tr><td><strong>Zuhr</strong></td><td>after midday</td></tr>
+    <tr><td><strong>Asr</strong></td><td>afternoon</td></tr>
+    <tr><td><strong>Maghrib</strong></td><td>after sunset</td></tr>
+    <tr><td><strong>Isha</strong></td><td>night</td></tr>
+</table>
+
+<p><strong>Before prayer:</strong> Muslims do <strong>wudu</strong> (washing) and face <strong>Makkah</strong>. In a mosque the <strong>mihrab</strong> shows the direction.</p>
+
+<p><strong>During prayer:</strong> they repeat a set of movements called a <strong>rak'ah</strong>: standing, bowing, kneeling and putting the forehead on the ground (<strong>sujud</strong>). Bowing low shows <strong>submission</strong> to God.</p>
+
+<p><strong>Jummah:</strong> the Friday midday prayer, with a talk (<strong>khutbah</strong>) by the imam.</p>
+
+<p><strong>Du'a:</strong> personal prayer, in a person's own words.</p>
+
+<table>
+    <tr><th>Sunni</th><th>Shi'a</th></tr>
+    <tr><td>Five separate times</td><td>Often combined into three times</td></tr>
+    <tr><td>Forehead on the mat</td><td>Forehead on a small <strong>clay stone</strong></td></tr>
+    <tr><td>Arms often folded</td><td>Arms usually by the sides</td></tr>
+</table>
+
+<div class="exam-tip">“Two ways” questions love this table. Learn <strong>two differences</strong> well.</div>
+
+<h2>4. Sawm (fasting)</h2>
+
+<p>In <strong>Ramadan</strong> Muslims do not eat, drink or smoke from <strong>dawn to sunset</strong>. They also try to avoid bad thoughts, lies and arguments.</p>
+
+<p><strong>Why?</strong></p>
+
+<ul>
+    <li>God commands it (Surah 2:183).</li>
+    <li>The <strong>Qur'an</strong> was first revealed in this month.</li>
+    <li>It teaches <strong>self-control</strong> and brings people closer to God.</li>
+    <li>It helps people to feel for the <strong>poor</strong>.</li>
+</ul>
+
+<p><strong>Who does not have to fast?</strong> Children, people who are ill or old, travellers, and women who are pregnant or breastfeeding. They can fast later or feed a poor person.</p>
+
+<p><strong>The Night of Power</strong> falls near the end of Ramadan.</p>
+
+<div class="definition">
+    The Night of Power is “better than a thousand months”. (Surah 97:3)
+</div>
+
+<p>The month ends with the festival of <strong>Id-ul-Fitr</strong>.</p>
+
+<h2>5. How Edexcel asks about this</h2>
+
+<p>Each section of the exam has the same four questions, worth <strong>24 marks</strong>.</p>
+
+<table>
+    <tr><th>Part</th><th>Marks</th><th>Question</th><th>What to do</th></tr>
+    <tr><td>(a)</td><td>3</td><td>Outline three …</td><td>Three short points</td></tr>
+    <tr><td>(b)</td><td>4</td><td>Explain two …</td><td>Two points. Develop each one</td></tr>
+    <tr><td>(c)</td><td>5</td><td>Explain two … with a source of wisdom</td><td>Two developed points and one source</td></tr>
+    <tr><td>(d)</td><td>12</td><td>Evaluate this statement</td><td>Arguments for and against, and a justified conclusion</td></tr>
+</table>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you say the Shahadah and explain both parts?</li>
+    <li>Can you give two differences between Sunni and Shi'a prayer?</li>
+    <li>Can you give three reasons for fasting?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,62 @@
+# Catholic: redemption and salvation
+## green
+@religious-studies-shared/K1.green 10,13,14
+@religious-studies-shared/C2.green 6,7,8,9,10,11,12,13,15,17
+What is redemption? | Being bought back or saved from sin | Being chosen to be a priest | Being baptised for a second time | Being sent on a pilgrimage
+What does “Paschal” refer to? | Passover and Easter | Christmas | Pentecost | Sunday Mass
+What is conscience? | God's voice in a person's heart | A meeting of cardinals | The fear of going to hell | A book of rules
+What is the Agnus Dei? | The “Lamb of God” prayer at Mass | The first reading at Mass | A Latin Bible | A kind of candle
+What does “ransom” mean? | A price paid to set someone free | A prayer said before a meal | A gift given at a wedding | A place where prisoners live
+Which event do Catholics remember at Pentecost? | The coming of the Holy Spirit | The Last Supper | The birth of Mary | The burial of Jesus
+What tore in the Temple when Jesus died? | The curtain | The roof | The scroll | The carpet
+## amber
+@religious-studies-shared/K1.amber 7,8,9,14
+@religious-studies-shared/C2.amber 6,7,11,13,17,19
+What did the centurion say when Jesus died? | “Truly this man was the Son of God” | “Let us take him down from the cross” | “He has called for the prophet Elijah” | “We must guard his tomb tonight”
+Who met the risen Jesus in John 20 and thought that he was the gardener? | Mary Magdalene | Simon Peter | Mary, his mother | Thomas
+What did Jesus tell the disciples to be in Acts 1:8? | His witnesses to the ends of the Earth | Kings over the twelve tribes | Guards at the empty tomb | Priests in the Temple at Jerusalem
+What happened at Pentecost in Acts 2? | Tongues of fire rested on the disciples | An earthquake opened the tomb of Jesus | Jesus was taken up in a cloud | The disciples saw Moses and Elijah
+How did St Irenaeus explain salvation? | Jesus is the new Adam who puts right Adam's sin | Jesus paid the soldiers to set people free | Jesus wrote a new law for people to follow | Jesus showed that sin had never been real
+What did St Anselm teach about the cross? | Jesus paid the debt that humans owed to God | Jesus died because he had broken God's Law | Jesus died by accident before his work was done | Jesus only seemed to die in front of the crowd
+What does John 3:16 say that believers will have? | Eternal life | Great wealth | A long life | Good health
+What does Acts 4:12 say about salvation? | It is found in no one else but Jesus | It is found by keeping every law | It is given only to the first disciples | It is won by going on pilgrimage
+What does Gaudium et Spes 16 say about conscience? | It is where a person is alone with God | It is formed only by the laws of a country | It is a feeling that should be ignored | It is given to people when they turn 18
+What does the word “metanoia” mean? | A change of heart, turning back to God | A meal shared after a funeral | A reward for doing good works | A promise to become a monk
+## red
+@religious-studies-shared/K1.red 7
+@religious-studies-shared/C2.red 3,4,6,9
+How does Catholic teaching link grace and free will? | God offers grace freely, and people are free to accept or refuse it | God forces grace on people, so nobody can really choose to sin | People earn grace by good works, so God must then save them | People have no freedom, so only luck decides who will be saved
+Why does Irenaeus call Jesus the “new Adam”? | Adam's disobedience brought sin, and the obedience of Jesus undid it | Adam lived in a garden, and Jesus was also born in a garden | Adam was the first man, and Jesus was the last man to be born | Adam gave names to the animals, and Jesus gave names to the disciples
+How is salvation past, present and future for Catholics? | Jesus died once, grace is given now, and heaven is hoped for | Moses saved people, the Pope saves now, and angels will save later | Sin was once real, is now forgotten, and will soon come back | Baptism is in the past, so nothing more can happen until death
+What is the main difficulty with the idea of Jesus paying a ransom? | It is not clear who would be paid, because God owes nothing to evil | It is not clear who Jesus was, because the Gospels do not name him | It suggests that Jesus was rich, but the Gospels say that he was poor | It suggests that people are not free, but the Bible never says this
+Can belief in hell fit with a God who wants everyone to be saved? | Yes, if hell is the free choice of people who refuse God's love | Yes, if God stops loving people as soon as they commit any sin | No, because the Church teaches that God plans who goes to hell | No, because the Church says that nobody has ever had a free choice
+## cards
+@religious-studies-shared/K1.cards 2
+@religious-studies-shared/C2.cards 2,5
+What did Irenaeus and Anselm teach? ~~ Irenaeus: Jesus is the new Adam who undoes Adam's sin. Anselm: Jesus paid the debt that humans owed to God.
+What are the four parts of the Paschal Mystery, and what do they do? ~~ Suffering and death: sin is forgiven. Resurrection: death is defeated. Ascension: Jesus is with the Father and sends the Spirit.
+What does Gaudium et Spes 16 say about conscience? ~~ Conscience is a person's most secret place, where they are alone with God and hear his voice calling them to love good and avoid evil.
+How do grace and free will work together? ~~ God offers his grace as a free gift. People can choose to accept it or refuse it.
+## w-green
+@religious-studies-shared/C2.w-green 2,4
+D | redemption | being saved from sin through the life, death and resurrection of Jesus
+O | things that happened at the death of Jesus in Mark 15 | darkness came over the land; Jesus cried out to God; he was offered sour wine; the curtain of the Temple tore in two; a centurion called him the Son of God
+## w-amber
+@religious-studies-shared/C2.w-amber 1,2
+X | ways in which belief in the Holy Spirit's coming at Pentecost influences Catholics | they feel that the Spirit is with the Church today; they share their faith bravely, as the disciples did; they receive the Spirit at confirmation; they celebrate Pentecost as the birthday of the Church
+T | Catholic teachings about conscience | Gaudium et Spes 16 says that it is where a person is alone with God; it calls people to do good and avoid evil; the Catechism says that people must follow a certain conscience; it must be formed by prayer, the Bible and Church teaching
+## w-red
+@religious-studies-shared/K1.w-red 2
+V | Following your conscience is more important than following the Church. | for: Gaudium et Spes 16 calls conscience the voice of God in the heart; for: each person will be judged on their own choices; against: conscience can be mistaken or selfish; against: the Church is guided by the Holy Spirit and helps to form conscience; conclusion: Catholics must follow their conscience, but they have a duty to form it with the help of the Church
+## practice
+@religious-studies-shared/K1.practice 6,14,16
+@religious-studies-shared/C2.practice 1,3,5,7,10,11,15,17
+D | Paschal Mystery | the suffering, death, resurrection and ascension of Jesus
+O | events of Pentecost in Acts 2 | the disciples were together in one place; there was a sound like a strong wind; tongues of fire rested on them; they were filled with the Holy Spirit; they spoke in other languages
+O | ways in which Catholics can accept God's grace | through the sacraments; by praying; by reading the Bible; by saying sorry for their sins; by loving other people
+X | ways in which the ascension influences Catholics | they believe that Jesus prays for them with the Father; they hope to join him in heaven; they carry on his work on Earth; they trust that he will come again
+X | ways in which conscience helps Catholics to make decisions | it warns them before they do wrong; it makes them feel guilty after they sin, so that they say sorry; they examine it before reconciliation; they believe that God speaks to them through it
+T | Catholic teachings about how Jesus saves people | Mark 15 describes how he gave his life on the cross; Anselm said that he paid the debt of human sin; Irenaeus called him the new Adam; Acts 4:12 says that salvation is found in no one else
+T | Catholic teachings about the resurrection in John 20 | Mary Magdalene found that the stone had been moved; she met Jesus and thought that he was the gardener; he told her to tell the disciples; it shows that death has been defeated
+V | People can be saved without being Christians. | for: God loves everyone and wants all people to be saved; for: Lumen Gentium 16 says that people who seek God with a sincere heart may be saved; against: Acts 4:12 says that there is salvation in no one else; against: baptism brings people into the Church; conclusion: Catholics believe that all salvation comes through Christ, but God's mercy is wider than the visible Church
+V | A loving God would forgive everyone. | for: God's love has no conditions; for: Jesus forgave the people who killed him; against: people are free to refuse forgiveness; against: justice matters to victims; conclusion: God offers forgiveness to all, but people must choose to accept it

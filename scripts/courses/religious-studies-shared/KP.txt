@@ -1,0 +1,67 @@
+# Catholic: prayer, music and popular devotion
+## green
+@religious-studies-shared/K2.green 6,7,17,19
+@religious-studies-shared/C3.green 1,2,3,4,11,12,18,20
+What is plainchant? | Unaccompanied singing with one tune | Loud music with drums | A poem read by the priest | Silent prayer in a chapel
+What is a psalm? | A sacred song from the Old Testament | A letter from St Paul | A kind of church window | A story told by Jesus
+What is a hymn? | A song of praise to God | A statue of a saint | A prayer for the sick | A Bible translation
+Where in England is the shrine of Our Lady of Walsingham? | Norfolk | Kent | Cornwall | Cumbria
+In which city does the Pope celebrate Easter Mass with pilgrims? | Rome | Lourdes | London | Jerusalem
+Which prayer begins “Hail Mary, full of grace”? | The Hail Mary | The Our Father | The Gloria | The Creed
+What is spontaneous prayer? | Prayer made up at that moment | Prayer read from a book | Prayer sung in Latin | Prayer said by a priest
+Which posture shows respect and humility in prayer? | Kneeling | Running | Sitting back | Waving
+## amber
+@religious-studies-shared/K2.amber 11,12,15,20
+@religious-studies-shared/C3.amber 1,3,4,5,19,20
+How does the Catechism describe prayer? | Raising the heart and mind to God | Asking God for as much as possible | Learning long texts by heart | Speaking only when a priest is there
+What does the Sanctus say? | “Holy, holy, holy” | “Lamb of God” | “Lord, have mercy” | “Glory to God”
+When is the Gloria not sung at Mass? | In Lent and Advent | At Easter | On feast days | At Christmas
+What does singing the Alleluia prepare people for? | Hearing the Gospel | Receiving Communion | Going home | Giving money
+Which events do the Sorrowful Mysteries of the Rosary recall? | The suffering and death of Jesus | The birth and childhood of Jesus | The resurrection and ascension | The travels of St Paul
+What do pilgrims to Jerusalem often walk? | The route that Jesus took to the cross | The road that St Peter took to Rome | The path from the sea to Galilee | The wall around the old Temple
+Why do Catholics go on pilgrimage to Rome? | St Peter and St Paul died there | Jesus was baptised there | Mary appeared to Bernadette there | The Last Supper was held there
+Why is Walsingham called “England's Nazareth”? | A copy of Mary's house was built there | Jesus is said to have visited it as a child | The first Bible in English was printed there | St Peter is buried under its church
+What do Catholics ask for in “Give us this day our daily bread”? | What they need for body and soul | A large amount of money | A longer life on Earth | Victory over their enemies
+Why might someone stand to pray? | It shows respect and joy in the resurrection | It shows that they do not need God's help | It shows that they are sorry for a sin | It shows that they are ready to leave
+## red
+@religious-studies-shared/K2.red 3,4
+@religious-studies-shared/C3.red 5,8
+How can traditional and contemporary music both help worship? | Plainchant can bring calm, and new songs can help people to join in | Plainchant is always in English, and new songs are always in Latin | Plainchant is for young people, and new songs are for older people | Plainchant is for home prayer, and new songs are only for funerals
+What is the strongest reason for using formal prayers? | They unite Catholics with the Church across the world and through time | They are short, so people can finish quickly and get on with their day | They were all written by Jesus, so other words are not allowed | They work even if people do not think about what they are saying
+Why might popular devotions be criticised, even by some Catholics? | They could distract people from the Mass and the Bible | They were banned by the Second Vatican Council in 1965 | They are meant for priests and must not be used by others | They were invented by people who did not believe in God
+How is pilgrimage to Lourdes a response to suffering? | Sick people find support, prayer and hope, even without a cure | Every sick person who bathes in the water is healed at once | It proves that suffering comes only to people who do not pray | It takes sick people away so that others do not have to see them
+What is the best reason for saying the Lord's Prayer often? | Jesus taught it, and it covers praise, needs and forgiveness | It is the longest prayer, so it takes the greatest effort | It is known only to Catholics, so it keeps them separate | It is the only prayer in the Bible, so no other is allowed
+How might a Catholic answer the claim that prayer does not work? | Prayer changes the person and deepens trust, even without the answer they want | Prayer works like magic, so it only fails when the words are said wrongly | Prayer is only for monks and nuns, so others should not expect an answer | Prayer is a way to test God, so people should stop if nothing happens
+## cards
+What is prayer? ~~ Raising the heart and mind to God. It can be formal (set words) or spontaneous (your own words).
+What are the main types of prayer? ~~ Adoration (praise), contrition (sorry), thanksgiving and supplication (asking).
+@religious-studies-shared/K2.cards 3
+@religious-studies-shared/C3.cards 5
+What are the four sets of Mysteries of the Rosary? ~~ Joyful, Luminous, Sorrowful and Glorious. Each has five events from the lives of Jesus and Mary.
+Which music is used in Catholic worship? ~~ Plainchant, psalms, traditional hymns, Mass settings (Gloria, Sanctus, Agnus Dei) and modern worship songs.
+Why go on pilgrimage to Jerusalem, Rome, Lourdes or Walsingham? ~~ Jerusalem: Jesus died and rose there. Rome: St Peter and the Pope. Lourdes: healing. Walsingham: Mary's house at Nazareth.
+## w-green
+@religious-studies-shared/C3.w-green 4
+D | popular piety | forms of devotion outside the Mass, such as the Rosary and pilgrimage
+O | places of Catholic pilgrimage | Jerusalem; Rome; Lourdes; Walsingham; Fatima
+O | types of music used at Mass | plainchant; psalms; traditional hymns; Mass settings; modern worship songs
+## w-amber
+@religious-studies-shared/K2.w-amber 3
+@religious-studies-shared/C3.w-amber 1
+X | ways in which music helps Catholics to worship | singing together unites people; psalms use the words of the Bible; plainchant creates calm for prayer; joyful songs help people to praise God
+T | Catholic teachings about the Lord's Prayer | Jesus taught it to his disciples in Matthew 6; calling God “Father” shows a close relationship; it asks for daily bread and trusts God for what people need; it asks for forgiveness and says that people must forgive others
+## w-red
+V | Formal prayer is better than spontaneous prayer. | for: Jesus gave his disciples set words in Matthew 6; for: set prayers unite Catholics and help when people cannot find words; against: spontaneous prayer comes from the heart; against: set prayers can be said without thinking; conclusion: both have a place, and what matters is that the heart is raised to God
+V | Every Catholic should go on pilgrimage. | for: it deepens faith and gives time to pray; for: pilgrims share faith with people from around the world; against: it costs money that could be given to people living in poverty; against: God can be met anywhere, for example at Mass; conclusion: it is a great help to faith but not a duty
+## practice
+@religious-studies-shared/K2.practice 1,7,12,14,18
+@religious-studies-shared/C3.practice 1,2,5,7,17,18
+D | prayer | raising the heart and mind to God
+O | postures that Catholics use for prayer | kneeling; standing; sitting; lying face down; joining the hands
+O | Sorrowful Mysteries of the Rosary | the agony in the garden; the scourging of Jesus; the crowning with thorns; carrying the cross; the crucifixion
+X | ways in which the Stations of the Cross help Catholics | they follow the last hours of Jesus step by step; images help people to imagine his suffering; they feel thankful for his sacrifice; many use them in Lent to prepare for Easter
+X | reasons why Catholics visit Lourdes | Mary appeared to St Bernadette there in 1858; people hope for healing of body or spirit; helpers can serve people who are sick; pilgrims pray together in the torchlight procession
+X | ways in which Eucharistic adoration influences Catholics | they spend quiet time with Jesus; it strengthens belief in the Real Presence; it gives them peace; it leads them to show love to others
+T | Catholic teachings about praying for the dead | 2 Maccabees 12 says that it is good to pray for the dead; prayers help souls in purgatory; Masses are offered for people who have died; the communion of saints links the living and the dead
+T | Catholic teachings about Mary and the Rosary | the angel's words “Hail, full of grace” are in Luke 1; Mary leads people to Jesus; the Catechism says that popular piety should lead people to the liturgy; at Cana Mary told people to do what Jesus said
+V | Modern music has no place in Catholic worship. | for: plainchant and old hymns are part of tradition; for: loud music can distract from prayer; against: the Second Vatican Council wanted people to take a full part; against: young people may find modern songs easier to pray with; conclusion: any music can be used if it is suitable and helps people to worship God

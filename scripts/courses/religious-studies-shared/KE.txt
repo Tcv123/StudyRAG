@@ -1,0 +1,78 @@
+# Catholic: death, judgement and eternal life
+## green
+@religious-studies-shared/K1.green 7,19
+@religious-studies-shared/C1.green 12,13,14,15
+@religious-studies-shared/K2.green 20
+What is the soul? | The spiritual part of a person | The beating of the heart | The brain and nerves | A person's name
+What is eternal life? | Life with God that never ends | A very long life on Earth | Life on another planet | Being famous for ever
+What is euthanasia? | Ending a life to stop suffering | A Mass for the dead | Care given to the dying | A letter from the Pope
+What does a hospice do? | Cares for people who are dying | Trains people to be priests | Sells candles for funerals | Teaches children about the Bible
+What is palliative care? | Care that eases pain when a cure is not possible | Care that is given only to children | An operation that saves a person's life | A prayer for people who are sick
+Which candle stands by the coffin at a Catholic funeral? | The Paschal candle | An Advent candle | A birthday candle | A baptism candle
+What is a eulogy? | A speech about the person who has died | A song about angels | A prayer said by the priest at baptism | A stone placed on a grave
+Who painted The Last Judgement in the Sistine Chapel? | Michelangelo | Raphael | Leonardo da Vinci | Giotto
+When do Catholics pray specially for all the dead? | All Souls' Day | Palm Sunday | Ash Wednesday | Trinity Sunday
+What are the “last rites”? | Sacraments for a person who is dying | Rules for writing a will | The final words of the Bible | Flowers placed on a grave
+What is a tombstone? | A stone that marks a grave | A stone altar | The stone at the tomb of Jesus | A stone used in baptism
+What is the resurrection of the body? | The belief that people will be raised with new bodies | The belief that people come back as animals | The belief that only the mind lives on | The belief that nobody really dies
+What is assisted suicide? | Helping someone to end their own life | Praying with a person who is dying | Giving medicine that cures someone | Visiting a grave with a friend
+## amber
+@religious-studies-shared/K1.amber 12,13
+@religious-studies-shared/C1.amber 12,13,15,19
+@religious-studies-shared/K2.amber 18,19
+What does Paul teach in 1 Corinthians 15 about the body? | It is sown weak and raised in power | It is burned and never seen again | It is worth more than the soul | It is given to a different person
+What happens in the parable of the Rich Man and Lazarus? | A rich man ignores a beggar and suffers after death | A rich man gives everything to a beggar and is thanked | A beggar steals from a rich man and is put in prison | A beggar becomes rich and forgets all of his friends
+What does the parable of the Rich Man and Lazarus teach? | How people live now affects what happens after death | People who are rich can pay to leave hell | The dead often return to warn their families | Everyone has the same reward after death
+What does Catechism 1037 teach about hell? | God does not plan for anyone to go there | God has chosen who will go there | It is only a story to scare children | It lasts for a short time
+What did Julian of Norwich write about the end of time? | “All shall be well” | “All shall be lost” | “All shall be burned” | “All shall be hidden”
+What does Lumen Gentium 48 say about the Church on Earth? | It is on a journey to its perfection in heaven | It is already perfect in every way | It will be replaced by a new religion | It has no link with those who have died
+Who is at the centre of Michelangelo's Last Judgement? | Christ the judge | The Pope | St Michael | Adam
+What does Michelangelo's Last Judgement show on its two sides? | The saved rising and the damned falling | The rich eating and the hungry waiting | The Old Testament and the New Testament | The sea and the desert
+What is a requiem? | Music or a Mass for the dead | A hymn that is sung at weddings | A story about a saint's childhood | A painting of the end of the world
+Why is the coffin sprinkled with holy water? | It recalls the person's baptism | It keeps the wood from burning | It shows that the person was a priest | It stops people from being sad
+Why do Catholics offer Masses for the dead? | To help souls in purgatory | To let the dead speak again | To pay for the funeral | To choose who goes to heaven
+What does the Catholic Church teach about euthanasia? | It is wrong, because life is a gift from God | It is allowed when a doctor agrees to it | It is a private choice, so it has no view | It is right when a person is over 80
+## red
+@religious-studies-shared/K1.red 4,5
+@religious-studies-shared/C1.red 6,8,10
+How might someone who supports the right to die answer Catholic teaching? | A person's quality of life and own choice should matter most | A person's life belongs to their doctor, who should decide | A person's soul is not affected by what happens to other people | A person's pain is always a punishment that must be accepted
+How does palliative care fit with the sanctity of life? | It eases pain without trying to cause death | It ends life quickly so that pain is avoided | It treats only people who will soon get better | It lets the family choose the day of death
+How can Catholics believe in both particular and final judgement? | Each soul is judged at death, and all are raised and judged at the end | Good people are judged at death, and bad people are judged at the end | The first is done by the priest, and the second is done by the bishops | The first can be changed by money, and the second by prayer alone
+What might a Humanist say about life after death? | There is no evidence for it, so people should value this one life | There is proof of it, so people should prepare for the next life | It is only for people who lived good lives without religion | It is certain, but nobody can know what it will be like
+Why is Michelangelo's Last Judgement a powerful picture of Catholic belief? | It shows that choices matter and that Christ will judge everyone | It shows that rich people will always be saved before the others | It shows that nobody will be judged, because God loves all people | It shows that angels decide where each person will go after death
+## cards
+@religious-studies-shared/K1.cards 4,7
+@religious-studies-shared/C1.cards 4
+What are the four last things? ~~ Death, judgement, heaven and hell.
+What does Lazarus and the Rich Man teach? ~~ A rich man ignored a beggar and suffered after death (Luke 16:19–31). How people treat others now matters for ever.
+What happens at a Catholic funeral? ~~ Vigil the night before, Requiem Mass, then the committal. Holy water, a white pall and the Paschal candle recall baptism and resurrection.
+What does the Church teach about caring for the dying? ~~ Euthanasia is wrong (Evangelium Vitae 65). Catholics support hospices and palliative care.
+## w-green
+@religious-studies-shared/K1.w-green 2
+@religious-studies-shared/C1.w-green 3
+O | things that are used at a Catholic funeral | a Paschal candle; holy water; a white cloth, or pall, on the coffin; incense; a cross or Bible on the coffin
+O | things that Michelangelo's Last Judgement shows | Christ as the judge in the centre; Mary next to Christ; saints around them; people rising to heaven; people being dragged down to hell
+## w-amber
+@religious-studies-shared/K1.w-amber 4
+@religious-studies-shared/C1.w-amber 4
+X | ways in which the Catholic funeral rite shows belief in eternal life | the Paschal candle is a sign of the risen Christ; holy water recalls baptism, which begins new life; prayers ask God to welcome the soul into heaven; readings speak of the resurrection
+X | reasons why the Catholic Church opposes euthanasia | life is a gift from God, so only God should end it; the commandment says “You shall not kill”; people who are weak or old might feel under pressure; hospices can ease pain and give dignity
+## w-red
+@religious-studies-shared/K1.practice 18
+V | People should have the right to choose when they die. | for: it may be kind to end great pain; for: Humanists say that people should control their own lives; against: life is sacred and belongs to God; against: Evangelium Vitae 65 calls euthanasia a serious wrong; against: good hospice care can ease pain; conclusion: Catholics reject euthanasia, but they do not have to accept treatment that only prolongs dying
+## practice
+@religious-studies-shared/K1.practice 7,10
+@religious-studies-shared/C1.practice 2,5,18,20
+@religious-studies-shared/K2.practice 6,20
+D | palliative care | care that eases the pain of someone who cannot be cured
+D | eternal life | life with God that never ends
+O | Catholic beliefs about purgatory | it comes after death; it is for people who will go to heaven; it makes souls clean from sin; prayers can help the souls there; it is not the same as hell
+O | ways in which Catholics remember people who have died | they have a Mass said for them; they visit the grave; they put up a tombstone; they light candles; they pray on All Souls' Day
+X | ways in which the parable of the Rich Man and Lazarus influences Catholics | they notice and help people who are in need; they do not put their trust in money; they think about the judgement to come; they listen to the Bible while they still have time
+X | ways in which music and symbols help people at a Catholic funeral | calm music such as Fauré's Requiem brings comfort; the Paschal candle gives hope of resurrection; hymns let people share their faith and grief; the white pall recalls baptism
+X | ways in which the sacrament of the anointing of the sick helps people | it gives strength and peace; it brings forgiveness of sins; it shows that the person is not alone; Holy Communion can be given as food for the journey
+T | Catholic teachings about the resurrection of the body | Paul says in 1 Corinthians 15 that the body is sown in weakness and raised in power; the Creed says “I look forward to the resurrection of the dead”; Jesus rose with a body that could be touched; soul and body belong together
+T | Catholic teachings about heaven and hell | heaven is being with God for ever; the Catechism 1037 says that God does not plan for anyone to go to hell; hell is chosen by people who refuse God's love; the Rich Man and Lazarus shows that choices matter
+T | Catholic teachings about dying well | the last rites prepare a person to meet God; Evangelium Vitae 65 says that euthanasia is seriously wrong; people may refuse treatment that is too heavy a burden; Jesus trusted his Father when he died
+V | Funerals should celebrate a person's life, not teach religion. | for: many families want to share happy memories; for: not everyone who attends has faith; against: a Catholic funeral prays for the soul of the person; against: belief in resurrection gives real hope; conclusion: it can do both, but for Catholics prayer comes first
+V | Christians should think more about this life than the next. | for: Jesus told people to help others now; for: nobody can know exactly what heaven is like; against: people will be judged after death; against: heaven lasts for ever, so it matters more; conclusion: a good life now is the way to prepare for eternal life

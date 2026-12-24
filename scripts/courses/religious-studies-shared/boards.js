@@ -13,6 +13,12 @@ const topics = {
   C1: ['Christianity: God, Creation and Life After Death', 'Christian'], C2: ['Christianity: Jesus and Salvation', 'Christian'],
   C3: ['Christianity: Worship, Sacraments and Festivals', 'Christian'], C4: ['Christianity: The Church in Britain and the World', 'Christian'],
   K1: ['Catholic Christianity: Beliefs', 'Catholic'], K2: ['Catholic Christianity: Practices', 'Catholic'],
+  // The Catholic routes (AQA B, Edexcel A, Eduqas Route B) use these thirteen instead of K1 and K2.
+  KA: ['Creation and the Image of God', 'Catholic'], KT: ['The Trinity', 'Catholic'], KI: ['The Incarnation', 'Catholic'],
+  KR: ['Redemption and Salvation', 'Catholic'], KE: ['Death, Judgement and Eternal Life', 'Catholic'], KS: ['The Sacraments and the Mass', 'Catholic'],
+  KP: ['Prayer, Music and Pilgrimage', 'Catholic'], KC: ['The Church, the Magisterium and Mary', 'Catholic'], KB: ['The Bible and Moral Decisions', 'Catholic'],
+  KM: ['Social Teaching, Charity and Mission', 'Catholic'], KF: ['Church Buildings and Sacred Objects', 'Catholic'], KG: ['Art, Symbols and Drama', 'Catholic'],
+  KV: ['Evil and Suffering', 'Catholic'],
   I1: ['Islam: Allah and the Articles of Faith', 'Muslim'], I2: ['Islam: Prophets, Holy Books, Angels and Akhirah', 'Muslim'],
   I3: ['Islam: Shahadah, Prayer and Fasting', 'Muslim'], I4: ['Islam: Zakah, Hajj, Jihad and Festivals', 'Muslim'],
   J1: ['Judaism: Beliefs', 'Jewish'], J2: ['Judaism: Practices', 'Jewish'],
@@ -72,6 +78,12 @@ const boards = {
     V: [15, t => `“${t}”\nDiscuss this statement, showing that you have considered more than one point of view. (You must refer to religion and belief in your answer.)`, evaluate[15]],
   },
 };
+// The Catholic routes ask questions in the same way, except that AQA B kept its older 1, 2, 4, 5 and 12 mark questions.
+boards['Edexcel Catholic'] = boards.Edexcel;
+boards['Eduqas Catholic'] = boards.Eduqas;
+boards['AQA Catholic'] = { ...boards.AQA,
+  T: [5, t => `Explain two ${t}.\nRefer to scripture or another source of Christian or Catholic teaching in your answer.`, explain(5, `${source} That is worth 1 of the 5 marks.`)],
+  B: [4, t => `Explain two contrasting views about ${t}.\nRefer to Christian teaching in one of the views.`, explain(4, ' The two views must be different.')] };
 const names = { D: 'Define', O: 'Give', X: 'Explain', T: 'Explain with a source', B: 'Two views', V: 'Evaluate' };
 const guide = {
   AQA: `## How AQA asks about this
@@ -114,9 +126,24 @@ Each section of the exam has the same four questions, worth **30 marks**.
 | (c) | 8 | Explain … | Developed points with sources. In the themes, use two religions or traditions |
 | (d) | 15 | Discuss this statement | More than one point of view and a judgement |`,
 };
+guide['Edexcel Catholic'] = guide.Edexcel;
+guide['Eduqas Catholic'] = guide.Eduqas;
+guide['AQA Catholic'] = `## How AQA asks about this
+
+Each section of the exam has the same five questions, worth **24 marks**.
+
+| Marks | Question | What to do |
+| 1 | Multiple choice | Choose one answer |
+| 2 | Give two … | Two short facts |
+| 4 | Explain two … | Two points. Develop each one |
+| 5 | Explain two … with scripture or teaching | Two developed points and one source |
+| 12 | Evaluate this statement | Arguments on both sides and a justified conclusion |
+
+! This is **Specification B (8063)**. Its questions are a little different from Specification A, so practise with 8063 papers.`;
 
 /* Builds one board's config. use = [[id, key], ...] in the board's order; papers(key) = the paper line. */
 module.exports = function board({ name, code, use, papers }) {
+  const family = name.split(' ')[0]; // 'AQA Catholic' keeps the lines marked for AQA
   if (process.env.TOPICS) use = use.filter(u => process.env.TOPICS.split(',').includes(u[1])); // e.g. TOPICS=C1,C2 while writing
   const B = boards[name], key = Object.fromEntries(use);
   const lv = Object.fromEntries(Object.entries(B).map(([k, v]) => [`${k}${v[0]}`, k === 'V' ? `${v[2]}\n${spag}` : v[2]]));
@@ -131,7 +158,7 @@ module.exports = function board({ name, code, use, papers }) {
     noteSource: id => {
       const text = fs.readFileSync(path.join(__dirname, 'notes', `${key[id]}.md`), 'utf8').trim();
       // "AQA| text" lines are kept for that board only.
-      const kept = text.split('\n').filter(l => !/^[A-Za-z,]+\| /.test(l) || l.split('| ')[0].split(',').includes(name)).map(l => l.replace(/^[A-Za-z,]+\| /, '')).join('\n');
+      const kept = text.split('\n').filter(l => !/^[A-Za-z,]+\| /.test(l) || l.split('| ')[0].split(',').includes(family)).map(l => l.replace(/^[A-Za-z,]+\| /, '')).join('\n');
       return `paper: \n${kept.replace(/\n## Check yourself/, `\n${guide[name]}\n\n## Check yourself`)}\n`;
     },
     practice: (c, id) => { const [m, n, q, pts, l] = row(c, id); return [m, n, q, `${pts} @@ ${l}`]; },

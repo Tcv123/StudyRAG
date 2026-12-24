@@ -1,0 +1,62 @@
+# Catholic: social teaching, charity and mission
+## green
+@religious-studies-shared/K2.green 14,15
+@religious-studies-shared/C4.green 3,5,6,7,8,13,15,16,19
+What is Catholic social teaching? | Church teaching about how to live in society | A guide to social media for Catholics | The rules for running a parish party | A course for people who want to marry
+What does “the common good” mean? | What is good for everyone | What is good for one person | What most people buy | What the rich decide
+What does “solidarity” mean? | Standing together with others | Living alone in silence | Being stronger than others | Keeping old customs
+What does “evangelisation” mean? | Sharing the Gospel | Singing in Latin | Building a church | Choosing a bishop
+What does “gospel” mean? | Good news | Holy book | Old law | Long letter
+What does CAFOD stand for? | Catholic Agency for Overseas Development | Church Aid for Old and Disabled | Catholic Alliance for Our Doctors | Christian Action for Open Doors
+What is justice? | Fairness, giving people what they are due | Kindness shown only to friends | Punishing people as much as possible | Obeying whoever is in charge
+Which parable is about people who helped those who were hungry or in prison? | The Sheep and the Goats | The Lost Coin | The Sower | The Mustard Seed
+What is interfaith dialogue? | People of different religions talking together | Christians trying to win an argument | A Mass that is said in two languages | A meeting of priests from one diocese
+## amber
+@religious-studies-shared/K2.amber 13,14,16,17
+@religious-studies-shared/C4.amber 1,2,8,14,15,16
+Who wrote Evangelii Gaudium? | Pope Francis | Pope John XXIII | St Augustine | St Peter
+What does Evangelii Gaudium 53 criticise? | An economy that leaves people out | Churches that sing modern songs | Families that have many children | Schools that teach about other faiths
+What does Evangelii Gaudium say that all Catholics are? | Missionary disciples | Rulers of nations | Teachers of science | Members of a secret group
+What does Gaudium et Spes 1 say that Christians share? | The joys and sorrows of all people | The money of the richest nations | The power of kings and queens | The same language and customs
+Why do Catholics call peace more than the absence of war? | Peace must be built on justice and love | Peace is only possible in heaven | Peace means that nobody ever disagrees | Peace depends on having strong armies
+How does CAFOD differ from the SVP in its main work? | CAFOD works overseas, and the SVP helps people locally | CAFOD helps only Catholics, and the SVP helps only children | CAFOD builds churches, and the SVP trains new priests | CAFOD is run by the state, and the SVP is run by schools
+What did the census of England and Wales show between 2011 and 2021? | Fewer people called themselves Christian | More people called themselves Christian | Nobody answered the question on religion | Most people had become Buddhist
+What did Oscar Romero do in El Salvador? | He spoke up for people living in poverty and was killed | He started the first Catholic school and became rich | He wrote the Nicene Creed and was made a bishop | He led the Second Vatican Council and then retired
+What did Nostra Aetate say about other religions? | The Church respects what is true and holy in them | Catholics must not speak to people who follow them | All religions teach exactly the same beliefs | Other religions must be made illegal
+Why does Catholic social teaching support workers' rights? | Work should respect the dignity of each person | Work is a punishment that people have to accept | Workers should be paid more than their managers | Workers are better people than those without jobs
+## red
+@religious-studies-shared/K2.red 6,10
+@religious-studies-shared/C4.red 1,2,6,8
+Why is evangelisation in Britain a challenge today? | Many people have no religion and see faith as a private matter | It is against the law to speak about Christianity in a public place | Most people already go to Mass, so nobody is left to hear about it | The Church teaches that only monks and nuns may share the faith
+How are justice and charity different in Catholic social teaching? | Charity meets needs now, and justice changes what causes them | Charity is done by priests, and justice is done only by judges | Charity is a duty for Catholics, and justice is a matter of choice | Charity helps poor countries, and justice helps wealthy countries
+How can working with other faiths fit with mission? | Catholics can share their own faith and still respect and learn from others | Catholics must stop believing in Jesus before they can speak to others | Catholics should join in only so that they can criticise other beliefs | Catholics may talk about sport but must never mention religion at all
+What is the best criticism of the idea that charity should stay at home? | Every person is made in God's image, wherever they happen to live | People in other countries always need more help than people in Britain | Giving money to people in Britain is forbidden by Catholic teaching | Charities in Britain have more money than they could ever spend
+## cards
+@religious-studies-shared/K2.cards 5,6
+@religious-studies-shared/C4.cards 2,6
+What are the key ideas of Catholic social teaching? ~~ Human dignity, the common good, solidarity, the option for the poor, peace and care for creation.
+What does Evangelii Gaudium teach? ~~ Pope Francis says that every Catholic is a missionary disciple. The Church should go out to people and care for those living in poverty.
+Benefits and challenges of evangelising in Britain? ~~ Benefits: hope, community and practical help. Challenges: 37% had no religion in the 2021 census, and some people dislike being told what to believe.
+## w-green
+@religious-studies-shared/K2.w-green 4
+@religious-studies-shared/C4.w-green 2,3
+O | principles of Catholic social teaching | human dignity; the common good; solidarity; the option for people living in poverty; care for creation
+## w-amber
+@religious-studies-shared/K2.w-amber 4
+@religious-studies-shared/C4.w-amber 3,4
+X | ways in which Catholic social teaching influences Catholics | they give time and money to charities such as CAFOD; they buy fairly traded goods; they speak out against unfair laws; they welcome refugees
+## w-red
+@religious-studies-shared/C4.w-red 1,2
+## practice
+@religious-studies-shared/K2.practice 8,10,16
+@religious-studies-shared/C4.practice 5,7,9,12,13,15,18
+D | evangelisation | sharing the Gospel and the life of Jesus with others
+D | solidarity | standing together with others, especially those in need
+O | ways in which the SVP helps people | visits people who are lonely; gives food and furniture; visits people in hospital or prison; runs shops and support centres; helps people with debts
+O | challenges of evangelising in Britain today | fewer people call themselves Christian; many people see religion as private; some people distrust the Church; people are busy on Sundays; other faiths and beliefs are followed too
+X | ways in which Catholics work with people of other faiths in Britain | they meet to talk and learn about each other; they run food banks together; they speak out against hatred; Catholic schools teach about other religions
+X | ways in which Catholics work for peace and reconciliation | they pray for peace at Mass; Pax Christi campaigns against war; they bring divided groups together; they forgive others, as Jesus taught
+X | ways in which Pope Francis's Evangelii Gaudium influences Catholics | they see themselves as missionary disciples; they share their faith with joy; they put people living in poverty first; they question an economy that leaves people out
+T | Catholic teachings about helping people living in poverty | Matthew 25 says that helping people in need is helping Jesus; Evangelii Gaudium says that God has a special place in his heart for people living in poverty; the Magnificat says that God fills the hungry; everyone has dignity, because all are made in God's image
+T | Catholic teachings about human dignity and equality | Genesis 1:27 says that all people are made in God's image; Gaudium et Spes 29 says that all people have the same basic equality; Paul says in Galatians 3:28 that all are one in Christ; discrimination goes against God's plan
+V | Catholics should help people without trying to share their faith. | for: help should be given freely, with nothing asked in return; for: people may feel under pressure; against: Jesus told his followers to make disciples; against: Catholics want to share what gives them hope; conclusion: help must never depend on belief, but Catholics can be open about why they help

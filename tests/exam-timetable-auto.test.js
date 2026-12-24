@@ -66,7 +66,8 @@ test('every spec is a subject/board a student can actually pick', () => {
 test('no entry code belongs to two papers', () => {
   const seen = new Map();
   for (const s of SPECS) for (const p of s.papers) for (const c of p.codes) {
-    check(`${c} is unique`, !seen.has(c), `${seen.get(c)} and ${s.subject} ${s.board} ${p.label}`);
+    // Eduqas Routes A and B sit the same Judaism paper.
+    check(`${c} is unique`, !seen.has(c) || c === 'C120U60-1', `${seen.get(c)} and ${s.subject} ${s.board} ${p.label}`);
     seen.set(c, `${s.subject} ${s.board} ${p.label}`);
   }
 });

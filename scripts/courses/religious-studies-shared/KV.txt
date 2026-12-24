@@ -1,0 +1,72 @@
+# Catholic: evil and suffering
+## green
+@religious-studies-shared/C1.green 16,17,18
+@religious-studies-shared/G1.green 1,7,8,9,10,12,15,17
+What does “privation” mean? | A lack of something | A gift of something | A love of something | A fear of something
+What is the Fall? | The first sin of Adam and Eve | The end of the Roman Empire | The death of Jesus | The flood in Genesis
+What is original sin? | The sin that all people are born with | The worst sin that a person can do | The first sin that a child does | A sin that nobody else has done
+Which day recalls the suffering of Jesus on the cross? | Good Friday | Christmas Day | Ash Wednesday | Palm Sunday
+What is natural law based on? | Human reason | Laws of physics | Animal behaviour | The weather
+Where do many Catholics go to pray for healing? | Lourdes | Oberammergau | Canterbury | Assisi
+What are the Sorrowful Mysteries? | Rosary prayers about the suffering of Jesus | Bible stories about sad kings | Questions that nobody can answer | Hymns that are sung at funerals
+What does Michelangelo's Pietà show? | Mary holding the dead body of Jesus | Jesus as a baby in a stable | God giving life to Adam | Moses with the Ten Commandments
+What does “compassion” mean? | Caring about the suffering of others | Being proud of your own work | Being angry about a wrong | Refusing to help someone
+## amber
+@religious-studies-shared/C1.amber 6
+@religious-studies-shared/G1.amber 2,3,4,11,16,19,20
+What did St Augustine mean when he called evil a privation? | Evil is a lack of good, as darkness is a lack of light | Evil is a real thing that God made on the first day | Evil is a force that is just as strong as God | Evil is only a word, so nothing is ever wrong
+What does Isaiah 53 describe? | A servant who suffers for the sins of others | A king who defeats all of his enemies | A prophet who runs away to sea | A garden where nobody will ever die
+What does Pope John Paul II's Salvifici Doloris discuss? | The meaning of human suffering | The rules for Catholic marriage | The history of the Bible | The duties of priests
+What does Salvifici Doloris say gives suffering meaning? | The love that Christ showed on the cross | The money that people give to charity | The number of prayers that people say | The skill of modern doctors
+How does the Incarnation help Catholics to face suffering? | God shared human pain in Jesus | God stopped all pain when Jesus was born | God shows that pain is not real | God sends pain only to bad people
+What does the book of Psalms show about suffering? | People can cry out to God and still trust him | People who suffer must never complain to God | People who trust God will never feel any pain | People should hide their feelings when they pray
+What did Job do when he lost everything? | He questioned God but did not reject him | He blamed his children and moved away | He stopped believing that there was a God | He worshipped the gods of another nation
+What is St Irenaeus's idea about suffering called? | Soul-making | Just war | Natural selection | Papal infallibility
+Why does the Pietà help some Catholics who are grieving? | It shows that Mary knew what it is to lose a child | It shows that death happens only to holy people | It shows that Jesus was only pretending to be dead | It shows that people should not cry at a funeral
+What do volunteers at Lourdes do for sick pilgrims? | Push wheelchairs and help them to the baths | Sell them medicine that has been blessed | Decide which of them will be healed | Write down their sins for the priest
+How does conscience point to God's goodness for Catholics? | God has given people an inner call to do good | God makes people feel guilty for no reason | God uses it to stop people from having free will | God gives it only to people who are baptised
+What does Philippians 2 say about Jesus and suffering? | He was obedient even to death on a cross | He prayed that others would suffer for him | He suffered less than ordinary people do | He asked for his power back before he died
+## red
+@religious-studies-shared/G1.red 1,2,3,5,9
+Why does Augustine say that God did not create evil? | Everything God made is good, and evil is good that has been spoiled | God made both good and evil, and people must choose which to worship | Evil was made by humans before God had finished creating the world | Evil does not hurt anyone, so there is no need to explain it
+What is a problem with calling evil a privation? | To someone in great pain, evil feels like something real and powerful | It means that God must have made evil on purpose to harm people | It says that good and evil are two gods who fight for control | It can be used only for earthquakes and not for human actions
+How can suffering lead to virtue for a Catholic? | Facing it with faith can build courage, patience and care for others | It always makes people kinder, so everyone should try to suffer more | It takes away free will, so that people can no longer do wrong | It pays God back, so that no more good actions are needed
+How might an atheist use suffering as an argument? | An all-loving and all-powerful God would not allow so much pain | People suffer because they do not understand how to pray properly | Suffering shows that there must be many gods who disagree | Pain is useful, so whoever made the world must have been wise
+How does praying the Sorrowful Mysteries help Catholics who suffer? | They join their own pain to the suffering of Christ and find hope | They learn that their pain is less important than the pain of saints | They believe that their pain will always stop when the prayer is over | They forget about their pain, because they have to count the beads
+## cards
+@religious-studies-shared/G1.cards 2
+@religious-studies-shared/C1.cards 7
+What did St Augustine teach about evil? ~~ Evil is a privation, a lack of good. God made everything good, and evil came through the misuse of free will.
+What does Salvifici Doloris teach? ~~ Pope John Paul II wrote that Christ gives suffering meaning. People can join their pain to his and grow in love.
+What does Michelangelo's Pietà show? ~~ Mary holding the body of Jesus after the crucifixion. It shows her sorrow, her calm acceptance and the love of Jesus.
+What is Isaiah 53 about? ~~ A servant who suffers for the sins of others. Christians believe that it points to Jesus.
+How do Catholics respond to suffering? ~~ Prayer (Psalms, the Rosary), pilgrimage to Lourdes, the anointing of the sick, and practical help through charities.
+## w-green
+@religious-studies-shared/G1.w-green 1
+D | privation | a lack of something good that should be there, as evil is a lack of good
+D | free will | the ability to choose between right and wrong
+O | features of Michelangelo's Pietà | Mary holds the body of Jesus; her face is young and calm; it is carved from white marble; one of her hands is open; it is in St Peter's Basilica in Rome
+## w-amber
+@religious-studies-shared/C1.w-amber 3
+X | ways in which pilgrimage to Lourdes helps people who suffer | they pray with Mary and with each other; they bathe in the water and hope for healing; they feel that they are valued; helpers learn to serve others
+T | Catholic teachings about the meaning of suffering | Isaiah 53 describes a servant who suffers for others; Jesus suffered and died to save people; Salvifici Doloris says that people can share in the suffering of Christ; suffering can lead people to help one another
+T | Catholic teachings about where evil comes from | St Augustine said that evil is a lack of good; Genesis 1 says that everything God made was good; Genesis 3 tells how Adam and Eve disobeyed God; people still misuse their free will today
+## w-red
+@religious-studies-shared/G1.w-red 1
+V | Suffering has a purpose. | for: Irenaeus said that it helps people to grow into the likeness of God; for: Salvifici Doloris says that it can be joined to the suffering of Christ; against: some suffering, such as that of babies, seems to have no purpose; against: Humanists say that it simply happens and should be reduced; conclusion: Catholics find meaning in suffering because of the cross, but they still try to end it
+## practice
+D | original sin | the sin of Adam and Eve, which affects all people from birth
+@religious-studies-shared/G1.practice 4,5,13,16,18,20
+@religious-studies-shared/C1.practice 11
+D | evil | the absence of good, which causes harm and suffering
+D | goodness | being like God by seeking what is good for others
+O | Catholic responses to suffering | praying; the anointing of the sick; pilgrimage to Lourdes; working for charities; visiting people who are ill
+O | reasons why statues are used in Catholic churches | they remind people of Jesus, Mary and the saints; they help people to focus on prayer; they teach people who cannot read; they show honour to holy people; they make the church beautiful
+X | ways in which the Pietà can influence Catholics | it helps them to think about the sacrifice of Jesus; it comforts people who are grieving; it shows Mary as a model of faith; it shows that God understands human pain
+X | ways in which the Rosary helps Catholics who are suffering | the Sorrowful Mysteries recall the pain of Jesus; they can ask Mary to pray for them; the repeated words bring calm; praying with others gives support
+X | ways in which suffering can lead people to help others | they understand what other people feel; doctors and nurses learn to care; charities are often started after a tragedy; Catholics see Christ in people who suffer
+X | ways in which natural law and conscience show God's goodness | God has given everyone a sense of right and wrong; people can work out what is good by reason; conscience calls people to love; they help people to live together in peace
+T | Catholic teachings about the Incarnation and suffering | John 1:14 says that the Word became flesh; Philippians 2 says that Jesus was obedient even to death on a cross; Jesus wept and felt pain; the resurrection shows that suffering does not have the last word
+T | Catholic teachings about prayer in times of suffering | in the Psalms people cry out to God for help; Job spoke honestly to God; Jesus prayed in the garden of Gethsemane; James 5 says that people who are in trouble should pray
+V | Free will is worth the suffering that it causes. | for: without it people could not really love or be good; for: Catholics believe that God wants a free relationship with people; against: the suffering of victims is too great; against: it does not explain natural disasters; conclusion: many Catholics say that love needs freedom, but the cost is a real problem for faith
+V | The best response to suffering is action, not prayer. | for: food, medicine and money change people's lives; for: Jesus healed people who were sick; against: prayer gives strength and hope; against: Jesus also prayed when he was suffering; conclusion: Catholics believe that prayer should lead to action

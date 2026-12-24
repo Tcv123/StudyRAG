@@ -1,0 +1,611 @@
+deck: Religious Studies|Eduqas Catholic|gcse
+# Eduqas Catholic GCSE Religious Studies (C120 Route B).
+# Made by scripts/build-course.js from scripts/courses/religious-studies-eduqas-catholic-gcse/.
+
+## 1.1
+What does Gaudium et Spes teach? ~~ Every human being has dignity, and people should respect others as “another self”.
+What is imago dei? ~~ Latin for “image of God”: humans are made like God, so every life is sacred (Genesis 1:26–27).
+Give a quotation about creation. ~~ “In the beginning God created the heavens and the earth” (Genesis 1:1).
+What does Michelangelo's Creation of Adam show? ~~ God giving life to Adam. Their similar poses show that humans are made in God's image, and the gap between the fingers shows that God gives life.
+Genesis 1 or Genesis 2? ~~ Genesis 1: six days, an all-powerful God, humans made last in his image. Genesis 2: God forms Adam from dust and breathes life into him.
+Stewardship or dominion? ~~ Dominion is power over the Earth. Stewardship is a duty to care for it. Catholics say that dominion must be used as stewards.
+What does the Church teach about science and creation? ~~ Faith and science do not conflict (Gaudium et Spes 36). God can work through the Big Bang and evolution.
+What does “created in the image of God” mean? ~~ Humans share in God's qualities.
+What is stewardship? ~~ Caring for the world for God.
+What does “omnipotent” mean? ~~ All-powerful.
+Which book of the Bible tells the creation story? ~~ Genesis.
+How many days does creation take in Genesis 1, before God rests? ~~ Six.
+Who are the first man and woman in Genesis? ~~ Adam and Eve.
+What does “transcendent” mean when it describes God? ~~ Beyond and outside the world.
+What does “creation ex nihilo” mean? ~~ Creation out of nothing.
+Who painted the Creation of Adam? ~~ Michelangelo.
+Where is the Creation of Adam? ~~ The Sistine Chapel.
+What does “dominion” mean in Genesis 1? ~~ Power over the Earth.
+What does “sanctity of life” mean? ~~ Life is holy and belongs to God.
+What did God do on the seventh day? ~~ He rested.
+What was Adam made from in Genesis 2? ~~ Dust from the ground.
+What does the word “Genesis” mean? ~~ Beginning.
+What is evolution? ~~ Slow change in living things over time.
+Who wrote about evolution by natural selection? ~~ Charles Darwin.
+Which charity runs climate campaigns for Catholics in England and Wales? ~~ CAFOD.
+What does God say about his creation in Genesis 1? ~~ It is good.
+What does it mean to say that God is eternal? ~~ He has no beginning or end.
+What does Gaudium et Spes say about human life? ~~ Every person has dignity and must be respected.
+What does Genesis 2 say God breathed into Adam? ~~ The breath of life.
+What does Catholic teaching say about the Big Bang? ~~ It can be accepted, because God is behind it.
+
+## 1.2
+What does the Big Bang theory say? ~~ About 13.8 billion years ago the universe began from a tiny, hot, dense point. It has been growing ever since.
+What does the theory of evolution say? ~~ Living things change over millions of years. Those that suit their surroundings survive (natural selection). Linked with Charles Darwin.
+Dominion or stewardship? ~~ Dominion: power over nature (Genesis 1:28). Stewardship: a duty to look after it for God (Genesis 2:15).
+Give a quotation about caring for the world. ~~ “The earth is the Lord's, and everything in it” (Psalm 24:1).
+Give two views on eating meat. ~~ Many Christians: allowed (Genesis 9:3). Many Hindus and Buddhists: avoid it because of ahimsa and the first precept.
+Give two views on animal testing. ~~ Many religious people accept it for medicine if suffering is kept low. Others say that it is cruel and never right.
+What was the Assisi Declaration (1986)? ~~ Leaders of world religions said that people of faith should care for nature.
+What is the Big Bang theory? ~~ The universe began from a tiny, hot point and has been growing ever since.
+Who is linked with the theory of evolution? ~~ Charles Darwin.
+What is evolution? ~~ Living things changing slowly over a very long time.
+What is stewardship? ~~ Looking after the world for God.
+What does “dominion” mean? ~~ Power and authority over something.
+What does “sustainable” mean? ~~ Can go on without harming the future.
+What is pollution? ~~ Making the air, land or water dirty.
+What are natural resources? ~~ Things found in nature that people use.
+What is deforestation? ~~ Cutting down large areas of trees.
+What is climate change? ~~ The world's weather and temperature changing over time.
+What is a vegetarian? ~~ A person who does not eat meat.
+What is a vegan? ~~ A person who uses no animal products.
+What does “awe” mean? ~~ A feeling of wonder and respect.
+What is animal testing? ~~ Using animals to test medicines or products.
+What does extinction mean? ~~ A kind of living thing has died out.
+Which book of the Bible tells the story of creation? ~~ Genesis.
+What is a creationist? ~~ A person who believes that God made the world as Genesis says.
+What is a khalifah in Islam? ~~ A steward of God's Earth.
+What does “survival of the fittest” mean? ~~ Animals that suit their surroundings live and have young.
+How do many Christians combine Genesis with science? ~~ God used the Big Bang and evolution to make the world.
+What does Genesis 1:28 tell humans to do? ~~ Fill the Earth and rule over the animals.
+What does Genesis 2:15 say about Adam's work in the garden? ~~ He was to work it and take care of it.
+What does Psalm 24 say? ~~ The Earth is the Lord's, and everything in it.
+
+## 1.3
+What does the Catholic Bible contain? ~~ 73 books: 46 in the Old Testament and 27 in the New Testament. Protestant Bibles have 66.
+How is the Bible inspired? ~~ The Holy Spirit guided human writers, so God is its author (2 Timothy 3:16; Catechism 105–108).
+What are Scripture, Tradition and the Magisterium? ~~ Scripture is the written word of God. Tradition is teaching passed on from the apostles. The Magisterium explains both.
+How do different Christians read the Bible? ~~ Fundamentalists: word for word. Liberals: as human writing about God. Catholics: God's word, understood through its literary form and Church teaching.
+What is natural law? ~~ Moral rules that everyone can know by reason. The first rule is to do good and avoid evil (Aquinas).
+What does the Sermon on the Mount teach? ~~ The Beatitudes, love of enemies, forgiveness, and Jesus fulfilling the Law (Matthew 5–7).
+What helps a Catholic to make a moral decision? ~~ The example of Jesus, the Bible, the Magisterium, natural law, virtue and conscience.
+What is conscience? ~~ An inner sense of right and wrong.
+How many main parts does the Bible have? ~~ Two.
+What is the Old Testament about? ~~ God and the people of Israel.
+What is the New Testament about? ~~ Jesus and the early Church.
+How many Gospels are in the Bible? ~~ Four.
+What kind of book is Psalms? ~~ Songs and prayers.
+What is an epistle? ~~ A letter.
+Who wrote many of the New Testament letters? ~~ St Paul.
+What is revelation? ~~ God making himself known.
+What does “inspired” mean when it describes the Bible? ~~ Guided by the Holy Spirit.
+What is the canon of the Bible? ~~ The list of books that belong in it.
+What is Tradition in the Catholic Church? ~~ Teaching passed on from the apostles.
+What is a virtue? ~~ A good habit.
+Which sermon contains the Beatitudes? ~~ The Sermon on the Mount.
+What does “love your neighbour” mean? ~~ Care for other people.
+What are the Ten Commandments? ~~ Rules that God gave to Moses.
+What does a literal reading of the Bible do? ~~ Takes the words as exact fact.
+What is the greatest commandment that Jesus gave? ~~ Love God and love your neighbour.
+What does 2 Timothy 3:16 say about Scripture? ~~ It is God-breathed and useful for teaching.
+How many books are in the Catholic Bible? ~~ 73.
+Why do Protestant Bibles have fewer books? ~~ They leave out some Old Testament books.
+Which council confirmed the Catholic list of books in 1546? ~~ Trent.
+What are the deuterocanonical books? ~~ Old Testament books that Protestants do not count as Scripture.
+
+## 1.4
+What are the symbols of the four evangelists? ~~ Matthew: a winged man. Mark: a lion. Luke: an ox. John: an eagle.
+What do common Christian symbols mean? ~~ Dove: the Holy Spirit. Lamb: Jesus the sacrifice. Fish: Jesus Christ, Son of God, Saviour. Chi-Rho: Christ. Alpha and Omega: beginning and end.
+What does the San Clemente mosaic show? ~~ The cross as a tree of life. Vines, doves, deer and lambs show that the death of Christ, the New Adam, brings life to the world.
+What does Michelangelo's Pietà show? ~~ Mary holding the dead Jesus. She looks young and calm, which shows purity and trust in God.
+Why do Catholics use statues when others do not? ~~ Catholics honour the person shown, not the object. Some Protestants fear that statues can become idols.
+Mystery play or passion play? ~~ Mystery play: tells Bible stories, as in York. Passion play: shows the last days of Jesus, as in Oberammergau.
+What does the Church say about sacred art? ~~ It should lead people to pray and to love God (Catechism 2501–2503).
+What is an icon? ~~ A holy picture used in prayer.
+What is a fresco? ~~ A painting on wet plaster.
+What is a mosaic? ~~ A picture made of small coloured pieces.
+What does the dove stand for in Christian art? ~~ The Holy Spirit.
+What does the lamb stand for in Christian art? ~~ Jesus, who was sacrificed.
+What is the most common Christian symbol? ~~ The cross.
+What does the fish symbol show? ~~ Faith in Jesus Christ.
+Which animal is the symbol of St John? ~~ An eagle.
+Which animal is the symbol of St Mark? ~~ A lion.
+Which animal is the symbol of St Luke? ~~ An ox.
+What is the symbol of St Matthew? ~~ A winged man.
+Who carved the Pietà? ~~ Michelangelo.
+Where is Michelangelo's Pietà today? ~~ St Peter's Basilica.
+What is a passion play? ~~ A play about the suffering and death of Jesus.
+What is a mystery play? ~~ A play that tells Bible stories.
+Where is a famous passion play held every ten years? ~~ Oberammergau.
+Which saint is often shown holding keys? ~~ St Peter.
+What do Alpha and Omega show about God? ~~ He has no beginning and no end.
+What is a statue? ~~ A figure that is carved or moulded.
+What is an idol? ~~ A false god that people worship.
+Why did early Christians use secret symbols? ~~ They were in danger of being persecuted.
+Which two letters make up the Chi-Rho? ~~ The first two letters of Christ in Greek.
+What stands at the centre of the apse mosaic in San Clemente, Rome? ~~ The cross as a tree of life.
+
+## 1.5
+What does CAFOD do? ~~ It is the Catholic charity for England and Wales that gives emergency aid, runs long-term projects and campaigns for justice.
+What does the SVP do? ~~ The St Vincent de Paul Society visits lonely, sick and poor people in local parishes.
+What is the Great Commission? ~~ Jesus told his disciples: “Go and make disciples of all nations” (Matthew 28:19).
+How do Christians respond to persecution? ~~ Prayer, letters, money and groups such as Open Doors and Release International.
+What are the key ideas of Catholic social teaching? ~~ Human dignity, the common good, solidarity, the option for the poor, peace and care for creation.
+What does Evangelii Gaudium teach? ~~ Pope Francis says that every Catholic is a missionary disciple. The Church should go out to people and care for those living in poverty.
+Benefits and challenges of evangelising in Britain? ~~ Benefits: hope, community and practical help. Challenges: 37% had no religion in the 2021 census, and some people dislike being told what to believe.
+Which charity helps poor countries for Catholics in England and Wales? ~~ CAFOD.
+What does a food bank do? ~~ Gives food to people in need.
+What is mission? ~~ Spreading the Christian faith.
+What is evangelism? ~~ Telling others about Jesus.
+What is a convert? ~~ A person who changes to a new faith.
+What is reconciliation? ~~ Making peace after a quarrel.
+What is emergency aid? ~~ Quick help after a disaster.
+What is long-term aid? ~~ Help that lets people support themselves.
+What does “agape” mean? ~~ Selfless Christian love.
+What is Catholic social teaching? ~~ Church teaching about how to live in society.
+What does “the common good” mean? ~~ What is good for everyone.
+What does “solidarity” mean? ~~ Standing together with others.
+What does “evangelisation” mean? ~~ Sharing the Gospel.
+What does “gospel” mean? ~~ Good news.
+What does CAFOD stand for? ~~ Catholic Agency for Overseas Development.
+What is justice? ~~ Fairness, giving people what they are due.
+Which parable is about people who helped those who were hungry or in prison? ~~ The Sheep and the Goats.
+What is interfaith dialogue? ~~ People of different religions talking together.
+What does Catholic social teaching call for? ~~ Justice, peace and care for the poor.
+What does “the option for the poor” mean? ~~ Putting the needs of the poor first.
+How might Catholics take part in evangelisation in Britain? ~~ By sharing their faith through words and good works.
+What does Missio do? ~~ Supports the Catholic Church's mission overseas.
+What did Jesus say about helping others in Matthew 25? ~~ Helping people in need is like helping him.
+
+## 2.1
+What did Augustine and Irenaeus teach? ~~ Augustine: evil is a lack of good, caused by misuse of free will. Irenaeus: evil helps people to grow towards God.
+Moral evil or natural suffering? ~~ Moral evil is caused by humans (murder). Natural suffering is not (earthquakes, disease).
+What did St Augustine teach about evil? ~~ Evil is a privation, a lack of good. God made everything good, and evil came through the misuse of free will.
+What does Salvifici Doloris teach? ~~ Pope John Paul II wrote that Christ gives suffering meaning. People can join their pain to his and grow in love.
+What does Michelangelo's Pietà show? ~~ Mary holding the body of Jesus after the crucifixion. It shows her sorrow, her calm acceptance and the love of Jesus.
+What is Isaiah 53 about? ~~ A servant who suffers for the sins of others. Christians believe that it points to Jesus.
+How do Catholics respond to suffering? ~~ Prayer (Psalms, the Rosary), pilgrimage to Lourdes, the anointing of the sick, and practical help through charities.
+What is evil? ~~ Something very wrong or harmful.
+What is an earthquake an example of? ~~ Natural suffering.
+What is murder an example of? ~~ Moral evil.
+What does “good” mean in ethics? ~~ What is morally right and helps others.
+What is free will? ~~ The ability to make our own choices.
+What is suffering? ~~ Pain or distress.
+What is sin? ~~ Going against God's will.
+Who disobeyed God in the Garden of Eden? ~~ Adam and Eve.
+What is conscience? ~~ An inner feeling of right and wrong.
+What is a virtue? ~~ A good quality, such as honesty.
+What does the story of Job deal with? ~~ Why good people suffer.
+What does “privation” mean? ~~ A lack of something.
+What is the Fall? ~~ The first sin of Adam and Eve.
+What is original sin? ~~ The sin that all people are born with.
+Which day recalls the suffering of Jesus on the cross? ~~ Good Friday.
+What is natural law based on? ~~ Human reason.
+Where do many Catholics go to pray for healing? ~~ Lourdes.
+What are the Sorrowful Mysteries? ~~ Rosary prayers about the suffering of Jesus.
+What does “compassion” mean? ~~ Caring about the suffering of others.
+What is the problem of evil? ~~ How a loving, powerful God can allow suffering.
+What did St Augustine say about evil? ~~ It is a lack of good and came from the misuse of free will.
+What did St Irenaeus say about evil? ~~ It helps people to grow and become more like God.
+What does the Fall mean? ~~ Adam and Eve disobeyed God, and sin came into the world.
+
+## 2.2
+What is the Trinity? ~~ The belief that there is one God in three Persons: the Father, the Son (Jesus) and the Holy Spirit.
+Where is the Trinity shown in the Gospels? ~~ At the baptism of Jesus (Matthew 3:16–17): the Son is in the water, the Spirit comes like a dove and the Father speaks.
+What did the first councils decide? ~~ Nicaea (325): the Son is of one being with the Father. Constantinople (381): the Holy Spirit is God too.
+How did St Augustine explain the Trinity? ~~ As love: the Father is the lover, the Son is the beloved and the Spirit is the love between them.
+What does “consubstantial” mean? ~~ Of the same being. The Creed uses it to say that the Son is God, just as the Father is.
+How does the Trinity influence Catholic life? ~~ Baptism, the sign of the cross and Mass are all in the name of the Trinity. Catholics try to live in love, because God is love.
+What does Deus Caritas Est 19 say? ~~ When people see true charity, they see the Trinity, because God is love.
+How many Persons are there in the Trinity? ~~ Three.
+What does “omnibenevolent” mean? ~~ All-loving.
+How many Gods do Christians believe in? ~~ One.
+Who are the three Persons of the Trinity? ~~ Father, Son and Holy Spirit.
+What does “monotheism” mean? ~~ Belief in one God.
+What is a creed? ~~ A statement of belief.
+When do Catholics say the Nicene Creed? ~~ At Sunday Mass.
+What is the first Person of the Trinity called? ~~ The Father.
+What is the second Person of the Trinity called? ~~ The Son.
+What is the third Person of the Trinity called? ~~ The Holy Spirit.
+Which sign do Catholics make in the name of the Trinity? ~~ The sign of the cross.
+What does the Holy Spirit look like at the baptism of Jesus? ~~ A dove.
+Who baptised Jesus? ~~ John the Baptist.
+What did the voice from heaven call Jesus? ~~ My beloved Son.
+What did the disciples receive at Pentecost? ~~ The Holy Spirit.
+What does “oneness of God” mean? ~~ There is only one God.
+What is the Gloria? ~~ A hymn of praise sung at Mass.
+Which council agreed the first version of the Nicene Creed? ~~ Nicaea, in 325.
+How did St Augustine describe the Trinity? ~~ It is like lover, beloved and the love between them.
+Which statement best describes the Trinity? ~~ Each Person is fully God, but there is only one God.
+What does the Nicene Creed do? ~~ It sets out what Christians believe about God.
+Where do all three Persons of the Trinity appear together? ~~ At the baptism of Jesus.
+What does Deuteronomy 6:4 teach? ~~ The Lord is one.
+
+## 2.3
+What is the incarnation? ~~ God the Son became human in Jesus. “The Word became flesh” (John 1:14).
+What happens in Luke 1:26–38? ~~ The Annunciation: the angel Gabriel tells Mary that she will have a son by the Holy Spirit. She accepts.
+How do Catholics describe Jesus? ~~ Fully God and fully human: one Person with two natures.
+What do the ichthus, Chi-Rho, and Alpha and Omega mean? ~~ Ichthus: Jesus Christ, Son of God, Saviour. Chi-Rho: the first two letters of Christ. Alpha and Omega: Jesus is the beginning and the end.
+What is kenosis? ~~ Jesus emptied himself of glory and became like a servant, obedient even to death on a cross (Philippians 2:5–11).
+What is the sacramental nature of reality? ~~ The belief that God can be met through the created world, so physical things can show his grace.
+What did St Irenaeus teach about human life? ~~ “The glory of God is a human being fully alive”: Jesus shows people how to live fully.
+Who is the mother of Jesus? ~~ Mary.
+What does “incarnate” mean? ~~ Made flesh.
+What did the angel Gabriel tell Mary? ~~ She would have a son, Jesus.
+What does “In the beginning was the Word” refer to? ~~ Jesus.
+Who told Mary that she would have a son? ~~ The angel Gabriel.
+What does “Christ” or “Messiah” mean? ~~ The anointed one.
+What title shows that Jesus is divine? ~~ Son of God.
+What does the title “Son of Man” show about Jesus? ~~ He is human and will come to judge.
+What does the name Emmanuel mean? ~~ God with us.
+Who was told about the birth of Jesus in a dream? ~~ Joseph.
+What are the Beatitudes? ~~ Teachings of Jesus about who is blessed.
+What is a sacrament? ~~ A visible sign of God's grace.
+What does the fish symbol (ichthus) stand for? ~~ Jesus Christ, Son of God, Saviour.
+Which two Greek letters stand for the beginning and the end? ~~ Alpha and Omega.
+What do the letters Chi and Rho stand for? ~~ Christ.
+What does “Son of God” mean for Catholics? ~~ Jesus is divine.
+What is a parable? ~~ A story with a religious meaning.
+Which season prepares Catholics for the birth of Jesus? ~~ Advent.
+What does “divine” mean? ~~ Being God.
+What does John 1:14 say about the Word? ~~ “The Word became flesh”.
+How is Jesus both human and divine in Christian belief? ~~ He is fully God and fully man.
+Which event shows that Jesus was human? ~~ He wept when his friend died.
+Which event shows that Jesus was divine? ~~ He raised Lazarus from the dead.
+
+## 3.1
+Sanctity of life or quality of life? ~~ Sanctity: life is holy because it comes from God. Quality: how good or bearable a life is.
+What does UK law say about abortion? ~~ In England, Wales and Scotland it is allowed up to 24 weeks if two doctors agree. There is no limit in serious cases.
+Give two Christian views on abortion. ~~ Catholic: always wrong, as life begins at conception. Church of England: wrong in general, but it can be the lesser evil.
+Give Muslim and Jewish views on abortion. ~~ Muslims: usually wrong, above all after 120 days, but allowed to save the mother. Jews: allowed if the mother's life is at risk.
+Give two views on euthanasia. ~~ Most Christians and Muslims: wrong, because only God decides when life ends. Humanists: people should be free to choose.
+Give a quotation about the value of life. ~~ “Before I formed you in the womb I knew you” (Jeremiah 1:5), or “God created mankind in his own image” (Genesis 1:27).
+What do people believe happens after death? ~~ Christians and Muslims: judgement, then heaven or hell. Hindus: rebirth. Humanists: death is the end.
+What is abortion? ~~ Ending a pregnancy so that no baby is born.
+What is euthanasia? ~~ Ending a life to stop suffering.
+What does “sanctity of life” mean? ~~ Life is holy because it is given by God.
+What does “quality of life” mean? ~~ How good or comfortable a life is.
+What is a hospice? ~~ A place that cares for people who are dying.
+What is assisted suicide? ~~ Helping someone to end their own life.
+How many doctors must agree to an abortion under the 1967 Act? ~~ Two.
+What does “pro-life” mean? ~~ Against abortion.
+What does “pro-choice” mean? ~~ A woman should be able to decide about abortion.
+What is a foetus? ~~ An unborn baby.
+What is resurrection? ~~ Being raised to life after death.
+What is reincarnation? ~~ The soul being born again in a new body.
+Which religion teaches that the soul is reborn many times? ~~ Hinduism.
+What does palliative care do? ~~ Reduces pain and gives comfort.
+What is an atheist? ~~ A person who does not believe in God.
+What do most humanists believe about death? ~~ It is the end of a person's life.
+Which commandment do many people use against abortion and euthanasia? ~~ You shall not murder.
+What is a funeral? ~~ A ceremony to say goodbye to someone who has died.
+What does the Catholic Church teach about abortion? ~~ It is wrong, because life begins at conception.
+What does the Church of England teach about abortion? ~~ It is a great evil, but it may be the lesser evil in some cases.
+What do many Muslims believe about when the soul enters the body? ~~ At 120 days.
+When do most Muslims accept abortion? ~~ When the mother's life is in danger.
+What does Judaism teach about abortion when the mother's life is in danger? ~~ It is allowed, because her life comes first.
+
+## 3.2
+What is purgatory? ~~ A state in which people who die in God's grace are made clean before they enter heaven.
+Particular or final judgement? ~~ Particular: each person at death. Final: everyone, when Christ comes again.
+Give a quotation about life after death. ~~ “I am the resurrection and the life” (John 11:25).
+What are the four last things? ~~ Death, judgement, heaven and hell.
+What does Lazarus and the Rich Man teach? ~~ A rich man ignored a beggar and suffered after death (Luke 16:19–31). How people treat others now matters for ever.
+What happens at a Catholic funeral? ~~ Vigil the night before, Requiem Mass, then the committal. Holy water, a white pall and the Paschal candle recall baptism and resurrection.
+What does the Church teach about caring for the dying? ~~ Euthanasia is wrong (Evangelium Vitae 65). Catholics support hospices and palliative care.
+What are the last things in Catholic belief? ~~ Death, judgement, heaven and hell.
+What is the resurrection of the dead? ~~ Being raised to life after death.
+What is heaven for Christians? ~~ Being with God for ever.
+What is hell for many Christians today? ~~ Being separated from God.
+What is the Day of Judgement? ~~ When God judges all people.
+What is a funeral Mass called? ~~ A Requiem Mass.
+What is the soul? ~~ The spiritual part of a person.
+What is eternal life? ~~ Life with God that never ends.
+What is euthanasia? ~~ Ending a life to stop suffering.
+What does a hospice do? ~~ Cares for people who are dying.
+What is palliative care? ~~ Care that eases pain when a cure is not possible.
+Which candle stands by the coffin at a Catholic funeral? ~~ The Paschal candle.
+What is a eulogy? ~~ A speech about the person who has died.
+Who painted The Last Judgement in the Sistine Chapel? ~~ Michelangelo.
+When do Catholics pray specially for all the dead? ~~ All Souls' Day.
+What are the “last rites”? ~~ Sacraments for a person who is dying.
+What is a tombstone? ~~ A stone that marks a grave.
+What is the resurrection of the body? ~~ The belief that people will be raised with new bodies.
+What is assisted suicide? ~~ Helping someone to end their own life.
+What do Catholics believe happens at the particular judgement? ~~ Each person is judged by God at death.
+What is the final judgement? ~~ When Christ returns and judges everyone.
+What does Jesus say in John 11:25? ~~ “I am the resurrection and the life”.
+What separates people in the parable of the Sheep and the Goats? ~~ Whether they helped people in need.
+
+## 3.3
+What is the magisterium? ~~ The teaching authority of the Church: the Pope and the bishops.
+What are the four marks of the Church? ~~ One, holy, catholic (universal) and apostolic (going back to the apostles).
+Name the four key documents of Vatican II. ~~ Dei Verbum (the Bible), Lumen Gentium (the Church), Sacrosanctum Concilium (the liturgy) and Gaudium et Spes (the Church in the modern world).
+Ordinary or extraordinary Magisterium? ~~ Ordinary: everyday teaching of the Pope and bishops. Extraordinary: solemn teaching by a council or by the Pope speaking infallibly.
+What does the Body of Christ mean? ~~ The Church is like one body with many parts. Christ is the head, and every member matters (1 Corinthians 12).
+Why is Mary a model for the Church? ~~ She said yes to God (Luke 1), praised him in the Magnificat and stayed with Jesus at the cross.
+What did Vatican II change? ~~ Mass in people's own languages, a bigger part for lay people, better links with other Christians and other faiths, and more reading of the Bible.
+Who is the leader of the Catholic Church? ~~ The Pope.
+Where does the Pope live? ~~ Vatican City.
+What is a saint? ~~ A holy person who is with God in heaven.
+What is the communion of saints? ~~ The unity of all Christians, living and dead.
+What does “the Church” with a capital C mean? ~~ All Christian people.
+What is a parish? ~~ The area served by a local church.
+What does “ecumenical” mean? ~~ Different Christian churches working together.
+Who chooses a new pope? ~~ The cardinals.
+Who leads a diocese? ~~ A bishop.
+What is a council of the Church? ~~ A meeting of bishops.
+When was the Second Vatican Council? ~~ 1962 to 1965.
+Which pope called the Second Vatican Council? ~~ John XXIII.
+Which disciple is seen as the first pope? ~~ Peter.
+What is a vocation? ~~ A call from God.
+What is the Magnificat? ~~ Mary's song of praise.
+What does “laity” mean? ~~ Church members who are not ordained.
+Who is the head of the Body of Christ? ~~ Jesus.
+What is a nun? ~~ A woman who lives under religious vows.
+What does the Assumption celebrate? ~~ Mary being taken up to heaven.
+Which council in the 1960s changed how Catholics worship? ~~ The Second Vatican Council.
+Why do Catholics ask Mary to pray for them? ~~ She is close to her son in heaven.
+What does “catholic” mean? ~~ Universal, for all people.
+What does “apostolic” mean? ~~ Going back to the apostles of Jesus.
+
+## 3.4
+What is prayer? ~~ Raising the heart and mind to God. It can be formal (set words) or spontaneous (your own words).
+What are the main types of prayer? ~~ Adoration (praise), contrition (sorry), thanksgiving and supplication (asking).
+What are the Stations of the Cross? ~~ Fourteen images or stops that help people to pray about the suffering and death of Jesus.
+Why do pilgrims go to Lourdes? ~~ Bernadette saw visions of Mary there in 1858. People go for healing, prayer and to help the sick.
+What are the four sets of Mysteries of the Rosary? ~~ Joyful, Luminous, Sorrowful and Glorious. Each has five events from the lives of Jesus and Mary.
+Which music is used in Catholic worship? ~~ Plainchant, psalms, traditional hymns, Mass settings (Gloria, Sanctus, Agnus Dei) and modern worship songs.
+Why go on pilgrimage to Jerusalem, Rome, Lourdes or Walsingham? ~~ Jerusalem: Jesus died and rose there. Rome: St Peter and the Pope. Lourdes: healing. Walsingham: Mary's house at Nazareth.
+What is the Rosary? ~~ A prayer using beads, about the lives of Jesus and Mary.
+What is Marian prayer? ~~ Prayer that honours Mary.
+What is popular piety? ~~ Forms of devotion outside the Mass.
+What is worship? ~~ Showing love and respect to God.
+What is liturgical worship? ~~ A service that follows a set pattern.
+What is private worship? ~~ Praying to God alone or with family.
+Which prayer did Jesus teach his disciples? ~~ The Lord's Prayer.
+What is a pilgrimage? ~~ A journey to a holy place.
+Which place in France is visited by sick pilgrims? ~~ Lourdes.
+Who appeared to Bernadette at Lourdes? ~~ Mary.
+What is informal prayer? ~~ Prayer in your own words.
+What is plainchant? ~~ Unaccompanied singing with one tune.
+What is a psalm? ~~ A sacred song from the Old Testament.
+What is a hymn? ~~ A song of praise to God.
+Where in England is the shrine of Our Lady of Walsingham? ~~ Norfolk.
+Which prayer begins “Hail Mary, full of grace”? ~~ The Hail Mary.
+What is spontaneous prayer? ~~ Prayer made up at that moment.
+Which posture shows respect and humility in prayer? ~~ Kneeling.
+Why do Catholics pray the Rosary? ~~ To think about events in the lives of Jesus and Mary.
+Which part of the Lord's Prayer asks for forgiveness? ~~ “Forgive us our trespasses”.
+What is Eucharistic adoration? ~~ Praying before the consecrated bread.
+Why do Catholics go to Lourdes? ~~ To pray with Mary and ask for healing.
+What is non-liturgical worship often like? ~~ It has Bible readings and a sermon but no fixed order.
+
+## 4.1
+What is the difference between a crime and a sin? ~~ A crime breaks the law of the state. A sin breaks the law of God. Some actions, such as murder, are both.
+Name six causes of crime. ~~ Poverty, upbringing, mental illness, addiction, greed and hate. Also opposing an unjust law.
+What does the Bible say about obeying the law? ~~ Romans 13 says to obey those in authority, because God has allowed them to rule.
+Can it be right to break an unjust law? ~~ Some believers say yes, if it goes against love or justice. Rosa Parks and Martin Luther King are examples.
+What is a hate crime? ~~ A crime aimed at someone because of race, religion, sexuality, disability or gender identity.
+What does “hate the sin, love the sinner” mean? ~~ Wrong actions should be condemned, but the person should still be treated with care and helped to change.
+What do Buddhists say causes crime? ~~ The Three Poisons: greed, hatred and ignorance.
+What is a crime? ~~ An action that breaks the law.
+What is the law? ~~ Rules made by the state that everyone must follow.
+What is a sin? ~~ An action that goes against God's will.
+What is theft? ~~ Taking something that belongs to someone else.
+What is murder? ~~ Killing someone on purpose and against the law.
+What is addiction? ~~ Not being able to stop taking or doing something.
+What does “morality” mean? ~~ Ideas about what is right and wrong.
+What is a victim? ~~ A person who is harmed by a crime.
+What is an offender? ~~ A person who has broken the law.
+What is greed? ~~ Wanting more than you need.
+What is mental illness? ~~ A condition that affects how a person thinks and feels.
+What does “upbringing” mean? ~~ The way that a child is raised.
+What is an unjust law? ~~ A law that is unfair.
+Which commandment is against theft? ~~ You shall not steal.
+Which commandment is against wanting what others have? ~~ You shall not covet.
+What does the word “evil” mean? ~~ Deeply wrong and wicked.
+What is a prison chaplain? ~~ A religious person who supports prisoners.
+What does “responsible” mean? ~~ Able to be blamed or praised for what you do.
+What does Romans 13 say about the law? ~~ People should obey those in authority.
+Why might a Christian break a law? ~~ It goes against God's command to love.
+What did Jesus say about paying taxes? ~~ Give to Caesar what belongs to Caesar.
+What do most Christians say about the person who commits a crime? ~~ Hate the sin but love the sinner.
+How might poverty lead to crime? ~~ A person may steal food because they are hungry.
+
+## 4.2
+What are the main aims of punishment? ~~ Retribution (paying back), deterrence (putting people off), reformation (changing the offender) and protection.
+Give two arguments for and two against the death penalty. ~~ For: justice, and protection. Against: mistakes can kill innocent people, and life is sacred.
+What did Jesus teach about forgiveness? ~~ Forgive “seventy-seven times” (Matthew 18:22). On the cross: “Father, forgive them.”
+What does Islam teach about punishment and forgiveness? ~~ The Qur'an allows fair retribution but says that forgiveness is better and brings a reward.
+What is the difference between corporal and capital punishment? ~~ Corporal: causing pain, such as whipping. Capital: the death penalty.
+What is restorative justice? ~~ The offender meets or writes to the victim, understands the harm and tries to put it right.
+What do Buddhists teach about punishment? ~~ It should be done with compassion and help people to change. Angulimala was a killer who became a monk.
+What is punishment? ~~ Something done to a person because they broke the law.
+What is retribution? ~~ Making criminals pay for what they have done.
+What is deterrence? ~~ Putting people off crime.
+What is reformation? ~~ Helping an offender to become a better person.
+What is protection as an aim of punishment? ~~ Keeping society safe from criminals.
+What is capital punishment? ~~ The death penalty.
+What is corporal punishment? ~~ Punishment that causes physical pain.
+What is community service? ~~ Unpaid work to help the community.
+What is forgiveness? ~~ Letting go of blame for a wrong that was done.
+What does a prison sentence take away from a person? ~~ Freedom.
+What is a fine? ~~ Money paid as a punishment.
+What is justice? ~~ Fairness, with right actions and fair punishment.
+How often did Jesus say that Peter should forgive? ~~ Seventy-seven times, or seventy times seven.
+What did Jesus say from the cross about the people who killed him? ~~ “Father, forgive them”.
+What does parole mean? ~~ Being let out of prison early under certain conditions.
+What is a life sentence? ~~ The longest prison sentence that a judge can give.
+What does “abolish” mean? ~~ To end something by law.
+Which charity campaigns against the death penalty? ~~ Amnesty International.
+What does “an eye for an eye” support? ~~ Retribution that matches the crime.
+Which aim of punishment do most Christians think matters most? ~~ Reformation.
+Why do many Christians oppose corporal punishment? ~~ It harms a person and does not teach love.
+What does Islam teach about forgiveness after a murder? ~~ The victim's family may forgive or accept money.
+What do Buddhists say about punishment? ~~ It should be done with compassion and help people to change.
+
+## 4.3
+What is the Paschal Mystery? ~~ The suffering, death, resurrection and ascension of Jesus, through which people are saved.
+Say the last events of Jesus's life in order. ~~ Last Supper, arrest, trial, crucifixion, burial, resurrection, ascension.
+Give a quotation about the importance of the resurrection. ~~ Paul: if Christ has not been raised, your faith is useless (1 Corinthians 15).
+What did Irenaeus and Anselm teach? ~~ Irenaeus: Jesus is the new Adam who undoes Adam's sin. Anselm: Jesus paid the debt that humans owed to God.
+What are the four parts of the Paschal Mystery, and what do they do? ~~ Suffering and death: sin is forgiven. Resurrection: death is defeated. Ascension: Jesus is with the Father and sends the Spirit.
+What does Gaudium et Spes 16 say about conscience? ~~ Conscience is a person's most secret place, where they are alone with God and hear his voice calling them to love good and avoid evil.
+How do grace and free will work together? ~~ God offers his grace as a free gift. People can choose to accept it or refuse it.
+What is salvation? ~~ Being saved from sin.
+What is grace? ~~ God's free gift of love and help.
+What is crucifixion? ~~ Being put to death on a cross.
+Who sentenced Jesus to death? ~~ Pontius Pilate.
+What is the ascension? ~~ Jesus returning to heaven.
+How many days after the resurrection was the ascension? ~~ 40.
+What is sin? ~~ Thoughts or actions against God's will.
+What is original sin? ~~ The sin that began with Adam and Eve.
+What is atonement? ~~ Putting things right between God and people.
+Who found the empty tomb first? ~~ Women, including Mary Magdalene.
+What is redemption? ~~ Being bought back or saved from sin.
+What does “Paschal” refer to? ~~ Passover and Easter.
+What is conscience? ~~ God's voice in a person's heart.
+What is the Agnus Dei? ~~ The “Lamb of God” prayer at Mass.
+What does “ransom” mean? ~~ A price paid to set someone free.
+Which event do Catholics remember at Pentecost? ~~ The coming of the Holy Spirit.
+What tore in the Temple when Jesus died? ~~ The curtain.
+What do Catholics call the sin that all people are born with? ~~ Original sin.
+What is a mortal sin? ~~ A serious sin that cuts a person off from God.
+How do Catholics receive God's grace? ~~ Through prayer and the sacraments.
+Why does the resurrection matter to Catholics? ~~ It gives hope that they too will rise.
+What did Jesus say on the cross about the people who killed him? ~~ “Father, forgive them”.
+What does Paul say would be true if Christ had not been raised? ~~ Christian faith would be useless.
+
+## 4.4
+What are the main features of a Catholic church? ~~ Altar, lectern, tabernacle, crucifix, font and confessional.
+What does each feature of a Catholic church show? ~~ Altar: sacrifice and Last Supper. Lectern: God's word. Tabernacle: Real Presence. Crucifix: Jesus died for people. Font: new life.
+Crucifix, plain cross or risen Christ? ~~ Crucifix: the suffering of Jesus. Plain cross: he has risen. Risen Christ: victory over death.
+What does the Sarcophagus with Scenes of the Passion show? ~~ Scenes from the last hours of Jesus, with a cross, a Chi-Rho in a victory wreath, two doves and sleeping soldiers. It shows hope of resurrection.
+What is the Paschal candle? ~~ A large candle that is lit at the Easter Vigil. It stands for the risen Christ and is used at baptisms and funerals.
+What are hunger cloths? ~~ Large painted cloths that are hung in church in Lent. They show Bible stories and the lives of people in poor countries.
+Why did churches face east? ~~ The rising sun is a sign of the risen Christ and of his return.
+What is the tabernacle in a Catholic church? ~~ The place where the consecrated bread is kept.
+What is the altar? ~~ The table where the Eucharist is celebrated.
+What is the lectern used for? ~~ Reading from the Bible.
+What is a crucifix? ~~ A cross with the figure of Jesus on it.
+What is the font used for? ~~ Baptism.
+What is a confessional? ~~ A place for the sacrament of reconciliation.
+What is the chalice? ~~ The cup that holds the wine at Mass.
+What is the paten? ~~ The plate that holds the bread at Mass.
+What is a sarcophagus? ~~ A stone coffin.
+What is the main church of a diocese called? ~~ A cathedral.
+What is stained glass? ~~ Coloured glass that often shows Bible scenes.
+What is a hunger cloth? ~~ A cloth with pictures that is hung up in Lent.
+What are vestments? ~~ Special clothes worn by a priest.
+What shape are many traditional Catholic churches? ~~ A cross.
+What is the sanctuary of a church? ~~ The area around the altar.
+What is the nave? ~~ The part where the people sit.
+What burns near the tabernacle? ~~ A lamp.
+What is a reliquary? ~~ A container for something linked to a saint.
+Which candle is lit at the Easter Vigil? ~~ The Paschal candle.
+What is an ambo? ~~ Another name for the lectern.
+Why did many churches face east? ~~ The rising sun is a sign of the risen Christ.
+Why is the altar at the heart of a Catholic church? ~~ The sacrifice of the Mass takes place there.
+What does the altar recall? ~~ The table of the Last Supper and the sacrifice of Jesus.
+
+## 4.5
+Name the seven sacraments in three groups. ~~ Initiation: baptism, confirmation, Eucharist. Healing: reconciliation, anointing of the sick. Service: marriage, holy orders.
+What are the steps in reconciliation? ~~ Contrition (being sorry), confession, absolution from the priest and penance.
+Why is the Eucharist so important to Catholics? ~~ Christ is truly present. It is called the “source and summit” of Christian life.
+What is the Real Presence? ~~ The belief that Jesus is truly present in the bread and wine after they are consecrated.
+What are the four parts of the Mass? ~~ Introductory Rites, Liturgy of the Word, Liturgy of the Eucharist, and Concluding Rites.
+How do other Christians view the sacraments? ~~ Orthodox: seven, like Catholics. Many Protestants: only baptism and Holy Communion. Quakers and the Salvation Army: none.
+What is the sacrifice of the Mass? ~~ The one sacrifice of Jesus on the cross is made present at each Mass. He is not killed again.
+What is the Mass? ~~ The main Catholic service, with the Eucharist.
+How many sacraments are there in the Catholic Church? ~~ Seven.
+Which sacrament is the first that Catholics receive? ~~ Baptism.
+What happens in the sacrament of reconciliation? ~~ A person confesses sins and is forgiven.
+Who can give absolution in the Catholic Church? ~~ A priest.
+What is confirmation? ~~ Receiving the Holy Spirit to strengthen faith.
+What are holy orders? ~~ The sacrament that makes a man a deacon, priest or bishop.
+What oil is used in confirmation? ~~ Chrism.
+Which day of the week must Catholics go to Mass? ~~ Sunday.
+What is used in baptism? ~~ Water.
+What is the Eucharist also called? ~~ Holy Communion.
+What do bread and wine stand for in the Eucharist? ~~ The body and blood of Jesus.
+What is infant baptism? ~~ Baptising babies.
+What is the first Eucharist of a child called? ~~ First Holy Communion.
+What is the priest's talk at Mass called? ~~ The homily.
+What does “Eucharist” mean? ~~ Thanksgiving.
+Who can be ordained as a Catholic priest? ~~ A baptised man.
+What does a godparent promise to do? ~~ Help the child to grow in faith.
+What is the bread used at Mass called? ~~ A host.
+What is grace received in the sacraments? ~~ God's free gift of his life and love.
+What are the two main parts of the Mass? ~~ Liturgy of the Word and Liturgy of the Eucharist.
+Why do many Catholics kneel at the consecration? ~~ They believe that Christ becomes truly present.
+Which words are used when the bread is consecrated? ~~ “This is my body”.
+
+## JU.1
+Give four Jewish beliefs about God. ~~ God is one, the creator, the law-giver and the judge. He is both loving and just.
+What is the covenant with Abraham? ~~ God promised Abraham land and many descendants. In return his people worship only God. The sign is circumcision (Genesis 12 and 17).
+What is the covenant with Moses? ~~ At Mount Sinai God gave the Torah and the Ten Commandments, and the Jews agreed to obey (Exodus 20).
+What is Pikuach Nefesh? ~~ The duty to save a life, even if it means breaking other laws, such as those of Shabbat.
+Orthodox and Reform views of the Messiah? ~~ Orthodox: a human leader from the family of David. Reform: a Messianic age that people help to bring about.
+What is the Shekhinah? ~~ The presence of God on Earth. It was felt in the Temple and is felt in prayer and study today.
+What are tikkun olam and chesed? ~~ Tikkun olam: repairing the world. Chesed: loving kindness to others.
+How many Gods do Jews believe in? ~~ One.
+What is the Jewish holy book called? ~~ The Tenakh.
+What is the Torah? ~~ The first five books of the Tenakh.
+What is the Shema? ~~ A prayer that says God is one.
+Who led the Jews out of slavery in Egypt? ~~ Moses.
+How many commandments are carved on the two stone tablets? ~~ Ten.
+What does “covenant” mean? ~~ An agreement between God and people.
+Who is seen as the father of the Jewish people? ~~ Abraham.
+What is the Messiah? ~~ A future leader sent by God.
+What does “kosher” mean? ~~ Allowed by Jewish law.
+What are mitzvot? ~~ Commandments.
+How many mitzvot are there in the Torah? ~~ 613.
+What does Pikuach Nefesh mean? ~~ Saving a life.
+Which land did God promise to Abraham? ~~ Canaan.
+What does “repairing the world” mean in Hebrew? ~~ Tikkun olam.
+What is the main Jewish belief about God in Genesis 1? ~~ He is the creator.
+What is the Talmud? ~~ A book of Jewish teaching and discussion of the law.
+What is free will? ~~ The ability to choose how to act.
+What are the opening words of the Shema? ~~ “Hear, O Israel: the Lord our God, the Lord is one”.
+Why do some Jews write “G-d”? ~~ To show respect for God's name.
+What was the sign of the covenant with Abraham? ~~ Circumcision.
+What did God promise Abraham? ~~ Many descendants and a land.
+What did the Jews agree to at Mount Sinai? ~~ To obey God's laws.
+
+## JU.2
+Name the main features of a synagogue. ~~ Ark (Aron Hakodesh), bimah, everlasting light (ner tamid), Torah scrolls and seats facing Jerusalem.
+How do Orthodox and Reform services differ? ~~ Orthodox: in Hebrew, men and women sit apart, no instruments. Reform: more English, families sit together, women can lead.
+What happens on Friday night at home? ~~ Candles are lit, wine is blessed (Kiddush), challah is eaten and the family shares a special meal.
+What are the main kosher rules? ~~ No pork or shellfish, no blood, no meat with milk, and animals must be killed in the correct way.
+What are the main rites of passage? ~~ Brit Milah (8 days), Bar Mitzvah (13) or Bat Mitzvah (12 or 13), marriage under the chuppah, and funeral with shiva.
+What happens at Pesach? ~~ Yeast is removed from the home. At the Seder the Haggadah tells the story of the Exodus, with symbolic foods.
+What happens at Yom Kippur? ~~ Jews fast for 25 hours, wear white, pray all day in the synagogue and ask God for forgiveness.
+What is a synagogue? ~~ A Jewish place of worship.
+What is Shabbat? ~~ The Jewish day of rest.
+When does Shabbat begin? ~~ At sunset on Friday.
+What is a rabbi? ~~ A Jewish teacher and leader.
+What is the Ark in a synagogue? ~~ The cupboard where the Torah scrolls are kept.
+What is a kippah? ~~ A small cap.
+What is a tallit? ~~ A prayer shawl.
+Which meat may Jews not eat? ~~ Pork.
+What does “trefah” mean? ~~ Food that is not allowed.
+What is a girl's coming of age ceremony called? ~~ Bat Mitzvah.
+What is Brit Milah? ~~ Circumcision of a baby boy.
+What is Rosh Hashanah? ~~ The Jewish New Year.
+What is Yom Kippur? ~~ The Day of Atonement.
+What does Pesach (Passover) remember? ~~ The escape from slavery in Egypt.
+What is the special Pesach meal called? ~~ The Seder.
+What is unleavened bread called? ~~ Matzah.
+What is a shofar? ~~ A ram's horn that is blown like a trumpet.
+What is a mezuzah? ~~ A small box on a door frame with the Shema inside.
+What is a chuppah? ~~ A wedding canopy.
+What is the bimah? ~~ The raised platform where the Torah is read.
+What does the ner tamid (everlasting light) stand for? ~~ God is always present.
+How many people make up a minyan? ~~ Ten.
+What is different about seating in many Orthodox synagogues? ~~ Men and women sit apart.

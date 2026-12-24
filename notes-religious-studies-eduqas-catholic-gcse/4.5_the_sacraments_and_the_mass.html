@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas Catholic 4.5 — The Sacraments and the Mass</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>4.5 The Sacraments and the Mass</h1>
+<p class="spec-ref">Eduqas Catholic GCSE Religious Studies (C120 Route B) &mdash; Component 2: Applied Catholic Theology</p>
+
+<h2>What this topic covers</h2>
+
+<p>The seven <strong>sacraments</strong>, what happens at <strong>Mass</strong>, and why other Christians see the sacraments differently.</p>
+
+<h2>1. The seven sacraments</h2>
+
+<p>A <strong>sacrament</strong> is a visible sign that gives God's <strong>grace</strong>. The Catechism (1210) says that Christ gave the Church seven.</p>
+
+<table>
+    <tr><th>Sacrament</th><th>What happens</th><th>Effect</th></tr>
+    <tr><td><strong>Baptism</strong></td><td>water is poured on the head</td><td>original sin is washed away</td></tr>
+    <tr><td><strong>Confirmation</strong></td><td>a bishop anoints with <strong>chrism</strong></td><td>the gifts of the Spirit grow stronger</td></tr>
+    <tr><td><strong>Eucharist</strong></td><td>bread and wine are received</td><td>the person is joined to Christ</td></tr>
+    <tr><td><strong>Reconciliation</strong></td><td>sins are confessed to a priest</td><td>sins are forgiven</td></tr>
+    <tr><td><strong>Anointing of the sick</strong></td><td>a priest anoints with oil</td><td>strength, peace and forgiveness</td></tr>
+    <tr><td><strong>Marriage</strong></td><td>the couple make vows</td><td>grace to love for life</td></tr>
+    <tr><td><strong>Holy orders</strong></td><td>a bishop lays hands on a man</td><td>he serves as a deacon, priest or bishop</td></tr>
+</table>
+
+<ul>
+    <li><strong>Initiation:</strong> baptism, confirmation, Eucharist</li>
+    <li><strong>Healing:</strong> reconciliation, anointing of the sick</li>
+    <li><strong>Service:</strong> marriage, holy orders</li>
+</ul>
+
+<h2>2. Reconciliation in four steps</h2>
+
+<ul>
+    <li><strong>Contrition:</strong> being sorry</li>
+    <li><strong>Confession:</strong> telling the sins to a priest</li>
+    <li><strong>Absolution:</strong> the priest gives God's forgiveness</li>
+    <li><strong>Penance:</strong> a prayer or act to put things right</li>
+</ul>
+
+<h2>3. The Mass</h2>
+
+<table>
+    <tr><th>Part</th><th>What happens</th></tr>
+    <tr><td><strong>Introductory Rites</strong></td><td>greeting, sorry for sin, the Gloria</td></tr>
+    <tr><td><strong>Liturgy of the Word</strong></td><td>Bible readings, homily, Creed, prayers</td></tr>
+    <tr><td><strong>Liturgy of the Eucharist</strong></td><td>consecration, the Lord's Prayer, Communion</td></tr>
+    <tr><td><strong>Concluding Rites</strong></td><td>blessing, and people are <strong>sent out</strong> to serve</td></tr>
+</table>
+
+<div class="definition">
+    “This is my body, which is given for you. Do this in remembrance of me.” (Luke 22:19)
+</div>
+
+<ul>
+    <li><strong>Transubstantiation:</strong> the bread and wine become the body and blood of Christ.</li>
+    <li><strong>Real Presence:</strong> Jesus is truly there.</li>
+    <li><strong>Sacrifice of the Mass:</strong> the one sacrifice of Jesus is <strong>made present</strong>. He is not killed again.</li>
+    <li><strong>“Source and summit”</strong> (Lumen Gentium 11): the Eucharist gives strength, and everything leads to it.</li>
+</ul>
+
+<h2>4. Different views</h2>
+
+<table>
+    <tr><th>Group</th><th>Sacraments</th></tr>
+    <tr><td>Catholic and Orthodox</td><td>seven</td></tr>
+    <tr><td>Many Protestants</td><td>two: baptism and Holy Communion</td></tr>
+    <tr><td>Quakers, Salvation Army</td><td>none. All of life is holy</td></tr>
+</table>
+
+<div class="exam-tip">In an evaluation, say <strong>why</strong> others differ. Protestants accept the two that they find <strong>commanded by Jesus</strong>.</div>
+
+<h2>5. How Eduqas asks about this</h2>
+
+<p>Each section of the exam has the same four questions, worth <strong>30 marks</strong>.</p>
+
+<table>
+    <tr><th>Part</th><th>Marks</th><th>Question</th><th>What to do</th></tr>
+    <tr><td>(a)</td><td>2</td><td>What is meant by …?</td><td>A clear definition of a key concept</td></tr>
+    <tr><td>(b)</td><td>5</td><td>Describe …</td><td>Several facts with detail</td></tr>
+    <tr><td>(c)</td><td>8</td><td>Explain …</td><td>Developed points with sources. In the themes, use two religions or traditions</td></tr>
+    <tr><td>(d)</td><td>15</td><td>Discuss this statement</td><td>More than one point of view and a judgement</td></tr>
+</table>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you put the seven sacraments into three groups?</li>
+    <li>Can you describe the four parts of the Mass in order?</li>
+    <li>Can you explain why the Eucharist is called the source and summit?</li>
+</ul>
+
+</div>
+</body>
+</html>

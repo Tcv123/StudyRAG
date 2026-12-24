@@ -1,0 +1,80 @@
+# Catholic: the Incarnation
+## green
+@religious-studies-shared/K1.green 11,12,15
+@religious-studies-shared/C1.green 11
+@religious-studies-shared/C2.green 3,4,5,18
+What does the title “Son of Man” show about Jesus? | He is human and will come to judge | He is the son of a king of Rome | He is the oldest of the disciples | He is only a prophet
+What does the name Emmanuel mean? | God with us | King of kings | Light of men | Lamb of God
+Who was told about the birth of Jesus in a dream? | Joseph | Peter | Herod's wife | Pontius Pilate
+What are the Beatitudes? | Teachings of Jesus about who is blessed | Letters written by St Paul to Rome | Songs that the angels sang at Christmas | Rules for priests about Sunday Mass
+What is a sacrament? | A visible sign of God's grace | A statue of a saint | A letter from a bishop | A kind of church bell
+What does the fish symbol (ichthus) stand for? | Jesus Christ, Son of God, Saviour | The feeding of the disciples | Peter's work as a fisherman | The water that is used in baptism
+Which two Greek letters stand for the beginning and the end? | Alpha and Omega | Chi and Rho | Beta and Delta | Pi and Sigma
+What do the letters Chi and Rho stand for? | Christ | Church | Rome | Creed
+What does “Son of God” mean for Catholics? | Jesus is divine | Jesus was a king of Israel | Jesus was made by angels | Jesus is a saint
+What is a parable? | A story with a religious meaning | A miracle of healing | A church law | A long prayer
+Which season prepares Catholics for the birth of Jesus? | Advent | Lent | Pentecost | Epiphany
+What does “divine” mean? | Being God | Being kind | Being human | Being old
+## amber
+@religious-studies-shared/C2.amber 1,2,3,4,5,20
+How did Mary answer the angel in Luke 1:38? | “Let it be done to me” | “I will never do this” | “Send someone else” | “Show me a sign first”
+What does Matthew 1:18–24 say about the birth of Jesus? | Mary was with child by the Holy Spirit | Joseph was the natural father of Jesus | Jesus came down fully grown from heaven | Mary found Jesus in a basket by a river
+What does John 1:1 say about the Word? | “The Word was God” | “The Word was a man” | “The Word was lost” | “The Word was made”
+What did Jesus say in Mark 8:31? | He must suffer, die and rise again | He would lead an army against Rome | He would never leave the disciples | He would build a palace in Jerusalem
+What did Jesus answer when the high priest asked if he was the Christ? | “I am” | “You are wrong” | “Ask my mother” | “Not yet”
+What does Philippians 2 say that Jesus did? | He emptied himself and became like a servant | He kept his glory and lived in a palace | He gave up being human when he was baptised | He refused to obey the will of his Father
+What does kenosis mean? | Jesus emptying himself to become human | Jesus rising from the tomb on the third day | Jesus sending the Spirit to the disciples | Jesus being taken up into heaven by angels
+What does Dei Verbum 4 say about Jesus? | He completes God's revelation | He is one of many equal prophets | He wrote the first four Gospels | He came to end all religion
+What did St Irenaeus say about the glory of God? | It is a human being who is fully alive | It is a church that is filled with gold | It is a mountain that nobody can climb | It is a star that shines over Bethlehem
+What does the sacramental nature of reality mean? | God can be met through the created world | Only priests know what is truly real | The world is an illusion made by the devil | Everything on Earth is as holy as God
+Why is Jesus called the fullest sacrament? | He makes the unseen God visible | He was baptised seven times | He was the first Catholic priest | He carried out every church service
+Which people did Jesus call blessed in the Beatitudes? | Those who are merciful | Those who are famous | Those who are feared | Those who are wealthy
+How did Jesus fulfil the Law, according to Matthew 5? | He showed its deeper meaning of love | He said that nobody had to follow it now | He added many more rules about food | He wrote it down for the first time
+Why do Catholics use statues of Jesus? | To help them pray and think about him | To replace Jesus while he is in heaven | To worship the stone that they are made of | To show that he was a famous artist
+## red
+@religious-studies-shared/K1.red 3,8
+@religious-studies-shared/C2.red 1,2
+How does the Incarnation support the use of religious images? | God became visible in Jesus, so he may be shown in art | God commanded Moses to make a statue of every prophet | Jesus was an artist, so all Christians should paint him | Images are divine, so they should be worshipped as God is
+Why do some Christians object to statues of Jesus? | They think that people may break the commandment about idols | They think that Jesus was too ordinary to be shown in churches | They think that art should be made only by people who are ordained | They think that Jesus did not have a human body like other people
+Why is the Incarnation linked to human dignity? | God took on human nature, which shows how much he values it | God became human because he was tired of living in heaven | Humans became divine at the moment when Jesus was born | Humans were not in God's image until Jesus was born
+How are the sacraments linked to the Incarnation? | In both, God uses physical things to bring his grace to people | In both, people earn salvation by doing what is difficult | In both, God stays hidden so that people will stop looking | In both, the priest takes the place of God the Father
+What does it mean to say that Jesus is one Person with two natures? | He is fully God and fully human at the same time | He was human on Earth and became God only in heaven | He was half God and half human, and so was neither | He was two people who shared the same body for a while
+How does the kenosis hymn answer the claim that God does not understand suffering? | Christ gave up his glory and accepted death on a cross | Christ kept his power and avoided every kind of pain | Christ asked an angel to take his place on the cross | Christ taught that suffering is not real for believers
+## cards
+@religious-studies-shared/C2.cards 1
+What happens in Luke 1:26–38? ~~ The Annunciation: the angel Gabriel tells Mary that she will have a son by the Holy Spirit. She accepts.
+How do Catholics describe Jesus? ~~ Fully God and fully human: one Person with two natures.
+What do the ichthus, Chi-Rho, and Alpha and Omega mean? ~~ Ichthus: Jesus Christ, Son of God, Saviour. Chi-Rho: the first two letters of Christ. Alpha and Omega: Jesus is the beginning and the end.
+What is kenosis? ~~ Jesus emptied himself of glory and became like a servant, obedient even to death on a cross (Philippians 2:5–11).
+What is the sacramental nature of reality? ~~ The belief that God can be met through the created world, so physical things can show his grace.
+What did St Irenaeus teach about human life? ~~ “The glory of God is a human being fully alive”: Jesus shows people how to live fully.
+## w-green
+@religious-studies-shared/C2.w-green 1,3
+O | events in the Annunciation | the angel Gabriel visits Mary; he tells her not to be afraid; he says that she will have a son called Jesus; the Holy Spirit will come upon her; Mary says yes to God
+O | Christian symbols of Jesus | the ichthus, or fish; the Chi-Rho; the Alpha and Omega; the lamb; the cross
+## w-amber
+@religious-studies-shared/K1.practice 9
+@religious-studies-shared/C2.w-amber 3
+T | Catholic teachings about Jesus as fully God and fully human | John 1:14 says that the Word became flesh; Mark 14:62 shows Jesus saying “I am” when he is asked if he is the Christ; he wept, was hungry and suffered, which shows that he was human; the Creed says that he is “true God from true God”
+T | teachings of Jesus about how to live | in the Beatitudes he said that people who are merciful are blessed; in the parable of the Sheep and the Goats he said that helping people in need is helping him; he told people to love their enemies; he said that the greatest commandment is to love God and your neighbour
+## w-red
+V | Catholics should not use statues or pictures of Jesus. | for: the Ten Commandments forbid idols; for: nobody knows what Jesus looked like; against: God became visible in Jesus, so he may be shown in art; against: images help people to pray and to remember his life; against: Catholics honour the person shown, not the object; conclusion: images are helpful as long as they lead people to God
+@religious-studies-shared/C2.practice 20
+## practice
+@religious-studies-shared/K1.practice 11
+D | Annunciation | when the angel Gabriel told Mary that she would be the mother of Jesus
+@religious-studies-shared/C2.practice 4,8,13,18
+D | sacrament | a visible sign that gives God's grace
+D | Messiah | the anointed one, promised by God to save his people
+D | kenosis | Jesus emptying himself of his glory to become human
+O | meanings of the ichthus symbol | it is the Greek word for fish; the letters stand for Jesus Christ, Son of God, Saviour; early Christians used it as a secret sign; it reminds people of the feeding of the 5,000; it shows that a person is a Christian
+O | ways in which Jesus showed that he was human | he was born; he was hungry and tired; he wept; he felt pain; he died
+O | groups that Jesus calls blessed in the Beatitudes | people who are poor in spirit; people who mourn; people who are merciful; peacemakers; people who are persecuted
+X | ways in which a statue of Jesus can help Catholics | it reminds them that Jesus was a real human being; it helps them to focus when they pray; a statue with open arms shows his welcome; it teaches people about his life
+X | ways in which Jesus is an example for Catholics | he forgave people, so they try to forgive; he helped outcasts, so they welcome people who are left out; he prayed to his Father; he gave his life for others
+X | ways in which the sacraments show God's grace | water in baptism shows new life; bread and wine become the body and blood of Christ; oil in confirmation shows the strength of the Spirit; the words of the priest in reconciliation bring forgiveness
+T | Catholic teachings about Jesus as the Word of God | John 1:1 says that the Word was with God and was God; John 1:14 says that the Word became flesh; Dei Verbum 4 says that Jesus completes God's revelation; to see Jesus is to see the Father
+T | Catholic teachings about the parable of the Sheep and the Goats | Matthew 25 says that Jesus will judge all people; people who fed the hungry and visited prisoners are welcomed; Jesus says that they did it for him; this inspires Catholics to serve others
+V | The Incarnation is the most important event in history. | for: God himself became human; for: without it there would be no crucifixion or resurrection; against: the resurrection shows that death is defeated; against: for people who are not Christians, other events matter more; conclusion: for Catholics it is the start of salvation, which is completed at Easter
+V | Jesus's moral teaching is too hard to follow today. | for: loving enemies seems impossible; for: society values money and success; against: the Holy Spirit and the sacraments help people; against: people such as Maximilian Kolbe lived by it; conclusion: it is a high standard, but Catholics believe that grace helps them to try
+V | The world is full of signs of God. | for: creation is beautiful and ordered; for: Catholics believe that reality is sacramental; against: suffering and evil can hide God; against: atheists see only nature; conclusion: people with faith see signs of God, but others may not

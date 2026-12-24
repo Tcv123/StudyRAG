@@ -1,0 +1,75 @@
+# Catholic: creation and the image of God
+## green
+@religious-studies-shared/K1.green 6,18
+@religious-studies-shared/C1.green 1,8,9,10,20
+What does “creation ex nihilo” mean? | Creation out of nothing | Creation out of water | Creation in six days | Creation by the angels
+Who painted the Creation of Adam? | Michelangelo | Leonardo da Vinci | Caravaggio | Rembrandt
+Where is the Creation of Adam? | The Sistine Chapel | Westminster Cathedral | The church at Lourdes | The Colosseum
+What does “dominion” mean in Genesis 1? | Power over the Earth | Fear of the Earth | Worship of the Earth | Dislike of the Earth
+What does “sanctity of life” mean? | Life is holy and belongs to God | Life is short and hard | Life is owned by the state | Life is only for believers
+What did God do on the seventh day? | He rested | He made Eve | He made the stars | He sent a flood
+What was Adam made from in Genesis 2? | Dust from the ground | A ray of light | A piece of gold | Water from a river
+What does the word “Genesis” mean? | Beginning | Garden | Promise | Law
+What is evolution? | Slow change in living things over time | The start of the universe in an explosion | The way that planets go round the Sun | A belief that God made everything in a week
+Who wrote about evolution by natural selection? | Charles Darwin | Isaac Newton | St Augustine | Pope Francis
+Which charity runs climate campaigns for Catholics in England and Wales? | CAFOD | Shelter | The RSPCA | Oxfam
+What does God say about his creation in Genesis 1? | It is good | It is finished with | It is dangerous | It is a secret
+What does it mean to say that God is eternal? | He has no beginning or end | He lives far away from people | He is stronger than anyone else | He knows what people think
+## amber
+@religious-studies-shared/K1.amber 3,6,18,19
+@religious-studies-shared/C1.amber 4,9,10,17
+In the Creation of Adam, what do the nearly touching fingers suggest? | God is about to give Adam life | God is sending Adam away | Adam is refusing to work | Adam is teaching God to paint
+In the Creation of Adam, why are God and Adam shown in similar poses? | Humans are made in God's image | God and Adam are twin brothers | The painter had only one model | Adam is as powerful as God
+In the Creation of Adam, why does God look old but strong? | To show that he is wise and all-powerful | To show that he is close to death | To show that he is Adam's grandfather | To show that he has stopped creating
+What did St Augustine teach about creation? | God made everything from nothing | God shaped matter that was already there | God made only the spiritual world | God was made at the same time as time
+What did Pope John Paul II say about evolution in 1996? | It is more than just a hypothesis | It must never be taught in schools | It proves that there is no soul | It is a joke made by scientists
+What does Gaudium et Spes 36 teach about science? | True science and faith do not conflict | Science must be checked by priests first | Faith is only for people without science | Scientists cannot be good Catholics
+How is Genesis 2 different from Genesis 1? | Man is made before the animals | God takes six months to create | There is no garden in the story | Humans are made by the angels
+What does Genesis 2 tell Adam to do with the garden? | Work it and take care of it | Sell its fruit for money | Leave it and never return | Build a wall round it
+How do many Catholics understand “dominion”? | As a duty to care for the world | As a right to use up the world | As a command to rule other people | As a reason to fear wild animals
+Why do Catholics say that humans are different from animals? | Humans have a soul and can reason | Humans are stronger than animals | Humans were made on an earlier day | Humans live longer than animals
+What did St Catherine of Siena write about creation? | God made humans out of love | God made humans by mistake | God made humans to test them | God made humans for the angels
+What does natural law say about right and wrong? | People can know it through reason | People can know it only from a priest | It changes with each new government | It applies only to Catholics
+## red
+@religious-studies-shared/K1.red 2,10
+@religious-studies-shared/C1.red 5,7
+How does imago dei support Catholic work for human rights? | Every person has equal dignity, so nobody may be treated as worthless | Catholics are closer to God, so their rights should come before others | People look like God, so the human body must never be painted | God made rights on the sixth day, so governments cannot change laws
+Why might an atheist such as Richard Dawkins reject the Catholic view of creation? | Evolution explains life without needing a creator | Genesis was written in a language that nobody reads | The Pope has said that Genesis is not important | Scientists have proved that the universe has no age
+How does belief in stewardship limit human dominion? | People rule the Earth for God, so they must not destroy it | People own the Earth, so only they can decide its future | People are weaker than nature, so they cannot damage it | People will leave the Earth, so it does not matter now
+Why might a Catholic use both Genesis accounts? | One shows God's power and order, and the other his closeness to people | One is true for Jews, and the other is true only for Christians | One is about science, and the other is about the history of Rome | One was written by Moses, and the other was written by Jesus
+Which criticism could a Christian make of the Creation of Adam? | It shows God as a human man, but God is beyond any picture | It shows Adam without Eve, but Eve was made before him | It is in a chapel, but art about the Bible is always forbidden | It is too old, but only modern art can teach people anything
+Peter Singer calls it “speciesism” to value humans above animals. How would most Catholics reply? | Humans have special worth because they are made in God's image | Animals have no feelings, so people may treat them as they like | Humans and animals have exactly the same kind of soul | Animals were not made by God, so their lives have no value
+## cards
+@religious-studies-shared/K1.cards 5,6
+@religious-studies-shared/C1.cards 3
+What does Michelangelo's Creation of Adam show? ~~ God giving life to Adam. Their similar poses show that humans are made in God's image, and the gap between the fingers shows that God gives life.
+Genesis 1 or Genesis 2? ~~ Genesis 1: six days, an all-powerful God, humans made last in his image. Genesis 2: God forms Adam from dust and breathes life into him.
+Stewardship or dominion? ~~ Dominion is power over the Earth. Stewardship is a duty to care for it. Catholics say that dominion must be used as stewards.
+What does the Church teach about science and creation? ~~ Faith and science do not conflict (Gaudium et Spes 36). God can work through the Big Bang and evolution.
+## w-green
+@religious-studies-shared/K1.w-green 4
+@religious-studies-shared/C1.w-green 4
+D | creation ex nihilo | the belief that God made the universe out of nothing
+O | features of Michelangelo's Creation of Adam | God reaches out to Adam; their fingers nearly touch; Adam is shown in a similar pose to God; God is carried by angels; Adam's body is strong and perfect
+## w-amber
+@religious-studies-shared/K1.w-amber 1
+@religious-studies-shared/C1.w-amber 2
+X | ways in which Michelangelo's Creation of Adam expresses Catholic beliefs | God reaches towards Adam, which shows that life is a gift from God; Adam and God have similar poses, because humans are made in God's image; God looks powerful, because he is omnipotent; Adam's body is beautiful, because creation is good
+T | Catholic teachings about caring for the environment | Genesis 2:15 says that Adam was put in the garden to work it and take care of it; Laudato Si' calls the Earth “our common home”; creation is God's gift, so people are stewards and not owners; harming the Earth hurts people living in poverty the most
+## w-red
+@religious-studies-shared/C1.w-red 2
+V | Humans have the right to use the Earth as they wish. | for: Genesis 1:28 says that people should rule over the Earth; for: people need food, homes and energy; against: Genesis 2:15 tells people to take care of the garden; against: Laudato Si' says that the Earth is our common home; against: future generations will need it too; conclusion: Catholics believe that people may use the Earth, but only as careful stewards
+## practice
+@religious-studies-shared/K1.practice 4,12,13,15,19
+@religious-studies-shared/C1.practice 1,3,7,17
+D | transcendent | beyond space and time, outside the created world
+D | natural law | moral rules that all people can discover by using reason
+O | ways in which humans are different from animals in Catholic belief | they are made in God's image; they have a soul; they can reason; they have free will; they can know and love God
+O | ways in which Genesis 1 and Genesis 2 are different | the order of creation is different; Genesis 1 has six days; Genesis 2 describes a garden; in Genesis 2 Adam is made from dust; God seems closer to people in Genesis 2
+X | ways in which belief in the sanctity of life influences Catholics | they oppose abortion, because life begins at conception; they oppose euthanasia, because only God should end life; they care for people who are sick or dying; they protest against the death penalty
+X | reasons why Catholics can accept the theory of evolution | the Church says that faith and science do not conflict; Genesis is about why God created, not how; John Paul II said that evolution is more than a hypothesis; God can use evolution to create, but he gives each person a soul
+X | ways in which CAFOD helps to care for creation | it teaches people about climate change; it asks governments to change laws; it helps farmers to grow food without harming the soil; it gives solar power to communities
+T | Catholic teachings about humans being made in God's image | Genesis 1:27 says that God created people in his own image; God breathed life into Adam in Genesis 2:7; Gaudium et Spes teaches that every person has dignity; people can think, choose and love, as God does
+T | Catholic teachings about science and faith | Gaudium et Spes 36 says that true science does not conflict with faith; both truths come from the same God; John Paul II accepted evolution of the body in 1996; the soul is made directly by God
+V | Religious art is the best way to teach people about creation. | for: Michelangelo's Creation of Adam can be understood by people who cannot read; for: art touches people's feelings; against: the Bible is the word of God and has more authority; against: art shows only one artist's ideas and can mislead; conclusion: art can support the Bible but does not replace it
+V | Human life is more valuable than animal life. | for: only humans are made in God's image; for: humans have souls and can choose right from wrong; against: Peter Singer says that suffering matters, whatever the species; against: God made animals too and called them good; conclusion: Catholics believe that humans have a special value, but animals must still be treated with care
