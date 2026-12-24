@@ -4358,7 +4358,7 @@
       emoji: '📜',
       page: 'diagnostics/history-aqa-alevel-diagnostic.html',
       examinedTotal: 10,
-      /* One breadth study and one depth study, so 10 of these 94 topics are examined.
+      /* One breadth study and one depth study, so 10 of these 106 topics are examined.
          AQA has more options than these; they are added when their content is built. */
       optionGroups: [
         {
@@ -4381,6 +4381,8 @@
           prompt: 'Which depth study are you taking for Component 2?',
           choices: [
             { value: '2B', label: '2B The Wars of the Roses, 1450–1499', prefix: '2B.' },
+            { value: '2D', label: '2D Religious Conflict and the Church in England, c1529–c1570', prefix: '2D.' },
+            { value: '2E', label: '2E The English Revolution, 1625–1660', prefix: '2E.' },
             { value: '2H', label: '2H France in Revolution, 1774–1815', prefix: '2H.' },
             { value: '2J', label: '2J America: A Nation Divided, c1845–1877', prefix: '2J.' },
             { value: '2L', label: '2L Italy and Fascism, c1900–1945', prefix: '2L.' },
@@ -4429,6 +4431,18 @@
         { id: '2B.4', name: 'Wars of the Roses: Edward IV, 1471–83', sub: 'Finance, France, Clarence, the regions' },
         { id: '2B.5', name: 'Wars of the Roses: Downfall of the Yorkist Monarchy, 1483–86', sub: 'Richard III, the princes, Bosworth' },
         { id: '2B.6', name: 'Wars of the Roses: End of the Yorkist Dynasty, 1486–99', sub: 'Simnel, Stoke, Warbeck, Warwick' },
+        { id: '2D.1', name: 'Religious Conflict: The Church in c1529', sub: 'Parishes, Wolsey, humanists, critics' },
+        { id: '2D.2', name: 'Religious Conflict: The Break from Rome, c1529–36', sub: 'Annulment, Cromwell, supremacy, More' },
+        { id: '2D.3', name: 'Religious Conflict: Change and Reaction, 1536–47', sub: 'Monasteries, Pilgrimage of Grace, Six Articles' },
+        { id: '2D.4', name: 'Religious Conflict: A More Protestant Nation, 1547–53', sub: 'Cranmer, Prayer Books, the 1549 rising' },
+        { id: '2D.5', name: 'Religious Conflict: Papal Authority Restored, 1553–58', sub: 'Mary I, Pole, burnings, Wyatt' },
+        { id: '2D.6', name: 'Religious Conflict: The Church of England, 1558–c1570', sub: '1559, Parker, Puritans, 1569, the bull' },
+        { id: '2E.1', name: 'English Revolution: The Emergence of Conflict, 1625–29', sub: 'Buckingham, Forced Loan, Petition of Right' },
+        { id: '2E.2', name: 'English Revolution: An Experiment in Absolutism, 1629–40', sub: 'Ship Money, Laud, Wentworth, Scotland' },
+        { id: '2E.3', name: 'English Revolution: The Crisis of Parliament, 1640–42', sub: 'Pym, Strafford, Ireland, Five Members' },
+        { id: '2E.4', name: 'English Revolution: War and Radicalism, 1642–46', sub: 'Battles, New Model Army, sects' },
+        { id: '2E.5', name: 'English Revolution: Disintegration, 1646–49', sub: 'Putney, Levellers, purge, execution' },
+        { id: '2E.6', name: 'English Revolution: Experiments in Government, 1648–60', sub: 'Rump, Cromwell, radicals, Restoration' },
         { id: '2H.1', name: 'France in Revolution: The Origins of the Revolution, 1774–89', sub: 'Ancien Régime, debt, ideas, 1788' },
         { id: '2H.2', name: 'France in Revolution: Constitutional Monarchy, 1789–92', sub: 'Bastille, clergy, Varennes, war' },
         { id: '2H.3', name: 'France in Revolution: The Terror, 1792–95', sub: 'The Republic, the Terror, Thermidor' },
