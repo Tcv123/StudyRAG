@@ -63,6 +63,8 @@ p 5 Write A school trip needs one adult for every 8 students. Any extra students
 p 6 Write Write a Python program that asks for a whole number and prints the sum of its digits. Use // and %. For example, 472 gives 13. || Inputs an integer; total starts at 0; loop while the number is above 0; adds number % 10; number = number // 10; prints the total after the loop
 p 6 Write A player wins a prize if they score more than 500, or score more than 300 and finish in under 60 seconds. Players who used a hint never win.¦¦Write a Python program that asks for the score, the time and whether a hint was used, and prints the result. || Inputs the score and time as numbers; inputs the hint answer; score > 500; or (score > 300 and time < 60); and no hint used, with brackets round the or part; prints the right message
 p 6 Write Write a Python program that asks for a whole number greater than 1 and prints whether it is prime. || Inputs an integer; assumes that it is prime, with a flag; loops through possible factors from 2 up to number − 1; tests number % factor == 0; changes the flag when a factor is found; prints the right message after the loop
+g What is 6 * 7 % 10 in Python? || 2 || 42 || 4.2 || 7
+a What is 2 ** 5 in Python? || 32 || 10 || 25 || 7
 c What does % do in Python? ~~ Gives the remainder after division (modulus). 17 % 5 is 2.
 c What does // do in Python? ~~ Divides and keeps only the whole-number part. 17 // 5 is 3.
 c What does ** do in Python? ~~ Raises to a power (exponentiation). 2 ** 5 is 32.
@@ -87,5 +89,9 @@ c Why put brackets in a long condition? ~~ To make sure the parts are worked out
 c Which is done first, and or or? ~~ "and" is done before "or".
 c How do you find a square root in Python? ~~ math.sqrt(x), after import math.
 c What is the value of 7 // 2 + 7 % 2? ~~ 3 + 1 = 4.
-g What is 6 * 7 % 10 in Python? || 2 || 42 || 4.2 || 7
-a What is 2 ** 5 in Python? || 32 || 10 || 25 || 7
+c What is 17 // 5 in Python? ~~ 3.
+c What is 2 ** 3 in Python? ~~ 8.
+c What is 9 / 2 in Python? ~~ 4.5.
+c What is the result of not (5 > 3)? ~~ False.
+c What is the result of 4 == 4.0 in Python? ~~ True.
+c What is 6 * 7 % 10 in Python? ~~ 2.

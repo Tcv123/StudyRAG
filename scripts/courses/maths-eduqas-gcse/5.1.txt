@@ -1,0 +1,2 @@
+p 4 Work_out (Non-calculator)¦A bag holds 5 red counters and 3 blue counters. Two counters are taken at random without being put back.¦¦Work out the probability that they are different colours. || M1 5/8 × 3/7; M1 3/8 × 5/7; M1 adds the two products; A1 30/56 or 15/28
+p 3 Work_out (Calculator allowed)¦A biased dice is rolled 200 times in one test and 300 times in another. It lands on six 46 times and then 74 times.¦¦Work out the best estimate for the probability of a six. || M1 uses both tests: 46 + 74 = 120; M1 120 ÷ 500; A1 0.24

@@ -51,6 +51,9 @@ p 5 Write A game needs two dice to be rolled 10 times.¦¦Write a Python functio
 p 6 Write Write a Python function called valid_code that takes a string and returns True only if it has 5 characters and they are all digits. Then write a main program that keeps asking until a valid code is entered. || def valid_code(code):; checks the length is 5; loops through the characters and checks each is from "0" to "9"; returns True or False; main program uses a while loop that calls the function; input is repeated inside the loop
 p 6 Write A film club charges £6 for adults and £4 for children. Orders of £30 or more get 10% off.¦¦Write a Python program with a function that takes the number of adults and children and returns the total cost, and a main program that uses it. || Function with two parameters; works out adults × 6 + children × 4; takes off 10% when the total is 30 or more; returns the total; main program inputs two integers; calls the function and prints the value returned
 p 8 Write A program stores 10 marks in a list. It needs a menu with these choices: 1 show the highest mark, 2 show the average, 3 quit.¦¦Write the program in Python. Use a subprogram for each task. || List of 10 marks; function that returns the highest; function that returns the average; procedure that prints the menu; while loop that repeats until 3 is entered; if and elif to call the right subprogram; message for a choice that is not 1, 2 or 3; data is passed as parameters
+wa 4 Write Python code that uses the turtle module to draw a square with sides of 60 steps. || import turtle; loop that repeats 4 times; turtle.forward(60) inside the loop; turtle.right(90) or turtle.left(90) inside the loop
+a Which call simulates one roll of a six-sided dice? || random.randint(1, 6) || random.random(6) || math.randint(1, 6) || random.randint(0, 5)
+r Which line gives the total of two dice rolls fairly? || random.randint(1, 6) + random.randint(1, 6) || random.randint(2, 12) || random.randint(1, 6) * 2 || random.randint(1, 12)
 c What is a function? ~~ A subprogram that returns a value.
 c What is a procedure? ~~ A subprogram that carries out a task but does not return a value.
 c What is a parameter? ~~ A variable in the brackets of a subprogram's definition that receives a value.
@@ -75,6 +78,9 @@ c Can a subprogram have no parameters? ~~ Yes. The brackets are left empty, as i
 c What is meant by calling a subprogram? ~~ Using its name to run it.
 c What does turtle.penup() do? ~~ Lifts the pen, so the turtle moves without drawing.
 c Where should subprograms go in a Python program? ~~ Near the top, before the main program that calls them.
-wa 4 Write Python code that uses the turtle module to draw a square with sides of 60 steps. || import turtle; loop that repeats 4 times; turtle.forward(60) inside the loop; turtle.right(90) or turtle.left(90) inside the loop
-a Which call simulates one roll of a six-sided dice? || random.randint(1, 6) || random.random(6) || math.randint(1, 6) || random.randint(0, 5)
-r Which line gives the total of two dice rolls fairly? || random.randint(1, 6) + random.randint(1, 6) || random.randint(2, 12) || random.randint(1, 6) * 2 || random.randint(1, 12)
+c What does a function do that a procedure does not? ~~ Returns a value.
+c What are the values passed to a subprogram called? ~~ Arguments.
+c What does "import random" do? ~~ Lets the program use the random module.
+c Where can a local variable be used? ~~ Only inside the subprogram that made it.
+c Where can a global variable be read? ~~ Anywhere in the program.
+c What does random.randint(1, 6) return? ~~ A whole number from 1 to 6.

@@ -1,0 +1,2 @@
+p 4 Find (Non-calculator)¦A is the point (−2, 1) and B is the point (4, 13).¦¦Find the equation of the straight line through A and B. Give your answer in the form y = mx + c. || M1 (13 − 1) ÷ (4 − −2); A1 gradient 2; M1 substitutes a point into y = 2x + c; A1 y = 2x + 5
+p 2 Explain (Non-calculator)¦Explain how you can tell that the lines y = 3x − 4 and 2y = 6x + 1 are parallel. || M1 writes the second line as y = 3x + ½; A1 both gradients are 3

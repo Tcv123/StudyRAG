@@ -1,0 +1,1 @@
+p 3 Show (Non-calculator)¦OABC is a parallelogram. The vector from O to A is a and the vector from O to C is c.¦M is the midpoint of AB. N is the midpoint of BC.¦¦Show that MN is parallel to AC. || M1 MN = ½c − ½a; M1 AC = c − a; A1 MN = ½AC, so the lines are parallel

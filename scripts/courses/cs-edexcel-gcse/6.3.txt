@@ -41,6 +41,8 @@ p 5 Write The list prices holds the price of each item in a basket.¦¦Write a P
 p 6 Write The list students holds records with a name, a year group and a number of late marks.¦¦Write a Python program that asks for a year group and prints the names of the students in that year with more than 3 late marks. Print a message if there are none. || Inputs the year as an integer; loops through every record; checks the year field; checks that late marks are more than 3; prints the name field; uses a flag or counter to print a message when nobody is found
 p 6 Write Write a Python program that carries out a linear search on a list of names. It must stop as soon as the name is found, print its position, or print "Not found". || Inputs the name to find; starts at position 0; while loop with the position below len(names); and not found; sets found to True when the names match, otherwise adds 1 to the position; prints the position or "Not found"
 p 6 Write A palindrome reads the same forwards and backwards, such as "level".¦¦Write a Python program that asks for a word and prints whether it is a palindrome. Capital letters must not matter. || Inputs the word; changes it to one case; builds the reverse with a loop or slice; compares it with the original; prints a suitable message for each case; works for any length of word
+g Which Python type stores text? || str || int || bool || float
+p 3 Write_code The list scores holds whole numbers.¦¦Write Python code that prints the highest score and the lowest score without using max() or min(). || Sets starting values from the first item: high = scores[0] and low = scores[0]; loops through the list: for s in scores:; compares and updates both values, then prints them after the loop
 c What is a string? ~~ A sequence of characters in quotation marks.
 c What is an integer? ~~ A whole number, positive, negative or zero. In Python: int.
 c What is a Boolean? ~~ A value that is either True or False. In Python: bool.
@@ -61,5 +63,13 @@ c What is an "index out of range" error? ~~ A runtime error caused by asking for
 c How is a record stored in Python? ~~ As a list in which each position holds one field, such as ["Asha", 15, True].
 c How do you create an empty list? ~~ names = [].
 c How do you round to 2 decimal places? ~~ round(value, 2).
-g Which Python type stores text? || str || int || bool || float
-p 3 Write_code The list scores holds whole numbers.¦¦Write Python code that prints the highest score and the lowest score without using max() or min(). || Sets starting values from the first item: high = scores[0] and low = scores[0]; loops through the list: for s in scores:; compares and updates both values, then prints them after the loop
+c What is the index of the first item in a Python list? ~~ 0.
+c What is a record? ~~ A group of related fields, which can have different types.
+c What is casting in programming? ~~ Converting a value from one data type to another.
+c What is the difference between an integer and a float? ~~ An integer is a whole number; a float (real) has a decimal point and can represent fractional values.
+c What is a Boolean data type? ~~ A value that is either TRUE or FALSE (1 or 0).
+c What does concatenation mean in programming? ~~ Joining two or more strings together to produce a single string.
+c What is a character data type? ~~ A single letter, digit, or symbol stored as one character.
+c What does "Edexcel".upper() return? ~~ EDEXCEL.
+c What does int(7.9) return? ~~ 7.
+c What does ord("A") return? ~~ 65.

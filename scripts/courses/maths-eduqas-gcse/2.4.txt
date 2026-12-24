@@ -1,0 +1,2 @@
+p 4 Find (Non-calculator)¦A curve has the equation y = x² − 4x − 12.¦¦Find the coordinates of the points where it crosses the x-axis, and of its lowest point. || M1 (x − 6)(x + 2) = 0; A1 (6, 0) and (−2, 0); M1 the lowest point is at x = 2; A1 (2, −16)
+p 2 Describe (Non-calculator)¦Describe the graph of y = 5/x for positive values of x as x gets larger. || B1 y gets smaller, so the curve goes down; B1 it gets closer to the x-axis but never touches it

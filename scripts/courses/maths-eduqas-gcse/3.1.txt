@@ -1,0 +1,2 @@
+p 4 Work_out (Non-calculator)¦Ali, Beth and Cai share some money in the ratio 2 : 5 : 6.¦Beth gets £36 more than Ali.¦¦Work out how much money they share in total. || M1 difference is 3 parts; M1 one part is £12; M1 13 × 12; A1 £156
+p 4 Which (Calculator allowed)¦A coat costs €95 in Spain and £82 in England.¦The exchange rate is £1 = €1.18.¦¦In which country is the coat cheaper, and by how many pounds? || M1 95 ÷ 1.18; A1 £80.51; M1 82 − 80.51; A1 Spain, by £1.49

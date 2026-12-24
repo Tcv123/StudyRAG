@@ -1,0 +1,2 @@
+p 4 Work_out (Non-calculator)¦The interior angle of a regular polygon is 5 times its exterior angle.¦¦Work out how many sides the polygon has. || M1 interior + exterior = 180°; M1 6x = 180; A1 exterior angle 30°; A1 12 sides
+p 2 Work_out (Non-calculator)¦The bearing of ship B from ship A is 072°.¦¦Work out the bearing of ship A from ship B. || M1 72 + 180; A1 252°

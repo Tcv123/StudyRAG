@@ -14,6 +14,10 @@ wg 2 Give two characteristics of a low-level programming language. || It is writ
 wa 4 Compare how a compiler and an interpreter translate a program. || A compiler translates the whole program at once; and produces an executable file that runs without it; an interpreter translates one line and runs it before the next; and must be present every time the program is run
 wa 3 Explain why the control program for a heart pacemaker might be written in a low-level language. || It gives direct control of the hardware; the program can be small, so it fits in limited memory; it runs quickly and predictably, which matters for timing
 wr 6 A company is writing an app that will be sold to the public on several kinds of computer. Discuss its choice of language and translator. || A high-level language is quicker to write and easier to correct; the same source code can be translated for each kind of processor; an interpreter is useful while the app is being written, because errors show at the line where they happen; a compiler is better for the finished app; because it runs faster, needs no translator and keeps the source code hidden; a separate version has to be compiled for each kind of computer
+g Which of these is a high-level language? || Python || Assembly language || Machine code || Binary code
+g What is a translator? || A program that turns source code into machine code || A program that corrects the errors in source code || A program that stores source code on a disk || A program that writes source code for the user
+g What is source code? || The program as the programmer wrote it || The program after it has been compiled || The program as a list of binary digits || The program with every comment removed
+g What do programmers call a language that is close to English? || High-level || Low-level || Machine-level || Assembly-level
 c What is machine code? ~~ Binary instructions that a processor can carry out directly.
 c What is assembly language? ~~ A low-level language that uses short mnemonics, one for each machine code instruction.
 c What is a high-level language? ~~ A language with commands close to English, such as Python, that works on many types of processor.
@@ -26,7 +30,21 @@ c Give one advantage of an interpreter. ~~ It stops at the line with the error, 
 c Give one drawback of an interpreter. ~~ The program runs more slowly and the interpreter must be on every computer that runs it.
 c What does a translator do? ~~ Turns source code into machine code that the processor can run.
 c Why does each type of processor need its own machine code? ~~ Each type has its own set of instructions.
-g Which of these is a high-level language? || Python || Assembly language || Machine code || Binary code
-g What is a translator? || A program that turns source code into machine code || A program that corrects the errors in source code || A program that stores source code on a disk || A program that writes source code for the user
-g What is source code? || The program as the programmer wrote it || The program after it has been compiled || The program as a list of binary digits || The program with every comment removed
-g What do programmers call a language that is close to English? || High-level || Low-level || Machine-level || Assembly-level
+c Give an advantage of high-level languages. ~~ They are easier to read, write and debug, and are portable between computers.
+c What does an interpreter do? ~~ Translates and runs a program one line at a time.
+c What is source code? ~~ The program as the programmer wrote it.
+c What do programmers call a language that is close to English? ~~ High-level.
+c What is the advantage of high-level over assembly language? ~~ High-level code is easier to write, more readable, and portable across different hardware architectures.
+c What is an assembler? ~~ A program that translates assembly language mnemonics into machine code.
+c What is object code? ~~ Machine code output produced by a compiler from source code.
+c What is the advantage of interpreted languages during development? ~~ Errors are reported immediately at the line where they occur, speeding up the write-test-fix cycle.
+c What is the advantage of compiled languages at runtime? ~~ The code is already translated to machine code, so execution is faster than interpretation.
+c What are the short codes such as LDA and ADD in assembly language called? ~~ Mnemonics.
+c Why might a company sell a compiled program and not its source code? ~~ Customers cannot easily read or copy the code.
+c Why do most programmers use a high-level language? ~~ It is closer to English, so it is easier to write.
+c Why must a high-level program be translated? ~~ A processor only understands machine code.
+c When would a programmer choose assembly language? ~~ To control hardware directly in little memory.
+c What is the difference between a compiler and an interpreter? ~~ Compiler translates the entire program to machine code before execution; interpreter translates and executes one line at a time.
+c What is the advantage of an interpreter during development? ~~ Errors are identified immediately at the problematic line, without needing a full compilation step.
+c Why is machine code hard for humans to write directly? ~~ It consists entirely of binary 1s and 0s, making it extremely difficult to read, write, or debug.
+c Why does a compiled program not need the compiler installed on the computer that runs it? ~~ Compilation produces a complete machine-code executable in advance, so nothing needs translating while the program runs.

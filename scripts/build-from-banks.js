@@ -9,6 +9,7 @@
  *   config.js   subject, board, level, code, sources, topics, never, fix
  *     sources:  { o: { bank: 'cs/cs-ocr-gcse', notes: 'notes-cs-ocr-gcse', cards: 'cs-ocr-gcse' } }
  *     topics:   { id: { name, sub, paper, from: [['o2.1', /only/, /not/], 'a3.1'] } }
+ *               and cards: [...] in the same form, for flashcards only
  *     never:    rows and cards that match are off this board's specification
  *     drop:     'o2.1.g19 a3.1.p4 ...', single rows left out
  *   <id>.txt    rows written for this board, one per line
@@ -18,11 +19,13 @@
  *     c         question ~~ answer
  *     "¦" starts a new line and keeps the spaces after it
  *   notes/<id>.md   in the format of notes-markdown.js, plus
+ *     @@ o2.1 *                      the whole page; "* -- Heading; Heading" leaves sections out
  *     @@ o2.1 Heading words          that section of another board's page
  *     @@ o2.1 Heading > Part         one h3 part of it
  *     @@ o2.1 Heading -- Part; Part  the section without those parts
  * Rows for this board come first; the rest are taken in the order of `from`,
- * leaving out near repeats. --list prints every row that was picked.
+ * leaving out near repeats, or one from each source in turn with `mix: true`.
+ * --list prints every row that was picked.
  */
 const fs = require('fs');
 const path = require('path');
@@ -49,7 +52,10 @@ const toIndex = r => {
 };
 const pool = {};
 for (const [s, src] of Object.entries(cfg.sources)) {
-  const add = (t, k, rows) => (rows || []).forEach((r, i) => ((pool[s + t] = pool[s + t] || {})[k] = pool[s + t][k] || []).push({ at: `${s}${t}.${k}${i + 1}`, r }));
+  const add = (t, k, rows) => {
+    const list = (pool[s + t] = pool[s + t] || {})[k] = pool[s + t][k] || [];
+    for (const r of rows || []) list.push({ at: `${s}${t}.${k}${list.length + 1}`, r });
+  };
   const bank = load(src.bank), written = load(`${src.bank}-written`), practice = load(`${src.bank}-practice`);
   for (const t in bank) for (const k in TIER) add(t, k, bank[t][TIER[k]]);
   for (const t in written) for (const k in TIER) add(t, `w${k}`, written[t][TIER[k]]);
@@ -110,22 +116,27 @@ for (const [id, t] of Object.entries(cfg.topics)) {
   for (const k of Object.keys(SIZE)) {
     const rows = got[k] = (mine[id][k] || []).slice();
     const seen = rows.map(x => words(front(x, k)));
-    for (const f of t.from || []) {
+    const lists = (t.from || []).concat((k === 'c' && t.cards) || []).map(f => {
       const [ref, inc, exc] = Array.isArray(f) ? f : [f];
       if (!pool[ref]) throw new Error(`${id}: no source ${ref}`);
-      for (const x of pool[ref][k] || []) {
-        if (rows.length >= SIZE[k]) break;
-        if (used.has(x.at) || drop.has(x.at)) continue;
-        const all = JSON.stringify({ ...(k === 'c' ? { c: x.r } : x.r), diagram: undefined });
-        if (cfg.never && cfg.never.test(all)) continue;
-        // The topic patterns look at the question and its right answer, not the wrong options.
-        const s = text(x, k);
-        if ((inc && !inc.test(s)) || (exc && exc.test(s))) continue;
-        if (k in TIER && (x.r.options.length !== 4 || toIndex(x.r) < 0)) continue;
-        const w = words(front(x, k));
-        if (seen.some(y => same(y, w) > LIMIT)) continue;
-        seen.push(w); used.add(x.at); rows.push(x);
-      }
+      const list = (pool[ref][k] || []).map(x => ({ x, inc, exc }));
+      // Practice banks run from 1 mark upwards, so step through them to get every tariff.
+      return cfg.mix && k === 'p' ? list.map((_, i) => list[(i * 7) % list.length]).filter((x, i, l) => l.indexOf(x) === i) : list;
+    });
+    const queue = !cfg.mix ? lists.flat()
+      : Array.from({ length: Math.max(0, ...lists.map(l => l.length)) }, (_, i) => lists.map(l => l[i]).filter(Boolean)).flat();
+    for (const { x, inc, exc } of queue) {
+      if (rows.length >= SIZE[k]) break;
+      if (used.has(x.at) || drop.has(x.at)) continue;
+      const all = JSON.stringify({ ...(k === 'c' ? { c: x.r } : x.r), diagram: undefined });
+      if (cfg.never && cfg.never.test(all)) continue;
+      // The topic patterns look at the question and its right answer, not the wrong options.
+      const s = text(x, k);
+      if ((inc && !inc.test(s)) || (exc && exc.test(s))) continue;
+      if (k in TIER && (x.r.options.length !== 4 || toIndex(x.r) < 0)) continue;
+      const w = words(front(x, k));
+      if (seen.some(y => same(y, w) > LIMIT) || rows.some(y => front(y, k) === front(x, k))) continue;
+      seen.push(w); used.add(x.at); rows.push(x);
     }
     if (k === 'c') for (const x of got.g.concat(got.a)) {
       if (rows.length >= SIZE.c) break;
@@ -185,6 +196,11 @@ function balance(h, at) {
 function pull(line, at) {
   const [, ref, rest] = line.match(/^@@ (\S+) (.*)$/);
   const [head, without] = rest.split(' -- ');
+  if (head === '*') {
+    const skip = without ? without.split('; ') : [];
+    skip.forEach(p => { if (!sections(ref).some(s => title(s).includes(p))) throw new Error(`${at}: no section "${p}" in ${ref}`); });
+    return sections(ref).filter(s => !skip.some(p => title(s).includes(p))).map(s => balance(s)).join('\n\n');
+  }
   const [want, part] = head.split(' > ');
   const sec = sections(ref).find(s => title(s).includes(want));
   if (!sec) throw new Error(`${at}: no section "${want}" in ${ref}: ${sections(ref).map(title).join(' / ')}`);
@@ -214,7 +230,7 @@ const KATEX = `<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'\\\\[',right:'\\\\]',display:true},{left:'$',right:'$',display:false},{left:'\\\\(',right:'\\\\)',display:false}],throwOnError:false});"></script>`;
 const top = stylePage.slice(0, stylePage.indexOf('<h1>'))
   .replace(/#ea580c/g, c1).replace(/#9a3412/g, c2).replace(/#7c2d12/g, c3).replace(/#ffedd5/g, c4).replace(/#fff7ed/g, c5)
-  .replace(/\s*<\/style>/, CSS + (cfg.katex ? `\n${KATEX}` : ''));
+  .replace(/\s*<\/style>/, () => CSS + (cfg.katex ? `\n${KATEX}` : ''));
 const render = require('./notes-markdown.js')(cfg.diagrams || {});
 const NOTES = path.join(ROOT, `notes-${slug}`);
 fs.mkdirSync(NOTES, { recursive: true });

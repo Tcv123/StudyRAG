@@ -1,0 +1,2 @@
+p 3 Prove (Non-calculator)¦Prove that the sum of any three consecutive whole numbers is a multiple of 3. || M1 uses n, n + 1 and n + 2; M1 adds to get 3n + 3; A1 3(n + 1), so it is a multiple of 3
+p 3 Make (Non-calculator)¦Make r the subject of the formula A = 4πr² + k || M1 A − k = 4πr²; M1 divides by 4π; A1 r = √((A − k)/(4π))

@@ -30,6 +30,8 @@ wa 3 Describe how a black and white image is stored in binary. || The image is s
 wa 4 A music app offers recordings at 22 kHz or 44 kHz. Explain two effects of choosing 44 kHz. || Samples are taken twice as often; so the recording is closer to the original sound; twice as many samples have to be stored; so the file is twice as large and takes longer to download
 wa 4 Explain two ways in which the number of bits available limits how data can be stored. || Colour depth limits the number of colours; for example, 3 bits allow only 8 colours, so shades are lost; bit depth limits the number of levels for each sound sample; so amplitudes are rounded to the nearest level and the sound is less accurate
 wr 6 A museum is storing photographs of paintings and recordings of interviews. Discuss how it should choose the resolution, colour depth, sample rate and bit depth. || High resolution keeps fine detail when visitors zoom in; high colour depth keeps small differences between shades; both make the image files larger; speech needs a lower sample rate than music, because it has fewer high sounds; a moderate bit depth is enough for clear speech; the museum must balance quality against storage space and loading time, for example by keeping a high-quality original and a smaller copy for the website
+r A sensor with 3 bits measures temperatures from 0 to 80 °C. Why is it not very accurate? || It has only 8 levels, about 10 °C apart || It can take only 3 measurements each day || It cannot store any number larger than 3 || It stores each temperature as 3 characters
+wg 2 State what is meant by the resolution of a bitmap image and give an example. || The number of pixels in the image, given as width by height; for example, 1920 × 1080
 c What is ASCII? ~~ A 7-bit code that gives each character its own number.
 c How many characters does 7-bit ASCII have? ~~ 128, with codes 0 to 127.
 c What is the ASCII code for "A" and for "a"? ~~ "A" is 65 and "a" is 97.
@@ -53,5 +55,10 @@ c What limits how accurately binary can represent something? ~~ The number of bi
 c Why can 7-bit ASCII not store every language? ~~ It has only 128 codes.
 c How many bits are needed for 5 colours? ~~ 3 bits. Two bits give only 4 colours, and 3 bits give 8.
 c How many samples are in a 10-second recording at 8000 Hz? ~~ 80 000.
-r A sensor with 3 bits measures temperatures from 0 to 80 °C. Why is it not very accurate? || It has only 8 levels, about 10 °C apart || It can take only 3 measurements each day || It cannot store any number larger than 3 || It stores each temperature as 3 characters
-wg 2 State what is meant by the resolution of a bitmap image and give an example. || The number of pixels in the image, given as width by height; for example, 1920 × 1080
+c What is a bitmap image made of? ~~ A grid of pixels.
+c What does amplitude measure in a sound wave? ~~ How loud the sound is.
+c What kind of signal is a sound wave in the air? ~~ Analogue.
+c How many colours can a 1-bit image have? ~~ 2.
+c What does ASCII stand for? ~~ American Standard Code for Information Interchange.
+c How many bits does standard ASCII use per character? ~~ 7.
+c What does the term "resolution" mean for a bitmap image? ~~ The width × height in pixels.

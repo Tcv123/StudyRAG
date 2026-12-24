@@ -7,9 +7,34 @@ wa 3 Explain how disk defragmentation can make a magnetic hard disk faster. || F
 wa 4 Describe two tasks that an operating system carries out as part of file management. || Names files and puts them into folders; so that they can be found again; keeps track of where each file is stored on the disk; and controls who can open or change it
 wa 4 Explain two ways in which a software company can make its programs more robust. || Hold code reviews; so that other programmers spot weaknesses before release; keep an audit trail of changes; so that the cause of a problem can be found and undone
 wr 6 A small business wants to protect its files and keep its computers running well. Discuss how utility software can help. || Backup software makes copies that can be restored after loss; anti-malware finds and removes harmful programs, and must be kept up to date; compression makes files smaller, which saves space and speeds up backups; defragmentation speeds up magnetic disks, but is not needed for solid state drives; file repair can recover damaged files, though not always; overall, backup and anti-malware matter most because they protect data that cannot be replaced
+wr 6 A new version of a banking app is about to be released. Discuss how the bank could make sure that the app is robust. || Code reviews: other programmers read the code to find weaknesses and bad practice; for example, input that is not checked; an audit trail records what was changed, who changed it and when; so a fault can be traced to the change that caused it, and undone; testing with normal, boundary and erroneous data shows how the app copes with unexpected input; reviews cost time, but a weakness in a banking app could lose customers' money and trust, so the cost is worth it
 c What does process management do? ~~ Shares processor time between programs and gives each one the memory it needs.
 c What does peripheral management do? ~~ Controls devices such as printers and keyboards through their drivers.
 c What is an audit trail? ~~ A record of the changes made to code or data: what changed, who changed it and when.
 c What is a code review? ~~ Other programmers check the code to find mistakes, bad practice and security weaknesses.
 c What does file repair software do? ~~ Tries to fix files that have been damaged, so that they can be opened again.
-wr 6 A new version of a banking app is about to be released. Discuss how the bank could make sure that the app is robust. || Code reviews: other programmers read the code to find weaknesses and bad practice; for example, input that is not checked; an audit trail records what was changed, who changed it and when; so a fault can be traced to the change that caused it, and undone; testing with normal, boundary and erroneous data shows how the app copes with unexpected input; reviews cost time, but a weakness in a banking app could lose customers' money and trust, so the cost is worth it
+c What is an operating system? ~~ System software that manages hardware and software and provides a user interface.
+c What is the purpose of a device driver? ~~ Allow the OS to communicate with specific hardware devices.
+c What is multitasking? ~~ The OS giving the appearance of running multiple programs simultaneously by rapidly switching between them.
+c What is disk defragmentation? ~~ Reorganising fragmented files on an HDD so they are stored contiguously, improving read speed.
+c What is a file system? ~~ The method an OS uses to organise, name, and store files on a storage device.
+c What is a user interface? ~~ The means by which a user interacts with a computer system.
+c What does memory management in an OS do? ~~ Allocate RAM to running processes and ensure processes do not interfere with each other's memory.
+c What is a GUI? ~~ A Graphical User Interface — allows users to interact using visual elements such as windows, icons, and menus.
+c What does an OS scheduler do? ~~ Manage which processes run on the CPU and for how long.
+c What is virtual memory? ~~ Hard drive space used as overflow RAM when physical RAM is full.
+c What is the purpose of antivirus utility software? ~~ Detect and remove malicious software from the system.
+c What is a backup utility? ~~ Software that creates copies of data that can be restored if the original is lost or corrupted.
+c What is user account management in an OS? ~~ Controlling who can log in, what they can access, and their permission levels.
+c What type of software is a web browser? ~~ Application software.
+c What is virtual memory and why is it used? ~~ A section of the HDD/SSD used as extra RAM when physical RAM is full, preventing crashes when memory runs out.
+c What is process scheduling? ~~ The OS deciding which processes are allocated CPU time, for how long, and in what order.
+c Why is disk defragmentation less necessary for SSDs? ~~ SSDs access any location at equal speed regardless of physical position, so fragmentation does not cause slowdown.
+c What does a file permissions system do? ~~ Control who can read, write, or execute specific files and directories.
+c What role does the OS play in managing peripherals? ~~ The OS uses device drivers to translate between the application's generic requests and device-specific commands.
+c What is the advantage of a backup utility? ~~ Ensuring data can be recovered after accidental deletion, hardware failure, or a ransomware attack.
+c What is a process in OS terms? ~~ A program that is currently loaded into memory and being executed, with its own allocated resources.
+c Why might a school use a network OS rather than standalone OS on each machine? ~~ Central management of user accounts, shared resources, security policies, and software from one server.
+c What does defragmentation do to improve performance on an HDD? ~~ Rearranges file fragments so they are stored contiguously, reducing the time the read head needs to seek across the disk.
+c What is the difference between batch processing and interactive processing? ~~ Batch processing runs jobs without user interaction, often overnight; interactive processing responds to user input in real time.
+c What happens when physical RAM is fully used and virtual memory is also exhausted? ~~ The OS cannot allocate more memory — processes will crash or the system will become completely unresponsive.

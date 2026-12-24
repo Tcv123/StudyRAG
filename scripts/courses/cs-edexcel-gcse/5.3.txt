@@ -1,5 +1,9 @@
 r A company finds that its backups were stored on a drive that was always connected, and ransomware locked them too. What should it have done? || Kept a copy that was not connected to the network || Used a longer file name for each of its backups || Made the backups less often to save on storage || Saved each backup in the same folder as the data
 wa 4 Explain two reasons why a company should install software updates quickly. || Updates fix known security weaknesses; which criminals could otherwise use to get in; anti-malware updates add new malware signatures; so that recent threats can be recognised
+g What is a key logger? || Malware that records the keys a user presses || Malware that locks files until money is paid || Software that updates the operating system || Hardware that joins two networks together
+g What is an acceptable use policy? || Rules on how a network or computer may be used || A list of files that have been backed up || A program that removes malware from a computer || A licence that lets anyone copy the software
+a What is the aim of penetration testing? || To find weak points before an attacker does || To make a slow network send data faster || To copy all of the data to another place || To remove viruses from infected files
+r An attacker uses a flaw in software that has not been updated. Which action would have prevented this best? || Installing patches as soon as they are released || Making a backup of the data every evening || Asking users to choose longer passwords || Keeping the server in a locked room
 c What is malware? ~~ Software written to damage a system, steal data or gain access without permission.
 c How does a virus spread? ~~ It attaches itself to a file and spreads when the file is opened or copied.
 c How does a worm spread? ~~ It copies itself across a network without anyone opening a file.
@@ -17,10 +21,16 @@ c What is a brute-force attack? ~~ Trying every possible password until one work
 c Give three ways to protect a system from malware. ~~ Up-to-date anti-malware, prompt software updates, and training users not to open unknown attachments.
 c What is a patch? ~~ An update that fixes a weakness or mistake in software.
 c What is an incremental backup? ~~ A copy of only the files that have changed since the last backup.
-g What is a key logger? || Malware that records the keys a user presses || Malware that locks files until money is paid || Software that updates the operating system || Hardware that joins two networks together
-g What is an acceptable use policy? || Rules on how a network or computer may be used || A list of files that have been backed up || A program that removes malware from a computer || A licence that lets anyone copy the software
-a What is the aim of penetration testing? || To find weak points before an attacker does || To make a slow network send data faster || To copy all of the data to another place || To remove viruses from infected files
-r An attacker uses a flaw in software that has not been updated. Which action would have prevented this best? || Installing patches as soon as they are released || Making a backup of the data every evening || Asking users to choose longer passwords || Keeping the server in a locked room
 c What is a key logger? ~~ Malware that records the keys a user presses, so an attacker can steal passwords.
 c What is the aim of penetration testing? ~~ To find weak points in a system before an attacker does.
 c Why should software patches be installed quickly? ~~ They fix known weak points before attackers can use them.
+c What is a computer virus? ~~ Malicious code that attaches to a host file and runs when that file is executed.
+c What is a worm? ~~ Self-replicating malware that spreads automatically across a network without needing a host file.
+c What is spyware? ~~ Malware that secretly monitors user activity and reports it to the attacker.
+c What does DoS stand for in cyber security? ~~ Denial of Service.
+c What is a firewall? ~~ Hardware or software that inspects network traffic and allows or blocks packets based on rules.
+c What does antivirus software do? ~~ Detect and remove malicious software from a system.
+c Why should you not click links in suspicious emails? ~~ They may lead to phishing sites or trigger malware downloads.
+c What does encryption do to data? ~~ Converts it into an unreadable format so only authorised parties can read it with the correct key.
+c What is the difference between a virus and a worm? ~~ A virus attaches to files and spreads when files are shared; a worm spreads independently across networks without user action.
+c What is a man-in-the-middle attack? ~~ An attacker secretly intercepts and potentially alters communication between two parties who believe they are communicating directly.

@@ -1,0 +1,2 @@
+p 3 Work_out (Calculator allowed)¦Light travels 3 × 10⁸ metres in one second.¦The Sun is 1.5 × 10¹¹ metres from the Earth.¦¦Work out how long light takes to reach the Earth. Give your answer in minutes and seconds. || M1 1.5 × 10¹¹ ÷ 3 × 10⁸; A1 500 seconds; A1 8 minutes 20 seconds
+p 2 Explain (Non-calculator)¦Ben writes (x³)⁴ = x⁷.¦¦Explain his mistake and give the correct answer. || B1 he added the powers, but they should be multiplied; B1 x¹²

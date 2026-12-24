@@ -1,6 +1,4 @@
 wr 6 A student has written a 60-line program with no subprograms, comments or meaningful names. It runs but sometimes gives the wrong total. Discuss how the student could improve the program. || Split the code into subprograms, so each part can be tested alone; use meaningful identifiers, so it is clear what each variable holds; add comments and white space to explain and separate the sections; test with normal, boundary and erroneous data to find when the total is wrong; use a trace table or print statements to find the line with the logic error; readable code makes the error easier to find and the program easier to change later
-c What makes Python code easy to read? ~~ Comments, white space, clear layout and meaningful identifiers.
-c What is a comment in Python? ~~ A note that starts with # and is ignored when the program runs.
 g What is boundary test data? || Values at the very edge of what is allowed || Values of completely the wrong data type || Typical values from the middle of the range || Values chosen at random by the computer
 a A program should add two numbers but it multiplies them. What type of error is this? || A logic error || A syntax error || A runtime error || A boundary error
 a Which line causes a syntax error in Python? || if age > 17 || age = age + 1 || print("age") || while age < 5:
@@ -8,3 +6,33 @@ a What does a test plan record? || The data, expected result and actual result |
 r A program prints the average of a list. It crashes when the list is empty. Why? || It divides by zero, which is a runtime error || It has a missing bracket, a syntax error || It adds the wrong values, a logic error || It uses a string that was never closed
 r Which change makes this line easiest to maintain: p = n * 1.2? || price_with_vat = net_price * VAT_RATE || p = n * 1.2 with the spaces removed || P = N * 1.2, written in capital letters || p = n + n * 0.2, without any comment
 r Why should expected results be worked out before a test is run? || So the real output can be judged against them || So the program can store them as constants || So the program runs with no syntax errors || So the test data never has to be typed in
+c What makes Python code easy to read? ~~ Comments, white space, clear layout and meaningful identifiers.
+c What is a comment in Python? ~~ A note that starts with # and is ignored when the program runs.
+c What is defensive design? ~~ Designing programs to anticipate misuse and handle errors so they don't crash.
+c What is boundary test data? ~~ Values at the very edge of what is allowed.
+c What is validation? ~~ Automatically checking that data meets defined rules before accepting it.
+c What is a syntax error? ~~ Code that breaks the programming language's grammar rules, preventing it from running.
+c What is a logic error? ~~ Code that runs without crashing but produces incorrect or unexpected results.
+c What is defensive programming? ~~ Writing code that anticipates potential errors, invalid inputs, and misuse, and handles them gracefully.
+c What is the purpose of comments in code? ~~ To explain what the code does, improving readability and maintainability for other developers.
+c What is a range check? ~~ Checking that a value falls within a specified minimum and maximum (e.g. age between 0 and 120).
+c What is a presence check? ~~ Checking that a required field has not been left empty.
+c What is a type check? ~~ Verifying that data is of the correct data type (e.g. integer, string, Boolean).
+c What is a runtime error? ~~ An error that occurs during program execution (e.g. division by zero, array out of bounds).
+c What is the purpose of meaningful variable names? ~~ They make the code self-documenting, easier to understand, debug, and maintain.
+c What is a format check? ~~ Checks data matches a required pattern or format (e.g. a date in DD/MM/YYYY, or a valid email format).
+c What is meant by maintainability in code? ~~ How easily the code can be understood, updated, and fixed by developers other than the original author.
+c What is normal test data? ~~ Typical valid values that the program is expected to handle correctly.
+c What is erroneous test data? ~~ Invalid data that the program should reject (e.g. entering "abc" for an age field).
+c What does a test plan record? ~~ The data, expected result and actual result.
+c What is the difference between a syntax and a runtime error? ~~ A syntax error breaks the grammar rules and is caught before execution; a runtime error occurs during execution.
+c What test data should be used for a program accepting ages 0–120? ~~ Normal (e.g. 25, 50), boundary (0, 120), and erroneous (−1, 121, "abc").
+c What is the difference between verification and validation? ~~ Validation checks data meets defined rules; verification checks data was entered correctly (e.g. double entry).
+c Why use meaningful variable names in code? ~~ To make code self-documenting, so other developers can understand it without extra documentation.
+c What is the benefit of modular code? ~~ Modules can be developed and tested independently, bugs are easier to find, and code can be reused.
+c Why is testing with only valid (normal) data insufficient? ~~ Programs must also handle boundary values and reject erroneous data, which valid inputs do not test.
+c What is iterative testing? ~~ Testing throughout development at each stage — bugs are caught and fixed early when they are cheaper and easier to address.
+c What is the advantage of using functions to structure code rather than one long sequence? ~~ Code is reusable, easier to read, each part can be tested independently, and bugs are easier to locate and fix.
+c What is the purpose of final (acceptance) testing? ~~ To check that the complete system meets the original requirements from the user's perspective.
+c What are the three categories of test data and why are all three needed? ~~ Normal: verifies correct operation; Boundary: tests edge cases; Erroneous: verifies rejection of invalid input.
+c What does it mean for code to be "readable"? ~~ It uses meaningful names, indentation, comments, and a clear structure so it is quickly understood.

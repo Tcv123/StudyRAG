@@ -1,0 +1,2 @@
+p 3 Expand (Non-calculator)¦Expand and simplify (x − 3)² + 5(x + 2) || M1 x² − 6x + 9; M1 5x + 10; A1 x² − x + 19
+p 3 Show_that (Non-calculator)¦A rectangle has length (x + 7) cm and width (x − 2) cm.¦A square of side 3 cm is cut out of it.¦¦Show that the area left, in cm², is x² + 5x − 23. || M1 expands (x + 7)(x − 2); A1 x² + 5x − 14; A1 subtracts 9 to reach x² + 5x − 23

@@ -1,0 +1,2 @@
+p 4 Work_out (Non-calculator)¦Mia has 2¾ litres of paint. Each door needs ⅜ of a litre.¦¦Work out how many doors Mia can paint fully, and the fraction of a litre that is left. || M1 11/4 ÷ 3/8; A1 7⅓, so 7 doors; M1 2¾ − 7 × ⅜; A1 ⅛ of a litre left
+p 2 Write (Non-calculator)¦Write these numbers in order, smallest first.¦¦0.7, 68%, 2/3, 0.67 || M1 changes them to the same form, with at least 2/3 = 0.666…; A1 2/3, 0.67, 68%, 0.7

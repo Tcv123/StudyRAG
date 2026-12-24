@@ -46,6 +46,7 @@ p 6 Write The list readings holds rainfall in millimetres for 30 days.¦¦Write 
 p 6 Write A number-guessing game picks a random whole number from 1 to 50. The player has up to 6 guesses. After each guess the program prints "Too high", "Too low" or "Correct".¦¦Write the game in Python. || Imports random and picks a number with randint(1, 50); counts the guesses; loop stops after 6 guesses; or when the guess is right; compares and prints the correct message; input changed to an integer
 p 6 Write The 2D list seats has 5 rows of 8 seats. Each item is "free" or "taken".¦¦Write a Python program that prints the number of free seats in each row and the total for the whole theatre. || Outer loop visits each row; row counter reset to 0 for each row; inner loop visits each seat; counts seats equal to "free"; prints the count for each row; keeps and prints a total
 p 8 Write A gym records the ages of its members in a list called ages. It wants to know how many are in each group: under 18, 18 to 39, 40 to 64, and 65 or over. It also wants the average age.¦¦Write a Python program to do this. Print clear messages. || Four counters start at 0; loops through every age; uses if and elif, so each age is counted once; boundaries are correct at 18, 40 and 65; adds up the ages; divides by the number of members after the loop; avoids dividing by zero if the list is empty; prints all of the results with messages
+a What does this print?¦count = 0¦for n in range(10, 0, -3):¦    count = count + 1¦print(count) || 4 || 3 || 10 || 7
 c What is a count-controlled loop? ~~ A loop that repeats a known number of times. In Python: for with range().
 c What is a condition-controlled loop? ~~ A loop that repeats while a condition is true. In Python: while.
 c What is iteration in Edexcel's sense? ~~ Visiting every item in a data structure, such as "for name in names:".
@@ -61,4 +62,18 @@ c What is the difference between = and == in Python? ~~ = gives a variable a val
 c How do you add 1 to a counter in Python? ~~ count = count + 1.
 c How do you find the largest item with a loop? ~~ Start with the first item, then replace it whenever you meet a larger one.
 c What is a constant? ~~ A value that does not change while the program runs. Its name is usually written in capitals.
-a What does this print?¦count = 0¦for n in range(10, 0, -3):¦    count = count + 1¦print(count) || 4 || 3 || 10 || 7
+c What is a variable? ~~ A named memory location whose value can change while a program runs.
+c What does a FOR loop do? ~~ Repeats a block of code a fixed, predetermined number of times.
+c What is a WHILE loop? ~~ Continues repeating while a specified condition remains true.
+c What is an IF statement for? ~~ Making decisions — executing a block of code only when a condition is true.
+c What is a constant in programming? ~~ A named value that is assigned once and cannot change during program execution.
+c What is a string data type? ~~ A sequence of characters (letters, numbers, symbols) treated as text.
+c What is a sequence in programming? ~~ Lines of code executed one after another in order, top to bottom.
+c What is selection in programming? ~~ Choosing which block of code to execute based on a condition (e.g. IF/ELSE).
+c What is iteration in programming? ~~ Repeating a block of code (using loops).
+c What are the three main programming constructs? ~~ Sequence, Selection, Iteration.
+c What is a nested IF statement? ~~ An IF statement placed inside another IF or ELSE block to test additional conditions.
+c What is the purpose of indentation in Python? ~~ To define the structure and scope of code blocks — Python uses indentation instead of brackets.
+c What does range(2, 10, 3) produce? ~~ 2, 5, 8.
+c What is the purpose of initialising a variable? ~~ To give it a starting value before it is used.
+c Why is TAX_RATE written in capital letters? ~~ To show that it is a constant.

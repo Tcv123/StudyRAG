@@ -51,3 +51,13 @@ c What are the denary values of the hex digits A to F? ~~ A=10, B=11, C=12, D=13
 c How do you change binary into hexadecimal? ~~ Split it into groups of four bits from the right, then write one hex digit for each group.
 c Where is hexadecimal used? ~~ Memory addresses, colour codes and error messages.
 c Why do programmers prefer hexadecimal to binary? ~~ It is shorter, easier to read and copy, and quick to convert.
+c What is the base of binary, denary and hexadecimal? ~~ Binary is base 2, denary is base 10, and hexadecimal is base 16.
+c What is a bit? ~~ A binary digit: 0 or 1, the smallest unit of data.
+c How many different patterns can be made with 4 bits? ~~ 16.
+c What is the largest unsigned number that 8 bits can store? ~~ 255.
+c What does "unsigned" mean for a binary integer? ~~ It can only be zero or positive.
+c What is used to store negative integers in binary? ~~ Two's complement.
+c What is the place value of the leftmost bit in an 8-bit unsigned number? ~~ 128.
+c What is binary 00000101 in denary? ~~ 5.
+c How many bits does one hexadecimal digit stand for? ~~ 4.
+c What is an overflow error? ~~ The result needs more bits than are available.

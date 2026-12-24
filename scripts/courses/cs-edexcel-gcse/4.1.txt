@@ -4,3 +4,30 @@ wa 4 A file is 5 megabytes. Construct an expression for the time in seconds to s
 c What is latency? ~~ The delay between sending data and it arriving.
 c How do you work out transmission time? ~~ File size in bits ÷ transmission rate in bits per second.
 c What is the difference between a megabit and a megabyte? ~~ A byte is 8 bits, so a megabyte is 8 times as large as a megabit.
+c What is a network? ~~ Two or more computers connected together to share data and resources.
+c What is a LAN? ~~ A local area network covering a small geographical area, such as a school, using its own hardware.
+c What is a WAN? ~~ A network that spans a large geographical area.
+c What device connects a home network to the internet? ~~ Router.
+c What does HTTP stand for? ~~ HyperText Transfer Protocol.
+c What does IP stand for? ~~ Internet Protocol.
+c What does a network switch do? ~~ Directs data to specific devices on the local network.
+c What does HTTPS add compared to HTTP? ~~ Encryption for secure transfer.
+c What is Wi-Fi? ~~ A wireless networking technology based on IEEE 802.11 standards.
+c What is the internet? ~~ A global WAN — a worldwide network of interconnected networks.
+c What is the World Wide Web? ~~ A service running on the internet — a collection of web pages accessed via HTTP.
+c What is a network protocol? ~~ A set of agreed rules for how data is formatted and transmitted between devices.
+c What is bandwidth? ~~ The maximum amount of data that can be transmitted per second.
+c What does FTP stand for? ~~ File Transfer Protocol.
+c What is a client in a client-server network? ~~ A device that requests services or resources from a server.
+c What is a server? ~~ A powerful computer that provides services, files, or resources to clients.
+c What is the difference between a client and a server? ~~ A server provides resources; a client requests them.
+c What is a network topology? ~~ The physical or logical arrangement of devices and connections in a network.
+c What is the advantage of a mesh topology? ~~ Multiple paths provide high resilience — if one link fails, data routes around it.
+c What is the advantage of a star topology? ~~ If one cable fails, only that device is affected, not the whole network.
+c What layer of the TCP/IP model does HTTP operate at? ~~ Application layer.
+c What is the advantage of fibre optic cable over copper twisted pair? ~~ Higher bandwidth, faster speeds, and longer distances without signal loss.
+c What is the disadvantage of a star topology? ~~ If the central switch fails the whole network goes down.
+c What is the purpose of a packet header? ~~ Contain control information such as source/destination IP address, sequence number, and protocol type.
+c What is the purpose of SSL/TLS in HTTPS? ~~ Encrypt the data in transit between client and server so it cannot be read if intercepted.
+c What does SMTP stand for and what is it used for? ~~ Simple Mail Transfer Protocol — sending emails.
+c How many direct links are needed in a FULL mesh network of 5 nodes? ~~ 10.

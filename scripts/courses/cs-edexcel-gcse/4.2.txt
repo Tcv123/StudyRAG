@@ -7,3 +7,29 @@ c What is penetration testing? ~~ Attacking a system with permission to find its
 c What is ethical hacking? ~~ Looking for security weaknesses with the owner's permission, so that they can be fixed.
 c What is access control? ~~ Deciding which users can open, change or delete each file or system.
 c What is physical security? ~~ Protecting equipment with locks, cameras, guards and alarms.
+c What is malware? ~~ Malicious software designed to damage, disrupt or gain unauthorised access to computer systems.
+c What is shouldering? ~~ Watching someone enter a password or PIN over their shoulder.
+c What does physical security protect? ~~ The equipment and the rooms it is in.
+c What does a firewall do? ~~ Monitors and filters incoming and outgoing network traffic based on security rules.
+c What is two-factor authentication (2FA)? ~~ Requiring two separate forms of verification (e.g. password + SMS code) to access an account.
+c What is a brute force attack? ~~ Systematically trying all possible password combinations until the correct one is found.
+c What makes a strong password? ~~ A long combination of upper/lower case letters, numbers, and symbols.
+c What is a network intrusion? ~~ Unauthorised access to a computer network.
+c What is the purpose of a strong password policy in an organisation? ~~ To reduce the risk of accounts being compromised through brute-force or guessing attacks.
+c What is a zero-day vulnerability? ~~ A software flaw unknown to the vendor that attackers can exploit before a fix is available.
+c What is cyber security? ~~ The practice of protecting computer systems, networks and data from unauthorised access, damage or disruption.
+c What is shouldering (shoulder surfing)? ~~ Watching a person’s screen or keyboard to observe passwords, PINs or confidential data.
+c What is a keylogger? ~~ A program that records keystrokes to capture passwords and other typed data.
+c What is a dictionary attack? ~~ An attack that uses common words and leaked passwords to guess credentials quickly.
+c What is biometric authentication? ~~ Identifying a user by a physical characteristic such as a fingerprint, face or iris.
+c What is the principle of least privilege? ~~ Users are granted only the minimum access rights they need to perform their job.
+c What is a penetration test? ~~ An authorised simulated attack on a system to identify and report vulnerabilities.
+c Why should software be kept up to date? ~~ Updates patch known security vulnerabilities that attackers could exploit before the fix is applied.
+c What is a network intrusion detection system (IDS)? ~~ Software that monitors network traffic for suspicious patterns and alerts administrators.
+c What is the difference between authentication and authorisation? ~~ Authentication verifies who you are; authorisation determines what you are allowed to access.
+c Why is using default router passwords a security risk? ~~ Default passwords are well-known and publicly documented, making unauthorised access easy.
+c What is the purpose of network access control (NAC)? ~~ Ensure only authorised and compliant devices can connect to a network.
+c Why is unpatched software a security risk? ~~ Known vulnerabilities remain open and can be exploited by attackers who may have automated tools to find them.
+c What does a VPN do? ~~ Create an encrypted tunnel over a public network so data appears to come from a different location.
+c What is access control in security? ~~ Restricting which users or systems can access specific resources or functions.
+c Why is multi-factor authentication more secure than a single password? ~~ Even if a password is stolen, an attacker still needs the second factor (e.g. a physical device or biometric) to gain access.

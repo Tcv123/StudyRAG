@@ -95,3 +95,4 @@ c How do you print without starting a new line? ~~ print(text, end="")
 c Why save data in a file? ~~ Variables and lists are lost when the program ends, but a file is kept.
 c What must you do before writing a number to a file? ~~ Turn it into a string with str().
 c Why should a login message not say which part was wrong? ~~ It would help an attacker to find real usernames.
+c What type of value does input() always return? ~~ A string.

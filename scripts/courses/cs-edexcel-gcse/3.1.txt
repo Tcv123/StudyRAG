@@ -13,3 +13,23 @@ c How does magnetic storage work? ~~ A head reads and writes tiny magnetised spo
 c How does optical storage work? ~~ A laser reads light reflected from pits and lands on a disc.
 c How does solid state storage work? ~~ Data is held as electrical charge in flash memory cells, with no moving parts.
 c Why is secondary storage needed? ~~ RAM loses its contents without power, so files and programs must be kept somewhere non-volatile.
+c What is the purpose of the CPU? ~~ To fetch, decode and execute instructions, processing data to run programs.
+c What does CPU stand for? ~~ Central Processing Unit.
+c What is the main function of the ALU? ~~ Perform arithmetic and logic operations.
+c What does increasing clock speed do? ~~ Increases instructions executed per second.
+c What is the purpose of the Control Unit? ~~ Direct operations of the processor.
+c What is a register? ~~ A small, fast storage location inside the CPU.
+c What does the fetch stage of the fetch-execute cycle do? ~~ Retrieves the next instruction from memory into the CPU.
+c What is the role of the buses connecting the CPU to memory? ~~ Carry data, addresses, and control signals between CPU and memory.
+c What does a faster clock speed measured in GHz mean? ~~ More billions of clock cycles per second.
+c What is primary storage? ~~ Storage directly accessible by the CPU, such as RAM and ROM.
+c What is Von Neumann architecture? ~~ A design where programs and data share the same memory and buses.
+c What does the data bus carry? ~~ Actual data being transferred between CPU and memory.
+c What does the address bus carry? ~~ Memory addresses specifying where data should be read from or written to.
+c What is the role of the Program Counter (PC)? ~~ Hold the address of the next instruction.
+c What happens during the decode stage of the fetch-execute cycle? ~~ The CPU interprets the instruction.
+c Why might doubling clock speed NOT double performance? ~~ Memory and other components cannot keep up.
+c What is the width of the data bus related to? ~~ The number of bits transferred at once — a wider bus transfers more data per cycle.
+c What happens to the PC immediately after fetching an instruction? ~~ It is incremented to point to the next instruction.
+c Why is more RAM beneficial for performance? ~~ More data is in fast memory, reducing need for slow virtual memory.
+c What is the difference between primary and secondary storage? ~~ Primary is directly accessible by the CPU; secondary is for long-term storage.

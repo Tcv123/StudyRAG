@@ -1,0 +1,2 @@
+p 3 Is (Non-calculator)¦The nth term of a sequence is 6n − 5.¦¦Is 200 a term in this sequence? You must show your working. || M1 6n − 5 = 200; M1 n = 205 ÷ 6 = 34.16…; A1 no, because n is not a whole number
+p 3 Find (Non-calculator)¦Find the nth term of the sequence 5, 11, 19, 29, … || M1 second difference is 2, so the first part is n²; M1 subtracts n² to leave 4, 7, 10, 13; A1 n² + 3n + 1

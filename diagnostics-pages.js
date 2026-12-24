@@ -131,6 +131,7 @@
     'History_OCR|alevel': 'diagnostics/history-ocr-alevel-diagnostic.html',
     'Computer Science_Edexcel|gcse': 'diagnostics/cs-edexcel-gcse-diagnostic.html',
     'History_Edexcel|alevel': 'diagnostics/history-edexcel-alevel-diagnostic.html',
+    'Mathematics_Eduqas|gcse': 'diagnostics/maths-eduqas-gcse-diagnostic.html',
     'Politics_AQA|alevel':           'diagnostics/politics-aqa-alevel-diagnostic.html',
     'Politics_Edexcel|alevel':       'diagnostics/politics-edexcel-alevel-diagnostic.html',
     'Business Studies_Edexcel|alevel': 'diagnostics/business-edexcel-alevel-diagnostic.html',

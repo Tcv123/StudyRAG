@@ -1,0 +1,2 @@
+p 4 Work_out (Calculator allowed)¦The mean mark of 12 girls in a test is 65. The mean mark of 18 boys is 60.¦¦Work out the mean mark of all 30 students. || M1 12 × 65 = 780; M1 18 × 60 = 1080; M1 1860 ÷ 30; A1 62
+p 2 Compare (Calculator allowed)¦Team A has a median score of 34 and an interquartile range of 6. Team B has a median of 29 and an interquartile range of 15.¦¦Compare the scores of the two teams. || B1 Team A scored more on average, because its median is higher; B1 Team A was more consistent, because its interquartile range is smaller

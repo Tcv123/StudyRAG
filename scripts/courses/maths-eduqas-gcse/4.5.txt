@@ -1,0 +1,2 @@
+p 4 Decide (Calculator allowed)¦A ladder is 6 m long. Its foot is on level ground, 1.8 m from a wall.¦A ladder is safe when it makes an angle between 70° and 80° with the ground.¦¦Is the ladder safe? You must show all your working. || M1 cos x = 1.8 ÷ 6; M1 x = cos⁻¹(0.3); A1 72.5°; A1 yes, because 72.5° is between 70° and 80°
+p 3 Work_out (Calculator allowed)¦In triangle ABC, AB = 7 cm, AC = 9 cm and angle BAC = 60°.¦¦Work out the length of BC. || M1 7² + 9² − 2 × 7 × 9 × cos 60°; A1 67; A1 8.19 cm

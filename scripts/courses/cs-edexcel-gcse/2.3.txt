@@ -45,3 +45,12 @@ c What is one drawback of lossy compression? ~~ Quality is lost and the original
 c What is one drawback of lossless compression? ~~ The file is not reduced by as much.
 c A file is 4096 bytes. What is its size in kibibytes? ~~ 4 kibibytes (4096 ÷ 1024).
 c How many bits are in 3 kibibytes? ~~ 3 × 1024 × 8 = 24 576.
+c What is data compression? ~~ Making a file smaller.
+c How many nibbles are in a byte? ~~ 2.
+c What is a nibble? ~~ 4 bits.
+c What unit is used to measure storage capacity? ~~ Bytes (KB, MB, GB, TB).
+c How many mebibytes are in 3 gibibytes? ~~ 3072.
+c What is the uncompressed file size (in bits) of a bitmap image that is 100 × 50 pixels with a colour depth of 8 bits per pixel? ~~ 40 000.
+c What is the difference between lossy and lossless compression? ~~ Lossy saves more space but permanently removes data; lossless reduces size without losing data.
+c What is the formula to calculate the uncompressed size of an image? ~~ Width × Height × Colour depth (bits) ÷ 8.
+c What is the relationship between sample rate, bit depth, and audio file size? ~~ Size = sample rate × bit depth × duration × channels — all three directly affect file size.

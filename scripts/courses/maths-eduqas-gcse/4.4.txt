@@ -1,0 +1,2 @@
+p 5 Work_out (Calculator allowed)¦A fish tank is a cuboid. It is 60 cm long, 30 cm wide and 40 cm high.¦Water flows in at 4 litres a minute.¦¦Work out how many minutes it takes to fill the tank to 5 cm below the top. || M1 depth of water is 35 cm; M1 60 × 30 × 35; A1 63 000 cm³; M1 63 litres ÷ 4; A1 15.75 minutes
+p 4 Work_out (Calculator allowed)¦A solid cylinder has radius 5 cm and height 12 cm.¦¦Work out its total surface area. Give your answer correct to 3 significant figures. || M1 2 × π × 5²; M1 2 × π × 5 × 12; M1 adds the two parts; A1 534 cm²

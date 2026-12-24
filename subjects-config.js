@@ -32,7 +32,7 @@
   // also have a SUBJECT_TOPICS entry in practice.html — otherwise the
   // practice page will show a "Topics coming soon" placeholder card.
   const boards = {
-    'Mathematics':         ['AQA', 'OCR', 'Edexcel', 'Edexcel IGCSE', 'OCR B'],
+    'Mathematics':         ['AQA', 'OCR', 'Edexcel', 'Edexcel IGCSE', 'Eduqas', 'OCR B'],
     'Further Mathematics': ['AQA', 'Edexcel', 'OCR A', 'OCR B'],
     'Chemistry':           ['AQA', 'Edexcel', 'OCR A', 'OCR B'],
     'Biology':             ['AQA', 'Edexcel', 'Edexcel IGCSE', 'Edexcel A', 'Edexcel B', 'OCR A', 'OCR B'],
@@ -73,7 +73,7 @@
   // "Edexcel IGCSE" is the International GCSE: Biology (4BI1), Mathematics A (4MA1), English Language A (4EA1) and English Literature (4ET1). GCSE-level only.
   const gcseOnlyBoards = {
     'Biology': ['Edexcel IGCSE'],
-    'Mathematics': ['Edexcel IGCSE'],
+    'Mathematics': ['Edexcel IGCSE', 'Eduqas'],
     'English Language': ['Edexcel IGCSE'],
     // Eduqas has no A-level History; OCR's A-level is listed as plain "OCR".
     'History': ['OCR A', 'OCR B', 'Eduqas'],

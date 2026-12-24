@@ -1,0 +1,2 @@
+p 4 Work_out (Calculator allowed)¦Six machines take 10 hours to fill an order. They all work at the same rate.¦After 4 hours, two of the machines break.¦¦Work out the total time taken to fill the order. || M1 6 × 10 = 60 machine-hours; M1 60 − 24 = 36 machine-hours left; M1 36 ÷ 4 = 9 hours; A1 13 hours
+p 3 Work_out (Calculator allowed)¦A box has a weight of 360 N. It rests on a rectangular base that is 50 cm by 40 cm.¦¦Work out the pressure on the floor in N/m². || M1 changes to metres: 0.5 and 0.4; M1 360 ÷ 0.2; A1 1800 N/m²

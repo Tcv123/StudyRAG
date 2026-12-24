@@ -1,0 +1,705 @@
+deck: Mathematics|Eduqas|gcse
+
+## 1.1
+What do the symbols ≠, ≤ and ≥ mean? ~~ ≠ not equal to; ≤ less than or equal to; ≥ greater than or equal to.
+What is place value? ~~ The value of a digit depending on its position, e.g. the 3 in 352 is worth 300.
+Which is bigger: −7 or −3? ~~ −3 (it is further to the right on a number line), so −7 < −3.
+How do you order a list mixing fractions, decimals and negatives? ~~ Write each as a decimal, place the negatives first (larger digits = smaller number), then the positives, smallest to largest.
+What is the value of the 7 in 4.572? ~~ 7 hundredths (0.07).
+How do you order decimals such as 0.45, 0.5, 0.405? ~~ Compare digit by digit from the left (pad with zeros): 0.405, 0.45, 0.5.
+Order 2/9, −0.3, 0.2, −1/4, smallest first. ~~ −0.3, −1/4, 0.2, 2/9 (since −1/4 = −0.25 and 2/9 = 0.222…).
+What is BIDMAS? ~~ The order of operations: Brackets, Indices, Division and Multiplication, Addition and Subtraction.
+What is the value of the 4 in 3.147? ~~ 4 hundredths (0.04).
+What is the 4 worth in 5 208 136.047? ~~ 4 hundredths (0.04).
+Calculate 3 + 4 × 2. ~~ 3 + 8 = 11.
+What is the order of operations (BIDMAS)? ~~ Brackets, Indices (powers and roots), Division and Multiplication (left to right), Addition and Subtraction (left to right).
+What happens to the digits when you multiply or divide by 10, 100 or 1000? ~~ × moves every digit 1, 2 or 3 places left; ÷ moves them right, e.g. 7.2 ÷ 100 = 0.072.
+Work out 3 + 4 × 5. ~~ 3 + 20 = 23 (multiply before adding).
+Sign rules for × and ÷ with negative numbers? ~~ Same signs give a positive answer; different signs give a negative answer, e.g. (−36) ÷ (−4) = 9.
+Calculate 20 − 12 ÷ 4. ~~ 20 − 3 = 17.
+Work out 20 − 12 ÷ 4 × 2. ~~ 12 ÷ 4 = 3, 3 × 2 = 6, 20 − 6 = 14.
+Work out (−3) × (−5) × (−2). ~~ −30 (an odd number of negatives gives a negative product).
+What is a factor? ~~ A number that divides exactly into another number, e.g. 3 is a factor of 12.
+Rules for multiplying or dividing negative numbers? ~~ Same signs give a positive answer; different signs give a negative answer.
+Work out −4 − (−11). ~~ −4 + 11 = 7 (subtracting a negative is the same as adding).
+What is a multiple? ~~ A number in the times table of another, e.g. 15 is a multiple of 5.
+How do you multiply two decimals, e.g. 5.4 × 2.7? ~~ Remove the points: 54 × 27 = 1458; there are 2 decimal places in the question, so 14.58 (estimate 5 × 3 = 15).
+What is a prime number? ~~ A number with exactly two factors: 1 and itself.
+Work out (−2)³. ~~ −8 (an odd power of a negative number is negative).
+How do you divide by a decimal, e.g. 9.6 ÷ 0.04? ~~ Multiply both numbers by the same power of 10 so the divisor is whole: 960 ÷ 4 = 240.
+List the prime numbers less than 20. ~~ 2, 3, 5, 7, 11, 13, 17, 19.
+What is an inverse operation? ~~ The operation that undoes another: + and − are inverses, × and ÷ are inverses, squaring and square rooting are inverses.
+Given 52 × 34 = 1768, find 5.2 × 3.4 and 1768 ÷ 3.4. ~~ 5.2 × 3.4 = 17.68 (product 100 times smaller); 1768 ÷ 3.4 = 520 (dividing by a number 10 times smaller).
+What is the reciprocal of a number? ~~ 1 divided by the number, e.g. reciprocal of 4 is 1/4 and of 2/3 is 3/2. A number × its reciprocal = 1.
+
+## 1.2
+Define proper fraction, improper fraction and mixed number. ~~ Proper: numerator < denominator (4/9). Improper: numerator ≥ denominator (17/5). Mixed number: whole number + proper fraction (3⅖).
+What is a fraction? ~~ A part of a whole, written as numerator over denominator.
+How do you write a fraction in its simplest form? ~~ Divide numerator and denominator by their HCF, e.g. 45/100 = 9/20 (÷ 5).
+How do you make equivalent fractions? ~~ Multiply or divide the numerator and denominator by the same number, e.g. 2/3 = 8/12.
+Simplify 18/24. ~~ 3/4.
+How do you order a list mixing fractions, decimals and negatives? ~~ Write each as a decimal, place the negatives first (larger digits = smaller number), then the positives, smallest to largest.
+Convert 4⅙ to an improper fraction. ~~ (4 × 6 + 1)/6 = 25/6.
+How do you simplify a fraction? ~~ Divide top and bottom by their HCF, e.g. 18/24 = 3/4 (÷ 6).
+What is an equivalent fraction? ~~ A fraction with the same value, e.g. 1/2 = 3/6.
+Write 12.5% as a fraction and as a decimal. ~~ 1/8 and 0.125.
+Convert 29/12 to a mixed number. ~~ 29 ÷ 12 = 2 remainder 5, so 2 5/12.
+How do you add or subtract fractions? ~~ Write them over a common denominator (ideally the LCM), then add or subtract the numerators.
+Add 1/3 + 1/4. ~~ 4/12 + 3/12 = 7/12.
+How do you express A as a percentage of B? ~~ A/B × 100%, after converting both to the same units.
+Work out 2/3 + 1/4. ~~ 8/12 + 3/12 = 11/12.
+Subtract 5/6 − 1/4. ~~ 10/12 − 3/12 = 7/12.
+Express 45 minutes as a percentage of 2 hours. ~~ 45/120 × 100 = 37.5%.
+How do you multiply fractions? ~~ Multiply numerators and multiply denominators (cancel first if possible), e.g. 2/3 × 9/10 = 3/5.
+Multiply 2/3 × 3/5. ~~ 6/15 = 2/5.
+Work out 4⅙ − 1¾. ~~ 25/6 − 7/4 = 50/12 − 21/12 = 29/12 = 2 5/12.
+Divide 3/4 ÷ 2/5. ~~ 3/4 × 5/2 = 15/8.
+How do you multiply fractions and mixed numbers? ~~ Change mixed numbers to improper fractions, cancel common factors, then multiply numerators and multiply denominators.
+Work out 5/6 ÷ 2/3. ~~ 5/6 × 3/2 = 15/12 = 5/4 = 1¼.
+Convert 2 3/5 to an improper fraction. ~~ 13/5.
+Convert 17/4 to a mixed number. ~~ 4 1/4.
+How do you multiply two decimals, e.g. 5.4 × 2.7? ~~ Remove the points: 54 × 27 = 1458; there are 2 decimal places in the question, so 14.58 (estimate 5 × 3 = 15).
+Find 3/8 of 64. ~~ 24.
+How do you divide by a decimal, e.g. 9.6 ÷ 0.04? ~~ Multiply both numbers by the same power of 10 so the divisor is whole: 960 ÷ 4 = 240.
+How do you convert a fraction to a decimal? ~~ Divide the numerator by the denominator, or make the denominator 10, 100, 1000, e.g. 3/25 = 12/100 = 0.12.
+Convert 3/8 to a decimal. ~~ 0.375.
+
+## 1.3
+How many mm are in 1 cm? ~~ 10 mm.
+State the metric length and mass conversions you must know. ~~ 10 mm = 1 cm, 100 cm = 1 m, 1000 m = 1 km; 1000 mg = 1 g, 1000 g = 1 kg, 1000 kg = 1 tonne.
+Round 3.4567 to 2 decimal places. ~~ 3.46.
+£1 = $1.25. How do you change pounds to dollars, and dollars to pounds? ~~ Multiply pounds by 1.25; divide dollars by 1.25. £40 = $50 and $60 = £48.
+Round 45,678 to the nearest thousand. ~~ 46,000.
+How do you find a journey time that crosses the hour? ~~ Count on in steps: 09 47 to 10 00 is 13 min, to 13 00 is 3 h, to 13 12 is 12 min: 3 h 25 min.
+How many m are in 1 km? ~~ 1000 m.
+Converting to a smaller unit: multiply or divide? ~~ Multiply (a smaller unit gives a bigger number); to a larger unit, divide.
+Round 0.004829 to 2 significant figures. ~~ 0.0048.
+Place B is 5 hours ahead of place A. It is 21 00 in A. What time is it in B? ~~ 02 00 the next day.
+How many g are in 1 kg? ~~ 1000 g (and 1000 kg = 1 tonne).
+Change 0.86 km into centimetres. ~~ 0.86 × 1000 = 860 m; 860 × 100 = 86 000 cm.
+Round 6,381 to 1 significant figure. ~~ 6,000.
+How many ml are in 1 litre? ~~ 1000 ml (and 1 litre = 1000 cm³, 1 ml = 1 cm³).
+How many cm² in 1 m², and cm³ in 1 m³? ~~ 1 m² = 100² = 10 000 cm²; 1 m³ = 100³ = 1 000 000 cm³ (= 1000 litres).
+What are significant figures? ~~ The digits in a number that carry meaning, starting from the first non-zero digit.
+Change 3.7 m² into cm². ~~ 3.7 × 10 000 = 37 000 cm².
+How do you estimate a calculation? ~~ Round each number to 1 significant figure, then calculate.
+Estimate 48.7 × 21.3. ~~ 50 × 20 = 1000.
+How many litres are in 1 m³? ~~ 1000 litres.
+Convert 2.15 hours into hours and minutes. ~~ 0.15 × 60 = 9, so 2 hours 9 minutes (time is base 60, not 2 h 15 min).
+Estimate (62.4 × 3.9)/0.51. ~~ (60 × 4)/0.5 = 480.
+Convert 3.5 m² to cm². ~~ 3.5 × 10 000 = 35 000 cm².
+State the formulae for speed, density and pressure. ~~ Speed = distance ÷ time; density = mass ÷ volume; pressure = force ÷ area.
+What is an error interval? ~~ The range of values a rounded number could have been before rounding.
+Convert 0.25 hours to minutes. ~~ 0.25 × 60 = 15 minutes.
+A lorry travels 162 km in 2 h 15 min. Average speed? ~~ 15 min = 0.25 h; 162 ÷ 2.25 = 72 km/h.
+Give the error interval for x = 7.4 rounded to 1 decimal place. ~~ 7.35 ≤ x < 7.45.
+What are the units of density and pressure? ~~ Density: g/cm³ or kg/m³ (mass ÷ volume). Pressure: N/m² (force ÷ area).
+Give the error interval for a length of 50 cm to the nearest 10 cm. ~~ 45 ≤ l < 55.
+
+## 1.4
+In 2⁵, what are the base and the index, and its value? ~~ Base 2, index (power) 5; 2⁵ = 2 × 2 × 2 × 2 × 2 = 32.
+List the square numbers from 1² to 15². ~~ 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144, 169, 196, 225.
+What is an index (power)? ~~ The number of times a base is multiplied by itself, e.g. 2⁴ = 2 × 2 × 2 × 2.
+How many square roots does 81 have, and what does √81 mean? ~~ Two, ±9; the symbol √ always means the positive root, so √81 = 9.
+List the first five cube numbers. ~~ 1, 8, 27, 64, 125.
+Simplify a³ × a⁴. ~~ a⁷.
+What is ∛(−27)? ~~ −3, since (−3)³ = −27 (a negative number has a negative cube root).
+List the powers of 2 up to 2⁶. ~~ 2, 4, 8, 16, 32, 64.
+Simplify a⁸ ÷ a². ~~ a⁶.
+What is 1000 as a power of 10? ~~ 10³ (and 1 million = 10⁶).
+What is a⁰? ~~ 1 (for a ≠ 0).
+List the powers of 3, 4 and 5 you should recognise. ~~ 3, 9, 27, 81, 243; 4, 16, 64, 256; 5, 25, 125, 625.
+Multiplication law of indices? ~~ aᵐ × aⁿ = aᵐ⁺ⁿ (add the powers).
+What is 2⁻³? ~~ 1/8.
+Work out 3³ × 2² − √81. ~~ 27 × 4 − 9 = 99.
+What is 25^(1/2)? ~~ 5.
+Estimate √45 to 1 decimal place. ~~ (Higher) 6² = 36 < 45 < 49 = 7²; 6.7² = 44.89 and 6.8² = 46.24, so √45 ≈ 6.7.
+Power of a power law? ~~ (aᵐ)ⁿ = aᵐⁿ (multiply the powers).
+What is 8^(2/3)? ~~ 4.
+State the three index laws for multiplying, dividing and a power of a power. ~~ aᵐ × aⁿ = aᵐ⁺ⁿ; aᵐ ÷ aⁿ = aᵐ⁻ⁿ; (aᵐ)ⁿ = aᵐⁿ (same base only).
+What is a⁰ (a ≠ 0)? ~~ 1.
+Simplify 3⁸ × 3⁻³ ÷ 3². ~~ 3⁸⁻³⁻² = 3³ (= 27).
+What does a negative index mean? ~~ The reciprocal: a⁻ⁿ = 1/aⁿ, e.g. 2⁻³ = 1/8.
+What is standard form? ~~ A number written as A × 10ⁿ where 1 ≤ A < 10 and n is an integer.
+Simplify (5x²)³. ~~ 5³ × x⁶ = 125x⁶ (cube the number as well as the letter).
+Write 45,000 in standard form. ~~ 4.5 × 10⁴.
+What are a⁰ and a⁻ⁿ? ~~ a⁰ = 1 (for a ≠ 0); a⁻ⁿ = 1/aⁿ (the reciprocal).
+Write 0.00032 in standard form. ~~ 3.2 × 10⁻⁴.
+Work out 5⁻² and (2/5)⁻². ~~ 5⁻² = 1/25; (2/5)⁻² = (5/2)² = 25/4.
+Write 6.1 × 10³ as an ordinary number. ~~ 6100.
+
+## 2.1
+How do you write a × b in algebra? ~~ ab (leave out the multiplication sign).
+How do you write p × q, 4 × m and m ÷ n in algebraic notation? ~~ pq, 4m (number first) and m/n (division as a fraction).
+What is an expression? ~~ A collection of terms with no equals sign, e.g. 3x + 2.
+What does p²q mean? ~~ p × p × q — the index belongs to p only.
+What is an equation? ~~ A statement with an equals sign that can be solved, e.g. 3x + 2 = 11.
+What is the difference between 3m² and (3m)²? ~~ 3m² = 3 × m × m; (3m)² = 3m × 3m = 9m².
+What is an identity? ~~ An equation true for all values, e.g. 2(x + 1) ≡ 2x + 2.
+If x = 4, what are −x² and (−x)²? ~~ −x² = −16; (−x)² = 16.
+What is a formula? ~~ A rule linking variables, e.g. A = πr².
+What is a term? ~~ A single number, letter or product of them, e.g. 5x², −3y or 7.
+How should you substitute values into an expression? ~~ Replace every letter, putting negative numbers in brackets, then follow the order of operations (indices before × and ÷, then + and −).
+Simplify 3a + 2b − a + 5b. ~~ 2a + 7b.
+What is a coefficient? ~~ The number multiplying a letter, e.g. −4 in −4x³.
+Work out 2a² − 5b when a = −3 and b = 4. ~~ 2 × 9 − 5 × 4 = 18 − 20 = −2.
+Expand 4(2x − 3). ~~ 8x − 12.
+Work out P = I²R when I = 3 and R = 12. ~~ P = 9 × 12 = 108.
+Expand and simplify 3(x + 2) − 2(x − 1). ~~ x + 8.
+What is a term, and what is a coefficient? ~~ Term: one part of an expression, e.g. −6y, 4x², 9. Coefficient: the number multiplying a letter, e.g. −7 in −7x².
+What is a factor of an algebraic expression? ~~ A number, letter or bracket that divides exactly, e.g. 5, y and 5y are factors of 10y; (x + 3) is a factor of x² + 7x + 12.
+Expand (2x − 1)(x + 5). ~~ 2x² + 9x − 5.
+Expression, equation, formula, identity, inequality: what is each? ~~ Expression: no equals sign. Equation: true for particular values. Formula: links variables. Identity (≡): true for all values. Inequality: uses <, >, ≤ or ≥.
+Expand (x − 3)². ~~ x² − 6x + 9.
+What are like terms? ~~ Terms with exactly the same letters raised to the same powers, e.g. 5ab and −2ba (but not 3m and 3m²).
+Simplify 8m + 3n − 5m − 7n + 2. ~~ 3m − 4n + 2.
+Substitute a = −3 into 2a² + a. ~~ 2 × 9 + (−3) = 15.
+Factorise 6x + 9. ~~ 3(2x + 3).
+How do you simplify terms with coefficients and powers, e.g. 6x⁻² × 3x⁷? ~~ Multiply the numbers and add the powers letter by letter: 18x⁵.
+Simplify x⁵ × x³. ~~ x⁸ (add the indices).
+Factorise x² + 5x. ~~ x(x + 5).
+Simplify (2x³y)⁴ ÷ 4x⁵y². ~~ 16x¹²y⁴ ÷ 4x⁵y² = 4x⁷y².
+
+## 2.2
+What is the subject of a formula? ~~ The variable on its own on one side, e.g. F in F = ma.
+What does "make x the subject" mean? ~~ Rearrange the formula so x is on its own on one side, e.g. x = …
+[Higher] What is a function? ~~ A rule that gives exactly one output for each input.
+State the kinematics formulae and what u, v, a, s, t stand for. ~~ v = u + at, s = ut + ½at², v² = u² + 2as; u initial velocity, v final velocity, a acceleration, s displacement, t time (given in the exam).
+What is the golden rule of rearranging? ~~ Do the same inverse operation to both sides, undoing operations in reverse order.
+[Higher] What do f(x) = 2x + 1 and f : x → 2x + 1 mean? ~~ The same thing: double the input and add 1. Both forms are used in the exam.
+Use s = ut + ½at² to find s when u = 4, t = 5, a = 1.2. ~~ 20 + ½ × 1.2 × 25 = 20 + 15 = 35.
+Make x the subject of y = x − 4. ~~ x = y + 4.
+[Higher] How do you work out f(−3) for f(x) = x² − 4x? ~~ Replace every x with (−3): 9 + 12 = 21.
+Use v² = u² + 2as to find v (v > 0) when u = 6, a = 2, s = 7. ~~ v² = 36 + 28 = 64, so v = 8.
+[Higher] What is the domain? ~~ The set of inputs (x-values) the function is allowed to use.
+A taxi charges £3 plus £1.50 per mile. Write a formula for the cost £C of m miles. ~~ C = 3 + 1.5m (an 8-mile journey costs £15).
+Make t the subject of v = u + at. ~~ t = (v − u)/a.
+[Higher] What is the range? ~~ The set of outputs the function can give.
+How do you change the subject of a formula? ~~ Apply inverse operations to both sides, undoing the operations on the new subject in reverse order.
+Make r the subject of C = 2πr. ~~ r = C/(2π).
+[Higher] Which two things most often restrict a domain? ~~ Dividing by 0, and taking the square root of a negative number.
+Make r the subject of A = πr² (r > 0). ~~ r = √(A/π).
+[Higher] Which value is excluded from the domain of 7/(x + 2)? ~~ x = −2, because the denominator would be 0.
+[Higher] Largest domain of √(x − 5)? ~~ x ≥ 5.
+Make h the subject of V = ⅓πr²h. ~~ h = 3V/(πr²).
+[Higher] Range of f(x) = x² + 4 for all x? ~~ f(x) ≥ 4, because x² is never negative.
+Make v the subject of E = ½mv² (v > 0). ~~ 2E = mv², v² = 2E/m, v = √(2E/m).
+[Higher] How do you find the range of a quadratic function? ~~ Complete the square. (x − 3)² + 2 has a least value of 2, so the range is f(x) ≥ 2.
+When rearranging, why might you need ± after square-rooting? ~~ A square has two roots, so use ± unless the variable is known to be positive.
+Use F = 9C/5 + 32 to convert 25 °C to °F. ~~ 45 + 32 = 77 °F.
+How do you rearrange when the subject appears twice? ~~ (Higher) Clear fractions and expand; collect all subject terms on one side; factorise out the subject; divide by the bracket.
+What is the difference between an equation and an identity? ~~ An equation is true only for certain values; an identity is true for all values.
+[Higher] What does fg(x) mean? ~~ f(g(x)): do g first, then put the answer into f.
+Make x the subject of px + 5 = qx − 2. ~~ (Higher) px − qx = −7, x(p − q) = −7, x = 7/(q − p).
+
+## 2.3
+How are coordinates written? ~~ (x, y): the x-coordinate (across) first, then the y-coordinate (up or down).
+How do you write the coordinates of a point? ~~ As an ordered pair (x, y): the horizontal position first, then the vertical position.
+What is the equation of a straight line? ~~ y = mx + c, where m is the gradient and c is the y-intercept.
+Which quadrant contains (−3, 5)? ~~ The second quadrant (x negative, y positive).
+How are the four quadrants numbered? ~~ Anticlockwise from the top right: 1st (+, +), 2nd (−, +), 3rd (−, −), 4th (+, −).
+Find the gradient of the line through (1, 2) and (3, 8). ~~ (8 − 2)/(3 − 1) = 3.
+Which quadrant contains (−2, −6)? ~~ The third quadrant (both coordinates negative).
+What is the formula for the midpoint of (x₁, y₁) and (x₂, y₂)? ~~ ((x₁ + x₂)/2, (y₁ + y₂)/2) — the average of each pair of coordinates.
+What is the gradient of y = 4x − 7? ~~ 4.
+Find the midpoint of (−4, 7) and (6, −1). ~~ ((−4 + 6)/2, (7 − 1)/2) = (1, 3).
+Find the midpoint of (2, 3) and (8, 11). ~~ (5, 7).
+A is (2, −1) and the midpoint of AB is M(5, 3). Find B. ~~ Repeat the step from A to M, (+3, +4), starting at M: B = (8, 7).
+ABCD is a parallelogram with A(1, 2), B(4, 3) and C(6, 7). Find D. ~~ The step B to C is (+2, +4), so A to D is the same: D = (3, 6).
+When are two lines parallel? ~~ When they have the same gradient.
+Which equations give straight-line graphs? ~~ Those where x and y appear only to the power 1 (no x², no 1/x).
+How do you plot a straight-line graph such as y = 2x − 3? ~~ Complete a table of values (3 points is enough, more act as checks), plot them and join with one ruled line across the whole range.
+How do you find the gradient between two points? ~~ Gradient = change in y ÷ change in x = (y₂ − y₁)/(x₂ − x₁).
+Find the gradient of a line perpendicular to y = 3x + 1. ~~ −1/3.
+Describe the graph of y = −3. ~~ A horizontal line through (0, −3), with gradient 0.
+Describe the graph of x = 4. ~~ A vertical line through (4, 0).
+What does a negative gradient mean? ~~ The line slopes downwards from left to right.
+What are the equations of the x-axis and the y-axis? ~~ x-axis: y = 0. y-axis: x = 0.
+What is the gradient of y = 6 − 2x? ~~ −2.
+Describe the lines y = x and y = −x. ~~ Both pass through the origin at 45°: y = x slopes upwards, y = −x slopes downwards.
+What is the y-intercept of y = 5x − 3? ~~ (0, −3).
+What is a quick way to draw 2x + 5y = 20? ~~ Find where it meets the axes: x = 0 gives (0, 4) and y = 0 gives (10, 0). Join them.
+What is the equation of a horizontal line through (2, 7)? ~~ y = 7 (gradient 0).
+In y = mx + c, what do m and c represent? ~~ m is the gradient (how much y increases when x increases by 1); c is the y-intercept, where the line crosses at (0, c).
+What is the formula for the gradient through two points? ~~ m = (y₂ − y₁)/(x₂ − x₁) = change in y ÷ change in x.
+What is the equation of the y-axis? ~~ x = 0.
+
+## 2.4
+What shape is the graph of y = ax² + bx + c? ~~ A parabola: U-shaped with a minimum if a > 0, ∩-shaped with a maximum if a < 0, symmetrical about the vertical line through its turning point.
+What shape is the graph of y = x²? ~~ A U-shaped parabola, symmetrical about the y-axis, with a minimum at (0, 0).
+[Higher] What does y = 2f(x) do to the graph of y = f(x)? ~~ Stretches it parallel to the y-axis, scale factor 2. Every y-coordinate doubles.
+How do you find the y-intercept of a quadratic graph? ~~ Substitute x = 0 — it is the constant term, e.g. y = x² − 4x + 3 crosses the y-axis at (0, 3).
+What are the roots of a quadratic graph and how are they found algebraically? ~~ The x-values where the curve meets the x-axis; solve y = 0 (by factorising at Foundation).
+What are the roots of a quadratic graph? ~~ The x-values where the graph crosses the x-axis (where y = 0).
+Find the roots of y = x² − 8x + 12. ~~ (x − 2)(x − 6) = 0, so x = 2 and x = 6.
+How do you find the y-intercept of y = x² + 5x − 6? ~~ Put x = 0: y = −6, so (0, −6).
+Where is the line of symmetry of a parabola with roots 2 and 6? ~~ Midway between the roots: x = 4.
+What is a turning point? ~~ The point where the graph changes direction — a minimum or a maximum.
+A ball's height is h = 20t − 5t² m. When does it land and what is its greatest height? ~~ 5t(4 − t) = 0, so it lands at t = 4 s. The maximum is halfway, t = 2: h = 40 − 20 = 20 m.
+In a table of values, what is (−4)²? ~~ 16, not −16. Put negatives in brackets on a calculator; a quadratic table that is not symmetrical usually has this error.
+Turning point of y = (x − 2)(x − 6)? ~~ x = 4 (midway), y = 2 × (−2) = −4: (4, −4).
+How do you solve f(x) = k using the graph of y = f(x)? ~~ Draw the line y = k and read the x-coordinates where it crosses the curve; give them as estimates to the accuracy of the grid.
+Describe the shape of a cubic graph such as y = x³. ~~ An S-shaped curve; with a positive x³ term it rises from bottom-left to top-right. It meets the x-axis 1, 2 or 3 times.
+What does the graph of y = x² look like? ~~ A U-shaped parabola through the origin.
+Where does y = x(x − 2)(x + 5) cross the x-axis? ~~ Where each factor is 0: x = 0, x = 2 and x = −5.
+How many roots can a cubic graph have? ~~ One, two or three.
+Describe the graph of y = 1/x. ~~ Two separate branches in the 1st and 3rd quadrants that get closer to both axes but never touch them.
+What shape is the graph of y = 1/x? ~~ Two separate curves in the 1st and 3rd quadrants; the axes are asymptotes.
+What is an asymptote? ~~ A line that a curve approaches more and more closely without ever reaching it, e.g. both axes for y = 1/x.
+Why can x not be 0 in y = 1/x? ~~ You cannot divide by zero.
+What is the equation of a circle with centre (0, 0) and radius r? ~~ x² + y² = r².
+What do graphs of direct and inverse proportion look like? ~~ y = kx: a straight line through the origin. y = k/x: a reciprocal curve that never meets the axes.
+On a distance–time graph, what does the gradient give? ~~ Speed (velocity).
+On a distance–time graph, what do the gradient, a horizontal section and a downward section show? ~~ Gradient = speed; horizontal = stationary; sloping down = travelling back towards the start.
+A cyclist rides 15 km in 45 minutes. What is her average speed? ~~ 15 ÷ 0.75 = 20 km/h.
+On a velocity–time graph, what does the gradient show? ~~ Acceleration. Horizontal means constant speed; a negative gradient means deceleration.
+Gradient of a speed–time line from 0 to 30 m/s in 10 s? ~~ 30 ÷ 10 = 3 m/s².
+Speed rises steadily from 4 m/s to 28 m/s in 8 s. Find the acceleration. ~~ (28 − 4) ÷ 8 = 3 m/s².
+
+## 2.5
+What is the golden rule for solving an equation? ~~ Whatever you do to one side, do exactly the same to the other side.
+Solve 7x − 4 = 31. ~~ Add 4: 7x = 35. Divide by 7: x = 5.
+Solve 3x + 5 = 17. ~~ 3x = 12, so x = 4.
+What form should a quadratic equation be in before you solve it? ~~ ax² + bx + c = 0, with everything on one side and 0 on the other.
+Solve 3x + 8 = 29. ~~ 3x = 21, so x = 7.
+Solve 9x − 2 = 4x + 23. ~~ Subtract 4x (the smaller x term): 5x − 2 = 23, 5x = 25, x = 5.
+Solve 5x − 3 = 2x + 9. ~~ 3x = 12, so x = 4.
+How do you factorise x² + bx + c? ~~ Find two numbers that multiply to c and add to b. x² + 2x − 15 = (x + 5)(x − 3).
+Solve 4(x − 3) = 20. ~~ x − 3 = 5, so x = 8 (or 4x − 12 = 20, 4x = 32).
+How do you clear fractions from an equation? ~~ Multiply every term on both sides by the LCM of the denominators, putting each numerator in a bracket.
+Solve 2(x + 3) = 14. ~~ x + 3 = 7, so x = 4.
+Why does (x − 4)(x + 1) = 0 give x = 4 or x = −1? ~~ If a product is 0, one of the brackets must be 0.
+Solve 6x − 5 = 2x + 15. ~~ 4x = 20, so x = 5. Collect x terms on the side with more x.
+Solve (x + 3)/2 = (2x − 1)/3. ~~ Multiply by 6: 3(x + 3) = 2(2x − 1), so 3x + 9 = 4x − 2, x = 11.
+Solve x² − 5x = 0. ~~ x(x − 5) = 0, so x = 0 or x = 5. Dividing by x would lose x = 0.
+How do you solve an equation with fractions, e.g. (x + 1)/3 = (x − 2)/2? ~~ Multiply both sides by the common denominator (6): 2(x + 1) = 3(x − 2), so x = 8.
+How do you find an approximate solution of 3x − 2 = 7 from a graph? ~~ Read the x-coordinate where y = 3x − 2 crosses the horizontal line y = 7 (here x = 3); off-grid crossings are estimates.
+[Higher] What is the quadratic formula? ~~ For ax² + bx + c = 0, x = (−b ± √(b² − 4ac))/(2a). It is on the Higher formula sheet.
+How do you check a solution to an equation? ~~ Substitute it back into the original equation and check both sides are equal.
+The angles of a triangle are x°, 2x° and 3x°. Find the largest angle. ~~ x + 2x + 3x = 180, so 6x = 180, x = 30. Largest angle = 90°.
+[Higher] When should you use the quadratic formula? ~~ When the equation will not factorise, or the question asks for decimal places, significant figures or surds.
+How can a graph be used to solve an equation f(x) = 0 approximately? ~~ Read off the x-coordinates where the graph y = f(x) crosses the x-axis.
+Ali is 3 times as old as Ben. In 5 years their ages will total 50. How old is Ben now? ~~ (b + 5) + (3b + 5) = 50, so 4b + 10 = 50, b = 10. Ben is 10.
+Solve x² = 49. ~~ x = ±7.
+[Higher] Complete the square for x² + 6x + 2. ~~ (x + 3)² − 9 + 2 = (x + 3)² − 7.
+How does a graph show the solution of two simultaneous linear equations? ~~ The coordinates of the point where the two lines intersect.
+Solve x² + 2x − 15 = 0. ~~ (x + 5)(x − 3) = 0, so x = −5 or x = 3.
+State the quadratic formula. ~~ x = (−b ± √(b² − 4ac))/2a.
+What does the discriminant b² − 4ac tell you? ~~ (Higher) > 0: two real roots; = 0: one repeated root; < 0: no real roots.
+[Higher] How do you complete the square when a is not 1? ~~ Take a out of the x² and x terms first: 2x² − 8x + 3 = 2[(x − 2)² − 4] + 3 = 2(x − 2)² − 5.
+
+## 2.6
+What is a sequence? ~~ A list of numbers (terms) in order, following a rule. The position of a term is n: first term n = 1, second n = 2, …
+What is a term-to-term rule? ~~ A rule for getting the next term from the one before, e.g. "add 5". You also need a starting term.
+[Higher] In an arithmetic sequence, what are a and d? ~~ a is the first term. d is the common difference: any term minus the one before it.
+The first term is 3 and the rule is "multiply by 2 then subtract 1". Write the next three terms. ~~ 5, 9, 17.
+What is a position-to-term rule (nth term)? ~~ A formula giving any term from its position n.
+[Higher] nth term of an arithmetic sequence in terms of a and d? ~~ a + (n − 1)d.
+Write the first three terms of 2n + 7. ~~ 9, 11, 13.
+Find the nth term of 5, 8, 11, 14, … ~~ 3n + 2.
+[Higher] Why is it (n − 1)d and not nd? ~~ To reach the nth term you add d only n − 1 times, because the first term is already there.
+The nth term is 4n + 3. Find the first three terms and the 25th term. ~~ 7, 11, 15; 25th term = 4 × 25 + 3 = 103.
+What is an arithmetic (linear) sequence? ~~ A sequence that goes up or down by the same amount (the common difference) each time.
+Find the nth term of 20, 16, 12, 8, … ~~ 24 − 4n.
+Write the first three terms of the sequence with nth term n² + 3. ~~ 4, 7, 12.
+How do you find the nth term of a linear sequence? ~~ Common difference × n, then add or subtract to match the first term (the "zeroth term").
+Is 50 a term in the sequence 3n + 2? ~~ 3n + 2 = 50 gives n = 16, so yes.
+[Higher] What if you know the first and last terms, a and L? ~~ Sₙ = n/2 (a + L): the number of terms × the average of the first and last.
+uₙ₊₁ = 2uₙ − 3 and u₁ = 4. Write the first four terms. ~~ 4, 5, 7, 11 (each term is double the previous term minus 3).
+[Higher] Find the 30th term of 4, 9, 14, … ~~ 4 + 29 × 5 = 149.
+What is a geometric sequence? ~~ A sequence where each term is multiplied by a constant ratio.
+[Higher] Find S₂₀ for 2 + 5 + 8 + … ~~ 20/2 [4 + 19 × 3] = 10 × 61 = 610.
+How do you test whether a number is a term of a linear sequence? ~~ Set the nth term equal to it and solve; it is a term only if n is a positive whole number.
+Find the next term in 3, 6, 12, 24, … ~~ 48.
+Find the nth term of 3, 10, 17, 24, … ~~ d = 7, zeroth term 3 − 7 = −4: 7n − 4.
+Is 100 a term of 3n + 2? ~~ 3n + 2 = 100 gives n = 32.67, not a whole number, so no.
+What is the common ratio of 2, 6, 18, 54? ~~ 3.
+[Higher] The 4th term is 17 and the 10th is 47. Find a and d. ~~ 6d = 30, so d = 5; a = 17 − 15 = 2.
+Find the nth term of 40, 35, 30, 25, … ~~ d = −5, zeroth term 45: 45 − 5n.
+What are the first five square numbers? ~~ 1, 4, 9, 16, 25 (nth term n²).
+What is a Fibonacci-type sequence? ~~ Each term is the sum of the two previous terms, e.g. 1, 1, 2, 3, 5, 8.
+What is the classic error when finding the nth term of 6, 10, 14, …? ~~ Writing n + 4. The number in front of n is the common difference: it is 4n + 2. Check with n = 1 and n = 2.
+
+## 3.1
+What does a ratio compare? ~~ The relative sizes of two or more quantities, e.g. 3 : 2 means 3 parts of one for every 2 parts of the other.
+What does the ratio a : b mean? ~~ For every a of the first quantity there are b of the second; the order of the parts must match the order of the words.
+What is a ratio? ~~ A comparison of two or more quantities, e.g. 3 : 2.
+[Higher] What does y ∝ x mean as an equation? ~~ y = kx, where k is the constant of proportionality.
+How do you simplify a ratio? ~~ Divide every part by the highest common factor, e.g. 12 : 18 = 2 : 3.
+When is a ratio in its simplest form? ~~ When every part is a whole number and they have no common factor except 1. Divide every part by the HCF.
+Simplify 12 : 18. ~~ 2 : 3.
+Simplify 45 : 60 : 75. ~~ Divide by 15: 3 : 4 : 5.
+Simplify 36 : 84. ~~ HCF 12: 3 : 7.
+Share £60 in the ratio 2 : 3. ~~ £24 and £36.
+[Higher] Write "y is directly proportional to the cube of x" as an equation. ~~ y = kx³.
+Simplify 40 cm : 2 m. ~~ Same units first: 40 : 200 = 1 : 5.
+Simplify 2.5 kg : 750 g. ~~ Same units first: 2500 : 750 = 10 : 3.
+Share 84 in the ratio 1 : 2 : 4. ~~ 12, 24 and 48.
+Simplify 1.5 : 4.5. ~~ Multiply by 2 to clear decimals: 3 : 9 = 1 : 3.
+Simplify 0.8 : 2. ~~ Multiply by 10: 8 : 20 = 2 : 5.
+If the ratio of boys to girls is 3 : 5 and there are 15 boys, how many girls are there? ~~ 25.
+Write 5 : 8 in the form 1 : n. ~~ Divide both parts by 5: 1 : 1.6.
+Simplify ⅔ : ¾. ~~ Multiply both by 12: 8 : 9.
+Write the ratio 3 : 4 as a fraction of the whole. ~~ The first part is 3/7 of the total.
+[Higher] Steps for a proportion question? ~~ Write the equation with k, substitute the given pair to find k, rewrite the formula, then use it.
+Express 15 as a fraction of 40. ~~ 15/40 = 3/8.
+What is direct proportion? ~~ When one quantity increases, the other increases at the same rate: y = kx.
+[Higher] y ∝ x and y = 15 when x = 6. Find y when x = 10. ~~ k = 2.5, y = 2.5x, so y = 25.
+Express 50 as a fraction of 20. ~~ 50/20 = 5/2 (a fraction greater than 1).
+Write 18 as a fraction of 48. ~~ 18/48 = 3/8.
+What is inverse proportion? ~~ When one quantity increases, the other decreases: y = k/x.
+[Higher] y ∝ x² and y = 48 when x = 4. Find the formula. ~~ 48 = 16k, k = 3, so y = 3x².
+How do you share an amount in a given ratio? ~~ Add the parts, divide the amount by the total to find one part, then multiply each ratio number by one part.
+Write 90 cm as a fraction of 60 cm. ~~ 90/60 = 3/2 (a fraction greater than 1 is fine).
+
+## 3.2
+What is a percentage? ~~ A number of parts per hundred, e.g. 48% = 48/100 = 0.48.
+What does per cent mean? ~~ Parts per hundred, e.g. 35% = 35/100 = 0.35.
+What does a percentage greater than 100% mean? ~~ An amount larger than the whole, e.g. 250% of a quantity is 2.5 times the quantity.
+Write 0.045 as a percentage. ~~ × 100: 4.5%.
+Write 12.5% as a fraction and as a decimal. ~~ 1/8 and 0.125.
+Write 3/8 as a percentage. ~~ 3 ÷ 8 = 0.375 = 37.5%.
+How do you find 17.5% of an amount without a calculator? ~~ Find 10% (÷ 10), 5% (halve 10%) and 2.5% (halve 5%), then add: 10% + 5% + 2.5%.
+How do you express A as a percentage of B? ~~ A/B × 100%, after converting both to the same units.
+How do you write one quantity as a percentage of another? ~~ Write as a fraction (same units) and multiply by 100, e.g. 18 out of 72 = 25%.
+Express 45 minutes as a percentage of 2 hours. ~~ 45/120 × 100 = 37.5%.
+What is £18 as a percentage of £15? ~~ 18/15 × 100 = 120% (percentages can be greater than 100%).
+How do you compare scores of 42 out of 60 and 52 out of 80? ~~ Convert both to percentages: 42/60 = 70% and 52/80 = 65%, so 42 out of 60 is the better score.
+What is the multiplier for a 12% increase? ~~ 1.12 (100% + 12% = 112%).
+What is the multiplier for a 30% decrease? ~~ 0.7 (100% − 30% = 70%).
+Increase £85 by 12%. ~~ 85 × 1.12 = £95.20.
+Decrease £360 by 15% using a multiplier. ~~ 360 × 0.85 = £306.
+Decrease £450 by 18%. ~~ 450 × 0.82 = £369.
+What is the formula for percentage change? ~~ Actual change ÷ original value × 100%. Always divide by the original, not the new value.
+A price rises from £40 to £46. What is the percentage increase? ~~ Change = 6, so 6/40 × 100 = 15%.
+How do you work out percentage profit? ~~ Profit ÷ cost price × 100.
+How do you compare two test scores fairly? ~~ Convert each to a percentage, e.g. 42/60 = 70% and 54/75 = 72%.
+What is an original value (reverse percentage) problem? ~~ You are given the amount after a percentage change; since new = original × multiplier, original = new amount ÷ multiplier.
+After a 15% increase a price is £276. What was the original price? ~~ 115% = 276, so original = 276 ÷ 1.15 = £240.
+After a 20% increase a price is £72. Original price? ~~ 72 ÷ 1.2 = £60.
+A coat costs £52 after a 35% reduction. What was the original price? ~~ 65% = 52, so original = 52 ÷ 0.65 = £80.
+A bill of £102 includes VAT at 20%. What is the price before VAT? ~~ 102 ÷ 1.2 = £85 (not £102 minus 20% of £102).
+Why is "add 20% back on" wrong for a reverse percentage? ~~ The 20% was of the original, not the new amount, so you must divide by the multiplier instead.
+How do you deal with repeated percentage changes? ~~ Multiply the multipliers together to get a single overall multiplier.
+What is simple interest? ~~ Interest paid on the original amount only, the same amount every year: interest = P × r/100 × n.
+A price goes up 10% and then down 10%. What is the overall change? ~~ 1.1 × 0.9 = 0.99, so a 1% decrease overall (not back to the start).
+
+## 3.3
+How many cm are in 1 m? ~~ 100 cm.
+How many cm³ are in 1 litre, and how many litres in 1 m³? ~~ 1 litre = 1000 cm³ (1 ml = 1 cm³); 1 m³ = 1000 litres.
+What is speed? ~~ Distance ÷ time.
+Write 2.3 hours in hours and minutes. ~~ 0.3 × 60 = 18 minutes, so 2 hours 18 minutes (not 2 hours 30 minutes).
+A car travels 150 km in 2.5 hours. Find its average speed. ~~ 60 km/h.
+How many g are in 1 kg? ~~ 1000 g.
+How long does it take to travel 90 miles at 30 mph? ~~ 3 hours.
+If lengths convert by a factor k, how do areas and volumes convert? ~~ Areas by k², volumes by k³ (e.g. 1 cm² = 100 mm², 1 cm³ = 1000 mm³).
+How many cm² are in 1 m²? ~~ 100 × 100 = 10 000 cm².
+What is density? ~~ Mass ÷ volume.
+Change 4500 cm³ into m³. ~~ 4500 ÷ 1 000 000 = 0.0045 m³.
+Find the density of a 400 g object with a volume of 50 cm³. ~~ 8 g/cm³.
+What is a compound unit? ~~ A unit made from two units that describes a rate, e.g. m/s, £ per hour, g/cm³, N/m². "Per" or "/" means divide.
+What is pressure? ~~ Force ÷ area.
+How do you convert a compound unit, e.g. km/h to m/s? ~~ Convert the top unit and the bottom unit separately, then divide.
+Convert 0.4 hours into minutes. ~~ 0.4 × 60 = 24 minutes.
+Find the pressure when a force of 60 N acts on 3 m². ~~ 20 N/m² (Pa).
+Change 54 km/h into m/s. ~~ 54 000 m ÷ 3600 s = 15 m/s (shortcut: km/h ÷ 3.6 = m/s).
+Convert 36 km/h to m/s. ~~ 10 m/s.
+Change a density of 2.7 g/cm³ into kg/m³. ~~ 2.7 × 1 000 000 = 2 700 000 g = 2700 kg in 1 m³, so 2700 kg/m³ (g/cm³ → kg/m³: × 1000).
+Formula for speed? ~~ Speed = distance ÷ time.
+Change 20 m/s into km/h. ~~ 20 × 3.6 = 72 km/h.
+Convert 5 m/s to km/h. ~~ 18 km/h.
+What are the speed, distance and time formulae? ~~ Speed = distance ÷ time; distance = speed × time; time = distance ÷ speed.
+What is a compound measure? ~~ A measure involving two quantities, e.g. speed (distance and time).
+How far does a car travel in 40 minutes at 72 km/h? ~~ 40 minutes = 40/60 hour; 72 × 40/60 = 48 km.
+Formula for density? ~~ Density = mass ÷ volume.
+What is a rate of change? ~~ How quickly one quantity changes compared with another.
+How long does a 150-mile journey take at 60 mph? ~~ 150 ÷ 60 = 2.5 hours = 2 hours 30 minutes.
+Formula for pressure? ~~ Pressure = force ÷ area.
+
+## 4.1
+What are acute, obtuse and reflex angles? ~~ Acute: less than 90°. Obtuse: between 90° and 180°. Reflex: between 180° and 360°.
+Angles on a straight line add up to? ~~ 180°.
+What is the sum of angles in a triangle? ~~ 180°.
+What is a line of symmetry? ~~ A line that folds a shape exactly onto itself. A rectangle has 2, a square has 4, a kite has 1.
+What are the three basic angle facts at a point? ~~ Angles on a straight line add up to 180°; angles at a point add up to 360°; vertically opposite angles are equal.
+Angles around a point add up to? ~~ 360°.
+What is the order of rotational symmetry? ~~ How many times a shape fits onto itself in one full turn. An equilateral triangle has order 3; order 1 means no rotational symmetry.
+What are alternate angles? ~~ Equal angles between a pair of parallel lines, on opposite sides of the transversal. Write "alternate angles are equal", not "Z angles".
+What are vertically opposite angles? ~~ The opposite angles formed where two straight lines cross; they are equal.
+What is the sum of angles on a straight line? ~~ 180°.
+What angle does the hour hand turn through in 1 hour? ~~ 360° ÷ 12 = 30°. The minute hand turns 6° each minute.
+What are corresponding angles? ~~ Equal angles in the same position at each parallel line where a transversal crosses them.
+Alternate angles on parallel lines are…? ~~ Equal (they lie on opposite sides of the transversal, between the parallel lines).
+What is the sum of angles around a point? ~~ 360°.
+What are co-interior angles? ~~ Angles between a pair of parallel lines on the same side of the transversal; they add up to 180°.
+How do you prove the angles in a triangle add up to 180°? ~~ Draw a line through one vertex parallel to the opposite side; the two new angles equal the base angles (alternate angles are equal) and the three angles at the vertex lie on a straight line.
+Co-interior angles on parallel lines…? ~~ Add up to 180° (same side of the transversal, between the parallel lines).
+What is the exterior angle of a triangle equal to? ~~ The sum of the two interior opposite angles.
+Angles in a triangle add up to? ~~ 180°.
+What are the properties of an isosceles triangle? ~~ Two equal sides, the two base angles opposite them are equal, one line of symmetry.
+The angles of a triangle are x, x + 20 and 2x. Find them. ~~ 4x + 20 = 180, so x = 40: the angles are 40°, 60° and 80°.
+What is the sum of interior angles of an n-sided polygon? ~~ (n − 2) × 180°.
+What do the angles in a quadrilateral add up to, and why? ~~ 360°, because a diagonal splits it into two triangles (2 × 180°).
+What is the sum of exterior angles of any polygon? ~~ 360°.
+What are the properties of a parallelogram? ~~ Opposite sides equal and parallel, opposite angles equal, neighbouring angles add to 180°, diagonals bisect each other; no lines of symmetry, rotational symmetry order 2.
+Find the interior angle of a regular hexagon. ~~ 720 ÷ 6 = 120°.
+What are the properties of a rhombus? ~~ Four equal sides, opposite sides parallel, opposite angles equal, diagonals bisect each other at 90°; 2 lines of symmetry, rotational order 2.
+Exterior angle of a regular n-sided polygon? ~~ 360° ÷ n.
+Find the exterior angle of a regular octagon. ~~ 360 ÷ 8 = 45°.
+What are the properties of a kite? ~~ Two pairs of equal adjacent sides, one pair of opposite angles equal, diagonals meet at 90° (one bisects the other); 1 line of symmetry.
+
+## 4.2
+What does congruent mean? ~~ Exactly the same shape and the same size (one can be mapped onto the other by rotation, reflection or translation).
+What is a translation? ~~ Moving a shape without rotating or reflecting it, described by a vector.
+How do you find the scale factor between similar shapes? ~~ Divide a length on the new shape by the matching length on the old one.
+What does similar mean? ~~ The same shape but not necessarily the same size: corresponding angles equal and corresponding sides in the same ratio.
+What are the four congruence tests for triangles? ~~ SSS (three sides), SAS (two sides and the included angle), ASA or AAS (two angles and a corresponding side), RHS (right angle, hypotenuse, one other side).
+Describe the translation by the vector (3, −2). ~~ 3 units right and 2 units down.
+Two triangles have equal angles. What does that tell you? ~~ They are similar, so matching sides are in the same ratio.
+How do you describe a translation fully? ~~ By a column vector (a, b): a units right and b units up (negative means left or down).
+Why are AAA and SSA not congruence tests? ~~ AAA only proves the triangles are similar (they could be different sizes); SSA (angle not between the sides) can give two different triangles.
+What is a reflection? ~~ Flipping a shape in a mirror line.
+How do you spot similar triangles when one side is parallel to another? ~~ Corresponding or alternate angles are equal, so the small and large triangles have the same three angles.
+Translate the point (3, −2) by the vector (−4, 5). ~~ (3 − 4, −2 + 5) = (−1, 3).
+What does SAS require? ~~ Two sides and the angle between them (the included angle) are equal.
+What does the "included angle" in SAS mean? ~~ The angle between the two given sides.
+What do you need to describe a reflection? ~~ The equation of the mirror line.
+Scale factor from small to large is 1.8. How do you go from large to small? ~~ Divide by 1.8.
+Where do points go when reflected in y = x and in y = −x? ~~ y = x: (x, y) → (y, x). y = −x: (x, y) → (−y, −x).
+What does RHS stand for? ~~ Right angle, Hypotenuse, Side: both triangles right-angled with equal hypotenuses and one other equal side.
+How should you set out a congruence proof? ~~ One statement per line with a reason in brackets, name the test (e.g. "congruent, SAS"), then use "corresponding sides/angles of congruent triangles are equal" if needed.
+What is a rotation? ~~ Turning a shape about a fixed point.
+In triangle ABC, DE is parallel to BC, AD = 3 and DB = 6. What is the scale factor from ADE to ABC? ~~ AB ÷ AD = 9 ÷ 3 = 3. Use the whole side AB, not DB.
+Reflect the point (7, 1) in the line x = 2. ~~ It is 5 right of the line, so goes 5 left: x = 2 × 2 − 7 = −3, giving (−3, 1).
+Are all equilateral triangles similar? ~~ Yes, because their angles are always 60°, 60°, 60°.
+How do points move under rotations about the origin? ~~ 90° clockwise: (x, y) → (y, −x). 90° anticlockwise: (x, y) → (−y, x). 180°: (x, y) → (−x, −y).
+What is an enlargement? ~~ Changing the size of a shape by a scale factor from a centre of enlargement.
+Are all rectangles similar? ~~ No. The angles match, but the sides may not be in the same ratio.
+Rotate the point (5, 2) through 90° anticlockwise about the origin. ~~ (x, y) → (−y, x), so (−2, 5).
+[Higher] Length scale factor 3. What are the area and volume scale factors? ~~ 3² = 9 and 3³ = 27.
+What happens with a scale factor of 1/2? ~~ The shape becomes half the size.
+[Higher] Areas are 16 cm² and 100 cm². What is the length scale factor? ~~ √(100/16) = 10/4 = 2.5.
+
+## 4.3
+What are the radius and diameter of a circle? ~~ Radius: a line from the centre to the circle. Diameter: a chord through the centre; d = 2r.
+What is a radius? ~~ A line from the centre of a circle to the circumference.
+What is the difference between a chord and a tangent? ~~ A chord is a straight line joining two points on the circle; a tangent is a straight line that touches the circle at exactly one point.
+What is a diameter? ~~ A chord through the centre; it is twice the radius (d = 2r).
+[Higher] Chords that meet outside the circle at P: what is the rule? ~~ PA × PB = PC × PD. Measure every length from P.
+What is an arc? ~~ A part of the circumference.
+What is a chord? ~~ A straight line joining two points on the circumference.
+[Higher] What is the usual mistake with chords that meet outside? ~~ Using PA × AB. It must be PA × PB, where PB is the whole length from P.
+What is the difference between a sector and a segment? ~~ Sector: a region enclosed by two radii and an arc (a pizza slice). Segment: a region enclosed by a chord and an arc.
+What is a tangent? ~~ A straight line that touches the circle at exactly one point.
+[Higher] Tangent PT and line PAB from the same point: what is the rule? ~~ PT² = PA × PB.
+What are a semicircle and a quadrant? ~~ A semicircle is a sector of 180°; a quadrant is a sector of 90°.
+[Higher] AX = 4, XB = 6, CX = 3. Find XD. ~~ 4 × 6 = 3 × XD, so XD = 8.
+What is the formula for the circumference of a circle? ~~ C = πd = 2πr. Learn it — use it without looking it up.
+What is a sector? ~~ The region between two radii and an arc, like a slice of pizza.
+[Higher] PA = 3, AB = 5, PC = 4. Find PD. ~~ PB = 8, so 3 × 8 = 4 × PD and PD = 6.
+What is a segment? ~~ The region between a chord and an arc.
+A circle has diameter 14 cm. Find its circumference and area in terms of π. ~~ C = 14π cm; r = 7, so A = 49π cm².
+What is the angle at the centre theorem? ~~ The angle at the centre is twice the angle at the circumference from the same arc.
+A circle has circumference 50 cm. Find its radius to 3 significant figures. ~~ r = 50 ÷ 2π = 7.957… ≈ 7.96 cm.
+Circumference of a circle with radius 5 cm, in terms of π? ~~ 10π cm.
+What is the angles in the same segment theorem? ~~ Angles subtended by the same arc at the circumference are equal.
+What is the circle theorem about the angle at the centre? ~~ (Higher) The angle at the centre is twice the angle at the circumference subtended by the same arc.
+What is the most common mistake when finding the area of a circle? ~~ Putting the diameter into πr², which gives an answer four times too big. Halve the diameter first.
+Area of a circle with diameter 8 cm, in terms of π? ~~ Radius 4, so 16π cm².
+What is the cyclic quadrilateral theorem? ~~ Opposite angles of a cyclic quadrilateral add up to 180°.
+What is the angle in a semicircle? ~~ (Higher) 90°: the angle subtended by a diameter at the circumference is a right angle.
+What is the formula for arc length? ~~ Arc length = θ/360 × 2πr, where θ is the angle at the centre.
+What is the tangent–radius theorem? ~~ A tangent meets a radius at 90°.
+Perimeter of a semicircle of diameter 10 cm, in terms of π ~~ Arc = ½ × π × 10 = 5π, so perimeter = 5π + 10 cm (include the diameter).
+
+## 4.4
+Area of a rectangle ~~ Area = length × width.
+Face, edge and vertex of a solid ~~ Face: a flat surface; edge: a line where two faces or surfaces meet; vertex: a point where edges meet.
+Area of a triangle ~~ Area = ½ × base × perpendicular height.
+Faces, edges and vertices of a prism with an n-sided cross-section ~~ n + 2 faces, 3n edges and 2n vertices, e.g. hexagonal prism: 8 faces, 18 edges, 12 vertices.
+Area of a parallelogram ~~ Area = base × perpendicular height (not the slanted side).
+Euler's formula for solids with flat faces ~~ F + V − E = 2, e.g. cuboid: 6 + 8 − 12 = 2.
+Area of a trapezium ~~ Area = ½(a + b)h, where a and b are the parallel sides and h is the perpendicular height.
+Surfaces, edges and vertices of a cylinder, cone and sphere ~~ Cylinder: 2 flat + 1 curved surface, 2 curved edges, 0 vertices; cone: 1 flat + 1 curved, 1 edge, 1 apex; sphere: 1 curved surface, no edges or vertices.
+Circumference of a circle ~~ C = 2πr = πd.
+What is the area of a circle? ~~ πr².
+mm² in 1 cm² and mm³ in 1 cm³ ~~ 10² = 100 mm² and 10³ = 1000 mm³.
+Plan, front elevation and side elevation ~~ Plan: view from directly above; front elevation: view from the front; side elevation: view from the side. Lengths must match between the views.
+Litres, millilitres and cm³ ~~ 1 litre = 1000 cm³; 1 ml = 1 cm³; 1 m³ = 1000 litres.
+Area of a circle of diameter 10 cm, in terms of π ~~ r = 5, so A = 25π cm².
+Convert 4.5 m² to cm² ~~ 1 m² = 100² = 10 000 cm², so 4.5 × 10 000 = 45 000 cm² (not × 100).
+Find the area of a circle with radius 5 cm. ~~ 25π ≈ 78.5 cm².
+Perimeter of a semicircle of diameter d ~~ ½πd + d (the curved arc plus the straight diameter).
+Convert 3 200 000 cm³ to m³ ~~ 1 m³ = 100³ = 1 000 000 cm³, so 3 200 000 ÷ 1 000 000 = 3.2 m³.
+Find the circumference of a circle with diameter 10 cm. ~~ 10π ≈ 31.4 cm.
+Faces, edges and vertices of a cube or cuboid ~~ 6 faces, 12 edges, 8 vertices.
+What is the arc length of a sector? ~~ (θ/360) × 2πr.
+Trapezium with parallel sides 6 cm and 10 cm, 7 cm apart: area? ~~ ½ × (6 + 10) × 7 = 56 cm².
+Faces, edges and vertices of a triangular prism ~~ 5 faces, 9 edges, 6 vertices.
+What is the area of a sector? ~~ (θ/360) × πr².
+Faces, edges and vertices of a square-based pyramid ~~ 5 faces, 8 edges, 5 vertices.
+Find the area of a sector with radius 6 cm and angle 60°. ~~ (1/6) × 36π = 6π ≈ 18.8 cm².
+Circle of radius 6 cm: circumference and area in terms of π ~~ C = 12π cm; A = 36π cm².
+Faces of a cylinder, cone and sphere ~~ Cylinder: 2 flat + 1 curved; cone: 1 flat + 1 curved, 1 apex; sphere: 1 curved surface, no edges or vertices.
+What is the volume of a cuboid? ~~ Length × width × height.
+Plan and elevations ~~ Plan = view from above; front elevation = view from the front; side elevation = view from the side.
+
+## 4.5
+State Pythagoras' theorem ~~ In a right-angled triangle a² + b² = c², where c is the hypotenuse (the longest side, opposite the right angle).
+How do you find the hypotenuse? ~~ Square the two shorter sides, add, then square root: c = √(a² + b²).
+Which side is the hypotenuse? ~~ The longest side, opposite the right angle.
+Find the hypotenuse of a right triangle with sides 6 and 8. ~~ √100 = 10.
+How do you find a shorter side? ~~ Square both known sides, subtract, then square root: a = √(c² − b²).
+Finding the hypotenuse ~~ Square the two shorter sides, add, then square root: c = √(a² + b²).
+Find the missing side of a right triangle with hypotenuse 13 and one side 5. ~~ √(169 − 25) = 12.
+Hypotenuse when the shorter sides are 9 cm and 12 cm ~~ √(81 + 144) = √225 = 15 cm.
+Finding a shorter side ~~ Square both sides, subtract, then square root: a = √(c² − b²).
+What are SOH CAH TOA? ~~ sin = opposite/hypotenuse, cos = adjacent/hypotenuse, tan = opposite/adjacent.
+Hypotenuse 13 cm, one shorter side 5 cm: the other side? ~~ √(169 − 25) = √144 = 12 cm.
+Hypotenuse when the shorter sides are 6 and 8 ~~ √(36 + 64) = √100 = 10.
+Find x if sin x = 0.5. ~~ x = 30°.
+Pythagorean triples worth knowing ~~ 3, 4, 5; 5, 12, 13; 8, 15, 17; 7, 24, 25 — and their multiples, e.g. 6, 8, 10.
+Common Pythagorean triples ~~ 3, 4, 5; 5, 12, 13; 8, 15, 17; 7, 24, 25 (and their multiples).
+Find the opposite side if hypotenuse = 10 and angle = 30°. ~~ 10 sin 30° = 5.
+Converse of Pythagoras ~~ If the longest side c satisfies a² + b² = c², the angle opposite c is a right angle; if not, the triangle is not right-angled.
+Find the angle if opposite = 7 and adjacent = 7. ~~ tan⁻¹(1) = 45°.
+Is a triangle with sides 9, 40 and 41 right-angled? ~~ 9² + 40² = 81 + 1600 = 1681 = 41², so yes — the right angle is opposite the 41 side.
+Distance between two points ~~ √((x₂ − x₁)² + (y₂ − y₁)²), Pythagoras on the horizontal and vertical differences.
+What is the sine rule? ~~ a/sin A = b/sin B = c/sin C.
+Length of the line segment from (1, 2) to (7, 10) ~~ Differences 6 and 8: √(6² + 8²) = √100 = 10 units.
+SOHCAHTOA ~~ sin θ = opp/hyp, cos θ = adj/hyp, tan θ = opp/adj.
+What is the cosine rule? ~~ a² = b² + c² − 2bc cos A.
+Height of an isosceles triangle ~~ The line of symmetry makes two right-angled triangles: height = √(equal side² − (half the base)²).
+Finding a missing angle ~~ Use the inverse function, e.g. θ = sin⁻¹(opp/hyp).
+What is the area of a triangle using sine? ~~ ½ab sin C.
+Labelling sides for trigonometry ~~ Hypotenuse: opposite the right angle; opposite: facing the angle θ; adjacent: next to θ but not the hypotenuse.
+What are the exact values of sin 30°, cos 30° and tan 30°? ~~ 1/2, √3/2 and 1/√3.
+Angle of elevation and angle of depression ~~ Both are measured from the horizontal; elevation looks up, depression looks down. They are equal (alternate angles).
+
+## 4.6
+What is a vector? ~~ A quantity with both magnitude (size) and direction.
+[Higher] What is the magnitude (modulus) of a vector? ~~ Its length. For (x, y) it is √(x² + y²), written |a|.
+What is a scalar? ~~ A quantity with size only (a number); multiplying a vector by a scalar changes its length, not its line of direction.
+How is a vector written? ~~ As a column vector, a bold letter (a), or with an arrow (AB).
+[Higher] Find the magnitude of (6, −8). ~~ √(36 + 64) = √100 = 10.
+Three ways to write a vector ~~ As a column vector, as a bold (or underlined) lower-case letter like a, or as AB with an arrow over it.
+What is the column vector from (1, 2) to (4, 7)? ~~ (3, 5).
+[Higher] What is the difference between a vector and a scalar? ~~ A vector has size and direction (velocity). A scalar has size only (speed).
+What does the column vector (3, −2) mean? ~~ Move 3 units right (top number) and 2 units down (bottom number).
+What do the top and bottom numbers of a column vector mean? ~~ Top: horizontal movement (+ right, − left); bottom: vertical movement (+ up, − down).
+Add the vectors (2, 3) and (4, −1). ~~ (6, 2).
+Column vector for a move of 5 left and 2 up ~~ (−5, 2), written as a column.
+Subtract (1, 5) from (4, 2). ~~ (3, −3).
+Multiply (3, −2) by 4. ~~ (12, −8).
+How do you describe a translation fully? ~~ State "translation" and give the column vector, e.g. translation by (2, −5).
+If PQ = (6, −2), what is QP? ~~ QP = −PQ = (−6, 2): same length, opposite direction.
+What is the magnitude of the vector (3, 4)? ~~ 5.
+Point (1, 6) translated by (3, −4) ~~ (4, 2) — add the vector to the coordinates.
+When are two vectors equal? ~~ When they have the same magnitude and the same direction, wherever they are drawn, e.g. opposite sides of a parallelogram.
+What does −a mean? ~~ A vector with the same magnitude as a but in the opposite direction.
+What is −a if a = (−2, 5)? ~~ (2, −5): change the sign of both components.
+If OA = a and OB = b, what is AB? ~~ b − a.
+Work out (5, 2) − (1, 6) ~~ (4, −4).
+Where does the translation (a, b) send the point (x, y)? ~~ To (x + a, y + b).
+If M is the midpoint of AB, what is OM? ~~ ½(a + b).
+Image of (3, −2) after the translation (−4, 5) ~~ (3 − 4, −2 + 5) = (−1, 3).
+How do you show three points are collinear using vectors? ~~ Show two vectors between them are parallel and share a point.
+What is −a if a = (4, −3)? ~~ (−4, 3): same length, opposite direction.
+Translation (2, −3) followed by (−5, 1) as a single translation ~~ Add the vectors: (−3, −2).
+What is a resultant vector? ~~ The sum of two or more vectors.
+
+## 5.1
+The probability scale ~~ From 0 (impossible) to 1 (certain). Give probabilities as fractions, decimals or percentages — not as ratios or "3 out of 10".
+What range of values can a probability take? ~~ From 0 (impossible) to 1 (certain), written as a fraction, decimal or percentage.
+What is probability? ~~ A measure of how likely an event is, from 0 (impossible) to 1 (certain).
+What is a set? ~~ A collection of distinct objects, called members or elements, written in curly brackets, e.g. {2, 4, 6}. Order does not matter and nothing is repeated.
+Probability of an event when outcomes are equally likely ~~ P(event) = number of outcomes in the event ÷ total number of possible outcomes.
+What is the probability of an event not happening? ~~ 1 − P(event).
+What do ∈ and ∉ mean? ~~ ∈ "is a member of"; ∉ "is not a member of". For A = {1, 3, 5}: 3 ∈ A but 4 ∉ A.
+Bag: 3 red, 5 blue and 12 green counters. P(not green)? ~~ 8/20 = 2/5.
+P(not A) if P(A) = 0.27 ~~ 1 − 0.27 = 0.73.
+What is the probability of rolling a 6 on a fair die? ~~ 1/6.
+What does ℰ stand for? ~~ The universal set: everything being considered in the question. It is the rectangle in a Venn diagram.
+P(not A) ~~ P(not A) = 1 − P(A), because the probabilities of an exhaustive set of mutually exclusive outcomes sum to 1.
+What do the probabilities of an exhaustive set of mutually exclusive outcomes sum to? ~~ 1.
+What is the probability of picking a red card from a standard deck? ~~ 26/52 = 1/2.
+Spinner: P(red) = 0.3, P(blue) = 0.15, P(green) = 0.2; yellow is the only other outcome. P(yellow)? ~~ 1 − (0.3 + 0.15 + 0.2) = 1 − 0.65 = 0.35.
+Probability table: 0.1, 0.25, 0.4 and x. Find x. ~~ x = 1 − 0.75 = 0.25.
+What is relative frequency? ~~ The number of times an event happens ÷ the number of trials.
+What does A ∩ B mean? ~~ The intersection: members in both A and B (the overlap of the circles).
+Probabilities x, 2x, 0.1 and 3x cover all outcomes. Find x. ~~ 6x + 0.1 = 1, so 6x = 0.9 and x = 0.15.
+What is expected frequency? ~~ Probability × number of trials.
+Red came up 42 times in 120 spins. Relative frequency? ~~ 42/120 = 0.35.
+A coin is flipped 200 times. How many heads are expected? ~~ 100.
+A dice shows a six 36 times in 150 rolls. Relative frequency of a six? ~~ 36/150 = 0.24.
+How do you make a relative frequency estimate more reliable? ~~ Carry out more trials — with a larger sample it tends towards the theoretical probability.
+What is a sample space? ~~ A list of all possible outcomes.
+How can you remember which is ∩ and which is ∪? ~~ ∪ looks like the U of union. ∩ is the "n" sound in intersection: members in A and B.
+What happens to relative frequency as the number of trials increases? ~~ For an unbiased experiment it settles towards the theoretical probability, so more trials give a more reliable estimate.
+What are mutually exclusive events? ~~ Events that can't happen at the same time.
+Expected number of times an outcome happens ~~ Expected frequency = probability × number of trials.
+A = {1, 2, 3, 4}, B = {3, 4, 5}. Find A ∩ B and A ∪ B. ~~ A ∩ B = {3, 4}; A ∪ B = {1, 2, 3, 4, 5} (3 and 4 are written once).
+
+## 6.1
+What is a population in statistics? ~~ The whole group of people or items you want to find out about.
+What is a population? ~~ Every person or item you want information about, e.g. all the pupils in a school. A census surveys the whole population.
+How do you complete a two-way table? ~~ Use the row and column totals: each missing cell = total − the known cells; check the rows and columns both add to the grand total.
+What is a sample? ~~ A smaller part (subset) of the population that is actually surveyed or tested.
+Rules for drawing a bar chart ~~ Bars of equal width with equal gaps, both axes labelled, an even scale starting at 0.
+Give two reasons for using a sample instead of the whole population. ~~ It is quicker and cheaper; the population may be too large, or testing may destroy the items.
+Reasons for taking a sample rather than a census ~~ It saves time and money; the population may be too large to reach; some tests destroy the item (e.g. battery life).
+Dual bar chart vs composite bar chart ~~ Dual: bars for two groups side by side in each category, with a key. Composite: one bar per group split into sections that add to the group total.
+What is a random sample? ~~ A sample in which every member of the population has an equal chance of being chosen.
+Limitations of sampling ~~ A sample only gives an estimate — another sample may differ; small samples may not represent the population; biased samples give wrong conclusions.
+What must a pictogram have? ~~ A key saying how many items one symbol represents; part of a symbol represents the same fraction of that number.
+How do you pick a random sample of 30 from 500 people? ~~ Number everyone 1–500, then use a random number generator to choose 30 different numbers.
+Angle of a pie chart sector ~~ Angle = frequency ÷ total × 360°; the angles add up to 360°.
+What is a biased sample? ~~ A sample that does not fairly represent the population, so some groups are over- or under-represented.
+How do you take a random sample? ~~ List and number the whole population (the sampling frame), then use a random number generator to pick members, ignoring repeats, until you have enough.
+A 108° sector of a pie chart of 240 people represents how many? ~~ 108/360 × 240 = 72 people.
+How does sample size affect reliability? ~~ A larger (random) sample usually gives a more reliable estimate of the population.
+A 45° sector represents 15 people. How many people does the pie chart show? ~~ 45° is 1/8 of 360°, so 15 × 8 = 120 people.
+Estimating from a sample: 6 out of 40 sampled are left-handed; school has 800 pupils. ~~ 6/40 × 800 = 120 left-handed pupils (estimate).
+Why is asking people in a gym about how much they exercise biased? ~~ Gym users probably exercise more than average, so people who exercise less are under-represented.
+Why can't you compare two pie charts just by sector size? ~~ Pie charts show proportions, not numbers; if the totals differ, a smaller sector can represent more people.
+What assumption is made when using a sample to describe a population? ~~ That the sample is representative of the population (e.g. chosen at random).
+How do you improve a biased sample? ~~ Choose at random from a list of the whole population, use a larger sample, and include all groups, times and places.
+Ways a chart can be misleading ~~ Vertical axis not starting at 0, uneven scales, bars or pictures of different widths, 3D effects, missing labels or keys, pie charts with no total.
+How do you estimate a population total from a sample? ~~ (Number in the sample with the property ÷ sample size) × population size.
+What is the modal class? ~~ The class with the highest frequency.
+Pie chart of 40 people: angle for 1 person? ~~ 360 ÷ 40 = 9°.
+9 out of a random sample of 50 pupils walk to school; the school has 2000 pupils. Estimate how many walk. ~~ 9/50 × 2000 = 360 pupils.
+What is an outlier? ~~ A value much higher or lower than the rest of the data.
+What do the angles in a pie chart add up to? ~~ 360°.
+
+## 6.2
+Discrete vs continuous data ~~ Discrete: only certain values, usually counted (number of texts). Continuous: any value in a range, measured (mass, time).
+How do you find the mean? ~~ Add all the values and divide by how many values there are.
+What is cumulative frequency? ~~ A running total of frequencies.
+What is the mean? ~~ The sum of the values divided by the number of values.
+In the class 10 < t ≤ 20, where do 10 and 20 go? ~~ Exactly 10 belongs to the class below; exactly 20 belongs in this class.
+How do you plot a cumulative frequency graph? ~~ Plot cumulative frequency against the upper class boundary, and join with a smooth curve.
+What is the median? ~~ The middle value when the data are in order.
+What is the mode? ~~ The value that occurs most often; there can be more than one mode, or none.
+Position of the median in n ordered values ~~ The (n + 1)/2 th value — halfway between the two middle values when n is even.
+How do you find the lower quartile? ~~ Read across from a quarter of the total frequency.
+What is the range? ~~ The largest value minus the smallest value.
+Mode and range ~~ Mode: the most common value (there may be several or none). Range: largest value − smallest value, a measure of spread.
+What is primary data? ~~ Data collected by the person who will use it, e.g. from their own survey or experiment.
+Find the mean of 3, 5, 7, 9, 11. ~~ 35 ÷ 5 = 7.
+Mean, median, mode and range of 6, 2, 9, 4, 9, 6, 9, 3 ~~ Mean 48 ÷ 8 = 6; ordered 2, 3, 4, 6, 6, 9, 9, 9 so median 6; mode 9; range 9 − 2 = 7.
+What is secondary data? ~~ Data collected by someone else, e.g. census results, websites or newspapers.
+What is the interquartile range? ~~ Upper quartile − lower quartile.
+Find the median of 4, 8, 1, 9, 6, 3. ~~ Ordered: 1, 3, 4, 6, 8, 9; median = 5.
+Mean of 4 numbers is 10. A fifth number makes the mean 11. Find it. ~~ Total = mean × number: 5 × 11 − 4 × 10 = 55 − 40 = 15.
+What is discrete data? ~~ Data that can only take particular values, usually counted, e.g. number of pets.
+Why is the IQR useful? ~~ It measures the spread of the middle 50%, unaffected by outliers.
+How do you find the mean from a frequency table? ~~ Σ(value × frequency) ÷ Σfrequency.
+10 boys have mean 60 and 15 girls have mean 70. Mean of all 25? ~~ (10 × 60 + 15 × 70) ÷ 25 = 1650 ÷ 25 = 66 (not 65 — the groups are different sizes).
+What is continuous data? ~~ Data that can take any value in a range, usually measured, e.g. height or time.
+What is a box plot? ~~ A diagram showing the minimum, lower quartile, median, upper quartile and maximum.
+How do you estimate the mean from grouped data? ~~ Use the midpoint of each class × frequency, then divide by the total frequency.
+Mean from a frequency table ~~ Mean = Σfx ÷ Σf: total of (value × frequency) ÷ total frequency.
+What is an outlier and what does it affect? ~~ A value much bigger or smaller than the rest. It has a big effect on the mean and range, but little effect on the median.
+How do you compare two box plots? ~~ Compare the medians (average) and the IQRs or ranges (spread), in context.
+Goals 0, 1, 2, 3 with frequencies 4, 7, 6, 3. Mean? ~~ Σfx = 0 + 7 + 12 + 9 = 28; Σf = 20; mean = 28 ÷ 20 = 1.4 goals.

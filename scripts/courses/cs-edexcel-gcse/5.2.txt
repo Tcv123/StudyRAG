@@ -1,3 +1,30 @@
 c How does the replacement cycle of devices harm the environment? ~~ People replace devices that still work, so more raw materials are mined and more electronic waste is made.
 c What is a patent? ~~ Legal protection for an invention. Others may not make or sell it without permission for a set time.
 c What is a trademark? ~~ A registered name, logo or sign that shows who made a product.
+c What is the Data Protection Act 2018? ~~ UK law (implementing GDPR) controlling how personal data is collected, stored and used.
+c Give three principles of data protection. ~~ Data must be used fairly and lawfully, kept secure, accurate, up to date, and not kept longer than necessary.
+c What does the Computer Misuse Act 1990 make illegal? ~~ Unauthorised access to computer systems and programs.
+c What is open source software? ~~ Software whose source code is publicly available for anyone to view, modify, and distribute.
+c What is proprietary software? ~~ Software owned by a company with restrictions on use, modification, and redistribution.
+c What right does the Data Protection Act give individuals? ~~ The right to access, correct, and in some cases request deletion of their personal data.
+c What is meant by "intellectual property"? ~~ Creations of the mind — such as software, music, and writing — protected by law.
+c What is the environmental impact of large data centres? ~~ They consume vast amounts of electricity and generate heat, contributing significantly to carbon emissions.
+c What ethical issues arise from AI decision-making? ~~ Concerns about algorithmic bias, job displacement, lack of transparency, and accountability when AI makes harmful decisions.
+c What is a key concern about facial recognition technology? ~~ It can show bias against underrepresented groups and raises serious privacy concerns about surveillance.
+c What is a software licence? ~~ A legal agreement specifying how software may be used, copied, or distributed.
+c What does the term "carbon footprint of technology" refer to? ~~ The total greenhouse gas emissions from manufacturing, using, and disposing of technology.
+c What is meant by accessibility in technology? ~~ How easily people with disabilities or different needs can use technology effectively.
+c What is the role of regulatory bodies in overseeing technology companies? ~~ They enforce laws, investigate breaches (e.g. data protection violations), and can impose fines to ensure accountability.
+c What does DPA stand for in UK computing law? ~~ Data Protection Act.
+c How does automation affect employment? ~~ It can eliminate certain repetitive roles while creating demand for new technical and creative jobs — net effect varies.
+c What responsibilities do organisations have under the Data Protection Act? ~~ Collect only necessary data, keep it secure, use it only for the stated purpose, and not keep it longer than needed.
+c Why might AI systems show racial or gender bias? ~~ If training data does not represent all groups, the model performs less accurately for those left out.
+c How does GDPR extend individual rights regarding personal data? ~~ GDPR gives rights to access, correct, port, and request deletion of personal data, and requires explicit consent for processing.
+c Why is it important for software developers to consider the ethical implications of their products? ~~ Software can harm millions through bias, privacy violations and misuse, and is easiest to put right at the design stage.
+c What are the advantages and disadvantages of proprietary software compared to open source? ~~ Proprietary has professional support but costs money; open source is free and can be changed but may have less support.
+c What is the impact of "always on" cloud services on energy consumption? ~~ Data centres run 24/7 and use a lot of electricity; the carbon impact depends on how that electricity is made.
+c Why might increased automation in logistics (e.g. warehouse robots) both help and harm workers? ~~ It is efficient and removes dangerous tasks, but it also cuts many manual jobs, often those of lower-paid workers.
+c What does the term "responsible AI" refer to? ~~ Designing AI systems that are fair, transparent, explainable, accountable, and safe for society.
+c What are the privacy implications of smart devices (e.g. smart speakers) in the home? ~~ They collect data about habits and conversations, raising concerns about security, consent, and third-party access.
+c What ethical responsibility do companies have regarding data breaches? ~~ They must notify those affected promptly, investigate, and improve security, or they may violate GDPR.
+c How can reducing e-waste be achieved at the design and policy level? ~~ Designing longer-lasting products, extending support, offering trade-in schemes, and setting stricter recycling rules.

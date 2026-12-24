@@ -1,0 +1,2 @@
+p 3 Work_out (Calculator allowed)¦After a 12% pay rise, Dina earns £604.80 a week.¦¦Work out her weekly pay before the rise. || M1 112% is £604.80; M1 604.80 ÷ 1.12; A1 £540
+p 4 Compare (Calculator allowed)¦Bank A pays 3% compound interest each year. Bank B pays 3.2% simple interest each year.¦Raj has £5000 to save for 5 years.¦¦Which bank gives more interest? You must show all your working. || M1 5000 × 1.03⁵; A1 interest of £796.37; M1 5000 × 0.032 × 5 = £800; A1 Bank B, by £3.63

@@ -9,3 +9,23 @@ c What is the worst case for a bubble sort? ~~ The items are in reverse order, s
 c What is the best case for a bubble sort? ~~ The items are already in order. One pass with no swaps shows that the list is sorted.
 c How does a merge sort work? ~~ It splits the list in half until each part has one item, then merges the parts back together in order.
 c What do you use to compare the efficiency of two algorithms? ~~ The number of comparisons, the number of passes through a loop, and the memory used.
+c What is computational thinking? ~~ Approaching problems in a way that a computer could help solve them, using abstraction, decomposition and algorithmic thinking.
+c What is abstraction? ~~ Removing unnecessary detail to focus on the important parts of a problem.
+c What is a syntax error? ~~ An error that breaks the rules of the programming language, so the program won't run.
+c What is an algorithm? ~~ A finite step-by-step set of instructions to solve a problem or complete a task.
+c What does a diamond shape in a flowchart represent? ~~ A decision or condition (branches Yes/No).
+c What is pseudocode? ~~ An informal, language-independent description of an algorithm using plain English and code-like structures.
+c What is a linear search? ~~ Checking each element one by one from the start until the target is found or the list is exhausted.
+c What is the worst case for a linear search on n items? ~~ n comparisons — when the item is last or not present.
+c What is the best case for a linear search? ~~ The target is the first element checked — 1 comparison.
+c What is decomposition in computational thinking? ~~ Breaking a complex problem into smaller, more manageable sub-problems.
+c What is abstraction in computational thinking? ~~ Removing unnecessary detail to focus only on what is important for solving the problem.
+c What is a flowchart used for? ~~ Visually representing the steps and logic of an algorithm using standard symbols.
+c What does algorithm efficiency measure? ~~ How well the algorithm uses time and memory resources as input size grows.
+c What is required before using binary search? ~~ The list must be sorted in order.
+c What is a sorting algorithm? ~~ An algorithm that arranges a collection of items into a defined order (e.g. ascending).
+c What is bubble sort? ~~ A sort that repeatedly compares adjacent elements and swaps them if they are in the wrong order.
+c What is pattern recognition in computational thinking? ~~ Identifying similarities and common features across problems to apply existing solutions.
+c What symbol represents the start or end in a flowchart? ~~ Oval/rounded rectangle (terminator).
+c How does bubble sort work? ~~ Repeatedly compares adjacent elements and swaps if in the wrong order, "bubbling" larger values to the end each pass.
+c How many comparisons does binary search need for 1,024 items in the worst case? ~~ 11.
