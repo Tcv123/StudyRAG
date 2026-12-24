@@ -4604,7 +4604,7 @@
       emoji: '📜',
       page: 'diagnostics/history-ocr-alevel-diagnostic.html',
       examinedTotal: 18,
-      /* One unit from each of three groups, so 18 of these 289 topics are examined.
+      /* One unit from each of three groups, so 18 of these 296 topics are examined.
          Y106 and Y107 share the EQ enquiry, so a Unit 1 choice names what it hides.
          OCR has more units than these; they are added when their content is built. */
       optionGroups: [
@@ -4667,6 +4667,7 @@
             { value: 'Y306', label: 'Y306 Rebellion and Disorder under the Tudors 1485–1603', prefix: 'Y306.' },
             { value: 'Y307', label: 'Y307 Tudor Foreign Policy 1485–1603', prefix: 'Y307.' },
             { value: 'Y308', label: 'Y308 The Catholic Reformation', prefix: 'Y308.' },
+            { value: 'Y309', label: 'Y309 The Ascendancy of the Ottoman Empire', prefix: 'Y309.' },
             { value: 'Y310', label: 'Y310 The Development of the Nation State: France', prefix: 'Y310.' },
             { value: 'Y311', label: 'Y311 The Origins and Growth of the British Empire', prefix: 'Y311.' },
             { value: 'Y312', label: 'Y312 Popular Culture and the Witchcraze of the 16th and 17th Centuries', prefix: 'Y312.' },
@@ -4888,6 +4889,13 @@
         { id: 'Y308.5', name: 'The Catholic Reformation 1492–1610: The Council of Trent, 1545–1563', sub: 'Causes, sessions, decrees and results' },
         { id: 'Y308.6', name: 'The Catholic Reformation 1492–1610: Philip II and Catholicism in Spain', sub: 'The Inquisition, Moriscos, Trent and the crown' },
         { id: 'Y308.7', name: 'The Catholic Reformation 1492–1610: The St Bartholomew\'s Day Massacre', sub: 'Religion, politics and the reaction of Europe' },
+        { id: 'Y309.1', name: 'The Ascendancy of the Ottoman Empire 1453–1606: Sultans and the organisation of the state, 1453–1606', sub: 'Accession, the devshirme, the Divan and the harem' },
+        { id: 'Y309.2', name: 'The Ascendancy of the Ottoman Empire 1453–1606: Imperial expansion, 1453–1606', sub: 'The Balkans, Hungary, Egypt, Persia and the sea' },
+        { id: 'Y309.3', name: 'The Ascendancy of the Ottoman Empire 1453–1606: Provinces, consolidation and society, 1453–1606', sub: 'Vassals, timars, the devshirme and religious toleration' },
+        { id: 'Y309.4', name: 'The Ascendancy of the Ottoman Empire 1453–1606: The impact on European rulers, 1453–1606', sub: 'Spain, France, Austria, Venice and the Papacy' },
+        { id: 'Y309.5', name: 'The Ascendancy of the Ottoman Empire 1453–1606: The fall of Constantinople, 1453', sub: 'Mehmed II, the siege, the sack and its significance' },
+        { id: 'Y309.6', name: 'The Ascendancy of the Ottoman Empire 1453–1606: The Battle of Mohács, 1526', sub: 'Hungary\'s weakness, Suleiman\'s aims and the results' },
+        { id: 'Y309.7', name: 'The Ascendancy of the Ottoman Empire 1453–1606: The Battle of Lepanto, 1571', sub: 'Cyprus, the Holy League and the turning-point debate' },
         { id: 'Y310.1', name: 'The Development of the Nation State: France 1498–1610: The French monarchy and central government, 1498–1610', sub: 'The kings, the council, the court and the limits of power' },
         { id: 'Y310.2', name: 'The Development of the Nation State: France 1498–1610: Law, provincial government and society, 1498–1610', sub: 'Customs, taxes, governors, clientage and Bourbon' },
         { id: 'Y310.3', name: 'The Development of the Nation State: France 1498–1610: Religion, the Church and the state, 1498–1610', sub: 'The Concordat, Calvinism, the League and Nantes' },
