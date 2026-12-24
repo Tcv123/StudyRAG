@@ -4,6 +4,552 @@
  */
 
 const HISTORY_EDEXCEL_ALEVEL_WRITTEN = {
+ "37.1.1": {
+  "green": [
+   {
+    "q": "Outline two technologies that changed the reporting of war between 1859 and 1991.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Telegraph\n• Photograph\n• Film\n• Radio\n• Television\n• Satellite",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two ways in which the First World War was remembered.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Unknown Warrior\n• Memorials\n• Poppies\n• Silence\n• Books\n• Films",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two features of the reporting of the Gulf War of 1991.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• CNN\n• Pools\n• Smart bomb film\n• Briefings\n• Satellite",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three wars and the ways in which they were reported.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• US Civil War\n• Spanish-American War\n• Somme film\n• Murrow\n• Tet\n• Gulf",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why photographs had such an impact in the American Civil War.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• New\n• Reality\n• Antietam\n• Exhibitions\n• Families",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the press has been blamed for the Spanish-American War.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Rivalry\n• Maine\n• Cuba\n• Sales\n• Headlines",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why television mattered in the Vietnam War.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Homes\n• Colour\n• Tet\n• Few controls\n• Cronkite",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the military controlled reporters so closely in 1991.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Vietnam\n• Security\n• Morale\n• Live news\n• Image",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Television was the most important development in the reporting of war in the years 1859 to 1991.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Tet, homes, Gulf\n• Against: photography, telegraph, radio, film\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The reporting of war became more truthful in the years 1859 to 1991.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: speed, pictures, independent reporters\n• Against: censorship, pools, films\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "37.1.2": {
+  "green": [
+   {
+    "q": "Outline two ways in which governments controlled opinion in wartime.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Censorship\n• Posters\n• Films\n• Press\n• Punishment",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two ways in which people opposed war or conscription.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Riots\n• Objectors\n• Draft cards\n• Marches\n• Moving abroad",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two ways in which the enemy was portrayed in 1914 to 1918.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Hun\n• Belgium\n• Cartoons\n• Films\n• Posters",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three events that shaped public opinion in wartime.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Gettysburg\n• Belgium\n• Pearl Harbor\n• Blitz\n• Tet\n• Kent State\n• Kuwait",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Gettysburg Address became so famous.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Short\n• Equality\n• Purpose\n• Losses\n• Later use",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the attack on Pearl Harbor changed American opinion.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Surprise\n• Deaths\n• Roosevelt\n• End of debate\n• Anger",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why there was so much opposition to the Vietnam War by 1970.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Draft\n• Casualties\n• Tet\n• Cambodia\n• Civil rights",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why most Americans supported the Gulf War of 1991.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Kuwait\n• UN\n• Coalition\n• Short\n• Volunteers",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Governments were successful in winning public support for war in the years 1859 to 1991.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: 1917, 1941, 1991\n• Against: 1863, Vietnam, objectors\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Conscription was the main cause of opposition to war in the years 1859 to 1991.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: New York, 1916, Vietnam\n• Against: casualties, aims, morality\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "37.1.3": {
+  "green": [
+   {
+    "q": "Outline two uses of railways in war.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Mobilisation\n• Supply\n• Reserves\n• Wounded\n• Target",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two weapons introduced or improved between 1859 and 1870.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Needle gun\n• Chassepot\n• Krupp guns\n• Revolver\n• Repeating rifles",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two strengths of the Prussian army under Moltke.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• General staff\n• Railways\n• Mission orders\n• Reserves\n• Artillery",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three battles and campaigns between 1859 and 1870.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Magenta\n• Solferino\n• Vicksburg\n• Overland\n• Atlanta\n• Königgrätz\n• Gravelotte\n• Sedan",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the rifle was so important in the mid-nineteenth century.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Range\n• Accuracy\n• Minié\n• Tactics\n• Casualties",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why railways gave Prussia an advantage in 1866 and 1870.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Lines\n• Planning\n• Speed\n• Staff\n• Numbers",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the French lost in 1870 in spite of having a better rifle.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Artillery\n• Staff\n• Mobilisation\n• Leadership\n• Tactics",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Grant's strategy of 1864 to 1865 was successful.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Coordination\n• Pressure\n• Sherman\n• Resources\n• Lee pinned",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Railways were the main reason for Prussian success in the wars of 1866 and 1870.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: speed, concentration\n• Against: staff, needle gun, Krupp, enemy errors\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by a French infantry sergeant to his father, written near Metz, 20 August 1870. \"Do not believe those who say that we were outfought. On Thursday we lay behind a wall at Saint-Privat, and they came up the slope in fine thick lines, the Prussian Guard, and we shot them down from farther off than I would have thought possible. It is a very good rifle. Then their officers had the sense to lie down and wait for the guns, and the guns came. We had nothing to answer them with. They took the village to pieces house by house, like a man peeling an apple. We have been marched back on Metz, and nobody will tell us why. There are plenty of boots here, all for the left foot. The men still sing, but only the rude songs, and those about generals.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the performance of French and Prussian weapons and the morale of the French army. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Enquiry 1: chassepot range, dense attacks punished, Prussian guns decisive. Enquiry 2: pride in fighting, anger with leaders and supply. Origin: soldier two days after the battle, private\n• One part of the field. Knowledge: 18 August 1870, 8,000 Guard casualties, Krupp guns, Bazaine shut in Metz",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "37.1.4": {
+  "green": [
+   {
+    "q": "Outline two reasons for the stalemate on the Western Front.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Machine guns\n• Artillery\n• Wire\n• Railways\n• No flanks",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two weapons or inventions that strengthened defence by 1914.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Smokeless powder\n• Machine gun\n• Quick-firing gun\n• Barbed wire\n• Magazine rifle",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two features of the French defence of Verdun.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Pétain\n• Sacred Way\n• Rotation\n• Artillery\n• Forts",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three people and plans in the war of 1914 to 1916.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Schlieffen\n• Moltke\n• Joffre\n• Plan XVII\n• Falkenhayn\n• Pétain\n• Gallieni\n• French",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Schlieffen Plan failed in 1914.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Belgium\n• BEF\n• Russia\n• Supply\n• Marne",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Battle of Verdun was so costly.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Attrition\n• Artillery\n• Symbol\n• Forts\n• Length",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the war on the Western Front became a deadlock by the end of 1914.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Marne\n• Race to the Sea\n• Machine guns\n• Trenches\n• Exhaustion",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Joffre's Plan XVII failed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Offensive spirit\n• Wrong place\n• Heavy guns\n• Uniforms\n• Belgium",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The machine gun was the main reason why defence was stronger than attack in the years 1914 to 1916.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: rate of fire, 1 July\n• Against: artillery, wire, railways, trenches\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by a French lieutenant in hospital at Nancy to his old teacher, September 1914. \"You taught us that will is everything. We had it, sir, I promise you. We went forward across the oats at Morhange with the bugles, in good order, and I had put on clean gloves. I did not see a single German all day. There was a tapping from the edge of a wood, like someone at a door, and the section on my left lay down together. I thought that they had been given an order. Then the heavy shells came from behind a hill, where our own guns could not reach them. My red trousers have been cut off me by the surgeon, who says that he has a pile of them. I should like you to tell the new class to dig.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the French army's methods of attack in 1914 and the effects of modern weapons. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Enquiry 1: open advance, bugles, belief in will, bright uniform. Enquiry 2: unseen machine guns, heavy howitzers out of reach of 75s. Origin: wounded officer, private, disillusioned\n• One action. Knowledge: Plan XVII, Morhange 20 August 1914, 27,000 French dead on 22 August",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "37.1.5": {
+  "green": [
+   {
+    "q": "Outline two new methods used by the Allies in 1918.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Tanks\n• Creeping barrage\n• Aircraft\n• Surprise\n• Infantry sections",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two features of Blitzkrieg.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Tanks\n• Dive-bombers\n• Radio\n• Speed\n• Surprise\n• Bypassing strongpoints",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two weaknesses of the French army in 1940.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Gamelin\n• Belgium\n• Tanks spread\n• Radios\n• Ardennes",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three people and battles in the development of mobile warfare.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Cambrai\n• Amiens\n• Fuller\n• Guderian\n• Rommel\n• Gamelin\n• Poland\n• Sedan",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why mobility returned to warfare by 1940.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Tanks\n• Radio\n• Aircraft\n• Ideas of 1918\n• Training",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why tanks were more effective in 1940 than in 1916.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Speed\n• Radio\n• Numbers\n• Tactics\n• Air support",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Allies won the battle of Amiens.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Surprise\n• Tanks\n• Artillery\n• Aircraft\n• Tired enemy",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why France was defeated so quickly in 1940.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Ardennes\n• Gamelin\n• Tanks\n• Radio\n• Air power",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The development of the tank was the main reason for the return of mobile warfare in the years 1917 to 1940.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Cambrai, panzers\n• Against: radio, artillery, aircraft, command\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From the diary of a German engineer officer on the Meuse near Sedan, 14 May 1940. \"The Stukas came in relays from noon until four. I do not think that they hit very much, but when we got across, the gunners on the far bank had gone, and their coffee was still warm. We had the first ferry working by dark and the bridge by midnight. Then the tanks. They stood nose to tail for eight miles back into the forest, and I lay awake waiting for the bombers, as one bomb in any place would have done. They came at last in the afternoon of today, in tens and twenties, and our flak had them. The general was on the bridge himself. He did not ask if the infantry had come up. He asked how far it was to the sea.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the methods used by the German army in May 1940 and the state of the French defence. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Enquiry 1: long air attack, engineers, massed tanks, leader at the front, speed. Enquiry 2: gunners fled, late and piecemeal air attacks, missed chance. Origin: eyewitness at the key point, private\n• Triumphant tone. Knowledge: Guderian, crossing 13 May, Channel reached 20 May",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "37.1.6": {
+  "green": [
+   {
+    "q": "Outline two methods used against U-boats between 1917 and 1945.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Convoys\n• Depth charges\n• Sonar\n• Aircraft\n• Radar\n• Codebreaking",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two effects of the attack on Pearl Harbor.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Battleships\n• Deaths\n• US at war\n• Carriers safe\n• Japanese gains",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons for American success at Midway.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Codes\n• Nimitz\n• Dive-bombers\n• Timing\n• Yorktown repaired",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three battles and campaigns at sea between 1917 and 1945.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• April 1917\n• Taranto\n• Bismarck\n• Atlantic\n• Pearl Harbor\n• Midway\n• Leyte Gulf",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why convoys were introduced in 1917.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Losses\n• Food\n• Lloyd George\n• Trial success\n• US destroyers",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the U-boats were defeated in May 1943.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Air gap\n• Radar\n• Escort groups\n• Enigma\n• Shipbuilding",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Japan attacked Pearl Harbor.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Oil\n• China\n• US fleet\n• Time\n• South-East Asia",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Battle of Midway was a turning point.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Carriers\n• Pilots\n• Initiative\n• Production\n• Guadalcanal",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Air power was the most important development in sea warfare in the years 1917 to 1945.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Midway, air gap, Bismarck\n• Against: submarines, radar, codes, production\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From the private diary of the second officer of a German U-boat, May 1943. \"Forced under for the fourth time today. We are supposed to hunt at night on the surface, but there is no night any more: they come straight out of the cloud with a light, and they know where we are before we know that they exist. The Chief thinks that it is our own receiver that gives us away. I think that it is something new. Of the five boats that sailed in our week we have heard two. The signal from the Lion says to be hard and to show that we have the will. Nobody made a joke of it, which is how I know. Meyer has written out his letters, and asked me where he should put them, and then saw himself that it made no difference.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the reasons for the defeat of the U-boats in 1943 and the morale of their crews. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Enquiry 1: aircraft with lights, unseen radar, forced to dive, losses. Enquiry 2: fear, confusion over causes, doubt of Dönitz's messages. Origin: private, at sea at the crisis\n• Crew guess at reasons and do not know of radar or codebreaking. Knowledge: 41 boats lost in May 1943, Liberators, withdrawal 24 May",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "37.1.7": {
+  "green": [
+   {
+    "q": "Outline two effects of the bombing of German cities.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• About 400,000 killed\n• Homes destroyed\n• Children evacuated\n• Workers and guns moved from the front\n• Production limited",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two effects of the atomic bomb on Hiroshima.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Deaths\n• Burns\n• Radiation\n• City destroyed\n• Surrender",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two uses of helicopters and aircraft in the Vietnam War.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Troops\n• Wounded\n• Bombing\n• Napalm\n• Defoliants",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three developments in air and nuclear weapons between 1943 and 1991.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Lancaster\n• V-2\n• Jets\n• Atomic bomb\n• Hydrogen bomb\n• ICBM\n• Stealth\n• Smart bombs",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Hamburg was so badly damaged in July 1943.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Window\n• Dry weather\n• Incendiaries\n• Harris\n• Port",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the USA dropped atomic bombs on Japan.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Losses\n• Speed\n• Refusal\n• USSR\n• Cost",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why bombing did not defeat North Vietnam.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Rural\n• Trail\n• Soviet aid\n• Limits\n• Will",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the coalition was so successful in the air in 1991.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Stealth\n• Precision\n• Training\n• Desert\n• Weak enemy",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Strategic bombing was effective in the years 1943 to 1991.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Germany, Japan, Iraq\n• Against: Vietnam, morale, losses\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From an account by a Japanese schoolteacher, written for her own family in the autumn of 1945. \"The wind was already strong when they came, and they came low; we had not seen that before. We had been taught to stay and beat out fires with wet mats. My neighbours stayed. I am alive because my mother was disobedient, and said that nobody could beat out the sky. We ran for the river. The canal bridges were hot to touch. In the morning the river had gone down with the tide and one could walk, and I will not say on what. For a week no newspaper spoke of it, except to say that the Palace stables had been damaged. Of my class of forty-one I have found six. I was angry, and I must write that it was not first of all with the Americans.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the effects of the fire raid on Tokyo and the reactions of those who survived it. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Enquiry 1: low-level fire attack, wind, useless training, huge deaths. Enquiry 2: grief, anger with own government, censorship. Origin: survivor, private, after surrender when it was safer to criticise. Knowledge: 9 to 10 March 1945, LeMay, about 100,000 dead",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
  "32.1": {
   "green": [
    {

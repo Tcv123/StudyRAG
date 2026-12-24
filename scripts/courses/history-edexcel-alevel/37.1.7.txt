@@ -1,0 +1,86 @@
+# Air and Nuclear Warfare, 1943 to 1991
+## green
+@history-aqa-alevel/2O.6.green 11
+@history-ocr-alevel/Y113.2.green 7
+@history-aqa-alevel/2R.6.green 9
+Who commanded the American bombers that burned Tokyo in March 1945? | Curtis LeMay | Dwight Eisenhower | Douglas MacArthur | Paul Tibbets
+What was the name of the aircraft that dropped the atomic bomb on Hiroshima? | Enola Gay | Spirit of St Louis | Memphis Belle | Lucky Lady
+On what date was Hiroshima bombed? | 6 August 1945 | 7 December 1941 | 8 May 1945 | 2 September 1945
+Which second Japanese city was hit by an atomic bomb? | Nagasaki | Kyoto | Osaka | Tokyo
+What was the secret American project to build the atomic bomb called? | The Manhattan Project | The Marshall Plan | Operation Overlord | The Apollo Programme
+What was the V-2? | A German long-range rocket | A German jet fighter | A Soviet nuclear bomb | A British bouncing bomb
+Which German jet fighter entered service in 1944? | The Messerschmitt 262 | The Stuka | The Heinkel 111 | The Focke-Wulf 190
+In which year did the USSR first test an atomic bomb? | 1949 | 1945 | 1957 | 1962
+What does ICBM stand for? | Intercontinental ballistic missile | International combat bomber mission | Independent control of bombs and mines | Interceptor for close battle missions
+What does MAD stand for in the nuclear age? | Mutually assured destruction | Military air defence | Missile and aircraft development | Maximum atomic damage
+What was the American bombing campaign against North Vietnam from 1965 to 1968 called? | Rolling Thunder | Desert Storm | Barbarossa | Gomorrah
+Which aircraft became a symbol of American ground operations in Vietnam? | The helicopter | The airship | The biplane | The glider
+What is napalm? | A jellied fuel that sticks and burns | A gas that puts soldiers to sleep | A metal used to make light aircraft | A radar system for finding tanks
+What was the operation to free Kuwait in 1991 called? | Desert Storm | Rolling Thunder | Market Garden | Just Cause
+What is a stealth aircraft designed to do? | Avoid being seen by radar | Fly without a pilot on board | Land on very short runways | Carry troops behind enemy lines
+Which Iraqi missiles were fired at Israel and Saudi Arabia in 1991? | Scuds | Patriots | Tomahawks | Polaris
+What is a "smart" bomb? | A bomb that is guided to its target | A bomb that explodes under water | A bomb that is dropped from space | A bomb that can be used many times
+## amber
+@history-aqa-alevel/2O.6.amber 11
+@history-aqa-alevel/2R.4.amber 2,15,16
+@history-aqa-alevel/2R.5.amber 16
+Why did Bomber Command attack whole cities at night? | Day raids had been too costly, and crews could rarely hit small targets in the dark | Night raids had been banned by treaty, and so the Germans would not expect them | City centres held most of the army's barracks, and factories were in the villages | The crews had asked to fly at night, since the targets were easier to see than by day
+How did "Window" help the raids on Hamburg in 1943? | Strips of foil filled German radar screens with false echoes | Panes of glass on the ground reflected moonlight up to the bombers | Open doors in the bombers let the crews see the city more clearly | Gaps in the clouds were forecast by a new weather station in Iceland
+What is a firestorm? | Many fires join up and suck in air at great speed | Many bombs explode at once in a clear blue sky | A single bomb sets fire to clouds above a town | A single fire is put out by a sudden heavy storm
+How did LeMay change American tactics over Japan in 1945? | He sent bombers in low at night with fire bombs, and not high by day with explosives | He sent bombers in high by day with explosives, and not low at night with fire bombs | He sent fighters alone to attack the railways, and kept the bombers back in reserve | He sent warnings by radio for a week, and then dropped food instead of any bombs
+Why did Truman decide to use the atomic bomb? | To end the war quickly and avoid the losses that an invasion might bring | To punish Japan after it had already surrendered to the Soviet Union | To test the bomb on empty land before it was used against Germany | To help Britain, which had asked for revenge for the loss of Singapore
+What other reason do some historians give for the use of the bomb? | To show American power to the USSR | To win the support of Japanese voters | To save the cost of testing it in America | To destroy the Japanese fleet at Hiroshima
+How did jet engines change air warfare? | Aircraft flew far faster and higher, which made older fighters out of date | Aircraft could stay in the air for weeks, which made airfields unnecessary | Aircraft became much cheaper, so every country could build a large fleet | Aircraft became much quieter, so radar could no longer be used to find them
+How did missiles change nuclear strategy after 1957? | A strike could arrive in about half an hour and could hardly be stopped | A strike would take several days, and so there was time to hold peace talks | A strike could be aimed only at ships, and so cities were no longer at risk | A strike could be made only by aircraft, and so missiles were soon given up
+What is deterrence? | Preventing attack by making its cost unbearable | Attacking first in order to win a quick war | Hiding weapons so that no one knows of them | Giving up weapons so that others will follow
+Why did helicopters suit the war in Vietnam? | They could move troops and wounded men quickly where there were few roads | They could carry nuclear bombs to targets that aircraft could not reach | They could fly so high that they were safe from any fire from the ground | They could stay silent, and so the enemy never knew that they were coming
+How did North Vietnam defend itself from the air? | With Soviet missiles, guns, MiG fighters, shelters and constant repairs | With American missiles that it had captured, and with nets over all cities | With a wall of balloons along the coast, and with smoke from burning oil | With a promise from Britain to protect Hanoi, and with a large air fleet
+What did the air campaign of 1991 achieve before the ground war? | It wrecked Iraq's air defences, command and supply, and weakened its troops | It forced Iraq to leave Kuwait before any ground troops had to cross the border | It destroyed all of the Scud launchers and killed the Iraqi leader in the first raid | It failed to find any targets, since the Iraqi army had already returned to Baghdad
+Was the Gulf War fought mainly with smart bombs? | No, about nine in ten bombs dropped were still unguided | No, smart bombs had not yet been invented by that time | Yes, every bomb that was dropped was guided by laser | Yes, since ordinary bombs had been banned by the UN
+What limited the success of Patriot missiles in 1991? | Later studies found that they hit far fewer Scuds than was claimed at the time | Later studies found that they had been fired only at friendly aircraft by mistake | They were never used, since the Iraqis did not fire a single missile in the war | They could be fired only from ships, and so cities on land had no protection
+Why did wars continue in the nuclear age? | Superpowers avoided direct war but fought or helped others in limited wars | Superpowers used small nuclear weapons in every war after 1945 | Nuclear weapons had been given to all states, so that wars were always equal | Nuclear weapons had been destroyed by treaty as early as 1950
+## red
+@history-ocr-alevel/Y315.2.red 4
+Which effect of the bombing of Germany mattered most by 1944 to 1945? | Shortage of oil and the wearing down of German fighters | The collapse of morale and a revolt in the largest cities | The end of all arms production by the summer of 1943 | The loss of all contact between Berlin and the front line
+Did the bombing of cities break civilian morale? | It brought exhaustion and fear, but it did not by itself cause surrender or revolt | It led to revolts in Berlin and Tokyo, which brought down both of the governments | It made people so cheerful that production in all of the cities doubled in a month | It had no effect on people at all, since every city had been emptied before the raids
+How should the raids on Hamburg and Tokyo be judged? | Military reasons existed, but the deliberate killing of civilians raises deep moral questions | They had no military purpose, and nobody at the time gave a reason for carrying them out | They raise no moral questions, since only soldiers and factory owners were among the dead | They were accidents, since the bombers had been sent to attack ships in the open sea
+Did the atomic bombs end the war with Japan? | They were vital, but the blockade, the fire raids and the Soviet attack also mattered | They had no effect, since Japan had surrendered in full before they were dropped | They were the only cause, since Japan was winning the war until August 1945 | They delayed the end, since Japan had been about to surrender without conditions
+Why did air power fail to win the war in Vietnam? | It could not cut simple supply lines or destroy the will of a determined enemy | It was hardly used, since American leaders were against bombing on principle | It was stopped by the UN, which had banned all flights over South-East Asia | It destroyed the enemy's army, but the troops on the ground refused to advance
+What made the Gulf War of 1991 so different from Vietnam for air power? | Open desert, clear aims, precision weapons and a conventional enemy | Thick jungle, unclear aims, old weapons and a hidden enemy | Open sea, no aims, nuclear weapons and an enemy without an army | High mountains, clear aims, jets with no guns and an enemy in caves
+Did nuclear weapons keep the peace after 1945? | They probably helped to prevent a superpower war, but not other wars | They prevented all wars, since no state fought another after 1945 | They caused a superpower war, which was fought in Europe in 1962 | They had no effect, since neither superpower had enough to matter
+What is the main thread that links Hamburg in 1943 to Baghdad in 1991? | The hope that bombing alone could decide a war | The belief that bombing should never be used at all | The use of atomic weapons against capital cities | The fear that bombers would soon be banned by law
+Which overall judgement on air and nuclear warfare from 1943 to 1991 is best supported? | Air power became essential to victory, but it seldom won wars without other forces | Air power became less important each year, since missiles could not hit any target | Air power won every war in which it was used, and armies were no longer needed | Air power was used only for transport, since all sides feared a nuclear reply
+## w-green
+@history-aqa-alevel/2O.6.practice 1
+O4 | effects of the atomic bomb on Hiroshima. | Deaths; Burns; Radiation; City destroyed; Surrender
+O4 | uses of helicopters and aircraft in the Vietnam War. | Troops; Wounded; Bombing; Napalm; Defoliants
+O6 | developments in air and nuclear weapons between 1943 and 1991. | Lancaster; V-2; Jets; Atomic bomb; Hydrogen bomb; ICBM; Stealth; Smart bombs
+## w-amber
+P10 | Explain why Hamburg was so badly damaged in July 1943. | Window; Dry weather; Incendiaries; Harris; Port
+P10 | Explain why the USA dropped atomic bombs on Japan. | Losses; Speed; Refusal; USSR; Cost
+P10 | Explain why bombing did not defeat North Vietnam. | Rural; Trail; Soviet aid; Limits; Will
+P10 | Explain why the coalition was so successful in the air in 1991. | Stealth; Precision; Training; Desert; Weak enemy
+## w-red
+E25 | Strategic bombing was effective in the years 1943 to 1991. | For: Germany, Japan, Iraq; Against: Vietnam, morale, losses; Judgement
+V20 | the effects of the fire raid on Tokyo and the reactions of those who survived it ~ From an account by a Japanese schoolteacher, written for her own family in the autumn of 1945. "The wind was already strong when they came, and they came low; we had not seen that before. We had been taught to stay and beat out fires with wet mats. My neighbours stayed. I am alive because my mother was disobedient, and said that nobody could beat out the sky. We ran for the river. The canal bridges were hot to touch. In the morning the river had gone down with the tide and one could walk, and I will not say on what. For a week no newspaper spoke of it, except to say that the Palace stables had been damaged. Of my class of forty-one I have found six. I was angry, and I must write that it was not first of all with the Americans." | Enquiry 1: low-level fire attack, wind, useless training, huge deaths. Enquiry 2: grief, anger with own government, censorship. Origin: survivor, private, after surrender when it was safer to criticise. Knowledge: 9 to 10 March 1945, LeMay, about 100,000 dead
+## practice
+@history-aqa-alevel/2Q.2.practice 9
+@history-aqa-alevel/2R.3.practice 7
+O4 | features of the bombing campaign against Germany from 1943. | Night; Day; Harris; Americans; Fighters; Oil
+O4 | features of the air war over the Gulf in 1991. | Stealth; Tomahawk; Smart bombs; Scuds; Patriots
+O4 | features of Operation Rolling Thunder. | 1965 to 1968; Limits; Missiles; Losses; Trail
+O6 | people and weapons in air warfare between 1943 and 1991. | Harris; LeMay; Tibbets; Von Braun; Lancaster; B-29; B-52; F-117
+P10 | Explain why Arthur Harris remains a controversial figure. | Area bombing; Civilians; Dresden; Losses; Results
+P10 | Explain why missiles became so important after 1957. | Speed; Range; No defence; Submarines; Space race
+E25 | The atomic bomb was the most important development in warfare in the years 1943 to 1991. | For: deterrence, Japan; Against: jets, missiles, precision; Judgement
+E25 | Bombing made only a limited contribution to the defeat of Germany. | For: output rose to 1944, losses; Against: oil, fighters, guns kept at home; Judgement
+E25 | The bombing of cities could not be justified. | For: civilians, morale held; Against: total war, no other way to strike; Judgement
+E25 | Technology alone explains the coalition's victory in 1991. | For: stealth, precision; Against: training, allies, weak enemy, desert; Judgement
+E25 | LeMay's fire raids did more than the atomic bombs to defeat Japan. | For: 60 cities, industry; Against: shock, surrender in August; Judgement
+E25 | Vietnam showed the limits of air power. | For: trail, will; Against: 1972, helicopters, political limits; Judgement
+E25 | Nuclear weapons made the world safer in the years 1945 to 1991. | For: no superpower war; Against: 1962, accidents, limited wars; Judgement
+E25 | Air power replaced armies as the main way of winning wars in the years 1943 to 1991. | For: Gulf, Japan; Against: Normandy, Vietnam, Kuwait; Judgement
+E25 | Jets and missiles changed war more than guided bombs did. | For: speed, range; Against: 1991, accuracy; Judgement
+E25 | Civilians were in greater danger from air warfare in 1945 than in 1991. | For: Tokyo, Hiroshima, precision; Against: nuclear threat, Baghdad shelter; Judgement
+V20 | the aims of the raids on Hamburg and the attitudes of bomber crews ~ From the diary of a navigator in RAF Bomber Command, 28 July 1943. "At briefing the map came off and it was Hamburg again. A groan, because we had thought that it was finished. The wing commander said that the object was to take the place off the list. He said dock workers' housing, and I wrote down the wind. The new foil is a marvel, and their searchlights were waving about like drunks. From a hundred miles away on the way back you could still see it. Eddie in the tail said, 'Those poor devils', and nobody told him to shut up. I was at Coventry in 1940, and I dug. I had thought that this would square it. We had eggs. I have nineteen trips done, and eleven to go, and one does not get to eleven by thinking." | Enquiry 1: destroy the city, dock workers' homes, repeated raids. Enquiry 2: pity, memory of the Blitz, focus on survival. Origin: private, same day, a crew member who does not see the ground; honest on doubts. Knowledge: Operation Gomorrah, Window, firestorm of 27 to 28 July, about 37,000 dead
+V20 | the effectiveness of air attack in 1991 and the condition of Iraqi troops ~ From notes by a British army interpreter who spoke with prisoners in southern Iraq, 1 March 1991. "Most are reservists. They tell the same story. The big bombers came at regular times, and you could not hear them until the ground jumped. Few were killed by it, they say, as the bunkers were good. But the lorries were hit each time they tried to bring water, so that by February a tank crew had one bottle a day. One officer began with four hundred men and had a hundred and sixty left to surrender, and I asked him how many had been killed. He said nineteen. The rest had gone home on leave, he said, and smiled. A boy asked me if it was true that the Americans had a bomb that could read. I said that I had seen it on television too." | Enquiry 1: supplies cut, morale broken, few direct deaths. Enquiry 2: thirst, desertion, awe at technology. Origin: direct talk with prisoners at the time; they may say what captors like. Knowledge: 17 January to 28 February, 100-hour ground war, most bombs unguided

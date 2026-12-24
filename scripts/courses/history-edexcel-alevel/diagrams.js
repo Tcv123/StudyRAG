@@ -3,6 +3,13 @@ const { chain } = require('../sociology-aqa-alevel/diagrams.js');
 const recolour = svg => svg.replace(/#115e59/g, '#92400e').replace(/#ccfbf1/g, '#fef3c7');
 const line = (key, title, items) => [key, recolour(chain(`hist_${key}`, `Timeline: ${title}`, items))];
 module.exports = Object.fromEntries([
+  line('E3711', 'Reporting war', [['1862', 'Dead of', 'Antietam'], ['1898', 'Yellow', 'press'], ['1916', 'Battle of the', 'Somme film'], ['1940', 'Murrow', 'in London'], ['1968', 'Tet on', 'television'], ['1991', 'CNN in', 'Baghdad']]),
+  line('E3712', 'Influencing the public', [['1863', 'Gettysburg and', 'draft riots'], ['1916', 'Conscription', 'in Britain'], ['1917', 'Creel\'s', 'committee'], ['1941', 'Pearl Harbor', ' '], ['1970', 'Kent State', ' '], ['1991', 'Gulf War', 'support']]),
+  line('E3713', 'Fire and steam power', [['1859', 'Rail to', 'Italy'], ['1863', 'Vicksburg', 'falls'], ['1864', 'Grant\'s', 'campaign'], ['1866', 'Königgrätz', ' '], ['Aug 1870', 'Gravelotte', ' '], ['Sep 1870', 'Sedan', ' ']]),
+  line('E3714', 'Defence, 1900 to 1916', [['1897', 'French 75mm', 'gun'], ['1904', 'Port Arthur', ' '], ['Aug 1914', 'Plans', 'fail'], ['Sep 1914', 'The Marne', ' '], ['Feb 1916', 'Verdun', 'begins'], ['Dec 1916', 'Verdun', 'ends']]),
+  line('E3715', 'Mobile warfare', [['Nov 1917', 'Cambrai', ' '], ['Mar 1918', 'Stormtroopers', ' '], ['Aug 1918', 'Amiens', ' '], ['1935', 'First panzer', 'divisions'], ['1939', 'Poland', ' '], ['May 1940', 'Sedan to', 'the Channel']]),
+  line('E3716', 'Sea warfare', [['Apr 1917', 'U-boat', 'crisis'], ['1940', 'Taranto', ' '], ['Dec 1941', 'Pearl', 'Harbor'], ['Jun 1942', 'Midway', ' '], ['Mar 1943', 'Convoy', 'losses'], ['May 1943', 'U-boats', 'withdrawn']]),
+  line('E3717', 'Air and nuclear warfare', [['Jul 1943', 'Hamburg', ' '], ['Mar 1945', 'Tokyo', ' '], ['Aug 1945', 'Hiroshima', ' '], ['1957', 'First ICBM', ' '], ['1965', 'Rolling', 'Thunder'], ['1991', 'Gulf War', ' ']]),
   line('E321', 'The reach of Spanish power', [['1492', 'Granada and', 'the Caribbean'], ['1504', 'Naples', ' '], ['1519', 'Charles', 'Emperor'], ['1535', 'Tunis and', 'Milan'], ['1571', 'Lepanto', ' '], ['1580', 'Portugal', ' ']]),
   line('E322', 'Military and financial power', [['1503', 'Córdoba wins', 'in Italy'], ['1528', 'Doria joins', 'Charles'], ['1545', 'Potosí', 'silver'], ['1557', 'Payments', 'suspended'], ['1588', 'The', 'Armada'], ['1590', 'Millones', 'tax']]),
   line('E323', 'The Inquisition and the Jews', [['1478', 'Papal bull', ' '], ['1481', 'First burnings', 'in Seville'], ['1483', 'Torquemada', ' '], ['1485', 'Arbués', 'murdered'], ['Jan 1492', 'Granada', 'falls'], ['Mar 1492', 'Expulsion', 'ordered']]),

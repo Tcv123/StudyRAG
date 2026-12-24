@@ -1,0 +1,79 @@
+# Influencing the Public
+## green
+@history-ocr-alevel/Y315.4.green 7,8,16,20
+@history-ocr-alevel/Y315.1.green 18,19
+Who gave the Gettysburg Address in November 1863? | Abraham Lincoln | Ulysses S. Grant | Robert E. Lee | Jefferson Davis
+In which city were there violent riots against the draft in July 1863? | New York | Chicago | Washington | Richmond
+What was the Committee on Public Information, set up in 1917? | The US government's propaganda office | The US army's code-breaking office | A group that opposed conscription | A union of newspaper reporters
+Who led the Committee on Public Information? | George Creel | George Marshall | George Patton | George Bush
+What were the "Four Minute Men"? | Volunteers who gave short patriotic speeches in the USA | Soldiers who could be ready to fight in four minutes | Pilots who defended cities from surprise attack | Judges who dealt with men who had refused to serve
+Which act of 1917 brought in conscription in the USA? | The Selective Service Act | The Espionage Act | The Lend-Lease Act | The War Powers Act
+What did the American poster of 1917 with Uncle Sam say? | "I Want You for US Army" | "Your Country Needs Money" | "Careless Talk Costs Lives" | "Remember the Maine"
+On what date did Japan attack Pearl Harbor? | 7 December 1941 | 3 September 1939 | 6 June 1944 | 6 August 1945
+What did President Roosevelt call the day of the attack on Pearl Harbor? | "A date which will live in infamy" | "The day the world stood still" | "Our finest hour" | "The end of the beginning"
+What did some young American men burn as a protest in the 1960s? | Draft cards | Ration books | War bonds | Party cards
+At which university were four students shot dead in May 1970? | Kent State | Harvard | Berkeley | Columbia
+In which year did the USA end the draft? | 1973 | 1945 | 1963 | 1991
+Which country did Iraq invade in August 1990? | Kuwait | Iran | Israel | Turkey
+Which American president led the coalition against Iraq in 1990 to 1991? | George Bush | Ronald Reagan | Bill Clinton | Jimmy Carter
+## amber
+@history-ocr-alevel/Y315.4.amber 5,17,18
+What was the main message of the Gettysburg Address? | The war was a test of whether a free and equal nation could survive | The war was a mistake that both sides should bring to an end at once | The war was being fought only to win back the port of Charleston | The war was over, and all the soldiers could now return to their farms
+Why did Lincoln need to give the war a higher purpose in 1863? | Losses were huge, and the draft and emancipation had divided the North | Losses were small, and the public had begun to forget about the war | The South had asked for peace, and Lincoln had to explain his refusal | The army had refused to fight until he had made a speech to it in person
+What caused the anger behind the New York draft riots? | Rich men could pay to avoid service, and poor workers feared competition for jobs | Poor men could pay to avoid service, and rich employers feared the loss of workers | Only Black Americans were called up, and white workers wanted to fight in their place | Only men from the South were called up, and New Yorkers felt that they had been left out
+How was the enemy often shown in Allied propaganda of 1917 to 1918? | As a brutal "Hun" who threatened women, children and civilisation | As a tired worker who wanted peace as much as the Allies did | As a respected rival who had fought well and kept to the rules | As a comic figure who was too weak to be a danger to anyone
+What effect did anti-German propaganda have inside the USA? | German Americans were harassed, and German teaching and names were dropped | German Americans were honoured, and German became the second language of schools | German Americans were ignored, and few people noticed that there was a war | German Americans were deported, and all of their towns were pulled down
+How did Britain use reports of German conduct in Belgium in 1914? | To persuade people at home and in neutral states that the war was just | To persuade people at home to accept a compromise peace with Germany | To persuade the Belgians to give up and make terms with the invader | To persuade the Germans to change their government by a free vote
+Why did Pearl Harbor unite American opinion? | A sudden attack ended the argument over whether to stay out of the war | A long siege gave people time to become used to the idea of war | A great victory showed people that the war would be short and easy | A secret treaty showed people that Britain had tricked them into war
+What was the darker side of the reaction to Pearl Harbor? | Around 120,000 people of Japanese descent were sent to camps | Around 120,000 people of German descent were sent to Europe | All of the newspapers in California were closed down for four years | All of the men who opposed the war were made to leave the country
+How did governments use film stars in the Second World War? | To sell war bonds and to appear in films that raised morale | To carry secret messages to agents in enemy countries | To replace politicians when bad news had to be announced | To train pilots in special schools that were set up in Hollywood
+Why did public support for the Vietnam War fall? | Casualties, the draft, doubts about progress and a lack of trust | Victory, low taxes, the end of the draft and a growth in trust | The refusal of television to show any pictures of the war at all | The invasion of the USA by North Vietnamese troops in 1968
+What was the "credibility gap"? | The distance between official claims and what people believed was true | The time between a battle and the first news of it at home | The difference in pay between conscripts and regular soldiers | The space between the front lines of the two armies in Vietnam
+Why was the draft seen as unfair in the Vietnam years? | Students could put it off, so poorer men were more likely to be sent | Students were called up first, so poorer men were never sent at all | Women were called up before men, so many families were split up | Only older men were called up, so the young had nothing to do
+How did the American government win support for war in 1990 to 1991? | It stressed Iraq's aggression, UN backing and a wide coalition | It stressed the need for new land and a revival of the empire | It said nothing in public until the fighting had come to an end | It promised that no aircraft or troops would be sent to the Gulf
+What was false in the campaign for war in 1990? | A widely reported story of babies taken from incubators in Kuwait | A widely reported claim that Iraq had sent troops into Kuwait | A widely reported claim that the United Nations had condemned Iraq | A widely reported story of oil wells being found in the Gulf region
+What did conscientious objectors in Britain have to do after 1916? | Convince a tribunal that their beliefs were sincere | Convince a doctor that they were too ill to fight | Pay a fine that was used to buy new weapons | Leave the country until the war had finished
+Why did governments fear pacifists in total wars? | They might weaken recruitment and the will to carry on | They might take over the army and march on the capital | They might pay the enemy to bring the war to an early end | They might persuade the generals to use fewer weapons
+How did the end of conscription in 1973 affect later American wars? | Wars were fought by volunteers, so fewer families were directly involved | Wars were fought by students, so protests on campuses became more common | Wars became impossible, since nobody was willing to join the armed forces | Wars became longer, since volunteers had to serve for at least twenty years
+## red
+@history-ocr-alevel/Y315.4.red 2,7
+Which method of influencing the public was most effective? | Building on real events and feelings, as after Pearl Harbor | Inventing stories with no basis, which were always believed | Banning all news, which made people trust their leaders more | Using only posters, since other methods had been tried and failed
+Did conscription strengthen or weaken support for war? | It shared the burden, but it became a focus for protest when a war was doubted | It always strengthened support, since nobody ever objected to being called up | It always weakened support, since every army of conscripts refused to fight | It made no difference, since conscripts were never sent to the front
+How far did attitudes to the enemy change across the period? | Hatred was stirred up in total wars, but later leaders tried to blame regimes | Hatred grew in each war, and by 1991 every Iraqi was called an enemy | Respect for the enemy was shown in total wars and hatred in small ones | Attitudes never changed, since governments did not mention the enemy
+Why did it become harder to hold public support in long limited wars? | The aims were less clear and the nation's survival did not seem at stake | The aims were too clear and the public had become tired of victory | The public was never told that there was a war until after it ended | The public had no vote and so had no reason to take an interest
+How important was one speech, such as that at Gettysburg? | It shaped how the war was understood later more than it changed opinion at once | It changed the course of the war at once, but it was soon forgotten by everyone | It had no importance, since no newspaper of the time ever printed the words | It was the main reason why the North won, since it doubled the size of the army
+What does the treatment of minorities in wartime show? | Propaganda against an enemy abroad could harm loyal citizens at home | Propaganda against an enemy abroad always helped minorities at home | Governments took great care that no minority should ever be harmed | Minorities were usually to blame, since most of them were enemy agents
+Which best compares opposition in 1863 and in 1968 to 1970? | Both were linked to an unfair draft, but the later movement was wider and lasted longer | Both were led by students, but the earlier movement was wider and lasted longer | Both ended the war at once, since the government gave in to all of the demands | Neither had anything to do with the draft, since all of the soldiers were volunteers
+Which overall judgement on public opinion from 1859 to 1991 is best supported? | Governments could lead opinion, but could not hold it for long against experience | Governments could control opinion fully, whatever happened in the war itself | Governments took no notice of opinion, since it had no effect on any war | Governments always followed opinion, and never tried to shape it themselves
+## w-green
+@history-ocr-alevel/Y315.4.w-green 2
+O4 | ways in which people opposed war or conscription. | Riots; Objectors; Draft cards; Marches; Moving abroad
+O4 | ways in which the enemy was portrayed in 1914 to 1918. | Hun; Belgium; Cartoons; Films; Posters
+O6 | events that shaped public opinion in wartime. | Gettysburg; Belgium; Pearl Harbor; Blitz; Tet; Kent State; Kuwait
+## w-amber
+P10 | Explain why the Gettysburg Address became so famous. | Short; Equality; Purpose; Losses; Later use
+P10 | Explain why the attack on Pearl Harbor changed American opinion. | Surprise; Deaths; Roosevelt; End of debate; Anger
+P10 | Explain why there was so much opposition to the Vietnam War by 1970. | Draft; Casualties; Tet; Cambodia; Civil rights
+P10 | Explain why most Americans supported the Gulf War of 1991. | Kuwait; UN; Coalition; Short; Volunteers
+## w-red
+E25 | Governments were successful in winning public support for war in the years 1859 to 1991. | For: 1917, 1941, 1991; Against: 1863, Vietnam, objectors; Judgement
+E25 | Conscription was the main cause of opposition to war in the years 1859 to 1991. | For: New York, 1916, Vietnam; Against: casualties, aims, morality; Judgement
+## practice
+@history-ocr-alevel/Y315.4.practice 5,7,9
+@history-ocr-alevel/Y315.6.practice 9
+O4 | work of the Committee on Public Information. | Posters; Four Minute Men; Films; Leaflets; News
+O4 | ways in which Britain persuaded men to join up in 1914 to 1916. | Kitchener; Pals; White feathers; Posters; Belgium
+O4 | actions of the American anti-war movement in the 1960s. | Teach-ins; Marches; Draft cards; Moratorium; Songs
+O6 | methods used to influence opinion in wartime. | Speeches; Posters; Film; Radio; Censorship; Schools; Bonds
+E25 | Propaganda was more effective in the First World War than in any other war in the years 1859 to 1991. | For: CPI, Hun, recruitment; Against: 1940s, 1991; Judgement
+E25 | Fear of the enemy was the most useful tool for governments at war in the years 1859 to 1991. | For: 1917, 1941; Against: ideals, Lincoln, coalition of 1990; Judgement
+E25 | Public opinion decided the outcome of wars in the years 1859 to 1991. | For: Vietnam, 1918; Against: resources, battles; Judgement
+E25 | Opposition to war grew steadily in the years 1859 to 1991. | For: objectors, Vietnam; Against: 1863 riots, 1941, 1991; Judgement
+E25 | The attack on Pearl Harbor shows that events matter more than propaganda. | For: instant unity; Against: Roosevelt's speech, later films; Judgement
+E25 | The Vietnam War changed the relationship between governments and the public in wartime. | For: credibility gap, end of draft; Against: earlier distrust, 1991; Judgement
+E25 | Censorship was more important than persuasion in keeping support for war in the years 1859 to 1991. | For: 1914, 1939; Against: speeches, film, radio; Judgement
+E25 | Leaders' speeches had little real effect on public opinion in wartime in the years 1859 to 1991. | For: Gettysburg at the time; Against: Churchill, Roosevelt; Judgement
+E25 | Treatment of those who refused to fight became fairer in the years 1859 to 1991. | For: tribunals, legal status; Against: prison, 1916, Vietnam; Judgement
+E25 | Short wars were easier to sell to the public than long ones in the years 1859 to 1991. | For: 1898, 1991, Vietnam; Against: 1941 to 1945; Judgement
+E25 | Governments learned from the mistakes of earlier wars in the way they dealt with public opinion in the years 1859 to 1991. | For: 1939, 1991; Against: Vietnam, false stories; Judgement
+E25 | Patriotism mattered more than propaganda in persuading men to fight in the years 1859 to 1991. | For: 1861, 1914; Against: posters, conscription, pals; Judgement

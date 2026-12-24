@@ -2,6 +2,230 @@ deck: History|Edexcel|alevel
 # Edexcel A-level History (9HI0).
 # Made by scripts/build-course.js from scripts/courses/history-edexcel-alevel/.
 
+## 37.1.1
+Which photographer's studio recorded the American Civil War? ~~ Mathew Brady's.
+What is propaganda? ~~ Information spread to shape opinion.
+What is censorship? ~~ Control of what may be published or said.
+Which war of 1859 to 1991 was the first to be widely photographed in America? ~~ The American Civil War.
+Which invention allowed reporters in the 1860s to send news within hours? ~~ The electric telegraph.
+Which two newspaper owners were rivals at the time of the Spanish-American War? ~~ Hearst and Pulitzer.
+What is "yellow journalism"? ~~ Exaggerated and sensational reporting to sell papers.
+Which American warship blew up in Havana harbour in 1898? ~~ The Maine.
+Which British documentary film of 1916 was seen by millions? ~~ The Battle of the Somme.
+Which novel by Erich Maria Remarque was filmed in Hollywood in 1930? ~~ All Quiet on the Western Front.
+Which American broadcaster reported from London during the Blitz? ~~ Edward R. Murrow.
+What were newsreels? ~~ Short news films shown in cinemas.
+Which war is often called the first "television war"? ~~ The Vietnam War.
+Which American news presenter said in February 1968 that the war was stuck in a stalemate? ~~ Walter Cronkite.
+Which news channel broadcast live from Baghdad in January 1991? ~~ CNN.
+What were the "pools" used in the Gulf War of 1991? ~~ Small groups of reporters escorted by the military.
+Which Prussian wars were followed by popular paintings and monuments? ~~ The wars of 1864 to 1871.
+What was buried in Westminster Abbey on 11 November 1920? ~~ The body of an Unknown Warrior.
+Which memorial in Washington, opened in 1982, lists over 57,000 names? ~~ The Vietnam Veterans Memorial.
+Which photographer had a gallery in New York that showed "The Dead of Antietam" in 1862? ~~ Mathew Brady.
+How did photographs of Antietam affect viewers in 1862? ~~ They showed ordinary people the reality of dead soldiers for the first time.
+Why did Civil War photographs show no action? ~~ Exposure times were too long to capture movement.
+Why could newspapers of the 1860s not print photographs directly? ~~ The printing process could not yet do it, so engravings were made from them.
+How did the telegraph change the style of reporting? ~~ Reports became short and quick, with the key facts first.
+How far did the press cause the war of 1898? ~~ It raised public anger, but politics and business interests mattered too.
+How was reporting controlled in Britain in the first months of the war of 1914? ~~ Reporters were kept away from the front and a press bureau issued news.
+Why was The Battle of the Somme (1916) so powerful? ~~ It brought real scenes from the front, including the wounded, to home audiences.
+Why did some later films and books of the 1920s and 1930s show war as futile? ~~ Many who had lived through it felt that its cost outweighed its gains.
+Why was radio so effective in the Second World War? ~~ It carried live voices and sounds straight into people's homes.
+How did Hollywood portray the Second World War while it was being fought? ~~ As a just struggle fought by ordinary, united and brave Americans.
+
+## 37.1.2
+Which British law of August 1914 gave the government wide powers? ~~ The Defence of the Realm Act.
+What are war bonds? ~~ Loans from the public to a government at war.
+Who were conscientious objectors? ~~ People who refused to fight on grounds of belief.
+What does "total war" mean? ~~ War that draws in a state's whole people and economy.
+What name was given to volunteers who joined up with friends in Britain in 1914? ~~ Pals battalions.
+Who gave the Gettysburg Address in November 1863? ~~ Abraham Lincoln.
+What was the Committee on Public Information, set up in 1917? ~~ The US government's propaganda office.
+Who led the Committee on Public Information? ~~ George Creel.
+What were the "Four Minute Men"? ~~ Volunteers who gave short patriotic speeches in the USA.
+Which act of 1917 brought in conscription in the USA? ~~ The Selective Service Act.
+What did the American poster of 1917 with Uncle Sam say? ~~ "I Want You for US Army".
+What did President Roosevelt call the day of the attack on Pearl Harbor? ~~ "A date which will live in infamy".
+What did some young American men burn as a protest in the 1960s? ~~ Draft cards.
+Which country did Iraq invade in August 1990? ~~ Kuwait.
+Which American president led the coalition against Iraq in 1990 to 1991? ~~ George Bush.
+How did governments use propaganda in the First World War? ~~ To encourage enlistment, loans and hatred of the enemy.
+How did wider voting rights affect war? ~~ Governments needed public consent to ask for great sacrifices.
+Why did morale at home matter in long wars? ~~ Strikes, protest or despair could cut output and force a government to seek peace.
+What was the main message of the Gettysburg Address? ~~ The war was a test of whether a free and equal nation could survive.
+Why did Lincoln need to give the war a higher purpose in 1863? ~~ Losses were huge, and the draft and emancipation had divided the North.
+What caused the anger behind the New York draft riots? ~~ Rich men could pay to avoid service, and poor workers feared competition for jobs.
+How was the enemy often shown in Allied propaganda of 1917 to 1918? ~~ As a brutal "Hun" who threatened women, children and civilisation.
+What effect did anti-German propaganda have inside the USA? ~~ German Americans were harassed, and German teaching and names were dropped.
+How did Britain use reports of German conduct in Belgium in 1914? ~~ To persuade people at home and in neutral states that the war was just.
+Why did Pearl Harbor unite American opinion? ~~ A sudden attack ended the argument over whether to stay out of the war.
+What was the darker side of the reaction to Pearl Harbor? ~~ Around 120,000 people of Japanese descent were sent to camps.
+How did governments use film stars in the Second World War? ~~ To sell war bonds and to appear in films that raised morale.
+Why did public support for the Vietnam War fall? ~~ Casualties, the draft, doubts about progress and a lack of trust.
+What was the "credibility gap"? ~~ The distance between official claims and what people believed was true.
+Why was the draft seen as unfair in the Vietnam years? ~~ Students could put it off, so poorer men were more likely to be sent.
+
+## 37.1.3
+What was the Minié bullet used with? ~~ Muzzle-loading rifles.
+Which Prussian breech-loading rifle was used in 1866? ~~ The needle gun (Dreyse).
+Which French rifle of 1870 outranged the Prussian one? ~~ The chassepot.
+Which German firm made steel breech-loading artillery? ~~ Krupp.
+Which war of 1859 saw large numbers of troops moved to the front by rail? ~~ The Italian War.
+Which Prussian general planned the victories of 1866 and 1870? ~~ Helmuth von Moltke.
+Which Prussian war minister carried out army reforms from 1859? ~~ Albrecht von Roon.
+Which Union general did Lincoln put in overall command in March 1864? ~~ Ulysses S. Grant.
+Which general marched through Georgia to the sea in 1864? ~~ William Sherman.
+Which rifled musket was the standard Union infantry weapon? ~~ The Springfield.
+Which siege lasted from June 1864 to April 1865 and saw long lines of trenches? ~~ Petersburg.
+Which Confederate works in Richmond made most of the South's heavy guns? ~~ The Tredegar Iron Works.
+Which emperor led the French army into Italy in 1859? ~~ Napoleon III.
+Which American made his name with revolvers that had interchangeable parts? ~~ Samuel Colt.
+What is a breech-loading gun? ~~ One that is loaded from the rear of the barrel.
+What was the French rapid-fire gun kept secret before 1870? ~~ The mitrailleuse.
+Which fortress city surrendered with a whole French army in October 1870? ~~ Metz.
+How did Moltke's method of command differ from Napoleon's? ~~ He gave general aims and let commanders on the spot choose how to act.
+What did frontal attacks at Fredericksburg in 1862 and Gravelotte in 1870 show? ~~ Defenders with rifles could inflict terrible losses on massed infantry.
+What was the effect of the breech-loading rifle on infantry tactics? ~~ Men could fire quickly while lying down, which favoured open order and cover.
+How did the rifle change the infantry battle? ~~ It greatly increased the range and accuracy of fire, so close attacks became more costly.
+Why did the needle gun help Prussia in 1866? ~~ It could be reloaded quickly by men lying down, while Austrians had to stand to reload.
+How did railways change the start of wars? ~~ They let states move and gather huge armies quickly, so timetables became vital.
+What was the main limit of railways in war? ~~ Armies still had to walk and use horses beyond the railhead.
+What part did industry play in the Union victory of 1865? ~~ Its factories and railways gave it far more guns, ammunition and transport.
+What did the war of 1870 show about artillery? ~~ Steel breech-loading guns could outrange and destroy older bronze ones.
+How did Prussia prepare for the wars of 1866 and 1870? ~~ With staff planning, railway timetables, reserves and yearly manoeuvres.
+Why was French mobilisation confused in 1870? ~~ Men went to their depots before joining units, and staff and railway planning were weak.
+How did Grant's strategy in 1864 differ from earlier Union plans? ~~ He attacked on several fronts at once and kept up the pressure despite losses.
+How did the rifled musket affect attacks across open ground? ~~ It allowed defenders to hit attackers at longer range, so assaults became more costly.
+
+## 37.1.4
+Which siege of 1904 to 1905 showed the power of modern defences? ~~ Port Arthur.
+What was the "cult of the offensive"? ~~ The belief that attack and high morale would win wars.
+What is attrition? ~~ Wearing down an enemy's men and resources.
+What new propellant of the 1880s cleared the battlefield of thick smoke? ~~ Smokeless powder.
+What was the French quick-firing field gun of 1897 called? ~~ The 75.
+What was the name of the German plan to defeat France quickly in the west? ~~ The Schlieffen Plan.
+What was the name of the French war plan of 1914? ~~ Plan XVII.
+What did the letters BEF stand for? ~~ British Expeditionary Force.
+Which battle of September 1914 stopped the German advance on Paris? ~~ The Marne.
+What was the "Race to the Sea"? ~~ Attempts by each side to outflank the other in autumn 1914.
+Which German commander chose to attack Verdun in 1916? ~~ Erich von Falkenhayn.
+Who invented the first fully automatic machine gun, in the 1880s? ~~ Hiram Maxim.
+Which war of 1899 to 1902 showed what hidden riflemen with modern guns could do? ~~ The Boer War.
+Who was the French commander-in-chief from 1911 to 1916? ~~ Joseph Joffre.
+Who commanded the German armies in August 1914? ~~ Helmuth von Moltke the Younger.
+Which small country's forts at Liège slowed the German advance in 1914? ~~ Belgium.
+Which French general took charge of the defence of Verdun in February 1916? ~~ Philippe Pétain.
+What was the road that kept Verdun supplied called? ~~ The Sacred Way.
+Which fort at Verdun was captured by a few German soldiers on 25 February 1916? ~~ Douaumont.
+What farm invention, patented in America in 1874, became a key part of defences? ~~ Barbed wire.
+Why did armies still believe in the offensive before 1914? ~~ Wars had been won quickly by attack in 1866 and 1870, and morale was thought decisive.
+What lesson of the Russo-Japanese War was played down by many observers? ~~ Trenches, wire and machine guns made attack extremely costly.
+Why did artillery cause most battlefield deaths in the First World War? ~~ Quick-firing guns with high explosive were used on a huge scale against troops.
+Why were machine guns more useful in defence before 1917? ~~ Early models were heavy, but could stop attackers from a protected position.
+How did barbed wire affect war? ~~ It slowed attackers under fire and was hard to clear by shelling alone.
+How did technology affect the size of the battlefield? ~~ Longer range and faster movement spread fighting over far greater areas.
+Why did the German plan of 1914 fail? ~~ The army was slowed and tired, supply was stretched and the Allies regrouped on the Marne.
+How far could plans survive the start of war? ~~ They shaped the first weeks, but chance, error and the enemy's actions soon upset them.
+Why did trench warfare develop in late 1914? ~~ Firepower forced men to dig in, and neither side could turn the other's flank.
+Why was it so hard to break through? ~~ Defenders could bring up reserves by rail faster than attackers could advance on foot.
+
+## 37.1.5
+Which German tactic combined tanks, aircraft and speed in 1939 to 1941? ~~ Blitzkrieg.
+Which German general led the drive through the Ardennes to the Channel in 1940? ~~ Heinz Guderian.
+Which form of attack did the German army use in the spring of 1918? ~~ Stormtrooper infiltration.
+Who became Allied supreme commander on the Western Front in 1918? ~~ Ferdinand Foch.
+What was the line of French forts built in the 1930s called? ~~ The Maginot Line.
+When did Germany begin its Spring Offensive (Operation Michael)? ~~ 21 March 1918.
+What did Ludendorff call the "black day of the German army"? ~~ 8 August 1918.
+What was the name of the first British tank to be used in battle? ~~ The Mark I.
+Which engine made tanks, lorries and aircraft possible? ~~ The internal combustion engine.
+Which corps from the Empire led the attack at Amiens with the Australians? ~~ The Canadian Corps.
+What was the German name for an armoured division? ~~ Panzer division.
+Which German dive-bomber was used in 1939 and 1940? ~~ The Stuka.
+Who commanded the French army in May 1940? ~~ Maurice Gamelin.
+Which general commanded the 7th Panzer Division in France in 1940? ~~ Erwin Rommel.
+Which river did German tanks cross at Sedan in May 1940? ~~ The Meuse.
+Which country was conquered in about five weeks in September and October 1939? ~~ Poland.
+Which British officer and writer called for armies based on tanks after 1918? ~~ J. F. C. Fuller.
+How did attack methods improve by 1918? ~~ Infantry, artillery, tanks and aircraft worked together with careful timing.
+How did German tactics succeed in 1940? ~~ Concentrated tanks and aircraft broke through at a weak point and disrupted command.
+Why did tanks not win the war in 1916 to 1917? ~~ They were few, slow and unreliable, and methods for using them were still being learned.
+Why was radio so important in 1940? ~~ It let fast-moving tank and air units be directed during battle.
+How did artillery become more effective by 1917 to 1918? ~~ Survey, sound ranging, better fuses and firing without earlier ranging shots allowed surprise.
+How did German stormtroopers attack in March 1918? ~~ Small groups went round strong points and pushed deep, after a short, heavy bombardment.
+Why did the German Spring Offensive fail? ~~ It gained ground but had no clear aim, outran its supplies and lost its best troops.
+Why were the Allies successful from August 1918? ~~ They combined infantry, artillery, tanks and aircraft in repeated attacks on a tired enemy.
+Why did the defence plans of France fail in 1940? ~~ The best mobile forces moved into Belgium while the main attack came through the Ardennes.
+What happened at Cambrai in November 1917? ~~ Nearly 400 tanks broke through, but the gains were lost within ten days.
+What was "predicted" artillery fire, used at Cambrai? ~~ Guns aimed by maps and calculation, with no warning shots beforehand.
+What made Amiens a model of modern battle? ~~ Infantry, tanks, guns and aircraft worked together, and surprise was complete.
+What limited mobile warfare in 1918? ~~ Tanks were slow and broke down, and there were few good radios to control them.
+
+## 37.1.6
+Which German machine was used to encode messages in the Second World War? ~~ Enigma.
+What does "unrestricted" submarine warfare mean? ~~ Sinking ships, neutral ones included, without warning.
+What was a convoy? ~~ Merchant ships that sailed together with an escort.
+Who commanded the German U-boats from 1939 to 1943? ~~ Karl Dönitz.
+What were groups of U-boats that attacked together called? ~~ Wolf packs.
+What was dropped from ships to explode near submarines? ~~ Depth charges.
+What was ASDIC, later called sonar, used for? ~~ Finding submarines under water by sound.
+Where in Britain were German naval codes broken? ~~ Bletchley Park.
+Which country attacked Pearl Harbor? ~~ Japan.
+Which Japanese admiral planned the attack on Pearl Harbor? ~~ Isoroku Yamamoto.
+Which American admiral commanded the Pacific Fleet at the time of Midway? ~~ Chester Nimitz.
+How many Japanese aircraft carriers were sunk at Midway? ~~ Four.
+Which new type of warship decided the battles of the Pacific War? ~~ Aircraft carriers.
+Which Italian port was attacked by British carrier aircraft in November 1940? ~~ Taranto.
+Which German battleship was sunk in May 1941 after being crippled by a torpedo plane? ~~ Bismarck.
+Why did Germany gamble on unrestricted submarine warfare in 1917? ~~ It hoped to starve Britain into peace before American troops could arrive.
+How serious were British shipping losses in April 1917? ~~ Over 800,000 tons were lost worldwide, and Britain feared running out of food.
+Why did the Admiralty at first oppose convoys in 1917? ~~ It thought that groups would be slow, easy targets and use too many escorts.
+Why did convoys work? ~~ Ships were hard to find in the open sea, and attackers had to face escorts.
+How did wolf pack tactics work? ~~ One U-boat found a convoy and called others by radio to attack together at night.
+Why was the winter of 1942 to 1943 so dangerous for the Allies? ~~ Dönitz had many boats at sea, and a change to Enigma had blinded the codebreakers.
+How did codebreaking help in the Atlantic? ~~ Convoys could be steered away from the places where U-boats were waiting.
+What closed the mid-Atlantic air gap in 1943? ~~ Very long-range Liberators and small escort carriers.
+Why did short-wave radar on aircraft and ships matter? ~~ It could find a U-boat on the surface at night or in fog.
+How important was American shipbuilding? ~~ Liberty ships were built faster than U-boats could sink them by 1943.
+What did Japan hope to achieve at Pearl Harbor? ~~ To cripple the US fleet and gain time to conquer South-East Asia.
+What did the attack on Pearl Harbor fail to destroy? ~~ The American carriers, the oil stores and the repair yards.
+How did codebreaking help the Americans at Midway? ~~ They learned the target and rough date, and so could lie in wait.
+How was the Battle of Midway different from earlier sea battles? ~~ The fleets never saw each other, and aircraft did the fighting.
+Why were the Japanese carriers so vulnerable at the key moment at Midway? ~~ Their decks and hangars held fuelled and armed planes, and their fighters were low.
+
+## 37.1.7
+Which German city was destroyed by a firestorm in July 1943? ~~ Hamburg.
+Who was head of Bomber Command from February 1942? ~~ Arthur Harris.
+Which treaty of December 1987 banned medium-range nuclear missiles? ~~ The INF Treaty.
+Who commanded the American bombers that burned Tokyo in March 1945? ~~ Curtis LeMay.
+What was the name of the aircraft that dropped the atomic bomb on Hiroshima? ~~ Enola Gay.
+Which second Japanese city was hit by an atomic bomb? ~~ Nagasaki.
+What was the secret American project to build the atomic bomb called? ~~ The Manhattan Project.
+What was the V-2? ~~ A German long-range rocket.
+Which German jet fighter entered service in 1944? ~~ The Messerschmitt 262.
+What does ICBM stand for? ~~ Intercontinental ballistic missile.
+What does MAD stand for in the nuclear age? ~~ Mutually assured destruction.
+What was the American bombing campaign against North Vietnam from 1965 to 1968 called? ~~ Rolling Thunder.
+Which aircraft became a symbol of American ground operations in Vietnam? ~~ The helicopter.
+What is napalm? ~~ A jellied fuel that sticks and burns.
+What was the operation to free Kuwait in 1991 called? ~~ Desert Storm.
+What is a stealth aircraft designed to do? ~~ Avoid being seen by radar.
+Which Iraqi missiles were fired at Israel and Saudi Arabia in 1991? ~~ Scuds.
+What is a "smart" bomb? ~~ A bomb that is guided to its target.
+What did the Allied bombing campaign do to Germany? ~~ It killed around 400,000 people and limited production.
+Why did US bombing fail to defeat North Vietnam? ~~ It had little heavy industry, and supplies kept moving south.
+What did the Nuclear Non-Proliferation Treaty of 1968 ask of states? ~~ Not to spread nuclear weapons to other countries.
+What did SALT 1 limit? ~~ Long-range missiles and defences against missiles.
+What was the aim of the Strategic Defense Initiative? ~~ To destroy enemy missiles before they could land.
+Why did Bomber Command attack whole cities at night? ~~ Day raids had been too costly, and crews could rarely hit small targets in the dark.
+How did "Window" help the raids on Hamburg in 1943? ~~ Strips of foil filled German radar screens with false echoes.
+What is a firestorm? ~~ Many fires join up and suck in air at great speed.
+How did LeMay change American tactics over Japan in 1945? ~~ He sent bombers in low at night with fire bombs, and not high by day with explosives.
+Why did Truman decide to use the atomic bomb? ~~ To end the war quickly and avoid the losses that an invasion might bring.
+What other reason do some historians give for the use of the bomb? ~~ To show American power to the USSR.
+How did jet engines change air warfare? ~~ Aircraft flew far faster and higher, which made older fighters out of date.
+
 ## 32.1
 Which countries signed the Treaty of Tordesillas in 1494? ~~ Spain and Portugal.
 Which king of France was Charles's great rival? ~~ Francis I.

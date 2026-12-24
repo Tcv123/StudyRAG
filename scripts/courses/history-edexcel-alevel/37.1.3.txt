@@ -1,0 +1,63 @@
+# Fire Power and Steam Power, 1859 to 1870
+## green
+@history-ocr-alevel/Y315.2.green 2-5,8
+@history-ocr-alevel/Y315.1.green 6
+@history-ocr-alevel/Y315.3.green 6,20
+@history-ocr-alevel/Y315.6.green 3,8,12,15,20
+Which emperor led the French army into Italy in 1859? | Napoleon III | Napoleon I | Louis XVIII | Franz Joseph
+Which American made his name with revolvers that had interchangeable parts? | Samuel Colt | Eli Whitney | Hiram Maxim | John Browning
+What is a breech-loading gun? | One that is loaded from the rear of the barrel | One that is loaded from the front of the barrel | One that is fired by means of an electric spark | One that can be carried only on a horse
+What was the French rapid-fire gun kept secret before 1870? | The mitrailleuse | The chassepot | The howitzer | The needle gun
+At which battle did Prussia defeat Austria on 3 July 1866? | Königgrätz | Solferino | Sedan | Metz
+At which battle was Napoleon III captured on 2 September 1870? | Sedan | Königgrätz | Magenta | Gravelotte
+Which fortress city surrendered with a whole French army in October 1870? | Metz | Paris | Strasbourg | Verdun
+## amber
+@history-ocr-alevel/Y315.1.amber 5,6,19
+@history-ocr-alevel/Y315.2.amber 1-4,13,18
+@history-ocr-alevel/Y315.3.amber 4,6
+@history-ocr-alevel/Y315.6.amber 5,10,11
+What did the war of 1859 in Italy show about railways? | Troops could arrive in days, but supplies and equipment often lagged behind | Troops could not use them, since the tracks of each country were different | Troops travelled more slowly by train than they had done on foot under Napoleon | Troops could fight from the trains, and so they did not need to leave the line
+How did mass production help armies in the 1860s? | Weapons with standard parts could be made and repaired in large numbers | Weapons were made one at a time, and so each soldier had a gun of his own | Weapons became so cheap that states no longer had to pay their soldiers | Weapons became so heavy that they could be moved only by ship or by rail
+Why did the needle gun give Prussian infantry an advantage? | They could load lying down and fire several times faster than the Austrians | They could fire twice as far as the Austrians, though they had to stand up | They could throw fire bombs as well as bullets at the lines of the Austrians | They could use bullets that they had taken from Austrians who had been killed
+What made Krupp's guns so effective in 1870? | They were rifled steel breech-loaders with good range and reliable shells | They were smooth bronze muzzle-loaders that were light enough to carry | They were machine guns that could be hidden among the front-line infantry | They were heavy mortars that could be used only from railway wagons
+Why was the mitrailleuse wasted in 1870? | It was kept so secret that few knew how to use it, and it was placed like artillery | It was sold to Prussia before the war, and so it was turned against the French | It was too light to do any harm, and so it was used only for firing salutes | It was so popular that every regiment had one, and there were not enough shells
+Why did Moltke divide his army into several parts in 1866? | To move faster along several railways and roads, and then unite on the battlefield | To confuse his own king, who wanted to command the whole army at Königgrätz | To defend each of the Prussian towns against an attack by the Austrian cavalry | To save money, since each part could live off the land in a different country
+## red
+@history-ocr-alevel/Y315.2.red 2
+@history-ocr-alevel/Y315.6.red 5,6,8
+@history-ocr-alevel/Y315.3.red 4
+Which best explains the Prussian victory in 1866? | Planning, railways and faster-firing rifles, together with Austrian errors | Greater numbers alone, since the Prussians had three times as many men | Better artillery alone, since the Austrians had no guns at Königgrätz | The help of the French army, which attacked Austria from the west
+Which best explains the French defeat in 1870? | Slow mobilisation and poor leadership, against Prussian staff work and artillery | Poor rifles and a lack of courage, against Prussian cavalry and naval guns | The refusal of the French people to fight, and the loss of Paris in the first week | An attack by Austria, which forced the French to divide their army in two
+Did fire power or steam power matter more in 1859 to 1870? | Steam brought armies to battle, but fire power decided how they had to fight | Steam alone mattered, since weapons did not change at all in these years | Fire power alone mattered, since railways were not used in war until 1914 | Neither mattered, since cavalry charges decided all of the important battles
+Why were the lessons of the American Civil War often ignored in Europe? | It was seen as a war of amateurs, while Prussia's wars had been quick | It was kept secret, since no European observers were allowed to visit | It was thought to be a naval war, with nothing to teach a land army | It was seen as a complete success, which could never be repeated
+Which overall judgement on 1859 to 1870 is best supported? | Technology gave an advantage only to those who organised it well | Technology made organisation and leadership matter less than before | Technology had no effect, since armies fought as they had in 1815 | Technology always favoured the side with the largest population
+## w-green
+@history-ocr-alevel/Y315.2.w-green 2
+O4 | weapons introduced or improved between 1859 and 1870. | Needle gun; Chassepot; Krupp guns; Revolver; Repeating rifles
+O4 | strengths of the Prussian army under Moltke. | General staff; Railways; Mission orders; Reserves; Artillery
+O6 | battles and campaigns between 1859 and 1870. | Magenta; Solferino; Vicksburg; Overland; Atlanta; Königgrätz; Gravelotte; Sedan
+## w-amber
+@history-ocr-alevel/Y315.2.w-amber 1,2
+@history-ocr-alevel/Y315.2.practice 5
+P10 | Explain why Grant's strategy of 1864 to 1865 was successful. | Coordination; Pressure; Sherman; Resources; Lee pinned
+## w-red
+E25 | Railways were the main reason for Prussian success in the wars of 1866 and 1870. | For: speed, concentration; Against: staff, needle gun, Krupp, enemy errors; Judgement
+V20 | the performance of French and Prussian weapons and the morale of the French army ~ From a letter by a French infantry sergeant to his father, written near Metz, 20 August 1870. "Do not believe those who say that we were outfought. On Thursday we lay behind a wall at Saint-Privat, and they came up the slope in fine thick lines, the Prussian Guard, and we shot them down from farther off than I would have thought possible. It is a very good rifle. Then their officers had the sense to lie down and wait for the guns, and the guns came. We had nothing to answer them with. They took the village to pieces house by house, like a man peeling an apple. We have been marched back on Metz, and nobody will tell us why. There are plenty of boots here, all for the left foot. The men still sing, but only the rude songs, and those about generals." | Enquiry 1: chassepot range, dense attacks punished, Prussian guns decisive. Enquiry 2: pride in fighting, anger with leaders and supply. Origin: soldier two days after the battle, private; one part of the field. Knowledge: 18 August 1870, 8,000 Guard casualties, Krupp guns, Bazaine shut in Metz
+## practice
+@history-ocr-alevel/Y315.6.practice 8,10,11
+@history-ocr-alevel/Y315.3.practice 3
+@history-ocr-alevel/Y315.6.w-amber 1,3
+O4 | features of the war of 1859 in Italy. | Railways; Rifles; Magenta; Solferino; Red Cross
+O4 | limits of new technology in the wars of 1859 to 1870. | Railheads; Ammunition; Training; Jams; Command
+O6 | people who changed warfare between 1859 and 1870. | Moltke; Roon; Krupp; Colt; Grant; Sherman; Napoleon III; Dreyse
+E25 | Moltke was the main reason for Prussian victory in 1866 and 1870. | For: plans, railways, orders; Against: Roon, weapons, enemy errors; Judgement
+E25 | Artillery was more important than rifles in the wars of 1859 to 1870. | For: Sedan, Gravelotte; Against: needle gun, Fredericksburg; Judgement
+E25 | The American Civil War was more modern than the wars of Prussia in the years 1859 to 1870. | For: trenches, industry, length; Against: staff, railways, breech-loaders; Judgement
+E25 | Good leadership mattered more than new technology in the years 1859 to 1870. | For: Grant, Moltke, Bazaine; Against: needle gun, Krupp, rail; Judgement
+E25 | Defence was stronger than attack in the wars of 1859 to 1870. | For: rifles, Saint-Privat, Petersburg; Against: Königgrätz, Sedan, Vicksburg; Judgement
+E25 | Grant was a greater commander than Moltke. | For: long war, coordination; Against: speed, staff, 1866 and 1870; Judgement
+E25 | The wars of 1859 to 1870 taught European armies the wrong lessons. | For: short war, offensive; Against: staffs, railways, artillery; Judgement
+E25 | The war of 1859 was the start of modern warfare. | For: railways, rifles; Against: confusion, old tactics, 1861 to 1865; Judgement
+E25 | Industry decided the outcome of wars in the years 1859 to 1870. | For: Union, Krupp; Against: planning, leadership, 1866; Judgement
+V20 | the use of railways in war and the problems of supply ~ From a report by a Prussian staff officer on the campaign in Bohemia, July 1866. "Five lines brought up in twenty-one days close on 200,000 men, with their horses and guns, and not one was late by more than two hours. I had supposed that the chief difficulty would then be over. But at the railhead the bread was unloaded into a field, as there were no wagons, and it was rained upon for four days. The troops had by then gone thirty miles ahead and were digging potatoes. A train goes to the station, and the battle seldom does. We won because the enemy, having but one line, had less of everything. I would respectfully suggest that the next war be prepared from the railhead forward." | Enquiry 1: five lines, timetable, speed, enemy with one line. Enquiry 2: no wagons, wasted bread, troops live off land. Origin: internal report written to improve the army, so critical and useful; proud of the timetable. Knowledge: Moltke, Königgrätz, 1870 reforms
+V20 | the nature of fighting in Virginia in 1864 and the attitudes of soldiers towards Grant ~ From the diary of a Union corporal from Massachusetts, June 1864. "We have been under fire every day but three since the fourth of May. We dig first now, and make coffee afterwards. At Cold Harbor I saw men pin bits of paper with their names on the back of their coats, before we went forward, and I thought it foolish until I had done it. It lasted perhaps a quarter of an hour. Nobody will attack a good ditch again if he is asked politely. The old generals would have taken us home after such a beating. This one has turned us south, and there was a cheer when we saw which road it was. I do not say that he is loved. But the boys say that he knows the way to Richmond and only has the one idea." | Enquiry 1: constant contact, trenches, costly frontal attack. Enquiry 2: respect for his persistence despite losses. Origin: ordinary soldier, private, day by day; does not know the wider plan. Knowledge: Wilderness to Petersburg, Cold Harbor 3 June, about 50,000 Union casualties or more in the campaign

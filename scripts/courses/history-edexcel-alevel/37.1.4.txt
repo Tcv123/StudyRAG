@@ -1,0 +1,73 @@
+# The Changing Nature of Defence, c1900 to 1916
+## green
+@history-ocr-alevel/Y315.1.green 9,11,17
+@history-ocr-alevel/Y315.2.green 13,14
+@history-ocr-alevel/Y315.3.green 8,9
+@history-ocr-alevel/Y315.7.green 1-4
+@history-ocr-alevel/Y315.2.green 6
+Which war of 1899 to 1902 showed what hidden riflemen with modern guns could do? | The Boer War | The Balkan War | The Crimean War | The Boxer War
+Who was the French commander-in-chief from 1911 to 1916? | Joseph Joffre | Philippe Pétain | Robert Nivelle | Ferdinand Foch
+Who commanded the German armies in August 1914? | Helmuth von Moltke the Younger | Erich von Falkenhayn | Paul von Hindenburg | Alfred von Schlieffen
+Which small country's forts at Liège slowed the German advance in 1914? | Belgium | Luxembourg | Denmark | Switzerland
+Which French general took charge of the defence of Verdun in February 1916? | Philippe Pétain | Joseph Joffre | Ferdinand Foch | Joseph Gallieni
+What was the road that kept Verdun supplied called? | The Sacred Way | The Spanish Road | The Menin Road | The Burma Road
+Which fort at Verdun was captured by a few German soldiers on 25 February 1916? | Douaumont | Liège | Port Arthur | Namur
+What farm invention, patented in America in 1874, became a key part of defences? | Barbed wire | The steel plough | The tractor | The windmill
+## amber
+@history-ocr-alevel/Y315.1.amber 7,8
+@history-ocr-alevel/Y315.2.amber 7,8,14,15
+@history-ocr-alevel/Y315.3.amber 7,8
+@history-ocr-alevel/Y315.7.amber 1,2,6
+How did smokeless powder help defenders? | They could fire without giving away their position or hiding the target | They could fire without making any sound that the enemy would hear | They could make their own powder from materials found in the trench | They could blind the enemy with a thick white cloud after each shot
+What was special about the French 75mm field gun? | Its recoil system kept the gun steady, so it could fire up to fifteen shots a minute | Its heavy shells could smash concrete forts from a distance of twenty miles | Its light weight allowed one man to carry it over his shoulder into an attack | Its motor allowed it to drive itself across country without the use of horses
+Why was the 75 less useful once trenches had been dug? | It fired light shells on a flat path and could not easily reach men below ground | It fired heavy shells on a high path and could not reach men on open ground | It used so much fuel that it could no longer be moved up to the front line | It was so noisy that the crews could not hear the orders of their officers
+What was Joffre's Plan XVII based on? | Quick attacks into Alsace and Lorraine by troops of high morale | Slow defence of the Belgian border by troops in deep trenches | A landing on the German coast with the help of the Royal Navy | A long siege of Berlin with the help of the Russian army
+Why did French attacks fail in August 1914? | Men in bright uniforms advanced in the open against machine guns and heavy guns | Men in dark uniforms got lost at night and attacked their own artillery by mistake | Men refused to leave their trenches, and so the attack had to be called off | Men had no rifles, and so they were sent forward armed only with their swords
+What was Joffre's great strength in the crisis of 1914? | He stayed calm, moved troops by rail to the west and dismissed weak generals | He stayed in Paris, wrote to his troops and allowed all of his generals to rest | He saw at the start that the main attack would come through Belgium | He won the support of the Belgians by sending his whole army to Liège
+What mistakes did Moltke the Younger make in 1914? | He weakened the right wing and lost touch with his armies | He strengthened the right wing and left East Prussia empty | He refused to invade Belgium and so gave France time to prepare | He took personal command at the front and was captured there
+How did the French hold Verdun? | They changed divisions often and supplied them by a constant stream of lorries | They kept the same divisions there all year and supplied them only from the air | They gave up the city early and defended the hills on the far side of Paris | They built a new line of forts there during the battle and hid until it was over
+How did defensive systems develop by 1916? | From single trenches to deep zones with wire, dugouts and reserves | From deep zones with wire and dugouts to a single shallow trench | From earth trenches to stone castles with moats and drawbridges | From lines on land to lines of ships that were anchored in rivers
+## red
+@history-ocr-alevel/Y315.7.red 1
+@history-ocr-alevel/Y315.2.red 3,6
+Why did generals before 1914 not foresee deadlock? | They saw the power of new weapons, but believed that morale and speed would beat it | They had never heard of machine guns, which were first invented after the war began | They thought that war would be fought at sea, and so gave no thought to land battles | They expected a very long war, and so they had trained their men only to dig trenches
+Which best explains the failure of the Schlieffen Plan? | It asked too much of tired men and supply lines, and the enemy reacted quickly | It was betrayed to the French in 1905, and so every move was known beforehand | It was never put into effect, since Moltke chose to attack Russia first of all | It was stopped by the Belgian army, which defeated the Germans outside Liège
+Who won the battle of Verdun? | France held on, but both armies were badly weakened | Germany took the city, but it lost it again in 1918 | Neither, since it ended in a truce after three weeks | Britain, since its troops had taken over the defence
+What was new about Falkenhayn's plan at Verdun, as he later described it? | He claimed that he wanted to bleed the French army and not to break through | He claimed that he wanted to win by using tanks in a surprise night attack | He claimed that he wanted to draw British troops away from the Somme | He claimed that he wanted to capture Paris within a week of the first attack
+How important was artillery to defence by 1916? | Vital, since shells broke up attacks and caused most of the casualties | Minor, since guns could be used only by the side that was attacking | Declining, since machine guns had replaced it on all parts of the front | Unknown, since neither side had kept any record of the use of its guns
+Was Joffre the saviour of France in 1914? | He recovered well at the Marne, but his own plan had helped to cause the crisis | He had foreseen the German plan, and his defence at the Marne was no surprise | He played no part at the Marne, since he had been dismissed at the end of August | He lost the battle of the Marne, but he was forgiven because of his bravery
+Which overall judgement on defence from 1900 to 1916 is best supported? | Weapons gave defenders the upper hand before anyone had learned to attack them | Weapons gave attackers the upper hand, but generals preferred to stay in trenches | Weapons made no difference, since the war was decided by the size of the armies | Weapons favoured neither side, since all attacks and all defences failed equally
+## w-green
+@history-ocr-alevel/Y315.7.w-green 1
+O4 | weapons or inventions that strengthened defence by 1914. | Smokeless powder; Machine gun; Quick-firing gun; Barbed wire; Magazine rifle
+O4 | features of the French defence of Verdun. | Pétain; Sacred Way; Rotation; Artillery; Forts
+O6 | people and plans in the war of 1914 to 1916. | Schlieffen; Moltke; Joffre; Plan XVII; Falkenhayn; Pétain; Gallieni; French
+## w-amber
+@history-ocr-alevel/Y315.7.w-amber 1
+@history-ocr-alevel/Y315.7.practice 9
+P10 | Explain why the war on the Western Front became a deadlock by the end of 1914. | Marne; Race to the Sea; Machine guns; Trenches; Exhaustion
+P10 | Explain why Joffre's Plan XVII failed. | Offensive spirit; Wrong place; Heavy guns; Uniforms; Belgium
+## w-red
+E25 | The machine gun was the main reason why defence was stronger than attack in the years 1914 to 1916. | For: rate of fire, 1 July; Against: artillery, wire, railways, trenches; Judgement
+V20 | the French army's methods of attack in 1914 and the effects of modern weapons ~ From a letter by a French lieutenant in hospital at Nancy to his old teacher, September 1914. "You taught us that will is everything. We had it, sir, I promise you. We went forward across the oats at Morhange with the bugles, in good order, and I had put on clean gloves. I did not see a single German all day. There was a tapping from the edge of a wood, like someone at a door, and the section on my left lay down together. I thought that they had been given an order. Then the heavy shells came from behind a hill, where our own guns could not reach them. My red trousers have been cut off me by the surgeon, who says that he has a pile of them. I should like you to tell the new class to dig." | Enquiry 1: open advance, bugles, belief in will, bright uniform. Enquiry 2: unseen machine guns, heavy howitzers out of reach of 75s. Origin: wounded officer, private, disillusioned; one action. Knowledge: Plan XVII, Morhange 20 August 1914, 27,000 French dead on 22 August
+## practice
+@history-ocr-alevel/Y315.3.practice 9
+@history-ocr-alevel/Y315.7.practice 4
+O4 | lessons that could have been learned from the Boer and Russo-Japanese wars. | Trenches; Hidden rifles; Machine guns; Wire; Heavy guns
+O4 | features of a trench system by 1916. | Front line; Support; Reserve; Wire; Dugouts; Communication trenches
+O6 | events of the war in the west between August 1914 and December 1916. | Liège; Frontiers; Marne; Ypres; Artois; Verdun; Somme
+P10 | Explain why armies still believed in attack in 1914. | Morale; 1870; Du Picq; Short war; Japan's victory
+P10 | Explain why the Battle of the Marne was important. | Paris; Schlieffen; Gap; Retreat; Long war
+P10 | Explain why the Germans attacked at Verdun. | Pride; Salient; Attrition; Britain; Artillery
+P10 | Explain why the Belgian forts did not stop the German army in 1914. | Howitzers; Gaps; Few troops; Zeppelin; Surprise
+E25 | The failure of the Schlieffen Plan was Moltke's fault. | For: changes, control; Against: plan's flaws, Joffre, BEF; Judgement
+E25 | Joffre was a successful commander in the years 1914 to 1916. | For: Marne, calm; Against: Plan XVII, 1915, Verdun's guns; Judgement
+E25 | The Battle of Verdun was a French victory. | For: city held, morale; Against: losses, mutinies later; Judgement
+E25 | Generals should have foreseen the deadlock of 1914 to 1916. | For: Port Arthur, Boer War; Against: quick wars, 1866, uncertainty; Judgement
+E25 | Smokeless powder changed warfare more than the machine gun did in the years 1900 to 1916. | For: hidden fire, range; Against: rate of fire, artillery; Judgement
+E25 | The deadlock on the Western Front was caused by plans and not by weapons. | For: Schlieffen, Plan XVII; Against: guns, wire; Judgement
+E25 | Fortresses had lost their value by 1916. | For: Liège, Namur; Against: Verdun, Vaux; Judgement
+E25 | The French 75mm gun was the best weapon of the war of 1914 to 1916. | For: Marne, speed; Against: trenches, howitzers; Judgement
+E25 | The Battle of the Marne was the most important battle of the years 1914 to 1916. | For: plan ended; Against: Verdun, Ypres, Somme; Judgement
+V20 | the conditions faced by defenders at Verdun and the system that kept them supplied ~ From the diary of a French stretcher bearer, April 1916. "The lorries go by nose to tail, day and night, one every quarter of a minute, and if one breaks down it is pushed into the ditch. Men with shovels do nothing but throw stones under the wheels. You climb out, and walk the last part, and then you are at the other end of the world. There is no trench, only holes. We carried water in the day before yesterday and four of nine got there. The relief came at last on the eleventh day. They had clean faces, and looked at ours, and did not ask us anything. The general has said that we shall get them. I think rather that all of France will take its turn here, one after another, until there is nobody who has not been." | Enquiry 1: shell holes, thirst, high losses, isolation. Enquiry 2: constant lorries, road repair, rotation of units. Origin: private diary, first hand, with a medical man's view of loss. Knowledge: Sacred Way, Pétain's "On les aura" of April 1916, over 700,000 casualties on both sides
+V20 | the German advance of August 1914 and the reasons why it lost speed ~ From a letter by a German reserve soldier to his wife, 3 September 1914. "We have walked every day for twenty-six days. I sleep while marching; one puts a hand on the pack in front. The boots that you greased so well have no soles. The field kitchen has not found us since Belgium, and we eat raw turnips, and cherries from the trees with the stones. The horses are worse off than we are. The French go back, but in good order, and they leave us nothing. The captain has a map and we have seen on it that Paris is as far as from our house to your mother's. Everyone laughed. But the lieutenant says that yesterday he saw trains to the west of us, going the other way, all full." | Enquiry 1: long daily marches, French retreat, near Paris. Enquiry 2: exhaustion, no supplies, horses failing, French moving troops by rail. Origin: ordinary soldier, private, days before the Marne; sees little of the plan. Knowledge: Kluck's First Army, Moltke, Joffre's new Sixth Army

@@ -1,0 +1,76 @@
+# Mobile Warfare, 1917 to 1940
+## green
+@history-ocr-alevel/Y315.2.green 11
+@history-ocr-alevel/Y315.1.green 13,14,20
+@history-ocr-alevel/Y315.3.green 11,13
+@history-ocr-alevel/Y315.7.green 13,14,18
+@history-ocr-alevel/Y315.2.green 19
+On what date did the Battle of Amiens begin? | 8 August 1918 | 1 July 1916 | 20 November 1917 | 10 May 1940
+Which corps from the Empire led the attack at Amiens with the Australians? | The Canadian Corps | The Indian Corps | The South African Corps | The New Zealand Corps
+What was the German name for an armoured division? | Panzer division | Storm division | Guard division | Air division
+Which German dive-bomber was used in 1939 and 1940? | The Stuka | The Spitfire | The Gotha | The Zero
+Who commanded the French army in May 1940? | Maurice Gamelin | Philippe Pétain | Charles de Gaulle | Joseph Joffre
+Which general commanded the 7th Panzer Division in France in 1940? | Erwin Rommel | Heinz Guderian | Erich von Manstein | Karl Dönitz
+Which river did German tanks cross at Sedan in May 1940? | The Meuse | The Somme | The Rhine | The Marne
+Which country was conquered in about five weeks in September and October 1939? | Poland | France | Norway | Greece
+From which port were over 330,000 Allied troops rescued in 1940? | Dunkirk | Calais | Cherbourg | Antwerp
+Which British officer and writer called for armies based on tanks after 1918? | J. F. C. Fuller | Douglas Haig | Hugh Trenchard | Bernard Montgomery
+## amber
+@history-ocr-alevel/Y315.1.amber 9,13
+@history-ocr-alevel/Y315.2.amber 9,11
+@history-ocr-alevel/Y315.7.amber 7-10
+@history-ocr-alevel/Y315.3.amber 17
+What happened at Cambrai in November 1917? | Nearly 400 tanks broke through, but the gains were lost within ten days | Nearly 400 tanks broke down at the start, and the attack never took place | Only four tanks were used, but they captured the town and held on to it | Tanks were used on both sides, and the Germans captured all of the British ones
+What was "predicted" artillery fire, used at Cambrai? | Guns aimed by maps and calculation, with no warning shots beforehand | Guns fired at the same hour each day, so that the enemy could prepare | Guns aimed by eye at targets which could be seen from the front trench | Guns fired only after spies had reported where the enemy would be next
+What made Amiens a model of modern battle? | Infantry, tanks, guns and aircraft worked together, and surprise was complete | Infantry attacked alone after a week of shelling, and surprise was given up | Tanks attacked alone at night, while the infantry stayed in the trenches | Cavalry broke the line alone, while the guns were moved to another front
+What limited mobile warfare in 1918? | Tanks were slow and broke down, and there were few good radios to control them | Tanks were fast but few, and their crews refused to go beyond the first trench | Aircraft were banned from flying over the front by an agreement between the powers | Generals had forgotten how to use artillery, and so the infantry had no support
+What did Guderian believe about tanks? | They should be massed in divisions with their own infantry, guns and radios | They should be spread out in small groups to help the infantry move forward | They should be kept back to defend the fortresses on the German border | They should be replaced by aircraft, since tanks had failed in the last war
+Why did Gamelin send his best troops into Belgium in May 1940? | He expected the main attack there, as in 1914 | He expected the Belgians to change sides | He wanted to protect the Channel ports from Britain | He wanted to attack Berlin through the Netherlands
+Why was the Ardennes attack such a surprise? | The French thought that the forest and the Meuse could not be crossed quickly | The French had been told about it but thought that the date was a mistake | The French had placed their best troops there, and so thought it was secure | The French believed that Germany had signed a peace treaty with Belgium
+Why were French tanks less effective in 1940, although many were well armed? | Most were spread out along the front, and few had good radios | Most were kept in Africa, and few had crews who could speak French | Most were made in Germany, and few had shells that would fit the guns | Most were too fast for the roads, and few had brakes that worked well
+Why did command matter so much in May 1940? | German officers acted fast on the spot, while French orders took a day or more | German officers waited for Berlin, while French officers acted as they wished | Both sides had the same system, but the Germans used it only at night | Both sides had lost touch with their troops, and so chance alone decided it
+What risk did the Germans take in the drive to the Channel? | Their tanks ran far ahead of the infantry, with open flanks | Their tanks stayed behind the infantry and ran out of targets | Their aircraft were all kept in Germany to protect Berlin | Their supplies were sent by sea and could have been sunk
+Why was Rommel's division called the "Ghost Division"? | It moved so fast that even its own side often did not know where it was | It fought only at night, and its soldiers were dressed all in white | It had been wiped out in Poland and existed only on paper in 1940 | It was made up of older men who had fought in the First World War
+## red
+@history-ocr-alevel/Y315.7.red 3,5,8
+What was the most important lesson of 1918 for mobile war? | Success came from arms working together and not from one new weapon | Success came from tanks alone, so all other arms could be given up | Success came from cavalry, which had broken through at each attempt | Success came from long bombardment, which had destroyed all the wire
+How new was Blitzkrieg in 1940? | It joined older German ideas of rapid movement with tanks, aircraft and radio | It was a complete theory that had been written down in detail before 1933 | It was copied in full from a French manual that had been published in 1917 | It was a return to the trench methods that had been used in 1914 to 1916
+Was the French army bound to lose in 1940? | No, it had strong forces, but poor deployment and slow command proved fatal | No, it won most of the battles, but politicians in Paris asked for a truce | Yes, it had almost no tanks, guns or men with which to defend the country | Yes, it had been told by the British not to resist a German attack
+Which mattered more in 1940: German strength or Allied error? | Both, since a daring plan struck at the very point left weakest by Gamelin | German strength only, since they had far more tanks and men than the Allies | Allied error only, since the German plan had failed before it began | Neither, since bad weather decided the outcome of the campaign
+How did the Maginot Line affect the campaign of 1940? | It held where it was attacked, but the Germans went round it | It was broken on the first day, and Paris fell within the week | It was never finished in the east, so the Germans walked through it | It had been given up in 1939, and there were no troops inside it
+What was the main change between Cambrai and Sedan? | Breakthroughs could now be exploited, because tanks were faster and linked by radio | Breakthroughs could no longer be made, because guns had become too strong for tanks | Tanks were now used on their own, because infantry and aircraft were not needed | Surprise was no longer possible, because aircraft could see all movements on roads
+Which overall judgement on 1917 to 1940 is best supported? | Mobility returned when technology, training and command were brought together | Mobility returned when one inventor produced a tank that could not be stopped | Mobility never returned, and the war of 1940 was fought in trenches as before | Mobility had never been lost, and the trenches of 1914 to 1918 were a myth
+## w-green
+@history-ocr-alevel/Y315.7.w-green 2
+O4 | features of Blitzkrieg. | Tanks; Dive-bombers; Radio; Speed; Surprise; Bypassing strongpoints
+O4 | weaknesses of the French army in 1940. | Gamelin; Belgium; Tanks spread; Radios; Ardennes
+O6 | people and battles in the development of mobile warfare. | Cambrai; Amiens; Fuller; Guderian; Rommel; Gamelin; Poland; Sedan
+## w-amber
+@history-ocr-alevel/Y315.1.w-amber 4
+@history-ocr-alevel/Y315.2.w-amber 4
+@history-ocr-alevel/Y315.7.w-amber 4
+P10 | Explain why France was defeated so quickly in 1940. | Ardennes; Gamelin; Tanks; Radio; Air power
+## w-red
+E25 | The development of the tank was the main reason for the return of mobile warfare in the years 1917 to 1940. | For: Cambrai, panzers; Against: radio, artillery, aircraft, command; Judgement
+V20 | the methods used by the German army in May 1940 and the state of the French defence ~ From the diary of a German engineer officer on the Meuse near Sedan, 14 May 1940. "The Stukas came in relays from noon until four. I do not think that they hit very much, but when we got across, the gunners on the far bank had gone, and their coffee was still warm. We had the first ferry working by dark and the bridge by midnight. Then the tanks. They stood nose to tail for eight miles back into the forest, and I lay awake waiting for the bombers, as one bomb in any place would have done. They came at last in the afternoon of today, in tens and twenties, and our flak had them. The general was on the bridge himself. He did not ask if the infantry had come up. He asked how far it was to the sea." | Enquiry 1: long air attack, engineers, massed tanks, leader at the front, speed. Enquiry 2: gunners fled, late and piecemeal air attacks, missed chance. Origin: eyewitness at the key point, private; triumphant tone. Knowledge: Guderian, crossing 13 May, Channel reached 20 May
+## practice
+@history-ocr-alevel/Y315.3.practice 8
+@history-ocr-alevel/Y315.7.practice 11
+O4 | improvements in Allied methods by August 1918. | Predicted fire; Tanks; Aircraft; Platoon tactics; Deception
+O4 | uses of radio in mobile warfare by 1940. | Tanks; Aircraft; Commanders; Speed; Changes of plan
+O6 | stages of the campaign in the west in 1940. | Netherlands; Belgium; Ardennes; Meuse; Channel; Dunkirk; Paris; Armistice
+P10 | Explain why the success at Cambrai was not followed up. | Losses; Breakdowns; Few reserves; Counter-attack; Fatigue
+P10 | Explain why Germany developed armoured divisions in the 1930s. | Guderian; Defeat; Hitler; Fear of long war; Versailles limits
+P10 | Explain why Gamelin's leadership has been criticised. | Belgium; No reserve; No radio; Ardennes warnings; Slow orders
+P10 | Explain why Poland was defeated so quickly in 1939. | Two fronts; Tanks; Air; USSR; Borders
+E25 | Amiens was more important than Cambrai in the development of warfare. | For: all arms, results; Against: first mass tanks, predicted fire; Judgement
+E25 | German victory in 1940 was the result of luck more than skill. | For: traffic jam, bridge, Allied errors; Against: training, plan, radio; Judgement
+E25 | Guderian was the most important figure in the development of mobile warfare in the years 1917 to 1940. | For: panzers, Sedan; Against: Fuller, Manstein, Monash; Judgement
+E25 | Air power was decisive in the campaigns of 1939 to 1940. | For: Stukas, bridges; Against: tanks, command, infantry; Judgement
+E25 | The Allies learned nothing from the victory of 1918. | For: spread tanks, defence; Against: motorised BEF, radar, cost; Judgement
+E25 | Radio did more than the tank to make mobile warfare possible. | For: control, 1940; Against: tracks, speed, armour; Judgement
+E25 | Gamelin was responsible for the fall of France in 1940. | For: Breda plan, no reserve; Against: German plan, politics, allies; Judgement
+E25 | German stormtrooper tactics in 1918 were the origin of Blitzkrieg. | For: infiltration, initiative; Against: no engines, tanks, Allies; Judgement
+E25 | Blitzkrieg was a myth. | For: horses, no written theory; Against: Poland, France, speed; Judgement
+V20 | the performance of tanks at Cambrai and the reasons why success was limited ~ From a letter by a British tank commander to his sister, 24 November 1917. "I hope that they rang the bells for us. At ten past six there was not a sound, and then every gun at once, and off we went over the wire as if it were long grass. We were through the first line by breakfast. I counted three of us left by tea. Nobody had shot at the others much. One was in a canal, one had burned, and the rest had simply stopped, as I would, if I weighed twenty-eight tons and had been driven all day at a walk. The infantry were splendid, but they were spent, and when I asked who was coming up behind, they said that they had supposed that we would know. It snowed last night. The Germans, I am told, have plenty of trains." | Enquiry 1: wire crushed, surprise, fast early gains, breakdowns. Enquiry 2: tired crews and infantry, no reserves, German reinforcements by rail. Origin: participant, private, honest about failures; sees one sector. Knowledge: 20 November 1917, 179 tanks lost on first day, counter-attack 30 November
+V20 | the reasons for Allied success at Amiens and the condition of the German army ~ From an account by an Australian private, August 1918. "They had told us nothing, except a slip of paper pasted in our pay books that said 'Keep your mouth shut'. We moved only at night. In the morning there was a fog, and you could hear the tanks but not see them, and planes had been flying up and down all night to hide the noise. We got to the guns by eight o'clock. I have never seen so many prisoners. They were boys or else they were grandfathers, and one had bread that was half sawdust, and he looked at my tin of beef as if it were a wedding. A fresh lot coming up behind them had shouted that they were strike-breakers for making the war longer. Our captain said that it was the best run show that he had ever been in, and then he was killed." | Enquiry 1: secrecy, night moves, fog, tanks, aircraft cover noise, guns captured. Enquiry 2: old and young troops, hunger, bitterness among units. Origin: front-line soldier on the winning side; hears of the shouts second hand. Knowledge: 8 August 1918, "black day", Ludendorff, Hundred Days
