@@ -1,0 +1,72 @@
+# The War of Independence, 1776-83
+## green
+@history-edexcel-gcse/P2.3.green 13-19
+Which city did the British capture in September 1776 and hold until 1783? | New York | Boston | Richmond | Charleston
+Which battle did Washington win after crossing the Delaware in December 1776? | Trenton | Brandywine | Saratoga | Camden
+Where did Washington's army spend the hard winter of 1777 to 1778? | Valley Forge | Bunker Hill | Ticonderoga | Yorktown
+Which Prussian officer trained the Continental Army there? | Baron von Steuben | The Marquis de Lafayette | Count Rochambeau | Horatio Gates
+Which British general surrendered at Saratoga? | John Burgoyne | William Howe | Henry Clinton | Thomas Gage
+Which American general changed sides in 1780? | Benedict Arnold | Nathanael Greene | Horatio Gates | Henry Knox
+Which country joined the war against Britain in 1779? | Spain | Russia | Prussia | Portugal
+Which southern port did the British take in May 1780? | Charleston | New Orleans | Norfolk | Baltimore
+Who was the British minister in charge of the war in America? | Lord George Germain | Lord Rockingham | George Grenville | Lord Bute
+Who represented America in Paris and won French support? | Benjamin Franklin | Alexander Hamilton | Samuel Adams | James Madison
+Which French admiral blocked Chesapeake Bay in September 1781? | De Grasse | Lafayette | Rochambeau | Vergennes
+Who resigned as Prime Minister in March 1782? | Lord North | William Pitt | Lord Shelburne | George Grenville
+Which river became the western border of the United States in 1783? | The Mississippi | The Ohio | The Missouri | The Hudson
+## amber
+@history-edexcel-gcse/P2.3.amber 12-17,19,20
+What advantages did Britain have in 1776? | A large navy, trained troops, money and hired soldiers | A short supply line, good maps and the support of France | A larger population in America and control of every port | A single united plan and generals who knew the country well
+What were the main problems of the Continental Army? | Short service, little pay, poor supplies and disease | Too many soldiers, too much money and too few battles | No leaders, no weapons and no support from the states | Too many foreign officers, who had taken over command
+Why was the capture of New York not decisive? | Howe let Washington's army escape, and the rebels fought on | Howe lost the city at once, and he had to sail back to Boston | Congress surrendered, but the French army arrived a week later | The people of the city burned it, and there was nothing left to hold
+Why did the British plan of 1777 go wrong? | Howe marched on Philadelphia while Burgoyne was left without help in the north | Burgoyne marched on Philadelphia while Howe was trapped by snow in the north | Both armies met at Albany but could not agree on which general was in command | Both armies were sent to Canada to stop an invasion by the French and Spanish
+Why did France hesitate before joining the war openly? | It wanted proof that the Americans could win and would not make peace | It wanted Britain to win and only later changed its mind about this | It was ruled by a king who was a close friend and ally of George III | It had no navy and had to wait until Spain had built one for its use
+Why did the British turn to the South after 1778? | They hoped that loyalists there would rise and help them | They hoped to find gold there to pay for the cost of the war | They had been driven out of New York by a large French army | They had been invited there by the governors of the new states
+Why did the southern strategy fail? | Harsh fighting drove people away, and Greene wore the British down | Greene surrendered at once, but the French then took his place | Loyalists were so many that the British could not feed them all | The British were not allowed to fight there under the treaty with Spain
+How did the entry of France and Spain change the war for Britain? | It became a world war, with threats to the Caribbean, Gibraltar and Britain itself | It became a small war, since France and Spain agreed to fight only at sea near Canada | It became easier, since the colonists disliked Catholics and began to surrender | It made no difference, since neither country had ships or troops to send abroad
+How did Congress pay for the war? | By printing paper money and borrowing from abroad, which caused inflation | By taxing every citizen heavily, which left it with money to spare in 1783 | By selling land in Canada, which had been captured in the first year of the war | By taking gold from the churches, which turned most of the clergy against it
+What did the Peace of Paris of 1783 give to the United States? | Independence and land as far west as the Mississippi | Independence and all of the land of Canada and Florida | Self-government under the king and free trade with Britain | Independence for the north but not for the southern states
+Why did Britain offer such generous peace terms? | It hoped to draw America away from France and to win back trade | It hoped that Spain would then agree to return Florida to Britain | It had lost all of its ships and could not have gone on fighting | It had been forced to do so by a vote of the people of Canada
+What part did women play in the war? | They ran farms and shops, raised money, nursed and followed the armies | They commanded several regiments and sat as members of Congress | They were kept out of the war by a law that Congress passed in 1776 | They were paid the same as men and won the vote in every state
+## red
+@history-edexcel-gcse/P2.3.red 4,6,7,9
+How should Washington's generalship be judged? | He lost more battles than he won, but he kept his army and the cause alive | He won every battle that he fought, and he never had to retreat from the enemy | He took no part in the war after 1777, when he had gone home to his farm | He was a poor leader, and Congress replaced him with a French general in 1778
+Did America win the war or did Britain lose it? | Both, as British mistakes were turned into defeat by American endurance and French power | America alone, as the British made no errors and the French sent neither money nor men | Britain alone, as the Americans never won a battle and had almost no army in the field | Neither, as the war ended without any result and both sides kept the land they had held
+Which best shows the importance of sea power? | French control of Chesapeake Bay trapped Cornwallis at Yorktown | British control of the Great Lakes won the Battle of Saratoga | Spanish control of Boston harbour kept Washington's army supplied | American control of the Atlantic stopped all British trade by 1777
+Why could Britain not win by capturing cities? | There was no single capital whose loss would end resistance | There were no cities in America before the end of the war | The cities were moved inland each time that the British came near | The French navy had captured each city before the British arrived
+Was the war also a civil war? | Yes, since patriots and loyalists fought each other, above all in the South | No, since all Americans were on one side from the start to the end of the war | Yes, since the northern states fought against the southern states over slavery | No, since loyalists were not allowed to fight and had all left by 1776
+Who gained least from the peace of 1783? | Indigenous nations, whose land was given away without their consent | New England merchants, whose ships were all handed over to Britain | French ministers, whose king was made to give up his throne to Spain | Virginian planters, whose property was given to their former servants
+## w-green
+O4 | battles that the Americans won and why they mattered. | Trenton, morale; Saratoga, France; Cowpens, South; Yorktown, end
+O4 | ways in which France helped the American cause. | Money; Weapons; Navy; Troops; Attacks elsewhere
+O4 | British mistakes in the war. | Howe's delay; 1777 plan; Loyalists misjudged; Cornwallis at Yorktown
+O6 | terms or results of the Peace of Paris. | Independence; Mississippi; Fishing; Debts; Loyalists; Florida to Spain
+## w-amber
+P10 | Explain why the Continental Army survived the winter of 1777 to 1778. | Washington; Steuben; Hope of France; Loyal core; Supplies improved
+P10 | Explain why the Battle of Saratoga was a turning point. | Army lost; France; Morale; British plans changed
+P10 | Explain why Britain found it so hard to supply its armies. | Ocean; Time; Countryside; Local militias; Navy stretched
+P10 | Explain why the British government gave up the war in 1782. | Yorktown; Cost; Commons; Other enemies; North's fall
+## w-red
+E25 | French help was the main reason why the Americans won their independence. | For: money, Yorktown, world war; Against: Saratoga before treaty, Washington, British errors, distance; Judgement: the Americans had shown that they could not easily be beaten, but without France they could not have won so completely
+V30 | Washington's army in the winter of 1777 to 1778. ~ From a letter by Washington to Congress, December 1777 (adapted). "Unless some great change suddenly takes place, this army must inevitably starve, dissolve or disperse." ~ From the diary of an army doctor at Valley Forge, December 1777 (adapted). "Poor food, hard lodging, cold weather, nasty clothes, nasty cookery. The Devil is in it. Why are we sent here to starve and freeze?" ~ From a letter by a French volunteer to his father, spring 1778. "They drill now like Prussians and swear like Frenchmen. A month ago I would not have given a sou for them." | A: commander who wants supplies, so he may stress the worst; facts are supported by others; B: private and angry; shows low spirits at the start; C: outsider who knew armies; shows recovery under training; Judge each
+## practice
+O4 | reasons why loyalists did not win the war for Britain. | Scattered; Poorly used; Afraid; Left behind
+O4 | results of the capture of New York for the British. | Base; Port; Loyalists; Washington escaped
+O4 | qualities that made Washington a good leader. | Patience; Courage; Honesty; Kept army together; Respect for Congress
+O4 | effects of the war on enslaved people. | Escape to British; Some fought; Some freed in North; Slavery survived in South
+O6 | military leaders on both sides. | Washington; Greene; Gates; Arnold; Howe; Burgoyne; Clinton; Cornwallis
+O6 | reasons for American victory. | Washington; France; Distance; British errors; Militias; Will to fight
+O6 | difficulties faced by Congress during the war. | No taxes; Inflation; States; Supplies; Mutinies; Loyalists
+P10 | Explain why the British lost at Yorktown. | De Grasse; Washington's march; Position; Clinton slow
+P10 | Explain why Spain and the Dutch entered the war. | Gibraltar; Florida; Trade; Revenge
+P10 | Explain why militias were useful to the American cause. | Local knowledge; Harass; Control of areas; Numbers
+P10 | Explain why the peace talks favoured the Americans. | Shelburne; Separate talks; French debts; Trade
+E25 | British generals were to blame for losing the war. | For: Howe, Burgoyne, Cornwallis; Against: Germain, distance, France; Judgement
+E25 | George Washington was the most important factor in the American victory. | For: army, Trenton, Yorktown; Against: France, Greene, British errors; Judgement
+E25 | Britain could never have won the War of Independence. | For: size, will, supply; Against: 1776, 1780; Judgement
+E25 | Saratoga was more important than Yorktown. | Saratoga: alliance; Yorktown: ended the will to fight; Judgement
+E25 | The War of Independence was won at sea. | For: Chesapeake, French fleet; Against: land armies, Saratoga; Judgement
+E25 | The war changed American society very little. | For: slavery, women, property; Against: loyalists, states, some freed; Judgement
+E25 | The Peace of Paris was a complete success for the United States. | For: land, recognition; Against: forts, trade, debts, Spain; Judgement
+V30 | the surrender at Yorktown. ~ From a letter by General Cornwallis to Clinton, October 1781 (adapted). "I have the mortification to inform your Excellency that I have been forced to give up the posts of York and Gloucester, and to surrender the troops under my command as prisoners of war." ~ From an account of Lord North hearing the news, as told later by a minister (adapted). "He opened his arms, exclaiming wildly as he paced up and down the room, Oh God! It is all over!" ~ From the memories of an American soldier, published in 1830 (adapted). "We waited with anxiety for the end. We felt that we had done something for our country, and we thought of our pay, which never came." | A: official and self-excusing, blames lack of help; exact on facts; B: vivid but second-hand; shows impact in London; C: late but frank; shows pride and lack of reward; Judge each
+V30 | the nature of the war in the South. ~ From a letter by General Greene, 1781 (adapted). "The Whigs and Tories pursue one another with the most relentless fury, killing and destroying each other wherever they meet." ~ From a proclamation by a British general, 1780 (adapted). "All persons who will not take up arms for the king shall be treated as rebels, and their property seized." ~ From the petition of a widow in South Carolina, 1783. "One side burned my barn for feeding the other, and the other took my cow for being burned out. I ask the state for the price of one cow." | A: experienced commander; shows civil war; B: policy that left no room for neutrals and turned people against Britain; C: practical request; shows suffering of civilians; Judge each

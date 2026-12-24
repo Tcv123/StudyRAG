@@ -1,0 +1,66 @@
+# Attempts at maintaining peace, 1923-35
+## green
+@history-aqa-gcse/1BB.2.green 14-20
+@history-ocr-a-gcse/IR.1.green 17,18,20
+Which German foreign minister worked for better relations with France? | Gustav Stresemann | Walther Rathenau | Franz von Papen | Joachim von Ribbentrop
+Which French foreign minister was Stresemann's partner at Locarno? | Aristide Briand | Raymond Poincaré | Georges Clemenceau | Pierre Laval
+When did Germany join the League of Nations? | 1926 | 1920 | 1933 | 1923
+What did the Geneva Protocol of 1924 try to do? | Make states settle disputes by arbitration | Make states share the cost of armed forces | Make Germany pay all of its reparations early | Make the USA send troops to protect France
+Which conference of 1932 effectively ended reparations? | Lausanne | Locarno | London | Stresa
+What did the London Economic Conference of 1933 fail to do? | Agree on currencies and trade | Agree on the borders of Poland | Agree on a ban on submarines | Agree on help for Abyssinia
+When did Germany leave the League and the Disarmament Conference? | October 1933 | March 1935 | January 1930 | September 1926
+What name did Japan give to the state that it set up in Manchuria? | Manchukuo | Mongolia | Formosa | Port Arthur
+Who became US President in March 1933? | Franklin D. Roosevelt | Herbert Hoover | Calvin Coolidge | Woodrow Wilson
+Which country did France sign a pact with in May 1935, out of fear of Germany? | The USSR | The USA | Japan | Austria
+## amber
+@history-aqa-gcse/1BB.2.amber 7,9,10,12-18
+@history-ocr-a-gcse/IR.1.amber 17,18
+Why did the Geneva Protocol fail? | Britain's new government rejected it, as it feared wide commitments | France refused to sign it, as it did not want any form of security | Germany rejected it, as the leading member of the League Council | The USA vetoed it, as it had the final say on all League treaties
+What did Locarno leave open? | Germany did not accept its borders with Poland and Czechoslovakia | Germany did not accept its borders with France and Belgium | Italy did not accept its promise to guarantee the western borders | Britain did not accept that Germany could ever join the League
+What was the "spirit of Locarno"? | A mood of trust and co-operation in the later 1920s | A secret plan to change the borders of western Europe | A religious movement against war that began in Italy | A trade agreement between Switzerland and Germany
+How did US loans link the economies of the world? | US loans helped Germany pay the Allies, who then repaid the USA | US loans helped Russia pay Germany, which then repaid the French | German loans helped the USA to pay France for its help in the war | British loans helped the USA to rebuild its factories after the war
+Why did the Depression make governments more aggressive or selfish? | They protected their own trade, and some looked for land and raw materials | They had more money to spend, and most of them gave it to the League | They opened their markets to all, and most cut the size of their armies | They lost interest in trade, and most of them gave up their colonies
+How did the Depression affect Japan? | Its silk exports collapsed, and support grew for expansion by the army | Its silk exports doubled, and it lost interest in the lands of China | Its government fell to the communists, who then left the League | Its army was cut in half, and it gave Korea its independence
+Why did Britain and France not act against Japan over Manchuria? | It was far away, they were weak in Asia, and the USA would not join in | It was very near, but they had been told to stay out by the German army | They had promised in 1902 that they would always support Japan in a war | They had agreed with Japan to divide up Manchuria between the three states
+What did Mussolini do when Nazis tried to take over in Austria in July 1934? | He moved troops to the border | He sent troops to help the Nazis | He asked the League to step in | He offered Hitler an alliance
+## red
+@history-aqa-gcse/1BB.2.red 1,4-7
+How real was the peace of the later 1920s? | Real in mood, but it rested on American loans and avoided the hardest questions | Real in every way, since all of the disputes about borders had been settled | Completely false, since the powers had fought several wars in western Europe | Real only in the East, since France and Germany had refused to meet
+Which was the greater turning point for international peace? | The Depression, since it changed governments, aims and the will to co-operate | The Dawes Plan, since it ended all American lending to the countries of Europe | The Kellogg-Briand Pact, since it was the first treaty to allow wars of conquest | The Geneva Protocol, since it gave the League a large and well-trained army
+Why did disarmament fail? | France wanted security first, and Germany wanted equal treatment | Germany wanted security first, and France wanted a larger navy | Britain and the USA refused to attend any conference about arms | The League had banned all talks about the size of armed forces
+How did Stresemann's aims differ from Hitler's? | Both wanted to revise Versailles, but Stresemann worked through negotiation | Both wanted to keep Versailles, but Stresemann was ready to fight for it | Stresemann wanted a war with France, but Hitler wanted a lasting peace | Stresemann wanted to join the USSR, but Hitler wanted to join the USA
+What did the aggression of Japan and Italy have in common? | Both used force to gain land and markets, and saw that the League would not stop them | Both were asked to act by the League, and then handed over the land they had gained | Both attacked European countries, and both were defeated in less than three months | Both were ruled by communists, and both had been given help by the government in Moscow
+## w-green
+O4 | terms of the Locarno Treaties. | Western borders; Rhineland; Britain and Italy guarantee; League entry
+O4 | effects of the Depression on international relations. | Tariffs; Loans end; Extremists; Rearmament; Less co-operation
+O4 | reasons why Japan invaded Manchuria. | Raw materials; Markets; Army; Railway; Depression
+O6 | attempts to keep the peace in the years 1923 to 1935. | Dawes; Geneva Protocol; Locarno; Kellogg-Briand; Young; Disarmament Conference; Stresa
+## w-amber
+P10 | Explain why relations between France and Germany improved after 1924. | Dawes; Stresemann; Briand; Locarno; Ruhr evacuated
+P10 | Explain why the Kellogg-Briand Pact had so little effect. | No force; Self-defence; USA; Good words
+P10 | Explain why the League failed to act effectively over Manchuria. | Distance; USA; Slow report; Depression; Trade
+P10 | Explain why the World Disarmament Conference failed. | France; Germany; Hitler; Definitions; Depression
+## w-red
+E25 | The Depression destroyed the hopes of peace in the years 1929 to 1935. | For: Japan, Hitler, tariffs, loans; Against: weak League, Locarno gaps, aims of leaders; Judgement: it did not create the grievances, but it brought to power those who would use force and weakened those who might have stopped them
+V30 | the League of Nations and Abyssinia. ~ From a speech by Haile Selassie to the League, June 1936 (adapted). "It is collective security: it is the very existence of the League of Nations. It is international morality that is at stake. What reply shall I have to take back to my people?" ~ From a speech by the British Foreign Secretary, Sir Samuel Hoare, at Geneva, September 1935 (adapted). "The League stands, and my country stands with it, for the collective maintenance of the Covenant in its entirety." ~ From the diary of a docker at Port Said on the Suez Canal, October 1935. "Nine ships of soldiers today, singing. The Englishman takes the toll and salutes. We were told that the canal would close." | A: victim, moving and accurate about principle; written after defeat; B: public promise broken by his secret plan with Laval three months later; C: outsider's view shows the gap between words and acts; Judge each
+## practice
+O4 | terms of the Dawes Plan. | Lower payments; US loan; Bank reform; French leave Ruhr
+O4 | results of the Manchurian crisis. | Manchukuo; Lytton; Japan leaves League; Example to others
+O4 | aims of Italian foreign policy under Mussolini. | Empire; Mediterranean; Prestige; Revenge for Adowa; Danube
+O4 | reasons why the USA took part in some agreements but not others. | Loans; Trade; Isolation; No military promises
+O6 | steps by which Germany returned to international affairs between 1922 and 1930. | Rapallo; Dawes; Locarno; League; Kellogg-Briand; Young; Rhineland evacuated
+O6 | reasons for the weakness of the League by 1935. | Members; Unanimity; Self-interest; No army; Depression; Slow
+O6 | leaders who shaped international relations in this period. | Stresemann; Briand; Chamberlain; Kellogg; Mussolini; Hitler; Roosevelt; Laval
+P10 | Explain why Britain would not make firm promises about eastern Europe. | Empire; Cost; Poland; Public; Dominions
+P10 | Explain why the London Economic Conference failed. | Roosevelt; Dollar; Tariffs; National interest
+P10 | Explain why the Stresa Front collapsed. | Naval Agreement; Abyssinia; Sanctions; Different aims
+P10 | Explain why Hitler took Germany out of the League. | Equality; Rearm; Popular; Freedom
+E25 | The years 1924 to 1929 were a time of real peace in Europe. | For: Locarno, League; Against: East, loans, no disarmament; Judgement
+E25 | Stresemann did more than any other statesman to improve international relations. | For: Dawes, Locarno; Against: Briand, US money, his secret aims; Judgement
+E25 | The Manchurian crisis destroyed the League of Nations. | For: great power defied it; Against: Abyssinia, distance; Judgement
+E25 | Britain and France were responsible for the failure of the League by 1935. | For: Hoare-Laval; Against: USA, aggressors, structure; Judgement
+E25 | Agreements made outside the League did more for peace than the League itself. | For: Locarno, Dawes; Against: small disputes, agencies; Judgement
+E25 | The USA was the most important influence on European affairs in the years 1923 to 1933. | For: loans, Crash; Against: Locarno, France, Germany; Judgement
+E25 | The Abyssinian crisis was more damaging to peace than Hitler's rearmament. | Abyssinia: League, Italy to Hitler; Rearmament: balance; Judgement
+V30 | the Locarno Treaties. ~ From a speech by Austen Chamberlain, 1925 (adapted). "I believe that a great work of peace has been done. I regard Locarno not as the end of the work of appeasement and reconciliation, but as its beginning." ~ From a letter by Stresemann to the former Crown Prince, September 1925 (adapted). "One of my great tasks is the readjustment of our eastern frontiers: the recovery of Danzig, the Polish Corridor, and a correction of the frontier in Upper Silesia." ~ From a Warsaw newspaper, October 1925 (adapted). "Germany has been asked to respect France. About us she was asked nothing, and she was careful to say so." | A: proud author of the treaty; hopeful; B: private, to a conservative, so he stresses hard aims; still revealing; C: shows Polish fear; accurate about the gap; Judge each
+V30 | the invasion of Manchuria. ~ From a statement by the Japanese government, September 1931 (adapted). "The Government has made earnest efforts to prevent the aggravation of the situation. Japan has no territorial designs in Manchuria." ~ From the Lytton Report, 1932 (adapted). "The military operations of the Japanese troops during this night cannot be regarded as measures of legitimate self-defence." ~ From the letter of a Chinese student at Shanghai, 1932. "We read the report aloud in the hall. It is fair in every line. When we had finished, somebody asked what happens next." | A: official denial; shows that the army acted ahead of ministers, or that they hid the truth; B: careful inquiry on the spot; late; C: shows hope and despair; one group; Judge each

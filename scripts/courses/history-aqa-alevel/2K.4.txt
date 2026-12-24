@@ -1,0 +1,64 @@
+# The end of the war and the peace settlement, 1917-23
+## green
+@history-aqa-gcse/1BA.3.green 2,13,14
+@history-aqa-gcse/1BB.1.green 3,5,6,7,9,10,12
+@history-aqa-gcse/1BB.2.green 1,4
+Which four empires collapsed as a result of the war? | German, Austro-Hungarian, Russian and Ottoman | British, French, Italian and Russian | German, Japanese, Spanish and Ottoman | Austro-Hungarian, Belgian, Dutch and Portuguese
+Which treaty dealt with Hungary in 1920? | Trianon | Saint-Germain | Neuilly | Sèvres
+Which treaty dealt with Bulgaria in 1919? | Neuilly | Trianon | Lausanne | Sèvres
+Who led the Turkish nationalists against the Treaty of Sèvres? | Mustafa Kemal | Enver Pasha | Mehmed VI | Eleftherios Venizelos
+Which area did French and Belgian troops occupy in January 1923? | The Ruhr | The Saar | Upper Silesia | The Rhineland bridgeheads
+Which US senator led opposition to the Treaty of Versailles? | Henry Cabot Lodge | Warren Harding | Woodrow Wilson | Charles Dawes
+Which treaty of 1922 brought Germany and Soviet Russia together? | Rapallo | Locarno | Riga | Lausanne
+Which conference of 1921 to 1922 limited the size of navies? | Washington | Geneva | Genoa | London
+## amber
+@history-aqa-gcse/1BB.1.amber 1-3,5,8,10,12-15,18
+@history-aqa-gcse/1BB.2.amber 1,2
+Why did Austria-Hungary break up so quickly in 1918? | Defeat, hunger and national groups that declared their own states | Victory over Italy, which left the emperor with too much land to rule | A French invasion that captured Vienna and Budapest during the summer | A decision by the emperor to give his throne to the King of Serbia
+Why was Soviet Russia left out of the Paris talks? | It had made a separate peace, and the Allies feared and opposed communism | It had fought for Germany, and the Allies wanted it to pay all reparations | It had asked for too much land, and Wilson had promised it to the Poles | It had no government at all, and nobody could be found to represent it
+What was the "cordon sanitaire"? | A line of new states between Germany and Soviet Russia | A ring of hospitals built to stop the spread of influenza | A row of French forts built along the Italian border | A zone of the Rhineland in which no soldiers could stay
+How was the war between Poland and Soviet Russia ended? | By the Treaty of Riga in 1921, which gave Poland land in the east | By the Treaty of Rapallo in 1922, which gave Russia the city of Warsaw | By the Treaty of Neuilly in 1919, which gave Lithuania to the Poles | By the Treaty of Trianon in 1920, which gave Poland a coast in the south
+Why did France occupy the Ruhr in 1923? | Germany had failed to deliver reparations of coal and timber | Germany had sent its army back into the Rhineland region | Britain had asked France to protect its factories and mines | The League had ordered it to end a revolution in the area
+How did Germans respond to the occupation of the Ruhr? | With passive resistance, which the government paid for by printing money | With open war, which the army fought for more than two years in the East | With approval, since the French had promised to pay higher wages there | With a new alliance with Britain, which sent troops to drive the French out
+Why was Italy disappointed by the peace? | It did not get all the land that it had been promised in 1915 | It was made to pay reparations to the government in Vienna | It lost Rome and had to choose a new capital in the north | It was not invited to send anyone to the talks in Paris
+## red
+@history-aqa-gcse/1BB.1.red 1,3-5,8
+@history-aqa-gcse/1BB.2.red 4
+How far was self-determination applied in 1919 to 1920? | Partly, since strategy and economics often came before the wishes of the people | Fully, since every group in Europe and in the colonies was given its own state | Not at all, since no new countries were created by any of the peace treaties | Only in Germany, since the Germans were allowed to join together with Austria
+Why was the Treaty of Lausanne important? | It showed that a defeated country could overturn the settlement by force | It showed that the League could make Turkey obey each term of the treaty | It gave Constantinople to Greece and ended the war between the two | It brought the United States back into the affairs of eastern Europe
+How secure did France feel by 1923? | Insecure, since the promised British and American guarantee had come to nothing | Secure, since the British and American armies were based along the river Rhine | Insecure, since Russia and Italy had both joined an alliance with Belgium | Secure, since Germany had been divided into several small and weak states
+Which best describes the USA's position in the world by 1923? | Politically withdrawn, but economically more involved than ever | Politically dominant, but with no economic links outside America | Fully withdrawn, with no trade, loans or treaties with any country | Fully involved, as the leading permanent member of the League Council
+## w-green
+O4 | reasons why the Central Powers collapsed in 1918. | Blockade; Spring Offensive; US troops; Allies fall; Unrest
+O4 | terms of the Treaty of Versailles. | Army; Land; Guilt; Reparations; League
+O4 | reasons why the US Senate rejected the treaty. | Article 10; Isolation; Politics; Wilson's refusal; Illness
+O6 | new or restored states in Europe after the war. | Poland; Czechoslovakia; Yugoslavia; Finland; Estonia; Latvia; Lithuania; Austria; Hungary
+## w-amber
+P10 | Explain why the Big Three disagreed in 1919. | France; Security; Trade; Fourteen Points; Voters
+P10 | Explain why the settlement in eastern Europe caused problems. | Minorities; Borders; Weak states; Economy; Germany and Russia
+P10 | Explain why the League of Nations was weak from the start. | USA; No army; Unanimity; Germany and Russia; Self-interest
+P10 | Explain why the Ruhr was occupied in 1923. | Reparations; Poincaré; Security; Default
+## w-red
+E25 | The peace settlement of 1919 to 1923 was bound to fail. | For: resentment, USA, weak states; Against: Locarno, enforcement, Depression; Judgement: it was flawed and it needed firm support; it failed because the powers that made it would not uphold it
+V30 | the Treaty of Versailles. ~ From a speech by the German foreign minister at Versailles, May 1919 (adapted). "It is demanded of us that we shall confess ourselves to be the only ones guilty of the war. Such a confession in my mouth would be a lie." ~ From a private note by Lloyd George, March 1919 (adapted). "I cannot conceive any greater cause of future war than that the German people should be surrounded by a number of small states, each containing large masses of Germans." ~ From a speech by Clemenceau in the French parliament, 1919 (adapted). "The treaty will be what you make it. It is not even a beginning, but the beginning of a beginning." | A: defeated side; dignity and protest; silent on Brest-Litovsk; B: confidential and far-sighted; also serves British interests; C: defends his work to critics who wanted more; right that enforcement mattered; Judge each
+## practice
+O4 | effects of the Russian Revolution on the war. | Peace of 1918; Troops west; Propaganda; Lost land
+O4 | aims of Clemenceau at Paris. | Security; Revenge; Reparations; Alsace-Lorraine
+O4 | terms of the treaties with Austria and Hungary. | Land lost; Armies cut; No Anschluss; Reparations
+O4 | features of the League of Nations in 1920. | Council; Assembly; Secretariat; Article 10; Agencies
+O6 | border disputes or conflicts in the years 1919 to 1923. | Vilna; Upper Silesia; Fiume; Teschen; Poland and Russia; Corfu; Greece and Turkey
+O6 | problems left unsolved by 1923. | Reparations; Security; USA; Russia; Minorities; Italy; Debt
+O6 | reactions to the peace settlement in different countries. | Germany; France; Britain; Italy; USA; Hungary; Turkey
+P10 | Explain why the Ottoman Empire collapsed. | War; Arabs; Britain; Sèvres; Kemal
+P10 | Explain why Germany and Soviet Russia signed the Treaty of Rapallo. | Outcasts; Trade; Secret training; Poland
+P10 | Explain why the USA returned to isolation after 1919. | Tradition; Cost; Senate; Harding; Immigrants
+P10 | Explain why reparations caused so much argument. | Sum of 1921; Guilt; Debts to USA; Keynes
+E25 | The Treaty of Versailles was a fair settlement. | For: Brest-Litovsk, damage; Against: guilt, no talks, minorities; Judgement
+E25 | Wilson was to blame for the weaknesses of the peace settlement. | For: Senate, vague points; Against: allies, secret treaties; Judgement
+E25 | Eastern Europe was the greatest weakness of the peace settlement. | For: minorities, weak states; Against: Germany, USA, reparations; Judgement
+E25 | The collapse of the four empires made Europe less stable. | For: gap, quarrels; Against: self-rule, old tensions gone; Judgement
+E25 | France was the real loser of the peace settlement by 1923. | For: guarantee, Ruhr; Against: land, army; Germany, Hungary; Judgement
+E25 | The absence of the USA was the main problem of the League by 1923. | For: money, force; Against: structure, Britain and France, Corfu; Judgement
+E25 | Germany was still potentially the strongest power in Europe in 1923. | For: industry, people, weak neighbours; Against: army, inflation, Ruhr; Judgement
+V30 | the USA and the League of Nations. ~ From a speech by President Wilson, September 1919 (adapted). "I can predict with absolute certainty that within another generation there will be another world war if the nations of the world do not concert the method by which to prevent it." ~ From a speech by Senator Lodge, August 1919 (adapted). "I must think of the United States first. Fetter her in the interests and quarrels of other nations, and you will destroy her power for good." ~ From a letter by a farmer in Iowa to his senator, 1919. "I gave one son to France. I have one left. If Article Ten means what the paper says, vote no." | A: passionate campaign; proved right in one way; B: opponent; national interest, plus party politics; C: private; shows how personal loss shaped opinion; Judge each
+V30 | the occupation of the Ruhr. ~ From a speech by the French premier Poincaré, January 1923 (adapted). "We are fetching coal, and that is all. We have no thought of strangling Germany or of ruining her." ~ From an appeal by the German government, January 1923 (adapted). "Meet force with silence. Let no wheel turn at the order of a foreign soldier." ~ From a report by a British officer at Cologne, spring 1923. "The French have the railways and no drivers. The Germans have the drivers and no bread. Neither will be first to say so." | A: denies wider aims; aimed at Britain and the USA; B: official policy of passive resistance; no word on cost; C: neutral and dry; shows deadlock; Judge each

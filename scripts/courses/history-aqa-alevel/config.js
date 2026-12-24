@@ -77,6 +77,8 @@ module.exports = {
     ...list('2Q', 'The American Dream', ['Truman, 1945–52', 'Eisenhower, 1952–60', 'Kennedy, 1960–63', 'Johnson, 1963–68', 'Nixon, 1968–74', 'The USA after Nixon, 1974–80']),
     ...list('2R', 'The Cold War', ['Origins, 1945–49', 'The Widening Cold War, 1949–55', 'The Global War, 1955–63', 'Confrontation and Co-operation, 1963–72', 'The Brezhnev Era, 1972–85', 'The Ending, 1985–91']),
     ...list('2S', 'Making of Modern Britain', ['The Affluent Society, 1951–64', 'The Sixties, 1964–70', 'The End of Post-War Consensus, 1970–79', 'The Impact of Thatcherism, 1979–87', 'Towards a New Consensus, 1987–97', 'The Era of New Labour, 1997–2007']),
+    ...list('2G', 'Birth of the USA', ['Britain and the Colonies, 1760–63', 'Enforcing the Colonial Relationship, 1763–74', 'Ending the Colonial Relationship, 1774–76', 'The War of Independence, 1776–83', 'Founding the Republic, 1776–89', 'Washington and Adams, 1789–1801']),
+    ...list('2K', 'International Relations', ['The Great Powers, c1890–1900', 'The Great Powers and Crises, 1900–11', 'The Coming of War, 1911–17', 'The End of War and the Peace Settlement, 1917–23', 'Attempts at Maintaining Peace, 1923–35', 'The Coming of War, 1935–41']),
     ...list('2T', 'Crisis of Communism', ['De-Stalinisation, 1953–64', 'Years of Stagnation, 1964–85', 'The Gorbachev Revolution, 1985–2000', 'Soviet Satellites, 1953–68', '‘Real Existing Socialism’, 1968–80', 'Collapse of the Soviet Empire, 1980–2000']),
   },
   diagrams: require('./diagrams.js'),
