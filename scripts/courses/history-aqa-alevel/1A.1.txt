@@ -1,0 +1,53 @@
+# The origins of conflict and the First Crusade, c1071-99
+## green
+@history-eduqas-gcse/1E.1.green 1,2,4-7,10,11,16,17
+@history-eduqas-gcse/1E.2.green 1,4,7-9,13
+Which Byzantine emperor was captured at Manzikert? | Romanos IV | Alexios I | Manuel I | Michael VII
+Who ruled the Byzantine Empire at the time of the First Crusade? | Alexios Komnenos | Romanos Diogenes | Manuel Komnenos | Isaac Angelos
+Which great Seljuk vizier was murdered in 1092? | Nizam al-Mulk | Saladin | Kerbogha | Nur ad-Din
+Which count of southern France led the largest army on the First Crusade? | Raymond of Toulouse | Stephen of Blois | Robert of Flanders | Baldwin of Boulogne
+## amber
+@history-eduqas-gcse/1E.1.amber 1,3-7,12-14,19
+@history-eduqas-gcse/1E.2.amber 1,3,6-9
+How did the defeat at Manzikert harm Byzantium? | It led to civil war and let the Turks settle across Asia Minor | It led to the immediate fall of Constantinople and all of Greece | It ended Byzantine control of Jerusalem, which had been its capital | It forced the emperor to become a vassal of the king of France
+What split the Muslim world in the 1090s? | Sunni Seljuks and Shia Fatimids were rivals, and Seljuk princes fought one another | Sunni Seljuks and Shia Fatimids had joined together, but Spain had broken away | All Muslims had accepted one caliph, but merchants refused to pay their taxes | All Seljuks had become Shia, but the ruler of Egypt had asked for Christian help
+Why did Raymond of Toulouse join the crusade? | He was rich, pious and had close links with the Pope, so faith seems important | He was poor, landless and had been banished, so he had no other choice left | He was a Byzantine general, and the emperor had ordered him to take part | He was a merchant, and he hoped to control the spice trade through Antioch
+What did reform popes such as Gregory VII claim? | The Pope stood above kings in matters of the Church | The Pope should be chosen by the Holy Roman Emperor | The Pope should have no contact with other countries | The Pope was equal to every other bishop in the West
+## red
+@history-eduqas-gcse/1E.1.red 2-4,7,8
+@history-eduqas-gcse/1E.2.red 1,3,6,7
+How did the First Crusade change relations between Byzantium and the West by 1099? | The empire regained land in Asia Minor, but the quarrel over Antioch left deep distrust | The empire lost all its land, and Alexios was replaced by a ruler chosen by the crusaders | The two sides became firm allies, and Bohemond handed Antioch back to the emperor | The two Churches were reunited, and the Pope moved his court to Constantinople
+## w-green
+O4 | causes of the First Crusade. | Manzikert; Alexios's appeal; Papal reform; Pilgrimage; Violence in France
+O4 | leaders of the First Crusade and their origins. | Raymond; Bohemond; Godfrey; Robert; Hugh; Adhemar
+O4 | results of the First Crusade by 1099. | Jerusalem; Edessa; Antioch; Papal prestige; Byzantine land
+O6 | motives of those who went on the First Crusade. | Forgiveness; Pilgrimage; Land; Family; Lordship; Adventure; Jerusalem
+## w-amber
+P10 | Explain why Pope Urban II called the First Crusade. | Alexios; Papal power; Violence; Reunion of Churches; Jerusalem
+P10 | Explain why the Byzantine Empire was weak after 1071. | Defeat; Civil war; Turks; Normans; Money
+P10 | Explain why the People's Crusade failed. | No leaders; Supplies; Discipline; Turks; Too early
+P10 | Explain why the First Crusade succeeded in capturing Jerusalem. | Muslim division; Faith; Leaders; Genoese ships; Fatimids
+## w-red
+E25 | The First Crusade was caused by the ambitions of the papacy. | For: reform, authority, Clermont; Against: Alexios, lay piety, Seljuks; Judgement: the Pope gave the idea its shape, but it succeeded because it matched what knights already believed
+X30 | the motives of the First Crusaders. ~ They went for land. Europe had too many younger sons and too few estates, and the Church offered them a licence to take what they needed abroad. ~ They went at great cost to themselves. Their charters show men who sold and mortgaged land in order to save their souls, and most who lived came home again. ~ No single motive will serve. A knight could love God, hate disorder, follow his lord and hope for profit without seeing any contradiction. | A: Bohemond and Baldwin fit; but most had land or went home; B: charters support it; but charters were written by monks; C: balanced and convincing; does not say which motive mattered most; Judge each
+## practice
+O4 | features of the Church in western Europe around 1071. | Pope; Monasteries; Pilgrimage; Penance; Reform
+O4 | effects of the Battle of Manzikert. | Emperor captured; Civil war; Turks; Appeal to West
+O4 | stages of the First Crusade. | Nicaea; Dorylaeum; Antioch; Jerusalem; Ascalon
+O4 | reasons why the Seljuk Empire was weak by 1095. | Deaths of 1092; Rival princes; Fatimids; Distance
+O6 | people who shaped the First Crusade. | Urban; Alexios; Adhemar; Raymond; Bohemond; Godfrey; Peter the Hermit; Kerbogha
+O6 | groups in the Near East around 1095. | Seljuks; Fatimids; Byzantines; Armenians; Arabs; Jews; Eastern Christians
+O6 | aims of Pope Urban II. | Help Byzantium; Jerusalem; Peace; Leadership; Reunion; Salvation
+P10 | Explain why the capture of Antioch was so important. | Base; Morale; Kerbogha; Bohemond; Quarrel with Alexios
+P10 | Explain why relations between the crusaders and Alexios broke down. | Oath; Nicaea; Antioch; Tatikios; Culture
+P10 | Explain why the idea of holy war became acceptable to the Church. | Augustine; Gregory VII; Spain; Peace of God; Penance
+P10 | Explain why so many people answered Urban's call. | Indulgence; Preaching; Lords; Harvests; Jerusalem
+E25 | Religious belief was the main motive of the First Crusaders. | For: cost, vows; Against: Bohemond, Baldwin, lordship; Judgement
+E25 | The defeat at Manzikert was the most important cause of the First Crusade. | For: appeal; Against: 24-year gap, papacy, piety; Judgement
+E25 | Muslim disunity was the main reason for the success of the First Crusade. | For: 1092, Fatimids; Against: faith, leaders, ships; Judgement
+E25 | The papacy gained more than anyone else from the First Crusade by 1099. | For: prestige; Against: Bohemond, Baldwin, Byzantium, Genoa; Judgement
+E25 | Alexios Komnenos was responsible for the breakdown of relations with the crusaders. | For: 1098; Against: oaths broken, Bohemond; Judgement
+E25 | The First Crusade had little effect on the Muslim Near East by 1099. | For: local, divided; Against: Jerusalem, killings, refugees; Judgement
+X30 | Pope Urban II's aims in 1095. ~ Urban wanted to rescue the Christian East. Jerusalem was the crowd's idea, and it ran away with his plan. ~ Jerusalem was there from the beginning. No other name could have moved an army of sixty thousand across the world. ~ The Pope's eye was on the West. While an emperor kept him out of Rome, he showed who really led Christendom. | A: letters and Alexios's envoys support it; but Jerusalem is named in Urban's own letters; B: pilgrimage and preaching support it; early sources disagree on the speech; C: quarrel with Henry IV and an antipope support it; underrates piety; Judge each
+X30 | the success of the First Crusade. ~ It was won by men who believed that they could not lose, and who marched barefoot around walls that no army had expected them to reach. ~ It was won by accident. They came in the one decade when Syria had no master. ~ It was won by soldiers. Heavy cavalry, hard sieges and Italian timber did more than visions. | A: Antioch, the Lance and the march of July 1099 support it; faith alone does not take walls; B: deaths of 1092 and Fatimid rivalry support it; Kerbogha was still a danger; C: Genoese timber and Bohemond's tactics support it; ignores morale; Judge each
+X30 | the Byzantine Empire and the First Crusade. ~ Alexios asked for a few hundred hired horsemen and received a migration. His suspicion was only good sense. ~ The emperor used the crusaders to win back his cities and then left them to starve at Antioch. ~ Neither side lied. They simply meant different things by an oath. | A: size of the crusade and Norman past support it; but he had asked for help; B: 1098 supports it; but he believed that the army was lost; C: oaths were understood differently; convincing on Antioch; Bohemond's ambition is left out; Judge each

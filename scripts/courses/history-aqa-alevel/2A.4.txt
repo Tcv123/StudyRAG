@@ -1,0 +1,56 @@
+# Richard I, 1189-99
+## green
+@history-edexcel-gcse/B2.1.green 1,14,16,17
+@history-edexcel-gcse/B2.2.green 1-12,15,17
+Which chancellor ruled England at first while Richard was on crusade? | William Longchamp | Hubert Walter | Walter of Coutances | Geoffrey Fitz Peter
+In which year did Hubert Walter become Archbishop of Canterbury? | 1193 | 1189 | 1199 | 1205
+## amber
+@history-edexcel-gcse/B2.1.amber 5,6,9,11-14
+@history-edexcel-gcse/B2.2.amber 3,4,7,9-14
+Why did William Longchamp fall from power in 1191? | He was arrogant and unpopular, and John led the barons against him | He was weak and forgetful, and Richard sent for him to come to Acre | He had stolen the ransom money, and the bishops had him imprisoned | He had supported John, and Queen Eleanor sent him to live in Ireland
+What did Hubert Walter do for government in the 1190s? | He raised huge sums and improved records, justice and local order | He cut all taxes, closed the Exchequer and sent the judges home | He led the army in France and left England without any government | He gave the towns to the barons and sold the records to the Church
+What new local officials did Hubert Walter introduce in 1194? | Coroners, to record deaths and other matters of interest to the Crown | Mayors, to rule each of the counties in place of the old sheriffs | Bailiffs, to collect money for the monasteries and for the bishops | Constables, to lead the peasants who had been called to fight abroad
+How did Richard treat John when he returned in 1194? | He forgave him, but took away his castles and most of his lands at first | He put him to death, and gave all his lands and castles to William Marshal | He made him justiciar, and left him to rule England for the next five years | He sent him to France, and never allowed him to return during his lifetime
+## red
+@history-edexcel-gcse/B2.1.red 3,4
+@history-edexcel-gcse/B2.2.red 3,5
+How good a king was Richard for England? | He spent only about six months there, but he chose able ministers who kept order | He spent most of his reign there, but he was hated because his ministers were weak | He never visited it, and it broke up into small states ruled by different barons | He lived there in peace, and he used all of its wealth to help the poor and sick
+What does the ransom of 1193 to 1194 show about English government? | It was efficient enough to raise a vast sum quickly, though at great cost to subjects | It was so weak that not a single coin could be collected without help from the Pope | It was controlled by John, who raised the money and then used it to free his brother | It was no longer needed, since the French king had offered to pay the whole amount
+How far did Richard succeed against Philip II by 1199? | He had won back most of what was lost while he was captive, but the war was not over | He had captured Paris and had forced Philip to give up the throne to his own nephew | He had lost all of Normandy and was planning to give up his lands south of the Loire | He had made a lasting peace that gave Philip control of Anjou, Maine and Brittany
+Was Hubert Walter more important than Richard for England between 1194 and 1199? | In daily government yes, but his power came from the king and served the king's war | No, since he had spent those years in prison in Germany and in the Holy Land | Yes, since he had been crowned king in 1194 by the barons and by the bishops | No, since he had refused to deal with money, law or anything outside the Church
+Why did heavy taxation in the 1190s matter for the future? | It left resentment and poorer subjects for John, who then demanded even more | It made the barons so rich that they had no reason to complain in later years | It paid for a strong navy that protected Normandy for the next fifty years | It was returned in full by Richard, and so it had no effect on his successor
+What was the most serious weakness in Richard's rule? | He left no agreed heir and an empire that depended on constant war and money | He had too many sons, and they had already divided the empire between them | He took no interest in war and let the French king take whatever he wanted | He trusted nobody, and he refused to appoint any officials to act for him
+## w-green
+O4 | ways in which Richard I raised money before the crusade. | Offices; Charters; Scotland; Saladin tithe; Fines
+O4 | problems in England while Richard was away. | Longchamp; John; Attacks on Jews; Ransom; Philip
+O4 | reforms made by Hubert Walter. | Coroners; Records; Jewish loans; Taxes; Judges
+O6 | events of Richard I's reign after he left the Holy Land. | Capture; Henry VI; Ransom; John's plot; Return; Nottingham; War; Gaillard; Châlus
+## w-amber
+P10 | Explain why Richard I went on the Third Crusade. | Vow; Faith; Honour; Family; Philip
+P10 | Explain why England remained stable during Richard's absence. | Henry II's system; Eleanor; Ministers; Loyal barons; John's weakness
+P10 | Explain why Jewish communities were attacked in 1189 to 1190. | Crusade; Debt; Rumours; Coronation; King absent
+P10 | Explain why war with Philip II lasted from 1194 to 1199. | Lost lands; Vexin; Honour; Allies; Balance
+## w-red
+E25 | Richard I neglected England in the years 1189 to 1199. | For: six months, taxes, sale of offices; Against: ministers, order, his whole empire, crusade expected; Judgement: he neglected England as a place but not as a source of power, and he left it in capable hands
+V30 | the captivity and ransom of Richard I. ~ From a letter by Richard to his mother and ministers, April 1193 (adapted). "We have come to an agreement with the Emperor. Until 70,000 marks have been paid we shall remain with him. Collect all the gold and silver of the churches, and give your oath that it will be restored." ~ From the chronicle of Ralph of Diceto, dean of St Paul's, 1190s (adapted). "The archbishops, bishops, abbots, earls and barons gave a fourth part of their income for the king's release. The Cistercian monks gave their whole year's wool." ~ From a note by a village priest in Essex, 1194. "They took the silver cup and left a tin one, and a paper that says the king will remember. The paper is a very good one." | A: king's own order; exact on terms at that date; trusts his ministers; B: senior churchman; well informed on taxes; C: local effect; ironic; shows cost to the Church; Judge each
+## practice
+O4 | qualities that made Richard I admired. | Courage; Skill in war; Faith; Generosity; Poetry
+O4 | ways in which Prince John tried to gain power. | Longchamp; Philip; Castles; Rumour of death
+O4 | results of the attacks on Jewish communities in 1190. | Deaths; Records burned; Fines; Official record of loans
+O4 | terms or results of the truce of January 1199. | Five years; Philip keeps some castles; Marriage plan; Richard's death
+O6 | people who governed England for Richard I. | Longchamp; Walter of Coutances; Hubert Walter; Eleanor; Fitz Peter; Marshal
+O6 | changes in towns, trade and society in the 1190s. | Charters; London's mayor; Wool; Weights and measures; Jews; Taxes; Prices
+O6 | successes and failures of Richard I. | Acre; Arsuf; Jerusalem; Capture; Normandy; Gaillard; No heir
+P10 | Explain why Hubert Walter was such a successful minister. | Experience; King's trust; Church; Records; Money
+P10 | Explain why towns gained more freedom in the reign of Richard I. | Money; Charters; Trade; London; King absent
+P10 | Explain why Château Gaillard was built. | Seine; Rouen; Gisors lost; Prestige; Base
+P10 | Explain why Leopold of Austria captured Richard I. | Acre; Banner; Conrad; Money; Shipwreck
+E25 | Richard I was a better soldier than king. | For: crusade, France; Against: ministers, diplomacy; Judgement
+E25 | The ransom was the most damaging event of Richard I's reign. | For: money, Philip; Against: crusade, no heir; paid quickly; Judgement
+E25 | Prince John was a serious threat to Richard I. | For: 1193, Philip; Against: little support, quick collapse; Judgement
+E25 | Hubert Walter was the real ruler of England in the years 1193 to 1198. | For: justiciar, archbishop; Against: king's orders; Judgement
+E25 | Richard I left a strong inheritance to John. | For: Normandy, system; Against: tax, barons, Philip; Judgement
+E25 | The strength of government in the 1190s was due to Henry II. | For: system; Against: Hubert Walter's own reforms; Judgement
+E25 | Royal protection of Jewish people was driven only by money. | For: tallage, loans; Against: law, order; result was the same; Judgement
+V30 | the character of Richard I. ~ From Roger of Howden, a royal clerk who went on the crusade, 1190s (adapted). "The king put up for sale everything he had: offices, lordships, earldoms, sheriffdoms, castles, towns, lands, everything." ~ From a crusader's account of the Battle of Jaffa, about 1200 (adapted). "The king was a giant in the battle and was everywhere in the field, now here, now there, wherever the attacks of the Turks raged most hotly." ~ From a Muslim biographer of Saladin, Baha ad-Din, 1190s (adapted). "He was a very powerful man of great courage. The king of France was above him in rank, but he was richer and more famous for war." | A: well-placed clerk; shows need for money; not always critical; B: admirer; heroic style; C: enemy who has no reason to flatter; strong evidence of reputation; Judge each
+V30 | the massacre at York in 1190. ~ From William of Newburgh, a canon who lived nearby, 1190s (adapted). "The leaders of this daring plan were some of the nobles who owed great sums to the Jews. They went to the cathedral and burned the records of the debts in the middle of the church." ~ From a Hebrew lament by a rabbi, 1190s (adapted). "The king of the isles went to war, and those who envied us said, Let us come upon them. In the tower the old man took the knife and wept." ~ From the king's accounts for 1191 (adapted). "The citizens of York owe for the fines set by the chancellor because of the slaughter of the Jews. Some have fled." | A: near in place and time; condemns the killers but shares prejudice; B: mourning from the victims' community; poetic; C: official; shows punishment by money only; Judge each

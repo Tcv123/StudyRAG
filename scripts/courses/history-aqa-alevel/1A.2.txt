@@ -1,0 +1,54 @@
+# The crusader states and the Second Crusade, c1099-1149
+## green
+@history-eduqas-gcse/1E.2.green 14,15,17-19
+@history-eduqas-gcse/1E.3.green 1-7,9-11,13,14
+Which queen of Jerusalem ruled from 1131? | Melisende | Sibylla | Eleanor | Isabella
+Which king of Jerusalem reigned from 1118 to 1131? | Baldwin II | Baldwin IV | Fulk | Godfrey
+At which battle of 1119 was an army of Antioch destroyed? | The Field of Blood | The Battle of Hattin | The Battle of Ascalon | The Battle of Dorylaeum
+## amber
+@history-eduqas-gcse/1E.2.amber 14-18,20
+@history-eduqas-gcse/1E.3.amber 1-9,12
+How did Baldwin I strengthen the kingdom of Jerusalem? | He captured ports such as Acre with Italian help and controlled the nobles | He made a lasting peace with Egypt and gave up all the ports on the coast | He moved the capital to Antioch and handed Jerusalem to the Patriarch | He brought in thousands of farmers from Germany and closed the ports to trade
+Why did Melisende quarrel with her husband, Fulk of Anjou? | He tried to rule alone, although her father had left power to them together | He wanted to hand the kingdom to Zengi, and she had refused to agree | He wished to return to France, and she had asked the Pope to stop him | He supported the Byzantines, and she had promised Jerusalem to Venice
+What was agreed at the Council of Nablus in 1120? | Laws for the kingdom on the Church, morals and relations between peoples | A plan for a new crusade against Egypt that would be led by the Pope | A peace treaty between Antioch and the Byzantine emperor in Cilicia | A division of the kingdom of Jerusalem between Baldwin II's daughters
+How did Byzantium deal with Antioch between 1099 and 1149? | Emperors claimed it and at times forced its princes to recognise them as overlord | Emperors gave up all claims to it and paid its princes to fight against Jerusalem | Emperors captured it in 1108 and ruled it directly from Constantinople after that | Emperors never took an interest in it because they had no army in the region
+## red
+@history-eduqas-gcse/1E.2.red 8-10
+@history-eduqas-gcse/1E.3.red 1,2,4,7
+How far was the response to the crusaders a "jihad" before 1149? | Religious writers called for it early, but rulers often put local power first | It was preached by every ruler from 1099, and all Muslims united at once | It did not exist, since no Muslim writer mentioned the crusaders before 1149 | It was led from Egypt, whose Shia caliph commanded the armies of Zengi
+What was the most serious result of the Second Crusade for Outremer? | The West lost confidence, and Nur ad-Din gained prestige and later took Damascus | The kingdom of Jerusalem fell at once, and all its ports were given to Damascus | The Military Orders were abolished, and their castles were handed to local lords | The Byzantine Empire collapsed, and Antioch became the centre of a new empire
+Why did the crusader states survive for so long with so few settlers? | They had castles, Military Orders, sea links and neighbours who were divided | They had a large standing army that was sent every year by the Holy Roman Emperor | They had driven out all Muslims and farmed the land only with settlers from Europe | They had a permanent peace treaty with every Muslim ruler in Syria and Egypt
+## w-green
+O4 | the crusader states and how they were founded. | Edessa; Antioch; Jerusalem; Tripoli
+O4 | roles of the Military Orders. | Escort pilgrims; Castles; Hospital; Banking; Army
+O4 | reasons why Edessa fell in 1144. | Exposed; Joscelin away; Zengi; Poor help from Antioch
+O6 | rulers of Jerusalem between 1099 and 1149 and what they achieved. | Godfrey; Baldwin I; Baldwin II; Fulk; Melisende; Baldwin III
+## w-amber
+P10 | Explain why the crusader states were short of people. | Return home; Distance; Farming; Disease; Towns
+P10 | Explain why the Military Orders became so powerful. | Papal privileges; Gifts; Castles; Discipline; Need
+P10 | Explain why Zengi was a danger to the crusader states. | Mosul and Aleppo; Ruthless; Edessa; Jihad
+P10 | Explain why the Second Crusade failed. | Asia Minor; Damascus; Rivalry; Byzantium; Planning
+## w-red
+E25 | The crusader states were well governed in the years 1099 to 1149. | For: Baldwin I and II, laws, trade, survival; Against: Antioch, Fulk and Melisende, Edessa; Judgement: strong kings of Jerusalem did much with little, but the four states never acted as one
+X30 | the crusader states before 1149. ~ They were colonies: a thin ruling class of foreigners living behind walls, cut off from the people who fed them. ~ Franks and natives shared villages, markets and even churches. The kingdom was a mixed society and not an armed camp. ~ It was a rough bargain. The Franks left local people their faith and customs, and took their taxes. | A: towns, castles and few settlers support it; B: evidence of Frankish villages supports it; mostly beside eastern Christians; C: taxes and local courts support it; fits most evidence; Judge each
+## practice
+O4 | problems that faced Baldwin I. | Few men; Patriarch; Egypt; Ports; Money
+O4 | sources of income for the crusader states. | Trade; Pilgrims; Land taxes; Raids; Gifts
+O4 | leaders of the Second Crusade. | Louis VII; Conrad III; Bernard; Eugenius III
+O4 | results of the Second Crusade. | Damascus; Lisbon; Blame; Nur ad-Din; Byzantium distrusted
+O6 | ways in which the crusader states defended themselves. | Castles; Military Orders; Knight service; Treaties; Navy; Turcopoles; Pilgrim fighters
+O6 | relations between Franks and other peoples in the Near East. | Muslims; Jews; Eastern Christians; Byzantines; Italians; Bedouin
+O6 | reasons why Muslim power revived after 1128. | Zengi; Aleppo and Mosul; Jihad; Edessa; Scholars; Nur ad-Din
+P10 | Explain why Italian cities were vital to Outremer. | Ships; Ports; Trade; Quarters; Pilgrims
+P10 | Explain why the Field of Blood shook the crusader states. | Roger killed; Antioch open; Baldwin II; Fear of God's anger
+P10 | Explain why the attack on Damascus was a mistake. | Former ally; Orchards; Water; Nur ad-Din; Mistrust
+P10 | Explain why Bernard of Clairvaux's preaching was so effective. | Fame; Letters; Forgiveness; Kings; Miracles
+E25 | The Military Orders were essential to the survival of the crusader states by 1149. | For: castles, men; Against: kings, Italians, Muslim division; still growing; Judgement
+E25 | The fall of Edessa was the main turning point in the years 1099 to 1149. | For: crusade, Zengi; Against: Field of Blood, Damascus; Judgement
+E25 | Byzantium was more of a danger than a help to the crusader states before 1149. | For: Antioch, 1137, Second Crusade; Against: Asia Minor, treaties; Judgement
+E25 | Baldwin I was the most successful ruler of Jerusalem in the years 1099 to 1149. | For: ports, control; Against: Baldwin II, Melisende; Judgement
+E25 | Zengi was a champion of jihad. | For: Edessa, titles; Against: fought Muslims, Damascus; Judgement
+E25 | The Second Crusade failed because of poor leadership. | For: Louis, Conrad; Against: terrain, Byzantium, local barons; Judgement
+X30 | the Second Crusade. ~ It was betrayed. The barons of Jerusalem took money and led the kings to the wrong wall of Damascus. ~ It was lost in Asia Minor before a single banner reached Syria. Hunger and Turkish arrows did the work. ~ It was not one war but three, in Spain, the Baltic and the East, and only the most famous part failed. | A: rumours at the time; little proof; barons had their own reasons; B: losses at Dorylaeum and in Asia Minor support it; but Damascus was still a choice; C: Lisbon supports it; most people judged it by the East; Judge each
+X30 | the Muslim response to the crusader states before 1149. ~ For forty years the Franks were just one more set of barons in a land that was full of them. ~ The call to holy war was heard in the mosques of Damascus within months of the fall of Jerusalem. What was missing was a prince to answer it. ~ Zengi took the language of jihad because it was useful, and by using it he made it true. | A: truces and alliances support it; B: al-Sulami supports it; few listened; C: Edessa supports it; motives are hard to prove; he fought Muslims too; Judge each
+X30 | the Military Orders. ~ Monks with swords were the crusade's one new idea, and they alone gave Outremer a permanent army. ~ They were a state within a state, and answered to nobody nearer than the Pope. ~ Before 1149 they were a promise more than a power. Their great castles came later. | A: Templars and standing forces support it; Italian fleets and knights also mattered; B: papal privileges support it; conflict with kings came mostly later; C: few castles before the 1140s support it; underrates escort of pilgrims; Judge each

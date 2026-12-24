@@ -1,0 +1,58 @@
+# The end of John's reign, 1214-16
+## green
+@history-edexcel-gcse/B2.3.green 1-3,11-20
+Who was the leader of the rebel barons called "Marshal of the Army of God"? | Robert Fitzwalter | William Marshal | Hubert de Burgh | Eustace de Vesci
+On which date did John agree to Magna Carta? | 15 June 1215 | 27 July 1214 | 19 October 1216 | 5 May 1215
+Which German emperor fought on John's side at Bouvines? | Otto IV | Frederick II | Henry VI | Frederick Barbarossa
+Which archbishop helped to bring the two sides together in 1215? | Stephen Langton | Hubert Walter | Thomas Becket | Peter des Roches
+In which castle did John die? | Newark | Dover | Rochester | Windsor
+Who claimed the English throne through his wife, Blanche of Castile? | Prince Louis of France | Alexander II of Scotland | Otto of Brunswick | Llywelyn of Gwynedd
+Where was Henry III first crowned in October 1216? | Gloucester | Westminster | Canterbury | Winchester
+## amber
+@history-edexcel-gcse/B2.3.amber 1,3-7,15-20
+What was John's plan for the campaign of 1214? | He would attack from the west while his allies attacked France from the north | He would sail up the Seine to Paris while his allies kept Philip in the south | He would hold Normandy while the Pope sent an army over the Alps to join him | He would invade Brittany while the Scots landed an army close to Calais
+Why did John's own army fail in the west in 1214? | Barons of Poitou would not fight against the French king's son, and John had to retreat | The army was trapped on an island by storms, and it had no food for more than a month | John was wounded at the start, and nobody else was allowed to give orders to the men | The English barons had all come with him, and they quarrelled about who should lead
+What truce did John make with Philip in September 1214? | A truce of five years, for which he is said to have paid a large sum | A truce of one month, during which he had to leave England as well | A truce of fifty years, which gave him back the whole of Normandy | A truce of ten years, which made him king of France after Philip
+What did the rebels want in early 1215? | They asked John to confirm the coronation charter of Henry I and old liberties | They asked John to give the crown to his son and to retire to a monastery | They asked John to call a parliament with members from every English town | They asked John to break with the Pope and to set up a new English Church
+How did John try to protect himself in March 1215? | He took the cross as a crusader, which put him under the Church's protection | He moved the court to Scotland, which put him out of reach of the rebels | He gave up his claim to France, which made Philip his friend and protector | He married a rebel's daughter, which made it a crime for them to attack him
+What part did Stephen Langton play in Magna Carta? | He acted as a go-between and helped to turn grievances into general principles | He wrote it alone in Latin and forced both of the sides to sign it in secret | He opposed it from the start and persuaded the Pope to excommunicate John | He led the rebel army into London and arrested the king near Windsor
+What did Magna Carta say about scutage and aids? | They needed the common counsel of the kingdom | They were abolished and could never be raised | They should be doubled in time of war | They should be paid only by the clergy
+What did Magna Carta say about reliefs? | They were fixed, at 100 pounds for a baron's lands | They were to be decided by the king each time | They were to be paid to the Church and not the king | They were to be paid only by barons who had rebelled
+## red
+@history-edexcel-gcse/B2.3.red 1,2,4,6-10
+Why was Bouvines so important for England? | It ended John's hope of recovering his lands and exposed him to his angry barons | It gave John control of Flanders and made him too strong for the barons to resist | It killed most of the rebel leaders and delayed the civil war by several years | It brought the French king to England as a prisoner and paid all of John's debts
+How strong was royal authority in October 1216? | At a very low point, but the death of John and a reissued charter made recovery possible | At its highest point, since John had defeated Louis and had retaken all of the towns | It had ended for good, since Louis had been crowned and the barons had accepted him | It was unchanged, since the war had been fought in France and not on English soil
+## w-green
+O4 | clauses of Magna Carta. | Reliefs; Scutage; Clause 39; Church; Merchants; Security clause
+O4 | reasons why the First Barons' War broke out. | Pope's bull; Clause 61; No trust; Castles; Louis
+O4 | problems that Henry III's supporters faced in 1216. | Child; Louis; London; Money; Scots and Welsh
+O6 | events from Bouvines to the death of John. | Truce; Demands; London; Runnymede; Annulled; Rochester; North; Louis; Wash; Newark
+## w-amber
+P10 | Explain why the Battle of Bouvines was a disaster for John. | Normandy; Money; Allies; Prestige; Barons
+P10 | Explain why some barons stayed loyal to John. | Oaths; Marshal; Pope; Lands; Fear
+P10 | Explain why Magna Carta failed to bring peace. | Clause 61; Pope; Trust; London; John's aims
+P10 | Explain why William Marshal was able to save the crown for Henry III. | Reputation; John dead; Charter; Church; Dover
+## w-red
+E25 | The rebellion of 1215 was caused more by John's personality than by his policies. | Personality: suspicion, cruelty; Policies: scutage, justice, war; also Henry II and Richard's legacy; Judgement: his policies made the grievances, and his character made people believe that only force would end them
+V30 | the making of Magna Carta. ~ From Clause 39 of Magna Carta, June 1215 (adapted). "No free man shall be seized or imprisoned, or stripped of his rights or possessions, or outlawed or exiled, except by the lawful judgement of his equals or by the law of the land." ~ From the bull of Pope Innocent III, August 1215 (adapted). "We utterly reject and condemn this settlement, and under threat of excommunication we order that the king should not dare to observe it. It is shameful and demeaning, and also illegal and unjust." ~ From the chronicle of Ralph of Coggeshall, about 1220 (adapted). "By the intervention of the archbishop and several bishops, a kind of peace was made. But some of the great men left at once and began to strengthen their castles." | A: exact text; shows principle; "free man" excluded many; B: John's overlord; heard only one side; shows legal view of force; C: near to events; explains that neither side trusted the peace; Judge each
+## practice
+O4 | allies of John in 1214. | Otto; Flanders; Boulogne; Poitevins; Salisbury
+O4 | leaders of the baronial opposition. | Fitzwalter; de Vesci; Mandeville; de Quincy; Bigod
+O4 | people who supported John in 1215 to 1216. | Marshal; Pope; Hubert de Burgh; Mercenaries; Chester
+O4 | events in the last months of John's life. | Louis lands; Marches; Lynn; Wash; Newark
+O6 | grievances of the barons that Magna Carta tried to answer. | Reliefs; Wardship; Scutage; Justice; Hostages; Forests; Foreigners; Debts
+O6 | reasons why John came close to defeat in 1216. | Louis; London; Scots; Money; Deserters; Welsh; Fear
+O6 | features of the condition of England in 1216. | Civil war; French army; Damage; Child king; Marshal; Charter; Exchequer closed
+P10 | Explain why the northern barons were among the first to rebel. | Poitou; Scutage; Debts; Distance; Forests
+P10 | Explain why the Pope supported John in 1215. | Vassal; Crusader; Rebellion; Crusade plans
+P10 | Explain why Prince Louis did not become king of England. | John's death; Dover; Church; Barons return; Marshal
+P10 | Explain why Magna Carta was reissued in 1216. | Win barons; Clause 61 removed; Trust; New reign
+E25 | Defeat at Bouvines made the rebellion of 1215 certain. | For: money, prestige; Against: older grievances, choices in 1215; Judgement
+E25 | Magna Carta was a defence of baronial interests and nothing more. | For: reliefs, scutage; Against: Clause 39, towns, undertenants; Judgement
+E25 | John was to blame for the outbreak of civil war in 1215. | For: Pope, mercenaries; Against: rebels kept London, Clause 61; Judgement
+E25 | The death of John saved the Angevin monarchy in England. | For: barons return; Against: Marshal, Dover, Pope; Judgement
+E25 | Royal authority was weaker in 1216 than it had been in 1154. | 1216: French, charter; 1154: castles, coinage; system survived; Judgement
+E25 | Stephen Langton was the most important person in the making of Magna Carta. | For: go-between, ideas; Against: barons, John, Marshal; Judgement
+E25 | The barons of 1215 were selfish rebels. | For: debts, lands; Against: principles, wide support; Judgement
+V30 | the civil war of 1215 to 1216. ~ From the Barnwell chronicle on the siege of Rochester, 1215 (adapted). "Our age has not known a siege so hard pressed nor so strongly resisted. Afterwards few cared to put their trust in castles." ~ From a letter by Prince Louis to the monks of Canterbury, 1216 (adapted). "John was judged for the murder of Arthur, and so lost his right to the crown. We come to deliver the kingdom, which has been called ours by the barons." ~ From a complaint by the prior of a house near Stamford, 1216. "The king's Flemings came for corn and the barons' men came for the horses to carry it. We are told that both of them are fighting for the law." | A: respected neutral account; shows John's skill in war; B: weak legal claim made as propaganda; C: local view; shows suffering from both sides; Judge each
+V30 | the death of John and the succession. ~ From the life of William Marshal, 1220s (adapted). "If all should abandon the king, do you know what I would do? I would carry him on my shoulders, now here, now there, from island to island, from country to country, and I would never fail him." ~ From Matthew Paris, a monk of St Albans, about 1250 (adapted). "Foul as it is, Hell itself is made fouler by the presence of John." ~ From the reissue of Magna Carta, November 1216 (adapted). "Because certain chapters in the former charter seemed weighty and doubtful, it has pleased the prelates and magnates that they be put off until we have fuller counsel." | A: heroic, written for his family; shows real loyalty; B: famous abuse from a later generation; useful for reputation only; C: official and careful; shows compromise to win back rebels; Judge each

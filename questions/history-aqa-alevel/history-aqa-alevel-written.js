@@ -4,6 +4,318 @@
  */
 
 const HISTORY_AQA_ALEVEL_WRITTEN = {
+ "1A.1": {
+  "green": [
+   {
+    "q": "Outline two causes of the First Crusade.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Manzikert\n• Alexios's appeal\n• Papal reform\n• Pilgrimage\n• Violence in France",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two leaders of the First Crusade and their origins.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Raymond\n• Bohemond\n• Godfrey\n• Robert\n• Hugh\n• Adhemar",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two results of the First Crusade by 1099.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Jerusalem\n• Edessa\n• Antioch\n• Papal prestige\n• Byzantine land",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline three motives of those who went on the First Crusade.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Forgiveness\n• Pilgrimage\n• Land\n• Family\n• Lordship\n• Adventure\n• Jerusalem",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set essays."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Pope Urban II called the First Crusade.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Alexios\n• Papal power\n• Violence\n• Reunion of Churches\n• Jerusalem",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Byzantine Empire was weak after 1071.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Defeat\n• Civil war\n• Turks\n• Normans\n• Money",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the People's Crusade failed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• No leaders\n• Supplies\n• Discipline\n• Turks\n• Too early",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the First Crusade succeeded in capturing Jerusalem.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Muslim division\n• Faith\n• Leaders\n• Genoese ships\n• Fatimids",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The First Crusade was caused by the ambitions of the papacy.\" Assess the validity of this view.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: reform, authority, Clermont\n• Against: Alexios, lay piety, Seljuks\n• Judgement: the Pope gave the idea its shape, but it succeeded because it matched what knights already believed",
+    "marks_scheme": "Level 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Extract A: They went for land. Europe had too many younger sons and too few estates, and the Church offered them a licence to take what they needed abroad.\nExtract B: They went at great cost to themselves. Their charters show men who sold and mortgaged land in order to save their souls, and most who lived came home again.\nExtract C: No single motive will serve. A knight could love God, hate disorder, follow his lord and hope for profit without seeing any contradiction.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to the motives of the First Crusaders..",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: Bohemond and Baldwin fit\n• But most had land or went home\n• B: charters support it\n• But charters were written by monks\n• C: balanced and convincing\n• Does not say which motive mattered most\n• Judge each",
+    "marks_scheme": "Level 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   }
+  ]
+ },
+ "1A.2": {
+  "green": [
+   {
+    "q": "Outline two the crusader states and how they were founded.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Edessa\n• Antioch\n• Jerusalem\n• Tripoli",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two roles of the Military Orders.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Escort pilgrims\n• Castles\n• Hospital\n• Banking\n• Army",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two reasons why Edessa fell in 1144.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Exposed\n• Joscelin away\n• Zengi\n• Poor help from Antioch",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline three rulers of Jerusalem between 1099 and 1149 and what they achieved.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Godfrey\n• Baldwin I\n• Baldwin II\n• Fulk\n• Melisende\n• Baldwin III",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set essays."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the crusader states were short of people.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Return home\n• Distance\n• Farming\n• Disease\n• Towns",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Military Orders became so powerful.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Papal privileges\n• Gifts\n• Castles\n• Discipline\n• Need",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Zengi was a danger to the crusader states.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Mosul and Aleppo\n• Ruthless\n• Edessa\n• Jihad",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Second Crusade failed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Asia Minor\n• Damascus\n• Rivalry\n• Byzantium\n• Planning",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The crusader states were well governed in the years 1099 to 1149.\" Assess the validity of this view.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Baldwin I and II, laws, trade, survival\n• Against: Antioch, Fulk and Melisende, Edessa\n• Judgement: strong kings of Jerusalem did much with little, but the four states never acted as one",
+    "marks_scheme": "Level 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Extract A: They were colonies: a thin ruling class of foreigners living behind walls, cut off from the people who fed them.\nExtract B: Franks and natives shared villages, markets and even churches. The kingdom was a mixed society and not an armed camp.\nExtract C: It was a rough bargain. The Franks left local people their faith and customs, and took their taxes.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to the crusader states before 1149..",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: towns, castles and few settlers support it\n• B: evidence of Frankish villages supports it\n• Mostly beside eastern Christians\n• C: taxes and local courts support it\n• Fits most evidence\n• Judge each",
+    "marks_scheme": "Level 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   }
+  ]
+ },
+ "1A.3": {
+  "green": [
+   {
+    "q": "Outline two steps by which Saladin rose to power.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Egypt\n• Fatimids ended\n• Damascus\n• Aleppo\n• Mosul",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two weaknesses of the kingdom of Jerusalem in the 1180s.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Leper king\n• Factions\n• Few men\n• Little help\n• Reynald",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two results of the Battle of Hattin.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Army lost\n• True Cross\n• Towns fall\n• Jerusalem\n• Third Crusade",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline three people involved in the crisis of the kingdom of Jerusalem and their roles.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Baldwin IV\n• Sibylla\n• Guy\n• Raymond\n• Reynald\n• Gerard\n• Balian\n• Saladin",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set essays."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Nur ad-Din was such a powerful enemy of the crusader states.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Damascus\n• Jihad\n• Egypt\n• Justice\n• Army",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the kings of Jerusalem tried to conquer Egypt.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Wealth\n• Weak caliphs\n• Nur ad-Din\n• Ports\n• Byzantium",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the succession was such a problem in Jerusalem after 1174.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Leprosy\n• Women heirs\n• Factions\n• Guy\n• Baldwin V",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the crusaders were defeated at Hattin.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Water\n• Heat\n• Advice\n• Numbers\n• Tactics",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Divisions among the crusaders were the main reason for the fall of Jerusalem in 1187.\" Assess the validity of this view.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: factions, Guy, Reynald, Hattin\n• Against: Saladin's unity, Egypt, lack of help\n• Judgement: divisions explain why it fell in 1187, and Muslim unity explains why it was likely to fall",
+    "marks_scheme": "Level 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Extract A: He was a usurper who took Egypt from his master and Syria from his master's son, and called it holy war.\nExtract B: Everything he did before 1187 was preparation. Without Aleppo and Mosul there could be no Hattin.\nExtract C: He became the hero of jihad because in the end he had to: only Jerusalem could justify what he had done to other Muslims.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to Saladin's rise to power..",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: 1174 supports it\n• Ignores his piety and later success\n• B: Egypt and Aleppo gave men for Hattin\n• But reads history backwards\n• C: explains need for Jerusalem\n• Convincing on legitimacy\n• Judge each",
+    "marks_scheme": "Level 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   }
+  ]
+ },
+ "1A.4": {
+  "green": [
+   {
+    "q": "Outline two leaders of the Third Crusade and what happened to them.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Barbarossa\n• Philip\n• Richard\n• Leopold\n• Guy\n• Conrad",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two successes of the Third Crusade.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Cyprus\n• Acre\n• Arsuf\n• Jaffa\n• Truce",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two reasons why the Fourth Crusade went to Constantinople.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Debt\n• Zara\n• Alexios\n• Venice\n• Greek weakness",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline three effects of the Crusades by 1204.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Papacy\n• Outremer\n• Byzantium\n• Italian trade\n• Muslim unity\n• Taxes\n• Hatred",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set essays."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the rulers of western Europe joined the Third Crusade.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Jerusalem\n• Gregory VIII\n• Honour\n• Family\n• Rivalry",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why rivalry weakened the Third Crusade.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Philip\n• Richard\n• Leopold\n• Crown\n• Burgundians",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Innocent III called the Fourth Crusade.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Jerusalem\n• Papal power\n• Preaching\n• Egypt",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the crusaders sacked Constantinople in 1204.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Debt\n• Alexios murdered\n• Hatred\n• Wealth\n• Clergy's words",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Third Crusade was a failure.\" Assess the validity of this view.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Jerusalem, quarrels, deaths\n• Against: Acre, coast, Cyprus, pilgrims, Saladin checked\n• Judgement: it did not achieve its aim, but it gave the crusader states another century of life",
+    "marks_scheme": "Level 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Extract A: Venice stole a crusade. A blind old doge who hated the Greeks led an army of debtors to the richest prize in the world.\nExtract B: It was a chain of accidents. Too few men came to the ships, and each attempt to save the crusade led it further from its goal.\nExtract C: The attack of 1204 was the end of a long road. For a century Latins had been told that the Greeks were traitors.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to the Fourth Crusade..",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: Arsuf, Jaffa and retreats support it\n• B: Philip and Leopold support it\n• Undervalues Acre and the coast\n• C: his interest in Egypt supports it\n• Allies would not follow\n• Judge each",
+    "marks_scheme": "Level 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   }
+  ]
+ },
  "1C.1": {
   "green": [
    {
@@ -2497,6 +2809,474 @@ const HISTORY_AQA_ALEVEL_WRITTEN = {
     "tier": "red",
     "modelAnswer": "• A: Ten Point Plan, currency union, talks with Gorbachev\n• He acted after the fall\n• B: 70,000 marched on 9 October\n• Needed the restraint of police and Moscow\n• C: strong on 1953 compared with 1989\n• Does not explain why people marched\n• Judge each",
     "marks_scheme": "Level 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   }
+  ]
+ },
+ "2A.1": {
+  "green": [
+   {
+    "q": "Outline two problems that Henry II inherited in 1154.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Castles\n• Lost land\n• Income\n• Justice\n• Scots",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two lands that Henry II held in France and how he gained them.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Normandy\n• Anjou\n• Maine\n• Aquitaine",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two ways in which the Church was important in England in the 1150s.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Land\n• Courts\n• Education\n• Officials\n• Belief",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline three steps by which Henry II restored royal power by 1166.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Castles\n• Mercenaries leave\n• Crown lands\n• Scots\n• Coinage\n• Exchequer\n• Judges",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set essays."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Henry II was able to restore order so quickly.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• No rival\n• War-weary\n• Energy\n• Resources\n• Officials",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why royal finances were weak in 1154.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Lost lands\n• Exchequer\n• Coinage\n• Earls\n• War",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Henry II wanted to reform justice.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Order\n• Income\n• Barons' courts\n• Land disputes\n• Crime",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why relations between Henry II and Louis VII were difficult.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Eleanor\n• Vassal\n• Vexin\n• Toulouse\n• Size of lands",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Henry II had fully restored royal authority in England by 1166.\" Assess the validity of this view.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: castles, Scots, finance, justice\n• Against: Church, barons' resentment of inquiry, sons\n• Judgement: he had restored obedience to the Crown, but the quarrel with Becket showed that one great power still claimed to stand outside it",
+    "marks_scheme": "Level 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From the chronicle of William of Newburgh, a canon in Yorkshire, 1190s (adapted). \"He ordered that the new castles, which had not existed in his grandfather's days, should be destroyed, except for a few in good places which he wished to keep for himself or for the defence of the kingdom.\"\nSource B: From the \"Dialogue of the Exchequer\" by the royal treasurer, about 1178 (adapted). \"The king, having won the kingdom, bent all his mind to ending robbery and to bringing back the good laws and the peace.\"\nSource C: From the return of a baron to the king's inquiry, 1166. \"My lord, I have from the old time ten knights, and from the new time two. I beg you not to count the two.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the restoration of royal authority after 1154..",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: well informed, writing later\n• Fair-minded\n• B: official who praises his master\n• Close to records\n• C: shows fear of new demands\n• Tiny but direct\n• Judge each",
+    "marks_scheme": "Level 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2A.2": {
+  "green": [
+   {
+    "q": "Outline two issues in the dispute between Henry II and Thomas Becket.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Criminous clerks\n• Appeals\n• Clarendon\n• Money\n• Coronation",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two reasons why Henry II intervened in Ireland.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Strongbow\n• Pope\n• Dermot\n• Land for sons\n• Escape blame",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two groups that joined the Great Rebellion.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Sons\n• Eleanor\n• Louis\n• Scots\n• Barons\n• Flanders",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline three events in the quarrel between Henry II and Becket.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 1162\n• Westminster\n• Clarendon\n• Northampton\n• Exile\n• Coronation\n• Fréteval\n• Murder\n• Avranches",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set essays."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Thomas Becket was murdered in 1170.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Return\n• Excommunications\n• Rage\n• Knights\n• Refusal to leave",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the dispute with Becket lasted so long.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Principles\n• Tempers\n• Pope\n• Louis\n• Pride",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the sons of Henry II rebelled in 1173.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• No power\n• Money\n• John\n• Eleanor\n• Louis",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Great Rebellion failed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Loyal men\n• Mercenaries\n• No joint plan\n• Alnwick\n• Penance",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Great Rebellion was a more serious threat to Henry II than the dispute with Becket.\" Assess the validity of this view.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• Rebellion: many enemies, throne\n• Becket: papal power, reputation, helped rebels\n• Judgement: the rebellion could have cost him his crown, and the murder had given his enemies a cause",
+    "marks_scheme": "Level 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From the account of Edward Grim, a clerk wounded in the attack, 1170s (adapted). \"He bowed his head like one in prayer, and, joining his hands together and raising them, gave his cause and the Church's to God and to the blessed martyr Saint Denis.\"\nSource B: From a letter by Henry II to the Pope, early 1171 (adapted). \"He met with enemies who had been wronged by him before. I am more anxious for my good name than troubled in conscience, for I fear that the blame will be placed upon me.\"\nSource C: From a letter by the Archbishop of Sens to the Pope, January 1171 (adapted). \"It is not to be doubted that the king's hand was in this deed. We have laid all his lands on this side of the sea under interdict.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the murder of Thomas Becket..",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: brave eyewitness\n• Writes the life of a saint\n• B: official excuse\n• Reveals worry\n• C: friend of Becket and subject of Louis\n• Shows political use of the murder\n• Judge each",
+    "marks_scheme": "Level 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2A.3": {
+  "green": [
+   {
+    "q": "Outline two ways in which Henry II strengthened his position after 1174.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Castles\n• Justice\n• Sheriffs\n• Scots\n• Officials",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two legal changes in the later years of Henry II.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Northampton\n• Mort d'ancestor\n• Circuits\n• Grand assize\n• Bench",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two features of towns and trade in England by 1189.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Charters\n• Guilds\n• Wool\n• Fairs\n• London\n• Jewish lenders",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline three stages in the quarrels between Henry II and his sons after 1174.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 1183\n• Death of Young Henry\n• Geoffrey\n• John's future\n• Philip\n• 1188\n• Le Mans\n• Chinon",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set essays."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why royal justice became so popular with free men.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Speed\n• Land\n• Juries\n• Lords\n• Writs",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Henry II could not bring peace to Ireland.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Kings\n• Barons\n• Distance\n• John\n• Few resources",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Philip II was a more dangerous enemy than Louis VII.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Age\n• Skill\n• Ruthless\n• Sons\n• Resources",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Richard joined Philip II against his father.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Heir\n• John\n• Alice\n• Crusade\n• Aquitaine",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Henry II's authority was stronger in 1189 than it had been in 1174.\" Assess the validity of this view.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: law, finance, castles, Church peace\n• Against: sons, Philip, defeat\n• Judgement: the Crown was stronger, and the king was weaker\n• The system did not depend on his last sad campaign",
+    "marks_scheme": "Level 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From Gerald of Wales, writing after the king's death (adapted). \"There was painted an eagle with four young ones perched on it, all tearing at the parent. The four young ones, he said, are my four sons, who will not cease to persecute me even to death.\"\nSource B: From the life of William Marshal, who was with the king, written in the 1220s (adapted). \"The king, when he heard that Count John was against him, said, You have said enough. Then he turned to the wall, and from that time he spoke no word that anyone could understand.\"\nSource C: From the pipe roll of 1188 (adapted). \"And for the repair of the king's houses, and for the carrying of treasure to Southampton, and for the wages of ships, 200 pounds and 11 shillings.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the last years of Henry II..",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: striking, but hostile and written later\n• Perhaps invented to teach a lesson\n• B: based on an eyewitness's memory\n• Shaped to honour Marshal\n• C: dry record\n• Shows government at work during the crisis\n• Judge each",
+    "marks_scheme": "Level 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2A.4": {
+  "green": [
+   {
+    "q": "Outline two ways in which Richard I raised money before the crusade.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Offices\n• Charters\n• Scotland\n• Saladin tithe\n• Fines",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two problems in England while Richard was away.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Longchamp\n• John\n• Attacks on Jews\n• Ransom\n• Philip",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two reforms made by Hubert Walter.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Coroners\n• Records\n• Jewish loans\n• Taxes\n• Judges",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline three events of Richard I's reign after he left the Holy Land.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Capture\n• Henry VI\n• Ransom\n• John's plot\n• Return\n• Nottingham\n• War\n• Gaillard\n• Châlus",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set essays."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Richard I went on the Third Crusade.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Vow\n• Faith\n• Honour\n• Family\n• Philip",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why England remained stable during Richard's absence.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Henry II's system\n• Eleanor\n• Ministers\n• Loyal barons\n• John's weakness",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Jewish communities were attacked in 1189 to 1190.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Crusade\n• Debt\n• Rumours\n• Coronation\n• King absent",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why war with Philip II lasted from 1194 to 1199.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Lost lands\n• Vexin\n• Honour\n• Allies\n• Balance",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Richard I neglected England in the years 1189 to 1199.\" Assess the validity of this view.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: six months, taxes, sale of offices\n• Against: ministers, order, his whole empire, crusade expected\n• Judgement: he neglected England as a place but not as a source of power, and he left it in capable hands",
+    "marks_scheme": "Level 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From a letter by Richard to his mother and ministers, April 1193 (adapted). \"We have come to an agreement with the Emperor. Until 70,000 marks have been paid we shall remain with him. Collect all the gold and silver of the churches, and give your oath that it will be restored.\"\nSource B: From the chronicle of Ralph of Diceto, dean of St Paul's, 1190s (adapted). \"The archbishops, bishops, abbots, earls and barons gave a fourth part of their income for the king's release. The Cistercian monks gave their whole year's wool.\"\nSource C: From a note by a village priest in Essex, 1194. \"They took the silver cup and left a tin one, and a paper that says the king will remember. The paper is a very good one.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the captivity and ransom of Richard I..",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: king's own order\n• Exact on terms at that date\n• Trusts his ministers\n• B: senior churchman\n• Well informed on taxes\n• C: local effect\n• Ironic\n• Shows cost to the Church\n• Judge each",
+    "marks_scheme": "Level 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2A.5": {
+  "green": [
+   {
+    "q": "Outline two reasons why Normandy was lost by 1204.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Philip\n• Money\n• Arthur\n• Barons\n• Castles",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two ways in which John raised money.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Scutage\n• Thirteenth\n• Reliefs\n• Fines\n• Church lands\n• Jews\n• Forests",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two effects of the Interdict.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• No services\n• Church income taken\n• Clergy leave\n• Excommunication",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline three John's campaigns or actions in the British Isles.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Norham\n• William\n• Ireland\n• De Lacy\n• Braose\n• Wales\n• Hostages\n• Revolt of 1212",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set essays."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why John lost the support of barons in France by 1204.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Arthur\n• Marriage\n• Mercenaries\n• Distrust\n• Philip's offers",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why John quarrelled with Pope Innocent III.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Langton\n• Election\n• Rights\n• Money\n• Pride",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why John's financial demands grew after 1204.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Win back Normandy\n• Inflation\n• Lost income\n• Army\n• Navy",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why John made peace with the papacy in 1213.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• French invasion\n• Barons\n• Plot\n• Ally\n• Prophecy",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The loss of Normandy was the main reason for John's difficulties in the years 1204 to 1214.\" Assess the validity of this view.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: money, barons, war plan\n• Against: his suspicion, Church, Richard's legacy\n• Judgement: Normandy set him a goal that he could reach only by pressing his subjects harder than any king before",
+    "marks_scheme": "Level 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From the chronicle of Ralph of Coggeshall, an English abbot, about 1210 (adapted). \"The king would send no help to the besieged, because he always feared the treason of his own men. In the winter he crossed to England and left all the Normans in great worry and fear.\"\nSource B: From the \"Philippidos\", a poem by the French king's chaplain, about 1220 (adapted). \"The king, whose mind was never tired, dug ditches from the river to the hill, so that no one could enter the castle or leave it. He built his winter before the gate.\"\nSource C: From a letter by a merchant of Rouen, June 1204. \"We asked King John for soldiers and he sent us a letter. We asked King Philip for terms and he sent us terms. We trade on Monday as before.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the loss of Normandy..",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: critical English view\n• Knew returning soldiers\n• Hostile after the Interdict\n• B: praise for Philip\n• Useful on siege\n• C: practical\n• Shows why towns gave up\n• Judge each",
+    "marks_scheme": "Level 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2A.6": {
+  "green": [
+   {
+    "q": "Outline two clauses of Magna Carta.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Reliefs\n• Scutage\n• Clause 39\n• Church\n• Merchants\n• Security clause",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two reasons why the First Barons' War broke out.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Pope's bull\n• Clause 61\n• No trust\n• Castles\n• Louis",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two problems that Henry III's supporters faced in 1216.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Child\n• Louis\n• London\n• Money\n• Scots and Welsh",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline three events from Bouvines to the death of John.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Truce\n• Demands\n• London\n• Runnymede\n• Annulled\n• Rochester\n• North\n• Louis\n• Wash\n• Newark",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set essays."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Battle of Bouvines was a disaster for John.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Normandy\n• Money\n• Allies\n• Prestige\n• Barons",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why some barons stayed loyal to John.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Oaths\n• Marshal\n• Pope\n• Lands\n• Fear",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Magna Carta failed to bring peace.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Clause 61\n• Pope\n• Trust\n• London\n• John's aims",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why William Marshal was able to save the crown for Henry III.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Reputation\n• John dead\n• Charter\n• Church\n• Dover",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The rebellion of 1215 was caused more by John's personality than by his policies.\" Assess the validity of this view.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• Personality: suspicion, cruelty\n• Policies: scutage, justice, war\n• Also Henry II and Richard's legacy\n• Judgement: his policies made the grievances, and his character made people believe that only force would end them",
+    "marks_scheme": "Level 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From Clause 39 of Magna Carta, June 1215 (adapted). \"No free man shall be seized or imprisoned, or stripped of his rights or possessions, or outlawed or exiled, except by the lawful judgement of his equals or by the law of the land.\"\nSource B: From the bull of Pope Innocent III, August 1215 (adapted). \"We utterly reject and condemn this settlement, and under threat of excommunication we order that the king should not dare to observe it. It is shameful and demeaning, and also illegal and unjust.\"\nSource C: From the chronicle of Ralph of Coggeshall, about 1220 (adapted). \"By the intervention of the archbishop and several bishops, a kind of peace was made. But some of the great men left at once and began to strengthen their castles.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the making of Magna Carta..",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: exact text\n• Shows principle\n• \"free man\" excluded many\n• B: John's overlord\n• Heard only one side\n• Shows legal view of force\n• C: near to events\n• Explains that neither side trusted the peace\n• Judge each",
+    "marks_scheme": "Level 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
    }
   ]
  },

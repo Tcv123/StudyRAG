@@ -1,0 +1,58 @@
+# King John, 1199-1214
+## green
+@history-edexcel-gcse/B2.1.green 2,3,19
+@history-edexcel-gcse/B2.2.green 13,14,18,19
+@history-edexcel-gcse/B2.3.green 4-10
+Which French king took Normandy from John? | Philip II | Louis VII | Louis VIII | Philip IV
+Which king of Scotland was forced to accept John's terms at Norham in 1209? | William the Lion | Malcolm IV | David I | Alexander II
+Which country did John visit with an army in 1210? | Ireland | Wales | Brittany | Flanders
+Which Welsh prince did John attack in 1211? | Llywelyn ap Iorwerth | Owain Glyn Dŵr | Rhys ap Gruffudd | Dafydd ap Gruffudd
+Whom did John defeat and capture at Mirebeau in 1202? | Arthur of Brittany | Philip II of France | William de Braose | Robert Fitzwalter
+Which treaty of 1200 settled John's position in France for a time? | Le Goulet | Falaise | Windsor | Chinon
+## amber
+@history-edexcel-gcse/B2.1.amber 3,4,7,8
+@history-edexcel-gcse/B2.2.amber 15-20
+@history-edexcel-gcse/B2.3.amber 2,8-13
+Why was John's government so active after 1204? | He now lived in England and supervised justice and finance himself | He now lived in France and left the government to his young sons | He had given up war and wished to rebuild the towns of England | He had lost his officials and had to learn how to write letters
+How did John treat Wales in 1211? | He led two campaigns and forced Llywelyn to give up land and hostages | He married a Welsh princess and handed the borders over to her father | He ignored it, and Welsh armies captured the towns of Chester and Bristol | He signed an equal treaty and gave Welsh princes seats at the Exchequer
+What did John gain in Ireland in 1210? | He broke the power of over-mighty barons and extended English law | He lost Dublin to the native kings and had to pay for his return | He gave up his lordship and left the barons to rule by themselves | He built a new capital and moved the English Exchequer to Cork
+## red
+@history-edexcel-gcse/B2.1.red 1,6,8
+@history-edexcel-gcse/B2.2.red 2,4,7
+@history-edexcel-gcse/B2.3.red 3,5
+How efficient was John's government? | Records, justice and taxation were impressive, but efficiency made the king feel oppressive | Records, justice and taxation had broken down, and the king had no idea what he was owed | It was run by the barons, and they raised taxes on themselves in order to please the king | It was so mild that nobody paid, and the king had to borrow money from William the Lion
+How should John's dealings with Scotland, Ireland and Wales be judged? | He imposed his power more fully than earlier kings, but the control did not last | He lost every campaign, and all three countries had taken English land by 1212 | He took no interest in them, and he never led an army outside southern England | He united them with England by treaty, and they remained loyal in the civil war
+## w-green
+O4 | reasons why Normandy was lost by 1204. | Philip; Money; Arthur; Barons; Castles
+O4 | ways in which John raised money. | Scutage; Thirteenth; Reliefs; Fines; Church lands; Jews; Forests
+O4 | effects of the Interdict. | No services; Church income taken; Clergy leave; Excommunication
+O6 | John's campaigns or actions in the British Isles. | Norham; William; Ireland; de Lacy; Braose; Wales; Hostages; Revolt of 1212
+## w-amber
+P10 | Explain why John lost the support of barons in France by 1204. | Arthur; Marriage; Mercenaries; Distrust; Philip's offers
+P10 | Explain why John quarrelled with Pope Innocent III. | Langton; Election; Rights; Money; Pride
+P10 | Explain why John's financial demands grew after 1204. | Win back Normandy; Inflation; Lost income; Army; Navy
+P10 | Explain why John made peace with the papacy in 1213. | French invasion; Barons; Plot; Ally; Prophecy
+## w-red
+E25 | The loss of Normandy was the main reason for John's difficulties in the years 1204 to 1214. | For: money, barons, war plan; Against: his suspicion, Church, Richard's legacy; Judgement: Normandy set him a goal that he could reach only by pressing his subjects harder than any king before
+V30 | the loss of Normandy. ~ From the chronicle of Ralph of Coggeshall, an English abbot, about 1210 (adapted). "The king would send no help to the besieged, because he always feared the treason of his own men. In the winter he crossed to England and left all the Normans in great worry and fear." ~ From the "Philippidos", a poem by the French king's chaplain, about 1220 (adapted). "The king, whose mind was never tired, dug ditches from the river to the hill, so that no one could enter the castle or leave it. He built his winter before the gate." ~ From a letter by a merchant of Rouen, June 1204. "We asked King John for soldiers and he sent us a letter. We asked King Philip for terms and he sent us terms. We trade on Monday as before." | A: critical English view; knew returning soldiers; hostile after the Interdict; B: praise for Philip; useful on siege; C: practical; shows why towns gave up; Judge each
+## practice
+O4 | reasons why John's succession was disputed in 1199. | Arthur; Richard; Custom; Philip; Marshal
+O4 | reasons why John's marriage caused trouble. | Lusignans; Promise; No payment; Appeal to Philip
+O4 | features of John's royal justice. | Travelled; Bench closed; Interest in cases; Fees; Favour
+O4 | terms accepted by John in 1213. | Langton; Vassal of the Pope; Tribute; Repay Church
+O6 | people who were important in John's reign up to 1214. | Philip; Arthur; Isabella; Langton; Innocent; Braose; Marshal; Hubert Walter; Peter des Roches
+O6 | causes of baronial discontent by 1214. | Scutage; Reliefs; Debts; Hostages; Foreigners; Justice; Braose; Failure
+O6 | stages in the quarrel between John and the Church. | 1205; Two candidates; Langton 1207; Interdict; Excommunicated 1209; 1213; Lifted 1214
+P10 | Explain why John's rule in Ireland in 1210 was a success. | Army; de Lacys; Law; Native kings; Speed
+P10 | Explain why William de Braose was ruined by John. | Debt; Arthur; Hostages; Power; Example
+P10 | Explain why inflation caused problems for John. | Soldiers' pay; Fixed income; Prices; New taxes
+P10 | Explain why the Interdict did not cause a rebellion at first. | Clergy; Money; Custom; Fear; Some services
+E25 | John was responsible for the loss of Normandy. | For: Arthur, Lusignans, leaving; Against: Philip's resources, Richard's cost; Judgement
+E25 | John was an able king who was let down by his character. | For: government, energy; Against: failures in war; Judgement
+E25 | The quarrel with the papacy did John more good than harm. | For: income, 1213 ally; Against: reputation, excuse for invasion; Judgement
+E25 | John treated his barons no worse than Henry II and Richard had done. | For: same tools; Against: scale, cruelty, presence; Judgement
+E25 | John's policies in the British Isles were his greatest success. | For: 1209 to 1211; Against: 1212 revolt; justice; Judgement
+E25 | Financial problems explain all of John's failures by 1214. | For: war, prices; Against: distrust, Philip, Church; Judgement
+E25 | Philip II was a more skilful ruler than John. | For: law, patience, 1204; Against: luck, John's administration; Judgement
+V30 | the character of King John. ~ From the chronicle of Roger of Wendover, a monk of St Albans, 1220s (adapted). "Geoffrey the archdeacon was put in prison in chains, and by the king's order a cope of lead was laid upon him, so that he died of the weight and of hunger." ~ From the Barnwell chronicle, by an unknown canon, about 1220 (adapted). "He was indeed a great prince but rather an unhappy one, and like Marius he met with both kinds of luck. He was generous to strangers, but robbed his own people." ~ From the royal household accounts, 1212 to 1213 (adapted). "For feeding a hundred poor men because the king hunted on a holy day, with bread, meat and ale, 13 shillings and 4 pence." | A: vivid, late and unreliable; story is doubted; shows his bad name; B: balanced and close in time; most respected; C: official record; shows ordinary piety and habits; narrow; Judge each
+V30 | the Interdict. ~ From a letter by King John to his officers, March 1208 (adapted). "We have given to our clerks the lands and goods of all the clergy who will not hold services from this day, to be kept for our use." ~ From the annals of Margam Abbey in Wales, about 1210 (adapted). "The dead were buried without priests in ditches and at crossroads. The abbey paid the king, and paid again, and sold its flocks to do it." ~ From a letter by Innocent III to the English bishops, 1208 (adapted). "We have applied this bitter medicine in order that he may be healed. He that loves the king will not flatter him while he is sick." | A: exact and quick; shows how he turned it to profit; B: monks who suffered; probably fair about payments; hostile; C: papal case; hides political stakes; Judge each

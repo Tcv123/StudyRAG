@@ -2,6 +2,134 @@ deck: History|AQA|alevel
 # AQA A-level History (7042).
 # Made by scripts/build-course.js from scripts/courses/history-aqa-alevel/.
 
+## 1A.1
+Which pope called for the First Crusade? ~~ Urban II.
+What was the capital of the Byzantine Empire? ~~ Constantinople.
+Which Muslim people had taken much of Asia Minor from the Byzantines? ~~ The Seljuk Turks.
+What are the two main branches of Islam? ~~ Sunni and Shia.
+Who led the People's Crusade? ~~ Peter the Hermit.
+Which Norman from southern Italy joined the crusade? ~~ Bohemond of Taranto.
+What was the Investiture Contest about? ~~ Who had the right to choose bishops.
+Which pope quarrelled with the German emperor Henry IV? ~~ Gregory VII.
+Which city was the first that the main crusade captured, in June 1097? ~~ Nicaea.
+When did the siege of Antioch begin? ~~ October 1097.
+Which leader kept Antioch for himself? ~~ Bohemond.
+When did the crusaders capture Jerusalem? ~~ July 1099.
+Who held Jerusalem when the crusaders arrived? ~~ The Fatimids of Egypt.
+Which battle in August 1099 was against an Egyptian army? ~~ Ascalon.
+Which Byzantine emperor was captured at Manzikert? ~~ Romanos IV.
+Who ruled the Byzantine Empire at the time of the First Crusade? ~~ Alexios Komnenos.
+Which great Seljuk vizier was murdered in 1092? ~~ Nizam al-Mulk.
+Which count of southern France led the largest army on the First Crusade? ~~ Raymond of Toulouse.
+What did Alexios want from the pope in 1095? ~~ Some trained soldiers to help him win back land from the Turks.
+Why was the Seljuk Empire weaker by 1095? ~~ Its sultan had died in 1092, and his family fought over power.
+What had Pope Gregory VII argued about with the German emperor? ~~ Who had the right to choose bishops.
+How might a crusade help Pope Urban's power? ~~ It would show that he, and not a king, led the Christian world.
+What reward did Urban offer to those who went? ~~ Forgiveness, so that they need do no other penance for their sins.
+How did the crusade fit with the idea of pilgrimage? ~~ It was seen as an armed pilgrimage to a holy place.
+Why did many poor people follow Peter the Hermit? ~~ They believed his preaching and hoped for a better life.
+What happened to the People's Crusade in October 1096? ~~ It was destroyed by the Turks near Civetot.
+Why did some crusaders attack Jews in 1096? ~~ They blamed Jews for the death of Jesus and wanted their money.
+What was a papal indulgence? ~~ A promise from the pope that punishment for sin would be taken away.
+What did the leaders promise in their oath to Alexios? ~~ To give back any land that had once been Byzantine.
+Why was Antioch so hard to capture? ~~ It had huge walls, hundreds of towers and steep hills.
+
+## 1A.2
+Who became the first king of Jerusalem in 1100? ~~ Baldwin.
+How many main crusader states were there by 1109? ~~ Four.
+What was the name for the lands that the crusaders ruled? ~~ Outremer.
+Which was the first crusader state to be set up? ~~ Edessa.
+Which crusader state was the last to be set up, in 1109? ~~ Tripoli.
+Which city fell to Zengi in December 1144? ~~ Edessa.
+Who was Zengi? ~~ The Muslim ruler of Mosul and Aleppo.
+Which pope called for the Second Crusade? ~~ Eugenius III.
+Which famous monk preached the Second Crusade? ~~ Bernard of Clairvaux.
+Which French king went on the Second Crusade? ~~ Louis VII.
+Which German king went on the Second Crusade? ~~ Conrad III.
+Which city did the crusaders attack in July 1148? ~~ Damascus.
+How long did the siege of Damascus last? ~~ About four days.
+Which son of Zengi became a powerful leader? ~~ Nur ad-Din.
+Who were the Knights Hospitaller? ~~ An order that cared for the sick and also fought.
+Who were the Knights Templar? ~~ Monks who were also trained knights.
+Which queen of Jerusalem ruled from 1131? ~~ Melisende.
+Which king of Jerusalem reigned from 1118 to 1131? ~~ Baldwin II.
+What was the greatest problem for the new kingdom? ~~ It had very few people to defend it.
+How did many Muslim leaders react at first? ~~ They did little, as they were busy with their own quarrels.
+Why did Italian merchants help the crusader states? ~~ They were given their own streets and paid less tax.
+How were most Muslims in the crusader states treated after the first years? ~~ They could farm and pray, but had to pay an extra tax.
+Why did the crusader states build so many castles? ~~ They had few soldiers to defend a long border.
+Why did ports such as Acre matter so much? ~~ People, supplies and money came through them.
+Why did the fall of Edessa cause such shock? ~~ It was the first crusader state to be lost.
+Why was Bernard of Clairvaux a good choice to preach the crusade? ~~ He was famous, holy and a gifted speaker.
+What was new about the leaders of the Second Crusade? ~~ Kings took part.
+What happened to Conrad's army at Dorylaeum in October 1147? ~~ It was badly beaten by the Turks.
+Why did Louis VII lose so many men in Asia Minor? ~~ Turkish attacks in the mountains, hunger and cold.
+How did the Byzantine emperor Manuel affect the crusade? ~~ He made a truce with the Turks, and crusaders did not trust him.
+
+## 1A.3
+Who united Muslim Syria after the death of Zengi? ~~ Nur ad-Din.
+Which important Muslim port did Baldwin III capture in 1153? ~~ Ascalon.
+Which king of Jerusalem led several invasions of Egypt in the 1160s? ~~ Amalric.
+Which Kurdish general led Nur ad-Din's armies into Egypt? ~~ Shirkuh.
+Who became vizier of Egypt in 1169? ~~ Saladin.
+Which Shia caliphate did Saladin end in 1171? ~~ The Fatimid.
+What dynasty did Saladin found? ~~ The Ayyubids.
+Which disease did Baldwin IV suffer from? ~~ Leprosy.
+Who was the mother of Baldwin V and the sister of Baldwin IV? ~~ Sibylla.
+Who became king of Jerusalem in 1186 as Sibylla's husband? ~~ Guy of Lusignan.
+Which count was regent and led the opponents of Guy? ~~ Raymond III of Tripoli.
+Which lord of Kerak attacked Muslim caravans in time of truce? ~~ Reynald of Châtillon.
+What holy relic did the crusaders lose at Hattin? ~~ The True Cross.
+Who organised the defence of Jerusalem in 1187? ~~ Balian of Ibelin.
+Which port held out against Saladin in 1187 under Conrad of Montferrat? ~~ Tyre.
+Which Byzantine emperor reigned from 1143 to 1180? ~~ Manuel I.
+How did Nur ad-Din encourage jihad? ~~ He built religious schools, supported scholars and had a pulpit made for Jerusalem.
+Why did Nur ad-Din's control of Damascus matter? ~~ It joined Muslim Syria under one ruler on the kingdom of Jerusalem's border.
+Why did both sides want control of Egypt in the 1160s? ~~ It was rich and badly ruled, and whoever held it would surround or save Jerusalem.
+Why did King Amalric's Egyptian policy fail? ~~ He broke his treaty in 1168, and this pushed the Egyptians to call in Shirkuh.
+How did Saladin gain power in Syria after 1174? ~~ Nur ad-Din died with a young heir, and Saladin took Damascus as a loyal protector.
+Why did critics doubt Saladin's commitment to jihad? ~~ He spent much of the years 1174 to 1186 fighting other Muslims.
+Which conquest of 1183 greatly strengthened Saladin? ~~ Aleppo.
+How did Baldwin IV's illness affect the kingdom? ~~ He could have no children, and factions fought over who should rule for him.
+What were the two factions at court in the 1180s? ~~ Guy, Sibylla and the Templar master against Raymond of Tripoli and the Ibelins.
+Why was Outremer short of help from the West after 1149? ~~ The Second Crusade had failed, and western kings were busy with their own quarrels.
+What happened when the Patriarch asked Henry II for help in 1185? ~~ He offered money but would not come in person.
+How did Byzantium help the kingdom of Jerusalem under Manuel? ~~ Royal marriages, money and a joint attack on Egypt in 1169.
+What was the effect of the Battle of Myriokephalon in 1176? ~~ The Byzantines were beaten by the Turks and could give Outremer little support.
+Why did attitudes to Latins in Constantinople matter by 1182? ~~ A massacre of Italians there showed how bitter relations had become.
+
+## 1A.4
+Which city was the main aim of the Third Crusade? ~~ Jerusalem.
+Who captured Jerusalem in 1187? ~~ Saladin.
+Which king of France went on the Third Crusade with Richard? ~~ Philip II.
+Which city did the crusaders capture in July 1191? ~~ Acre.
+Which battle did Richard win in September 1191? ~~ Arsuf.
+Which island did Richard capture on his way to the Holy Land? ~~ Cyprus.
+Who captured Richard in December 1192? ~~ Leopold of Austria.
+How long was the truce that Richard and Saladin agreed in 1192? ~~ About three years.
+Which pope called for the Third Crusade in October 1187? ~~ Gregory VIII.
+Which German emperor drowned in June 1190 on the way to the Holy Land? ~~ Frederick Barbarossa.
+What was the "Saladin tithe" of 1188? ~~ A tax of a tenth in England and France to pay for the crusade.
+Which pope called for the Fourth Crusade in 1198? ~~ Innocent III.
+Which city agreed to carry the Fourth Crusade by sea? ~~ Venice.
+Who was the elderly doge of Venice who led its fleet? ~~ Enrico Dandolo.
+Which Christian city did the crusaders capture in November 1202? ~~ Zara.
+Which Byzantine prince promised money in return for help to win the throne? ~~ Alexios Angelos.
+Who was elected as the first Latin emperor of Constantinople? ~~ Baldwin of Flanders.
+Which French writer and crusader left an account of the Fourth Crusade? ~~ Geoffrey of Villehardouin.
+Why did the fall of Jerusalem lead to the Third Crusade? ~~ It was a holy city for Christians, and the Pope called for its return.
+Why did Richard and Philip II quarrel? ~~ They were rivals for land in France and for glory.
+Why was the capture of Acre important? ~~ It gave the crusaders a port for men and supplies.
+What did Richard do with about 2,700 prisoners at Acre? ~~ He had them killed when a deal was delayed.
+Why did Philip II leave the crusade in 1191? ~~ He was ill and wanted to gain land in France.
+How did Richard win at Arsuf? ~~ He kept his army in order and then used a cavalry charge.
+Why did Richard turn back from Jerusalem? ~~ He did not think that he could hold it if he took it.
+Why did Leopold of Austria dislike Richard? ~~ Richard had insulted him by taking down his flag at Acre.
+What did Henry II do when he heard of the fall of Jerusalem? ~~ He took the cross and raised a tax, but died in 1189 before he could leave.
+What happened to the German army after Barbarossa's death? ~~ Most went home, and only a small part reached Acre.
+Why was there a dispute over the crown of Jerusalem during the Third Crusade? ~~ Richard supported Guy of Lusignan, and Philip supported Conrad of Montferrat.
+What did the Treaty of Jaffa leave in Christian hands? ~~ The coast from Tyre to Jaffa.
+
 ## 1C.1
 Which king did Henry VII defeat to become king? ~~ Richard III.
 Whom did Henry VII marry in January 1486? ~~ Elizabeth of York.
@@ -1025,6 +1153,198 @@ Why was the Berlin Wall built? ~~ To stop skilled people from leaving for the We
 How many people left East Germany between 1949 and 1961? ~~ Nearly 3 million.
 How did the Wall help the East German state? ~~ It stopped the loss of workers, so the economy became more stable.
 Why did students protest in West Germany in the late 1960s? ~~ They opposed the Vietnam War, emergency laws and silence about the Nazi past.
+
+## 2A.1
+What was scutage? ~~ Money paid instead of military service.
+What was homage? ~~ A ceremony in which a man promised to be loyal to his lord.
+What was relief? ~~ A payment made by an heir to receive land.
+What was wardship? ~~ The king's control of the land of an heir who was a child.
+What did the Exchequer deal with? ~~ The king's money.
+What did a justiciar do? ~~ Ran England when the king was away.
+What did a sheriff do? ~~ Ran a county for the king.
+Who was king of England before Henry II? ~~ Stephen.
+Who was Henry II's mother, who had fought Stephen for the throne? ~~ The Empress Matilda.
+What name is given to the civil war of Stephen's reign? ~~ The Anarchy.
+Which treaty of 1153 made Henry heir to the throne? ~~ The Treaty of Winchester.
+Whom did Henry marry in 1152? ~~ Eleanor of Aquitaine.
+What were adulterine castles? ~~ Castles built without royal permission.
+Which two men served as justiciars early in Henry II's reign? ~~ Robert of Leicester and Richard de Lucy.
+What post did Thomas Becket hold from 1155? ~~ Chancellor.
+Which king of Scotland gave back the northern counties in 1157? ~~ Malcolm IV.
+Which king of France was Henry's rival from 1154 to 1180? ~~ Louis VII.
+Which city did Henry fail to capture in 1159? ~~ Toulouse.
+What document of 1166 listed the knights that barons owed? ~~ The Cartae Baronum.
+Why was the feudal system useful to the king? ~~ It gave him soldiers and money in return for land.
+How could a king use feudal incidents to control barons? ~~ He could ask enemies for more and give friends better terms.
+What was expected of a good medieval king? ~~ To give justice, protect the Church and lead in war.
+Why was the Church powerful in England? ~~ It owned much land, and people believed that it could save their souls.
+What was the condition of England in 1154? ~~ Royal income and justice had declined, and many barons held castles and Crown land.
+What advantages did Henry have when he became king? ~~ No serious rival, great lands and a country tired of war.
+How did Henry deal with adulterine castles? ~~ He ordered them to be destroyed and took key castles into his own hands.
+How did Henry treat barons who resisted, such as William of Aumale? ~~ He marched against them early and made them hand over castles and royal land.
+What was Henry's approach to those who had fought for Stephen? ~~ He judged them mainly by loyalty to him now and not by the side they had taken.
+How did Henry begin to restore royal finances? ~~ He took back royal lands, revived the Exchequer and issued a new coinage in 1158.
+What did the Assize of Clarendon of 1166 set up? ~~ Juries that had to name suspected criminals to royal judges.
+
+## 2A.2
+Which document of January 1164 set out the king's rights over the Church? ~~ The Constitutions of Clarendon.
+Who was Pope during the Becket dispute? ~~ Alexander III.
+Which bishop of London opposed Becket? ~~ Gilbert Foliot.
+Who crowned Henry the Young King in June 1170? ~~ The Archbishop of York.
+How many knights killed Becket? ~~ Four.
+Which agreement of 1172 settled the king's quarrel with the Pope? ~~ The Compromise of Avranches.
+Which exiled Irish king asked Henry II for help in 1166? ~~ Dermot MacMurrough of Leinster.
+What was the nickname of Richard de Clare, who went to Ireland in 1170? ~~ Strongbow.
+Which three sons rebelled against Henry II in 1173? ~~ Young Henry, Richard and Geoffrey.
+Which queen supported the rebellion of her sons? ~~ Eleanor of Aquitaine.
+Which king of Scotland invaded England in 1173 and 1174? ~~ William the Lion.
+Where was the king of Scotland captured in July 1174? ~~ Alnwick.
+Which earl led the rebels in East Anglia? ~~ Hugh Bigod.
+Which treaty of December 1174 made Scotland subject to the English king? ~~ Falaise.
+Why did Henry want Becket as archbishop? ~~ He expected his friend to support royal control over the Church.
+How did Becket change after 1162? ~~ He gave up the chancellorship and defended every right of the Church.
+What was the dispute over "criminous clerks" about? ~~ Whether clergy guilty of crimes should be punished by royal courts.
+What else did the Constitutions of Clarendon try to control? ~~ Appeals to the Pope and journeys abroad by the clergy.
+Why did Becket's behaviour at Clarendon weaken him? ~~ He agreed to the customs and then changed his mind, which upset king and bishops.
+Why did Henry charge Becket at Northampton? ~~ He wanted to break him with claims for money from his time as chancellor.
+Why did the Pope act carefully in the dispute? ~~ He was in exile and needed Henry's support against the Emperor and a rival pope.
+Why did the coronation of 1170 anger Becket? ~~ Crowning kings was the right of Canterbury, and it had been given to York.
+What did Becket do that enraged Henry in late 1170? ~~ He excommunicated bishops who had taken part in the coronation.
+What did Henry have to accept at Avranches in 1172? ~~ Appeals to Rome were allowed, and he swore that he had not wanted the murder.
+What did Henry keep after the Becket dispute? ~~ A strong influence over the choice of bishops.
+Why did Henry go to Ireland in 1171? ~~ He feared that Strongbow would set up an independent power there.
+How did Irish rulers respond to Henry in 1171 to 1172? ~~ Many kings submitted to him, and the Church accepted him as overlord.
+Why was Young Henry discontented by 1173? ~~ He had been crowned but had no land, money or power of his own.
+What set off the rebellion in 1173? ~~ Henry planned to give castles to John as part of a marriage agreement.
+Why did Louis VII support the rebels? ~~ He wanted to weaken a vassal who was more powerful than he was.
+
+## 2A.3
+Which law of 1176 strengthened royal justice after the rebellion? ~~ The Assize of Northampton.
+Which treaty of 1175 dealt with Ireland? ~~ Windsor.
+Who was high king of Ireland in 1175? ~~ Rory O'Connor.
+Which son of Henry II was made Lord of Ireland? ~~ John.
+Who became king of France in 1180? ~~ Philip II.
+Which son of Henry II died in Paris in 1186? ~~ Geoffrey.
+Which son became heir to the throne after 1183? ~~ Richard.
+Who became justiciar in 1180? ~~ Ranulf Glanvill.
+What does the book called "Glanvill" describe? ~~ The laws and customs of England.
+What is an itinerant or travelling judge? ~~ A royal judge who heard cases in the counties.
+What was the Inquest of Sheriffs of 1170? ~~ An inquiry that led to the removal of many sheriffs.
+Who became Archbishop of Canterbury in 1174? ~~ Richard of Dover.
+What did the Assize of Arms of 1181 require? ~~ Free men had to own weapons that suited their wealth.
+What did the "possessory assizes" protect? ~~ The right to hold land.
+Where was Henry II buried? ~~ Fontevraud.
+Who was said to be Henry II's favourite son? ~~ John.
+How did Henry reduce baronial power after 1174? ~~ He took over or destroyed many castles and filled offices with loyal men.
+Why did Henry treat most rebels mildly? ~~ He wanted stability, and harsh revenge might have caused another war.
+How did the Assize of Northampton go further than the Assize of Clarendon? ~~ It gave harsher punishments and included attacks on the king's authority.
+Why was the assize of mort d'ancestor popular? ~~ It protected heirs from lords who refused to give them their inheritance.
+How did the use of juries change land disputes? ~~ Local men gave facts under oath, and trial by battle was less necessary.
+How did Henry's finances improve after 1174? ~~ Income from justice, forests, scutage and careful accounts all grew.
+How did Henry handle vacant bishoprics? ~~ He took the income while they were empty and influenced who was chosen.
+Why did relations with the papacy improve after 1172? ~~ Both sides wanted peace, and Henry allowed appeals while keeping practical control.
+How were English towns changing by 1189? ~~ They were growing, gaining charters and trading more in wool and cloth.
+What did town charters give? ~~ Rights such as holding markets, running courts or paying a fixed sum to the king.
+What did the Treaty of Windsor agree? ~~ Rory kept authority outside the English areas and paid tribute to Henry.
+Why did the Treaty of Windsor not last? ~~ Rory could not control other kings, and barons went on taking land.
+Why did John's expedition to Ireland in 1185 fail? ~~ He insulted Irish leaders, wasted money and lost men to other lords.
+Why did Young Henry rebel again in 1183? ~~ He wanted real power and was jealous of Richard's position in Aquitaine.
+
+## 2A.4
+Who was the justiciar who ran England well for Richard from 1193? ~~ Hubert Walter.
+What was a crusade? ~~ A holy war called by the Pope.
+Which city was the main aim of the Third Crusade? ~~ Jerusalem.
+Who captured Jerusalem in 1187? ~~ Saladin.
+Which king of France went on the Third Crusade with Richard? ~~ Philip II.
+Which city did the crusaders capture in July 1191? ~~ Acre.
+Which battle did Richard win in September 1191? ~~ Arsuf.
+Which island did Richard capture on his way to the Holy Land? ~~ Cyprus.
+Who captured Richard in December 1192? ~~ Leopold of Austria.
+How much was the ransom for Richard, as finally agreed? ~~ 150,000 marks.
+What was Château Gaillard? ~~ A castle built by Richard in Normandy.
+How long was the truce that Richard and Saladin agreed in 1192? ~~ About three years.
+Where was Richard killed in 1199? ~~ At Châlus in France.
+Which chancellor ruled England at first while Richard was on crusade? ~~ William Longchamp.
+Why was England well run while Richard was away? ~~ He had able officials, such as Hubert Walter.
+Why did Richard sell offices and charters in 1189? ~~ To raise money for the Third Crusade.
+Why did kings protect Jewish people? ~~ They could tax them heavily and borrow from them.
+Why did crusading lead to attacks on Jewish people in England? ~~ It stirred up hatred of people who were not Christian.
+Why did the rioters in York burn records? ~~ The records showed how much money people owed.
+Why did Richard set up offices to record Jewish loans? ~~ To make sure that he did not lose tax if records were destroyed.
+Why did towns want charters? ~~ They could run their own courts and markets.
+How did Richard pay for the crusade? ~~ He used a special tax and sold land, offices and charters.
+Why did Richard and Philip II quarrel? ~~ They were rivals for land in France and for glory.
+Why did Philip II leave the crusade in 1191? ~~ He was ill and wanted to gain land in France.
+Why did Richard turn back from Jerusalem? ~~ He did not think that he could hold it if he took it.
+Why did Leopold of Austria dislike Richard? ~~ Richard had insulted him by taking down his flag at Acre.
+How was the ransom raised? ~~ By heavy taxes, and by taking gold, silver and wool from the Church.
+What did John do while Richard was a prisoner? ~~ He plotted with Philip II to take the throne.
+What did Richard do in France from 1194 to 1199? ~~ He won back most of the land that Philip had taken.
+Why did Richard build Château Gaillard? ~~ To defend Normandy and the route to Rouen.
+
+## 2A.5
+Who was the rival who also claimed the throne in 1199? ~~ Arthur of Brittany.
+When did Château Gaillard fall to the French? ~~ March 1204.
+Which land did John lose to Philip II in 1204? ~~ Normandy.
+Whom did John marry in 1200? ~~ Isabella of Angoulême.
+Who became Archbishop of Canterbury against John's wishes? ~~ Stephen Langton.
+Which Pope quarrelled with John? ~~ Innocent III.
+What was the Interdict? ~~ A ban on most church services in England.
+What does "excommunicated" mean? ~~ Cut off from the Church.
+Who were two of the leaders of the plot against John in 1212? ~~ Eustace de Vesci and Robert FitzWalter.
+Which French king took Normandy from John? ~~ Philip II.
+Which king of Scotland was forced to accept John's terms at Norham in 1209? ~~ William the Lion.
+Which country did John visit with an army in 1210? ~~ Ireland.
+Which Welsh prince did John attack in 1211? ~~ Llywelyn ap Iorwerth.
+Whom did John defeat and capture at Mirebeau in 1202? ~~ Arthur of Brittany.
+Which treaty of 1200 settled John's position in France for a time? ~~ Le Goulet.
+Why did John have a problem with the succession in 1199? ~~ It was not clear if a brother or a nephew had the better claim.
+How did Arthur's disappearance harm John? ~~ People believed that he had murdered his nephew.
+Why did John's use of scutage make barons angry? ~~ He asked for it often, even when there was no war to fight.
+What was new about the tax of 1207? ~~ It took a share of the value of people's income and goods.
+How did John's marriage lead to war with Philip? ~~ The Lusignan family complained, and Philip took their side.
+Why did John's treatment of prisoners in 1202 harm him? ~~ He starved some of them, so lords in France turned against him.
+Why did Château Gaillard fall? ~~ The French starved the defenders and broke in after about six months.
+How did John respond to the siege of Château Gaillard? ~~ A rescue attempt failed, and he went back to England.
+What was one advantage that Philip II had over John by 1203? ~~ He had more money and the support of local lords.
+What was one result of the loss of Normandy for barons? ~~ Many had to choose between land in England and land in France.
+How did John's quarrel with the Pope make him weaker? ~~ Church services were stopped and he was cut off from the Church.
+Why did John refuse to accept Stephen Langton? ~~ He wanted to choose the archbishop himself.
+How did John gain money during the Interdict? ~~ He took the income and land of the Church.
+Why did John make peace with the Pope in 1213? ~~ He feared a French invasion that had the Pope's support.
+What did John agree to do in 1213? ~~ Accept Langton and hold England as a vassal of the Pope.
+
+## 2A.6
+Where did King John meet the barons to agree Magna Carta? ~~ Runnymede.
+What does Magna Carta mean? ~~ Great Charter.
+Which city did the rebel barons enter in May 1215? ~~ London.
+What was the civil war that followed Magna Carta called? ~~ The First Barons' War.
+Which castle did John capture from the rebels in late 1215? ~~ Rochester.
+Which French prince did the rebels invite to be king? ~~ Louis.
+When did John die? ~~ October 1216.
+Who became king after John? ~~ Henry III.
+How old was Henry III when he became king? ~~ Nine.
+Who was made Protector for the young king? ~~ William Marshal.
+Which was the great castle on the south coast that held out for John against Louis? ~~ Dover.
+Who was the leader of the rebel barons called "Marshal of the Army of God"? ~~ Robert Fitzwalter.
+Which German emperor fought on John's side at Bouvines? ~~ Otto IV.
+Which archbishop helped to bring the two sides together in 1215? ~~ Stephen Langton.
+Who claimed the English throne through his wife, Blanche of Castile? ~~ Prince Louis of France.
+Where was Henry III first crowned in October 1216? ~~ Gloucester.
+Why did the barons rebel against King John? ~~ He raised heavy taxes and lost wars in France.
+Why did the defeat at Bouvines in 1214 matter? ~~ It ended John's hope of winning back Normandy after heavy taxes.
+What did Clause 39 of Magna Carta promise? ~~ No free man would be imprisoned without a lawful judgement.
+What was Magna Carta's Clause 61? ~~ A council of 25 barons could force the king to keep his promises.
+What happened soon after Magna Carta was agreed? ~~ John got the Pope to cancel it and civil war began.
+Who gained least from Magna Carta in 1215? ~~ Villeins.
+Why did northern barons refuse to pay the scutage of 1214? ~~ They said that they did not owe service in Poitou.
+Why was the capture of London in May 1215 so important? ~~ It gave the rebels the richest city and made John agree to talks.
+Why did the barons turn to Prince Louis? ~~ They wanted a new king with an army to help them to beat John.
+Why did many barons go back to supporting the crown after John's death? ~~ They had no quarrel with a nine-year-old boy, and Magna Carta was reissued.
+Why was William Marshal a good choice as Protector? ~~ He was loyal, respected and an experienced soldier.
+What happened to John's treasure in October 1216? ~~ Part of it was lost when his baggage crossed the Wash.
+What was John's plan for the campaign of 1214? ~~ He would attack from the west while his allies attacked France from the north.
+Why did John's own army fail in the west in 1214? ~~ Barons of Poitou would not fight against the French king's son, and John had to retreat.
 
 ## 2B.1
 Who was King of England in 1450? ~~ Henry VI.

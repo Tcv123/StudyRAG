@@ -56,6 +56,7 @@ module.exports = {
   subject: 'History', board: 'AQA', level: 'alevel', levelName: 'A-level', code: '7042',
   colours: ['#b45309', '#92400e', '#78350f', '#fef3c7', '#fffbeb'],
   topics: {
+    ...list('1A', 'The Crusades', ['The First Crusade, c1071–99', 'The Crusader States and the Second Crusade, c1099–1149', 'The Muslim Counter-Crusade, 1149–87', 'The Third and Fourth Crusades, 1187–1204']),
     ...list('1C', 'Tudors', ['Henry VII, 1485–1509', 'Henry VIII, 1509–47', 'Mid-Tudor Crisis, 1547–63', 'Triumph of Elizabeth, 1563–1603']),
     ...list('1D', 'Stuart Britain', ['Monarchs and Parliaments, 1603–29', 'Revolution, 1629–49', 'Republic to Restored Monarchy, 1649–78', 'Constitutional Monarchy, 1678–1702']),
     ...list('1F', 'Industrial Britain', ['Pressure for Change, 1783–1812', 'Government and a Changing Society, 1812–32', 'Political Change and Social Reform, 1832–46', 'Economy, Society and Politics, 1846–85']),
@@ -64,6 +65,7 @@ module.exports = {
     ...list('1J', 'British Empire', ['The Development of Imperialism, 1857–90', 'Imperial Consolidation, 1890–1914', 'Imperialism Challenged, 1914–47', 'The Winds of Change, 1947–67']),
     ...list('1K', 'USA', ['The Gilded Age, 1865–90', 'Populism, Progressivism and Imperialism, 1890–1920', 'Crisis of Identity, 1920–45', 'The Superpower, 1945–75']),
     ...list('1L', 'Quest for Stability: Germany', ['The Kaiserreich, 1871–1914', 'Empire to Democracy, 1914–29', 'The Nazi Experiment, 1929–49', 'Division to Unity, 1949–91']),
+    ...list('2A', 'The Angevin Kings', ['The Restoration of Royal Authority, 1154–66', 'The Crisis of Royal Authority, 1166–74', 'The Struggle for Royal Authority, 1174–89', 'Richard I, 1189–99', 'King John, 1199–1214', 'The End of John’s Reign, 1214–16']),
     ...list('2B', 'Wars of the Roses', ['Origins of the Conflict, 1450–59', 'War of the Barons, 1459–61', 'Triumph of the Yorkists, 1461–71', 'Edward IV, 1471–83', 'Downfall of the Yorkist Monarchy, 1483–86', 'End of the Yorkist Dynasty, 1486–99']),
     ...list('2C', 'Reformation in Europe', ['The Condition of the Church, c1500–17', 'The Challenge of Luther, 1517–21', 'The Protestant Challenge, 1521–31', 'The Expansion of the Reformation, 1531–41', 'The Second Wave of Protestant Reform, 1541–64', 'The Catholic Reformation, 1531–64']),
     ...list('2D', 'Religious Conflict', ['The Church in c1529', 'The Break from Rome, c1529–36', 'Change and Reaction, 1536–47', 'A More Protestant Nation, 1547–53', 'Papal Authority Restored, 1553–58', 'The Church of England, 1558–c1570']),
