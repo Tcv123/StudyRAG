@@ -4604,7 +4604,7 @@
       emoji: '📜',
       page: 'diagnostics/history-ocr-alevel-diagnostic.html',
       examinedTotal: 18,
-      /* One unit from each of three groups, so 18 of these 310 topics are examined.
+      /* One unit from each of three groups, so 18 of these 317 topics are examined.
          Y106 and Y107 share the EQ enquiry, so a Unit 1 choice names what it hides.
          OCR has more units than these; they are added when their content is built. */
       optionGroups: [
@@ -4664,6 +4664,7 @@
           label: 'Unit 3: thematic study',
           prompt: 'Which thematic unit are you taking?',
           choices: [
+            { value: 'Y303', label: 'Y303 English Government and the Church', prefix: 'Y303.' },
             { value: 'Y304', label: 'Y304 The Church and Medieval Heresy', prefix: 'Y304.' },
             { value: 'Y305', label: 'Y305 The Renaissance', prefix: 'Y305.' },
             { value: 'Y306', label: 'Y306 Rebellion and Disorder under the Tudors 1485–1603', prefix: 'Y306.' },
@@ -4870,6 +4871,13 @@
         { id: 'Y224.2', name: 'Apartheid and Reconciliation: Apartheid and Growing Resistance, 1955–78', sub: 'Verwoerd, Sharpeville, Rivonia, Soweto' },
         { id: 'Y224.3', name: 'Apartheid and Reconciliation: The Collapse of Apartheid, 1978–89', sub: 'Botha, the UDF, sanctions, de Klerk' },
         { id: 'Y224.4', name: 'Apartheid and Reconciliation: A New South Africa, 1989–99', sub: 'The 1994 election, Mandela, truth and rights' },
+        { id: 'Y303.1', name: 'English Government and the Church 1066–1216: Main features of central government, 1066–1216', sub: 'Household, Exchequer, chancery, justiciar and rebellion' },
+        { id: 'Y303.2', name: 'English Government and the Church 1066–1216: Local government and the Common Law, 1066–1216', sub: 'Sheriffs, shires, assizes, juries and judges' },
+        { id: 'Y303.3', name: 'English Government and the Church 1066–1216: The government of the Church, 1066–1216', sub: 'Primacy, Church courts, dioceses and monasteries' },
+        { id: 'Y303.4', name: 'English Government and the Church 1066–1216: The archbishops of Canterbury, 1066–1216', sub: 'Lanfranc, Anselm, Theobald, Becket and Langton' },
+        { id: 'Y303.5', name: 'English Government and the Church 1066–1216: The reign of Henry I', sub: 'Roger of Salisbury, new men, Normandy and Anselm' },
+        { id: 'Y303.6', name: 'English Government and the Church 1066–1216: The Civil War 1139–1154', sub: 'Stephen, Matilda, the barons, Theobald and 1153' },
+        { id: 'Y303.7', name: 'English Government and the Church 1066–1216: The reign of Richard I in England', sub: 'Longchamp, the ransom, John and Hubert Walter' },
         { id: 'Y304.1', name: 'The Church and Medieval Heresy c.1100–1437: The causes and nature of heretical movements, c.1100–1437', sub: 'Cathars, Waldensians, Lollards and why heresy grew' },
         { id: 'Y304.2', name: 'The Church and Medieval Heresy c.1100–1437: Support for heretical movements, c.1100–1437', sub: 'Class, gender, leaders, and why movements failed' },
         { id: 'Y304.3', name: 'The Church and Medieval Heresy c.1100–1437: The impact of heresy on the Church, c.1100–1437', sub: 'Crusades, the council of 1215 and the threat from heresy' },
