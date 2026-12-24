@@ -4604,7 +4604,7 @@
       emoji: '📜',
       page: 'diagnostics/history-ocr-alevel-diagnostic.html',
       examinedTotal: 18,
-      /* One unit from each of three groups, so 18 of these 209 topics are examined.
+      /* One unit from each of three groups, so 18 of these 216 topics are examined.
          Y106 and Y107 share the EQ enquiry, so a Unit 1 choice names what it hides.
          OCR has more units than these; they are added when their content is built. */
       optionGroups: [
@@ -4659,6 +4659,7 @@
             { value: 'Y307', label: 'Y307 Tudor Foreign Policy 1485–1603', prefix: 'Y307.' },
             { value: 'Y313', label: 'Y313 The Ascendancy of France 1610–1715', prefix: 'Y313.' },
             { value: 'Y314', label: 'Y314 The Challenge of German Nationalism 1789–1919', prefix: 'Y314.' },
+            { value: 'Y315', label: 'Y315 The Changing Nature of Warfare 1792–1945', prefix: 'Y315.' },
             { value: 'Y316', label: 'Y316 Britain and Ireland 1791–1921', prefix: 'Y316.' },
             { value: 'Y317', label: 'Y317 China and its Rulers 1839–1989', prefix: 'Y317.' },
             { value: 'Y318', label: 'Y318 Russia and its Rulers 1855–1964', prefix: 'Y318.' },
@@ -4836,6 +4837,13 @@
         { id: 'Y314.5', name: 'German Nationalism: The 1848–49 Revolutions in Germany', sub: 'The March days, Frankfurt, why it failed' },
         { id: 'Y314.6', name: 'German Nationalism: Nationalism and Unification, 1867–71', sub: 'The North, the Ems telegram, war, Empire' },
         { id: 'Y314.7', name: 'German Nationalism: Wilhelmine Germany and the Growth of Nationalism, 1884–1914', sub: 'The Kaiser, the navy, the army, 1914' },
+        { id: 'Y315.1', name: 'The Changing Nature of Warfare: The Conduct of War, 1792–1945', sub: 'Generals, soldiers, strategy, tactics, total war' },
+        { id: 'Y315.2', name: 'The Changing Nature of Warfare: Technological Change, 1792–1945', sub: 'Rifles, artillery, railways, tanks, radio' },
+        { id: 'Y315.3', name: 'The Changing Nature of Warfare: Planning, Preparation and Command, 1792–1945', sub: 'Staffs, plans, alliances, command' },
+        { id: 'Y315.4', name: 'The Changing Nature of Warfare: War and the Home Front, 1792–1945', sub: 'Conscription, money, industry, the press' },
+        { id: 'Y315.5', name: 'The Changing Nature of Warfare: The French Revolutionary Wars, 1792–1802', sub: 'The levée, tactics, Bonaparte in Italy' },
+        { id: 'Y315.6', name: 'The Changing Nature of Warfare: The American Civil War, 1861–65', sub: 'Lee, Grant, railways, rifles, supply' },
+        { id: 'Y315.7', name: 'The Changing Nature of Warfare: The Western Front, 1914–18', sub: 'Stalemate, the Somme, Haig, 1918' },
         { id: 'Y316.1', name: 'Britain and Ireland: Opposition to the Union, 1791–1921', sub: 'Tone, O’Connell, Parnell, Sinn Féin' },
         { id: 'Y316.2', name: 'Britain and Ireland: Support for the Union, 1791–1921', sub: 'The Ascendancy, Ulster, British parties' },
         { id: 'Y316.3', name: 'Britain and Ireland: The Union and Reform, 1791–1921', sub: '1800, 1829, land, Home Rule, partition' },
