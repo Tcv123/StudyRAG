@@ -52,7 +52,7 @@
    *  A group that starts with a dash (−CO−O−) is a bond in a chain, not an ion. */
   function charges(text) {
     const sup = (n, sign) => `<sup>${n}${sign === '-' ? '−' : sign}</sup>`;
-    return text.replace(/(?<=\])(\d?)([+\-−])(?![\w(])/g, (m, n, sign) => sup(n, sign))
+    return text.replace(/(?<=(?<!-\[[^\]]*)\])(\d?)([+\-−])(?![\w(])/g, (m, n, sign) => sup(n, sign))
       .replace(/(?<![\w^)=−–-])(\d*)((?:[A-Z][a-z]?\d*|\((?:[A-Z][a-z]?\d*)+\)\d*)+)([+\-−])(?![\w(])/g, (all, lead, f, sign) => {
         if (!f.match(/[A-Z][a-z]?/g).every(s => ELEMENTS.has(s))) return all;
         // Fe3+ and SO42-: the last digit is the size of the charge.

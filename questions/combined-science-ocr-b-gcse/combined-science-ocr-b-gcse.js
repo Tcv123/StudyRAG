@@ -7151,14 +7151,15 @@ const COMBINED_SCIENCE_OCR_B_GCSE_QUESTIONS = {
     "answer": 0
    },
    {
-    "q": "Explain: why do cars still need gears even though their engines are powerful?",
+    "q": "An electric motor takes in 500 W. It lifts a 40 kg load through 6.0 m in 12 s. What is the efficiency of the motor? (g = 10 N/kg)",
     "options": [
-     "Gears increase fuel",
-     "Gears let the engine work in its efficient speed range while still giving the wheels the torque/speed needed",
-     "Gears add CO₂",
-     "Gears waste energy intentionally"
+     "60%",
+     "40%",
+     "48%",
+     "20%"
     ],
-    "answer": 1
+    "answer": 1,
+    "explanation": "Useful energy = mgh = 40 × 10 × 6.0 = 2400 J. Useful power = 2400 ÷ 12 = 200 W. Efficiency = 200 ÷ 500 = 40%."
    },
    {
     "q": "A turbine-driven generator produces 100 kW at 400 V. If its output is stepped up by a transformer to 40 kV for transmission, the current in the cables is…",

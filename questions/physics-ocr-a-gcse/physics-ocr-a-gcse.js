@@ -473,7 +473,7 @@ const PHYSICS_OCR_A_GCSE_QUESTIONS = {
       {"q":"Why is electricity stepped up for transmission?","options":["Lower voltage at home","Bigger wires possible","Faster speed","Reduces current → less I²R loss"],"answer":3},
       {"q":"Sun formed from...","options":["Black hole explosion","Nebula collapsing under gravity","Lightning","Earth spinning"],"answer":1},
       {"q":"A planet closer to the Sun has... orbital speed than one farther away.","options":["Zero","Lower (slower)","Higher","Same"],"answer":2},
-      {"q":"What fuels hydrogen fusion in a main-sequence star?","options":["Radioactive decay","Chemical burning","Nuclear fission of H","Fusion of H into He"],"answer":3},
+      {"q":"Why does a main-sequence star stay about the same size for billions of years?","options":["Its surface becomes solid as the star slowly cools","Its gravity is cancelled by the pull of nearby stars","Its nuclear reactions stop once the star has formed","Outward pressure from fusion balances the inward pull of gravity"],"answer":3},
       {"q":"Main evidence for the Big Bang includes...","options":["Red-shift and CMB","Gravity only","Earth's rotation","Chemical reactions"],"answer":0},
       {"q":"The further away a galaxy, the...","options":["less red-shift","more red-shift","no red-shift","blue-shift"],"answer":1},
       {"q":"Which wavelength is mostly blocked by the atmosphere?","options":["Visible","UV and most IR","Radio","Microwaves and radio waves"],"answer":1},

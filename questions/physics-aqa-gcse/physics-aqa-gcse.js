@@ -186,7 +186,7 @@ const PHYSICS_AQA_GCSE_QUESTIONS = {
       { q: 'Evaluate: "During melting, energy is transferred to kinetic energy of particles, increasing temperature."', options: ['Fully correct','Incorrect — during melting, energy increases potential energy (breaks bonds); temperature does not change','Correct but only for metals','Correct for water only'], answer: 1 },
       { q: 'A 0.4 kg metal cylinder (c = 450 J/kg°C) absorbs 5400 J. Final temperature if initial was 20°C:', options: ['60°C','30°C','50°C','40°C'], answer: 2, explanation: 'Δθ = E/(mc) = 5400/(0.4 × 450) = 30°C. Final = 20 + 30 = 50°C.' },
       { q: 'Ice (mass 0.25 kg, L_f = 334 000) at 0°C turns fully into water at 0°C. Energy needed:', options: ['334 000 J','1 336 000 J','8350 J','83 500 J'], answer: 3, explanation: 'E = mL = 0.25 × 334 000 = 83 500 J.' },
-      { q: 'A gas is compressed from 1.0 m³ to 0.5 m³ at constant temperature. Its pressure:', options: ['Doubles','Stays the same','Triples','Halves'], answer: 0 },
+      { q: 'A gas at 1.2 × 10⁵ Pa is compressed from 0.030 m³ to 0.012 m³ at constant temperature. By how much does its pressure increase?', options: ['3.0 × 10⁵ Pa','1.8 × 10⁵ Pa','4.8 × 10⁴ Pa','7.2 × 10⁴ Pa'], answer: 1, explanation: 'pV is constant, so p = 1.2 × 10⁵ × 0.030 ÷ 0.012 = 3.0 × 10⁵ Pa. The increase is 3.0 × 10⁵ − 1.2 × 10⁵ = 1.8 × 10⁵ Pa.' },
       { q: 'Compare specific heat capacity of water (4200) vs iron (450). Which heats up faster per kg for same energy input?', options: ['Water','Iron','Both equal','Depends on temperature'], answer: 1, explanation: 'Lower specific heat capacity means less energy required per kg per °C — iron heats up faster.' },
     ],
   },
