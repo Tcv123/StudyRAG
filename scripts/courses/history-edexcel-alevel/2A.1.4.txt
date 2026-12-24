@@ -1,0 +1,51 @@
+# 2A.1.4: Normandy, 1066 to 1106
+## green
+@history-ocr-alevel/Y102.2.green 1,14,15,17
+@history-ocr-alevel/Y102.3.green 20
+@history-ocr-alevel/Y102.5.green 1-3,5,7,8,15,16
+@history-ocr-alevel/Y102.7.green 12-17
+At which town in Brittany was William I defeated in 1076? | Dol | Rouen | Alençon | Gerberoy
+## amber
+@history-ocr-alevel/Y102.1.amber 1,2
+@history-ocr-alevel/Y102.2.amber 4,7,11,12
+@history-ocr-alevel/Y102.3.amber 20
+@history-ocr-alevel/Y102.5.amber 1-3,6,7,18
+@history-ocr-alevel/Y102.7.amber 4,12-16
+Why was William's defeat at Dol in 1076 important? | It showed that France and its allies could stop him | It led to the immediate loss of all his land in England | It ended with his capture by the Duke of Brittany | It made his son Robert the ruler of Normandy at once
+## red
+@history-ocr-alevel/Y102.1.red 3
+@history-ocr-alevel/Y102.2.red 7,9
+@history-ocr-alevel/Y102.5.red 2,8
+@history-ocr-alevel/Y102.7.red 6,8
+Why was Maine such a lasting problem for the dukes of Normandy? | Anjou also claimed it, and its nobles changed sides | It had never been part of the kingdom of France at all | Its people were Bretons who had their own language | It was ruled by the pope through a special legate
+Which best explains why Robert Curthose lost Normandy? | He could not control his barons, so many of them turned to Henry | He had sold the whole duchy to the king of France after his crusade | He was too ill to fight after he had come back from Jerusalem | He gave the duchy to Henry in the treaty that they made in 1101
+How did holding both England and Normandy affect royal power by 1106? | It brought wealth and strain, since one ruler had to defend both | It brought wealth alone, since Normandy needed no defence at all | It brought weakness alone, since barons refused to cross the sea | It made little difference, since the two lands were run as one
+## w-green
+@history-ocr-alevel/Y102.2.w-green 1
+@history-ocr-alevel/Y102.5.w-green 1
+@history-ocr-alevel/Y102.5.practice 2
+O6 | events in the history of Normandy between 1076 and 1106. | Dol; Robert's revolt; Death of William; War of 1091; Pledge of 1096; Robert's return; Alton; Tinchebrai
+## w-amber
+@history-ocr-alevel/Y102.2.w-amber 2
+@history-ocr-alevel/Y102.2.practice 9
+@history-ocr-alevel/Y102.5.w-amber 1
+@history-ocr-alevel/Y102.5.practice 9
+## w-red
+@history-ocr-alevel/Y102.5.w-red 2
+S20 | the reasons for the defeat of Robert Curthose in 1106. ~ From the Anglo-Saxon Chronicle for 1106 (adapted). "The King went overseas into Normandy before August, and almost all who were in that land bowed to his will, except Robert of Bellême and the Count of Mortain and a few others. And the Duke was captured, and the Count of Mortain, and they were sent to England into prison." ~ From Orderic Vitalis, about 1135 (adapted). "Duke Robert was bold and strong in war and a good speaker, but reckless and too ready with promises. He gave to all who asked, and so he had little left. Evil men did as they liked in Normandy, and the Church had no defender." | Source 1: support for Henry, few allies for Robert, bare record; Source 2: poor ruler, money gone, disorder, writes to defend Henry; Knowledge: Henry's money, allies from Maine, one-hour battle on 28 September; Judgement on the enquiry
+## practice
+@history-ocr-alevel/Y102.7.practice 2
+@history-ocr-alevel/Y102.7.w-green 3
+O6 | people who shaped events in Normandy between 1066 and 1106. | William I; Matilda; Odo; Robert Curthose; Rufus; Henry I; Philip I of France; Fulk of Anjou; Robert of Bellême
+@history-ocr-alevel/Y102.7.practice 7,8
+@history-ocr-alevel/Y102.5.w-amber 4
+@history-ocr-alevel/Y102.1.w-amber 4
+P10 | Explain why Robert Curthose rebelled against his father in 1077 to 1079. | No real power; Money; Friends; Philip I; Quarrel with his brothers; Maine
+@history-ocr-alevel/Y102.2.practice 17
+@history-ocr-alevel/Y102.5.practice 11,12
+@history-ocr-alevel/Y102.7.practice 11,12,16
+E25 | William I's power in Normandy grew weaker after he became king of England. | For: Dol, Maine, Robert's revolt, absence; Against: wealth, duchy kept until 1087, trusted deputies; Judgement
+E25 | The kings of France were the main cause of the problems in Normandy in the years 1066 to 1106. | For: Philip I at Dol, Gerberoy, Mantes; Against: family quarrels, Anjou, barons; Judgement
+E25 | Robert's decision to go on crusade was the main reason why he lost both England and Normandy. | For: pledge of 1096, absent in 1100; Against: poor rule, Alton, Henry's skill; Judgement
+@history-ocr-alevel/Y102.5.practice 17,20
+@history-ocr-alevel/Y102.7.practice 19

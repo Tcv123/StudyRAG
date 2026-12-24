@@ -1,0 +1,52 @@
+# 2A.2.2: Henry II's reforms in England, 1154 to 1189
+## green
+@history-aqa-alevel/2A.1.green 1,5-7,15,16
+@history-aqa-alevel/2A.3.green 1,9-11,14,15
+@history-ocr-alevel/Y303.1.green 7-9,13,15
+@history-ocr-alevel/Y303.2.green 14,17
+Which coinage did Henry II bring in during 1180? | The "Short Cross" penny | The gold florin | The "Long Cross" penny | The silver groat
+## amber
+@history-aqa-alevel/2A.1.amber 11-13
+@history-aqa-alevel/2A.3.amber 1,3-6
+@history-ocr-alevel/Y303.1.amber 8-10
+@history-ocr-alevel/Y303.2.amber 8,12-14
+Why did Henry replace the coinage in 1158? | Coins of the civil war varied in weight and could not be trusted | Coins of the time showed the head of Louis VII and not his own | Coins had been made only of gold, which was running out | Coins had been banned by the Church as a sign of greed
+Why did Danegeld disappear after 1162? | Too many lands were exempt for it to raise much | Too many barons had paid it twice in a single year | The Danes had agreed to give up their claims at last | The Church had called it a sin and banned it
+Who wrote the Dialogue of the Exchequer, and why does it matter? | Richard fitzNigel, whose book explains how royal accounts worked | Ranulf Glanvill, whose book explains how to hold a tournament | Thomas Becket, whose book explains why he resigned as Chancellor | Nigel of Ely, whose book explains the rights of the Church
+What did Henry order in 1178 about royal judges? | Five men should stay at his court to hear complaints | All judges should be chosen by the barons of each shire | All judges should be monks or bishops with some learning | Judges should no longer travel outside the city of London
+How did a writ help a free man who had lost his land? | It ordered the sheriff to call a jury to look at the case | It gave him the right to take the land back by force | It let him bring the case before the bishop's own court | It paid him the value of the land from the Exchequer
+## red
+@history-aqa-alevel/2A.1.red 2,6
+@history-aqa-alevel/2A.3.red 1-3,8,9
+@history-ocr-alevel/Y303.2.red 5,6
+How did Henry's reforms change the nature of kingship? | Royal power now worked through offices and writs as well as the king | Royal power now rested on the votes of the barons in the great council | Royal power now ended whenever the king was away from the kingdom | Royal power now depended on the pope, who approved each new law
+## w-green
+@history-aqa-alevel/2A.3.w-green 2
+@history-ocr-alevel/Y303.1.w-green 1,2
+@history-aqa-alevel/2A.1.practice 6
+## w-amber
+@history-aqa-alevel/2A.1.w-amber 3
+@history-aqa-alevel/2A.3.w-amber 1
+@history-aqa-alevel/2A.3.practice 10
+@history-ocr-alevel/Y303.2.w-amber 3
+## w-red
+@history-aqa-alevel/2A.3.practice 12
+@history-aqa-alevel/2A.3.practice 19
+## practice
+@history-aqa-alevel/2A.1.practice 2
+@history-aqa-alevel/2A.3.practice 1
+@history-ocr-alevel/Y303.2.practice 2
+@history-aqa-alevel/2A.3.practice 5
+@history-aqa-alevel/2A.3.practice 8
+@history-ocr-alevel/Y303.2.w-amber 1,2
+P10 | Explain why the reform of the coinage was important. | Trust; Weight; Trade; Taxes paid in good coin; Royal image; Fewer mints
+@history-aqa-alevel/2A.1.practice 13,17
+@history-aqa-alevel/2A.3.practice 14,15
+@history-aqa-alevel/2A.3.w-red 1
+E25 | Financial reform was more important than legal reform in strengthening royal power in the years 1154 to 1189. | Finance: Exchequer, coinage, scutage; Law: assizes, eyres, writs; Links through fines; Judgement
+E25 | The restoration of the Exchequer was the work of Henry II's ministers and not of the King. | For: Nigel of Ely, fitzNigel, Leicester, Lucy; Against: choice of men, energy, orders; Judgement
+E25 | Barons gained nothing from the reforms of Henry II. | For: courts, sheriffs, scutage; Against: assizes used by them too, order, offices; Judgement
+E25 | The Assize of Clarendon was the most important reform of Henry II's reign. | For: juries, judges in all shires; Against: Northampton, novel disseisin, coinage; Judgement
+S20 | the working of the Exchequer. ~ From Richard fitzNigel, Treasurer, in the Dialogue of the Exchequer, about 1178 (adapted). "The exchequer is a board about ten feet long and five wide. Over it is spread a cloth marked with lines. The sheriff on one side and the Treasurer on the other seem to fight, as in a game of chess, while the rest sit by as judges." ~ From a pipe roll of the reign (adapted). "The sheriff accounts for the farm of the shire. In the treasury, 120 pounds. He owes 14 pounds. And for the pleas of the forest, 30 marks. He has paid it into the treasury. And he is quit." | Source 1: method, contest, written by an insider who was proud of the system; Source 2: record of a payment, fines, debt written down; Together: theory and practice; Knowledge: Nigel of Ely, Easter and Michaelmas, tallies; Judgement on the enquiry
+S20 | the purpose of the Assize of Clarendon. ~ From the text of the Assize, 1166 (adapted). "Inquiry shall be made in every county and in every hundred by twelve of the more lawful men of the hundred, on oath to speak the truth, whether there is any man accused of being a robber or murderer or thief." ~ From the same text (adapted). "The lord King wills also that those who are of very bad reputation, even if they pass the ordeal by water, shall leave the lands of the King within eight days, and shall cross the sea." | Source 1: juries, whole country, crime; Source 2: harsh, doubt about the ordeal; Together: official aims, not results; Knowledge: judges sent in 1166, new gaols, fines and goods to the King; Judgement on the enquiry
+S20 | the character of Henry II's kingship. ~ From a letter by Peter of Blois, who worked for him, about 1177 (adapted). "He never sits, unless riding a horse or eating. He is always on the move from first light, and on one day, if need be, he will travel the distance of four or five days, and so upset the plans of his enemies." ~ From Walter Map, a royal clerk, 1180s (adapted). "He had one fault. He was slow to settle the business of his people, so that many died before their cases were decided, or went away sad and with empty hands." | Source 1: energy, surprise, praise by a servant; Source 2: delay, limits of personal rule, by a clerk who knew the court; Together: strength and weakness of a travelling king; Knowledge: justiciars, writs, long stays in France; Judgement on the enquiry

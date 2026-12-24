@@ -1,0 +1,50 @@
+# 1A.2: Leadership of the crusades, 1095 to 1192
+## green
+@history-aqa-alevel/1A.1.green 8,11-14,16,20
+@history-ocr-alevel/Y203.1.green 17,19,20
+@history-aqa-alevel/1A.2.green 13,14
+@history-ocr-alevel/Y203.3.green 16,17
+@history-aqa-alevel/1A.4.green 3-7,10
+## amber
+@history-aqa-alevel/1A.1.amber 8,11-16
+@history-aqa-alevel/1A.2.amber 10-14
+@history-aqa-alevel/1A.4.amber 2-8,10
+## red
+@history-aqa-alevel/1A.1.red 6-8
+@history-aqa-alevel/1A.2.red 4,5
+@history-aqa-alevel/1A.4.red 1,4
+@history-ocr-alevel/Y203.4.red 10
+Which statement best compares leadership in the First and Second Crusades? | Princes without a king did better than two kings who did not agree | Kings gave the Second Crusade a unity that the First never had | Both were commanded from start to finish by a papal legate | Both were led by the Byzantine emperor until they reached Syria
+What does the career of Bohemond show about leadership on the First Crusade? | Great military skill could go with private ambition | Private ambition always led to defeat in battle | Loyalty to Alexios was the key to military success | Leaders needed a royal title before men would obey
+## w-green
+@history-aqa-alevel/1A.1.w-green 2
+@history-aqa-alevel/1A.2.practice 3
+@history-aqa-alevel/1A.4.w-green 2
+@history-aqa-alevel/1A.4.practice 5
+## w-amber
+@history-aqa-alevel/1A.1.w-amber 3,4
+@history-aqa-alevel/1A.2.w-amber 4
+@history-aqa-alevel/1A.4.w-amber 2
+## w-red
+E25 | Poor leadership was the main reason why crusades failed in the years 1095 to 1192. | For: People's Crusade, Anatolia, Damascus, quarrels of 1191; Against: distance, Muslim unity, supplies, numbers; First Crusade as a contrast; Judgement
+E25 | Rivalry between leaders harmed every crusade in the years 1095 to 1192. | For: Bohemond and Raymond, Louis and Raymond of Antioch, Richard and Philip; Against: Jerusalem taken in 1099, Acre in 1191, other causes; Judgement
+## practice
+@history-aqa-alevel/1A.1.practice 3
+@history-aqa-alevel/1A.4.w-green 1
+@history-ocr-alevel/Y203.3.practice 6
+@history-aqa-alevel/1A.1.practice 5
+@history-aqa-alevel/1A.1.practice 8,9
+@history-aqa-alevel/1A.2.practice 10
+@history-aqa-alevel/1A.4.practice 8
+P10 | Explain why Richard I did not attack Jerusalem in 1191 to 1192. | Supply line; Winter; Relief army; Could not hold it; Advice of the Orders; News from home
+@history-aqa-alevel/1A.1.practice 14
+@history-aqa-alevel/1A.2.practice 17
+@history-aqa-alevel/1A.4.practice 12
+E25 | Richard I was the most able leader of any crusade in the years 1095 to 1192. | For: Cyprus, Acre, Arsuf, Jaffa, judgement on Jerusalem; Against: quarrels, no Jerusalem, Bohemond, Godfrey; Judgement
+E25 | Kings were less effective than princes as leaders of crusades in the years 1095 to 1192. | For: 1099 against 1148; Against: Acre, Arsuf, stronger enemy; Judgement
+E25 | Relations with Byzantium were badly handled by the leaders of the crusades in the years 1095 to 1192. | For: oath, Antioch, 1147, Barbarossa; Against: Nicaea, guides, Alexios's own aims; Judgement
+E25 | The capture of Antioch was the greatest military achievement of the crusaders in the years 1095 to 1192. | For: walls, hunger, Kerbogha; Against: Jerusalem, Acre, Arsuf; Judgement
+E25 | The death of Frederick Barbarossa was more damaging to the Third Crusade than the quarrels of Richard and Philip. | For: size of army, experience; Against: Philip's return, the crown, Jerusalem; Judgement
+E25 | Decisions made by leaders mattered less than Muslim strength in deciding the results of crusades in the years 1095 to 1192. | For: 1090s division, Saladin; Against: Damascus, Hattin, Arsuf; Judgement
+E25 | Leaders of crusades in the years 1095 to 1192 put their own interests before the aims of the crusade. | For: Baldwin, Bohemond, Philip, Sicily; Against: Godfrey, Louis, costs; Judgement
+E25 | The Second Crusade was the worst led of the three great crusades. | For: split armies, Antioch, Damascus; Against: local advice, First's quarrels, Third's quarrels; Judgement

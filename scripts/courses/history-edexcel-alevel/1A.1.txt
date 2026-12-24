@@ -1,0 +1,51 @@
+# 1A.1: Reasons for the crusades, 1095 to 1192
+## green
+@history-aqa-alevel/1A.1.green 1-7,9,10,18
+@history-aqa-alevel/1A.2.green 9-12
+@history-aqa-alevel/1A.4.green 1,9,11
+@history-ocr-alevel/Y203.3.green 14,15,19
+## amber
+@history-aqa-alevel/1A.1.amber 1,3-7,9,10,17,19,20
+@history-aqa-alevel/1A.2.amber 7-9
+@history-aqa-alevel/1A.4.amber 1,9
+@history-ocr-alevel/Y203.3.amber 12,13
+What did chivalry add to the idea of crusading in the 12th century? | It joined a knight's skill in war to the honour of serving God | It taught knights that fighting for any cause was a sin | It made knights put trade and profit before any war | It replaced the authority of the pope with that of the king
+How did the problems of the papacy in Germany and France affect Urban II in 1095? | A crusade let him lead Christendom while kings were at odds with him | A crusade let him give up his quarrel and accept the emperor's choice | They made him avoid France and preach only within the city of Rome | They forced him to let the king of France command the whole army
+## red
+@history-aqa-alevel/1A.1.red 1-5,9
+How had the motives of rulers changed between the First and Third Crusades? | Kings now saw crusading as a duty that touched their own honour | Kings now went only because the pope could remove them at will | Kings now cared about trade in the ports and not about Jerusalem | Kings now went to win new kingdoms for their younger sons
+What stayed the most constant motive for crusaders between 1095 and 1192? | The promise that crusading would bring forgiveness for sins | The hope of a large estate in the lands around Antioch | The wish to help the Byzantine emperor to win back Asia Minor | The desire to win new markets for the towns of northern Europe
+Which is the best evidence that events in the East, and not only the papacy, caused crusades? | Each great crusade followed a clear shock, such as 1144 or 1187 | Each great crusade was led by a king who had lived in Outremer | Each great crusade was asked for by the Byzantine emperor of the day | Each great crusade set out in the same year as the shock behind it
+How far did political motives explain the Second Crusade? | They mattered, but Edessa and Bernard's preaching counted for more | They explain it fully, since Louis and Conrad both wanted Antioch | They played no part, since no ruler gained any prestige from going | They explain it fully, since the pope wished to weaken both kings
+## w-green
+@history-aqa-alevel/1A.1.w-green 1
+@history-aqa-alevel/1A.1.practice 1
+@history-ocr-alevel/Y203.3.practice 5
+@history-aqa-alevel/1A.1.w-green 4
+## w-amber
+@history-aqa-alevel/1A.1.w-amber 1
+@history-aqa-alevel/1A.1.practice 10,11
+@history-aqa-alevel/1A.4.w-amber 1
+## w-red
+E25 | Religious belief was the main motive for crusading throughout the years 1095 to 1192. | For: indulgence, Jerusalem, Bernard, cost and vows; Against: papal power, land for some, royal honour, aid to Byzantium; Change between the three crusades; Judgement
+E25 | The ambitions of the papacy were the main reason for the calling of the crusades in the years 1095 to 1192. | For: Urban's aims, reform, Eugenius's bull, Gregory VIII; Against: Alexios, Edessa, Hattin, lay piety, Bernard; Judgement
+## practice
+@history-aqa-alevel/1A.1.practice 2
+@history-aqa-alevel/1A.4.practice 1
+O4 | ways in which the ideals of knighthood encouraged crusading. | Honour; Serving God in arms; Family tradition; Protecting pilgrims and churches; Songs and stories of heroes
+@history-aqa-alevel/1A.1.practice 7
+O6 | reasons why knights settled in or travelled to Outremer between 1099 and 1187. | Land and lordship; Pilgrimage; Penance; Military Orders; Family already there; Marriage to an heiress; Trade wealth of the ports
+@history-aqa-alevel/1A.1.w-amber 2
+@history-aqa-alevel/1A.2.practice 11
+@history-ocr-alevel/Y203.3.practice 12
+P10 | Explain why the papacy offered indulgences to crusaders. | Penance made war holy; Drew knights; Showed papal authority; Matched pilgrimage; Fixed clearly in 1145
+@history-aqa-alevel/1A.1.w-red 1
+@history-aqa-alevel/1A.1.practice 12,13
+E25 | The need to defend Byzantium was an important cause of crusading in the years 1095 to 1192. | For: Manzikert, 1095 appeal; Against: Second Crusade distrusted Manuel, Third fought past Isaac, Jerusalem; Judgement
+E25 | Hope of wealth and land became less important as a motive for crusading in the years 1095 to 1192. | For: costs known, most went home, kings; Against: ports, Cyprus, younger sons in Outremer; Judgement
+E25 | Preachers did more than popes to create crusades in the years 1095 to 1192. | Preachers: Peter the Hermit, Bernard; Popes: Clermont, Quantum praedecessores, Audita tremendi; Judgement
+E25 | Crusading in the years 1095 to 1192 was a response to defeat rather than a bid for conquest. | For: Manzikert, Edessa, Hattin; Against: 1099 conquests, Damascus, Cyprus; Judgement
+E25 | The growth of chivalry was the main reason why knights went on crusade in the years 1095 to 1192. | For: honour, service, tradition; Against: penance, lordship, orders of kings, early date of 1095; Judgement
+E25 | The motives of kings were different from those of their followers in the years 1147 to 1192. | For: prestige, rivalry, guilt; Against: shared vows, indulgence, Jerusalem; Judgement
+E25 | The Second Crusade had more in common with the First than with the Third in its causes. | For: preaching, penance, papal lead; Against: kings, loss of a city; Judgement
+E25 | Disorder in western Europe did more than events in the East to cause the crusades of the years 1095 to 1192. | For: Peace of God, Urban in France; Against: Alexios, Edessa, Hattin; Judgement

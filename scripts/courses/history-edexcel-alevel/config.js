@@ -11,6 +11,7 @@
      I20    view ~ 1 ~ 2                     Paper 1 Section C, two extracts
      S20    enquiry ~ 1 ~ 2                  Paper 2 Section A, two sources
      V20    enquiry ~ 1                      Paper 3 Section A, one source
+     S30    OCR row (four sources, about a view): the first two are used on Paper 2, the first on Paper 3
      V30    AQA row (three sources): the first two are used on Paper 2, the first on Paper 3 */
 const make = (tops, note) => tops.map((t, i) => `Level ${5 - i} (${['17 to 20', '13 to 16', '8 to 12', '4 to 7', '1 to 3'][i]}${i ? '' : ' marks'}): ${t}`).join('\n') + `\n${note}`;
 const levels = {
@@ -54,7 +55,7 @@ const one = (first, a, pts) => ['20', 'Assess the value of the source', `Source 
 function trim(points, keep, id) {
   let on = 'x'; const out = [];
   for (const p of points.split('; ')) {
-    const m = p.match(/^([ABC]): (.*)$/s);
+    const m = p.match(/^([ABCD]): (.*)$/s);
     if (m) on = m[1]; else if (/^(Knowledge|Judge|Context)/.test(p)) on = 'x';
     if (on === 'x') out.push(p.replace(/Judge(ment)?( on the value of)? (each|all|the value of each).*/, 'Judgement on the enquiry'));
     else if (keep.includes(on)) out.push(m ? `Source ${keep.indexOf(on) + 1}: ${m[2]}` : p);
@@ -74,6 +75,10 @@ function practice(c, id) {
     if (z === 'paper2') return two(first, parts[0], parts[1], trim(points, 'AB', id));
     if (z === 'paper3') return one(first, parts[0], trim(points, 'A', id));
   }
+  if (code === 'S30' && parts.length === 4) {
+    if (z === 'paper2') return two(`whether ${first}`, parts[0], parts[1], trim(points, 'AB', id));
+    if (z === 'paper3') return one(`whether ${first}`, parts[0], trim(points, 'A', id));
+  }
   if (code === 'S20' && z === 'paper2' && parts.length === 2) return two(first, ...parts, points);
   if (code === 'V20' && z === 'paper3' && parts.length === 1) return one(first, parts[0], points);
   if (code === 'I20' && z === 'interpret' && parts.length === 2) return ['20', 'How convincing is this view?', `Extract 1: ${parts[0]}\nExtract 2: ${parts[1]}\n(The extracts were written for this question.)\nIn the light of differing interpretations, how convincing do you find the view that ${words(first)}? To explain your answer, analyse and evaluate the material in both extracts, using your own knowledge of the issues.`, `${points} @@ I20`];
@@ -82,7 +87,7 @@ function practice(c, id) {
 function written(c, id) {
   if (c.length !== 3) return c;
   const [marks, , q, ms] = practice(c, id);
-  return [marks, q, c[0] === 'V30' ? ms.split(' @@ ')[0] : c[2], ms.split(' @@ ')[1] || `1 mark for identifying each one and 1 more for exact detail. Total ${marks}. This is a recall check: the real papers set 20 mark questions.`];
+  return [marks, q, /^[VS]30$/.test(c[0]) ? ms.split(' @@ ')[0] : c[2], ms.split(' @@ ')[1] || `1 mark for identifying each one and 1 more for exact detail. Total ${marks}. This is a recall check: the real papers set 20 mark questions.`];
 }
 /* Shared notes carry other boards' exam tips: leave those out. Each page has its own Edexcel tip. */
 const fix = s => s.split('\n').filter(l => !(/^! /.test(l) && /AQA|OCR|H505|7042|25 mark|30 mark/.test(l))).join('\n');
@@ -92,6 +97,9 @@ module.exports = {
   subject: 'History', board: 'Edexcel', level: 'alevel', levelName: 'A-level', code: '9HI0',
   colours: ['#b45309', '#92400e', '#78350f', '#fef3c7', '#fffbeb'],
   topics: {
+    ...list('2A.2', 'Henry II', ['Royal Authority Restored, 1154–72', 'Reforms in England, 1154–89', 'The English Church, 1154–74', 'Crises of the Angevin Empire, 1170–89']),
+    ...list('2A.1', 'Conquest England', ['Late Anglo-Saxon England, c1053–66', 'Conquest and Control, 1066–93', 'State, Church and Society, 1066–1106', 'Normandy, 1066–1106']),
+    ...list('1A', 'The Crusades c1095–1204', ['Reasons for the Crusades', 'Leadership of the Crusades', 'The Crusader States of Outremer', 'The Changing Muslim Response', 'Why did the Fourth Crusade Fail?']),
     ...list('1B', 'England 1509–1603', ['Monarchy and Government', 'Religious Changes', 'State Control and Popular Resistance', 'Economic, Social and Cultural Change', 'A General Crisis of Government, 1589–1603?']),
     ...list('1C', 'Britain 1625–1701', ['Political Stability', 'Religion', 'Society and Ideas', 'Economy, Trade and Empire', 'How Revolutionary was 1688–89?']),
     ...list('1D', 'Britain 1785–1870', ['Parliamentary Democracy', 'Industrialisation and Protest', 'Unionism and Cooperation', 'Poverty and Pauperism', 'Why Was the Slave Trade Abolished?']),

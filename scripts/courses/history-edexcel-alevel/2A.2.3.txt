@@ -1,0 +1,52 @@
+# 2A.2.3: Henry II and the English Church, 1154 to 1174
+## green
+@history-aqa-alevel/2A.2.green 1-10
+@history-ocr-alevel/Y303.4.green 13,19
+@history-ocr-alevel/Y303.3.green 6,7,10,20
+In which cathedral was Becket murdered? | Canterbury | York | London | Winchester
+What was a "criminous clerk"? | A churchman accused of a crime | A royal clerk who took bribes | A layman who had robbed a church | A lawyer who worked for the pope
+Which archbishop crowned the Young King in 1170 although it was Canterbury's right? | Roger of York | Theobald of Bec | Hubert Walter | Stephen Langton
+Which abbey in Burgundy gave Becket shelter in exile from 1164? | Pontigny | Bec | Rievaulx | Fontevrault
+## amber
+@history-aqa-alevel/2A.2.amber 1-11,18
+@history-ocr-alevel/Y303.4.amber 14-16
+@history-ocr-alevel/Y303.3.amber 10-12
+Why did Henry see Church courts as a problem in the 1150s? | They let churchmen escape with light penalties for serious crimes | They charged such high fees that nobody would use the royal courts | They had taken over the trial of every baron in the kingdom | They refused to hear any case that involved marriage or wills
+Why did the talks at Montmartre in November 1169 fail? | Henry refused to give Becket the kiss of peace | Becket refused to come within a mile of the King | The pope ordered both men to break off the talks | Louis VII had Becket's messengers put in prison
+## red
+@history-aqa-alevel/2A.2.red 1,2,7
+@history-ocr-alevel/Y303.4.red 7,9
+@history-ocr-alevel/Y303.3.red 9
+Why did Alexander III push for a settlement by 1170? | He was at odds with the emperor and could not afford to lose Henry | He wished to go to England himself to be crowned as king there | He had been paid by Henry to remove Becket from his post at Canterbury | He believed that Becket had broken the law and ought to be put on trial
+How far were the Constitutions of Clarendon new? | Many claims were old customs, but writing them down was new | Every one of the claims was new and had been thought up by Henry | Every one of the claims had already been accepted by the pope | Most of the claims had been written by Becket when he was Chancellor
+What did Henry's penance at Canterbury in 1174 achieve? | It let the King share in the saint's fame and end the quarrel | It gave the Church the right to choose the next king of England | It ended the pope's right to hear any more appeals from England | It led the monks of Canterbury to give up their election rights
+Which judgement on the settlement of 1172 is best supported? | Henry gave way on appeals but kept most of his real control | Henry gave up all control over the choice of bishops and abbots | Henry gave way on nothing and was praised by the pope for it | Henry gave up the crown of England and held it from the pope
+## w-green
+@history-aqa-alevel/2A.2.w-green 1
+@history-aqa-alevel/2A.2.practice 1,2
+@history-aqa-alevel/2A.2.w-green 4
+## w-amber
+@history-aqa-alevel/2A.2.w-amber 1,2
+@history-aqa-alevel/2A.2.practice 8,9
+## w-red
+@history-aqa-alevel/2A.2.practice 12
+@history-aqa-alevel/2A.2.w-red 2
+## practice
+@history-ocr-alevel/Y303.4.practice 1
+@history-ocr-alevel/Y303.3.practice 2
+O4 | powers over the Church claimed in the Constitutions of Clarendon. | Clerks tried first in royal courts; No appeals without leave; No bishop to leave the kingdom; Income of vacant sees; Elections in the royal chapel
+@history-aqa-alevel/2A.2.practice 5,7
+@history-ocr-alevel/Y303.4.w-amber 3
+@history-ocr-alevel/Y303.4.practice 7
+P10 | Explain why the coronation of the Young King in 1170 led to a crisis. | Canterbury's right; Roger of York; Becket's return; Excommunications; Henry's anger
+P10 | Explain why Henry II did penance at Canterbury in July 1174. | Rebellion; Guilt; Public image; Pilgrims; News of the Scottish king
+@history-aqa-alevel/2A.2.practice 13,14
+@history-ocr-alevel/Y303.4.practice 13
+E25 | The Constitutions of Clarendon were the main cause of the breach between Henry and Becket. | For: written down, Becket's change of mind, Pope's refusal; Against: Woodstock, Northampton, personalities; Judgement
+E25 | The Pope did more than Henry or Becket to prolong the dispute in the years 1164 to 1170. | For: caution, legates, mixed letters; Against: Clarendon, excommunications, exile; Judgement
+E25 | Becket gained more from exile than Henry did. | For: support of Louis, the Pope, reputation; Against: revenue lost, bishops hostile, no influence; Judgement
+E25 | The murder of Becket did little to change relations between Church and Crown by 1174. | For: elections, revenues; Against: appeals, criminous clerks, penance; Judgement
+E25 | Henry II's bishops did more to help him than to help Becket. | For: Foliot, Roger of York, Clarendon; Against: first refusal at Westminster, some sympathy, fear; Judgement
+S20 | the reasons why Becket changed after he became archbishop. ~ From William fitzStephen, a clerk in Becket's household, about 1174 (adapted). "At his consecration he put off the old man and put on Thomas. He wore a hair shirt under his robes, ate little and washed the feet of thirteen poor men each day." ~ From a letter by Gilbert Foliot, Bishop of London, 1166 (adapted). "You rose by the sword of the King and not by the gate of the Church. You had your eye on the archbishopric even before Theobald had died, and hurried across from Normandy to seize it." | Source 1: true change of heart, admirer writing after the murder; Source 2: ambition, enemy who had wanted the post; Together: opposed views, both close to events; Knowledge: resigned as Chancellor, Woodstock 1163, Clarendon; Judgement on the enquiry
+S20 | the breach between Henry II and Becket at Northampton in 1164. ~ From William fitzStephen, who was there (adapted). "The Archbishop took his cross in his own hands and carried it into the King's hall. The Bishop of London said to him: 'If the King now draws his sword, as you have drawn yours, what hope is there of peace between you?'" ~ From Roger of Howden, a royal clerk writing in the 1170s or later (adapted). "The King demanded from him three hundred pounds that he had received from the castles, and then an account of all that he had held as Chancellor. And the Archbishop answered that he had been given free from every claim." | Source 1: drama, fear, eyewitness on Becket's side; Source 2: money demands, facts from a royal clerk; Together: pressure by law and money, answered by defiance; Knowledge: charge about John the Marshal, flight on 14 October; Judgement on the enquiry
+S20 | the settlement between Henry II and the Church after 1170. ~ From the terms agreed at Avranches, 1172 (adapted). "The King shall allow appeals to be made freely to the Pope in Church causes. He shall give up entirely the customs that were brought in against the Church in his time, though he thinks that they are few or none." ~ From a letter that Henry is said to have sent to the monks of Winchester in 1173 (adapted). "I order you to hold a free election, but I forbid you to elect anyone except Richard, my clerk, the Archdeacon of Poitiers." | Source 1: promises, appeals, a sly closing phrase; Source 2: real control over elections, may be a joke or a copy, but fits events; Knowledge: Richard of Ilchester became bishop, criminous clerks conceded in 1176; Judgement on the enquiry

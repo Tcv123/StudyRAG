@@ -3,6 +3,19 @@ const { chain } = require('../sociology-aqa-alevel/diagrams.js');
 const recolour = svg => svg.replace(/#115e59/g, '#92400e').replace(/#ccfbf1/g, '#fef3c7');
 const line = (key, title, items) => [key, recolour(chain(`hist_${key}`, `Timeline: ${title}`, items))];
 module.exports = Object.fromEntries([
+  line('E2A21', 'royal authority, 1154 to 1172', [['1154', 'Henry II', 'crowned'], ['1157', 'Scots give', 'up north'], ['1166', 'Barons’', 'charters'], ['1169', 'Montmirail'], ['1171', 'Ireland']]),
+  line('E2A22', 'Henry II’s reforms', [['1158', 'New', 'coinage'], ['1166', 'Clarendon'], ['1170', 'Sheriffs', 'inquest'], ['1176', 'Northampton'], ['1180', 'Short Cross', 'penny']]),
+  line('E2A23', 'Henry II and Becket', [['1162', 'Archbishop'], ['1164', 'Clarendon,', 'exile'], ['1170', 'Murder'], ['1172', 'Avranches'], ['1174', 'Penance']]),
+  line('E2A24', 'crises of the empire', [['1170', 'Young King', 'crowned'], ['1173', 'Rebellion'], ['1183', 'Young King', 'dies'], ['1188', 'Richard joins', 'Philip'], ['1189', 'Henry dies']]),
+  line('E2A11', 'England, 1053 to 1066', [['1053', 'Harold,', 'earl'], ['1063', 'Wales', 'beaten'], ['1065', 'Tostig', 'exiled'], ['Jan 1066', 'Harold', 'king'], ['Sept 1066', 'Stamford', 'Bridge']]),
+  line('E2A12', 'conquest and control', [['1066', 'Hastings'], ['1069–70', 'Harrying'], ['1072', 'Abernethy'], ['1075', 'Earls’', 'revolt'], ['1093', 'Malcolm', 'killed']]),
+  line('E2A13', 'state and Church', [['1070', 'Lanfranc'], ['1086', 'Domesday'], ['1093', 'Anselm'], ['1097', 'First exile'], ['1100', 'Henry I’s', 'Charter']]),
+  line('E2A14', 'Normandy, 1066 to 1106', [['1076', 'Dol'], ['1079', 'Gerberoy'], ['1087', 'Lands', 'divided'], ['1096', 'Duchy', 'pledged'], ['1106', 'Tinchebrai']]),
+  line('E1A1', 'calls to crusade', [['1095', 'Clermont'], ['1144', 'Edessa', 'falls'], ['1145', 'Pope’s', 'letter'], ['1187', 'Jerusalem', 'lost'], ['1188', 'Saladin', 'tithe']]),
+  line('E1A2', 'the leaders of three crusades', [['1098', 'Bohemond', 'at Antioch'], ['1099', 'Godfrey at', 'Jerusalem'], ['1148', 'Damascus'], ['1190', 'Barbarossa', 'drowns'], ['1191', 'Richard', 'at Acre']]),
+  line('E1A3', 'Outremer, 1100 to 1192', [['1100', 'Baldwin I', 'is king'], ['1131', 'Melisende', 'and Fulk'], ['1153', 'Ascalon', 'taken'], ['1174', 'Baldwin IV'], ['1187', 'Hattin']]),
+  line('E1A4', 'the Muslim recovery', [['1099', 'Jerusalem', 'lost'], ['1144', 'Zengi takes', 'Edessa'], ['1154', 'Nur ad-Din', 'in Damascus'], ['1171', 'Saladin', 'rules Egypt'], ['1187', 'Jerusalem', 'retaken']]),
+  line('E1A5', 'the Fourth Crusade', [['1198', 'Innocent’s', 'call'], ['1201', 'Treaty with', 'Venice'], ['Nov 1202', 'Zara falls'], ['July 1203', 'Alexios IV'], ['Apr 1204', 'The sack']]),
   line('2C21', 'Nicholas II to 1905', [['1894', 'Nicholas', 'becomes Tsar'], ['1902–03', 'Unrest;', 'party split'], ['Jan 1905', 'Bloody Sunday'], ['Oct 1905', 'Manifesto'], ['Dec 1905', 'Moscow rising', 'crushed']]),
   line('2C22', 'the end of Romanov rule', [['1906', 'Fundamental', 'Laws'], ['1907', 'New voting', 'law'], ['1911–12', 'Stolypin shot;', 'Lena'], ['1914', 'War'], ['Feb 1917', 'Revolution']]),
   line('2D11', 'Italy, 1830 to 1849', [['1831', 'Young', 'Italy'], ['1846', 'Pius IX', 'elected'], ['Mar 1848', 'Five Days', 'of Milan'], ['July 1848', 'Custoza', ''], ['1849', 'Rome', 'falls']]),

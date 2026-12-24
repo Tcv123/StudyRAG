@@ -1,0 +1,42 @@
+# 2A.1.1: Late Anglo-Saxon England, c1053 to 1066
+## green
+@history-ocr-alevel/Y102.1.green 1-7,15,19,20
+@history-ocr-alevel/Y102.2.green 2,3,5,6,11-13
+@history-ocr-alevel/Y303.2.green 9-11
+## amber
+@history-ocr-alevel/Y102.1.amber 3-8,16-20
+@history-ocr-alevel/Y102.2.amber 1-3,5,14
+@history-ocr-alevel/Y303.2.amber 16
+What did Harold and Tostig achieve against Gruffudd ap Llywelyn in 1063? | They attacked by land and sea until his own men killed him | They made him king of all Wales in return for a yearly tax | They captured him and handed him over to Edward for trial | They were driven out of Wales and lost most of their fleet
+What made the English silver penny so useful to the king? | It was struck at royal mints and changed often, which kept its value | It was struck only in London, which kept the other towns quiet | It was made of gold, which foreign merchants wanted above all | It was struck by the earls, which saved the king the expense
+What do Norman writers say about Harold's visit to Normandy in about 1064? | He swore an oath to support William's claim to the throne | He agreed to marry William and Matilda's niece at Rouen | He asked William to send an army to help against the Welsh | He gave William the right to collect the geld in Wessex
+## red
+@history-ocr-alevel/Y102.1.red 1,2,4,7-9
+@history-ocr-alevel/Y102.2.red 4
+How far did the wealth of England make it a target in 1066? | Its coin, taxes and trade made it a prize worth a great risk | Its poverty made it easy to conquer but hardly worth holding | Its towns had asked for a foreign king who would protect trade | Its mines of gold were wanted by both Denmark and Normandy
+What is the main difficulty in judging Harold's embassy to Normandy? | The fullest accounts are Norman and were written after 1066 | The only account was written by Harold himself while in Rouen | The event is described in English sources but not in Norman ones | The Bayeux Tapestry leaves out the journey and the oath
+How did the exile of Tostig weaken England in 1066? | It turned the king's own brother into an ally of Hardrada | It left Northumbria with no earl until after the battle | It led King Edward to name Tostig as his heir instead | It made Mercia join with the Welsh against the king
+## w-green
+@history-ocr-alevel/Y102.1.w-green 1,3
+@history-ocr-alevel/Y102.1.practice 3
+@history-ocr-alevel/Y102.1.practice 4
+## w-amber
+@history-ocr-alevel/Y102.1.w-amber 3
+@history-ocr-alevel/Y102.1.practice 7,8
+@history-ocr-alevel/Y102.2.w-amber 1
+## w-red
+@history-ocr-alevel/Y102.1.w-red 1
+S20 | the reasons why Harold became king in January 1066. ~ From the Life of King Edward, written for Queen Edith in about 1067 (adapted). "Stretching out his hand to Harold, the King said: 'I commend this woman, my wife, and all the kingdom to your protection. Serve her as your lady and your sister, and do not take from her any honour that I gave her.'" ~ From William of Poitiers, a Norman who served Duke William, written in the 1070s (adapted). "This mad Englishman did not wait for the choice of the people. While all were weeping for the good King Edward, on the very day of the burial he seized the throne with the applause of a few wicked men." | Source 1: deathbed grant, written for Harold's sister, close in time, wording could mean care and not the crown; Source 2: seizure, haste, hostile Norman view that ignores the Witan; Together: both show speed and Edward's death as the moment; Knowledge: Witan, crowned on 6 January, threats from William and Hardrada; Judgement on the enquiry
+## practice
+@history-ocr-alevel/Y102.1.practice 1
+@history-ocr-alevel/Y102.2.practice 1,2
+O6 | parts of the government and economy of England before 1066. | Earldoms; Shires and hundreds; Sheriffs; Writs; Geld; Mints; Burhs; Wool and trade with the Continent
+@history-ocr-alevel/Y102.1.practice 9
+@history-ocr-alevel/Y102.2.practice 5,6
+P10 | Explain why there was no agreed heir to the English throne in 1066. | No child; Edward the Exile died in 1057; Edgar too young; Promises to William; Power of Harold
+P10 | Explain why the English economy was strong by 1066. | Good coin; Towns; Trade; Farming; Order; Geld records
+@history-ocr-alevel/Y102.1.practice 12,14-17,19
+@history-ocr-alevel/Y102.2.practice 11,20
+S20 | the reasons for the Northumbrian rising of 1065. ~ From the Anglo-Saxon Chronicle for 1065 (adapted). "All the thegns of Yorkshire and Northumberland came together and outlawed their earl, Tostig, and killed all the men of his household that they could reach, and took his weapons at York and his gold and silver." ~ From the Life of King Edward, about 1067 (adapted). "Many blamed the Earl for being too harsh, and said that he punished the wicked more from a wish for their goods than from a love of justice. He himself said before the King that his brother Harold had stirred up the revolt." | Source 1: scale, thegns as a group, attack on his wealth; Source 2: harshness, greed, charge against Harold, written for his sister; Together: point to rule and money; Knowledge: tax rise, murders of nobles, outsider from Wessex, Morcar chosen; Judgement on the enquiry
+S20 | the character of Edward the Confessor as a king. ~ From the Life of King Edward, about 1067 (adapted). "He was a very proper figure of a man, with milky white hair. He walked with eyes cast down, most pleasant to all. If something roused his temper he seemed as terrible as a lion, but he never showed his anger by abuse." ~ From William of Malmesbury, a monk writing about 1125 (adapted). "In the simplicity of his ways he was hardly suited to govern an empire, but he was devoted to God and so guided by Him. While he reigned there was no trouble at home that was not soon put down." | Source 1: dignity and temper, written for his widow to praise him; Source 2: simple, holy, yet peace, later and shaped by his fame as a saint; Knowledge: 1051 to 1052, Godwins, Welsh war, coinage; Judgement on the enquiry
+S20 | the danger from Norway in 1066. ~ From the Anglo-Saxon Chronicle for 1066 (adapted). "Then came Harald, King of Norway, into the Humber with three hundred ships, unexpectedly. Earl Tostig came to him with all those that he had got together, just as they had agreed beforehand." ~ From a Norse saga written in Iceland in the 1220s (adapted). "King Harald asked how much ground he would be given. 'Seven feet,' said the rider, 'or as much more as he is taller than other men.' 'That was a small man,' said King Harald afterwards, 'but he stood well in his stirrups.'" | Source 1: surprise, fleet, Tostig's help, near in time; Source 2: famous story, written 150 years later, shows legend and not fact; Knowledge: Fulford, York, Stamford Bridge, only about 24 ships went home; Judgement on the enquiry

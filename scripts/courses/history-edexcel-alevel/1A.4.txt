@@ -1,0 +1,47 @@
+# 1A.4: The changing Muslim response to the crusades, 1095 to 1192
+## green
+@history-aqa-alevel/1A.1.green 15,19
+@history-aqa-alevel/1A.2.green 6,7,15
+@history-aqa-alevel/1A.3.green 1,2,5-8,15-18
+@history-ocr-alevel/Y203.3.green 11,12
+@history-aqa-alevel/1A.4.green 8,12
+Which Shia dynasty ruled Egypt when the First Crusade set out? | The Fatimids | The Seljuks | The Ayyubids | The Abbasids
+## amber
+@history-aqa-alevel/1A.1.amber 2,18
+@history-ocr-alevel/Y203.1.amber 19
+@history-ocr-alevel/Y203.3.amber 11,17,18
+@history-aqa-alevel/1A.3.amber 1-3,5-7,15-20
+@history-aqa-alevel/1A.4.amber 12,13
+## red
+@history-aqa-alevel/1A.2.red 6,8
+@history-aqa-alevel/1A.3.red 1-3,5,6,9,10
+@history-aqa-alevel/1A.4.red 3
+## w-green
+@history-aqa-alevel/1A.1.practice 4
+@history-aqa-alevel/1A.3.w-green 1,3
+@history-aqa-alevel/1A.2.practice 7
+## w-amber
+@history-aqa-alevel/1A.2.w-amber 3
+@history-aqa-alevel/1A.3.w-amber 1,4
+@history-aqa-alevel/1A.3.practice 8
+## w-red
+E25 | Religious revival was the main reason for the growth of Muslim power in the years 1095 to 1192. | For: jihad ideas, Nur ad-Din, schools, 1187; Against: Zengi's ambition, Egypt's wealth, crusader errors; Judgement
+E25 | Saladin did more than any other leader to turn back the crusaders in the years 1095 to 1192. | For: Egypt, Hattin, Jerusalem, 1192; Against: Zengi, Nur ad-Din, Acre and Arsuf; Judgement
+## practice
+@history-aqa-alevel/1A.3.practice 1,3
+@history-aqa-alevel/1A.4.practice 2
+@history-aqa-alevel/1A.1.practice 6
+@history-aqa-alevel/1A.3.practice 5,7
+@history-aqa-alevel/1A.3.practice 11
+@history-aqa-alevel/1A.4.practice 9
+P10 | Explain why Kilij Arslan failed to stop the First Crusade. | Misled by the People's Crusade; Away in the east; Nicaea lost; Dorylaeum; No allies
+@history-aqa-alevel/1A.2.practice 16
+@history-aqa-alevel/1A.3.w-red 1
+@history-aqa-alevel/1A.3.practice 12,15
+@history-aqa-alevel/1A.4.practice 13
+E25 | Muslim disunity was the main reason for the survival of the crusader states in the years 1099 to 1169. | For: Aleppo against Damascus, Seljuks against Fatimids; Against: Orders, castles, kings, ports; Judgement
+E25 | The capture of Edessa in 1144 was the most important turning point in the Muslim response to the crusades. | For: first state lost, morale, jihad; Against: Damascus 1154, Egypt 1169, Hattin; Judgement
+E25 | Control of Egypt was the key to Muslim success in the years 1163 to 1192. | For: wealth, fleet, two fronts; Against: Aleppo, Damascus, factions in Jerusalem; Judgement
+E25 | The Muslim response to the crusades in the years 1095 to 1144 was weak and divided. | For: Antioch, Fatimids, truces; Against: Field of Blood, Mawdud, Edessa; Judgement
+E25 | Saladin's victories owed more to crusader mistakes than to his own skill. | For: factions, march to Hattin; Against: unity of Egypt and Syria, choice of ground, terms; Judgement
+E25 | Saladin was a failure in the years 1189 to 1192. | For: Acre, Arsuf, Jaffa, tired army; Against: Jerusalem held, truce, coast only; Judgement

@@ -1,0 +1,35 @@
+# 1A.3: The crusader states of Outremer, 1100 to 1192
+## green
+@history-ocr-alevel/Y203.2.green 1-20
+## amber
+@history-ocr-alevel/Y203.2.amber 1-20
+## red
+@history-ocr-alevel/Y203.2.red 1-10
+## w-green
+@history-aqa-alevel/1A.2.w-green 1,2
+@history-aqa-alevel/1A.3.w-green 2
+@history-aqa-alevel/1A.2.w-green 4
+## w-amber
+@history-aqa-alevel/1A.2.w-amber 1,2
+@history-aqa-alevel/1A.2.practice 8
+@history-aqa-alevel/1A.3.w-amber 3
+## w-red
+E25 | The crusader states were well defended in the years 1100 to 1187. | For: castles, Orders, Baldwin I, survival; Against: Field of Blood, Edessa, manpower, Hattin; Judgement
+E25 | Shortage of settlers was the main weakness of the crusader states in the years 1100 to 1192. | For: knights few, garrisons emptied in 1187; Against: succession, faction, Byzantium, Saladin; Judgement
+## practice
+@history-aqa-alevel/1A.2.practice 1,2
+@history-aqa-alevel/1A.3.practice 2
+@history-aqa-alevel/1A.2.practice 5,6
+@history-aqa-alevel/1A.3.practice 6
+@history-aqa-alevel/1A.2.practice 9
+@history-aqa-alevel/1A.3.practice 9
+P10 | Explain why Jerusalem was the leading crusader state. | Holy city; Crown; Ports; Size; Overlord in crises; Pilgrims
+@history-aqa-alevel/1A.2.w-red 1
+@history-aqa-alevel/1A.2.practice 12,14,15
+@history-aqa-alevel/1A.3.practice 16
+E25 | The rulers of Jerusalem grew weaker in the years 1100 to 1187. | For: Baldwin IV's illness, Baldwin V, Guy; Against: Fulk's troubles in 1134, Amalric's power, Montgisard; Judgement
+E25 | Trade was the main source of strength for the crusader states in the years 1100 to 1187. | For: ports, Italians, taxes; Against: castles, Orders, Muslim division, pilgrims; Judgement
+E25 | Lack of help from western Europe was the main problem of the crusader states in the years 1100 to 1187. | For: 1101, 1148, appeals of the 1180s; Against: money sent, Orders, own divisions; Judgement
+E25 | Melisende was the most capable ruler of Jerusalem in the years 1100 to 1187. | For: government, Church, support of barons; Against: 1152, Baldwin I, Amalric; Judgement
+E25 | Women played an important part in the politics of the crusader states in the years 1100 to 1192. | For: Melisende, Agnes, Sibylla, Isabella; Against: power through husbands and sons, war; Judgement
+E25 | Geography was the greatest problem facing the crusader states in the years 1100 to 1192. | For: long open eastern border, Edessa exposed; Against: ports, castles, manpower, politics; Judgement

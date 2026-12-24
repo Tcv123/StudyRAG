@@ -1,0 +1,36 @@
+# 2A.1.2: The Norman Conquest and control of Wales and Scotland, 1066 to 1093
+## green
+@history-ocr-alevel/Y102.2.green 4,7,8,10,16,19
+@history-ocr-alevel/Y102.3.green 3-7,9-11,13,14,17,18
+@history-ocr-alevel/Y102.5.green 9,10
+## amber
+@history-ocr-alevel/Y102.2.amber 9,10,15-19
+@history-ocr-alevel/Y102.3.amber 1-4,6,7,10,12,14,15,18,19
+@history-ocr-alevel/Y102.5.amber 8
+## red
+@history-ocr-alevel/Y102.2.red 1-3
+@history-ocr-alevel/Y102.3.red 1-4,6
+How successful was Norman policy towards Wales by 1093? | Lords on the border won land in the south, but the north was not held | The whole country was under royal sheriffs and paid the geld each year | The Welsh princes had driven the Normans back across the border for good | The king had banned all barons from fighting on the border with Wales
+How far did William I and Rufus control Scotland by 1093? | They forced homage and moved the border north but did not rule it | They made Scotland an English earldom with a Norman earl at Perth | They failed ever to make a Scottish king agree to any terms at all | They placed Norman bishops and sheriffs in every part of the kingdom
+## w-green
+@history-ocr-alevel/Y102.2.w-green 2
+@history-ocr-alevel/Y102.3.w-green 1,2
+@history-ocr-alevel/Y102.3.w-green 4
+## w-amber
+@history-ocr-alevel/Y102.2.w-amber 3
+@history-ocr-alevel/Y102.3.w-amber 1,3,4
+## w-red
+@history-ocr-alevel/Y102.3.w-red 1
+S20 | the effects of the Harrying of the North. ~ From Orderic Vitalis, a monk of English birth writing in Normandy about 1125 (adapted). "In his anger he ordered that all crops, herds and food should be brought together and burned to ashes. So terrible a famine fell on the humble and helpless people that more than 100,000 Christian folk died of hunger." ~ From Domesday Book, 1086, on land in Yorkshire (adapted). "In Ilkley, William de Percy has three carucates of land. There is a church and a priest. In the time of King Edward it was worth twenty shillings. Now it is waste." | Source 1: deliberate famine, moral anger, number is a guess, written fifty years later; Source 2: loss of value, official record, but "waste" can have other causes; Together: scale and long effect; Knowledge: winter 1069 to 1070, Danes bought off, no large revolt later; Judgement on the enquiry
+## practice
+@history-ocr-alevel/Y102.3.practice 1,3
+@history-ocr-alevel/Y102.2.practice 3
+@history-ocr-alevel/Y102.3.practice 4
+@history-ocr-alevel/Y102.3.practice 5-7
+@history-ocr-alevel/Y102.2.practice 8
+@history-ocr-alevel/Y102.2.practice 10,12,14
+@history-ocr-alevel/Y102.3.practice 10,11,13-15
+@history-ocr-alevel/Y102.3.w-red 2
+S20 | the reasons for the Norman victory at Hastings. ~ From the Anglo-Saxon Chronicle for 1066 (adapted). "William came upon him by surprise before his people were drawn up. Yet the King fought very hard against him with those men who would stay with him, and there was great slaughter on both sides." ~ From William of Poitiers, 1070s (adapted). "Seeing that they could not overcome an enemy so many and standing so close without great loss, the Normans and their allies turned their backs, pretending to flee." | Source 1: surprise, small army, some men left, English view; Source 2: feigned retreat, strong shield wall, praises Norman skill; Knowledge: Stamford Bridge, archers, cavalry, deaths of Harold's brothers; Judgement on the enquiry
+S20 | the use of castles by William I. ~ From the Anglo-Saxon Chronicle for 1067 (adapted). "Bishop Odo and Earl William stayed behind and built castles far and wide throughout this country, and distressed the wretched folk, and always after that it grew much worse." ~ From Orderic Vitalis, about 1125 (adapted). "The King rode to the remote parts of his kingdom and built castles in suitable places. For the fortresses that the Normans call castles were hardly known in the English provinces, and so the English, though brave, could put up only a weak resistance." | Source 1: fear and suffering, English voice at the time; Source 2: military value, new to England, careful siting; Knowledge: Exeter, York twice, motte and bailey, Marches; Judgement on the enquiry
+S20 | the relations between the kings of England and Scotland. ~ From the Anglo-Saxon Chronicle for 1072 (adapted). "King William led a ship force and a land force to Scotland. King Malcolm came and made peace with King William, and was his man and gave him hostages, and the King went home with all his army." ~ From the Anglo-Saxon Chronicle for 1093 (adapted). "King Malcolm went home to Scotland and gathered his army and came raiding into England with more folly than was right for him. And Robert, Earl of Northumbria, trapped him by surprise and killed him." | Source 1: show of force, homage, hostages, Abernethy; Source 2: homage had not brought peace, death in ambush; Together: one English chronicle over twenty years; Knowledge: Edgar the Aetheling, Carlisle in 1092, Rufus's insult at Gloucester; Judgement on the enquiry
