@@ -62,6 +62,8 @@ async function post(body, { token = 'good', says = 'Je suis allé', binding = ai
   // A reader that stopped early or looped does not decide the length.
   assert.equal(merge(['a b c d', 'a', 'a b c d']).text, 'a b c d');
   assert.equal(merge(['a b c', 'a b c', 'a b c c c c c c']).text, 'a b c');
+  // A line the middle reader skipped comes back when both others have it.
+  assert.equal(merge(['a b x y z e f g', 'a b e f g h i j', 'a b x y z e f g h i j k l']).text.includes('x y z'), true);
   // A dollar sign in a word is text, not a replace pattern.
   assert.equal(merge(['(5$&5)', '(5$&5)', '(5)']).text, '(5$&5)');
 

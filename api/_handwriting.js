@@ -99,7 +99,8 @@ const EDGES = /^(["'“”‘’«»([{¿¡]*)(.*?)(["'“”‘’«»)\]}.,;:!
 const core = (w) => EDGES.exec(w)[2] || w;
 const words = (text) => (text.match(/\n|[^\s]+/g) || []);
 
-// For each word of a, the word of b that lines up with it, or ''.
+// For each word of a, the word of b that lines up with it, or ''. `extra[i]`
+// holds the words b has before word i of a that a does not have at all.
 function lineUp(a, b) {
   const n = a.length, m = b.length;
   const d = Array.from({ length: n + 1 }, () => new Uint16Array(m + 1));
@@ -111,16 +112,18 @@ function lineUp(a, b) {
     }
   }
   const out = new Array(n).fill('');
-  for (let i = n, j = m; i && j;) {
-    if (d[i][j] === d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)) out[--i] = b[--j];
-    else if (d[i][j] === d[i - 1][j] + 1) i--;
-    else j--;
+  const extra = Array.from({ length: n + 1 }, () => []);
+  for (let i = n, j = m; i || j;) {
+    if (i && j && d[i][j] === d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)) out[--i] = b[--j];
+    else if (i && d[i][j] === d[i - 1][j] + 1) i--;
+    else extra[i].unshift(b[--j]);
   }
-  return out;
+  return { words: out, extra };
 }
 
 /* Merges the readings. The middle-length one is the frame, so a model that
- * stopped early or repeated itself cannot decide how long the answer is. */
+ * stopped early or repeated itself cannot decide how long the answer is. If it
+ * skipped words that both the others have, a whole line even, they go back in. */
 function merge(readings) {
   const lists = readings.map(words);
   const count = (l) => l.filter(w => w !== '\n').length;
@@ -130,17 +133,26 @@ function merge(readings) {
   const others = lists.map(l => lineUp(frameWords.map(core), l.filter(w => w !== '\n').map(core)));
 
   const unsure = new Set();
+  const skipped = (i) => {
+    if (others.length < 2) return [];
+    const [a, b] = others.map(o => o.extra[i]);
+    if (!a.length || !b.length) return [];
+    const both = a.filter((w, k) => lineUp(a, b).words[k] === w);
+    both.forEach(w => unsure.add(w));
+    return both;
+  };
   let at = 0;
-  const text = frame.map((w) => {
+  const text = frame.flatMap((w) => {
     if (w === '\n') return w;
+    const before = skipped(at);
     const mine = core(w), votes = {};
-    for (const v of [mine, ...others.map(o => o[at])]) votes[v] = (votes[v] || 0) + 1;
+    for (const v of [mine, ...others.map(o => o.words[at])]) votes[v] = (votes[v] || 0) + 1;
     at++;
     const [best, n] = Object.entries(votes).sort((x, y) => y[1] - x[1])[0];
     const winner = n > readings.length / 2 ? best : mine;
     if (n < readings.length || readings.length === 1) { if (winner) unsure.add(winner); }
-    return winner === mine ? w : winner && w.replace(mine, () => winner);
-  }).filter(Boolean).join(' ').replace(/ ?\n ?/g, '\n');
+    return [...before, winner === mine ? w : winner && w.replace(mine, () => winner)];
+  }).concat(skipped(frameWords.length)).filter(Boolean).join(' ').replace(/ ?\n ?/g, '\n');
   return { text, unsure: [...unsure].filter(w => w !== UNREADABLE) };
 }
 
