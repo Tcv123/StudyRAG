@@ -111,8 +111,10 @@ module.exports = {
     ...list('Y221', 'Germany', ['The Weimar Republic, 1919–33', 'The Nazi Dictatorship, 1933–39', 'War and Defeat, 1939–49', 'Divided Germany, 1949–63']),
     ...list('Y223', 'Cold War in Europe', ['Origins to 1945', 'Development, 1946–55', 'The Cold War, 1956–84', 'The End, 1984–95']),
     ...list('Y306', 'Tudor Rebellions', ['Causes', 'Frequency and Nature', 'Impact on Government', 'Maintaining Stability', 'Depth Study: Pilgrimage of Grace', 'Depth Study: Western Rebellion', 'Depth Study: Tyrone’s Rebellion']),
+    ...list('Y317', 'China and its Rulers', ['Government and Rulers', 'The Economy', 'Society', 'China and the Wider World', 'Depth Study: First Opium War', 'Depth Study: Boxer Uprising', 'Depth Study: Cultural Revolution']),
     ...list('Y318', 'Russia and its Rulers', ['The Nature of Government', 'Economy and Society', 'War and Revolution', 'Empire and Nationalities', 'Depth Study: Alexander II', 'Depth Study: Provisional Government', 'Depth Study: Khrushchev']),
     ...list('Y319', 'Civil Rights in the USA', ['African Americans', 'Trade Unions and Workers', 'Native Americans', 'Women', 'Depth Study: Gilded Age', 'Depth Study: New Deal', 'Depth Study: Black Power']),
+    ...list('Y320', 'The British Empire', ['Governance and Administration', 'Opposition to British Rule', 'The Impact of Imperial Power', 'The Empire and International Relations', 'Depth Study: The War of 1857', 'Depth Study: Palestine 1914–48', 'Depth Study: Kenya 1945–65']),
   },
   diagrams: { ...require('../history-aqa-alevel/diagrams.js'), ...require('./diagrams.js') },
 };

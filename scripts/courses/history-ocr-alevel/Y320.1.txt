@@ -1,0 +1,56 @@
+# The governance and administration of the British Empire 1857-1965
+## green
+@history-aqa-alevel/1J.1.green 2,3,12,14,15,20
+@history-aqa-alevel/1J.2.green 1,2,14,15
+@history-aqa-alevel/1J.3.green 10,14,17
+@history-aqa-alevel/1J.4.green 1,16
+Which department in London was in charge of most colonies outside India? | The Colonial Office | The Home Office | The Board of Trade | The War Office
+What was the title of the British official who usually headed a Crown colony? | Governor | Viceroy | Consul | President
+What does "indirect rule" mean? | Ruling through local chiefs and princes | Ruling from an office in London alone | Ruling by the army without any courts | Ruling with help from other empires
+Which colony gained self-government as a Dominion in 1867? | Canada | Australia | New Zealand | South Africa
+What does "trusteeship" mean in colonial policy? | Ruling on behalf of local people until they could rule themselves | Holding land in a bank until its owners had paid off their debts | Sharing the rule of a colony equally between two great powers | Giving a company the right to trade without paying any taxes
+## amber
+@history-aqa-alevel/1J.1.amber 6,7,10,11,12,13
+@history-aqa-alevel/1J.2.amber 1,16,19
+@history-aqa-alevel/1J.3.amber 2,10,13
+@history-aqa-alevel/1J.4.amber 1,2,14
+Which best describes the forms of British rule by 1914? | A mixture of Dominions, Crown colonies, protectorates, princely states and informal influence | A single system in which every colony was governed by a Viceroy under the India Office | A group of equal states that each sent members to sit in the Parliament at Westminster | A set of company lands in which the Crown had no legal power and kept no officials
+Why did Britain rely on collaboration with local elites? | It had few officials and soldiers, and local allies made rule cheap and more accepted | It had promised the League of Nations in 1857 that only local people would hold power | It wanted to train the elites to take over the government of Britain at a later date | It had more officials than it could use, and local allies gave them a place to live
+How did technology help Britain to govern? | Telegraphs, steamships and railways sped up orders, troops and trade | Radio and aircraft allowed all orders to come from London by 1857 | Machine tools let every colony build its own army and its own navy | Printing presses stopped the spread of news about protests in India
+What was the theory of "gentlemanly capitalism"? | Landed and City of London interests drove expansion more than factory owners did | Factory owners in the north drove expansion more than bankers in the City did | Explorers from noble families paid for all of the colonies from their own wealth | Colonial farmers were asked to behave politely in their dealings with merchants
+What were the Colonial Development and Welfare Acts of 1940 and 1945 meant to do? | Spend British money on services and growth in the colonies | Make the colonies pay the full cost of the two World Wars | Hand over all colonial land to large companies in Britain | Send all unemployed British workers to farms in the colonies
+## red
+@history-aqa-alevel/1J.1.red 2,3,4,6
+@history-aqa-alevel/1J.3.red 6
+@history-aqa-alevel/1J.4.red 1,4
+Which best describes change in the way the Empire was governed from 1857 to 1965? | A slow move from command to consultation, though force remained in use to the end | A steady move from consultation to command, with local councils abolished by 1947 | A sudden change in 1914, after which all colonies had elected governments | No change of any kind, since the methods of 1857 were still in use in 1965
+Which was the most important turning point in imperial government? | 1947, because the loss of India removed the centre around which the rest had been organised | 1884, because the Berlin Conference gave every African colony its own elected parliament | 1919, because the Treaty of Versailles took away most of the lands that Britain had held | 1902, because the end of the Boer War led Britain to give up the policy of white Dominions
+How far was the Empire run by "men on the spot"? | They often took the lead before the telegraph and in frontier crises, but London kept the power to stop them | They took all decisions throughout the period, and London learned of new colonies from the newspapers | They never acted without written orders, and so every advance in Africa had been planned in London | They had influence only after 1945, when London lost interest in the government of its African colonies
+## w-green
+@history-aqa-alevel/1J.1.w-green 3
+@history-aqa-alevel/1J.3.w-green 4
+O4 | ways in which Britain governed its colonies. | Dominions; Crown colonies; Protectorates; Princely states; Mandates; Chartered companies
+O6 | turning points in the government of the Empire. | 1858; 1867; 1884–85; 1909–10; 1919; 1931; 1947; 1957–64
+## w-amber
+@history-aqa-alevel/1J.1.w-amber 3
+@history-aqa-alevel/1J.2.w-amber 2
+@history-aqa-alevel/1J.4.w-amber 1
+P10 | Explain why Britain used indirect rule in much of Africa. | Few officials; Cost; Lugard; Chiefs; Order
+## w-red
+E25 | The British Empire was governed mainly by consent rather than by force in the period from 1857 to 1965. | Consent: princes, chiefs, Dominions, councils; Force: 1857, Zulu, Amritsar, Malaya, Kenya; change over time; Judgement
+E25 | The end of Company rule in 1858 was the most important change in the government of the Empire from 1857 to 1965. | For: Crown rule, princes, army; Against: 1931, 1947, wind of change; Judgement
+## practice
+@history-aqa-alevel/1J.1.practice 2,4,5
+@history-aqa-alevel/1J.2.practice 1,2,11
+@history-aqa-alevel/1J.3.practice 3,6,11
+@history-aqa-alevel/1J.4.practice 10
+P10 | Explain why the Dominions were governed differently from India. | White settlers; Canada, 1867; Racial ideas; Defence; Cost
+E25 | Economic motives were the main reason for the growth of the Empire in the period from 1857 to 1914. | For: trade, investment, Rand; Against: strategy, rivals, men on the spot; Judgement
+E25 | London had little real control over the Empire in the period from 1857 to 1965. | For: Frere, Rhodes, Lugard; Against: telegraph, 1906, Macleod; change over time; Judgement
+E25 | British colonial government was more concerned with saving money than with the welfare of its subjects. | For: companies, indirect rule, famine; Against: 1940 and 1945 Acts, schools, trusteeship; Judgement
+E25 | Collaboration with local elites was the most important reason why Britain was able to rule its Empire. | For: princes, chiefs, numbers; Against: army, technology, division, prestige; Judgement
+E25 | The governance of the Empire changed more in the years 1945 to 1965 than in the whole period from 1857 to 1945. | For: India, Africa; Against: 1858, Dominions, 1919, 1935; Judgement
+E25 | Informal empire was as important to Britain as formal empire between 1857 and 1965. | For: Argentina, China, Egypt; Against: India, settlers, soldiers; Judgement
+E25 | British rule in Africa was very different from British rule in India. | Differences: chiefs, settlers, dates; Similarities: elites, force, race; Judgement
+E25 | Viceroys and governors did more than ministers in London to shape the Empire. | For: Curzon, Cromer, Milner, Lugard; Against: Chamberlain, Attlee, Macleod; Judgement
+E25 | Britain never had a clear plan for the government of its Empire. | For: variety, crisis, cost; Against: indirect rule, Dominion model, 1931; Judgement

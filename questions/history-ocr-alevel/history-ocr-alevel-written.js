@@ -8740,6 +8740,552 @@ const HISTORY_OCR_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "Y317.1": {
+  "green": [
+   {
+    "q": "Outline two problems facing the Qing dynasty by 1900.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Rebellions\n• Unequal Treaties\n• Debt\n• Corruption\n• Defeat by Japan",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two results of the Revolution of 1911 to 1912.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• End of monarchy\n• Republic\n• Yuan Shikai\n• Weak parliament\n• Provinces drift away",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of Guomindang rule from 1928 to 1937.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Nanjing\n• One party\n• Some modern laws\n• Warlord deals\n• Campaigns against Communists",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three rulers of China between 1861 and 1989 and one feature of each.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Cixi\n• Yuan Shikai\n• Jiang\n• Mao\n• Hua\n• Deng",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Deng Xiaoping was able to defeat Hua Guofeng.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Experience and contacts\n• Army support\n• \"Seek truth from facts\"\n• Hua's weak policies\n• Return of purged officials",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Qing dynasty fell in 1911 to 1912.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Weak court\n• Late reform\n• Railways\n• New Army\n• Revolutionaries",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Yuan Shikai became so powerful in 1912.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Army\n• Deal with the court\n• Sun's weakness\n• Foreign loans\n• Fear of chaos",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Communists were able to take power in 1949.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• War with Japan\n• Peasants\n• Inflation\n• Corruption\n• PLA",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Communist takeover of 1949 was the most important turning point in the government of China between 1839 and 1989.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: party in every village, unity\n• Against: 1911, 1928, 1978\n• Continuity of autocracy\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Chinese rulers were more concerned with keeping power than with improving the lives of the people in the period from 1839 to 1989.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Cixi, Yuan, Mao 1966, 1989\n• Against: New Policies, land reform, Deng\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y317.2": {
+  "green": [
+   {
+    "q": "Outline two stages in the move to collective farms.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Mutual aid teams\n• Lower-level cooperatives\n• Higher-level cooperatives\n• People's communes in 1958",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two successes of the First Five-Year Plan.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Steel, coal and electricity output rose sharply\n• New railways and bridges such as the one at Wuhan\n• Growth of the industrial workforce",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of the Chinese economy in 1839.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Farming\n• Small plots\n• Tea and silk\n• Canton trade\n• Silver",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three attempts to modernise the economy between 1861 and 1989.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Self-Strengthening\n• Railways\n• Guomindang reforms\n• First Plan\n• Great Leap\n• Four Modernisations",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Mao launched the Great Leap Forward.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Wish to overtake Britain\n• Belief in mass effort\n• Break from the Soviet model\n• Pride after collectivisation\n• Low cost, as China had more people than machines",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why China opened Special Economic Zones.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Foreign money and technology\n• Exports\n• Test reforms safely\n• Hong Kong\n• Jobs",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why economic reform sped up after 1992.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Southern Tour\n• Fall of the USSR as a warning\n• Need for growth to keep support\n• Foreign investment",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Guomindang did little to help the peasants.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Landlords' support\n• War\n• Weak control\n• Cost\n• Focus on cities",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Agriculture was the greatest weakness of the Chinese economy throughout the period from 1839 to 1989.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: plots, famine, low output\n• Against: recovery after 1978, industry, war, debt\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The Communists did more than any earlier rulers to modernise the Chinese economy between 1839 and 1989.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: plans, Deng\n• Against: Great Leap, late Qing and Guomindang beginnings\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y317.3": {
+  "green": [
+   {
+    "q": "Outline two features of life in a commune.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Shared canteens\n• Nurseries and work brigades\n• No private plots\n• Military-style organisation",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of traditional society in 1839.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Confucian order\n• Gentry\n• Clans\n• Foot binding\n• Village life",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two changes in the lives of women after 1949.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Marriage Law\n• Work\n• Literacy\n• Childcare\n• One-child policy",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three groups in Chinese society and how each was affected by Communist rule.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Landlords\n• Peasants\n• Workers\n• Intellectuals\n• Women\n• Business owners",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Hundred Flowers campaign ended in repression.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Criticism of the party itself\n• Example of Hungary in 1956\n• Party leaders alarmed\n• Perhaps planned as a trap\n• Anti-Rightist campaign followed",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the May Fourth Movement was important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Versailles\n• Students\n• New ideas\n• Communist Party\n• Nationalism",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Communists tried to change family life.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Clans\n• Women's work\n• Loyalty to party\n• Marx\n• Old customs",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Confucian values survived for so long.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Family\n• Education\n• Village\n• Useful to rulers\n• Ancestors",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Chinese society changed more between 1949 and 1976 than in the rest of the period from 1839 to 1989.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: land, women, campaigns\n• Against: 1911–37, after 1978, continuity\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Peasants gained little from political change in China in the period from 1839 to 1989.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: rents, famine, hukou\n• Against: land reform, health, 1978\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y317.4": {
+  "green": [
+   {
+    "q": "Outline two terms of the Treaty of Nanjing.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Hong Kong\n• Five ports\n• Payment\n• Fixed tariffs\n• End of Cohong",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two results of the war with Japan in 1894 to 1895.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Taiwan lost\n• Korea\n• Payment\n• Foreign rush for bases\n• Reform movement",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two examples of Chinese involvement abroad after 1949.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Korea\n• Tibet\n• India\n• Vietnam\n• UN",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three foreign attacks on China between 1839 and 1945.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• First Opium War\n• Second Opium War\n• France, 1884\n• Japan, 1894\n• Boxers\n• Japan, 1931 and 1937",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why China was defeated so often by foreign powers before 1901.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Weapons\n• Navy\n• Corruption\n• Pride\n• Rebellions",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Japan attacked China in the 1930s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Resources\n• Space\n• Weak China\n• Army\n• Fear of USSR",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why China entered the Korean War.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Yalu\n• Security\n• Taiwan\n• Stalin\n• Prestige",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why China and the USSR became enemies.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Khrushchev\n• Leadership\n• Borders\n• Atomic help\n• Taiwan and India",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Fear of foreign powers was the main influence on the actions of Chinese rulers in the period from 1839 to 1989.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Self-Strengthening, 1937, Korea\n• Against: internal power, economy, ideology\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"China's relations with the wider world changed more after 1949 than before it.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• After: independence, Korea, 1972\n• Before: treaties, 1895, 1901, 1937\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y317.5": {
+  "green": [
+   {
+    "q": "Outline two features of the Canton system of trade.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• One port\n• Trading season\n• Cohong\n• No envoys in Beijing\n• Foreign quarter",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two actions taken by Commissioner Lin in 1839.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Arrested dealers\n• Letter to Victoria\n• Merchants confined\n• Opium destroyed\n• Trade stopped",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two terms of the Treaty of Nanjing.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Hong Kong\n• Five ports\n• 21 million dollars\n• Fixed tariffs\n• End of Cohong",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three events that led from trade to war between 1834 and 1840.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Company monopoly ends\n• Napier\n• Opium grows\n• Lin\n• Kowloon\n• Commons vote",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the opium trade grew so quickly in the 1830s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Tea\n• Silver\n• India's income\n• Monopoly ended\n• Corrupt officials",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Britain went to war with China in 1839 to 1840.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Opium destroyed\n• Insult\n• Free trade\n• Merchants' lobby\n• Palmerston",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why China lost the First Opium War.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Steamships\n• Guns\n• Divided command\n• Poor information\n• Yangzi campaign",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the treaties of 1842 and 1843 were resented in China.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Force\n• Land\n• Courts\n• Tariffs\n• Opium went on",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: The war was about opium, and all the fine words of the time cannot hide it. The East India Company grew the drug, British merchants smuggled it and the Treasury in Calcutta lived on the profits. When an honest official destroyed the poison, a government in London that needed the money sent warships to demand payment. Palmerston avoided the word in Parliament because he knew how it would sound. No other quarrel over trade in Canton, and there had been many, had ever led to war. Take away the opium, and there is no fleet and no treaty.\nPassage B: Opium lit the fire, but two empires had been stacking the wood for fifty years. Britain believed that nations were equal and that trade should be free. The Qing court believed that the emperor had no equals and that trade was a favour that he might withdraw. Macartney had failed to bridge that gap in 1793, Amherst in 1816 and Napier in 1834. Every merchant in Canton lived with rules that he thought were insulting. If the cargo had been cotton or molasses, some other incident would in time have brought the same ships up the same river.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the causes of the First Opium War",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: opium\n• Support: silver, India revenue, Jardine, compensation\n• Passage B: clash of systems\n• Support: Macartney, Napier, Cohong\n• Limits: no war before 1839\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"The results of the First Opium War were more important than its causes.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• Results: treaties, ports, Qing weakness\n• Causes: opium, trade, diplomacy\n• Set the question in the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
+ "Y317.6": {
+  "green": [
+   {
+    "q": "Outline two reasons for hostility to foreigners in northern China by 1899.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Missionaries\n• Leases\n• Railways\n• Defeat by Japan\n• Opium",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two beliefs and practices of the Boxers.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Spirit possession\n• Martial arts\n• Safe from bullets\n• Hatred of foreign things\n• Loyalty to Qing",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two terms of the Boxer Protocol.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• 450 million taels\n• Executions\n• Legation guards\n• Dagu forts destroyed\n• Exams stopped in some towns",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three events of the Boxer crisis between 1898 and 1901.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Coup\n• Shandong attacks\n• Yuan's repression\n• Siege\n• Relief\n• Protocol",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Boxer movement grew in Shandong.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Germany\n• Converts\n• Floods and drought\n• Martial traditions\n• Weak officials",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Cixi supported the Boxers in 1900.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Conservatives\n• Anger at powers\n• Dagu\n• False message\n• Popular support",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the uprising was defeated.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Weapons\n• South-east\n• Divided court\n• Eight powers\n• Poor organisation",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Boxer Protocol was so damaging to the Qing.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Payment\n• Taxes\n• Foreign troops\n• Shame\n• Revolutionaries",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: The Boxers were the children of imperialism. Nothing that happened in Shandong in 1899 makes sense without the German warships of 1897, the scramble for leases that followed and the missionaries who strode into the magistrate's court to win cases for their converts. Peasants who had never seen a foreigner knew that China had been beaten by Japan and that railways were being cut through their ancestors' graves. They took up swords because their own rulers would not. The slogan \"destroy the foreigner\" was simple because the problem was simple.\nPassage B: Drought made the Boxers. Shandong and Zhili had suffered floods in 1898 and then, from the following winter, month after month without rain. Young men who should have been planting sat idle in the villages and watched the boxing grounds. When a priest or a spirit medium told them that the churches had angered heaven, they had time to listen. Foreign pressure had been felt far more strongly for far longer in the south, and the south did not rise. As soon as heavy rain came in the summer of 1900, many Boxers simply went home to their fields.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the origins of the Boxer Uprising",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: imperialism\n• Support: Jiaozhou, missions, 1895\n• Passage B: hardship and drought\n• Support: floods, rain, geography\n• Combine: why there, why then\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"The most important result of the Boxer Uprising was the weakening of the Qing dynasty.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: debt, shame, south-east\n• Against: Russia and Japan, reform, foreign control\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
+ "Y317.7": {
+  "green": [
+   {
+    "q": "Outline two targets of the Red Guards.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Teachers and intellectuals\n• Party officials\n• People with \"bad\" class backgrounds\n• Temples, books and art",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons why Mao wanted to remove Liu Shaoqi.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Liu ran the recovery after the famine\n• He had blamed policy for the famine\n• He was next in line\n• Mao saw him as a \"capitalist roader\"",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two parts played by Lin Biao.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Published the Little Red Book\n• Turned the PLA into a school of Maoism\n• Backed Mao in 1966\n• Named as heir in 1969",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three effects of the Cultural Revolution on China.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Schools and universities closed\n• Deaths of at least several hundred thousand people\n• Damage to culture\n• Loss of output\n• Party in disorder",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Mao launched the Cultural Revolution in 1966.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Win back power\n• Remove Liu and Deng\n• Fear of Soviet-style revisionism\n• Attack officials\n• Train a new generation",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why young people were so willing to join the Red Guards.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Cult of Mao\n• Excitement and free travel\n• Anger at teachers and exams\n• Peer pressure\n• Schools closed",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Mao brought the Red Guard movement to an end.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Fighting between groups\n• Industry harmed\n• Army clashes\n• Aims reached with Liu's fall\n• Fear of war with the USSR",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Cultural Revolution became so violent.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Police held back\n• Mao's praise\n• Class labels\n• Rival factions\n• Weapons taken from army stores",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: The Cultural Revolution was a coup by a man who had been pushed aside. After the famine Liu and Deng ran the country, and Mao complained that they treated him like a dead ancestor. He could not remove them through the party, because the party was theirs. So he went round it, first through the army and then through the schools. Talk of new culture and permanent revolution was the banner under which an old politician marched back to power. When Liu was dead and Deng was mending tractors, Mao sent the students to the countryside and thought no more about them.\nPassage B: Mao did not need to set fire to China to win back an office that he had never really lost. He was still Chairman, and nobody had dared to oppose him openly since Peng Dehuai. What haunted him was the Soviet Union. He had watched Khrushchev attack Stalin and had seen a workers' state turn, as he believed, into a new class society run by comfortable officials. He was seventy-two, and he feared that the same thing would happen in China as soon as he was gone. Only young people who had made a revolution themselves would know how to defend it. The aim was mad in its results, but it was sincere.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the reasons why Mao launched the Cultural Revolution",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: power\n• Support: Liu, Deng, Lushan, use of PLA\n• Passage B: ideology\n• Support: USSR, Socialist Education Movement, continuing after 1968\n• The two overlap\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"The Cultural Revolution was mainly the result of a struggle for power within the CCP.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Liu, Deng, Lushan, Gang of Four\n• Against: permanent revolution, bureaucracy, young people\n• Links\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
  "Y318.1": {
   "green": [
    {
@@ -9828,6 +10374,552 @@ const HISTORY_OCR_ALEVEL_WRITTEN = {
     "marks": 25,
     "tier": "red",
     "modelAnswer": "• Harm: split, backlash, lost funds\n• Good: pride, community work, culture\n• Made King seem moderate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
+ "Y320.1": {
+  "green": [
+   {
+    "q": "Outline two features of chartered companies.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Royal charter\n• Right to rule\n• Own forces\n• Trade\n• Private money",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three steps by which the Dominions gained equal status.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• War service\n• Versailles\n• Chanak, 1922\n• Balfour Report, 1926\n• Westminster, 1931\n• Own decision on war in 1939",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two ways in which Britain governed its colonies.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Dominions\n• Crown colonies\n• Protectorates\n• Princely states\n• Mandates\n• Chartered companies",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three turning points in the government of the Empire.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 1858\n• 1867\n• 1884–85\n• 1909–10\n• 1919\n• 1931\n• 1947\n• 1957–64",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why there was a scramble for Africa in the 1880s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Rivalry\n• Egypt\n• Trade\n• Belgium and Germany\n• Quinine and guns\n• Men on the spot",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Joseph Chamberlain wanted closer links with the colonies.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Trade\n• Rivals\n• Defence\n• Jobs\n• Unity",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Britain withdrew from most of its African colonies in the years 1957 to 1965.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Nationalism\n• Cost\n• Suez\n• Hola\n• Macmillan and Macleod\n• USA",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Britain used indirect rule in much of Africa.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Few officials\n• Cost\n• Lugard\n• Chiefs\n• Order",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The British Empire was governed mainly by consent rather than by force in the period from 1857 to 1965.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• Consent: princes, chiefs, Dominions, councils\n• Force: 1857, Zulu, Amritsar, Malaya, Kenya\n• Change over time\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The end of Company rule in 1858 was the most important change in the government of the Empire from 1857 to 1965.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Crown rule, princes, army\n• Against: 1931, 1947, wind of change\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y320.2": {
+  "green": [
+   {
+    "q": "Outline three colonies that became independent between 1947 and 1967, with dates.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• India and Pakistan, 1947\n• Burma and Ceylon, 1948\n• Ghana and Malaya, 1957\n• Nigeria, 1960\n• Tanganyika, 1961\n• Uganda and Jamaica, 1962\n• Kenya, 1963\n• Zambia, 1964",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two methods used by opponents of British rule.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Armed revolt\n• Boycott\n• Marches\n• Strikes\n• Elections\n• Newspapers",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two results of the Indian rebellion of 1857 for later rulers.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Crown rule\n• More British troops\n• Caution on religion\n• Distrust\n• Princes",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three leaders of opposition to British rule between 1857 and 1965.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Cetshwayo\n• The Mahdi\n• Gandhi\n• Jinnah\n• Nkrumah\n• Kenyatta\n• Kruger",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Indian nationalism grew in the years 1890 to 1914.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Congress\n• Curzon\n• Bengal\n• Education\n• Japan's victory, 1905\n• Famine",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Salt March was such an effective protest.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Tax on all\n• Simple act\n• Slow build-up\n• World press\n• British did not know how to react",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Britain left India in 1947.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• War\n• Debt\n• Congress and League\n• Labour\n• USA\n• Violence",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Rhodesia declared independence in 1965.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Settlers\n• Majority rule\n• End of Federation\n• Smith\n• South Africa",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Peaceful opposition was more effective than violent opposition to British rule in the period from 1857 to 1965.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• Peaceful: Gandhi, Nkrumah, boycotts\n• Violent: Boers, Palestine, Cyprus, Kenya\n• Links\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The Second World War was the most important turning point in the development of opposition to British rule from 1857 to 1965.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Singapore, Quit India, veterans\n• Against: 1857, 1885, 1919\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y320.3": {
+  "green": [
+   {
+    "q": "Outline two ways in which empire was celebrated in popular culture.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Music hall\n• Jubilees\n• Empire Day\n• Boys' stories\n• Adverts\n• Exhibitions",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons for migration from the Commonwealth to Britain.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Jobs\n• 1948 Act\n• Poverty\n• Recruitment\n• War service\n• Family",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two effects of British rule on work in the colonies.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Plantations\n• Mines\n• Migrant labour\n• Indenture\n• Weavers ruined\n• New clerks",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three ways in which empire affected life in Britain between 1857 and 1965.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Food\n• Schools\n• Exhibitions\n• Music hall\n• Youth groups\n• Migration",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why missionaries and explorers influenced attitudes to empire.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Books\n• Lectures\n• Anti-slavery\n• Maps\n• Newspapers\n• Religion",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why there was criticism of the Empire in Britain after 1900.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Camps\n• Cost\n• Hobson\n• Chinese labour\n• Labour and Liberals",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why British rule changed education in the colonies.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Missions\n• Clerks\n• Language\n• Civilising mission\n• Local demand",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why famines in India led to criticism of British rule.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Exports\n• Limited relief\n• 1876–78\n• 1943\n• Taxes",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Empire had a greater impact on the colonies than on Britain in the period from 1857 to 1965.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• Colonies: land, work, law, culture\n• Britain: trade, identity, war, migration\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"British rule brought more harm than benefit to the peoples of the Empire from 1857 to 1965.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• Harm: famine, land, race, force\n• Benefit: railways, medicine, schools\n• For whom?\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y320.4": {
+  "green": [
+   {
+    "q": "Outline two ways in which the Empire contributed to the First World War.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Troops\n• Food\n• Money\n• Raw materials\n• Labour",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two results of the Suez Crisis.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Withdrawal\n• Eden resigns\n• Prestige\n• Dependence on USA\n• Nasser stronger",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two colonial rivalries that affected Britain before 1914.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Russia in Asia\n• France in Africa\n• Germany\n• Boer War sympathy\n• Naval race",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three agreements between Britain and other powers over the Empire between 1884 and 1941.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Berlin\n• Japan, 1902\n• Entente, 1904\n• Russia, 1907\n• Mandates\n• Atlantic Charter",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Britain occupied Egypt in 1882.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Canal\n• Debt\n• Arabi\n• Riots in Alexandria\n• Pressure at home\n• France held back",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the First World War weakened British control of the Empire.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Debt\n• Promises\n• Nationalism\n• Dominions\n• Middle East",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Suez expedition of 1956 failed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• USA\n• Pound\n• UN\n• Secret plan\n• Opinion at home",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Britain gave up \"splendid isolation\".",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Boer War\n• Russia\n• Germany\n• Cost\n• Japan and France",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Empire was a source of weakness rather than strength in Britain's international relations from 1857 to 1965.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• Weakness: cost, rivals, Singapore\n• Strength: armies, bases, prestige\n• Change over time\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The Second World War did more than any other event to change the place of the British Empire in the world between 1857 and 1965.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Singapore, debt, superpowers\n• Against: Boer War, 1914–18, Suez\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y320.5": {
+  "green": [
+   {
+    "q": "Outline two causes of the Indian Mutiny of 1857.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Cartridges\n• Annexations\n• Taxes\n• Religion\n• Army conditions",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two changes made in India after 1858.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Viceroy\n• Secretary of State\n• More British troops\n• Princes protected\n• Religion left alone",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons why the rising of 1857 failed.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• No single leader\n• Limited area\n• Loyal troops\n• Telegraph\n• Reinforcements",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three places and people linked with the rising of 1857.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Meerut\n• Delhi, Bahadur Shah\n• Cawnpore, Nana Sahib\n• Lucknow, Lawrence\n• Jhansi, the Rani\n• Punjab",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Indian Mutiny broke out in 1857.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Army\n• Religion\n• Land\n• Taxes\n• Dalhousie's annexations\n• Rumour",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Britain changed the way it governed India after 1858.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Mutiny\n• Company blamed\n• Army\n• Princes\n• Fear of more revolt",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the rising did not spread to the whole of India.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Punjab\n• Princes\n• South\n• Educated Indians\n• Armies of Madras and Bombay",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why British attitudes to Indians hardened after 1857.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Cawnpore\n• Press\n• Fear\n• Racial ideas\n• Separate living",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: The rising was at bottom a quarrel within the army. The Bengal sepoy had once been the proud servant of a victorious Company. By 1857 he had lost his extra pay, watched younger British officers grow distant and been told that he must serve overseas if ordered. When the new cartridge arrived he was ready to believe the worst of it. Regiment after regiment rose, murdered its officers and marched to Delhi. Where the sepoys stayed quiet, as they did in Madras and Bombay, so did the people. Villagers who joined in were mostly taking the chance to settle old scores while there was nobody to stop them.\nPassage B: To call these events a mutiny is to mistake the spark for the fire. In Awadh almost a whole society took up arms. Landlords who had been stripped of their villages led their own peasants into battle, and weavers and priests marched with them. They fought for a year after the main armies of sepoys had been beaten. Their proclamations spoke of land, of taxes and above all of religion in danger. The Company had been in a hurry to improve India, and it had offended nearly every group on which its power rested. The soldiers acted first because they had guns. They were peasants in uniform, and they shared the grievances of the villages from which they came.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the causes of the rising of 1857",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: army grievances\n• Support: pay, overseas service, cartridges, quiet south\n• Passage B: wider revolt\n• Support: Awadh, land, religion, landlords\n• Limits: Punjab, princes, regional\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"The rising of 1857 failed because of the weaknesses of the rebels.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: leaders, aims, area\n• Against: British force, loyal Indians, telegraph, princes\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
+ "Y320.6": {
+  "green": [
+   {
+    "q": "Outline two British mandates after 1919.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Palestine\n• Transjordan\n• Iraq\n• Tanganyika\n• Parts of Togo and the Cameroons",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons why Britain left Palestine.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Jewish and Arab violence\n• Cost\n• USA\n• Refugees\n• UN plan",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two promises made by Britain about the Middle East in the First World War.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• McMahon letters\n• Sykes-Picot\n• Balfour Declaration\n• Anglo-French statement, 1918",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three stages in the crisis in Palestine between 1917 and 1948.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Balfour\n• Mandate\n• 1929\n• Arab revolt\n• White Paper\n• King David Hotel\n• UN vote",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why there was unrest in Palestine between the wars.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Balfour\n• Immigration\n• Land\n• Broken promises\n• Revolt of 1936",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Britain issued the Balfour Declaration.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• War\n• Suez\n• USA and Russia\n• Weizmann\n• Religious sympathy",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Arab revolt broke out in 1936.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Immigration\n• Land\n• Unemployment\n• No self-rule\n• Example of Egypt and Syria",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Britain gave up the Mandate in 1947 to 1948.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Cost\n• Attacks\n• USA\n• Refugees\n• No compromise",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: Britain was driven out of Palestine by violence. By 1947 a hundred thousand troops and police, one for every eighteen people in the land, could not protect their own headquarters. Officials lived behind barbed wire. The Irgun hanged two sergeants in an orange grove, and the photographs did what no argument in Parliament had done. The British public had watched their sons fight a world war, and they would not see them die in a quarrel that was not their own. The rest, the speeches at the United Nations and the messages from Washington, was only the background to a retreat under fire.\nPassage B: It is easy to exaggerate the effect of the bombs. Britain fought on for years against rebels in Malaya, Kenya and Cyprus who killed far more of its men. Palestine was different because there was nothing left to fight for. India was about to become free, so that the canal and its northern flank mattered less. The Treasury was empty in the frozen winter of 1947. Truman wanted the refugees admitted and would not send a single soldier to help. Above all, no settlement could be found that either side would accept, let alone both. Bevin left because he had run out of policies, not because he had run out of soldiers.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the reasons why Britain left Palestine in 1948",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: violence\n• Support: King David Hotel, sergeants, public opinion\n• Passage B: wider weakness\n• Support: money, India, USA, no solution\n• Links between them\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"British policy in Palestine between 1917 and 1939 favoured the Zionists over the Arabs.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Balfour, immigration, Agency\n• Against: limits, Mufti, White Paper\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
+ "Y320.7": {
+  "green": [
+   {
+    "q": "Outline two causes of the Mau Mau revolt.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Land\n• Poverty\n• Squatters evicted\n• No political voice\n• Attack on customs",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two steps towards African majority rule in Kenya between 1954 and 1963.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Elected seats, 1957\n• Lancaster House, 1960\n• Kenyatta freed\n• Election, 1963\n• Independence",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two methods used by Britain to defeat Mau Mau.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Arrests\n• Anvil\n• Villages\n• Camps\n• Home Guard\n• Pseudo-gangs",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three groups in Kenya and what each wanted in the 1950s.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Settlers\n• Squatters\n• Mau Mau\n• Loyalists\n• Indians\n• Moderate nationalists",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why there was violence in Kenya in the 1950s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Land\n• Settlers\n• Kikuyu divisions\n• Harsh response\n• No reform",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why nationalism grew in Kenya after 1945.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Land\n• Veterans\n• Education\n• KAU\n• Ghana and India",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Britain was able to defeat Mau Mau.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Force\n• Loyalists\n• Villages\n• Few weapons\n• Regional support only",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Britain changed its policy towards Kenya between 1959 and 1960.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Hola\n• Cost\n• Macmillan\n• Macleod\n• Algeria and Congo",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: Without Mau Mau there would have been no independence in 1963. The settlers had expected to lead Kenya to self-government as their cousins in Rhodesia hoped to do. Four years of war destroyed that dream. It took a division of British troops, the air force and a bill of more than fifty million pounds to keep a few thousand poorly armed men in the forest. After that the settlers could never again claim that they were able to hold the country by themselves, and London would never again pay to do it for them. The men who died at Hola did more for freedom than all the politicians in their suits at Lancaster House.\nPassage B: The forest fighters had been beaten for four years when Macleod opened the talks of 1960. They had won no town, held no territory and gained no support among most of Kenya's peoples. What moved the Cabinet was the map of Africa. Ghana was free, the French were leaving, the Belgians were about to run from the Congo, and Macmillan did not intend to be the last to go. In Kenya itself the pressure came from Mboya's trade unions and from the elected African members who refused to work the constitution. Mau Mau explains why independence was bitter. It does not explain why it came.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the importance of Mau Mau in bringing about Kenyan independence",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: Mau Mau decisive\n• Support: cost, settlers' weakness, Hola\n• Passage B: wider change and politics\n• Support: Ghana, Congo, Mboya, 1957 boycott\n• Link: Emergency shaped policy\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"Land was the main cause of the growth of nationalism in Kenya between 1945 and 1952.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Highlands, squatters\n• Against: politics, war, race, towns\n• Judgement",
     "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
    }
   ]

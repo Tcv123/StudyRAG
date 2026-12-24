@@ -1,0 +1,60 @@
+# Opposition to British rule 1857-1965
+## green
+@history-aqa-alevel/1J.1.green 10,16,17
+@history-aqa-alevel/1J.2.green 3,6
+@history-aqa-alevel/1J.3.green 1,3,4,6
+@history-aqa-alevel/1J.4.green 2,3,12,13,18
+Which organisation, founded in 1885, led the campaign for Indian self-rule? | The Indian National Congress | The Muslim League | The Swaraj Party | The Servants of India
+Who led the Muslim League and called for Pakistan? | Muhammad Ali Jinnah | Jawaharlal Nehru | Mohandas Gandhi | Subhas Chandra Bose
+Which city hosted the Pan-African Congress of 1945? | Manchester | Accra | London | Nairobi
+In which colony did the Morant Bay rebellion take place in 1865? | Jamaica | Trinidad | Barbados | Ceylon
+Which party did Nkrumah found in 1949? | The Convention People's Party | The African National Congress | The Kenya African Union | The United Gold Coast Convention
+Who led the Mahdist state in the Sudan after the Mahdi's death in 1885? | The Khalifa | The Khedive | Arabi Pasha | Zaghlul
+## amber
+@history-aqa-alevel/1J.1.amber 18,20
+@history-aqa-alevel/1J.2.amber 6,9,17,18
+@history-aqa-alevel/1J.3.amber 3,5,20
+@history-aqa-alevel/1J.4.amber 4,5,6,15
+What was Pan-Africanism? | The belief that people of African descent shared a cause and should unite against colonial rule | The belief that all of Africa should be placed under one governor who was chosen in London | The belief that African colonies should join together with the white settlers of the south | The belief that Africans should return to the religions and tools of the time before trade
+Why was the Wafd important in Egypt after 1918? | It led mass protest for independence and won concessions in 1922 | It led armed attacks on the canal and forced Britain out in 1922 | It ran the country for Britain and put down the protests of 1922 | It joined Egypt to the Sudan and set up a republic there in 1922
+Why did Indian nationalism become a mass movement after 1919? | War, Amritsar and Gandhi's simple methods drew in peasants and women | War, Amritsar and Gandhi's armed bands drew in soldiers and princes | A new law gave every adult in India the vote for a national parliament | The Viceroy asked Congress to organise the villages for the next war
+Why were African resistance movements before 1914 usually defeated? | They were often local and divided, and faced modern weapons | They were often well armed, but had no wish to keep their land | They were united across Africa, but had no leaders of any kind | They were paid by Germany, which ended its help without warning
+Why did British officials often negotiate with leaders whom they had jailed? | Only leaders with mass support could make a settlement last | Only leaders who had been in jail were allowed to be ministers | Only leaders with money could pay for the cost of elections | Only leaders from royal families were trusted by the settlers
+How did education help nationalism to grow? | Western-educated lawyers, teachers and clerks used British ideas of liberty against British rule | Western-educated lawyers, teachers and clerks were made to serve as soldiers in the frontier wars | Village schools taught children in secret to make weapons for use against the colonial officials | Mission schools refused to teach any English, so that pupils turned to other European countries
+Why did the British divide opponents so often along lines of religion or people? | It weakened united opposition and gave Britain local allies | It followed the wish of all of the nationalist movements | It was ordered by the League of Nations in its mandates | It saved Britain from having to keep any troops abroad
+## red
+@history-aqa-alevel/1J.1.red 8
+@history-aqa-alevel/1J.2.red 8
+@history-aqa-alevel/1J.3.red 5
+@history-aqa-alevel/1J.4.red 3,6
+Was violent or peaceful opposition more effective from 1857 to 1965? | Mass peaceful pressure usually won more, but violence raised the cost of staying in places such as Palestine and Kenya | Violence always won at once, and peaceful protest never led Britain to change any law or policy in the whole period | Peaceful protest was never tried before 1957, so that no fair comparison between the two methods can be made | Both failed in every colony, and independence came only because Britain had decided on it long before 1857
+How did opposition change over the period? | From mostly local resistance to conquest towards organised national movements seeking power | From organised national movements seeking power towards local resistance to conquest | From peaceful petitions in 1857 towards full-scale wars between large national armies by 1965 | From movements led by women and peasants towards movements led only by princes and chiefs
+Why did the same methods work in the Gold Coast but not in Rhodesia? | A powerful settler minority in Rhodesia blocked majority rule | A powerful navy in Rhodesia protected all the nationalists | A lack of towns in the Gold Coast stopped all the protests | A lack of schools in the Gold Coast pleased its governors
+How should 1857 be compared with later opposition? | It was the most dangerous armed revolt, but it had no single national programme or leadership | It was a peaceful campaign, and later movements copied its boycotts and its mass marches | It was a small local riot, and had no effect on the way that later governments treated India | It was led by Western-educated lawyers, who went on to found the Congress in the same year
+Which best explains why opposition succeeded after 1945? | Stronger movements faced a weaker Britain in a world that was hostile to empire | Weaker movements faced a stronger Britain in a world that admired its empire | Movements had for the first time gained better weapons than the British army | Movements agreed in 1945 to act together under a single leader based in India
+## w-green
+@history-aqa-alevel/1J.4.w-green 4
+O4 | methods used by opponents of British rule. | Armed revolt; Boycott; Marches; Strikes; Elections; Newspapers
+O4 | results of the Indian rebellion of 1857 for later rulers. | Crown rule; More British troops; Caution on religion; Distrust; Princes
+O6 | leaders of opposition to British rule between 1857 and 1965. | Cetshwayo; the Mahdi; Gandhi; Jinnah; Nkrumah; Kenyatta; Kruger
+## w-amber
+@history-aqa-alevel/1J.2.w-amber 4
+@history-aqa-alevel/1J.3.w-amber 3,4
+@history-aqa-alevel/1J.4.w-amber 4
+## w-red
+E25 | Peaceful opposition was more effective than violent opposition to British rule in the period from 1857 to 1965. | Peaceful: Gandhi, Nkrumah, boycotts; Violent: Boers, Palestine, Cyprus, Kenya; links; Judgement
+E25 | The Second World War was the most important turning point in the development of opposition to British rule from 1857 to 1965. | For: Singapore, Quit India, veterans; Against: 1857, 1885, 1919; Judgement
+## practice
+@history-aqa-alevel/1J.1.practice 3,7,10,11
+@history-aqa-alevel/1J.2.practice 6
+@history-aqa-alevel/1J.3.practice 2,5,9
+@history-aqa-alevel/1J.4.practice 5,8,9
+E25 | Economic grievances were the main cause of opposition to British rule from 1857 to 1965. | For: land, tax, prices; Against: religion, race, nationalism, war; Judgement
+E25 | Opposition in Asia was more successful than opposition in Africa. | Asia: 1947, organisation; Africa: Sudan, Boers, Ghana, settlers; timing; Judgement
+E25 | British mistakes did more than nationalist leaders to strengthen opposition to British rule. | Mistakes: Amritsar, Bengal, Hola; Leaders: Gandhi, Nkrumah, Kenyatta; Judgement
+E25 | Opposition to British rule had little success before 1914. | For: Zulu, Sudan, 1857; Against: Majuba, 1858 reforms, Bengal reunited; Judgement
+E25 | Gandhi was the most important opponent of British rule in the period from 1857 to 1965. | For: mass movement, example; Against: Congress, Jinnah, Nkrumah, war; Judgement
+E25 | Religion was more important than nationalism in opposition to British rule. | Religion: 1857, Mahdi, Muslim League; Nationalism: Congress, Ghana, Egypt; Judgement
+E25 | Britain dealt with opposition more by force than by concession. | Force: 1857, 1919, 1952; Concession: 1909, 1935, 1957; both together; Judgement
+E25 | Opposition was always led by Western-educated elites. | For: Congress, Nkrumah, Kenyatta; Against: 1857, Zulu, Mahdi, Mau Mau; Judgement
+E25 | White settlers were a greater problem for Britain than indigenous opponents. | Settlers: Boers, Kenya, Rhodesia; Others: India, Malaya, Palestine; Judgement
