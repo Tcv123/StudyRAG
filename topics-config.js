@@ -4339,8 +4339,8 @@
       emoji: '📜',
       page: 'diagnostics/history-edexcel-alevel-diagnostic.html',
       examinedTotal: 16,
-      /* One option from each of three papers, so 16 of these 71 topics are examined.
-         Pearson links the papers: 1C goes with 2C, 1E with 2E, 1F with 2F, 1G with 2G and 1H with 2H.
+      /* One option from each of three papers, so 16 of these 80 topics are examined.
+         Pearson links the papers: 1B goes with 2B, 1C with 2C, 1E with 2E, 1F with 2F, 1G with 2G and 1H with 2H.
          Pearson has more options than these; they are added when their content is built. */
       optionGroups: [
         {
@@ -4348,6 +4348,7 @@
           label: 'Paper 1: breadth study with interpretations',
           prompt: 'Which Paper 1 option are you taking?',
           choices: [
+            { value: '1B', label: '1B England 1509–1603: authority, nation and religion', prefix: '1B.' },
             { value: '1C', label: '1C Britain 1625–1701: conflict, revolution and settlement', prefix: '1C.' },
             { value: '1E', label: '1E Russia 1917–91: from Lenin to Yeltsin', prefix: '1E.' },
             { value: '1F', label: '1F In search of the American Dream: the USA c1917–96', prefix: '1F.' },
@@ -4360,6 +4361,7 @@
           label: 'Paper 2: depth study',
           prompt: 'Which Paper 2 option are you taking? It has the same letter as your Paper 1 option.',
           choices: [
+            { value: '2B.1', label: '2B.1 Luther and the German Reformation c1515–55', prefix: '2B.1.' },
             { value: '2C.1', label: '2C.1 France in Revolution 1774–99', prefix: '2C.1.' },
             { value: '2C.2', label: '2C.2 Russia in Revolution 1894–1924', prefix: '2C.2.' },
             { value: '2E.1', label: '2E.1 Mao’s China 1949–76', prefix: '2E.1.' },
@@ -4381,6 +4383,11 @@
         },
       ],
       topics: [
+        { id: '1B.1', name: 'England 1509–1603: Monarchy and Government', sub: 'Crown, ministers, Parliament' },
+        { id: '1B.2', name: 'England 1509–1603: Religious Changes', sub: 'Break with Rome to the 1559 settlement' },
+        { id: '1B.3', name: 'England 1509–1603: State Control and Popular Resistance', sub: 'Law, order, poor relief, rebellions' },
+        { id: '1B.4', name: 'England 1509–1603: Economic, Social and Cultural Change', sub: 'Population, trade, society, culture' },
+        { id: '1B.5', name: 'England 1509–1603: A General Crisis of Government, 1589–1603?', sub: 'War, Essex, Ireland, 1590s hardship' },
         { id: '1C.1', name: 'Britain 1625–1701: Political Stability', sub: 'Charles I, the republic, Charles II, James II' },
         { id: '1C.2', name: 'Britain 1625–1701: Religion', sub: 'Laud, Puritans, dissenters, Catholics' },
         { id: '1C.3', name: 'Britain 1625–1701: Society and Ideas', sub: 'Population, gentry, women, new ideas' },
@@ -4406,6 +4413,10 @@
         { id: '1H.3', name: 'Britain 1918–97: Society in Transition', sub: 'Class, women, race and immigration' },
         { id: '1H.4', name: 'Britain 1918–97: Quality of Life', sub: 'Living standards, cinema, TV, sport, travel' },
         { id: '1H.5', name: 'Britain 1918–97: The Impact of Thatcher', sub: 'Interpretations: Thatcherism, 1979–97' },
+        { id: '2B.1.1', name: 'Luther and Germany: Germany before the Reformation', sub: 'Empire, economy, Church, indulgences' },
+        { id: '2B.1.2', name: 'Luther and Germany: Luther’s Early Challenge, 1517–21', sub: 'Theses, Cajetan, Eck, excommunication' },
+        { id: '2B.1.3', name: 'Luther and Germany: Lutheran Beliefs and Leadership, 1521–46', sub: 'Worms, radicals, peasants, Melanchthon' },
+        { id: '2B.1.4', name: 'Luther and Germany: Spread and Survival, 1521–55', sub: 'Princes, Charles V, Trent, Augsburg' },
         { id: '2C.1.1', name: 'France in Revolution: Origins and Onset, 1774–89', sub: 'Ancien Régime, debt, ideas, 1789' },
         { id: '2C.1.2', name: 'France in Revolution: The Failure of Constitutional Monarchy, 1789–93', sub: 'Reform, Varennes, war, the King’s trial' },
         { id: '2C.1.3', name: 'France in Revolution: The Convention, Jacobins and Terror, 1793–94', sub: 'Vendée, the Committees, Robespierre' },
