@@ -16292,512 +16292,1530 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
    }
   ]
  },
- "TES.1": {
-  "name": "Tess of the D’Urbervilles: Plot, Characters and Structure",
+ "BEL.1": {
+  "name": "Beloved: Plot, Characters and Structure",
   "green": [
    {
-    "q": "Who wrote Tess of the d'Urbervilles?",
+    "q": "Who wrote Beloved?",
     "options": [
-     "Thomas Hardy",
-     "Charles Dickens",
-     "George Eliot",
-     "Emily Brontë"
+     "Toni Morrison",
+     "Alice Walker",
+     "Maya Angelou",
+     "Harper Lee"
     ],
     "answer": 0
    },
    {
-    "q": "In which village does Tess live at the start?",
+    "q": "In which year was the novel published?",
     "options": [
-     "Casterbridge",
-     "Talbothays",
-     "Sandbourne",
-     "Marlott"
+     "1937",
+     "1960",
+     "2005",
+     "1987"
     ],
     "answer": 3
    },
    {
-    "q": "Who tells John Durbeyfield about his noble ancestors?",
+    "q": "What is the address of the haunted house?",
     "options": [
-     "Alec",
-     "Angel Clare",
-     "Parson Tringham",
-     "Farmer Groby"
+     "124 Sweet Home Lane",
+     "28 Ohio Street",
+     "124 Bluestone Road",
+     "18 Garner Road"
     ],
     "answer": 2
    },
    {
-    "q": "What is the name of the family's horse that is killed?",
+    "q": "Near which city does the family live?",
     "options": [
-     "Captain",
-     "Prince",
-     "Duke",
-     "Beauty"
+     "Boston",
+     "Cincinnati",
+     "New Orleans",
+     "Chicago"
     ],
     "answer": 1
    },
    {
-    "q": "Who seduces or rapes Tess?",
+    "q": "In which year does the main story begin?",
     "options": [
-     "Alec",
-     "Angel",
-     "Groby",
-     "Jonathan Kail"
+     "1873",
+     "1807",
+     "1861",
+     "1920"
     ],
     "answer": 0
    },
    {
-    "q": "In which wood does this take place?",
+    "q": "What is the name of the farm from which Sethe escaped?",
     "options": [
-     "The New Forest",
-     "Yellowham",
-     "Sherwood",
-     "The Chase"
+     "Thornfield",
+     "Tara",
+     "The Clearing",
+     "Sweet Home"
     ],
     "answer": 3
    },
    {
-    "q": "What name does Tess give her baby?",
+    "q": "In which state was the farm?",
     "options": [
-     "Hope",
-     "Liza",
-     "Sorrow",
-     "Mercy"
+     "Ohio",
+     "Texas",
+     "Kentucky",
+     "New York"
     ],
     "answer": 2
    },
    {
-    "q": "What does Tess do for the baby, because no one else will?",
+    "q": "Who is Sethe's living daughter?",
     "options": [
-     "She writes to his father",
-     "She baptises him herself",
-     "She takes him to a doctor in London",
-     "She sells her clothes to buy him food"
+     "Beloved",
+     "Denver",
+     "Ella",
+     "Amy"
     ],
     "answer": 1
    },
    {
-    "q": "At which dairy farm does Tess work?",
+    "q": "Who is Denver's grandmother?",
     "options": [
-     "Talbothays",
-     "Flintcomb-Ash",
-     "Trantridge",
-     "Wellbridge"
+     "Baby Suggs",
+     "Lady Jones",
+     "Mrs Garner",
+     "Ella"
     ],
     "answer": 0
    },
    {
-    "q": "What is Angel Clare's father?",
+    "q": "Which man from the farm arrives at the start of the novel?",
     "options": [
-     "A farmer",
-     "A lawyer",
-     "A soldier",
-     "A clergyman"
+     "Halle",
+     "Sixo",
+     "Stamp Paid",
+     "Paul D"
     ],
     "answer": 3
    },
    {
-    "q": "Which of these is one of the milkmaids who love Angel?",
+    "q": "Who is Sethe's lost husband?",
     "options": [
-     "Joan",
-     "Mercy",
-     "Marian",
-     "Felicity"
+     "Paul D",
+     "Paul A",
+     "Halle",
+     "Howard"
     ],
     "answer": 2
    },
    {
-    "q": "Which instrument does Angel play in the garden?",
+    "q": "What mark does Sethe have on her back?",
     "options": [
-     "A flute",
-     "A harp",
-     "A violin",
-     "A drum"
+     "A tattoo of a ship",
+     "Scars like a tree",
+     "A burn like a star",
+     "The letter S"
     ],
     "answer": 1
    },
    {
-    "q": "Where does Tess put her letter of confession?",
+    "q": "What did Sethe do to her baby daughter?",
     "options": [
-     "Under Angel's door, where it slips beneath the carpet",
-     "In Angel's coat, where it is found by his father",
-     "In the milk pail, where it is spoiled by the water",
-     "On Angel's harp, where it is blown away by the wind"
+     "She killed her to keep her from slavery",
+     "She sold her to pay for a grave",
+     "She left her behind at the farm",
+     "She gave her to a white family"
     ],
     "answer": 0
    },
    {
-    "q": "Where do Tess and Angel go on their wedding night?",
+    "q": "Why does the headstone have only one word?",
     "options": [
-     "Sandbourne",
-     "Stonehenge",
-     "Melchester",
-     "Wellbridge"
+     "The mason could not spell the other words",
+     "The church would allow only one word",
+     "The rest had been worn away by rain",
+     "It was all that Sethe could pay for with her body"
     ],
     "answer": 3
    },
    {
-    "q": "To which country does Angel go?",
+    "q": "Who helps Sethe to give birth to Denver?",
     "options": [
-     "India",
-     "Australia",
-     "Brazil",
-     "Canada"
+     "Mrs Garner",
+     "Baby Suggs",
+     "Amy Denver",
+     "Lady Jones"
     ],
     "answer": 2
    },
    {
-    "q": "On which harsh farm does Tess find winter work?",
+    "q": "What is the cruel new master called?",
     "options": [
-     "Talbothays",
-     "Flintcomb-Ash",
-     "Emminster",
-     "Marlott Mill"
+     "Mr Bodwin",
+     "Schoolteacher",
+     "Brother",
+     "Sawyer"
     ],
     "answer": 1
    },
    {
-    "q": "What has Alec become when Tess meets him again?",
+    "q": "Where does Paul D keep his painful memories, in his own image?",
     "options": [
-     "A preacher",
-     "A soldier",
-     "A farmer",
-     "A judge"
+     "In a tobacco tin in his chest",
+     "In a locked wooden trunk",
+     "In a hole under the floor",
+     "In a letter that he never opens"
     ],
     "answer": 0
    },
    {
-    "q": "How does Tess kill Alec?",
+    "q": "Who tells Paul D what Sethe did?",
     "options": [
-     "She poisons his wine",
-     "She shoots him with his own gun",
-     "She pushes him down the stairs",
-     "She stabs him with a carving knife"
+     "Denver",
+     "Ella",
+     "Amy Denver",
+     "Stamp Paid"
     ],
     "answer": 3
    },
    {
-    "q": "Where is Tess arrested?",
+    "q": "Where does Beloved appear from?",
     "options": [
-     "At the dairy",
-     "At the church in Marlott",
-     "At Stonehenge",
-     "On a ship to Brazil"
+     "A burning house",
+     "A train",
+     "Water",
+     "A church"
     ],
     "answer": 2
    },
    {
-    "q": "Whom does Tess ask Angel to marry after her death?",
+    "q": "Who finally drives Beloved away?",
     "options": [
-     "Her friend Marian",
-     "Her sister, 'Liza-Lu",
-     "Mercy Chant",
-     "Izz Huett"
+     "The sheriff",
+     "A group of local women",
+     "Schoolteacher",
+     "Paul D alone"
     ],
     "answer": 1
    }
   ],
   "amber": [
    {
-    "q": "What is the effect of the first chapter's news about the family name?",
+    "q": "What is the haunting like at the start of the novel?",
     "options": [
-     "An idle piece of history sets a chain of disasters in motion",
-     "An idle piece of history makes the family rich within a week",
-     "A serious legal claim gives the family back its lost estate",
-     "A false rumour makes the villagers drive the family away"
+     "Angry and physical, and accepted by the family as a normal part of life",
+     "Silent and invisible, and kept secret by the family from Paul D and the town",
+     "Gentle and comic, and enjoyed by the family as a form of entertainment",
+     "Rare and doubtful, and explained by the family as wind and moving water"
     ],
     "answer": 0
    },
    {
-    "q": "What happens, or fails to happen, at the May dance?",
+    "q": "What does Paul D's arrival do?",
     "options": [
-     "Angel dances with Tess all evening and promises to come back",
-     "Alec sees Tess for the first time and gives her a white dress",
-     "Tess refuses to dance because she has already met Alec",
-     "Angel dances with others and notices Tess only as he leaves"
+     "It brings the ghost into the house and helps Sethe to forget her years of slavery",
+     "It proves that the ghost was a trick and persuades Sethe to sell the old house",
+     "It wakes the ghost of Halle and makes Sethe leave for Kentucky to look for him",
+     "It drives out the ghost and stirs up memories that Sethe has tried to beat back"
     ],
     "answer": 3
    },
    {
-    "q": "Why does Tess feel that she must go to the d'Urbervilles?",
+    "q": "How does the young woman called Beloved behave when she arrives?",
     "options": [
-     "She has fallen in love with Alec and wishes to be near to him in his house",
-     "She has quarrelled with her mother and wishes to leave home for ever",
-     "She blames herself for the death of the horse, which was the family's living",
-     "She has been offered a place as a teacher in the school at Trantridge"
+     "Like an old woman in a young body, wise, tired and fixed upon Denver",
+     "Like a grand visitor in a poor house, proud, rude and fixed upon money",
+     "Like a baby in a grown body, thirsty, sleepy and fixed upon Sethe",
+     "Like a frightened runaway from the law, silent, hidden and fixed upon escape"
     ],
     "answer": 2
    },
    {
-    "q": "What is false about the d'Urbervilles of Trantridge?",
+    "q": "What makes readers think that she is the dead child?",
     "options": [
-     "Their house has been stolen from the Durbeyfields by a lawyer",
-     "Their name was bought or borrowed by a rich merchant called Stoke",
-     "Their son is really a servant who has taken his master's place",
-     "Their wealth is imagined, and they are as poor as Tess's family"
+     "Her clothes, her letters and the birth certificate that Paul D finds in her bag",
+     "Her age, her name, her new skin and her knowledge of Sethe's song and earrings",
+     "Her resemblance to a painting and the story that is told to Denver by a doctor",
+     "Her own clear statement on arrival, which is repeated by the local preacher"
     ],
     "answer": 1
    },
    {
-    "q": "How does Alec behave when he drives Tess to Trantridge?",
+    "q": "Why is Denver so attached to Beloved?",
     "options": [
-     "He frightens her with speed until she lets him kiss her",
-     "He speaks politely and asks about her parents' health",
-     "He ignores her and talks only to the driver of the cart",
-     "He tells her the truth about how his family got its name"
+     "She is lonely, and longs for a sister who will belong to her",
+     "She is jealous, and hopes to learn how to get rid of Sethe",
+     "She is in debt, and hopes that Beloved has money to lend",
+     "She is ill, and believes that Beloved is a trained nurse"
     ],
     "answer": 0
    },
    {
-    "q": "How does Hardy describe what happens in the wood?",
+    "q": "What was taken from Sethe at the farm, besides her freedom?",
     "options": [
-     "Directly, through Tess's own account of each moment as she remembers it",
-     "Comically, through the gossip of the villagers on their way home",
-     "Legally, through the statements that are read out at a later trial",
-     "Indirectly, through mist, sleep and the narrator's questions about fate"
+     "Her name, by the new master when he bought her at a sale",
+     "Her sons, by a trader who took them south to a cotton farm",
+     "Her wedding dress, by Mrs Garner who had lent it to her",
+     "Her milk, by the white nephews while Schoolteacher took notes"
     ],
     "answer": 3
    },
    {
-    "q": "Why did Tess not know the danger she was in?",
+    "q": "Why does this theft hurt Sethe more than the whipping?",
     "options": [
-     "Her sister had warned her too often",
-     "She had read about such men only in novels",
-     "Her mother had not warned her about men",
-     "She had been told that Alec was her brother"
+     "It leaves a scar on her face that everyone in town can see",
+     "It makes her too weak to work in the house for Mrs Garner",
+     "It attacks her as a mother, whose milk was meant for her baby",
+     "It is the reason why Baby Suggs refuses to live with her"
     ],
     "answer": 2
    },
    {
-    "q": "How does the Vicar respond to the baptism and burial?",
+    "q": "What do we learn had happened to Halle?",
     "options": [
-     "He says that the baptism is a sin, but agrees to bury the child in the church",
-     "He says that the baptism is as good as his own, but refuses a Christian burial",
-     "He says that he will baptise the child again, but he arrives a day too late",
-     "He says that he cannot speak to Tess, but he pays for a stone on the grave"
+     "He joined the army and was killed in the war",
+     "He saw the attack from the loft and lost his mind",
+     "He reached the north and married another woman",
+     "He helped Schoolteacher and was given his freedom"
     ],
     "answer": 1
    },
    {
-    "q": "How is Phase the Third, \"The Rally\", different in mood?",
+    "q": "What sort of place was Sweet Home under Mr Garner?",
     "options": [
-     "Rich summer meadows match Tess's recovery and growing love",
-     "Bare winter fields match Tess's poverty and growing despair",
-     "Busy city streets match Tess's ambition and growing wealth",
-     "Stormy seas match Tess's anger and growing wish for revenge"
+     "A farm with milder treatment that was still slavery and depended on his whim",
+     "A free community where the men were paid and could leave whenever they wished",
+     "A prison farm where nobody was allowed to speak and the men worked in chains",
+     "A school farm where the men learned to read and were later sent to the north"
     ],
     "answer": 0
    },
    {
-    "q": "How does Angel think of Tess at the dairy?",
+    "q": "What did Baby Suggs preach in the Clearing?",
     "options": [
-     "As a clever woman of business, and as a future partner in running a farm",
-     "As a poor sinner to be saved, and as a subject for his father's sermons",
-     "As a noble lady in disguise, and as the way to win back a lost estate",
-     "As a fresh child of nature, and as goddesses such as Artemis and Demeter"
+     "That her people should forgive their masters and wait",
+     "That her people should return to Africa by ship",
+     "That her people should obey the law in all things",
+     "That her people should love their own bodies and hearts"
     ],
     "answer": 3
    },
    {
-    "q": "How does Angel react when Tess tells him her story on their wedding night?",
+    "q": "Why did the community fail to warn Sethe?",
     "options": [
-     "He says that he has always known the truth, though he had hoped that she would never speak of it",
-     "He forgives her at once, though he asks her not to tell his parents about what had happened",
-     "He says that she is not the woman he has been loving, though he has confessed a similar fault",
-     "He laughs and refuses to believe her, though he later finds proof in a letter from Alec"
+     "They were afraid of the ghost and did not dare to walk past the house at night",
+     "They were away at the war and did not hear that horsemen were on the road",
+     "They were jealous of the feast at 124 and felt that it showed too much pride",
+     "They were angry with Halle and wished to see his family taken back to the farm"
     ],
     "answer": 2
    },
    {
-    "q": "What does Angel do in his sleep?",
+    "q": "What breaks Baby Suggs?",
     "options": [
-     "He writes a letter in which he forgives Tess for everything",
-     "He carries Tess to an empty stone coffin in the abbey",
-     "He walks to the dairy and asks for the other milkmaids",
-     "He takes down the d'Urberville portraits and burns them"
+     "White men burned down her church, and her voice was damaged by the smoke",
+     "White men came into her yard, and her faith in giving love was destroyed",
+     "Her sons returned from the war, and they refused to live in the same house",
+     "Her neighbours put her on trial, and she was forced to leave the town"
     ],
     "answer": 1
    },
    {
-    "q": "Which offer does Angel make and then take back?",
+    "q": "What does Paul D say when he learns the truth?",
     "options": [
-     "He asks Izz Huett to go to Brazil with him",
-     "He asks Marian to look after Tess for a year",
-     "He asks his father to give Tess a home",
-     "He asks Alec to pay for the lost horse"
+     "He suggests that she has acted like an animal, and leaves her",
+     "He says that he would have done the same, and marries her",
+     "He says that he had always known, and asks her to forget it",
+     "He calls for the sheriff, and offers to give evidence"
     ],
     "answer": 0
    },
    {
-    "q": "How does life at Flintcomb-Ash contrast with Talbothays?",
+    "q": "How does Beloved separate Sethe and Paul D?",
     "options": [
-     "Warm, green fields and gentle work replace the cold and loneliness of the dairy",
-     "A busy market town and its shops replace the silence and the space of the valley",
-     "A rich house and its servants replace the poverty and the dirt of the dairy",
-     "Cold, stony fields and a threshing machine replace warmth, milk and friendship"
+     "She writes him a false letter from Halle",
+     "She tells the sheriff where he is hiding",
+     "She poisons his food until he leaves",
+     "She moves him out of the house and seduces him"
     ],
     "answer": 3
    },
    {
-    "q": "Why does Tess fail to ask Angel's parents for help?",
+    "q": "What happens to Sethe once she believes that Beloved is her daughter?",
     "options": [
-     "She is turned away at the door by a servant who does not know her name",
-     "She finds that they have moved house and left no address with anyone",
-     "She overhears his brothers, loses courage and has her boots taken away",
-     "She is told by Mercy Chant that Angel has already married again"
+     "She becomes happy, wealthy and strong and rebuilds the house",
+     "She sends Denver away and leaves for the farm in Kentucky",
+     "She gives up work, food and strength in trying to be forgiven",
+     "She writes down her story and reads it aloud at the church"
     ],
     "answer": 2
    },
    {
-    "q": "How does Alec win Tess back?",
+    "q": "How is Denver changed by the crisis?",
     "options": [
-     "He proves that Angel has died in Brazil, and shows her a letter that says so",
-     "He helps her homeless family after her father dies, and says that Angel will never return",
-     "He threatens to report her to the police, and makes her sign a new contract",
-     "He becomes a poor man himself, and convinces her that he has truly changed"
+     "She runs away, joins a circus and changes her name",
+     "She leaves the yard, asks for help and takes a job",
+     "She falls ill, stops speaking and never recovers",
+     "She turns against Beloved and drives her out alone"
     ],
     "answer": 1
    },
    {
-    "q": "How does Tess tell Angel in Sandbourne that he has come too late?",
+    "q": "Why does Sethe run at Mr Bodwin with an ice pick?",
     "options": [
-     "She stands in fine clothes and says that Alec has won her back",
-     "She refuses to come downstairs and sends him a letter by a servant",
-     "She pretends that she does not know him and asks him for his name",
-     "She shows him a wedding ring and says that she is happy at last"
+     "She thinks that he is Schoolteacher coming again for her child",
+     "She thinks that he has stolen the money for the headstone",
+     "She thinks that he is Paul D returning to laugh at her",
+     "She thinks that he has come to close the house and sell it"
     ],
     "answer": 0
    },
    {
-    "q": "How is the murder discovered?",
+    "q": "How is this scene different from the past that it repeats?",
     "options": [
-     "A white sheet is seen at the window by a policeman in the street",
-     "A knife is found on the beach by children who are looking for shells",
-     "A letter is left on the table for the owner of the house to read",
-     "A red stain spreads over the ceiling below in the shape of a heart"
+     "This time she attacks her own child, and the community joins in with her",
+     "This time she runs away from the house, and the community helps her to hide",
+     "This time she refuses to act at all, and the community leaves her to her fate",
+     "This time she attacks the white man, and the community is there to stop her"
     ],
     "answer": 3
    },
    {
-    "q": "What happens in the days between the murder and the arrest?",
+    "q": "What does Paul D offer Sethe at the end?",
     "options": [
-     "Tess and Angel take a ship but are sent back by a storm",
-     "Tess hides alone in a wood while Angel looks for a lawyer",
-     "Tess and Angel have a short time of happiness in an empty house",
-     "Tess gives herself up while Angel is asleep in a hotel"
+     "A ticket to the north, and the idea that she should forget her children",
+     "A house of her own, and the idea that she should never speak of the past",
+     "A future beside her, and the idea that she herself is what matters most",
+     "A job in another town, and the idea that work will cure her of her grief"
     ],
     "answer": 2
    },
    {
-    "q": "How do we learn of Tess's death?",
+    "q": "How is the narrative arranged?",
     "options": [
-     "Angel reads the news to his parents from a newspaper",
-     "Angel and 'Liza-Lu see a black flag rise over the prison",
-     "The narrator describes the execution in great detail",
-     "A letter from the chaplain is read aloud in the church"
+     "Events follow each other in order from Sethe's birth to her death",
+     "Fragments of memory circle an event that is only slowly revealed",
+     "Letters between Sethe and Halle are printed with dates and replies",
+     "A single narrator who lived next door explains what everyone thought"
     ],
     "answer": 1
    }
   ],
   "red": [
    {
-    "q": "What does the division into seven \"Phases\" suggest?",
+    "q": "Why does Morrison delay the full account of the killing?",
     "options": [
-     "A life moving through stages like a moon, with the reader watching fate at work",
-     "A life divided into equal years, with the reader able to follow the exact dates",
-     "A trial with seven witnesses, with the reader placed in the position of the judge",
-     "A journey through seven towns, with the reader given a map at the start of each one"
+     "The reader has come to know Sethe's love and past before being asked to judge her act",
+     "The reader is meant to believe until the last page that Paul D had committed the crime",
+     "The writer had not yet decided what had happened when the first part was published",
+     "The writer wishes to surprise us with a twist that changes the genre into a detective story"
     ],
     "answer": 0
+   },
+   {
+    "q": "Why is the event first told largely from the white men's point of view?",
+    "options": [
+     "Their fair, balanced language shows that the law had tried to be kind to her",
+     "Their comic, confused language lightens a scene that would be too painful to read",
+     "Their poetic, sorrowful language shows that they share the grief of the family",
+     "Their cold, racist language shows what Sethe was trying to save her children from"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is the effect of the chapters in which the voices of Sethe, Denver and Beloved flow together?",
+    "options": [
+     "Calm discussion restores the borders between selves in an orderly and hopeful way",
+     "Each woman accuses the others in turn, as in a trial, and the reader gives a verdict",
+     "Possessive love dissolves the borders between selves in a lyrical but frightening way",
+     "Each woman describes the weather, so that the reader may rest before the final chapter"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How can Beloved be seen as more than one person?",
+    "options": [
+     "She is Sethe's sister, a schoolteacher, and a voice for the white women who ran the farms",
+     "She is the dead daughter, a survivor of abuse, and a voice for those lost on the slave ships",
+     "She is a spy, an actress, and a voice for the newspapers that wrote about Sethe's trial",
+     "She is Denver's friend, a singer, and a voice for the soldiers who fought in the Civil War"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the image of the tree on Sethe's back show?",
+    "options": [
+     "How people try to turn unbearable injury into something that can be spoken of",
+     "How Sethe has always been proud of her injuries and has shown them to everyone",
+     "How slavery had left no lasting effects on people who had reached the free states",
+     "How nature in the novel is always beautiful and has no connection with violence"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In what ways is Schoolteacher more frightening than a merely violent man?",
+    "options": [
+     "He makes cruelty look like religion, by reading sermons to his nephews before each meal",
+     "He is never seen by any of the slaves, and gives his orders through letters to the sheriff",
+     "He is secretly afraid of the slaves, and pays other farmers to punish them on his behalf",
+     "He makes cruelty look like science, by measuring and listing people as if they were animals"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does the novel complicate the idea of a \"good\" mother?",
+    "options": [
+     "Good mothers are shown to be those who obey the law, and Sethe is clearly condemned",
+     "All mothers in the novel are cruel, so that love is found only between men and women",
+     "An act of love and an act of violence are the same act, with no easy verdict offered",
+     "Motherhood is shown to be of no importance, since children bring themselves up alone"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the effect of the community's singing at the end?",
+    "options": [
+     "It drowns out Sethe's confession, and prevents her from being forgiven",
+     "It repairs the earlier silence, and goes back beyond words to sound",
+     "It copies the hymns of the white church, and shows that they have been converted",
+     "It wakes the ghost of Baby Suggs, and she returns to lead them to the river"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How should we read the closing refrain about a story that should not be passed on?",
+    "options": [
+     "It can mean both that it must not be repeated and that it must not be ignored",
+     "It can mean only that readers should stop reading and return the book at once",
+     "It means that the story is false, and that Morrison regrets having written it",
+     "It means that the family has asked the author to keep all of their names secret"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which judgement of the novel is best supported?",
+    "options": [
+     "It gives slavery's owners inner lives, and shows that freedom was given by kind masters",
+     "It gives a complete history of the Civil War, and shows that the war had ended all suffering",
+     "It gives readers a simple ghost story, and shows that the past has no power over the living",
+     "It gives slavery's survivors inner lives, and shows that freedom also means claiming oneself"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "BEL.2": {
+  "name": "Beloved: Themes, Context and Critics",
+  "green": [
+   {
+    "q": "Whose real story helped to inspire the novel?",
+    "options": [
+     "Rosa Parks",
+     "Margaret Garner",
+     "Harriet Tubman",
+     "Sojourner Truth"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did she do in 1856?",
+    "options": [
+     "She killed her daughter when slave catchers found her",
+     "She led an army against the slave owners",
+     "She refused to give up her seat on a bus",
+     "She wrote the first novel by an American slave"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which law of 1850 allowed owners to seize runaways in free states?",
+    "options": [
+     "The Civil Rights Act",
+     "The Homestead Act",
+     "The Emancipation Act",
+     "The Fugitive Slave Act"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Middle Passage?",
+    "options": [
+     "The road that led from Kentucky to Ohio",
+     "The secret way out of the Sweet Home farm",
+     "The voyage that carried enslaved Africans across the Atlantic",
+     "The route that soldiers took in the Civil War"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the Underground Railroad?",
+    "options": [
+     "A tunnel that was dug beneath the Ohio river",
+     "A secret network that helped slaves to escape",
+     "The first city railway in the United States",
+     "A song that was sung in churches"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "When was the American Civil War fought?",
+    "options": [
+     "1861 to 1865",
+     "1775 to 1783",
+     "1914 to 1918",
+     "1812 to 1815"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which amendment ended slavery in the United States?",
+    "options": [
+     "The First",
+     "The Fifth",
+     "The Twenty-first",
+     "The Thirteenth"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is the name of the period after the Civil War?",
+    "options": [
+     "The Depression",
+     "The Renaissance",
+     "Reconstruction",
+     "The Gold Rush"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "To whom is the novel dedicated?",
+    "options": [
+     "The author's two sons",
+     "Sixty million and more",
+     "The people of Ohio",
+     "Margaret Garner's children"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which major prize did the novel win in 1988?",
+    "options": [
+     "The Pulitzer Prize",
+     "The Booker Prize",
+     "The Nobel Peace Prize",
+     "The Costa Prize"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which prize did Morrison win in 1993?",
+    "options": [
+     "The Turner Prize",
+     "The Women's Prize",
+     "The Orwell Prize",
+     "The Nobel Prize in Literature"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is Sethe's own word for a memory that seems to exist in the world?",
+    "options": [
+     "Backthought",
+     "Pastness",
+     "Rememory",
+     "Dreamback"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is a slave narrative?",
+    "options": [
+     "A story told by a slave owner to his children",
+     "A first-hand account of slavery by someone who escaped it",
+     "A law that explained the duties of a slave",
+     "A novel written in the twenty-first century"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is magic realism?",
+    "options": [
+     "Writing in which the marvellous is treated as part of ordinary life",
+     "Writing in which every event has a scientific explanation",
+     "Writing in which magicians are the main characters",
+     "Writing in which dreams are described and then dismissed"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is infanticide?",
+    "options": [
+     "The fear of children",
+     "The adoption of a child",
+     "The education of a child",
+     "The killing of a child"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does \"dehumanise\" mean?",
+    "options": [
+     "To teach people good manners",
+     "To bring people back to life",
+     "To treat people as less than human",
+     "To give people new names"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is a chain gang?",
+    "options": [
+     "A band of robbers on horseback",
+     "Prisoners who are chained together to work",
+     "A group of sailors on a slave ship",
+     "Children who play a skipping game"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Where was Paul D forced to work in one?",
+    "options": [
+     "Alfred, Georgia",
+     "Boston, Massachusetts",
+     "Cincinnati, Ohio",
+     "Austin, Texas"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does an exorcism do?",
+    "options": [
+     "It brings back the dead",
+     "It blesses a marriage",
+     "It names a child",
+     "It drives out a spirit"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which state was Morrison born?",
+    "options": [
+     "Kentucky",
+     "Georgia",
+     "Ohio",
+     "California"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "What does the idea of rememory suggest?",
+    "options": [
+     "The past is easily changed by telling a better story",
+     "The past stays in places, and others can walk into it",
+     "The past belongs only to those who can read and write",
+     "The past is lost for ever as soon as someone dies"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Morrison say that she had written the novel?",
+    "options": [
+     "To give an inner life to people about whom slave narratives had had to be discreet",
+     "To give a full account of battles about which American schools had taught too little",
+     "To give a voice to slave owners about whom history had been unfair in its judgement",
+     "To give advice to politicians about how the laws on property should be changed"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the dedication remember?",
+    "options": [
+     "Those who died in the Civil War, many of them without a medal or a pension",
+     "Those who died on the farm, many of them from a fever that spread in the summer",
+     "Those who died in Cincinnati, many of them in a fire that destroyed the town",
+     "Those who died in the slave trade, many of them without a name or a grave"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does the novel show slavery destroying families?",
+    "options": [
+     "Children are sent to school, husbands find work, and mothers are left alone",
+     "Children rebel, husbands become masters, and mothers sell the family house",
+     "Children are sold, husbands are lost, and mothers hardly dare to love",
+     "Children forget their names, husbands go to sea, and mothers marry again"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why had Baby Suggs learned to remember so little about her children?",
+    "options": [
+     "Almost all had been cruel to her, and she wished to punish them",
+     "Almost all had been taken from her, and love had become too painful",
+     "She had become very old, and the doctor had told her to rest",
+     "She had never wished to have children, and felt nothing for them"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does naming work in the novel?",
+    "options": [
+     "Owners name people as property, and free people name themselves",
+     "Owners are given no names, and free people refuse to have any",
+     "Every name is taken from the Bible, and none can be changed",
+     "Every name is a joke, and none has any connection with slavery"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is suggested by the name \"Sweet Home\"?",
+    "options": [
+     "Simple truth, since everyone who lived there had wished to stay",
+     "A private joke, since the Garners had grown nothing except sugar",
+     "A song title, since all the slaves had been trained as musicians",
+     "Bitter irony, since it was neither sweet nor a home to the enslaved"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How is the mouth, with milk, food and the iron bit, used as a motif?",
+    "options": [
+     "It joins singing, laughter, medicine and good manners",
+     "It shows that the characters think of nothing except food",
+     "It joins hunger, nursing, speech and enforced silence",
+     "It shows that the characters are unable to tell the truth"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does the colour red gather meaning?",
+    "options": [
+     "It is linked with money, with the lamps in the town, and with the coat that Paul D buys for Sethe",
+     "It is linked with blood, with the light in the house, and with the heart that Paul D thinks he has lost",
+     "It is linked with victory, with the flags in the army, and with the medal that Halle had been given",
+     "It is linked with summer, with the paint on the barn, and with the dress that Denver wears to work"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What Gothic features does the novel use?",
+    "options": [
+     "A haunted house, a returning ghost, a buried crime and a body that drains another",
+     "A ruined castle, a wicked monk, a stolen will and a duel fought at midnight",
+     "A mad scientist, a sea voyage, a secret passage and a portrait that grows old",
+     "A foreign count, a sleeping town, a locked tomb and a stake driven through the heart"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does Morrison change the Gothic tradition?",
+    "options": [
+     "The terror comes from foreign places, which the ghost makes attractive",
+     "The terror is explained away, so that readers feel safe and superior",
+     "The terror is a comic device, so that readers laugh at old beliefs",
+     "The terror comes from real racial history, which the ghost makes visible"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does the novel treat kind white characters such as the Garners and the Bodwins?",
+    "options": [
+     "Their kindness is complete and heroic, and it ends the suffering of the other characters",
+     "Their kindness is false in every case, and each of them turns out to be a slave catcher",
+     "Their kindness is real but limited, and it leaves the system of ownership or race in place",
+     "Their kindness is forgotten, since neither of the families is mentioned after Part One"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How is masculinity explored through Paul D?",
+    "options": [
+     "He proves that he is a man by winning fights, and learns that tears and need are signs of defeat",
+     "He asks who had the right to call him a man, and learns that tears and need do not end manhood",
+     "He refuses to think about being a man, and learns that women make all the important decisions",
+     "He copies the manhood of Schoolteacher, and learns that cruelty is the only way to survive"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the significance of the community in the novel?",
+    "options": [
+     "Isolation makes haunting worse, and shared voices make healing possible",
+     "Isolation makes healing possible, and shared voices make haunting worse",
+     "The community stands for the law, and decides how Sethe must be punished",
+     "The community stands for the past, and prevents Denver from finding work"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How do African traditions appear?",
+    "options": [
+     "In long descriptions of cities, in recipes, and in letters from relatives abroad",
+     "In the building of 124, in its furniture, and in the paintings on its walls",
+     "In the clothes of the Garners, in their music, and in the books in their library",
+     "In beliefs about ancestors, in song and dance, and in memories of a lost language"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Barbara Christian and other Black feminist critics help readers to see?",
+    "options": [
+     "The novel's debt to white male authors, and the lack of any original ideas in it",
+     "The novel's support for the views of the slave owners, and its dislike of mothers",
+     "The novel's grounding in Black women's experience, community and ancestral belief",
+     "The novel's many errors about Ohio, and its failure to mention the Civil War"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What objection did Stanley Crouch make in 1987?",
+    "options": [
+     "He accused the novel of being too short and of avoiding strong feeling",
+     "He accused the novel of being sentimental and of trading on victimhood",
+     "He accused the novel of being a copy of an earlier book by a man",
+     "He accused the novel of being written in a dialect that nobody used"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How might a psychoanalytic critic read Beloved?",
+    "options": [
+     "As the return of repressed trauma that has to be faced before life can go on",
+     "As the return of a lost fortune that has to be shared before life can go on",
+     "As the arrival of a social reformer who has to be obeyed before life can improve",
+     "As the arrival of a detective who has to be told the truth before Sethe can be freed"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why does Beloved's own chapter have gaps and no punctuation?",
+    "options": [
+     "It suggests a mistake at the printer's, which Morrison later decided to leave as it was",
+     "It suggests a child's school exercise, which Denver has copied out for Lady Jones",
+     "It suggests a telegram sent in a hurry, which Paul D is unable to read or to understand",
+     "It suggests a voice from the slave ship and the grave, before or beyond ordinary language"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does the time of publication matter?",
+    "options": [
+     "In the 1980s slavery was still legal in some states, and the novel led to its end",
+     "In the 1980s novels about history had been forbidden, and Morrison broke the law",
+     "In the 1980s American public life still avoided the full human reality of slavery",
+     "In the 1980s the last slaves were still alive, and Morrison wrote down their words"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "How does the novel test the idea that freedom begins with the law?",
+    "options": [
+     "Sethe is legally free and is therefore able to forget the farm within a few days",
+     "Sethe is legally free but must still learn to claim ownership of her freed self",
+     "Sethe is never legally free, so that the novel cannot say what freedom might mean",
+     "Sethe refuses to be free, so that the novel ends with her return to the farm"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How is the reader made to share the work of memory?",
+    "options": [
+     "Broken, repeated fragments must be pieced together, which resembles the characters' own struggle",
+     "A complete summary is given at the start, which allows readers to rest as the characters struggle",
+     "A list of dates and sources is printed at the end, which allows readers to correct the characters",
+     "A trusted narrator explains each symbol, which prevents readers from making any mistakes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the figure of Schoolteacher suggest about knowledge?",
+    "options": [
+     "Writing and science always bring freedom, so that the oppressed should have been grateful to him",
+     "Knowledge has no connection with power, so that his notebook has no effect upon Sethe",
+     "Knowledge is possessed only by the young, so that his nephews are wiser than their uncle",
+     "Writing and science can serve domination, so that stories told by the oppressed must answer them"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does \"thick\" love become an ethical problem in the novel?",
+    "options": [
+     "Loving fully is an act of weakness, since it makes parents obey their children in all things",
+     "Loving too little is shown to be the only sin, since those who love are never wrong",
+     "Loving fully is an act of resistance, yet it can treat a child as a part of oneself",
+     "Loving is shown to be impossible, since nobody in the novel cares for another person"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why might the exorcism be read as an uneasy ending?",
+    "options": [
+     "Relief depends on the sheriff, who promises to come back if the noise continues",
+     "Relief depends on forgetting someone who was herself wronged and never claimed",
+     "Relief depends on money, which the women demand from Denver before they will sing",
+     "Relief depends on Schoolteacher, who gives up his claim and asks to be forgiven"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does the novel revise nineteenth-century slave narratives?",
+    "options": [
+     "It enters the private pain that their authors had to veil for white readers",
+     "It removes the violence that their authors had described in too much detail",
+     "It argues that their authors had invented their stories to please white readers",
+     "It copies their plain order of events and adds nothing that had been left out"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the Clearing scene add to the politics of the body?",
+    "options": [
+     "Ignoring one's own flesh is a form of resistance to those who admired its strength",
+     "Punishing one's own flesh is a form of obedience to those who preached against pride",
+     "Hiding one's own flesh is a form of obedience to those who made laws about clothing",
+     "Loving one's own flesh is a form of resistance to those who counted it as property"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does Morrison avoid making violence into spectacle?",
+    "options": [
+     "She leaves out every violent event, so that readers do not learn what had happened",
+     "She uses comedy and exaggeration, so that readers do not take the events seriously",
+     "She uses indirection, delay and startling images in place of direct, continuous description",
+     "She uses photographs and documents, so that readers are not asked to imagine anything"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How could a reader defend the novel against the charge of sentimentality?",
+    "options": [
+     "It gives every character a happy ending and leaves nobody without a family",
+     "It denies easy innocence and leaves guilt, love and blame painfully tangled",
+     "It explains exactly what we should feel and leaves no room for another view",
+     "It avoids emotional scenes entirely and leaves the reader without sympathy"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which overall judgement is best supported?",
+    "options": [
+     "The ghost gives a body to a national memory that America had preferred to leave unclaimed",
+     "The ghost gives comfort to a family that had no reason to be troubled by its memories",
+     "The ghost gives an excuse to a woman who had never cared about what happened to her children",
+     "The ghost gives a warning to travellers who had not believed the stories told about the house"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "TES.1": {
+  "name": "Tess of the D’Urbervilles: Plot, Characters and Structure",
+  "green": [
+   {
+    "q": "Who wrote Tess of the d'Urbervilles?",
+    "options": [
+     "Charles Dickens",
+     "George Eliot",
+     "Thomas Hardy",
+     "Emily Brontë"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which village does Tess live at the start?",
+    "options": [
+     "Casterbridge",
+     "Marlott",
+     "Talbothays",
+     "Sandbourne"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who tells John Durbeyfield about his noble ancestors?",
+    "options": [
+     "Parson Tringham",
+     "Alec",
+     "Angel Clare",
+     "Farmer Groby"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the name of the family's horse that is killed?",
+    "options": [
+     "Captain",
+     "Duke",
+     "Beauty",
+     "Prince"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who seduces or rapes Tess?",
+    "options": [
+     "Angel",
+     "Groby",
+     "Alec",
+     "Jonathan Kail"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which wood does this take place?",
+    "options": [
+     "The New Forest",
+     "The Chase",
+     "Yellowham",
+     "Sherwood"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What name does Tess give her baby?",
+    "options": [
+     "Sorrow",
+     "Hope",
+     "Liza",
+     "Mercy"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Tess do for the baby, because no one else will?",
+    "options": [
+     "She writes to his father",
+     "She takes him to a doctor in London",
+     "She sells her clothes to buy him food",
+     "She baptises him herself"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "At which dairy farm does Tess work?",
+    "options": [
+     "Flintcomb-Ash",
+     "Trantridge",
+     "Talbothays",
+     "Wellbridge"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is Angel Clare's father?",
+    "options": [
+     "A farmer",
+     "A clergyman",
+     "A lawyer",
+     "A soldier"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which of these is one of the milkmaids who love Angel?",
+    "options": [
+     "Marian",
+     "Joan",
+     "Mercy",
+     "Felicity"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which instrument does Angel play in the garden?",
+    "options": [
+     "A flute",
+     "A violin",
+     "A drum",
+     "A harp"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Where does Tess put her letter of confession?",
+    "options": [
+     "In Angel's coat, where it is found by his father",
+     "In the milk pail, where it is spoiled by the water",
+     "Under Angel's door, where it slips beneath the carpet",
+     "On Angel's harp, where it is blown away by the wind"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Where do Tess and Angel go on their wedding night?",
+    "options": [
+     "Sandbourne",
+     "Wellbridge",
+     "Stonehenge",
+     "Melchester"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "To which country does Angel go?",
+    "options": [
+     "Brazil",
+     "India",
+     "Australia",
+     "Canada"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "On which harsh farm does Tess find winter work?",
+    "options": [
+     "Talbothays",
+     "Emminster",
+     "Marlott Mill",
+     "Flintcomb-Ash"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What has Alec become when Tess meets him again?",
+    "options": [
+     "A soldier",
+     "A farmer",
+     "A preacher",
+     "A judge"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does Tess kill Alec?",
+    "options": [
+     "She poisons his wine",
+     "She stabs him with a carving knife",
+     "She shoots him with his own gun",
+     "She pushes him down the stairs"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Where is Tess arrested?",
+    "options": [
+     "At Stonehenge",
+     "At the dairy",
+     "At the church in Marlott",
+     "On a ship to Brazil"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Whom does Tess ask Angel to marry after her death?",
+    "options": [
+     "Her friend Marian",
+     "Mercy Chant",
+     "Izz Huett",
+     "Her sister, 'Liza-Lu"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "What is the effect of the first chapter's news about the family name?",
+    "options": [
+     "An idle piece of history makes the family rich within a week",
+     "A serious legal claim gives the family back its lost estate",
+     "An idle piece of history sets a chain of disasters in motion",
+     "A false rumour makes the villagers drive the family away"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What happens, or fails to happen, at the May dance?",
+    "options": [
+     "Angel dances with Tess all evening and promises to come back",
+     "Angel dances with others and notices Tess only as he leaves",
+     "Alec sees Tess for the first time and gives her a white dress",
+     "Tess refuses to dance because she has already met Alec"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why does Tess feel that she must go to the d'Urbervilles?",
+    "options": [
+     "She blames herself for the death of the horse, which was the family's living",
+     "She has fallen in love with Alec and wishes to be near to him in his house",
+     "She has quarrelled with her mother and wishes to leave home for ever",
+     "She has been offered a place as a teacher in the school at Trantridge"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is false about the d'Urbervilles of Trantridge?",
+    "options": [
+     "Their house has been stolen from the Durbeyfields by a lawyer",
+     "Their son is really a servant who has taken his master's place",
+     "Their wealth is imagined, and they are as poor as Tess's family",
+     "Their name was bought or borrowed by a rich merchant called Stoke"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does Alec behave when he drives Tess to Trantridge?",
+    "options": [
+     "He speaks politely and asks about her parents' health",
+     "He ignores her and talks only to the driver of the cart",
+     "He frightens her with speed until she lets him kiss her",
+     "He tells her the truth about how his family got its name"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does Hardy describe what happens in the wood?",
+    "options": [
+     "Directly, through Tess's own account of each moment as she remembers it",
+     "Indirectly, through mist, sleep and the narrator's questions about fate",
+     "Comically, through the gossip of the villagers on their way home",
+     "Legally, through the statements that are read out at a later trial"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Tess not know the danger she was in?",
+    "options": [
+     "Her mother had not warned her about men",
+     "Her sister had warned her too often",
+     "She had read about such men only in novels",
+     "She had been told that Alec was her brother"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does the Vicar respond to the baptism and burial?",
+    "options": [
+     "He says that the baptism is a sin, but agrees to bury the child in the church",
+     "He says that he will baptise the child again, but he arrives a day too late",
+     "He says that he cannot speak to Tess, but he pays for a stone on the grave",
+     "He says that the baptism is as good as his own, but refuses a Christian burial"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How is Phase the Third, \"The Rally\", different in mood?",
+    "options": [
+     "Bare winter fields match Tess's poverty and growing despair",
+     "Busy city streets match Tess's ambition and growing wealth",
+     "Rich summer meadows match Tess's recovery and growing love",
+     "Stormy seas match Tess's anger and growing wish for revenge"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does Angel think of Tess at the dairy?",
+    "options": [
+     "As a clever woman of business, and as a future partner in running a farm",
+     "As a fresh child of nature, and as goddesses such as Artemis and Demeter",
+     "As a poor sinner to be saved, and as a subject for his father's sermons",
+     "As a noble lady in disguise, and as the way to win back a lost estate"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does Angel react when Tess tells him her story on their wedding night?",
+    "options": [
+     "He says that she is not the woman he has been loving, though he has confessed a similar fault",
+     "He says that he has always known the truth, though he had hoped that she would never speak of it",
+     "He forgives her at once, though he asks her not to tell his parents about what had happened",
+     "He laughs and refuses to believe her, though he later finds proof in a letter from Alec"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Angel do in his sleep?",
+    "options": [
+     "He writes a letter in which he forgives Tess for everything",
+     "He walks to the dairy and asks for the other milkmaids",
+     "He takes down the d'Urberville portraits and burns them",
+     "He carries Tess to an empty stone coffin in the abbey"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which offer does Angel make and then take back?",
+    "options": [
+     "He asks Marian to look after Tess for a year",
+     "He asks his father to give Tess a home",
+     "He asks Izz Huett to go to Brazil with him",
+     "He asks Alec to pay for the lost horse"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does life at Flintcomb-Ash contrast with Talbothays?",
+    "options": [
+     "Warm, green fields and gentle work replace the cold and loneliness of the dairy",
+     "Cold, stony fields and a threshing machine replace warmth, milk and friendship",
+     "A busy market town and its shops replace the silence and the space of the valley",
+     "A rich house and its servants replace the poverty and the dirt of the dairy"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why does Tess fail to ask Angel's parents for help?",
+    "options": [
+     "She overhears his brothers, loses courage and has her boots taken away",
+     "She is turned away at the door by a servant who does not know her name",
+     "She finds that they have moved house and left no address with anyone",
+     "She is told by Mercy Chant that Angel has already married again"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does Alec win Tess back?",
+    "options": [
+     "He proves that Angel has died in Brazil, and shows her a letter that says so",
+     "He threatens to report her to the police, and makes her sign a new contract",
+     "He becomes a poor man himself, and convinces her that he has truly changed",
+     "He helps her homeless family after her father dies, and says that Angel will never return"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does Tess tell Angel in Sandbourne that he has come too late?",
+    "options": [
+     "She refuses to come downstairs and sends him a letter by a servant",
+     "She pretends that she does not know him and asks him for his name",
+     "She stands in fine clothes and says that Alec has won her back",
+     "She shows him a wedding ring and says that she is happy at last"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How is the murder discovered?",
+    "options": [
+     "A white sheet is seen at the window by a policeman in the street",
+     "A red stain spreads over the ceiling below in the shape of a heart",
+     "A knife is found on the beach by children who are looking for shells",
+     "A letter is left on the table for the owner of the house to read"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What happens in the days between the murder and the arrest?",
+    "options": [
+     "Tess and Angel have a short time of happiness in an empty house",
+     "Tess and Angel take a ship but are sent back by a storm",
+     "Tess hides alone in a wood while Angel looks for a lawyer",
+     "Tess gives herself up while Angel is asleep in a hotel"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How do we learn of Tess's death?",
+    "options": [
+     "Angel reads the news to his parents from a newspaper",
+     "The narrator describes the execution in great detail",
+     "A letter from the chaplain is read aloud in the church",
+     "Angel and 'Liza-Lu see a black flag rise over the prison"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "What does the division into seven \"Phases\" suggest?",
+    "options": [
+     "A life divided into equal years, with the reader able to follow the exact dates",
+     "A trial with seven witnesses, with the reader placed in the position of the judge",
+     "A life moving through stages like a moon, with the reader watching fate at work",
+     "A journey through seven towns, with the reader given a map at the start of each one"
+    ],
+    "answer": 2
    },
    {
     "q": "How does Hardy keep the events in the Chase open to debate?",
     "options": [
      "He gives two complete accounts of the moment and then asks the reader to choose one of them",
+     "He leaves a gap at the crucial moment and uses words that suit both seduction and force",
      "He has Tess explain in the next chapter that she had wanted to stay with Alec all along",
-     "He states plainly in the last line of the chapter that a crime had been committed there",
-     "He leaves a gap at the crucial moment and uses words that suit both seduction and force"
+     "He states plainly in the last line of the chapter that a crime had been committed there"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is the most important irony in the wedding-night scene?",
     "options": [
+     "He expects forgiveness for a fault that is freely chosen, and refuses it for one that was not",
      "He expects punishment for a small fault, and is surprised when she offers to leave him that night",
      "She expects anger for having told a lie, and is surprised when he admits that he has lied as well",
-     "He expects forgiveness for a fault that is freely chosen, and refuses it for one that was not",
      "She expects to be praised for her honesty, and refuses to forgive him for what he has told her"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "In what way are Angel and Alec more alike than they seem?",
     "options": [
      "Each gives up his family's religion and tries to persuade Tess to become a preacher",
-     "Each forces his own picture on Tess and fails to see the woman in front of him",
      "Each loses a fortune in Brazil and comes back to ask for help from Tess's family",
-     "Each loves a different woman and uses Tess in order to make that woman jealous"
+     "Each loves a different woman and uses Tess in order to make that woman jealous",
+     "Each forces his own picture on Tess and fails to see the woman in front of him"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How does coincidence work in the novel's design?",
     "options": [
-     "Small accidents, such as the letter under the carpet, make a world that seems careless of human hopes",
      "Small accidents, such as the letter under the carpet, are always put right before any harm is done",
      "Great accidents, such as storms and wars, make a world in which nobody can be blamed for anything",
+     "Small accidents, such as the letter under the carpet, make a world that seems careless of human hopes",
      "Every accident is planned by Alec, so that what seems to be chance is part of a careful crime"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How do echoes of place strengthen the tragic structure?",
     "options": [
      "Tess moves from barren upland to rich valley to great city, as if the land records her success",
+     "Tess moves from fertile valley to barren upland to pagan altar, as if the land records her fall",
      "Tess never leaves the village of Marlott, as if the land refuses to let her live her own life",
-     "Tess returns each year to Stonehenge, as if the land gives her power to defeat her enemies",
-     "Tess moves from fertile valley to barren upland to pagan altar, as if the land records her fall"
+     "Tess returns each year to Stonehenge, as if the land gives her power to defeat her enemies"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does the narrator complicate his defence of Tess?",
     "options": [
+     "He protests against society's judgement while dwelling on her body with a gaze like that of the men",
      "He attacks Tess at every turn while using language that shows he has never really seen her clearly",
      "He says nothing about her feelings while giving long accounts of what her father and mother believed",
-     "He protests against society's judgement while dwelling on her body with a gaze like that of the men",
      "He speaks only through Tess's own letters while adding notes that correct the facts in them"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why is Tess's own share in events important to a tragic reading?",
     "options": [
      "Greed, envy and dishonesty shape her choices, so she deserves what happens to her",
-     "Pride, passivity and loyalty shape her choices, so she is more than a helpless victim",
      "She makes no choices at all in the novel, so the word \"tragedy\" cannot be used about her",
-     "She understands everything from the beginning, so she could have stopped events at any time"
+     "She understands everything from the beginning, so she could have stopped events at any time",
+     "Pride, passivity and loyalty shape her choices, so she is more than a helpless victim"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What is achieved by the arrest at Stonehenge?",
     "options": [
-     "She lies on a stone linked with sacrifice, so law and society seem to demand a victim",
      "She lies on a stone linked with marriage, so law and society seem to bless the couple",
      "She stands on a hill linked with battles, so the police seem to be an invading army",
+     "She lies on a stone linked with sacrifice, so law and society seem to demand a victim",
      "She hides in a cave linked with ghosts, so the police seem to be afraid of the place"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How should we read the final pairing of Angel with 'Liza-Lu?",
     "options": [
      "As a simple happy ending, in which all of the wrongs done to Tess are forgotten",
+     "As an uneasy consolation, in which a purified copy of Tess replaces the real one",
      "As a legal requirement, in which Angel must marry a member of the same family",
-     "As a comic surprise, in which we learn that he had always preferred her sister",
-     "As an uneasy consolation, in which a purified copy of Tess replaces the real one"
+     "As a comic surprise, in which we learn that he had always preferred her sister"
     ],
-    "answer": 3
+    "answer": 1
    }
   ]
  },
@@ -16808,201 +17826,201 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "q": "When was the novel published as a book?",
     "options": [
      "1851",
-     "1891",
      "1911",
-     "1871"
+     "1871",
+     "1891"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What is the novel's subtitle?",
     "options": [
-     "A Pure Woman",
      "A Fallen Woman",
      "A Country Girl",
+     "A Pure Woman",
      "A Tale of Two Loves"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What name does Hardy give to his fictional south-west of England?",
     "options": [
      "Mercia",
+     "Wessex",
      "Barsetshire",
-     "Loamshire",
-     "Wessex"
+     "Loamshire"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which real county is at its centre?",
     "options": [
+     "Dorset",
      "Norfolk",
      "Yorkshire",
-     "Dorset",
      "Kent"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What was a \"fallen woman\" in Victorian language?",
     "options": [
      "A woman who had lost her money in trade",
-     "A woman who had lost her sexual reputation",
      "A woman who had been hurt at her work",
-     "A woman who had moved to a lower house"
+     "A woman who had moved to a lower house",
+     "A woman who had lost her sexual reputation"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What is fatalism?",
     "options": [
-     "The belief that events are decided and cannot be changed",
      "The belief that death is the end of everything",
      "The belief that people always get what they deserve",
+     "The belief that events are decided and cannot be changed",
      "The belief that all men and women are equal"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What does \"agrarian\" mean?",
     "options": [
      "To do with factories and cities",
+     "To do with farming and land",
      "To do with ships and trade",
-     "To do with schools and learning",
-     "To do with farming and land"
+     "To do with schools and learning"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which scientist's ideas about nature influenced Hardy?",
     "options": [
+     "Charles Darwin",
      "Isaac Newton",
      "Marie Curie",
-     "Charles Darwin",
      "Michael Faraday"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What does \"pagan\" mean?",
     "options": [
      "Belonging to the richest class of society",
-     "Belonging to religions older than Christianity",
      "Belonging to a family with no children",
-     "Belonging to the laws of a foreign country"
+     "Belonging to the laws of a foreign country",
+     "Belonging to religions older than Christianity"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What is the club-walking dance at Marlott a trace of?",
     "options": [
-     "An ancient festival of spring",
      "A modern political meeting",
      "A battle against the Normans",
+     "An ancient festival of spring",
      "A royal wedding in London"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What colour keeps returning as a sign of danger, blood and passion?",
     "options": [
      "Blue",
+     "Red",
      "Green",
-     "Grey",
-     "Red"
+     "Grey"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What new machine drives the workers without rest at Flintcomb-Ash?",
     "options": [
+     "A steam threshing machine",
      "A milking machine",
      "A printing press",
-     "A steam threshing machine",
      "A steam plough on rails"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What carries the milk to London?",
     "options": [
      "A canal boat",
-     "The train",
      "A motor car",
-     "Mail coaches"
+     "Mail coaches",
+     "The train"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What was Lady Day known for in farming life?",
     "options": [
-     "The day when workers moved to new farms",
      "The day when the harvest was blessed",
      "The day when farmers paid the Church",
+     "The day when workers moved to new farms",
      "The day when only women did the milking"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What was changed for the first version in a magazine?",
     "options": [
      "The ending was made much more violent",
+     "The seduction and the baptism were removed",
      "The names of real people were added",
-     "The whole story was moved to London",
-     "The seduction and the baptism were removed"
+     "The whole story was moved to London"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "After which later novel's hostile reviews did Hardy give up writing fiction?",
     "options": [
+     "Jude the Obscure",
      "Far from the Madding Crowd",
      "The Woodlanders",
-     "Jude the Obscure",
      "Under the Greenwood Tree"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What did Hardy mainly write after that?",
     "options": [
      "Plays for children",
-     "Poetry",
      "Books about farming",
-     "Detective stories"
+     "Detective stories",
+     "Poetry"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which Greek writer is echoed in \"the President of the Immortals\"?",
     "options": [
-     "Aeschylus",
      "Homer",
      "Plato",
+     "Aeschylus",
      "Sappho"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What is an omniscient narrator?",
     "options": [
      "One who takes part in the story as a child",
+     "One who knows and can comment on everything",
      "One who refuses to give any opinions",
-     "One who writes only in letters",
-     "One who knows and can comment on everything"
+     "One who writes only in letters"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is the \"double standard\" in this novel?",
     "options": [
+     "Men are forgiven for what women are condemned for",
      "Farmers are paid twice as much as their workers",
      "Two different endings are offered to the reader",
-     "Men are forgiven for what women are condemned for",
      "Rich people may choose between two churches"
     ],
-    "answer": 2
+    "answer": 0
    }
   ],
   "amber": [
@@ -17010,201 +18028,201 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "q": "Why was the subtitle a provocation in 1891?",
     "options": [
      "It called pure a woman who had given up all her money and entered a convent",
-     "It called pure a woman who had borne a child outside marriage and killed a man",
      "It suggested that the book had been written by a woman who wished to stay unknown",
-     "It suggested that the book would be suitable for young girls to read at school"
+     "It suggested that the book would be suitable for young girls to read at school",
+     "It called pure a woman who had borne a child outside marriage and killed a man"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What is the \"Immanent Will\" that is often linked with Hardy?",
     "options": [
-     "A blind force that moves the world without caring for people",
      "A loving God who rewards those who are patient in trouble",
      "A legal paper that leaves land to the eldest son of a family",
+     "A blind force that moves the world without caring for people",
      "A strong desire in each person to be better than others"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How does the famous last paragraph present justice?",
     "options": [
      "It praises the judge by name and speaks of a law that protects the weak from harm",
+     "It puts the word in inverted commas and speaks of a god who has finished his sport",
      "It explains the evidence in full and speaks of a jury that could not agree",
-     "It blames Angel directly and speaks of a prayer that has at last been answered",
-     "It puts the word in inverted commas and speaks of a god who has finished his sport"
+     "It blames Angel directly and speaks of a prayer that has at last been answered"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does the novel treat the Church?",
     "options": [
+     "Kind individuals exist, but its rules fail Tess when she most needs mercy",
      "All of the clergymen are criminals, and its rules are never explained",
      "It gives Tess a home and work, and she becomes a preacher like Alec",
-     "Kind individuals exist, but its rules fail Tess when she most needs mercy",
      "It is hardly mentioned, since none of the characters has any religion"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What does the sign-painter's red text on the stile do?",
     "options": [
      "It tells Tess the way to a farm where she will find work",
-     "It accuses Tess of sin in words that make her feel crushed",
      "It warns Alec to stay away from Tess and from her family",
-     "It announces the date of a dance at which Angel will play"
+     "It announces the date of a dance at which Angel will play",
+     "It accuses Tess of sin in words that make her feel crushed"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How are the d'Urberville portraits and tombs used?",
     "options": [
-     "They suggest that the past weighs on Tess and that her noble blood is a curse, not a gift",
      "They suggest that the past is a comfort to Tess and that her noble blood will save her",
      "They prove that Alec is the true heir and that Tess's father has told a lie to the parson",
+     "They suggest that the past weighs on Tess and that her noble blood is a curse, not a gift",
      "They prove that the family has died out and that Tess is not related to anyone of that name"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How is rural England changing in the novel?",
     "options": [
      "Factories have closed, and people are returning from the cities to farm",
+     "Machines, railways and short contracts are breaking up old communities",
      "Farm workers have become rich, and landowners must work for them",
-     "Nothing has changed since the Middle Ages, and nobody expects it to",
-     "Machines, railways and short contracts are breaking up old communities"
+     "Nothing has changed since the Middle Ages, and nobody expects it to"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does Hardy link Tess with animals?",
     "options": [
+     "Trapped birds, a hunted creature and dying pheasants show her as prey",
      "Lions, wolves and proud horses show her as a dangerous hunter",
      "Pet dogs and cats show her as spoiled and used to being served",
-     "Trapped birds, a hunted creature and dying pheasants show her as prey",
      "Animals are kept away from Tess, since she has been afraid of them since childhood"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How is light, especially the sun, presented?",
     "options": [
      "Always as a cruel enemy that burns the crops and blinds Tess",
-     "Now as a kind god over the fields, now as an indifferent witness",
      "Always as a sign that Angel is near and will soon come to help",
-     "Never described, since most of the novel takes place at night"
+     "Never described, since most of the novel takes place at night",
+     "Now as a kind god over the fields, now as an indifferent witness"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does Angel's enlightened thinking turn out to be?",
     "options": [
-     "Freer in theory than in feeling, since he is still a slave to custom",
      "Freer in feeling than in theory, since he has read no modern books",
      "Completely false, since he has secretly been planning to join the Church",
+     "Freer in theory than in feeling, since he is still a slave to custom",
      "Completely consistent, since he acts on it without any doubt or delay"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How does Tess's education affect her position?",
     "options": [
      "She speaks only dialect, and so she cannot understand what Angel or his parents are saying to her",
+     "She speaks two languages, dialect at home and ordinary English outside, and belongs fully to neither world",
      "She has been to university, and so she looks down on the other workers at the dairy farm",
-     "She has never been to school, and so she has to ask others to read each letter that she receives",
-     "She speaks two languages, dialect at home and ordinary English outside, and belongs fully to neither world"
+     "She has never been to school, and so she has to ask others to read each letter that she receives"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What does Darwin's influence add to the novel's view of life?",
     "options": [
+     "Heredity and struggle shape people, and nature has no moral plan",
      "Hard work always wins, and nature rewards those who are good",
      "Human beings are quite separate from animals and have no instincts",
-     "Heredity and struggle shape people, and nature has no moral plan",
      "The strong will always protect the weak, as animals do in the wild"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How do Hardy's many allusions to myth and the Bible work?",
     "options": [
      "They show off the narrator's learning but have no connection with the story of Tess",
-     "They raise a dairymaid to the scale of tragedy and test old stories against her life",
      "They prove that Tess has read the classics and can quote them to surprise Angel",
-     "They were added by the publisher in order to please religious readers of the book"
+     "They were added by the publisher in order to please religious readers of the book",
+     "They raise a dairymaid to the scale of tragedy and test old stories against her life"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How did reviewers divide in 1891-92?",
     "options": [
-     "Some praised it as a great tragedy, while others called it immoral or false",
      "Some thought it too cheerful, while others found that it had too many jokes",
      "All of them agreed that it was his worst book, and it hardly sold any copies",
+     "Some praised it as a great tragedy, while others called it immoral or false",
      "All of them refused to review it, because the magazine had been closed down"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What did Raymond Williams stress about Hardy's novels?",
     "options": [
      "The pleasure of rural life for people who had never needed to leave their homes",
+     "The pressures of class, education and work on people caught between two worlds",
      "The influence of French painting on people who had visited the Paris galleries",
-     "The success of new farming methods for people who owned the largest estates",
-     "The pressures of class, education and work on people caught between two worlds"
+     "The success of new farming methods for people who owned the largest estates"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What does Dorothy Van Ghent find in the novel's physical details?",
     "options": [
+     "Earth, blood and stone act as symbols that carry the meaning of the tragedy",
      "Earth, blood and stone are mistakes, since Hardy had never worked on a farm",
      "Food, drink and clothing act as signs that carry the comedy of the story",
-     "Earth, blood and stone act as symbols that carry the meaning of the tragedy",
      "Food, drink and clothing are missing, since Hardy cared only for ideas"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What does the critic Tony Tanner trace through the book?",
     "options": [
      "The colour green, from the meadows at the dairy to the leaves at the prison",
-     "The colour red, from the ribbon at the dance to the stain on the ceiling",
      "The sound of bells, from the first wedding to the funeral of Tess's father",
-     "The smell of milk, from the first morning to the last breakfast with Angel"
+     "The smell of milk, from the first morning to the last breakfast with Angel",
+     "The colour red, from the ribbon at the dance to the stain on the ceiling"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Why might readers today use the word \"rape\" where many early critics wrote \"seduction\"?",
     "options": [
-     "Ideas of consent have changed, and the text shows her asleep, in distress and without power",
      "Later editions have added a new scene, and the text now explains exactly what took place there",
      "The law of the time used only the second word, and the text quotes the judge's own speech",
+     "Ideas of consent have changed, and the text shows her asleep, in distress and without power",
      "The word \"seduction\" is never found in dictionaries, and the text was badly translated"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How does Hardy use dialect?",
     "options": [
      "It makes rural people sound foolish, so that readers will take Angel's side",
+     "It gives rural people humour, history and dignity, and marks class differences",
      "It is used only by Alec, so that readers will know when he is telling lies",
-     "It is never used at all, because London readers would not have understood it",
-     "It gives rural people humour, history and dignity, and marks class differences"
+     "It is never used at all, because London readers would not have understood it"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is suggested by the fact that Angel is \"crude\" as a judge of country people at first?",
     "options": [
+     "His view of \"Hodge\" as one dull type breaks down as he meets real individuals",
      "His view of \"Hodge\" as a wise teacher breaks down as he meets real criminals",
      "He believes that they are all noble, and is glad to find that he was right",
-     "His view of \"Hodge\" as one dull type breaks down as he meets real individuals",
      "He believes that they are all rich, and is angry to find that he was wrong"
     ],
-    "answer": 2
+    "answer": 0
    }
   ],
   "red": [
@@ -17212,101 +18230,101 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "q": "How does the final reference to Aeschylus divide interpretation?",
     "options": [
      "It can be read as sincere praise of the Greek gods or as a mask for Hardy's faith in the Church",
-     "It can be read as bitter irony about cosmic cruelty or as a mask for blame that belongs to society",
      "It can be read as a printer's error or as a joke that only a few of Hardy's friends could follow",
-     "It can be read as a promise of heaven for Tess or as a warning that Angel will also be punished"
+     "It can be read as a promise of heaven for Tess or as a warning that Angel will also be punished",
+     "It can be read as bitter irony about cosmic cruelty or as a mask for blame that belongs to society"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What tension do feminist critics such as Penny Boumelha and Kaja Silverman find in the narration?",
     "options": [
-     "The text defends Tess but also turns her into an image to be looked at and explained by men",
      "The text attacks Tess but also gives her the longest speeches of any character in the novel",
      "The text ignores Tess's body completely but dwells on the bodies of the men who admire her",
+     "The text defends Tess but also turns her into an image to be looked at and explained by men",
      "The text is told by Tess herself but has been corrected by a male editor at certain points"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How might a Marxist reading explain Tess's relations with Alec and Angel?",
     "options": [
      "Her family's wealth makes her body and labour a threat to men of a lower class",
+     "Her family's poverty makes her body and labour available to men of a higher class",
      "All three belong to the same class, so their quarrels have nothing to do with money",
-     "Alec and Angel are both workers, so they join with Tess against the owners of land",
-     "Her family's poverty makes her body and labour available to men of a higher class"
+     "Alec and Angel are both workers, so they join with Tess against the owners of land"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How can \"purity\" be understood in the novel's own terms?",
     "options": [
+     "As a matter of will and intention, and not of physical history or of social opinion",
      "As a matter of physical history, and not of will, intention or of social opinion",
      "As a matter of noble birth, which Tess is shown to have and Alec to have bought",
-     "As a matter of will and intention, and not of physical history or of social opinion",
      "As a matter of religion, which Tess gains when Alec has converted her to his faith"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What is distinctive about Hardy's use of tragedy in a novel about a worker?",
     "options": [
      "He claims for a king the simple life once reserved for workers, and links fate with the weather",
-     "He claims for a field-woman the grandeur once reserved for kings, and links fate with economics",
      "He gives a field-woman a comic plot, and links her mistakes with those of the servants in old plays",
-     "He refuses to use the word at all, and links her life with the statistics of a government report"
+     "He refuses to use the word at all, and links her life with the statistics of a government report",
+     "He claims for a field-woman the grandeur once reserved for kings, and links fate with economics"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How does the novel question the idea of progress?",
     "options": [
-     "The ache of modernism, machines and enlightened Angel bring new forms of pain, not freedom",
      "The ache of modernism, machines and enlightened Angel bring wealth and freedom to every village",
      "Progress is shown only in Brazil, where Angel discovers a society without any poverty or illness",
+     "The ache of modernism, machines and enlightened Angel bring new forms of pain, not freedom",
      "Progress is shown only in the past, since the Middle Ages are described as a time of equal rights"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Why is nature an unreliable guide in the book?",
     "options": [
      "It is always gentle and just, yet it is destroyed by the machines before Tess can enjoy it",
+     "It is fertile and innocent of social law, yet it also crushes, kills and does not care",
      "It punishes sin as strictly as the Church does, yet the characters fail to notice this",
-     "It obeys the wishes of Tess, yet it refuses to listen to Alec, Angel or her father",
-     "It is fertile and innocent of social law, yet it also crushes, kills and does not care"
+     "It obeys the wishes of Tess, yet it refuses to listen to Alec, Angel or her father"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How can context about publication be used in an argument about the novel's silences?",
     "options": [
+     "Censorship by magazines trained Hardy to write by hints, which make scenes richer and more troubling",
      "Censorship by magazines forced Hardy to explain every detail, which leaves nothing for us to interpret",
      "The lack of any censorship at the time meant that Hardy had no reason to leave anything out of his book",
-     "Censorship by magazines trained Hardy to write by hints, which make scenes richer and more troubling",
      "The strict laws on poetry at the time meant that Hardy had to turn a long poem into a novel in prose"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What does Tess's wish not to be remembered, \"like thousands and thousands\", contribute?",
     "options": [
      "It sets the comfort of history against a lonely life and shows her pride in having had noble ancestors",
-     "It sets one intense life against the crushing sameness of history and shows her fear of being a pattern",
      "It proves that she has read the history of her family and hopes that Angel will write a book about it",
-     "It proves that she cares nothing for the past and hopes that the family tombs will be pulled down"
+     "It proves that she cares nothing for the past and hopes that the family tombs will be pulled down",
+     "It sets one intense life against the crushing sameness of history and shows her fear of being a pattern"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which conclusion on Hardy's pessimism is the most balanced?",
     "options": [
-     "The world of the novel is harsh, but anger at injustice implies that some of it could be changed",
      "The world of the novel is harsh, and Hardy enjoys the suffering because he thinks it is deserved",
      "The world of the novel is kind, and Hardy suggests that Tess is unhappy only because she is proud",
+     "The world of the novel is harsh, but anger at injustice implies that some of it could be changed",
      "The world of the novel is just, and Hardy suggests that nothing in the law ought to be changed"
     ],
-    "answer": 0
+    "answer": 2
    }
   ]
  },
@@ -17316,506 +18334,506 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
    {
     "q": "Who wrote Wuthering Heights?",
     "options": [
+     "Emily Brontë",
      "Charlotte Brontë",
      "Anne Brontë",
-     "Emily Brontë",
      "Jane Austen"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Who is the tenant to whom the story is told?",
     "options": [
      "Heathcliff",
-     "Lockwood",
      "Hareton",
-     "Joseph"
+     "Joseph",
+     "Lockwood"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Who tells most of the story?",
     "options": [
-     "Nelly Dean",
      "Catherine",
      "Isabella",
+     "Nelly Dean",
      "Zillah"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Where did Mr Earnshaw find Heathcliff?",
     "options": [
      "On the moors near the house",
+     "In the streets of Liverpool",
      "In a London prison",
-     "On a ship from France",
-     "In the streets of Liverpool"
+     "On a ship from France"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Who is Catherine's brother?",
     "options": [
+     "Hindley",
      "Edgar",
      "Linton",
-     "Hindley",
      "Hareton"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What is the name of the Lintons' house?",
     "options": [
      "Gimmerton Hall",
-     "Thrushcross Grange",
      "Penistone Crags",
-     "Wuthering Heights"
+     "Wuthering Heights",
+     "Thrushcross Grange"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Whom does Catherine marry?",
     "options": [
-     "Edgar Linton",
      "Heathcliff",
      "Lockwood",
+     "Edgar Linton",
      "Hindley"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Who is Edgar's sister?",
     "options": [
      "Frances",
+     "Isabella",
      "Nelly",
-     "Zillah",
-     "Isabella"
+     "Zillah"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What bites Catherine when she and Heathcliff spy on the Grange?",
     "options": [
+     "A bulldog",
      "A snake",
      "A horse",
-     "A bulldog",
      "A fox"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Who is Hindley's son?",
     "options": [
      "Linton",
-     "Hareton",
      "Joseph",
-     "Edgar"
+     "Edgar",
+     "Hareton"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Whom does Heathcliff marry out of revenge?",
     "options": [
-     "Isabella",
      "Frances",
      "Nelly",
+     "Isabella",
      "Cathy"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What is the name of Heathcliff's sickly son?",
     "options": [
      "Hareton",
+     "Linton",
      "Hindley",
-     "Edgar",
-     "Linton"
+     "Edgar"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does Heathcliff gain the Heights from Hindley?",
     "options": [
+     "Through gambling and lending him money",
      "Through a letter left by old Mr Earnshaw",
      "Through marriage to Hindley's widow",
-     "Through gambling and lending him money",
      "Through a fight in which Hindley is killed"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What does Lockwood hear at the window in his dream?",
     "options": [
      "The voice of Heathcliff calling his dogs",
-     "The ghost of Catherine asking to come in",
      "The sound of Joseph reading from the Bible",
-     "The cry of a baby left out in the snow"
+     "The cry of a baby left out in the snow",
+     "The ghost of Catherine asking to come in"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "When does Catherine die?",
     "options": [
-     "Soon after her daughter is born",
      "On the night of her own wedding",
      "While Heathcliff is away making money",
+     "Soon after her daughter is born",
      "After many years of marriage to Edgar"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Whom is young Cathy forced to marry?",
     "options": [
      "Hareton Earnshaw",
+     "Linton Heathcliff",
      "Lockwood",
-     "Joseph's son",
-     "Linton Heathcliff"
+     "Joseph's son"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What does Cathy teach Hareton at the end?",
     "options": [
+     "To read",
      "To ride",
      "To dance",
-     "To read",
      "To sing"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What does Heathcliff do to Catherine's grave?",
     "options": [
      "He has it moved to the garden of the Heights",
-     "He has it opened so that he can see her face",
      "He has her name removed from the stone",
-     "He has it covered with flowers each morning"
+     "He has it covered with flowers each morning",
+     "He has it opened so that he can see her face"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Who are to be married on New Year's Day at the end?",
     "options": [
-     "Cathy and Hareton",
      "Nelly and Joseph",
      "Lockwood and Cathy",
+     "Cathy and Hareton",
      "Zillah and Hareton"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What do local people say about Heathcliff and Catherine at the end?",
     "options": [
      "That they had never really existed",
+     "That their ghosts walk on the moors",
      "That they are living in Liverpool",
-     "That they were brother and sister",
-     "That their ghosts walk on the moors"
+     "That they were brother and sister"
     ],
-    "answer": 3
+    "answer": 1
    }
   ],
   "amber": [
    {
     "q": "What is the effect of opening with Lockwood?",
     "options": [
+     "A polite outsider misreads everyone, so we enter a strange world through a poor guide",
      "A trusted friend explains everyone, so we enter a strange world with a good guide",
      "A child describes the house, so we enter the story without knowing who is in charge",
-     "A polite outsider misreads everyone, so we enter a strange world through a poor guide",
      "A policeman asks questions, so we enter the story as though a crime had been committed"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why does Lockwood rub the ghost's wrist on the broken glass?",
     "options": [
      "He wants to prove that it is only a dream",
-     "Terror makes a civilised man cruel",
      "He hopes that Heathcliff will wake and help",
-     "He believes that blood will drive out a devil"
+     "He believes that blood will drive out a devil",
+     "Terror makes a civilised man cruel"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does Catherine's old diary do for the reader?",
     "options": [
-     "It gives her own angry young voice before Nelly's story begins",
      "It gives the date of her death before Lockwood has asked for it",
      "It proves that Nelly has been lying to Lockwood for many years",
+     "It gives her own angry young voice before Nelly's story begins",
      "It explains where Heathcliff had been born and who his parents were"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How does Hindley treat Heathcliff after old Mr Earnshaw dies?",
     "options": [
      "He gives him half of the farm and sends him to a school",
+     "He makes him work as a servant and stops his education",
      "He sells him to a sailor and tells Catherine that he is dead",
-     "He adopts him as a son and changes his name to Earnshaw",
-     "He makes him work as a servant and stops his education"
+     "He adopts him as a son and changes his name to Earnshaw"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What changes in Catherine after five weeks at the Grange?",
     "options": [
+     "She returns dressed and behaving as a young lady",
      "She returns ill and refuses to speak to anyone",
      "She returns angry and wants to burn the house down",
-     "She returns dressed and behaving as a young lady",
      "She returns engaged and asks Heathcliff to leave"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which part of Catherine's talk with Nelly does Heathcliff overhear?",
     "options": [
      "That she loves him more than she can say",
-     "That it would degrade her to marry him",
      "That she has already married Edgar in secret",
-     "That she wants to go with him to America"
+     "That she wants to go with him to America",
+     "That it would degrade her to marry him"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does he miss by leaving at that moment?",
     "options": [
-     "Her claim that he is more herself than she is",
      "Her promise that she will never marry anyone",
      "Her plan to give all of her money to Hindley",
+     "Her claim that he is more herself than she is",
      "Her fear that Edgar has been spying on them"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How has Heathcliff changed when he comes back after three years?",
     "options": [
      "He is ragged, ill and poor, but he refuses to say what has happened",
+     "He is well dressed, upright and rich, but nobody knows how he did it",
      "He is religious, gentle and calm, but he will not enter the Heights",
-     "He is married, settled and older, but he still wishes to be a servant",
-     "He is well dressed, upright and rich, but nobody knows how he did it"
+     "He is married, settled and older, but he still wishes to be a servant"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What makes Catherine fall ill in Edgar's house?",
     "options": [
+     "A violent quarrel over Heathcliff, after which she shuts herself in and starves",
      "A fall from her horse on the moors, after which she cannot walk or stand up",
      "A fever caught from Isabella, after which she can no longer recognise Nelly",
-     "A violent quarrel over Heathcliff, after which she shuts herself in and starves",
      "A letter from Hindley, after which she tries to run away to the city"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What happens in the last meeting of Catherine and Heathcliff?",
     "options": [
      "They agree to forgive Edgar and promise not to meet again",
-     "They embrace and accuse each other of having broken her heart",
      "They plan to leave with the baby on the following morning",
-     "They sit in silence until Edgar comes back from the church"
+     "They sit in silence until Edgar comes back from the church",
+     "They embrace and accuse each other of having broken her heart"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does Heathcliff beg for after her death?",
     "options": [
-     "To be haunted by her",
      "To be forgiven by Edgar",
      "To be buried at sea",
+     "To be haunted by her",
      "To be freed from her memory"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How is Isabella useful as a storyteller?",
     "options": [
      "Her letter shows from inside how kind Heathcliff is to his workers",
+     "Her letter shows from inside how cruel Heathcliff is as a husband",
      "Her diary explains the reason why Catherine had chosen to marry Edgar",
-     "Her diary explains what Heathcliff had done in his three missing years",
-     "Her letter shows from inside how cruel Heathcliff is as a husband"
+     "Her diary explains what Heathcliff had done in his three missing years"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is the pattern of Heathcliff's revenge?",
     "options": [
+     "He takes both houses and degrades Hareton as he himself was degraded",
      "He burns both houses and sends Hareton away as he himself was sent away",
      "He gives both houses to Cathy and leaves the valley without a word",
-     "He takes both houses and degrades Hareton as he himself was degraded",
      "He sells both houses to Lockwood and buys a ship to sail to America"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How does Heathcliff trap Cathy into marriage?",
     "options": [
      "He tells her that Hareton has asked to marry her instead",
-     "He keeps her at the Heights while her father is dying",
      "He shows her a false letter in which Edgar gives his consent",
-     "He pays Joseph to say that she has stolen from the house"
+     "He pays Joseph to say that she has stolen from the house",
+     "He keeps her at the Heights while her father is dying"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does the second generation do in the design of the novel?",
     "options": [
-     "It repeats names and situations, but moves towards healing",
      "It repeats names and situations, and ends in the same way",
      "It starts a new story that has no link with the first one",
+     "It repeats names and situations, but moves towards healing",
      "It proves that nobody can learn from the mistakes of others"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Why does Heathcliff give up his revenge?",
     "options": [
      "He is beaten by Hareton in a fight and no longer has the strength to go on",
+     "He sees Catherine in Hareton and Cathy and no longer has the will to destroy",
      "He is warned by the law that he may lose his property if he continues with it",
-     "He learns from Nelly that Catherine had never loved him in the way he believed",
-     "He sees Catherine in Hareton and Cathy and no longer has the will to destroy"
+     "He learns from Nelly that Catherine had never loved him in the way he believed"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does Heathcliff die?",
     "options": [
+     "He stops eating and is found by an open window, wet with rain",
      "He falls from Penistone Crags while he is looking for a ghost",
      "He is shot by Hareton while he is trying to enter the Grange",
-     "He stops eating and is found by an open window, wet with rain",
      "He dies of old age with Cathy and Nelly sitting beside his bed"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How does Nelly take part in the events she describes?",
     "options": [
      "She refuses to interfere and only writes down what she sees",
-     "She keeps or gives away secrets that change what happens",
      "She steals money from both families and blames it on Joseph",
-     "She invents a new ending because Lockwood has asked her to"
+     "She invents a new ending because Lockwood has asked her to",
+     "She keeps or gives away secrets that change what happens"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What is Joseph's role?",
     "options": [
-     "A harsh religious servant whose strong dialect and sermons bring dark comedy",
      "A kindly old servant whose fairy tales and songs bring comfort to the children",
      "A clever lawyer whose advice allows Heathcliff to take over both of the houses",
+     "A harsh religious servant whose strong dialect and sermons bring dark comedy",
      "A cheerful gardener whose love for Nelly makes a happy contrast to the main plot"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What is Lockwood's last thought at the graves?",
     "options": [
      "He decides to move the stones because the grass has grown over the names",
+     "He wonders how anyone could imagine unquiet sleepers in that quiet earth",
      "He promises to return each year because he is in love with young Cathy",
-     "He believes that he has seen three figures walking away across the snow",
-     "He wonders how anyone could imagine unquiet sleepers in that quiet earth"
+     "He believes that he has seen three figures walking away across the snow"
     ],
-    "answer": 3
+    "answer": 1
    }
   ],
   "red": [
    {
     "q": "What does the double narration of Lockwood and Nelly achieve?",
     "options": [
+     "Extreme passion is filtered through two limited, conventional minds, so that readers must judge for themselves",
      "Extreme passion is explained by two experts in the law, so that readers are left without any doubts",
      "The same events are told twice in full, so that readers can compare the facts and find the mistakes",
-     "Extreme passion is filtered through two limited, conventional minds, so that readers must judge for themselves",
      "The story is told by two people who hate each other, so that readers never learn what really happened"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How should \"I am Heathcliff\" be interpreted?",
     "options": [
      "As a plan to disguise herself as Heathcliff, which would allow her to run away from home",
-     "As a claim of shared identity beyond social love, which may be sublime, selfish or both",
      "As a joke that Nelly has misunderstood, which then becomes the cause of all that follows",
-     "As a legal claim to his property, which would allow her to inherit the farm from Hindley"
+     "As a legal claim to his property, which would allow her to inherit the farm from Hindley",
+     "As a claim of shared identity beyond social love, which may be sublime, selfish or both"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "In what way does the time scheme shape meaning?",
     "options": [
-     "The story opens near its end, so the past returns as a haunting whose causes we must dig up",
      "The story opens at its beginning, so we watch each event without any knowledge of what will follow",
      "The story has no dates at all, so we cannot tell which of the two generations has come first",
+     "The story opens near its end, so the past returns as a haunting whose causes we must dig up",
      "The story covers a single year, so each season stands for one of the four main characters"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How do the two houses work structurally?",
     "options": [
      "Storm and calm are set against each other, and the second is always shown to be the better place",
+     "Storm and calm are set against each other, but each contains violence and each needs the other",
      "The two houses are built in the same style, and characters often enter the wrong one by mistake",
-     "The two houses are owned by the same family, and the quarrel is over which of them should be sold",
-     "Storm and calm are set against each other, but each contains violence and each needs the other"
+     "The two houses are owned by the same family, and the quarrel is over which of them should be sold"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What does Heathcliff's unknown origin allow the novel to do?",
     "options": [
+     "Others fill the gap with fears about race, class and evil, so he shows us society's prejudices",
      "Others fill the gap with facts from official records, so he shows us how the law protects orphans",
      "He invents a noble family for himself, so he is accepted by the Lintons without any questions",
-     "Others fill the gap with fears about race, class and evil, so he shows us society's prejudices",
      "He remembers his parents clearly, so his later cruelty is explained by what they had taught him"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How do the names in the novel create meaning?",
     "options": [
      "Repeated and exchanged names are errors that the author's sister corrected in a later edition",
-     "Repeated and exchanged names suggest that identity passes between people and generations",
      "Each name is used only once, so that readers can easily remember who belongs to which family",
-     "Each name is taken from the Bible, so that readers can tell which characters will be saved"
+     "Each name is taken from the Bible, so that readers can tell which characters will be saved",
+     "Repeated and exchanged names suggest that identity passes between people and generations"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How might we question the view that the ending is a simple return to order?",
     "options": [
-     "The tamer love of Cathy and Hareton wins the houses, but the last pages still belong to the restless dead",
      "The tamer love of Cathy and Hareton fails, and the houses are given to Joseph and the Church",
      "Heathcliff rises from the grave in the last chapter, and the houses are destroyed by fire that night",
+     "The tamer love of Cathy and Hareton wins the houses, but the last pages still belong to the restless dead",
      "Lockwood marries Cathy in the last chapter, and the houses are joined together into a single farm"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What is significant about violence towards children and animals in the book?",
     "options": [
      "It is only comic relief, so that readers can rest from the seriousness of the love story",
+     "It shows how cruelty is learned and passed on, so that no villain stands completely alone",
      "It is carried out only by Heathcliff, so that all of the other characters seem innocent",
-     "It is only reported by Joseph, so that readers are not expected to believe that it is true",
-     "It shows how cruelty is learned and passed on, so that no villain stands completely alone"
+     "It is only reported by Joseph, so that readers are not expected to believe that it is true"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Why is Nelly's reliability a central issue?",
     "options": [
+     "She presents herself as sensible, but her dislike of Catherine and her silences affect events and our view",
      "She presents herself as passionate, but her love for Heathcliff makes her hide all of his crimes from us",
      "She admits at the start that she has invented the story, but Lockwood decides to write it down in any case",
-     "She presents herself as sensible, but her dislike of Catherine and her silences affect events and our view",
      "She was not present at any of the events, but she repeats what she has been told by people in the village"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How does Brontë use windows and doors?",
     "options": [
      "They mark the wealth of the two families, which characters like to compare with each other",
-     "They mark the barriers between inside and outside, living and dead, which characters long to break",
      "They show how badly the houses have been built, which characters complain about in winter",
-     "They provide a way for thieves to come in, which characters guard against with dogs and guns"
+     "They provide a way for thieves to come in, which characters guard against with dogs and guns",
+     "They mark the barriers between inside and outside, living and dead, which characters long to break"
     ],
-    "answer": 1
+    "answer": 3
    }
   ]
  },
@@ -17826,201 +18844,201 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "q": "When was the novel published?",
     "options": [
      "1807",
+     "1847",
      "1887",
-     "1817",
-     "1847"
+     "1817"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What name did Emily Brontë use as an author?",
     "options": [
+     "Ellis Bell",
      "George Eliot",
      "Currer Bell",
-     "Ellis Bell",
      "Acton Bell"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "In which part of England is it set?",
     "options": [
      "The Lake District",
-     "The Yorkshire moors",
      "The Cornish coast",
-     "The Norfolk Broads"
+     "The Norfolk Broads",
+     "The Yorkshire moors"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Where did the Brontë family live?",
     "options": [
-     "Haworth",
      "Bath",
      "Whitby",
+     "Haworth",
      "Gimmerton"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What does the narrator say \"wuthering\" describes?",
     "options": [
      "The old age of the building",
+     "The wild weather around the house",
      "The bad temper of the owner",
-     "The colour of the moor in autumn",
-     "The wild weather around the house"
+     "The colour of the moor in autumn"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is the Gothic?",
     "options": [
+     "Writing with mystery, terror, old houses and the supernatural",
      "Writing with jokes, songs, shepherds and happy weddings",
      "Writing with facts, figures, factories and new machines",
-     "Writing with mystery, terror, old houses and the supernatural",
      "Writing with kings, battles, treaties and speeches"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What is a Byronic hero?",
     "options": [
      "A cheerful, honest farmer",
-     "A dark, proud, brooding outsider",
      "A loyal, obedient servant",
-     "A wise and gentle king"
+     "A wise and gentle king",
+     "A dark, proud, brooding outsider"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does \"the sublime\" mean?",
     "options": [
-     "Greatness in nature that causes awe and fear",
      "A quiet garden that gives comfort and rest",
      "A joke that is understood by only a few",
+     "Greatness in nature that causes awe and fear",
      "A rule about how a poem should rhyme"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which movement in the arts valued nature, feeling and the individual?",
     "options": [
      "Realism",
+     "Romanticism",
      "Modernism",
-     "Classicism",
-     "Romanticism"
+     "Classicism"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Around which years is most of the story set?",
     "options": [
+     "1770 to 1802",
      "1600 to 1650",
      "1830 to 1847",
-     "1770 to 1802",
      "1850 to 1890"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What usually happened to a wife's property at that time?",
     "options": [
      "It passed to her sister",
-     "It passed to her husband",
      "It was kept by the Church",
-     "It was shared with servants"
+     "It was shared with servants",
+     "It passed to her husband"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What is a frame narrative?",
     "options": [
-     "A story that contains another story",
      "A story that is told in pictures",
      "A story that has no real ending",
+     "A story that contains another story",
      "A story that is told by an animal"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What is a foil?",
     "options": [
      "A character who never speaks",
+     "A character who shows up another by contrast",
      "A trick that ends a play",
-     "A name for a second narrator",
-     "A character who shows up another by contrast"
+     "A name for a second narrator"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What do people call feelings that a landscape or the weather seems to share?",
     "options": [
+     "Pathetic fallacy",
      "Dramatic irony",
      "Free verse",
-     "Pathetic fallacy",
      "Blank verse"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How soon after publication did Emily Brontë die?",
     "options": [
      "About ten years",
-     "About one year",
      "About twenty years",
-     "About forty years"
+     "About forty years",
+     "About one year"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which sister wrote a preface to the edition of 1850?",
+    "options": [
+     "Anne",
+     "Maria",
+     "Charlotte",
+     "Elizabeth"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which sister wrote The Tenant of Wildfell Hall?",
     "options": [
      "Charlotte",
      "Anne",
      "Maria",
      "Elizabeth"
     ],
-    "answer": 0
-   },
-   {
-    "q": "Which sister wrote The Tenant of Wildfell Hall?",
-    "options": [
-     "Charlotte",
-     "Maria",
-     "Elizabeth",
-     "Anne"
-    ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is a \"foundling\"?",
     "options": [
+     "A child found without known parents",
      "A dog kept to guard a farm",
      "A servant who has run away",
-     "A child found without known parents",
      "A stone that marks a grave"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What do we call the way property goes to the next generation?",
     "options": [
      "Industry",
-     "Inheritance",
      "Enclosure",
-     "Emigration"
+     "Emigration",
+     "Inheritance"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What do dogs often signal in the novel?",
     "options": [
-     "Danger and hostility",
      "Peace and friendship",
      "Wealth and comfort",
+     "Danger and hostility",
      "Joy and freedom"
     ],
-    "answer": 0
+    "answer": 2
    }
   ],
   "amber": [
@@ -18028,201 +19046,201 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "q": "How does Brontë change the Gothic tradition?",
     "options": [
      "She moves its ghosts, tyrants and imprisonment to a castle in the hills of Italy",
+     "She brings its ghosts, tyrants and imprisonment into an ordinary Yorkshire farm",
      "She laughs at its ghosts, tyrants and imprisonment until nobody can take them seriously",
-     "She replaces its ghosts, tyrants and imprisonment with a trial and a scientific proof",
-     "She brings its ghosts, tyrants and imprisonment into an ordinary Yorkshire farm"
+     "She replaces its ghosts, tyrants and imprisonment with a trial and a scientific proof"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What do the moors represent?",
     "options": [
+     "Freedom from social rules, but also danger and death",
      "Safety from bad weather, but also boredom and routine",
      "Wealth from good farmland, but also greed and envy",
-     "Freedom from social rules, but also danger and death",
      "Order and politeness, but also gossip and scandal"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What does the contrast between Heights and Grange suggest?",
     "options": [
      "Poverty, hunger and illness are set against the law, the army and the Church",
-     "Nature, energy and passion are set against culture, comfort and restraint",
      "The city, trade and noise are set against the farm, animals and silence",
-     "The future, science and hope are set against the past, magic and fear"
+     "The future, science and hope are set against the past, magic and fear",
+     "Nature, energy and passion are set against culture, comfort and restraint"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How does class shape Catherine's decision?",
     "options": [
-     "Marriage to Edgar offers rank and money, with which she says she can help Heathcliff",
      "Marriage to Edgar would lower her rank, but she says that money does not interest her",
      "Marriage to Heathcliff would make her rich, but she says that she prefers to be poor",
+     "Marriage to Edgar offers rank and money, with which she says she can help Heathcliff",
      "Marriage to either of them is forbidden, but she says that she will ignore her father"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What does Hindley's treatment of Heathcliff suggest about evil?",
     "options": [
      "Cruelty is found only in people from other countries",
+     "Cruelty grows from being humiliated and shut out",
      "Cruelty is always cured by education and good food",
-     "Cruelty has no cause and should not be discussed",
-     "Cruelty grows from being humiliated and shut out"
+     "Cruelty has no cause and should not be discussed"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does the law of property help Heathcliff?",
     "options": [
+     "As husband, father and lender he can control women's and children's land",
      "As a judge in the local court he can decide who owns the two houses",
      "As a member of the family he had been left everything by Mr Earnshaw",
-     "As husband, father and lender he can control women's and children's land",
      "As a clergyman he can refuse to marry people who will not pay him"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How do Joseph's sermons and Catherine's dream question religion?",
     "options": [
      "One is gentle and wise, while the other finds heaven a place of rest",
-     "One is joyless and cruel, while the other finds heaven a place of exile",
      "Both teach that the poor will be rewarded, and Heathcliff is converted",
-     "Both are spoken in Latin, and Lockwood has to explain what they mean"
+     "Both are spoken in Latin, and Lockwood has to explain what they mean",
+     "One is joyless and cruel, while the other finds heaven a place of exile"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does Catherine's dream of heaven tell us?",
     "options": [
-     "She would be miserable there and longs to be thrown back on to the heath",
      "She would be happy there and hopes that Edgar will soon follow her",
      "She has been told that Heathcliff will never be allowed to go there",
+     "She would be miserable there and longs to be thrown back on to the heath",
      "She has been told that heaven looks exactly like Thrushcross Grange"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How does imprisonment work as a pattern?",
     "options": [
      "Prisons, courts and chains are used by the police to keep order",
+     "Locked rooms, windows and marriages hold women and children in",
      "Only the men are locked up, since the women own all of the keys",
-     "Doors are always left open, since nobody in the area is afraid",
-     "Locked rooms, windows and marriages hold women and children in"
+     "Doors are always left open, since nobody in the area is afraid"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What does the novel suggest about education and books?",
     "options": [
+     "They can be weapons of class shame or a means of love and equality",
      "They are hated by all of the characters and are burned in the last chapter",
      "They are owned only by Joseph, who uses them to teach the children to sing",
-     "They can be weapons of class shame or a means of love and equality",
      "They make people weak and ill, as the death of Edgar is meant to prove"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How did many first reviewers respond?",
     "options": [
      "They were bored by its slowness but pleased by its clear moral lesson",
-     "They were impressed by its power but shocked by its brutality and lack of moral",
      "They praised its gentle humour but complained that it was much too short",
-     "They ignored its story but admired its exact description of farm prices"
+     "They ignored its story but admired its exact description of farm prices",
+     "They were impressed by its power but shocked by its brutality and lack of moral"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How did Charlotte Brontë explain the novel in her preface?",
     "options": [
-     "She presented her sister as a child of the moors who hardly knew what she had made",
      "She claimed that she had written most of the book herself during a long illness",
      "She said that each character was a portrait of a neighbour whom they both disliked",
+     "She presented her sister as a child of the moors who hardly knew what she had made",
      "She argued that the novel should be read as a book of advice for young wives"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What did Lord David Cecil argue in 1934?",
     "options": [
      "The book sets rich farmers against poor ones and calls for a change in the law",
+     "The book sets principles of storm and calm against each other and brings them to harmony",
      "The book sets the city against the country and shows that both are unhealthy",
-     "The book sets science against religion and proves that neither can be trusted",
-     "The book sets principles of storm and calm against each other and brings them to harmony"
+     "The book sets science against religion and proves that neither can be trusted"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What does Arnold Kettle's Marxist reading stress?",
     "options": [
+     "Heathcliff turns the weapons of the ruling class, money and marriage, against it",
      "Heathcliff refuses to use money or marriage and so remains a servant all his life",
      "The love story has been added to hide a true account of a strike by farm workers",
-     "Heathcliff turns the weapons of the ruling class, money and marriage, against it",
      "The two families are equal in wealth and so there is no class conflict in the book"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What do Gilbert and Gubar suggest about Catherine at the Grange?",
     "options": [
      "She rises from a poor, empty life into the happy role of a teacher",
-     "She falls from a free, whole self into the confined role of a lady",
      "She brings freedom to the Lintons, who learn to live without servants",
-     "She learns to be a writer, and tells Nelly the story that we now read"
+     "She learns to be a writer, and tells Nelly the story that we now read",
+     "She falls from a free, whole self into the confined role of a lady"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How is illness used in the novel?",
     "options": [
-     "Bodies express conflicts that characters cannot resolve",
      "Bodies are always healed by love before a chapter ends",
      "Illness is only pretended so that people can avoid working",
+     "Bodies express conflicts that characters cannot resolve",
      "Illness is a punishment given by the local doctor"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How does Heathcliff's appearance invite post-colonial readings?",
     "options": [
      "He is found in Bristol, a fishing port, and is described as pale and speaking with a local accent",
+     "He is found in Liverpool, a slave port, and is described as dark and speaking a strange tongue",
      "He says that he was born in India, and he hopes to return there with Catherine and the child",
-     "He says that his father was a sailor, and he keeps a map of Africa on the wall of his room",
-     "He is found in Liverpool, a slave port, and is described as dark and speaking a strange tongue"
+     "He says that his father was a sailor, and he keeps a map of Africa on the wall of his room"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What does the image of trees bent by the north wind suggest?",
     "options": [
+     "People, too, may be shaped by the harsh conditions in which they grow",
      "People can always escape from the place where they have been born",
      "Trees should be planted closer to the house in order to protect it",
-     "People, too, may be shaped by the harsh conditions in which they grow",
      "Farmers in the area were not able to look after their land properly"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why is it important that love in the first generation is hardly physical in the usual sense?",
     "options": [
      "It is described as simple friendship, which makes it easy for both of them to marry other people",
-     "It is described as oneness of being, which makes it strange, childlike or beyond ordinary romance",
      "It is described as a business agreement, which makes the later quarrels about money seem natural",
-     "It is described as a crime, which makes the police search the moors for Heathcliff"
+     "It is described as a crime, which makes the police search the moors for Heathcliff",
+     "It is described as oneness of being, which makes it strange, childlike or beyond ordinary romance"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How does the ending treat the idea of ghosts?",
     "options": [
-     "It gives stories of sightings without deciding whether they are true",
      "It proves by an experiment that the sightings were a trick by Joseph",
      "It shows the ghosts speaking to Lockwood, who then leaves the house",
+     "It gives stories of sightings without deciding whether they are true",
      "It says that nobody in the area has ever believed in such things"
     ],
-    "answer": 0
+    "answer": 2
    }
   ],
   "red": [
@@ -18230,101 +19248,101 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "q": "How does the novel resist being read as a romance?",
     "options": [
      "The central lovers are gentle and generous at all times, and their passion brings the families together",
+     "The central lovers are cruel and selfish as well as devoted, and their passion wrecks other lives",
      "The central lovers never meet as adults, and their passion is known only from what the villagers say",
-     "The central lovers are forgotten after the first chapter, and the rest of the story is about farming",
-     "The central lovers are cruel and selfish as well as devoted, and their passion wrecks other lives"
+     "The central lovers are forgotten after the first chapter, and the rest of the story is about farming"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is Terry Eagleton's view of Heathcliff in Myths of Power?",
     "options": [
+     "He embodies a contradiction: a victim of the old order who becomes an aggressive capitalist himself",
      "He embodies a simple truth: a hero of the working class who gives his wealth away to other servants",
      "He embodies an old legend: a king in disguise who returns to take back the land of his ancestors",
-     "He embodies a contradiction: a victim of the old order who becomes an aggressive capitalist himself",
      "He embodies a religious idea: a saint in the desert who must be tempted before he can be saved"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What does J. Hillis Miller emphasise about interpreting the novel?",
     "options": [
      "It gives a single explanation in its last line and so leaves nothing for critics to do",
-     "It keeps inviting a single explanation and keeps defeating every one that we try",
      "It cannot be understood without a map, so critics should visit the moors before writing",
-     "It was meant to be read aloud, so critics should pay attention only to the sound of the words"
+     "It was meant to be read aloud, so critics should pay attention only to the sound of the words",
+     "It keeps inviting a single explanation and keeps defeating every one that we try"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How can feminist criticism connect Catherine, Isabella and Cathy?",
     "options": [
-     "Each finds that marriage puts her body, movement and property under a man's control",
      "Each finds that marriage gives her legal control over the money and land of her husband",
      "Each refuses to marry and so keeps the freedom that she had enjoyed as a small child",
+     "Each finds that marriage puts her body, movement and property under a man's control",
      "Each becomes a writer and so has the chance to correct what Nelly has said about her"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How does the setting in time, 1770s to 1802, matter to a novel of 1847?",
     "options": [
      "It looks forward to a future world of machines whose way of life had not yet been invented",
+     "It looks back to a pre-industrial world of yeoman farmers whose way of life was disappearing",
      "It describes the French wars in detail, since Heathcliff had made his fortune as an officer",
-     "It describes the first railways in detail, since Lockwood arrives by train in the first chapter",
-     "It looks back to a pre-industrial world of yeoman farmers whose way of life was disappearing"
+     "It describes the first railways in detail, since Lockwood arrives by train in the first chapter"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is the significance of Heathcliff's \"I have no pity!… The more the worms writhe, the more I yearn to crush out their entrails\"?",
     "options": [
+     "It pushes the Romantic hero to a point where glamour becomes horror, and tests the reader's sympathy",
      "It shows that he is joking with Nelly, and proves that his cruelty has been invented by the villagers",
      "It is quoted from a sermon by Joseph, and proves that he has accepted the old man's strict religion",
-     "It pushes the Romantic hero to a point where glamour becomes horror, and tests the reader's sympathy",
      "It describes his work on the farm, and shows how much he has learned from Hindley about the soil"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How might a psychoanalytic critic read Catherine and Heathcliff?",
     "options": [
      "As two strangers, whose accidental meeting shows that childhood has no effect on adult life",
-     "As parts of one psyche, whose separation by culture leaves each incomplete and driven to death",
      "As a parent and child, whose quarrel ends when each accepts the other's place in the family",
-     "As two actors, whose performance is meant to deceive Nelly and to entertain the servants"
+     "As two actors, whose performance is meant to deceive Nelly and to entertain the servants",
+     "As parts of one psyche, whose separation by culture leaves each incomplete and driven to death"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How does the novel treat nature differently from the way in which Wordsworth often does?",
     "options": [
-     "It is a harsh, unmoral energy, not a kind teacher",
      "It is a kind teacher, not a harsh, unmoral energy",
      "It is a source of income, not a subject for poets",
+     "It is a harsh, unmoral energy, not a kind teacher",
      "It is a painted background, not a force in the story"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What is the strongest case against a purely social reading?",
     "options": [
      "The details of wills, loans and rents take up more pages than the story of Catherine herself",
+     "The longing for union beyond death exceeds anything that money, land or class can explain",
      "The narrator tells us plainly that money was of no importance to anyone in either house",
-     "The characters all belong to the same class and have the same amount of land and money",
-     "The longing for union beyond death exceeds anything that money, land or class can explain"
+     "The characters all belong to the same class and have the same amount of land and money"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which statement on the final marriage is the most thoughtful?",
     "options": [
+     "It reconciles the houses through reading and kindness, yet moves to the Grange and leaves the Heights to the past",
      "It destroys the houses through anger and greed, yet leaves the Heights as a school for the children of the poor",
      "It repeats the marriage of Edgar and Catherine exactly, so readers can expect the same tragedy to follow",
-     "It reconciles the houses through reading and kindness, yet moves to the Grange and leaves the Heights to the past",
      "It is planned by Heathcliff as his final revenge, so readers can be sure that neither of them will be happy"
     ],
-    "answer": 2
+    "answer": 0
    }
   ]
  },
@@ -18334,506 +19352,506 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
    {
     "q": "Over how long does the main action take place?",
     "options": [
-     "A single day",
      "A single hour",
      "One year",
+     "A single day",
      "Three weeks"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "In which city is the novel set?",
     "options": [
      "Paris",
+     "London",
      "Dublin",
-     "Edinburgh",
-     "London"
+     "Edinburgh"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "In which month does the day fall?",
     "options": [
+     "June",
      "December",
      "March",
-     "June",
      "October"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What is Clarissa preparing for?",
     "options": [
      "A wedding",
-     "A party",
      "A journey",
-     "A trial"
+     "A trial",
+     "A party"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does Clarissa go out to buy?",
     "options": [
-     "Flowers",
      "Gloves",
      "A dress",
+     "Flowers",
      "Bread"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Who is Clarissa's husband?",
     "options": [
      "Peter Walsh",
+     "Richard Dalloway",
      "Hugh Whitbread",
-     "William Bradshaw",
-     "Richard Dalloway"
+     "William Bradshaw"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is Richard's work?",
     "options": [
+     "He is a Member of Parliament",
      "He is a doctor",
      "He is a shopkeeper",
-     "He is a Member of Parliament",
      "He is an army officer"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Who returns from India?",
     "options": [
      "Septimus Smith",
-     "Peter Walsh",
      "Hugh Whitbread",
-     "Sir Harry"
+     "Sir Harry",
+     "Peter Walsh"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does Peter play with when he is nervous?",
     "options": [
-     "A pocket-knife",
      "A gold watch",
      "A pipe",
+     "A pocket-knife",
      "A coin"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Who is Sally Seton?",
     "options": [
      "Clarissa's cook in Westminster",
+     "Clarissa's daring friend from her youth",
      "Clarissa's strict aunt",
-     "Clarissa's daughter",
-     "Clarissa's daring friend from her youth"
+     "Clarissa's daughter"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Where did Clarissa spend the summers of her youth?",
     "options": [
+     "Bourton",
      "Brighton",
      "Bath",
-     "Bourton",
      "Bournemouth"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Who is Elizabeth's tutor and friend?",
     "options": [
      "Miss Brush",
-     "Miss Kilman",
      "Lady Bruton",
-     "Mrs Filmer"
+     "Mrs Filmer",
+     "Miss Kilman"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Who is Septimus Warren Smith?",
     "options": [
-     "A former soldier who is haunted by the war",
      "A young politician who admires Richard",
      "A painter who is in love with Elizabeth",
+     "A former soldier who is haunted by the war",
      "A servant in the Dalloways' house"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "From which country does Septimus's wife come?",
     "options": [
      "France",
+     "Italy",
      "India",
-     "Russia",
-     "Italy"
+     "Russia"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Who was Evans?",
     "options": [
+     "Septimus's officer and friend, killed in the war",
      "Clarissa's brother, lost at sea",
      "Richard's secretary, dismissed for theft",
-     "Septimus's officer and friend, killed in the war",
      "Peter's rival, now living in India"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which general practitioner treats Septimus?",
     "options": [
      "Dr Watson",
-     "Dr Holmes",
      "Dr Walsh",
-     "Dr Whitbread"
+     "Dr Whitbread",
+     "Dr Holmes"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which rich specialist wants to send Septimus away?",
     "options": [
-     "Sir William Bradshaw",
      "Sir Harry Audley",
      "Sir John Buckhurst",
+     "Sir William Bradshaw",
      "Sir Hugh Seton"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How does Septimus die?",
     "options": [
      "He is hit by a motor car",
+     "He throws himself from a window",
      "He drowns in the Serpentine",
-     "He is shot by a guard",
-     "He throws himself from a window"
+     "He is shot by a guard"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Who gives a lunch party without inviting Clarissa?",
     "options": [
+     "Lady Bruton",
      "Lady Bradshaw",
      "Miss Kilman",
-     "Lady Bruton",
      "Sally Seton"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Who hears the news of a young man's death at the party?",
     "options": [
      "Elizabeth, from Miss Kilman",
-     "Clarissa, from the Bradshaws",
      "Peter, from the Prime Minister",
-     "Sally, from Dr Holmes"
+     "Sally, from Dr Holmes",
+     "Clarissa, from the Bradshaws"
     ],
-    "answer": 1
+    "answer": 3
    }
   ],
   "amber": [
    {
     "q": "How are the stories of Clarissa and Septimus linked?",
     "options": [
-     "They never meet, but share images, places and moments until his death is told at her party",
      "They were married long ago, and meet again by accident when she is walking through the park",
      "They are brother and sister, and have been kept apart by a quarrel about their father's will",
+     "They never meet, but share images, places and moments until his death is told at her party",
      "They write letters to each other, and arrange to meet at last on the evening of her party"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What is the effect of setting the story in one day?",
     "options": [
      "An ordinary day seems empty, because the characters have forgotten their past lives",
+     "An ordinary day holds whole lives, because memory opens the past inside the present",
      "A historic day is explained, because the great battle takes place in the afternoon",
-     "A long journey is made exciting, because the characters have to arrive before night",
-     "An ordinary day holds whole lives, because memory opens the past inside the present"
+     "A long journey is made exciting, because the characters have to arrive before night"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does the mysterious motor car help the structure?",
     "options": [
+     "It joins many strangers for a moment as they wonder who is inside",
      "It separates the main characters by causing a serious accident",
      "It brings the Prime Minister to Clarissa's door in the morning",
-     "It joins many strangers for a moment as they wonder who is inside",
      "It carries Septimus away from his wife and to the hospital"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What does the aeroplane episode show?",
     "options": [
      "Different armies fight the last battle of the war above London",
-     "Different people read the same sky-writing in different ways",
      "A single pilot carries a secret message from India to Peter",
-     "A single child understands a code that the adults have missed"
+     "A single child understands a code that the adults have missed",
+     "Different people read the same sky-writing in different ways"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does Big Ben do in the novel?",
     "options": [
-     "It marks public time, against which private memory moves freely",
      "It marks the start of each new chapter, with its number and title",
      "It frightens Clarissa so much that she decides to leave the city",
+     "It marks public time, against which private memory moves freely",
      "It stops at noon, so that nobody knows how late the party begins"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Why did Clarissa refuse Peter Walsh?",
     "options": [
      "With him everything was dull, and she had wanted to travel to India",
+     "With him everything had to be shared, and she needed some independence",
      "He had no love for her, and she had discovered letters to another woman",
-     "He was poor and ill, and her father had made her promise not to see him",
-     "With him everything had to be shared, and she needed some independence"
+     "He was poor and ill, and her father had made her promise not to see him"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What does marriage to Richard give Clarissa?",
     "options": [
+     "Security, affection and a space of her own, though with a certain distance",
      "Passion, adventure and a life abroad, though with constant danger",
      "Fame, power and a place in Parliament, though with no private life",
-     "Security, affection and a space of her own, though with a certain distance",
      "Poverty, work and a large family, though with great happiness"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What does Richard fail to say to Clarissa when he brings her roses?",
     "options": [
      "That he is ill",
-     "That he loves her",
      "That he has lost his seat",
-     "That Peter is in love"
+     "That Peter is in love",
+     "That he loves her"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How is Clarissa's kiss with Sally presented?",
     "options": [
-     "As the most intense moment of happiness in her life",
      "As a mistake that she has always wanted to forget",
      "As a joke that everybody at Bourton had laughed at",
+     "As the most intense moment of happiness in her life",
      "As a scene in a play that the two girls were acting"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How has Sally Seton changed when she appears at the party?",
     "options": [
      "The rebel is now a famous artist, who has lived alone in Paris",
+     "The rebel is now Lady Rosseter, a rich man's wife with five sons",
      "The rebel is now a nun, who has given away her family's money",
-     "The rebel is now a doctor, who has treated soldiers from the war",
-     "The rebel is now Lady Rosseter, a rich man's wife with five sons"
+     "The rebel is now a doctor, who has treated soldiers from the war"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does Miss Kilman contrast with Clarissa?",
     "options": [
+     "She is poor, religious and angry about privilege, and competes for Elizabeth",
      "She is rich, worldly and cheerful about money, and has no interest in Elizabeth",
      "She is young, beautiful and admired, and hopes to marry Clarissa's husband",
-     "She is poor, religious and angry about privilege, and competes for Elizabeth",
      "She is old, gentle and forgetful, and is looked after by Clarissa and Elizabeth"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How does Rezia help us to see Septimus?",
     "options": [
      "She shows the anger of someone who thinks that he is only pretending",
-     "She shows the loneliness of someone who loves him and cannot reach him",
      "She shows the pride of someone who has made him a famous poet",
-     "She shows the relief of someone who has handed him to the doctors"
+     "She shows the relief of someone who has handed him to the doctors",
+     "She shows the loneliness of someone who loves him and cannot reach him"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What is moving about the scene in which Rezia trims a hat?",
     "options": [
-     "Septimus jokes and joins in, so that we glimpse the life that they might have had",
      "Septimus tears the hat apart, so that we see how much he hates her work",
      "Rezia sews in silence, so that we learn that she has stopped caring for him",
+     "Septimus jokes and joins in, so that we glimpse the life that they might have had",
      "Rezia sells the hat to Clarissa, so that the two stories meet for the first time"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Why does Septimus kill himself when he does?",
     "options": [
      "Rezia has just left him, and he fears that he will have to live alone in the city",
+     "Dr Holmes is forcing his way in, and he fears being taken into the doctors' power",
      "Peter Walsh has recognised him, and he fears that his crime will now be made public",
-     "Clarissa has refused to help him, and he fears that he will never be a guest at her party",
-     "Dr Holmes is forcing his way in, and he fears being taken into the doctors' power"
+     "Clarissa has refused to help him, and he fears that he will never be a guest at her party"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What does Peter think when he hears the ambulance?",
     "options": [
+     "That it is a triumph of civilisation",
      "That it is a warning of a new war",
      "That it has come for Clarissa",
-     "That it is a triumph of civilisation",
      "That it will wake the whole city"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How does Clarissa react at first to the talk of a death at her party?",
     "options": [
      "She is pleased, since it will give her guests a subject to discuss",
-     "She is shocked that it has been brought into the middle of her party",
      "She does not listen, since she is speaking to the Prime Minister",
-     "She faints, since she had known the young man in her youth"
+     "She faints, since she had known the young man in her youth",
+     "She is shocked that it has been brought into the middle of her party"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does she then do?",
     "options": [
-     "Goes alone into a little room and imagines his death",
      "Asks the guests to leave and turns out all the lights",
      "Writes a letter of sympathy to Rezia and sends it at once",
+     "Goes alone into a little room and imagines his death",
      "Finds Peter and tells him that she wishes she had married him"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Whom does Clarissa see through the window?",
     "options": [
      "A policeman standing in the rain at the corner",
+     "An old lady going to bed in the house opposite",
      "Septimus walking slowly along the street",
-     "Elizabeth climbing on to an omnibus",
-     "An old lady going to bed in the house opposite"
+     "Elizabeth climbing on to an omnibus"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What does Elizabeth's bus ride suggest?",
     "options": [
+     "A new generation of women might have a profession and freedom",
      "A new generation of women might refuse ever to leave their homes",
      "The old generation of women had already won every freedom",
-     "A new generation of women might have a profession and freedom",
      "The city is so dangerous that women must not travel alone"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How does the novel end?",
     "options": [
      "Clarissa locks the door and refuses to return to her guests",
-     "Peter is filled with excitement as he becomes aware of Clarissa",
      "Richard announces that he has resigned from Parliament",
-     "Rezia arrives and tells the guests what the doctors have done"
+     "Rezia arrives and tells the guests what the doctors have done",
+     "Peter is filled with excitement as he becomes aware of Clarissa"
     ],
-    "answer": 1
+    "answer": 3
    }
   ],
   "red": [
    {
     "q": "Why does Woolf pair a society hostess with a shell-shocked clerk?",
     "options": [
-     "Each tests the limits of the other's world, so that sanity, privilege and despair are seen side by side",
      "Each solves the other's problem, so that madness is cured by friendship and the hostess becomes a nurse",
      "Each is a joke about the other, so that neither the party nor the war needs to be taken seriously",
+     "Each tests the limits of the other's world, so that sanity, privilege and despair are seen side by side",
      "Each stands for a political party, so that the novel can explain the result of an election to its readers"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How should Clarissa's response to Septimus's death be judged?",
     "options": [
      "It is an act of political protest, and it leads her to report Bradshaw to the authorities",
+     "It is a real act of imagination, but also one that a privileged woman can make from safety",
      "It is a sign of cruelty, and it shows that she has never thought about death before that night",
-     "It is a mistake about the facts, and it shows that she believes the dead man to be Peter",
-     "It is a real act of imagination, but also one that a privileged woman can make from safety"
+     "It is a mistake about the facts, and it shows that she believes the dead man to be Peter"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does the narration move between minds?",
     "options": [
+     "A shared sight, sound or thought carries it from one consciousness to another without a break",
      "A heading with a name and time carries it from one consciousness to another in strict order",
      "A narrator called \"I\" meets each character in turn and asks them to describe what they feel",
-     "A shared sight, sound or thought carries it from one consciousness to another without a break",
      "A series of letters passes through the post and lets each of the characters answer the last"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What is the effect of presenting the past in fragments?",
     "options": [
      "We are given a complete history, and Peter's account of Bourton is proved to be the true one",
-     "We assemble the characters as they assemble themselves, and no account of Bourton is final",
      "We lose interest in the past, and the scenes at Bourton could be left out without any loss",
-     "We are misled on purpose, and we find out that Bourton had never existed outside a dream"
+     "We are misled on purpose, and we find out that Bourton had never existed outside a dream",
+     "We assemble the characters as they assemble themselves, and no account of Bourton is final"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How does the structure challenge the usual idea of a plot?",
     "options": [
-     "The largest events happen offstage or in thought, and the climax is a private recognition",
      "The largest events happen in Parliament, and the climax is a speech by the Prime Minister",
      "The events follow a crime and its investigation, and the climax is the arrest of the guilty",
+     "The largest events happen offstage or in thought, and the climax is a private recognition",
      "The events follow a courtship and its obstacles, and the climax is the wedding of Elizabeth"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How does Peter Walsh's point of view complicate our picture of Clarissa?",
     "options": [
      "His criticism is always fair and calm, so that we can safely accept each word of it",
+     "His criticism is sharp but coloured by hurt, so that we judge the judge as well",
      "He has never known her well, so that his opinions are only of use as comedy",
-     "He admires all that she does, so that his opinions help us to ignore her faults",
-     "His criticism is sharp but coloured by hurt, so that we judge the judge as well"
+     "He admires all that she does, so that his opinions help us to ignore her faults"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is suggested by the parting of the two endings, Septimus's and Clarissa's?",
     "options": [
+     "One life is thrown away to keep something whole, while the other goes on by accepting compromise",
      "One life is saved by medicine and good sense, while the other is lost by a love of parties and flowers",
      "Both lives end at the same moment, while the clock outside strikes the hour for the last time",
-     "One life is thrown away to keep something whole, while the other goes on by accepting compromise",
      "Both lives begin again, while the war is forgotten by everybody who had taken part in it"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How does the figure of the old lady opposite work?",
     "options": [
      "She shows the poverty of London, close by and easily cured",
-     "She shows the privacy of another soul, close by and beyond reach",
      "She is Clarissa's mother, who has been watching over her for years",
-     "She is a spy for Bradshaw, who has been looking for Septimus"
+     "She is a spy for Bradshaw, who has been looking for Septimus",
+     "She shows the privacy of another soul, close by and beyond reach"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Why is the party more than a social event?",
     "options": [
-     "Clarissa sees it as an \"offering\", an attempt to bring separate lives together for a moment",
      "Clarissa sees it as an examination, an attempt to decide who will be allowed into Parliament",
      "Richard sees it as a farewell, an attempt to say goodbye before he travels abroad to India",
+     "Clarissa sees it as an \"offering\", an attempt to bring separate lives together for a moment",
      "Peter sees it as a trial, an attempt to punish Clarissa for the way in which she treated him"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which overall reading of the ending is best supported?",
     "options": [
      "It promises a new marriage, while the faults of the old one are explained",
+     "It affirms a moment of presence, while the losses behind it are not repaired",
      "It rejects all human company, while the hostess is left alone in the dark",
-     "It solves the mystery of the car, while the guests are sent back to their homes",
-     "It affirms a moment of presence, while the losses behind it are not repaired"
+     "It solves the mystery of the car, while the guests are sent back to their homes"
     ],
-    "answer": 3
+    "answer": 1
    }
   ]
  },
@@ -18844,201 +19862,201 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "q": "In which year was Mrs Dalloway published?",
     "options": [
      "1895",
-     "1925",
      "1914",
-     "1945"
+     "1945",
+     "1925"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which literary movement does the novel belong to?",
     "options": [
-     "Modernism",
      "Naturalism",
      "The Augustan age",
+     "Modernism",
      "Romanticism"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What is \"stream of consciousness\"?",
     "options": [
      "Writing that describes rivers and the sea",
+     "Writing that follows the flow of a character's thoughts",
      "A report of events in strict order of time",
-     "A dialogue without any description",
-     "Writing that follows the flow of a character's thoughts"
+     "A dialogue without any description"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "In which year is the novel's day set?",
     "options": [
+     "1923",
      "1903",
      "1916",
-     "1923",
      "1939"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which war hangs over the novel?",
     "options": [
      "The Crimean War",
-     "The First World War",
      "The Second World War",
-     "The Boer War alone"
+     "The Boer War alone",
+     "The First World War"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What was \"shell shock\"?",
     "options": [
-     "A name for mental injury caused by war",
      "A wound made by a sharp piece of metal",
      "A disease caught from bad food at sea",
+     "A name for mental injury caused by war",
      "A form of deafness in young children"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which Shakespeare play does \"Fear no more the heat o' the sun\" come from?",
     "options": [
      "Hamlet",
+     "Cymbeline",
      "The Tempest",
-     "Macbeth",
-     "Cymbeline"
+     "Macbeth"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What had Woolf first planned to call the novel?",
     "options": [
+     "The Hours",
      "The Waves",
      "The Party",
-     "The Hours",
      "The Years"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which group of writers and artists was Woolf part of?",
     "options": [
      "The Lake Poets",
-     "The Bloomsbury Group",
      "The Inklings",
-     "The Movement"
+     "The Movement",
+     "The Bloomsbury Group"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which press published the novel?",
     "options": [
-     "The Hogarth Press",
      "The Left Book Club",
      "Penguin Books",
+     "The Hogarth Press",
      "The Kelmscott Press"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Who founded that press with Virginia Woolf?",
     "options": [
      "E. M. Forster",
+     "Leonard Woolf",
      "T. S. Eliot",
-     "Lytton Strachey",
-     "Leonard Woolf"
+     "Lytton Strachey"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which essay by Woolf argues that women need money and a room?",
     "options": [
+     "A Room of One's Own",
      "Modern Fiction",
      "Three Guineas",
-     "A Room of One's Own",
      "The Common Reader"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "By 1918 which women in Britain could vote in general elections?",
     "options": [
      "All women over eighteen",
-     "Many women over thirty",
      "Only women in Parliament",
-     "No women at all"
+     "No women at all",
+     "Many women over thirty"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What is free indirect discourse?",
     "options": [
-     "Third-person narration coloured by a character's voice",
      "A speech made directly to the reader in verse",
      "A list of facts given by a narrator who is absent",
+     "Third-person narration coloured by a character's voice",
      "A conversation that has been recorded word for word"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What does Sir William Bradshaw call his great ideal?",
     "options": [
      "Charity",
+     "Proportion",
      "Courage",
-     "Beauty",
-     "Proportion"
+     "Beauty"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What does the narrator call Proportion's harsher sister?",
     "options": [
+     "Conversion",
      "Compassion",
      "Confusion",
-     "Conversion",
      "Constancy"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which part of the British Empire has Peter worked in?",
     "options": [
      "Canada",
-     "India",
      "Nigeria",
-     "Australia"
+     "Australia",
+     "India"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does the word \"epiphany\" mean in talk about modern fiction?",
     "options": [
-     "A sudden moment of insight",
      "A long description of a room",
      "A final battle between rivals",
+     "A sudden moment of insight",
      "A letter that arrives too late"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which epidemic followed the war, and may have weakened Clarissa's heart?",
     "options": [
      "Cholera",
+     "Influenza",
      "Smallpox",
-     "Typhoid",
-     "Influenza"
+     "Typhoid"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which famous novel of 1922 also follows a single day?",
     "options": [
+     "Ulysses",
      "Middlemarch",
      "Women in Love",
-     "Ulysses",
      "Dracula"
     ],
-    "answer": 2
+    "answer": 0
    }
   ],
   "amber": [
@@ -19046,201 +20064,201 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "q": "How does Woolf criticise the treatment of mental illness?",
     "options": [
      "Doctors with no training refuse to charge their patients enough money",
-     "Doctors with social power silence a sufferer in place of listening to him",
      "Doctors with great patience listen for hours but are ignored by the law",
-     "Doctors with modern ideas are prevented from helping by the patient's wife"
+     "Doctors with modern ideas are prevented from helping by the patient's wife",
+     "Doctors with social power silence a sufferer in place of listening to him"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does \"Proportion\" stand for?",
     "options": [
-     "A demand for conformity that hides control behind good manners",
      "A love of beauty that brings healing to those who have suffered",
      "A rule of painting that Septimus had learned before the war",
+     "A demand for conformity that hides control behind good manners",
      "A plan for sharing wealth that Richard hopes to put before Parliament"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What does \"Conversion\" add to this criticism?",
     "options": [
      "It links kindness in medicine and religion with the end of the empire",
+     "It links bullying in medicine and religion with the violence of empire",
      "It explains how money from India was changed into English pounds",
-     "It describes how Miss Kilman was persuaded to give up her faith",
-     "It links bullying in medicine and religion with the violence of empire"
+     "It describes how Miss Kilman was persuaded to give up her faith"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does the novel show that the war is not really over?",
     "options": [
+     "Grief, damaged minds and loss surface in the middle of an ordinary summer's day",
      "Soldiers are still fighting in the streets, and Clarissa hears the guns from her window",
      "Richard is called back to the army, and the party has to be cancelled at short notice",
-     "Grief, damaged minds and loss surface in the middle of an ordinary summer's day",
      "The newspapers report new battles, and Peter has travelled home in order to enlist"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How does the upper class deal with the war in the novel?",
     "options": [
      "By refusing to hold any parties until all of the soldiers have been buried",
-     "By admiring courage in public and avoiding its costs in conversation",
      "By giving their houses to the wounded and going to live in the country",
-     "By blaming the king openly and asking Parliament to put him on trial"
+     "By blaming the king openly and asking Parliament to put him on trial",
+     "By admiring courage in public and avoiding its costs in conversation"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does Lady Bruton's emigration scheme suggest?",
     "options": [
-     "A class that still thinks of people as things to be arranged",
      "A class that has given up its power to the workers of the city",
      "A plan to bring Indian families to live in the English countryside",
+     "A class that still thinks of people as things to be arranged",
      "A plan to help Septimus and Rezia to begin a new life in Italy"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How is the empire present in the novel?",
     "options": [
      "In a voyage that Clarissa makes, and the letters that she writes on the ship",
+     "In Peter's career, Lady Bruton's plans, and the respect shown to the mystery car",
      "In a rebellion that breaks out in London, and the arrest of its leaders",
-     "In a history lesson that Miss Kilman gives, and the map that hangs on her wall",
-     "In Peter's career, Lady Bruton's plans, and the respect shown to the mystery car"
+     "In a history lesson that Miss Kilman gives, and the map that hangs on her wall"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does the sea or water imagery work?",
     "options": [
+     "It suggests both delight and drowning, from the first \"plunge\" to Septimus's fall",
      "It suggests only holidays, from the beach at Brighton to the trips on the lake",
      "It suggests travel by steamship, from Peter's journey to Richard's next election",
-     "It suggests both delight and drowning, from the first \"plunge\" to Septimus's fall",
      "It suggests washing and cleaning, from the kitchen to the hospital in the country"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What does sewing or thread imagery suggest?",
     "options": [
      "A harsh kind of labour that Clarissa has been forced to do",
-     "A fragile effort to join separate people and moments",
      "A love of fashion that shows how rich Rezia has become",
-     "A legal agreement that binds the servants to the house"
+     "A legal agreement that binds the servants to the house",
+     "A fragile effort to join separate people and moments"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How is Clarissa's feeling for women treated?",
     "options": [
-     "As a flash of deep feeling, set against what her society can name",
      "As a public scandal, which nearly ends her husband's career",
      "As a childish phase, which she remembers with shame and disgust",
+     "As a flash of deep feeling, set against what her society can name",
      "As a secret that Peter reveals to the guests during the party"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How does the novel treat ageing?",
     "options": [
      "Clarissa feels powerful, yet less and less interested in the world",
+     "Clarissa feels invisible, yet more intensely aware of each moment",
      "Peter feels wise, and he has at last stopped falling in love",
-     "Lady Bruton feels weak, and she has given up all of her plans",
-     "Clarissa feels invisible, yet more intensely aware of each moment"
+     "Lady Bruton feels weak, and she has given up all of her plans"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does class limit Clarissa's sympathy?",
     "options": [
+     "She can feel for a dead stranger, yet dislikes having a poor cousin at her party",
      "She can feel for no one, yet gives most of her money to the poor in secret",
      "She can feel for servants alone, yet refuses to speak to her husband's friends",
-     "She can feel for a dead stranger, yet dislikes having a poor cousin at her party",
      "She can feel for Miss Kilman, yet is ordered by Richard to send her away"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How does Woolf's idea of character differ from the Victorian novel's?",
     "options": [
      "A self is a list of actions, judged by a narrator who knows all",
-     "A self is many changing impressions, not one fixed portrait",
      "A self is a social class, described by its houses and its clothes",
-     "A self is a moral lesson, stated clearly at the end of the book"
+     "A self is a moral lesson, stated clearly at the end of the book",
+     "A self is many changing impressions, not one fixed portrait"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does the repeated line from Cymbeline bring to the novel?",
     "options": [
-     "A song for the dead that links Clarissa and Septimus, and makes death seem a release",
      "A song for a wedding that links Clarissa and Richard, and makes marriage seem a joy",
      "A battle cry that links Septimus and Evans, and makes the war seem a noble cause",
+     "A song for the dead that links Clarissa and Septimus, and makes death seem a release",
      "A joke that links Peter and Sally, and makes their youth seem foolish and far away"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What was Woolf's aim, as she noted it in her diary?",
     "options": [
      "To praise the social system, and to show how the war had made it stronger than ever",
+     "To criticise the social system, and to show the sane and the insane side by side",
      "To write a detective story, and to show how a doctor could be a murderer",
-     "To write a guide for hostesses, and to show how a party should be arranged",
-     "To criticise the social system, and to show the sane and the insane side by side"
+     "To write a guide for hostesses, and to show how a party should be arranged"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How did Woolf's own life give her knowledge of the subject?",
     "options": [
+     "She had suffered breakdowns and had been given enforced rest by doctors",
      "She had been a nurse in France and had treated many soldiers with shell shock",
      "She had been married to a politician and had given parties in Westminster",
-     "She had suffered breakdowns and had been given enforced rest by doctors",
      "She had worked in India and had met many officers of the empire there"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What does the \"tunnelling process\" describe?",
     "options": [
      "Digging out the lies of a narrator, which are explained in the final chapter",
-     "Digging out caves of the past behind characters, which come to light in the present",
      "Building an underground railway through London, which appears in the background",
-     "Building one long sentence, which runs without a stop from the first page to the last"
+     "Building one long sentence, which runs without a stop from the first page to the last",
+     "Digging out caves of the past behind characters, which come to light in the present"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does Alex Zwerdling's criticism stress?",
     "options": [
-     "The novel's close and critical account of the governing class after the war",
      "The novel's debt to fairy tales and to the stories of the Brothers Grimm",
      "The novel's lack of interest in society and in everything outside the mind",
+     "The novel's close and critical account of the governing class after the war",
      "The novel's errors about the streets of London and the times of the trains"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What did Elaine Showalter connect in her work on this subject?",
     "options": [
      "Shell shock in men and the rise in the price of houses in Westminster",
+     "Shell shock in men and the forced silence of women labelled as hysterical",
      "The kiss at Bourton and the history of the English country garden",
-     "The flowers in the novel and the paintings of the French Impressionists",
-     "Shell shock in men and the forced silence of women labelled as hysterical"
+     "The flowers in the novel and the paintings of the French Impressionists"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What do lesbian and queer readings emphasise?",
     "options": [
+     "The kiss with Sally as a lost possibility that heterosexual marriage has covered over",
      "The meeting with Peter as proof that Clarissa had always wished to marry him",
      "The marriage of Rezia as proof that love between men and women is always happy",
-     "The kiss with Sally as a lost possibility that heterosexual marriage has covered over",
      "The friendship with Hugh as a lost possibility that Clarissa has never forgotten"
     ],
-    "answer": 2
+    "answer": 0
    }
   ],
   "red": [
@@ -19248,101 +20266,101 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "q": "How far is the novel a satire?",
     "options": [
      "It mocks every character equally, and refuses to enter any mind for more than a sentence",
-     "It mocks power and complacency sharply, but enters even foolish minds with some sympathy",
      "It avoids mockery entirely, and accepts the opinions of its powerful characters as true",
-     "It mocks only the poor, and treats the governing class as the last hope of the nation"
+     "It mocks only the poor, and treats the governing class as the last hope of the nation",
+     "It mocks power and complacency sharply, but enters even foolish minds with some sympathy"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How does modernist form carry the novel's politics?",
     "options": [
-     "By giving equal inner life to a hostess, a clerk and a stranger, it questions who counts as important",
      "By giving a voice only to the hostess, it argues that the governing class is alone worth knowing",
      "By refusing to describe any inner life, it argues that people are no more than their work",
+     "By giving equal inner life to a hostess, a clerk and a stranger, it questions who counts as important",
      "By placing speeches at the centre, it argues that politics takes place only in Parliament"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What tension exists in the novel's idea of the \"moment\"?",
     "options": [
      "Moments of being last for ever, and the clocks in the novel are shown to have no power",
+     "Moments of being seem to escape time, but each is made sharp by age, war and death",
      "Moments of being are only illusions, and each is corrected by the narrator's plain facts",
-     "Moments of being are open to the rich alone, and nobody else in the novel has any",
-     "Moments of being seem to escape time, but each is made sharp by age, war and death"
+     "Moments of being are open to the rich alone, and nobody else in the novel has any"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Why is the narrator's anger at Bradshaw formally striking?",
     "options": [
+     "The usually fluid, shared voice hardens into open attack, as if patience had run out",
      "The usually angry, direct voice softens into praise, as if all had been forgiven at last",
      "The narrator suddenly becomes a character, and speaks with him in his consulting room",
-     "The usually fluid, shared voice hardens into open attack, as if patience had run out",
      "The narrator suddenly falls silent, and leaves a blank page in the middle of the novel"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How might we question Clarissa's claim to be \"very like\" Septimus?",
     "options": [
      "Sympathy may turn a rich man's death into a poor woman's chance to be famous",
-     "Sympathy may turn a poor man's death into a rich woman's moment of renewal",
      "She has read his poems with care, and knows that they had nothing in common",
-     "She has met him in the park, and knows that he was not really unhappy"
+     "She has met him in the park, and knows that he was not really unhappy",
+     "Sympathy may turn a poor man's death into a rich woman's moment of renewal"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How does the novel link private feeling with national feeling?",
     "options": [
-     "Emotional reserve, admired as English strength, helps to destroy those who need to speak",
      "Emotional honesty, admired as English strength, helps to heal those who have fought",
      "Private feeling is a danger to the nation, and those who show it are rightly sent away",
+     "Emotional reserve, admired as English strength, helps to destroy those who need to speak",
      "National feeling is invented by foreigners, and the English characters do not share it"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How does Woolf's treatment of time differ from clock time?",
     "options": [
      "Clock time is slow and gentle, while mental time is measured in minutes and hours",
+     "Clock time divides and commands, while mental time gathers past and present together",
      "Clock time belongs to women, while mental time belongs to doctors and politicians",
-     "Clock time has stopped since the war, while mental time moves only towards the future",
-     "Clock time divides and commands, while mental time gathers past and present together"
+     "Clock time has stopped since the war, while mental time moves only towards the future"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is the significance of marriage as \"a gulf\" in Clarissa's thoughts?",
     "options": [
+     "Distance is loneliness, but it is also the respect that lets a self survive",
      "Distance is cruelty, and it is the reason why Clarissa decides to leave Richard",
      "Closeness is freedom, and it is the reason why she had wished to marry Peter",
-     "Distance is loneliness, but it is also the respect that lets a self survive",
      "Closeness is a duty, and it is the reason why she has never been alone in her life"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How does the novel compare with other writing about women's roles?",
     "options": [
      "It shows open rebellion, and the law's punishment of an apparently failed life",
-     "It shows not open rebellion but the buried cost of an apparently successful life",
      "It shows no cost at all, and recommends the role of hostess to every young woman",
-     "It shows only the future, and describes a society from which men have disappeared"
+     "It shows only the future, and describes a society from which men have disappeared",
+     "It shows not open rebellion but the buried cost of an apparently successful life"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which overall judgement is best supported?",
     "options": [
-     "It celebrates being alive while indicting the society in which some cannot bear to be",
      "It celebrates society as it is while blaming the weak for failing to enjoy themselves",
      "It rejects life as worthless while admiring the rich for giving such good parties",
+     "It celebrates being alive while indicting the society in which some cannot bear to be",
      "It has no view of life or society and is only an experiment in the use of long sentences"
     ],
-    "answer": 0
+    "answer": 2
    }
   ]
  },
@@ -19352,506 +20370,506 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
    {
     "q": "Who wrote Atonement?",
     "options": [
+     "Ian McEwan",
      "Kazuo Ishiguro",
      "Graham Swift",
-     "Ian McEwan",
      "Julian Barnes"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How old is Briony Tallis at the start?",
     "options": [
      "Nine",
-     "Thirteen",
      "Sixteen",
-     "Eighteen"
+     "Eighteen",
+     "Thirteen"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What play has she written at the start?",
     "options": [
-     "The Trials of Arabella",
      "The Lost Prince",
      "Two Figures by a Fountain",
+     "The Trials of Arabella",
      "The Princess of the Tower"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Who is Briony's elder sister?",
     "options": [
      "Lola",
+     "Cecilia",
      "Emily",
-     "Grace",
-     "Cecilia"
+     "Grace"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Who is Robbie Turner's mother?",
     "options": [
+     "Grace Turner, the family's cleaner",
      "Emily Tallis, the head of the house",
      "Hermione, the aunt of the twins",
-     "Grace Turner, the family's cleaner",
      "Betty, the cook in the kitchen"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What breaks at the fountain?",
     "options": [
      "A mirror",
-     "A valuable vase",
      "A bracelet",
-     "A statue's hand"
+     "A statue's hand",
+     "A valuable vase"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does Robbie send by mistake?",
     "options": [
-     "The wrong version of a letter",
      "A bill for the broken vase",
      "A page torn from a diary",
+     "The wrong version of a letter",
      "A poem copied from a book"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Where does Briony find Cecilia and Robbie together?",
     "options": [
      "In the kitchen",
+     "In the library",
      "In the chapel",
-     "In the attic",
-     "In the library"
+     "In the attic"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Who is attacked in the grounds at night?",
     "options": [
+     "Lola",
      "Cecilia",
      "Briony",
-     "Lola",
      "Emily"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Whom does Briony accuse?",
     "options": [
      "Paul Marshall",
-     "Robbie",
      "Danny Hardman",
-     "Leon"
+     "Leon",
+     "Robbie"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Who really attacked Lola?",
     "options": [
-     "Paul Marshall",
      "Danny Hardman",
      "Leon Tallis",
+     "Paul Marshall",
      "Jackson"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How does Paul Marshall make his fortune?",
     "options": [
      "From shipping",
+     "From chocolate bars",
      "From weapons",
-     "From newspapers",
-     "From chocolate bars"
+     "From newspapers"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What are the names of the twins?",
     "options": [
+     "Jackson and Pierrot",
      "Leon and Paul",
      "Mace and Nettle",
-     "Jackson and Pierrot",
      "Hugh and Jack"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What happens to the twins that evening?",
     "options": [
      "They fall ill",
-     "They run away",
      "They break a window",
-     "They steal the letter"
+     "They steal the letter",
+     "They run away"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Where is Part Two mainly set?",
     "options": [
-     "In northern France during the retreat to Dunkirk",
      "In London during the first weeks of the Blitz",
      "In Italy during the last months of the war",
+     "In northern France during the retreat to Dunkirk",
      "In prison during the years after the trial"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Who are the two corporals with Robbie?",
     "options": [
      "Hardman and Marshall",
+     "Mace and Nettle",
      "Jackson and Pierrot",
-     "Leon and Hugh",
-     "Mace and Nettle"
+     "Leon and Hugh"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What work does Briony do in Part Three?",
     "options": [
+     "She trains as a nurse",
      "She drives an ambulance",
      "She teaches in a school",
-     "She trains as a nurse",
      "She works in a factory"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Whose wedding does Briony watch?",
     "options": [
      "Cecilia and Robbie's",
-     "Lola and Paul Marshall's",
      "Leon and Hermione's",
-     "Her parents' second one"
+     "Her parents' second one",
+     "Lola and Paul Marshall's"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "In which year is the final section set?",
     "options": [
-     "1999",
      "1945",
      "1970",
+     "1999",
      "2010"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What illness does the old Briony have?",
     "options": [
      "Lung cancer",
+     "Vascular dementia",
      "Heart disease",
-     "Tuberculosis",
-     "Vascular dementia"
+     "Tuberculosis"
     ],
-    "answer": 3
+    "answer": 1
    }
   ],
   "amber": [
    {
     "q": "What does Briony's love of order tell us about her?",
     "options": [
+     "She wants a world that can be controlled and tidied, as a story can",
      "She wants a job as a housekeeper and copies the habits of the servants",
      "She wants to please her father, who has asked her to look after the house",
-     "She wants a world that can be controlled and tidied, as a story can",
      "She wants to punish the twins, who have broken all of her toys"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why is the play not performed as planned?",
     "options": [
      "Leon arrives too late and Briony cannot find anyone else to play the hero",
-     "The cousins spoil it and Briony loses interest after what she sees from the window",
      "Emily forbids it and Briony is sent to her room before the guests arrive",
-     "Robbie laughs at it and Briony tears up the only copy in front of him"
+     "Robbie laughs at it and Briony tears up the only copy in front of him",
+     "The cousins spoil it and Briony loses interest after what she sees from the window"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How does Briony misread the scene at the fountain?",
     "options": [
-     "She thinks that Robbie has some power to command her sister to undress",
      "She thinks that her sister is trying to drown herself because of Robbie",
      "She thinks that Robbie is asking for money to pay for his next course",
+     "She thinks that Robbie has some power to command her sister to undress",
      "She thinks that her sister is playing a part in a game with the twins"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What really happens there?",
     "options": [
      "Robbie pushes Cecilia into the water because she has insulted his mother",
+     "Cecilia goes into the water for the broken pieces, partly to punish Robbie",
      "Cecilia goes into the water to save a bird that has been trapped there",
-     "Robbie goes into the water while Cecilia laughs at him from the steps",
-     "Cecilia goes into the water for the broken pieces, partly to punish Robbie"
+     "Robbie goes into the water while Cecilia laughs at him from the steps"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Why is Robbie's position in the household awkward?",
     "options": [
+     "He is the cleaner's son whose education has been paid for by Mr Tallis",
      "He is a distant cousin whose inheritance has been taken by Mr Tallis",
      "He is a rich neighbour whose family has quarrelled with the Tallises",
-     "He is the cleaner's son whose education has been paid for by Mr Tallis",
      "He is a former soldier whose injuries have been kept a secret from them"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What is Robbie planning to do before his arrest?",
     "options": [
      "To join the army",
-     "To study medicine",
      "To become a farmer",
-     "To write a novel"
+     "To write a novel",
+     "To study medicine"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What do we learn about Emily Tallis during the evening?",
     "options": [
-     "She lies in the dark with migraines and believes that she knows all that goes on",
      "She works in the garden with the servants and believes that nothing can go wrong",
      "She travels to London with her husband and does not hear of the crime for days",
+     "She lies in the dark with migraines and believes that she knows all that goes on",
      "She sits with the twins in the nursery and is the first to see that they have gone"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Why does Lola not correct Briony's story?",
     "options": [
      "It gives her the chance to marry Robbie as soon as he is set free",
+     "It protects her from having to say what she knows about the attacker",
      "It has been written down by the police before she is able to speak",
-     "It is true as far as she knows, since she had been asleep at the time",
-     "It protects her from having to say what she knows about the attacker"
+     "It is true as far as she knows, since she had been asleep at the time"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does Robbie come back to the house that night?",
     "options": [
+     "Carrying one of the twins, having found them both",
      "In the car of a policeman, having been arrested",
      "With Paul Marshall, having searched the island",
-     "Carrying one of the twins, having found them both",
      "Alone and wounded, having fallen from the bridge"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How does Cecilia respond to the arrest?",
     "options": [
      "She believes in Briony, stays with her family and marries Paul Marshall's friend",
-     "She believes in Robbie, cuts herself off from her family and becomes a nurse",
      "She doubts them both, leaves the country and does not return until the peace",
-     "She falls ill, forgets what has happened and has to be told about the trial"
+     "She falls ill, forgets what has happened and has to be told about the trial",
+     "She believes in Robbie, cuts herself off from her family and becomes a nurse"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Why is Robbie in the army?",
     "options": [
-     "It let him leave prison early",
      "It was the career that his father had wanted",
      "It paid for his medical training",
+     "It let him leave prison early",
      "It was the only way to find his father"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What keeps Robbie walking through France?",
     "options": [
      "Briony's letters and her promise to change what she had said",
+     "Cecilia's letters and her words asking him to come back to her",
      "A map drawn by his mother with the names of friendly farms",
-     "A medal given to him by an officer for his bravery in the field",
-     "Cecilia's letters and her words asking him to come back to her"
+     "A medal given to him by an officer for his bravery in the field"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What does Robbie see hanging in a tree early in Part Two?",
     "options": [
+     "A child's leg",
      "A parachute",
      "A flag",
-     "A child's leg",
      "A soldier's coat"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What does nursing teach Briony?",
     "options": [
      "That a person can always be healed by kindness and enough sleep",
-     "That a person is a material thing, easily torn and not easily mended",
      "That soldiers seldom tell the truth about how they had been hurt",
-     "That she has no talent for the work and should go back to Cambridge"
+     "That she has no talent for the work and should go back to Cambridge",
+     "That a person is a material thing, easily torn and not easily mended"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Who is Luc Cornet?",
     "options": [
-     "A dying French soldier who mistakes Briony for someone he loves",
      "A French farmer's son who hides Robbie and the corporals in a barn",
      "A French teacher who had once taught Cecilia at her college",
+     "A dying French soldier who mistakes Briony for someone he loves",
      "A French officer who gives evidence at Robbie's second trial"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What criticism does Briony get from the editor of a magazine?",
     "options": [
      "Her piece about the war contains too many battles and too little about nurses",
+     "Her piece about the fountain lacks a backbone of story and hides from what followed",
      "Her piece about the wedding is likely to offend the family of a rich man",
-     "Her piece about the library is too short and needs a much happier ending",
-     "Her piece about the fountain lacks a backbone of story and hides from what followed"
+     "Her piece about the library is too short and needs a much happier ending"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What does Briony promise in the scene in Balham?",
     "options": [
+     "To tell the truth in a statement and in a long letter to Robbie",
      "To give up nursing and to look after the couple's future children",
      "To leave England and never to write or speak about her family again",
-     "To tell the truth in a statement and in a long letter to Robbie",
      "To make Paul Marshall confess and to bring him to the police"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What does Briony reveal in the final section?",
     "options": [
      "Robbie and Cecilia were married and are at her party",
-     "Robbie and Cecilia died in 1940 and never met again",
      "Robbie was guilty after all and had confessed in a letter",
-     "Cecilia had written the novel and Briony had stolen it"
+     "Cecilia had written the novel and Briony had stolen it",
+     "Robbie and Cecilia died in 1940 and never met again"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How did the lovers die?",
     "options": [
-     "Robbie from blood poisoning at Bray Dunes, and Cecilia in the bombing at Balham",
      "Robbie from drowning at Dunkirk, and Cecilia from a fever caught at the hospital",
      "Robbie in a prison fire, and Cecilia in a car accident on her way to visit him",
+     "Robbie from blood poisoning at Bray Dunes, and Cecilia in the bombing at Balham",
      "Robbie in an air attack on the hospital, and Cecilia by her own hand in the lake"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Why can Briony not publish her novel while she is alive?",
     "options": [
      "Her family has asked her to destroy it",
+     "The Marshalls are rich and ready to go to law",
      "The army has kept the records secret",
-     "Her publisher does not think it will sell",
-     "The Marshalls are rich and ready to go to law"
+     "Her publisher does not think it will sell"
     ],
-    "answer": 3
+    "answer": 1
    }
   ],
   "red": [
    {
     "q": "How does the shifting viewpoint of Part One work?",
     "options": [
+     "The same events are seen by several minds, so the reader watches misreading as it happens",
      "The same events are told by the police, so the reader knows from the start who is guilty",
      "Different events are told by each servant, so the reader sees the family only from below",
-     "The same events are seen by several minds, so the reader watches misreading as it happens",
      "A single viewpoint is kept to the end, so the reader shares every one of Briony's mistakes"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How does the final section change what we have read?",
     "options": [
      "The first three parts become a dream, with nothing in them that had happened to anyone",
-     "The first three parts become Briony's own novel, with a happy ending that she has invented",
      "The first three parts become Robbie's diary, with some pages added by his fellow soldiers",
-     "The first three parts become a legal document, with the names of the witnesses removed"
+     "The first three parts become a legal document, with the names of the witnesses removed",
+     "The first three parts become Briony's own novel, with a happy ending that she has invented"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Why are there hints of a writer at work before the final section?",
     "options": [
-     "Echoes of the editor's letter and the initials at the end of Part Three suggest a revised manuscript",
      "Repeated spelling mistakes and missing pages suggest that a child had written the whole of the story",
      "Notes at the foot of each page tell us which parts of the story have been checked by a historian",
+     "Echoes of the editor's letter and the initials at the end of Part Three suggest a revised manuscript",
      "The narrator often speaks to us by name and asks us which ending we would prefer her to write"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What does the contrast in style between Parts One and Two achieve?",
     "options": [
      "A quick, comic manner gives way to a slow romance, as if the war had brought peace to the characters",
+     "A slow, ornate country-house manner gives way to a harsh march, as if history had broken the genre",
      "A plain, factual report gives way to a rich fantasy, as if Robbie had lost the power to see the truth",
-     "A series of letters gives way to a play in three acts, as if Briony had returned to her first ambition",
-     "A slow, ornate country-house manner gives way to a harsh march, as if history had broken the genre"
+     "A series of letters gives way to a play in three acts, as if Briony had returned to her first ambition"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How is the vase used across the novel?",
     "options": [
+     "Damaged, badly mended and finally broken for good, it suggests a family and a truth that cannot be repaired",
      "Stolen, sold and finally bought back again, it suggests a family and a fortune that cannot be destroyed",
      "Admired, copied and finally put in a museum, it suggests a work of art that is safe from all harm",
-     "Damaged, badly mended and finally broken for good, it suggests a family and a truth that cannot be repaired",
      "Lost, forgotten and finally dug up again, it suggests a crime that is certain to be punished in time"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How far is Paul Marshall's guilt prepared for in Part One?",
     "options": [
      "He confesses to Leon in the garden, but Leon decides not to tell anyone until the trial is finished",
-     "Scratches, the chocolate bar and his way of watching Lola are there, but Briony's certainty draws us away",
      "Nothing points to him at all, so the reader must feel cheated when his name is given in Part Three",
-     "He is accused by Robbie at dinner, but the family is too polite to ask what he had meant by it"
+     "He is accused by Robbie at dinner, but the family is too polite to ask what he had meant by it",
+     "Scratches, the chocolate bar and his way of watching Lola are there, but Briony's certainty draws us away"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What is significant in the fact that we never see the trial?",
     "options": [
-     "The gap shows how much Briony's novel leaves out, and hurries from the crime to its consequences",
      "The gap shows how little Robbie minded, and hurries from the crime to his promotion in the army",
      "The gap shows that there was no trial, and that the family had paid the police to close the case",
+     "The gap shows how much Briony's novel leaves out, and hurries from the crime to its consequences",
      "The gap shows that the author had lost interest, and that the plot depends on the final section"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How does Cecilia and Robbie's relationship develop before the arrest?",
     "options": [
      "Open friendship turns to hatred until a formal letter explains what each of them had done wrong",
+     "Awkwardness about class hides desire until a mistaken letter says what neither had been able to say",
      "A secret engagement is kept from the family until Briony discovers the ring in her sister's room",
-     "A childhood promise is forgotten until Emily reminds them both of it at the dinner for Leon",
-     "Awkwardness about class hides desire until a mistaken letter says what neither had been able to say"
+     "A childhood promise is forgotten until Emily reminds them both of it at the dinner for Leon"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is the effect of the performance of The Trials of Arabella at the end?",
     "options": [
+     "It closes a circle with a childish tale of reconciliation that life has refused",
      "It brings all of the original cast together so that they can forgive each other",
      "It reveals the name of the guilty man to an audience that includes the police",
-     "It closes a circle with a childish tale of reconciliation that life has refused",
      "It proves that Briony had always been a playwright and not a writer of novels"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which statement best describes Briony as a character?",
     "options": [
      "Cruel, proud of her crime, and never interested in the effect that she has had on other people's lives",
-     "Imaginative, honest about her dishonesty, and never free from the wish to arrange other people's lives",
      "Innocent, tricked by her cousin, and never aware that anyone had been harmed by what she had said",
-     "Practical, bored by stories, and never again tempted to write once she has started work as a nurse"
+     "Practical, bored by stories, and never again tempted to write once she has started work as a nurse",
+     "Imaginative, honest about her dishonesty, and never free from the wish to arrange other people's lives"
     ],
-    "answer": 1
+    "answer": 3
    }
   ]
  },
@@ -19862,201 +20880,201 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "q": "In which year was Atonement published?",
     "options": [
      "1981",
+     "2001",
      "1991",
-     "2011",
-     "2001"
+     "2011"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "In which year is Part One set?",
     "options": [
+     "1935",
      "1914",
      "1928",
-     "1935",
      "1940"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "In what month and season does Part One mostly take place?",
     "options": [
      "A cold winter",
-     "A hot summer",
      "A wet autumn",
-     "A mild spring"
+     "A mild spring",
+     "A hot summer"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What was Dunkirk?",
     "options": [
-     "The evacuation of Allied troops from France in 1940",
      "The landing of Allied troops in France in 1944",
      "The first bombing of London by German aircraft",
+     "The evacuation of Allied troops from France in 1940",
      "The last battle of the First World War"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which novelist provides the epigraph?",
     "options": [
      "Virginia Woolf",
+     "Jane Austen",
      "Henry James",
-     "E. M. Forster",
-     "Jane Austen"
+     "E. M. Forster"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which novel does the epigraph come from?",
     "options": [
+     "Northanger Abbey",
      "Emma",
      "Persuasion",
-     "Northanger Abbey",
      "Pride and Prejudice"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Who is the heroine of that novel, who also imagines crimes?",
     "options": [
      "Emma Woodhouse",
-     "Catherine Morland",
      "Anne Elliot",
-     "Fanny Price"
+     "Fanny Price",
+     "Catherine Morland"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does \"atonement\" mean?",
     "options": [
-     "Making amends for a wrong",
      "Asking for a reward",
      "Telling a secret",
+     "Making amends for a wrong",
      "Taking revenge"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What is metafiction?",
     "options": [
      "Fiction that is based on a real crime",
+     "Fiction that draws attention to being fiction",
      "Fiction that is written for children",
-     "Fiction that has no characters",
-     "Fiction that draws attention to being fiction"
+     "Fiction that has no characters"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is a country-house novel?",
     "options": [
+     "A story set among a family and guests in a large rural home",
      "A story set among farmers during a bad harvest",
      "A guide to old buildings that are open to the public",
-     "A story set among a family and guests in a large rural home",
      "A story in which a house is bought by a stranger"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which style of writing did Briony admire as a young woman?",
     "options": [
      "Realism, as in Charles Dickens",
-     "Modernism, as in Virginia Woolf",
      "Romance, as in Walter Scott",
-     "Satire, as in Jonathan Swift"
+     "Satire, as in Jonathan Swift",
+     "Modernism, as in Virginia Woolf"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which real writer and editor sends Briony the letter from the magazine Horizon?",
     "options": [
-     "Cyril Connolly",
      "T. S. Eliot",
      "George Orwell",
+     "Cyril Connolly",
      "Leonard Woolf"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which university did Robbie and Cecilia attend?",
     "options": [
      "Oxford",
+     "Cambridge",
      "Durham",
-     "Edinburgh",
-     "Cambridge"
+     "Edinburgh"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What did women at Cambridge not receive in the 1930s?",
     "options": [
+     "Full degrees",
      "Any teaching",
      "A place to live",
-     "Full degrees",
      "Books from the library"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What was the Blitz?",
     "options": [
      "The invasion of Poland in 1939",
-     "The bombing of British cities in 1940 and 1941",
      "The defeat of France in 1940",
-     "The rationing of food after the war"
+     "The rationing of food after the war",
+     "The bombing of British cities in 1940 and 1941"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which London hospital does Briony train at?",
     "options": [
-     "St Thomas's",
      "Guy's",
      "St Bartholomew's",
+     "St Thomas's",
      "The Royal Free"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What is a \"narrator who cannot be fully trusted\" called?",
     "options": [
      "Omniscient",
+     "Unreliable",
      "Objective",
-     "Silent",
-     "Unreliable"
+     "Silent"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is dramatic irony?",
     "options": [
+     "When readers know more than a character does",
      "When a character says the opposite of what is meant",
      "When an event is repeated at the end of a story",
-     "When readers know more than a character does",
      "When a writer makes fun of another writer's style"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which real place collects letters and diaries that McEwan used for research?",
     "options": [
      "The Tower of London",
-     "The Imperial War Museum",
      "The British Museum",
-     "The National Gallery"
+     "The National Gallery",
+     "The Imperial War Museum"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Who directed the film version of 2007?",
     "options": [
-     "Joe Wright",
      "Ang Lee",
      "James Ivory",
+     "Joe Wright",
      "Sam Mendes"
     ],
-    "answer": 0
+    "answer": 2
    }
   ],
   "amber": [
@@ -20064,201 +21082,201 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "q": "Why is the epigraph from Austen so apt?",
     "options": [
      "It praises a girl whose reading has helped her to catch a guilty man",
+     "It rebukes a girl whose reading has led her to suspect an innocent man",
      "It describes a house very much like the one in which the Tallises live",
-     "It warns readers that all of the characters in the story are real people",
-     "It rebukes a girl whose reading has led her to suspect an innocent man"
+     "It warns readers that all of the characters in the story are real people"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What does the novel suggest about imagination?",
     "options": [
+     "It can create sympathy, but it can also force a false pattern on other people",
      "It is harmless in children, but it always becomes dangerous in old people",
      "It is useful to soldiers, but it has no part to play in the life of a nurse",
-     "It can create sympathy, but it can also force a false pattern on other people",
      "It belongs only to artists, but it can be bought by those who have money"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How does class shape the accusation?",
     "options": [
      "A rich guest is easier for the family and police to believe guilty than a charlady's son",
-     "A charlady's son is easier for the family and police to believe guilty than a rich guest",
      "The family refuse to suspect any of their servants, so the police have to act alone",
-     "The police refuse to suspect anyone from the village, so the family has to act alone"
+     "The police refuse to suspect anyone from the village, so the family has to act alone",
+     "A charlady's son is easier for the family and police to believe guilty than a rich guest"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does the Tallis house itself suggest?",
     "options": [
-     "An ugly, recent building with a copied past hints at false grandeur",
      "An ancient castle with a famous past hints at true nobility",
      "A small cottage with a happy past hints at simple goodness",
+     "An ugly, recent building with a copied past hints at false grandeur",
      "A modern flat with no past hints at a new kind of family"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How does heat work in Part One?",
     "options": [
      "It makes everyone sleepy, as the servants complain to Briony all day long",
+     "It loosens behaviour and builds pressure, as Leon and Emily both suggest",
      "It dries up the lake, as Robbie warns Cecilia before the dinner begins",
-     "It ruins the crops, as Jack Tallis explains on the telephone from London",
-     "It loosens behaviour and builds pressure, as Leon and Emily both suggest"
+     "It ruins the crops, as Jack Tallis explains on the telephone from London"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does McEwan present Dunkirk?",
     "options": [
+     "As confusion, cruelty and exhaustion as well as moments of comradeship",
      "As a glorious victory that was won by discipline and careful planning",
      "As a quiet wait on a beach where nothing dangerous ever took place",
-     "As confusion, cruelty and exhaustion as well as moments of comradeship",
      "As a legend that the soldiers knew had been invented by the newspapers"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What does the attack on the RAF man in the bar show?",
     "options": [
      "Frightened men can forget their rank, as the officers had asked them to do",
-     "Frightened men can turn on a scapegoat, as the family had turned on Robbie",
      "Frightened men can become heroes, as the newspapers had said that they would",
-     "Frightened men can fall in love, as Robbie had done in the library"
+     "Frightened men can fall in love, as Robbie had done in the library",
+     "Frightened men can turn on a scapegoat, as the family had turned on Robbie"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How does the hospital change Briony's idea of herself?",
     "options": [
-     "Her name is taken away and she learns obedience, blood and other people's pain",
      "Her talent is noticed and she learns to write speeches for the head of the hospital",
      "Her family's money is respected and she learns to manage the work of the others",
+     "Her name is taken away and she learns obedience, blood and other people's pain",
      "Her crime is discovered and she learns to defend herself before a committee"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What does the novel say about forgiveness?",
     "options": [
      "It is given easily by everyone, so Briony has no reason to write at all",
+     "It cannot be given by an author to herself, however she arranges the story",
      "It is given by the Church, so Briony goes back to the faith of her childhood",
-     "It cannot be wanted by anyone, so Briony stops thinking about her crime",
-     "It cannot be given by an author to herself, however she arranges the story"
+     "It cannot be wanted by anyone, so Briony stops thinking about her crime"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How is letter writing important to the plot?",
     "options": [
+     "Letters reveal desire, condemn Robbie, keep love alive and carry the past into the present",
      "Letters reveal money troubles, save Robbie, end love and are all burned before the war",
      "Letters are all invented by Lola, who uses them to make Briony tell lies to the police",
-     "Letters reveal desire, condemn Robbie, keep love alive and carry the past into the present",
      "Letters are hardly used, because the characters prefer to meet and speak face to face"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which literary echoes does McEwan include through Cecilia and Robbie's reading?",
     "options": [
      "Treasure Island and Kidnapped, books about sea voyages, money and friendship",
-     "Clarissa and Lady Chatterley's Lover, books about sexual danger, class and desire",
      "Bleak House and Hard Times, books about the law, factories and city poverty",
-     "Beowulf and Sir Gawain, poems about monsters, courage and the keeping of a promise"
+     "Beowulf and Sir Gawain, poems about monsters, courage and the keeping of a promise",
+     "Clarissa and Lady Chatterley's Lover, books about sexual danger, class and desire"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What controversy arose about McEwan's sources in 2006?",
     "options": [
-     "He was criticised for using details from the nurse Lucilla Andrews's memoir, which he had acknowledged",
      "He was criticised for using details from a soldier's secret file, which he had stolen from the army",
      "He was criticised for copying the plot of a film, which had been made several years before the novel",
+     "He was criticised for using details from the nurse Lucilla Andrews's memoir, which he had acknowledged",
      "He was criticised for using the real name of a family, which had asked him to change the story"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Why does Briony make Robbie and Cecilia survive in her last version?",
     "options": [
      "She has discovered new letters that prove that they survived",
+     "She sees it as a final act of kindness and a stand against despair",
      "Her publisher has refused to print a book with a sad ending",
-     "Her family has asked her to bring some comfort to Cecilia's children",
-     "She sees it as a final act of kindness and a stand against despair"
+     "Her family has asked her to bring some comfort to Cecilia's children"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What does the view that the \"attempt was all\" suggest?",
     "options": [
+     "Atonement cannot be completed, but trying to do so still has worth",
      "Atonement has been completed, so there is no need to write any more",
      "Atonement is easy, so anyone who has tried will certainly be forgiven",
-     "Atonement cannot be completed, but trying to do so still has worth",
      "Atonement is a foolish idea, so it is better never to have tried"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How does the novel treat eyewitness evidence?",
     "options": [
      "Seeing is always accurate when a witness is young",
-     "Seeing is shaped by what the witness already believes",
      "Seeing is less important than hearing in a crime",
-     "Seeing is impossible for anyone who is afraid"
+     "Seeing is impossible for anyone who is afraid",
+     "Seeing is shaped by what the witness already believes"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How do critics such as Brian Finney read the novel?",
     "options": [
-     "As concerned from the start with how we turn life into fiction",
      "As a simple war story to which an odd last chapter was added",
      "As a true autobiography in which McEwan admits to a crime",
+     "As concerned from the start with how we turn life into fiction",
      "As a detective novel in which the final clue has been left out"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What is a common complaint about the last section?",
     "options": [
      "Some readers feel that a long description of the party has too many characters",
+     "Some readers feel that a clever trick weakens their trust in the love story",
      "Some readers feel that a second trial should have been described in more detail",
-     "Some readers feel that a sad ending has been avoided by too many happy events",
-     "Some readers feel that a clever trick weakens their trust in the love story"
+     "Some readers feel that a sad ending has been avoided by too many happy events"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What does the novel suggest about the 1930s upper-middle class?",
     "options": [
+     "Politeness covers absence, adultery, snobbery and a refusal to face the coming war",
      "Politeness covers deep happiness, loyalty and a careful preparation for the coming war",
      "It has lost all of its wealth and is now forced to work in the homes of its former servants",
-     "Politeness covers absence, adultery, snobbery and a refusal to face the coming war",
      "It is a class without any faults, which is destroyed by the crimes of people from outside"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How does crime fiction shape the story?",
     "options": [
      "It gives a house, suspects and a victim, but the police are the murderers in the end",
-     "It gives a house, suspects and a victim, but the detective herself commits the crime",
      "It gives a robbery, a chase and a prison, but nobody is ever accused of anything",
-     "It gives a poison, a will and a butler, but the victim is discovered to be alive"
+     "It gives a poison, a will and a butler, but the victim is discovered to be alive",
+     "It gives a house, suspects and a victim, but the detective herself commits the crime"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How are Paul Marshall and war linked?",
     "options": [
-     "He makes money from the chocolate that soldiers will carry",
      "He writes the speeches that persuade men to join the army",
      "He sells the boats that bring men home from the beaches",
+     "He makes money from the chocolate that soldiers will carry",
      "He refuses to fight and is sent to prison for his beliefs"
     ],
-    "answer": 0
+    "answer": 2
    }
   ],
   "red": [
@@ -20266,101 +21284,101 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "q": "How does the novel test the value of realist detail?",
     "options": [
      "Convincing facts about nursing and war prove to us that the story cannot have been invented at all",
+     "Convincing facts about nursing and war make us trust a story that then admits to being arranged",
      "Careless mistakes about nursing and war warn us from the start that the story is meant to be a joke",
-     "The lack of any facts about nursing and war tells us that the story is only a kind of private dream",
-     "Convincing facts about nursing and war make us trust a story that then admits to being arranged"
+     "The lack of any facts about nursing and war tells us that the story is only a kind of private dream"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What ethical problem is raised by Briony's last draft?",
     "options": [
+     "Is the comfort of a lie, even a loving one, another way of using Robbie and Cecilia?",
      "Is the comfort of a lie, even a loving one, always better than any kind of truth?",
      "Is it wrong for a novelist to write about anyone who lived in an earlier century?",
-     "Is the comfort of a lie, even a loving one, another way of using Robbie and Cecilia?",
      "Is it wrong for a novelist to earn money from a book that has a sad conclusion?"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How might a Marxist critic read the fate of the guilty and the innocent?",
     "options": [
      "Wealth brings only punishment to Marshall, while the cleaner's son is raised to a place of honour",
-     "Wealth buys silence and a title for Marshall, while the cleaner's son pays with his freedom and life",
      "Class has no effect on either of them, since each is judged by the same court on the same evidence",
-     "Class protects them both, since the family uses its money to keep each of them out of prison"
+     "Class protects them both, since the family uses its money to keep each of them out of prison",
+     "Wealth buys silence and a title for Marshall, while the cleaner's son pays with his freedom and life"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How does McEwan engage with modernist fiction?",
     "options": [
-     "He imitates its interest in minds and light, then questions its silence about plot and moral responsibility",
      "He imitates its interest in plot and morals, then questions its silence about minds and impressions of light",
      "He rejects it from the first page, and uses only the methods of the eighteenth-century novel of letters",
+     "He imitates its interest in minds and light, then questions its silence about plot and moral responsibility",
      "He proves that it caused the war, since Briony's reading of Woolf leads directly to the retreat in France"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What is suggested by the idea that the novelist is like God?",
     "options": [
      "Absolute power over the story allows the writer to forgive herself for all her crimes",
+     "Absolute power over the story leaves no one outside it who could offer forgiveness",
      "The writer must be religious in order to understand what the word atonement means",
-     "The writer must be modest, since readers will always know more than she does",
-     "Absolute power over the story leaves no one outside it who could offer forgiveness"
+     "The writer must be modest, since readers will always know more than she does"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Why might feminist readers be uneasy about the treatment of Lola?",
     "options": [
+     "Her rape is almost lost behind Briony's guilt, and her silence is judged more than it is explained",
      "Her rape is described in such detail that Briony's guilt is almost lost, and her silence is praised",
      "Her marriage is shown as a triumph for women, and her silence is rewarded with a career in politics",
-     "Her rape is almost lost behind Briony's guilt, and her silence is judged more than it is explained",
      "Her point of view controls the final section, and her silence is broken by a full public confession"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How does the novel connect private crime with public war?",
     "options": [
      "In both, imagination is so strong that nobody is able to carry out an order",
-     "In both, imagination fails to grasp that other people are as real as oneself",
      "The crime causes the war, since Robbie's arrest leads to a political crisis",
-     "The war excuses the crime, since nobody can be blamed for the acts of a child"
+     "The war excuses the crime, since nobody can be blamed for the acts of a child",
+     "In both, imagination fails to grasp that other people are as real as oneself"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which view of Emily Tallis is most convincing?",
     "options": [
-     "Her belief in her own \"tentacular\" awareness is a parody of the all-knowing narrator",
      "Her perfect understanding of the family makes her the only reliable witness in the novel",
      "Her hatred of Lola's mother leads her to plan the accusation several weeks in advance",
+     "Her belief in her own \"tentacular\" awareness is a parody of the all-knowing narrator",
      "Her illness is pretended, and she uses it to spy on Paul Marshall and Lola in the nursery"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How does the final section affect genre?",
     "options": [
      "It turns a study of storytelling into a simple romance with a satisfying ending for all",
+     "It turns a romance and war story into a study of why we want such stories to end well",
      "It turns a tragedy into a farce, since the family have forgotten why they ever quarrelled",
-     "It turns a war story into a detective story, since the guilty man is only now discovered",
-     "It turns a romance and war story into a study of why we want such stories to end well"
+     "It turns a war story into a detective story, since the guilty man is only now discovered"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How is Robbie's delirium presented as a narrative problem?",
     "options": [
+     "We follow his fading mind closely, and later learn that no one could have reported his last thoughts",
      "We follow his fading mind closely, and later learn that he wrote the pages himself after the war",
      "We are told nothing about his state of mind, and later learn that he had been well all the time",
-     "We follow his fading mind closely, and later learn that no one could have reported his last thoughts",
      "We hear about it only from Nettle, and later learn that Nettle had invented him as a kind of joke"
     ],
-    "answer": 2
+    "answer": 0
    }
   ]
  },
@@ -20370,506 +21388,506 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
    {
     "q": "Who wrote \"Eat Me\"?",
     "options": [
-     "Patience Agbabi",
      "Vicki Feaver",
      "Tishani Doshi",
+     "Patience Agbabi",
      "Julia Copus"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What does the man do to the woman in \"Eat Me\"?",
     "options": [
      "He teaches her how to cook",
+     "He feeds her to make her fatter",
      "He starves her until she leaves",
-     "He takes her to a restaurant",
-     "He feeds her to make her fatter"
+     "He takes her to a restaurant"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does \"Eat Me\" end?",
     "options": [
+     "The woman kills the man by smothering him",
      "The man locks the woman in the kitchen",
      "The couple are married and move away",
-     "The woman kills the man by smothering him",
      "The woman leaves a letter on the table"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Who wrote \"Chainsaw Versus the Pampas Grass\"?",
     "options": [
      "Ian Duhig",
-     "Simon Armitage",
      "John Burnside",
-     "Andrew Motion"
+     "Andrew Motion",
+     "Simon Armitage"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which side seems to win in the end in \"Chainsaw Versus the Pampas Grass\"?",
     "options": [
-     "The grass, which grows back",
      "The chainsaw, which cuts everything down",
      "The neighbour, who ends the noise",
+     "The grass, which grows back",
      "The rain, which floods the garden"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What object begins \"Material\" by Ros Barber?",
     "options": [
      "A teapot",
+     "A handkerchief",
      "A dress",
-     "A sewing machine",
-     "A handkerchief"
+     "A sewing machine"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Whom does the speaker of \"Material\" remember?",
     "options": [
+     "Her mother",
      "Her sister",
      "Her teacher",
-     "Her mother",
      "Her first friend"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which event lies behind \"History\" by John Burnside?",
     "options": [
      "The end of the Second World War",
-     "The attacks of 11 September 2001",
      "The first landing on the moon",
-     "The death of Princess Diana"
+     "The death of Princess Diana",
+     "The attacks of 11 September 2001"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Where is \"History\" set?",
     "options": [
-     "On a beach near St Andrews",
      "In a museum in London",
      "On a train to Edinburgh",
+     "On a beach near St Andrews",
      "In a school in Glasgow"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What is the girl doing at the start of \"An Easy Passage\" by Julia Copus?",
     "options": [
      "Walking home alone along a railway line",
+     "Climbing back into a house through a window",
      "Swimming across a river with a friend",
-     "Getting ready for her first day at work",
-     "Climbing back into a house through a window"
+     "Getting ready for her first day at work"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How old is the girl in \"An Easy Passage\"?",
     "options": [
+     "Thirteen",
      "Nine",
      "Seventeen",
-     "Thirteen",
      "Twenty"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Who wrote \"The Deliverer\"?",
     "options": [
      "Patience Agbabi",
-     "Tishani Doshi",
      "Helen Dunmore",
-     "U. A. Fanthorpe"
+     "U. A. Fanthorpe",
+     "Tishani Doshi"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What happens to the babies in \"The Deliverer\"?",
     "options": [
-     "They are abandoned because they are girls or unwanted",
      "They are taken to live in a palace by the sea",
      "They are found by their fathers after a storm",
+     "They are abandoned because they are girls or unwanted",
      "They are taught by nuns to become teachers"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Who wrote \"The Lammas Hireling\"?",
     "options": [
      "Simon Armitage",
+     "Ian Duhig",
      "Seamus Heaney",
-     "Daljit Nagra",
-     "Ian Duhig"
+     "Daljit Nagra"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Whom does the farmer hire in \"The Lammas Hireling\"?",
     "options": [
+     "A young man who has a way with cattle",
      "An old woman who is able to cure illness",
      "A priest who has lost his church",
-     "A young man who has a way with cattle",
      "A boy who has run away from school"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What does the hireling seem to turn into?",
     "options": [
      "A crow",
-     "A hare",
      "A wolf",
-     "A fox"
+     "A fox",
+     "A hare"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "To whom does the speaker talk in Helen Dunmore's poem?",
     "options": [
-     "Herself at nine years old",
      "Her nine-year-old daughter",
      "Her best friend from school",
+     "Herself at nine years old",
      "A child who lives next door"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What does the title \"A Minor Role\" compare life with?",
     "options": [
      "Playing in an orchestra",
+     "Acting on a stage",
      "Working in a mine",
-     "Serving in an army",
-     "Acting on a stage"
+     "Serving in an army"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Who wrote \"A Minor Role\"?",
     "options": [
+     "U. A. Fanthorpe",
      "Helen Dunmore",
      "Vicki Feaver",
-     "U. A. Fanthorpe",
      "Ros Barber"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What changes the house in \"The Gun\" by Vicki Feaver?",
     "options": [
      "The death of a dog",
-     "Bringing a gun into it",
      "The arrival of a baby",
-     "A fire in the kitchen"
+     "A fire in the kitchen",
+     "Bringing a gun into it"
     ],
-    "answer": 1
+    "answer": 3
    }
   ],
   "amber": [
    {
     "q": "How does \"Eat Me\" turn power round?",
     "options": [
-     "The body that the man had enlarged for his pleasure becomes the means of his death",
      "The body that the man had made strong for sport becomes the means of his fame",
      "The house that the man had built for her becomes the property of her family",
+     "The body that the man had enlarged for his pleasure becomes the means of his death",
      "The food that the man had cooked for her is given away to the neighbours"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What wider meaning have readers found in the images of island and \"forbidden fruit\" in \"Eat Me\"?",
     "options": [
      "Religious escape and the building of a new Church",
+     "Colonial possession and exploitation of a woman's body",
      "A holiday romance and the memory of a happy summer",
-     "A scientific voyage and the discovery of new plants",
-     "Colonial possession and exploitation of a woman's body"
+     "A scientific voyage and the discovery of new plants"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How is the chainsaw presented in Armitage's poem?",
     "options": [
+     "As an angry, bloodthirsty, masculine creature",
      "As a gentle, loyal and useful old servant",
      "As an old toy that no longer works properly",
-     "As an angry, bloodthirsty, masculine creature",
      "As a musical instrument that needs to be tuned"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How is the pampas grass presented?",
     "options": [
      "As poor and sickly, and hardly worth the trouble of cutting",
-     "As showy and feminine, yet stubborn and self-renewing",
      "As a dangerous weapon that is hidden among the flowers",
-     "As a memory of a garden that the speaker's father had made"
+     "As a memory of a garden that the speaker's father had made",
+     "As showy and feminine, yet stubborn and self-renewing"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does the hankie represent in \"Material\"?",
     "options": [
-     "An older, more careful style of motherhood and community",
      "A secret love affair that the mother had never explained",
      "The wealth that the family had lost when the shop closed",
+     "An older, more careful style of motherhood and community",
      "The illness from which the speaker had suffered as a child"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How does the speaker of \"Material\" judge herself as a mother?",
     "options": [
      "With pride and certainty, as someone who has improved on the past",
+     "With guilt and humour, as a user of paper tissues who is short of time",
      "With anger, as someone who had never wanted to have any children",
-     "With surprise, as someone who has turned into an exact copy of her mother",
-     "With guilt and humour, as a user of paper tissues who is short of time"
+     "With surprise, as someone who has turned into an exact copy of her mother"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does \"History\" relate a child's play to world events?",
     "options": [
+     "The care of a child and small living things is set against fear and violence",
      "The noise of a child and his toys is blamed for the parents' unhappiness",
      "The child asks questions about the news that his parents refuse to answer",
-     "The care of a child and small living things is set against fear and violence",
      "The child draws a picture of the planes that frightens everyone on the beach"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How does the layout of \"History\" support its meaning?",
     "options": [
      "Neat, equal stanzas suggest order, peace and complete safety",
-     "Broken, drifting lines suggest tide, thought and uncertain balance",
      "Lines shaped like an aeroplane suggest speed, power and danger",
-     "One solid block of prose suggests a newspaper and its columns"
+     "One solid block of prose suggests a newspaper and its columns",
+     "Broken, drifting lines suggest tide, thought and uncertain balance"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does the title \"An Easy Passage\" suggest?",
     "options": [
-     "The girl's climb is also a crossing from childhood to adulthood that will not be so easy",
      "The girl's climb is also a journey abroad that has been planned by her parents for months",
      "The girl is reading aloud from a book that her teacher had thought would be too simple",
+     "The girl's climb is also a crossing from childhood to adulthood that will not be so easy",
      "The girl is a dancer who has practised the same movement until it has become natural"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How is the adult world contrasted with the girls in \"An Easy Passage\"?",
     "options": [
      "A police officer shouts from the street that they are breaking the law",
+     "A worker looks out from an office at a freedom that she no longer has",
      "A mother watches from the garden and is proud of what they can do",
-     "A teacher waits at the door and warns them that they will be late",
-     "A worker looks out from an office at a freedom that she no longer has"
+     "A teacher waits at the door and warns them that they will be late"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What are the settings of \"The Deliverer\"?",
     "options": [
+     "A convent in Kerala, an airport in Milwaukee and a village hut",
      "A hospital in London, a beach in Goa and a school in Madras",
      "A temple in Delhi, a farm in Texas and a ship at sea",
-     "A convent in Kerala, an airport in Milwaukee and a village hut",
      "A market in Mumbai, a church in Rome and a hotel in Paris"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What is the effect of the ending of \"The Deliverer\"?",
     "options": [
      "It moves on to the girl's wedding, so that her sufferings are forgotten",
-     "It moves back to the births themselves, so that the cycle of loss goes on",
      "It explains the law on adoption, so that the reader knows what to do",
-     "It returns to the airport, so that the reader sees the parents again"
+     "It returns to the airport, so that the reader sees the parents again",
+     "It moves back to the births themselves, so that the cycle of loss goes on"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What feelings mix in the farmer in \"The Lammas Hireling\"?",
     "options": [
-     "Attraction, fear, guilt and superstition",
      "Boredom, greed, laughter and relief",
      "Pride, ambition, courage and joy",
+     "Attraction, fear, guilt and superstition",
      "Pity, patience, kindness and hope"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Who is the farmer speaking to at the end of \"The Lammas Hireling\"?",
     "options": [
      "A judge, to whom he admits that he is a thief",
+     "A priest, to whom he confesses again and again",
      "The hireling's mother, to whom he offers money",
-     "His dead wife, to whom he promises to be faithful",
-     "A priest, to whom he confesses again and again"
+     "His dead wife, to whom he promises to be faithful"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does the older speaker differ from the child in \"To My Nine-Year-Old Self\"?",
     "options": [
+     "She is cautious, in pain and careful of her body, while the child is all daring and movement",
      "She is daring and active, while the child is cautious, in pain and careful of her body",
      "She is rich and famous, while the child is poor and dreams of becoming a writer",
-     "She is cautious, in pain and careful of her body, while the child is all daring and movement",
      "She has forgotten everything, while the child remembers every detail of the summer"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why does Dunmore's speaker leave the child alone at the end?",
     "options": [
      "She has lost interest in the past and wants to go home",
-     "She does not want to spoil her morning with adult fears",
      "She is called away by her own children, who are hungry",
-     "She is angry because the child has refused to listen"
+     "She is angry because the child has refused to listen",
+     "She does not want to spoil her morning with adult fears"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How does \"A Minor Role\" present illness?",
     "options": [
-     "As a series of polite performances in waiting rooms, on the telephone and with friends",
      "As a battle against a cruel enemy that the speaker is certain she will soon defeat",
      "As a punishment that the speaker thinks she deserves for having been unkind to friends",
+     "As a series of polite performances in waiting rooms, on the telephone and with friends",
      "As a holiday from work that gives the speaker time to read and to go to the theatre"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What does the final line of \"A Minor Role\" insist upon?",
     "options": [
      "Making others laugh at death",
+     "Making others believe in life",
      "Leaving the stage in silence",
-     "Forgetting that she had been ill",
-     "Making others believe in life"
+     "Forgetting that she had been ill"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does the gun affect the couple in \"The Gun\"?",
     "options": [
+     "It brings excitement, appetite and new life through death",
      "It brings fear and silence, so that they decide to part",
      "It brings money, so that they can repair the old house",
-     "It brings excitement, appetite and new life through death",
      "It brings the police, so that they have to hide it in the garden"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What is unsettling about the end of \"The Gun\"?",
     "options": [
      "Death takes the speaker's husband during a hunting accident",
-     "Death is welcomed like a king who brings feasting and flowers",
      "Death is laughed at by children who are playing with a toy",
-     "Death is never mentioned, although a grave has been dug outside"
+     "Death is never mentioned, although a grave has been dug outside",
+     "Death is welcomed like a king who brings feasting and flowers"
     ],
-    "answer": 1
+    "answer": 3
    }
   ],
   "red": [
    {
     "q": "How does the form of \"Eat Me\" contribute to its effect?",
     "options": [
-     "Tight three-line stanzas with close half-rhymes feel both controlled and swollen, like the relationship",
      "Loose lines of many different lengths feel both free and joyful, like the woman's life before she met him",
      "A strict sonnet with a final couplet feels like a traditional love poem that has no unhappy meaning",
+     "Tight three-line stanzas with close half-rhymes feel both controlled and swollen, like the relationship",
      "A long prose paragraph feels like a medical report on a patient who has refused to follow advice"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "In what ways can \"Chainsaw Versus the Pampas Grass\" be read beyond gardening?",
     "options": [
      "As a defence of modern tools, and as an advertisement that is meant to be taken seriously",
+     "As a satire on masculine violence, and as a warning that nature outlasts our power over it",
      "As a poem about two neighbours, and as a plea for quieter machines in the suburbs of cities",
-     "As a poem about cooking, and as a comparison between a sharp knife and a head of lettuce",
-     "As a satire on masculine violence, and as a warning that nature outlasts our power over it"
+     "As a poem about cooking, and as a comparison between a sharp knife and a head of lettuce"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does \"Material\" use the double meaning of its title?",
     "options": [
+     "Cloth, the raw matter for poetry and the maternal are all woven together in the poem",
      "Cloth, money and the law are all shown to be equally unimportant to the speaker",
      "Only cloth is meant, since the poem is a history of the shops in one small town",
-     "Cloth, the raw matter for poetry and the maternal are all woven together in the poem",
      "Only evidence is meant, since the poem is spoken by a witness in a court of law"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What question lies at the centre of \"History\"?",
     "options": [
      "How to teach children the exact dates of important events in history",
-     "How to live and love in a damaged world without harming it further",
      "How to avoid the news so that a family holiday will not be spoiled",
-     "How to punish those who had been responsible for the attacks"
+     "How to punish those who had been responsible for the attacks",
+     "How to live and love in a damaged world without harming it further"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How does \"An Easy Passage\" control the reader's attention?",
     "options": [
-     "A long, suspended sentence holds the girl on the ledge, then the view swings out to the street and the future",
      "A series of short commands tells the girl where to put her feet, then the poem returns to her childhood",
      "A conversation between two adults explains what the girl has done, then the poem ends with her punishment",
+     "A long, suspended sentence holds the girl on the ledge, then the view swings out to the street and the future",
      "A list of dangers is repeated after every line, then the poem closes with a warning to all young readers"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What makes \"The Deliverer\" more than a report on a social problem?",
     "options": [
      "Angry, direct speeches and long arguments make the reader accept that adoption should be banned",
+     "Cool, factual scenes and shifting settings make the reader connect rescue, guilt and repeated violence",
      "Rich, comic characters and quick dialogue make the reader forget that anyone has been harmed",
-     "Gentle, rhyming stanzas and soft images make the reader believe that everyone will be happy",
-     "Cool, factual scenes and shifting settings make the reader connect rescue, guilt and repeated violence"
+     "Gentle, rhyming stanzas and soft images make the reader believe that everyone will be happy"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does ambiguity work in \"The Lammas Hireling\"?",
     "options": [
+     "Dialect, dream and confession leave us unsure whether he killed a witch, a hare or a man he desired",
      "Dialect, dream and confession prove that he had been cheated by the hireling out of all his cattle",
      "A clear narrator tells us at the end that everything had been a trick played by the farmer's neighbours",
-     "Dialect, dream and confession leave us unsure whether he killed a witch, a hare or a man he desired",
      "A clear moral tells us at the end that farmers should never employ strangers whom they meet at a fair"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What complicates nostalgia in \"To My Nine-Year-Old Self\"?",
     "options": [
      "The past self is disliked and would have been jealous of the present one, since summer had been so dull",
-     "The past self is admired but would not like or recognise the present one, and even summer hid dangers",
      "The past self is only imagined, since the speaker had spent the whole of her childhood in a hospital",
-     "The past self is dead, since the speaker is describing a sister who had drowned when she was nine"
+     "The past self is dead, since the speaker is describing a sister who had drowned when she was nine",
+     "The past self is admired but would not like or recognise the present one, and even summer hid dangers"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How does Fanthorpe use theatrical language in \"A Minor Role\"?",
     "options": [
-     "It exposes the effort of social pretence and gives dignity to those who are not heroes",
      "It exposes the cruelty of doctors and gives power to those who enjoy tragic plays",
      "It shows that the speaker had been a famous actress who has now forgotten her lines",
+     "It exposes the effort of social pretence and gives dignity to those who are not heroes",
      "It shows that the speaker is only pretending to be ill in order to get attention"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which pair would best support a comparison on power in relationships?",
     "options": [
      "\"Material\" and \"A Minor Role\"",
+     "\"Eat Me\" and \"The Gun\"",
      "\"History\" and \"To My Nine-Year-Old Self\"",
-     "\"Material\" and \"History\"",
-     "\"Eat Me\" and \"The Gun\""
+     "\"Material\" and \"History\""
     ],
-    "answer": 3
+    "answer": 1
    }
   ]
  },
@@ -20880,201 +21898,201 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "q": "Who wrote \"The Furthest Distances I've Travelled\"?",
     "options": [
      "Sinéad Morrissey",
-     "Leontia Flynn",
      "Tishani Doshi",
-     "Julia Copus"
+     "Julia Copus",
+     "Leontia Flynn"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What did the speaker of Flynn's poem carry when she was younger?",
     "options": [
-     "A rucksack",
      "A camera",
      "A violin",
+     "A rucksack",
      "A map"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Who wrote \"Giuseppe\"?",
     "options": [
      "Adam Thorpe",
+     "Roderick Ford",
      "Alan Jenkins",
-     "Tim Turnbull",
-     "Roderick Ford"
+     "Tim Turnbull"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What creature is killed in \"Giuseppe\"?",
     "options": [
+     "A mermaid",
      "A whale",
      "A horse",
-     "A mermaid",
      "A dolphin"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Where does the killing in \"Giuseppe\" take place?",
     "options": [
      "On a farm outside Dublin",
-     "In an aquarium courtyard in Sicily",
      "On a warship near Greece",
-     "In a church in Rome"
+     "In a church in Rome",
+     "In an aquarium courtyard in Sicily"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Who carries the bag in \"Out of the Bag\" by Seamus Heaney?",
     "options": [
-     "The family doctor",
      "The local priest",
      "The speaker's father",
+     "The family doctor",
      "A travelling salesman"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What do the children think that the bag contains?",
     "options": [
      "Money",
+     "Babies",
      "Letters",
-     "Weapons",
-     "Babies"
+     "Weapons"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Whose death is described in \"Effects\" by Alan Jenkins?",
     "options": [
+     "The speaker's mother's",
      "The speaker's wife's",
      "The speaker's brother's",
-     "The speaker's mother's",
      "The speaker's teacher's"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What does the nurse hand over in \"Effects\"?",
     "options": [
      "A bill for the woman's treatment",
-     "A bag with the woman's belongings",
      "A letter in the woman's handwriting",
-     "A photograph of the woman as a girl"
+     "A photograph of the woman as a girl",
+     "A bag with the woman's belongings"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "In \"Genetics\" by Sinéad Morrissey, where does the speaker find her parents?",
     "options": [
-     "In her hands",
      "In her voice",
      "In her eyes",
+     "In her hands",
      "In her dreams"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What has happened to the parents in \"Genetics\"?",
     "options": [
      "They have died in a war",
+     "They have separated",
      "They have moved into her house",
-     "They have forgotten her name",
-     "They have separated"
+     "They have forgotten her name"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What are the men trying to do in \"From the Journal of a Disappointed Man\"?",
     "options": [
+     "Drive a pile into the ground",
      "Pull a boat out of the water",
      "Build a wall round a garden",
-     "Drive a pile into the ground",
      "Carry a piano up some stairs"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Who wrote \"From the Journal of a Disappointed Man\"?",
     "options": [
      "Dennis O'Driscoll",
-     "Andrew Motion",
      "Seamus Heaney",
-     "Ian Duhig"
+     "Ian Duhig",
+     "Andrew Motion"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Who wrote \"Look We Have Coming to Dover!\"?",
     "options": [
-     "Daljit Nagra",
      "Tishani Doshi",
      "Patience Agbabi",
+     "Daljit Nagra",
      "Tim Turnbull"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Who speaks in \"Look We Have Coming to Dover!\"?",
     "options": [
      "A sailor who has worked on the ferries",
+     "An immigrant who has come to Britain",
      "A tourist who is lost in the town",
-     "A soldier who has come back from war",
-     "An immigrant who has come to Britain"
+     "A soldier who has come back from war"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which Victorian poem does Nagra's title and epigraph recall?",
     "options": [
+     "\"Dover Beach\" by Matthew Arnold",
      "\"The Lady of Shalott\" by Tennyson",
      "\"My Last Duchess\" by Browning",
-     "\"Dover Beach\" by Matthew Arnold",
      "\"Remember\" by Christina Rossetti"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Whom does the caller speak to in \"Please Hold\" by Dennis O'Driscoll?",
     "options": [
      "A doctor's receptionist",
-     "An automated telephone system",
      "His wife's solicitor",
-     "A television presenter"
+     "A television presenter",
+     "An automated telephone system"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What is the subject of \"On Her Blindness\" by Adam Thorpe?",
     "options": [
-     "The speaker's mother, who has lost her sight",
      "The speaker's daughter, who has been born blind",
      "A blind musician whom the speaker had met",
+     "The speaker's mother, who has lost her sight",
      "A blind poet who lives in the same street"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which older poem does the title \"On Her Blindness\" echo?",
     "options": [
      "Donne's poem on a flea",
+     "Milton's sonnet on his own blindness",
      "Keats's ode on a nightingale",
-     "Blake's poem on a rose",
-     "Milton's sonnet on his own blindness"
+     "Blake's poem on a rose"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which poem is \"Ode on a Grayson Perry Urn\" modelled on?",
     "options": [
+     "Keats's \"Ode on a Grecian Urn\"",
      "Shelley's \"Ode to the West Wind\"",
      "Wordsworth's \"Daffodils\"",
-     "Keats's \"Ode on a Grecian Urn\"",
      "Gray's \"Elegy\""
     ],
-    "answer": 2
+    "answer": 0
    }
   ],
   "amber": [
@@ -21082,201 +22100,201 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "q": "How does the meaning of distance change in Flynn's poem?",
     "options": [
      "From the journeys between people to miles that are measured on a map",
-     "From miles on a map to the smaller, harder journeys between people",
      "From the journeys of birds to the movements of the planets in the sky",
-     "From the length of a road to the time that it takes to write a long letter"
+     "From the length of a road to the time that it takes to write a long letter",
+     "From miles on a map to the smaller, harder journeys between people"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What are the \"souvenirs\" at the end of Flynn's poem?",
     "options": [
-     "Small things left behind by other people's lives and lost relationships",
      "Carved wooden animals and hats that she had bought in foreign markets",
      "Letters from her parents asking when she would be coming home",
+     "Small things left behind by other people's lives and lost relationships",
      "Coins and stamps that she has kept in order to sell them"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How do the people in \"Giuseppe\" excuse themselves?",
     "options": [
      "They say that she had asked to die and that the priest had forgiven her",
+     "They say that she was only a fish and that they were starving in the war",
      "They say that they had been ordered to do it by an officer of the enemy",
-     "They say that they had been asleep and that someone else must have done it",
-     "They say that she was only a fish and that they were starving in the war"
+     "They say that they had been asleep and that someone else must have done it"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What detail in \"Giuseppe\" suggests that the victim was human?",
     "options": [
+     "She screams like a woman and wears a wedding ring",
      "She speaks the uncle's name and offers him a reward",
      "She writes a letter to her child on the morning she dies",
-     "She screams like a woman and wears a wedding ring",
      "She has a passport and a photograph hidden in her hair"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What does the uncle's inability to look the speaker in the eye suggest in \"Giuseppe\"?",
     "options": [
      "Tiredness, and perhaps the first signs of an illness",
-     "Shame, and perhaps the hiding of a real wartime crime",
      "Anger, and perhaps a quarrel over money in the family",
-     "Humour, and perhaps a wish to end the story quickly"
+     "Humour, and perhaps a wish to end the story quickly",
+     "Shame, and perhaps the hiding of a real wartime crime"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How does \"Out of the Bag\" move from childhood to adulthood?",
     "options": [
-     "From a doctor who seems to make babies to Greek and Christian places of healing",
      "From a doctor who frightens the children to a law that prevents him from working",
      "From a mother who tells stories to a school in which the speaker learns to write",
+     "From a doctor who seems to make babies to Greek and Christian places of healing",
      "From a farm in the country to a hospital in which the speaker works as a surgeon"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What do poetry and healing share in \"Out of the Bag\"?",
     "options": [
      "Money, competition and a kind of fame",
+     "Ritual, imagination and a kind of faith",
      "Danger, secrecy and a kind of crime",
-     "Science, statistics and a kind of proof",
-     "Ritual, imagination and a kind of faith"
+     "Science, statistics and a kind of proof"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does the opening of \"Effects\" present the mother's hand?",
     "options": [
+     "As scarred and raw from work, and now without the watch and rings she would not wear while working",
      "As smooth and white from idleness, and still wearing all of the jewels that her husband had given her",
      "As a hand that had often struck him, and that he is glad he will never have to see again",
-     "As scarred and raw from work, and now without the watch and rings she would not wear while working",
      "As a hand that had written many poems, and that has now been drawn by a famous artist"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What guilt does the speaker of \"Effects\" feel?",
     "options": [
      "He had stolen money from his parents and had not told her the truth about it",
-     "He had looked down on his parents' tastes and had not stayed with her at the end",
      "He had married against his mother's wishes and had not invited her to the wedding",
-     "He had sold his parents' house and had not given them anywhere else to live"
+     "He had sold his parents' house and had not given them anywhere else to live",
+     "He had looked down on his parents' tastes and had not stayed with her at the end"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How does the form of \"Genetics\" reflect its idea?",
     "options": [
-     "Repeated rhymes, close to a villanelle, pass on sounds as families pass on features",
      "Broken lines without any repetition show that nothing passes from parent to child",
      "A list of scientific facts in rhyme explains the discoveries of modern medicine",
+     "Repeated rhymes, close to a villanelle, pass on sounds as families pass on features",
      "A single sentence without any pauses shows how quickly a marriage can come to an end"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How are the parents still joined in \"Genetics\"?",
     "options": [
      "In the letters that the speaker reads aloud on their anniversary",
+     "In the marriage that the speaker makes when she links her hands",
      "In the house that the speaker has kept exactly as it used to be",
-     "In the photograph that the speaker keeps on the wall of a church",
-     "In the marriage that the speaker makes when she links her hands"
+     "In the photograph that the speaker keeps on the wall of a church"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does the narrator watch the workmen in Motion's poem?",
     "options": [
+     "With close, detached interest that shows his distance from them",
      "With fear, since he believes that they are going to attack him",
      "With admiration, since they finish the work more quickly than expected",
-     "With close, detached interest that shows his distance from them",
      "With boredom, since he walks away before anything has gone wrong"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What happens at the end of \"From the Journal of a Disappointed Man\"?",
     "options": [
      "The men succeed and invite the narrator to join in their celebrations",
-     "The men leave and the pile hangs in mid-air, with only the narrator left",
      "The pile falls and injures the narrator, who is taken to a hospital",
-     "The narrator shows the men what they have been doing wrong all day"
+     "The narrator shows the men what they have been doing wrong all day",
+     "The men leave and the pile hangs in mid-air, with only the narrator left"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How does Nagra's language work in \"Look We Have Coming to Dover!\"?",
     "options": [
-     "A lively mix of Punjabi-influenced English, slang and invented words makes the language new",
      "A perfect copy of Victorian English shows that the speaker has forgotten where he had come from",
      "A simple school English without any mistakes shows that the speaker had been to university",
+     "A lively mix of Punjabi-influenced English, slang and invented words makes the language new",
      "A mixture of French and Latin shows that the speaker has travelled through many countries"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What journey does \"Look We Have Coming to Dover!\" follow?",
     "options": [
      "From a rich childhood abroad to poverty and loneliness in a large city",
+     "From hidden arrival and years of fear to a dream of citizenship and wealth",
      "From London back to a village that the speaker's family had once left",
-     "From one job on a ship to another in a factory on the south coast",
-     "From hidden arrival and years of fear to a dream of citizenship and wealth"
+     "From one job on a ship to another in a factory on the south coast"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does \"Please Hold\" show frustration?",
     "options": [
+     "The robot's phrases and the word \"wonderful\" are repeated until they mean nothing",
      "The robot's phrases are answered by a series of clever jokes that make the caller laugh",
      "The caller speaks to several different people who are each more helpful than the last",
-     "The robot's phrases and the word \"wonderful\" are repeated until they mean nothing",
      "The caller writes a letter in which the same complaint is explained in different words"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What is suggested by the last words of \"Please Hold\"?",
     "options": [
      "We learn to enjoy the music while we wait",
-     "We grow cold and old while we wait",
      "We are answered at last and thanked for waiting",
-     "We are asked to call again on the following day"
+     "We are asked to call again on the following day",
+     "We grow cold and old while we wait"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How does the mother in \"On Her Blindness\" treat her condition in public?",
     "options": [
-     "She pretends that she can still see, to save others from embarrassment",
      "She explains it to strangers and asks them to guide her across the road",
      "She refuses to leave the house or to speak to any of her old friends",
+     "She pretends that she can still see, to save others from embarrassment",
      "She makes jokes about it that upset the members of her family"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How does the speaker's final comment in \"On Her Blindness\" affect the tone?",
     "options": [
      "The thought that she had never been blind fills him with anger",
+     "The thought that she might still see him offers uncertain comfort",
      "The thought that he will also go blind makes him afraid of the future",
-     "The thought that a cure has been found gives the poem a happy ending",
-     "The thought that she might still see him offers uncertain comfort"
+     "The thought that a cure has been found gives the poem a happy ending"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does Turnbull treat the young people on the urn?",
     "options": [
+     "With mocking snobbery that grows into something like celebration",
      "With deep fear that grows into a demand for stricter punishment",
      "With gentle praise that turns into disappointment and disgust",
-     "With mocking snobbery that grows into something like celebration",
      "With scientific interest that turns into a lecture on road safety"
     ],
-    "answer": 2
+    "answer": 0
    }
   ],
   "red": [
@@ -21284,101 +22302,101 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "q": "How does Flynn's form suit the subject of \"The Furthest Distances I've Travelled\"?",
     "options": [
      "Equal lines and heavy rhymes give a slow, religious movement that never changes from start to finish",
-     "Uneven lines and unexpected rhymes give a restless, conversational movement with order beneath it",
      "It is shaped like a letter with an address and a date so that we know where she was at each moment",
-     "It is written as a play with stage directions so that we can hear the voices of everyone she had met"
+     "It is written as a play with stage directions so that we can hear the voices of everyone she had met",
+     "Uneven lines and unexpected rhymes give a restless, conversational movement with order beneath it"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What kind of truth does \"Giuseppe\" ask us to consider?",
     "options": [
-     "A magical story may reveal, by its very evasions, how people make a victim less than human",
      "A magical story may be proved, by checking the date, to have been reported in the newspapers",
      "A family story should be believed in each detail, since the uncle had been an honest witness",
+     "A magical story may reveal, by its very evasions, how people make a victim less than human",
      "A family story should be ignored, since it has no connection with anything that happened in war"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How do the images of \"Out of the Bag\" question the borderline between science and myth?",
     "options": [
      "The doctor's hygiene, the child's fantasy of assembled babies and the healing god are shown to have nothing in common",
+     "The doctor's hygiene, the child's fantasy of assembled babies and the healing god are placed in one line of descent",
      "Science is shown to have defeated myth, so that the adult is ashamed of having ever visited the ancient temple",
-     "Myth is shown to have defeated science, so that the adult refuses to call a doctor for his own sick mother",
-     "The doctor's hygiene, the child's fantasy of assembled babies and the healing god are placed in one line of descent"
+     "Myth is shown to have defeated science, so that the adult refuses to call a doctor for his own sick mother"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does the title \"Effects\" gather meaning?",
     "options": [
+     "It names belongings, consequences, side effects and appearances, all reduced to one small bag",
      "It names only the noises heard on the ward, all repeated in the last line by the nurse",
      "It names the results of a scientific test, all written down by the son before his mother dies",
-     "It names belongings, consequences, side effects and appearances, all reduced to one small bag",
      "It names the gifts that the son had received, all returned to the shop after the funeral"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why is the ending of \"Genetics\" more than a private hope?",
     "options": [
      "Turning to her parents, it makes them promise to live together again for the sake of their child",
-     "Turning to a partner, it makes love and inheritance a decision to bequeath and repeat the pattern",
      "Turning to a doctor, it makes science responsible for the separation of husbands and wives",
-     "Turning to God, it makes prayer the only way to repair a family that has been broken by hatred"
+     "Turning to God, it makes prayer the only way to repair a family that has been broken by hatred",
+     "Turning to a partner, it makes love and inheritance a decision to bequeath and repeat the pattern"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How is masculinity examined in \"From the Journal of a Disappointed Man\"?",
     "options": [
-     "Massive, silent strength ends in failure, while the educated observer is neither admired nor included",
      "Massive, silent strength ends in triumph, while the educated observer is persuaded to change his career",
      "The workmen discuss their feelings openly, while the educated observer is too shy to write them down",
+     "Massive, silent strength ends in failure, while the educated observer is neither admired nor included",
      "The workmen are shown to be weaker than women, while the educated observer is as strong as any of them"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How does Nagra's use of Arnold work?",
     "options": [
      "Arnold's lonely sea is praised by newcomers with great respect and a wish to return home across it",
+     "Arnold's confident beautiful land is seen by newcomers with irony, energy and a claim to belong in it",
      "Arnold's words are translated into Punjabi so that they can be understood by a wider group of readers",
-     "Arnold's words are shown to be about India so that the speaker can prove that he had been there first",
-     "Arnold's confident beautiful land is seen by newcomers with irony, energy and a claim to belong in it"
+     "Arnold's words are shown to be about India so that the speaker can prove that he had been there first"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What larger anxiety appears in \"Please Hold\"?",
     "options": [
+     "Human beings are translated and replaced by systems that offer choice but no real response",
      "Human beings are becoming too friendly with strangers and no longer value time spent on their own",
      "Machines are becoming too honest and now refuse to repeat what companies have told them to say",
-     "Human beings are translated and replaced by systems that offer choice but no real response",
      "Machines are becoming too expensive and can be used only by those who have a great deal of money"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How does Thorpe's plain, broken style convey emotion in \"On Her Blindness\"?",
     "options": [
      "Rich rhyme, exaggeration and long speeches show a family's pleasure in speaking openly about pain",
-     "Unrhymed couplets, understatement and awkward jokes show a family's failure to speak openly about pain",
      "A comic song with a chorus shows that the family had not noticed that anything was wrong with her",
-     "A strict sonnet that copies Milton shows that the mother had been a famous religious poet herself"
+     "A strict sonnet that copies Milton shows that the mother had been a famous religious poet herself",
+     "Unrhymed couplets, understatement and awkward jokes show a family's failure to speak openly about pain"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How does \"Ode on a Grayson Perry Urn\" question cultural value?",
     "options": [
-     "Slang and cheap thrills in Keats's grand form ask who decides what art and which lives deserve to last",
      "Slang and cheap thrills in Keats's grand form prove that no modern artist can make anything of value",
      "It argues that ancient art is always better, since it was made by people who had never seen a motor car",
+     "Slang and cheap thrills in Keats's grand form ask who decides what art and which lives deserve to last",
      "It argues that all art should be destroyed, since the young people on the urn have no interest in it"
     ],
-    "answer": 0
+    "answer": 2
    }
   ]
  },
@@ -21388,506 +22406,506 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
    {
     "q": "In \"The Flea\", what has the insect done?",
     "options": [
+     "Bitten both the speaker and the woman",
      "Bitten the woman's jealous father",
      "Flown away before it can be caught",
-     "Bitten both the speaker and the woman",
      "Fallen into a glass of red wine"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What does the woman do to the flea?",
     "options": [
      "She sets it free",
-     "She kills it",
      "She keeps it in a box",
-     "She ignores it"
+     "She ignores it",
+     "She kills it"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "In \"The Sun Rising\", what does the speaker call the sun?",
     "options": [
-     "\"Busy old fool\"",
      "\"Bright holy star\"",
      "\"Eye of heaven\"",
+     "\"Busy old fool\"",
      "\"Lord of light\""
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Where is the speaker of \"The Sun Rising\"?",
     "options": [
      "In a field at harvest",
+     "In bed with his lover",
      "On a ship at sea",
-     "In a church at dawn",
-     "In bed with his lover"
+     "In a church at dawn"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "To which instrument are the lovers compared in \"A Valediction: Forbidding Mourning\"?",
     "options": [
+     "A pair of compasses",
      "A musical clock",
      "A pair of scales",
-     "A pair of compasses",
      "A telescope"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What does \"valediction\" mean?",
     "options": [
      "A greeting",
-     "A farewell",
      "A promise",
-     "A complaint"
+     "A complaint",
+     "A farewell"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What is to be left unspoken between the lovers in that poem?",
     "options": [
-     "Tears and sighs",
      "Names and dates",
      "Prayers and thanks",
+     "Tears and sighs",
      "Jokes and songs"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "In \"The Good Morrow\", what do the lovers wake from?",
     "options": [
      "A terrible storm",
+     "A kind of childish sleep",
      "A long illness",
-     "A drunken feast",
-     "A kind of childish sleep"
+     "A drunken feast"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What do the lovers' eyes reflect in \"The Good Morrow\"?",
     "options": [
+     "Each other's faces",
      "The rising sun",
      "A map of the city",
-     "Each other's faces",
      "A burning candle"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What is found around the bone in \"The Relic\"?",
     "options": [
      "A ring of gold",
-     "A bracelet of bright hair",
      "A silver chain",
-     "A strip of silk"
+     "A strip of silk",
+     "A bracelet of bright hair"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "In \"The Apparition\", what does the speaker threaten to become?",
     "options": [
-     "A ghost",
      "A priest",
      "A soldier",
+     "A ghost",
      "A rich man"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What does \"Go and Catch a Falling Star\" claim cannot be found?",
     "options": [
      "A man both rich and kind",
+     "A woman both true and fair",
      "A star that never sets",
-     "A song that never ends",
-     "A woman both true and fair"
+     "A song that never ends"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which day is the subject of \"A Nocturnal upon St Lucy's Day\"?",
     "options": [
+     "The shortest day of the year",
      "The longest day of the year",
      "The day of a royal wedding",
-     "The shortest day of the year",
      "The first day of the spring"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "In \"Death, be not proud\", what is Death told?",
     "options": [
      "That it is a king",
-     "That it shall die",
      "That it is welcome",
-     "That it has won"
+     "That it has won",
+     "That it shall die"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does the speaker of \"Batter my heart\" ask God to do?",
     "options": [
-     "Break and remake him",
      "Leave him in peace",
      "Forgive his enemies",
+     "Break and remake him",
      "Send him an angel"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "In \"Batter my heart\", to what does he compare himself?",
     "options": [
      "A sinking ship",
+     "A captured town",
      "A ruined church",
-     "A wounded deer",
-     "A captured town"
+     "A wounded deer"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "In which direction is the speaker riding in \"Good Friday, 1613\"?",
     "options": [
+     "West",
      "East",
      "North",
-     "West",
      "South"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "In \"To His Mistress Going to Bed\", what is the woman asked to do?",
     "options": [
      "Sing",
-     "Undress",
      "Write a letter",
-     "Say a prayer"
+     "Say a prayer",
+     "Undress"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does Donne call his mistress in that poem?",
     "options": [
-     "\"My America\"",
      "\"My England\"",
      "\"My Venice\"",
+     "\"My America\"",
      "\"My Egypt\""
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "On what does \"A Hymn to God the Father\" pun?",
     "options": [
      "The name of the King",
+     "Donne's own name",
      "The name of his wife's town",
-     "The word \"father\"",
-     "Donne's own name"
+     "The word \"father\""
     ],
-    "answer": 3
+    "answer": 1
    }
   ],
   "amber": [
    {
     "q": "How does the argument of \"The Flea\" change after the insect's death?",
     "options": [
+     "He says that since she feels no weaker, she would lose as little honour by yielding",
      "He says that since she has killed a creature, she must now confess to a priest",
      "He says that since the flea was holy, she has destroyed their chance of marriage",
-     "He says that since she feels no weaker, she would lose as little honour by yielding",
      "He says that since she is so cruel, he will never again ask her for anything"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What does the speaker say that the flea is?",
     "options": [
      "Their enemy and their judge",
-     "Their marriage bed and marriage temple",
      "Their messenger and their guide",
-     "Their child and their servant"
+     "Their child and their servant",
+     "Their marriage bed and marriage temple"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What is claimed by \"She's all states, and all princes, I\"?",
     "options": [
-     "The lovers are the whole world, and nothing else exists",
      "The lovers are politicians, and nobody else has power",
      "The woman is a queen, and the man is her poorest servant",
+     "The lovers are the whole world, and nothing else exists",
      "The woman has many lovers, and the man must share her"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How does \"The Sun Rising\" end?",
     "options": [
      "By ordering the sun to leave the room, which must be kept dark for ever",
+     "By inviting the sun to shine on the bed, which is the centre of the world",
      "By asking the sun to forgive the lovers, who have offended against heaven",
-     "By telling the sun to go to the king, who is waiting to begin his hunting",
-     "By inviting the sun to shine on the bed, which is the centre of the world"
+     "By telling the sun to go to the king, who is waiting to begin his hunting"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What do the fixed foot and the moving foot of the compasses represent?",
     "options": [
+     "The one who stays and the one who travels, still joined",
      "The body that dies and the soul that lives, now parted",
      "The man who commands and the woman who obeys, each alone",
-     "The one who stays and the one who travels, still joined",
      "The past that is fixed and the future that moves, never joined"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What contrast does \"A Valediction: Forbidding Mourning\" draw with \"dull sublunary lovers\"?",
     "options": [
      "They depend on money and cannot bear poverty, while this love is of the nobility",
-     "They depend on the senses and cannot bear absence, while this love is of the mind",
      "They are faithful and quiet in absence, while this love needs loud public proof",
-     "They are too young to understand absence, while this love has lasted since childhood"
+     "They are too young to understand absence, while this love has lasted since childhood",
+     "They depend on the senses and cannot bear absence, while this love is of the mind"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What image shows that the lovers' souls are not broken by parting?",
     "options": [
-     "Gold beaten to airy thinness",
      "Ice melted by the sun",
      "Glass mended by a craftsman",
+     "Gold beaten to airy thinness",
      "Silk woven by a spider"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How does \"The Good Morrow\" use exploration?",
     "options": [
      "Let us discover new worlds, since love cannot survive in one small room",
+     "Let others discover new worlds, since each lover is a world to the other",
      "Sailors have brought back jewels that prove how rich the lovers will be",
-     "Maps have been burned so that no one will ever find where the lovers are",
-     "Let others discover new worlds, since each lover is a world to the other"
+     "Maps have been burned so that no one will ever find where the lovers are"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What does \"The Canonization\" ask others to do?",
     "options": [
+     "Hold their tongue and let the lovers love",
      "Write down the story of the lovers' crimes",
      "Leave the church so that the wedding can begin",
-     "Hold their tongue and let the lovers love",
      "Pray for the souls of all those who have loved"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why might the lovers of \"The Canonization\" become saints?",
     "options": [
      "They have given all of their money to the poor, and the Church will honour them",
-     "They have given up the world for each other, and later lovers will pray to them",
      "They have died in battle for their faith, and the King will build them a tomb",
-     "They have refused to marry, and their families will learn to forgive them"
+     "They have refused to marry, and their families will learn to forgive them",
+     "They have given up the world for each other, and later lovers will pray to them"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How does \"Woman's Constancy\" surprise us at the end?",
     "options": [
-     "The speaker admits that he may be as unfaithful as she",
      "The speaker proves that she has been faithful all along",
      "The woman interrupts and gives her own side of the story",
+     "The speaker admits that he may be as unfaithful as she",
      "The woman leaves before he has finished his argument"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What is the mood of \"Twicknam Garden\"?",
     "options": [
      "Peaceful pleasure, in which the speaker forgets the troubles of the court",
+     "Bitter self-pity, in which the speaker brings his own serpent to paradise",
      "Religious wonder, in which the speaker sees God's hand in every flower",
-     "Playful humour, in which the speaker teases a friend about his gardening",
-     "Bitter self-pity, in which the speaker brings his own serpent to paradise"
+     "Playful humour, in which the speaker teases a friend about his gardening"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What does the speaker of \"A Nocturnal upon St Lucy's Day\" say that he has become?",
     "options": [
+     "An epitaph, the quintessence of nothingness",
      "A candle, the last light in a dark world",
      "A king, the ruler of an empty country",
-     "An epitaph, the quintessence of nothingness",
      "A child, the beginning of a new life"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How does \"The Ecstasy\" justify the body?",
     "options": [
      "Souls that have joined outside the body must never return to it or love will be destroyed",
-     "Souls that have joined outside the body must return to it so that love can be revealed",
      "The body alone can love, since the soul is only a word invented by philosophers",
-     "The body is a prison, since love is known only by those who have already died"
+     "The body is a prison, since love is known only by those who have already died",
+     "Souls that have joined outside the body must return to it so that love can be revealed"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What is the paradox in the last lines of \"Batter my heart\"?",
     "options": [
-     "He will never be free unless God enslaves him, nor chaste unless God ravishes him",
      "He will never be rich unless God robs him, nor wise unless God makes him a fool",
      "He will never be loved unless God hates him, nor brave unless God frightens him",
+     "He will never be free unless God enslaves him, nor chaste unless God ravishes him",
      "He will never be heard unless God is silent, nor seen unless God hides his face"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How does \"Death, be not proud\" belittle Death?",
     "options": [
      "It is a king with great armies, and those who are proud must kneel before it",
+     "It is a slave to fate, chance, kings and desperate men, and no more than a short sleep",
      "It is a friend to the poor, and those who are ill should call for it at once",
-     "It is a servant of God, and those who have sinned should be afraid of it",
-     "It is a slave to fate, chance, kings and desperate men, and no more than a short sleep"
+     "It is a servant of God, and those who have sinned should be afraid of it"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Why does the speaker of \"Good Friday, 1613\" turn his back to Christ?",
     "options": [
+     "He says that it is to receive correction until he is fit to be seen",
      "He says that it is to show that he no longer believes in the Resurrection",
      "He says that the sun is shining so brightly that he cannot see the road",
-     "He says that it is to receive correction until he is fit to be seen",
      "He says that his horse has turned round because of the noise of the storm"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What does \"Hymn to God, my God, in my sickness\" compare the speaker's body with?",
     "options": [
      "A small boat on which no one can stand",
-     "A flat map on which west and east meet",
      "An old house in which the walls are falling",
-     "A locked book in which no one can read"
+     "A locked book in which no one can read",
+     "A flat map on which west and east meet"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What is unusual in \"At the round earth's imagined corners\"?",
     "options": [
-     "After calling for the Day of Judgement, he asks God to delay it so that he can repent",
      "After calling for the Day of Judgement, he describes in detail the punishment of his enemies",
      "After praying for a long life, he asks God to let him die before the end of the poem",
+     "After calling for the Day of Judgement, he asks God to delay it so that he can repent",
      "After praying for his friends, he asks God to send them on a journey round the world"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What does the woman do in \"The Funeral\" and \"The Relic\" that matters after death?",
     "options": [
      "She has written letters, which the dead man takes to heaven",
+     "She has given hair, which the dead man wears round his arm",
      "She has built a tomb, which the dead man refuses to enter",
-     "She has broken a promise, which the dead man has forgotten",
-     "She has given hair, which the dead man wears round his arm"
+     "She has broken a promise, which the dead man has forgotten"
     ],
-    "answer": 3
+    "answer": 1
    }
   ],
   "red": [
    {
     "q": "How does the logic of \"The Flea\" work on the reader?",
     "options": [
+     "We enjoy the wit of an argument that we can see is false, and the silent woman's actions keep refuting it",
      "We are convinced by an argument that has no faults, and the silent woman's actions show that she agrees",
      "We cannot follow the argument, and this is a sign that the speaker has lost interest in what he wanted",
-     "We enjoy the wit of an argument that we can see is false, and the silent woman's actions keep refuting it",
      "We are told at the start that it is a joke, and so there is no need to consider the woman's position"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What is the effect of the opening of \"The Canonization\": \"For God's sake hold your tongue, and let me love\"?",
     "options": [
      "A solemn prayer in church language prepares us for a poem that rejects love in favour of religion",
-     "A burst of ordinary speech breaks into lyric poetry and sets love against a disapproving world",
      "A gentle request between lovers prepares us for a poem in which nobody else is ever mentioned",
-     "A formal greeting to a patron prepares us for a poem that asks for money and a place at court"
+     "A formal greeting to a patron prepares us for a poem that asks for money and a place at court",
+     "A burst of ordinary speech breaks into lyric poetry and sets love against a disapproving world"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How does Donne turn absence into a kind of presence?",
     "options": [
-     "Conceits such as gold and compasses argue that separation extends and proves the bond",
      "Descriptions of ships and storms argue that separation is worse than death for true lovers",
      "Lists of gifts and letters argue that separation can be cured only by money and by patience",
+     "Conceits such as gold and compasses argue that separation extends and proves the bond",
      "Memories of childhood argue that separation is a habit that all true lovers learn when young"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "In what way does \"The Sun Rising\" both mock and depend on the world it dismisses?",
     "options": [
      "It denies that lovers need sleep, yet ends by asking the sun to leave so that they may rest at last",
+     "It denies that kings, schools and spices matter, yet needs them all as measures of love's worth",
      "It says that the world is beautiful, yet refuses to name any single place or person that is found in it",
-     "It says that the sun is powerful, yet proves that the moon has a much greater influence on true lovers",
-     "It denies that kings, schools and spices matter, yet needs them all as measures of love's worth"
+     "It says that the sun is powerful, yet proves that the moon has a much greater influence on true lovers"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does \"A Nocturnal upon St Lucy's Day\" invert the usual claims of love poetry?",
     "options": [
+     "Love is an alchemist that makes the speaker not richer but the pure essence of nothing",
      "Love is a teacher that makes the speaker not wiser but the best student in the school",
      "Love is a soldier that makes the speaker not braver but the captain of a great army",
-     "Love is an alchemist that makes the speaker not richer but the pure essence of nothing",
      "Love is a gardener that makes the speaker not younger but the first flower of spring"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How do the Holy Sonnets resemble the love poems?",
     "options": [
      "Both use calm description, quiet patience and a voice that hardly says \"I\"",
-     "Both use argument, command, erotic language and a dramatic, demanding \"I\"",
      "Both are addressed to a woman whose name is hidden in the first letter of each line",
-     "Both were written to be sung in church, and so use the same simple tunes and rhymes"
+     "Both were written to be sung in church, and so use the same simple tunes and rhymes",
+     "Both use argument, command, erotic language and a dramatic, demanding \"I\""
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Why is the shift at the end of \"Death, be not proud\" so striking?",
     "options": [
-     "The poem that has belittled Death as sleep must end by using death as the one thing worth threatening it with",
      "The poem that has praised Death as a king must end by asking him to forgive the poet for having been so rude",
      "The poem that has feared Death as a thief must end by showing that he has already stolen the poet's own soul",
+     "The poem that has belittled Death as sleep must end by using death as the one thing worth threatening it with",
      "The poem that has loved Death as a friend must end by sending him away because the poet wishes to be alone"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What does the enjambment and heavy stress of \"Batter my heart, three-person'd God; for you / As yet but knock\" enact?",
     "options": [
      "Peace and patience, as nouns settle into the smooth pattern of the sonnet",
+     "Violence and impatience, as verbs strike against the pattern of the sonnet",
      "Confusion and sleep, as words are repeated until the pattern has been lost",
-     "Humour and surprise, as rhymes are chosen to sound like a comic song",
-     "Violence and impatience, as verbs strike against the pattern of the sonnet"
+     "Humour and surprise, as rhymes are chosen to sound like a comic song"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How can \"To His Mistress Going to Bed\" be read as a poem about power?",
     "options": [
+     "The lover's hands become an explorer's licence, so that desire borrows the language of empire",
      "The lover's hands become a priest's blessing, so that desire borrows the language of prayer alone",
      "The woman's voice gives each command, so that desire is seen to belong wholly to her",
-     "The lover's hands become an explorer's licence, so that desire borrows the language of empire",
      "The woman's silence proves that she has left, so that desire is seen to be only a memory"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What is significant about \"Good Friday, 1613\" as a piece of thinking?",
     "options": [
      "The mind refuses to argue, and the speaker falls asleep before he has reached the end of his ride",
-     "The mind argues its way round to the scene that the speaker says that he is glad not to see",
      "The mind remembers a love affair, and the speaker decides to turn his horse and to go back to it",
-     "The mind proves by science that the Earth moves, and the speaker gives up his belief in miracles"
+     "The mind proves by science that the Earth moves, and the speaker gives up his belief in miracles",
+     "The mind argues its way round to the scene that the speaker says that he is glad not to see"
     ],
-    "answer": 1
+    "answer": 3
    }
   ]
  },
@@ -21898,201 +22916,201 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "q": "In which year was Donne born?",
     "options": [
      "1532",
+     "1572",
      "1612",
-     "1652",
-     "1572"
+     "1652"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "In which year did he die?",
     "options": [
+     "1631",
      "1601",
      "1661",
-     "1631",
      "1691"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "In which faith was he brought up?",
     "options": [
      "Puritan",
-     "Roman Catholic",
      "Jewish",
-     "Quaker"
+     "Quaker",
+     "Roman Catholic"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which Church did he later join and serve as a priest?",
     "options": [
-     "The Church of England",
      "The Church of Scotland",
      "The Roman Catholic Church",
+     "The Church of England",
      "The Dutch Reformed Church"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Of which cathedral did he become Dean in 1621?",
     "options": [
      "Canterbury",
+     "St Paul's",
      "York",
-     "Winchester",
-     "St Paul's"
+     "Winchester"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Whom did he marry in secret?",
     "options": [
+     "Anne More",
      "Lucy Harington",
      "Magdalen Herbert",
-     "Anne More",
      "Elizabeth Drury"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What happened to him because of the marriage?",
     "options": [
      "He was given a title and a large estate",
-     "He was dismissed and briefly imprisoned",
      "He was sent abroad as an ambassador",
-     "He was made a judge by the Queen"
+     "He was made a judge by the Queen",
+     "He was dismissed and briefly imprisoned"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "In what year were most of his poems first printed?",
     "options": [
-     "1633",
      "1600",
      "1611",
+     "1633",
      "1660"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How did his poems circulate in his lifetime?",
     "options": [
      "In cheap weekly newspapers",
+     "In manuscript among friends",
      "On posters in the street",
-     "In school textbooks",
-     "In manuscript among friends"
+     "In school textbooks"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "To which group of poets is Donne said to belong?",
     "options": [
+     "The Metaphysical poets",
      "The Cavalier poets",
      "The Romantic poets",
-     "The Metaphysical poets",
      "The Augustan poets"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Who first used that name as a criticism in his life of Cowley?",
     "options": [
      "Ben Jonson",
-     "Samuel Johnson",
      "John Dryden",
-     "Alexander Pope"
+     "Alexander Pope",
+     "Samuel Johnson"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What is a conceit?",
     "options": [
-     "A surprising, extended comparison",
      "A poem in praise of oneself",
      "A secret message in a poem",
+     "A surprising, extended comparison",
      "A line that has too many syllables"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What is a paradox?",
     "options": [
      "A story that teaches children a lesson",
+     "A statement that seems to contradict itself but may be true",
      "A comparison that uses \"like\" or \"as\"",
-     "A rhyme that falls in the middle of a line",
-     "A statement that seems to contradict itself but may be true"
+     "A rhyme that falls in the middle of a line"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which Italian poet's idealised love poetry had shaped the Elizabethans?",
     "options": [
+     "Petrarch",
      "Boccaccio",
      "Machiavelli",
-     "Petrarch",
      "Tasso"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What is an \"aubade\"?",
     "options": [
      "A poem for a funeral",
-     "A poem about lovers at dawn",
      "A poem about the sea",
-     "A poem in praise of a king"
+     "A poem in praise of a king",
+     "A poem about lovers at dawn"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does \"carpe diem\" mean?",
     "options": [
-     "Seize the day",
      "Know yourself",
      "Beware of love",
+     "Seize the day",
      "Remember death"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which astronomer argued that the Earth moves around the Sun?",
     "options": [
      "Ptolemy",
+     "Copernicus",
      "Aristotle",
-     "Galen",
-     "Copernicus"
+     "Galen"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What did alchemists try to make?",
     "options": [
+     "Gold from other metals",
      "Water from fire",
      "Glass from sand",
-     "Gold from other metals",
      "Music from numbers"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "In which year did Queen Elizabeth I die?",
     "options": [
      "1588",
-     "1603",
      "1616",
-     "1625"
+     "1625",
+     "1603"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What is a Petrarchan sonnet's first group of eight lines called?",
     "options": [
-     "The octave",
      "The sestet",
      "The couplet",
+     "The octave",
      "The refrain"
     ],
-    "answer": 0
+    "answer": 2
    }
   ],
   "amber": [
@@ -22100,201 +23118,201 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "q": "What did Samuel Johnson complain of in poets like Donne?",
     "options": [
      "\"The most ordinary ideas are repeated until the reader falls asleep\"",
+     "\"The most heterogeneous ideas are yoked by violence together\"",
      "\"The most religious ideas are mixed with songs for the common people\"",
-     "\"The most ancient ideas are copied without any change from the Greeks\"",
-     "\"The most heterogeneous ideas are yoked by violence together\""
+     "\"The most ancient ideas are copied without any change from the Greeks\""
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What did T. S. Eliot admire in the metaphysical poets in 1921?",
     "options": [
+     "They could feel their thought as immediately as the odour of a rose",
      "They could write without thinking, as easily as a bird is able to sing",
      "They could separate thought and feeling as clearly as a scientist",
-     "They could feel their thought as immediately as the odour of a rose",
      "They could hide their learning so that simple people enjoyed them"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How does Donne react against Petrarchan love poetry?",
     "options": [
      "He swaps argument, wit and the body for distant ladies, sighing and silence",
-     "He swaps distant ladies and sighing for argument, wit, the body and mutual love",
      "He follows its rules exactly, adding only the names of real women at the court",
-     "He mocks its use of the sonnet, and so never writes a poem of fourteen lines"
+     "He mocks its use of the sonnet, and so never writes a poem of fourteen lines",
+     "He swaps distant ladies and sighing for argument, wit, the body and mutual love"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How does the new astronomy appear in his work?",
     "options": [
-     "Spheres, suns and worlds become images for love, doubt and the soul",
      "Exact measurements of the planets are given in notes beside the poems",
      "He attacks all astronomers and refuses to mention the sky in any poem",
+     "Spheres, suns and worlds become images for love, doubt and the soul",
      "He explains to the reader how to build a telescope for looking at the moon"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Why was being born a Catholic dangerous in Elizabethan England?",
     "options": [
      "Catholics were not allowed to learn to read, and his brother could not write",
+     "Catholics faced fines, prison and even death, and his brother died in prison",
      "Catholics were forced to fight in Spain, and his brother was killed in battle",
-     "Catholics had to leave London each night, and his brother lost his way",
-     "Catholics faced fines, prison and even death, and his brother died in prison"
+     "Catholics had to leave London each night, and his brother lost his way"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How might that background affect the Holy Sonnets?",
     "options": [
+     "They show anxiety about grace, betrayal and which way leads to salvation",
      "They show complete confidence that the speaker has already been saved",
      "They show no interest in salvation and are mostly about the royal court",
-     "They show anxiety about grace, betrayal and which way leads to salvation",
      "They show hatred of all priests and advise the reader never to pray"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What is \"dramatic voice\" in Donne's poems?",
     "options": [
      "The poem sounds like a report, with a writer who is careful to give both sides",
-     "The poem sounds like one side of a scene, with a listener who can almost be seen",
      "The poem is divided into parts for actors, with stage directions in the margin",
-     "The poem is spoken by a chorus, with a comment at the end of each of the stanzas"
+     "The poem is spoken by a chorus, with a comment at the end of each of the stanzas",
+     "The poem sounds like one side of a scene, with a listener who can almost be seen"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How do Donne's rhythms differ from those of smoother poets?",
     "options": [
-     "They follow the stress of speech and thought, breaking the metre when needed",
      "They follow the beat of a dance exactly, so that every line sounds the same",
      "They avoid all stress, so that the poems can be read only in complete silence",
+     "They follow the stress of speech and thought, breaking the metre when needed",
      "They were copied from hymns, so that a congregation could sing them easily"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What did Ben Jonson say about Donne?",
     "options": [
      "He was \"the last poet in the world in all things\", but \"for keeping good company, deserved a pension\"",
+     "He was \"the first poet in the world in some things\", but \"for not keeping of accent, deserved hanging\"",
      "He was \"a poet for women and children\", but \"for his sermons alone, deserved to be remembered\"",
-     "He was \"the best soldier among the poets\", but \"for his bad temper, deserved to be left alone\"",
-     "He was \"the first poet in the world in some things\", but \"for not keeping of accent, deserved hanging\""
+     "He was \"the best soldier among the poets\", but \"for his bad temper, deserved to be left alone\""
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What does alchemy offer Donne as a source of images?",
     "options": [
+     "A language of refining, mixing and turning into something else, or into nothing",
      "A language of buying, selling and saving, which he had learned from his father",
      "A language of ships, winds and tides, which he had learned on a journey to Spain",
-     "A language of refining, mixing and turning into something else, or into nothing",
      "A language of kings, laws and trials, which he had learned from a book of history"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How are religion and love mixed in the love poems?",
     "options": [
      "Lovers become priests and nuns, so that desire is given up before the poem ends",
-     "Lovers become saints, relics and temples, so that holy words are given to desire",
      "Religion is mentioned only as an enemy that prevents all of the lovers' meetings",
-     "Religion is never mentioned, since he kept the two subjects completely separate"
+     "Religion is never mentioned, since he kept the two subjects completely separate",
+     "Lovers become saints, relics and temples, so that holy words are given to desire"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How is the political world present in poems of private love?",
     "options": [
-     "Kings, courts, wars and money are dismissed but keep supplying the images",
      "Kings, courts, wars and money are praised as more important than any lover",
      "The poems describe real laws that had been passed against secret marriages",
+     "Kings, courts, wars and money are dismissed but keep supplying the images",
      "The poems avoid any word that is linked with power, trade or government"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What does the critic John Carey emphasise in Donne?",
     "options": [
      "Modesty, and the pleasure of having lived quietly in the country",
+     "Ambition, and the guilt of having given up his Catholic faith",
      "Kindness, and the memory of having worked as a doctor for the poor",
-     "Laziness, and the shame of having never finished any of his works",
-     "Ambition, and the guilt of having given up his Catholic faith"
+     "Laziness, and the shame of having never finished any of his works"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What do feminist critics question about the love poems?",
     "options": [
+     "Whether mutual love is offered or a woman is simply talked over and possessed",
      "Whether the poems were in fact written by Donne's wife under his name",
      "Whether women in the period were able to understand the poet's Latin words",
-     "Whether mutual love is offered or a woman is simply talked over and possessed",
      "Whether men in the poems are ever allowed to say what they really feel"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why is it difficult to say which poems were addressed to Donne's wife?",
     "options": [
      "They all contain her full name, but it was also the name of several friends",
-     "They are undated, were passed about in manuscript and use invented speakers",
      "They were burned by the Church, and only their titles have been preserved",
-     "They were written in Italian, and the English versions leave out her name"
+     "They were written in Italian, and the English versions leave out her name",
+     "They are undated, were passed about in manuscript and use invented speakers"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What is typical of the way in which Donne ends a poem?",
     "options": [
-     "With a twist, a paradox or a final turn in the argument",
      "With a calm picture of a landscape as the sun goes down",
      "With a list of the main points for the reader to remember",
+     "With a twist, a paradox or a final turn in the argument",
      "With an apology to anyone who has been offended by it"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How does the metaphor of the map or globe work across the poems?",
     "options": [
      "It lets travellers find their way home, and links poetry with the navy",
+     "It lets small spaces hold whole worlds, and links distance with union",
      "It shows how small the poet feels, and links love with being lost at sea",
-     "It shows how rich the poet is, and links his room with foreign palaces",
-     "It lets small spaces hold whole worlds, and links distance with union"
+     "It shows how rich the poet is, and links his room with foreign palaces"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does death enter even the happiest love poems?",
     "options": [
+     "As a test that love claims to survive, through graves, relics and fading bodies",
      "As a joke that lovers tell each other, through riddles, songs and games",
      "As a punishment for infidelity, through trials, prisons and executions",
-     "As a test that love claims to survive, through graves, relics and fading bodies",
      "As a subject that is avoided, through sudden changes of topic and tone"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What does \"wit\" mean when we speak of Donne?",
     "options": [
      "A habit of telling long and amusing stories",
-     "Quick intelligence that finds unexpected likeness",
      "Good manners when speaking to a superior",
-     "Knowledge gained from many years of travel"
+     "Knowledge gained from many years of travel",
+     "Quick intelligence that finds unexpected likeness"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What was the occasion of several of the late religious poems, according to tradition?",
     "options": [
-     "Serious illness, such as the fever of 1623",
      "A long sea voyage to the coast of America",
      "The coronation of a new king in London",
+     "Serious illness, such as the fever of 1623",
      "The building of a new cathedral tower"
     ],
-    "answer": 0
+    "answer": 2
    }
   ],
   "red": [
@@ -22302,101 +23320,101 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "q": "How persuasive is Johnson's criticism of \"violence\" in Donne's comparisons?",
     "options": [
      "It notes a real calm, but misses how smoothly each of the comparisons follows from the one before it",
+     "It notes a real strain, but misses how the effort of joining unlike things can be the meaning of the poem",
      "It is completely right, since none of the comparisons has any link with the feelings in the poems",
-     "It is completely wrong, since all of the comparisons were common in the everyday speech of the time",
-     "It notes a real strain, but misses how the effort of joining unlike things can be the meaning of the poem"
+     "It is completely wrong, since all of the comparisons were common in the everyday speech of the time"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Why might the speaker's certainty in poems of mutual love be doubted?",
     "options": [
+     "Conditional words such as \"if\" and the need to argue at all hint at the anxiety that the poem denies",
      "The poems were all written after the lovers had parted, so the speaker is describing what he has lost",
      "The women in the poems reply in the last lines and prove that the speaker has been lying to them",
-     "Conditional words such as \"if\" and the need to argue at all hint at the anxiety that the poem denies",
      "The speaker says in each poem that he has never been in love and is only practising his skill in debate"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What does the violence of \"Batter my heart\" suggest about Donne's idea of grace?",
     "options": [
      "The will is so strong that it can save itself, and God is needed only as a witness",
-     "The will is so captive to sin that only an invading, overwhelming God can free it",
      "God is so gentle that the speaker has to teach him how to be angry with sinners",
-     "God is so distant that the speaker has given up hope of ever receiving an answer"
+     "God is so distant that the speaker has given up hope of ever receiving an answer",
+     "The will is so captive to sin that only an invading, overwhelming God can free it"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How far can \"metaphysical\" be a useful label?",
     "options": [
-     "It points to conceits and argument, but was applied later and can hide the differences between poets",
      "It points to the poets' own club, and was printed on the first page of each of the books they published",
      "It points to a belief in ghosts, and should be used only for poems in which the dead return to life",
+     "It points to conceits and argument, but was applied later and can hide the differences between poets",
      "It points to a love of nature, and should be used only for poems that describe gardens and rivers"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How do the poems register the instability of an age of religious and scientific change?",
     "options": [
      "They describe a world in perfect order, in which images of motion and loss have been completely removed",
+     "They seek a fixed centre, in a bed, a lover or God, while images of motion and loss keep pulling it away",
      "They look forward to the end of religion, in which images of a fixed centre are used to make fun of priests",
-     "They argue that nothing has changed, in which images of the past are used to prove that science is false",
-     "They seek a fixed centre, in a bed, a lover or God, while images of motion and loss keep pulling it away"
+     "They argue that nothing has changed, in which images of the past are used to prove that science is false"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is the relationship between performance and sincerity in Donne?",
     "options": [
+     "Wit and drama can be the form that strong feeling takes, and not proof of its absence",
      "Wit and drama are always signs of falsehood, and prove that he had no real feelings",
      "Sincerity is possible only in prose, and so his poems were never meant to be believed",
-     "Wit and drama can be the form that strong feeling takes, and not proof of its absence",
      "Sincerity is found only in the poems without images, and so there are very few of them"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How might a historicist critic read \"my America! my new-found-land\"?",
     "options": [
      "As proving that Donne had travelled to America and had written the poem on the journey home",
-     "As linking the woman's body with territory claimed under licence in an age of colonial voyages",
      "As suggesting that women in the colonies had more freedom than those who had stayed in London",
-     "As showing that the poem had been written long after his death by a poet born in America"
+     "As showing that the poem had been written long after his death by a poet born in America",
+     "As linking the woman's body with territory claimed under licence in an age of colonial voyages"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "In what way does \"The Canonization\" turn an apparent defeat into a victory?",
     "options": [
-     "Lovers without wealth or a public name become a \"pattern\" that kings and courts will beg for",
      "Lovers without friends or a home are given a palace by a king who has read of their suffering",
      "Lovers who have been parted by war are joined again by a priest who had once condemned them",
+     "Lovers without wealth or a public name become a \"pattern\" that kings and courts will beg for",
      "Lovers who have quarrelled in public agree to be silent so that others will think them holy"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What is the most useful way to compare the \"Songs and Sonnets\" with the divine poems?",
     "options": [
      "As the work of two writers who had nothing at all in common",
+     "As one restless mind using similar strategies on different listeners",
      "As proof that love poems are always written by the young and religious poems by the old",
-     "As a diary in which each religious poem apologises for a particular love poem",
-     "As one restless mind using similar strategies on different listeners"
+     "As a diary in which each religious poem apologises for a particular love poem"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which statement best sums up Donne's treatment of women?",
     "options": [
+     "It ranges from contempt and possession to a rare equality, and should not be reduced to either",
      "It is always respectful and equal, and so any doubt about it comes from modern prejudice",
      "It is always contemptuous, and so none of the poems can be said to describe mutual love",
-     "It ranges from contempt and possession to a rare equality, and should not be reduced to either",
      "It is of no importance in the poems, since the listener is always assumed to be another man"
     ],
-    "answer": 2
+    "answer": 0
    }
   ]
  },
@@ -22406,506 +23424,506 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
    {
     "q": "In \"Lamia\", what was Lamia before she took a woman's form?",
     "options": [
-     "A serpent",
      "A nightingale",
      "A statue",
+     "A serpent",
      "A flower"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which god changes Lamia into a woman?",
     "options": [
      "Apollo",
+     "Hermes",
      "Bacchus",
-     "Zeus",
-     "Hermes"
+     "Zeus"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "With whom does Lamia fall in love?",
     "options": [
+     "Lycius",
      "Lorenzo",
      "Porphyro",
-     "Lycius",
      "Hermes"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Who destroys Lamia at the wedding feast?",
     "options": [
      "Hermes, the god",
-     "Apollonius, the philosopher",
      "Lycius's father",
-     "Isabella's brothers"
+     "Isabella's brothers",
+     "Apollonius, the philosopher"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "In \"Isabella\", what is Lorenzo's position in the household?",
     "options": [
-     "He works for Isabella's brothers",
      "He is a rich neighbour",
      "He is Isabella's cousin",
+     "He works for Isabella's brothers",
      "He teaches her music"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Who murders Lorenzo?",
     "options": [
      "Porphyro's men",
+     "Isabella's brothers",
      "Isabella's father",
-     "A jealous friend",
-     "Isabella's brothers"
+     "A jealous friend"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Where does Isabella hide Lorenzo's head?",
     "options": [
+     "In a pot of basil",
      "In a marble urn",
      "In her bedroom chest",
-     "In a pot of basil",
      "Under a rose tree"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "In \"The Eve of St Agnes\", what do young women hope to see on that night?",
     "options": [
      "A ghost of their first love",
-     "A vision of their future husbands",
      "A star falling over the castle",
-     "An angel in the chapel"
+     "An angel in the chapel",
+     "A vision of their future husbands"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Who enters the castle to find Madeline?",
     "options": [
-     "Porphyro",
      "Lorenzo",
      "Lycius",
+     "Porphyro",
      "Angela"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Who helps him to hide in Madeline's chamber?",
     "options": [
      "The Beadsman",
+     "Angela",
      "Her maid",
-     "Her mother",
-     "Angela"
+     "Her mother"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How do the lovers end \"The Eve of St Agnes\"?",
     "options": [
+     "They flee away into the storm",
      "They are killed at the gate",
      "They marry in the castle chapel",
-     "They flee away into the storm",
      "They are parted at dawn"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "In \"La Belle Dame sans Merci\", who has been left alone?",
     "options": [
      "A king",
-     "A knight-at-arms",
      "A shepherd",
-     "A monk"
+     "A monk",
+     "A knight-at-arms"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does the knight see in his dream?",
     "options": [
-     "Pale kings, princes and warriors",
      "A burning city",
      "His own mother weeping",
+     "Pale kings, princes and warriors",
      "A ship without a crew"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What does the speaker of \"Ode to a Nightingale\" listen to?",
     "options": [
      "A flute",
+     "A bird's song",
      "The sea",
-     "A church choir",
-     "A bird's song"
+     "A church choir"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is pictured on the Grecian urn?",
     "options": [
+     "Lovers, a piper and a sacrifice",
      "Kings, soldiers and a siege",
      "Ships, sailors and a storm",
-     "Lovers, a piper and a sacrifice",
      "Children, a school and a fair"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which season does Keats call the \"Season of mists and mellow fruitfulness\"?",
     "options": [
      "Winter",
-     "Autumn",
      "Spring",
-     "Summer"
+     "Summer",
+     "Autumn"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "To what does Keats compare discovering Chapman's Homer?",
     "options": [
-     "Seeing a new planet or a new ocean",
      "Finding gold in a mountain stream",
      "Hearing a bell from a sunken ship",
+     "Seeing a new planet or a new ocean",
      "Climbing a tower to see a city"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "In \"Bright star\", what does the speaker wish to be?",
     "options": [
      "Free, and far from the earth",
+     "Steadfast, but near his love",
      "Famous, and read by everyone",
-     "Asleep, and without any dreams",
-     "Steadfast, but near his love"
+     "Asleep, and without any dreams"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What does the speaker of \"When I have fears\" fear?",
     "options": [
+     "Dying before he has written all he can",
      "Being laughed at by the critics",
      "Growing old and forgetting his poems",
-     "Dying before he has written all he can",
      "Losing his way in a foreign land"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What must we not do, according to the start of \"Ode on Melancholy\"?",
     "options": [
      "Weep for a friend who has died",
-     "Go to Lethe to forget our sorrow",
      "Look at a rose in the morning rain",
-     "Speak to a lover who is angry"
+     "Speak to a lover who is angry",
+     "Go to Lethe to forget our sorrow"
     ],
-    "answer": 1
+    "answer": 3
    }
   ],
   "amber": [
    {
     "q": "What bargain does Lamia make with Hermes?",
     "options": [
-     "She lets him see the nymph he loves, and he gives her back a woman's body",
      "She lets him hear the song he loves, and he gives her back her lost palace",
      "She teaches him to be invisible, and he makes Lycius fall in love with her",
+     "She lets him see the nymph he loves, and he gives her back a woman's body",
      "She promises to marry him, and he turns Lycius into a serpent for a year"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Why does Lycius's wish for a public wedding lead to disaster?",
     "options": [
      "It costs so much money that the palace has to be sold before the feast",
+     "It brings the cold gaze of the crowd and of Apollonius into a secret love",
      "It makes Lamia so happy that she forgets to hide her serpent's tail",
-     "It allows Lycius's father to discover that his son has left his studies",
-     "It brings the cold gaze of the crowd and of Apollonius into a secret love"
+     "It allows Lycius's father to discover that his son has left his studies"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What happens to Lycius at the end of \"Lamia\"?",
     "options": [
+     "He dies on the night of the feast",
      "He kills Apollonius with a spear",
      "He becomes a philosopher himself",
-     "He dies on the night of the feast",
      "He follows Lamia as a serpent"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How are Isabella's brothers presented?",
     "options": [
      "As brave, noble soldiers whose honour depends on their sister's fame",
-     "As proud, greedy traders whose wealth depends on others' suffering",
      "As poor, tired workers whose hopes depend on Lorenzo's kindness",
-     "As young, foolish poets whose happiness depends on love and music"
+     "As young, foolish poets whose happiness depends on love and music",
+     "As proud, greedy traders whose wealth depends on others' suffering"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How does Isabella learn about the murder?",
     "options": [
-     "Lorenzo's ghost tells her in a dream",
      "Her old nurse overhears the brothers",
      "A traveller finds a ring in the forest",
+     "Lorenzo's ghost tells her in a dream",
      "The younger brother confesses to her"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How does Isabella die?",
     "options": [
      "By poison, sent to her by her brothers",
+     "Of grief, asking for her pot of basil",
      "In a storm, as she runs to the forest",
-     "In prison, accused of Lorenzo's murder",
-     "Of grief, asking for her pot of basil"
+     "In prison, accused of Lorenzo's murder"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is the danger for Porphyro in the castle?",
     "options": [
+     "Madeline's family are his enemies and would kill him",
      "Madeline has promised to marry someone else that night",
      "The storm has destroyed the only bridge to the castle",
-     "Madeline's family are his enemies and would kill him",
      "The Beadsman has told the guards that he is a thief"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What does Porphyro prepare beside Madeline's bed?",
     "options": [
      "A circle of candles with a cross in the centre",
-     "A feast of rich and exotic fruits and sweets",
      "A letter in which he explains why he has come",
-     "A garland of roses picked in the castle garden"
+     "A garland of roses picked in the castle garden",
+     "A feast of rich and exotic fruits and sweets"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Why does Madeline weep when she first wakes?",
     "options": [
-     "Porphyro looks pale and mortal compared with her dream of him",
      "Porphyro has told her that her family has been killed in the night",
      "Porphyro has broken his promise and has brought soldiers with him",
+     "Porphyro looks pale and mortal compared with her dream of him",
      "Porphyro looks so like her brother that she thinks she is still asleep"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How do the Beadsman and Angela frame the romance?",
     "options": [
      "Wealth, music, dancing and laughter stand around the young lovers' fear",
+     "Cold, age, prayer and death stand around the young lovers' warmth",
      "Magic, crime, money and power stand around the young lovers' innocence",
-     "Spring, birds, flowers and sunlight stand around the young lovers' grief",
-     "Cold, age, prayer and death stand around the young lovers' warmth"
+     "Spring, birds, flowers and sunlight stand around the young lovers' grief"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What signs of illness does the knight show in \"La Belle Dame\"?",
     "options": [
+     "A lily on his brow and a fading rose on his cheek",
      "A wound in his side and a broken sword in his hand",
      "A crown of thorns and a robe stained with blood",
-     "A lily on his brow and a fading rose on his cheek",
      "A burning eye and a voice that shakes the trees"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why is it hard to judge the lady in that poem?",
     "options": [
      "We hear only her own account and never what happened to the knight",
-     "We hear only the knight's account and never her own words in plain speech",
      "The poem tells us that she is a goddess and cannot do any wrong",
-     "The poem was left unfinished before she had entered the story"
+     "The poem was left unfinished before she had entered the story",
+     "We hear only the knight's account and never her own words in plain speech"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How does the speaker feel at the opening of \"Ode to a Nightingale\"?",
     "options": [
-     "His heart aches and a drowsy numbness pains his sense",
      "His heart leaps and a sudden energy drives him on",
      "His mind is clear and a cold wind wakes his senses",
+     "His heart aches and a drowsy numbness pains his sense",
      "His temper is roused and a loud noise disturbs his rest"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What does he consider as ways of joining the bird?",
     "options": [
      "Wealth, travel and fame",
+     "Wine, poetry and death",
      "Sleep, prayer and work",
-     "Love, music and war",
-     "Wine, poetry and death"
+     "Love, music and war"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What brings the speaker of that ode back to himself?",
     "options": [
+     "The word \"forlorn\", which sounds like a bell",
      "The word \"adieu\", which is spoken by a friend",
      "The light of morning, which wakes the birds",
-     "The word \"forlorn\", which sounds like a bell",
      "The voice of a child, which calls from the house"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What is the advantage of the lovers on the urn?",
     "options": [
      "Their love will be rewarded, though they must wait a year",
-     "Their love will never fade, though they can never kiss",
      "Their love is known to all, though they wished to hide it",
-     "Their love has ended, though they are still good friends"
+     "Their love has ended, though they are still good friends",
+     "Their love will never fade, though they can never kiss"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does the urn say at the end of the poem?",
     "options": [
-     "\"Beauty is truth, truth beauty\"",
      "\"Was it a vision, or a waking dream?\"",
      "\"She dwells with Beauty—Beauty that must die\"",
+     "\"Beauty is truth, truth beauty\"",
      "\"Fled is that music\""
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What does \"Ode on Melancholy\" say about where melancholy lives?",
     "options": [
      "In the depths of the sea",
+     "In the very temple of Delight",
      "In the grave with the dead",
-     "In the wine of forgetfulness",
-     "In the very temple of Delight"
+     "In the wine of forgetfulness"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does \"To Autumn\" move through its three stanzas?",
     "options": [
+     "From ripening, to harvest figures, to the sounds of evening",
      "From harvest, to snow, to the first green leaves of spring",
      "From birds, to flowers, to the silence of the winter fields",
-     "From ripening, to harvest figures, to the sounds of evening",
      "From morning, to storm, to a prayer for the coming year"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What does the speaker build in \"Ode to Psyche\"?",
     "options": [
      "A garden on a hill",
-     "A temple in his mind",
      "A ship for a long journey",
-     "A tomb for a goddess"
+     "A tomb for a goddess",
+     "A temple in his mind"
     ],
-    "answer": 1
+    "answer": 3
    }
   ],
   "red": [
    {
     "q": "How does Keats complicate the moral of \"Lamia\"?",
     "options": [
-     "Lamia deceives, yet suffers and loves, while the philosopher tells the truth and it kills",
      "Lamia is wholly evil, while the philosopher lies in order to protect his pupil from the truth",
      "Lamia tells the truth throughout, while the philosopher is punished for having deceived her",
+     "Lamia deceives, yet suffers and loves, while the philosopher tells the truth and it kills",
      "Lamia and the philosopher secretly work together, while Lycius is the only one who is innocent"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Why does the narrator of \"Isabella\" attack the brothers with \"Why were they proud?\"",
     "options": [
      "Repeated questions help to delay the murder, which the narrator has been asked not to describe",
+     "Repeated questions break into the romance to accuse a commerce that is built on others' pain",
      "Repeated questions show that the narrator admires the brothers but cannot explain his feelings",
-     "Repeated questions prove that the narrator is one of the brothers and is now sorry for his crime",
-     "Repeated questions break into the romance to accuse a commerce that is built on others' pain"
+     "Repeated questions prove that the narrator is one of the brothers and is now sorry for his crime"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does \"Isabella\" risk and resist sentimentality?",
     "options": [
+     "Tender love language is set beside digging, a severed head and tears that water a plant",
      "Tender love language is avoided, since the poem is only a legal account of a famous trial",
      "Horror is avoided completely, since the poem leaves out the murder and what followed from it",
-     "Tender love language is set beside digging, a severed head and tears that water a plant",
      "Horror is treated as a joke, since the narrator says that he has never believed in the story"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How might \"The Eve of St Agnes\" be read in two opposed ways?",
     "options": [
      "As a true story of a saint's life, or as a warning about the dangers of winter",
-     "As a sacred dream of love fulfilled, or as a trick played on a sleeping woman",
      "As a comedy about an old servant, or as a lesson about the need to say prayers",
-     "As a political poem about two families, or as a guide to customs in the country"
+     "As a political poem about two families, or as a guide to customs in the country",
+     "As a sacred dream of love fulfilled, or as a trick played on a sleeping woman"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What is the effect of the last lines of \"The Eve of St Agnes\"?",
     "options": [
-     "Distance and death return as the lovers vanish \"ages long ago\" and the old die in the cold",
      "Joy and safety arrive as the lovers are welcomed home and the old bless them at the gate",
      "Mystery is removed as the lovers explain their plans and the old promise to keep the secret",
+     "Distance and death return as the lovers vanish \"ages long ago\" and the old die in the cold",
      "Violence breaks out as the lovers are discovered and the old are blamed for having helped"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How does the ballad form serve \"La Belle Dame sans Merci\"?",
     "options": [
      "Long last lines, clear reasons and a full history create a calm that a mystery would spoil",
+     "Short last lines, repetition and gaps create a chill that explanation would destroy",
      "A chorus of voices and a lively dance tune create a joy that the knight cannot understand",
-     "Blank verse and long speeches create a dignity that the subject would otherwise have lacked",
-     "Short last lines, repetition and gaps create a chill that explanation would destroy"
+     "Blank verse and long speeches create a dignity that the subject would otherwise have lacked"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is the relation between ideal and real in \"Ode to a Nightingale\"?",
     "options": [
+     "The song offers escape from \"the weariness, the fever, and the fret\", but the self cannot stay there",
      "The song teaches the poet to accept the city, and the self is glad to leave the forest behind",
      "The song is discovered to be a memory, and the self is able to enter it whenever it wishes",
-     "The song offers escape from \"the weariness, the fever, and the fret\", but the self cannot stay there",
      "The song is a warning about death, and the self runs from it to find comfort in wine and friends"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How should the closing words of \"Ode on a Grecian Urn\" be handled?",
     "options": [
      "As a simple moral that Keats explains in the next stanza and applies to the lives of his readers",
-     "As a statement whose speaker and truth are uncertain, tested by the urn's coldness and silence",
      "As a quotation from the Bible that shows that Keats had decided to give up writing about Greece",
-     "As a mistake made by the printer that has no connection with the earlier stanzas of the poem"
+     "As a mistake made by the printer that has no connection with the earlier stanzas of the poem",
+     "As a statement whose speaker and truth are uncertain, tested by the urn's coldness and silence"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "In what way is \"To Autumn\" about death without naming it?",
     "options": [
-     "Gathering swallows, \"soft-dying day\" and a full harvest imply an ending that is accepted, not argued with",
      "Frozen fields, dead birds and an empty barn describe an ending that is hated and fiercely argued with",
      "A funeral, a grave and a weeping family show an ending that the poet refuses to describe any further",
+     "Gathering swallows, \"soft-dying day\" and a full harvest imply an ending that is accepted, not argued with",
      "A sleeping reaper, a scythe and a ghost suggest an ending that the poet hopes to escape by magic"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How does structure enact feeling in \"Bright star\"?",
     "options": [
      "The first eight lines describe a warm human love, before \"No—yet\" turns away to the coldness of the star",
+     "The first eight lines define a lonely steadfastness by \"Not\", before \"No—yet\" turns to breathing human warmth",
      "The poem is a list of stars with no turn at all, so that the speaker's love is mentioned only in the title",
-     "The poem is a conversation between star and lover, so that each of them has the same number of lines",
-     "The first eight lines define a lonely steadfastness by \"Not\", before \"No—yet\" turns to breathing human warmth"
+     "The poem is a conversation between star and lover, so that each of them has the same number of lines"
     ],
-    "answer": 3
+    "answer": 1
    }
   ]
  },
@@ -22916,201 +23934,201 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "q": "In which year was Keats born?",
     "options": [
      "1770",
-     "1795",
      "1812",
-     "1830"
+     "1830",
+     "1795"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "At what age did he die?",
     "options": [
-     "Twenty-five",
      "Thirty-six",
      "Forty-two",
+     "Twenty-five",
      "Nineteen"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "In which city did he die?",
     "options": [
      "Venice",
+     "Rome",
      "London",
-     "Athens",
-     "Rome"
+     "Athens"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "From which disease did he die?",
     "options": [
+     "Tuberculosis",
      "Cholera",
      "Smallpox",
-     "Tuberculosis",
      "Malaria"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "For which profession had he trained?",
     "options": [
      "Law",
-     "Medicine",
      "The Church",
-     "The army"
+     "The army",
+     "Medicine"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which brother did he nurse until his death in 1818?",
     "options": [
-     "Tom",
      "George",
      "Edward",
+     "Tom",
      "John"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "To whom did he become engaged?",
     "options": [
      "Isabella Jones",
+     "Fanny Brawne",
      "Mary Shelley",
-     "Fanny Keats",
-     "Fanny Brawne"
+     "Fanny Keats"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "In which year were most of the great odes written?",
     "options": [
+     "1819",
      "1809",
      "1829",
-     "1819",
      "1799"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "To which generation of Romantic poets does he belong?",
     "options": [
      "The first, with Wordsworth and Coleridge",
-     "The second, with Byron and Shelley",
      "The third, with Tennyson and Browning",
-     "None, since he was a Victorian"
+     "None, since he was a Victorian",
+     "The second, with Byron and Shelley"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which Italian writer gave him the story of \"Isabella\"?",
     "options": [
-     "Boccaccio",
      "Dante",
      "Petrarch",
+     "Boccaccio",
      "Ariosto"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which book by Robert Burton gave him the story of \"Lamia\"?",
     "options": [
      "The Book of Martyrs",
+     "The Anatomy of Melancholy",
      "Religio Medici",
-     "The Compleat Angler",
-     "The Anatomy of Melancholy"
+     "The Compleat Angler"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is an ode?",
     "options": [
+     "A formal poem that addresses a person or thing",
      "A short poem that tells a joke",
      "A story told in rhyming couplets",
-     "A formal poem that addresses a person or thing",
      "A poem of exactly fourteen lines"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What is \"synaesthesia\"?",
     "options": [
      "Repeating the first sound of words",
-     "Mixing one sense with another",
      "Comparing two things by using \"like\"",
-     "Ending a line in the middle of a phrase"
+     "Ending a line in the middle of a phrase",
+     "Mixing one sense with another"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does \"sensuous\" mean?",
     "options": [
-     "Appealing to the senses",
      "Full of common sense",
      "Easily made angry",
+     "Appealing to the senses",
      "Strictly religious"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which stanza of nine lines is used in \"The Eve of St Agnes\"?",
     "options": [
      "Ottava rima",
+     "Spenserian stanza",
      "Terza rima",
-     "Ballad stanza",
-     "Spenserian stanza"
+     "Ballad stanza"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which stanza of eight lines is used in \"Isabella\"?",
     "options": [
+     "Ottava rima",
      "Spenserian stanza",
      "Rhyme royal",
-     "Ottava rima",
      "Heroic couplet"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "In what form is \"Lamia\" written?",
     "options": [
      "Blank verse",
-     "Rhyming couplets",
      "Ballad stanzas",
-     "Free verse"
+     "Free verse",
+     "Rhyming couplets"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What did Keats mean by \"Negative Capability\"?",
     "options": [
-     "Being able to live with uncertainty and doubt",
      "Being able to see the bad side of everything",
      "Being unable to finish a long poem",
+     "Being able to live with uncertainty and doubt",
      "Being unable to agree with other poets"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What words did Keats ask to have on his grave?",
     "options": [
      "\"A thing of beauty is a joy for ever\"",
+     "\"Here lies One Whose Name was writ in Water\"",
      "\"Beauty is truth, truth beauty\"",
-     "\"I shall be among the English Poets\"",
-     "\"Here lies One Whose Name was writ in Water\""
+     "\"I shall be among the English Poets\""
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is medievalism?",
     "options": [
+     "Interest in the art, stories and customs of the Middle Ages",
      "Belief that the modern world is better than the past",
      "The study of old medicines and cures",
-     "Interest in the art, stories and customs of the Middle Ages",
      "A style of building with straight lines"
     ],
-    "answer": 2
+    "answer": 0
    }
   ],
   "amber": [
@@ -23118,201 +24136,201 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "q": "How did reviewers treat Keats in 1818?",
     "options": [
      "They praised him as the greatest poet of his time and asked him to write for the King",
-     "They mocked him as a \"Cockney\" poet who should go back to his apothecary's shop",
      "They ignored his work completely because he had published it under a false name",
-     "They accused him of having copied all of his poems from his friend Leigh Hunt"
+     "They accused him of having copied all of his poems from his friend Leigh Hunt",
+     "They mocked him as a \"Cockney\" poet who should go back to his apothecary's shop"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What did class have to do with those attacks?",
     "options": [
-     "He was thought too low-born and too little educated to use classical myth",
      "He was thought too rich and too idle to understand the lives of the poor",
      "He was thought too noble to write for money in popular magazines",
+     "He was thought too low-born and too little educated to use classical myth",
      "He was thought too religious to write about the pagan gods of Greece"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Why might medical training matter to the poems?",
     "options": [
      "He gives exact cures for each of the illnesses that he describes",
+     "He describes suffering, fever and the body with knowledge and pity",
      "He avoids any mention of pain because he had seen too much of it",
-     "He believes that doctors are wiser than poets and says so often",
-     "He describes suffering, fever and the body with knowledge and pity"
+     "He believes that doctors are wiser than poets and says so often"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What did Keats write in a letter about \"consequitive reasoning\"?",
     "options": [
+     "He preferred a life of sensations to one of thoughts",
      "He preferred a life of study to one of travel",
      "He wished to become a philosopher and to give up poetry",
-     "He preferred a life of sensations to one of thoughts",
      "He wished to prove his ideas about beauty by experiment"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How does Keats use the idea of the \"chameleon poet\"?",
     "options": [
      "The poet hides his opinions in order to avoid punishment",
-     "The poet has no fixed identity but enters into other beings",
      "The poet should change his style to please each new reader",
-     "The poet should describe only the animals that he has seen"
+     "The poet should describe only the animals that he has seen",
+     "The poet has no fixed identity but enters into other beings"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How do contrasts of heat and cold work in \"The Eve of St Agnes\"?",
     "options": [
-     "Passion glows inside a frozen world of age, stone and death",
      "Anger burns inside a frozen world of ghosts, magic and crime",
      "Warmth belongs to the old, while the young are cold and silent",
+     "Passion glows inside a frozen world of age, stone and death",
      "They describe the weather only and have no link with the characters"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What does \"cold philosophy\" suggest in \"Lamia\"?",
     "options": [
      "Analysis is the only way to discover real beauty",
+     "Analysis can destroy the wonder that it explains",
      "Wonder is dangerous and should be controlled by law",
-     "Wonder is felt only by those who have studied science",
-     "Analysis can destroy the wonder that it explains"
+     "Wonder is felt only by those who have studied science"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How is the ending of \"Lamia\" linked with tragedy?",
     "options": [
+     "A man's error and another's rigour bring about deaths that seem both avoidable and inevitable",
      "A king's ambition and a nation's anger bring about a war that seems both glorious and useless",
      "A woman's murder and a trial bring about a punishment that seems both fair and necessary",
-     "A man's error and another's rigour bring about deaths that seem both avoidable and inevitable",
      "A god's mistake and a servant's lie bring about a wedding that seems both comic and strange"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What feature of tragedy is strongest in \"Isabella\"?",
     "options": [
      "A great hero destroyed by his own wish to become the ruler of a city",
-     "Innocent lovers destroyed by the pride and greed of those with power",
      "A wise king destroyed by his failure to understand his three daughters",
-     "A soldier destroyed by jealousy after he has listened to a false friend"
+     "A soldier destroyed by jealousy after he has listened to a false friend",
+     "Innocent lovers destroyed by the pride and greed of those with power"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does \"globed peonies\" and \"Joy's grape against his palate fine\" in \"Ode on Melancholy\" show?",
     "options": [
-     "Intense pleasure and awareness of its passing are felt together in the body",
      "Simple food and drink are enough to cure any sorrow that the mind can feel",
      "Wealth and luxury are the only protection against the sadness of old age",
+     "Intense pleasure and awareness of its passing are felt together in the body",
      "Flowers and fruit are false friends that lead the unwary soul to its death"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How does Keats slow down the reader in the odes?",
     "options": [
      "Short vowels, light stresses and simple words make the lines plain",
+     "Long vowels, heavy stresses and compound words make the lines dense",
      "Frequent jokes and sudden questions make the lines sound like speech",
-     "Missing words and broken stanzas make the lines hard to pronounce",
-     "Long vowels, heavy stresses and compound words make the lines dense"
+     "Missing words and broken stanzas make the lines hard to pronounce"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does knowledge of Keats's illness affect readers, and what is the risk?",
     "options": [
+     "It adds poignancy, but may turn every poem into a prophecy of his own death",
      "It adds confusion, but may help us to see that he never wrote about death",
      "It adds humour, but may lead us to forget that he had been trained as a doctor",
-     "It adds poignancy, but may turn every poem into a prophecy of his own death",
      "It adds nothing, but may persuade us that somebody else had written the odes"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What does Greek culture offer Keats?",
     "options": [
      "Laws and politics that seem to promise equal rights",
-     "Myth and art that seem to hold beauty beyond change",
      "Science and medicine that seem to offer him a cure",
-     "A religion and priests that he hopes to follow in Rome"
+     "A religion and priests that he hopes to follow in Rome",
+     "Myth and art that seem to hold beauty beyond change"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How is the femme fatale figure treated in the poems?",
     "options": [
-     "Lamia and the Belle Dame fascinate and destroy, though the poems let us doubt their guilt",
      "Lamia and the Belle Dame are ugly and foolish, though the men do not notice until the end",
      "Isabella and Madeline murder their lovers, though the poems praise them for their courage",
+     "Lamia and the Belle Dame fascinate and destroy, though the poems let us doubt their guilt",
      "Isabella and Madeline are witches, though they give up their magic in order to be married"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What do some feminist critics say about \"The Eve of St Agnes\"?",
     "options": [
      "Madeline controls the whole plan, whatever Angela and Porphyro may believe about her",
+     "Madeline's half-waking state raises the question of consent, whatever the poem's beauty",
      "Madeline is not described at all, whatever readers may remember of the scene at the window",
-     "Madeline is really an old woman, whatever Porphyro may see by the light of the moon",
-     "Madeline's half-waking state raises the question of consent, whatever the poem's beauty"
+     "Madeline is really an old woman, whatever Porphyro may see by the light of the moon"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is meant by saying that Keats \"loads every rift with ore\"?",
     "options": [
+     "He fills each line with rich detail, as he once advised Shelley to do",
      "He uses many images of mining, as he had seen it on a walking tour",
      "He repeats the same word often, as he had been taught to do at school",
-     "He fills each line with rich detail, as he once advised Shelley to do",
      "He writes for money, as he once complained in a letter to his brother"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which political meaning have critics found in \"To Autumn\"?",
     "options": [
      "Its plenty may be set against the victory at Waterloo and the return of the King",
-     "Its plenty may be set against hunger and the Peterloo Massacre of August 1819",
      "Its silence may be linked with a law that prevented farmers from meeting together",
-     "Its birds may be linked with the soldiers who had marched through Winchester"
+     "Its birds may be linked with the soldiers who had marched through Winchester",
+     "Its plenty may be set against hunger and the Peterloo Massacre of August 1819"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How does Matthew Arnold's Victorian view of Keats differ from many modern ones?",
     "options": [
-     "He praised natural magic but found Keats lacking in moral depth, while many now stress his thought",
      "He praised moral depth but found Keats lacking in natural magic, while many now stress his errors",
      "He praised neither quality, while many now claim that Keats was the founder of modern science",
+     "He praised natural magic but found Keats lacking in moral depth, while many now stress his thought",
      "He praised his politics, while many now claim that Keats never had any interest in his own times"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What did Lionel Trilling and others admire in Keats's letters?",
     "options": [
      "A shy, childish nature that hides from suffering",
+     "A strong, questioning intelligence that faces suffering",
      "A cold, scientific method that measures suffering",
-     "A proud, noble manner that is bored by suffering",
-     "A strong, questioning intelligence that faces suffering"
+     "A proud, noble manner that is bored by suffering"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What did Keats mean by calling the world a \"vale of Soul-making\"?",
     "options": [
+     "Pain and trouble form a person's identity",
      "Pain and trouble prove that there is no soul",
      "Nature makes people happier than cities do",
-     "Pain and trouble form a person's identity",
      "Religion makes people afraid of their feelings"
     ],
-    "answer": 2
+    "answer": 0
    }
   ],
   "red": [
@@ -23320,101 +24338,101 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "q": "How does Negative Capability illuminate the endings of the major poems?",
     "options": [
      "They stop with firm moral lessons, so that readers know exactly which truth has been chosen for them",
-     "They stop in questions or suspended states, so that opposed truths are held without a final choice",
      "They stop with a return to childhood, so that the poet can forget the adult questions he had raised",
-     "They stop with an attack on other poets, so that the reader will know whose opinions to trust in future"
+     "They stop with an attack on other poets, so that the reader will know whose opinions to trust in future",
+     "They stop in questions or suspended states, so that opposed truths are held without a final choice"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What tension runs through Keats's idea of art?",
     "options": [
-     "Art saves beauty from time only by removing the breath, warmth and change that made it desirable",
      "Art saves beauty from time only by copying nature exactly and leaving out the feelings of the artist",
      "Art destroys beauty at once, and so the poet decides to describe only things that nobody has painted",
+     "Art saves beauty from time only by removing the breath, warmth and change that made it desirable",
      "Art gives beauty to the rich alone, and so the poet decides to write only about poor people's lives"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "In what way might \"Lamia\" be a poem about poetry itself?",
     "options": [
      "It asks whether a poet should be paid for his work, and how much money a long poem should be worth",
+     "It asks whether an enchanting illusion can survive hostile analysis, and what kind of truth it had",
      "It explains how Keats had written each of his odes, and which of his friends had helped him to finish",
-     "It argues that poems should be read by philosophers, and that ordinary readers cannot understand them",
-     "It asks whether an enchanting illusion can survive hostile analysis, and what kind of truth it had"
+     "It argues that poems should be read by philosophers, and that ordinary readers cannot understand them"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How do Marxist or historicist critics read the attack on the brothers in \"Isabella\"?",
     "options": [
+     "As evidence that Keats saw how luxury, even that of romance, may rest on labour and exploitation",
      "As evidence that Keats disliked all foreigners, especially those who had made their fortunes in Italy",
      "As a passage that Boccaccio had written, and that Keats had translated without noticing its meaning",
-     "As evidence that Keats saw how luxury, even that of romance, may rest on labour and exploitation",
      "As a passage that praises trade, and that Keats had added in order to please his wealthy publisher"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How does eroticism relate to death in Keats?",
     "options": [
      "Climax and extinction are kept in separate poems, as Keats explained in the preface of 1820",
-     "Climax and extinction are repeatedly brought close, as in \"Now more than ever seems it rich to die\"",
      "Desire is shown to be the cure for death, as when Isabella brings Lorenzo back to life with a kiss",
-     "Desire is shown as a crime that is punished by death, as when Porphyro is killed by Madeline's kin"
+     "Desire is shown as a crime that is punished by death, as when Porphyro is killed by Madeline's kin",
+     "Climax and extinction are repeatedly brought close, as in \"Now more than ever seems it rich to die\""
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What is the effect of the unreliable or partial narrators in the narrative poems?",
     "options": [
-     "Sympathy and judgement shift, so that enchantment and warning are both allowed to stand",
      "Sympathy and judgement are fixed, so that only one of the characters can be thought guilty",
      "They prove that the stories are true, so that readers may treat them as historical evidence",
+     "Sympathy and judgement shift, so that enchantment and warning are both allowed to stand",
      "They make the stories comic, so that readers need not be troubled by the violence in them"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How might Keats's use of the word \"forlorn\" illustrate his method?",
     "options": [
      "A word invented by Keats has no clear meaning, and so the reader is free to forget it and to move on",
+     "A word shared by the imagined and the real world becomes the hinge that swings the poem back to the self",
      "A word borrowed from Chapman reminds us that the poem is a translation of a much older Greek ode",
-     "A word used only once, in the first line, tells the reader that the bird is going to die at the end",
-     "A word shared by the imagined and the real world becomes the hinge that swings the poem back to the self"
+     "A word used only once, in the first line, tells the reader that the bird is going to die at the end"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How should we judge the claim that Keats is an apolitical poet?",
     "options": [
+     "His beauty can be an answer to a harsh age, and poems such as \"Isabella\" show that he knew its economics",
      "His beauty shows that he had no knowledge of his age, and his letters never mention any public event",
      "His poems were banned by the government, and so it is certain that each of them contains a hidden protest",
-     "His beauty can be an answer to a harsh age, and poems such as \"Isabella\" show that he knew its economics",
      "His poems were read aloud at Peterloo, and so it is certain that they were written for working people"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What does the sound pattern of \"To Autumn\" contribute to its meaning?",
     "options": [
      "A missing line in each stanza hurries closure, so that winter seems to come before its time",
-     "An extra line in each stanza delays closure, so that ripeness seems to linger before it ends",
      "A repeated chorus after each stanza gives comfort, so that the seasons seem to be under control",
-     "A change to blank verse in the last stanza gives freedom, so that the poet seems to have escaped"
+     "A change to blank verse in the last stanza gives freedom, so that the poet seems to have escaped",
+     "An extra line in each stanza delays closure, so that ripeness seems to linger before it ends"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which comparison between two poems is the most illuminating?",
     "options": [
-     "The urn offers silence and permanence without life, while the nightingale offers living song that passes away",
      "The urn offers food and shelter to travellers, while the nightingale offers only a warning about the winter",
      "The urn is a real object that Keats had made, while the nightingale is a character from a Greek tragedy",
+     "The urn offers silence and permanence without life, while the nightingale offers living song that passes away",
      "The urn teaches the poet to hate the past, while the nightingale teaches him to be afraid of the future"
     ],
-    "answer": 0
+    "answer": 2
    }
   ]
  },
@@ -23424,506 +24442,506 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
    {
     "q": "In \"Remember\", what does the speaker first ask the beloved to do?",
     "options": [
+     "Remember her when she is gone away",
      "Follow her into the silent land",
      "Forget her as soon as she is dead",
-     "Remember her when she is gone away",
      "Write a poem about their love"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What does she call the place of death in \"Remember\"?",
     "options": [
      "The golden shore",
-     "The silent land",
      "The valley of sighs",
-     "The house of dreams"
+     "The house of dreams",
+     "The silent land"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What form is \"Remember\"?",
     "options": [
-     "A sonnet",
      "A ballad",
      "An ode",
+     "A sonnet",
      "A villanelle"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How does \"Remember\" end?",
     "options": [
      "It is better to die young than to grow old alone and be sad",
+     "It is better to forget and smile than to remember and be sad",
      "It is better to speak at once than to be silent and regret it",
-     "It is better to marry late than to break an early promise",
-     "It is better to forget and smile than to remember and be sad"
+     "It is better to marry late than to break an early promise"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "In \"Echo\", where does the speaker ask the lost love to come?",
     "options": [
+     "In a dream, in the silence of the night",
      "In the spring, beside the garden gate",
      "In a letter, on the morning of her birthday",
-     "In a dream, in the silence of the night",
      "In a church, during the evening prayer"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What are the two sisters in \"Goblin Market\" called?",
     "options": [
      "Jeanie and Nell",
-     "Laura and Lizzie",
      "Maude and Clare",
-     "Mary and Rose"
+     "Mary and Rose",
+     "Laura and Lizzie"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What do the goblin men sell?",
     "options": [
-     "Fruit",
      "Jewels",
      "Flowers",
+     "Fruit",
      "Medicine"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How does Laura pay the goblins?",
     "options": [
      "With a silver penny",
+     "With a golden curl of her hair",
      "With a song",
-     "With her sister's ring",
-     "With a golden curl of her hair"
+     "With her sister's ring"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which girl had died after eating the goblins' fruit?",
     "options": [
+     "Jeanie",
      "Nell",
      "Sophie",
-     "Jeanie",
      "Margaret"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How does Lizzie get the juice for her sister?",
     "options": [
      "She steals a basket while the goblins sleep",
-     "The goblins squash the fruit against her face",
      "She buys a melon with a lock of her hair",
-     "She grows the fruit from Laura's kernel-stone"
+     "She grows the fruit from Laura's kernel-stone",
+     "The goblins squash the fruit against her face"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does the poem say that there is no friend like?",
     "options": [
-     "A sister",
      "A mother",
      "A lover",
+     "A sister",
      "A neighbour"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "In \"Up-Hill\", what does the traveller ask first?",
     "options": [
      "Whether the inn has a fire and a bed",
+     "Whether the road winds uphill all the way",
      "Whether anyone else has gone before",
-     "Whether the day will ever come to an end",
-     "Whether the road winds uphill all the way"
+     "Whether the day will ever come to an end"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What waits at the end of the journey in \"Up-Hill\"?",
     "options": [
+     "An inn with beds for all who come",
      "A garden with a locked gate",
      "A river with a boat and a guide",
-     "An inn with beds for all who come",
      "A church with an open door"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How is \"Up-Hill\" arranged?",
     "options": [
      "As a letter and a reply",
-     "As questions and answers",
      "As a story told by a child",
-     "As a list of commands"
+     "As a list of commands",
+     "As questions and answers"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "In \"Twice\", what does the speaker take in her hand?",
     "options": [
-     "Her heart",
      "A flower",
      "A letter",
+     "Her heart",
      "A glass"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "To whom does she offer it the second time?",
     "options": [
      "Her sister",
+     "God",
      "A new lover",
-     "Her mother",
-     "God"
+     "Her mother"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What does the man in \"Twice\" say about her heart?",
     "options": [
+     "It is still unripe",
      "It is far too heavy",
      "It is already broken",
-     "It is still unripe",
      "It is made of glass"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "In \"Shut Out\", what has the speaker lost?",
     "options": [
      "A child",
-     "A garden",
      "A ring",
-     "A ship"
+     "A ship",
+     "A garden"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What interrupts the wedding in \"Maude Clare\"?",
     "options": [
-     "The groom's former love brings back his gifts",
      "The bride's father refuses to give his consent",
      "The groom's mother faints on the church steps",
+     "The groom's former love brings back his gifts",
      "The bride's sister accuses her of telling a lie"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What does the speaker of \"Winter: My Secret\" refuse to do?",
     "options": [
      "Leave the house",
+     "Tell her secret",
      "Open a letter",
-     "Accept a gift",
-     "Tell her secret"
+     "Accept a gift"
     ],
-    "answer": 3
+    "answer": 1
    }
   ],
   "amber": [
    {
     "q": "How does the tone of \"Remember\" change at the turn?",
     "options": [
+     "From asking to be remembered to giving permission to forget",
      "From accepting death to begging that she may be allowed to live",
      "From loving the man to blaming him for the plans that he had made",
-     "From asking to be remembered to giving permission to forget",
      "From speaking to a man to speaking directly to God in prayer"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What does the line \"You tell me of our future that you planned\" in \"Remember\" suggest?",
     "options": [
      "The speaker had refused to talk about what would happen",
-     "The man had been making the decisions for both of them",
      "They had already been married for a number of years",
-     "The man had promised to die on the same day as she"
+     "The man had promised to die on the same day as she",
+     "The man had been making the decisions for both of them"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does the repetition of \"come\" and \"come back\" in \"Echo\" create?",
     "options": [
-     "A pleading, breathing rhythm that enacts longing",
      "A marching, warlike rhythm that enacts anger",
      "A broken, stammering rhythm that enacts fear",
+     "A pleading, breathing rhythm that enacts longing",
      "A bright, dancing rhythm that enacts joy"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What door does the speaker of \"Echo\" imagine in Paradise?",
     "options": [
      "An iron door that is opened only by those who are young",
+     "A slow door that lets people in but lets none out",
      "A hidden door that leads back into her own childhood",
-     "A golden door that will be locked against her for ever",
-     "A slow door that lets people in but lets none out"
+     "A golden door that will be locked against her for ever"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does \"Goblin Market\" describe the way that Laura eats?",
     "options": [
+     "She \"sucked and sucked and sucked the more\" until her lips were sore",
      "She \"picked and picked and picked no more\" until her hands were cold",
      "She tasted one small plum and at once threw all of the others away",
-     "She \"sucked and sucked and sucked the more\" until her lips were sore",
      "She waited until dawn and then shared the fruit with her sister"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What happens to Laura after eating?",
     "options": [
      "She can no longer see her sister, and she runs away with the goblins",
-     "She can no longer hear the goblins, and she fades and longs for more",
      "She grows rich and proud, and refuses to do any work about the house",
-     "She falls asleep at once, and does not wake until her wedding day"
+     "She falls asleep at once, and does not wake until her wedding day",
+     "She can no longer hear the goblins, and she fades and longs for more"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How does Lizzie resist the goblins?",
     "options": [
-     "She keeps her lips closed and laughs in her heart to feel the juice run down",
      "She sings a hymn so loudly that they are forced to drop all of their baskets",
      "She pays them twice as much as they had asked for and orders them to go away",
+     "She keeps her lips closed and laughs in her heart to feel the juice run down",
      "She throws stones at them until they agree to give her the fruit for nothing"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What does Lizzie say to Laura on her return?",
     "options": [
      "\"Come away, come away, death\"",
+     "\"Eat me, drink me, love me\"",
      "\"Better by far you should forget\"",
-     "\"Judge me now, O my God\"",
-     "\"Eat me, drink me, love me\""
+     "\"Judge me now, O my God\""
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does the fruit's effect change the second time?",
     "options": [
+     "It tastes bitter and burns, and it cures her after a night like death",
      "It tastes sweeter, and it makes her a goblin for the rest of her life",
      "It has no taste, and it proves that the goblins had never been real",
-     "It tastes bitter and burns, and it cures her after a night like death",
      "It tastes of honey, and it puts both of the sisters into a deep sleep"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How does \"Goblin Market\" end?",
     "options": [
      "The sisters, now old and alone, go back to the glen to find the goblins",
-     "The sisters, now wives and mothers, tell the story to their children",
      "The goblins are caught by the men of the village and driven from the glen",
-     "The goblins give back the golden curl and ask the sisters to forgive them"
+     "The goblins give back the golden curl and ask the sisters to forgive them",
+     "The sisters, now wives and mothers, tell the story to their children"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What is the effect of the calm answers in \"Up-Hill\"?",
     "options": [
-     "They comfort, yet their plainness makes the hard road and the end feel certain",
      "They confuse, since each answer contradicts the one that had been given before",
      "They frighten, since the voice admits at the end that there is no inn at all",
+     "They comfort, yet their plainness makes the hard road and the end feel certain",
      "They amuse, since the traveller is making fun of the guide in every question"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What part does the woman's position play in the first half of \"Twice\"?",
     "options": [
      "She refuses to speak of love, though the man begs her to do so",
+     "She speaks first in love, though she says that a man should do so",
      "She writes about her love in a letter, though the man cannot read it",
-     "She tells her father about her love, though the man had asked her not to",
-     "She speaks first in love, though she says that a man should do so"
+     "She tells her father about her love, though the man had asked her not to"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does the man treat the heart that he is given?",
     "options": [
+     "He studies it with a \"critical eye\", like an object, and sets it down",
      "He presses it to his own heart, like a treasure, and begins to weep",
      "He throws it to the ground, like a stone, and laughs at the speaker",
-     "He studies it with a \"critical eye\", like an object, and sets it down",
      "He locks it in a box, like a jewel, and gives the speaker the key"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How does the last stanza of \"Twice\" differ from the first?",
     "options": [
      "God is asked to break the heart, and the speaker will never again sing or speak",
-     "God is asked to refine the heart, and the speaker will sing rather than question",
      "The man is asked to return, and the speaker will wait until the corn is brown",
-     "The man is asked to pay for the harm, and the speaker will tell all of his friends"
+     "The man is asked to pay for the harm, and the speaker will tell all of his friends",
+     "God is asked to refine the heart, and the speaker will sing rather than question"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What is a \"fallen woman\" in Victorian terms?",
     "options": [
-     "A woman judged to have lost her virtue by sex outside marriage",
      "A woman who has lost her fortune by her husband's gambling",
      "A woman who has given up her faith in order to be married",
+     "A woman judged to have lost her virtue by sex outside marriage",
      "A woman who has been injured while working in a factory"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How does Maude Clare compare with Nell?",
     "options": [
      "She is like a village maid, while Nell is a queen who refuses to say anything to her",
+     "She is like a queen in bearing, while Nell is like a village maid but answers firmly",
      "They are twins, so that the groom cannot tell which of them he had promised to marry",
-     "They are old friends, so that each of them offers to give up the groom to the other",
-     "She is like a queen in bearing, while Nell is like a village maid but answers firmly"
+     "They are old friends, so that each of them offers to give up the groom to the other"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What does Nell say that she takes her husband \"for\"?",
     "options": [
+     "Better or worse, and she will love him till he loves her best",
      "Richer or poorer, and she will leave him if he looks at Maude Clare",
      "One year only, and she will then decide whether she wishes to stay",
-     "Better or worse, and she will love him till he loves her best",
      "His money and land, and she cares nothing about where his heart may be"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What does the spirit do in \"Shut Out\" after he is asked for a flower?",
     "options": [
      "He opens the gate for a single hour",
-     "He builds a wall without a loophole",
      "He gives her one small twig",
-     "He turns the garden into a desert"
+     "He turns the garden into a desert",
+     "He builds a wall without a loophole"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How does \"A Birthday\" express joy?",
     "options": [
-     "With rich comparisons and a dais of silk and down",
      "With short questions and a road that never ends",
      "With bitter jokes and a mask that hides the face",
+     "With rich comparisons and a dais of silk and down",
      "With cold images and a stone laid upon a grave"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What does the speaker of \"When I am dead, my dearest\" ask for?",
     "options": [
      "A great tomb with her name carved in gold",
+     "No sad songs and no roses at her head",
      "A yearly visit from all of her family",
-     "A song that everyone in the town will learn",
-     "No sad songs and no roses at her head"
+     "A song that everyone in the town will learn"
     ],
-    "answer": 3
+    "answer": 1
    }
   ],
   "red": [
    {
     "q": "How does the syntax of \"Remember\" carry its emotional argument?",
     "options": [
+     "The repeated command weakens as \"if\" and \"yet\" enter, so that generosity and hurt are heard together",
      "The repeated command grows louder as \"now\" and \"never\" enter, so that anger is the only feeling heard",
      "It is made of a single question, so that the reader never discovers what the speaker had wanted to say",
-     "The repeated command weakens as \"if\" and \"yet\" enter, so that generosity and hurt are heard together",
      "It is made of short, unconnected phrases, so that the speaker seems already to have forgotten the man"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How does the irregular metre of \"Goblin Market\" work?",
     "options": [
      "Slow, equal long lines and careful pauses imitate the calm and holy nature of the sisters' daily work",
-     "Quick, shifting short lines and tumbling lists imitate appetite, temptation and the goblins' movement",
      "A strict sonnet pattern shows how tightly the two sisters are controlled by the goblins' magic spells",
-     "A simple prose rhythm shows that the poem is meant to be a true account of an event in the country"
+     "A simple prose rhythm shows that the poem is meant to be a true account of an event in the country",
+     "Quick, shifting short lines and tumbling lists imitate appetite, temptation and the goblins' movement"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How can Lizzie be read as a Christ figure, and what is unusual about it?",
     "options": [
-     "She suffers and offers her body to save another, and the redeemer is a young woman saving a sister",
      "She preaches and forgives the goblins' sins, and the redeemer is a young woman who becomes a priest",
      "She dies and rises on the third day, and the redeemer is a young woman who is worshipped by goblins",
+     "She suffers and offers her body to save another, and the redeemer is a young woman saving a sister",
      "She judges and condemns her sister's sin, and the redeemer is a young woman who refuses all contact"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Why is the ending of \"Goblin Market\" often found inadequate?",
     "options": [
      "A tragic death seems too sudden, since the poem had seemed until then to be a comic tale for children",
+     "A tidy moral about sisters seems too small for the sensual, violent and economic energies of the poem",
      "A long sermon on marriage seems too serious, since neither of the sisters had ever shown any interest in it",
-     "A final joke by the goblins seems too cruel, since the sisters had already forgiven them for what they did",
-     "A tidy moral about sisters seems too small for the sensual, violent and economic energies of the poem"
+     "A final joke by the goblins seems too cruel, since the sisters had already forgiven them for what they did"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does \"Echo\" use sound to suggest its subject?",
     "options": [
+     "Internal rhymes and repeated phrases return like echoes, fainter and slower at the close of each stanza",
      "Harsh consonants and sudden stops break the lines, louder and faster at the close of each of the stanzas",
      "It has no rhymes or repeated words, so that the silence of the lost lover is what the reader notices most",
-     "Internal rhymes and repeated phrases return like echoes, fainter and slower at the close of each stanza",
      "It copies the sound of church bells in each line, so that the poem seems to take place at a funeral"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What is the significance of \"Winter: My Secret\" for reading Rossetti's work as a whole?",
     "options": [
      "Its open confession suggests that she had no secrets and invites us to read every poem as a page of her diary",
-     "Its teasing refusal suggests that reserve can be a form of power and warns against simple biographical readings",
      "Its angry tone suggests that she disliked her readers and explains why she stopped writing soon afterwards",
-     "Its gloomy tone suggests that she feared the winter and explains why so many of the poems are set in the spring"
+     "Its gloomy tone suggests that she feared the winter and explains why so many of the poems are set in the spring",
+     "Its teasing refusal suggests that reserve can be a form of power and warns against simple biographical readings"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What is the double effect of the title \"Twice\"?",
     "options": [
-     "The heart is offered to a man and then to God, so that devotion both repeats and corrects human love",
      "The heart is broken by a man and then by God, so that religion is shown to be as cruel as human love",
      "The story is told by a man and then by a woman, so that we can judge between the two different accounts",
+     "The heart is offered to a man and then to God, so that devotion both repeats and corrects human love",
      "The poem was written once and then rewritten, so that we can see how the poet's faith had grown weaker"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How does \"Up-Hill\" leave room for unease beneath its faith?",
     "options": [
      "Rest is refused to all sinners, but the angry voice says that anyone who pays will find a bed for the night",
+     "Rest is promised as the sum of labour, but the calm voice says nothing of joy, and the beds may also be graves",
      "The traveller turns back halfway, but the voice goes on speaking as if there were still someone on the road",
-     "The traveller sees that the guide is lying, but the voice gives such clear reasons that the reader believes it",
-     "Rest is promised as the sum of labour, but the calm voice says nothing of joy, and the beds may also be graves"
+     "The traveller sees that the guide is lying, but the voice gives such clear reasons that the reader believes it"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What links the garden of \"Shut Out\" with wider themes in Rossetti's poetry?",
     "options": [
+     "Eden, lost love and women's exclusion are suggested by a barrier that gives no reason",
      "Wealth, travel and political power are suggested by a barrier that costs money to cross",
      "Childhood, sport and good health are suggested by a barrier that anybody could climb over",
-     "Eden, lost love and women's exclusion are suggested by a barrier that gives no reason",
      "War, exile and national pride are suggested by a barrier that is guarded by many soldiers"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How do Rossetti's speakers often treat death?",
     "options": [
      "As a battle, a storm or a crime, which can be resisted by anyone who has courage and good friends",
-     "As sleep, silence or waiting, which can be consolation, escape or a quiet reproach to the living",
      "As a joke, a game or a rumour, which can be ignored by anyone who is young and in love with life",
-     "As a judge, a king or a thief, who can be persuaded by argument to give back those he has taken"
+     "As a judge, a king or a thief, who can be persuaded by argument to give back those he has taken",
+     "As sleep, silence or waiting, which can be consolation, escape or a quiet reproach to the living"
     ],
-    "answer": 1
+    "answer": 3
    }
   ]
  },
@@ -23934,201 +24952,201 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "q": "In which year was Christina Rossetti born?",
     "options": [
      "1770",
+     "1830",
      "1800",
-     "1860",
-     "1830"
+     "1860"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "In which year did Goblin Market and Other Poems appear?",
     "options": [
+     "1862",
      "1842",
      "1882",
-     "1862",
      "1892"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Who was her famous brother, a poet and painter?",
     "options": [
      "John Everett Millais",
-     "Dante Gabriel Rossetti",
      "William Morris",
-     "Robert Browning"
+     "Robert Browning",
+     "Dante Gabriel Rossetti"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which group of painters was he a leader of?",
     "options": [
-     "The Pre-Raphaelite Brotherhood",
      "The Impressionists",
      "The Royal Academicians",
+     "The Pre-Raphaelite Brotherhood",
      "The Bloomsbury Group"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which movement within the Church of England shaped her faith?",
     "options": [
      "The Quaker movement",
+     "The Oxford Movement, or Anglo-Catholicism",
      "Methodism",
-     "The Salvation Army",
-     "The Oxford Movement, or Anglo-Catholicism"
+     "The Salvation Army"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Where did she work as a volunteer with \"fallen\" women?",
     "options": [
+     "The St Mary Magdalene house in Highgate",
      "St Thomas's Hospital in Lambeth",
      "The Foundling Hospital in Bloomsbury",
-     "The St Mary Magdalene house in Highgate",
      "The workhouse in Southwark"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why did she break her engagement to James Collinson?",
     "options": [
      "He lost all of his money",
-     "He returned to the Roman Catholic Church",
      "He fell in love with her sister",
-     "He went to live in Italy"
+     "He went to live in Italy",
+     "He returned to the Roman Catholic Church"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Why did she refuse Charles Cayley?",
     "options": [
-     "She was troubled by his lack of firm Christian belief",
      "She thought that he was too old to be married",
      "She had already accepted another man's proposal",
+     "She was troubled by his lack of firm Christian belief",
      "She was forbidden by her brothers to see him"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "From which country did her father come?",
     "options": [
      "France",
+     "Italy",
      "Spain",
-     "Greece",
-     "Italy"
+     "Greece"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is \"renunciation\"?",
     "options": [
+     "Giving something up, often for faith or duty",
      "Asking for something again and again",
      "Remembering something with great pleasure",
-     "Giving something up, often for faith or duty",
      "Making a formal promise before a judge"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What is a \"refrain\"?",
     "options": [
      "A pause in the middle of a line",
-     "A line or phrase that is repeated",
      "A rhyme at the end of a line",
-     "A picture in words"
+     "A picture in words",
+     "A line or phrase that is repeated"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What is the \"volta\" of a sonnet?",
     "options": [
-     "The turn in its argument",
      "Its final word",
      "Its title",
+     "The turn in its argument",
      "Its first rhyme"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What does \"devotional\" poetry express?",
     "options": [
      "Patriotic pride",
+     "Religious worship and feeling",
      "Love of nature",
-     "Political protest",
-     "Religious worship and feeling"
+     "Political protest"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which biblical story lies behind the fruit in \"Goblin Market\"?",
     "options": [
+     "Eve and the forbidden fruit",
      "Noah and the vineyard",
      "Ruth and the harvest",
-     "Eve and the forbidden fruit",
      "Jonah and the whale"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What is an allegory?",
     "options": [
      "A poem that has no rhymes",
-     "A story with a second, hidden meaning",
      "A story about real people",
-     "A poem spoken by two people"
+     "A poem spoken by two people",
+     "A story with a second, hidden meaning"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "To what does \"anaphora\" refer?",
     "options": [
-     "Repeating words at the start of lines",
      "Repeating vowel sounds in a line",
      "Ending a line with a pause",
+     "Repeating words at the start of lines",
      "Comparing two unlike things"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What did the Victorians call the ideal home-loving wife, after a poem by Coventry Patmore?",
     "options": [
      "The Lady of the Lamp",
+     "The Angel in the House",
      "The New Woman",
-     "The Queen of Hearts",
-     "The Angel in the House"
+     "The Queen of Hearts"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What were the Contagious Diseases Acts of the 1860s aimed at?",
     "options": [
+     "Women suspected of prostitution",
      "Children working in factories",
      "Sailors returning from abroad",
-     "Women suspected of prostitution",
      "Doctors without a licence"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What does \"vanity\" mean in poems that echo Ecclesiastes?",
     "options": [
      "Pride in one's own beauty",
-     "The emptiness of worldly things",
      "A small table with a mirror",
-     "Too much love of money"
+     "Too much love of money",
+     "The emptiness of worldly things"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "In what year did Rossetti die?",
     "options": [
-     "1894",
      "1864",
      "1904",
+     "1894",
      "1874"
     ],
-    "answer": 0
+    "answer": 2
    }
   ],
   "amber": [
@@ -24136,201 +25154,201 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "q": "How does Rossetti's faith shape her treatment of earthly love?",
     "options": [
      "Human love is sinful in every case, and is never mentioned in the religious poems",
+     "Human love is precious but passing, and is often set against the love of God",
      "Human love is stronger than death, and always replaces the love of God in the end",
-     "Human love is unimportant to her, and is described only in poems about children",
-     "Human love is precious but passing, and is often set against the love of God"
+     "Human love is unimportant to her, and is described only in poems about children"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How do Pre-Raphaelite interests appear in her poetry?",
     "options": [
+     "Bright, exact natural detail and symbolic objects with a medieval or dreamlike mood",
      "Machines, streets and crowds with a modern, scientific and realistic mood",
      "Broken lines and private jokes with a playful, unserious and careless mood",
-     "Bright, exact natural detail and symbolic objects with a medieval or dreamlike mood",
      "Huge battles and classical heroes with a loud, proud and patriotic mood"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How might \"In an Artist's Studio\", though not on every list, help a reader?",
     "options": [
      "It praises a painter who gives a model wealth and a place in good society",
-     "It criticises a painter who sees a model \"not as she is\" but as his dream",
      "It describes how the poet herself learned to paint portraits from her brother",
-     "It explains how each of the poems was first written to go with a picture"
+     "It explains how each of the poems was first written to go with a picture",
+     "It criticises a painter who sees a model \"not as she is\" but as his dream"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What light does her work at Highgate throw on \"Goblin Market\"?",
     "options": [
-     "It suggests sympathy for women who had \"fallen\" and a belief that they could be restored",
      "It suggests contempt for women who had \"fallen\" and a belief that they should be shut away",
      "It proves that the poem was written as a school lesson and was never meant to be published",
+     "It suggests sympathy for women who had \"fallen\" and a belief that they could be restored",
      "It proves that the goblins are portraits of real men whom she had reported to the police"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What did Rossetti say about the meaning of \"Goblin Market\"?",
     "options": [
      "She explained that it was an attack on the Church",
+     "She denied that it had any special deep meaning",
      "She admitted that it was about her brother's marriage",
-     "She claimed that it had come to her from a real dream",
-     "She denied that it had any special deep meaning"
+     "She claimed that it had come to her from a real dream"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does economic language work in \"Goblin Market\"?",
     "options": [
+     "Women enter a market in which they may become what is bought and used up",
      "Women enter a market in which they soon grow richer than any of the men",
      "Money is never mentioned, so that the poem seems to take place in heaven",
-     "Women enter a market in which they may become what is bought and used up",
      "Money is given away by the goblins, so that the poor can buy their fruit"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why did Rossetti not support votes for women in general?",
     "options": [
      "She believed that politics was a game for the rich, though she wrote speeches for several politicians",
-     "She believed that the Bible gave men and women different roles, though she wavered on mothers' claims",
      "She had been told by her brothers not to sign anything, though she had led marches in her youth",
-     "She had never heard of the campaign, though many of her friends wrote to her about it"
+     "She had never heard of the campaign, though many of her friends wrote to her about it",
+     "She believed that the Bible gave men and women different roles, though she wavered on mothers' claims"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Why do seasons matter in so many of the poems?",
     "options": [
-     "They measure hope, ripeness and loss, and often move towards a spring that is delayed or denied",
      "They give exact information about when each poem was written and about the weather in that year",
      "They show that the poet preferred country life and had never lived for any time in a large city",
+     "They measure hope, ripeness and loss, and often move towards a spring that is delayed or denied",
      "They are used only in the children's poems, where each month is given a different kind of game"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How does Rossetti use questions?",
     "options": [
      "To make fun of people who know very little",
+     "To open doubt, dialogue and spiritual testing",
      "To teach readers facts about the Bible",
-     "To avoid having to use any imagery",
-     "To open doubt, dialogue and spiritual testing"
+     "To avoid having to use any imagery"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How is her style often described?",
     "options": [
+     "Clear, musical and restrained, with strong feeling held beneath the surface",
      "Rough, broken and noisy, with strong feeling shouted in each of the lines",
      "Learned, difficult and full of long words, with little feeling of any kind",
-     "Clear, musical and restrained, with strong feeling held beneath the surface",
      "Comic, relaxed and full of slang, with feeling treated always as a joke"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What do many modern critics find in the poems' silences?",
     "options": [
      "Proof that parts of the poems were lost before they were printed",
-     "Resistance, irony or suppressed anger as well as humility",
      "A lack of interest in the subjects that she had chosen",
-     "Evidence that she was not allowed to finish her work"
+     "Evidence that she was not allowed to finish her work",
+     "Resistance, irony or suppressed anger as well as humility"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How did her brother William Michael influence her reputation?",
     "options": [
-     "He edited her poems and presented her as a sad and saintly recluse",
      "He burned her poems and presented himself as the author of a few of them",
      "He published her love letters and presented her as a dangerous rebel",
+     "He edited her poems and presented her as a sad and saintly recluse",
      "He turned her poems into plays and presented her as a famous actress"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What is Gilbert and Gubar's reading of Rossetti in The Madwoman in the Attic?",
     "options": [
      "She turns to an \"aesthetics of revolution\", asking women to give up marriage and religion",
+     "She turns to an \"aesthetics of renunciation\", giving up desire and even the claims of art",
      "She turns to an \"aesthetics of science\", replacing poetry by the close study of real plants",
-     "She turns to an \"aesthetics of comedy\", making fun of all of the men in her own family",
-     "She turns to an \"aesthetics of renunciation\", giving up desire and even the claims of art"
+     "She turns to an \"aesthetics of comedy\", making fun of all of the men in her own family"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does Isobel Armstrong's idea of a \"double poem\" apply to her?",
     "options": [
+     "A simple expressive voice can also be read as a critical analysis of that voice's situation",
      "Each poem was written by two people, and we can tell which of the lines belong to each of them",
      "Each poem was printed in two languages, and the Italian version often has a different meaning",
-     "A simple expressive voice can also be read as a critical analysis of that voice's situation",
      "A simple expressive voice is always false, and we should believe the opposite of what it says"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What effect do short lines and monosyllables often have in her verse?",
     "options": [
      "They sound like legal language, so that light ideas arrive very heavily",
-     "They sound like hymn or nursery rhyme, so that heavy ideas arrive lightly",
      "They make the poems hard to follow, so that only scholars enjoy them",
-     "They make the poems seem unfinished, so that readers add their own words"
+     "They make the poems seem unfinished, so that readers add their own words",
+     "They sound like hymn or nursery rhyme, so that heavy ideas arrive lightly"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How is the theme of sisterhood complicated in poems beyond \"Goblin Market\"?",
     "options": [
-     "Sisters and women may be rivals or judges as well as rescuers",
      "Sisters and women always rescue each other from danger and shame",
      "Sisters are never mentioned again after \"Goblin Market\" was printed",
+     "Sisters and women may be rivals or judges as well as rescuers",
      "Sisters are always dead, and are remembered only by their brothers"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "In which way does the ballad tradition influence her?",
     "options": [
      "Long description, scientific notes and a clear moral leave nothing to judge",
+     "Dialogue, a dramatic scene and gaps in the story leave the reader to judge",
      "Blank verse, long speeches and classical names give the poems great dignity",
-     "Free verse, slang and city scenes give the poems a modern and rough energy",
-     "Dialogue, a dramatic scene and gaps in the story leave the reader to judge"
+     "Free verse, slang and city scenes give the poems a modern and rough energy"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is meant by \"typology\" in Victorian religious reading?",
     "options": [
+     "Seeing people and objects as signs of Christ or of holy truths",
      "Choosing the size and shape of the letters on a printed page",
      "Sorting poems into groups by the number of lines in each",
-     "Seeing people and objects as signs of Christ or of holy truths",
      "Testing whether a saint had really performed a miracle"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why is it risky to read the love poems as pure autobiography?",
     "options": [
      "Many speakers are men, and she never wrote about women in any of the love poems",
-     "Many speakers are invented, and she warned against assuming that they were herself",
      "She had never been in love, and all of the poems were written for her brother's paintings",
-     "She wrote them all in one week, and they were not intended to have any clear meaning"
+     "She wrote them all in one week, and they were not intended to have any clear meaning",
+     "Many speakers are invented, and she warned against assuming that they were herself"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How does the figure of the locked or lost garden connect with her religion?",
     "options": [
-     "It recalls Eden and also looks forward to Paradise",
      "It recalls Babylon and also looks forward to a great war",
      "It recalls Rome and also looks forward to a new empire",
+     "It recalls Eden and also looks forward to Paradise",
      "It recalls Egypt and also looks forward to a long journey"
     ],
-    "answer": 0
+    "answer": 2
    }
   ],
   "red": [
@@ -24338,101 +25356,101 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "q": "How convincing is the claim that Rossetti's poetry is one of repression?",
     "options": [
      "It fits her images of feasting and dancing, but undervalues the sadness and regret in saying yes to life",
+     "It fits her images of closed doors and masks, but undervalues the wit, choice and power in saying no",
      "It fits none of the poems, since each one of them describes desire openly and ends with its fulfilment",
-     "It fits all of the poems equally, since she used the same speaker and the same situation in every one",
-     "It fits her images of closed doors and masks, but undervalues the wit, choice and power in saying no"
+     "It fits all of the poems equally, since she used the same speaker and the same situation in every one"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How might a Marxist reading interpret \"Goblin Market\"?",
     "options": [
+     "As a fable of consumer capitalism, in which advertising creates desire and women's bodies are currency",
      "As a fable of rural life before capitalism, in which goblins and sisters share the harvest as equals",
      "As a defence of free trade, in which the best fruit goes to those who are willing to work the hardest",
-     "As a fable of consumer capitalism, in which advertising creates desire and women's bodies are currency",
      "As a protest against factory work, in which goblins stand for machines that take away the sisters' jobs"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How can the sensuality of \"Goblin Market\" be related to its religion?",
     "options": [
      "Physical imagery is removed once Lizzie appears, so that body and soul are shown to have no connection",
-     "Physical imagery recalls the Eucharist, so that body and soul, appetite and grace, are not simply opposed",
      "Physical imagery is found only in the goblins' speech, so that the sisters seem to be spirits without bodies",
-     "Physical imagery was added by a later editor, so that the religious meaning had been clearer in the first version"
+     "Physical imagery was added by a later editor, so that the religious meaning had been clearer in the first version",
+     "Physical imagery recalls the Eucharist, so that body and soul, appetite and grace, are not simply opposed"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does Jerome McGann's historical approach add to an understanding of her poems?",
     "options": [
-     "It recovers beliefs such as \"soul sleep\", the waiting rest between death and resurrection",
      "It removes all religious belief, so that the poems are read only for their rhythms and sounds",
      "It proves that her poems were political speeches, written to be read at meetings of working men",
+     "It recovers beliefs such as \"soul sleep\", the waiting rest between death and resurrection",
      "It shows that she did not believe in life after death, and wrote about heaven only to please her mother"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What is the relationship between restraint and intensity in her verse?",
     "options": [
      "Strict form and plain diction act as relief, so that the reader soon forgets what the poem is about",
+     "Strict form and plain diction act as pressure, so that what is held back is felt more strongly",
      "Loose form and rich diction act as pressure, so that what is said openly is felt more strongly",
-     "Loose form and rich diction act as disguise, so that the reader does not notice the lack of feeling",
-     "Strict form and plain diction act as pressure, so that what is held back is felt more strongly"
+     "Loose form and rich diction act as disguise, so that the reader does not notice the lack of feeling"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How do Rossetti's women compare with the \"Angel in the House\"?",
     "options": [
+     "Some wait and submit, but others bargain, refuse, compete or rescue, so the ideal is tested",
      "All of them wait and submit, and are rewarded with a happy marriage, so the ideal is confirmed",
      "None of them has a home or a family, so the poems have nothing to say about the ideal",
-     "Some wait and submit, but others bargain, refuse, compete or rescue, so the ideal is tested",
      "All of them are queens or saints, so the poems replace the ideal with one from the Middle Ages"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why might the religious solution in poems such as \"Twice\" trouble a modern reader?",
     "options": [
      "God is addressed in quite different language, as a mother who will comfort the woman's heart",
-     "God is addressed in the same language as the man, as another male judge of the woman's heart",
      "God refuses to listen, and the speaker goes back to the man who had once broken her heart",
-     "God is not mentioned by name, and the speaker seems to have invented a new kind of religion"
+     "God is not mentioned by name, and the speaker seems to have invented a new kind of religion",
+     "God is addressed in the same language as the man, as another male judge of the woman's heart"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How does the idea of the gaze apply to Rossetti, as a sister and model of Pre-Raphaelite painters?",
     "options": [
-     "She knew what it was to be looked at, and her poems question men who turn women into images",
      "She had never been painted herself, and her poems praise men who turn women into images",
      "She became a painter, and her poems describe male models as men had described women",
+     "She knew what it was to be looked at, and her poems question men who turn women into images",
      "She disliked all pictures, and her poems therefore avoid any description of the human face"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What is the most balanced account of death in Rossetti's work?",
     "options": [
      "It is always a punishment for sin, and its horrors are described in detail in order to frighten the reader",
+     "It is at once an end of pain, a test of love and a doorway whose far side is hoped for, not described",
      "It is always a reward for virtue, and its pleasures are described in detail in order to comfort the reader",
-     "It is hardly a subject at all, and it is mentioned only in the poems that she wrote for a friend's funeral",
-     "It is at once an end of pain, a test of love and a doorway whose far side is hoped for, not described"
+     "It is hardly a subject at all, and it is mentioned only in the poems that she wrote for a friend's funeral"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How is ambiguity itself a theme in poems such as \"Winter: My Secret\" and \"Remember\"?",
     "options": [
+     "They make us aware of wanting an answer and of the speaker's right to withhold it",
      "They hide simple facts by mistake, and the answers can be found in her brother's notes",
      "They give two answers to a riddle, and the reader is told in the last line which is right",
-     "They make us aware of wanting an answer and of the speaker's right to withhold it",
      "They show that the speaker is confused, and that nothing in the poem has been planned"
     ],
-    "answer": 2
+    "answer": 0
    }
   ]
  },
@@ -24442,506 +25460,506 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
    {
     "q": "What is the full title of Prufrock's poem?",
     "options": [
-     "The Love Song of J. Alfred Prufrock",
      "The Lament of J. Alfred Prufrock",
      "The Last Days of J. Alfred Prufrock",
+     "The Love Song of J. Alfred Prufrock",
      "The Confession of J. Alfred Prufrock"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What do the women in Prufrock's poem talk about?",
     "options": [
      "Shakespeare",
+     "Michelangelo",
      "Napoleon",
-     "The weather",
-     "Michelangelo"
+     "The weather"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "In \"Prufrock\", to which animal is the yellow fog compared?",
     "options": [
+     "A cat",
      "A horse",
      "A snake",
-     "A cat",
      "A bird"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which character from Shakespeare does Prufrock say he is not?",
     "options": [
      "King Lear",
-     "Prince Hamlet",
      "Macbeth",
-     "Othello"
+     "Othello",
+     "Prince Hamlet"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which creatures sing near the end of \"Prufrock\"?",
     "options": [
-     "Mermaids",
      "Nightingales",
      "Angels",
+     "Mermaids",
      "Frogs"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Who speaks most of the words in \"Portrait of a Lady\"?",
     "options": [
      "A painter who describes his model",
+     "An older woman who offers friendship",
      "A child who has lost her mother",
-     "A nurse who works in a hospital",
-     "An older woman who offers friendship"
+     "A nurse who works in a hospital"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Where are \"Preludes\" set?",
     "options": [
+     "In shabby city streets and rooms",
      "On a farm in the summer",
      "On a ship at sea",
-     "In shabby city streets and rooms",
      "In a grand opera house"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How is \"Rhapsody on a Windy Night\" organised?",
     "options": [
      "By the seasons, as a man works in his garden",
-     "By the hours, as a man walks past street lamps",
      "By the letters of the alphabet",
-     "By the stations of a railway line"
+     "By the stations of a railway line",
+     "By the hours, as a man walks past street lamps"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Who is Gerontion?",
     "options": [
-     "An old man waiting for rain",
      "A young soldier waiting for battle",
      "A rich merchant counting coins",
+     "An old man waiting for rain",
      "A priest building a church"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which figure appears several times in Eliot's poems as a coarse modern man?",
     "options": [
      "Bleaney",
+     "Sweeney",
      "Daedalus",
-     "Marlowe",
-     "Sweeney"
+     "Marlowe"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How many parts does \"The Waste Land\" have?",
     "options": [
+     "Five",
      "Two",
      "Seven",
-     "Five",
      "Twelve"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "In \"The Waste Land\", which month is called cruel?",
     "options": [
      "November",
-     "April",
      "January",
-     "September"
+     "September",
+     "April"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What is Madame Sosostris?",
     "options": [
-     "A fortune-teller",
      "A queen of Carthage",
      "A nurse",
+     "A fortune-teller",
      "A landlady"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which blind prophet watches the typist and the clerk?",
     "options": [
      "Homer",
+     "Tiresias",
      "Samson",
-     "Gloucester",
-     "Tiresias"
+     "Gloucester"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is the title of the shortest part of \"The Waste Land\"?",
     "options": [
+     "Death by Water",
      "A Game of Chess",
      "The Fire Sermon",
-     "Death by Water",
      "The Burial of the Dead"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Who has drowned in that part?",
     "options": [
      "Prince Ferdinand",
-     "Phlebas the Phoenician",
      "The Fisher King",
-     "Mr Eugenides"
+     "Mr Eugenides",
+     "Phlebas the Phoenician"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "In which city do crowds cross a bridge in the first part?",
     "options": [
-     "London",
      "Paris",
      "Rome",
+     "London",
      "Boston"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What are the hollow men filled with?",
     "options": [
      "Gold",
+     "Straw",
      "Water",
-     "Sand",
-     "Straw"
+     "Sand"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Who tells the story in \"Journey of the Magi\"?",
     "options": [
+     "One of the three wise men",
      "The innkeeper",
      "A camel driver",
-     "One of the three wise men",
      "King Herod"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which day of the Church year gives its name to a poem of 1930?",
     "options": [
      "Palm Sunday",
-     "Ash Wednesday",
      "Ascension Day",
-     "Whit Monday"
+     "Whit Monday",
+     "Ash Wednesday"
     ],
-    "answer": 1
+    "answer": 3
    }
   ],
   "amber": [
    {
     "q": "What is the effect of the simile that opens \"Prufrock\"?",
     "options": [
-     "A romantic evening sky is turned into something numb and medical",
      "A frightening night sky is turned into something warm and homely",
      "A dull grey morning is turned into something bright and religious",
+     "A romantic evening sky is turned into something numb and medical",
      "A stormy sea is turned into something small and easy to control"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How does Prufrock's \"overwhelming question\" work in the poem?",
     "options": [
      "He asks it at the start and is refused at the end",
+     "He keeps approaching it and never says what it is",
      "He hears it from a stranger and answers it at once",
-     "He writes it in a letter and sends it to the women",
-     "He keeps approaching it and never says what it is"
+     "He writes it in a letter and sends it to the women"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does Prufrock see himself?",
     "options": [
+     "As a minor figure in life's play, useful but slightly ridiculous",
      "As the hero of a great tragedy, noble but badly treated",
      "As a prophet sent to save the city, honest but not believed",
-     "As a minor figure in life's play, useful but slightly ridiculous",
      "As a successful lover, charming but tired of conquest"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What does the measuring of life in small domestic objects suggest?",
     "options": [
      "Time saved up by careful planning",
-     "Time used up in trivial social routine",
      "A love of cooking and of good company",
-     "A scientific interest in weights and measures"
+     "A scientific interest in weights and measures",
+     "Time used up in trivial social routine"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What makes the young man in \"Portrait of a Lady\" uneasy?",
     "options": [
-     "His own coldness and self-possession in the face of her need",
      "Her great wealth and her plan to make him her heir",
      "His passion for her and his fear that she will refuse him",
+     "His own coldness and self-possession in the face of her need",
      "Her knowledge of a crime that he has kept hidden"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How do \"Preludes\" present human beings?",
     "options": [
      "In detail, as named people with long histories and clear hopes",
+     "In fragments, as hands, feet and eyes moving through dirty routine",
      "As heroes, whose labour builds the city and makes it beautiful",
-     "As shadows, who belong to an ancient and forgotten kingdom",
-     "In fragments, as hands, feet and eyes moving through dirty routine"
+     "As shadows, who belong to an ancient and forgotten kingdom"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does memory behave in \"Rhapsody on a Windy Night\"?",
     "options": [
+     "It throws up twisted, disconnected images without any comfort",
      "It gathers gentle childhood scenes that help the walker to sleep",
      "It gives an accurate list of facts, as if for a police report",
-     "It throws up twisted, disconnected images without any comfort",
      "It fails entirely, so that the walker cannot find his way home"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What state of mind does \"Gerontion\" present?",
     "options": [
      "Calm, religious old age, in a family and a garden that have flourished",
-     "Dry, spiritually barren old age, in a house and a history that have decayed",
      "Angry, rebellious youth, in a city and an army that have been defeated",
-     "Joyful, creative youth, in a theatre and a school that have just opened"
+     "Joyful, creative youth, in a theatre and a school that have just opened",
+     "Dry, spiritually barren old age, in a house and a history that have decayed"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Why must readers face a difficulty in \"Gerontion\"?",
     "options": [
-     "It contains an antisemitic image, which should be named and criticised",
      "It contains a long passage in Greek, which has never been translated",
      "It contains several pages that are missing, which editors have invented",
+     "It contains an antisemitic image, which should be named and criticised",
      "It contains a secret code, which only the poet's friends could read"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What does the title of \"The Burial of the Dead\" bring to the first part?",
     "options": [
      "The law about graveyards, set beside a plan for new houses in the city",
+     "The words of the funeral service, set beside a spring that nobody wants",
      "The story of a pharaoh, set beside an account of a journey in Egypt",
-     "The end of a long war, set beside a list of the soldiers who were killed",
-     "The words of the funeral service, set beside a spring that nobody wants"
+     "The end of a long war, set beside a list of the soldiers who were killed"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What does \"A Game of Chess\" set side by side?",
     "options": [
+     "A nervous rich couple and gossip in a pub about a tired working-class wife",
      "A brave knight and a queen who plays against him for her husband's life",
      "A teacher and a class of children who are learning to play the game",
-     "A nervous rich couple and gossip in a pub about a tired working-class wife",
      "A politician and a spy who meet in a hotel to exchange their secrets"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What is disturbing about the typist and the clerk in \"The Fire Sermon\"?",
     "options": [
      "Their secret marriage is discovered by the typist's angry father",
-     "Their sexual encounter is mechanical, without desire or love",
      "Their quarrel about money leads the clerk to commit a murder",
-     "Their happiness is destroyed by the news that war has begun"
+     "Their happiness is destroyed by the news that war has begun",
+     "Their sexual encounter is mechanical, without desire or love"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does \"What the Thunder Said\" draw on at its close?",
     "options": [
-     "Sanskrit words from the Upanishads about giving, sympathy and control",
      "Norse stories about the gods and the end of the world in ice and fire",
      "A folk song from Ireland about rain, seed and the coming of the harvest",
+     "Sanskrit words from the Upanishads about giving, sympathy and control",
      "A speech by a politician about peace, money and the rebuilding of Europe"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What do the hollow men lack?",
     "options": [
      "The food and water to live, so that they must beg from the travellers",
+     "The will and faith to act, so that they remain between life and death",
      "The words of the song, so that they cannot take part in the festival",
-     "The money for a ticket, so that they are left behind at the station",
-     "The will and faith to act, so that they remain between life and death"
+     "The money for a ticket, so that they are left behind at the station"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does \"The Hollow Men\" use a nursery rhyme and the Lord's Prayer?",
     "options": [
+     "Both are broken or twisted, so that play and faith fail together",
      "Both are sung in full, so that play and faith bring comfort at the end",
      "One is praised and the other is mocked, so that children seem wiser than priests",
-     "Both are broken or twisted, so that play and faith fail together",
      "Both are translated into Latin, so that they seem more serious and ancient"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What kind of poem is \"Ash-Wednesday\"?",
     "options": [
      "A satire about a rich family who give up food for one day in the year",
-     "A struggling prayer about turning away from worldly hope towards God",
      "A love poem about a couple who meet in secret after a church service",
-     "A ballad about a fire that destroyed a village at the start of spring"
+     "A ballad about a fire that destroyed a village at the start of spring",
+     "A struggling prayer about turning away from worldly hope towards God"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How is the journey described in \"Journey of the Magi\"?",
     "options": [
-     "As cold, uncomfortable and full of doubt, not as a glorious procession",
      "As quick, cheerful and full of music, like a scene on a Christmas card",
      "As a dream in which the travellers fly over the desert guided by an angel",
+     "As cold, uncomfortable and full of doubt, not as a glorious procession",
      "As a military march in which the travellers are attacked by King Herod"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What troubles the speaker at the end of \"Journey of the Magi\"?",
     "options": [
      "The child has refused his gift, and he is ashamed to tell his friends",
+     "The birth has felt like a death, and he is no longer at ease at home",
      "The star has disappeared, and he believes that he was tricked",
-     "The king has followed him, and he is afraid for his own children",
-     "The birth has felt like a death, and he is no longer at ease at home"
+     "The king has followed him, and he is afraid for his own children"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What happens in \"Sweeney Erect\"?",
     "options": [
+     "A brutal modern scene in a cheap room is set against grand classical myth",
      "A gentle family scene in a garden is set against the horrors of war",
      "A politician's speech in Parliament is set against the cries of the poor",
-     "A brutal modern scene in a cheap room is set against grand classical myth",
      "A sailor's return to his home is set against the voyage of Ulysses"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What does \"Whispers of Immortality\" admire in writers such as Webster and Donne?",
     "options": [
      "They could write without any feeling, and saw poetry as a kind of science",
-     "They could think through the senses, and saw death beneath living flesh",
      "They could please the crowd, and saw poetry as a way to become rich",
-     "They could forget death, and saw poetry as a way to praise the spring"
+     "They could forget death, and saw poetry as a way to praise the spring",
+     "They could think through the senses, and saw death beneath living flesh"
     ],
-    "answer": 1
+    "answer": 3
    }
   ],
   "red": [
    {
     "q": "How does Eliot change the dramatic monologue in \"Prufrock\"?",
     "options": [
-     "We hear a divided mind drifting by association, with no clear listener or event",
      "We hear a confident voice telling a complete story, with a listener who interrupts",
      "We hear two speakers arguing by turns, with a narrator who explains the outcome",
+     "We hear a divided mind drifting by association, with no clear listener or event",
      "We hear a chorus speaking together, with a single character who remains silent"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How do allusions work in \"The Waste Land\"?",
     "options": [
      "Pieces of older culture are quoted accurately, only to prove how much the author had read",
+     "Pieces of older culture are set against the present, both to judge it and to show the breakage",
      "Every allusion is a joke at the expense of the reader, and none is connected with the subject",
-     "Every allusion is taken from the Bible, and together they retell the Gospel in the proper order",
-     "Pieces of older culture are set against the present, both to judge it and to show the breakage"
+     "Every allusion is taken from the Bible, and together they retell the Gospel in the proper order"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is the function of Tiresias?",
     "options": [
+     "He joins male and female, past and present, as a witness who has already suffered everything he sees",
      "He joins the plot together as its hero, because he falls in love with the typist and rescues her",
      "He explains the meaning of the whole poem, because he has been told it by the thunder in advance",
-     "He joins male and female, past and present, as a witness who has already suffered everything he sees",
      "He provides comic relief, because his mistakes about the future are corrected by Madame Sosostris"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How hopeful is the ending of \"The Waste Land\"?",
     "options": [
      "Rain falls heavily on every field, and the Fisher King is cured and returns to rule his people",
-     "Words of peace are offered, but among ruins and fragments, with the land not certainly healed",
      "The city is destroyed by fire, and the poem states that nothing of value will ever be made again",
-     "The speaker wakes up, and the poem explains that the waste land had only been a bad dream"
+     "The speaker wakes up, and the poem explains that the waste land had only been a bad dream",
+     "Words of peace are offered, but among ruins and fragments, with the land not certainly healed"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How does \"Preludes\" test our sympathy?",
     "options": [
-     "It moves towards tenderness for suffering, then wipes the feeling away with a harsh laugh",
      "It moves towards anger at the poor, then ends with a list of practical ways to help them",
      "It refuses any feeling from the start, then ends with a scientific account of city life",
+     "It moves towards tenderness for suffering, then wipes the feeling away with a harsh laugh",
      "It begins with a joke, then ends with a long and sincere speech about the love of God"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What is the significance of the Magus telling his story as an old man?",
     "options": [
      "Memory is unsure of small things and precise about the great event, so that conversion seems easy",
+     "Memory is precise about small things and unsure of the great event, so that conversion stays difficult",
      "Memory has failed completely, so that the story has to be told by his servant and by the innkeeper",
-     "Memory is not important, since he reads the story aloud from a book written by somebody else",
-     "Memory is precise about small things and unsure of the great event, so that conversion stays difficult"
+     "Memory is not important, since he reads the story aloud from a book written by somebody else"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What connects \"The Hollow Men\" with \"The Waste Land\"?",
     "options": [
+     "Dry landscapes and broken voices, now stripped of the crowd of allusions and stories",
      "Wet landscapes and joyful voices, now filled with a larger number of characters",
      "The same named characters, whose lives are now followed to their happy conclusion",
-     "Dry landscapes and broken voices, now stripped of the crowd of allusions and stories",
      "The same city streets, which have now been cleaned and rebuilt after the war"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How do women appear in the early poems?",
     "options": [
      "Often as goddesses, guides or queens, which reveals male worship and the poet's happy marriage",
-     "Often as fragments, threats or bores, which reveals male anxiety and also a limit in the poetry",
      "Always as equal partners, which reveals how far Eliot supported the campaign for the vote",
-     "Never at all, which reveals that the early poems were written only for a male school"
+     "Never at all, which reveals that the early poems were written only for a male school",
+     "Often as fragments, threats or bores, which reveals male anxiety and also a limit in the poetry"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does the rhythm of \"The Hollow Men\" contribute?",
     "options": [
-     "Short, halting, repeated phrases sound like people without the strength to finish a thought",
      "Long, rolling, unbroken sentences sound like people who are sure of being obeyed",
      "Regular marching couplets sound like soldiers who are proud of what they have done",
+     "Short, halting, repeated phrases sound like people without the strength to finish a thought",
      "Quick, bouncing limericks sound like children who are playing at the end of the school day"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What change do the poems after 1927 show?",
     "options": [
      "The desert disappears, and is replaced by scenes of cheerful village life",
+     "The desert remains, but it becomes a place of discipline where belief may begin",
      "The city returns, and is described with more hatred than in the early poems",
-     "The poems become political, and are used to win votes at general elections",
-     "The desert remains, but it becomes a place of discipline where belief may begin"
+     "The poems become political, and are used to win votes at general elections"
     ],
-    "answer": 3
+    "answer": 1
    }
   ]
  },
@@ -24952,201 +25970,201 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "q": "Where was Eliot born?",
     "options": [
      "London",
-     "St Louis, Missouri",
      "Dublin",
-     "Boston, Lincolnshire"
+     "Boston, Lincolnshire",
+     "St Louis, Missouri"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "In which city did Eliot settle and work?",
     "options": [
-     "London",
      "Paris",
      "New York",
+     "London",
      "Berlin"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "In which year was \"The Waste Land\" published?",
     "options": [
      "1902",
+     "1922",
      "1939",
-     "1945",
-     "1922"
+     "1945"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which poet helped to cut and shape \"The Waste Land\"?",
     "options": [
+     "Ezra Pound",
      "W. H. Auden",
      "Robert Frost",
-     "Ezra Pound",
      "Philip Larkin"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Where did Eliot work while he was writing much of his early poetry?",
     "options": [
      "In a hospital",
-     "In a bank",
      "In a coal mine",
-     "In a law court"
+     "In a law court",
+     "In a bank"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which Church did Eliot join in 1927?",
     "options": [
-     "The Church of England",
      "The Roman Catholic Church",
      "The Methodist Church",
+     "The Church of England",
      "The Quakers"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What else did he become in 1927?",
     "options": [
      "A Member of Parliament",
+     "A British subject",
      "A professor at Oxford",
-     "An actor",
-     "A British subject"
+     "An actor"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which prize did Eliot win in 1948?",
     "options": [
+     "The Nobel Prize in Literature",
      "The Booker Prize",
      "The Turner Prize",
-     "The Nobel Prize in Literature",
      "The Costa Poetry Award"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What is modernism?",
     "options": [
      "A movement that returned to country life and to the traditional ballad",
-     "A movement that broke with older forms to represent modern experience",
      "A movement that asked poets to write only about new inventions",
-     "A movement that began in the reign of Queen Elizabeth I"
+     "A movement that began in the reign of Queen Elizabeth I",
+     "A movement that broke with older forms to represent modern experience"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What is an allusion?",
     "options": [
-     "A reference to another text, person or event",
      "A repeated consonant sound",
      "A false belief held by a character",
+     "A reference to another text, person or event",
      "A line without any stress"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What is an epigraph?",
     "options": [
      "A poem carved on a tomb",
+     "A quotation placed at the head of a text",
      "The last line of a play",
-     "A note written by a publisher",
-     "A quotation placed at the head of a text"
+     "A note written by a publisher"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is free verse?",
     "options": [
+     "Verse without a regular metre or rhyme scheme",
      "Verse that anyone may copy without payment",
      "Verse that has exactly ten syllables in a line",
-     "Verse without a regular metre or rhyme scheme",
      "Verse that is spoken without preparation"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What is a dramatic monologue?",
     "options": [
      "A play in which all the actors speak in verse",
-     "A poem spoken by a character who is not the poet",
      "A letter written in rhyming couplets",
-     "A song that is performed by two singers"
+     "A song that is performed by two singers",
+     "A poem spoken by a character who is not the poet"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What is an \"objective correlative\"?",
     "options": [
-     "Objects or events that call up a particular emotion",
      "A factual report without any emotion",
      "A list of books that a poet has read",
+     "Objects or events that call up a particular emotion",
      "A comparison between two living people"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "From which Italian poet did Eliot often borrow?",
     "options": [
      "Boccaccio",
+     "Dante",
      "Ariosto",
-     "Tasso",
-     "Dante"
+     "Tasso"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which French poet's city poems influenced him?",
     "options": [
+     "Baudelaire",
      "Ronsard",
      "Hugo",
-     "Baudelaire",
      "Racine"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which legend lies behind \"The Waste Land\"?",
     "options": [
      "Robin Hood and Maid Marian",
-     "The Fisher King and the Holy Grail",
      "Saint George and the dragon",
-     "Beowulf and Grendel"
+     "Beowulf and Grendel",
+     "The Fisher King and the Holy Grail"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Whose book \"From Ritual to Romance\" did Eliot name in his notes?",
     "options": [
-     "Jessie Weston",
      "Virginia Woolf",
      "Mary Shelley",
+     "Jessie Weston",
      "Beatrix Potter"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What is juxtaposition?",
     "options": [
      "Making a sound that imitates a noise",
+     "Placing unlike things side by side",
      "Ending a line with a full stop",
-     "Telling a story in reverse order",
-     "Placing unlike things side by side"
+     "Telling a story in reverse order"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What was the name of Eliot's first wife?",
     "options": [
+     "Vivienne Haigh-Wood",
      "Valerie Fletcher",
      "Emily Hale",
-     "Vivienne Haigh-Wood",
      "Florence Dugdale"
     ],
-    "answer": 2
+    "answer": 0
    }
   ],
   "amber": [
@@ -25154,201 +26172,201 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "q": "Why did Eliot think that modern poetry had to be difficult?",
     "options": [
      "Modern readers are lazy, and poetry must punish them for not studying Greek",
-     "Modern life is varied and complex, and poetry must force language to match it",
      "Modern publishers prefer long books, and poetry must be hard in order to sell",
-     "Modern science is simple, and poetry must hide this fact from the public"
+     "Modern science is simple, and poetry must hide this fact from the public",
+     "Modern life is varied and complex, and poetry must force language to match it"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What did he mean by the \"dissociation of sensibility\"?",
     "options": [
-     "Thought and feeling, once joined in poets like Donne, had later come apart",
      "Poets and readers, once friends, had later stopped writing to one another",
      "City and country, once separate, had later become mixed in the suburbs",
+     "Thought and feeling, once joined in poets like Donne, had later come apart",
      "England and America, once united, had later become different nations"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What is the argument of \"Tradition and the Individual Talent\"?",
     "options": [
      "A poet must forget the whole past, and poetry is a direct record of personality",
+     "A poet must be aware of the whole past, and poetry is an escape from personality",
      "A poet must obey the critics of the day, and poetry is a branch of education",
-     "A poet must write for the nation, and poetry is a way of teaching history",
-     "A poet must be aware of the whole past, and poetry is an escape from personality"
+     "A poet must write for the nation, and poetry is a way of teaching history"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How does the war shape \"The Waste Land\"?",
     "options": [
+     "The dead, the damaged and a ruined Europe haunt it, though no battle is shown",
      "A single battle is described hour by hour, though the dead are not mentioned",
      "The victory is celebrated in the last part, though the cost is regretted",
-     "The dead, the damaged and a ruined Europe haunt it, though no battle is shown",
      "The war is said to be unimportant, though several generals are quoted"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How might Eliot's private life have affected the poem?",
     "options": [
      "His happy marriage and good health lie behind its scenes of peaceful home life",
-     "His strained marriage and nervous breakdown lie behind its scenes of failed talk",
      "His time as a soldier in France lies behind its scenes of trench warfare",
-     "His work as a priest in London lies behind its scenes of baptism and prayer"
+     "His work as a priest in London lies behind its scenes of baptism and prayer",
+     "His strained marriage and nervous breakdown lie behind its scenes of failed talk"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How does the \"mythical method\" work?",
     "options": [
-     "Ancient stories give shape and meaning to the disorder of the present",
      "Ancient stories are shown to be false by the discoveries of science",
      "Modern stories are written in the style of ancient ones to deceive the critics",
+     "Ancient stories give shape and meaning to the disorder of the present",
      "Modern stories are used to teach children the names of the ancient gods"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How does Eliot use music?",
     "options": [
      "In printed notes for the piano, so that the poems can be performed on a stage",
+     "In titles, repeated phrases and changing rhythms, so that meaning works by echo",
      "In long descriptions of concerts, so that the reader learns about composers",
-     "In regular hymn tunes, so that the poems can be sung by a church choir",
-     "In titles, repeated phrases and changing rhythms, so that meaning works by echo"
+     "In regular hymn tunes, so that the poems can be sung by a church choir"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What does dryness stand for in Eliot's poetry?",
     "options": [
+     "A lack of love, faith and creative life",
      "A love of deserts and of foreign travel",
      "A fear of illness and of dirty drinking water",
-     "A lack of love, faith and creative life",
      "A sign that the harvest will be a good one"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How do the poems use the idea of eyes and looking?",
     "options": [
      "To suggest beauty, pride and a wish to be painted",
-     "To suggest judgement, shame and a fear of being truly seen",
      "To suggest science, skill and a love of exact detail",
-     "To suggest blindness, illness and a visit to a doctor"
+     "To suggest blindness, illness and a visit to a doctor",
+     "To suggest judgement, shame and a fear of being truly seen"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does Eliot take from Dante?",
     "options": [
-     "A map of souls in hell, purgatory and paradise that can be laid over London",
      "A comic picture of Italian life that can be set against the dullness of London",
      "A theory of politics that can be used to argue for a return to monarchy",
+     "A map of souls in hell, purgatory and paradise that can be laid over London",
      "A list of rhymes that can be used to turn free verse into regular stanzas"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How do rhymes work in \"Prufrock\"?",
     "options": [
      "They follow a strict sonnet pattern, so that order is present from start to finish",
+     "They come and go, sometimes comic, so that order appears but cannot be relied on",
      "They are absent, so that the poem cannot be distinguished from a newspaper report",
-     "They fall only on the names of cities, so that the reader can follow the journey",
-     "They come and go, sometimes comic, so that order appears but cannot be relied on"
+     "They fall only on the names of cities, so that the reader can follow the journey"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What do the many languages in \"The Waste Land\" suggest?",
     "options": [
+     "A shared culture in pieces, and voices that fail to understand one another",
      "A tourist's delight in travel, and voices that welcome him in every country",
      "A wish to teach grammar, and voices that correct each other's mistakes",
-     "A shared culture in pieces, and voices that fail to understand one another",
      "A plan for one world language, and voices that agree to give up their own"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Why is Eliot's conversion important to the later poems?",
     "options": [
      "Emptiness is forgotten, and the poems describe only the happiness of the saints",
-     "Emptiness is no longer only a condition to describe, but a place from which to seek God",
      "Doubt is forbidden, and the poems become simple lessons for children in church",
-     "Belief is mocked, and the poems attack those who have been converted"
+     "Belief is mocked, and the poems attack those who have been converted",
+     "Emptiness is no longer only a condition to describe, but a place from which to seek God"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What did F. R. Leavis claim about Eliot in 1932?",
     "options": [
-     "He had made a new start in English poetry, with a voice for the modern mind",
      "He had destroyed English poetry, with a voice borrowed from American films",
      "He was a minor poet, with a voice that could be understood only in Boston",
+     "He had made a new start in English poetry, with a voice for the modern mind",
      "He was a great novelist, with a voice that was not suited to verse"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What was I. A. Richards's early view of \"The Waste Land\"?",
     "options": [
      "It gave clear instructions for a return to the Church",
+     "It gave expression to a generation's loss of belief",
      "It was a hoax that had been written by several students",
-     "It was a report on the condition of London's river",
-     "It gave expression to a generation's loss of belief"
+     "It was a report on the condition of London's river"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How did Eliot himself once play down the poem?",
     "options": [
+     "He called it a personal grumble against life",
      "He called it a translation of an Indian prayer",
      "He called it the work of Pound and not his own",
-     "He called it a personal grumble against life",
      "He called it an advertisement for his bank"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What do feminist critics often point out?",
     "options": [
      "Female speakers are given the final word in each of the poems",
-     "Female bodies are linked with disgust, danger and failed desire",
      "Female readers were the only ones whom Eliot hoped to please",
-     "Female characters are always shown as powerful and independent"
+     "Female characters are always shown as powerful and independent",
+     "Female bodies are linked with disgust, danger and failed desire"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What did Anthony Julius argue in 1995?",
     "options": [
-     "Eliot's antisemitism is real, and is part of the art of some poems",
      "Eliot's antisemitism is a mistake made by the printers of early editions",
      "Eliot's early poems were all written in support of Jewish communities",
+     "Eliot's antisemitism is real, and is part of the art of some poems",
      "Eliot's prejudices have no connection with anything that he had published"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What did Virginia Woolf's Hogarth Press do for Eliot?",
     "options": [
      "It refused to publish his poems, and later apologised to him in a newspaper",
+     "It published an early collection of his poems, and later \"The Waste Land\" in book form",
      "It paid for his journey to India, and later printed his account of the visit",
-     "It employed him as a printer, and later sold him the whole of the business",
-     "It published an early collection of his poems, and later \"The Waste Land\" in book form"
+     "It employed him as a printer, and later sold him the whole of the business"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How is London both real and unreal in \"The Waste Land\"?",
     "options": [
+     "Real streets and churches are named, but the crowd seems to belong to hell",
      "Invented streets and churches are named, but the crowd seems to be cheerful",
      "The city is described from a map, but the poet had never been there",
-     "Real streets and churches are named, but the crowd seems to belong to hell",
      "The city is described in the future, but the buildings are all ancient"
     ],
-    "answer": 2
+    "answer": 0
    }
   ],
   "red": [
@@ -25356,101 +26374,101 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "q": "What tension exists between Eliot's theory of impersonality and the poems?",
     "options": [
      "The poems confess everything, yet the theory claims that confession is the aim of art",
-     "The poems hide behind masks, yet the masks repeat anxieties that look very personal",
      "The poems have no speakers, yet the theory demands that each poem should be a play",
-     "The poems praise individual freedom, yet the theory argues that nobody can be original"
+     "The poems praise individual freedom, yet the theory argues that nobody can be original",
+     "The poems hide behind masks, yet the masks repeat anxieties that look very personal"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How convincing is it to call \"The Waste Land\" a despairing poem?",
     "options": [
-     "It shows ruin, but its search through many traditions is itself a kind of hope",
      "It shows ruin, and its last words advise the reader to give up any search",
      "It shows renewal, and its opening lines celebrate the return of the spring",
+     "It shows ruin, but its search through many traditions is itself a kind of hope",
      "It shows neither, since the notes explain that the poem has no subject"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Is the poem's use of Indian and other cultures respectful or appropriative?",
     "options": [
      "It treats them as inferior to Europe, and quotes them only in order to laugh",
+     "It treats them as wisdom that Europe lacks, yet lifts them out of their own setting",
      "It treats them as the only truth, and argues that Europe should become Buddhist",
-     "It never uses them, since all the sources are taken from English literature",
-     "It treats them as wisdom that Europe lacks, yet lifts them out of their own setting"
+     "It never uses them, since all the sources are taken from English literature"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How might a reader defend the difficulty of these poems?",
     "options": [
+     "Making us piece together fragments lets us feel the disorder that they describe",
      "Making us learn five languages lets us pass examinations that others will fail",
      "Making us give up quickly lets us see that poetry has no value in modern life",
-     "Making us piece together fragments lets us feel the disorder that they describe",
      "Making us read the notes first lets us avoid having to think about the poem"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How does Eliot's elitism complicate his picture of modern life?",
     "options": [
      "He grieves for the rich alone, but often gives ordinary people the best lines in the poem",
-     "He grieves for a broken culture, but often blames ordinary people for the breakage",
      "He celebrates popular culture, but often blames universities for having ignored it",
-     "He has no interest in culture, but often blames the poor for their lack of money"
+     "He has no interest in culture, but often blames the poor for their lack of money",
+     "He grieves for a broken culture, but often blames ordinary people for the breakage"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does the collaboration with Pound suggest about authorship?",
     "options": [
-     "The famous fragmentation is partly the result of cutting by another hand",
      "The famous fragmentation is entirely an accident caused by the printers",
      "The poem was written by Pound, and Eliot only added a title and the notes",
+     "The famous fragmentation is partly the result of cutting by another hand",
      "The poem was longer and simpler, and Pound added all of the quotations"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How does Eliot's treatment of time differ from Hardy's?",
     "options": [
      "Hardy sees all pasts at once, while in Eliot one lost marriage is remembered in order",
+     "Hardy mourns one lost past, while in Eliot all pasts crowd at once into an empty present",
      "Hardy ignores the past, while in Eliot the past is better than it had ever been before",
-     "Both see time as a friend, while in Eliot this belief is supported by modern science",
-     "Hardy mourns one lost past, while in Eliot all pasts crowd at once into an empty present"
+     "Both see time as a friend, while in Eliot this belief is supported by modern science"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Why is the fertility myth an uneasy fit with the poem?",
     "options": [
+     "Its promise of rebirth is raised again and again, but love in the poem is sterile",
      "Its promise of rebirth is fulfilled at once, but nobody in the poem had asked for it",
      "Its characters are all women, but the poem has no female speakers of any kind",
-     "Its promise of rebirth is raised again and again, but love in the poem is sterile",
      "Its setting is a desert, but the poem takes place only in green English fields"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How should a reader use the notes to \"The Waste Land\"?",
     "options": [
      "As a complete key, since they state the exact meaning of every line in the poem",
-     "With care, since they guide us to sources but also tease, and do not settle the meaning",
      "Not at all, since they were written many years later by a critic who disliked the poem",
-     "As a separate story, since they describe the poet's own journey through Europe"
+     "As a separate story, since they describe the poet's own journey through Europe",
+     "With care, since they guide us to sources but also tease, and do not settle the meaning"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which overall judgement is best supported?",
     "options": [
-     "Eliot turned emptiness into new forms, whose power and prejudices both need our attention",
      "Eliot turned happiness into old forms, whose charm has nothing to do with the modern age",
      "Eliot wrote only for scholars, whose knowledge is needed before any line can move us",
+     "Eliot turned emptiness into new forms, whose power and prejudices both need our attention",
      "Eliot wrote without skill, and his fame can be explained only by his friendship with Pound"
     ],
-    "answer": 0
+    "answer": 2
    }
   ]
  },
@@ -25460,506 +26478,506 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
    {
     "q": "What is a sonnet?",
     "options": [
+     "A poem of fourteen lines",
      "A poem of twenty lines",
      "A poem without any rhyme",
-     "A poem of fourteen lines",
      "A poem that tells a legend"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What is iambic pentameter?",
     "options": [
      "Four pairs of stressed and unstressed beats in a line",
-     "Five pairs of unstressed and stressed beats in a line",
      "Lines that have no regular beat at all",
-     "Lines that each end on the same word"
+     "Lines that each end on the same word",
+     "Five pairs of unstressed and stressed beats in a line"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What is a volta?",
     "options": [
-     "A turn in the thought of a poem",
      "A pause at the start of a line",
      "A repeated line in a poem",
+     "A turn in the thought of a poem",
      "A pair of lines that rhyme"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What is a quatrain?",
     "options": [
      "A stanza of three lines",
+     "A stanza of four lines",
      "A stanza of six lines",
-     "A stanza of eight lines",
-     "A stanza of four lines"
+     "A stanza of eight lines"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is half-rhyme?",
     "options": [
+     "Words with sounds that almost match",
      "Words that rhyme in the middle of lines",
      "Two rhymes in one short line",
-     "Words with sounds that almost match",
      "A rhyme found only in the first stanza"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What is enjambment?",
     "options": [
      "A pause marked in the middle of a line",
-     "A sentence that runs over the end of a line",
      "A line that is shorter than the others",
-     "A word that is repeated at the start of lines"
+     "A word that is repeated at the start of lines",
+     "A sentence that runs over the end of a line"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What is caesura?",
     "options": [
-     "A pause within a line",
      "A pause between two stanzas",
      "A missing final line",
+     "A pause within a line",
      "A change of speaker"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What is an elegy?",
     "options": [
      "A poem of celebration",
+     "A poem of mourning",
      "A poem of insult",
-     "A poem of instruction",
-     "A poem of mourning"
+     "A poem of instruction"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is an ode?",
     "options": [
+     "A poem that addresses and praises its subject",
      "A poem that tells a funny story in five lines",
      "A poem that has been translated from Latin",
-     "A poem that addresses and praises its subject",
      "A poem that is spoken by several people"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What is a dramatic monologue?",
     "options": [
      "A poem in which two characters share the lines equally",
-     "A poem in the voice of a character who speaks to a listener",
      "A speech in a play that is written in rhyming couplets",
-     "A poem that has been written to be sung by a choir"
+     "A poem that has been written to be sung by a choir",
+     "A poem in the voice of a character who speaks to a listener"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What is apostrophe in poetry?",
     "options": [
-     "Speaking directly to an absent person or thing",
      "Leaving out a letter in the middle of a word",
      "Repeating a phrase at the end of a line",
+     "Speaking directly to an absent person or thing",
      "Giving human qualities to an animal"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What is an extended metaphor?",
     "options": [
      "A comparison that uses the word \"like\"",
+     "One comparison developed through several lines",
      "Two comparisons that contradict each other",
-     "A comparison that is never explained",
-     "One comparison developed through several lines"
+     "A comparison that is never explained"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is a conceit?",
     "options": [
+     "An elaborate and surprising comparison",
      "A poem about a proud person",
      "A line that is left unfinished",
-     "An elaborate and surprising comparison",
      "A rhyme that sounds comic"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What is a refrain?",
     "options": [
      "A line that is spoken more quietly",
-     "A line or phrase that comes back at intervals",
      "A stanza that explains the title",
-     "A word that has an opposite meaning"
+     "A word that has an opposite meaning",
+     "A line or phrase that comes back at intervals"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What is sibilance?",
     "options": [
-     "Repeated \"s\" sounds",
      "Repeated vowel sounds",
      "Repeated hard \"k\" sounds",
+     "Repeated \"s\" sounds",
      "Repeated final words"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What is assonance?",
     "options": [
      "Repeated first letters in nearby words",
+     "Repeated vowel sounds in nearby words",
      "A clash of harsh sounds in a line",
-     "Words that imitate the sounds they name",
-     "Repeated vowel sounds in nearby words"
+     "Words that imitate the sounds they name"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is juxtaposition?",
     "options": [
+     "Placing two different things side by side",
      "Placing the verb at the end of the line",
      "Putting a title after a poem",
-     "Placing two different things side by side",
      "Putting events in the order they took place"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What is anaphora?",
     "options": [
      "Repeating words at the end of the last stanza",
-     "Repeating words at the start of lines or clauses",
      "Using the same rhyme all through a poem",
-     "Using a word from another language"
+     "Using a word from another language",
+     "Repeating words at the start of lines or clauses"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Who is the \"I\" of a poem?",
     "options": [
-     "A speaker, who may not be the poet",
      "Always the poet, telling the truth",
      "Always the reader of the poem",
+     "A speaker, who may not be the poet",
      "A person who has asked for the poem"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What should an answer on an unseen poem be based on?",
     "options": [
      "The poet's private life",
+     "The words on the page",
      "The number of stanzas",
-     "The views of the examiner",
-     "The words on the page"
+     "The views of the examiner"
     ],
-    "answer": 3
+    "answer": 1
    }
   ],
   "amber": [
    {
     "q": "What is the most useful question to ask after a first reading?",
     "options": [
+     "What changes between the beginning and the end?",
      "How many different techniques have been used here?",
      "Which other famous poets have written about this?",
-     "What changes between the beginning and the end?",
      "Would this poem have been better without its rhymes?"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What makes a strong opening to an unseen answer?",
     "options": [
      "A list of the methods that will be explained in later paragraphs",
-     "A short statement of the poem's central idea and its tensions",
      "A summary of every stanza in the order in which it is printed",
-     "A general history of love poetry from Shakespeare to the present"
+     "A general history of love poetry from Shakespeare to the present",
+     "A short statement of the poem's central idea and its tensions"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Why is \"tension\" a helpful idea when you analyse a poem?",
     "options": [
-     "Many poems hold two feelings or ideas against each other",
      "Many poems were written when the poet was under stress",
      "Every poem has a secret that only one reader can discover",
+     "Many poems hold two feelings or ideas against each other",
      "Every poem has an enemy who is defeated in the last line"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "\"You took the atlas. I took all the rain.\" What is the effect of joining these two sentences?",
     "options": [
      "A real object beside an impossible one shows that the speaker has misunderstood",
+     "A real object beside an impossible one shows how loss exceeds what can be shared out",
      "Two real objects show that the couple are being fair about their possessions",
-     "Two impossible objects show that the couple are dreaming about a journey",
-     "A real object beside an impossible one shows how loss exceeds what can be shared out"
+     "Two impossible objects show that the couple are dreaming about a journey"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What does the simile \"as if she listened at a door\" suggest about a farmer helping at a birth?",
     "options": [
+     "She is patient and alert at the threshold of a life",
      "She is nosy and wants to hear a private conversation",
      "She is afraid that someone will come in and stop her",
-     "She is patient and alert at the threshold of a life",
      "She is tired and has fallen asleep against the wall"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How might regular quatrains work in a poem about parting?",
     "options": [
      "Order and politeness prove that there is no strong feeling",
-     "Order and politeness may be holding strong feeling in",
      "They show that the poem was written in an earlier century",
-     "They show that the couple have decided to stay together"
+     "They show that the couple have decided to stay together",
+     "Order and politeness may be holding strong feeling in"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What can a half-rhyme do in a love poem?",
     "options": [
-     "Suggest that two people or feelings do not quite fit",
      "Prove that the poet could not find a suitable word",
      "Show that the poem is meant to be read in silence",
+     "Suggest that two people or feelings do not quite fit",
      "Make sure that the lovers will be happy in the end"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Why look closely at pronouns in a love poem?",
     "options": [
      "A move from \"we\" to \"I\" and \"you\" is needed to make the lines scan",
+     "A move from \"we\" to \"I\" and \"you\" can tell the story of a relationship",
      "They tell us whether the poem was written by a man or by a woman",
-     "They tell us exactly how long the two people have known each other",
-     "A move from \"we\" to \"I\" and \"you\" can tell the story of a relationship"
+     "They tell us exactly how long the two people have known each other"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "In Edward Thomas's \"Like the Touch of Rain\", what is surprising about the opening comparison?",
     "options": [
+     "Love is a sudden, wild physical joy that comes from outside, like weather",
      "Love is a dull and unpleasant feeling that ruins a walk, like weather",
      "The woman is compared with a storm because she was always losing her temper",
-     "Love is a sudden, wild physical joy that comes from outside, like weather",
      "The woman is compared with rain because she was seen only once in the winter"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What is the effect of the plain words \"Go now\" in the same poem?",
     "options": [
      "Two ordinary words show that the speaker had not been listening to her",
-     "Two ordinary words carry the whole weight of a lasting rejection",
      "They are a friendly joke that the two lovers had often shared before",
-     "They are an order from an officer to a soldier who is leaving for war"
+     "They are an order from an officer to a soldier who is leaving for war",
+     "Two ordinary words carry the whole weight of a lasting rejection"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How does Anne Bradstreet argue in \"To My Dear and Loving Husband\"?",
     "options": [
-     "Through a chain of \"if\" clauses, comparisons and couplets that reach towards eternity",
      "Through a series of complaints, questions and commands that end in a quarrel",
      "Through a story about a journey to the East that ends in the discovery of gold",
+     "Through a chain of \"if\" clauses, comparisons and couplets that reach towards eternity",
      "Through a dream about a flooded river that ends in the death of her husband"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How should you use context in an unseen poetry answer?",
     "options": [
      "At length, in a paragraph of its own before any analysis",
+     "Lightly, only where the poem itself or the date invites it",
      "Never, since a mention of the period will lose you marks",
-     "Only by guessing at events in the poet's private life",
-     "Lightly, only where the poem itself or the date invites it"
+     "Only by guessing at events in the poet's private life"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is the best shape for a comparison of two poems?",
     "options": [
+     "Each paragraph takes one idea and moves between both poems",
      "The first half treats one poem and the second half the other",
      "Each paragraph compares the number of lines and the rhymes",
-     "Each paragraph takes one idea and moves between both poems",
      "The conclusion is the only place where the poems are compared"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which sentence makes a real comparison?",
     "options": [
      "The first poem has a speaker who is a man, and the second poem also has a speaker",
-     "Where the first speaker jokes to hide his grief, the second lets hers break the line",
      "Both of the poems use imagery, and in both the imagery is effective for the reader",
-     "The first poem is longer than the second, and so there is more to say about it"
+     "The first poem is longer than the second, and so there is more to say about it",
+     "Where the first speaker jokes to hide his grief, the second lets hers break the line"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does an examiner mean by \"form\"?",
     "options": [
-     "The kind of poem and its shape: sonnet, ballad, free verse, stanza pattern",
      "The language that the poet has used: metaphors, adjectives and verbs",
      "The paper on which the poem has been printed and the size of the letters",
+     "The kind of poem and its shape: sonnet, ballad, free verse, stanza pattern",
      "The feelings that the poem gives to each reader when it is read aloud"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What should you do with a phrase that seems strange?",
     "options": [
      "Leave it out, and hope that the examiner will not notice it",
+     "Treat it as important, and suggest what the strangeness adds",
      "Correct it, and explain what the poet had really meant to say",
-     "Copy it out, and say that modern poetry is often difficult",
-     "Treat it as important, and suggest what the strangeness adds"
+     "Copy it out, and say that modern poetry is often difficult"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "How can you write about sound without guessing?",
     "options": [
+     "Link a pattern of sounds to the sense of those exact words",
      "Say that all \"s\" sounds are always peaceful in every poem",
      "Say that the sounds make the poem flow well when read aloud",
-     "Link a pattern of sounds to the sense of those exact words",
      "Count the letters and state which one is used most often"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What is a good use of the word \"perhaps\"?",
     "options": [
      "To begin each sentence so that nothing can be wrong",
-     "To offer a second reading that the words can support",
      "To show that you have not had time to read the poem",
-     "To replace evidence when you cannot find a quotation"
+     "To replace evidence when you cannot find a quotation",
+     "To offer a second reading that the words can support"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How should time be divided in an unseen task?",
     "options": [
-     "Several minutes to read, mark and plan, then steady writing with time to check",
      "No time to plan, so that you can fill as many pages as you possibly can",
      "Half of the time to read, and half of the time to copy out the best lines",
+     "Several minutes to read, mark and plan, then steady writing with time to check",
      "One minute for each line of the poem, whatever the number of lines may be"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What does a final line often do in a modern poem?",
     "options": [
      "It explains the moral so that the reader does not need to think about it",
+     "It leaves an image or a doubt that sends the reader back through the poem",
      "It gives the name of the poet and the place in which the poem was written",
-     "It answers each of the questions that have been asked in the poem in order",
-     "It leaves an image or a doubt that sends the reader back through the poem"
+     "It answers each of the questions that have been asked in the poem in order"
     ],
-    "answer": 3
+    "answer": 1
    }
   ],
   "red": [
    {
     "q": "\"I dry a plate … The plate is dry. I dry the plate once more.\" Which comment is most perceptive?",
     "options": [
+     "The pointless repeated act lets us see an anxiety that the speaker never states",
      "The pointless repeated act tells us that the speaker takes pride in a clean kitchen",
      "The repetition shows that the poet wanted to reach a certain number of syllables",
-     "The pointless repeated act lets us see an anxiety that the speaker never states",
      "The repetition shows that the plate is a symbol of the food that they will share"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "\"We held one / end each\": what does the line break add?",
     "options": [
      "For an instant the couple seem to fall, before the next stanza catches them",
-     "For an instant the couple seem to hold one another, before \"end\" corrects it",
      "It divides the bed into two parts, so that each of them can keep a half of it",
-     "It is needed only to make the rhyme, so that it has no effect on the meaning"
+     "It is needed only to make the rhyme, so that it has no effect on the meaning",
+     "For an instant the couple seem to hold one another, before \"end\" corrects it"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How does irony work in the line \"There is no one to tell me I am right\"?",
     "options": [
-     "Mastery of a word for absence comes only when the teacher of it is absent",
      "Mastery of a word for absence shows that the speaker no longer misses her",
      "The speaker boasts of an achievement that has made many people jealous",
+     "Mastery of a word for absence comes only when the teacher of it is absent",
      "The speaker complains that the people around him are not well educated"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Why might a comic tone deepen a poem about pain?",
     "options": [
      "It shows a lack of feeling, so that we can stop taking it seriously",
+     "It shows the effort of control, so that we feel what is being managed",
      "It removes the pain, so that the poem can come to a happy conclusion",
-     "It confuses the reader, so that the poem cannot be analysed any further",
-     "It shows the effort of control, so that we feel what is being managed"
+     "It confuses the reader, so that the poem cannot be analysed any further"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is weak about the comment \"The poet uses enjambment to make the poem flow\"?",
     "options": [
+     "It could be said about any poem and ignores what happens at that line ending",
      "It uses a technical term, and these should be avoided in good literary writing",
      "It is too personal, and an answer should never refer to the effect of a poem",
-     "It could be said about any poem and ignores what happens at that line ending",
      "It is too precise, and an answer should deal only with the poem's general mood"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How can a poem's form argue against its words?",
     "options": [
      "A neat, closed rhyme always proves that the speaker is honest",
-     "A neat, closed rhyme may claim a peace that the images deny",
      "Free verse always proves that the speaker has lost control",
-     "A long title may use up the words that the poem had needed"
+     "A long title may use up the words that the poem had needed",
+     "A neat, closed rhyme may claim a peace that the images deny"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How does Bradstreet's economic language work beside her religious ending?",
     "options": [
-     "It measures love in gold and debt only to show that it must be repaid in heaven",
      "It measures love in gold and debt because she had married for her husband's money",
      "It replaces religion with trade and shows that she had lost her faith in heaven",
+     "It measures love in gold and debt only to show that it must be repaid in heaven",
      "It mocks her husband's business and shows that she would rather have been single"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What is the best response to two poems that seem to agree?",
     "options": [
      "Say that they are the same and spend the rest of the time on the first poem",
+     "Look for differences of degree, method and certainty beneath the shared subject",
      "Invent a disagreement, since examiners do not accept that poems may be similar",
-     "Decide which poet had copied the other and explain how you can tell",
-     "Look for differences of degree, method and certainty beneath the shared subject"
+     "Decide which poet had copied the other and explain how you can tell"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What does it mean to say that a poem \"enacts\" its meaning?",
     "options": [
+     "Its form or sound does what its words describe",
      "Its characters could be played by actors on a stage",
      "Its events are based on something that really took place",
-     "Its form or sound does what its words describe",
      "Its message tells readers how they ought to behave"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which statement about interpretation is most accurate?",
     "options": [
      "Any reading is as good as any other, whether or not the words support it",
-     "Several readings are possible, but each must answer to the words on the page",
      "Only the reading that the poet had intended may be offered in an examination",
-     "Only one reading is correct, and the title always tells the reader what it is"
+     "Only one reading is correct, and the title always tells the reader what it is",
+     "Several readings are possible, but each must answer to the words on the page"
     ],
-    "answer": 1
+    "answer": 3
    }
   ]
  },
@@ -25970,201 +26988,201 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "q": "What is a first-person narrator?",
     "options": [
      "A narrator who calls the reader \"you\"",
+     "A narrator who tells the story as \"I\"",
      "A narrator who knows every character's thoughts",
-     "A narrator who appears only at the end",
-     "A narrator who tells the story as \"I\""
+     "A narrator who appears only at the end"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is an omniscient narrator?",
     "options": [
+     "One who can see into every character's mind",
      "One who takes part in the events of the story",
      "One who tells lies to the reader",
-     "One who can see into every character's mind",
      "One who speaks only in dialogue"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What is an unreliable narrator?",
     "options": [
      "One who tells the story in the wrong tense",
-     "One whose account we have reason to doubt",
      "One who is not given a name",
-     "One who speaks in a regional accent"
+     "One who speaks in a regional accent",
+     "One whose account we have reason to doubt"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What is free indirect style?",
     "options": [
-     "Third-person narration coloured by a character's own words and thoughts",
      "A conversation set out like the script of a play or film",
      "A first-person account that has been written down in a diary",
+     "Third-person narration coloured by a character's own words and thoughts",
      "A description of a place in which nobody is present"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What is stream of consciousness?",
     "options": [
      "Writing that explains a scientific idea in simple steps",
+     "Writing that follows the flow of a character's thoughts",
      "Writing that uses water and rivers as its main images",
-     "Writing that describes a journey from beginning to end",
-     "Writing that follows the flow of a character's thoughts"
+     "Writing that describes a journey from beginning to end"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is foreshadowing?",
     "options": [
+     "A hint of what will happen later",
      "A return to an earlier event",
      "A description of darkness",
-     "A hint of what will happen later",
      "A story inside another story"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What is a flashback?",
     "options": [
      "A sudden burst of violence in a story",
-     "A move to an earlier time in the story",
      "A hint about a later event in the story",
-     "A repeated scene at the end of the story"
+     "A repeated scene at the end of the story",
+     "A move to an earlier time in the story"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does \"in medias res\" mean?",
     "options": [
-     "Beginning in the middle of events",
      "Ending without any explanation",
      "Telling the story backwards",
+     "Beginning in the middle of events",
      "Speaking directly to the reader"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What is dramatic irony?",
     "options": [
      "When characters say exactly what they mean",
+     "When readers know something that a character does not",
      "When a story ends in a way that is very sad",
-     "When a play is read aloud instead of being acted",
-     "When readers know something that a character does not"
+     "When a play is read aloud instead of being acted"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is pathetic fallacy?",
     "options": [
+     "Giving weather or nature human feelings that match the mood",
      "Making a character so weak that readers feel sorry for them",
      "Using a false argument to persuade a character in a story",
-     "Giving weather or nature human feelings that match the mood",
      "Describing a building as though it had been built by nature"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What is a motif?",
     "options": [
      "The reason for a character's crime",
-     "An image or idea that keeps returning",
      "The first sentence of a chapter",
-     "The lesson at the end of a story"
+     "The lesson at the end of a story",
+     "An image or idea that keeps returning"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What is an epistolary novel?",
     "options": [
-     "One told through letters or documents",
      "One told by a servant in a great house",
      "One told in several languages",
+     "One told through letters or documents",
      "One told in fewer than a hundred pages"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What is a frame narrative?",
     "options": [
      "A story about a painter or a picture",
+     "A story that contains another story",
      "A story with no beginning or ending",
-     "A story told by two people at once",
-     "A story that contains another story"
+     "A story told by two people at once"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is a syndetic list?",
     "options": [
+     "A list joined with words such as \"and\"",
      "A list with only commas between its items",
      "A list in which every item is a colour",
-     "A list joined with words such as \"and\"",
      "A list that is set out down the page"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What is an asyndetic list?",
     "options": [
      "A list with \"and\" between all its items",
-     "A list without \"and\" between its items",
      "A list that has only two items",
-     "A list that is spoken by a character"
+     "A list that is spoken by a character",
+     "A list without \"and\" between its items"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What is the setting of a story?",
     "options": [
-     "Its place and time",
      "Its main argument",
      "Its most important speech",
+     "Its place and time",
      "Its final event"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What is dialogue?",
     "options": [
      "Thoughts that are never spoken",
+     "Speech between characters",
      "Description of a landscape",
-     "A letter that is read aloud",
-     "Speech between characters"
+     "A letter that is read aloud"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is a simple sentence?",
     "options": [
+     "A sentence with one main clause",
      "A sentence with only one word",
      "A sentence with several commas",
-     "A sentence with one main clause",
      "A sentence that asks a question"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What is a symbol?",
     "options": [
      "A word that sounds like its meaning",
-     "A thing that also stands for an idea",
      "A person who tells the story",
-     "A comparison that uses \"like\""
+     "A comparison that uses \"like\"",
+     "A thing that also stands for an idea"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What does \"narrative perspective\" mean?",
     "options": [
-     "The point of view from which a story is told",
      "The number of years that a story covers",
      "The place in which the author was living",
+     "The point of view from which a story is told",
      "The opinion of critics about a story"
     ],
-    "answer": 0
+    "answer": 2
    }
   ],
   "amber": [
@@ -26172,201 +27190,201 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "q": "What is the best first question to ask about a prose extract?",
     "options": [
      "How many paragraphs are there, and which is the longest?",
+     "Who sees and who tells, and what do they not notice?",
      "Which novel is it from, and what will happen in the end?",
-     "Is it a true story, and where had the author found it?",
-     "Who sees and who tells, and what do they not notice?"
+     "Is it a true story, and where had the author found it?"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Why should you watch for shifts in an extract?",
     "options": [
+     "A change of focus, time or tone usually marks where its meaning turns",
      "A change of focus, time or tone usually shows that a line has been cut",
      "Examiners give one mark for each shift that has been correctly numbered",
-     "A change of focus, time or tone usually marks where its meaning turns",
      "A shift proves that the extract has been written by two different people"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What can long, winding sentences suggest?",
     "options": [
      "A mind that has nothing important to say to us",
-     "A mind that hesitates, qualifies or cannot stop",
      "A writer who has not learned how to punctuate",
-     "A narrator who is always calm and well informed"
+     "A narrator who is always calm and well informed",
+     "A mind that hesitates, qualifies or cannot stop"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What can a one-sentence paragraph do?",
     "options": [
-     "Isolate a fact or shock so that the reader has to pause on it",
      "Show that the writer has run out of ideas for that part",
      "Prove that the sentence is less important than the others",
+     "Isolate a fact or shock so that the reader has to pause on it",
      "Tell the reader that a different character is now speaking"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What is the effect of describing a room before the person who lives in it?",
     "options": [
      "The objects show that the person is not important to the story",
+     "The objects judge or explain the person before they can speak",
      "It delays the story because writers were often paid by the page",
-     "It proves that the narrator has lived in the room for years",
-     "The objects judge or explain the person before they can speak"
+     "It proves that the narrator has lived in the room for years"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is the effect of free indirect style on the reader's judgement?",
     "options": [
+     "We are inside a character's view and yet able to see its limits",
      "We are told exactly what to think of each character's behaviour",
      "We know that all of the characters are lying to one another",
-     "We are inside a character's view and yet able to see its limits",
      "We forget that there is a story and think of it as an essay"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How should you use period in an unseen prose answer?",
     "options": [
      "Write a page about the history of the time before you begin the analysis",
-     "Connect a detail in the passage with attitudes or conditions of the time",
      "Mention two dates and the name of the monarch in your opening sentence",
-     "Leave it out, since the period of a passage never affects its meaning"
+     "Leave it out, since the period of a passage never affects its meaning",
+     "Connect a detail in the passage with attitudes or conditions of the time"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What attitudes might you look for in prose of 1880 to 1910?",
     "options": [
-     "Duty, class, faith under strain and unease about cities, science and women's freedom",
      "Delight in computers, space travel and the end of all social classes and empires",
      "Grief for the dead of the Second World War and fear of the atomic bomb and radiation",
+     "Duty, class, faith under strain and unease about cities, science and women's freedom",
      "Belief that the novel had only just been invented and that nobody could read it"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What often marks prose written between 1918 and 1939?",
     "options": [
      "Confidence that war is glorious, strict chaperones and a belief in constant progress",
+     "Shell shock, loosened manners, broken faith in leaders and experiments with inner thought",
      "Interest in knights and tournaments, long prayers and a dislike of ordinary speech",
-     "Fear of the French Revolution, love of mountains and letters between noble sisters",
-     "Shell shock, loosened manners, broken faith in leaders and experiments with inner thought"
+     "Fear of the French Revolution, love of mountains and letters between noble sisters"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which features suggest that an extract is Gothic?",
     "options": [
+     "Old buildings, secrets, boundaries crossed and fear mixed with attraction",
      "Busy offices, trains, contracts and pride mixed with ambition at work",
      "Village shops, weddings, mistakes and laughter mixed with good advice",
-     "Old buildings, secrets, boundaries crossed and fear mixed with attraction",
      "Sports fields, schools, prizes and friendship mixed with healthy rivalry"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "Which features suggest that an extract is dystopian?",
     "options": [
      "Magic spells, talking animals, lost princes and a cheerful tone for frightening things",
-     "Official language, watched lives, missing freedoms and a normal tone for abnormal things",
      "Country houses, clever detectives, wills and a formal tone for ordinary things",
-     "Desert islands, pirates, treasure maps and an excited tone for dangerous things"
+     "Desert islands, pirates, treasure maps and an excited tone for dangerous things",
+     "Official language, watched lives, missing freedoms and a normal tone for abnormal things"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "Which features suggest crime writing?",
     "options": [
-     "Withheld information, clues, guilt and a disturbed social order",
      "Repeated prayers, visions, saints and a peaceful social order",
      "Detailed recipes, menus, guests and a generous social order",
+     "Withheld information, clues, guilt and a disturbed social order",
      "Descriptions of weather, crops, tools and a farming social order"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What does social protest writing usually explore?",
     "options": [
      "Who is in love, who is jealous and how a wedding is arranged",
+     "Who holds power, who suffers and how the system hides it",
      "Who committed a crime, who found the body and how it was hidden",
-     "Who travelled furthest, who was first and how it was recorded",
-     "Who holds power, who suffers and how the system hides it"
+     "Who travelled furthest, who was first and how it was recorded"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "\"The clock was correct. It was always correct; Mrs Hallam saw to that.\" What does this suggest about Mrs Hallam?",
     "options": [
+     "She holds on to order and control in small things",
      "She has a job as a repairer of clocks and watches",
      "She is often late and is ashamed of the fact",
-     "She holds on to order and control in small things",
      "She has only just moved into the house and is lost"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What is the effect of a flat, official tone when something terrible is described?",
     "options": [
      "The gap between tone and event reassures the reader and shows that nothing is wrong",
-     "The gap between tone and event shocks the reader and shows what has been made normal",
      "It shows that the writer did not think that the event was worth describing in detail",
-     "It shows that the event is about to be explained as a dream or as a practical joke"
+     "It shows that the event is about to be explained as a dream or as a practical joke",
+     "The gap between tone and event shocks the reader and shows what has been made normal"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "How can dialogue reveal power?",
     "options": [
-     "Through who asks, who interrupts, who changes the subject and who is silent",
      "Through who has the longest name and the greatest number of speech marks",
      "Through who speaks first on the page and who is described as being tall",
+     "Through who asks, who interrupts, who changes the subject and who is silent",
      "Through who uses the past tense and who uses the present tense when they speak"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What is the best way to choose quotations from a long extract?",
     "options": [
      "Pick the longest sentence in each paragraph and copy the whole of it out",
+     "Pick short phrases from the beginning, middle and end that carry your argument",
      "Use only the first paragraph, since the others will repeat the same ideas",
-     "Use only speech, since the narrator's words are not evidence for anything",
-     "Pick short phrases from the beginning, middle and end that carry your argument"
+     "Use only speech, since the narrator's words are not evidence for anything"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What should you do with short supporting extracts about context or criticism?",
     "options": [
+     "Use a phrase or idea from them to open up a detail in the main passage",
      "Summarise each of them in full before you turn to the main passage",
      "Ignore them, since they are there only to waste your time in the exam",
-     "Use a phrase or idea from them to open up a detail in the main passage",
      "Agree with all of them, even when they do not fit the main passage"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How can you explore different readings of a passage?",
     "options": [
      "Name several famous critics and say that they would all like the passage",
-     "Show how one detail may be understood in two ways and what each depends on",
      "Say that every reader is different and that no reading can be discussed",
-     "Change your mind in the conclusion and reject all that you have written"
+     "Change your mind in the conclusion and reject all that you have written",
+     "Show how one detail may be understood in two ways and what each depends on"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What should the last paragraph of an unseen answer do?",
     "options": [
-     "Return to the central tension in the light of the extract's ending",
      "List again each of the techniques that you have already named",
      "Guess at how the rest of the novel is likely to continue",
+     "Return to the central tension in the light of the extract's ending",
      "Apologise for anything that you have not had time to explain"
     ],
-    "answer": 0
+    "answer": 2
    }
   ],
   "red": [
@@ -26374,101 +27392,101 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "q": "Which comment on a narrator who says \"I was not in the least afraid\" three times is best?",
     "options": [
      "The repetition turns denial into proof, so that we can be certain that there was no danger",
+     "The repetition turns denial into evidence, so that fear is shown by the effort to refuse it",
      "The repetition is a printer's mistake, so that it is best not to mention it in an answer",
-     "The repetition shows a limited vocabulary, so that we know that the narrator is a child",
-     "The repetition turns denial into evidence, so that fear is shown by the effort to refuse it"
+     "The repetition shows a limited vocabulary, so that we know that the narrator is a child"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is gained by saying that an extract \"withholds\" something?",
     "options": [
+     "It makes silence a method and leads to the question of who benefits from it",
      "It shows that you have read the rest of the novel and know how it will end",
      "It lets you leave out the parts of the extract that you have not understood",
-     "It makes silence a method and leads to the question of who benefits from it",
      "It proves that the writer had been careless in giving the necessary facts"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How might an extract about a tidy room be about war?",
     "options": [
      "Order, preserved objects and avoided names prove that the family had won a great victory",
-     "Order, preserved objects and avoided names may hold a grief that cannot be spoken",
      "A tidy room always belongs to a soldier because soldiers have been trained to be clean",
-     "It cannot be about war, since war writing must always describe trenches and weapons"
+     "It cannot be about war, since war writing must always describe trenches and weapons",
+     "Order, preserved objects and avoided names may hold a grief that cannot be spoken"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What is the danger of reading an extract only through its period?",
     "options": [
-     "People in it become examples of an age, and what is odd or resistant in the writing is lost",
      "People in it become too interesting, and the examiner may think that you have invented them",
      "The period of an extract is always false, since writers prefer to set stories in the past",
+     "People in it become examples of an age, and what is odd or resistant in the writing is lost",
      "The period of an extract can never be known, since no date is ever printed in the exam"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How can point of view create moral unease?",
     "options": [
      "We are told so little that we never discover who is present in the scene",
+     "We share the thoughts of someone whose assumptions we should not accept",
      "We hear from every character and find that they all agree with each other",
-     "We are warned by the narrator before anything unpleasant takes place",
-     "We share the thoughts of someone whose assumptions we should not accept"
+     "We are warned by the narrator before anything unpleasant takes place"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What makes a detail \"significant\" rather than simply noticeable?",
     "options": [
+     "It connects with a pattern or changes how we understand the whole extract",
      "It uses a long word that most readers would have to look up in a dictionary",
      "It is found in the first line and so must be what the writer thought of first",
-     "It connects with a pattern or changes how we understand the whole extract",
      "It has been repeated by several critics and so must have only one meaning"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "How is irony different from sarcasm in prose narration?",
     "options": [
      "Irony is an insult spoken by one character to another, and is always meant to be funny",
-     "Irony is a gap between what is said or seen and what is understood, and may be gentle or tragic",
      "Irony is a coincidence that makes a plot difficult to believe, and is always a weakness",
-     "Irony is a moral stated by the narrator, and is always found in the final paragraph"
+     "Irony is a moral stated by the narrator, and is always found in the final paragraph",
+     "Irony is a gap between what is said or seen and what is understood, and may be gentle or tragic"
     ],
-    "answer": 1
+    "answer": 3
    },
    {
     "q": "What is the strongest way to link form and meaning in prose?",
     "options": [
-     "Show how sentence shape, order of information and voice make us experience the subject",
      "State that prose has no form, since it does not have any lines, stanzas or rhymes",
      "Count the words in every sentence and then give the average length for the extract",
+     "Show how sentence shape, order of information and voice make us experience the subject",
      "Say that short sentences always create tension and long ones always create calm"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Why is an ending in the middle of a scene useful to analyse?",
     "options": [
      "What is left unresolved shows that the examiner has cut off the best part of it",
+     "What is left unresolved shows which question the extract has really been asking",
      "It tells us that the next chapter will begin at exactly the same place and time",
-     "It tells us that the writer had not decided what the characters would do next",
-     "What is left unresolved shows which question the extract has really been asking"
+     "It tells us that the writer had not decided what the characters would do next"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "Which thesis is strongest for an extract in which a clerk praises his employer?",
     "options": [
+     "The clerk's praise is so careful that it reveals dependence and fear, and so quietly accuses the man he admires",
      "The clerk's praise is written in the first person and includes adjectives, nouns, verbs and also some long sentences",
      "The clerk's praise shows that the employer is a good man, and so the extract has a happy and positive mood throughout",
-     "The clerk's praise is so careful that it reveals dependence and fear, and so quietly accuses the man he admires",
      "The clerk's praise is interesting, and in this essay I am going to analyse it in as much detail as I am able to"
     ],
-    "answer": 2
+    "answer": 0
    }
   ]
  }

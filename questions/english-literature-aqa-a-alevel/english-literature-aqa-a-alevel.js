@@ -17310,6 +17310,2042 @@ const ENGLISH_LITERATURE_AQA_A_ALEVEL_QUESTIONS = {
    }
   ]
  },
+ "REG.1": {
+  "name": "Regeneration: Plot, Characters and Structure",
+  "green": [
+   {
+    "q": "Who wrote Regeneration?",
+    "options": [
+     "Susan Hill",
+     "Sebastian Faulks",
+     "Pat Barker",
+     "Vera Brittain"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which year was the novel published?",
+    "options": [
+     "1931",
+     "1991",
+     "1961",
+     "2014"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Where is most of the novel set?",
+    "options": [
+     "Craiglockhart War Hospital",
+     "A trench on the Somme",
+     "A country house in Kent",
+     "A prison in Germany"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Near which city is the hospital?",
+    "options": [
+     "London",
+     "Dublin",
+     "Cardiff",
+     "Edinburgh"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which year does the story take place?",
+    "options": [
+     "1914",
+     "1915",
+     "1917",
+     "1919"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which document opens the novel?",
+    "options": [
+     "Owen's Preface to his poems",
+     "Sassoon's declaration against the war",
+     "A letter from the King",
+     "A list of the dead"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who is the main doctor?",
+    "options": [
+     "Dr Rivers",
+     "Dr Yealland",
+     "Dr Brock",
+     "Dr Bryce"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which friend arranges for Sassoon to go to hospital and not to a court martial?",
+    "options": [
+     "Wilfred Owen",
+     "Billy Prior",
+     "Bertrand Russell",
+     "Robert Graves"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which character has lost the power of speech when he arrives?",
+    "options": [
+     "David Burns",
+     "Siegfried Sassoon",
+     "Billy Prior",
+     "Ralph Anderson"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What horror has left Burns unable to eat?",
+    "options": [
+     "He was buried in a collapsed tunnel",
+     "He landed head first in a dead body",
+     "He was locked in a burning tank",
+     "He drank poisoned water"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Anderson do before his breakdown?",
+    "options": [
+     "He was a surgeon",
+     "He was a teacher",
+     "He was a lawyer",
+     "He was a sailor"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is Anderson now afraid of?",
+    "options": [
+     "Fire",
+     "Dogs",
+     "Heights",
+     "Blood"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What work does Sarah Lumb do?",
+    "options": [
+     "She nurses at the hospital",
+     "She teaches in a school",
+     "She works in a munitions factory",
+     "She drives an ambulance"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who falls in love with Sarah?",
+    "options": [
+     "Siegfried Sassoon",
+     "Billy Prior",
+     "David Burns",
+     "Wilfred Owen"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which young poet asks Sassoon to sign his books?",
+    "options": [
+     "Wilfred Owen",
+     "Rupert Brooke",
+     "Isaac Rosenberg",
+     "Charles Sorley"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Sassoon help Owen to write?",
+    "options": [
+     "The Soldier",
+     "Strange Meeting",
+     "For the Fallen",
+     "Anthem for Doomed Youth"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does Prior pick up in the trench after a shell explodes?",
+    "options": [
+     "A ring",
+     "A letter",
+     "An eye",
+     "A watch"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does Dr Yealland treat his patient Callan?",
+    "options": [
+     "With long talks about dreams",
+     "With painful electric shocks",
+     "With sea bathing and rest",
+     "With music and painting"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What speech difficulty does Rivers himself have?",
+    "options": [
+     "A stammer",
+     "A lisp",
+     "He is often mute",
+     "He shouts"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Sassoon decide to do at the end?",
+    "options": [
+     "Leave for America",
+     "Go to prison",
+     "Become a doctor",
+     "Return to the war"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why is Sassoon sent to Craiglockhart?",
+    "options": [
+     "So that his wounds can be treated quickly and his medals returned to him",
+     "So that he can work as a doctor and help other poets who have broken down",
+     "So that his protest can be blamed on mental illness and not debated in public",
+     "So that he can write propaganda and take back what he had said in private"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the central irony of Rivers's work?",
+    "options": [
+     "He heals men so slowly that the war is over before they recover",
+     "He heals men so that they can be sent back to what broke them",
+     "He makes healthy men ill so that they need not return to France",
+     "He believes that nobody is ill and refuses to treat any patients"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does Rivers's method differ from Yealland's?",
+    "options": [
+     "Rivers asks men to remember and speak, while Yealland forces obedience by pain",
+     "Rivers asks men to forget and be silent, while Yealland lets them talk freely",
+     "Rivers uses drugs and surgery, while Yealland uses exercise and fresh air",
+     "Rivers treats only officers with electricity, while Yealland treats them with books"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the scene with Callan make Rivers recognise?",
+    "options": [
+     "That electric shocks are better than talk for every patient",
+     "That Yealland was once a patient and has never recovered",
+     "That Callan was pretending and had always been able to speak",
+     "That he, too, silences men and returns them to their duty"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How is Prior different from most of the other officers?",
+    "options": [
+     "He comes from a titled family and is ashamed of the fact",
+     "He has never been to France and is afraid that others will find out",
+     "He comes from the working class and is always aware of it",
+     "He is much older and has served in several earlier wars"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Prior's muteness suggest?",
+    "options": [
+     "A childish trick that he uses in order to be sent home on leave",
+     "A mind that shuts down when horror or protest cannot be spoken",
+     "A disease of the throat that the doctors have failed to notice",
+     "A religious vow that he made on the night before the attack"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What do we learn about Prior's parents?",
+    "options": [
+     "A rough father and an ambitious mother have pulled him between two classes",
+     "A kind father and a silent mother have given him an easy, happy childhood",
+     "Both of them died early, and he was brought up by an uncle in the army",
+     "Both of them are doctors, and they have asked Rivers for special treatment"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does Burns's story continue away from the hospital?",
+    "options": [
+     "In London he speaks to a crowd, and Rivers has him sent back to the hospital",
+     "In France he returns to battle, and Rivers reads of his death in a newspaper",
+     "In Scotland he marries a nurse, and Rivers is invited to be at the wedding",
+     "On the Suffolk coast he breaks down in a storm, and Rivers finds and holds him"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is the significance of Burns with the dead animals in the wood?",
+    "options": [
+     "He hunts them for food, as if proving to himself that he is able to eat again",
+     "He paints them with care, as if preparing for a career as an artist",
+     "He frees them from the tree and lies among them, as if giving the dead some peace",
+     "He buries them in secret, as if hiding a crime from the other patients"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does the relationship between Owen and Sassoon develop?",
+    "options": [
+     "From open rivalry to a public quarrel about the purpose of poetry",
+     "From shy hero-worship to work on poems together and unspoken love",
+     "From a childhood friendship to a business that publishes books",
+     "From mutual dislike to a shared plan to escape from the hospital"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What do the women in the munitions factory show?",
+    "options": [
+     "Dangerous work that yellows the skin, but also money and freedom",
+     "Safe and pleasant work that is paid for by the officers' wives",
+     "Old-fashioned work that has not been changed at all by the war",
+     "Illegal work that has to be kept secret from the police"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why does Sarah's visit to the hospital in search of a friend's boyfriend matter?",
+    "options": [
+     "She finds that the hospital is empty and learns that the men have been sent back to France",
+     "She finds Prior with another woman and decides that she will never speak to him again",
+     "She finds a letter from Sassoon and passes it to a newspaper that opposes the war",
+     "She finds badly mutilated men hidden away in a conservatory and is angry at the concealment"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does Sarah think about the war in her talks with Prior?",
+    "options": [
+     "She has lost her job because of it, and he promises to support her family",
+     "She has fought in it herself, and he is ashamed that she has a better record",
+     "She has gained independence, but he feels separated from her by what he has seen",
+     "She has never heard of the Somme, and he refuses to tell her where it is"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does Rivers feel about his patients?",
+    "options": [
+     "He keeps apart from them, almost as a judge, and is bored by their pain",
+     "He grows close to them, almost as a father, and is worn down by their pain",
+     "He is afraid of them, almost as a prisoner, and hopes to be moved elsewhere",
+     "He is amused by them, almost as an audience, and writes jokes about them"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Rivers's memory of the Pacific islands do for him?",
+    "options": [
+     "It lets him see his own society's rules as strange and not simply natural",
+     "It convinces him that his own society's rules are better than all the others",
+     "It makes him wish to give up medicine and to become a missionary abroad",
+     "It proves that war is found in every society and can never be prevented"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why does Sassoon return to the war?",
+    "options": [
+     "He has changed his mind and now believes that the war is being fought fairly",
+     "Graves has promised him a safe post at headquarters behind the lines",
+     "Rivers has threatened to have him sent to prison if he does not go",
+     "Loyalty to his men is stronger than the protest that he still believes in"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What happens to Prior at the Medical Board?",
+    "options": [
+     "He is sent straight to France, and feels proud to have proved himself",
+     "He is told that he has never been ill, and is accused of cowardice",
+     "He is kept at home because of his asthma, and feels both relief and shame",
+     "He is offered a post as a doctor, and refuses it out of loyalty"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does the novel use dialogue?",
+    "options": [
+     "Long, formal speeches carry the argument, with frequent comment from the narrator",
+     "Quick, tense conversations carry the drama, with little comment from the narrator",
+     "Almost no one speaks, so that the narrator has to explain each character's thoughts",
+     "Letters take the place of conversation, so that characters rarely meet face to face"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the closing line of the novel record?",
+    "options": [
+     "An official phrase about Sassoon's discharge to duty, in Rivers's notes",
+     "A line from Owen's poem about bells, in Sassoon's handwriting",
+     "A telegram about Prior's death, in the words of the War Office",
+     "A farewell from Sarah, in a letter that Prior decides not to open"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the title usually taken to refer to?",
+    "options": [
+     "A plan to rebuild the hospital, and the money that has been collected for it",
+     "The birth of a child to Sarah, and the wish to give it a better life",
+     "A new kind of crop, and the need to feed the country during the war",
+     "Experiments on the healing of nerves, and the hoped-for healing of men and a nation"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "How does Barker's mixing of real and invented characters work?",
+    "options": [
+     "Prior and Sarah are there for comic relief, so that the historical figures may seem more serious",
+     "The real characters are given false names, so that readers cannot check what they did or said",
+     "Prior and Sarah let her question class and gender in ways that the historical record leaves out",
+     "The invented characters are shown to be dreams, so that only the real ones matter at the end"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In what ways is Rivers a patient as well as a doctor?",
+    "options": [
+     "His love of parties, food and drink shows that he, too, has failed to take the war seriously",
+     "His stammer, exhaustion and doubts show that he, too, is damaged and is being changed",
+     "His wounds from the Somme show that he, too, has been in the trenches as a soldier",
+     "His quarrels with nurses show that he, too, needs to be moved to another hospital"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does the novel present silence and speech as forms of power?",
+    "options": [
+     "Mutism and stammering resist or betray authority, and cure can mean being made to speak its language",
+     "Mutism and stammering are signs of low intelligence, and cure is a matter of simple teaching",
+     "Silence always belongs to the powerful, and patients win their freedom by refusing to listen",
+     "Speech is always free in the hospital, and nobody suffers for anything that has been said"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why is Craiglockhart an effective setting for a war novel?",
+    "options": [
+     "Battle appears through its windows, so that patients can watch each day's attack",
+     "The war is forgotten there, so that the novel can describe an ordinary school",
+     "The enemy is imprisoned there, so that the novel can present the other side",
+     "Battle appears through its after-effects, so that the mind becomes the front line"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does the idea of fathers and sons run through the book?",
+    "options": [
+     "Rivers sees that the old are dying for the young, so that sons are inheriting more than ever before",
+     "The fathers in the novel are all absent, so that nothing is said about what the young owe to the old",
+     "Rivers sees that an old bargain, in which sons obey so that they may inherit, is being broken by the war",
+     "The sons in the novel all become fathers, so that the war is forgotten in the care of their children"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the treatment of homosexuality add to the picture of the army?",
+    "options": [
+     "Love between men is openly accepted, and has no effect upon the way that officers behave",
+     "Love between men is praised as comradeship, yet feared and punished if it goes further",
+     "It is mentioned only as a joke, and none of the characters is shown to be worried by it",
+     "It is said to be the cause of shell shock, and Rivers agrees that it should be cured by force"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does Barker complicate the idea of protest?",
+    "options": [
+     "Sassoon's declaration is brave, but illness, loyalty and class all limit what it can achieve",
+     "Sassoon's declaration ends the war early, but he refuses to accept any of the credit for it",
+     "The patients all join the protest together, but Rivers persuades the newspapers not to print it",
+     "Prior alone supports the protest, but he is too proud to admit this to any of the other men"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the effect of plain, unsentimental prose?",
+    "options": [
+     "It prevents terrible detail from being described and tells the reader what to believe",
+     "It copies the style of Victorian novels and makes the war seem far away in time",
+     "It copies the style of official reports and removes every trace of the characters' feelings",
+     "It allows terrible detail to strike without ornament and leaves judgement to the reader"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How might the ending be described?",
+    "options": [
+     "An apparent defeat in medical terms that feels like a military victory",
+     "A comic reunion in which every patient is sent home to his family",
+     "An apparent success in medical terms that feels like a moral defeat",
+     "A sudden attack in which the hospital itself is destroyed by a bomb"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which judgement on the novel is best supported?",
+    "options": [
+     "It argues that war is good for the mind if soldiers are properly trained",
+     "It asks whether it can be sane to adapt to a world that has gone mad",
+     "It shows that poets are the only people who suffer from the effects of war",
+     "It claims that doctors were to blame for the start of the war in Europe"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "REG.2": {
+  "name": "Regeneration: Themes, Context and Critics",
+  "green": [
+   {
+    "q": "What was the common name for mental injury in the war?",
+    "options": [
+     "Trench foot",
+     "Battle fever",
+     "Gas lung",
+     "Shell shock"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which term did army doctors often use for officers' breakdowns?",
+    "options": [
+     "Hysteria",
+     "Influenza",
+     "Neurasthenia",
+     "Amnesia"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Where had Sassoon's declaration been read out in public?",
+    "options": [
+     "In Westminster Abbey",
+     "In the House of Commons",
+     "At the Old Bailey in London",
+     "On the radio by an actor"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which medal had Sassoon won?",
+    "options": [
+     "The Military Cross",
+     "The Victoria Cross",
+     "The George Cross",
+     "The Iron Cross"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What had Sassoon done with its ribbon?",
+    "options": [
+     "He sent it back to the King",
+     "He gave it to Wilfred Owen",
+     "He buried it in a French field",
+     "He threw it into the River Mersey"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Besides medicine, for which subject was Rivers known?",
+    "options": [
+     "Astronomy",
+     "Architecture",
+     "Anthropology",
+     "Economics"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Where had he done fieldwork?",
+    "options": [
+     "In Canada",
+     "In Melanesia",
+     "In Iceland",
+     "In Egypt"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which scientist worked with him on the regeneration of nerves?",
+    "options": [
+     "Henry Head",
+     "Sigmund Freud",
+     "Charles Darwin",
+     "Alexander Fleming"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Whose ideas about dreams and memory did Rivers adapt?",
+    "options": [
+     "Isaac Newton's",
+     "Karl Marx's",
+     "Louis Pasteur's",
+     "Sigmund Freud's"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is the second novel in the trilogy?",
+    "options": [
+     "The Ghost Road",
+     "Union Street",
+     "The Eye in the Door",
+     "Toby's Room"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which novel of the trilogy won the Booker Prize?",
+    "options": [
+     "Regeneration",
+     "The Ghost Road",
+     "The Eye in the Door",
+     "Life Class"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Where was Pat Barker born?",
+    "options": [
+     "Thornaby-on-Tees",
+     "London",
+     "Edinburgh",
+     "Belfast"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a pacifist?",
+    "options": [
+     "Someone who deserts from the army",
+     "Someone who sells weapons to both sides",
+     "Someone who treats wounded soldiers",
+     "Someone who believes that war is always wrong"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was Sassoon's objection to the war in 1917?",
+    "options": [
+     "It had been lost by the navy in the first year",
+     "It had been started by a small group of poets",
+     "It had become a war of aggression and conquest",
+     "It had cost his family the whole of its fortune"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is hysteria, as doctors once used the word?",
+    "options": [
+     "A fever that was carried by insects in the trenches",
+     "Illness of body or behaviour with an emotional cause, seen as female",
+     "A form of laughter that was thought to be good for the heart",
+     "A disease of old men who had served in earlier wars"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is masculinity?",
+    "options": [
+     "Ideas about what a man should be",
+     "The number of men in an army",
+     "A medical test for new soldiers",
+     "The study of the male voice"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which law made love between men a crime at the time?",
+    "options": [
+     "The Defence of the Realm Act of 1914",
+     "The Military Service Act of 1916",
+     "The Education Act of 1918",
+     "The Criminal Law Amendment Act of 1885"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is a historical novel?",
+    "options": [
+     "A novel that is more than a century old",
+     "A textbook that was written by a novelist",
+     "Fiction set in a real period of the past",
+     "A true story told without any invention"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was munitions work?",
+    "options": [
+     "Growing food for the army",
+     "Making shells and other weapons",
+     "Carrying messages by bicycle",
+     "Repairing the railway lines"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Medical Board decide?",
+    "options": [
+     "Whether a man was fit to return to duty",
+     "Whether a man should be given a medal",
+     "Whether a man had lied to his officer",
+     "Whether a man should be paid his wages"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "How did class affect the treatment of shell shock?",
+    "options": [
+     "Privates were more likely to be offered talk and rest, and officers to face harsh methods",
+     "All ranks were treated in the same hospitals by the same doctors in the same way",
+     "Treatment was given only to those who could afford to pay for it themselves",
+     "Officers were more likely to be offered talk and rest, and privates to face harsh methods"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does Rivers notice about mutism and stammering?",
+    "options": [
+     "Officers more often go mute, while private soldiers more often stammer",
+     "Only men who had been poets before the war are troubled by either of them",
+     "Private soldiers more often go mute, while officers more often stammer",
+     "Only men who have been wounded in the throat are troubled by either of them"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why is he struck by the passivity of trench life?",
+    "options": [
+     "Men are active and free, much as explorers have been in peacetime, and grow stronger in similar ways",
+     "Men are helpless and confined, much as women have been in peacetime, and break down in similar ways",
+     "Men are lazy and bored, much as rich people have been in peacetime, and get into similar trouble",
+     "Men are cheerful and busy, much as schoolboys have been in peacetime, and play similar games"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does the novel question traditional manliness?",
+    "options": [
+     "It shows that hiding fear and tenderness helps to make men ill",
+     "It shows that hiding fear and tenderness helps to make men well",
+     "It shows that only cowards had any feelings about the war",
+     "It shows that women had taught men to enjoy the violence of war"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How is mothering used as an idea?",
+    "options": [
+     "Mothers visit the hospital each day and take over the nursing of their sons",
+     "Sarah refuses to have children and gives a speech about the dangers of birth",
+     "Prior's mother becomes a nurse and is put in charge of the other patients",
+     "Rivers and the officers care for men in ways that are usually called maternal"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does the munitions factory mirror the hospital?",
+    "options": [
+     "One makes medicines and the other gives them to the soldiers",
+     "One is run by women and the other has no women on its staff",
+     "One makes weapons and the other makes soldiers fit to use them",
+     "One is full of poets and the other has nobody who can read"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does religion appear in the novel?",
+    "options": [
+     "The story of Noah's flood is told to comfort the patients during a storm",
+     "The story of Abraham and Isaac is seen as a bargain that the war has broken",
+     "The story of Moses is used by Sassoon in the text of his declaration",
+     "The story of Easter is acted by the patients for an audience of nurses"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the importance of the empty church, seen by Rivers with its windows of sacrifice?",
+    "options": [
+     "He thinks about old men who send the young to die and expect to be obeyed",
+     "He thinks about the cost of repairs and decides to give the money himself",
+     "He remembers his own wedding and is sorry that he has no children",
+     "He meets Yealland there and they agree about the need for prayer"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does Barker use real poems?",
+    "options": [
+     "We see poems recited in battle, so that poetry appears as a kind of weapon",
+     "We see poems burned by the doctors, so that poetry appears as a cause of illness",
+     "We see poems sold for money, so that poetry appears as a way out of the army",
+     "We see drafts being argued over, so that poetry appears as work, therapy and protest"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Elaine Showalter's work give readers of this novel?",
+    "options": [
+     "The idea that shell shock was invented by poets to avoid the front line",
+     "The idea that women had suffered more from shell shock than men had",
+     "The idea that shell shock was a kind of male protest against manliness",
+     "The idea that shell shock was cured completely by the methods of Freud"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Barker say had interested her in Rivers?",
+    "options": [
+     "His cruelty to patients, and his secret support for the enemy",
+     "His humane methods, and his own conflict between duty and compassion",
+     "His fame as a poet, and his friendship with members of the government",
+     "His skill as a surgeon, and his discovery of a cure for blindness"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does the novel reflect the time when it was written?",
+    "options": [
+     "Later twentieth-century thinking about trauma, gender and class shapes its view of 1917",
+     "Its author had lived through the events, and shares all the beliefs of 1917",
+     "It was written to support the government of the day in a new war with Germany",
+     "It avoids any idea that was not known to the readers of newspapers in 1917"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why do some historians object to the novel's picture of Yealland?",
+    "options": [
+     "It leaves out the fact that he had treated Sassoon and Owen at Craiglockhart",
+     "It describes him as kinder than he had been, in order to protect his family",
+     "It gives him a false name, so that readers cannot find out what he had done",
+     "It may be unfair to a doctor who believed that his quick cures helped men"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does Barker present the idea of sanity?",
+    "options": [
+     "Those who break down are weaker by nature than the men who carry on",
+     "Those who stay calm are shown to be the only reliable judges of the war",
+     "Those who break down may be reacting reasonably to an unreasonable world",
+     "Those who write poetry are shown to be ill, even when they seem well"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How is the body used in the novel?",
+    "options": [
+     "Bodies are never mentioned, since the author wished to avoid upsetting her readers",
+     "Symptoms speak when words are forbidden, as in mutism, paralysis and vomiting",
+     "Strong bodies are admired, since the author believed that sport prevented illness",
+     "Bodies are described only by the doctors, who use Latin so as not to be understood"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What makes \"The Handmaid's Tale\" or \"Mrs Dalloway\" a useful comparison?",
+    "options": [
+     "Each shows a society controlling troubled or rebellious minds in the name of health or order",
+     "Each takes place in a hospital and is told by a doctor who falls in love with a patient",
+     "Each describes the same battle and uses the same historical characters and documents",
+     "Each argues that rebellion is always a sign of illness and should be treated by force"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How is the theme of memory handled?",
+    "options": [
+     "Forgetting is a complete cure, and Rivers teaches his patients to do it",
+     "Remembering is easy, and patients enjoy telling their stories to one another",
+     "Remembering is forbidden, and Rivers punishes anyone who speaks about France",
+     "Forgetting seems to protect, but what is buried returns until it is faced"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does Sarah's mother, Ada, add to the picture of women?",
+    "options": [
+     "A gentle belief that love is enough and that money has no importance",
+     "A strong belief that women should join the army and fight beside men",
+     "A hard belief that love is a bargain and that marriage is about security",
+     "A religious belief that women should live apart from men until the war is over"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How do the hospital's nights differ from its days?",
+    "options": [
+     "The sadness of daytime gives way to dancing and music in the great hall",
+     "The control of daytime gives way to nightmares and cries from behind doors",
+     "The noise of daytime gives way to deep and healing sleep for every patient",
+     "The rules of daytime give way to secret meetings about a plan for escape"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the novel suggest about language and authority?",
+    "options": [
+     "Official words such as \"duty\" and \"cure\" can hide what is really being done",
+     "Official words such as \"duty\" and \"cure\" are always honest and well chosen",
+     "Slang is dangerous because it prevents officers from understanding their men",
+     "Silence is dangerous because it gives doctors no means of making a report"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "How does Barker use Rivers to explore complicity?",
+    "options": [
+     "A bad man inside a good system slowly sees that cruelty has cost him the respect of others",
+     "A powerful man outside the system uses his influence to have the hospital closed down",
+     "A simple man who does not understand the system is punished for the mistakes of others",
+     "A good man inside a bad system slowly sees that kindness does not free him from responsibility"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Is the novel anti-war?",
+    "options": [
+     "It lays bare the human cost, and shows that every soldier wished to run away",
+     "It hides the human cost, and suggests that the war had been good for the poets",
+     "It lays bare the human cost, but takes seriously the loyalty that keeps men fighting",
+     "It takes no interest in the war, and could have been set in any peacetime hospital"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does the hypnosis scene with Prior test our expectations of trauma?",
+    "options": [
+     "The hidden memory is a terrible murder, and he is arrested by the police as soon as he wakes",
+     "The hidden memory is less a crime than an ordinary horror, and he is angry at its smallness",
+     "The hidden memory turns out to be false, and he admits to having invented it for attention",
+     "The hidden memory is a happy one, and he recovers as soon as he has told it to Sarah"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the importance of touch in a novel about men?",
+    "options": [
+     "Holding, washing and head-butting express needs that the code of silence forbids men to speak",
+     "Shaking hands is the only touch described, and shows that good manners survive the war",
+     "Touch is always violent, and shows that men are unable to care for one another",
+     "Touch is left to the nurses, and shows that caring is natural only for women"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does Barker challenge heroic history?",
+    "options": [
+     "She turns from ordinary soldiers to kings, treaties, parades and famous speeches",
+     "She proves that battles had never taken place and that records had been forged",
+     "She proves that the poets had been the real leaders of the British army",
+     "She turns from generals and battles to stammers, factories, drafts and case notes"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How should a reader treat the novel as evidence about Owen and Sassoon?",
+    "options": [
+     "As a complete and reliable record that replaces the men's own letters and diaries",
+     "As a fantasy without research that has nothing to do with the facts of their lives",
+     "As a persuasive interpretation that has shaped the popular image of both men",
+     "As a work by Owen's family that was written to protect his reputation"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the Melanesian comparison allow Barker to suggest?",
+    "options": [
+     "British customs are the final result of progress and should be copied abroad",
+     "British customs about war, sex and duty are only one arrangement among many",
+     "All societies are the same, so that nothing can be learned by comparing them",
+     "Island societies are perfect, so that Rivers should have remained there for good"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does the theme of \"emasculation\" work?",
+    "options": [
+     "Soldiers go out to prove their manhood, and the trenches make them helpless and dependent",
+     "Soldiers go out to escape from women, and the trenches give them the freedom they had wanted",
+     "Women take over the hospital, and the officers are ordered to do the cooking and cleaning",
+     "Doctors take away the soldiers' weapons, and the men thank them for having done so"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why does the final sentence of the novel carry such weight?",
+    "options": [
+     "A burst of emotional language finally tells us everything that Rivers feels",
+     "A joke between friends shows that Rivers has stopped worrying about the war",
+     "A line of poetry shows that Rivers has decided to give up medicine for art",
+     "A neutral bureaucratic formula covers a decision that may be a death sentence"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which overall judgement is best supported?",
+    "options": [
+     "Regeneration is complete, and each of the patients goes home restored to health",
+     "Regeneration is impossible, and the novel advises doctors to give up trying",
+     "Regeneration is hoped for, but what is really repaired is often the war machine",
+     "Regeneration is only a scientific term, and has no meaning beyond the study of nerves"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "BIR.1": {
+  "name": "Birdsong: Plot, Characters and Structure",
+  "green": [
+   {
+    "q": "Who wrote Birdsong?",
+    "options": [
+     "Sebastian Faulks",
+     "Pat Barker",
+     "Michael Morpurgo",
+     "Ian McEwan"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which year was it published?",
+    "options": [
+     "1918",
+     "1953",
+     "2010",
+     "1993"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who is the main character?",
+    "options": [
+     "Michael Weir",
+     "René Azaire",
+     "Stephen Wraysford",
+     "Jack Firebrace"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which French city does the novel begin?",
+    "options": [
+     "Paris",
+     "Amiens",
+     "Marseille",
+     "Bordeaux"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which year does it begin?",
+    "options": [
+     "1910",
+     "1914",
+     "1916",
+     "1920"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why has Stephen gone to France?",
+    "options": [
+     "To study painting",
+     "To look for his father",
+     "To join the French army",
+     "To learn about the textile business"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In whose house does Stephen stay?",
+    "options": [
+     "The Bérards'",
+     "The Weirs'",
+     "The Azaires'",
+     "The Firebraces'"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "With whom does Stephen have a passionate affair?",
+    "options": [
+     "Lisette Azaire",
+     "Isabelle Azaire",
+     "Jeanne Fourmentier",
+     "Elizabeth Benson"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Jack Firebrace do before the war?",
+    "options": [
+     "He dug tunnels for the London Underground",
+     "He drove a train in Yorkshire",
+     "He was a policeman in Leeds",
+     "He was a farmer in Kent"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is his job in the war?",
+    "options": [
+     "Nursing the wounded",
+     "Flying aeroplanes",
+     "Carrying messages",
+     "Digging mines under enemy lines"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who is Jack's young son?",
+    "options": [
+     "Tom",
+     "Arthur",
+     "John",
+     "Michael"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What happens to his son?",
+    "options": [
+     "He joins the navy",
+     "He dies of diphtheria",
+     "He is lost in London",
+     "He goes to live in France"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who is Michael Weir?",
+    "options": [
+     "An officer in charge of the tunnellers",
+     "Isabelle's first husband",
+     "A German doctor",
+     "Elizabeth's father"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is Stephen strangely afraid of?",
+    "options": [
+     "Water",
+     "Dogs",
+     "Fire",
+     "Birds"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which great battle does the novel describe on its first day?",
+    "options": [
+     "Waterloo",
+     "Dunkirk",
+     "The Somme",
+     "Verdun"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who is Elizabeth Benson?",
+    "options": [
+     "Stephen's sister in the war",
+     "Stephen's granddaughter in the 1970s",
+     "Isabelle's mother",
+     "A nurse in Amiens"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Elizabeth find that has to be decoded?",
+    "options": [
+     "Stephen's notebooks",
+     "A map of the tunnels",
+     "A box of medals",
+     "Isabelle's will"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who is Stephen's child by Isabelle?",
+    "options": [
+     "Elizabeth",
+     "Lisette",
+     "Grégoire",
+     "Françoise"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Whom does Stephen finally live with after the war?",
+    "options": [
+     "Isabelle",
+     "Lisette",
+     "Jeanne",
+     "Irene"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Elizabeth name her baby?",
+    "options": [
+     "Stephen",
+     "John",
+     "Jack",
+     "Michael"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "What tensions fill the Azaire household?",
+    "options": [
+     "Marital violence, a young second wife, and strikes among the textile workers",
+     "Religious doubt, a dying grandmother, and a plan to emigrate to Canada",
+     "Political ambition, a stolen painting, and a quarrel over a boundary wall",
+     "A family curse, a missing servant, and debts to a bank in Paris"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What do we learn about Azaire's treatment of Isabelle?",
+    "options": [
+     "He ignores her because he is in love with her sister",
+     "He spoils her because he fears that she will leave him",
+     "He respects her because she manages his factory",
+     "He beats her because of his own sexual failure"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why does Isabelle leave Stephen?",
+    "options": [
+     "She is bored and lonely, and she goes to Paris to become an actress without telling him",
+     "She has stopped loving him, and she writes a long letter that explains all her reasons",
+     "She is pregnant and feels guilty, and she returns to her family without telling him why",
+     "She has been arrested for theft, and she is taken back to Amiens before he can help"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does Stephen appear in 1916, compared with 1910?",
+    "options": [
+     "Warm, open and cheerful, a man who seems to have found a home in the army",
+     "Cold, hard and closed, a man who seems to be kept alive by curiosity",
+     "Weak, frightened and tearful, a man who seems unable to command anyone",
+     "Proud, religious and strict, a man who seems certain of victory"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What draws Stephen and Weir together?",
+    "options": [
+     "Each knows how the other is damaged, and neither can talk to people at home",
+     "Each comes from the same village, and both had been at the same school",
+     "Each loves the same woman, and both agree not to speak of her again",
+     "Each wishes to desert, and both make plans to escape by the river"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What effect does Jack's sketching and humour have on the other men?",
+    "options": [
+     "It annoys them and leads to a serious fight in the tunnel",
+     "It gets him into trouble with the officers and leads to his arrest",
+     "It frightens them because he draws only the faces of the dead",
+     "It gives them comfort and keeps alive a sense of ordinary life"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why is Jack nearly court-martialled?",
+    "options": [
+     "He is found stealing food from a farm by a French policeman",
+     "He is found writing to a German soldier by the censor",
+     "He is found asleep on sentry duty by Stephen and Weir",
+     "He is found drunk in the tunnel by the brigade commander"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does the first day of the Somme appear in the novel?",
+    "options": [
+     "A clever plan by the tunnellers ends in a quick victory and in men being given leave in Amiens",
+     "Confident promises about the wire and the guns end in slaughter and in men being drawn back to a river",
+     "Heavy rain delays the attack, and it ends in a truce and in men burying the dead together",
+     "The battle is described only by a German officer, and it ends in his surrender to Stephen"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What happens when the roll is called after that attack?",
+    "options": [
+     "Name after name is met with silence",
+     "Every man answers to his name",
+     "The officer has lost the list of names",
+     "The men refuse to answer in protest"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the visit home on leave show?",
+    "options": [
+     "Weir's parents have sold the house and moved away",
+     "Weir's parents are proud and ask him to give a public speech",
+     "Weir's parents have been killed in an air raid on London",
+     "Weir's parents cannot or will not hear what the war is like"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does Weir die?",
+    "options": [
+     "He is buried when a tunnel falls in during an explosion",
+     "He dies of influenza in the last week of the war",
+     "A sniper shoots him when he puts his head above the parapet",
+     "He drowns while trying to rescue a horse"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How has Isabelle changed when Stephen meets her again?",
+    "options": [
+     "She has become a nun, and refuses to speak about the past",
+     "She is scarred by a shell, and is in love with a German soldier",
+     "She has become very rich, and owns the factory in Amiens",
+     "She is blind, and does not recognise Stephen by his voice"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does Jeanne matter to Stephen?",
+    "options": [
+     "Her patience gives him a reason and a way to go on living",
+     "Her money allows him to leave the army and to buy a farm",
+     "Her anger forces him to admit that he had treated Isabelle badly",
+     "Her letters are lost, so that he never learns of her feelings"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What happens in the last great tunnel scene?",
+    "options": [
+     "Stephen and Weir are trapped underground, and Weir digs his way to safety",
+     "Jack and his son are reunited, and Stephen leads them both to the surface",
+     "Stephen finds an enemy tunnel, and captures all the men who are working in it",
+     "Stephen and Jack are trapped underground, and Jack dies before they are found"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who rescues Stephen at the end of the war?",
+    "options": [
+     "Weir, whom he had thought dead",
+     "Isabelle, with a party of nurses",
+     "Levi, a German Jewish soldier",
+     "Gray, his commanding officer"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why is the embrace between Stephen and his rescuer important?",
+    "options": [
+     "It shows that Stephen has confused the man with his own brother",
+     "It crosses the line between enemies at the moment when the war ends",
+     "It breaks army rules and leads to Stephen being sent to prison",
+     "It proves that the rescuer had been a British spy all along"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How do the 1970s sections begin Elizabeth's search?",
+    "options": [
+     "She realises how little she knows about the war and about her own grandfather",
+     "She is asked by a newspaper to write a history of the London Underground",
+     "She is given a medal by the French government and wishes to know the reason",
+     "She is left a house in Amiens and has to prove that it belongs to her"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Elizabeth's visit to the memorial at Thiepval show her?",
+    "options": [
+     "The names of the officers who had planned the battle",
+     "A list of the villages that had been destroyed",
+     "A portrait of her grandfather as a young soldier",
+     "The number of names of men who were never found"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does Stephen's silence after the war suggest?",
+    "options": [
+     "He had been ordered by the army never to speak French",
+     "He had forgotten the whole of the war after a head wound",
+     "Some experience could not be put into words for the family",
+     "He had been angry with his granddaughter for asking questions"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What happens at the very end of the novel?",
+    "options": [
+     "Elizabeth burns the notebooks and decides to forget the past",
+     "Elizabeth's child is born, and Robert runs outside and hears a bird",
+     "Stephen returns to the tunnel and carves Jack's name on the wall",
+     "Isabelle's letters are found, and Françoise travels to Germany"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "How does the opening section prepare for the war?",
+    "options": [
+     "Images of rot, heat, buried feeling and violence lie beneath an orderly bourgeois surface",
+     "Images of flags, drums, uniforms and marching appear on almost every page of the affair",
+     "The characters talk constantly about the coming war and argue about the best way to avoid it",
+     "The section is entirely peaceful, so that nothing in it has any connection with what follows"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the effect of moving between 1910, the war years and the 1970s?",
+    "options": [
+     "The reader is told the end at the start and so loses all interest in the characters",
+     "The reader learns that Elizabeth has imagined the war sections during her illness",
+     "The reader sees that the past and the present have no influence upon each other",
+     "The reader shares Elizabeth's effort to recover what silence and time have hidden"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How do tunnels work as an image?",
+    "options": [
+     "They stand for progress and for the power of modern engineering to end wars",
+     "They stand for safety, since nobody in the novel is ever harmed below ground",
+     "They link sex, birth, burial and buried memory in one dark, enclosed space",
+     "They are used only as a historical detail and have no wider meaning in the book"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why might Stephen's survival seem ambiguous?",
+    "options": [
+     "He lives because of his faith and courage, and is rewarded with fame and a large fortune",
+     "He lives because of curiosity, chance and an enemy's mercy, and loses the power to speak of it",
+     "He lives because he has avoided every battle, and is ashamed when this is discovered",
+     "He lives only in Elizabeth's imagination, and the notebooks prove to be blank"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Jack Firebrace add to a novel centred on an officer?",
+    "options": [
+     "A working-class father's faith and tenderness, tested until they break",
+     "A working-class criminal's greed and cunning, rewarded until he is caught",
+     "A comic servant's jokes and songs, which lighten the mood without any sadness",
+     "A politician's arguments and plans, which explain the causes of the war"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does the birth at the end answer the deaths before it?",
+    "options": [
+     "It proves that the dead have returned, and that nothing had really been lost",
+     "It shows that Elizabeth has forgotten the war, and that her search was pointless",
+     "It repeats Jack's story exactly, since the baby falls ill on the very same day",
+     "It offers renewal and keeps a promise to Jack, though it cannot cancel the losses"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What criticism has been made of the 1970s sections?",
+    "options": [
+     "They are much longer than the war scenes, and leave no space for any of the battles",
+     "They contain historical mistakes about the Somme, and contradict the other sections",
+     "They can seem slight beside the war scenes, though this weakness may itself make a point",
+     "They are written in French, and cannot be understood without the help of notes"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does the affair with Isabelle colour the rest of the book?",
+    "options": [
+     "Physical love is forgotten at once, and Stephen never thinks about her again",
+     "Physical love becomes a measure of the life that war destroys and that memory seeks",
+     "The affair is shown to have caused the war, since Azaire was an important politician",
+     "The affair is shown to be a dream, since Isabelle does not appear in any later section"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Faulks's use of shifting viewpoints achieve?",
+    "options": [
+     "It sets private worlds side by side, so that each sudden death ends a whole life",
+     "It hides the characters' thoughts, so that each sudden death leaves us unmoved",
+     "It allows the generals to defend themselves, so that nobody can be blamed",
+     "It repeats each scene several times, so that nobody's account can be believed"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which judgement on the novel is best supported?",
+    "options": [
+     "It is a war story only, and the love story was added to please readers who dislike battles",
+     "It is a love story only, and the war is no more than a background for the affair",
+     "It is a detective story, and the mystery is solved when the notebooks are decoded",
+     "It is a love story and a war story joined by the question of how much people can bear"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "BIR.2": {
+  "name": "Birdsong: Themes, Context and Critics",
+  "green": [
+   {
+    "q": "What do bird song and birds usually suggest in poetry?",
+    "options": [
+     "Money and trade",
+     "Freedom and joy",
+     "Anger and revenge",
+     "Sleep and illness"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Stephen feel instead when he sees birds close by?",
+    "options": [
+     "Fear and disgust",
+     "Hunger",
+     "Pride",
+     "Boredom"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "On which date did the Battle of the Somme begin?",
+    "options": [
+     "4 August 1914",
+     "11 November 1918",
+     "25 December 1915",
+     "1 July 1916"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Roughly how many British casualties were there on that first day?",
+    "options": [
+     "About 500",
+     "About 5,000",
+     "About 57,000",
+     "About a million"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who designed the Thiepval Memorial?",
+    "options": [
+     "Christopher Wren",
+     "Edwin Lutyens",
+     "Norman Foster",
+     "Charles Barry"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Whose names are carved on it?",
+    "options": [
+     "British and South African soldiers with no known grave",
+     "French generals of the war",
+     "The poets who died in the war",
+     "German prisoners of war"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What were the \"clay-kickers\"?",
+    "options": [
+     "Farmers who lost their land to the trenches",
+     "Football teams formed by soldiers",
+     "Horses that pulled the guns through the mud",
+     "Tunnellers who dug with their feet while lying on a wooden support"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the tunnellers use to warn of bad air?",
+    "options": [
+     "Dogs",
+     "Bells",
+     "Canaries",
+     "Candles"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is an anti-hero?",
+    "options": [
+     "A man who is the enemy of the main character",
+     "A main character without the usual heroic qualities",
+     "A hero who is killed in the very first chapter",
+     "A character who is mentioned but never appears"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a dual or multiple narrative?",
+    "options": [
+     "A story told in two or more strands",
+     "A story told entirely in letters",
+     "A story written by two authors",
+     "A story in which nothing happens"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was \"going over the top\"?",
+    "options": [
+     "Refusing to obey an officer's order",
+     "Winning a medal for great bravery",
+     "Flying a plane above enemy lines",
+     "Climbing out of the trench to attack"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was No Man's Land?",
+    "options": [
+     "The area behind the army's main hospital",
+     "A desert that was fought over in Egypt",
+     "The ground between the opposing trenches",
+     "The sea between France and England"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the main industry in the Azaires' part of Amiens?",
+    "options": [
+     "Coal",
+     "Textiles",
+     "Shipbuilding",
+     "Wine"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Faulks do to prepare the novel?",
+    "options": [
+     "He read soldiers' letters and documents in the Imperial War Museum",
+     "He served for two years as a soldier in the French army",
+     "He interviewed the mother of the poet Wilfred Owen",
+     "He lived for a month in a tunnel beneath the Somme"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which later novel by Faulks is set partly in France during the Second World War?",
+    "options": [
+     "Atonement",
+     "Suite Française",
+     "The English Patient",
+     "Charlotte Gray"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does \"desensitised\" mean?",
+    "options": [
+     "Very easily upset by others",
+     "Unable to hear quiet sounds",
+     "No longer able to feel strongly",
+     "Newly recovered from illness"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is dramatic irony?",
+    "options": [
+     "When a character tells a joke at a funeral",
+     "When readers know what the characters do not",
+     "When two scenes take place at the same time",
+     "When a story ends with a question"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the Armistice?",
+    "options": [
+     "The agreement that ended the fighting on 11 November 1918",
+     "The treaty that divided Germany in 1945",
+     "The order to attack on the Somme",
+     "The first use of tanks in battle"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which age group is Elizabeth in when she begins her search?",
+    "options": [
+     "Her early teens",
+     "Her early twenties",
+     "Her seventies",
+     "Her late thirties"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is intertextuality?",
+    "options": [
+     "The space between two lines",
+     "A mistake made by a printer",
+     "Links between one text and others",
+     "A text that is written for actors"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did Faulks believe that a new novel about the war was needed in the 1990s?",
+    "options": [
+     "The first books on the war had just been printed, and he wished to correct their mistakes",
+     "The last survivors were dying, and he felt that the scale of the experience had been forgotten",
+     "The government had opened a competition, and he wished to win the prize for his publisher",
+     "The war had never been mentioned in a novel, and he wished to be the first to describe it"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Elizabeth represent?",
+    "options": [
+     "A generation with little knowledge that has to learn how to remember",
+     "A generation with great knowledge that is tired of hearing about the past",
+     "A soldier's widow who refuses to accept that her husband has been killed",
+     "A historian who has already written several books on the Somme"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How is the theme of endurance presented?",
+    "options": [
+     "Men give up as soon as they are tired, which disgusts and angers Stephen",
+     "Men refuse to go on, and the army changes its plans to suit their wishes",
+     "Men are never tested, since the officers protect them from every danger",
+     "Men go on past what seems possible, which appals and fascinates Stephen"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does the body link Part One with the war?",
+    "options": [
+     "Bodies are hidden in both parts, so that the reader has to imagine every event",
+     "Bodies are described in a comic way at first and in a scientific way later",
+     "Bodies are explored with desire and later torn apart, in equally close detail",
+     "Bodies are important only in the love scenes and are not described in the trenches"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the significance of the strike in Amiens?",
+    "options": [
+     "The workers know that a war is coming and refuse to make uniforms",
+     "Social conflict and exploitation exist beneath the peace before 1914",
+     "Stephen is a secret agent who has been sent to weaken French trade",
+     "The factory is destroyed, so that Azaire has to become a soldier"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does the novel treat the gap between home and front?",
+    "options": [
+     "Families, shops and newspapers seem unreal to soldiers, and no one wants to hear the truth",
+     "Families, shops and newspapers support the soldiers, and everyone asks to hear the truth",
+     "Soldiers tell everyone at home about the war, and people begin to protest in the streets",
+     "There is no gap, since soldiers go home each weekend and return to France on Mondays"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What do Stephen's card tricks and rats' entrails show?",
+    "options": [
+     "A love of gambling that leads Weir to lose all of the money that his family had sent him",
+     "A scientific interest that leads Stephen to study medicine as soon as the war is over",
+     "A cruel sense of humour that makes Weir decide to end their friendship for good",
+     "An invented superstition that gives Weir comfort when God and reason seem to have failed"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How is faith treated through Horrocks, the chaplain?",
+    "options": [
+     "He converts Stephen on the night before the attack",
+     "He leads the men into battle with a flag",
+     "He throws away his cross as he watches the slaughter",
+     "He refuses to go to France and is dismissed"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does Jack's faith end?",
+    "options": [
+     "A vision of his son in the tunnel makes him more certain than he had ever been before",
+     "The losses of his son and his friends leave him unable to believe or to love as before",
+     "A sermon by Horrocks persuades him to give up mining and to become a priest",
+     "A letter from his wife persuades him that prayer had saved the life of his son"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does Faulks present women's experience?",
+    "options": [
+     "Isabelle, Jeanne and Elizabeth show constraint, occupation, care and later choice",
+     "Isabelle, Jeanne and Elizabeth are nurses who work together at the same hospital",
+     "Women appear only in letters, and none of them is given a scene of her own",
+     "Women lead the strikes, the army and the tunnellers, and men follow their orders"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What contrast does Elizabeth's life make with Isabelle's?",
+    "options": [
+     "A woman in the 1970s has fewer choices and is still controlled by her father",
+     "Both are factory owners, but only one of them is able to vote in elections",
+     "Both are married to soldiers, but only one of them has a child to look after",
+     "A woman in the 1970s can work and have a child outside marriage with less shame"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why is code used in the notebooks?",
+    "options": [
+     "It protects military secrets that could still be useful to an enemy in 1978",
+     "It proves that Stephen had been a spy for the Germans since 1910",
+     "It gives physical form to how hidden and hard to read the past has become",
+     "It allows Faulks to include a puzzle that readers are asked to solve"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How do natural settings behave in the war sections?",
+    "options": [
+     "Summer beauty and birdsong stop, as if nature were in mourning",
+     "Summer beauty and birdsong continue, indifferent to the killing",
+     "Storms and earthquakes destroy both armies before the battle begins",
+     "Snow covers the battlefield throughout, so that nothing can be seen"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does Faulks use lists, names and numbers?",
+    "options": [
+     "To let the reader feel vast loss through individual people",
+     "To prove that the officers had kept careful records",
+     "To make the reader skip the battle scenes and move on",
+     "To show that Elizabeth is good at mathematics"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How can the novel be linked with Owen's \"Strange Meeting\"?",
+    "options": [
+     "Both describe a meeting between a poet and his future wife in a garden",
+     "Both take place on a ship that is carrying soldiers home after the war",
+     "Both describe an officer who refuses to meet the men under his command",
+     "Both bring enemies together underground in a moment of shared grief"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How can it be compared with \"Regeneration\"?",
+    "options": [
+     "Both are written during the war itself, but Barker stays in France while Faulks remains in a hospital",
+     "Both are written about real poets, but Barker changes their names while Faulks keeps them as they were",
+     "Both are written in the 1990s about 1914 to 1918, but Barker stays with speech while Faulks goes to the body",
+     "Both are written for children, but Barker uses pictures while Faulks uses short and simple chapters"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What have admirers praised in the novel?",
+    "options": [
+     "The accuracy of its poetry, and the beauty of its songs about the navy",
+     "The physical power of its trench and tunnel scenes, and its emotional range",
+     "The humour of its courtroom scenes, and the wit of its legal arguments",
+     "The simplicity of its plot, and the small number of its characters"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What have some critics disliked?",
+    "options": [
+     "They have found the modern frame thin and some of the emotion too insistent",
+     "They have found the battle scenes dull and some of the officers too kind",
+     "They have found the French scenes offensive and some of the Germans too cruel",
+     "They have found the language too old-fashioned and some of the chapters too short"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Azaire's household suggest about respectable society?",
+    "options": [
+     "Kindness and honesty are always to be found behind good manners",
+     "Rich families are happier than poor ones because they have large gardens",
+     "Family life was not affected by money or by position before the war",
+     "Control and cruelty can hide behind good manners and closed shutters"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is the effect of repeated references to flesh, meat and decay?",
+    "options": [
+     "They show that food was plentiful in the trenches, and make the soldiers seem greedy",
+     "They show that Stephen wishes to become a butcher, and make him seem ridiculous",
+     "They erase the line between human beings and matter, and make survival seem grotesque",
+     "They remind us of the feasts in Amiens, and make the war seem like a celebration"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "What is the ethical risk of a later writer describing trench horror so vividly?",
+    "options": [
+     "Suffering may become illegal to describe, though the law allows it in books about the past",
+     "Suffering may become spectacle, though imagination may also be the only way left to remember",
+     "Readers may decide to join the army, though the novel gives them no reason for doing so",
+     "Readers may forget the characters, though the names are repeated in every chapter"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does the novel present memory as a moral duty?",
+    "options": [
+     "Elizabeth's private search and Jack's name for the baby turn knowledge into a debt that is paid",
+     "Elizabeth's search is forbidden by her mother, and the novel agrees that the past should be left alone",
+     "Stephen's notebooks tell readers how to behave, and the novel ends with a list of rules",
+     "The memorial at Thiepval is shown to be enough, and the novel suggests that nobody need read more"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why might Stephen's lack of faith in humanity be tested by the ending?",
+    "options": [
+     "His own army's cruelty gives him a reason to join the enemy in the last hour of the war",
+     "A priest's sermon gives him a faith that love, friendship and duty had never given him",
+     "A letter from the King gives him the reward that his officers had always refused to give",
+     "An enemy's compassion gives him an answer that patriotism, religion and reason had not given"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does Faulks use romance conventions?",
+    "options": [
+     "He follows them exactly, so that the lovers are married and return to live in the same house",
+     "He makes fun of them, so that the affair is a joke that is forgotten in the second part",
+     "He raises the hope of passion that conquers all, and then lets guilt, war and time defeat it",
+     "He avoids them, so that Stephen and Isabelle are never alone together at any point"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the political meaning of placing Levi, a German Jew, at the end?",
+    "options": [
+     "Readers know that Levi will become a famous general, so that the embrace is shadowed by jealousy",
+     "Readers know what the next war will do to such a man, so that the embrace is shadowed by history",
+     "It shows that Germany had already lost, so that Stephen has no reason to be afraid of him",
+     "It shows that Stephen has changed sides, so that he will live in Germany after the war"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How is class handled in the relationship between Stephen and Jack?",
+    "options": [
+     "Danger brings intimacy across rank, though only the officer's story is left to be recovered",
+     "Danger increases hatred across rank, and the two men refuse to speak in the tunnel",
+     "Rank has no importance from the start, since both men come from the same family",
+     "Rank is reversed, since Jack has become a general by the end of the war"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does the title gather meaning through the novel?",
+    "options": [
+     "The natural sign of joy is never mentioned, so that the title seems to be a mistake",
+     "The natural sign of danger becomes a military code used by the tunnellers to give orders",
+     "The natural sign of spring becomes a song that the soldiers sing on their way to France",
+     "The natural sign of joy becomes sinister, indifferent and at last uncertainly free"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does the narrative gain from including tunnellers, who are often forgotten?",
+    "options": [
+     "It gives the war a cheerful, open-air front that relieves the horror of the trenches",
+     "It allows Faulks to avoid the infantry and to leave out the Battle of the Somme",
+     "It gives the war a hidden, claustrophobic front that matches the theme of buried truth",
+     "It allows Faulks to praise engineers and to argue that they had won the war alone"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How might a sceptical reader challenge the \"forgetting\" that Elizabeth describes?",
+    "options": [
+     "The war had not yet taken place in the 1970s, so her ignorance is only to be expected",
+     "The war was taught, filmed and mourned in the 1970s, so her ignorance is partly a device",
+     "The war was a secret until 1993, so her ignorance is an accurate historical detail",
+     "The war is described in her school books, so her ignorance is a sign of her illness"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which overall judgement is best supported?",
+    "options": [
+     "Birdsong makes private feeling the way into public catastrophe, and asks later readers to carry it",
+     "Birdsong makes public events the way to avoid private feeling, and asks later readers to forget",
+     "Birdsong is an account of military planning, and asks later readers to admire the generals",
+     "Birdsong is a guide to Amiens, and asks later readers to visit the places that it describes"
+    ],
+    "answer": 0
+   }
+  ]
+ },
  "WAR.1": {
   "name": "First World War Poetry: Up the Line to Death",
   "green": [

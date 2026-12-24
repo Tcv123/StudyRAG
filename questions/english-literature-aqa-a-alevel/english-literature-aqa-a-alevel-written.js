@@ -2656,6 +2656,318 @@ const ENGLISH_LITERATURE_AQA_A_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "REG.1": {
+  "green": [
+   {
+    "q": "Look again at the use of Sassoon's declaration as the opening of the novel. How does Barker present protest there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Real document\n• Public voice\n• \"Sanity\" question\n• Reader as judge",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the moment when Prior remembers holding an eye. How does Barker present trauma there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Small object\n• Plain words\n• Delay\n• Reaction",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at Burns lying among the dead animals. How does Barker present grief and release there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Circle\n• Rain\n• Naked\n• Ritual",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at Rivers watching Yealland treat Callan. How does Barker present power there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Locked room\n• Voice\n• Pain\n• Rivers's silence",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Read again Prior's hypnosis, when he recovers his memory.\n\nExamine the significance of trauma and shame here and in the novel as a whole.",
+    "marks": 25,
+    "tier": "amber",
+    "modelAnswer": "• Expectation\n• Two dead men\n• Eye\n• Anger\n• Head-butt\n• Need for comfort\n• Class",
+    "marks_scheme": "21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Read again Sarah discovers the mutilated soldiers.\n\nExamine the significance of what the nation hides here and in the novel as a whole.",
+    "marks": 25,
+    "tier": "amber",
+    "modelAnswer": "• Conservatory\n• Stares\n• Fear\n• Anger\n• Women\n• Truth",
+    "marks_scheme": "21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Rivers does more harm than good’\n\nIn the light of this view, discuss how Barker presents Rivers in Regeneration.",
+    "marks": 25,
+    "tier": "amber",
+    "modelAnswer": "• Listening\n• Trust\n• Duty\n• Yealland\n• Sassoon\n• Guilt\n• Change\n• Judgement",
+    "marks_scheme": "21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Prior is a more interesting character than Sassoon’\n\nIn the light of this view, discuss how Barker presents Prior and Sassoon in Regeneration.",
+    "marks": 25,
+    "tier": "amber",
+    "modelAnswer": "• Class\n• Voice\n• Secrets\n• Real figure\n• Protest\n• Rivers\n• Judgement",
+    "marks_scheme": "21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   }
+  ],
+  "red": [
+   {
+    "q": "‘In Regeneration the cure is another form of violence’\n\nIn the light of this view, discuss how Barker presents healing and power in Regeneration.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• Yealland\n• Rivers\n• Return\n• Speech\n• Dream\n• Fathers\n• Title\n• Judgement",
+    "marks_scheme": "21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Compare how the authors of two texts you have studied present the damaged mind. Write about Regeneration and one other text.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• Memory\n• Silence\n• Body\n• Doctor\n• Society\n• Other text\n• Judgement",
+    "marks_scheme": "21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   }
+  ]
+ },
+ "REG.2": {
+  "green": [
+   {
+    "q": "Look again at Rivers's thoughts about Abraham and Isaac in the church. How does Barker present fathers and sons there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Window\n• Bargain\n• Hymn\n• Broken promise",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the ward scene in which Callan is told that he must speak. How does Barker present language and control there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Machine\n• Commands\n• Dark\n• \"Thank you\" at the end",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at Prior's sharp answers to Rivers's questions. How does Barker present class and authority there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Pad and pencil\n• Sarcasm\n• Power shifts\n• Need",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at Sassoon's memories of his men. How does Barker present comradeship there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Faces\n• Names\n• Guilt\n• Love",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   }
+  ],
+  "amber": [
+   {
+    "q": "‘The novel shows that courage can take many forms’\n\nIn the light of this view, discuss how Barker presents courage in Regeneration.",
+    "marks": 25,
+    "tier": "amber",
+    "modelAnswer": "• Sassoon\n• Prior\n• Burns\n• Owen\n• Sarah\n• Rivers\n• Judgement",
+    "marks_scheme": "21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Women matter less than men in Regeneration’\n\nIn the light of this view, discuss how Barker presents gender in Regeneration.",
+    "marks": 25,
+    "tier": "amber",
+    "modelAnswer": "• Sarah\n• Factory\n• Ada\n• Nurses\n• Mothering\n• Hysteria\n• Judgement",
+    "marks_scheme": "21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Read again Rivers and Prior argue about mutism and class.\n\nExamine the significance of class and mental illness here and in the novel as a whole.",
+    "marks": 25,
+    "tier": "amber",
+    "modelAnswer": "• Officers and men\n• Stammer\n• Rivers's own voice\n• Challenge\n• Patronising\n• Silence\n• Trust",
+    "marks_scheme": "21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Read again Sassoon explains to Rivers why he is going back.\n\nExamine the significance of duty and protest here and in the novel as a whole.",
+    "marks": 25,
+    "tier": "amber",
+    "modelAnswer": "• Letter\n• Men\n• Unchanged view\n• Rivers's feelings\n• Irony\n• Love\n• Death wish",
+    "marks_scheme": "21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   }
+  ],
+  "red": [
+   {
+    "q": "‘The real battle in Regeneration is fought over who controls speech’\n\nIn the light of this view, discuss how Barker presents speech and silence in Regeneration.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• Declaration\n• Mutism\n• Stammer\n• Yealland\n• Poems\n• Notes\n• Women\n• Judgement",
+    "marks_scheme": "21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Compare how the authors of two texts you have studied present authority and the individual conscience. Write about Regeneration and one other text.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• Rule\n• Doubt\n• Protest\n• Punishment\n• Compromise\n• Other text\n• Judgement",
+    "marks_scheme": "21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   }
+  ]
+ },
+ "BIR.1": {
+  "green": [
+   {
+    "q": "Look again at the heat and stagnant water of the river trip in 1910. How does Faulks present desire and decay there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Smell\n• Heat\n• Feet touching\n• Rot foreshadows",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the letters written on the night before the Somme. How does Faulks present fear and love there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Several voices\n• Things unsaid\n• Irony\n• Officers and men",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the silence at the roll call. How does Faulks present loss there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Names\n• Homes\n• Pause\n• Scale",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the meeting between Stephen and Levi. How does Faulks present humanity there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Uniform\n• Arms open\n• Weeping\n• Brothers",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Read again Jack receives the news of his son's death.\n\nExamine the significance of faith and grief here and in the novel as a whole.",
+    "marks": 25,
+    "tier": "amber",
+    "modelAnswer": "• Letter\n• Prayer\n• Tunnel\n• Comrades\n• Laughter hiding pain\n• War's scale\n• Loss of faith",
+    "marks_scheme": "21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Read again Stephen and Weir talk on the night when Weir asks to be held.\n\nExamine the significance of male friendship here and in the novel as a whole.",
+    "marks": 25,
+    "tier": "amber",
+    "modelAnswer": "• Drink\n• Fear\n• Virginity\n• Touch\n• Class\n• Mockery\n• Need",
+    "marks_scheme": "21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Stephen Wraysford is difficult to like’\n\nIn the light of this view, discuss how Faulks presents Stephen in Birdsong.",
+    "marks": 25,
+    "tier": "amber",
+    "modelAnswer": "• Coldness\n• Affair\n• Command\n• Curiosity\n• Weir\n• Jack\n• Change\n• Judgement",
+    "marks_scheme": "21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘The 1970s chapters are essential to Birdsong’\n\nIn the light of this view, discuss how Faulks presents structure in Birdsong.",
+    "marks": 25,
+    "tier": "amber",
+    "modelAnswer": "• Elizabeth\n• Memory\n• Contrast\n• Notebooks\n• Birth\n• Weakness\n• Judgement",
+    "marks_scheme": "21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   }
+  ],
+  "red": [
+   {
+    "q": "‘Birdsong is about the impossibility of telling the truth about war’\n\nIn the light of this view, discuss how Faulks presents memory and silence in Birdsong.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• Letters\n• Weir's parents\n• Code\n• Silence\n• Elizabeth\n• Novel itself\n• Judgement",
+    "marks_scheme": "21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Compare how the authors of two texts you have studied present love in time of war. Write about Birdsong and one other text.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• Passion\n• Loss\n• Comradeship\n• Body\n• Memory\n• Other text\n• Judgement",
+    "marks_scheme": "21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   }
+  ]
+ },
+ "BIR.2": {
+  "green": [
+   {
+    "q": "Look again at the birds heard at the start of the attack on the Somme. How does Faulks present nature's indifference there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Quiet\n• Ordinary\n• Contrast\n• Title",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the chaplain's gesture as he watches the battle. How does Faulks present loss of faith there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Cross\n• Speechless\n• Jack beside him\n• Symbol",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at Elizabeth's visit to the old soldier Brennan. How does Faulks present forgotten men there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Legs\n• Institution\n• Songs\n• Sixty years",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the violent disgust that Stephen feels for birds. How does Faulks present the uncanny there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Childhood\n• Wings\n• Unlike others\n• Warning",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   }
+  ],
+  "amber": [
+   {
+    "q": "‘Birdsong shows that human beings can get used to anything’\n\nIn the light of this view, discuss how Faulks presents endurance in Birdsong.",
+    "marks": 25,
+    "tier": "amber",
+    "modelAnswer": "• Trenches\n• Tunnel\n• Weir\n• Curiosity\n• Cost\n• Elizabeth\n• Judgement",
+    "marks_scheme": "21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘The past in Birdsong matters only because of the present’\n\nIn the light of this view, discuss how Faulks presents past and present in Birdsong.",
+    "marks": 25,
+    "tier": "amber",
+    "modelAnswer": "• Notebooks\n• Memorial\n• Birth\n• War for itself\n• Reader\n• Judgement",
+    "marks_scheme": "21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Read again the soldiers' letters home before the Somme.\n\nExamine the significance of communication and silence here and in the novel as a whole.",
+    "marks": 25,
+    "tier": "amber",
+    "modelAnswer": "• Different voices\n• Lies\n• Class\n• Jack\n• Weir\n• Stephen's letter\n• Dramatic irony",
+    "marks_scheme": "21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Read again Jack and Stephen talk about children while trapped.\n\nExamine the significance of love and survival here and in the novel as a whole.",
+    "marks": 25,
+    "tier": "amber",
+    "modelAnswer": "• Darkness\n• John\n• Promise\n• Rank forgotten\n• Will to live\n• Birth to come\n• Tenderness",
+    "marks_scheme": "21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   }
+  ],
+  "red": [
+   {
+    "q": "‘Birdsong finds more truth in the body than in words’\n\nIn the light of this view, discuss how Faulks presents the body in Birdsong.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• Affair\n• Wounds\n• Silence\n• Touch\n• Birth\n• Letters\n• Critics\n• Judgement",
+    "marks_scheme": "21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Compare how the authors of two texts you have studied present how later generations remember war. Write about Birdsong and one other text.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• Distance\n• Evidence\n• Guilt\n• Imagination\n• Duty\n• Other text\n• Judgement",
+    "marks_scheme": "21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   }
+  ]
+ },
  "WAR.1": {
   "green": [
    {

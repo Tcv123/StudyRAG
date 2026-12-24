@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas ENR.2 — Enron: Themes, Context and Critics</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #5b21b6; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #5b21b6; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>ENR.2 Enron: Themes, Context and Critics</h1>
+<p class="spec-ref">Eduqas A-level English Literature (A720) &mdash; Component 2, Section B: drama pre- and post-1900</p>
+
+<h2>What this topic is about</h2>
+
+<p><em>Enron</em> is about belief. A company was worth billions because everybody said so. This page covers the <strong>ideas</strong> in the play, its <strong>context</strong>, its <strong>methods</strong>, what <strong>critics</strong> have said, and how to set it beside <em><strong>Doctor Faustus</strong></em>.</p>
+
+<h2>1. Themes</h2>
+
+<h3>Belief and value</h3>
+
+<p>What is a share worth? Whatever the next person will pay. Prebble treats the market as a <strong>faith</strong>, with prophets, choirs and a day of judgement.</p>
+
+<h3>Hubris</h3>
+
+<p>Skilling thinks that rules are for smaller minds. He is often the cleverest person in the room, which is why nobody in the room can help him.</p>
+
+<h3>Greed</h3>
+
+<p>The <strong>traders</strong> are funny, loud and young. In the California scenes we are still smiling when we hear what they have done.</p>
+
+<h3>Seeing and not seeing</h3>
+
+<p>Blind mice, a chairman who does not want details, accountants with someone else's hand up their back. Almost everyone could have known.</p>
+
+<h3>Men and competition</h3>
+
+<p>Enron is run as a contest. The weakest are fired. <strong>Claudia Roe</strong> can play the game, but the others keep changing its rules.</p>
+
+<h3>Fathers and children</h3>
+
+<p>The <strong>Daughter</strong> asks "why?" It was close to the company's own slogan. From a child it sounds like an accusation.</p>
+
+<h2>2. Methods</h2>
+
+<table>
+    <tr><th>Method</th><th>Effect</th></tr>
+    <tr><td><strong>Epic theatre</strong> (from <strong>Brecht</strong>)</td><td>Song, film and direct address keep us thinking</td></tr>
+    <tr><td><strong>Physical images</strong></td><td>Debt with teeth, two bankers in one coat</td></tr>
+    <tr><td><strong>Chorus</strong></td><td>Traders and analysts move and speak as a mass</td></tr>
+    <tr><td><strong>Jargon</strong></td><td>Makes us feel stupid, which is how the fraud worked</td></tr>
+    <tr><td><strong>Real news</strong></td><td>Reminds us that this happened</td></tr>
+</table>
+
+<h2>3. Context</h2>
+
+<ul>
+    <li><strong>Enron</strong> collapsed in December <strong>2001</strong> with more than 20,000 workers. Many had their pensions in its shares.</li>
+    <li><strong>Deregulation.</strong> From the 1980s American governments took rules away from energy and banking.</li>
+    <li><strong>The dotcom bubble</strong> burst in 2000. Internet companies with no profits had been worth fortunes.</li>
+    <li><strong>California, 2000 to 2001.</strong> Blackouts were made worse by traders who gamed the new market.</li>
+    <li><strong>The trials.</strong> In 2006 <strong>Lay</strong> and <strong>Skilling</strong> were found guilty. Lay died before sentencing. Skilling was given more than 24 years, later cut to 14, and was released in 2019.</li>
+    <li><strong>2008.</strong> <strong>Lehman Brothers</strong> failed. By the time the play opened in <strong>2009</strong>, everyone in the audience knew what a hidden debt could do.</li>
+    <li><strong>Reception.</strong> A hit in Chichester and London. On <strong>Broadway</strong> in 2010 it closed within weeks.</li>
+</ul>
+
+<h2>4. Critics</h2>
+
+<table>
+    <tr><th>View</th><th>What is argued</th></tr>
+    <tr><td><strong>British reviewers</strong> (2009)</td><td>Praised a rare play that makes finance clear and <strong>thrilling</strong></td></tr>
+    <tr><td><strong>Some American reviewers</strong> (2010)</td><td>Found it flashy and its ideas obvious</td></tr>
+    <tr><td><strong>Marxist reading</strong></td><td>Money breeds money, and workers pay</td></tr>
+    <tr><td><strong>Feminist reading</strong></td><td>Roe is the one major figure who is <strong>invented</strong>, and she is defined partly by sex. Is that a criticism of the culture, or a part of it?</td></tr>
+</table>
+
+<h2>5. With <em>Doctor Faustus</em></h2>
+
+<table>
+    <tr><th>Idea</th><th><em>Doctor Faustus</em></th><th><em>Enron</em></th></tr>
+    <tr><td><strong>The gift</strong></td><td>A scholar who has mastered every subject</td><td>A business thinker who sees the future</td></tr>
+    <tr><td><strong>The tempter</strong></td><td><strong>Mephistopheles</strong>, who is honest about hell</td><td><strong>Fastow</strong>, who is honest about the boxes</td></tr>
+    <tr><td><strong>The contract</strong></td><td>Signed in blood</td><td>Signed by lawyers and accountants</td></tr>
+    <tr><td><strong>The show</strong></td><td>Devils, the Seven Sins, Helen of Troy</td><td>Raptors, light sabres, songs</td></tr>
+    <tr><td><strong>Low comedy</strong></td><td>Clowns with a stolen book of magic</td><td>Traders and the Lehman Brothers</td></tr>
+    <tr><td><strong>The end</strong></td><td>Terror and no repentance</td><td>Prison and no apology</td></tr>
+</table>
+
+<h2>6. Arguments to know</h2>
+
+<ul>
+    <li><strong>One bad man?</strong> The play tempts us to think so, and then shows us the Lehman Brothers.</li>
+    <li><strong>Does glamour undo the message?</strong> Marlowe faces the same question. His devils are the best part of the evening.</li>
+    <li><strong>Is there a God in it?</strong> In Marlowe the judge is real. In Prebble there is a court, a sentence and a market that starts again.</li>
+</ul>
+
+<div class="answer">
+    <p>Faustus gets twenty-four years, and spends them on tricks. Skilling gets about nine, and spends them on a share price. In each case the bargain looks better than what it buys. What has changed is hell. Marlowe's hero can hear the clock, and he knows exactly what is coming through the door. Prebble's hero stands in front of us at the end and explains why he was right. He has no devil to fear and nothing to repent. It might be the more frightening ending. A man who is dragged away in terror has at least understood the terms.</p>
+</div>
+
+<div class="exam-tip">Compare <strong>methods</strong>, not only stories. How does each playwright make evil <strong>entertaining</strong>, and what does that do to us?</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give two reasons why the play mattered in 2009?</li>
+    <li>Can you name one feature from Brecht and say what it does?</li>
+    <li>Can you make three links with <em>Doctor Faustus</em>, one of them about staging?</li>
+</ul>
+
+</div>
+</body>
+</html>

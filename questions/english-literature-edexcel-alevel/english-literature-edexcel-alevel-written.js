@@ -2500,6 +2500,162 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "BEL.1": {
+  "green": [
+   {
+    "q": "Look again at the opening description of the house and its angry spirit. How does Morrison present the haunted home there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Number\n• Baby\n• Personification\n• Reader dropped in",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the description of the scars as a tree. How does Morrison present pain and beauty there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Amy\n• Blossom\n• Seen by others\n• Numb skin",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at Paul D's tobacco tin. How does Morrison present repression there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Heart\n• Rust\n• Lid\n• Opened by Beloved",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at Baby Suggs preaching in the Clearing. How does Morrison present self-love there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Hands\n• Body parts\n• Rhythm\n• Dance",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present the return of the past. Start with Beloved.\nRead again Beloved arrives at 124.",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Water\n• New skin\n• Thirst\n• Name\n• Dog\n• Sethe's bladder\n• Denver's care",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present slavery and violence. Start with Beloved.\nRead again Schoolteacher's party arrives at the yard.",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Four riders\n• White viewpoint\n• Animals\n• Shed\n• Saw\n• Silence\n• Sheriff",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present Sethe's choice. Start with Beloved, and think about the view that “Sethe was right to do what she did”",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Safety\n• Love\n• Paul D\n• Ella\n• Baby Suggs\n• Law\n• Beloved\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present Denver. Start with Beloved, and think about the view that “Denver is the most hopeful figure in Beloved”",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Loneliness\n• Deafness\n• Beloved\n• Yard\n• Work\n• Community\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   }
+  ],
+  "red": [
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present memory. Start with Beloved, and think about the view that “In Beloved the past is not dead but hungry”",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• Ghost\n• Appetite\n• Rememory\n• Tin\n• Exorcism\n• Community\n• Ending\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts make use of haunting. You must relate your discussion to relevant contextual factors.",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• Guilt\n• House\n• Body\n• History\n• Community\n• Other text\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   }
+  ]
+ },
+ "BEL.2": {
+  "green": [
+   {
+    "q": "Look again at Sethe's explanation of places that keep their memories. How does Morrison present rememory there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Pictures\n• Outside the mind\n• Danger\n• Denver",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the iron bit in Paul D's mouth. How does Morrison present dehumanisation there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Silence\n• Wildness in the eye\n• Rooster\n• Shame",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at Beloved's monologue about crouching among the dead. How does Morrison present the Middle Passage there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Gaps\n• Present tense\n• Faces\n• Sea",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the dedication and the biblical epigraph. How does Morrison present memory and naming there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Number\n• Nameless\n• Romans\n• Called beloved",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present motherhood. Start with Beloved, and think about the view that “The novel's true subject is not slavery but motherhood”",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Milk\n• Sethe's own mother\n• Baby Suggs\n• Killing\n• Beloved\n• Denver\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present genre. Start with Beloved, and think about the view that “Beloved is a Gothic novel”",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• House\n• Ghost\n• Body\n• Crime\n• Real history\n• Realism\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present solidarity and survival. Start with Beloved.\nRead again Paul D and the other prisoners escape from Alfred, Georgia.",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Boxes\n• Mud\n• Chain\n• Song\n• Rain\n• Cherokee\n• Blossom",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present healing. Start with Beloved.\nRead again Paul D returns to Sethe at the end.",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Bed\n• Quilt\n• Bathing\n• Two stories\n• Hands\n• Future\n• \"Best thing\" idea",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   }
+  ],
+  "red": [
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present forgetting. Start with Beloved, and think about the view that “Beloved shows that forgetting is both necessary and impossible”",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• Tin\n• Rememory\n• Exorcism\n• Refrain\n• Nation\n• Critics\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts make use of the supernatural as a way of telling the truth. You must relate your discussion to relevant contextual factors.",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• Belief\n• Symbol\n• Fear\n• History\n• Doubt\n• Other text\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   }
+  ]
+ },
  "TES.1": {
   "green": [
    {

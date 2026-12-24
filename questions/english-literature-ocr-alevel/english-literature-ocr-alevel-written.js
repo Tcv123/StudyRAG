@@ -2344,6 +2344,162 @@ const ENGLISH_LITERATURE_OCR_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "BEL.1": {
+  "green": [
+   {
+    "q": "Look again at the opening description of the house and its angry spirit. How does Morrison present the haunted home there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Number\n• Baby\n• Personification\n• Reader dropped in",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the description of the scars as a tree. How does Morrison present pain and beauty there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Amy\n• Blossom\n• Seen by others\n• Numb skin",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at Paul D's tobacco tin. How does Morrison present repression there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Heart\n• Rust\n• Lid\n• Opened by Beloved",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at Baby Suggs preaching in the Clearing. How does Morrison present self-love there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Hands\n• Body parts\n• Rhythm\n• Dance",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Read again Beloved arrives at 124.\n\nDiscuss how Morrison presents the return of the past here and in the novel as a whole. Compare it with your other set text for this section.",
+    "marks": 30,
+    "tier": "amber",
+    "modelAnswer": "• Water\n• New skin\n• Thirst\n• Name\n• Dog\n• Sethe's bladder\n• Denver's care",
+    "marks_scheme": "26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "Read again Schoolteacher's party arrives at the yard.\n\nDiscuss how Morrison presents slavery and violence here and in the novel as a whole. Compare it with your other set text for this section.",
+    "marks": 30,
+    "tier": "amber",
+    "modelAnswer": "• Four riders\n• White viewpoint\n• Animals\n• Shed\n• Saw\n• Silence\n• Sheriff",
+    "marks_scheme": "26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "‘Sethe was right to do what she did’\n\nHow far do you agree with this view of Sethe's choice? Compare Beloved with your other set text for this section.",
+    "marks": 30,
+    "tier": "amber",
+    "modelAnswer": "• Safety\n• Love\n• Paul D\n• Ella\n• Baby Suggs\n• Law\n• Beloved\n• Judgement",
+    "marks_scheme": "26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "‘Denver is the most hopeful figure in Beloved’\n\nHow far do you agree with this view of Denver? Compare Beloved with your other set text for this section.",
+    "marks": 30,
+    "tier": "amber",
+    "modelAnswer": "• Loneliness\n• Deafness\n• Beloved\n• Yard\n• Work\n• Community\n• Judgement",
+    "marks_scheme": "26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   }
+  ],
+  "red": [
+   {
+    "q": "‘In Beloved the past is not dead but hungry’\n\nHow far do you agree with this view of memory? Compare Beloved with your other set text for this section.",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Ghost\n• Appetite\n• Rememory\n• Tin\n• Exorcism\n• Community\n• Ending\n• Judgement",
+    "marks_scheme": "26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "Consider ways in which writers explore haunting. In your answer, compare Beloved with at least one other text that you have studied.",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Guilt\n• House\n• Body\n• History\n• Community\n• Other text\n• Judgement",
+    "marks_scheme": "26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   }
+  ]
+ },
+ "BEL.2": {
+  "green": [
+   {
+    "q": "Look again at Sethe's explanation of places that keep their memories. How does Morrison present rememory there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Pictures\n• Outside the mind\n• Danger\n• Denver",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the iron bit in Paul D's mouth. How does Morrison present dehumanisation there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Silence\n• Wildness in the eye\n• Rooster\n• Shame",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at Beloved's monologue about crouching among the dead. How does Morrison present the Middle Passage there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Gaps\n• Present tense\n• Faces\n• Sea",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the dedication and the biblical epigraph. How does Morrison present memory and naming there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Number\n• Nameless\n• Romans\n• Called beloved",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   }
+  ],
+  "amber": [
+   {
+    "q": "‘The novel's true subject is not slavery but motherhood’\n\nHow far do you agree with this view of motherhood? Compare Beloved with your other set text for this section.",
+    "marks": 30,
+    "tier": "amber",
+    "modelAnswer": "• Milk\n• Sethe's own mother\n• Baby Suggs\n• Killing\n• Beloved\n• Denver\n• Judgement",
+    "marks_scheme": "26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "‘Beloved is a Gothic novel’\n\nHow far do you agree with this view of genre? Compare Beloved with your other set text for this section.",
+    "marks": 30,
+    "tier": "amber",
+    "modelAnswer": "• House\n• Ghost\n• Body\n• Crime\n• Real history\n• Realism\n• Judgement",
+    "marks_scheme": "26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "Read again Paul D and the other prisoners escape from Alfred, Georgia.\n\nDiscuss how Morrison presents solidarity and survival here and in the novel as a whole. Compare it with your other set text for this section.",
+    "marks": 30,
+    "tier": "amber",
+    "modelAnswer": "• Boxes\n• Mud\n• Chain\n• Song\n• Rain\n• Cherokee\n• Blossom",
+    "marks_scheme": "26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "Read again Paul D returns to Sethe at the end.\n\nDiscuss how Morrison presents healing here and in the novel as a whole. Compare it with your other set text for this section.",
+    "marks": 30,
+    "tier": "amber",
+    "modelAnswer": "• Bed\n• Quilt\n• Bathing\n• Two stories\n• Hands\n• Future\n• \"Best thing\" idea",
+    "marks_scheme": "26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   }
+  ],
+  "red": [
+   {
+    "q": "‘Beloved shows that forgetting is both necessary and impossible’\n\nHow far do you agree with this view of forgetting? Compare Beloved with your other set text for this section.",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Tin\n• Rememory\n• Exorcism\n• Refrain\n• Nation\n• Critics\n• Judgement",
+    "marks_scheme": "26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "Consider ways in which writers explore the supernatural as a way of telling the truth. In your answer, compare Beloved with at least one other text that you have studied.",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Belief\n• Symbol\n• Fear\n• History\n• Doubt\n• Other text\n• Judgement",
+    "marks_scheme": "26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   }
+  ]
+ },
  "HMT.1": {
   "green": [
    {

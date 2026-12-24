@@ -1754,6 +1754,256 @@ const ENGLISH_LITERATURE_EDUQAS_ALEVEL_PRACTICE = {
    }
   ]
  },
+ "ENR.1": {
+  "name": "Enron: Plot, Characters and Structure",
+  "questions": [
+   {
+    "q": "Look again at the mice in business suits. How does Prebble present blindness there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Image\nSuits\nNursery rhyme\nUnseeing\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the display of the share price through the play. How does Prebble present measuring success there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Number\nLight\nBody\nFall\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the ventriloquist and his dummy. How does Prebble present failed regulation there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Voice\nControl\nJoke\nLaw\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at light swords used by the traders. How does Prebble present childish power there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Film\nDarkness\nGame\nState without light\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the falling paper at the time of the attack on New York. How does Prebble present collapse there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Image\nSilence\nHistory\nCompany\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at Skilling on the running machine. How does Prebble present self-creation there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Effort\nGoing nowhere\nBody\nCompetition\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Read again Lay chooses between Skilling and Roe.\n\nStarting with this moment, compare how Prebble and the writer of your paired text present power.",
+    "marks": 60,
+    "command": "Explore",
+    "markScheme": "Father figure\nPitch\nVision\nPolitics\n\n49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Read again Skilling meets the Security Officer.\n\nStarting with this moment, compare how Prebble and the writer of your paired text present responsibility.",
+    "marks": 60,
+    "command": "Explore",
+    "markScheme": "Savings\nTrust\nAnger\nNo reply\n\n49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Read again the analysts praise the company.\n\nStarting with this moment, compare how Prebble and the writer of your paired text present the need to believe.",
+    "marks": 60,
+    "command": "Explore",
+    "markScheme": "Rhythm\nBuy\nPressure\nQuestion avoided\n\n49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Read again Sherron Watkins raises her concerns.\n\nStarting with this moment, compare how Prebble and the writer of your paired text present whistle-blowing.",
+    "marks": 60,
+    "command": "Explore",
+    "markScheme": "Figures\nFear\nLay's calm\nToo late\n\n49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "“Lay is guiltier than Skilling” In the light of this view, compare the presentation of responsibility in Enron and in your paired text.",
+    "marks": 60,
+    "command": "Discuss",
+    "markScheme": "Knowledge\nCharm\nFaith\nSelling shares\nJudgement\n\n49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "“Fastow is comic rather than evil” In the light of this view, compare the presentation of Fastow in Enron and in your paired text.",
+    "marks": 60,
+    "command": "Discuss",
+    "markScheme": "Awkward\nRaptors\nPride\nBetrayal\nJudgement\n\n49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "“The play is more spectacle than argument” In the light of this view, compare the presentation of staging in Enron and in your paired text.",
+    "marks": 60,
+    "command": "Discuss",
+    "markScheme": "Songs\nAnimals\nIdeas\nTrial\nJudgement\n\n49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "“Enron has no innocent characters” In the light of this view, compare the presentation of guilt in Enron and in your paired text.",
+    "marks": 60,
+    "command": "Discuss",
+    "markScheme": "Daughter\nWatkins\nWorkers\nInvestors\nJudgement\n\n49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "“The audience should feel sympathy for Skilling” In the light of this view, compare the presentation of sympathy in Enron and in your paired text.",
+    "marks": 60,
+    "command": "Discuss",
+    "markScheme": "Vision\nDaughter\nDenial\nVictims\nJudgement\n\n49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "“The women in Enron see more clearly than the men” In the light of this view, compare the presentation of gender in Enron and in your paired text.",
+    "marks": 60,
+    "command": "Discuss",
+    "markScheme": "Roe\nWatkins\nDaughter\nLimits\nJudgement\n\n49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "“The ending of Enron gives justice” In the light of this view, compare the presentation of the ending in Enron and in your paired text.",
+    "marks": 60,
+    "command": "Discuss",
+    "markScheme": "Trial\nPrison\nLay\nSystem\nSpeech\nJudgement\n\n49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Compare and contrast the presentation of the overreacher in Enron and in your paired text.",
+    "marks": 60,
+    "command": "Compare",
+    "markScheme": "Knowledge\nPride\nTempter\nWarning\nOther text\n\n49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Compare and contrast the presentation of money and the soul in Enron and in your paired text.",
+    "marks": 60,
+    "command": "Compare",
+    "markScheme": "Price\nValue\nBargain\nEmptiness\nOther text\n\n49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Compare and contrast the presentation of deception in Enron and in your paired text.",
+    "marks": 60,
+    "command": "Compare",
+    "markScheme": "Disguise\nBelief\nSelf-deception\nExposure\nOther text\n\n49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   }
+  ]
+ },
+ "ENR.2": {
+  "name": "Enron: Themes, Context and Critics",
+  "questions": [
+   {
+    "q": "Look again at Claudia Roe's pitch for power stations. How does Prebble present the real and the virtual there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Things\nWorld\nClothes\nLaughter\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at Lay's habit of not wishing to hear bad news. How does Prebble present wilful blindness there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Charm\nPrayer\nSignature\nDistance\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the glow at the centre of Fastow's boxes. How does Prebble present illusion there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Smallness\nBeauty\nInfinite\nEmptiness\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the blackouts in California. How does Prebble present human cost there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Dark\nVoices\nAccident\nJokes\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at Skilling's arguments about natural selection. How does Prebble present ruthlessness there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Darwin\nRanking\nMoney\nFear\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the use of news reports and film. How does Prebble present reality and performance there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Screen\nFacts\nSpeed\nReal faces\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Read again the party that opens the play.\n\nStarting with this moment, compare how Prebble and the writer of your paired text present false celebration.",
+    "marks": 60,
+    "command": "Explore",
+    "markScheme": "Champagne\nAccounting\nJokes\nSkilling awkward\n\n49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Read again Skilling and his Daughter near the end.\n\nStarting with this moment, compare how Prebble and the writer of your paired text present fatherhood and value.",
+    "marks": 60,
+    "command": "Explore",
+    "markScheme": "Time\nMoney\nQuestion\nAbsence\n\n49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Read again Fastow and Skilling as the shares fall.\n\nStarting with this moment, compare how Prebble and the writer of your paired text present blame.",
+    "marks": 60,
+    "command": "Explore",
+    "markScheme": "Raptors\nPanic\nLoyalty\nThreat\n\n49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Read again the employees learn that their pensions have gone.\n\nStarting with this moment, compare how Prebble and the writer of your paired text present victims.",
+    "marks": 60,
+    "command": "Explore",
+    "markScheme": "Box\nAnger\nNumbers become people\nSilence\n\n49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "“Skilling sells his soul as surely as Faustus does” In the light of this view, compare the presentation of the bargain in Enron and in your paired text.",
+    "marks": 60,
+    "command": "Discuss",
+    "markScheme": "Need\nTempter\nContract\nPrice\nJudgement\n\n49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "“Enron makes us complicit” In the light of this view, compare the presentation of the audience in Enron and in your paired text.",
+    "marks": 60,
+    "command": "Discuss",
+    "markScheme": "Laughter\nShares\nLawyer\nLast speech\nJudgement\n\n49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "“The play is anti-American” In the light of this view, compare the presentation of national identity in Enron and in your paired text.",
+    "marks": 60,
+    "command": "Discuss",
+    "markScheme": "Texas\nDream\nBanks\nBritain in 2009\nJudgement\n\n49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "“The play shows that nobody learns from the past” In the light of this view, compare the presentation of history in Enron and in your paired text.",
+    "marks": 60,
+    "command": "Discuss",
+    "markScheme": "Bubbles\nLehman\nDaughter\nLaws\nJudgement\n\n49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "“The comedy of Enron weakens its anger” In the light of this view, compare the presentation of satire in Enron and in your paired text.",
+    "marks": 60,
+    "command": "Discuss",
+    "markScheme": "Raptors\nSongs\nVictims\nThird act\nJudgement\n\n49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "“Science and reason are the real villains” In the light of this view, compare the presentation of knowledge in Enron and in your paired text.",
+    "marks": 60,
+    "command": "Discuss",
+    "markScheme": "Darwin\nFigures\nCleverness\nWatkins\nJudgement\n\n49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "“The staging matters more than the words” In the light of this view, compare the presentation of performance in Enron and in your paired text.",
+    "marks": 60,
+    "command": "Discuss",
+    "markScheme": "Raptors\nLight\nJargon\nLast speech\nJudgement\n\n49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Compare and contrast the presentation of the devil's bargain in Enron and in your paired text.",
+    "marks": 60,
+    "command": "Compare",
+    "markScheme": "Need\nOffer\nSignature\nPayment\nOther text\n\n49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Compare and contrast the presentation of knowledge without wisdom in Enron and in your paired text.",
+    "marks": 60,
+    "command": "Compare",
+    "markScheme": "Gift\nUse\nPride\nCost\nOther text\n\n49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Compare and contrast the presentation of comedy within tragedy in Enron and in your paired text.",
+    "marks": 60,
+    "command": "Compare",
+    "markScheme": "Relief\nEcho\nMockery\nUnease\nOther text\n\n49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   }
+  ]
+ },
  "DON.1": {
   "name": "John Donne: The Key Poems",
   "questions": [
