@@ -292,10 +292,6 @@ const EXAM_DATES = {
     { paper: 'Paper 2: Modern Drama and Literary Heritage Texts', date: '2027-05-19', time: 'AM', duration: '1h 30m' },
   ],
   // AQA 7042, from AQA's key-dates page for the May/June 2027 series.
-  'History_AQA|alevel': [
-    { paper: 'Component 1 — Breadth Study', date: '2027-05-19', time: 'PM', duration: '2h 30m' },
-    { paper: 'Component 2 — Depth Study', date: '2027-05-26', time: 'AM', duration: '2h 30m' },
-  ],
   // OCR H505, from OCR's final June 2027 timetable.
   'History_OCR|alevel': [
     { paper: 'Unit 3 — Thematic Study and Historical Interpretations', date: '2027-05-19', time: 'PM', duration: '2h 30m' },
@@ -309,6 +305,11 @@ const EXAM_DATES = {
     { paper: 'Paper 1 — Breadth Study with Interpretations', date: '2027-05-19', time: 'PM', duration: '2h 15m' },
     { paper: 'Paper 2 — Depth Study', date: '2027-05-26', time: 'AM', duration: '1h 30m' },
     { paper: 'Paper 3 — Themes in Breadth with Aspects in Depth', date: '2027-06-14', time: 'AM', duration: '2h 15m' },
+  ],
+  // AQA 7042, from AQA's key-dates page for the May/June 2027 series.
+  'History_AQA|alevel': [
+    { paper: 'Component 1 — Breadth Study', date: '2027-05-19', time: 'PM', duration: '2h 30m' },
+    { paper: 'Component 2 — Depth Study', date: '2027-05-26', time: 'AM', duration: '2h 30m' },
   ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
