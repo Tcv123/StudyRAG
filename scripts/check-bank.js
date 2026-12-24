@@ -114,8 +114,8 @@ function candidateBanks() {
 }
 
 /* Which kind of bank is this? Decided by SHAPE, not by filename: the
-   written banks are not reliably named (questions/maths-edexcel/w-P1-P11.js
-   and fm-ocr-b-written-a.js are both written banks that no -written.js
+   written banks are not reliably named (questions/maths-edexcel/w-P1-P11.js is a
+   written bank that no -written.js
    pattern catches), and a filename rule quietly reclassifies them as
    broken multiple-choice instead of skipping them. A written question
    carries marks and a modelAnswer and has no options at all. */

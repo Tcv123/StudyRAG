@@ -109,6 +109,7 @@
     .q-type-badge.written { background: rgba(245,158,11,0.12); color: var(--amber); border-color: rgba(245,158,11,0.3); }
     .q-marks { font-size: 13px; font-weight: 600; color: var(--muted); }
     .q-text { font-size: 22px; font-weight: 700; line-height: 1.5; color: var(--text); margin-bottom: 32px; }
+    .q-text.written-q { font-size: 18px; font-weight: 500; line-height: 1.65; white-space: pre-line; }
 
     .options { display: flex; flex-direction: column; gap: 14px; }
     .option-btn { display: flex; align-items: flex-start; gap: 16px; padding: 18px 20px; background: var(--surface2); border: 2px solid var(--border); border-radius: 14px; cursor: pointer; text-align: left; font-family: var(--font-body); font-size: 16px; font-weight: 500; color: var(--text); line-height: 1.5; transition: all 0.15s; }
@@ -423,7 +424,7 @@ function renderQuestion() {
     </div>
     <div class="q-card">
       <div class="q-header">${typeBadge}${marks}</div>
-      <div class="q-text">${qText(q.q)}</div>
+      <div class="q-text${q.type === 'written' ? ' written-q' : ''}">${qText(q.q)}</div>
       ${q.type === 'written' ? renderWritten(q) : renderMCQ(q)}
     </div>
   `;
