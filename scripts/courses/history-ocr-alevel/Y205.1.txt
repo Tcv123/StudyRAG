@@ -1,0 +1,78 @@
+# Exploration
+## green
+@history-edexcel-gcse/P1.1.green 1,2,6,8
+@history-edexcel-gcse/P1.2.green 2,4,5,6
+Which Portuguese prince sponsored voyages down the coast of Africa? | Henry the Navigator | Manuel I | John II | Ferdinand
+Which Portuguese captain rounded the Cape of Good Hope in 1488? | Bartolomeu Dias | Vasco da Gama | Pedro Cabral | Diogo Cão
+Who reached India by sea in 1498? | Vasco da Gama | Bartolomeu Dias | Christopher Columbus | Amerigo Vespucci
+Which Portuguese captain reached Brazil in 1500? | Pedro Álvares Cabral | Vasco da Gama | Afonso de Albuquerque | Henry the Navigator
+After which explorer is America named? | Amerigo Vespucci | Christopher Columbus | Ferdinand Magellan | Vasco Balboa
+Which light ship could sail well against the wind? | The caravel | The galleon | The galley | The junk
+Which instrument helped sailors to measure latitude? | The astrolabe | The telescope | The chronometer | The barometer
+Which city did the Ottomans capture in 1453? | Constantinople | Venice | Ceuta | Granada
+Which ancient geographer's work was widely read in this period? | Ptolemy | Homer | Livy | Virgil
+Which African town did Portugal capture in 1415? | Ceuta | Elmina | Mombasa | Kilwa
+Which Christian king did explorers hope to find in Africa or Asia? | Prester John | Saint Thomas | King Arthur | Charlemagne
+Which part of the East Indies was famous for cloves and nutmeg? | The Moluccas | The Azores | The Canaries | Hispaniola
+## amber
+@history-edexcel-gcse/P1.1.amber 1,2,3,4
+@history-edexcel-gcse/P1.2.amber 1,2
+Why did Portugal lead the way in exploration? | It had a long Atlantic coast, skilled sailors, royal support and peace at home | It had the largest population, the richest farms and the best army in Europe | It had an agreement with the Ottomans, who shared maps of the route to India | It had already conquered Spain, and so had control of all of the Atlantic ports
+What part did gold play in Portuguese voyages? | They hoped to reach the West African goldfields without using Saharan traders | They hoped to sell Portuguese gold in Africa in return for wheat and for silk | They hoped to find gold in India, since they had been told that spices were rare | They hoped to take gold from Spain by attacking its treasure ships in the Pacific
+Why were spices so valuable in Europe? | They were wanted for food and medicine, and passed through many costly hands | They were used to make gunpowder, and could be grown only in the Portuguese islands | They were used as money in Italy, and the Pope had banned trade in them by land | They were needed for making sails, and only the Venetians knew how to use them
+How did the rise of the Ottomans affect exploration? | It raised the cost and risk of eastern trade and strengthened crusading feeling | It ended all trade with the East, so that no spice reached Europe after 1453 | It gave explorers a safe land route, so that few ships were needed after 1453 | It had made the Portuguese and the Turks allies in the search for a sea route
+How did the Renaissance encourage exploration? | It revived ancient geography and spread interest in maps and discovery through print | It taught that the world was flat, and so made sailors eager to find its outer edge | It turned people away from religion, and so ended the wish to convert other peoples | It moved wealth from Italy to Lisbon, and so gave the king a much larger treasury
+What was wrong with Ptolemy's picture of the world? | It made the earth too small and closed off the Indian Ocean | It made the earth flat and placed Jerusalem at its centre | It left out Africa and showed India as part of Europe | It showed America but called it by the name of China
+How did the volta do mar help sailors? | They sailed out into the Atlantic to find winds that would carry them home | They rowed close to the coast so that they could stop for water each night | They used the stars to work out exactly how far east or west they had gone | They sailed in large groups so that pirates would be afraid to attack them
+Why was the voyage of Dias important? | It proved that there was a sea route from the Atlantic to the Indian Ocean | It brought back the first large cargo of spices from the markets of Calicut | It found the coast of Brazil and claimed the land for the king of Portugal | It proved that the world was round by sailing the whole way around the globe
+Why did John II of Portugal turn Columbus down? | His experts thought the distance too short, and Dias had found the way round Africa | His experts believed that the earth was flat, and he had no ships to spare for him | His wife had already promised the money to Magellan, who had a much better plan | His navy was at war with Spain, and Columbus was known to be a Spanish officer
+What difficulties did da Gama meet in India? | His gifts were thought poor, and Muslim merchants were hostile | His ships were sunk, and he had to walk back home by land | His men refused to land, since they feared an unknown plague | His route was wrong, and he had landed by mistake in China
+What killed most sailors on long voyages? | Scurvy, caused by a lack of fresh food | Malaria, caught from other sailors | Battles against the Ottoman navy | Falls from the high masts in storms
+What did Vespucci's published letters claim? | That the lands in the west were a New World and not part of Asia | That the lands in the west were islands that belonged to Japan | That Columbus had never crossed the ocean and had lied to the queen | That gold could be found in every river from Brazil to Florida
+Why was royal patronage so important? | Rulers could give money, legal rights and protection that few others could offer | Rulers sailed with the fleets and made all of the decisions about the route | Rulers were the only people who were allowed by the Church to own any ships | Rulers paid the whole cost, since no merchants would lend money for a voyage
+How did Italian bankers and merchants help? | They lent money and brought experience of trade, maps and sugar growing | They paid the Ottomans to let Spanish ships pass through the Red Sea | They closed their own ports so that trade would have to move to Lisbon | They sent their own armies to conquer Mexico for the kings of Spain
+## red
+@history-edexcel-gcse/P1.1.red 1
+Which was the more important motive for exploration: God or gold? | They worked together, but the search for profit decided where fleets went and who paid for them | God alone, since the captains had refused to trade with any people who would not be baptised first | Gold alone, since no explorer or ruler had shown any interest in crusades or in spreading the faith | Neither, since the voyages were made by scholars who wished only to improve the maps of Ptolemy
+How important was technology in making exploration possible? | It was a necessary condition, but it needed motive, money and leadership to be put to use | It was unimportant, since ships and instruments had not changed since the time of Rome | It was the only cause, since every country with a caravel had explored the oceans by 1450 | It came after exploration, since the caravel and the compass were invented in the 1520s
+Was Henry the Navigator the founder of European exploration? | He gave early drive and money, though later legend exaggerated his science and his school | He was the first to sail to India, and he had taught both Columbus and Magellan how to sail | He had no part in it, since he had been opposed to any voyage south of the Canary Islands | He was a Spanish writer who had invented stories of the voyages many years after the events
+How far did the fall of Constantinople cause the age of exploration? | It added urgency, but Portuguese voyages had begun decades before 1453 | It was the only cause, since no voyages had been made before that year | It delayed exploration, since the Portuguese had lost their main ally | It had no link, since Europeans did not hear the news until about 1500
+How did Portuguese exploration differ from Spanish exploration? | Portugal moved step by step along Africa, while Spain backed one bold voyage west and followed it up | Portugal backed one bold voyage west, while Spain moved step by step along the coast of West Africa | Portugal left everything to the Church, while Spain left everything to the merchants of Barcelona | Portugal wished only to settle farmers, while Spain wished only to buy spices in the ports of India
+Who had the greater effect on trade by 1510: Columbus or da Gama? | Da Gama, since the Cape route brought spices at once, while Columbus's islands gave little return | Columbus, since the islands had supplied Europe with most of its spices and silk within ten years | Neither, since trade with both of the regions had been banned by the Pope in the year of 1494 | Da Gama, since he had found silver at Potosí, while Columbus had found only a route to Greenland
+What does Magellan's voyage show about exploration by 1522? | It was possible to sail round the world, but the route was too long and costly to be of much use | It was easy to sail round the world, and Spain sent a fleet by the same route in every later year | It was still impossible to cross the Pacific, since each of his ships had been lost near to Chile | It was no longer dangerous, since nearly all of his crew had returned home safely and in good health
+What was the role of individuals in exploration? | Bold leaders mattered, but they relied on earlier knowledge, royal backing and local pilots | They did everything alone, since rulers and merchants had taken no interest in the voyages | They did not matter, since the winds and currents had carried any ship to the same places | They were all noblemen, since only the great lords had been taught how to use a compass
+Which overall judgement on the causes of exploration is best supported? | Long-term interest in trade and faith was turned into action by new ships and ambitious rulers | A single accident in 1492 began it, since Europeans had shown no interest in the sea before | A shortage of land drove it, since most of the explorers were farmers who wished to emigrate | A plan made by the Pope began it, since he had chosen each of the captains and their routes
+## w-green
+O4 | reasons for overseas exploration. | Spices; Gold; Religion; Curiosity; Glory
+O4 | developments that helped sailors in this period. | Caravel; Astrolabe; Compass; Maps; Winds
+O4 | difficulties faced by explorers. | Scurvy; Storms; Mutiny; Hostility; Distance
+O6 | explorers who sailed for Portugal or Spain. | Dias; Da Gama; Cabral; Columbus; Vespucci; Balboa; Magellan
+## w-amber
+P10 | Explain why Portugal took the lead in exploration. | Position; Henry; Gold; Skills; Stability
+P10 | Explain why the Ottoman advance encouraged exploration. | Constantinople; Prices; Crusade; Venice; Route
+P10 | Explain why Spain supported Columbus in 1492. | Granada; Portugal; Faith; Low cost; Wealth
+P10 | Explain why da Gama's voyage was important. | Route; Spices; Venice; Portugal; Empire
+## w-red
+E25 | Religion was the main reason for overseas exploration in the years 1445 to 1522. | For: crusade, Prester John, conversion; Against: gold, spices, rivalry, technology; Judgement
+W10 | Which of the following was the more important reason for overseas exploration? ~ (i) royal patronage ~ (ii) improvements in ships and navigation | (i) money, rights; (ii) caravel, astrolabe; Judgement
+## practice
+O4 | features of the caravel. | Small; Lateen sails; Shallow; Fast; Limited cargo
+O4 | stages in Portuguese exploration of Africa. | Ceuta; Bojador; Guinea; Congo; Cape
+O4 | results of Magellan's voyage. | Pacific; Philippines; Size of the world; Moluccas; Losses
+O6 | instruments, maps or methods used by navigators. | Compass; Astrolabe; Quadrant; Portolan chart; Log line; Dead reckoning
+P10 | Explain why the Renaissance encouraged exploration. | Ptolemy; Print; Maps; Fame; Curiosity
+P10 | Explain why John II of Portugal refused to support Columbus. | Distance; Experts; Dias; Cost; Terms
+P10 | Explain why life at sea was so dangerous. | Scurvy; Storms; Water; Mutiny; Rocks
+P10 | Explain why merchants invested in voyages. | Spices; Profit; Slaves; Sugar; Rights
+P10 | Explain why Balboa and Vespucci matter in the story of exploration. | Pacific; New World; Name; Letters; Route
+E25 | Henry the Navigator was the most important figure in Portuguese exploration. | For: money, start; Against: John II, Dias, da Gama; Judgement
+E25 | Exploration owed more to luck than to planning. | For: Columbus, Cabral; Against: Portugal, da Gama; Judgement
+E25 | Portugal achieved more than Spain in exploration in the years 1445 to 1522. | For: Africa, India; Against: Columbus, Magellan; Judgement
+E25 | Without new technology there would have been no age of exploration. | For: caravel; Against: money, motive; Judgement
+E25 | The search for spices explains the voyages of discovery. | For: da Gama, Magellan; Against: gold, faith; Judgement
+E25 | Columbus was the greatest of the explorers. | For: Atlantic; Against: errors, da Gama; Judgement
+W10 | Which of the following was the more important voyage? ~ (i) Dias, 1487 to 1488 ~ (ii) Columbus, 1492 to 1493 | (i) Cape; (ii) America; Judgement
+W10 | Which of the following did more to encourage exploration? ~ (i) the Renaissance ~ (ii) the rise of the Ottomans | (i) ideas; (ii) trade, faith; Judgement
+W10 | Which of the following faced the greater difficulties? ~ (i) da Gama ~ (ii) Magellan | (i) scurvy, hostility; (ii) mutiny, Pacific; Judgement
+W10 | Which of the following rulers did more for exploration? ~ (i) John II of Portugal ~ (ii) Isabella of Castile | (i) Dias, plan; (ii) Columbus; Judgement
+W10 | Which of the following was the stronger motive for Portugal? ~ (i) African gold ~ (ii) Asian spices | (i) early voyages; (ii) later aim; Judgement

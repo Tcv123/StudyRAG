@@ -8116,6 +8116,318 @@ const HISTORY_OCR_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "Y205.1": {
+  "green": [
+   {
+    "q": "Outline two reasons for overseas exploration.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Spices\n• Gold\n• Religion\n• Curiosity\n• Glory",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two developments that helped sailors in this period.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Caravel\n• Astrolabe\n• Compass\n• Maps\n• Winds",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two difficulties faced by explorers.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Scurvy\n• Storms\n• Mutiny\n• Hostility\n• Distance",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three explorers who sailed for Portugal or Spain.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Dias\n• Da Gama\n• Cabral\n• Columbus\n• Vespucci\n• Balboa\n• Magellan",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Portugal took the lead in exploration.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Position\n• Henry\n• Gold\n• Skills\n• Stability",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Ottoman advance encouraged exploration.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Constantinople\n• Prices\n• Crusade\n• Venice\n• Route",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Spain supported Columbus in 1492.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Granada\n• Portugal\n• Faith\n• Low cost\n• Wealth",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why da Gama's voyage was important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Route\n• Spices\n• Venice\n• Portugal\n• Empire",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Religion was the main reason for overseas exploration in the years 1445 to 1522.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: crusade, Prester John, conversion\n• Against: gold, spices, rivalry, technology\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following was the more important reason for overseas exploration?\n(i) (i) royal patronage\n(ii) (ii) improvements in ships and navigation\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) money, rights\n• (ii) caravel, astrolabe\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y205.2": {
+  "green": [
+   {
+    "q": "Outline two reasons why Cortés defeated the Aztecs.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Allies\n• Smallpox\n• Horses\n• Leadership\n• Ships",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons for Portuguese success in Asia.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Cannon\n• Ships\n• Bases\n• Divided rivals\n• Albuquerque",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two effects of conquest on native peoples.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Deaths\n• Labour\n• Land\n• Religion\n• Rulers",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three places taken or founded by Portugal overseas.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Ceuta\n• Elmina\n• Goa\n• Malacca\n• Hormuz\n• Macau\n• Bahia",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Inca Empire fell so quickly.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Civil war\n• Capture\n• Disease\n• Allies\n• Horses",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Portugal and Spain signed the Treaty of Tordesillas.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Columbus\n• Papacy\n• Africa\n• Peace\n• Rights",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Goa was important to the Portuguese.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Harbour\n• Horses\n• Capital\n• Church\n• Fleet",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why many native peoples helped the Spanish.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Tribute\n• Rivalry\n• Fear\n• Hope\n• Choice",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Superior weapons were the main reason for the success of the Spanish in the New World.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: steel, horses, cannon\n• Against: disease, allies, divisions, leaders\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following had the greater importance for the Portuguese Empire?\n(i) (i) the work of Albuquerque in Asia\n(ii) (ii) the discovery of Brazil\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Goa, Malacca, Hormuz\n• (ii) wood, sugar later\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y205.3": {
+  "green": [
+   {
+    "q": "Outline two ways in which Spain governed its American empire.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Council\n• Viceroys\n• Audiencias\n• Cabildos\n• Inspections",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of Portuguese settlement overseas.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Forts\n• Trading posts\n• Goa\n• Captaincies\n• Sugar",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons for the fall in the native population of America.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Smallpox\n• Measles\n• Labour\n• War\n• Hunger",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three consequences of European settlement for indigenous peoples.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Disease\n• Tribute\n• Labour\n• Religion\n• Land\n• New animals\n• Mixed families",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Portuguese relied on forts and trading posts.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Numbers\n• Trade\n• Cannon\n• Local rulers\n• Cost",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Spanish crown appointed viceroys.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Cortés\n• Distance\n• Order\n• Tax\n• Law",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why settlers opposed the New Laws of 1542.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Encomienda\n• Income\n• Conquest\n• Peru\n• Distance",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Portugal strengthened its hold on Brazil after 1530.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• France\n• Sugar\n• Failure\n• Jesuits\n• Defence",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The main consequence of European settlement for indigenous peoples was the spread of disease.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: scale of deaths\n• Against: labour, land, religion, rule\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following had the greater difficulty in governing its empire?\n(i) (i) Spain\n(ii) (ii) Portugal\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) size, settlers, distance\n• (ii) few men, corruption, scattered\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y205.4": {
+  "green": [
+   {
+    "q": "Outline two effects of American silver on Spain.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Credit\n• War\n• Prices\n• Seville\n• Debt",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two ways in which Portugal gained from its empire.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Spices\n• Gold\n• Sugar\n• Slaves\n• Prestige",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two effects of the empires on the rest of Europe.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Antwerp\n• Venice\n• Rivalry\n• Prices\n• Ideas",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three goods or people carried to Europe from overseas.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Pepper\n• Silver\n• Gold\n• Sugar\n• Dyes\n• Ivory\n• Enslaved Africans",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why prices rose in sixteenth-century Spain.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Silver\n• Population\n• Harvests\n• Demand\n• War",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the slave trade grew in the years to 1570.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Sugar\n• Deaths\n• Licences\n• Profit\n• Portugal",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Portuguese crown was in debt despite its spice trade.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Forts\n• Ships\n• Corruption\n• Loans\n• Rivals",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why empire increased rivalry between European states.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Monopoly\n• Silver\n• Habsburgs\n• Religion\n• Piracy",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Spain gained little lasting benefit from its overseas empire in the years to 1570.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: debt, prices, weak industry\n• Against: income, power, trade, prestige\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following had the greater impact on Europe by 1570?\n(i) (i) the Portuguese spice trade\n(ii) (ii) American silver\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Antwerp, Venice, prices\n• (ii) war, credit, inflation\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
  "Y206.1": {
   "green": [
    {

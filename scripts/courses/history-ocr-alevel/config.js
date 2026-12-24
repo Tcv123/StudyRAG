@@ -106,6 +106,7 @@ module.exports = {
     ...list('Y202', 'Charlemagne 768–814', ['Charlemagne: war and conquest', 'Charlemagne: administration and internal affairs', 'The Carolingian Renaissance', 'Charlemagne: later kingship and imperial rule']),
     ...list('Y203', 'The Crusades', ['The First Crusade', 'The Crusader States in the 12th Century', 'The Second Crusade', 'The Third Crusade']),
     ...list('Y204', 'Genghis Khan and the Mongols c.1167–1405', ['Genghis Khan and the creation of the Mongol Empire, c.1167–1264', 'The reign of Khubilai Khan, 1264–94', 'The khanates, 1294–1405', 'The impact of the Mongols and contact between East and West']),
+    ...list('Y205', 'Exploration, Encounters and Empire 1445–1570', ['Exploration', 'Encounters and conquest', 'Settlement and its consequences', 'The impact of empire on Europe']),
     ...list('Y206', 'Spain 1469–1556', ['Isabella and Ferdinand: Government', 'Isabella and Ferdinand: Religion', 'Charles I: Government and Religion', 'Overseas Policies and the Economy']),
     ...list('Y207', 'Charles V and the Reformation', ['The German Reformation, 1517–29', 'The Spread of Lutheranism, 1530–55', 'Charles V and the Ottoman Empire', 'Charles V and the Wars with France']),
     ...list('Y208', 'Philip II', ['Political Authority', 'Religion', 'Foreign Policy', 'The Netherlands']),

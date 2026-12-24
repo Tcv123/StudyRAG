@@ -52940,6 +52940,2042 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
    }
   ]
  },
+ "Y205.1": {
+  "name": "Exploration, Encounters and Empire 1445–1570: Exploration",
+  "green": [
+   {
+    "q": "Who led the Spanish voyage across the Atlantic in 1492?",
+    "options": [
+     "Christopher Columbus",
+     "Hernán Cortés",
+     "Francisco Pizarro",
+     "Ferdinand Magellan"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which city in Italy was Columbus born?",
+    "options": [
+     "Venice",
+     "Rome",
+     "Naples",
+     "Genoa"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was Columbus looking for in 1492?",
+    "options": [
+     "A new home for Spanish farmers",
+     "The source of the River Nile",
+     "A western sea route to Asia",
+     "The gold of the Aztecs"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Where did Columbus land first in October 1492?",
+    "options": [
+     "The coast of Mexico",
+     "An island in the Bahamas",
+     "The coast of Brazil",
+     "The island of Jamaica"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was the first Spaniard to see the Pacific Ocean from America, in 1513?",
+    "options": [
+     "Vasco Núñez de Balboa",
+     "Christopher Columbus",
+     "Hernán Cortés",
+     "Francisco Pizarro"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who led the voyage of 1519 that became the first to go round the world?",
+    "options": [
+     "Christopher Columbus",
+     "Vasco Núñez de Balboa",
+     "Diego Velázquez",
+     "Ferdinand Magellan"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "On which islands was Magellan killed in 1521?",
+    "options": [
+     "The Bahamas",
+     "The Canary Islands",
+     "The Philippines",
+     "The West Indies"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which was the only ship of Magellan's fleet to complete the voyage?",
+    "options": [
+     "Santa María",
+     "Victoria",
+     "Pinta",
+     "Trinidad"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Portuguese prince sponsored voyages down the coast of Africa?",
+    "options": [
+     "Henry the Navigator",
+     "Manuel I",
+     "John II",
+     "Ferdinand"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which Portuguese captain rounded the Cape of Good Hope in 1488?",
+    "options": [
+     "Vasco da Gama",
+     "Pedro Cabral",
+     "Diogo Cão",
+     "Bartolomeu Dias"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who reached India by sea in 1498?",
+    "options": [
+     "Bartolomeu Dias",
+     "Christopher Columbus",
+     "Vasco da Gama",
+     "Amerigo Vespucci"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which Portuguese captain reached Brazil in 1500?",
+    "options": [
+     "Vasco da Gama",
+     "Pedro Álvares Cabral",
+     "Afonso de Albuquerque",
+     "Henry the Navigator"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "After which explorer is America named?",
+    "options": [
+     "Amerigo Vespucci",
+     "Christopher Columbus",
+     "Ferdinand Magellan",
+     "Vasco Balboa"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which light ship could sail well against the wind?",
+    "options": [
+     "The galleon",
+     "The galley",
+     "The junk",
+     "The caravel"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which instrument helped sailors to measure latitude?",
+    "options": [
+     "The telescope",
+     "The chronometer",
+     "The astrolabe",
+     "The barometer"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which city did the Ottomans capture in 1453?",
+    "options": [
+     "Venice",
+     "Constantinople",
+     "Ceuta",
+     "Granada"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which ancient geographer's work was widely read in this period?",
+    "options": [
+     "Ptolemy",
+     "Homer",
+     "Livy",
+     "Virgil"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which African town did Portugal capture in 1415?",
+    "options": [
+     "Elmina",
+     "Mombasa",
+     "Kilwa",
+     "Ceuta"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which Christian king did explorers hope to find in Africa or Asia?",
+    "options": [
+     "Saint Thomas",
+     "King Arthur",
+     "Prester John",
+     "Charlemagne"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which part of the East Indies was famous for cloves and nutmeg?",
+    "options": [
+     "The Azores",
+     "The Moluccas",
+     "The Canaries",
+     "Hispaniola"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "What is meant by Spain's \"crusading spirit\"?",
+    "options": [
+     "A strong wish to spread Christianity and defeat other faiths",
+     "A strong wish to end all wars and live in peace with others",
+     "A strong wish to build larger ships than those of Portugal",
+     "A strong wish to visit Jerusalem and other cities in the east"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Spain want a new route to Asia?",
+    "options": [
+     "France controlled the route around Africa, and wool was worth very little",
+     "Spanish farmers needed more land, and there was none left in Asia",
+     "Spanish priests wanted to live in Asia, and the Pope had refused to help",
+     "Portugal controlled the route around Africa, and spices were worth a fortune"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Isabella refuse to help Columbus at first?",
+    "options": [
+     "Her husband had already paid for another captain to go to America",
+     "She did not want to spread the Christian faith to other countries",
+     "Her experts thought that he was wrong about the distance to Asia",
+     "She had been told that he was a spy who worked for the king of France"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Isabella change her mind in 1492?",
+    "options": [
+     "Granada had been lost, so she needed a new place to live",
+     "Granada had fallen, so she had time and money for new plans",
+     "Columbus had found gold in Africa and had given it to her",
+     "Portugal had asked her to share the cost of the voyage"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was Balboa's journey of 1513 important?",
+    "options": [
+     "It showed that there was another ocean beyond the new lands",
+     "It showed that Mexico was joined to China by a land bridge",
+     "It gave Spain control of all the gold of the Aztec empire",
+     "It led to the first treaty between Spain and Portugal"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Magellan's voyage matter to Spain?",
+    "options": [
+     "It proved that no ship could sail to the west and gave Spain a claim to Brazil",
+     "It found a short and easy route to Asia that all Spanish ships used from then on",
+     "It led to the discovery of Peru and to the capture of the last Inca emperor",
+     "It proved that the world could be sailed round and gave a claim to the Philippines"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Portugal lead the way in exploration?",
+    "options": [
+     "It had the largest population, the richest farms and the best army in Europe",
+     "It had an agreement with the Ottomans, who shared maps of the route to India",
+     "It had a long Atlantic coast, skilled sailors, royal support and peace at home",
+     "It had already conquered Spain, and so had control of all of the Atlantic ports"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What part did gold play in Portuguese voyages?",
+    "options": [
+     "They hoped to sell Portuguese gold in Africa in return for wheat and for silk",
+     "They hoped to reach the West African goldfields without using Saharan traders",
+     "They hoped to find gold in India, since they had been told that spices were rare",
+     "They hoped to take gold from Spain by attacking its treasure ships in the Pacific"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why were spices so valuable in Europe?",
+    "options": [
+     "They were wanted for food and medicine, and passed through many costly hands",
+     "They were used to make gunpowder, and could be grown only in the Portuguese islands",
+     "They were used as money in Italy, and the Pope had banned trade in them by land",
+     "They were needed for making sails, and only the Venetians knew how to use them"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the rise of the Ottomans affect exploration?",
+    "options": [
+     "It ended all trade with the East, so that no spice reached Europe after 1453",
+     "It gave explorers a safe land route, so that few ships were needed after 1453",
+     "It had made the Portuguese and the Turks allies in the search for a sea route",
+     "It raised the cost and risk of eastern trade and strengthened crusading feeling"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the Renaissance encourage exploration?",
+    "options": [
+     "It taught that the world was flat, and so made sailors eager to find its outer edge",
+     "It turned people away from religion, and so ended the wish to convert other peoples",
+     "It revived ancient geography and spread interest in maps and discovery through print",
+     "It moved wealth from Italy to Lisbon, and so gave the king a much larger treasury"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was wrong with Ptolemy's picture of the world?",
+    "options": [
+     "It made the earth flat and placed Jerusalem at its centre",
+     "It made the earth too small and closed off the Indian Ocean",
+     "It left out Africa and showed India as part of Europe",
+     "It showed America but called it by the name of China"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the volta do mar help sailors?",
+    "options": [
+     "They sailed out into the Atlantic to find winds that would carry them home",
+     "They rowed close to the coast so that they could stop for water each night",
+     "They used the stars to work out exactly how far east or west they had gone",
+     "They sailed in large groups so that pirates would be afraid to attack them"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the voyage of Dias important?",
+    "options": [
+     "It brought back the first large cargo of spices from the markets of Calicut",
+     "It found the coast of Brazil and claimed the land for the king of Portugal",
+     "It proved that the world was round by sailing the whole way around the globe",
+     "It proved that there was a sea route from the Atlantic to the Indian Ocean"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did John II of Portugal turn Columbus down?",
+    "options": [
+     "His experts believed that the earth was flat, and he had no ships to spare for him",
+     "His wife had already promised the money to Magellan, who had a much better plan",
+     "His experts thought the distance too short, and Dias had found the way round Africa",
+     "His navy was at war with Spain, and Columbus was known to be a Spanish officer"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What difficulties did da Gama meet in India?",
+    "options": [
+     "His ships were sunk, and he had to walk back home by land",
+     "His gifts were thought poor, and Muslim merchants were hostile",
+     "His men refused to land, since they feared an unknown plague",
+     "His route was wrong, and he had landed by mistake in China"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What killed most sailors on long voyages?",
+    "options": [
+     "Scurvy, caused by a lack of fresh food",
+     "Malaria, caught from other sailors",
+     "Battles against the Ottoman navy",
+     "Falls from the high masts in storms"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Vespucci's published letters claim?",
+    "options": [
+     "That the lands in the west were islands that belonged to Japan",
+     "That Columbus had never crossed the ocean and had lied to the queen",
+     "That gold could be found in every river from Brazil to Florida",
+     "That the lands in the west were a New World and not part of Asia"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was royal patronage so important?",
+    "options": [
+     "Rulers sailed with the fleets and made all of the decisions about the route",
+     "Rulers were the only people who were allowed by the Church to own any ships",
+     "Rulers could give money, legal rights and protection that few others could offer",
+     "Rulers paid the whole cost, since no merchants would lend money for a voyage"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Italian bankers and merchants help?",
+    "options": [
+     "They paid the Ottomans to let Spanish ships pass through the Red Sea",
+     "They lent money and brought experience of trade, maps and sugar growing",
+     "They closed their own ports so that trade would have to move to Lisbon",
+     "They sent their own armies to conquer Mexico for the kings of Spain"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "Which was the most important reason why Spain supported Columbus?",
+    "options": [
+     "The hope of wealth and trade, supported by a wish to spread Christianity",
+     "The hope of finding new land for farmers, supported by a wish to end war",
+     "The hope of finding a cure for disease, supported by a wish to help Portugal",
+     "The hope of reaching Africa, supported by a wish to join with its rulers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which was the more important motive for exploration: God or gold?",
+    "options": [
+     "God alone, since the captains had refused to trade with any people who would not be baptised first",
+     "Gold alone, since no explorer or ruler had shown any interest in crusades or in spreading the faith",
+     "Neither, since the voyages were made by scholars who wished only to improve the maps of Ptolemy",
+     "They worked together, but the search for profit decided where fleets went and who paid for them"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How important was technology in making exploration possible?",
+    "options": [
+     "It was unimportant, since ships and instruments had not changed since the time of Rome",
+     "It was the only cause, since every country with a caravel had explored the oceans by 1450",
+     "It was a necessary condition, but it needed motive, money and leadership to be put to use",
+     "It came after exploration, since the caravel and the compass were invented in the 1520s"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Was Henry the Navigator the founder of European exploration?",
+    "options": [
+     "He was the first to sail to India, and he had taught both Columbus and Magellan how to sail",
+     "He gave early drive and money, though later legend exaggerated his science and his school",
+     "He had no part in it, since he had been opposed to any voyage south of the Canary Islands",
+     "He was a Spanish writer who had invented stories of the voyages many years after the events"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How far did the fall of Constantinople cause the age of exploration?",
+    "options": [
+     "It added urgency, but Portuguese voyages had begun decades before 1453",
+     "It was the only cause, since no voyages had been made before that year",
+     "It delayed exploration, since the Portuguese had lost their main ally",
+     "It had no link, since Europeans did not hear the news until about 1500"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Portuguese exploration differ from Spanish exploration?",
+    "options": [
+     "Portugal backed one bold voyage west, while Spain moved step by step along the coast of West Africa",
+     "Portugal left everything to the Church, while Spain left everything to the merchants of Barcelona",
+     "Portugal wished only to settle farmers, while Spain wished only to buy spices in the ports of India",
+     "Portugal moved step by step along Africa, while Spain backed one bold voyage west and followed it up"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who had the greater effect on trade by 1510: Columbus or da Gama?",
+    "options": [
+     "Columbus, since the islands had supplied Europe with most of its spices and silk within ten years",
+     "Neither, since trade with both of the regions had been banned by the Pope in the year of 1494",
+     "Da Gama, since the Cape route brought spices at once, while Columbus's islands gave little return",
+     "Da Gama, since he had found silver at Potosí, while Columbus had found only a route to Greenland"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Magellan's voyage show about exploration by 1522?",
+    "options": [
+     "It was easy to sail round the world, and Spain sent a fleet by the same route in every later year",
+     "It was possible to sail round the world, but the route was too long and costly to be of much use",
+     "It was still impossible to cross the Pacific, since each of his ships had been lost near to Chile",
+     "It was no longer dangerous, since nearly all of his crew had returned home safely and in good health"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the role of individuals in exploration?",
+    "options": [
+     "Bold leaders mattered, but they relied on earlier knowledge, royal backing and local pilots",
+     "They did everything alone, since rulers and merchants had taken no interest in the voyages",
+     "They did not matter, since the winds and currents had carried any ship to the same places",
+     "They were all noblemen, since only the great lords had been taught how to use a compass"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which overall judgement on the causes of exploration is best supported?",
+    "options": [
+     "A single accident in 1492 began it, since Europeans had shown no interest in the sea before",
+     "A shortage of land drove it, since most of the explorers were farmers who wished to emigrate",
+     "A plan made by the Pope began it, since he had chosen each of the captains and their routes",
+     "Long-term interest in trade and faith was turned into action by new ships and ambitious rulers"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "Y205.2": {
+  "name": "Exploration, Encounters and Empire 1445–1570: Encounters and conquest",
+  "green": [
+   {
+    "q": "Which countries signed the Treaty of Tordesillas in 1494?",
+    "options": [
+     "Spain and France",
+     "Spain and Portugal",
+     "Spain and England",
+     "Portugal and Italy"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who led the expedition to Mexico in 1519?",
+    "options": [
+     "Hernán Cortés",
+     "Diego Velázquez",
+     "Francisco Pizarro",
+     "Francisco de Bobadilla"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was the Aztec emperor when the Spanish arrived?",
+    "options": [
+     "Atahuallpa",
+     "Huáscar",
+     "Cuauhtémoc",
+     "Montezuma"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the capital city of the Aztecs?",
+    "options": [
+     "Cuzco",
+     "Tlaxcala",
+     "Tenochtitlan",
+     "Cholula"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which people became the main allies of Cortés?",
+    "options": [
+     "The Incas",
+     "The Tlaxcalans",
+     "The Tainos",
+     "The Caribs"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which month and year did Tenochtitlan fall?",
+    "options": [
+     "August 1521",
+     "October 1492",
+     "June 1520",
+     "November 1533"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who led the conquest of the Incas?",
+    "options": [
+     "Hernán Cortés",
+     "Diego Velázquez",
+     "Christopher Columbus",
+     "Francisco Pizarro"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was the Inca emperor captured by the Spanish in 1532?",
+    "options": [
+     "Huáscar",
+     "Montezuma",
+     "Atahuallpa",
+     "Manco"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Where was Atahuallpa captured?",
+    "options": [
+     "Cuzco",
+     "Cajamarca",
+     "Lima",
+     "Tenochtitlan"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What happened to Atahuallpa in 1533?",
+    "options": [
+     "He was executed",
+     "He was set free",
+     "He was sent to Spain",
+     "He won back his throne"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was the first viceroy of Portuguese India, from 1505?",
+    "options": [
+     "Afonso de Albuquerque",
+     "Vasco da Gama",
+     "Francis Xavier",
+     "Francisco de Almeida"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which governor captured Goa in 1510?",
+    "options": [
+     "Francisco de Almeida",
+     "Pedro Cabral",
+     "Afonso de Albuquerque",
+     "Hernán Cortés"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which great trading port did he capture in 1511?",
+    "options": [
+     "Macau",
+     "Malacca",
+     "Aden",
+     "Calicut"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which island port at the mouth of the Persian Gulf came under Portuguese control in 1515?",
+    "options": [
+     "Hormuz",
+     "Ceylon",
+     "Madeira",
+     "Zanzibar"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "At which sea battle of 1509 did Portugal defeat a Muslim fleet?",
+    "options": [
+     "Lepanto",
+     "Aden",
+     "Goa",
+     "Diu"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which Atlantic island did the Portuguese settle from the 1420s?",
+    "options": [
+     "Cuba",
+     "Tenerife",
+     "Madeira",
+     "Jamaica"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which fort did the Portuguese build on the Gold Coast in 1482?",
+    "options": [
+     "Ceuta",
+     "Elmina",
+     "Sofala",
+     "Mozambique"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was brazilwood used for?",
+    "options": [
+     "Red dye",
+     "Ship masts",
+     "Sugar",
+     "Medicine"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which treaty of 1529 settled the dispute over the Moluccas?",
+    "options": [
+     "Tordesillas",
+     "Cateau-Cambrésis",
+     "Alcáçovas",
+     "Zaragoza"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which priest was with Pizarro when he met Atahualpa?",
+    "options": [
+     "Las Casas",
+     "Montesinos",
+     "Vicente de Valverde",
+     "Francis Xavier"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did the Tlaxcalans join Cortés?",
+    "options": [
+     "They had been paid in Spanish gold to fight for one month",
+     "They hated the Aztecs, who took people from them for sacrifice",
+     "They had been told by the Pope that they must help Spain",
+     "They thought that the Spanish were weaker than the Aztecs"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Malinche help Cortés?",
+    "options": [
+     "She spoke Nahuatl and Mayan, so he could talk to local people",
+     "She gave him a map of the gold mines and the secret of steel",
+     "She led a Spanish army and captured Montezuma by herself",
+     "She persuaded Velázquez to send ships, guns and more men"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did smallpox help the Spanish?",
+    "options": [
+     "It killed many Spaniards, so more were sent from Cuba",
+     "It made the Tlaxcalans give up and leave the war",
+     "It made Montezuma decide to become a Christian",
+     "It killed many Aztecs, including their new emperor"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was the Inca empire weak when Pizarro arrived in 1532?",
+    "options": [
+     "It had just been beaten by the Aztecs and had lost its gold",
+     "It had never had an army, roads or a single ruler",
+     "It had just been through a civil war and an outbreak of smallpox",
+     "It had been told by the Pope that it must obey Spain"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Pizarro capture Atahuallpa?",
+    "options": [
+     "He chased him through the mountains for more than three years",
+     "He invited him to a meeting and attacked his unarmed followers",
+     "He besieged the city of Cuzco until all the food had been eaten",
+     "He paid Huáscar to hand him over during a religious festival"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the Treaty of Tordesillas help Spain?",
+    "options": [
+     "It gave Spain the right to most of the lands to the west",
+     "It gave Spain the right to use Portugal's route to India",
+     "It gave Spain the right to rule Portugal after a war",
+     "It gave Spain the right to all the land in Africa"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Treaty of Tordesillas give to Portugal?",
+    "options": [
+     "Lands west of a line in the Atlantic, which came to include Peru",
+     "All of the Caribbean islands, which it had later sold to Castile",
+     "All of the ports of India, which the Pope had bought from Venice",
+     "Lands east of a line in the Atlantic, which came to include Brazil"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was Albuquerque's plan for Asia?",
+    "options": [
+     "To conquer the whole of India, and to settle it with farmers",
+     "To win the friendship of the Ottomans, and to trade as equals",
+     "To hold a few key ports and straits, and so control sea trade",
+     "To close the Cape route, and to send goods by land to Lisbon"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why were small Portuguese fleets so successful in Asia?",
+    "options": [
+     "They had far more men, and their rivals had no ships of any kind",
+     "They had strong ships armed with cannon, and their rivals were divided",
+     "They had Chinese allies, who had given them the use of large junks",
+     "They had the support of the merchants of Calicut and of the Mamluks"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the Portuguese not conquer large areas of land in Asia or Africa?",
+    "options": [
+     "They were few, faced strong states and wanted trade more than territory",
+     "They were forbidden to do so by the Pope, who claimed the land himself",
+     "They found the land empty, and so had no one to work on their farms",
+     "They were defeated at Diu, and so lost most of the ships that they had"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the cartaz system?",
+    "options": [
+     "Indian peasants had to work for one week each month in a fort",
+     "Spanish settlers had to pay one fifth of their gold to the king",
+     "African rulers had to send a son to be brought up in Lisbon",
+     "Asian ships had to buy a Portuguese pass or risk being seized"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was Goa a useful base?",
+    "options": [
+     "It had gold mines, empty land and a climate like that of Portugal",
+     "It was close to Lisbon, and could be reached by ship in ten days",
+     "It had a good harbour, trade in horses and a central place on the coast",
+     "It was the capital of the Mughal Empire, and controlled all of India"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the early Portuguese interest in Brazil?",
+    "options": [
+     "Trade in silver, with large cities built from the year 1500",
+     "Trade in brazilwood, with little settlement until the 1530s",
+     "A naval base from which to attack Spanish ships in Mexico",
+     "A prison colony to which all heretics from Lisbon were sent"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What happened to the native peoples of the Caribbean?",
+    "options": [
+     "War, forced labour and disease destroyed most of them within about fifty years",
+     "They moved to Florida with Spanish help, and lived there until modern times",
+     "They became wealthy by trade with the settlers, and bought most of the land",
+     "They drove the Spanish out of Hispaniola, which was not reconquered until 1550"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Panama help Spanish conquest?",
+    "options": [
+     "It was the capital of the Aztecs, whose armies had been trained there",
+     "It was a source of silver, which paid for the voyages of Columbus",
+     "It was the port at which all ships from the Philippines were built",
+     "It was a base on the Pacific from which expeditions went south to Peru"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did conquistadors pay for their expeditions?",
+    "options": [
+     "They were paid regular wages by the king out of the taxes of Castile",
+     "They were given money by the Pope in return for a share of the land",
+     "They formed companies that shared costs and then divided the plunder",
+     "They borrowed from the Aztecs and repaid them with horses and guns"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the ransom of Atahualpa affect Spain?",
+    "options": [
+     "Stories of its loss led the king to ban all further expeditions",
+     "Stories of its gold drew more men and more expeditions to America",
+     "It was paid to the Portuguese in return for the rights to Peru",
+     "It was returned to the Incas, and so prevented a revolt in 1536"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did local allies help both Cortés and Pizarro?",
+    "options": [
+     "They gave fighters, food, porters and knowledge of the land",
+     "They gave ships, cannon, horses and letters from the king",
+     "They gave only prayers, since they had refused to join the war",
+     "They gave false maps, which nearly led to the defeat of both"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Spanish weapons matter?",
+    "options": [
+     "Guns that fired ten shots a minute made native armies run away at once",
+     "Poisoned arrows and slings were new to the peoples of Mexico and Peru",
+     "Warships with cannon could sail along the rivers to every inland city",
+     "Steel swords, armour and horses gave a great advantage in open battle"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did resistance in Peru go on so long?",
+    "options": [
+     "The Aztecs sent large armies to help the Incas in each year from 1533 to 1570",
+     "The Portuguese gave the Incas cannon, ships and officers from their base at Goa",
+     "An independent Inca state survived in the mountains at Vilcabamba until 1572",
+     "The Spanish had left Peru in 1537, and did not come back until the year of 1570"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "Which was the most important reason for the fall of the Aztecs?",
+    "options": [
+     "Spanish ships, because the Aztecs lived on the coast and had no walls",
+     "Native allies, because a few hundred Spaniards could not have won alone",
+     "The weather, because a flood had destroyed the city before Cortés came",
+     "Montezuma's death, because the Aztecs then made peace with Spain at once"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How were the conquests of the Aztecs and the Incas alike?",
+    "options": [
+     "In both a small force captured the ruler and used divisions and disease",
+     "In both a large army marched in and won every battle without native help",
+     "In both the ruler joined the Spanish and kept control of his own empire",
+     "In both the Spanish came by land from the north and had no horses or guns"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the two conquests differ?",
+    "options": [
+     "The Incas gave up at once and never fought against the Spanish again",
+     "The Aztecs beat the Spanish and ruled Mexico for another 50 years",
+     "The Aztecs were helped by the Incas, who sent warriors from Peru",
+     "The Incas went on resisting for decades after their emperor was killed"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Portugal build an empire of ports, while Spain built an empire of land?",
+    "options": [
+     "Portugal wished to spread the faith, while Spain had no missionaries and was interested in nothing but trade",
+     "Portugal had a far larger population than Spain, and so it did not need to find any land for its people",
+     "Portugal met strong states and rich trade networks, while Spain met divided empires that could be taken over",
+     "Portugal had been forbidden to own land by the treaty of 1494, while Spain had been forbidden to trade"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was more important to Portuguese success: Almeida or Albuquerque?",
+    "options": [
+     "Almeida, since he had captured Goa, Malacca and Hormuz, while Albuquerque had never been to Asia",
+     "Albuquerque, since his bases gave lasting control, though Almeida's sea power had made this possible",
+     "Neither, since the Portuguese had held no bases in Asia until after the death of King Manuel in 1521",
+     "Albuquerque, since he had destroyed the Ottoman Empire and had made its sultan a subject of Portugal"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How complete was Portuguese control of Asian trade by 1570?",
+    "options": [
+     "It was partial, since Asian traders and the Red Sea route recovered and corruption was common",
+     "It was complete, since no spices had reached Europe by any other route after the year of 1511",
+     "It did not exist, since Portugal had lost each of its bases to the Ottomans by the 1530s",
+     "It was limited to Africa, since the rulers of India had refused to allow any Europeans to land"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How far was disease the reason for Spanish success?",
+    "options": [
+     "It explains everything, since the native armies had all died before the Spanish had reached either empire",
+     "It was of no importance, since smallpox had not reached America until after the conquest was complete",
+     "It helped the native peoples, since the Spanish had no resistance to smallpox and most had died of it",
+     "It weakened states and armies at key moments, but allies, divisions and leadership turned this into conquest"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Was the Treaty of Tordesillas a success?",
+    "options": [
+     "It failed at once, since Portugal and Spain had gone to war over Brazil in the following year",
+     "It was a success for all, since native rulers and the French had helped to draw up its terms",
+     "It kept Portugal and Spain at peace, though other peoples had no say and other states ignored it",
+     "It was of no importance, since neither of the two kingdoms had ever sent any ships overseas"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Did the Spanish or the native peoples lose more by conquest?",
+    "options": [
+     "The Spanish lost more, since most of the conquistadors had been killed and no profit had been made from it",
+     "The native peoples lost lives, land and power on a vast scale, while Spanish losses were small beside the gains",
+     "Both lost equally, since the wars had destroyed all trade between Europe and America for a hundred years",
+     "Neither lost anything, since the conquest had been agreed by treaty and paid for by the king of Portugal"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which overall judgement on conquest to 1570 is best supported?",
+    "options": [
+     "Europeans succeeded where they could use local divisions, and were limited where they met strong states",
+     "Europeans succeeded everywhere, since no people in Africa, Asia or America had been able to resist them",
+     "Europeans failed everywhere, since they had been driven out of each of the continents before the year 1570",
+     "Europeans succeeded only by peaceful trade, since there had been no fighting in either of the two empires"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "Y205.3": {
+  "name": "Exploration, Encounters and Empire 1445–1570: Settlement and its consequences",
+  "green": [
+   {
+    "q": "What was a viceroy?",
+    "options": [
+     "A priest who worked with native people",
+     "A captain of a treasure ship",
+     "A person who ruled a colony in the king's name",
+     "A leader of the Incas"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which friar wrote about the cruel treatment of native people?",
+    "options": [
+     "Francisco Pizarro",
+     "Bartolomé de las Casas",
+     "Antonio de Mendoza",
+     "Diego de Almagro"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were the New Laws of 1542 meant to do?",
+    "options": [
+     "Protect native people and limit the encomienda",
+     "Allow settlers to have more enslaved workers",
+     "Stop Spanish ships from carrying silver",
+     "Make Pizarro the king of Peru"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which Spanish city was the House of Trade?",
+    "options": [
+     "Madrid",
+     "Barcelona",
+     "Granada",
+     "Seville"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Council of the Indies do?",
+    "options": [
+     "Sold spices from Asia",
+     "Trained soldiers to fight the Incas",
+     "Advised the king and made laws for the American lands",
+     "Chose the Inca emperor"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the name for the land that Spain took from the Aztecs?",
+    "options": [
+     "New Granada",
+     "New Spain",
+     "New Castile",
+     "New Cuba"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who lived on the first islands that Columbus reached?",
+    "options": [
+     "The Tainos",
+     "The Aztecs",
+     "The Incas",
+     "The Tlaxcalans"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was a feitoria?",
+    "options": [
+     "A Spanish court for native people",
+     "A sugar mill driven by water",
+     "A tax on goods from India",
+     "A Portuguese trading post, often fortified"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Casa da Índia?",
+    "options": [
+     "The palace of the viceroy who governed in Goa",
+     "A company of Spanish merchants based in Seville",
+     "The royal office in Lisbon that ran overseas trade",
+     "A school in Rome that trained missionaries"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the Estado da Índia?",
+    "options": [
+     "The Spanish government in Mexico",
+     "The Portuguese government in Asia",
+     "The native council of Peru",
+     "The parliament that met in Lisbon"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were the captaincies of the 1530s?",
+    "options": [
+     "Strips of Brazil granted to lords to settle",
+     "Ships that guarded the Spanish treasure",
+     "Native villages controlled by missionaries",
+     "Forts built along the Gold Coast"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which city became the capital of Portuguese Brazil in 1549?",
+    "options": [
+     "Rio de Janeiro",
+     "São Paulo",
+     "Recife",
+     "Salvador (Bahia)"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was the first governor-general of Brazil?",
+    "options": [
+     "Pedro Cabral",
+     "Antonio de Mendoza",
+     "Tomé de Sousa",
+     "Manuel da Nóbrega"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which crop became the main product of Brazil by 1570?",
+    "options": [
+     "Tobacco",
+     "Sugar",
+     "Coffee",
+     "Cotton"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was an audiencia?",
+    "options": [
+     "A royal court that also advised and checked governors",
+     "A church service held in the open air for converts",
+     "A meeting of native lords under a Spanish priest",
+     "A fleet that carried silver from Panama to Seville"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was the first viceroy of New Spain, from 1535?",
+    "options": [
+     "Hernán Cortés",
+     "Francisco Pizarro",
+     "Tomé de Sousa",
+     "Antonio de Mendoza"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was a cabildo?",
+    "options": [
+     "A Portuguese fort",
+     "A sugar worker",
+     "A Spanish town council",
+     "A native priest"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which order of friars arrived in Mexico in 1524?",
+    "options": [
+     "Jesuits",
+     "Franciscans",
+     "Benedictines",
+     "Carthusians"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Jesuit missionary went to India in 1542 and to Japan in 1549?",
+    "options": [
+     "Francis Xavier",
+     "Manuel da Nóbrega",
+     "Las Casas",
+     "Matteo Ricci"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which Chinese port did the Portuguese settle in 1557?",
+    "options": [
+     "Canton",
+     "Shanghai",
+     "Nagasaki",
+     "Macau"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "What was the encomienda system?",
+    "options": [
+     "Settlers were given wages by the king and were meant to build new roads",
+     "Native people were given land by the king and were meant to pay a small rent",
+     "Settlers were given native people as workers and were meant to protect them",
+     "Native people were given ships by the king and were meant to trade with Spain"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the crown send viceroys to its new lands?",
+    "options": [
+     "To make sure that native people chose their own rulers",
+     "To make sure that conquistadors obeyed the king",
+     "To make sure that no gold or silver was sent to Spain",
+     "To make sure that Portugal had a share of the land"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did settlers hate the New Laws of 1542?",
+    "options": [
+     "They would lose the right to pass on their encomiendas",
+     "They would have to pay for the king's wars in Italy",
+     "They would have to share their land with the Portuguese",
+     "They would lose their right to go to church in Peru"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What happened to the New Laws in 1545?",
+    "options": [
+     "The king made them even stricter for settlers in Mexico",
+     "The Pope ended them, because they were against the Bible",
+     "The viceroy of Peru used them to free all enslaved people",
+     "The king gave up some of the most important parts"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How were native people forced to work in the silver mines?",
+    "options": [
+     "Villages were paid to send their children to school in the mines",
+     "Men were invited to work for one day a year in return for gold",
+     "Villages had to send a share of their men to work for low pay",
+     "Men were bought from the Tlaxcalans and sent across the Pacific"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did smallpox and other diseases do to the native population of Peru?",
+    "options": [
+     "They had no effect, because the mountains were too cold",
+     "They cut it by more than half within a few decades",
+     "They made it grow, because more doctors came from Spain",
+     "They killed only people who worked for the Spanish"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the Spanish crown try to control its new lands?",
+    "options": [
+     "It allowed only licensed Spanish ships to trade with them",
+     "It let ships from every country trade with them for free",
+     "It gave full control of them to Columbus's family for ever",
+     "It asked the Pope to choose a governor for each island"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the Portuguese build fortified trading posts?",
+    "options": [
+     "They housed large numbers of farmers, and needed no supplies",
+     "They were gifts from local rulers, who had wished to be ruled",
+     "They were used only as prisons for rebels sent out from Lisbon",
+     "They protected goods and ships, and needed few men to hold them"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Portugal begin to settle Brazil in the 1530s?",
+    "options": [
+     "Silver had been found inland, and the Spanish had offered to sell the land",
+     "The king had been expelled from Lisbon, and needed a new home for the court",
+     "French traders were visiting the coast, and Asian trade was costing more",
+     "The native peoples had asked for rule by Portugal, and paid for the voyages"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did most captaincies fail?",
+    "options": [
+     "They had too many settlers and ran out of land to give them",
+     "They lacked money and settlers and met native resistance",
+     "They were captured by Spain in the war of the 1540s",
+     "They were closed by the Pope, who had given the land to Jesuits"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was a governor-general sent to Brazil in 1549?",
+    "options": [
+     "To give central control and defence after the captaincies had struggled",
+     "To hand the colony over to France after the king had lost a war there",
+     "To end the growing of sugar after its price had fallen in Europe",
+     "To free the enslaved Africans after a law had been made by the Pope"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the weakness of Portuguese rule in Asia?",
+    "options": [
+     "A native parliament that refused to vote for any new taxes",
+     "A law that changed the viceroy at the start of each month",
+     "The lack of any ships, which had all been sent out to Brazil",
+     "Distance, too few men and officials who traded for themselves"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Spain shape its towns in America?",
+    "options": [
+     "On hilltops within thick walls, and with separate gates for merchants and for priests",
+     "On the edge of lakes and rivers, with houses built on wooden posts over the water",
+     "On a grid around a square with a church, council house and homes of the leading men",
+     "Without any plan, since the king had forbidden his subjects to live close together"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the crown check its officials in America?",
+    "options": [
+     "By paying them nothing until they had returned safely to Seville",
+     "By inspections, by a review at the end of office and by audiencias",
+     "By making each of them bring his family to live as hostages in Rome",
+     "By letting native lords vote each year on whether they should stay"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was \"I obey but do not carry out\" a common phrase?",
+    "options": [
+     "Officials accepted the king's authority but put off laws that did not suit local conditions",
+     "Native lords accepted the Christian faith but would not learn the language of the priests",
+     "Soldiers accepted their orders but would not fight on Sundays or on the feasts of saints",
+     "Merchants accepted the trade laws but would not pay their taxes in any coin except gold"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did missionaries both help and harm native peoples?",
+    "options": [
+     "They gave them weapons to fight with but told the settlers of their plans",
+     "They refused to teach them to read but gave them land and money of their own",
+     "They let them keep their temples but took their children to live in Spain",
+     "They defended them against some abuses but attacked their religion and customs"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did native communities survive under Spanish rule?",
+    "options": [
+     "Most were moved to Spain, where they lived in towns that the king had built",
+     "All of them were freed from tribute, and governed themselves without any priest",
+     "Many kept their villages, languages and local lords, and used Spanish courts",
+     "None survived, since the whole population had died before the end of the 1520s"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the Columbian Exchange?",
+    "options": [
+     "The market in Seville at which silver was sold to the bankers of Genoa and Augsburg",
+     "The movement of crops, animals, people and diseases between the Old World and the New",
+     "The treaty by which Spain and Portugal swapped the Philippines for the port of Goa",
+     "The system by which native lords sent their sons to be educated in the cities of Spain"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did European animals affect the Americas?",
+    "options": [
+     "Cattle and sheep damaged crops and land, but gave new food, wool and transport",
+     "They all died on the voyage, and so had no effect until the eighteenth century",
+     "They were kept only in towns, and native people were allowed to hunt the rest",
+     "They carried smallpox to Europe, and so caused large numbers of deaths in Spain"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the debate at Valladolid in 1550 to 1551 about?",
+    "options": [
+     "Whether the silver mines should be sold to the Portuguese or to the Germans",
+     "Whether Columbus or Vespucci had been the first to reach the new continent",
+     "Whether the capital of the Spanish Empire should be moved to Mexico City",
+     "Whether war against native peoples and their forced labour could be justified"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "How successful was the crown at protecting native people?",
+    "options": [
+     "It passed no laws, but settlers treated native people very well",
+     "It passed laws, and settlers obeyed all of them from the first day",
+     "It passed laws, but settlers far away often ignored them",
+     "It passed no laws, because it knew nothing about their treatment"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did geography make the empire hard to govern?",
+    "options": [
+     "Letters took hours, so the king controlled each decision himself",
+     "Letters took months, so officials often acted before orders arrived",
+     "There were no seas or mountains, so enemies could attack at any time",
+     "There were no people, so officials had nobody to give orders to"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which factor did most to destroy Taino society?",
+    "options": [
+     "Disease, made worse by forced labour and hunger",
+     "War with the Aztecs, made worse by the loss of gold",
+     "A change in the weather, made worse by storms at sea",
+     "A lack of priests, made worse by the end of the treaty"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Portuguese and Spanish settlement differ by 1570?",
+    "options": [
+     "Spain held only islands and forts, while Portugal ruled the inland cities of Mexico and of Peru",
+     "Both had settled only empty land, and so neither had needed to deal with any native peoples",
+     "Both had sent millions of farmers, who had formed most of the people of America and of India",
+     "Spain ruled large populations from inland cities, while Portugal held coasts, ports and islands"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How effective was Spanish central government of the empire?",
+    "options": [
+     "It was completely effective, since each order had been carried out within a week of being signed",
+     "It did not exist, since the conquistadors had ruled as independent kings until the year of 1600",
+     "It set up a strong framework, but distance and settlers' interests limited what was carried out",
+     "It was run from Rome, since the Pope had appointed the viceroys and had collected all of the taxes"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which had the greatest impact on indigenous peoples?",
+    "options": [
+     "The work of town councils, which had banned them from using the roads",
+     "Epidemic disease, made worse by forced labour, war and the loss of land",
+     "The arrival of printed books, which had replaced their spoken languages",
+     "The Treaty of Zaragoza, which had moved them from America to the Moluccas"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Did the Portuguese have less impact on native peoples than the Spanish?",
+    "options": [
+     "Less in Asia, where states stayed strong, but in Brazil and through the slave trade the impact was severe",
+     "More in Asia, where they had ruled the whole population, but in Brazil there had been no native peoples",
+     "Less in all places, since the Portuguese had made a law in 1500 which had ended every kind of forced labour",
+     "The same in all places, since the two kingdoms had shared a single government for their empires since 1494"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How successful was conversion to Christianity in the empires by 1570?",
+    "options": [
+     "It was complete, since all older beliefs in America, Africa and Asia had vanished within ten years",
+     "It had failed everywhere, since missionaries had been forbidden to preach by both of the crowns",
+     "It was successful only in China, where the emperor and most of the officials had been baptised",
+     "Numbers were large in Spanish America, but older beliefs often continued beneath the new faith"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was the encomienda hard to abolish?",
+    "options": [
+     "Native people wished to keep it, and had sent a large petition in its favour to the king",
+     "The Pope had ordered it, and the crown was not able to change the law of the Church",
+     "Settlers' wealth and loyalty depended on it, and the crown feared rebellion as in Peru",
+     "It had been written into the treaty of 1494, and Portugal would have declared war"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which overall judgement on settlement to 1570 is best supported?",
+    "options": [
+     "It left no lasting mark, since nearly all of the settlers had gone home before the year 1570",
+     "It created lasting colonial societies at a terrible cost to indigenous and African peoples",
+     "It was of equal benefit to all, since land and wealth had been shared out by royal officials",
+     "It affected only the coasts, since no European had travelled more than ten miles from the sea"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "Y205.4": {
+  "name": "Exploration, Encounters and Empire 1445–1570: The impact of empire on Europe",
+  "green": [
+   {
+    "q": "Where was a mountain of silver found in 1545?",
+    "options": [
+     "Lima in Peru",
+     "Veracruz in Mexico",
+     "Cuzco in Peru",
+     "Potosí in Bolivia"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Where in Mexico was silver found in 1546?",
+    "options": [
+     "Tenochtitlan",
+     "Tlaxcala",
+     "Zacatecas",
+     "Cholula"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which Spanish port held the monopoly of American trade?",
+    "options": [
+     "Barcelona",
+     "Seville",
+     "Bilbao",
+     "Valencia"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which northern city was the main market for Portuguese spices?",
+    "options": [
+     "Antwerp",
+     "Paris",
+     "London",
+     "Vienna"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the royal fifth?",
+    "options": [
+     "A tax paid by the Church in Rome",
+     "The fifth fleet sent to the Indies",
+     "The number of ships lost each year",
+     "The crown's share of silver and gold"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is bullion?",
+    "options": [
+     "Salted beef for sailors",
+     "A tax on enslaved people",
+     "Gold and silver in bars",
+     "A type of trading ship"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is inflation?",
+    "options": [
+     "A fall in population",
+     "A general rise in prices",
+     "A growth in exports",
+     "A rise in wages alone"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Italian city feared the loss of its spice trade?",
+    "options": [
+     "Venice",
+     "Genoa",
+     "Florence",
+     "Rome"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which bankers of Augsburg lent money to Charles V?",
+    "options": [
+     "The Medici",
+     "The Welsers of London",
+     "The Borgias",
+     "The Fuggers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which year did Philip II first suspend payments to his bankers?",
+    "options": [
+     "1492",
+     "1519",
+     "1557",
+     "1570"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was an asiento, in the slave trade?",
+    "options": [
+     "A ship that carried silver to Asia",
+     "A licence to supply enslaved Africans",
+     "A school for the sons of planters",
+     "A law that banned slavery in Spain"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "On which island did the Portuguese develop sugar growing with enslaved labour?",
+    "options": [
+     "São Tomé",
+     "Ceylon",
+     "Corsica",
+     "Puerto Rico"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which pope forbade the enslavement of native Americans in 1537?",
+    "options": [
+     "Alexander VI",
+     "Leo X",
+     "Pius V",
+     "Paul III"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which French settlement in Brazil did the Portuguese destroy in the 1560s?",
+    "options": [
+     "New France",
+     "Louisiana",
+     "France Antarctique",
+     "Saint-Domingue"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which Englishman took enslaved Africans to the Caribbean in the 1560s?",
+    "options": [
+     "Francis Bacon",
+     "John Hawkins",
+     "Walter Raleigh",
+     "John Cabot"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which American food crop later fed many Europeans?",
+    "options": [
+     "The potato",
+     "Rice",
+     "The banana",
+     "Barley"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which disease is often thought to have reached Europe from America in the 1490s?",
+    "options": [
+     "Smallpox",
+     "Measles",
+     "Cholera",
+     "Syphilis"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which people were the first to be sold in large numbers in Lagos, Portugal, in 1444?",
+    "options": [
+     "Native Americans",
+     "Prisoners from India",
+     "Enslaved Africans",
+     "Captured Turks"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which king of Portugal took the title \"Lord of the conquest of India\"?",
+    "options": [
+     "John I",
+     "Manuel I",
+     "Sebastian",
+     "Henry"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which king ruled both Spain and the Holy Roman Empire from 1519?",
+    "options": [
+     "Charles V",
+     "Philip II",
+     "Ferdinand",
+     "Francis I"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "How did silver change the Spanish empire?",
+    "options": [
+     "It made the crown much poorer and drove settlers away",
+     "It ended the use of forced labour in all of the colonies",
+     "It led Spain to give up its lands and use only the mines",
+     "It made the crown much richer and brought in more settlers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did silver and gold affect prices in Spain?",
+    "options": [
+     "Prices fell, because there were more goods to buy",
+     "Prices stayed the same, because it was all kept in churches",
+     "Prices rose, because there was more money to spend",
+     "Prices ended, because people no longer needed money"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the king use much of the silver?",
+    "options": [
+     "To pay native workers higher wages",
+     "To pay for wars and debts in Europe",
+     "To build new cities for the Incas",
+     "To buy land from the king of France"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why were enslaved Africans brought in larger numbers to Spanish America?",
+    "options": [
+     "Disease had killed many native people, and laws limited the use of native slaves",
+     "African rulers wanted to start farms, and the king had offered them free land",
+     "Spanish settlers did not want any workers, but the Church had asked for them",
+     "Native people had moved to Africa, and others had to be found to replace them"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the Cape route affect Venice?",
+    "options": [
+     "Its spice trade ended for ever in 1498, and the city was left in ruins",
+     "Its spice trade grew at once, since Portugal had to sell its goods there",
+     "It was not affected, since it had never bought any spices from the East",
+     "Its spice trade suffered at first but recovered by the middle of the century"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the king of Portugal gain less than expected from Asia?",
+    "options": [
+     "Spices could not be sold in Europe, and most were thrown into the sea",
+     "The Pope took half of all the profits, and Spain had taken the other half",
+     "Ships, forts and corruption ate up the profits, and he relied on loans",
+     "Indian rulers refused to sell, and the fleets had come home without cargo"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did American silver affect Spanish foreign policy?",
+    "options": [
+     "It let kings live at peace, since rivals were afraid of their fleets",
+     "It let kings borrow for wars that taxes alone could not support",
+     "It forced kings to give up Italy, since the mines took all their men",
+     "It made kings independent of loans, since all wars were paid in cash"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did other countries resent Spain's empire?",
+    "options": [
+     "They were shut out of its trade and feared its power in Europe",
+     "They had paid for its voyages and had been given no share of land",
+     "They had been promised Peru and Mexico in the treaty of 1494",
+     "They wanted Spain to send them more missionaries and fewer ships"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did French sailors respond to Spanish wealth?",
+    "options": [
+     "They sailed as guards for the treasure ships in return for pay",
+     "They gave up the sea, and traded only by land with the Ottomans",
+     "They captured the mines of Potosí and held them for ten years",
+     "They attacked treasure ships and raided ports such as Havana"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the empires affect religion in Europe?",
+    "options": [
+     "They ended religious wars, since all of the rulers had agreed to work together overseas",
+     "They weakened the Pope, since the new lands had been given to the Protestant churches",
+     "They raised missionary zeal and gave Catholic rulers wealth to fight Protestants and Turks",
+     "They had no effect, since priests had not been allowed to sail to America or to Asia"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the new lands change European ideas?",
+    "options": [
+     "They proved the ancient writers right in each detail, and so ended any further debate",
+     "They raised questions about the Bible, ancient writers and the rights of other peoples",
+     "They were kept secret from the public, and so changed nothing before the year 1600",
+     "They persuaded most scholars that people outside Europe should govern the continent"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Castile not develop strong industries?",
+    "options": [
+     "Rising prices made its goods dear, and imports met demand at home and in America",
+     "It had no towns or workers, and all of its wool had been given to the native peoples",
+     "The Pope had forbidden manufacturing, and the king had closed the workshops in 1500",
+     "Its silver was kept in the mines, and so there was no money with which to buy tools"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why do historians not blame silver alone for rising prices?",
+    "options": [
+     "Prices fell in the sixteenth century, and rose only after the silver had ended",
+     "Silver never reached Spain, and was sent directly from the mines to China",
+     "Silver was used only in churches, and was never made into any kind of coin",
+     "Prices rose before the great silver flows, and population growth raised demand"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who gained most from the wealth that came into Seville?",
+    "options": [
+     "Castilian peasants, whose taxes were ended by King Charles",
+     "Native lords, who had been given shares in the trading houses",
+     "Foreign bankers and merchants, who supplied credit and goods",
+     "The University of Salamanca, which owned most of the ships"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the slave trade develop by 1570?",
+    "options": [
+     "From the ports of India to Brazil, then in growing numbers to the mines of West Africa",
+     "From gold coast markets to Portugal and the islands, then in growing numbers to America",
+     "From America to Portugal, then in growing numbers to the sugar farms of southern Spain",
+     "From Portugal to the Congo, then in falling numbers to the cities of northern Italy"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the slave trade affect African states such as Kongo?",
+    "options": [
+     "It enriched some rulers and traders but brought war, loss of people and disorder",
+     "It brought equal gain to all, since each family had received a share of the profit",
+     "It had no effect, since the Portuguese had bought only people from their own ports",
+     "It ended all war, since African rulers had joined together under the king of Kongo"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How was slavery defended at the time?",
+    "options": [
+     "By claims that it had been invented by the native peoples of America",
+     "By claims that enslaved people had agreed to a contract of ten years",
+     "By claims that it was forbidden in Africa but allowed in the Bible alone",
+     "By claims about just war, conversion and the needs of the colonies"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What effect did emigration have on Spain?",
+    "options": [
+     "Nearly half of the people left within ten years, and most villages in Castile lay empty",
+     "Only priests were allowed to leave, and so there was no effect on the towns or villages",
+     "Many thousands, mostly young men from the south, left, though the population still grew",
+     "More people came from America than had left, and so Seville became the largest city"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Antwerp grow rich from the empires?",
+    "options": [
+     "It owned the silver mines and had its own fleet in the Indian Ocean",
+     "It sold Portuguese spices and Spanish goods and was a centre of credit",
+     "It was the capital of Portugal and the home of the Council of the Indies",
+     "It had discovered the Cape route and charged other ships a toll to use it"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the growth of empire affect the balance of power?",
+    "options": [
+     "It strengthened the Habsburgs, and France and others joined to resist them",
+     "It strengthened Venice, and the Habsburgs had to accept its leadership",
+     "It had weakened Spain so much that Portugal conquered it in the year 1550",
+     "It had no effect, since the kings of Europe had agreed not to use the money"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "Which was the most important result of the discovery of silver?",
+    "options": [
+     "It made the empire a place that was visited by scientists from across Europe",
+     "It made native people rich, so that they no longer needed to work for others",
+     "It made settlers leave the Americas, because the mines needed no workers",
+     "It made the empire a major source of income for Spain and shaped its economy"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Was Spain made stronger by its American silver?",
+    "options": [
+     "In the short term no, but it led to falling prices and lasting peace",
+     "In no way at all, because all of the silver was stolen by pirates",
+     "In the short term yes, but it led to rising prices and costly wars",
+     "In every way, because it was spent on farms and factories in Spain"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who gained more from empire by 1570: Portugal or Spain?",
+    "options": [
+     "Portugal gained more land and people, and so replaced Spain as the leading power in Europe",
+     "Spain gained more income and power, though both spent heavily and borrowed against the future",
+     "Neither gained anything, since the cost of the voyages had led both of them to give up empire",
+     "Both gained the same, since they had agreed to share all of their profits equally from 1494"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How far did empire change the economy of Europe?",
+    "options": [
+     "It widened trade and moved its centre towards the Atlantic, but most Europeans still lived by farming",
+     "It changed everything at once, since most Europeans had left farming to work in overseas trade by 1570",
+     "It changed nothing, since all goods from overseas had been sold only within Portugal and within Spain",
+     "It destroyed trade, since the price of spices had risen so high that merchants had stopped buying them"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Was American silver the main cause of the price rise?",
+    "options": [
+     "It was the only cause, since the population of Europe had stayed the same throughout the period",
+     "It was not a cause, since silver had been used only for ornaments and had never been coined",
+     "It caused prices to fall, since there had been more money and so all goods had become cheaper",
+     "It added to it, above all after 1550, but population growth and poor harvests also mattered"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How should the place of the slave trade in this period be judged?",
+    "options": [
+     "It was a small and brief part of empire, since it had been ended by both of the crowns by the 1540s",
+     "It was unknown at this time, since no enslaved Africans had been taken to America before 1650",
+     "It was a central and growing part of empire, and brought profit to Europeans through great suffering",
+     "It was run by African rulers alone, since the Europeans had been too few to take any part in it"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did empire affect royal power in Spain?",
+    "options": [
+     "It ended royal power, since the conquistadors had come home and had removed the king",
+     "It gave the crown income outside the control of the Cortes, but tempted it into debt",
+     "It gave the crown so much money that all taxes in Castile had been ended by 1550",
+     "It had no effect, since all of the silver had been paid to the nobles and the towns"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Did the empires make Europe more united?",
+    "options": [
+     "No: they sharpened rivalry between states, even where all were Catholic",
+     "Yes: all Christian rulers had shared the new lands and their profits",
+     "Yes: the Pope had governed the empires on behalf of all of the kings",
+     "No: Portugal and Spain had been at war with each other since 1494"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How should the \"balance sheet\" of empire be drawn up?",
+    "options": [
+     "By counting only the gold and silver, since there is no way to measure any other effects",
+     "By looking only at the views of the conquerors, since no other evidence from it survives",
+     "By ignoring the costs, since historians should record only the successes of past empires",
+     "By weighing income and power against cost, debt and human loss, and by asking who gained"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which overall judgement on the effect of empire on Europe by 1570 is best supported?",
+    "options": [
+     "It made all Europeans rich within a few years, and the greatest effects were over by the year 1500",
+     "It had no effect on Europe at all, and few people had known about the new lands before the year 1570",
+     "It brought new wealth, goods and ideas, but the gains were uneven and the greatest effects came later",
+     "It made Europe poorer, and by the year 1570 all of the rulers had agreed to give up overseas trade"
+    ],
+    "answer": 2
+   }
+  ]
+ },
  "Y206.1": {
   "name": "Spain 1469–1556: Isabella and Ferdinand: Government",
   "green": [
