@@ -4457,7 +4457,7 @@
       emoji: '📜',
       page: 'diagnostics/history-ocr-alevel-diagnostic.html',
       examinedTotal: 18,
-      /* One unit from each of three groups, so 18 of these 176 topics are examined.
+      /* One unit from each of three groups, so 18 of these 183 topics are examined.
          Y106 and Y107 share the EQ enquiry, so a Unit 1 choice names what it hides.
          OCR has more units than these; they are added when their content is built. */
       optionGroups: [
@@ -4506,6 +4506,7 @@
           prompt: 'Which thematic unit are you taking?',
           choices: [
             { value: 'Y306', label: 'Y306 Rebellion and Disorder under the Tudors 1485–1603', prefix: 'Y306.' },
+            { value: 'Y307', label: 'Y307 Tudor Foreign Policy 1485–1603', prefix: 'Y307.' },
             { value: 'Y313', label: 'Y313 The Ascendancy of France 1610–1715', prefix: 'Y313.' },
             { value: 'Y314', label: 'Y314 The Challenge of German Nationalism 1789–1919', prefix: 'Y314.' },
             { value: 'Y317', label: 'Y317 China and its Rulers 1839–1989', prefix: 'Y317.' },
@@ -4650,6 +4651,13 @@
         { id: 'Y306.5', name: 'Tudor Rebellions: Depth Study: Pilgrimage of Grace', sub: '1536: causes, Aske, Doncaster, debate' },
         { id: 'Y306.6', name: 'Tudor Rebellions: Depth Study: Western Rebellion', sub: '1549: Prayer Book, Exeter, debate' },
         { id: 'Y306.7', name: 'Tudor Rebellions: Depth Study: Tyrone’s Rebellion', sub: '1594–1603: Yellow Ford, Kinsale, debate' },
+        { id: 'Y307.1', name: 'Tudor Foreign Policy: Aims and Methods, 1485–1603', sub: 'Security, glory, marriage, war, trade' },
+        { id: 'Y307.2', name: 'Tudor Foreign Policy: Scotland and France, 1485–1603', sub: 'Ayton, Flodden, Edinburgh, Blois' },
+        { id: 'Y307.3', name: 'Tudor Foreign Policy: Burgundy, the Netherlands and Spain, 1485–1603', sub: 'Medina del Campo, the Dutch Revolt, war' },
+        { id: 'Y307.4', name: 'Tudor Foreign Policy: The Impact on England, 1485–1603', sub: 'Money, trade, religion, Ireland' },
+        { id: 'Y307.5', name: 'Tudor Foreign Policy: Henry VIII’s Foreign Policy, 1509–20', sub: 'Flodden, Tournai, London, Cloth of Gold' },
+        { id: 'Y307.6', name: 'Tudor Foreign Policy: The Loss of Calais, 1557–59', sub: 'Philip, Guise, the garrison, the treaty' },
+        { id: 'Y307.7', name: 'Tudor Foreign Policy: The Armada, 1588', sub: 'Cadiz, Calais, Gravelines, Tilbury' },
         { id: 'Y313.1', name: 'The Ascendancy of France: Absolute Monarchy and Ministers', sub: 'Louis XIII, Louis XIV, intendants, finance' },
         { id: 'Y313.2', name: 'The Ascendancy of France: Religion', sub: 'Huguenots, Jansenists, the Pope' },
         { id: 'Y313.3', name: 'The Ascendancy of France: Society and Opposition', sub: 'Nobles, peasants, plots and revolts' },
