@@ -4457,7 +4457,7 @@
       emoji: '📜',
       page: 'diagnostics/history-ocr-alevel-diagnostic.html',
       examinedTotal: 18,
-      /* One unit from each of three groups, so 18 of these 147 topics are examined.
+      /* One unit from each of three groups, so 18 of these 161 topics are examined.
          Y106 and Y107 share the EQ enquiry, so a Unit 1 choice names what it hides.
          OCR has more units than these; they are added when their content is built. */
       optionGroups: [
@@ -4466,14 +4466,16 @@
           label: 'Unit 1: British period study and enquiry',
           prompt: 'Which British unit are you taking?',
           choices: [
-            { value: 'Y105', label: 'Y105 England 1445–1509: Lancastrians, Yorkists and Henry VII', hides: ['Y106.', 'Y107.', 'Y108.', 'Y110.', 'Y111.', 'Y112.', 'Y113.', 'EQ.'] },
-            { value: 'Y106', label: 'Y106 England 1485–1558: the Early Tudors', hides: ['Y105.', 'Y107.', 'Y108.', 'Y110.', 'Y111.', 'Y112.', 'Y113.'] },
-            { value: 'Y107', label: 'Y107 England 1547–1603: the Later Tudors', hides: ['Y105.', 'Y106.', 'Y108.', 'Y110.', 'Y111.', 'Y112.', 'Y113.'] },
-            { value: 'Y108', label: 'Y108 The Early Stuarts and the Origins of the Civil War 1603–1660', hides: ['Y105.', 'Y106.', 'Y107.', 'Y110.', 'Y111.', 'Y112.', 'Y113.', 'EQ.'] },
-            { value: 'Y110', label: 'Y110 From Pitt to Peel 1783–1853', hides: ['Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y111.', 'Y112.', 'Y113.', 'EQ.'] },
-            { value: 'Y111', label: 'Y111 Liberals, Conservatives and the Rise of Labour 1846–1918', hides: ['Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y110.', 'Y112.', 'Y113.', 'EQ.'] },
-            { value: 'Y112', label: 'Y112 Britain 1900–1951', hides: ['Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y110.', 'Y111.', 'Y113.', 'EQ.'] },
-            { value: 'Y113', label: 'Y113 Britain 1930–1997', hides: ['Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y110.', 'Y111.', 'Y112.', 'EQ.'] },
+            { value: 'Y103', label: 'Y103 England 1199–1272', hides: ['Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y109.', 'Y110.', 'Y111.', 'Y112.', 'Y113.', 'EQ.'] },
+            { value: 'Y105', label: 'Y105 England 1445–1509: Lancastrians, Yorkists and Henry VII', hides: ['Y103.', 'Y106.', 'Y107.', 'Y108.', 'Y109.', 'Y110.', 'Y111.', 'Y112.', 'Y113.', 'EQ.'] },
+            { value: 'Y106', label: 'Y106 England 1485–1558: the Early Tudors', hides: ['Y103.', 'Y105.', 'Y107.', 'Y108.', 'Y109.', 'Y110.', 'Y111.', 'Y112.', 'Y113.'] },
+            { value: 'Y107', label: 'Y107 England 1547–1603: the Later Tudors', hides: ['Y103.', 'Y105.', 'Y106.', 'Y108.', 'Y109.', 'Y110.', 'Y111.', 'Y112.', 'Y113.'] },
+            { value: 'Y108', label: 'Y108 The Early Stuarts and the Origins of the Civil War 1603–1660', hides: ['Y103.', 'Y105.', 'Y106.', 'Y107.', 'Y109.', 'Y110.', 'Y111.', 'Y112.', 'Y113.', 'EQ.'] },
+            { value: 'Y109', label: 'Y109 The Making of Georgian Britain 1678–c.1760', hides: ['Y103.', 'Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y110.', 'Y111.', 'Y112.', 'Y113.', 'EQ.'] },
+            { value: 'Y110', label: 'Y110 From Pitt to Peel 1783–1853', hides: ['Y103.', 'Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y109.', 'Y111.', 'Y112.', 'Y113.', 'EQ.'] },
+            { value: 'Y111', label: 'Y111 Liberals, Conservatives and the Rise of Labour 1846–1918', hides: ['Y103.', 'Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y109.', 'Y110.', 'Y112.', 'Y113.', 'EQ.'] },
+            { value: 'Y112', label: 'Y112 Britain 1900–1951', hides: ['Y103.', 'Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y109.', 'Y110.', 'Y111.', 'Y113.', 'EQ.'] },
+            { value: 'Y113', label: 'Y113 Britain 1930–1997', hides: ['Y103.', 'Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y109.', 'Y110.', 'Y111.', 'Y112.', 'EQ.'] },
           ],
         },
         {
@@ -4511,6 +4513,13 @@
         },
       ],
       topics: [
+        { id: 'Y103.1', name: 'England 1199–1272: John and the Loss of Normandy', sub: 'Philip II, Arthur, Château Gaillard' },
+        { id: 'Y103.2', name: 'England 1199–1272: The Baronial Rebellion of 1215', sub: 'Bouvines, Runnymede, Magna Carta' },
+        { id: 'Y103.3', name: 'England 1199–1272: John and the Church', sub: 'Langton, the Interdict, the Pope' },
+        { id: 'Y103.4', name: 'England 1199–1272: The Minority of Henry III, 1216–32', sub: 'William Marshal, Hubert de Burgh, 1225' },
+        { id: 'Y103.5', name: 'England 1199–1272: Henry III’s Rule, 1232–58', sub: 'Favourites, money, Sicily' },
+        { id: 'Y103.6', name: 'England 1199–1272: Reform and Crisis, 1258–63', sub: 'The Provisions of Oxford, Treaty of Paris' },
+        { id: 'Y103.7', name: 'England 1199–1272: Simon de Montfort and Recovery, 1263–72', sub: 'Lewes, Evesham, Kenilworth, Marlborough' },
         { id: 'Y105.1', name: 'England 1445–1509: The Outbreak of the Wars of the Roses', sub: 'Enquiry: Henry VI, Suffolk, Cade, 1453' },
         { id: 'Y105.2', name: 'England 1445–1509: The Early Actions of Richard, Duke of York', sub: 'Enquiry: Dartford, Somerset, Protector' },
         { id: 'Y105.3', name: 'England 1445–1509: War and the Defeat of York, 1455–61', sub: 'Enquiry: Loveday, Accord, Towton' },
@@ -4536,6 +4545,13 @@
         { id: 'Y108.5', name: 'Early Stuarts: The Execution of Charles I, 1646–49', sub: 'Enquiry: army, Putney, the king’s trial' },
         { id: 'Y108.6', name: 'Early Stuarts: The Commonwealth and Protectorate, 1649–58', sub: 'Enquiry: Cromwell and his Parliaments' },
         { id: 'Y108.7', name: 'Early Stuarts: The Restoration, 1658–60', sub: 'Enquiry: Richard, Monck, Breda' },
+        { id: 'Y109.1', name: 'The Making of Georgian Britain: The Last Years of Charles II, 1678–85', sub: 'Popish Plot, Exclusion, the Tory reaction' },
+        { id: 'Y109.2', name: 'The Making of Georgian Britain: James II, 1685–88', sub: 'Monmouth, Catholics, the Seven Bishops' },
+        { id: 'Y109.3', name: 'The Making of Georgian Britain: The Glorious Revolution, 1688–89', sub: 'William, the flight of James, the Convention' },
+        { id: 'Y109.4', name: 'The Making of Georgian Britain: The Revolutionary Settlement, 1689–1714', sub: 'Parliament, parties, Anne, the Union' },
+        { id: 'Y109.5', name: 'The Making of Georgian Britain: Politics, 1714–60', sub: 'Walpole, the Pelhams, the Jacobites' },
+        { id: 'Y109.6', name: 'The Making of Georgian Britain: Society and the Economy, 1714–60', sub: 'Farming, trade, gin, Methodism' },
+        { id: 'Y109.7', name: 'The Making of Georgian Britain: Foreign Policy, 1689–1763', sub: 'Wars with France and Spain, Utrecht, Pitt' },
         { id: 'Y110.1', name: 'Pitt to Peel: Pitt the Younger, 1783–1801', sub: 'The king, finance, radicals, the Whigs' },
         { id: 'Y110.2', name: 'Pitt to Peel: Lord Liverpool and the Tories, 1812–30', sub: 'Peterloo, Peel, Canning, the Catholics' },
         { id: 'Y110.3', name: 'Pitt to Peel: British Foreign Policy, 1783–1830', sub: 'Coalitions, Spain, Vienna, Greece' },
