@@ -9676,6 +9676,318 @@ const HISTORY_OCR_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "Y211.1": {
+  "green": [
+   {
+    "q": "Outline two reasons for Babur's victory at Panipat in 1526.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Cannon\n• Tactics\n• Horses\n• Lodi\n• Leadership",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reforms of Sher Shah.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Tax\n• Rupee\n• Roads\n• Officials\n• Justice",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two problems that faced Humayun in 1530.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Brothers\n• Afghans\n• Money\n• Gujarat\n• Weak system",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three people important in the early Mughal Empire.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Babur\n• Ibrahim Lodi\n• Rana Sanga\n• Humayun\n• Sher Shah\n• Tahmasp\n• Bairam Khan",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Babur was able to conquer northern India.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Divisions\n• Artillery\n• Leadership\n• Kabul\n• Khanwa",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Humayun lost his throne in 1540.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Sher Khan\n• Brothers\n• Delay\n• Chausa\n• Money",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Sher Shah was a successful ruler.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Army\n• Revenue\n• Roads\n• Justice\n• Energy",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Humayun was able to return to power in 1555.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Persia\n• Kabul\n• Islam Shah\n• Division\n• Bairam Khan",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The weakness of their enemies was the main reason for Mughal success in the years 1526 to 1556.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Lodi, Suri divisions\n• Against: guns, Babur's skill, Persia\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following did more to shape the Mughal Empire?\n(i) (i) the conquests of Babur\n(ii) (ii) the government of Sher Shah\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Panipat, dynasty\n• (ii) tax, roads, coins\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y211.2": {
+  "green": [
+   {
+    "q": "Outline two features of Akbar's religious policy.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Jizya\n• Debate\n• Marriage\n• Tolerance\n• Din-i Ilahi",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reforms to Mughal government under Akbar.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Mansabs\n• Tax survey\n• Provinces\n• Coinage\n• Officials",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two ways in which Akbar won Rajput support.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Marriage\n• Posts\n• Own lands\n• Respect\n• Force",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three areas brought into the empire by Akbar.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Malwa\n• Rajasthan\n• Gujarat\n• Bengal\n• Kabul\n• Kashmir\n• Sind",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the second battle of Panipat was important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Hemu\n• Delhi\n• Dynasty\n• Bairam Khan\n• Artillery",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Akbar sought good relations with the Rajputs.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Warriors\n• Location\n• Hindus\n• Balance\n• Loyalty",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the mansabdari system strengthened the empire.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Rank\n• Pay\n• Loyalty\n• Army\n• Transfer",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Akbar abolished the jizya.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Hindus\n• Unity\n• Rajputs\n• Beliefs\n• Control",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Religious toleration was the most important reason for the success of Akbar's rule.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: jizya, Rajputs, sulh-i kul\n• Against: army, taxes, mansabs, personality\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following did more to strengthen Akbar's empire?\n(i) (i) military conquest\n(ii) (ii) administrative reform\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Gujarat, Bengal\n• (ii) mansabs, revenue\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y211.3": {
+  "green": [
+   {
+    "q": "Outline two features of Jahangir's rule.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Continuity\n• Justice\n• Art\n• Nur Jahan\n• Revolts",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of Mughal architecture under Shah Jahan.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Marble\n• Symmetry\n• Gardens\n• Inlay\n• Domes",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons why the English came to Mughal India.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Cotton\n• Spices\n• Profit\n• Rivalry\n• Permission",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three buildings or objects linked with Shah Jahan.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Taj Mahal\n• Red Fort\n• Moti Masjid\n• Jama Masjid\n• Peacock Throne\n• Shahjahanabad\n• Shalimar Gardens",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Nur Jahan became so powerful.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Marriage\n• Family\n• Ability\n• Ill health\n• Alliances",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Mughals became involved in the Deccan.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Wealth\n• Border\n• Ambition\n• Malik Ambar\n• Princes",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why relations between Jahangir and the English developed slowly.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Gifts\n• Portugal\n• Status\n• Roe\n• Trade",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Aurangzeb won the war of succession.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Army\n• Skill\n• Alliances\n• Dara\n• Speed",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The reign of Shah Jahan was the high point of the Mughal Empire.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: buildings, wealth, Deccan\n• Against: Kandahar, cost, succession, Akbar\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following was the more successful ruler?\n(i) (i) Jahangir\n(ii) (ii) Shah Jahan\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) stability, Mewar, art\n• (ii) Deccan, building, 1657\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y211.4": {
+  "green": [
+   {
+    "q": "Outline two reasons for opposition to Aurangzeb.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Jizya\n• Temples\n• Rajputs\n• Marathas\n• Sikhs",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two effects of the wars in the Deccan.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Cost\n• Absence\n• Farming\n• Marathas\n• Nobles",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons for the weakness of the emperors after 1707.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Succession\n• Factions\n• Sayyids\n• Money\n• Provinces",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three people or groups that challenged Mughal power, 1658 to 1739.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Shivaji\n• Sambhaji\n• Rajputs\n• Sikhs\n• Prince Akbar\n• Nadir Shah\n• Jats",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Aurangzeb failed to defeat the Marathas.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Forts\n• Terrain\n• Speed\n• Shivaji\n• Cost",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Sikhs came into conflict with the Mughals.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Guru Tegh Bahadur\n• Khalsa\n• Taxes\n• Punjab\n• Banda",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why there was a crisis over land for the nobles by 1707.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Numbers\n• Deccan\n• War\n• Revenue\n• Transfer",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Nadir Shah invaded India.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Wealth\n• Weakness\n• Afghans\n• Frontier\n• Army pay",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Aurangzeb's religious policies were the main reason for the decline of the Mughal Empire.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: jizya, Rajputs, Sikhs\n• Against: Deccan, revenue, succession, weak rulers\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following did more to bring about the decline of the Mughal Empire?\n(i) (i) the Maratha wars\n(ii) (ii) disputes over the succession after 1707\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) cost, land\n• (ii) factions, puppets\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
  "Y212.1": {
   "green": [
    {

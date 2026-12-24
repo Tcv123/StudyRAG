@@ -111,6 +111,7 @@ module.exports = {
     ...list('Y207', 'Charles V and the Reformation', ['The German Reformation, 1517–29', 'The Spread of Lutheranism, 1530–55', 'Charles V and the Ottoman Empire', 'Charles V and the Wars with France']),
     ...list('Y208', 'Philip II', ['Political Authority', 'Religion', 'Foreign Policy', 'The Netherlands']),
     ...list('Y210', 'Russia 1645–1741', ['Russia 1645–1698', 'The Reforms of Peter the Great', 'Foreign Relations, 1645–1725', 'Opposition and Reaction, 1645–1741']),
+    ...list('Y211', 'The Mughal Empire 1526–1739', ['The foundation of the Mughal Empire, 1526–56', 'Akbar the Great, 1556–1605', 'Jahangir and Shah Jahan, 1605–58', 'Rule and decline, 1658–1739']),
     ...list('Y212', 'American Revolution', ['British Hegemony in America', 'The Causes of the American Revolution', 'The Revolution, 1774–83', 'The Early Republic, 1783–96']),
     ...list('Y213', 'French Revolution and Napoleon', ['Causes and the Events of 1789', 'October 1789 to the Directory, 1795', 'Napoleon Bonaparte to 1807', 'Decline and Fall, 1807–15']),
     ...list('Y214', 'France', ['The Reigns of Louis XVIII and Charles X, 1814–30', 'Louis Philippe and the 1848 Revolution', 'Domestic Policy under Napoleon III', 'Foreign and Imperial Policy, 1848–70']),

@@ -63120,6 +63120,2042 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
    }
   ]
  },
+ "Y211.1": {
+  "name": "The Mughal Empire 1526–1739: The foundation of the Mughal Empire, 1526–56",
+  "green": [
+   {
+    "q": "Who founded the Mughal Empire?",
+    "options": [
+     "Babur",
+     "Akbar",
+     "Aurangzeb",
+     "Shah Jahan"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which year was the first Battle of Panipat?",
+    "options": [
+     "1066",
+     "1605",
+     "1707",
+     "1526"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Whom did Babur defeat at Panipat?",
+    "options": [
+     "Shivaji",
+     "Rana Pratap",
+     "Ibrahim Lodi",
+     "Sher Shah"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "From which two conquerors did Babur claim descent?",
+    "options": [
+     "Alexander and Caesar",
+     "Timur and Genghis Khan",
+     "Cyrus and Darius",
+     "Saladin and Baibars"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was Babur's book of memories called?",
+    "options": [
+     "The Baburnama",
+     "The Mahabharata",
+     "The Quran",
+     "The Jungle Book"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which city did Babur rule before he moved into India?",
+    "options": [
+     "Delhi",
+     "London",
+     "Istanbul",
+     "Kabul"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was Babur's son and heir?",
+    "options": [
+     "Akbar",
+     "Jahangir",
+     "Humayun",
+     "Bairam Khan"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which Afghan leader drove Humayun out of India?",
+    "options": [
+     "Ibrahim Lodi",
+     "Sher Shah Suri",
+     "Raja Man Singh",
+     "Abul Fazl"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which country did Humayun find help?",
+    "options": [
+     "Persia",
+     "Portugal",
+     "China",
+     "Japan"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Humayun die in 1556?",
+    "options": [
+     "He was killed in battle at Panipat",
+     "He was poisoned by one of his sons",
+     "He drowned while crossing a river",
+     "He fell down the steps of his library"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the religion of most people in India in 1526?",
+    "options": [
+     "Islam",
+     "Christianity",
+     "Hinduism",
+     "Buddhism"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which sultan ruled Delhi before Babur?",
+    "options": [
+     "Sher Shah",
+     "Ibrahim Lodi",
+     "Bairam Khan",
+     "Rana Sanga"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "From which homeland in Central Asia was Babur driven?",
+    "options": [
+     "Ferghana",
+     "Persia",
+     "Bengal",
+     "Kashmir"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which people had forced Babur out of Samarkand?",
+    "options": [
+     "The Marathas",
+     "The Rajputs",
+     "The Ottomans",
+     "The Uzbeks"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which Rajput leader did Babur defeat in 1527?",
+    "options": [
+     "Man Singh",
+     "Shivaji",
+     "Rana Sanga",
+     "Rana Pratap"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "At which battle of 1539 was Humayun first defeated by Sher Khan?",
+    "options": [
+     "Panipat",
+     "Chausa",
+     "Khanwa",
+     "Karnal"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which battle of 1540 forced Humayun out of India?",
+    "options": [
+     "Kannauj",
+     "Ghaghra",
+     "Haldighati",
+     "Chausa"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which Persian shah gave shelter to Humayun?",
+    "options": [
+     "Abbas I",
+     "Nadir",
+     "Ismail II",
+     "Tahmasp"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who followed Sher Shah as ruler in 1545?",
+    "options": [
+     "Ibrahim Lodi",
+     "Hemu",
+     "Islam Shah",
+     "Akbar"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which coin was made standard by Sher Shah?",
+    "options": [
+     "The gold florin",
+     "The silver rupee",
+     "The copper penny",
+     "The silver dollar"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did Babur win at Panipat although he had fewer men?",
+    "options": [
+     "He used cannon, muskets and fast horsemen well",
+     "He had many more elephants than his enemy",
+     "He attacked at night while the enemy slept",
+     "He had been given an army by the Portuguese"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did some Indian nobles ask Babur to invade?",
+    "options": [
+     "They wanted him to spread the Hindu religion",
+     "They had heard that he hated all kinds of war",
+     "They hoped that he would build them a library",
+     "They were unhappy with Sultan Ibrahim Lodi"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Whom did Babur beat at Khanwa in 1527?",
+    "options": [
+     "The Portuguese at Goa",
+     "Sher Shah and the Afghans",
+     "Rana Sanga and the Rajputs",
+     "The king of Persia"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Babur dislike about India, according to his memoirs?",
+    "options": [
+     "Its gold, its craftsmen and its large size",
+     "Its heat, its flat land and its lack of gardens",
+     "Its snow, its mountains and its cold winds",
+     "Its horses, its ice and its good melons"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was India like politically in about 1530?",
+    "options": [
+     "It was divided into many states, both Muslim and Hindu",
+     "It was one country with a single king and one religion",
+     "It was ruled from London by a group of English merchants",
+     "It was empty of towns, with only a few people in tents"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Humayun lose his empire in 1540?",
+    "options": [
+     "His army refused to use guns, and Sher Shah had bought them all",
+     "He gave it to the shah of Persia, who had asked to be paid",
+     "He left India in order to go on a long pilgrimage to Mecca",
+     "His brothers did not help him, and Sher Shah was a skilled leader"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Sher Shah do that later helped the Mughals?",
+    "options": [
+     "He burned every road, town and tax record",
+     "He taught Humayun how to write poetry",
+     "He built roads and improved taxes and coins",
+     "He made all people in India speak Persian"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was Babur's victory in 1526 not the end of the war for India?",
+    "options": [
+     "The Portuguese had landed in the north and had taken control of Delhi and Agra",
+     "Afghan nobles and the Rajputs still held great power and hoped to drive him out",
+     "His own sons had raised an army against him and had retreated into the Deccan",
+     "The Ottomans had sent a fleet and a large army to put Ibrahim Lodi back in power"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Babur inspire his men before Khanwa in 1527?",
+    "options": [
+     "He gave up wine, broke his cups and called the war a holy war",
+     "He gave them all of his treasure and told them they could go home",
+     "He promised to become a Hindu if his army won the coming battle",
+     "He told them that the Rajputs had already agreed to surrender"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Babur govern his Indian lands?",
+    "options": [
+     "He sent all nobles home, and governed each of the villages in person",
+     "He set up elected councils, and gave the vote to all the landowners",
+     "He copied the Ottoman system, and trained slaves to be his officials",
+     "He gave districts to his nobles, and changed little in local government"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the main weakness of the state that Babur left?",
+    "options": [
+     "It was governed by priests, with no army to defend the cities",
+     "It was ruled by a council, with no single leader to command it",
+     "It was held together by conquest, with few lasting institutions",
+     "It was too small to pay its way, with only the city of Kabul"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Humayun's brothers weaken him?",
+    "options": [
+     "They murdered his generals, and handed the city of Delhi to the Persians",
+     "They held lands of their own, and failed to help him against Sher Khan",
+     "They refused to be Muslims, and led a revolt of the Hindus in the south",
+     "They spent the treasury on buildings, and left nothing to pay the army"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was Sher Khan able to defeat Humayun?",
+    "options": [
+     "He built a strong base in Bihar and Bengal, and used careful timing and surprise",
+     "He had the support of the Portuguese, and used ships to cut Humayun off from Agra",
+     "He was the legal heir to Babur, and used letters from the court to win over the army",
+     "He had a much larger empire, and used the wealth of Persia to buy off the Rajputs"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the price of Persian help to Humayun?",
+    "options": [
+     "He gave up the title of emperor and promised to live in Isfahan",
+     "He gave the shah half of his army and promised to attack Turkey",
+     "He gave his son Akbar as a hostage and promised to stay in Kabul",
+     "He showed respect for Shia Islam and promised to give up Kandahar"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Persia influence the Mughals after Humayun's exile?",
+    "options": [
+     "Persian troops occupied Delhi and collected the taxes for the shah",
+     "Persian law replaced all of the customs that Hindus had followed",
+     "Persian painters, language and manners became important at court",
+     "Persian merchants were given control of the ports of the west coast"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Sher Shah improve communications?",
+    "options": [
+     "He dug a canal from Delhi to Bombay, with locks and with toll houses",
+     "He repaired and extended the Grand Trunk Road, with inns and post stations",
+     "He built a fleet on the Ganges, with new ports in each of the provinces",
+     "He opened a sea route to Persia, with forts along the Arabian coast"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Sher Shah try to control his officials?",
+    "options": [
+     "He moved them often, divided their duties and checked them himself",
+     "He paid them in land for life and allowed them to pass it to sons",
+     "He chose them by lot each year and sent them back to their farms",
+     "He let them do as they wished provided that they fought in his wars"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the Suri dynasty collapse after 1553?",
+    "options": [
+     "Rival religious groups refused to pay taxes after Sher Shah's conversion",
+     "The Rajputs captured Delhi after a victory over the Afghans at Khanwa",
+     "The Portuguese closed the ports after a quarrel about the price of pepper",
+     "Rival members of the family fought for the throne after Islam Shah's death"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How was Humayun able to return to India in 1555?",
+    "options": [
+     "He had made peace with Sher Shah, and he had been named as his heir",
+     "He had been invited by the Marathas, and they had given him an army",
+     "He had won Kabul and Kandahar, and his enemies in India were divided",
+     "He had won the help of the Ottomans, and they had captured Bengal"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the state of the empire at Humayun's death in 1556?",
+    "options": [
+     "The whole of India was at peace, and all of the Afghans had been expelled",
+     "Delhi and the Punjab had been recovered, but control was very insecure",
+     "The Mughals had lost everything, and Akbar was a prisoner of the Persians",
+     "The empire had been divided equally between Humayun's sons and Sher Shah"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "How secure was the Mughal Empire in 1530?",
+    "options": [
+     "Not secure, as Babur had won battles but had not set up strong rule",
+     "Very secure, as Babur had ruled India in peace for fifty years",
+     "Very secure, as all of the Rajputs and Afghans had joined his army",
+     "Not secure, as Babur had already lost Delhi and Agra to Akbar"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which statement about Humayun is best supported?",
+    "options": [
+     "He won every battle and left a much larger empire than Babur",
+     "He never became emperor, as he died at the same time as Babur",
+     "He ruled in peace, as his brothers had given him their support",
+     "He lost the empire but won part of it back just before he died"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which was more important in Babur's victories: his skill or his enemies' weakness?",
+    "options": [
+     "His enemies' weakness alone, since his army had been badly led and had no guns or cavalry of its own",
+     "His skill alone, since Ibrahim Lodi had been popular with his nobles and had led a united country",
+     "They worked together, since divided enemies gave him a chance that his tactics allowed him to take",
+     "Neither, since he had been put in power by a treaty that the Persians had forced upon the Lodis"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Was Babur more than a conqueror?",
+    "options": [
+     "He was a great reformer, since the whole system of Mughal government had been complete by 1530",
+     "He was a gifted writer and leader, but had too little time to build a settled system of rule",
+     "He was only a raider, since he had left India with his treasure soon after the battle of 1526",
+     "He was mainly a priest, since he had spent his reign in writing books about Islamic law"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How far was Humayun responsible for his own defeat?",
+    "options": [
+     "He made serious errors of judgement, but also inherited a weak state and a dangerous rival",
+     "He was not responsible, since the empire had already been lost by the time of Babur's death",
+     "He was wholly responsible, since he had handed over the throne to Sher Khan of his own free will",
+     "He was responsible only for the loss of Kabul, since he had never been defeated within India"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Should Sher Shah be seen as the real founder of Mughal government?",
+    "options": [
+     "He created all of it, since Akbar had made no changes at all to the government that he had found",
+     "He had no influence, since all of his records had been destroyed on the orders of Humayun",
+     "He was a Mughal himself, and had been chosen by Babur to design a system for his grandsons",
+     "He gave Akbar useful models for tax, roads and coins, but Akbar developed them much further"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How important was Persian support for the restoration of 1555?",
+    "options": [
+     "It was the only cause, since the shah had led the army into Delhi and had crowned Humayun",
+     "It was of no value, since the shah had kept Humayun in prison until the year of his death",
+     "It gave Humayun a fresh start, but Afghan divisions made the recovery of Delhi possible",
+     "It delayed the restoration, since the Persians had been the allies of the Suri dynasty"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the Afghan interlude show about Mughal power?",
+    "options": [
+     "It rested on popular support, and Indians had risen everywhere to bring back Humayun",
+     "It rested on personal leadership and military success, and could be lost very quickly",
+     "It rested on sea power, and it had been lost when the fleet was destroyed in Bengal",
+     "It rested on religion, and Sher Shah had won because he alone had been a true Muslim"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How strong was opposition to the Mughals in India by 1530?",
+    "options": [
+     "Afghans and Rajputs had been beaten in battle, but had not been destroyed or won over",
+     "No opposition was left, since Babur had conquered the whole of the country by that year",
+     "It was united, since the Afghans and Rajputs had formed a single kingdom under one ruler",
+     "It came only from foreigners, since all of the Indian princes had welcomed the new rulers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which overall judgement on the years 1526 to 1556 is best supported?",
+    "options": [
+     "The Mughals ruled in peace for thirty years, and the empire reached its greatest size",
+     "The Mughals had failed for good, and India was ruled by the Afghans for the next century",
+     "The Mughals had taken little interest in India, and had always governed it from Samarkand",
+     "The Mughals gained and lost an empire, and secure foundations were laid only after 1556"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "Y211.2": {
+  "name": "The Mughal Empire 1526–1739: Akbar the Great, 1556–1605",
+  "green": [
+   {
+    "q": "How old was Akbar when he became emperor?",
+    "options": [
+     "30",
+     "13",
+     "5",
+     "50"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who ruled for the young Akbar as his guardian?",
+    "options": [
+     "Bairam Khan",
+     "Todar Mal",
+     "Sher Shah",
+     "Birbal"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which year did Akbar die?",
+    "options": [
+     "1556",
+     "1526",
+     "1658",
+     "1605"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What new capital did Akbar build?",
+    "options": [
+     "New Delhi",
+     "Mumbai",
+     "Fatehpur Sikri",
+     "Kabul"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which Hindu warriors ruled Rajasthan?",
+    "options": [
+     "The Marathas",
+     "The Rajputs",
+     "The Sikhs",
+     "The Persians"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the jizya?",
+    "options": [
+     "A tax on people who were not Muslims",
+     "A long robe that was worn at the court",
+     "A fort that was built of red sandstone",
+     "A prayer said at the start of the day"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who wrote the Akbarnama?",
+    "options": [
+     "Babur",
+     "Ibn Fadlan",
+     "Ralph Fitch",
+     "Abul Fazl"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was a mansabdar?",
+    "options": [
+     "A holy man who lived in a forest",
+     "A trader from the coast of Portugal",
+     "An official or officer with a rank",
+     "A farmer who owned no land at all"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the ibadat khana?",
+    "options": [
+     "A hospital for soldiers and horses",
+     "A house for talking about religion",
+     "A market for cloth, spices and gems",
+     "A prison for princes who had rebelled"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Whom did Akbar's army defeat at the second battle of Panipat in 1556?",
+    "options": [
+     "Hemu",
+     "Sher Shah",
+     "Ibrahim Lodi",
+     "Rana Sanga"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which rich coastal state did Akbar conquer in 1572 to 1573?",
+    "options": [
+     "Mysore",
+     "Punjab",
+     "Golconda",
+     "Gujarat"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which eastern state was finally defeated in 1576?",
+    "options": [
+     "Assam",
+     "Kashmir",
+     "Bengal",
+     "Sind"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "At which battle of 1576 did the Mughals defeat Rana Pratap of Mewar?",
+    "options": [
+     "Khanwa",
+     "Haldighati",
+     "Chausa",
+     "Karnal"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which mountain state was added in 1586?",
+    "options": [
+     "Kashmir",
+     "Nepal",
+     "Tibet",
+     "Bhutan"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was Akbar's Hindu finance minister?",
+    "options": [
+     "Man Singh",
+     "Birbal",
+     "Abu'l Fazl",
+     "Todar Mal"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which Rajput prince became one of Akbar's leading generals?",
+    "options": [
+     "Rana Pratap of Mewar",
+     "Shivaji",
+     "Man Singh of Amber",
+     "Todar Mal"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which foster mother had great influence at court in the early 1560s?",
+    "options": [
+     "Nur Jahan",
+     "Maham Anga",
+     "Mumtaz Mahal",
+     "Hamida Banu"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was a jagir?",
+    "options": [
+     "The right to collect revenue from an area of land",
+     "A regiment of soldiers mounted on elephants",
+     "A Hindu temple that was protected by the state",
+     "A gift of robes made to a visiting ambassador"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was a suba?",
+    "options": [
+     "A village",
+     "A tax on salt",
+     "A fort",
+     "A province"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which Persian epic of heroes and battles was illustrated in Akbar's workshop?",
+    "options": [
+     "The Iliad",
+     "The Baburnama of Persia",
+     "The Hamzanama",
+     "The Ramayana"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "What happened at the second Battle of Panipat in 1556?",
+    "options": [
+     "Akbar's army lost to Hemu, who then ruled India for 40 years",
+     "Akbar's army beat Hemu, who was hit in the eye by an arrow",
+     "Humayun beat his brothers, who had joined with the Rajputs",
+     "Babur beat Ibrahim Lodi, who had brought a thousand elephants"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Akbar marry Rajput princesses?",
+    "options": [
+     "To win the support of powerful Hindu families",
+     "To please the shah of Persia, their father",
+     "To learn how to grow cotton and indigo",
+     "To end the practice of marriage at his court"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What happened at Chittor in 1568?",
+    "options": [
+     "Akbar built a school and gave free places to Hindus",
+     "Akbar met the Jesuits and became a Christian",
+     "Akbar lost his throne and had to live in Persia",
+     "Akbar took the fort and had thousands of people killed"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the mansabdari system help Akbar?",
+    "options": [
+     "Officials passed their land to their sons and could not be moved",
+     "Officials were chosen by the vote of all of the villagers",
+     "Officials owed their rank and pay to him and could be moved",
+     "Officials were paid by merchants and so cost Akbar nothing"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the tax system of Todar Mal work?",
+    "options": [
+     "Each person paid the same, whether they were rich or poor",
+     "Land was measured, and tax was based on average harvests",
+     "Only people who lived in towns had to pay any tax at all",
+     "Each village sent its sons to the army in place of tax"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Akbar do with the jizya in 1564?",
+    "options": [
+     "He ended it",
+     "He doubled it",
+     "He made only women pay",
+     "He paid it to the pope"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does \"sulh-i kul\" mean?",
+    "options": [
+     "War against all",
+     "Gold for all",
+     "Work for all",
+     "Peace with all"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who took part in debates at the ibadat khana?",
+    "options": [
+     "Only Muslim judges who agreed with one another",
+     "Only soldiers who had won medals in battle",
+     "Muslims, Hindus, Jains, Parsis and Christians",
+     "Kings from France, Spain, England and Portugal"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the Din-i Ilahi?",
+    "options": [
+     "A large army of Rajputs who fought against Akbar",
+     "A small group with spiritual ideas centred on Akbar",
+     "A book of maps that Akbar gave to the Jesuits",
+     "A tax that Akbar placed on all visitors to court"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Akbar show his interest in knowledge?",
+    "options": [
+     "He had books translated and kept a huge library",
+     "He read each book aloud, as he had studied at a school",
+     "He closed all workshops so that people could study",
+     "He would let only priests own books or paintings"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was surprising about Akbar's own education?",
+    "options": [
+     "He had been to a school in Portugal",
+     "He had been taught only by his sisters",
+     "He spoke none of the languages of India",
+     "He probably could not read or write"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Akbar leave Fatehpur Sikri in about 1585?",
+    "options": [
+     "He had lost the city to the Rajputs, who had made it their new capital",
+     "He wanted to live by the sea in order to trade with English merchants",
+     "He needed to be nearer the north-west border, and water may have been short",
+     "He had been told by the Jesuits that the city had been built on holy land"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How large was Akbar's empire by 1605?",
+    "options": [
+     "It covered only the city of Agra and its gardens",
+     "It covered most of the north and centre of India",
+     "It covered all of India, Persia, China and Japan",
+     "It covered the southern tip of India and Sri Lanka"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Akbar dismiss Bairam Khan in 1560?",
+    "options": [
+     "He wished to rule for himself, and others at court resented Bairam's power",
+     "He had discovered that Bairam had helped Hemu to win the battle of Panipat",
+     "He wished to please the Persians, and they had asked for Bairam's removal",
+     "He had been told that Bairam was a Hindu and could not serve in the army"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Akbar deal with Adham Khan in 1562?",
+    "options": [
+     "He gave him the province of Bengal in return for his loyalty",
+     "He married his sister in order to win over the Rajput princes",
+     "He sent him to Persia as ambassador with a gift of elephants",
+     "He had him thrown from the palace walls for murdering a minister"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was the conquest of Gujarat valuable?",
+    "options": [
+     "It gave a mountain border, strong forts, silver mines and horses",
+     "It gave a route to China, wide rivers, forests and new farm land",
+     "It gave access to the sea, rich ports, customs income and craftsmen",
+     "It gave a link to Persia, holy cities, tea gardens and pearls"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did trade and coinage develop under Akbar?",
+    "options": [
+     "A lack of coins and new tolls caused markets and exports to shrink",
+     "A sound currency and safe roads helped markets and exports to grow",
+     "Paper money and state shops replaced the work of private merchants",
+     "A ban on foreign silver protected farmers from the rise in prices"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the zabt system?",
+    "options": [
+     "A tax set in cash on the average yield and price of crops over ten years",
+     "A tax set in grain by each village headman at the time of the harvest",
+     "A tax on Hindus alone, which was used to pay for the emperor's mosques",
+     "A tax on the nobles alone, which was used to pay for the Rajput armies"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Akbar organise the provinces?",
+    "options": [
+     "Each had a king of its own who paid tribute but made all of his own laws",
+     "Each had an elected assembly which chose the governor for a year at a time",
+     "Each had a bishop and a general who shared all of the duties between them",
+     "Each had a governor and a separate finance officer who checked each other"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the declaration of 1579 (the mahzar) do?",
+    "options": [
+     "It made Akbar a prophet and ordered his people to worship him",
+     "It gave the scholars power to remove an emperor who broke the law",
+     "It allowed Akbar to choose between the opinions of Muslim scholars",
+     "It made Hinduism the state religion and closed all of the mosques"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "What was the main difference between Babur and Akbar as rulers?",
+    "options": [
+     "Babur built a system of taxes, but Akbar was interested only in war",
+     "Babur conquered land, but Akbar also built a system to govern it",
+     "Babur wanted peace with Hindus, but Akbar forced them to convert",
+     "Babur ruled for fifty years, but Akbar ruled for only four years"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How useful is the Akbarnama to a historian?",
+    "options": [
+     "It has rich detail, but it was written at court to praise Akbar",
+     "It has little detail, as the writer had never been to India",
+     "It is a balanced book, as it was written by Akbar's enemies",
+     "It is not useful, as it is a story that was made up in 1900"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was Badauni's history of Akbar's reign kept secret at first?",
+    "options": [
+     "It praised Akbar far too much",
+     "It was written in Portuguese",
+     "It gave away how to make cannon",
+     "It attacked Akbar's religious ideas"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was tolerance a clever policy as well as a belief?",
+    "options": [
+     "Most of his subjects were Muslim, so he wanted to upset them",
+     "Most of his army was Portuguese, so he had to please the pope",
+     "Most of his subjects were Hindu, so he needed their support",
+     "Most of his nobles had no religion, so they did not care"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which was the most important reason for Akbar's long success?",
+    "options": [
+     "He stayed in one palace and let others rule in his place",
+     "He joined military power with fair taxes and wide support",
+     "He avoided war and gave land back to those who asked for it",
+     "He forced all people to follow the religion of his family"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the massacre at Chittor suggest about Akbar?",
+    "options": [
+     "That his tolerance went with great violence towards those who resisted",
+     "That his tolerance was so great that he refused to fight any battle",
+     "That he was a weak leader who could not control his own soldiers",
+     "That he hated all Rajputs and would never let them into his service"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How far did Akbar's reforms help ordinary villagers?",
+    "options": [
+     "Taxes were ended, so all farmers became as rich as the nobles",
+     "Nothing changed, as Akbar did not know that villages existed",
+     "Land was taken from all farmers and given to English traders",
+     "Fairer taxes helped, but the state still took about a third of crops"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did orthodox Muslim scholars oppose some of Akbar's ideas?",
+    "options": [
+     "They thought that he was too strict and should drink more wine at court",
+     "They thought that he should give all of his money to the Rajputs",
+     "They thought that he was moving away from Islam and taking their power",
+     "They thought that he spent too little time talking about religion"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Was Akbar's religious policy the cause of revolt in 1580 to 1581?",
+    "options": [
+     "It was the only cause, since the rebels had agreed with every other action that he had taken before",
+     "It angered some Muslims, but changes to pay and land in Bengal and Bihar mattered at least as much",
+     "It had no part in it, since the rebels had been Hindus who were asking for lower taxes on their land",
+     "It ended the revolt, since the rebels had been won over at once by the ideas of the Din-i Ilahi"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which overall judgement on Akbar's reign is best supported?",
+    "options": [
+     "He turned a fragile conquest into a stable empire by combining force, reward and good organisation",
+     "He inherited a stable empire, and lost most of its land through his neglect of the army and of trade",
+     "He won land by force alone, and left no system of government for those who followed him on the throne",
+     "He was mainly a patron of the arts, and left all of the work of government and war to Bairam Khan"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "Y211.3": {
+  "name": "The Mughal Empire 1526–1739: Jahangir and Shah Jahan, 1605–58",
+  "green": [
+   {
+    "q": "What was Jahangir's name before he became emperor?",
+    "options": [
+     "Khurram",
+     "Dara",
+     "Salim",
+     "Babur"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which year did Jahangir become emperor?",
+    "options": [
+     "1526",
+     "1605",
+     "1658",
+     "1707"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was Jahangir's powerful wife?",
+    "options": [
+     "Nur Jahan",
+     "Mumtaz Mahal",
+     "Jahanara",
+     "Emma"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which English ambassador visited Jahangir from 1615?",
+    "options": [
+     "Sir Francis Drake",
+     "Lord Burghley",
+     "Robert Clive",
+     "Sir Thomas Roe"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which year did Shah Jahan become emperor?",
+    "options": [
+     "1605",
+     "1556",
+     "1628",
+     "1680"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "For whom was the Taj Mahal built?",
+    "options": [
+     "Nur Jahan",
+     "Mumtaz Mahal",
+     "Akbar",
+     "Jahangir"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which great fort did he build in Delhi?",
+    "options": [
+     "The Red Fort",
+     "The White Tower",
+     "Chittor Fort",
+     "The Golden Gate"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the Peacock Throne covered with?",
+    "options": [
+     "Silk and feathers",
+     "Ivory and shells",
+     "Iron and bronze",
+     "Gold and jewels"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which son won the war to follow Shah Jahan?",
+    "options": [
+     "Dara Shukoh",
+     "Shah Shuja",
+     "Aurangzeb",
+     "Murad"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which son was Shah Jahan's favourite?",
+    "options": [
+     "Aurangzeb",
+     "Dara Shukoh",
+     "Murad",
+     "Khusrau"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What happened to Shah Jahan in 1658?",
+    "options": [
+     "He was locked up in Agra Fort by his son",
+     "He was killed at the Battle of Panipat",
+     "He sailed to Persia to live with his wife",
+     "He gave up the throne to become a monk"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which company did Thomas Roe want to help?",
+    "options": [
+     "The Levant Company",
+     "The Virginia Company",
+     "The Muscovy Company",
+     "The East India Company"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which son of Jahangir led a revolt in 1606?",
+    "options": [
+     "Dara Shikoh",
+     "Aurangzeb",
+     "Khusrau",
+     "Murad"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which Deccan minister of Ahmadnagar, once enslaved, resisted Jahangir?",
+    "options": [
+     "Shivaji",
+     "Malik Ambar",
+     "Hemu",
+     "Todar Mal"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which fortress city did the Mughals lose to Persia in 1622?",
+    "options": [
+     "Kandahar",
+     "Kabul",
+     "Lahore",
+     "Agra"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "At which port did the English set up a trading post in 1613?",
+    "options": [
+     "Calcutta",
+     "Goa",
+     "Bombay",
+     "Surat"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does Moti Masjid mean?",
+    "options": [
+     "Red Mosque",
+     "Great Mosque",
+     "Pearl Mosque",
+     "Peace Mosque"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which Deccan state was taken over by Shah Jahan in the 1630s?",
+    "options": [
+     "Bengal",
+     "Ahmadnagar",
+     "Kashmir",
+     "Mewar"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "At which battle near Agra did Aurangzeb defeat Dara in May 1658?",
+    "options": [
+     "Samugarh",
+     "Panipat",
+     "Karnal",
+     "Khanwa"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which European settlement in Bengal did Shah Jahan attack in 1632?",
+    "options": [
+     "Goa",
+     "Surat",
+     "Madras",
+     "Hooghly"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "How did Salim behave in the last years of Akbar's reign?",
+    "options": [
+     "He led all of Akbar's wars in the south",
+     "He left India and lived in Portugal",
+     "He rebelled and set up his own court",
+     "He gave up his claim to the throne"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Jahangir have Guru Arjan, the Sikh leader, killed in 1606?",
+    "options": [
+     "He had refused to sell cotton to the English",
+     "He was accused of helping the rebel prince Khusrau",
+     "He had painted a picture that made fun of the court",
+     "He was found stealing gold from a mosque in Delhi"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How do coins show Nur Jahan's power?",
+    "options": [
+     "Some were made with her name on them",
+     "They were made only of silver from Persia",
+     "They showed her riding on an elephant",
+     "They were given only to women at court"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Nur Jahan become so powerful?",
+    "options": [
+     "Jahangir had died, and there was no one else in the family",
+     "She had led the army that had won the empire for Jahangir",
+     "She had been chosen by the nobles in a vote at the court",
+     "Jahangir was often ill or drunk, and her family held high posts"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Thomas Roe want from Jahangir?",
+    "options": [
+     "An army that would help the English to fight against Spain",
+     "Land in Bengal on which to settle thousands of farmers",
+     "A treaty that would give the English safe and fair trade",
+     "Permission to build an Anglican cathedral next to his palace"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Europeans bring silver to India?",
+    "options": [
+     "Indians had asked for silver to build a huge palace for the Portuguese",
+     "Indians did not want many European goods, so silver paid for cloth and spices",
+     "The Mughals had made a law that no other metal could be taken on a ship",
+     "Silver was so common in England that people wanted to get rid of it"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Shah Jahan become emperor?",
+    "options": [
+     "Rivals from his own family were killed",
+     "He was chosen by his father before he died",
+     "He won a vote among the nobles of Persia",
+     "He bought the throne from Nur Jahan"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Shah Jahan build a new city at Delhi?",
+    "options": [
+     "To have a port from which to trade with Europe",
+     "To hide from an army of Marathas in the south",
+     "To give homes to the poor people of Agra",
+     "To have a grand capital that would show his power"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Shah Jahan's wars in Central Asia fail?",
+    "options": [
+     "The enemy had thousands of trained war elephants",
+     "The army had been left with no horses or guns",
+     "The land was far away, cold and hard to supply",
+     "The emperor had ordered his men not to fight"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What war did Shah Jahan lose against Persia?",
+    "options": [
+     "The struggle to win the city of Constantinople",
+     "The struggle to keep the city of Kandahar",
+     "The struggle to keep the island of Sri Lanka",
+     "The struggle to win the port of Goa"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What started the war between Shah Jahan's sons in 1657?",
+    "options": [
+     "He fell ill, and people thought that he was dying",
+     "He gave each of his four sons an equal share of land",
+     "He had asked Aurangzeb to leave India for good",
+     "He had lost all of his money in a card game"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was Jahangir's approach to the empire he inherited?",
+    "options": [
+     "He ended his father's system and shared the empire among his brothers",
+     "He gave up northern India and moved the court to the far south",
+     "He ordered all non-Muslims to leave and closed the ports to trade",
+     "He largely kept his father's system and policies and added few new lands"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Jahangir achieve in Mewar in 1615?",
+    "options": [
+     "Its ruler defeated the Mughals and became independent for ever",
+     "Its people were moved to Kabul and the city of Chittor was rebuilt",
+     "Its ruler accepted Mughal rule on generous terms after long resistance",
+     "Its army joined with the Persians and captured the city of Agra"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How was Persian influence shown at court?",
+    "options": [
+     "In law, since all of the judges were chosen by the shah and sent from Isfahan",
+     "In language, poetry, painting, dress and the many Persian nobles in high office",
+     "In war, since the Persians led all of the armies and supplied all the guns",
+     "In trade, since only Persian merchants were allowed to enter the royal cities"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the purpose of court ceremonial?",
+    "options": [
+     "To display the emperor's power and fix each noble's place in relation to him",
+     "To entertain foreign visitors and to hide the emperor's lack of any real power",
+     "To raise money, since each noble paid a fee to attend the emperor each morning",
+     "To replace religion, since the emperors had forbidden public prayer in the city"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Prince Khurram rebel against Jahangir in 1622?",
+    "options": [
+     "He had been converted by the Sikhs and refused to pay the tax on Muslims",
+     "He had been offered the throne of Persia in return for the city of Kabul",
+     "He wished to end the war in the Deccan and to give the land back to its rulers",
+     "He feared that Nur Jahan was working to stop him from following his father"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Shah Jahan strengthen his position in 1628?",
+    "options": [
+     "He shared power with Nur Jahan",
+     "He gave his brothers half the empire",
+     "He had his male rivals put to death",
+     "He called an assembly of nobles"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the treaties of 1636 achieve in the Deccan?",
+    "options": [
+     "Bijapur and Golconda were destroyed and were turned into Mughal provinces",
+     "Bijapur and Golconda accepted Mughal supremacy and agreed to pay tribute",
+     "The Mughals left the Deccan and handed their forts back to the Marathas",
+     "The Marathas gained a kingdom of their own under the rule of Shivaji"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Shah Jahan's buildings differ from Akbar's?",
+    "options": [
+     "He preferred white marble, inlay and strict symmetry to red sandstone",
+     "He preferred wooden halls and painted roofs to anything made of stone",
+     "He built only forts and walls, and left no mosques, tombs or gardens",
+     "He built only in the south, and left Agra and Delhi as they had been"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did building affect the empire?",
+    "options": [
+     "It gave no benefit, since the work had been done by prisoners from Persia",
+     "It cost nothing, since the marble and jewels had been gifts from Europe",
+     "It ruined the empire at once, since the army had not been paid from 1632",
+     "It gave prestige and work, but with war it used up great amounts of revenue"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "Why did wars break out each time a Mughal emperor grew old?",
+    "options": [
+     "There was a law that all sons must be killed before a new reign",
+     "There was a vote among nobles, and it was never counted fairly",
+     "There was no rule that the eldest son would follow his father",
+     "There was a rule that only daughters could rule, so sons rebelled"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Does the Taj Mahal show that the empire was at its height?",
+    "options": [
+     "It shows poverty, as only cheap stone could be found for the tomb",
+     "It shows wealth and skill, but its cost also points to problems ahead",
+     "It shows weakness, as it was built by the English to please the emperor",
+     "It shows nothing, as it was built two hundred years after his death"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Shah Jahan's religious policy differ from Akbar's?",
+    "options": [
+     "He was a stricter Muslim, though Hindus still held high posts",
+     "He was not a Muslim, and he closed all of the mosques in Delhi",
+     "He was much more tolerant, and he ended the jizya for all",
+     "He became a Christian, and he asked all his nobles to do so"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Nur Jahan's career suggest about women at the Mughal court?",
+    "options": [
+     "All of them had equal power, as the law gave them half of all posts",
+     "None of them had any power, as they were never allowed to speak",
+     "Only those who led armies could have a say in how India was ruled",
+     "A few could have great power, but it depended on the emperor's favour"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Aurangzeb and not Dara win the throne?",
+    "options": [
+     "He was the eldest son and had his father's full support",
+     "He was given an army by the English East India Company",
+     "He was the more skilled general and made good use of allies",
+     "He was the only one of the brothers who was still alive"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the best judgement of Jahangir as a ruler?",
+    "options": [
+     "He destroyed his father's system within a year and lost most of the land",
+     "He kept his father's system going, but he left much of the work to others",
+     "He was the greatest conqueror in the family and doubled the empire's size",
+     "He gave up the throne at once, so there is nothing to judge him on"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which change under Shah Jahan did most to weaken the empire in the long term?",
+    "options": [
+     "Rising costs of wars and buildings, paid for by the villages",
+     "The move of the capital from Agra to a new city at Delhi",
+     "The death of Mumtaz Mahal at a young age while on campaign",
+     "The use of white marble and not red stone for new buildings"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How dependent was Jahangir on Nur Jahan?",
+    "options": [
+     "She had no influence, since women at court had been forbidden to speak to the emperor",
+     "She had ruled alone from 1605, since he had given up his throne on the day of the wedding",
+     "She was important only in art, since she had taken no interest in politics or in the family",
+     "She had great influence, above all as his health failed, but he still held final authority"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How successful were Mughal policies in the Deccan by 1658?",
+    "options": [
+     "They brought complete control, since every southern state had been abolished",
+     "They were a disaster, since the Mughals had lost all their land south of Agra",
+     "They brought land and tribute, but at great cost and without lasting control",
+     "They were peaceful, since the emperors had used only marriage and never war"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which overall judgement on the years 1605 to 1658 is best supported?",
+    "options": [
+     "A time of complete collapse in which the empire lost most of the land that Akbar had won",
+     "A time of splendour and general stability that hid growing costs and succession problems",
+     "A time of radical reform in which the system of Akbar had been replaced by Persian law",
+     "A time of peace in which the emperors had fought no wars and had faced no revolts at all"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "Y211.4": {
+  "name": "The Mughal Empire 1526–1739: Rule and decline, 1658–1739",
+  "green": [
+   {
+    "q": "What title did Aurangzeb take?",
+    "options": [
+     "Jahangir",
+     "Akbar",
+     "Rana",
+     "Alamgir"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which tax on non-Muslims did he bring back in 1679?",
+    "options": [
+     "The tithe",
+     "Danegeld",
+     "The jizya",
+     "Ship money"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which people from western India fought him for many years?",
+    "options": [
+     "The Portuguese",
+     "The Marathas",
+     "The Persians",
+     "The Afghans"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was the famous Maratha leader?",
+    "options": [
+     "Shivaji",
+     "Dara Shukoh",
+     "Guru Nanak",
+     "Humayun"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the Deccan?",
+    "options": [
+     "The desert between India and Persia",
+     "The river that runs through the city of Delhi",
+     "The mountain range north of Kashmir",
+     "The high land of central and southern India"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which year did Aurangzeb move south to the Deccan?",
+    "options": [
+     "1658",
+     "1707",
+     "1681",
+     "1605"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which rich southern state, famous for diamonds, did he take in 1687?",
+    "options": [
+     "Gujarat",
+     "Golconda",
+     "Kashmir",
+     "Bengal"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Sikh leader did Aurangzeb have executed in 1675?",
+    "options": [
+     "Guru Tegh Bahadur",
+     "Guru Nanak",
+     "Guru Arjan",
+     "Guru Angad"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the Khalsa?",
+    "options": [
+     "A Mughal palace that was built in 1658",
+     "A tax on cotton that was paid in 1690",
+     "A war elephant that was owned by Shivaji",
+     "A community of Sikhs formed in 1699"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which Hindu group, once allies of Akbar, rebelled in 1679?",
+    "options": [
+     "The Jains",
+     "The Parsis",
+     "The Rajputs",
+     "The Jesuits"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was Shivaji's son, who was captured and killed in 1689?",
+    "options": [
+     "Salim",
+     "Sambhaji",
+     "Khurram",
+     "Murad"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which southern state did Aurangzeb conquer in 1686?",
+    "options": [
+     "Bijapur",
+     "Mysore",
+     "Gujarat",
+     "Kerala"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which guru founded the Khalsa in 1699?",
+    "options": [
+     "Guru Nanak",
+     "Guru Arjan",
+     "Guru Hargobind",
+     "Guru Gobind Singh"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who became emperor after the war of succession of 1707?",
+    "options": [
+     "Muhammad Shah",
+     "Dara Shikoh",
+     "Bahadur Shah I",
+     "Farrukhsiyar"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which brothers made and unmade emperors between 1713 and 1720?",
+    "options": [
+     "The Suri brothers",
+     "The Sayyid brothers",
+     "The Lodi brothers",
+     "The Gupta brothers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which emperor was on the throne when Delhi was sacked?",
+    "options": [
+     "Muhammad Shah",
+     "Bahadur Shah I",
+     "Aurangzeb",
+     "Jahandar Shah"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which Persian ruler invaded India in 1738 to 1739?",
+    "options": [
+     "Shah Tahmasp",
+     "Shah Abbas",
+     "Ahmad Shah",
+     "Nadir Shah"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "At which battle of 1739 was the Mughal army defeated?",
+    "options": [
+     "Samugarh",
+     "Panipat",
+     "Karnal",
+     "Plassey"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which famous treasure was carried off from Delhi in 1739?",
+    "options": [
+     "The Taj Mahal gates",
+     "The Peacock Throne",
+     "The Lion Gate of Agra",
+     "The Red Fort bells"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the title of the Maratha chief ministers who led expansion after 1713?",
+    "options": [
+     "Peshwa",
+     "Nizam",
+     "Nawab",
+     "Mansabdar"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "How did Aurangzeb differ from Akbar in religion?",
+    "options": [
+     "He had no religion and would not let anyone pray in public places",
+     "He wanted all people to follow the ideas of the Din-i Ilahi",
+     "He became a Hindu and closed all of the mosques in his capital",
+     "He wanted to rule by Islamic law and not treat all faiths as equal"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the job of the muhtasib, or censor?",
+    "options": [
+     "To count the number of people who lived in each town",
+     "To collect silver from the English and Dutch traders",
+     "To check that people followed Islamic rules in public",
+     "To choose which paintings should hang in the palace"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did he do about temples?",
+    "options": [
+     "He destroyed every single temple in the whole of India",
+     "He had some destroyed, but he gave gifts to others",
+     "He built hundreds of new ones for the Rajputs in Delhi",
+     "He turned all of them into markets for English cloth"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What fact shows that Hindus still had a place in his government?",
+    "options": [
+     "The share of Hindus among top nobles went up in his reign",
+     "The post of emperor was shared with a Hindu prince",
+     "The laws were written only in Hindi from the year 1660",
+     "The jizya was paid only by Muslims from the year 1679"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Shivaji become a hero to many people?",
+    "options": [
+     "He helped Aurangzeb to take the throne and then went home",
+     "He was the first Indian to sail round the world and return",
+     "He wrote a famous history that praised the Mughal emperors",
+     "He built an independent kingdom and stood up to the Mughals"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Shivaji do in 1674?",
+    "options": [
+     "Gave up his forts to Aurangzeb",
+     "Became a Muslim and moved to Delhi",
+     "Had himself crowned as a king",
+     "Joined the East India Company"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was the war against the Marathas so hard to win?",
+    "options": [
+     "They had far more cannon than the Mughal army",
+     "They avoided big battles and hid in hill forts",
+     "They were paid and led by the king of Portugal",
+     "They lived on ships and never came to the land"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was one effect of the emperor being away from the north for 26 years?",
+    "options": [
+     "Officials there grew more independent and less honest",
+     "The Taj Mahal was sold to pay for the emperor's food",
+     "Delhi was taken over and ruled by the English company",
+     "People there forgot that there had ever been an emperor"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the long wars do to the empire's money?",
+    "options": [
+     "They made the empire so rich that taxes were ended",
+     "They had no effect, as soldiers were not paid at all",
+     "They were paid for by gifts from the Maratha kings",
+     "They used up treasure and put pressure on farmers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What problem was there with land for mansabdars by 1700?",
+    "options": [
+     "There was so much land that no one could be found to use it",
+     "All of the land had been given to English and Dutch traders",
+     "There was not enough good land to pay all of the officials",
+     "All of the land had been covered by the sea in a great flood"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What happened between the Mughals and the East India Company in 1686–90?",
+    "options": [
+     "The English fought the Mughals, won and took over the Deccan",
+     "The English fought the Mughals, lost and had to ask for pardon",
+     "The English and Mughals joined together and beat the Marathas",
+     "The English left India for ever and moved their trade to China"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did relations with the Sikhs get worse?",
+    "options": [
+     "One of their gurus was executed, and they became more warlike",
+     "They had asked to join the army, but no one spoke their language",
+     "They had captured the emperor and kept him in a fort for years",
+     "They wanted to build a Christian church in the city of Delhi"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What happened to the empire in the fifty years after 1707?",
+    "options": [
+     "It grew until it had taken over all of Persia and China",
+     "It stayed exactly the same under one strong emperor",
+     "It was joined to the Ottoman Empire by a royal marriage",
+     "It broke up as provinces and the Marathas took power"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was Shivaji's visit to Agra in 1666 a turning point?",
+    "options": [
+     "He was made governor of the Deccan and served Aurangzeb for life",
+     "He converted to Islam and gave his kingdom to the emperor's son",
+     "He felt insulted at court, escaped and became a more determined enemy",
+     "He was executed in public, and so the Marathas gave up the fight"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Aurangzeb attack Bijapur and Golconda?",
+    "options": [
+     "He wanted to please the English, who had asked for new trading ports",
+     "He wanted their wealth and land, and to stop them helping the Marathas",
+     "He wanted to give them to his sons, who had agreed to become Marathas",
+     "He wanted to restore their rulers, who had been removed by the Rajputs"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the revolt of Prince Akbar in 1681 show?",
+    "options": [
+     "That Rajput anger could join with rivalry inside the royal family",
+     "That the Persians had taken control of the emperor's own household",
+     "That the peasants of Bengal wished to have an emperor of their own",
+     "That the English could choose which prince should follow Aurangzeb"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did revenue not keep up with needs in spite of Aurangzeb's conquests?",
+    "options": [
+     "War improved farming, and prices fell so low that no taxes could be paid",
+     "He gave up all land taxes, and relied only on gifts from foreign traders",
+     "He spent it all on palaces, and refused to pay any soldiers in the south",
+     "War damaged farming, and too many nobles needed land to pay for their troops"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the emperors after 1712 have so little power?",
+    "options": [
+     "They were chosen by the Marathas, who made them live in the hills of the Deccan",
+     "They were all children under ten, who were governed by their Persian mothers",
+     "They depended on noble factions who put them on the throne and removed them",
+     "They were subjects of the East India Company, who paid them a yearly pension"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the provinces change after 1720?",
+    "options": [
+     "Governors were replaced by judges, who were sent out from Delhi each year",
+     "Governors in Hyderabad, Bengal and Awadh became rulers in all but name",
+     "All of the provinces were joined into one under the control of the Rajputs",
+     "The provinces were sold to the Dutch, who set up a new government there"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was Nadir Shah able to defeat the Mughals so easily?",
+    "options": [
+     "Nobles were divided, the army was poorly led and the frontier was neglected",
+     "Nobles were united, but the army had been sent to fight the English in Bengal",
+     "The Marathas had already captured Delhi, and had given him the keys of the city",
+     "The emperor had invited him, and had ordered his soldiers not to resist him"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "Why do historians disagree about Aurangzeb?",
+    "options": [
+     "Some think that he was a Hindu, others that he was a Christian",
+     "Some think that he ruled for one year, others that he never ruled",
+     "Some stress his love of music, others his love of painting",
+     "Some stress his intolerance, others his long and complex problems"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the main reason why his conquests in the south did not make him stronger?",
+    "options": [
+     "They were given at once to his brothers as presents",
+     "They were in desert areas where no one had ever lived",
+     "They cost more to win and hold than they brought in",
+     "They made the Marathas so happy that they stopped work"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How fair is it to blame Aurangzeb alone for the end of the empire?",
+    "options": [
+     "Very fair, as no other emperor had faced or caused any problem",
+     "Not very fair, as costs, family wars and other problems were older",
+     "Not at all fair, as the empire was still at its strongest in 1800",
+     "Very fair, as he gave the whole empire away in his will"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which evidence goes against the idea that he hated all Hindus?",
+    "options": [
+     "He gave land to some temples and employed many Hindu nobles",
+     "He brought back the jizya and had some temples destroyed",
+     "He banned music at court and stopped drinking wine",
+     "He executed the Sikh guru and fought against Shivaji"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did bringing back the jizya matter so much?",
+    "options": [
+     "It brought in so much gold that all other taxes were ended",
+     "It made Muslims leave the empire and settle in Rajasthan",
+     "It was the first tax that anyone in India had ever paid",
+     "It hurt the poor and broke with Akbar's idea of equal treatment"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the most important long-term effect of the Maratha wars?",
+    "options": [
+     "They made the empire safe from all enemies for a century",
+     "They made the Mughals build the largest navy in the world",
+     "They drained the empire and created a strong rival power",
+     "They led all Marathas to become loyal Mughal officials"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the best judgement of Aurangzeb's rule?",
+    "options": [
+     "Lazy and weak, so the empire lost most of its land while he was alive",
+     "Hard-working and able, but his choices added to deep strains in the empire",
+     "Kind and gentle, so there were no wars or rebellions during his reign",
+     "Unlucky and unknown, as he died before he had made any decisions"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which was more important in Mughal decline: Aurangzeb's policies or events after 1707?",
+    "options": [
+     "His wars strained the empire, but weak rulers and factions after 1707 turned strain into collapse",
+     "His policies alone, since the empire had broken up completely before the time of his death in 1707",
+     "Events after 1707 alone, since he had left the empire at peace, rich and without any enemies at all",
+     "Neither, since the empire had still been as strong in 1739 as it had been in the reign of Akbar"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the significance of the sack of Delhi in 1739?",
+    "options": [
+     "It caused the weakness of the empire, since no province had broken away from the centre before that year",
+     "It was of little importance, since the Mughals had recovered their treasure and power within a few months",
+     "It ended the dynasty at once, since Nadir Shah had made India a province of Persia and had stayed to rule it",
+     "It exposed a weakness that already existed, and destroyed the prestige that had held the empire together"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which overall judgement on the years 1658 to 1739 is best supported?",
+    "options": [
+     "The empire shrank in every reign, since Aurangzeb had given up the land that his father had conquered",
+     "The empire was destroyed by Europeans, since the English had ruled most of India by the year of 1739",
+     "The empire reached its greatest size, but outgrew the means to control it and then lost its leadership",
+     "The empire grew stronger, since the later emperors had solved the problems that Aurangzeb had left"
+    ],
+    "answer": 2
+   }
+  ]
+ },
  "Y212.1": {
   "name": "American Revolution: British Hegemony in America",
   "green": [

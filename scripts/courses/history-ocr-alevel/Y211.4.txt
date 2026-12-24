@@ -1,0 +1,60 @@
+# Rule and decline, 1658-1739
+## green
+@history-ocr-b-gcse/ME.3.green 2,5,8-14,18,19
+Which southern state did Aurangzeb conquer in 1686? | Bijapur | Mysore | Gujarat | Kerala
+Which guru founded the Khalsa in 1699? | Guru Gobind Singh | Guru Nanak | Guru Arjan | Guru Hargobind
+Who became emperor after the war of succession of 1707? | Bahadur Shah I | Muhammad Shah | Dara Shikoh | Farrukhsiyar
+Which brothers made and unmade emperors between 1713 and 1720? | The Sayyid brothers | The Suri brothers | The Lodi brothers | The Gupta brothers
+Which emperor was on the throne when Delhi was sacked? | Muhammad Shah | Bahadur Shah I | Aurangzeb | Jahandar Shah
+Which Persian ruler invaded India in 1738 to 1739? | Nadir Shah | Shah Tahmasp | Shah Abbas | Ahmad Shah
+At which battle of 1739 was the Mughal army defeated? | Karnal | Samugarh | Panipat | Plassey
+Which famous treasure was carried off from Delhi in 1739? | The Peacock Throne | The Taj Mahal gates | The Lion Gate of Agra | The Red Fort bells
+What was the title of the Maratha chief ministers who led expansion after 1713? | Peshwa | Nizam | Nawab | Mansabdar
+## amber
+@history-ocr-b-gcse/ME.3.amber 2,3,5,6,7,10,11,13,14,15,16,17,20
+Why was Shivaji's visit to Agra in 1666 a turning point? | He felt insulted at court, escaped and became a more determined enemy | He was made governor of the Deccan and served Aurangzeb for life | He converted to Islam and gave his kingdom to the emperor's son | He was executed in public, and so the Marathas gave up the fight
+Why did Aurangzeb attack Bijapur and Golconda? | He wanted their wealth and land, and to stop them helping the Marathas | He wanted to please the English, who had asked for new trading ports | He wanted to give them to his sons, who had agreed to become Marathas | He wanted to restore their rulers, who had been removed by the Rajputs
+What did the revolt of Prince Akbar in 1681 show? | That Rajput anger could join with rivalry inside the royal family | That the Persians had taken control of the emperor's own household | That the peasants of Bengal wished to have an emperor of their own | That the English could choose which prince should follow Aurangzeb
+Why did revenue not keep up with needs in spite of Aurangzeb's conquests? | War damaged farming, and too many nobles needed land to pay for their troops | War improved farming, and prices fell so low that no taxes could be paid | He gave up all land taxes, and relied only on gifts from foreign traders | He spent it all on palaces, and refused to pay any soldiers in the south
+Why did the emperors after 1712 have so little power? | They depended on noble factions who put them on the throne and removed them | They were chosen by the Marathas, who made them live in the hills of the Deccan | They were all children under ten, who were governed by their Persian mothers | They were subjects of the East India Company, who paid them a yearly pension
+How did the provinces change after 1720? | Governors in Hyderabad, Bengal and Awadh became rulers in all but name | Governors were replaced by judges, who were sent out from Delhi each year | All of the provinces were joined into one under the control of the Rajputs | The provinces were sold to the Dutch, who set up a new government there
+Why was Nadir Shah able to defeat the Mughals so easily? | Nobles were divided, the army was poorly led and the frontier was neglected | Nobles were united, but the army had been sent to fight the English in Bengal | The Marathas had already captured Delhi, and had given him the keys of the city | The emperor had invited him, and had ordered his soldiers not to resist him
+## red
+@history-ocr-b-gcse/ME.3.red 1,2,3,5,6,8,10
+Which was more important in Mughal decline: Aurangzeb's policies or events after 1707? | His wars strained the empire, but weak rulers and factions after 1707 turned strain into collapse | His policies alone, since the empire had broken up completely before the time of his death in 1707 | Events after 1707 alone, since he had left the empire at peace, rich and without any enemies at all | Neither, since the empire had still been as strong in 1739 as it had been in the reign of Akbar
+What was the significance of the sack of Delhi in 1739? | It exposed a weakness that already existed, and destroyed the prestige that had held the empire together | It caused the weakness of the empire, since no province had broken away from the centre before that year | It was of little importance, since the Mughals had recovered their treasure and power within a few months | It ended the dynasty at once, since Nadir Shah had made India a province of Persia and had stayed to rule it
+Which overall judgement on the years 1658 to 1739 is best supported? | The empire reached its greatest size, but outgrew the means to control it and then lost its leadership | The empire shrank in every reign, since Aurangzeb had given up the land that his father had conquered | The empire was destroyed by Europeans, since the English had ruled most of India by the year of 1739 | The empire grew stronger, since the later emperors had solved the problems that Aurangzeb had left
+## w-green
+O4 | reasons for opposition to Aurangzeb. | Jizya; Temples; Rajputs; Marathas; Sikhs
+O4 | effects of the wars in the Deccan. | Cost; Absence; Farming; Marathas; Nobles
+O4 | reasons for the weakness of the emperors after 1707. | Succession; Factions; Sayyids; Money; Provinces
+O6 | people or groups that challenged Mughal power, 1658 to 1739. | Shivaji; Sambhaji; Rajputs; Sikhs; Prince Akbar; Nadir Shah; Jats
+## w-amber
+P10 | Explain why Aurangzeb failed to defeat the Marathas. | Forts; Terrain; Speed; Shivaji; Cost
+P10 | Explain why the Sikhs came into conflict with the Mughals. | Guru Tegh Bahadur; Khalsa; Taxes; Punjab; Banda
+P10 | Explain why there was a crisis over land for the nobles by 1707. | Numbers; Deccan; War; Revenue; Transfer
+P10 | Explain why Nadir Shah invaded India. | Wealth; Weakness; Afghans; Frontier; Army pay
+## w-red
+E25 | Aurangzeb's religious policies were the main reason for the decline of the Mughal Empire. | For: jizya, Rajputs, Sikhs; Against: Deccan, revenue, succession, weak rulers; Judgement
+W10 | Which of the following did more to bring about the decline of the Mughal Empire? ~ (i) the Maratha wars ~ (ii) disputes over the succession after 1707 | (i) cost, land; (ii) factions, puppets; Judgement
+## practice
+O4 | features of Aurangzeb's religious policy. | Law; Jizya; Censors; Temples; Music
+O4 | features of Maratha warfare. | Light horse; Forts; Raids; Terrain; Supplies
+O4 | results of the sack of Delhi. | Deaths; Treasure; Prestige; Provinces; Frontier
+O6 | rulers of the Mughal Empire from 1658 to 1739. | Aurangzeb; Bahadur Shah; Jahandar Shah; Farrukhsiyar; Rafi ud-Darajat; Shah Jahan II; Muhammad Shah
+P10 | Explain why Aurangzeb brought back the jizya in 1679. | Faith; Scholars; Money; War; Unity
+P10 | Explain why the Rajputs rebelled in 1679. | Marwar; Succession; Jizya; Pride; Prince Akbar
+P10 | Explain why Shivaji was so successful. | Leadership; Forts; Tactics; Identity; Rivals
+P10 | Explain why the provinces drifted away from Delhi. | Revenue; Governors; Factions; Distance; Marathas
+P10 | Explain why Aurangzeb came into conflict with the East India Company. | Trade; Customs; Child; Pilgrims; Bombay
+E25 | Aurangzeb's conquests in the Deccan were a mistake. | For: cost, absence; Against: wealth, threat; Judgement
+E25 | Aurangzeb was a successful ruler. | For: size, work; Against: revolts, debt; Judgement
+E25 | The Marathas destroyed the Mughal Empire. | For: war, expansion; Against: factions, 1739; Judgement
+E25 | The weakness of individual emperors explains the decline of the Mughals after 1707. | For: Jahandar, Muhammad; Against: system, revenue; Judgement
+E25 | The Mughal Empire had collapsed by 1739. | For: Delhi, provinces; Against: title, culture; Judgement
+E25 | Economic problems were the most serious weakness of the Mughal Empire after 1658. | For: jagirs, war; Against: religion, succession; Judgement
+W10 | Which of the following was the greater threat to Aurangzeb? ~ (i) the Marathas ~ (ii) the Rajputs | (i) length, cost; (ii) loyalty, prince; Judgement
+W10 | Which of the following had the more serious effect? ~ (i) the return of the jizya ~ (ii) the emperor's absence in the Deccan | (i) loyalty; (ii) control; Judgement
+W10 | Which of the following was more to blame for the events of 1739? ~ (i) Muhammad Shah ~ (ii) the rivalry of the nobles | (i) neglect; (ii) Karnal; Judgement
+W10 | Which of the following was the greater gain for Aurangzeb? ~ (i) Bijapur ~ (ii) Golconda | (i) land; (ii) diamonds; Judgement
+W10 | Which of the following rulers did more to weaken the empire? ~ (i) Shah Jahan ~ (ii) Aurangzeb | (i) cost, Kandahar; (ii) Deccan, revolts; Judgement
