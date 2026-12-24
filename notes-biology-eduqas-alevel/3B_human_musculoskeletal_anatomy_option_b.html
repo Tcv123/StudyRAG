@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 3B — Human Musculoskeletal Anatomy (Option B)</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #15803d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #15803d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdf4; border: 1px solid #dcfce7; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3B Human Musculoskeletal Anatomy (Option B)</h1>
+<p class="spec-ref">Eduqas A-Level Biology (A400) &mdash; Component 3: Requirements for Life</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is <strong>Option B</strong> in Component 3. You answer on <strong>one</strong> of the three options. You need to know the structure of cartilage, bone and muscle, how muscles contract, the parts of the skeleton, how joints work, and what goes wrong in some diseases.</p>
+
+<h2>1. Cartilage</h2>
+
+<div class="definition">
+    <strong>Cartilage</strong> is a tough, flexible tissue. <strong>Chondrocytes</strong> secrete its matrix and sit in small spaces called <strong>lacunae</strong>. It has no blood vessels, so it heals slowly.
+</div>
+
+<table>
+    <tr><th>Type</th><th>Features</th><th>Where</th></tr>
+    <tr><td><strong>Hyaline</strong></td><td>Smooth, with some collagen. The weakest type.</td><td>Ends of bones, nose, trachea</td></tr>
+    <tr><td><strong>Yellow elastic</strong></td><td>Has elastic fibres, so it springs back</td><td>Outer ear, epiglottis</td></tr>
+    <tr><td><strong>White fibrous</strong></td><td>Many dense collagen fibres. The strongest type.</td><td>Discs between vertebrae</td></tr>
+</table>
+
+<h2>2. Compact bone</h2>
+
+<p>The matrix of bone is about 30% organic, mostly <strong>collagen</strong>, and 70% inorganic, mostly <strong>hydroxyapatite</strong> (calcium and phosphate). Collagen stops bone from breaking when it is pulled. The mineral stops it from being crushed.</p>
+
+<table>
+    <tr><th>Part</th><th>What it is</th></tr>
+    <tr><td><strong>Osteon</strong> (Haversian system)</td><td>A cylinder of bone, the unit of compact bone</td></tr>
+    <tr><td><strong>Haversian canal</strong></td><td>The centre, with an artery, a vein and nerves</td></tr>
+    <tr><td><strong>Lamellae</strong></td><td>Rings of matrix round the canal</td></tr>
+    <tr><td><strong>Lacunae</strong></td><td>Small spaces that hold bone cells</td></tr>
+    <tr><td><strong>Canaliculi</strong></td><td>Fine channels that link lacunae and carry food</td></tr>
+</table>
+
+<ul>
+    <li><strong>Osteoblasts</strong> build bone.</li>
+    <li><strong>Osteoclasts</strong> break it down.</li>
+    <li><strong>Osteocytes</strong> are mature cells that maintain it.</li>
+</ul>
+
+<p>Bone is always being replaced. Exercise makes it denser.</p>
+
+<h2>3. Bone diseases</h2>
+
+<table>
+    <tr><th>Disease</th><th>Cause</th><th>Effect</th><th>Treatment</th></tr>
+    <tr><td><strong>Rickets</strong> (children)</td><td>Lack of vitamin D or calcium</td><td>Soft bones that bend, such as bowed legs</td><td>Vitamin D, calcium, sunlight</td></tr>
+    <tr><td><strong>Osteomalacia</strong> (adults)</td><td>Lack of vitamin D</td><td>Soft, painful bones that break easily</td><td>As above</td></tr>
+    <tr><td><strong>Brittle bone disease</strong> (osteogenesis imperfecta)</td><td>A mutation that affects collagen</td><td>Bones break often</td><td>Drugs, surgery, physiotherapy</td></tr>
+    <tr><td><strong>Osteoporosis</strong></td><td>Bone is lost faster than it is made. More likely after menopause, when oestrogen falls.</td><td>Low bone density, breaks in the hip, wrist and spine</td><td>Calcium, vitamin D, exercise, drugs such as bisphosphonates</td></tr>
+</table>
+
+<p>In brittle bone disease, a mutation often replaces <strong>glycine</strong> in collagen with a larger amino acid. The triple helix can then not pack tightly.</p>
+
+<h2>4. Muscle Contraction — The Sliding Filament Theory</h2>
+
+<div class="definition">
+<strong>Sliding Filament Theory:</strong> Muscle contraction occurs when <strong>actin (thin) filaments slide over myosin (thick) filaments</strong>, shortening the sarcomere. The filaments themselves do not shorten — they slide past each other using <strong>cross-bridge cycling</strong> powered by ATP hydrolysis.
+</div>
+
+<h3>Structure of Skeletal Muscle</h3>
+<p>The hierarchical organisation: <strong>Muscle organ &rarr; fascicles (bundles) &rarr; muscle fibres (cells) &rarr; myofibrils &rarr; sarcomeres</strong> (the functional contractile units).</p>
+
+<p>Key features of muscle fibres:</p>
+<ul>
+<li><strong>Multinucleate</strong> — many nuclei per fibre (formed by fusion of myoblasts during development)</li>
+<li><strong>Sarcolemma</strong> — the cell surface membrane of a muscle fibre</li>
+<li><strong>T-tubules</strong> — infoldings of sarcolemma that carry action potentials deep into the fibre</li>
+<li><strong>Sarcoplasmic reticulum (SR)</strong> — specialised smooth ER that stores and releases Ca<sup>2+</sup> ions</li>
+<li><strong>Many mitochondria</strong> — for aerobic ATP production</li>
+<li><strong>Myoglobin</strong> — oxygen-storing protein (red pigment), similar to haemoglobin</li>
+</ul>
+
+<h3>Sarcomere Bands and Zones</h3>
+<table>
+<tr><th>Band/Zone</th><th>Contains</th><th>During Contraction</th></tr>
+<tr><td><strong>I band</strong> (light)</td><td>Actin only</td><td>Gets <strong>shorter</strong></td></tr>
+<tr><td><strong>A band</strong> (dark)</td><td>Myosin (+ overlapping actin)</td><td>Stays the <strong>same length</strong></td></tr>
+<tr><td><strong>H zone</strong></td><td>Myosin only (centre of A band)</td><td>Gets <strong>shorter</strong></td></tr>
+<tr><td><strong>Z line (Z disc)</strong></td><td>Boundary of sarcomere; anchors actin</td><td>Z lines move <strong>closer together</strong></td></tr>
+<tr><td><strong>M line</strong></td><td>Centre of sarcomere; anchors myosin</td><td>Stays in centre</td></tr>
+</table>
+
+<div class="exam-tip">
+During contraction: I band shortens, H zone shortens, A band stays the same, sarcomere shortens. The key point: the <strong>A band does not change length</strong> because the myosin filaments do not get shorter — they remain the same length. Only the regions where there is no overlap (I band, H zone) get shorter as actin slides over myosin. This is the most commonly tested detail.
+</div>
+
+<h3>Mechanism of Contraction — Cross-Bridge Cycling</h3>
+<ol>
+<li><strong>Nerve impulse arrives</strong> at the neuromuscular junction (NMJ). ACh is released, crossing the synaptic cleft and binding to receptors on the sarcolemma. This depolarises the muscle fibre membrane.</li>
+<li>The impulse travels along the <strong>sarcolemma</strong> and down <strong>T-tubules</strong> deep into the fibre.</li>
+<li>T-tubule depolarisation triggers the <strong>sarcoplasmic reticulum (SR)</strong> to release stored <strong>Ca<sup>2+</sup> ions</strong> into the sarcoplasm (via calcium release channels).</li>
+<li>Ca<sup>2+</sup> binds to <strong>troponin</strong> (a protein on the actin filament). This causes a conformational change that moves <strong>tropomyosin</strong> away from the <strong>myosin binding sites</strong> on actin, exposing them.</li>
+<li><strong>Cross-bridge formation:</strong> The myosin head (which has ADP + P<sub>i</sub> bound from previous ATP hydrolysis) attaches to the now-exposed binding site on actin, forming a cross-bridge (actomyosin complex).</li>
+<li><strong>Power stroke:</strong> ADP + P<sub>i</sub> are released from the myosin head. This causes the head to pivot/tilt (~45&deg;), pulling the actin filament towards the centre of the sarcomere. The sarcomere shortens.</li>
+<li><strong>Detachment:</strong> A new ATP molecule binds to the myosin head, causing it to detach from actin (breaking the cross-bridge).</li>
+<li><strong>Recovery stroke:</strong> ATP is hydrolysed to ADP + P<sub>i</sub> (by myosin ATPase). This provides energy to re-cock the myosin head back to its high-energy position, ready to form a new cross-bridge further along the actin. The cycle repeats as long as Ca<sup>2+</sup> and ATP are available.</li>
+</ol>
+
+<h3>Relaxation</h3>
+<p>When nervous stimulation stops:</p>
+<ul>
+<li>Ca<sup>2+</sup> is actively pumped back into the SR by <strong>Ca<sup>2+</sup>-ATPase</strong> (requires ATP)</li>
+<li>Ca<sup>2+</sup> concentration in sarcoplasm drops; Ca<sup>2+</sup> dissociates from troponin</li>
+<li>Tropomyosin re-covers the myosin binding sites on actin</li>
+<li>No more cross-bridges can form; muscle passively returns to resting length (stretched by antagonistic muscle contraction)</li>
+</ul>
+
+<div class="exam-tip">
+ATP is needed for THREE processes during muscle activity: (1) cross-bridge cycling (ATP hydrolysis cocks the myosin head and allows detachment); (2) active transport of Ca<sup>2+</sup> back into the SR (relaxation); (3) the Na<sup>+</sup>/K<sup>+</sup> pump to maintain resting potential. This explains <strong>rigor mortis</strong> — after death, ATP production stops. Without ATP, myosin heads cannot detach from actin, so muscles become locked in a rigid state. Rigor mortis develops 2-6 hours after death and persists until proteins degrade.
+</div>
+
+<h3>Slow-Twitch vs Fast-Twitch Muscle Fibres</h3>
+<table>
+<tr><th>Feature</th><th>Slow-Twitch (Type I)</th><th>Fast-Twitch (Type II)</th></tr>
+<tr><td>Contraction speed</td><td>Slow, sustained</td><td>Fast, powerful, short bursts</td></tr>
+<tr><td>Main energy source</td><td>Aerobic respiration</td><td>Anaerobic (glycolysis) + some aerobic</td></tr>
+<tr><td>Mitochondria</td><td>Many</td><td>Fewer</td></tr>
+<tr><td>Myoglobin</td><td>Lots (red colour)</td><td>Less (paler)</td></tr>
+<tr><td>Glycogen stores</td><td>Less</td><td>More</td></tr>
+<tr><td>Fatigue resistance</td><td>High (endurance)</td><td>Low (fatigue quickly)</td></tr>
+<tr><td>Example muscles</td><td>Postural muscles (back, soleus)</td><td>Sprinting muscles (gastrocnemius)</td></tr>
+</table>
+
+<h3>Creatine phosphate and lactate</h3>
+
+<ul>
+    <li><strong>Creatine phosphate</strong> gives its phosphate to ADP. This makes ATP for a few seconds of hard work.</li>
+    <li>In hard exercise, oxygen runs short. Muscles then respire anaerobically and make <strong>lactate</strong>. This lowers pH and can lead to tiredness and cramp.</li>
+    <li>Athletes may eat extra creatine or carbohydrate, to store more creatine phosphate or glycogen.</li>
+</ul>
+
+<h2>5. The skeleton</h2>
+
+<ul>
+    <li><strong>Axial skeleton:</strong> skull, ribs, sternum and vertebral column.</li>
+    <li><strong>Appendicular skeleton:</strong> arms, legs, and the pectoral (shoulder) and pelvic girdles.</li>
+</ul>
+
+<p>It gives support, lets us move, protects organs, makes blood cells in the marrow, and stores calcium and phosphate.</p>
+
+<h2>6. Fractures</h2>
+
+<table>
+    <tr><th>Type</th><th>What it is</th></tr>
+    <tr><td><strong>Simple</strong> (closed)</td><td>The bone does not break the skin</td></tr>
+    <tr><td><strong>Compound</strong> (open)</td><td>The bone comes through the skin, so infection is a risk</td></tr>
+    <tr><td><strong>Displaced</strong></td><td>The ends of the bone have moved out of line</td></tr>
+    <tr><td><strong>Comminuted</strong></td><td>The bone is in several pieces</td></tr>
+</table>
+
+<p>Treatment is to <strong>reduce</strong> the fracture (put the bone in line), <strong>hold it still</strong> (a cast, or pins and plates) and then give physiotherapy.</p>
+
+<h2>7. The vertebral column</h2>
+
+<table>
+    <tr><th>Region</th><th>Number</th><th>Features</th></tr>
+    <tr><td><strong>Cervical</strong></td><td>7</td><td>Small. Holes in the side processes carry arteries to the brain.</td></tr>
+    <tr><td><strong>Thoracic</strong></td><td>12</td><td>Long spines, and facets that join to ribs</td></tr>
+    <tr><td><strong>Lumbar</strong></td><td>5</td><td>Very large bodies to carry weight, with large processes for muscles</td></tr>
+    <tr><td><strong>Sacral</strong></td><td>5, fused</td><td>Join the spine to the pelvis</td></tr>
+    <tr><td><strong>Coccygeal</strong></td><td>4, fused</td><td>The tail bone</td></tr>
+</table>
+
+<h3>Problems of posture</h3>
+
+<ul>
+    <li><strong>Scoliosis:</strong> the spine curves to the side. A brace or surgery may help.</li>
+    <li><strong>Flat feet:</strong> the arch is low, which can cause pain in the foot or knee. Supports in the shoes can help.</li>
+    <li><strong>Knock knees:</strong> the knees touch when the ankles are apart. It is common in young children, and most grow out of it.</li>
+</ul>
+
+<h2>8. Joints</h2>
+
+<table>
+    <tr><th>Type</th><th>Movement</th><th>Example</th></tr>
+    <tr><td><strong>Fixed</strong> (suture)</td><td>None</td><td>Skull</td></tr>
+    <tr><td><strong>Gliding</strong></td><td>Small sliding movements</td><td>Wrist, vertebrae</td></tr>
+    <tr><td><strong>Hinge</strong></td><td>One plane</td><td>Elbow, knee</td></tr>
+    <tr><td><strong>Ball and socket</strong></td><td>All directions</td><td>Hip, shoulder</td></tr>
+</table>
+
+<h3>A synovial joint</h3>
+
+<ul>
+    <li><strong>Cartilage</strong> covers the bones. It reduces friction and absorbs shock.</li>
+    <li>The <strong>synovial membrane</strong> secretes <strong>synovial fluid</strong>, which lubricates the joint and feeds the cartilage.</li>
+    <li>The <strong>capsule</strong> and <strong>ligaments</strong> hold the bones together. Ligaments are slightly elastic.</li>
+    <li><strong>Tendons</strong> join muscle to bone and do not stretch much.</li>
+</ul>
+
+<h3>Antagonistic muscles</h3>
+
+<p>Muscles can only pull. The <strong>biceps</strong> contracts to bend the elbow (it is the <strong>flexor</strong>), and the <strong>triceps</strong> relaxes. To straighten the arm, the triceps contracts (the <strong>extensor</strong>), and the biceps relaxes.</p>
+
+<h2>9. Levers</h2>
+
+<table>
+    <tr><th>Order</th><th>What is in the middle</th><th>Example</th></tr>
+    <tr><td><strong>First</strong></td><td>Fulcrum</td><td>The head on the neck</td></tr>
+    <tr><td><strong>Second</strong></td><td>Load</td><td>Standing on tiptoe</td></tr>
+    <tr><td><strong>Third</strong></td><td>Effort</td><td>The biceps bending the elbow</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Effort × distance from fulcrum = load × distance from fulcrum</strong>
+</div>
+
+<h3>Worked example</h3>
+
+<p>A 20 N load is held in the hand, 35 cm from the elbow. The biceps joins the forearm 5 cm from the elbow. Ignore the weight of the arm.</p>
+
+<ol>
+    <li>F × 5 = 20 × 35 = 700.</li>
+    <li>F = 700 ÷ 5 = <strong>140 N</strong>.</li>
+</ol>
+
+<p>The muscle needs a force seven times larger than the load. In return, a small contraction moves the hand a long way, quickly.</p>
+
+<h2>10. Diseases of joints</h2>
+
+<table>
+    <tr><th></th><th>Osteoarthritis</th><th>Rheumatoid arthritis</th></tr>
+    <tr><td><strong>Cause</strong></td><td>Cartilage breaks down faster than it is replaced. Age, weight and injury raise the risk.</td><td>An <strong>autoimmune</strong> disease. The body attacks the synovial membrane.</td></tr>
+    <tr><td><strong>Joints</strong></td><td>Hips, knees, hands. Often one side.</td><td>Many small joints, on both sides</td></tr>
+    <tr><td><strong>Treatment</strong></td><td>Painkillers, NSAIDs, exercise, joint replacement</td><td>NSAIDs, drugs that suppress the immune system, physiotherapy</td></tr>
+</table>
+
+<p><strong>Joint replacement</strong> gives less pain and more movement. But there is a risk of infection and blood clots, and the new joint wears out after about 15 to 20 years.</p>
+
+<div class="exam-tip">In a question about sarcomeres, state what gets shorter (I band, H zone) and what stays the same (A band).</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>What do osteoblasts and osteoclasts do?</li>
+    <li>What is the role of calcium ions in contraction?</li>
+    <li>How does a lumbar vertebra suit its job?</li>
+    <li>How do the two types of arthritis differ?</li>
+</ul>
+
+</div>
+</body>
+</html>

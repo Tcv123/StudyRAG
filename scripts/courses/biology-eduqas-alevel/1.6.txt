@@ -1,0 +1,14 @@
+g What are planetary boundaries? || Limits within which humanity can live safely || Borders between areas owned by countries || The outer layers of the Earth's atmosphere || Lines on a map between different biomes
+g Which of these is a planetary boundary that has been crossed? || Biosphere integrity (biodiversity) || Stratospheric ozone || Production of oxygen || The length of the day
+g What does a species become when its last member dies? || Extinct || Endangered || Vulnerable || Protected
+wg 2 State two causes of extinction due to humans. || Loss of habitat, such as deforestation; overhunting or overfishing; introduced species; pollution; climate change (any two)
+wg 3 State three planetary boundaries. || Climate change; biosphere integrity; land-system change; biogeochemical flows (nitrogen and phosphorus); fresh water; ocean acidification; stratospheric ozone; aerosols; novel entities (any three)
+wg 2 State two ways to conserve a gene pool outside the wild. || Seed banks; sperm banks; captive breeding in zoos; rare breed societies; botanic gardens (any two)
+wa 4 Explain how overfishing can be reduced. || Quotas limit how much of each species is landed; larger mesh lets young fish escape and breed; closed seasons or areas protect fish while they spawn; smaller fleets or fish farming reduce pressure on wild stocks
+wr 9 Discuss how scientific evidence should guide decisions about planetary boundaries. || Nine boundaries were proposed in 2009 to describe a safe operating space; scientists judge that several have been crossed, including climate change, biosphere integrity and nitrogen flows; evidence comes from long-term monitoring; the ozone boundary shows that action works, because CFCs were banned; biofuels may cut carbon but use land and water; there is uncertainty, so a precautionary approach may be wise; governments must also weigh jobs, food and fairness between countries
+c What is a planetary boundary? ~~ A limit to change in one of the Earth's systems. Beyond it there is a risk of sudden harm.
+c Name four planetary boundaries that scientists judge to have been crossed. ~~ Climate change, biosphere integrity, land-system change and biogeochemical flows (nitrogen and phosphorus).
+c Which planetary boundary was crossed and has been improving since CFCs were banned? ~~ Stratospheric ozone.
+c How does overgrazing harm land? ~~ It removes plant cover and compacts soil, so soil washes or blows away.
+c Give two effects of deforestation on soil. ~~ More erosion, because roots no longer hold it, and fewer nutrients, because less leaf litter falls.
+c What is environmental monitoring? ~~ Collecting data over time to see how an ecosystem is changing and to check that laws are obeyed.

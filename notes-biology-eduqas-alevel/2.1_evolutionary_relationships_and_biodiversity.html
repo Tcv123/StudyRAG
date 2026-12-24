@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.1 — Evolutionary Relationships and Biodiversity</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #15803d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #15803d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdf4; border: 1px solid #dcfce7; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.1 Evolutionary Relationships and Biodiversity</h1>
+<p class="spec-ref">Eduqas A-Level Biology (A400) &mdash; Component 2: Continuity of Life</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know how and why organisms are classified, the features of the kingdoms and domains, how to measure biodiversity, and how adaptations arise.</p>
+
+<h2>1. Classification</h2>
+
+
+<h3>The taxonomic hierarchy</h3>
+
+<div class="definition">
+  <strong>Classification (taxonomy):</strong> Sorting organisms into groups (taxa) according to shared features and evolutionary relationships. The groups are nested: each taxon sits entirely inside the one above it, and there is no overlap between taxa at the same rank.
+</div>
+
+<p>This system has eight ranks. Working from the largest, most inclusive group down to the smallest:</p>
+
+<div class="equation">
+  Domain &rarr; Kingdom &rarr; Phylum &rarr; Class &rarr; Order &rarr; Family &rarr; Genus &rarr; Species
+</div>
+
+<p>As you move down the hierarchy, each group contains fewer organisms, and the organisms within it share more features and a more recent common ancestor. A domain holds a vast range of organisms with only a few basic features in common; a species holds organisms so similar that they can potentially breed with one another.</p>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 600 330" style="max-width:600px; width:100%; height:auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="300" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">The Taxonomic Hierarchy (human example)</text>
+  
+  <rect x="60" y="40" width="360" height="30" rx="5" fill="#2563eb" opacity="0.18" stroke="#2563eb" stroke-width="1"/>
+  <text x="240" y="60" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#1e3a5f">Domain</text>
+  <rect x="80" y="74" width="320" height="30" rx="5" fill="#2563eb" opacity="0.16" stroke="#2563eb" stroke-width="1"/>
+  <text x="240" y="94" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#1e3a5f">Kingdom</text>
+  <rect x="100" y="108" width="280" height="30" rx="5" fill="#16A34A" opacity="0.16" stroke="#16A34A" stroke-width="1"/>
+  <text x="240" y="128" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#1e3a5f">Phylum</text>
+  <rect x="120" y="142" width="240" height="30" rx="5" fill="#16A34A" opacity="0.16" stroke="#16A34A" stroke-width="1"/>
+  <text x="240" y="162" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#1e3a5f">Class</text>
+  <rect x="140" y="176" width="200" height="30" rx="5" fill="#D97706" opacity="0.16" stroke="#D97706" stroke-width="1"/>
+  <text x="240" y="196" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#1e3a5f">Order</text>
+  <rect x="160" y="210" width="160" height="30" rx="5" fill="#D97706" opacity="0.16" stroke="#D97706" stroke-width="1"/>
+  <text x="240" y="230" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#1e3a5f">Family</text>
+  <rect x="180" y="244" width="120" height="30" rx="5" fill="#7C3AED" opacity="0.16" stroke="#7C3AED" stroke-width="1"/>
+  <text x="240" y="264" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#1e3a5f">Genus</text>
+  <rect x="200" y="278" width="80" height="30" rx="5" fill="#7C3AED" opacity="0.2" stroke="#7C3AED" stroke-width="1"/>
+  <text x="240" y="298" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#1e3a5f">Species</text>
+  
+  <text x="440" y="60" font-family="system-ui" font-size="10" fill="#1a1a2e">Eukarya</text>
+  <text x="440" y="94" font-family="system-ui" font-size="10" fill="#1a1a2e">Animalia</text>
+  <text x="440" y="128" font-family="system-ui" font-size="10" fill="#1a1a2e">Chordata</text>
+  <text x="440" y="162" font-family="system-ui" font-size="10" fill="#1a1a2e">Mammalia</text>
+  <text x="440" y="196" font-family="system-ui" font-size="10" fill="#1a1a2e">Primates</text>
+  <text x="440" y="230" font-family="system-ui" font-size="10" fill="#1a1a2e">Hominidae</text>
+  <text x="440" y="264" font-family="system-ui" font-size="10" font-style="italic" fill="#1a1a2e">Homo</text>
+  <text x="440" y="298" font-family="system-ui" font-size="10" font-style="italic" fill="#1a1a2e">Homo sapiens</text>
+  
+  <defs>
+    <marker id="arrowH3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#DC2626"/>
+    </marker>
+  </defs>
+  <path d="M35,45 L35,300" fill="none" stroke="#DC2626" stroke-width="1.2" marker-end="url(#arrowH3)"/>
+  <text x="25" y="175" text-anchor="middle" font-family="system-ui" font-size="8" fill="#DC2626" transform="rotate(-90,25,175)">Fewer organisms, more features shared</text>
+  <text x="300" y="322" text-anchor="middle" font-family="system-ui" font-size="8" fill="#666">Each rank is nested entirely inside the rank above it</text>
+</svg>
+</div>
+
+<p>Every species is given a two-part scientific name in the <strong>binomial system</strong> devised by Linnaeus: the genus name (capital letter) followed by the specific name (lower case), for example <em>Homo sapiens</em> or <em>Quercus robur</em> (English oak). Printed names are italicised; handwritten names are underlined. Binomial names avoid the confusion of local common names, because every scientist worldwide uses the same name for the same species. Two species in the same genus (such as <em>Panthera leo</em>, the lion, and <em>Panthera tigris</em>, the tiger) are more closely related to each other than either is to a species in another genus.</p>
+
+<div class="exam-tip">
+  Learn the order of ranks with a mnemonic such as "<em>Dear King Philip Came Over For Good Soup</em>". A common slip is to put domain below kingdom: the domain is the highest rank. In the binomial name, never write the species name alone (e.g. "sapiens") when the question asks for the scientific name.
+</div>
+
+<h3>Limitations of the biological species definition</h3>
+
+<div class="definition">
+  <strong>Species (biological species concept):</strong> A group of organisms with similar features that can interbreed in natural conditions to produce fertile offspring.
+</div>
+
+<p>This definition works well for many sexually reproducing animals, and it explains why a horse and a donkey are separate species: they can mate, but their offspring (the mule) is almost always sterile. However, the definition runs into trouble in several situations:</p>
+
+<ul>
+  <li><strong>Asexual reproduction:</strong> bacteria, many protoctists and some plants and animals reproduce without mating, so "interbreeding" cannot be tested at all. Dandelions, for instance, mostly produce seed without fertilisation.</li>
+  <li><strong>Extinct organisms:</strong> fossils can only be grouped by their structure; breeding ability cannot be observed.</li>
+  <li><strong>Populations that never meet:</strong> two populations may be separated geographically, so nobody can know whether they would interbreed if they did meet. Testing this in captivity may not reflect behaviour in natural conditions.</li>
+  <li><strong>Fertile hybrids:</strong> some organisms that are treated as separate species can produce fertile hybrids. This is common in plants, and occurs in some animals, such as wolves and coyotes in North America.</li>
+  <li><strong>Ring species:</strong> neighbouring populations around a geographical ring can interbreed, but the populations at the two ends of the ring cannot. There is no clear line at which one species becomes another.</li>
+  <li><strong>"Similar features" is vague:</strong> members of one species can look very different (males and females, larvae and adults, domestic dog breeds), while members of different species can look almost identical.</li>
+  <li><strong>Practicality:</strong> it is rarely possible to watch organisms breeding in the wild and then check that the offspring are fertile.</li>
+</ul>
+
+<p>Because of these problems, biologists also use other ways of defining a species, for example a <strong>morphological</strong> approach (organisms that share a set of structural features) or a <strong>phylogenetic</strong> approach (the smallest group that shares a common ancestor, identified from DNA). No single definition works for every group of organisms.</p>
+
+<h3>Why assigning and identifying species is difficult</h3>
+
+<p>Even with several definitions available, deciding whether a set of organisms is one species, two or more is often hard:</p>
+
+<ul>
+  <li><strong>Speciation is gradual.</strong> Populations diverge a little at a time. At any moment many populations are part-way through the process, and any line drawn between "same species" and "different species" is somewhat arbitrary.</li>
+  <li><strong>Variation within a species.</strong> A species can show a wide range of phenotypes across its range, caused by both genes and environment, so two specimens may look like different species when they are not.</li>
+  <li><strong>Cryptic species.</strong> Some groups that look the same turn out, on DNA analysis, to be two or more species that do not interbreed. African elephants, once treated as one species, are now recognised as two: the savanna elephant and the forest elephant, a split supported by genetic evidence.</li>
+  <li><strong>Convergent evolution.</strong> Unrelated organisms living in similar environments can evolve similar structures (for example the streamlined body shapes of sharks and dolphins), which can mislead classification based on appearance.</li>
+  <li><strong>Limited samples.</strong> A new species may be known from only a few specimens, perhaps from a remote habitat such as the deep sea, so the range of variation is unknown.</li>
+  <li><strong>Hidden and microscopic life.</strong> Most microorganisms cannot yet be grown in the laboratory, so they are known only from DNA recovered from the environment.</li>
+  <li><strong>Scientists disagree.</strong> Taxonomists may weigh the same evidence differently, some grouping organisms together and others splitting them into more species.</li>
+</ul>
+
+<p>To identify a new species, a scientist collects specimens, compares them with the descriptions and type specimens of known species, and increasingly compares DNA sequences with those in databases. The new species is then formally described and named in a peer-reviewed publication.</p>
+
+<h3>Gel electrophoresis to distinguish species</h3>
+
+<p>Gel electrophoresis separates molecules by size (and, for proteins, by charge) by moving them through a gel in an electric field. It can be used to compare DNA (or proteins) from different organisms. The more similar the pattern of bands, the more closely related the organisms are likely to be.</p>
+
+<p><strong>How it works for DNA:</strong></p>
+<ol>
+  <li>DNA is extracted from each sample. A specific region may be amplified first by the polymerase chain reaction (PCR) to make enough copies.</li>
+  <li>The DNA is cut into fragments using <strong>restriction enzymes</strong>, which cut at specific base sequences (recognition sites). Different sequences give fragments of different lengths.</li>
+  <li>The fragments are loaded into wells at one end of an agarose gel, which is covered in buffer solution.</li>
+  <li>A voltage is applied. DNA is negatively charged because of its phosphate groups, so the fragments move towards the <strong>positive electrode (anode)</strong>.</li>
+  <li>The gel acts like a mesh: <strong>smaller fragments move further</strong> in a given time than larger ones. A "ladder" of fragments of known length is run alongside to estimate sizes.</li>
+  <li>The DNA is made visible, for example with a stain or a fluorescent dye viewed under UV light, or with labelled DNA probes.</li>
+  <li>The banding patterns of different samples are compared.</li>
+</ol>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 600 300" style="max-width:600px; width:100%; height:auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="300" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Comparing DNA Fragments by Gel Electrophoresis</text>
+  <defs>
+    <marker id="arrowG3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1a1a2e"/>
+    </marker>
+  </defs>
+  
+  <text x="300" y="44" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#1a1a2e">&#8722; Cathode (wells)</text>
+  <text x="300" y="290" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#DC2626">+ Anode</text>
+  
+  <rect x="90" y="52" width="420" height="220" rx="4" fill="#1a73e8" opacity="0.07" stroke="#1a73e8" stroke-width="1.2"/>
+  
+  <rect x="115" y="60" width="50" height="8" fill="#1a1a2e" opacity="0.5"/>
+  <rect x="195" y="60" width="50" height="8" fill="#1a1a2e" opacity="0.5"/>
+  <rect x="275" y="60" width="50" height="8" fill="#1a1a2e" opacity="0.5"/>
+  <rect x="355" y="60" width="50" height="8" fill="#1a1a2e" opacity="0.5"/>
+  <rect x="435" y="60" width="50" height="8" fill="#1a1a2e" opacity="0.5"/>
+  
+  <text x="140" y="84" text-anchor="middle" font-family="system-ui" font-size="9" fill="#666">Ladder</text>
+  <text x="220" y="84" text-anchor="middle" font-family="system-ui" font-size="9" fill="#666">Species A</text>
+  <text x="300" y="84" text-anchor="middle" font-family="system-ui" font-size="9" fill="#666">Species B</text>
+  <text x="380" y="84" text-anchor="middle" font-family="system-ui" font-size="9" fill="#666">Species C</text>
+  <text x="460" y="84" text-anchor="middle" font-family="system-ui" font-size="9" fill="#666">Unknown</text>
+  
+  <rect x="120" y="100" width="40" height="4" fill="#7C3AED"/>
+  <rect x="120" y="130" width="40" height="4" fill="#7C3AED"/>
+  <rect x="120" y="160" width="40" height="4" fill="#7C3AED"/>
+  <rect x="120" y="190" width="40" height="4" fill="#7C3AED"/>
+  <rect x="120" y="220" width="40" height="4" fill="#7C3AED"/>
+  <rect x="120" y="250" width="40" height="4" fill="#7C3AED"/>
+  
+  <rect x="200" y="112" width="40" height="4" fill="#16A34A"/>
+  <rect x="200" y="160" width="40" height="4" fill="#16A34A"/>
+  <rect x="200" y="205" width="40" height="4" fill="#16A34A"/>
+  <rect x="200" y="240" width="40" height="4" fill="#16A34A"/>
+  
+  <rect x="280" y="112" width="40" height="4" fill="#D97706"/>
+  <rect x="280" y="175" width="40" height="4" fill="#D97706"/>
+  <rect x="280" y="205" width="40" height="4" fill="#D97706"/>
+  <rect x="280" y="240" width="40" height="4" fill="#D97706"/>
+  
+  <rect x="360" y="98" width="40" height="4" fill="#DC2626"/>
+  <rect x="360" y="145" width="40" height="4" fill="#DC2626"/>
+  <rect x="360" y="185" width="40" height="4" fill="#DC2626"/>
+  <rect x="360" y="228" width="40" height="4" fill="#DC2626"/>
+  
+  <rect x="440" y="112" width="40" height="4" fill="#1a73e8"/>
+  <rect x="440" y="160" width="40" height="4" fill="#1a73e8"/>
+  <rect x="440" y="205" width="40" height="4" fill="#1a73e8"/>
+  <rect x="440" y="240" width="40" height="4" fill="#1a73e8"/>
+  
+  <path d="M60,100 L60,255" fill="none" stroke="#1a1a2e" stroke-width="1" marker-end="url(#arrowG3)"/>
+  <text x="50" y="178" text-anchor="middle" font-family="system-ui" font-size="8" fill="#1a1a2e" transform="rotate(-90,50,178)">Smaller fragments travel further</text>
+  <text x="552" y="140" text-anchor="middle" font-family="system-ui" font-size="8" fill="#666">A and B</text>
+  <text x="552" y="151" text-anchor="middle" font-family="system-ui" font-size="8" fill="#666">share 3 of 4</text>
+  <text x="552" y="162" text-anchor="middle" font-family="system-ui" font-size="8" fill="#666">bands; C shares</text>
+  <text x="552" y="173" text-anchor="middle" font-family="system-ui" font-size="8" fill="#666">none</text>
+</svg>
+</div>
+
+<p>In the diagram, the unknown sample has the same four bands as species A, so it is probably species A. Species A and B share three of their four bands, so they are likely to be closely related; species C shares no bands with A or B and is more distantly related. Patterns like this can be used to identify a specimen and to suggest which species diverged from each other most recently.</p>
+
+<p>Proteins can be compared in the same way. Electrophoresis of a protein found in many species (for example a blood protein or an enzyme) shows whether the versions differ in size or charge; similar proteins suggest similar genes and therefore a closer relationship.</p>
+
+<div class="exam-tip">
+  Explain the direction of movement fully: DNA moves towards the <em>positive</em> electrode <em>because</em> its phosphate groups carry a negative charge. Electrophoresis compares fragment lengths, not base sequences; two fragments of the same length could still differ in sequence. That is one reason why DNA sequencing gives stronger evidence.
+</div>
+
+<h3>DNA sequencing and bioinformatics</h3>
+
+<p><strong>DNA sequencing</strong> works out the exact order of bases in a length of DNA. Automated, high-throughput methods now sequence DNA quickly and cheaply, and whole genomes of many species have been sequenced. To compare species, biologists usually sequence the same gene in each species. Useful genes are ones that every species in the group has and that change at a suitable rate, for example:</p>
+<ul>
+  <li><strong>ribosomal RNA genes</strong>, present in every cellular organism and changing slowly, so useful for comparing very distant groups;</li>
+  <li><strong>mitochondrial genes</strong> such as cytochrome oxidase I (used in "DNA barcoding" of animals), which change faster and so separate closely related species.</li>
+</ul>
+
+<div class="definition">
+  <strong>Bioinformatics:</strong> The use of computer software, statistics and large databases to store, search and analyse biological data, such as DNA and protein sequences.
+</div>
+
+<p>Bioinformatics makes sequence data useful. Sequences from laboratories around the world are stored in shared online databases. Software lines up (aligns) the sequences from different species and counts the positions where the bases differ. The underlying logic is:</p>
+<ul>
+  <li>mutations build up in DNA over time;</li>
+  <li>two species that split from a common ancestor recently have had less time to build up differences;</li>
+  <li>so <strong>the fewer differences in a sequence, the more closely related two species are</strong>.</li>
+</ul>
+
+<p>The results are used to draw <strong>phylogenetic trees</strong> showing the probable evolutionary relationships. If the rate of mutation in a gene is roughly constant, the number of differences can also be used as a "molecular clock" to estimate when two lineages separated. An unknown specimen can be identified by comparing its sequence with the database: a close match to a known sequence identifies the species, while a sequence unlike any on record may indicate a new species.</p>
+
+<table>
+  <tr><th>Feature</th><th>Gel electrophoresis</th><th>DNA sequencing and bioinformatics</th></tr>
+  <tr><td>What is compared</td><td>Lengths of DNA fragments (band positions)</td><td>The exact order of bases</td></tr>
+  <tr><td>Level of detail</td><td>Lower; different sequences can give fragments of the same length</td><td>Highest; every base difference is detected</td></tr>
+  <tr><td>Output</td><td>Banding pattern to compare by eye or by measurement</td><td>Counts of differences, phylogenetic trees, estimated divergence times</td></tr>
+  <tr><td>Uses</td><td>Quick identification; comparing a few samples</td><td>Detailed evolutionary relationships; identifying cryptic and new species</td></tr>
+</table>
+
+<p>Molecular evidence has changed several classifications that were based on appearance alone, because it is less affected by convergent evolution and gives numerical data that can be analysed objectively.</p>
+
+<h3>The three-domain model and the five-kingdom model</h3>
+
+<p>In the <strong>five-kingdom model</strong>, all organisms were placed in one of five kingdoms, largely on the basis of cell structure, nutrition and body organisation:</p>
+
+<table>
+  <tr><th>Kingdom</th><th>Key features</th><th>Examples</th></tr>
+  <tr><td>Prokaryotae (Monera)</td><td>Prokaryotic cells: no nucleus, no membrane-bound organelles, 70S ribosomes, circular DNA</td><td>All bacteria (at the time, including organisms now called archaea)</td></tr>
+  <tr><td>Protoctista</td><td>Eukaryotic; mostly single-celled; organisms that do not fit the other eukaryotic kingdoms</td><td><em>Amoeba</em>, <em>Plasmodium</em>, algae</td></tr>
+  <tr><td>Fungi</td><td>Eukaryotic; heterotrophic, absorbing food after digesting it outside the body; cell walls of chitin; often made of hyphae</td><td>Yeasts, moulds, mushrooms</td></tr>
+  <tr><td>Plantae</td><td>Eukaryotic; multicellular; photosynthetic; cellulose cell walls</td><td>Mosses, ferns, flowering plants</td></tr>
+  <tr><td>Animalia</td><td>Eukaryotic; multicellular; heterotrophic, usually ingesting food; no cell walls; nervous coordination</td><td>Insects, fish, mammals</td></tr>
+</table>
+
+<p>In the late 1970s, Carl Woese and colleagues compared the base sequences of <strong>ribosomal RNA</strong> from many prokaryotes. They found that one group of prokaryotes, many of them living in extreme environments such as hot springs or very salty water, differed from other bacteria in their rRNA about as much as either group differed from eukaryotes. Woese named this group the archaea, and in 1990 he proposed the <strong>three-domain model</strong>, placing a new rank, the domain, above kingdom:</p>
+
+<ul>
+  <li><strong>Bacteria</strong></li>
+  <li><strong>Archaea</strong></li>
+  <li><strong>Eukarya</strong> (all eukaryotes: protoctists, fungi, plants and animals)</li>
+</ul>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 615 290" style="max-width:600px; width:100%; height:auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="300" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Five Kingdoms vs Three Domains</text>
+  
+  <text x="150" y="46" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#1e3a5f">Five-kingdom model</text>
+  <rect x="30" y="60" width="240" height="34" rx="6" fill="#DC2626" opacity="0.12" stroke="#DC2626" stroke-width="1.2"/>
+  <text x="150" y="76" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#DC2626">Prokaryotae</text>
+  <text x="150" y="88" text-anchor="middle" font-family="system-ui" font-size="8" fill="#666">all prokaryotes in one kingdom</text>
+  <rect x="30" y="104" width="240" height="26" rx="6" fill="#16A34A" opacity="0.12" stroke="#16A34A" stroke-width="1"/>
+  <text x="150" y="121" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Protoctista</text>
+  <rect x="30" y="136" width="240" height="26" rx="6" fill="#16A34A" opacity="0.12" stroke="#16A34A" stroke-width="1"/>
+  <text x="150" y="153" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Fungi</text>
+  <rect x="30" y="168" width="240" height="26" rx="6" fill="#16A34A" opacity="0.12" stroke="#16A34A" stroke-width="1"/>
+  <text x="150" y="185" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Plantae</text>
+  <rect x="30" y="200" width="240" height="26" rx="6" fill="#16A34A" opacity="0.12" stroke="#16A34A" stroke-width="1"/>
+  <text x="150" y="217" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Animalia</text>
+  <text x="150" y="246" text-anchor="middle" font-family="system-ui" font-size="8" fill="#666">Four eukaryotic kingdoms vs one prokaryotic kingdom</text>
+  
+  <line x1="300" y1="40" x2="300" y2="270" stroke="#cbd5e1" stroke-width="1"/>
+  
+  <text x="450" y="46" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#1e3a5f">Three-domain model</text>
+  
+  <circle cx="450" cy="250" r="4" fill="#1a1a2e"/>
+  <text x="450" y="268" text-anchor="middle" font-family="system-ui" font-size="8" fill="#666">Common ancestor</text>
+  
+  <path d="M450,250 L360,90" fill="none" stroke="#DC2626" stroke-width="2"/>
+  <path d="M450,250 L490,170" fill="none" stroke="#1a1a2e" stroke-width="2"/>
+  <path d="M490,170 L450,90" fill="none" stroke="#D97706" stroke-width="2"/>
+  <path d="M490,170 L540,90" fill="none" stroke="#16A34A" stroke-width="2"/>
+  <circle cx="490" cy="170" r="3" fill="#1a1a2e"/>
+  <text x="360" y="80" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#DC2626">Bacteria</text>
+  <text x="450" y="80" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#D97706">Archaea</text>
+  <text x="540" y="80" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#16A34A">Eukarya</text>
+  <text x="540" y="94" text-anchor="middle" font-family="system-ui" font-size="7" fill="#666">(protoctists, fungi,</text>
+  <text x="540" y="103" text-anchor="middle" font-family="system-ui" font-size="7" fill="#666">plants, animals)</text>
+  <text x="505" y="185" font-family="system-ui" font-size="8" fill="#666">Archaea and Eukarya share</text>
+  <text x="505" y="196" font-family="system-ui" font-size="8" fill="#666">a more recent ancestor</text>
+</svg>
+</div>
+
+<p><strong>Evidence supporting the three-domain model.</strong> The archaea look like bacteria under the microscope (small, no nucleus, circular DNA), which is why they were first grouped with them. At the molecular level, though, they differ from bacteria in many ways, and in several respects they resemble eukaryotes:</p>
+
+<table>
+  <tr><th>Feature</th><th>Bacteria</th><th>Archaea</th><th>Eukarya</th></tr>
+  <tr><td>rRNA base sequences</td><td>Distinct bacterial pattern</td><td>Distinct from both other groups</td><td>Distinct eukaryotic pattern</td></tr>
+  <tr><td>Nucleus and membrane-bound organelles</td><td>Absent</td><td>Absent</td><td>Present</td></tr>
+  <tr><td>Cell wall</td><td>Contains peptidoglycan (murein)</td><td>No peptidoglycan</td><td>No peptidoglycan (cellulose or chitin if present)</td></tr>
+  <tr><td>Membrane lipids</td><td>Unbranched fatty acids joined to glycerol by ester bonds</td><td>Branched chains joined to glycerol by ether bonds</td><td>Unbranched fatty acids joined by ester bonds</td></tr>
+  <tr><td>RNA polymerase</td><td>One simple type</td><td>More complex, similar to eukaryotic enzymes</td><td>Several complex types</td></tr>
+  <tr><td>Histone proteins with DNA</td><td>Absent</td><td>Present in many</td><td>Present</td></tr>
+  <tr><td>First amino acid of proteins</td><td>Formyl-methionine</td><td>Methionine</td><td>Methionine</td></tr>
+  <tr><td>Growth inhibited by common antibacterial antibiotics (e.g. streptomycin)</td><td>Yes</td><td>No</td><td>No</td></tr>
+</table>
+
+<p>Taken together, this evidence shows that the differences among prokaryotes are far greater than the differences between, say, plants and animals. Putting all prokaryotes in one kingdom alongside four eukaryotic kingdoms therefore misrepresents the real pattern of evolutionary relationships. The three-domain model reflects the idea that there are three fundamentally different lineages of cellular life, and that archaea and eukaryotes share a more recent common ancestor with each other than either does with bacteria.</p>
+
+<p><strong>The role of the scientific community.</strong> Woese's proposal was not accepted at once. Many biologists were reluctant to abandon a well-established system on the basis of a new molecular technique. The evidence was published in peer-reviewed journals, debated at conferences and tested by other research groups, who sequenced more genes from more organisms and found biochemical differences (such as the membrane lipids) that pointed the same way. As independent evidence built up, the three-domain model became widely accepted. The debate is still going on: some recent genome studies suggest that eukaryotes may have arisen from within the archaea, which would mean only two primary domains. This is a good example of how scientific models are provisional and are revised when new evidence is validated.</p>
+
+<div class="exam-tip">
+  Archaea are <em>not</em> a type of bacteria, even though both are prokaryotes. When asked to "evaluate" the three-domain model, give evidence for it (rRNA sequences, lipids, cell walls, RNA polymerase, histones) and then comment on how the scientific community tested and validated it, and on any remaining uncertainty.
+</div>
+
+<h2>2. The five kingdoms</h2>
+
+<table>
+    <tr><th>Kingdom</th><th>Cells</th><th>Cell wall</th><th>Nutrition</th><th>Example</th></tr>
+    <tr><td><strong>Prokaryotae</strong></td><td>Prokaryotic, one cell</td><td>Peptidoglycan</td><td>Various</td><td><em>E. coli</em></td></tr>
+    <tr><td><strong>Protoctista</strong></td><td>Eukaryotic, mostly one cell</td><td>In some</td><td>Autotrophic or heterotrophic</td><td><em>Amoeba</em>, algae</td></tr>
+    <tr><td><strong>Plantae</strong></td><td>Eukaryotic, many cells</td><td>Cellulose</td><td>Photoautotrophic</td><td>Moss, oak</td></tr>
+    <tr><td><strong>Fungi</strong></td><td>Eukaryotic, hyphae or single cells (yeast)</td><td>Chitin</td><td>Saprotrophic or parasitic</td><td>Mushroom</td></tr>
+    <tr><td><strong>Animalia</strong></td><td>Eukaryotic, many cells</td><td>None</td><td>Heterotrophic, with nervous coordination</td><td>Human</td></tr>
+</table>
+
+<h2>3. The three domains</h2>
+
+<table>
+    <tr><th>Domain</th><th>Features</th></tr>
+    <tr><td><strong>Bacteria</strong> (Eubacteria)</td><td>Familiar bacteria, with peptidoglycan walls</td></tr>
+    <tr><td><strong>Archaea</strong></td><td>Prokaryotes with no peptidoglycan. Many live in extreme places, such as hot springs.</td></tr>
+    <tr><td><strong>Eukarya</strong></td><td>All eukaryotes: protoctists, fungi, plants and animals</td></tr>
+</table>
+
+<p>The domains are based on differences in <strong>ribosomal RNA</strong>.</p>
+
+<h2>4. Homologous and analogous structures</h2>
+
+<table>
+    <tr><th></th><th>Homologous</th><th>Analogous</th></tr>
+    <tr><td><strong>Meaning</strong></td><td>Same basic plan, but may do different jobs</td><td>Same job, but a different plan</td></tr>
+    <tr><td><strong>Example</strong></td><td>Human arm and bat wing</td><td>Bird wing and insect wing</td></tr>
+    <tr><td><strong>Cause</strong></td><td><strong>Divergent</strong> evolution from a common ancestor</td><td><strong>Convergent</strong> evolution in similar conditions</td></tr>
+    <tr><td><strong>Use</strong></td><td>Good evidence of a close relationship</td><td>Can mislead, so look at DNA or proteins too</td></tr>
+</table>
+
+<h3>Why use biochemical evidence?</h3>
+
+<p>Two species with similar DNA base sequences or amino acid sequences share a recent ancestor. Immunology can also compare proteins. The more precipitate forms when antibodies meet the proteins of another species, the closer the relationship. These methods avoid the problem of convergence.</p>
+
+<h2>5. Biodiversity</h2>
+
+<div class="definition">
+    <strong>Biodiversity</strong> is the number of species, and the number of individuals of each species, in an environment.
+</div>
+
+<p>It changes with <strong>space</strong>. There are more species near the Equator than near the poles. It changes with <strong>time</strong> through succession, natural selection and human action.</p>
+
+<h3>Simpson's Diversity Index</h3>
+
+<div class="definition">
+    <strong>D = 1 − Σn(n − 1) ÷ N(N − 1)</strong>, where n = number of one species and N = total number of all organisms.
+</div>
+
+<p>D lies between 0 and 1. A value near 1 means high diversity.</p>
+
+<h3>Worked example</h3>
+
+<table>
+    <tr><th>Species</th><th>n</th><th>n − 1</th><th>n(n − 1)</th></tr>
+    <tr><td>Mayfly larva</td><td>12</td><td>11</td><td>132</td></tr>
+    <tr><td>Freshwater shrimp</td><td>20</td><td>19</td><td>380</td></tr>
+    <tr><td>Caddis fly larva</td><td>8</td><td>7</td><td>56</td></tr>
+    <tr><td><strong>Total</strong></td><td><strong>N = 40</strong></td><td></td><td><strong>568</strong></td></tr>
+</table>
+
+<ol>
+    <li>N(N − 1) = 40 × 39 = 1,560.</li>
+    <li>D = 1 − 568 ÷ 1,560 = 1 − 0.364 = <strong>0.64</strong>.</li>
+</ol>
+
+<h3>Diversity at the level of genes</h3>
+
+<ul>
+    <li><strong>Polymorphic loci:</strong> a gene is polymorphic if it has two or more alleles that are not rare. The more polymorphic loci there are, the greater the genetic diversity.</li>
+    <li><strong>DNA fingerprints and sequences:</strong> more differences between individuals means more diversity.</li>
+</ul>
+
+<h2>6. Adaptation</h2>
+
+<div class="definition">
+    An <strong>adaptation</strong> is a feature that helps an organism to survive and breed. It arises by natural selection.
+</div>
+
+<table>
+    <tr><th>Type</th><th>Example</th></tr>
+    <tr><td><strong>Anatomical</strong></td><td>The streamlined body of a dolphin</td></tr>
+    <tr><td><strong>Physiological</strong></td><td>Hibernation, or loss of leaves in winter</td></tr>
+    <tr><td><strong>Behavioural</strong></td><td>Birds sing to defend a territory</td></tr>
+</table>
+
+<h2>7. Practical: compare biodiversity</h2>
+
+<ol>
+    <li>In a stream, use <strong>kick sampling</strong>. Disturb the bed for a set time and catch animals in a net.</li>
+    <li>On land, use random quadrats or pitfall traps.</li>
+    <li>Identify and count each species, then return the animals.</li>
+    <li>Repeat at each site. Calculate D for each one.</li>
+    <li>Measure abiotic factors, such as light, pH or flow rate, to help to explain the results.</li>
+</ol>
+
+<div class="exam-tip">Do not judge diversity by the number of species alone. A site with one very common species has a low index.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Why is classification said to be tentative?</li>
+    <li>How do fungi differ from plants?</li>
+    <li>Why can analogous structures mislead us?</li>
+    <li>What does a Simpson's index of 0.9 show?</li>
+</ul>
+
+</div>
+</body>
+</html>

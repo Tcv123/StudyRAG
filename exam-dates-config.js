@@ -420,17 +420,17 @@ const EXAM_DATES = {
     { paper: 'Component 2 — Environmental and Development Issues', date: '2027-05-26', time: 'PM', duration: '1h 30m' },
     { paper: 'Component 3 — Applied Fieldwork Enquiry', date: '2027-06-10', time: 'PM', duration: '1h 30m' },
   ],
-  // Eduqas GCSE Geography A C111, from Eduqas's final summer 2027 timetable.
-  'Geography_Eduqas A|gcse': [
-    { paper: 'Component 1 — Changing Physical and Human Landscapes', date: '2027-05-18', time: 'AM', duration: '1h 30m' },
-    { paper: 'Component 2 — Environmental and Development Issues', date: '2027-05-26', time: 'PM', duration: '1h 30m' },
-    { paper: 'Component 3 — Applied Fieldwork Enquiry', date: '2027-06-10', time: 'PM', duration: '1h 30m' },
-  ],
   // Edexcel 9HI0, from Pearson's final June 2027 GCE timetable.
   'History_Edexcel|alevel': [
     { paper: 'Paper 1 — Breadth Study with Interpretations', date: '2027-05-19', time: 'PM', duration: '2h 15m' },
     { paper: 'Paper 2 — Depth Study', date: '2027-05-26', time: 'AM', duration: '1h 30m' },
     { paper: 'Paper 3 — Themes in Breadth with Aspects in Depth', date: '2027-06-14', time: 'AM', duration: '2h 15m' },
+  ],
+  // Eduqas A-level Biology A400, from Eduqas's final summer 2027 timetable.
+  'Biology_Eduqas|alevel': [
+    { paper: 'Component 1 — Energy for Life', date: '2027-06-07', time: 'PM', duration: '2h' },
+    { paper: 'Component 2 — Continuity of Life', date: '2027-06-14', time: 'AM', duration: '2h' },
+    { paper: 'Component 3 — Requirements for Life', date: '2027-06-18', time: 'AM', duration: '2h' },
   ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },

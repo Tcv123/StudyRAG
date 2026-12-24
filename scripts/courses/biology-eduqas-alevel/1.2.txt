@@ -1,0 +1,5 @@
+r A plant in bright light is suddenly given no carbon dioxide. What happens first in its chloroplasts? || RuBP rises and glycerate-3-phosphate falls || RuBP falls and glycerate-3-phosphate rises || RuBP and glycerate-3-phosphate both rise || RuBP and glycerate-3-phosphate both fall
+c Why do plants need nitrogen? ~~ To make amino acids, proteins, nucleotides and chlorophyll. Without it, growth is stunted and older leaves turn yellow.
+c Why do plants need magnesium? ~~ It is part of the chlorophyll molecule. Without it, leaves turn yellow between the veins (chlorosis).
+c What is an antenna complex? ~~ A group of pigments and proteins in the thylakoid that passes light energy to the reaction centre.
+c What is chlorosis? ~~ Yellowing of leaves because they lack chlorophyll, for example when magnesium is short.

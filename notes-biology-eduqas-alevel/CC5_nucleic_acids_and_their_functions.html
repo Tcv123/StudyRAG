@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas CC5 — Nucleic Acids and Their Functions</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #15803d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #15803d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdf4; border: 1px solid #dcfce7; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>CC5 Nucleic Acids and Their Functions</h1>
+<p class="spec-ref">Eduqas A-Level Biology (A400) &mdash; Core Concepts (all components)</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is a <strong>core concept</strong>. You need to know the structure of nucleotides, ATP, DNA and RNA, how DNA is copied, and how a gene is used to make a polypeptide.</p>
+
+<h2>1. Nucleic Acids</h2>
+
+<div class="definition">
+<strong>Nucleic Acid:</strong> A biological polymer made of nucleotide monomers. DNA (deoxyribonucleic acid) stores the genetic information that determines the sequence of amino acids in proteins. RNA (ribonucleic acid) has several roles in protein synthesis, including carrying the genetic message (mRNA), transporting amino acids (tRNA), and forming part of ribosomes (rRNA).
+</div>
+
+<h3>Nucleotide Structure</h3>
+<p>A nucleotide consists of three components joined by condensation reactions:</p>
+<ul>
+<li>A <strong>pentose sugar</strong> — deoxyribose (in DNA, with -H on C2) or ribose (in RNA, with -OH on C2)</li>
+<li>A <strong>phosphate group</strong> — attached to C5 of the sugar</li>
+<li>A <strong>nitrogenous base</strong> — attached to C1 of the sugar. Purines (adenine, guanine) have a double-ring structure; pyrimidines (cytosine, thymine/uracil) have a single ring. A purine always pairs with a pyrimidine, maintaining a constant width of the double helix.</li>
+</ul>
+
+<p>Nucleotides join by <strong>phosphodiester bonds</strong> — condensation reactions between the phosphate group on C5 of one nucleotide and the hydroxyl group on C3 of the next sugar. This creates a continuous <strong>sugar-phosphate backbone</strong> with directionality: one end has a free 5' phosphate (5' end) and the other has a free 3' hydroxyl (3' end).</p>
+
+<h3>DNA Structure</h3>
+<p>DNA is a double-stranded helix (Watson and Crick model, 1953, based on X-ray crystallography data from Franklin and Wilkins). Two antiparallel polynucleotide strands are held together by <strong>hydrogen bonds between complementary base pairs</strong>:</p>
+<ul>
+<li><strong>Adenine (A)</strong> pairs with <strong>Thymine (T)</strong> via 2 hydrogen bonds</li>
+<li><strong>Cytosine (C)</strong> pairs with <strong>Guanine (G)</strong> via 3 hydrogen bonds</li>
+</ul>
+
+<p>Complementary base pairing means that the base sequence on one strand determines the sequence on the other — this is essential for accurate replication. The two strands run in opposite directions (<strong>antiparallel</strong>): one runs 5' to 3' and the other 3' to 5'. This is critical for replication (DNA polymerase only synthesises 5' to 3') and transcription.</p>
+
+<p>The sugar-phosphate backbones form the outer "rails" of the helix while the bases face inward. The double helix is stabilised by: hydrogen bonds between bases (individually weak but collectively strong due to the vast number), hydrophobic stacking interactions between adjacent base pairs, and the sugar-phosphate backbone covalent bonds.</p>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 420 380" style="max-width: 600px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <style>text { font-family: system-ui; font-size: 11px; fill: #1a1a2e; }</style>
+  <text x="210" y="20" text-anchor="middle" font-weight="bold" font-size="13" fill="#1a73e8">DNA Double Helix — Base Pairing</text>
+  <text x="55" y="45" text-anchor="middle" font-size="10" fill="#1a73e8" font-weight="bold">5'</text>
+  <text x="55" y="365" text-anchor="middle" font-size="10" fill="#1a73e8" font-weight="bold">3'</text>
+  <text x="365" y="45" text-anchor="middle" font-size="10" fill="#DC2626" font-weight="bold">3'</text>
+  <text x="365" y="365" text-anchor="middle" font-size="10" fill="#DC2626" font-weight="bold">5'</text>
+  <text x="30" y="200" text-anchor="middle" font-size="9" fill="#1a73e8" transform="rotate(-90,30,200)">Sugar-Phosphate Backbone</text>
+  <text x="390" y="200" text-anchor="middle" font-size="9" fill="#DC2626" transform="rotate(90,390,200)">Sugar-Phosphate Backbone</text>
+  <line x1="55" y1="50" x2="55" y2="355" stroke="#1a73e8" stroke-width="3" opacity="0.6"/>
+  <line x1="365" y1="50" x2="365" y2="355" stroke="#DC2626" stroke-width="3" opacity="0.6"/>
+  
+  <circle cx="55" cy="80" r="8" fill="#1a73e8" opacity="0.2" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="55" y="84" text-anchor="middle" font-size="9" fill="#1a73e8">S</text>
+  <rect x="80" y="68" width="35" height="24" rx="4" fill="#16A34A" opacity="0.15" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="97" y="85" text-anchor="middle" font-weight="bold" fill="#16A34A">A</text>
+  <line x1="115" y1="80" x2="145" y2="80" stroke="#D97706" stroke-width="1.5" stroke-dasharray="4"/>
+  <line x1="125" y1="76" x2="125" y2="84" stroke="#D97706" stroke-width="1"/>
+  <line x1="135" y1="76" x2="135" y2="84" stroke="#D97706" stroke-width="1"/>
+  <text x="130" y="70" text-anchor="middle" font-size="8" fill="#D97706">2H</text>
+  <rect x="145" y="68" width="35" height="24" rx="4" fill="#D97706" opacity="0.15" stroke="#D97706" stroke-width="1.5"/>
+  <text x="162" y="85" text-anchor="middle" font-weight="bold" fill="#D97706">T</text>
+  <circle cx="365" cy="80" r="8" fill="#DC2626" opacity="0.2" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="365" y="84" text-anchor="middle" font-size="9" fill="#DC2626">S</text>
+  <line x1="180" y1="80" x2="357" y2="80" stroke="#1a1a2e" stroke-width="0.5" opacity="0.3"/>
+  
+  <circle cx="55" cy="140" r="8" fill="#1a73e8" opacity="0.2" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="55" y="144" text-anchor="middle" font-size="9" fill="#1a73e8">S</text>
+  <rect x="80" y="128" width="35" height="24" rx="4" fill="#DC2626" opacity="0.15" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="97" y="145" text-anchor="middle" font-weight="bold" fill="#DC2626">G</text>
+  <line x1="115" y1="140" x2="145" y2="140" stroke="#D97706" stroke-width="1.5" stroke-dasharray="4"/>
+  <line x1="122" y1="136" x2="122" y2="144" stroke="#D97706" stroke-width="1"/>
+  <line x1="130" y1="136" x2="130" y2="144" stroke="#D97706" stroke-width="1"/>
+  <line x1="138" y1="136" x2="138" y2="144" stroke="#D97706" stroke-width="1"/>
+  <text x="130" y="130" text-anchor="middle" font-size="8" fill="#D97706">3H</text>
+  <rect x="145" y="128" width="35" height="24" rx="4" fill="#1a73e8" opacity="0.15" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="162" y="145" text-anchor="middle" font-weight="bold" fill="#1a73e8">C</text>
+  <circle cx="365" cy="140" r="8" fill="#DC2626" opacity="0.2" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="365" y="144" text-anchor="middle" font-size="9" fill="#DC2626">S</text>
+  <line x1="180" y1="140" x2="357" y2="140" stroke="#1a1a2e" stroke-width="0.5" opacity="0.3"/>
+  
+  <circle cx="55" cy="200" r="8" fill="#1a73e8" opacity="0.2" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="55" y="204" text-anchor="middle" font-size="9" fill="#1a73e8">S</text>
+  <rect x="80" y="188" width="35" height="24" rx="4" fill="#D97706" opacity="0.15" stroke="#D97706" stroke-width="1.5"/>
+  <text x="97" y="205" text-anchor="middle" font-weight="bold" fill="#D97706">T</text>
+  <line x1="115" y1="200" x2="145" y2="200" stroke="#D97706" stroke-width="1.5" stroke-dasharray="4"/>
+  <line x1="125" y1="196" x2="125" y2="204" stroke="#D97706" stroke-width="1"/>
+  <line x1="135" y1="196" x2="135" y2="204" stroke="#D97706" stroke-width="1"/>
+  <text x="130" y="190" text-anchor="middle" font-size="8" fill="#D97706">2H</text>
+  <rect x="145" y="188" width="35" height="24" rx="4" fill="#16A34A" opacity="0.15" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="162" y="205" text-anchor="middle" font-weight="bold" fill="#16A34A">A</text>
+  <circle cx="365" cy="200" r="8" fill="#DC2626" opacity="0.2" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="365" y="204" text-anchor="middle" font-size="9" fill="#DC2626">S</text>
+  <line x1="180" y1="200" x2="357" y2="200" stroke="#1a1a2e" stroke-width="0.5" opacity="0.3"/>
+  
+  <circle cx="55" cy="260" r="8" fill="#1a73e8" opacity="0.2" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="55" y="264" text-anchor="middle" font-size="9" fill="#1a73e8">S</text>
+  <rect x="80" y="248" width="35" height="24" rx="4" fill="#1a73e8" opacity="0.15" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="97" y="265" text-anchor="middle" font-weight="bold" fill="#1a73e8">C</text>
+  <line x1="115" y1="260" x2="145" y2="260" stroke="#D97706" stroke-width="1.5" stroke-dasharray="4"/>
+  <line x1="122" y1="256" x2="122" y2="264" stroke="#D97706" stroke-width="1"/>
+  <line x1="130" y1="256" x2="130" y2="264" stroke="#D97706" stroke-width="1"/>
+  <line x1="138" y1="256" x2="138" y2="264" stroke="#D97706" stroke-width="1"/>
+  <text x="130" y="250" text-anchor="middle" font-size="8" fill="#D97706">3H</text>
+  <rect x="145" y="248" width="35" height="24" rx="4" fill="#DC2626" opacity="0.15" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="162" y="265" text-anchor="middle" font-weight="bold" fill="#DC2626">G</text>
+  <circle cx="365" cy="260" r="8" fill="#DC2626" opacity="0.2" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="365" y="264" text-anchor="middle" font-size="9" fill="#DC2626">S</text>
+  <line x1="180" y1="260" x2="357" y2="260" stroke="#1a1a2e" stroke-width="0.5" opacity="0.3"/>
+  
+  <rect x="220" y="60" width="155" height="100" rx="6" fill="white" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="230" y="78" font-weight="bold" font-size="10">Key:</text>
+  <rect x="230" y="84" width="12" height="12" rx="2" fill="#16A34A" opacity="0.3"/>
+  <text x="248" y="94" font-size="10">A = Adenine</text>
+  <rect x="230" y="100" width="12" height="12" rx="2" fill="#D97706" opacity="0.3"/>
+  <text x="248" y="110" font-size="10">T = Thymine</text>
+  <rect x="230" y="116" width="12" height="12" rx="2" fill="#DC2626" opacity="0.3"/>
+  <text x="248" y="126" font-size="10">G = Guanine</text>
+  <rect x="230" y="132" width="12" height="12" rx="2" fill="#1a73e8" opacity="0.3"/>
+  <text x="248" y="142" font-size="10">C = Cytosine</text>
+  <text x="300" y="94" font-size="10" fill="#1a73e8" transform="translate(12 0)">S = Sugar</text>
+  <text x="300" y="110" font-size="9" fill="#D97706" transform="translate(12 12)">H = H-bonds</text>
+  
+  <text x="55" y="112" text-anchor="middle" font-size="8" fill="#1a73e8">P</text>
+  <text x="55" y="172" text-anchor="middle" font-size="8" fill="#1a73e8">P</text>
+  <text x="55" y="232" text-anchor="middle" font-size="8" fill="#1a73e8">P</text>
+  <text x="365" y="112" text-anchor="middle" font-size="8" fill="#DC2626">P</text>
+  <text x="365" y="172" text-anchor="middle" font-size="8" fill="#DC2626">P</text>
+  <text x="365" y="232" text-anchor="middle" font-size="8" fill="#DC2626">P</text>
+  <rect x="200" y="310" width="220" height="45" rx="6" fill="#1a73e8" opacity="0.08" stroke="#1a73e8" stroke-width="1"/>
+  <text x="310" y="328" text-anchor="middle" font-size="10" fill="#1a73e8" font-weight="bold">Antiparallel strands:</text>
+  <text x="310" y="345" text-anchor="middle" font-size="10" fill="#1a73e8">Left: 5'&#8594;3' | Right: 3'&#8594;5'</text>
+</svg>
+</div>
+
+<h3>DNA vs RNA</h3>
+<table>
+<tr><th>Feature</th><th>DNA</th><th>RNA</th></tr>
+<tr><td>Sugar</td><td>Deoxyribose (H on C2)</td><td>Ribose (OH on C2)</td></tr>
+<tr><td>Bases</td><td>A, T, C, G</td><td>A, U, C, G (uracil replaces thymine)</td></tr>
+<tr><td>Strands</td><td>Double-stranded (with base pairing)</td><td>Single-stranded (can fold into complex shapes via internal base pairing, e.g. tRNA cloverleaf)</td></tr>
+<tr><td>Stability</td><td>Very stable (suited for long-term storage)</td><td>Less stable (suited for temporary roles)</td></tr>
+<tr><td>Function</td><td>Long-term storage of genetic information</td><td>Protein synthesis: mRNA (carries code), tRNA (carries amino acids), rRNA (forms ribosomes)</td></tr>
+<tr><td>Location</td><td>Nucleus (main genome), mitochondria, chloroplasts</td><td>Nucleus (synthesised), cytoplasm (functions)</td></tr>
+</table>
+
+<div class="exam-tip">
+Chargaff's rules: in DNA, the amount of A always equals T, and C always equals G (because of complementary base pairing). This does not apply to single-stranded RNA. If an exam question gives you the percentage of one base in DNA, you can calculate all others: e.g. if A = 30%, then T = 30%, and C + G = 40%, so C = G = 20%.
+</div>
+
+<h3>ATP (Adenosine Triphosphate)</h3>
+
+<div class="definition">
+<strong>ATP:</strong> A nucleotide derivative consisting of the base adenine, the sugar ribose, and three phosphate groups linked in a chain. It is the universal and immediate energy currency of all living cells, coupling energy-releasing reactions (exergonic) to energy-requiring reactions (endergonic).
+</div>
+
+<div class="equation">
+ATP + H<sub>2</sub>O &#8594; ADP + P<sub>i</sub> + Energy (~30.6 kJ mol<sup>-1</sup>) — catalysed by ATPase<br>
+ADP + P<sub>i</sub> + Energy &#8594; ATP — catalysed by ATP synthetase (in mitochondria/chloroplasts)
+</div>
+
+<p>Properties making ATP an ideal energy currency:</p>
+<ul>
+<li><strong>Small, manageable energy packets:</strong> Each hydrolysis releases ~30.6 kJ mol<sup>-1</sup> — enough to drive most cellular reactions without wasting energy as heat. Compare with glucose (~2870 kJ mol<sup>-1</sup>) which would release far too much energy in one step.</li>
+<li><strong>Rapidly reformed:</strong> The ATP-ADP cycle turns over extremely rapidly. A resting human uses and regenerates approximately their own body weight in ATP per day. ATP is reformed by substrate-level phosphorylation (glycolysis, Krebs cycle) and oxidative phosphorylation/photophosphorylation.</li>
+<li><strong>Water soluble:</strong> Its charged phosphate groups make it soluble, so it can be easily transported within cells.</li>
+<li><strong>Cannot cross membranes:</strong> ATP cannot pass out of the cell, keeping the energy where it is needed.</li>
+<li><strong>Universal:</strong> Used by every known living organism for the same range of cellular processes.</li>
+<li><strong>Single hydrolysis step:</strong> Energy is released in a single, fast reaction (unlike glucose which requires many enzyme-catalysed steps).</li>
+</ul>
+
+<p>ATP provides energy for: active transport (pumping ions/molecules against concentration gradients), muscle contraction (myosin power stroke), protein synthesis (forming peptide bonds), DNA replication, nerve impulse transmission (Na<sup>+</sup>/K<sup>+</sup> ATPase), cell division, bioluminescence, nitrogen fixation, and many more processes.</p>
+
+<div class="exam-tip">
+ATP is NOT an energy store (glycogen and fat are energy stores). It is an immediate energy currency — think of it as the "cash" of the cell while glycogen is the "savings account." ATP is continuously made and used; there is never a large surplus. Do not confuse ATP with ADP — ATP has three phosphate groups and is the "charged" form.
+</div>
+
+<h2>2. Why ATP is so useful</h2>
+
+<ul>
+    <li>One reaction releases energy at once: ATP + water → ADP + phosphate. It releases about <strong>30.6 kJ per mole</strong>.</li>
+    <li>The amount is small, so little is wasted as heat.</li>
+    <li>One type of molecule supplies many different reactions. This is why it is called the <strong>universal energy currency</strong>.</li>
+    <li>It is soluble and easy to move within a cell.</li>
+</ul>
+
+<p>ATP is used for active transport, muscle contraction, nerve transmission, secretion and building large molecules.</p>
+
+<h2>3. DNA Replication</h2>
+
+<div class="definition">
+<strong>Semi-conservative replication:</strong> Each new DNA molecule consists of one original (parental) strand and one newly synthesised strand. This was demonstrated by the <strong>Meselson-Stahl experiment</strong> (1958) using heavy nitrogen (<sup>15</sup>N) and density gradient centrifugation.
+</div>
+
+<h3>Steps of DNA Replication</h3>
+<ol>
+<li><strong>Helicase</strong> unwinds the double helix and breaks hydrogen bonds between complementary base pairs, separating the two strands. This creates a <strong>replication fork</strong>.</li>
+<li>Each exposed strand acts as a template. Free DNA nucleotides (deoxyribonucleoside triphosphates) align with their complementary bases (A-T, C-G).</li>
+<li><strong>DNA polymerase III</strong> catalyses the formation of phosphodiester bonds between adjacent nucleotides on the new strand. It can only add nucleotides in the <strong>5' to 3' direction</strong> and requires a short RNA primer to begin (laid down by primase).</li>
+<li>The <strong>leading strand</strong> is synthesised continuously in the same direction as the replication fork moves.</li>
+<li>The <strong>lagging strand</strong> is synthesised discontinuously in short <strong>Okazaki fragments</strong> (each ~1000-2000 nucleotides in prokaryotes, ~100-200 in eukaryotes), because polymerase can only work 5' to 3' — it must repeatedly start new fragments as the fork opens.</li>
+<li><strong>DNA ligase</strong> joins Okazaki fragments together by forming phosphodiester bonds between them, creating a continuous strand.</li>
+<li><strong>DNA polymerase I</strong> replaces RNA primers with DNA nucleotides.</li>
+</ol>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 553 340" style="max-width: 600px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <style>text { font-family: system-ui; font-size: 11px; fill: #1a1a2e; }</style>
+  <text x="270" y="20" text-anchor="middle" font-weight="bold" font-size="13" fill="#1a73e8">DNA Replication Fork</text>
+  
+  <line x1="30" y1="120" x2="180" y2="120" stroke="#1a73e8" stroke-width="3"/>
+  <line x1="30" y1="140" x2="180" y2="140" stroke="#DC2626" stroke-width="3"/>
+  <text x="100" y="112" text-anchor="middle" font-size="10" fill="#1a73e8">3'</text>
+  <text x="100" y="158" text-anchor="middle" font-size="10" fill="#DC2626">5'</text>
+  
+  <g stroke="#1a1a2e" stroke-width="0.8" opacity="0.3">
+    <line x1="60" y1="123" x2="60" y2="137"/>
+    <line x1="80" y1="123" x2="80" y2="137"/>
+    <line x1="100" y1="123" x2="100" y2="137"/>
+    <line x1="120" y1="123" x2="120" y2="137"/>
+    <line x1="140" y1="123" x2="140" y2="137"/>
+    <line x1="160" y1="123" x2="160" y2="137"/>
+  </g>
+  
+  <circle cx="200" cy="130" r="18" fill="#D97706" opacity="0.2" stroke="#D97706" stroke-width="2"/>
+  <text x="200" y="134" text-anchor="middle" font-size="8" fill="#D97706" font-weight="bold">Helicase</text>
+  
+  <path d="M 218,120 Q 260,100 320,70 L 480,70" fill="none" stroke="#1a73e8" stroke-width="3"/>
+  <text x="490" y="74" font-size="10" fill="#1a73e8">3'</text>
+  <text x="230" y="95" font-size="9" fill="#1a73e8">Template strand</text>
+  <path d="M 218,140 Q 260,160 320,190 L 480,190" fill="none" stroke="#DC2626" stroke-width="3"/>
+  <text x="490" y="194" font-size="10" fill="#DC2626">5'</text>
+  <text x="230" y="172" font-size="9" fill="#DC2626">Template strand</text>
+  
+  <path d="M 218,125 Q 258,105 318,78 L 420,78" fill="none" stroke="#16A34A" stroke-width="2.5"/>
+  <text x="430" y="82" font-size="10" fill="#16A34A">5'</text>
+  <text x="370" y="55" font-size="10" fill="#16A34A" font-weight="bold">Leading strand</text>
+  <text x="370" y="67" font-size="9" fill="#16A34A">(continuous, 5' to 3')</text>
+  
+  <ellipse cx="420" cy="74" rx="20" ry="10" fill="#16A34A" opacity="0.2" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="420" y="78" text-anchor="middle" font-size="7" fill="#16A34A" font-weight="bold" transform="translate(-4 0)">Pol III</text>
+  
+  <line x1="395" y1="47" x2="430" y2="47" stroke="#16A34A" stroke-width="1.5" marker-end="url(#arrowT4g)"/>
+  <defs><marker id="arrowT4g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#16A34A"/></marker></defs>
+  
+  <line x1="350" y1="183" x2="420" y2="183" stroke="#D97706" stroke-width="2.5"/>
+  <line x1="280" y1="183" x2="340" y2="183" stroke="#D97706" stroke-width="2.5"/>
+  <line x1="225" y1="175" x2="270" y2="180" stroke="#D97706" stroke-width="2.5"/>
+  
+  <text x="345" y="178" font-size="7" fill="#D97706">|</text>
+  <text x="275" y="180" font-size="7" fill="#D97706" transform="translate(8 2)">|</text>
+  <text x="430" y="186" font-size="10" fill="#D97706">3'</text>
+  <text x="370" y="210" font-size="10" fill="#D97706" font-weight="bold">Lagging strand</text>
+  <text x="370" y="222" font-size="9" fill="#D97706">(Okazaki fragments, each 5' to 3')</text>
+  
+  <ellipse cx="270" cy="178" rx="18" ry="9" fill="#D97706" opacity="0.2" stroke="#D97706" stroke-width="1.5"/>
+  <text x="270" y="181" text-anchor="middle" font-size="7" fill="#D97706" font-weight="bold" transform="translate(0 2)">Pol III</text>
+  
+  <line x1="345" y1="183" x2="345" y2="240" stroke="#1a1a2e" stroke-width="0.8" stroke-dasharray="3"/>
+  <ellipse cx="345" cy="250" rx="22" ry="10" fill="#1a73e8" opacity="0.15" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="345" y="254" text-anchor="middle" font-size="8" fill="#1a73e8" font-weight="bold">Ligase</text>
+  <text x="345" y="272" text-anchor="middle" font-size="9" fill="#1a73e8">Joins Okazaki fragments</text>
+  
+  <ellipse cx="225" cy="168" rx="16" ry="8" fill="#DC2626" opacity="0.15" stroke="#DC2626" stroke-width="1"/>
+  <text x="225" y="171" text-anchor="middle" font-size="7" fill="#DC2626" font-weight="bold" transform="translate(0 12)">Primase</text>
+  <text x="225" y="160" text-anchor="middle" font-size="7" fill="#DC2626">RNA primer</text>
+  
+  <rect x="30" y="260" width="230" height="70" rx="6" fill="white" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="278" font-weight="bold" font-size="10">Key:</text>
+  <line x1="40" y1="290" x2="70" y2="290" stroke="#1a73e8" stroke-width="2.5"/>
+  <text x="75" y="294" font-size="9">Original strand (parental)</text>
+  <line x1="40" y1="305" x2="70" y2="305" stroke="#16A34A" stroke-width="2.5"/>
+  <text x="75" y="309" font-size="9">New leading strand (continuous)</text>
+  <line x1="40" y1="320" x2="70" y2="320" stroke="#D97706" stroke-width="2.5"/>
+  <text x="75" y="324" font-size="9">New lagging strand (Okazaki fragments)</text>
+</svg>
+</div>
+
+<h3>The Meselson-Stahl Experiment (1958)</h3>
+<p>This experiment provided evidence for semi-conservative replication:</p>
+<ol>
+<li>E. coli bacteria were grown for many generations in a medium containing heavy nitrogen (<sup>15</sup>N). All their DNA became "heavy" (both strands labelled).</li>
+<li>Bacteria were transferred to a medium containing only light nitrogen (<sup>14</sup>N) and allowed to divide.</li>
+<li>After <strong>one generation</strong>: all DNA was at an intermediate density (one heavy strand + one light strand in each molecule) — this ruled out conservative replication.</li>
+<li>After <strong>two generations</strong>: DNA showed equal amounts of intermediate and light bands — exactly as predicted by semi-conservative replication.</li>
+<li>DNA density was measured by <strong>caesium chloride density gradient centrifugation</strong>.</li>
+</ol>
+
+<div class="exam-tip">
+The Meselson-Stahl experiment is a classic question. Be able to explain why after one generation all DNA was intermediate density (ruling out conservative replication), and after two generations there were equal bands of intermediate and light DNA. Draw a diagram showing the strand composition at each stage. Conservative replication would have produced one heavy and one light band after generation 1 — not intermediate.
+</div>
+
+<h3>Reading the Meselson and Stahl results</h3>
+
+<table>
+    <tr><th>Generation in ¹⁴N</th><th>Bands seen</th><th>What it shows</th></tr>
+    <tr><td><strong>0</strong></td><td>One heavy band</td><td>All the DNA has ¹⁵N</td></tr>
+    <tr><td><strong>1</strong></td><td>One intermediate band</td><td>Rules out the <strong>conservative</strong> model, which would give heavy and light bands</td></tr>
+    <tr><td><strong>2</strong></td><td>One intermediate, one light</td><td>Rules out the <strong>dispersive</strong> model, which would give a single band</td></tr>
+</table>
+
+<h2>4. Protein Synthesis</h2>
+
+<h3>The Genetic Code</h3>
+<p>The genetic code has the following essential features:</p>
+<ul>
+<li><strong>Triplet:</strong> Three bases (a codon) code for one amino acid. There are 4<sup>3</sup> = 64 possible codons.</li>
+<li><strong>Degenerate (redundant):</strong> Most amino acids are coded for by more than one codon (64 codons for only 20 amino acids). This provides some protection against mutations — a change in the third base often still codes for the same amino acid (wobble hypothesis).</li>
+<li><strong>Non-overlapping:</strong> Each base is read only once as part of a single codon.</li>
+<li><strong>Universal:</strong> The same codons code for the same amino acids in almost all organisms — strong evidence for a common evolutionary origin of life.</li>
+<li><strong>Start codon:</strong> AUG codes for methionine and initiates translation.</li>
+<li><strong>Stop codons:</strong> UAA, UAG, UGA do not code for any amino acid — they signal the end of translation.</li>
+</ul>
+
+<h3>Transcription (in the nucleus)</h3>
+<ol>
+<li><strong>Initiation:</strong> RNA polymerase binds to the <strong>promoter region</strong> upstream of the gene. Transcription factors are required to help RNA polymerase bind in eukaryotes.</li>
+<li><strong>Elongation:</strong> RNA polymerase moves along the <strong>template (antisense) strand</strong> in the 3' to 5' direction. It reads the template and assembles a complementary pre-mRNA strand in the 5' to 3' direction, using free RNA nucleotides (with uracil instead of thymine).</li>
+<li>The mRNA produced is complementary to the template strand and has the same base sequence as the coding (sense) strand, except U replaces T.</li>
+<li><strong>Termination:</strong> RNA polymerase reaches a <strong>terminator sequence</strong> and detaches; the pre-mRNA is released.</li>
+<li><strong>Post-transcriptional modification (in eukaryotes only):</strong>
+  <ul>
+    <li>Introns are spliced out by spliceosomes</li>
+    <li>A 5' methylguanosine cap is added (protects from degradation, aids ribosome binding)</li>
+    <li>A 3' poly-A tail is added (protects from enzymatic degradation, aids nuclear export)</li>
+    <li><strong>Alternative splicing:</strong> Different combinations of exons can be joined, allowing one gene to code for multiple different proteins (this is why the human proteome is larger than the ~20,000 genes)</li>
+  </ul>
+</li>
+<li>The mature mRNA exits through nuclear pores to ribosomes in the cytoplasm.</li>
+</ol>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 520 300" style="max-width: 600px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <style>text { font-family: system-ui; font-size: 11px; fill: #1a1a2e; }</style>
+  <text x="260" y="20" text-anchor="middle" font-weight="bold" font-size="13" fill="#1a73e8">Transcription</text>
+  
+  <line x1="20" y1="110" x2="140" y2="110" stroke="#1a73e8" stroke-width="3"/>
+  <line x1="20" y1="130" x2="140" y2="130" stroke="#DC2626" stroke-width="3"/>
+  <text x="30" y="103" font-size="9" fill="#1a73e8">Coding strand (sense) 5'</text>
+  <text x="30" y="148" font-size="9" fill="#DC2626">Template strand (antisense) 3'</text>
+  
+  <g stroke="#1a1a2e" stroke-width="0.7" opacity="0.3">
+    <line x1="50" y1="113" x2="50" y2="127"/>
+    <line x1="70" y1="113" x2="70" y2="127"/>
+    <line x1="90" y1="113" x2="90" y2="127"/>
+    <line x1="110" y1="113" x2="110" y2="127"/>
+    <line x1="130" y1="113" x2="130" y2="127"/>
+  </g>
+  
+  <path d="M 140,110 Q 180,80 220,70 Q 280,60 340,70 Q 380,80 420,110" fill="none" stroke="#1a73e8" stroke-width="2.5" opacity="0.4"/>
+  <text x="280" y="58" text-anchor="middle" font-size="9" fill="#1a73e8" opacity="0.5">5' (coding strand - not transcribed)</text>
+  
+  <path d="M 140,130 L 420,130" fill="none" stroke="#DC2626" stroke-width="3"/>
+  <text x="150" y="148" font-size="9" fill="#DC2626" transform="translate(0 -10)">3' to 5'</text>
+  
+  <ellipse cx="300" cy="130" rx="35" ry="22" fill="#16A34A" opacity="0.15" stroke="#16A34A" stroke-width="2"/>
+  <text x="300" y="128" text-anchor="middle" font-size="9" fill="#16A34A" font-weight="bold">RNA</text>
+  <text x="300" y="140" text-anchor="middle" font-size="9" fill="#16A34A" font-weight="bold">Polymerase</text>
+  
+  <line x1="340" y1="155" x2="370" y2="155" stroke="#16A34A" stroke-width="1.5" marker-end="url(#arrowT4tr)"/>
+  <defs><marker id="arrowT4tr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#16A34A"/></marker></defs>
+  <text x="355" y="168" font-size="9" fill="#16A34A">Direction of transcription</text>
+  
+  <path d="M 280,150 Q 260,180 240,200 Q 220,220 200,230 L 140,250" fill="none" stroke="#D97706" stroke-width="3"/>
+  <text x="160" y="220" font-size="10" fill="#D97706" font-weight="bold">mRNA (5' to 3')</text>
+  <text x="135" y="265" font-size="9" fill="#D97706">5' end</text>
+  <text x="285" y="160" font-size="9" fill="#D97706">3'</text>
+  
+  <text x="200" y="125" font-size="9" fill="#DC2626" font-weight="bold">T A C G G A</text>
+  
+  <text x="235" y="195" font-size="9" fill="#D97706" font-weight="bold">A U G C C U</text>
+  
+  <line x1="420" y1="110" x2="500" y2="110" stroke="#1a73e8" stroke-width="3"/>
+  <line x1="420" y1="130" x2="500" y2="130" stroke="#DC2626" stroke-width="3"/>
+  <g stroke="#1a1a2e" stroke-width="0.7" opacity="0.3">
+    <line x1="440" y1="113" x2="440" y2="127"/>
+    <line x1="460" y1="113" x2="460" y2="127"/>
+    <line x1="480" y1="113" x2="480" y2="127"/>
+  </g>
+  
+  <rect x="300" y="230" width="200" height="55" rx="6" fill="#D97706" opacity="0.08" stroke="#D97706" stroke-width="1"/>
+  <text x="400" y="248" text-anchor="middle" font-size="9" fill="#D97706" font-weight="bold">mRNA is complementary to</text>
+  <text x="400" y="262" text-anchor="middle" font-size="9" fill="#D97706" font-weight="bold">template strand; same sequence</text>
+  <text x="400" y="276" text-anchor="middle" font-size="9" fill="#D97706" font-weight="bold">as coding strand (U replaces T)</text>
+</svg>
+</div>
+
+<h3>Translation (at ribosomes in the cytoplasm)</h3>
+<ol>
+<li><strong>Initiation:</strong> mRNA binds to the small ribosomal subunit. The start codon (AUG) is positioned at the ribosome's <strong>P site</strong>. A tRNA carrying methionine (anticodon UAC) binds to AUG by complementary base pairing. The large subunit then joins.</li>
+<li><strong>Elongation:</strong> A second aminoacyl-tRNA enters the <strong>A site</strong>, with its anticodon complementary to the next mRNA codon.</li>
+<li>A <strong>peptide bond</strong> forms between the amino acids in the P and A sites. This is catalysed by peptidyl transferase (a ribozyme — the rRNA itself acts as the enzyme).</li>
+<li>The ribosome translocates one codon along the mRNA (5' to 3' direction). The tRNA in the P site moves to the <strong>E site</strong> and is released. The tRNA in the A site moves to the P site.</li>
+<li>A new aminoacyl-tRNA enters the A site. The cycle repeats, elongating the polypeptide chain.</li>
+<li><strong>Termination:</strong> When a <strong>stop codon</strong> (UAA, UAG, or UGA) enters the A site, no tRNA binds. Instead, a <strong>release factor</strong> protein binds, causing the polypeptide chain to be released. The ribosome dissociates into its subunits.</li>
+</ol>
+
+<p><strong>Post-translational modification:</strong> The polypeptide folds into its tertiary structure (aided by chaperone proteins). It may be modified by glycosylation, phosphorylation, or cleavage (e.g. proinsulin is cleaved to form active insulin). Many polypeptides are processed in the rough ER and Golgi apparatus.</p>
+
+<div class="exam-tip">
+Remember that the template strand of DNA is the antisense (3' to 5') strand. The mRNA produced is complementary to this and has the same base sequence as the sense (coding) strand (with U replacing T). When given a DNA coding strand sequence, simply replace T with U to get the mRNA sequence. The anticodon on tRNA is complementary to the mRNA codon (and therefore has the same bases as the template DNA strand, with U replacing T).
+</div>
+
+<h3>tRNA Structure and Function</h3>
+<p>Transfer RNA (tRNA) is a small, single-stranded RNA molecule that folds into a characteristic <strong>cloverleaf shape</strong> (held by intramolecular base pairing):</p>
+<ul>
+<li>An <strong>anticodon</strong> (3 bases) at one end — complementary to a specific mRNA codon</li>
+<li>An <strong>amino acid attachment site</strong> (CCA sequence) at the 3' end — a specific amino acid is covalently attached by aminoacyl-tRNA synthetase (requires ATP)</li>
+<li>Each tRNA carries only one specific amino acid — there are at least 20 different tRNA molecules</li>
+</ul>
+
+<h2>5. Exons and introns</h2>
+
+<div class="definition">
+    <strong>Exons</strong> are the parts of a gene that code for amino acids. <strong>Introns</strong> do not code and are removed before translation.
+</div>
+
+<p>In eukaryotes the first RNA copy is called <strong>pre-mRNA</strong>. Introns are cut out and exons are joined (<strong>splicing</strong>). Most genes of prokaryotes have no introns.</p>
+
+<h2>6. One gene, one polypeptide</h2>
+
+<p>Scientists once said "one gene, one enzyme". This changed to "one gene, one protein", because not all proteins are enzymes. It is now <strong>one gene, one polypeptide</strong>. Haemoglobin has two types of chain, so it needs two genes.</p>
+
+<h3>After translation</h3>
+
+<p>A polypeptide often has to be changed before it works. This happens in the Golgi body.</p>
+
+<ul>
+    <li>Carbohydrate is added to make a <strong>glycoprotein</strong>, or lipid to make a <strong>lipoprotein</strong>.</li>
+    <li>Phosphate may be added.</li>
+    <li>Several chains may join, as in haemoglobin.</li>
+</ul>
+
+<h2>7. Practical: extract DNA</h2>
+
+<ol>
+    <li>Mash fruit, such as kiwi or strawberries, with <strong>salt and detergent</strong>. The detergent breaks the membranes. Salt helps the DNA to clump.</li>
+    <li>Keep the mixture at 60 °C for 15 minutes. This slows enzymes that would break down DNA.</li>
+    <li>Cool and filter.</li>
+    <li>Add <strong>protease</strong> to the filtrate to digest the histones.</li>
+    <li>Pour <strong>ice-cold ethanol</strong> slowly down the side. DNA does not dissolve in it, so white strands appear where the layers meet.</li>
+</ol>
+
+<div class="exam-tip">Do not say that DNA "makes" amino acids. DNA holds the <strong>code</strong> for the order in which amino acids are joined.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>How does RNA differ from DNA?</li>
+    <li>What would the bands look like after three generations in ¹⁴N?</li>
+    <li>What do helicase and DNA polymerase do?</li>
+    <li>Why can one gene not make a whole haemoglobin molecule?</li>
+</ul>
+
+</div>
+</body>
+</html>

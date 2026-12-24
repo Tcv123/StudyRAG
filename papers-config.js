@@ -15079,6 +15079,20 @@ window.SUBJECTS = [
   {
     name: 'Biology', icon: '🧬',
     boards: [
+      // ── Eduqas A-level Biology A400. Print-only: links to the board's own files, no transcribed questions. Every link checked 2026-12-24.
+      { board: 'Eduqas', specCode: 'A400', level: 'alevel',
+        officialPageUrl: 'https://www.eduqas.co.uk/qualifications/biology-asa-level/',
+        papers: [
+          {"id": "bio-eduqas-a400-2025-c1", "year": "June 2025", "paperName": "Component 1 — Energy for Life", "paperCode": "A400U10-1", "totalMarks": 100, "durationMins": 120, "qpUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-A400U10-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-A400U10-1-ms.pdf"},
+          {"id": "bio-eduqas-a400-2025-c2", "year": "June 2025", "paperName": "Component 2 — Continuity of Life", "paperCode": "A400U20-1", "totalMarks": 100, "durationMins": 120, "qpUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-A400U20-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-A400U20-1-ms.pdf"},
+          {"id": "bio-eduqas-a400-2025-c3", "year": "June 2025", "paperName": "Component 3 — Requirements for Life", "paperCode": "A400U30-1", "totalMarks": 100, "durationMins": 120, "qpUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-A400U30-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-A400U30-1-ms.pdf"},
+          {"id": "bio-eduqas-a400-2024-c1", "year": "June 2024", "paperName": "Component 1 — Energy for Life", "paperCode": "A400U10-1", "totalMarks": 100, "durationMins": 120, "qpUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-A400U10-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-A400U10-1-ms.pdf"},
+          {"id": "bio-eduqas-a400-2024-c2", "year": "June 2024", "paperName": "Component 2 — Continuity of Life", "paperCode": "A400U20-1", "totalMarks": 100, "durationMins": 120, "qpUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-A400U20-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-A400U20-1-ms.pdf"},
+          {"id": "bio-eduqas-a400-2024-c3", "year": "June 2024", "paperName": "Component 3 — Requirements for Life", "paperCode": "A400U30-1", "totalMarks": 100, "durationMins": 120, "qpUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-A400U30-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-A400U30-1-ms.pdf"},
+          {"id": "bio-eduqas-a400-2023-c1", "year": "June 2023", "paperName": "Component 1 — Energy for Life", "paperCode": "A400U10-1", "totalMarks": 100, "durationMins": 120, "qpUrl": "https://pastpapers.download.wjec.co.uk/S23/s23-a400u10-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S23/s23-a400u10-1-ms.pdf"},
+          {"id": "bio-eduqas-a400-2023-c2", "year": "June 2023", "paperName": "Component 2 — Continuity of Life", "paperCode": "A400U20-1", "totalMarks": 100, "durationMins": 120, "qpUrl": "https://pastpapers.download.wjec.co.uk/S23/s23-a400u20-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S23/s23-a400u20-1-ms.pdf"},
+          {"id": "bio-eduqas-a400-2023-c3", "year": "June 2023", "paperName": "Component 3 — Requirements for Life", "paperCode": "A400U30-1", "totalMarks": 100, "durationMins": 120, "qpUrl": "https://pastpapers.download.wjec.co.uk/S23/s23-a400u30-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S23/s23-a400u30-1-ms.pdf"},
+        ] },
       // ══ GCSE Biology boards (level: gcse) — inserted by the GCSE Biology build ══
       // ── AQA GCSE Biology 8461 (level: gcse) — QP/MS links from AQA's 8461 assessment-resources page, every one checked to return a PDF on 2026-10-21.
       // All 16 papers (June 2022 to June 2025) carry questions + markSchemes transcribed from the

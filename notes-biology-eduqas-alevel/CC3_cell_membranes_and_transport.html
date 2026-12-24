@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas CC3 — Cell Membranes and Transport</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #15803d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #15803d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdf4; border: 1px solid #dcfce7; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>CC3 Cell Membranes and Transport</h1>
+<p class="spec-ref">Eduqas A-Level Biology (A400) &mdash; Core Concepts (all components)</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is a <strong>core concept</strong>. You need to know the fluid mosaic model, what affects how leaky a membrane is, how substances cross membranes, and how to measure water potential.</p>
+
+<h3>The Fluid Mosaic Model</h3>
+
+<p>The cell surface membrane is a <strong>phospholipid bilayer</strong> about 7&ndash;10 nm thick. Each phospholipid has a hydrophilic phosphate head and two hydrophobic fatty acid tails. In water the molecules arrange themselves with heads facing the watery cytoplasm and tissue fluid, and tails pointing inwards, creating a hydrophobic core that most water-soluble substances cannot easily cross.</p>
+
+<p>The model is called <strong>fluid</strong> because individual phospholipids and many proteins can move sideways within their layer, and <strong>mosaic</strong> because proteins of different shapes and sizes are scattered through the bilayer, like tiles in a mosaic.</p>
+
+<ul>
+  <li><strong>Intrinsic (integral) proteins</strong> span the bilayer. They include <strong>channel proteins</strong> (water-filled pores for particular ions or water) and <strong>carrier proteins</strong> (which bind a specific molecule and change shape to move it across).</li>
+  <li><strong>Extrinsic (peripheral) proteins</strong> sit on one surface; some act as enzymes or anchor the membrane to the cytoskeleton.</li>
+  <li><strong>Glycoproteins</strong> and <strong>glycolipids</strong> have carbohydrate chains on the outer surface. They act as receptors (for hormones, for example) and as recognition sites (antigens) in cell signalling.</li>
+  <li><strong>Cholesterol</strong> sits between the phospholipid tails in animal cells. It regulates fluidity, making the membrane more stable at higher temperatures and preventing it becoming too rigid at lower temperatures, and it reduces the leakage of water-soluble molecules.</li>
+</ul>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 600 260" style="max-width:600px; width:100%; height:auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="300" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Fluid Mosaic Model of the Cell Surface Membrane</text>
+  <text x="20" y="60" font-family="system-ui" font-size="10" fill="#666">Outside cell</text>
+  <text x="20" y="235" font-family="system-ui" font-size="10" fill="#666">Cytoplasm</text>
+  <line x1="37" y1="102" x2="37" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="43" y1="102" x2="43" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="40" cy="95" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  <line x1="37" y1="178" x2="37" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="43" y1="178" x2="43" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="40" cy="185" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  <line x1="55" y1="102" x2="55" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="61" y1="102" x2="61" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="58" cy="95" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  <line x1="55" y1="178" x2="55" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="61" y1="178" x2="61" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="58" cy="185" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  <line x1="73" y1="102" x2="73" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="79" y1="102" x2="79" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="76" cy="95" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  <line x1="73" y1="178" x2="73" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="79" y1="178" x2="79" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="76" cy="185" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  <line x1="91" y1="102" x2="91" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="97" y1="102" x2="97" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="94" cy="95" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  <line x1="91" y1="178" x2="91" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="97" y1="178" x2="97" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="94" cy="185" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  <line x1="109" y1="102" x2="109" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="115" y1="102" x2="115" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="112" cy="95" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  <line x1="109" y1="178" x2="109" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="115" y1="178" x2="115" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="112" cy="185" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  <line x1="127" y1="102" x2="127" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="133" y1="102" x2="133" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="130" cy="95" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  <line x1="127" y1="178" x2="127" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="133" y1="178" x2="133" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="130" cy="185" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  <line x1="145" y1="102" x2="145" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="151" y1="102" x2="151" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="148" cy="95" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  <line x1="145" y1="178" x2="145" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="151" y1="178" x2="151" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="148" cy="185" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  <line x1="217" y1="102" x2="217" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="223" y1="102" x2="223" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="220" cy="95" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  <line x1="217" y1="178" x2="217" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="223" y1="178" x2="223" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="220" cy="185" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  <line x1="235" y1="102" x2="235" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="241" y1="102" x2="241" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="238" cy="95" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  <line x1="235" y1="178" x2="235" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="241" y1="178" x2="241" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="238" cy="185" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  <line x1="253" y1="102" x2="253" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="259" y1="102" x2="259" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="256" cy="95" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  <line x1="253" y1="178" x2="253" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="259" y1="178" x2="259" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="256" cy="185" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  <line x1="271" y1="102" x2="271" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="277" y1="102" x2="277" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="274" cy="95" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  <line x1="271" y1="178" x2="271" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="277" y1="178" x2="277" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="274" cy="185" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  <line x1="289" y1="102" x2="289" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="295" y1="102" x2="295" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="292" cy="95" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  <line x1="289" y1="178" x2="289" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="295" y1="178" x2="295" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="292" cy="185" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  <line x1="361" y1="102" x2="361" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="367" y1="102" x2="367" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="364" cy="95" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  <line x1="361" y1="178" x2="361" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="367" y1="178" x2="367" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="364" cy="185" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  <line x1="379" y1="102" x2="379" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="385" y1="102" x2="385" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="382" cy="95" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  <line x1="379" y1="178" x2="379" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="385" y1="178" x2="385" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="382" cy="185" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  <line x1="397" y1="102" x2="397" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="403" y1="102" x2="403" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="400" cy="95" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  <line x1="397" y1="178" x2="397" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="403" y1="178" x2="403" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="400" cy="185" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  <line x1="415" y1="102" x2="415" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="421" y1="102" x2="421" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="418" cy="95" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  <line x1="415" y1="178" x2="415" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="421" y1="178" x2="421" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="418" cy="185" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  <line x1="433" y1="102" x2="433" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="439" y1="102" x2="439" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="436" cy="95" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  <line x1="433" y1="178" x2="433" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="439" y1="178" x2="439" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="436" cy="185" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  <line x1="505" y1="102" x2="505" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="511" y1="102" x2="511" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="508" cy="95" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  <line x1="505" y1="178" x2="505" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="511" y1="178" x2="511" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="508" cy="185" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  <line x1="523" y1="102" x2="523" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="529" y1="102" x2="529" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="526" cy="95" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  <line x1="523" y1="178" x2="523" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="529" y1="178" x2="529" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="526" cy="185" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  <line x1="541" y1="102" x2="541" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="547" y1="102" x2="547" y2="131" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="544" cy="95" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  <line x1="541" y1="178" x2="541" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="547" y1="178" x2="547" y2="149" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="544" cy="185" r="7" fill="#93C5FD" stroke="#2563eb" stroke-width="1"/>
+  
+  <rect x="158" y="84" width="20" height="112" rx="8" fill="#C4B5FD" stroke="#7C3AED" stroke-width="1.2"/>
+  <rect x="188" y="84" width="20" height="112" rx="8" fill="#C4B5FD" stroke="#7C3AED" stroke-width="1.2"/>
+  <text x="183" y="72" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Channel protein</text>
+  
+  <path d="M305,86 Q328,72 352,86 L352,194 Q328,208 305,194 Z" fill="#A7F3D0" stroke="#16A34A" stroke-width="1.2"/>
+  <text x="328" y="226" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Carrier protein</text>
+  
+  <rect x="450" y="84" width="46" height="112" rx="14" fill="#C4B5FD" stroke="#7C3AED" stroke-width="1.2"/>
+  <path d="M473,84 L473,64 M473,70 L462,58 M473,70 L484,58 M462,58 L456,50 M484,58 L490,50" fill="none" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="448" y="50" text-anchor="end" font-family="system-ui" font-size="10" fill="#1a1a2e">Glycoprotein</text>
+  <text x="448" y="62" text-anchor="end" font-family="system-ui" font-size="9" fill="#666">(carbohydrate chain)</text>
+  
+  <rect x="263" y="106" width="5" height="22" rx="2" fill="#16A34A"/>
+  <line x1="266" y1="117" x2="266" y2="62" stroke="#1a1a2e" stroke-width="0.7"/>
+  <text x="266" y="56" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Cholesterol</text>
+  
+  <line x1="130" y1="88" x2="130" y2="44" stroke="#1a1a2e" stroke-width="0.7"/>
+  <text x="130" y="40" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Hydrophilic head</text>
+  <line x1="391" y1="140" x2="391" y2="235" stroke="#1a1a2e" stroke-width="0.7"/>
+  <text x="391" y="247" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Hydrophobic tails (core)</text>
+</svg>
+</div>
+
+<h2>1. Transport Across Cell Membranes</h2>
+
+<h3>Diffusion</h3>
+<div class="definition">
+<strong>Diffusion:</strong> The net movement of molecules or ions from a region of higher concentration to a region of lower concentration, down a concentration gradient. It is a <strong>passive</strong> process — it requires no metabolic energy (ATP) because it is driven by the random kinetic energy of the molecules themselves.
+</div>
+
+<p>Factors affecting rate of diffusion (described by Fick's Law):</p>
+<div class="equation">
+Rate of diffusion &#8733; (Surface area x Concentration difference) / Thickness of barrier
+</div>
+<ul>
+<li><strong>Concentration gradient:</strong> Steeper gradient = faster diffusion. Maintained by constantly removing the substance on one side (e.g. blood flow past exchange surfaces).</li>
+<li><strong>Temperature:</strong> Higher temperature = greater kinetic energy = faster molecular movement = faster diffusion.</li>
+<li><strong>Surface area:</strong> Larger area = more space for molecules to cross = faster overall diffusion.</li>
+<li><strong>Thickness of membrane/barrier:</strong> Thinner barrier = shorter diffusion distance = faster diffusion.</li>
+<li><strong>Size of molecule:</strong> Smaller molecules diffuse faster than larger ones.</li>
+<li><strong>Polarity:</strong> Non-polar molecules (O<sub>2</sub>, CO<sub>2</sub>) diffuse directly through the phospholipid bilayer. Polar molecules and ions cannot easily cross the hydrophobic core and require membrane proteins.</li>
+</ul>
+
+<p><strong>Facilitated diffusion:</strong> The passive movement of polar molecules or ions across a membrane <em>through</em> specific membrane proteins — either <strong>channel proteins</strong> (water-filled pores, often gated) or <strong>carrier proteins</strong> (which bind the molecule and change shape to release it on the other side). Facilitated diffusion is still passive (down the concentration gradient, no ATP required) but it depends on the number of available transport proteins, so it shows saturation kinetics (rate plateaus when all proteins are occupied).</p>
+
+<h3>Active Transport</h3>
+<div class="definition">
+<strong>Active transport:</strong> The movement of molecules or ions across a membrane <strong>against</strong> their concentration gradient (from low to high concentration), requiring metabolic energy from <strong>ATP hydrolysis</strong> and specific <strong>carrier proteins</strong>. The carrier protein binds the molecule, ATP provides energy for a conformational change, and the molecule is released on the other side.
+</div>
+
+<p>Key examples of active transport:</p>
+<ul>
+<li><strong>Na<sup>+</sup>/K<sup>+</sup> ATPase pump:</strong> Pumps 3 Na<sup>+</sup> out and 2 K<sup>+</sup> into the cell per ATP hydrolysed. Essential for maintaining resting potential in neurones, driving co-transport in the gut, and regulating cell volume.</li>
+<li><strong>Mineral ion uptake by root hair cells:</strong> Plants actively transport mineral ions (e.g. nitrate, magnesium) from the soil into root hair cells against steep concentration gradients.</li>
+<li><strong>H<sup>+</sup> pumping in chemiosmosis:</strong> Protons are actively pumped across mitochondrial inner membranes and thylakoid membranes to create the gradient that drives ATP synthesis.</li>
+</ul>
+
+<h3>Co-transport (Secondary Active Transport)</h3>
+<p>Co-transport couples the movement of one substance <em>down</em> its concentration gradient with the transport of another substance <em>against</em> its gradient, using the same carrier protein. The gradient of the first substance was established by active transport (primary), so co-transport indirectly requires ATP.</p>
+
+<p><strong>Glucose absorption in the ileum</strong>:</p>
+<ol>
+<li><strong>Na<sup>+</sup>/K<sup>+</sup> ATPase</strong> on the basal membrane pumps Na<sup>+</sup> out of the epithelial cell into the blood, maintaining a low intracellular [Na<sup>+</sup>].</li>
+<li>Na<sup>+</sup> diffuses back into the epithelial cell from the gut lumen via a <strong>sodium-glucose co-transporter (SGLT1)</strong> on the apical (brush border) membrane. The Na<sup>+</sup> moves down its concentration gradient, and this provides the energy to simultaneously carry glucose into the cell against glucose's concentration gradient.</li>
+<li>Glucose accumulates inside the cell to a concentration higher than in the blood. It then exits the cell into the blood via <strong>facilitated diffusion</strong> through GLUT2 transporters on the basal membrane.</li>
+</ol>
+
+<div class="exam-tip">
+Co-transport still requires ATP indirectly — the Na<sup>+</sup>/K<sup>+</sup> ATPase pump creates the sodium gradient that drives glucose uptake. It is not purely passive. A common exam error is to describe co-transport as not requiring energy — always explain that the sodium gradient is maintained by active transport. Also: glucose absorption uses two different proteins — SGLT1 (apical, co-transport) and GLUT2 (basal, facilitated diffusion). Do not confuse them.
+</div>
+
+<h3>Endocytosis and Exocytosis</h3>
+<p><strong>Endocytosis</strong> is the bulk uptake of materials into the cell by invagination of the cell membrane to form a vesicle. <strong>Phagocytosis</strong> (cell eating) takes in large particles (e.g. bacteria engulfed by macrophages); <strong>pinocytosis</strong> (cell drinking) takes in fluid and dissolved molecules. Both require ATP.</p>
+
+<p><strong>Exocytosis</strong> is the reverse — vesicles fuse with the cell membrane, releasing their contents outside the cell. Used for secretion of hormones (e.g. insulin from beta cells), neurotransmitters (e.g. ACh at synapses), digestive enzymes (e.g. from pancreatic acinar cells), and cell wall materials in plants.</p>
+
+<h2>2. Osmosis and water potential</h2>
+
+<div class="definition">
+    <strong>Osmosis</strong> is the net movement of water from a higher to a lower water potential through a selectively permeable membrane.
+</div>
+
+<p>Pure water has the highest water potential: <strong>0 kPa</strong>. Adding solute lowers it, so solutions have negative values.</p>
+
+<div class="definition">
+    <strong>Water potential = solute potential + pressure potential</strong>, or ψ = ψs + ψp
+</div>
+
+<table>
+    <tr><th>Term</th><th>Sign</th><th>What it means</th></tr>
+    <tr><td><strong>Water potential, ψ</strong></td><td>Zero or negative in most cells</td><td>The tendency of water to leave</td></tr>
+    <tr><td><strong>Solute potential, ψs</strong></td><td>Always negative</td><td>The effect of dissolved solutes</td></tr>
+    <tr><td><strong>Pressure potential, ψp</strong></td><td>Usually positive in plant cells</td><td>The push of the cell wall on the contents</td></tr>
+</table>
+
+<h3>Plant cells in different solutions</h3>
+
+<table>
+    <tr><th>Solution</th><th>Water moves</th><th>State of the cell</th></tr>
+    <tr><td><strong>Hypotonic</strong> (higher ψ than the cell)</td><td>In</td><td><strong>Turgid.</strong> The wall pushes back.</td></tr>
+    <tr><td><strong>Isotonic</strong> (same ψ)</td><td>No net movement</td><td>Often at <strong>incipient plasmolysis</strong></td></tr>
+    <tr><td><strong>Hypertonic</strong> (lower ψ than the cell)</td><td>Out</td><td><strong>Plasmolysed.</strong> The membrane pulls away from the wall.</td></tr>
+</table>
+
+<p>An animal cell has no wall. It bursts in a hypotonic solution (<strong>haemolysis</strong> in red blood cells) and shrinks in a hypertonic one (<strong>crenation</strong>).</p>
+
+<h3>Worked example</h3>
+
+<p>A cell has ψs = −900 kPa and ψp = +300 kPa. The cell beside it has ψ = −500 kPa. Which way does water move?</p>
+
+<ol>
+    <li>ψ = −900 + 300 = −600 kPa.</li>
+    <li>Water moves from −500 to −600 kPa, so it moves <strong>into the first cell</strong>.</li>
+</ol>
+
+<h2>3. Cyanide and active transport</h2>
+
+<p><strong>Cyanide</strong> is a respiratory inhibitor. It stops electron transport in mitochondria, so aerobic respiration stops and little ATP is made. Active transport then stops. Diffusion and facilitated diffusion carry on, because they need no ATP. This is how we can tell which method a cell is using.</p>
+
+<h2>4. Practical: find the water potential of plant tissue</h2>
+
+<ol>
+    <li>Cut cylinders of potato to the same length and dry them gently.</li>
+    <li>Weigh each one and put it in a different concentration of sucrose for the same time.</li>
+    <li>Dry and weigh again. Find the <strong>percentage change in mass</strong>.</li>
+    <li>Plot this against concentration.</li>
+    <li>Where the line crosses zero, there is no net movement of water. The tissue has the same water potential as that solution. Use a table to change concentration to kPa.</li>
+</ol>
+
+<p>Use percentage change because the cylinders do not all start with the same mass.</p>
+
+<h2>5. Practical: find solute potential</h2>
+
+<p>Leave strips of onion epidermis in a range of solutions. Count the cells and find the percentage that are plasmolysed. At <strong>50% plasmolysis</strong>, the average cell is at incipient plasmolysis. Its pressure potential is zero, so ψ = ψs.</p>
+
+<h2>6. Practical: Effect of a Variable on Membrane Permeability (Beetroot)</h2>
+
+<p><strong>Aim:</strong> Investigate the effect of temperature (or alcohol concentration, or pH) on cell membrane permeability, using beetroot as a model system.</p>
+
+<p>Beetroot cells contain the red-purple pigment <strong>anthocyanin</strong> in their vacuoles. The tonoplast (vacuolar membrane) and cell surface membrane normally retain this pigment inside the cell. When membranes are disrupted, anthocyanin leaks out into the surrounding solution. The amount of leakage (measured by colorimetry) indicates the degree of membrane damage.</p>
+
+<h3>Apparatus</h3>
+<ul>
+<li>Fresh beetroot, cork borer (standardised size), white tile, sharp knife/scalpel</li>
+<li>Test tubes and rack, distilled water (measured volumes, e.g. 5 cm<sup>3</sup>)</li>
+<li>Water baths at range of temperatures (e.g. 20, 30, 40, 50, 60, 70&#176;C)</li>
+<li>Colorimeter and cuvettes (using green or blue filter — complementary to red pigment)</li>
+<li>Thermometer, stopwatch, paper towels</li>
+</ul>
+
+<h3>Method</h3>
+<ol>
+<li>Use a cork borer to cut equal-sized beetroot cylinders (or use a ruler and knife to cut uniform discs of equal diameter and thickness). This standardises the <strong>surface area</strong> exposed.</li>
+<li><strong>Rinse thoroughly</strong> in cold distilled water until the water runs clear. This removes any anthocyanin released during cutting from damaged surface cells. This is critical — without adequate rinsing, all samples will appear to have high leakage.</li>
+<li>Place one disc in each labelled test tube containing <strong>5 cm<sup>3</sup> distilled water</strong> (measured precisely).</li>
+<li>Place each tube in the appropriate water bath for a <strong>standardised time</strong> (e.g. exactly 20 minutes).</li>
+<li>After exactly 20 minutes, remove the beetroot discs. Gently agitate each solution to distribute the pigment evenly.</li>
+<li>Measure the <strong>absorbance</strong> of each solution using the colorimeter with a green/blue filter (zeroed with distilled water blank).</li>
+<li>Repeat <strong>3 times at each temperature</strong> and calculate the mean absorbance.</li>
+</ol>
+
+<h3>Safety</h3>
+<ul>
+<li>Sharp instruments (scalpel, cork borer) — cut on a white tile, away from the body.</li>
+<li>Hot water baths — handle tubes with tongs; take care with boiling water.</li>
+<li>Beetroot stains clothing and skin — wear lab coat and gloves if concerned.</li>
+</ul>
+
+<h3>Expected Results and Explanation</h3>
+<ul>
+<li>At <strong>low temperatures (20-30&#176;C)</strong>: low absorbance — membranes are intact, little pigment leaks out.</li>
+<li>At <strong>moderate temperatures (30-40&#176;C)</strong>: slight increase — phospholipid bilayer becomes slightly more fluid, minor increase in permeability.</li>
+<li>At <strong>high temperatures (above ~40&#176;C)</strong>: sharp increase in absorbance — membrane proteins <strong>denature</strong> (tertiary structure disrupted, proteins unfold and leave gaps in the membrane) AND phospholipids become much more fluid, increasing membrane permeability dramatically. Anthocyanin leaks freely.</li>
+<li>At very high temperatures (60-70&#176;C): maximum leakage — membranes essentially destroyed.</li>
+</ul>
+
+<h3>Sources of Error and Improvements</h3>
+<table>
+<tr><th>Error</th><th>Effect</th><th>Improvement</th></tr>
+<tr><td>Unequal disc sizes</td><td>Variable surface area affects amount of pigment released</td><td>Use same cork borer; cut all discs to uniform thickness with a ruler</td></tr>
+<tr><td>Insufficient rinsing of cut surfaces</td><td>Surface pigment from damaged cells inflates all readings</td><td>Rinse until water runs completely clear before starting</td></tr>
+<tr><td>Different time in water bath</td><td>Longer exposure = more leakage regardless of temperature</td><td>Use a stopwatch; stagger start times at 1-minute intervals; time precisely to 20 minutes each</td></tr>
+<tr><td>Cells damaged during cutting</td><td>Extra pigment released from damaged cells (not due to temperature)</td><td>Discard end pieces; use only middle sections; handle gently; use a sharp borer</td></tr>
+<tr><td>Pigment settling in tube</td><td>Uneven colour distribution; inconsistent readings</td><td>Agitate solution gently before transferring to cuvette</td></tr>
+</table>
+
+<div class="exam-tip">Link results directly to membrane structure. At high temperatures: (1) <strong>phospholipids gain kinetic energy</strong> and move more, increasing membrane fluidity and creating gaps; (2) <strong>membrane proteins denature</strong> — hydrogen bonds and ionic bonds within the protein's tertiary structure are broken, the protein unfolds and can no longer maintain the membrane's barrier function. Mention both protein denaturation AND phospholipid fluidity for full marks. If asked about alcohol: ethanol dissolves phospholipids (it is a solvent for lipids), disrupting the bilayer structure and increasing permeability.</div>
+
+
+
+<div class="practical-card" id="rp5">
+
+</div>
+
+<div class="exam-tip">Never say that water moves "to where there is more solute". Say that it moves "down a water potential gradient, from less negative to more negative".</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>What stops the wall of a turgid cell from bursting?</li>
+    <li>Which types of transport need ATP?</li>
+    <li>Why does cyanide stop the uptake of ions by roots?</li>
+    <li>Why does ethanol make beetroot lose pigment?</li>
+</ul>
+
+</div>
+</body>
+</html>

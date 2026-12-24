@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.4 — Sexual Reproduction in Plants</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #15803d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #15803d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdf4; border: 1px solid #dcfce7; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.4 Sexual Reproduction in Plants</h1>
+<p class="spec-ref">Eduqas A-Level Biology (A400) &mdash; Component 2: Continuity of Life</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know the structure of flowers, how pollen and ovules develop, how pollination and double fertilisation happen, and how seeds form and germinate.</p>
+
+<h2>1. Parts of a flower</h2>
+
+<table>
+    <tr><th>Part</th><th>Function</th></tr>
+    <tr><td><strong>Sepals</strong></td><td>Protect the flower in bud</td></tr>
+    <tr><td><strong>Petals</strong></td><td>Attract insects in insect-pollinated flowers</td></tr>
+    <tr><td><strong>Stamen</strong> (anther and filament)</td><td>The male part. The anther makes pollen.</td></tr>
+    <tr><td><strong>Carpel</strong> (stigma, style and ovary)</td><td>The female part. The stigma catches pollen. The ovary holds one or more ovules.</td></tr>
+</table>
+
+<h2>2. Wind or insects?</h2>
+
+<table>
+    <tr><th>Feature</th><th>Insect-pollinated</th><th>Wind-pollinated</th></tr>
+    <tr><td><strong>Petals</strong></td><td>Large, bright, often scented</td><td>Small, green or absent</td></tr>
+    <tr><td><strong>Nectar</strong></td><td>Present</td><td>Absent</td></tr>
+    <tr><td><strong>Anthers</strong></td><td>Inside the flower, where insects brush them</td><td>Hang outside on long filaments</td></tr>
+    <tr><td><strong>Stigma</strong></td><td>Small, inside the flower</td><td>Large and feathery, outside</td></tr>
+    <tr><td><strong>Pollen</strong></td><td>Less of it. Large, sticky or spiky.</td><td>Very large amounts. Small, smooth, light.</td></tr>
+</table>
+
+<h3>Formation of Pollen Grains and the Embryo Sac</h3>
+
+<p><strong>Pollen grains (male gametophytes) in the anther:</strong></p>
+<ol>
+  <li>Each anther contains four pollen sacs filled with diploid <strong>pollen mother cells</strong>.</li>
+  <li>Each pollen mother cell divides by meiosis to form a <strong>tetrad</strong> of four haploid cells (microspores).</li>
+  <li>The tetrad cells separate and each develops a tough, resistant outer wall (<strong>exine</strong>, made of sporopollenin) and a thin inner wall (<strong>intine</strong>).</li>
+  <li>The haploid nucleus divides by <strong>mitosis</strong> to give a <strong>tube nucleus</strong> and a <strong>generative nucleus</strong>. The pollen grain is now mature.</li>
+  <li>The anther wall dries and splits (dehiscence), releasing the pollen.</li>
+</ol>
+
+<p><strong>The embryo sac (female gametophyte) in the ovule:</strong></p>
+<ol>
+  <li>Inside each ovule, within the nucellus and surrounded by the integuments (which leave a small gap, the <strong>micropyle</strong>), a diploid <strong>megaspore mother cell</strong> divides by meiosis, producing four haploid cells.</li>
+  <li>Three of these degenerate; the surviving <strong>megaspore</strong> enlarges.</li>
+  <li>Its nucleus divides by mitosis three times, giving <strong>eight haploid nuclei</strong>.</li>
+  <li>These become arranged as: the <strong>egg cell</strong> and two <strong>synergids</strong> at the micropyle end; three <strong>antipodal cells</strong> at the opposite end; and two <strong>polar nuclei</strong> in the centre (in the central cell). This is the mature embryo sac.</li>
+</ol>
+
+<div class="exam-tip">
+  In flowering plants meiosis produces spores, and it is <em>mitosis</em> that then produces the gamete nuclei. Do not write that the generative nucleus or egg cell is made by meiosis. The pollen grain is not itself a gamete; the male gametes are the two nuclei formed from the generative nucleus.
+</div>
+
+<h3>The tapetum and dehiscence</h3>
+
+<p>The <strong>tapetum</strong> is the inner layer of the pollen sac. It feeds the pollen and helps to form its wall. When pollen is ripe, the outer layers of the anther dry out. Tension makes the wall split and curl back. This is <strong>dehiscence</strong>, and it lets the pollen out.</p>
+
+<p>The pollen grain has a tough outer wall, the <strong>exine</strong>, which stops it from drying out. Pits in the wall are places where the tube can grow out.</p>
+
+<h2>3. Pollination</h2>
+
+<div class="definition">
+    <strong>Pollination</strong> is the transfer of pollen from an anther to a ripe stigma of the same species.
+</div>
+
+<table>
+    <tr><th></th><th>Self-pollination</th><th>Cross-pollination</th></tr>
+    <tr><td><strong>Where the pollen comes from</strong></td><td>The same flower, or one on the same plant</td><td>A different plant of the same species</td></tr>
+    <tr><td><strong>Variation</strong></td><td>Only from meiosis and mutation</td><td>Also from combining alleles of two parents</td></tr>
+    <tr><td><strong>Benefits</strong></td><td>Works when plants are far apart. Keeps good genotypes.</td><td>More chance that some offspring survive change</td></tr>
+    <tr><td><strong>Risks</strong></td><td>More homozygous recessive offspring with harmful conditions</td><td>Needs wind or animals, so pollen is wasted</td></tr>
+</table>
+
+<h3>How plants avoid self-pollination</h3>
+
+<ul>
+    <li>Anthers and stigmas ripen at different times.</li>
+    <li>The anther is below the stigma.</li>
+    <li>The plant rejects its own pollen.</li>
+    <li>Male and female flowers are separate, sometimes on different plants, as in holly.</li>
+</ul>
+
+<h3>How the Male Nuclei Reach the Embryo Sac</h3>
+
+<ol>
+  <li><strong>Pollination</strong> transfers pollen from an anther to a compatible stigma (by insects or wind, for example).</li>
+  <li>The pollen grain absorbs water and sugars from the sticky stigma surface and <strong>germinates</strong>: a <strong>pollen tube</strong> grows out through a pore (aperture) in the exine.</li>
+  <li>The tube grows down through the style. Its tip secretes <strong>digestive (hydrolytic) enzymes</strong> which break down the tissues of the style; the products of digestion are absorbed and used for growth of the tube.</li>
+  <li>The <strong>tube nucleus</strong> stays near the growing tip and is thought to control the growth of the tube, by controlling the production of the enzymes and proteins needed.</li>
+  <li>The tube grows towards the ovule, guided by chemical signals released from the ovule (chemotropism).</li>
+  <li>As it grows, the <strong>generative nucleus divides by mitosis</strong> to form <strong>two male nuclei</strong> (male gametes), which follow the tube nucleus down the tube.</li>
+  <li>The tube enters the ovule through the micropyle; the tube nucleus degenerates and the tip of the tube bursts, releasing the two male nuclei into the embryo sac.</li>
+</ol>
+
+<p>In an investigation of how sucrose affects pollen tubes, the sucrose concentration is the independent variable; pollen tube length (or the percentage of grains that have germinated) is the dependent variable, measured using a calibrated eyepiece graticule after a fixed time. Plotting the two variables on a graph shows the trend. Sucrose supplies respiratory substrate and affects the water potential of the medium, so if the concentration is too high the pollen loses water by osmosis and tube growth falls.</p>
+
+<h3>Double Fertilisation</h3>
+
+<div class="definition">
+  <strong>Double fertilisation:</strong> The process, unique to flowering plants, in which two separate fusions take place in the embryo sac, each involving one of the two male nuclei from a single pollen tube.
+</div>
+
+<ul>
+  <li>One male nucleus (n) fuses with the <strong>egg cell nucleus</strong> (n) to form a <strong>diploid zygote</strong> (2n), which develops into the embryo (plumule, radicle and cotyledons).</li>
+  <li>The other male nucleus (n) fuses with the <strong>two polar nuclei</strong> (n + n) to form a <strong>triploid endosperm nucleus</strong> (3n), which divides repeatedly to form the <strong>endosperm</strong>, a food store (starch, protein, lipids) for the developing embryo.</li>
+</ul>
+<p>After fertilisation the ovule develops into the seed and its integuments become the seed coat (testa); the ovary develops into the fruit.</p>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 600 280" style="max-width:600px; width:100%; height:auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="300" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Pollen Tube Entering the Ovule and Double Fertilisation</text>
+  
+  <path d="M250,250 C140,250 140,60 250,60 C360,60 360,250 300,250" fill="#DCFCE7" stroke="#16A34A" stroke-width="2"/>
+  
+  
+  <ellipse cx="275" cy="150" rx="55" ry="80" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+  
+  <circle cx="260" cy="88" r="7" fill="#E5E7EB" stroke="#666"/><circle cx="275" cy="82" r="7" fill="#E5E7EB" stroke="#666"/><circle cx="290" cy="88" r="7" fill="#E5E7EB" stroke="#666"/>
+  
+  <circle cx="265" cy="145" r="7" fill="#FECACA" stroke="#DC2626"/><circle cx="283" cy="145" r="7" fill="#FECACA" stroke="#DC2626"/>
+  
+  <circle cx="275" cy="205" r="10" fill="#FCA5A5" stroke="#DC2626" stroke-width="1.3"/>
+  <circle cx="257" cy="215" r="6" fill="#E5E7EB" stroke="#666"/><circle cx="293" cy="215" r="6" fill="#E5E7EB" stroke="#666"/>
+  
+  <path d="M285,275 L285,250 Q285,235 278,225" fill="none" stroke="#1a73e8" stroke-width="5" opacity="0.5"/>
+  <circle cx="283" cy="262" r="3" fill="#1a73e8"/><circle cx="283" cy="248" r="3" fill="#1a73e8"/>
+  
+  <g font-family="system-ui" font-size="10" fill="#1a1a2e">
+    <line x1="253" y1="88" x2="150" y2="60" stroke="#1a1a2e" stroke-width="0.7"/><text x="30" y="58">3 antipodal cells (n)</text>
+    <line x1="258" y1="145" x2="130" y2="130" stroke="#1a1a2e" stroke-width="0.7"/><text x="30" y="128">2 polar nuclei (n + n)</text>
+    <line x1="251" y1="215" x2="130" y2="215" stroke="#1a1a2e" stroke-width="0.7"/><text x="30" y="213">Synergids (n)</text>
+    <line x1="160" y1="170" x2="120" y2="175" stroke="#1a1a2e" stroke-width="0.7"/><text x="30" y="178">Integuments</text>
+    <line x1="287" y1="205" x2="380" y2="200" stroke="#1a1a2e" stroke-width="0.7"/><text x="384" y="203">Egg cell (n)</text>
+    <line x1="330" y1="120" x2="380" y2="110" stroke="#1a1a2e" stroke-width="0.7"/><text x="384" y="113">Embryo sac</text>
+    <line x1="289" y1="262" x2="380" y2="262" stroke="#1a1a2e" stroke-width="0.7"/><text x="384" y="258">Pollen tube with two</text><text x="384" y="270">male nuclei, via micropyle</text>
+  </g>
+  
+  <rect x="384" y="140" width="200" height="46" rx="6" fill="#EFF6FF" stroke="#1a73e8"/>
+  <text x="484" y="158" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">male + egg &#8594; zygote (2n)</text>
+  <text x="484" y="176" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">male + 2 polar &#8594; endosperm (3n)</text>
+</svg>
+</div>
+
+<div class="exam-tip">
+  "Double fertilisation" does <em>not</em> mean two pollen grains or two eggs. One pollen tube delivers two male nuclei: one fertilises the egg (zygote, 2n), the other fuses with the two polar nuclei (endosperm, 3n). If a question asks you to <em>state</em> the ploidy of each, give the number (n, 2n or 3n) with no need for explanation; if it asks you to <em>explain</em> why the endosperm is triploid, say which three haploid nuclei fused.
+</div>
+
+<h2>4. From ovule to seed</h2>
+
+<table>
+    <tr><th>Before fertilisation</th><th>After fertilisation</th></tr>
+    <tr><td><strong>Zygote</strong> (2n)</td><td>Embryo: radicle, plumule and cotyledons</td></tr>
+    <tr><td><strong>Endosperm nucleus</strong> (3n)</td><td>Endosperm, a food store</td></tr>
+    <tr><td><strong>Integuments</strong></td><td><strong>Testa</strong>, the seed coat</td></tr>
+    <tr><td><strong>Micropyle</strong></td><td>Pore in the testa that lets water in</td></tr>
+    <tr><td><strong>Ovule</strong></td><td><strong>Seed</strong></td></tr>
+    <tr><td><strong>Ovary wall</strong></td><td><strong>Fruit</strong></td></tr>
+</table>
+
+<h3>Broad bean and maize</h3>
+
+<table>
+    <tr><th></th><th>Broad bean (<em>Vicia faba</em>)</th><th>Maize (<em>Zea mays</em>)</th></tr>
+    <tr><td><strong>Type</strong></td><td>Dicotyledon</td><td>Monocotyledon</td></tr>
+    <tr><td><strong>Cotyledons</strong></td><td>Two</td><td>One</td></tr>
+    <tr><td><strong>Main food store</strong></td><td>Cotyledons. The endosperm has been absorbed.</td><td>Endosperm</td></tr>
+    <tr><td><strong>What the grain or seed is</strong></td><td>A seed with a testa. The pod is the fruit.</td><td>A one-seeded fruit. The testa and fruit wall are fused.</td></tr>
+</table>
+
+<h2>5. Germination of the broad bean</h2>
+
+<p>Seeds need <strong>water</strong>, <strong>oxygen</strong> and a <strong>suitable temperature</strong>. Some also need light or a cold period.</p>
+
+<ol>
+    <li>Water enters through the micropyle. Tissues swell and the testa splits.</li>
+    <li>Water activates enzymes and carries soluble food.</li>
+    <li><strong>Amylase</strong> breaks starch into maltose. <strong>Proteases</strong> break proteins into amino acids.</li>
+    <li>These move to the growing points of the embryo.</li>
+    <li>Sugar is used for respiration and to make cellulose. Amino acids are used to make new proteins.</li>
+    <li>The <strong>radicle</strong> grows first. It takes up water and holds the plant in place.</li>
+    <li>The <strong>plumule</strong> grows up. It is bent over like a hook to protect its tip from the soil.</li>
+    <li>When it reaches light, it straightens, the leaves open and photosynthesis starts.</li>
+</ol>
+
+<p>The dry mass falls at first, because food is respired. It rises once photosynthesis is faster than respiration.</p>
+
+<h2>6. Gibberellin in cereal grains</h2>
+
+<div class="definition">
+    <strong>Gibberellin</strong> is a plant growth regulator that starts the breakdown of food stores in germinating seeds.
+</div>
+
+<ol>
+    <li>The embryo takes in water and secretes gibberellin.</li>
+    <li>It diffuses to the <strong>aleurone layer</strong>, which is rich in protein.</li>
+    <li>It switches on genes, so mRNA for enzymes is made.</li>
+    <li>Proteases break down protein in the aleurone layer. The amino acids are used to make amylase.</li>
+    <li>Amylase diffuses into the endosperm and digests starch.</li>
+    <li>Sugars pass to the embryo for respiration and growth.</li>
+</ol>
+
+<h2>7. Practical: digestion of starch by seeds</h2>
+
+<ol>
+    <li>Soak seeds or grains for a day. Cut them in half.</li>
+    <li>Place them cut side down on <strong>starch agar</strong>. Use boiled seeds as a control.</li>
+    <li>Leave them for 24 to 48 hours. Take the seeds off.</li>
+    <li>Flood the plate with iodine solution.</li>
+    <li><strong>Clear</strong> areas show that starch has been digested. The rest turns blue-black.</li>
+    <li>Measure the clear area to compare treatments, such as different concentrations of gibberellin.</li>
+</ol>
+
+<h2>8. Practical: dissect a flower and draw an anther</h2>
+
+<p>Remove the sepals, petals and stamens in order. Cut the ovary lengthways to see the ovules. In a low-power plan of an anther, draw the <strong>outlines of tissues only</strong>. Do not draw single cells. Label the epidermis, fibrous layer, tapetum, pollen sacs and vascular bundle.</p>
+
+<div class="exam-tip">Pollination and fertilisation are not the same. Pollination brings pollen to the stigma. Fertilisation is when nuclei fuse.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>What does the tapetum do?</li>
+    <li>Which nuclei fuse in double fertilisation?</li>
+    <li>What does each part of the ovule become?</li>
+    <li>How does gibberellin lead to the release of sugar?</li>
+</ul>
+
+</div>
+</body>
+</html>

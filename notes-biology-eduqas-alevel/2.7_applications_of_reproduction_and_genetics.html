@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.7 — Applications of Reproduction and Genetics</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #15803d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #15803d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdf4; border: 1px solid #dcfce7; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.7 Applications of Reproduction and Genetics</h1>
+<p class="spec-ref">Eduqas A-Level Biology (A400) &mdash; Component 2: Continuity of Life</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know how DNA is sequenced, copied and changed, how this helps medicine, forensic science and farming, and what issues it raises.</p>
+
+<h2>1. Genome projects</h2>
+
+<div class="definition">
+    A <strong>genome</strong> is all the DNA in an organism.
+</div>
+
+<table>
+    <tr><th>Project</th><th>Aim</th></tr>
+    <tr><td><strong>Human Genome Project</strong> (1990–2003)</td><td>To find the order of the 3 billion bases in human DNA and to identify the genes</td></tr>
+    <tr><td><strong>100K Genome Project</strong> (UK, from 2012)</td><td>To sequence 100,000 genomes from NHS patients with cancer or rare diseases, and from their families</td></tr>
+</table>
+
+<p>The Human Genome Project used <strong>Sanger sequencing</strong>, which is slow. <strong>Next generation sequencing</strong> can read a whole genome in a few hours.</p>
+
+<h3>What have we gained?</h3>
+
+<ul>
+    <li>Faster diagnosis of rare genetic conditions.</li>
+    <li><strong>Targeted treatment:</strong> drugs that suit a patient's own genes.</li>
+    <li>Earlier screening for people at risk.</li>
+</ul>
+
+<h3>Moral and ethical questions</h3>
+
+<ul>
+    <li>Who should be able to see the data? Could insurers or employers misuse it?</li>
+    <li>Should people be told about a disease that cannot be treated?</li>
+    <li>Should parents be allowed to choose embryos for features that are not linked to disease?</li>
+</ul>
+
+<h2>2. Screening embryos</h2>
+
+<p>In IVF a cell can be taken from an embryo and tested before it is put in the uterus. Doctors can look for:</p>
+
+<table>
+    <tr><th>Condition</th><th>Type of allele</th></tr>
+    <tr><td><strong>Cystic fibrosis</strong></td><td>Recessive</td></tr>
+    <tr><td><strong>Thalassaemia</strong></td><td>Recessive</td></tr>
+    <tr><td><strong>Huntington's disease</strong></td><td>Dominant. Symptoms often start after the age of 30.</td></tr>
+</table>
+
+<p>Supporters say that it prevents suffering. Critics fear that it could lead to "designer babies". Some people object because embryos are discarded.</p>
+
+<h2>3. Genomes and malaria</h2>
+
+<p>The genomes of the mosquito <em><strong>Anopheles gambiae</strong></em> and the parasite <em><strong>Plasmodium</strong></em> have been sequenced.</p>
+
+<ul>
+    <li><em>Anopheles</em> is becoming resistant to insecticides. Its genome could help scientists to make new ones, or to breed mosquitoes that cannot carry the parasite.</li>
+    <li><em>Plasmodium</em> is becoming resistant to drugs. Its genome shows proteins that new drugs and vaccines could target.</li>
+</ul>
+
+<h3>PCR (Polymerase Chain Reaction)</h3>
+<div class="definition">
+<strong>PCR:</strong> A technique for rapidly amplifying (making millions of copies of) a specific DNA sequence in vitro. It uses thermal cycling with a heat-stable DNA polymerase (<strong>Taq polymerase</strong> from <em>Thermus aquaticus</em>, a thermophilic bacterium found in hot springs).
+</div>
+
+<p><strong>Requirements:</strong> Template DNA, Taq polymerase, two specific DNA primers (short single-stranded sequences complementary to regions flanking the target), free deoxyribonucleotide triphosphates (dNTPs: dATP, dTTP, dCTP, dGTP), buffer solution with Mg<sup>2+</sup> ions (cofactor for Taq).</p>
+
+<h3>Steps in Each PCR Cycle (repeated 25-30 times)</h3>
+<ol>
+<li><strong>Denaturation (94-96&deg;C, ~1 min):</strong> High temperature breaks hydrogen bonds between complementary strands, separating double-stranded DNA into two single strands. (Taq polymerase is not denatured at this temperature because it evolved in a thermophilic organism.)</li>
+<li><strong>Annealing (50-65&deg;C, ~1 min):</strong> Temperature is lowered to allow short DNA <strong>primers</strong> to bind (anneal) to their complementary sequences flanking the target region on each strand. The lower temperature favours primer-template binding. Two different primers are used — one for each strand.</li>
+<li><strong>Extension/Elongation (72&deg;C, ~1-2 min):</strong> Taq polymerase extends the primers by adding free nucleotides complementary to the template strand, working in the 5' to 3' direction. 72&deg;C is the optimum temperature for Taq polymerase activity.</li>
+</ol>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 477 300" style="max-width: 600px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <style>text { font-family: system-ui; font-size: 11px; fill: #1a1a2e; }</style>
+  <text x="230" y="20" text-anchor="middle" font-weight="bold" font-size="13" fill="#1a73e8">PCR Cycle</text>
+  
+  <path d="M 230,50 Q 400,50 400,155 Q 400,260 230,260 Q 60,260 60,155 Q 60,50 230,50" fill="none" stroke="#1a1a2e" stroke-width="1.5" stroke-dasharray="6" opacity="0.15"/>
+  
+  <rect x="130" y="40" width="200" height="60" rx="10" fill="#DC2626" opacity="0.08" stroke="#DC2626" stroke-width="2"/>
+  <text x="230" y="58" text-anchor="middle" font-weight="bold" font-size="12" fill="#DC2626">1. Denaturation</text>
+  <text x="230" y="75" text-anchor="middle" font-size="11" fill="#DC2626" font-weight="bold">94-96&deg;C</text>
+  <text x="230" y="92" text-anchor="middle" font-size="9" fill="#DC2626">H-bonds break; strands separate</text>
+  
+  <path d="M 330,80 Q 390,100 390,140" fill="none" stroke="#D97706" stroke-width="2" marker-end="url(#arrowPCR)"/>
+  <defs><marker id="arrowPCR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#D97706"/></marker></defs>
+  
+  <rect x="270" y="130" width="180" height="60" rx="10" fill="#16A34A" opacity="0.08" stroke="#16A34A" stroke-width="2"/>
+  <text x="360" y="148" text-anchor="middle" font-weight="bold" font-size="12" fill="#16A34A">2. Annealing</text>
+  <text x="360" y="165" text-anchor="middle" font-size="11" fill="#16A34A" font-weight="bold">50-65&deg;C</text>
+  <text x="360" y="182" text-anchor="middle" font-size="9" fill="#16A34A">Primers bind to complementary sequences</text>
+  
+  <path d="M 330,190 Q 370,230 290,250" fill="none" stroke="#D97706" stroke-width="2" marker-end="url(#arrowPCR)"/>
+  
+  <rect x="50" y="220" width="240" height="60" rx="10" fill="#1a73e8" opacity="0.08" stroke="#1a73e8" stroke-width="2"/>
+  <text x="170" y="238" text-anchor="middle" font-weight="bold" font-size="12" fill="#1a73e8">3. Extension</text>
+  <text x="170" y="255" text-anchor="middle" font-size="11" fill="#1a73e8" font-weight="bold">72&deg;C (Taq optimum)</text>
+  <text x="170" y="272" text-anchor="middle" font-size="9" fill="#1a73e8">Taq polymerase synthesises new strands (5' to 3')</text>
+  
+  <path d="M 70,220 Q 40,180 40,140 Q 40,100 130,70" fill="none" stroke="#D97706" stroke-width="2" marker-end="url(#arrowPCR)"/>
+  <text x="25" y="155" text-anchor="middle" font-size="9" fill="#D97706" font-weight="bold" transform="rotate(-90,25,155)">Repeat 25-30x</text>
+  
+  <rect x="90" y="130" width="150" height="30" rx="6" fill="#D97706" opacity="0.08" stroke="#D97706" stroke-width="1"/>
+  <text x="165" y="149" text-anchor="middle" font-size="9" fill="#D97706" font-weight="bold">After n cycles: 2&#x207F; copies</text>
+</svg>
+</div>
+
+<div class="equation">
+Number of DNA copies after n cycles = 2<sup>n</sup> (exponential amplification)<br>
+After 30 cycles: 2<sup>30</sup> &asymp; 1 billion copies from a single template molecule
+</div>
+
+<p><strong>Applications of PCR:</strong> forensic DNA profiling (amplifying tiny samples from crime scenes), genetic testing for hereditary diseases, prenatal diagnosis, paternity testing, ancient DNA analysis (e.g. Neanderthal genome), detection of pathogens (diagnostic PCR for HIV, COVID-19), research cloning of genes.</p>
+
+<h3>Gel Electrophoresis</h3>
+<div class="definition">
+<strong>Gel electrophoresis:</strong> A technique for separating DNA (or protein) fragments by <strong>size</strong>. Fragments are loaded into wells in an agarose or polyacrylamide gel, and an electric field is applied. DNA fragments are <strong>negatively charged</strong> (due to phosphate groups) and migrate towards the <strong>positive electrode (anode)</strong>.
+</div>
+
+<p>Key principles:</p>
+<ul>
+<li><strong>Smaller fragments travel faster and further</strong> through the gel matrix (less resistance)</li>
+<li><strong>Larger fragments travel shorter distances</strong></li>
+<li>Fragments are visualised using UV fluorescence after staining (ethidium bromide or SYBR Safe) or by autoradiography with radioactive/fluorescent probes</li>
+<li>A <strong>DNA ladder</strong> (known fragment sizes) is run alongside samples to determine fragment sizes</li>
+</ul>
+
+<p><strong>Applications:</strong> DNA fingerprinting/profiling (comparing STR or VNTR patterns), checking PCR products, restriction mapping, diagnosing genetic diseases, forensic identification, paternity testing.</p>
+
+<h2>4. Totipotent Cells, DNA Probes and Genetic Fingerprinting</h2>
+<p><strong>Totipotent</strong> cells can divide and produce any type of body cell. They occur for only a short time in early mammalian embryos, and during development they translate only part of their DNA, so cells become specialised. <strong>Pluripotent</strong> cells are found in embryos and can be used to treat human disorders. <strong>Multipotent</strong> and <strong>unipotent</strong> cells are found in mature mammals; cardiomyocytes, for example, form from unipotent cells. <strong>Induced pluripotent stem cells</strong> are made from adult somatic cells using protein transcription factors.</p>
+<h3>DNA probes</h3>
+<p>A <strong>DNA probe</strong> is a short, single-stranded length of DNA with a base sequence complementary to a target allele and a radioactive or fluorescent label. Patient DNA is cut, separated by gel electrophoresis and treated to make it single-stranded. The probe is added and binds (<strong>hybridises</strong>) if the allele is present. Unbound probe is washed off and the label is detected with X-ray film or UV light. Uses include screening for inherited conditions, predicting a response to a drug and genetic counselling.</p>
+<h3>Genetic fingerprinting</h3>
+<p>Genomes contain many <strong>variable number tandem repeats (VNTRs)</strong>. The chance of two people having the same VNTRs is very low.</p>
+<ul>
+  <li>DNA is extracted and amplified by PCR.</li>
+  <li>Restriction enzymes cut it close to, but not within, the VNTRs.</li>
+  <li>Fragments are separated by gel electrophoresis: shorter fragments move further towards the positive electrode.</li>
+  <li>Labelled probes bind to the VNTRs and the bands are seen.</li>
+</ul>
+<p>Uses include forensic science, paternity tests, diagnosis, and choosing unrelated animals or plants for breeding.</p>
+
+<h3>DNA Profiling (Genetic Fingerprinting)</h3>
+
+<div class="definition">
+  <strong>DNA profiling:</strong> A technique that produces a pattern of DNA fragments unique to an individual (except identical twins), based on variations in short tandem repeats (STRs) &mdash; repetitive sequences of DNA that vary in number between individuals at specific loci.
+</div>
+
+<p>The process of DNA profiling:</p>
+<ol>
+  <li><strong>DNA extraction:</strong> DNA is isolated from a biological sample (blood, saliva, hair, semen, skin cells).</li>
+  <li><strong>PCR amplification:</strong> Specific STR loci are amplified using the polymerase chain reaction to produce millions of copies from a tiny sample.</li>
+  <li><strong>Electrophoresis:</strong> DNA fragments are separated by size using gel electrophoresis (smaller fragments travel further). Fragments may be visualised using fluorescent probes.</li>
+  <li><strong>Analysis:</strong> The resulting banding pattern is compared between samples. Multiple loci (typically 10-13) are analysed to give extremely high statistical confidence.</li>
+</ol>
+
+<h3>Limits of genetic fingerprinting</h3>
+
+<ul>
+    <li>A sample from a crime scene may be contaminated.</li>
+    <li>A match shows that a person was there. It does not prove that they committed the crime.</li>
+    <li>DNA databases raise questions about privacy.</li>
+</ul>
+
+<h3>Producing Recombinant DNA</h3>
+
+<div class="definition">
+  <strong>Recombinant DNA:</strong> DNA made by joining together DNA from two different sources, often from different species, for example a human gene inserted into a bacterial plasmid.
+</div>
+
+<p><strong>Step 1: obtain the gene.</strong> The desired gene can be obtained in several ways:</p>
+<ul>
+  <li>Cutting it out of the donor DNA with restriction enzymes.</li>
+  <li>Using <strong>reverse transcriptase</strong> to make complementary DNA (cDNA) from the mRNA of cells that express the gene strongly (for example, insulin mRNA from pancreatic &beta; cells). This cDNA has no introns, so bacteria can express it; bacteria cannot remove introns.</li>
+  <li>Amplifying it by PCR, or making it artificially if its sequence is known.</li>
+</ul>
+
+<p><strong>Step 2: cut the DNA with restriction endonucleases.</strong> These enzymes, found naturally in bacteria as a defence against viruses, cut DNA at specific base sequences called <strong>recognition sites</strong>, usually 4&ndash;8 base pairs long. Many recognition sites are <strong>palindromic</strong>: the sequence reads the same on both strands in the 5&prime; to 3&prime; direction. Each enzyme hydrolyses phosphodiester bonds in the sugar&ndash;phosphate backbone of both strands.</p>
+
+<ul>
+  <li>Some enzymes cut straight across, leaving <strong>blunt ends</strong>.</li>
+  <li>Others make a staggered cut, leaving short single-stranded overhangs called <strong>sticky ends</strong>. For example, <em>Eco</em>RI recognises G&darr;AATTC and leaves the overhang AATT on each fragment.</li>
+</ul>
+
+<p>The vector (for example a plasmid) is cut with the <strong>same restriction enzyme</strong>, so its sticky ends are complementary to those on the gene fragment.</p>
+
+<p><strong>Step 3: join the DNA with DNA ligase.</strong> The gene and the opened plasmid are mixed. Their complementary sticky ends pair up by hydrogen bonding between bases, and <strong>DNA ligase</strong> then forms phosphodiester bonds between the adjacent nucleotides, sealing the sugar&ndash;phosphate backbones. The result is a recombinant plasmid.</p>
+
+<div class="equation">
+  5&prime;&ndash;G &darr; A A T T C&ndash;3&prime; &nbsp;&nbsp;&nbsp;&rarr;&nbsp;&nbsp;&nbsp; 5&prime;&ndash;G &nbsp;&nbsp;+&nbsp;&nbsp; AATTC&ndash;3&prime; &nbsp;&nbsp;(sticky end AATT)<br>
+  3&prime;&ndash;C T T A A &uarr; G&ndash;5&prime; &nbsp;&nbsp;&nbsp;&rarr;&nbsp;&nbsp;&nbsp; 3&prime;&ndash;CTTAA &nbsp;&nbsp;+&nbsp;&nbsp; G&ndash;5&prime;
+</div>
+
+<div class="exam-tip">
+  Be precise about which enzyme does what. Restriction enzymes <em>break</em> phosphodiester bonds; ligase <em>forms</em> them. Hydrogen bonds between sticky ends form on their own by base pairing &mdash; ligase does not make hydrogen bonds. Explain that the <em>same</em> restriction enzyme is used on both pieces of DNA so the sticky ends are complementary.
+</div>
+
+<h3>Inserting Recombinant DNA into Cells: Vectors</h3>
+
+<p>A <strong>vector</strong> is a means of carrying DNA into a host cell. The choice depends on the type of host cell.</p>
+
+<ul>
+  <li><strong>Plasmids:</strong> small circular DNA molecules in bacteria. Bacteria take up recombinant plasmids by <em>transformation</em>, for example after treatment with calcium ions and a brief heat shock, which makes the membrane temporarily more permeable. Only a small proportion of cells take one up.</li>
+  <li><strong>Viruses:</strong> modified viruses, with their disease-causing genes removed, inject the desired gene into host cells. Bacteriophages are used for bacteria, and modified retroviruses or adenoviruses for animal cells and gene therapy. Retroviruses insert their DNA into host chromosomes, giving lasting expression but risking disruption of other genes.</li>
+  <li><strong><em>Agrobacterium tumefaciens</em>:</strong> a soil bacterium that naturally transfers part of its Ti plasmid into plant cells. Scientists insert the desired gene into this region, and the bacterium carries it into the plant's DNA. This is widely used for dicotyledonous plants such as soya.</li>
+  <li><strong>Gene guns (biolistics):</strong> tiny particles of gold or tungsten are coated with DNA and fired at high speed into plant cells or tissue. Some DNA reaches the nucleus and becomes incorporated into the chromosomes. This method is useful for plants such as cereals that are not easily infected by <em>Agrobacterium</em>, and it was used to make some early GM soya.</li>
+</ul>
+
+<p>The transformed plant cells are grown in tissue culture into whole plants, which works because many plant cells are totipotent.</p>
+
+<h3>Making human insulin</h3>
+
+<ol>
+    <li>Take mRNA for insulin from the β cells of the pancreas.</li>
+    <li><strong>Reverse transcriptase</strong> makes a DNA copy (cDNA). It has no introns, so bacteria can use it.</li>
+    <li>DNA polymerase makes it double-stranded, and sticky ends are added.</li>
+    <li>A plasmid is cut with a <strong>restriction endonuclease</strong>.</li>
+    <li><strong>DNA ligase</strong> joins the gene to the plasmid.</li>
+    <li>Bacteria take up the plasmid. <strong>Marker genes</strong> show which ones have it.</li>
+    <li>These bacteria are grown in a fermenter, and insulin is extracted.</li>
+</ol>
+
+<table>
+    <tr><th>Benefits</th><th>Concerns</th></tr>
+    <tr><td>It is identical to human insulin, so it causes fewer immune reactions</td><td>Plasmids can pass between bacteria, so genes for antibiotic resistance could spread</td></tr>
+    <tr><td>Large amounts can be made cheaply</td><td>Fragments of human DNA could carry unwanted genes</td></tr>
+    <tr><td>No animals are needed</td><td>New genes might stop the cell's own genes from working</td></tr>
+</table>
+
+<h2>5. Genetically modified crops</h2>
+
+<table>
+    <tr><th>Crop</th><th>Change</th><th>Benefit</th></tr>
+    <tr><td><strong>Soya</strong></td><td>A gene for resistance to a herbicide (glyphosate)</td><td>Weeds can be sprayed without harming the crop</td></tr>
+    <tr><td><strong>Tomato</strong></td><td>A gene that blocks the enzyme that softens fruit, or genes for resistance to disease</td><td>Fruit lasts longer, or less spray is needed</td></tr>
+</table>
+
+<p><em>Agrobacterium tumefaciens</em> is a soil bacterium that is often used to carry genes into plant cells.</p>
+
+<h3>Issues</h3>
+
+<ul>
+    <li><strong>For:</strong> higher yields, less pesticide, food with more nutrients, crops for dry or salty land.</li>
+    <li><strong>Against:</strong> pollen could pass genes to wild plants. Weeds or pests may become resistant. Seeds may be costly for poor farmers. Some people worry about effects on health, although large reviews have found no evidence of harm from approved foods.</li>
+</ul>
+
+<h2>6. Gene therapy</h2>
+
+<div class="definition">
+    <strong>Gene therapy</strong> treats a genetic disease by changing or replacing a faulty gene, or by changing how it is read.
+</div>
+
+<table>
+    <tr><th>Type</th><th>Cells treated</th><th>Passed on?</th></tr>
+    <tr><td><strong>Somatic cell therapy</strong></td><td>Body cells</td><td>No. It may have to be repeated.</td></tr>
+    <tr><td><strong>Germ line therapy</strong></td><td>Gametes or a zygote</td><td>Yes. It is banned in many countries, including the UK.</td></tr>
+</table>
+
+<h3>Duchenne muscular dystrophy</h3>
+
+<p>Many cases are caused by a missing exon that shifts the reading frame, so no working dystrophin is made. <strong>Exon skipping</strong> uses a short piece of RNA-like material that binds to the pre-mRNA. The machinery then misses out another exon, and the frame is restored. A shorter but partly working protein is made. The drug <strong>eteplirsen</strong> works in this way. It treats the symptoms, but it does not change the DNA.</p>
+
+<h2>7. Stem Cells</h2>
+
+
+<h3>What Is a Stem Cell?</h3>
+
+<div class="definition">
+  <strong>Stem cell:</strong> An undifferentiated cell that can divide by mitosis to renew itself (self-renewal) and can also give rise to cells that differentiate into one or more specialised cell types. How many cell types it can produce is called its <strong>potency</strong>.
+</div>
+
+<table>
+  <tr><th>Type</th><th>What it can become</th><th>Where it is found</th></tr>
+  <tr><td><strong>Totipotent</strong></td><td>Any type of cell, including the cells of the placenta and other extra-embryonic membranes. A single totipotent cell can give rise to a whole organism.</td><td>The zygote and the cells of the very early embryo (the first few divisions, up to around the 8-cell stage in humans).</td></tr>
+  <tr><td><strong>Pluripotent</strong></td><td>Any cell type of the body, from all three germ layers, but not the placenta. Cannot on its own form a complete organism.</td><td>The inner cell mass of the blastocyst (about 5 days after fertilisation in humans); these are the embryonic stem cells. iPS cells are also pluripotent.</td></tr>
+  <tr><td><strong>Multipotent</strong></td><td>A limited range of related cell types.</td><td>Adult tissues, for example bone marrow stem cells that form the different types of blood cell; also umbilical cord blood.</td></tr>
+</table>
+
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 600 270" style="max-width:600px; width:100%; height:auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="300" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Potency Narrows During Development</text>
+  <defs>
+    <marker id="arrowStem7" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1a1a2e"/>
+    </marker>
+  </defs>
+  
+  <circle cx="70" cy="110" r="26" fill="#DC2626" opacity="0.15" stroke="#DC2626" stroke-width="1.5"/>
+  <circle cx="70" cy="110" r="7" fill="#DC2626" opacity="0.5"/>
+  <text x="70" y="155" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#DC2626">Zygote /</text>
+  <text x="70" y="167" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#DC2626">early embryo</text>
+  <text x="70" y="181" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Totipotent</text>
+  <path d="M102,110 L152,110" fill="none" stroke="#1a1a2e" stroke-width="1.2" marker-end="url(#arrowStem7)"/>
+  
+  <circle cx="205" cy="110" r="36" fill="#D97706" opacity="0.08" stroke="#D97706" stroke-width="1.5"/>
+  <ellipse cx="190" cy="98" rx="16" ry="13" fill="#D97706" opacity="0.45"/>
+  <text x="205" y="138" text-anchor="middle" font-family="system-ui" font-size="7" fill="#666">cavity</text>
+  <text x="205" y="165" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#D97706">Blastocyst</text>
+  <text x="205" y="179" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">inner cell mass:</text>
+  <text x="205" y="191" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Pluripotent</text>
+  <path d="M246,110 L296,110" fill="none" stroke="#1a1a2e" stroke-width="1.2" marker-end="url(#arrowStem7)"/>
+  
+  <circle cx="340" cy="110" r="24" fill="#7C3AED" opacity="0.15" stroke="#7C3AED" stroke-width="1.5"/>
+  <circle cx="340" cy="110" r="7" fill="#7C3AED" opacity="0.5"/>
+  <text x="340" y="155" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#7C3AED">Adult stem cell</text>
+  <text x="340" y="169" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">e.g. bone marrow</text>
+  <text x="340" y="181" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Multipotent</text>
+  
+  <path d="M366,100 L440,65" fill="none" stroke="#1a1a2e" stroke-width="1.2" marker-end="url(#arrowStem7)"/>
+  <path d="M366,110 L440,110" fill="none" stroke="#1a1a2e" stroke-width="1.2" marker-end="url(#arrowStem7)"/>
+  <path d="M366,120 L440,155" fill="none" stroke="#1a1a2e" stroke-width="1.2" marker-end="url(#arrowStem7)"/>
+  <ellipse cx="480" cy="62" rx="22" ry="10" fill="#DC2626" opacity="0.3" stroke="#DC2626" stroke-width="1"/>
+  <text x="508" y="66" font-family="system-ui" font-size="9" fill="#1a1a2e">red blood cell</text>
+  <circle cx="480" cy="110" r="13" fill="#2563eb" opacity="0.25" stroke="#2563eb" stroke-width="1"/>
+  <text x="508" y="114" font-family="system-ui" font-size="9" fill="#1a1a2e">lymphocyte</text>
+  <circle cx="480" cy="158" r="14" fill="#16A34A" opacity="0.25" stroke="#16A34A" stroke-width="1"/>
+  <text x="508" y="162" font-family="system-ui" font-size="9" fill="#1a1a2e">neutrophil</text>
+  <text x="500" y="195" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#1e3a5f">Differentiated somatic cells</text>
+  
+  <path d="M50,230 L560,230" fill="none" stroke="#1a1a2e" stroke-width="0.8" marker-end="url(#arrowStem7)"/>
+  <text x="300" y="224" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">More genes silenced by epigenetic marks; fewer possible fates</text>
+  <text x="300" y="252" text-anchor="middle" font-family="system-ui" font-size="9" fill="#666">(iPS cells reverse this arrow: a differentiated fibroblast is returned to a pluripotent state)</text>
+</svg>
+</div>
+
+<h3>Embryonic Stem Cells: Medical Opportunities and Ethical Issues</h3>
+
+<p>Embryonic stem cells (ES cells) are taken from the inner cell mass of blastocysts, usually spare embryos left over from IVF treatment. Because they are pluripotent and can be grown in culture for long periods, they offer many opportunities:</p>
+
+<ul>
+  <li><strong>Regenerative medicine:</strong> growing replacement cells to treat conditions in which cells are lost or damaged, such as type 1 diabetes (insulin-secreting cells), Parkinson&rsquo;s disease (dopamine-producing neurones), macular degeneration (retinal cells), heart muscle damage after a heart attack and spinal cord injury. Several of these are at the clinical trial stage rather than routine treatment.</li>
+  <li><strong>Research:</strong> studying how cells differentiate and how early development goes wrong.</li>
+  <li><strong>Drug testing:</strong> testing new drugs on human cells or tissues grown in the laboratory, reducing some animal testing.</li>
+  <li><strong>Disease models:</strong> growing cells that carry a disease-causing allele to study the condition.</li>
+</ul>
+
+<p>However, there are important <strong>ethical considerations</strong>, as well as practical problems (the last two points):</p>
+
+<ul>
+  <li>Removing the inner cell mass destroys the embryo. People who believe a human embryo has the same moral status as a person from fertilisation consider this unacceptable.</li>
+  <li>There are questions about consent from the embryo donors, and concern that embryos might be created specifically for research.</li>
+  <li>Transplanted cells come from another individual, so they may be rejected by the patient's immune system unless immunosuppressant drugs are used.</li>
+  <li>Pluripotent cells divide readily, so there is a risk that undifferentiated cells left in a transplant could form tumours.</li>
+</ul>
+
+<p>Others argue that a very early embryo, a ball of cells with no nervous system, does not have the same status as a person, and that spare IVF embryos would be destroyed anyway, so using them to reduce human suffering is justified. In the UK, embryo research is permitted only under licence from the Human Fertilisation and Embryology Authority (HFEA), and embryos may not be kept beyond 14 days after fertilisation.</p>
+
+<div class="exam-tip">
+  For <em>discuss</em> or <em>evaluate</em> questions on stem cells, give arguments on both sides and then reach a judgement. Keep scientific points (rejection, tumour risk, potency) separate from ethical ones (status of the embryo, consent). Using the word "unnatural" without further explanation will not earn credit.
+</div>
+
+<h3>From Totipotent to Differentiated: the Role of Epigenetics</h3>
+
+<p>As an embryo develops, its cells lose potency step by step. Epigenetic modifications drive this change:</p>
+
+<ol>
+  <li><strong>Totipotent cells (zygote and very early embryo):</strong> soon after fertilisation, most of the methylation marks inherited from the sperm and egg are removed. The chromatin is open and the cells can express the genes needed to form any cell type, including placental cells.</li>
+  <li><strong>Pluripotent cells (blastocyst):</strong> by the blastocyst stage, the cells have separated into the outer layer (which forms the placenta) and the inner cell mass. New methylation marks are added. In the inner cell mass, genes for placental tissue are silenced while pluripotency genes such as <em>Oct4</em> and <em>Nanog</em> stay active. These cells can still form any body cell, but no longer the placenta.</li>
+  <li><strong>Differentiated somatic cells:</strong> as cells specialise, the pluripotency genes are methylated and their histones deacetylated, so they are switched off. Genes for other cell types are also silenced, leaving active only the genes needed for that cell's function. The marks are maintained through mitosis, so the cell and its descendants stay specialised.</li>
+</ol>
+
+<p>The genes are silenced rather than lost, which is why the process can in principle be reversed, as happens when iPS cells are made.</p>
+
+<h3>Induced Pluripotent Stem Cells (iPS Cells)</h3>
+
+<div class="definition">
+  <strong>Induced pluripotent stem cells (iPS cells):</strong> Pluripotent stem cells made by reprogramming differentiated adult cells, for example skin fibroblasts, by introducing genes for particular transcription factors.
+</div>
+
+<p>In 2006, Shinya Yamanaka and colleagues reprogrammed mouse fibroblasts into pluripotent cells, and human cells followed in 2007; Yamanaka shared the 2012 Nobel Prize in Physiology or Medicine. The method:</p>
+
+<ol>
+  <li>Fibroblasts are taken from a small sample of the patient's skin and grown in culture.</li>
+  <li>Genes for four transcription factors are introduced into the cells: <strong><em>Oct4</em> (also called <em>Oct3/4</em>), <em>Sox2</em>, <em>Klf4</em> and <em>c-Myc</em></strong>. In the original work these were inserted using a <strong>retrovirus</strong> as the vector.</li>
+  <li>The transcription factors produced switch on the cell's own pluripotency genes and help remove the epigenetic marks that kept the cell specialised. The fibroblast's gene expression is reset to resemble that of an embryonic stem cell.</li>
+  <li>The iPS cells can then be grown and treated with specific growth factors and signalling molecules to make them differentiate into the required cell type.</li>
+</ol>
+
+<p>Reprogramming is inefficient: only a small fraction of treated cells become iPS cells. Because <em>c-Myc</em> is an oncogene and retroviruses insert their DNA at random, early iPS cells carried a cancer risk. Newer methods use vectors that do not integrate into the genome, or deliver RNA or proteins instead of DNA.</p>
+
+<h3>Why iPS Cells May Be Less Problematic than Embryonic Stem Cells</h3>
+
+<table>
+  <tr><th>Issue</th><th>Embryonic stem cells</th><th>iPS cells</th></tr>
+  <tr><td>Source</td><td>Inner cell mass; the embryo is destroyed</td><td>Adult body cells (e.g. skin); no embryo used or destroyed</td></tr>
+  <tr><td>Consent</td><td>Embryo cannot consent; donor consent issues</td><td>Adult donor (often the patient) can give informed consent</td></tr>
+  <tr><td>Immune rejection</td><td>Cells are genetically different from the patient, so rejection is likely without immunosuppressants</td><td>Can be made from the patient's own cells, so they are genetically identical and far less likely to be rejected</td></tr>
+  <tr><td>Supply</td><td>Limited by availability of donated embryos</td><td>Can be made from any person who gives a skin sample</td></tr>
+  <tr><td>Remaining concerns</td><td>Tumour formation from undifferentiated cells</td><td>Tumour risk (oncogenes, viral vectors, incomplete reprogramming); some epigenetic "memory" of the original cell type may remain; low efficiency; still being tested for safety</td></tr>
+</table>
+
+
+
+<div class="exam-tip">
+  Do not claim that iPS cells have "no ethical issues" or "no risks" &mdash; say they are <em>less</em> problematic and explain why (no embryo destroyed, patient's own cells so no rejection), then give a remaining drawback. Also remember that iPS cells are pluripotent, not totipotent.
+</div>
+
+<div class="exam-tip">In an ethics question, give a benefit, a risk and a view. Then say which has more weight, and why.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>What happens at each temperature in PCR?</li>
+    <li>Why is reverse transcriptase useful when making insulin?</li>
+    <li>How is germ line therapy different from somatic cell therapy?</li>
+    <li>Give one argument for and one against GM soya.</li>
+</ul>
+
+</div>
+</body>
+</html>

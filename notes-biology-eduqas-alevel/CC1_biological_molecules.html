@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas CC1 — Biological Molecules</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #15803d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #15803d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdf4; border: 1px solid #dcfce7; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>CC1 Biological Molecules</h1>
+<p class="spec-ref">Eduqas A-Level Biology (A400) &mdash; Core Concepts (all components)</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is a <strong>core concept</strong>, so any of the three papers can test it. You need to know why inorganic ions and water matter, how carbohydrates, lipids and proteins are built, how their structure suits their roles, and how to test for them.</p>
+
+<h2>1. Inorganic ions</h2>
+
+<table>
+    <tr><th>Ion</th><th>Why living things need it</th></tr>
+    <tr><td><strong>Magnesium, Mg²⁺</strong></td><td>Part of chlorophyll. Without it, leaves turn yellow (chlorosis).</td></tr>
+    <tr><td><strong>Iron, Fe²⁺</strong></td><td>Part of haem in haemoglobin, which carries oxygen. A lack can cause anaemia.</td></tr>
+    <tr><td><strong>Calcium, Ca²⁺</strong></td><td>Hardens bones and teeth. In plants it strengthens cell walls.</td></tr>
+    <tr><td><strong>Phosphate, PO₄³⁻</strong></td><td>Needed for nucleotides, ATP and phospholipids</td></tr>
+</table>
+
+<h2>2. Water</h2>
+
+<div class="definition">
+<strong>Water:</strong> A polar molecule consisting of two hydrogen atoms covalently bonded to one oxygen atom (H<sub>2</sub>O). The oxygen atom is more electronegative, creating an uneven distribution of charge (a dipole). This polarity enables hydrogen bonding between the slightly positive hydrogen of one water molecule and the slightly negative oxygen of another.
+</div>
+
+<h3>Properties of Water</h3>
+<p>Water is essential for life due to several biologically important properties, all arising from hydrogen bonding between water molecules:</p>
+
+<table>
+<tr><th>Property</th><th>Explanation</th><th>Biological Importance</th></tr>
+<tr><td>High specific heat capacity (4.18 J g<sup>-1</sup> K<sup>-1</sup>)</td><td>Hydrogen bonds require significant energy input to break, so water absorbs a lot of heat before its temperature rises</td><td>Provides a thermally stable environment for aquatic organisms and for biochemical reactions inside cells; helps mammals maintain constant body temperature</td></tr>
+<tr><td>High latent heat of vaporisation</td><td>Many hydrogen bonds must be broken for water molecules to escape as vapour</td><td>Evaporation of sweat cools the body effectively; transpiration cools leaves</td></tr>
+<tr><td>Cohesion and surface tension</td><td>Hydrogen bonds hold water molecules together (cohesion); at the surface, molecules are pulled inward creating tension</td><td>Cohesion allows water columns in xylem vessels to be pulled upward under tension; surface tension supports small organisms (e.g. pond skaters)</td></tr>
+<tr><td>Excellent solvent</td><td>Polar water molecules are attracted to ions and other polar molecules, surrounding them and pulling them into solution</td><td>Transport medium for metabolites, ions, and waste products in blood plasma and cytoplasm; all biochemical reactions occur in aqueous solution</td></tr>
+<tr><td>Maximum density at 4 degrees C (ice floats)</td><td>Below 4 degrees C, hydrogen bonds form an open crystalline lattice in ice, making it less dense than liquid water</td><td>Ice forms an insulating layer on lakes and rivers in winter, allowing aquatic organisms to survive beneath; prevents water bodies from freezing solid</td></tr>
+<tr><td>Adhesion</td><td>Water molecules are attracted to other polar surfaces (e.g. cellulose in xylem walls)</td><td>Helps draw water up xylem walls (capillary action); water spreads across mesophyll cell surfaces for gas exchange</td></tr>
+</table>
+
+<div class="exam-tip">
+When explaining water's properties, always link the molecular explanation (hydrogen bonds, polarity) to a specific biological function. Simply stating "water is a good solvent" without explaining why (polarity attracts ions/polar molecules) and giving a biological context (e.g. dissolving glucose for transport in blood) will not gain full marks.
+</div>
+
+<h2>3. Carbohydrates</h2>
+
+
+<p>Carbohydrates contain only carbon, hydrogen and oxygen, usually with hydrogen and oxygen in a 2:1 ratio (as in water). They act as respiratory substrates, as energy stores and, in plants, as structural material.</p>
+
+<h3>Monosaccharides, disaccharides and polysaccharides</h3>
+
+<table>
+  <tr><th>Group</th><th>What it is</th><th>Examples</th><th>Properties</th></tr>
+  <tr><td>Monosaccharide</td><td>A single sugar unit; general formula (CH<sub>2</sub>O)<sub>n</sub></td><td>Glucose, fructose, galactose (hexoses, 6C); ribose and deoxyribose (pentoses, 5C)</td><td>Sweet, soluble in water, small enough to be absorbed and transported</td></tr>
+  <tr><td>Disaccharide</td><td>Two monosaccharides joined by one glycosidic bond</td><td>Maltose, sucrose, lactose</td><td>Sweet, soluble; must be hydrolysed to monosaccharides before absorption</td></tr>
+  <tr><td>Polysaccharide</td><td>Many monosaccharides (often thousands) joined by glycosidic bonds</td><td>Starch (amylose and amylopectin), glycogen, cellulose</td><td>Not sweet; insoluble or only slightly soluble; large molecules suited to storage or structure</td></tr>
+</table>
+
+<h3>Alpha and beta glucose, and ribose</h3>
+
+<p>Glucose (C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>) is a <strong>hexose</strong>: it has six carbon atoms. In solution it exists mostly as a ring of five carbons and one oxygen, with carbon 6 sticking out above the ring as a CH<sub>2</sub>OH group. Carbon atoms are numbered clockwise from carbon 1, which sits just to the right of the ring oxygen.</p>
+
+<p>There are two ring forms, called <strong>isomers</strong>, that differ only at carbon 1:</p>
+<ul>
+  <li><strong>&alpha;-glucose:</strong> the &ndash;OH on carbon 1 points <em>below</em> the ring (on the opposite side from the CH<sub>2</sub>OH on carbon 5).</li>
+  <li><strong>&beta;-glucose:</strong> the &ndash;OH on carbon 1 points <em>above</em> the ring (on the same side as the CH<sub>2</sub>OH).</li>
+</ul>
+
+<p>This small difference has big consequences: &alpha;-glucose builds starch and glycogen, which can be coiled and branched, while &beta;-glucose builds cellulose, which forms straight, strong chains.</p>
+
+<p><strong>Ribose</strong> (C<sub>5</sub>H<sub>10</sub>O<sub>5</sub>) is a <strong>pentose</strong>, with five carbons. Its ring has four carbons and one oxygen, with carbon 5 outside the ring as CH<sub>2</sub>OH. Ribose is the sugar in RNA, ATP and ADP. <strong>Deoxyribose</strong>, the sugar in DNA, is the same except that carbon 2 carries an H instead of an &ndash;OH (it has one fewer oxygen atom, hence "deoxy").</p>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 600 250" style="max-width:600px; width:100%; height:auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="300" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Ring Structures of &#945;-Glucose, &#946;-Glucose and Ribose</text>
+  
+  <g transform="translate(105,125)" font-family="system-ui" font-size="10" fill="#1a1a2e">
+    <polygon points="20,-25 45,0 25,25 -25,25 -45,0 -20,-25" fill="#e8f0fe" stroke="#2563eb" stroke-width="1.5"/>
+    <circle cx="20" cy="-25" r="7" fill="#f8fafc"/><text x="20" y="-21.5" text-anchor="middle" font-weight="bold">O</text>
+    <text x="36" y="3" text-anchor="middle" font-size="8" fill="#666">1</text>
+    <text x="15" y="20" text-anchor="middle" font-size="8" fill="#666">2</text>
+    <text x="-15" y="20" text-anchor="middle" font-size="8" fill="#666">3</text>
+    <text x="-37" y="-4" text-anchor="middle" font-size="8" fill="#666">4</text>
+    <text x="-17" y="-15" text-anchor="middle" font-size="8" fill="#666">5</text>
+    <line x1="45" y1="0" x2="45" y2="-18" stroke="#1a1a2e"/><text x="45" y="-21" text-anchor="middle">H</text>
+    <line x1="45" y1="0" x2="45" y2="18" stroke="#DC2626" stroke-width="1.5"/><text x="45" y="30" text-anchor="middle" fill="#DC2626" font-weight="bold">OH</text>
+    <line x1="25" y1="25" x2="25" y2="43" stroke="#1a1a2e"/><text x="25" y="54" text-anchor="middle">OH</text>
+    <line x1="-25" y1="25" x2="-25" y2="43" stroke="#1a1a2e"/><text x="-25" y="54" text-anchor="middle">H</text>
+    <line x1="-45" y1="0" x2="-45" y2="18" stroke="#1a1a2e"/><text x="-45" y="30" text-anchor="middle">OH</text>
+    <line x1="-45" y1="0" x2="-45" y2="-18" stroke="#1a1a2e"/><text x="-45" y="-21" text-anchor="middle">H</text>
+    <line x1="-20" y1="-25" x2="-20" y2="-43" stroke="#1a1a2e"/><text x="-20" y="-47" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="7">2</tspan>OH</text>
+    <line x1="25" y1="25" x2="25" y2="10" stroke="#1a1a2e"/><text x="25" y="7" text-anchor="middle" font-size="8">H</text>
+    <line x1="-25" y1="25" x2="-25" y2="10" stroke="#1a1a2e"/><text x="-25" y="7" text-anchor="middle" font-size="8">OH</text>
+    <text x="0" y="82" text-anchor="middle" font-size="12" font-weight="bold">&#945;-glucose</text>
+    <text x="0" y="96" text-anchor="middle" font-size="9" fill="#666">C1 &#8211;OH below the ring</text>
+  </g>
+  
+  <g transform="translate(300,125)" font-family="system-ui" font-size="10" fill="#1a1a2e">
+    <polygon points="20,-25 45,0 25,25 -25,25 -45,0 -20,-25" fill="#e8f0fe" stroke="#2563eb" stroke-width="1.5"/>
+    <circle cx="20" cy="-25" r="7" fill="#f8fafc"/><text x="20" y="-21.5" text-anchor="middle" font-weight="bold">O</text>
+    <text x="36" y="3" text-anchor="middle" font-size="8" fill="#666">1</text>
+    <text x="15" y="20" text-anchor="middle" font-size="8" fill="#666">2</text>
+    <text x="-15" y="20" text-anchor="middle" font-size="8" fill="#666">3</text>
+    <text x="-37" y="-4" text-anchor="middle" font-size="8" fill="#666">4</text>
+    <text x="-17" y="-15" text-anchor="middle" font-size="8" fill="#666">5</text>
+    <line x1="45" y1="0" x2="45" y2="-18" stroke="#DC2626" stroke-width="1.5"/><text x="45" y="-21" text-anchor="middle" fill="#DC2626" font-weight="bold">OH</text>
+    <line x1="45" y1="0" x2="45" y2="18" stroke="#1a1a2e"/><text x="45" y="30" text-anchor="middle">H</text>
+    <line x1="25" y1="25" x2="25" y2="43" stroke="#1a1a2e"/><text x="25" y="54" text-anchor="middle">OH</text>
+    <line x1="-25" y1="25" x2="-25" y2="43" stroke="#1a1a2e"/><text x="-25" y="54" text-anchor="middle">H</text>
+    <line x1="-45" y1="0" x2="-45" y2="18" stroke="#1a1a2e"/><text x="-45" y="30" text-anchor="middle">OH</text>
+    <line x1="-45" y1="0" x2="-45" y2="-18" stroke="#1a1a2e"/><text x="-45" y="-21" text-anchor="middle">H</text>
+    <line x1="-20" y1="-25" x2="-20" y2="-43" stroke="#1a1a2e"/><text x="-20" y="-47" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="7">2</tspan>OH</text>
+    <line x1="25" y1="25" x2="25" y2="10" stroke="#1a1a2e"/><text x="25" y="7" text-anchor="middle" font-size="8">H</text>
+    <line x1="-25" y1="25" x2="-25" y2="10" stroke="#1a1a2e"/><text x="-25" y="7" text-anchor="middle" font-size="8">OH</text>
+    <text x="0" y="82" text-anchor="middle" font-size="12" font-weight="bold">&#946;-glucose</text>
+    <text x="0" y="96" text-anchor="middle" font-size="9" fill="#666">C1 &#8211;OH above the ring</text>
+  </g>
+  
+  <g transform="translate(490,125)" font-family="system-ui" font-size="10" fill="#1a1a2e">
+    <polygon points="0,-28 32,-6 20,25 -20,25 -32,-6" fill="#F0FDF4" stroke="#16A34A" stroke-width="1.5"/>
+    <circle cx="0" cy="-28" r="7" fill="#f8fafc"/><text x="0" y="-24.5" text-anchor="middle" font-weight="bold">O</text>
+    <text x="24" y="-3" text-anchor="middle" font-size="8" fill="#666">1</text>
+    <text x="15" y="20" text-anchor="middle" font-size="8" fill="#666">2</text>
+    <text x="-15" y="20" text-anchor="middle" font-size="8" fill="#666">3</text>
+    <text x="-24" y="-3" text-anchor="middle" font-size="8" fill="#666">4</text>
+    <line x1="32" y1="-6" x2="32" y2="-24" stroke="#1a1a2e"/><text x="32" y="-27" text-anchor="middle">OH</text>
+    <line x1="32" y1="-6" x2="32" y2="12" stroke="#1a1a2e"/><text x="32" y="24" text-anchor="middle">H</text>
+    <line x1="20" y1="25" x2="20" y2="43" stroke="#1a1a2e"/><text x="20" y="54" text-anchor="middle">OH</text>
+    <line x1="-20" y1="25" x2="-20" y2="43" stroke="#1a1a2e"/><text x="-20" y="54" text-anchor="middle">OH</text>
+    <line x1="-32" y1="-6" x2="-32" y2="-24" stroke="#1a1a2e"/><text x="-32" y="-28" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="7">2</tspan>OH</text>
+    <text x="0" y="82" text-anchor="middle" font-size="12" font-weight="bold">Ribose</text>
+    <text x="0" y="96" text-anchor="middle" font-size="9" fill="#666">Pentose; in RNA and ATP</text>
+  </g>
+  <text x="300" y="240" text-anchor="middle" font-family="system-ui" font-size="9" fill="#666">Carbons sit at the unlabelled corners of each ring. Deoxyribose has H instead of OH on carbon 2.</text>
+</svg>
+</div>
+
+<div class="exam-tip">
+  If asked to draw or compare &alpha;- and &beta;-glucose, the <em>only</em> difference is the orientation of the H and OH on carbon 1. Do not move any other group. A common error is to say they have different formulae: both are C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>.
+</div>
+
+<h3>Building and breaking disaccharides and polysaccharides</h3>
+
+<p>Two monosaccharides join when an &ndash;OH on one reacts with an &ndash;OH on the other. A molecule of water (H<sub>2</sub>O) is removed and the two rings are left linked through a single oxygen atom. This C&ndash;O&ndash;C link is a <strong>glycosidic bond</strong>, and the reaction is a <strong>condensation</strong>. Bonds are named after the carbons they connect: a bond between carbon 1 of one glucose and carbon 4 of the next is a 1,4-glycosidic bond.</p>
+
+<div class="equation">
+  &alpha;-glucose + &alpha;-glucose &rarr; maltose + H<sub>2</sub>O &nbsp;&nbsp; (C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> + C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> &rarr; C<sub>12</sub>H<sub>22</sub>O<sub>11</sub> + H<sub>2</sub>O)
+</div>
+
+<table>
+  <tr><th>Disaccharide</th><th>Monosaccharides</th><th>Bond</th><th>Where it matters</th></tr>
+  <tr><td>Maltose</td><td>glucose + glucose</td><td>&alpha;-1,4 glycosidic</td><td>Produced when amylase digests starch (e.g. in germinating seeds and the gut)</td></tr>
+  <tr><td>Sucrose</td><td>glucose + fructose</td><td>1,2 glycosidic (C1 of glucose to C2 of fructose)</td><td>The form in which plants transport carbohydrate in the phloem</td></tr>
+  <tr><td>Lactose</td><td>galactose + glucose</td><td>&beta;-1,4 glycosidic</td><td>The sugar in mammalian milk</td></tr>
+</table>
+
+<p><strong>Hydrolysis</strong> is the reverse. Adding a water molecule across the glycosidic bond splits it, releasing the monosaccharides. In organisms, hydrolysis is catalysed by specific enzymes (maltase, sucrase, lactase, amylase). In the laboratory it can be done by boiling with dilute acid.</p>
+
+<h3>Polysaccharides</h3>
+
+<p>Polysaccharides are made by repeated condensation reactions. Every new glucose added forms one more glycosidic bond and releases one more water molecule.</p>
+
+<ul>
+  <li><strong>Amylose</strong> (one component of starch): a long, unbranched chain of &alpha;-glucose joined by &alpha;-1,4 glycosidic bonds. The angle of the bonds makes the chain coil into a helix, held by hydrogen bonds within the chain.</li>
+  <li><strong>Amylopectin</strong> (the other component of starch): &alpha;-glucose chains with &alpha;-1,4 bonds, plus &alpha;-1,6 glycosidic bonds that create side branches roughly every 20&ndash;30 glucose units.</li>
+  <li><strong>Glycogen</strong> (the animal and fungal store): like amylopectin, with &alpha;-1,4 and &alpha;-1,6 bonds, but much more branched (a branch roughly every 8&ndash;12 units) and with shorter chains.</li>
+  <li><strong>Cellulose</strong> (plant cell walls): long, straight, unbranched chains of &beta;-glucose joined by &beta;-1,4 glycosidic bonds. Because of the &beta;-OH position, each glucose must be flipped 180&deg; relative to its neighbour for the bond to form.</li>
+</ul>
+
+<div class="exam-tip">
+  Count bonds carefully in calculations. A chain of <em>n</em> monosaccharides contains <em>n</em> &minus; 1 glycosidic bonds, and its synthesis releases <em>n</em> &minus; 1 water molecules. Hydrolysing it completely needs <em>n</em> &minus; 1 water molecules. Worked example: maltose has M<sub>r</sub> = 2 &times; 180 &minus; 18 = 342, because one water (M<sub>r</sub> 18) is lost when the two glucose molecules (M<sub>r</sub> 180 each) join.
+</div>
+
+<h3>How structure relates to function</h3>
+
+<table>
+  <tr><th>Molecule</th><th>Key structural features</th><th>How these suit its function</th></tr>
+  <tr><td>Glucose</td><td>Small, soluble, many &ndash;OH groups; energy stored in C&ndash;H bonds</td><td>Dissolves easily in blood plasma and cytoplasm for transport; enters cells by carrier proteins; the main respiratory substrate, quickly broken down to release energy for ATP synthesis</td></tr>
+  <tr><td>Starch (amylose + amylopectin)</td><td>Amylose helix is compact; amylopectin branches give many chain ends; large and insoluble</td><td>Compact, so a lot of glucose fits in a small space in plastids; insoluble so it does not lower water potential or draw water into the cell by osmosis; too large to leave the cell; branch ends let enzymes release glucose from many places at once</td></tr>
+  <tr><td>Glycogen</td><td>Highly branched, very compact, insoluble</td><td>Even more chain ends than amylopectin, so glucose can be released very rapidly, which suits animals with high metabolic rates and sudden energy demands (e.g. muscle, liver); insoluble and osmotically inactive</td></tr>
+  <tr><td>Cellulose</td><td>Straight &beta;-glucose chains; &ndash;OH groups on each chain form many hydrogen bonds with neighbouring parallel chains</td><td>Parallel chains bundle into <strong>microfibrils</strong>, and microfibrils into fibres. The huge number of hydrogen bonds gives high tensile strength, so the cell wall resists bursting when the cell is turgid and provides support. Most animals lack enzymes to digest it</td></tr>
+</table>
+
+<div class="exam-tip">
+  "Starch is insoluble so it does not affect osmosis" is only half an answer. For full marks, explain the consequence: it does not lower the water potential of the cell, so water is not drawn in by osmosis and the cell does not swell. Similarly, a single hydrogen bond is weak; the strength of cellulose comes from the very <em>large number</em> of hydrogen bonds between chains.
+</div>
+
+<h3>Chitin</h3>
+
+<p><strong>Chitin</strong> is like cellulose, but each β-glucose has a group that contains nitrogen (an acetylamine group). Its chains are joined by hydrogen bonds into microfibrils. Chitin is strong, waterproof and light. It is found in the exoskeletons of insects and in the cell walls of fungi.</p>
+
+<h3>Storage or structure?</h3>
+
+<table>
+    <tr><th>Storage: starch and glycogen</th><th>Structure: cellulose and chitin</th></tr>
+    <tr><td>Made of α-glucose</td><td>Made of β-glucose units, each turned 180° to the next</td></tr>
+    <tr><td>Coiled or branched, so compact</td><td>Straight chains with many hydrogen bonds between them</td></tr>
+    <tr><td>Insoluble, so no effect on water potential</td><td>Insoluble, and very strong under tension</td></tr>
+    <tr><td>Easy to break down to glucose for respiration</td><td>Hard to digest, as few organisms make the enzymes</td></tr>
+</table>
+
+<h2>4. Lipids</h2>
+
+<div class="definition">
+<strong>Lipid:</strong> A diverse group of hydrophobic biological molecules that are insoluble in water but soluble in organic solvents (e.g. ethanol, acetone). They contain carbon, hydrogen, and oxygen, but with a much higher proportion of hydrogen relative to oxygen compared to carbohydrates. This means lipids contain more C-H bonds and therefore release more energy per gram when oxidised.
+</div>
+
+<h3>Triglycerides</h3>
+<p>A triglyceride consists of one <strong>glycerol</strong> molecule (a 3-carbon alcohol) bonded to three <strong>fatty acid</strong> chains by <strong>ester bonds</strong>, formed via three condensation reactions (releasing 3 molecules of water).</p>
+
+<div class="equation">
+Glycerol + 3 Fatty Acids &#8594; Triglyceride + 3H<sub>2</sub>O
+</div>
+
+<p>Each fatty acid has a long hydrocarbon tail (typically 14-20 carbons) and a carboxyl (-COOH) head group. The hydrocarbon tails are non-polar and hydrophobic, which is why triglycerides are insoluble in water.</p>
+
+<p>Functions of triglycerides:</p>
+<ul>
+<li><strong>Energy storage:</strong> The high ratio of hydrogen to oxygen atoms means more C-H bonds per molecule, providing approximately 37 kJ/g when oxidised — more than double the energy yield of carbohydrates (~16 kJ/g). This makes fat an efficient long-term energy store.</li>
+<li><strong>Thermal insulation:</strong> Subcutaneous adipose tissue (beneath the skin) reduces heat loss, particularly important in marine mammals such as whales and seals (blubber layer).</li>
+<li><strong>Protection:</strong> Fat deposits surround and cushion vital organs (e.g. kidneys, heart).</li>
+<li><strong>Metabolic water:</strong> Oxidation of fat produces more water per gram than any other respiratory substrate. Desert animals like camels metabolise fat reserves to produce water — the hump stores fat, not water.</li>
+<li><strong>Buoyancy:</strong> Fat is less dense than water, contributing to buoyancy in aquatic organisms.</li>
+<li><strong>Electrical insulation:</strong> The myelin sheath around nerve axons contains lipids and acts as an electrical insulator, enabling saltatory conduction.</li>
+</ul>
+
+<p><strong>Saturated fatty acids:</strong> No C=C double bonds in the hydrocarbon tail; chains are straight and pack tightly together via van der Waals forces — solid at room temperature (e.g. animal fats like butter and lard). Diets high in saturated fat are linked to increased LDL cholesterol and cardiovascular disease risk.</p>
+
+<p><strong>Unsaturated fatty acids:</strong> One (monounsaturated) or more (polyunsaturated) C=C double bonds in the hydrocarbon tail; each double bond causes a kink/bend in the chain, preventing close packing — liquid at room temperature (e.g. plant oils like olive oil and sunflower oil, fish oils). Generally considered healthier for the cardiovascular system.</p>
+
+<h3>Phospholipids</h3>
+<p>Phospholipids have a glycerol backbone bonded to <strong>two</strong> fatty acid tails and one <strong>phosphate head group</strong> (which may carry additional polar groups). The phosphate head is <strong>hydrophilic</strong> (polar, interacts with water) while the fatty acid tails are <strong>hydrophobic</strong> (non-polar, repelled by water). This makes phospholipids <strong>amphipathic</strong>.</p>
+
+<p>In an aqueous environment, phospholipids spontaneously arrange into a <strong>bilayer</strong>: the hydrophilic heads face outward towards the water, and the hydrophobic tails face inward, away from water. This phospholipid bilayer is the fundamental structural basis of all cell membranes. The hydrophobic interior acts as a barrier to most polar and charged molecules, controlling what enters and leaves the cell.</p>
+
+<h3>Saturated fat and health</h3>
+
+<p>A diet high in saturated fat can raise the level of <strong>LDL</strong> (low-density lipoprotein) in the blood. LDL can leave fatty deposits in the walls of arteries. This is atheroma, and it narrows the artery. <strong>HDL</strong> (high-density lipoprotein) carries cholesterol back to the liver. Unsaturated fats tend to raise the share of HDL. Genes, smoking and exercise also affect the risk of heart disease.</p>
+
+<h2>5. Proteins</h2>
+
+
+<h3>Structure of an amino acid</h3>
+
+<p>Every amino acid has the same basic structure around a central carbon atom (the &alpha;-carbon), to which four groups are attached:</p>
+<ul>
+  <li>an <strong>amine group</strong>, &ndash;NH<sub>2</sub>;</li>
+  <li>a <strong>carboxyl group</strong>, &ndash;COOH;</li>
+  <li>a <strong>hydrogen atom</strong>, &ndash;H;</li>
+  <li>a variable <strong>R group</strong> (side chain).</li>
+</ul>
+<p>There are 20 amino acids commonly found in proteins, and they differ only in their R groups. R groups may be small or large, charged, polar or non-polar (hydrophobic), and some contain sulfur. You do not need to learn the structures of individual amino acids.</p>
+
+<div class="equation">
+  H<sub>2</sub>N &ndash; CH(R) &ndash; COOH
+</div>
+
+<h3>Forming polypeptides</h3>
+
+<p>Two amino acids join in a <strong>condensation</strong> reaction between the carboxyl group of one and the amine group of the other. The &ndash;OH from the carboxyl group and an H from the amine group are removed as water, and a <strong>peptide bond</strong> (&ndash;CO&ndash;NH&ndash;) forms. Two amino acids make a <em>dipeptide</em>; many make a <strong>polypeptide</strong>. The chain always has a free amine group at one end and a free carboxyl group at the other. A <strong>protein</strong> is one or more polypeptides folded into a specific three-dimensional shape. Peptide bonds are broken by hydrolysis, catalysed by protease enzymes.</p>
+
+<div class="exam-tip">
+  In the cell, peptide bonds are formed at the ribosome during translation (1.4 vi). A polypeptide of 150 amino acids contains 149 peptide bonds, and 149 water molecules are released when it is made.
+</div>
+
+<h3>Bonds that hold proteins in shape</h3>
+
+<p>Once a chain has been made, it folds. The final shape is held by bonds and interactions, most of them between R groups:</p>
+
+<table>
+  <tr><th>Bond</th><th>Between</th><th>Strength and sensitivity</th></tr>
+  <tr><td>Hydrogen bonds</td><td>Slightly positive H atoms and slightly negative O or N atoms, both in the backbone (&ndash;NH and C=O) and between polar R groups</td><td>Individually weak, but there are very many of them; broken by heat and by pH changes</td></tr>
+  <tr><td>Ionic bonds</td><td>R groups carrying opposite charges (e.g. &ndash;NH<sub>3</sub><sup>+</sup> and &ndash;COO<sup>&minus;</sup>)</td><td>Stronger than hydrogen bonds, but disrupted by changes in pH, which alter the charges on R groups</td></tr>
+  <tr><td>Disulfide bonds (bridges)</td><td>The sulfur atoms of two cysteine R groups, forming a covalent S&ndash;S link</td><td>Strong covalent bonds; not broken by moderate heat, so they give the most stable parts of a structure</td></tr>
+</table>
+
+<p>In addition, <strong>hydrophobic interactions</strong> cause non-polar R groups to cluster together away from water, usually in the centre of a soluble protein, while polar and charged R groups end up on the outside facing water.</p>
+
+<h3>Levels of protein structure and fibrous vs globular proteins</h3>
+
+<ul>
+  <li><strong>Primary structure:</strong> the sequence of amino acids in the polypeptide, held by peptide bonds. It is set by the gene. Because the primary structure decides where every R group sits, it determines all the higher levels of structure. Changing a single amino acid can change the shape and function of a protein.</li>
+  <li><strong>Secondary structure:</strong> regular local folding of the chain, held by hydrogen bonds between the &ndash;NH and C=O groups of the backbone. The two main forms are the <strong>&alpha;-helix</strong> (a coil) and the <strong>&beta;-pleated sheet</strong> (sections of chain lying side by side).</li>
+  <li><strong>Tertiary structure:</strong> the overall three-dimensional folding of the whole polypeptide, held by hydrogen, ionic and disulfide bonds and hydrophobic interactions between R groups. This gives a protein its precise shape, such as the shape of an enzyme active site.</li>
+  <li><strong>Quaternary structure:</strong> the arrangement of two or more polypeptide chains in one functional protein, held by the same types of bond. It can include non-protein <strong>prosthetic groups</strong>, such as the haem groups in haemoglobin.</li>
+</ul>
+
+<table>
+  <tr><th>Feature</th><th>Fibrous proteins (e.g. collagen, keratin)</th><th>Globular proteins (e.g. haemoglobin, enzymes, insulin)</th></tr>
+  <tr><td>Shape</td><td>Long, parallel chains forming fibres or sheets</td><td>Compact, roughly spherical</td></tr>
+  <tr><td>Solubility</td><td>Insoluble in water</td><td>Soluble: hydrophilic R groups face outwards</td></tr>
+  <tr><td>Primary structure</td><td>Often a short, repetitive sequence</td><td>Irregular, non-repetitive sequence</td></tr>
+  <tr><td>Stability</td><td>Stable, strong; less easily denatured</td><td>Shape more easily changed by temperature and pH</td></tr>
+  <tr><td>Role</td><td>Structural: strength and support</td><td>Metabolic: catalysis, transport, signalling, defence</td></tr>
+</table>
+
+<h3>Collagen and haemoglobin: structure and function</h3>
+
+<p><strong>Collagen</strong> is the main structural protein of tendons, ligaments, skin, bone, cartilage and artery walls.</p>
+<ul>
+  <li>Each molecule consists of <strong>three polypeptide chains</strong>, each a tightly wound helix, twisted around each other into a rope-like triple helix.</li>
+  <li><strong>Glycine</strong>, the amino acid with the smallest R group (a single H), occurs at every third position. This lets the three chains pack very closely together.</li>
+  <li>The chains are held together by many <strong>hydrogen bonds</strong>.</li>
+  <li>Neighbouring collagen molecules are joined by <strong>covalent cross-links</strong>, and they are staggered so that their ends do not line up. This avoids weak points. Molecules combine into <strong>fibrils</strong>, and fibrils into <strong>fibres</strong>.</li>
+  <li>Result: very high <strong>tensile strength</strong> (it resists being stretched), flexibility and insolubility, ideal for transmitting the pull of muscle to bone through tendons or for withstanding the stretch in artery walls.</li>
+</ul>
+
+<p><strong>Haemoglobin</strong> is the oxygen-carrying protein in red blood cells.</p>
+<ul>
+  <li>It is a globular protein with <strong>quaternary structure</strong>: four polypeptide chains, two &alpha;-globin and two &beta;-globin.</li>
+  <li>Each chain has a <strong>haem group</strong> (a prosthetic group) containing an iron ion (Fe<sup>2+</sup>). Each haem binds one O<sub>2</sub> molecule, so one haemoglobin molecule carries up to four O<sub>2</sub> molecules.</li>
+  <li>Hydrophobic R groups point into the centre of the molecule and hydrophilic R groups point outwards, so haemoglobin is <strong>soluble</strong> in the cytoplasm of red blood cells, where it is packed at high concentration.</li>
+  <li>When one O<sub>2</sub> binds, the shape of the molecule changes slightly, making it easier for the next O<sub>2</sub> to bind. This is <strong>cooperative binding</strong>, and it lets haemoglobin load oxygen readily in the lungs and unload it readily in respiring tissues.</li>
+  <li>The precise tertiary and quaternary structure is essential: a single amino acid change in the &beta;-chain causes sickle cell anaemia.</li>
+</ul>
+
+<div class="exam-tip">
+  When a question says "explain how the structure of collagen is related to its function", link <em>each</em> feature to a property: glycine every third residue &rarr; tight packing; hydrogen bonds and cross-links &rarr; strength; staggered molecules &rarr; no weak points; insoluble &rarr; stays in place in tissues. Listing features without the link scores poorly.
+</div>
+
+<h2>6. Biochemical Tests</h2>
+
+<p>These qualitative tests are used to identify the presence of specific biological molecules in a sample. They are often examined.</p>
+
+<table>
+<tr><th>Test</th><th>Reagent</th><th>Procedure</th><th>Positive Result</th><th>Tests for</th></tr>
+<tr><td>Benedict's test</td><td>Benedict's reagent (alkaline copper sulfate solution)</td><td>Add equal volumes of sample and Benedict's; heat in water bath at 80 degrees C for 5 minutes</td><td>Colour change from blue to green &#8594; yellow &#8594; orange &#8594; brick red precipitate (semi-quantitative: more sugar = more red)</td><td>Reducing sugars (all monosaccharides and most disaccharides except sucrose)</td></tr>
+<tr><td>Non-reducing sugar test</td><td>Dilute HCl, NaHCO<sub>3</sub>, then Benedict's</td><td>First test with Benedict's (should be negative). Then boil sample with dilute HCl for 2 min to hydrolyse, neutralise with NaHCO<sub>3</sub>, then re-test with Benedict's</td><td>Colour change after hydrolysis only</td><td>Non-reducing sugars (e.g. sucrose)</td></tr>
+<tr><td>Iodine test</td><td>Iodine in potassium iodide (I<sub>2</sub>/KI) solution</td><td>Add a few drops to sample at room temperature</td><td>Colour change from yellow-brown to blue-black</td><td>Starch (iodine molecules become trapped in the amylose helix)</td></tr>
+<tr><td>Biuret test</td><td>NaOH then CuSO<sub>4</sub> (or combined Biuret reagent)</td><td>Add equal volume of NaOH, then add a few drops of dilute CuSO<sub>4</sub>. Mix gently (no heating needed).</td><td>Colour change from pale blue to purple/lilac (Cu<sup>2+</sup> forms a complex with peptide bonds)</td><td>Proteins (peptide bonds) — will not react with individual amino acids</td></tr>
+<tr><td>Emulsion test</td><td>Ethanol then water</td><td>Dissolve/mix sample in ethanol, then add equal volume of water</td><td>White cloudy emulsion forms (tiny lipid droplets suspended in water refract light)</td><td>Lipids (fats and oils)</td></tr>
+</table>
+
+<div class="exam-tip">
+For the non-reducing sugar test, you <strong>must</strong> first boil with dilute HCl to hydrolyse the glycosidic bond, then <strong>neutralise</strong> with NaHCO<sub>3</sub> before adding Benedict's reagent. Benedict's reagent is alkaline and does not work in acidic conditions — forgetting the neutralisation step is the most common error and will cost marks. Also: always state that you need to test with Benedict's <em>first</em> to confirm there are no reducing sugars present before doing the hydrolysis step.
+</div>
+
+<div class="exam-tip">To explain a property, go from bond to shape to function. "Many hydrogen bonds between straight chains make microfibrils, so cellulose has high tensile strength."</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Why does ice float, and why does this matter to pond life?</li>
+    <li>How do starch and cellulose differ?</li>
+    <li>What bonds hold the tertiary structure of a protein in place?</li>
+    <li>How would you show that a solution contains sucrose and not glucose?</li>
+</ul>
+
+</div>
+</body>
+</html>

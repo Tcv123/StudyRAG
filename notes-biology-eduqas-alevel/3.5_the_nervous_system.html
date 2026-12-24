@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 3.5 — The Nervous System</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #15803d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #15803d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdf4; border: 1px solid #dcfce7; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.5 The Nervous System</h1>
+<p class="spec-ref">Eduqas A-Level Biology (A400) &mdash; Component 3: Requirements for Life</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know how the nervous system is arranged, how impulses start and travel, how synapses work, and how drugs and other chemicals affect them.</p>
+
+<h2>1. The parts of the nervous system</h2>
+
+<ul>
+    <li><strong>Central nervous system (CNS):</strong> the brain and spinal cord.</li>
+    <li><strong>Peripheral nervous system:</strong> all the other nerves. <strong>Sensory</strong> neurones carry impulses to the CNS. <strong>Motor</strong> neurones carry them away.</li>
+</ul>
+
+<div class="definition">
+    A <strong>stimulus</strong> is a change that is detected by a <strong>receptor</strong>. A <strong>coordinator</strong> (the CNS) links it to an <strong>effector</strong>, which is a muscle or gland that responds.
+</div>
+
+<h3>The spinal cord</h3>
+
+<table>
+    <tr><th>Part</th><th>What it holds</th></tr>
+    <tr><td><strong>Grey matter</strong> (centre, H-shaped)</td><td>Cell bodies, relay neurones and synapses</td></tr>
+    <tr><td><strong>White matter</strong> (outside)</td><td>Myelinated axons that run up and down the cord</td></tr>
+    <tr><td><strong>Central canal</strong></td><td>Cerebrospinal fluid</td></tr>
+    <tr><td><strong>Dorsal root</strong></td><td>Sensory neurones going in. Its swelling (the ganglion) holds their cell bodies.</td></tr>
+    <tr><td><strong>Ventral root</strong></td><td>Motor neurones going out</td></tr>
+    <tr><td><strong>Meninges</strong></td><td>Membranes that protect the cord</td></tr>
+</table>
+
+<h3>The reflex arc</h3>
+
+<div class="definition">
+    A <strong>reflex</strong> is a fast, automatic response that protects the body.
+</div>
+
+<p>Stimulus → receptor → sensory neurone → relay neurone in the spinal cord → motor neurone → effector → response</p>
+
+<p>It is fast because it has few synapses and does not wait for the brain.</p>
+
+<h3>Neurone Structure</h3>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 540 200" style="max-width: 600px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <style>text { font-family: system-ui; font-size: 11px; fill: #1a1a2e; }</style>
+  <text x="270" y="18" text-anchor="middle" font-weight="bold" font-size="13" fill="#1a73e8">Motor Neurone Structure</text>
+  
+  <circle cx="100" cy="100" r="35" fill="#1a73e8" opacity="0.1" stroke="#1a73e8" stroke-width="2"/>
+  <circle cx="100" cy="100" r="12" fill="#1a73e8" opacity="0.15" stroke="#1a73e8" stroke-width="1"/>
+  <text x="100" y="104" text-anchor="middle" font-size="8" fill="#1a73e8">Nucleus</text>
+  <text x="100" y="145" text-anchor="middle" font-size="10" fill="#1a73e8" font-weight="bold">Cell body</text>
+  <text x="100" y="157" text-anchor="middle" font-size="8" fill="#1a73e8">(many RER, mitochondria)</text>
+  
+  <line x1="65" y1="100" x2="30" y2="75" stroke="#16A34A" stroke-width="2"/>
+  <line x1="30" y1="75" x2="15" y2="65" stroke="#16A34A" stroke-width="1.5"/>
+  <line x1="30" y1="75" x2="20" y2="80" stroke="#16A34A" stroke-width="1.5"/>
+  <line x1="65" y1="90" x2="35" y2="60" stroke="#16A34A" stroke-width="2"/>
+  <line x1="35" y1="60" x2="22" y2="50" stroke="#16A34A" stroke-width="1.5"/>
+  <line x1="70" y1="115" x2="35" y2="125" stroke="#16A34A" stroke-width="2"/>
+  <text x="25" y="48" font-size="9" fill="#16A34A" font-weight="bold">Dendrites</text>
+  
+  <line x1="135" y1="100" x2="430" y2="100" stroke="#1a1a2e" stroke-width="3"/>
+  <text x="280" y="90" text-anchor="middle" font-size="10" font-weight="bold">Axon</text>
+  
+  <rect x="155" y="90" width="45" height="20" rx="8" fill="#D97706" opacity="0.15" stroke="#D97706" stroke-width="1.5"/>
+  <rect x="220" y="90" width="45" height="20" rx="8" fill="#D97706" opacity="0.15" stroke="#D97706" stroke-width="1.5"/>
+  <rect x="285" y="90" width="45" height="20" rx="8" fill="#D97706" opacity="0.15" stroke="#D97706" stroke-width="1.5"/>
+  <rect x="350" y="90" width="45" height="20" rx="8" fill="#D97706" opacity="0.15" stroke="#D97706" stroke-width="1.5"/>
+  <text x="240" y="125" text-anchor="middle" font-size="9" fill="#D97706" font-weight="bold">Myelin sheath (Schwann cells)</text>
+  
+  <line x1="205" y1="87" x2="205" y2="113" stroke="#DC2626" stroke-width="1.5"/>
+  <line x1="270" y1="87" x2="270" y2="113" stroke="#DC2626" stroke-width="1.5"/>
+  <line x1="335" y1="87" x2="335" y2="113" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="270" y="138" text-anchor="middle" font-size="9" fill="#DC2626">Nodes of Ranvier (saltatory conduction)</text>
+  
+  <circle cx="445" cy="95" r="8" fill="#DC2626" opacity="0.2" stroke="#DC2626" stroke-width="1.5"/>
+  <circle cx="450" cy="105" r="8" fill="#DC2626" opacity="0.2" stroke="#DC2626" stroke-width="1.5"/>
+  <circle cx="440" cy="108" r="8" fill="#DC2626" opacity="0.2" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="465" y="82" font-size="9" fill="#DC2626" font-weight="bold">Synaptic</text>
+  <text x="465" y="94" font-size="9" fill="#DC2626" font-weight="bold">knobs</text>
+  
+  <line x1="150" y1="165" x2="420" y2="165" stroke="#1a1a2e" stroke-width="1" opacity="0.3" marker-end="url(#arrowNeur)"/>
+  <defs><marker id="arrowNeur" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1a1a2e"/></marker></defs>
+  <text x="285" y="177" text-anchor="middle" font-size="9" fill="#1a1a2e" opacity="0.5">Direction of impulse</text>
+</svg>
+</div>
+
+<h2>2. Simple nervous systems: the nerve net</h2>
+
+<p><em>Hydra</em> has a <strong>nerve net</strong>. Its neurones are short and branched and join up in all directions.</p>
+
+<table>
+    <tr><th>Nerve net of <em>Hydra</em></th><th>Human nervous system</th></tr>
+    <tr><td>One type of simple neurone</td><td>Sensory, relay and motor neurones</td></tr>
+    <tr><td>No myelin, so impulses are slow</td><td>Many neurones have myelin, so impulses are fast</td></tr>
+    <tr><td>Impulses spread both ways</td><td>Impulses travel one way</td></tr>
+    <tr><td>No brain</td><td>A brain and spinal cord</td></tr>
+    <tr><td>Few types of response</td><td>A very large range of responses</td></tr>
+</table>
+
+<h3>The Resting Potential</h3>
+
+<div class="definition">
+  <strong>Resting potential:</strong> The potential difference across the membrane of a neurone that is not transmitting an impulse, usually about &minus;70 mV (the inside is negative compared with the outside). The membrane is said to be polarised.
+</div>
+
+<p>The resting potential results from the properties of the axon membrane and the movement of ions across it:</p>
+<ol>
+  <li><strong>Sodium&ndash;potassium pumps</strong> (Na<sup>+</sup>/K<sup>+</sup>-ATPase) use ATP to actively transport 3 Na<sup>+</sup> ions out of the axon for every 2 K<sup>+</sup> ions they move in. This builds a high Na<sup>+</sup> concentration outside and a high K<sup>+</sup> concentration inside. Because more positive ions leave than enter, the pump itself makes the inside slightly more negative.</li>
+  <li>The membrane contains <strong>K<sup>+</sup> channels that are open at rest</strong>, but most Na<sup>+</sup> channels are closed. The membrane is therefore much more permeable to K<sup>+</sup> than to Na<sup>+</sup>.</li>
+  <li>K<sup>+</sup> ions diffuse out through the open channels, down their concentration gradient, carrying positive charge out. Only a few Na<sup>+</sup> ions can leak back in.</li>
+  <li>As the inside becomes more negative, it attracts K<sup>+</sup> back in. The resting potential is reached when the electrical gradient pulling K<sup>+</sup> in balances the concentration gradient pushing K<sup>+</sup> out. Large negatively charged proteins inside the axon cannot leave, adding to the negative charge inside.</li>
+</ol>
+
+<h3>Forming and Propagating an Action Potential</h3>
+
+<p>An action potential is a brief reversal of the membrane potential. The sequence in one region of the axon:</p>
+<ol>
+  <li><strong>Depolarisation:</strong> a stimulus opens some voltage-gated Na<sup>+</sup> channels. Na<sup>+</sup> diffuses in, down its electrochemical gradient, and the inside becomes less negative.</li>
+  <li><strong>Threshold:</strong> if the potential reaches the threshold (about &minus;55 mV), many more voltage-gated Na<sup>+</sup> channels open. The influx of Na<sup>+</sup> causes more depolarisation, which opens more channels (positive feedback). The inside rapidly becomes positive, reaching about +40 mV.</li>
+  <li><strong>Repolarisation:</strong> the Na<sup>+</sup> channels then close and voltage-gated K<sup>+</sup> channels open. K<sup>+</sup> diffuses out and the inside becomes negative again.</li>
+  <li><strong>Hyperpolarisation:</strong> the K<sup>+</sup> channels are slow to close, so slightly too many K<sup>+</sup> ions leave and the potential briefly dips below &minus;70 mV.</li>
+  <li><strong>Return to rest:</strong> the voltage-gated K<sup>+</sup> channels close, and the Na<sup>+</sup>/K<sup>+</sup> pumps and resting K<sup>+</sup> channels restore the resting potential.</li>
+</ol>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 600 250" style="max-width:600px; width:100%; height:auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="300" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">An Action Potential</text>
+  
+  <line x1="70" y1="35" x2="70" y2="205" stroke="#1a1a2e" stroke-width="1"/>
+  <line x1="70" y1="205" x2="560" y2="205" stroke="#1a1a2e" stroke-width="1"/>
+  <text x="315" y="238" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Time / ms</text>
+  <text x="22" y="120" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e" transform="rotate(-90 22 120)">Membrane potential / mV</text>
+  
+  <text x="64" y="46" text-anchor="end" font-family="system-ui" font-size="9" fill="#1a1a2e">+40</text>
+  <line x1="67" y1="42" x2="73" y2="42" stroke="#1a1a2e" stroke-width="1"/>
+  <text x="64" y="94" text-anchor="end" font-family="system-ui" font-size="9" fill="#1a1a2e">0</text>
+  <line x1="70" y1="90" x2="560" y2="90" stroke="#cbd5e1" stroke-width="0.8" stroke-dasharray="3,3"/>
+  <text x="64" y="160" text-anchor="end" font-family="system-ui" font-size="9" fill="#1a1a2e">&#8722;55</text>
+  <line x1="70" y1="156" x2="560" y2="156" stroke="#F59E0B" stroke-width="0.8" stroke-dasharray="4,3"/>
+  <text x="555" y="152" text-anchor="end" font-family="system-ui" font-size="9" fill="#b45309">threshold</text>
+  <text x="64" y="178" text-anchor="end" font-family="system-ui" font-size="9" fill="#1a1a2e">&#8722;70</text>
+  <line x1="67" y1="174" x2="73" y2="174" stroke="#1a1a2e" stroke-width="1"/>
+  
+  <path d="M70,174 L150,174 Q162,172 170,156 L200,42 Q205,38 210,50 L250,174 Q262,190 280,186 Q310,178 340,174 L560,174" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+  
+  <text x="110" y="168" text-anchor="middle" font-family="system-ui" font-size="9" fill="#666">resting</text>
+  <text x="150" y="100" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">depolarisation:</text>
+  <text x="150" y="112" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Na<tspan baseline-shift="super" font-size="7">+</tspan> in</text>
+  <text x="275" y="100" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">repolarisation:</text>
+  <text x="275" y="112" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">K<tspan baseline-shift="super" font-size="7">+</tspan> out</text>
+  <line x1="280" y1="188" x2="330" y2="198" stroke="#1a1a2e" stroke-width="0.7"/>
+  <text x="334" y="201" font-family="system-ui" font-size="9" fill="#1a1a2e">hyperpolarisation</text>
+  <text x="228" y="40" font-family="system-ui" font-size="9" fill="#1a1a2e">peak about +40 mV</text>
+</svg>
+</div>
+
+<p><strong>Refractory period.</strong> For a short time after an action potential, the Na<sup>+</sup> channels in that region cannot be opened again (they are inactivated), so a new action potential cannot be generated there. This ensures that action potentials are separate events, limits how often they can be produced, and makes the impulse travel in one direction only.</p>
+
+<p><strong>All-or-nothing.</strong> Any stimulus that reaches threshold produces an action potential of the same size. A stronger stimulus produces action potentials more frequently, not bigger ones.</p>
+
+<p><strong>Propagation.</strong> When one region of the axon is depolarised, Na<sup>+</sup> ions that have entered diffuse sideways inside the axon towards the next resting region. These <strong>local currents</strong> depolarise the neighbouring membrane to threshold, so its voltage-gated Na<sup>+</sup> channels open and a new action potential forms there. The region behind is refractory, so the wave of depolarisation moves forwards along the axon, away from the cell body.</p>
+
+<h3>The Refractory Period</h3>
+<p>After an action potential, Na<sup>+</sup> channels are temporarily inactivated and cannot be reopened immediately. This is the refractory period, and it has three crucial functions:</p>
+<ul>
+<li><strong>Ensures unidirectional propagation:</strong> The region that has just fired cannot be re-stimulated, so the impulse can only travel forward along the axon.</li>
+<li><strong>Limits impulse frequency:</strong> Sets a maximum firing rate (~500-1000 impulses per second).</li>
+<li><strong>Ensures discrete impulses:</strong> Each action potential is a separate event; impulses do not merge together.</li>
+</ul>
+
+<h3>All-or-Nothing Principle</h3>
+<p>A nerve impulse either fires completely (+40 mV) or not at all. There is no such thing as a "bigger" action potential. So how does the nervous system distinguish between strong and weak stimuli?</p>
+<ul>
+<li><strong>Frequency coding:</strong> A stronger stimulus produces more action potentials per second (higher frequency), not bigger ones.</li>
+<li><strong>Recruitment:</strong> A stronger stimulus activates more neurones simultaneously.</li>
+</ul>
+
+<h3>Transmission Speed</h3>
+<p>Factors affecting the speed of impulse transmission:</p>
+<table>
+<tr><th>Factor</th><th>Effect</th><th>Explanation</th></tr>
+<tr><td><strong>Myelination</strong></td><td>Greatly increases speed (up to 120 m/s vs 0.5-2 m/s unmyelinated)</td><td>Myelin sheath (formed by Schwann cells) insulates the axon. Depolarisation only occurs at <strong>nodes of Ranvier</strong> (gaps ~1 mm apart). The impulse "jumps" between nodes — <strong>saltatory conduction</strong> — much faster than continuous conduction.</td></tr>
+<tr><td><strong>Axon diameter</strong></td><td>Wider = faster</td><td>Wider axons have less electrical resistance to local current flow. Giant squid axon (~1 mm diameter) is an example of an unmyelinated but fast axon.</td></tr>
+<tr><td><strong>Temperature</strong></td><td>Higher = faster (up to a point)</td><td>Increases rate of ion diffusion and enzyme activity (Na<sup>+</sup>/K<sup>+</sup> ATPase). Above ~40&deg;C, proteins denature.</td></tr>
+</table>
+
+<h3>Why does each factor matter?</h3>
+
+<ul>
+    <li><strong>Myelin</strong> insulates the axon. Only the <strong>nodes of Ranvier</strong> depolarise, so the impulse jumps from node to node (<strong>saltatory conduction</strong>).</li>
+    <li><strong>Wider axons</strong> have less resistance. Giant axons in squid are fast without myelin.</li>
+    <li><strong>Higher temperature</strong> speeds up diffusion of ions. This matters most in animals that do not control their body temperature.</li>
+</ul>
+
+<h3>Synapses</h3>
+
+<div class="definition">
+<strong>Synapse:</strong> The junction between two neurones (or between a neurone and an effector). There is a <strong>synaptic cleft</strong> (~20 nm gap) between them. Transmission is typically chemical, using <strong>neurotransmitter molecules</strong> that diffuse across the cleft. Synapses are crucial for neural processing, integration, and decision-making.
+</div>
+
+<h3>Cholinergic Synaptic Transmission</h3>
+<ol>
+<li><strong>Action potential arrives</strong> at the presynaptic knob (axon terminal).</li>
+<li><strong>Voltage-gated Ca<sup>2+</sup> channels open</strong> in the presynaptic membrane. Ca<sup>2+</sup> ions flood into the presynaptic knob (down their concentration gradient).</li>
+<li>Ca<sup>2+</sup> ions cause <strong>synaptic vesicles</strong> (containing acetylcholine, ACh) to move towards and <strong>fuse with the presynaptic membrane</strong> (exocytosis), releasing ACh into the synaptic cleft.</li>
+<li>ACh <strong>diffuses across the cleft</strong> (takes ~0.5 ms) and binds to specific <strong>nicotinic ACh receptors</strong> on the postsynaptic membrane. These receptors are ligand-gated (chemically gated).</li>
+<li>Binding of ACh causes <strong>Na<sup>+</sup> channels</strong> on the postsynaptic membrane to open. Na<sup>+</sup> influx causes <strong>depolarisation</strong> (an excitatory postsynaptic potential, EPSP). If this reaches threshold, an action potential is generated in the postsynaptic neurone.</li>
+<li>ACh is rapidly broken down by <strong>acetylcholinesterase</strong> (AChE) in the cleft into choline and ethanoic acid. Choline is reabsorbed into the presynaptic knob by active transport and recycled to make more ACh (using choline acetyltransferase and ATP).</li>
+</ol>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 500 340" style="max-width: 600px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <style>text { font-family: system-ui; font-size: 11px; fill: #1a1a2e; }</style>
+  <text x="250" y="20" text-anchor="middle" font-weight="bold" font-size="13" fill="#1a73e8">Cholinergic Synapse</text>
+  
+  <rect x="20" y="40" width="200" height="180" rx="12" fill="#1a73e8" opacity="0.06" stroke="#1a73e8" stroke-width="2"/>
+  <text x="120" y="60" text-anchor="middle" font-weight="bold" font-size="11" fill="#1a73e8">Presynaptic knob</text>
+  
+  <text x="50" y="80" font-size="9" fill="#D97706" font-weight="bold">1. Action potential arrives</text>
+  <text x="110" y="108" font-size="9" fill="#16A34A">2. Ca&#178;&#8314; influx via</text>
+  <text x="110" y="120" font-size="9" fill="#16A34A">voltage-gated channels</text>
+  
+  <circle cx="80" cy="150" r="12" fill="#D97706" opacity="0.2" stroke="#D97706" stroke-width="1.5"/>
+  <circle cx="110" cy="145" r="12" fill="#D97706" opacity="0.2" stroke="#D97706" stroke-width="1.5"/>
+  <circle cx="140" cy="155" r="12" fill="#D97706" opacity="0.2" stroke="#D97706" stroke-width="1.5"/>
+  <text x="110" y="180" text-anchor="middle" font-size="9" fill="#D97706" font-weight="bold">Vesicles (ACh)</text>
+  
+  <circle cx="170" cy="200" r="12" fill="#D97706" opacity="0.3" stroke="#D97706" stroke-width="2"/>
+  <text x="100" y="205" font-size="9" fill="#D97706">3. Vesicles fuse</text>
+  <text x="100" y="217" font-size="9" fill="#D97706">(exocytosis)</text>
+  
+  <line x1="30" y1="220" x2="220" y2="220" stroke="#1a73e8" stroke-width="2.5"/>
+  <text x="120" y="235" text-anchor="middle" font-size="8" fill="#1a73e8">Presynaptic membrane</text>
+  
+  <rect x="30" y="242" width="420" height="30" rx="0" fill="#f8fafc" stroke="none"/>
+  <text x="250" y="260" text-anchor="middle" font-size="10" fill="#1a1a2e" font-weight="bold">Synaptic Cleft (~20 nm)</text>
+  
+  <circle cx="130" cy="248" r="4" fill="#D97706" stroke="#D97706" stroke-width="1"/>
+  <circle cx="160" cy="252" r="4" fill="#D97706" stroke="#D97706" stroke-width="1"/>
+  <circle cx="200" cy="248" r="4" fill="#D97706" stroke="#D97706" stroke-width="1"/>
+  <circle cx="240" cy="255" r="4" fill="#D97706" stroke="#D97706" stroke-width="1"/>
+  <text x="330" y="250" font-size="9" fill="#D97706">4. ACh diffuses across cleft</text>
+  
+  <line x1="30" y1="272" x2="470" y2="272" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="350" y="268" font-size="8" fill="#DC2626">Postsynaptic membrane</text>
+  
+  <path d="M 125,272 L 120,282 L 130,282 Z" fill="#DC2626" opacity="0.3" stroke="#DC2626" stroke-width="1"/>
+  <path d="M 165,272 L 160,282 L 170,282 Z" fill="#DC2626" opacity="0.3" stroke="#DC2626" stroke-width="1"/>
+  <path d="M 205,272 L 200,282 L 210,282 Z" fill="#DC2626" opacity="0.3" stroke="#DC2626" stroke-width="1"/>
+  <path d="M 245,272 L 240,282 L 250,282 Z" fill="#DC2626" opacity="0.3" stroke="#DC2626" stroke-width="1"/>
+  <text x="200" y="298" text-anchor="middle" font-size="9" fill="#DC2626">5. ACh binds to receptors &rarr; Na&#8314; channels open</text>
+  <text x="200" y="312" text-anchor="middle" font-size="9" fill="#DC2626">&rarr; depolarisation &rarr; action potential</text>
+  
+  <rect x="310" y="238" width="120" height="28" rx="5" fill="#16A34A" opacity="0.08" stroke="#16A34A" stroke-width="1"/>
+  <text x="370" y="252" text-anchor="middle" font-size="8" fill="#16A34A" font-weight="bold" transform="translate(0 -12)">6. Acetylcholinesterase</text>
+  <text x="370" y="263" text-anchor="middle" font-size="8" fill="#16A34A" transform="translate(0 16)">breaks down ACh; choline recycled</text>
+</svg>
+</div>
+
+<h3>After the message</h3>
+
+<p><strong>Acetylcholinesterase</strong> breaks acetylcholine into ethanoic acid and choline. These diffuse back and are joined again with ATP. This stops the message, so the next one can be sent.</p>
+
+<h3>Functions of Synapses</h3>
+<ul>
+<li><strong>Unidirectional transmission:</strong> Neurotransmitter receptors are only on the postsynaptic membrane; vesicles are only in the presynaptic knob. Impulses can only cross in one direction.</li>
+<li><strong>Summation:</strong> Allows integration of signals from multiple sources:
+  <ul>
+    <li><strong>Temporal summation:</strong> Rapid repeated impulses from the same presynaptic neurone build up neurotransmitter, reaching threshold in the postsynaptic neurone</li>
+    <li><strong>Spatial summation:</strong> Simultaneous impulses from multiple presynaptic neurones converging on one postsynaptic neurone combine their effects to reach threshold</li>
+  </ul>
+</li>
+<li><strong>Inhibition:</strong> Inhibitory neurotransmitters (e.g. GABA, glycine) cause Cl<sup>&minus;</sup> influx or K<sup>+</sup> efflux &rarr; <strong>hyperpolarisation</strong> (inhibitory postsynaptic potential, IPSP) &rarr; makes an action potential less likely</li>
+<li><strong>Integration:</strong> The postsynaptic neurone "adds up" all EPSPs and IPSPs. If the net effect exceeds threshold, it fires; if not, it does not. This allows complex processing and decision-making.</li>
+<li><strong>Amplification:</strong> One action potential can cause release of many vesicles of neurotransmitter, activating many ion channels — amplifying the signal.</li>
+</ul>
+
+<h2>3. Chemicals that affect synapses</h2>
+
+<table>
+    <tr><th>Type</th><th>What it does</th><th>Example</th></tr>
+    <tr><td><strong>Excitatory</strong> (agonist)</td><td>Leads to more action potentials</td><td>Nicotine acts like acetylcholine. Amphetamines increase the release of noradrenaline.</td></tr>
+    <tr><td><strong>Inhibitory</strong> (antagonist)</td><td>Leads to fewer action potentials</td><td>β blockers. Curare blocks acetylcholine receptors.</td></tr>
+</table>
+
+<div class="definition">
+    A <strong>psychoactive drug</strong> acts on the brain and changes mood, behaviour or how we sense things.
+</div>
+
+<p><strong>Cannabis</strong> contains THC. It binds to receptors on presynaptic neurones and lowers the release of neurotransmitters. <strong>Cocaine</strong> stops the reuptake of dopamine, so its effect lasts longer.</p>
+
+<h3>Organophosphates</h3>
+
+<p><strong>Organophosphates</strong> are used as insecticides, and some nerve gases work in the same way. They inhibit <strong>acetylcholinesterase</strong>. Acetylcholine stays in the synapse and stimulates the next cell again and again. Muscles stay contracted. If this happens to breathing muscles, the person or insect dies.</p>
+
+<div class="exam-tip">Name the ion, the channel and the direction each time: "voltage-gated sodium channels open and Na⁺ diffuses <strong>in</strong>".</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Which root of the spinal cord holds sensory neurones?</li>
+    <li>What causes the inside of the axon to become positive?</li>
+    <li>Why does an impulse not travel backwards?</li>
+    <li>How do organophosphates cause paralysis?</li>
+</ul>
+
+</div>
+</body>
+</html>

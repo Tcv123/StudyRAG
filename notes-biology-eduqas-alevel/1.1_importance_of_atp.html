@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.1 — Importance of ATP</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #15803d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #15803d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdf4; border: 1px solid #dcfce7; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.1 Importance of ATP</h1>
+<p class="spec-ref">Eduqas A-Level Biology (A400) &mdash; Component 1: Energy for Life</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know how cells use a proton gradient to make ATP. The same idea explains ATP synthesis in mitochondria and in chloroplasts.</p>
+
+<h2>1. The main idea: chemiosmosis</h2>
+
+<div class="definition">
+    <strong>Chemiosmosis</strong> is the flow of protons down an electrochemical gradient through <strong>ATP synthetase</strong>, which makes ATP. (Many books call this enzyme ATP synthase.)
+</div>
+
+<ol>
+    <li>Electrons with a lot of energy pass along carriers in a membrane.</li>
+    <li>They lose energy at each step. <strong>Proton pumps</strong> use it to move H⁺ across the membrane.</li>
+    <li>Protons build up on one side. This is an <strong>electrochemical gradient</strong>: there is a difference in both concentration and charge.</li>
+    <li>The membrane itself does not let protons through. They can go back only through ATP synthetase.</li>
+    <li>As they flow through, the enzyme turns and joins ADP to phosphate (Pi).</li>
+</ol>
+
+<h2>2. Electron transport chains</h2>
+
+<div class="definition">
+    An <strong>electron transport chain</strong> is a series of proton pumps and electron carriers in a membrane.
+</div>
+
+<p>In the inner membrane of a mitochondrion there are <strong>three proton pumps</strong>.</p>
+
+<table>
+    <tr><th>Electrons from</th><th>Pumps used</th><th>ATP made (theoretical)</th></tr>
+    <tr><td><strong>Reduced NAD</strong></td><td>Three</td><td>3</td></tr>
+    <tr><td><strong>Reduced FAD</strong></td><td>Two, because they join the chain later</td><td>2</td></tr>
+</table>
+
+<p>At the end of the chain, electrons and protons join with <strong>oxygen</strong> to form water. Oxygen is the <strong>final electron acceptor</strong>.</p>
+
+<h2>3. Oxidative Phosphorylation</h2>
+
+
+<h3>The Electron Transport Chain Is in the Inner Mitochondrial Membrane</h3>
+
+<p>The <strong>electron transport chain (ETC)</strong> is a series of protein carrier molecules embedded in the inner mitochondrial membrane, together with the enzyme <strong>ATP synthetase</strong>. The inner membrane is folded into <strong>cristae</strong>, which give a large surface area for many copies of the chain and of ATP synthetase.</p>
+
+<h3>How the Electron Transport Chain Generates ATP</h3>
+
+<ol>
+  <li>Reduced NAD and reduced FAD deliver hydrogen atoms to the chain. The hydrogen atoms split into protons (H<sup>+</sup>) and electrons (e<sup>&minus;</sup>); the coenzymes are reoxidised and return to the matrix to pick up more hydrogen.</li>
+  <li>The electrons pass from one carrier to the next in a series of redox reactions. Each carrier is reduced when it gains an electron and oxidised when it passes the electron on.</li>
+  <li>At each step the electrons move to a lower energy level. The energy released is used by some of the carriers to <strong>pump protons</strong> from the matrix across the inner membrane into the <strong>intermembrane space</strong>.</li>
+  <li>This builds up a higher concentration of protons in the intermembrane space than in the matrix: an <strong>electrochemical (proton) gradient</strong>, which is a store of potential energy.</li>
+  <li>Protons diffuse back into the matrix through channels in <strong>ATP synthetase</strong>. Their flow drives the enzyme to join ADP and P<sub>i</sub> to make ATP.</li>
+</ol>
+
+<div class="definition">
+  <strong>Oxidative phosphorylation:</strong> The synthesis of ATP using energy released as electrons from reduced coenzymes pass along the electron transport chain to oxygen. It is "oxidative" because the coenzymes are oxidised and oxygen is the final acceptor, and "phosphorylation" because ADP gains a phosphate group.
+</div>
+
+<h3>Oxygen as the Terminal Electron Acceptor</h3>
+
+<p>At the end of the chain, electrons are passed to oxygen. Each oxygen atom combines with two electrons and two protons from the matrix to form water:</p>
+
+<div class="equation">
+  &frac12;O<sub>2</sub> + 2H<sup>+</sup> + 2e<sup>&minus;</sup> &rarr; H<sub>2</sub>O
+</div>
+
+<p>Oxygen is essential because it removes electrons from the last carrier. If oxygen is absent, the last carrier stays reduced and cannot accept more electrons, so the whole chain backs up and stops. Reduced NAD and FAD are then no longer reoxidised, and the link reaction and Krebs cycle stop too, because they run out of oxidised coenzymes. The same effect is seen with respiratory poisons such as cyanide, which blocks the final carrier in the chain.</p>
+
+<h3>Chemiosmosis</h3>
+
+<div class="definition">
+  <strong>Chemiosmosis:</strong> The movement of protons down their electrochemical gradient across a membrane, through the enzyme ATP synthetase, which releases energy used to synthesise ATP from ADP and P<sub>i</sub>. The theory was proposed by Peter Mitchell in 1961 and applies to both mitochondria and chloroplasts.
+</div>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 600 300" style="max-width:600px; width:100%; height:auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="300" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Electron Transport Chain and Chemiosmosis</text>
+  <defs>
+    <marker id="arrowE1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arrowE2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1a73e8"/>
+    </marker>
+  </defs>
+  
+  <text x="20" y="55" font-family="system-ui" font-size="11" font-weight="bold" fill="#1e3a5f">Intermembrane space (high [H<tspan baseline-shift="super" font-size="7">+</tspan>])</text>
+  <text x="20" y="270" font-family="system-ui" font-size="11" font-weight="bold" fill="#1e3a5f">Matrix (low [H<tspan baseline-shift="super" font-size="7">+</tspan>])</text>
+  
+  <rect x="10" y="130" width="580" height="44" fill="#FDE68A" stroke="#D97706" stroke-width="1"/>
+  <text x="130" y="197" font-family="system-ui" font-size="9" fill="#b45309">Inner mitochondrial membrane</text>
+  
+  <rect x="70" y="122" width="56" height="60" rx="10" fill="#DBEAFE" stroke="#1a73e8" stroke-width="1.2"/>
+  <text x="98" y="156" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">carrier</text>
+  <rect x="180" y="122" width="56" height="60" rx="10" fill="#DBEAFE" stroke="#1a73e8" stroke-width="1.2"/>
+  <text x="208" y="156" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">carrier</text>
+  <rect x="290" y="122" width="56" height="60" rx="10" fill="#DBEAFE" stroke="#1a73e8" stroke-width="1.2"/>
+  <text x="318" y="156" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">carrier</text>
+  
+  <path d="M112,160 L190,160" fill="none" stroke="#1a73e8" stroke-width="1.5" stroke-dasharray="4,2" marker-end="url(#arrowE2)"/>
+  <path d="M222,160 L300,160" fill="none" stroke="#1a73e8" stroke-width="1.5" stroke-dasharray="4,2" marker-end="url(#arrowE2)"/>
+  <text x="150" y="152" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a73e8">e<tspan baseline-shift="super" font-size="7">&#8722;</tspan></text>
+  <text x="260" y="152" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a73e8">e<tspan baseline-shift="super" font-size="7">&#8722;</tspan></text>
+  
+  <text x="40" y="225" font-family="system-ui" font-size="10" fill="#1a1a2e">NADH &#8594; NAD + H<tspan baseline-shift="super" font-size="7">+</tspan> + 2e<tspan baseline-shift="super" font-size="7">&#8722;</tspan></text>
+  <path d="M90,212 L95,186" fill="none" stroke="#1a73e8" stroke-width="1.2" marker-end="url(#arrowE2)"/>
+  
+  <path d="M98,120 L98,72" fill="none" stroke="#DC2626" stroke-width="1.5" marker-end="url(#arrowE1)"/>
+  <path d="M208,120 L208,72" fill="none" stroke="#DC2626" stroke-width="1.5" marker-end="url(#arrowE1)"/>
+  <path d="M318,120 L318,72" fill="none" stroke="#DC2626" stroke-width="1.5" marker-end="url(#arrowE1)"/>
+  <text x="104" y="92" font-family="system-ui" font-size="10" fill="#DC2626">H<tspan baseline-shift="super" font-size="7">+</tspan></text>
+  <text x="214" y="92" font-family="system-ui" font-size="10" fill="#DC2626">H<tspan baseline-shift="super" font-size="7">+</tspan></text>
+  <text x="324" y="92" font-family="system-ui" font-size="10" fill="#DC2626">H<tspan baseline-shift="super" font-size="7">+</tspan></text>
+  <text x="208" y="68" text-anchor="middle" font-family="system-ui" font-size="9" fill="#666">protons pumped using energy from electrons</text>
+  
+  <path d="M318,184 L318,214" fill="none" stroke="#1a73e8" stroke-width="1.2" marker-end="url(#arrowE2)"/>
+  <text x="318" y="230" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">&#189;O<tspan baseline-shift="sub" font-size="7">2</tspan> + 2H<tspan baseline-shift="super" font-size="7">+</tspan> + 2e<tspan baseline-shift="super" font-size="7">&#8722;</tspan> &#8594; H<tspan baseline-shift="sub" font-size="7">2</tspan>O</text>
+  
+  <rect x="455" y="118" width="40" height="68" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+  <circle cx="475" cy="205" r="18" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="475" y="112" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#16A34A">ATP synthetase</text>
+  <path d="M475,70 L475,190" fill="none" stroke="#DC2626" stroke-width="1.5" marker-end="url(#arrowE1)"/>
+  <text x="482" y="85" font-family="system-ui" font-size="10" fill="#DC2626">H<tspan baseline-shift="super" font-size="7">+</tspan> flows back</text>
+  <text x="475" y="245" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">ADP + P<tspan baseline-shift="sub" font-size="7">i</tspan> &#8594; ATP</text>
+</svg>
+</div>
+
+<h3>Why the Mitochondrial Membranes Matter</h3>
+
+<ul>
+  <li><strong>The inner membrane is impermeable to protons</strong> except through ATP synthetase. Without this barrier the gradient could not be built up or maintained, and protons would leak back without making ATP.</li>
+  <li><strong>The intermembrane space is small</strong>, so pumping relatively few protons quickly produces a steep concentration gradient.</li>
+  <li><strong>Cristae</strong> provide a large surface area for many electron transport chains and ATP synthetase molecules, increasing the rate of ATP production. Cells with a high energy demand, such as muscle and sperm cells, have many mitochondria with densely packed cristae.</li>
+  <li><strong>The outer membrane</strong> separates the mitochondrion from the cytoplasm and has transport proteins that let pyruvate, ADP and ATP pass in and out.</li>
+  <li><strong>Compartmentalisation</strong>: the enzymes of the link reaction and Krebs cycle are in the matrix, next to the membrane where the reduced coenzymes are reoxidised.</li>
+</ul>
+
+<h2>4. Mitochondria and chloroplasts compared</h2>
+
+<table>
+    <tr><th></th><th>Mitochondrion</th><th>Chloroplast</th></tr>
+    <tr><td><strong>Membrane</strong></td><td>Inner membrane (cristae)</td><td>Thylakoid membrane</td></tr>
+    <tr><td><strong>Source of electrons</strong></td><td>Reduced NAD and reduced FAD</td><td>Chlorophyll, excited by light. Water replaces them.</td></tr>
+    <tr><td><strong>Protons build up in</strong></td><td>Intermembrane space</td><td>Thylakoid space</td></tr>
+    <tr><td><strong>Protons flow into</strong></td><td>Matrix</td><td>Stroma</td></tr>
+    <tr><td><strong>Final electron acceptor</strong></td><td>Oxygen</td><td>NADP (non-cyclic)</td></tr>
+    <tr><td><strong>Name of the process</strong></td><td>Oxidative phosphorylation</td><td>Photophosphorylation</td></tr>
+</table>
+
+<p><strong>Bacteria</strong> have no mitochondria. They pump protons across their plasma membrane.</p>
+
+<h2>5. What if the gradient is lost?</h2>
+
+<table>
+    <tr><th>Poison</th><th>What it does</th><th>Result</th></tr>
+    <tr><td><strong>Cyanide</strong></td><td>Blocks the last carrier</td><td>Electrons stop flowing, so no protons are pumped</td></tr>
+    <tr><td><strong>DNP</strong></td><td>Lets protons leak through the membrane</td><td>The gradient is lost. Energy is released as heat and less ATP is made.</td></tr>
+    <tr><td><strong>Oligomycin</strong></td><td>Blocks the channel in ATP synthetase</td><td>Protons cannot flow back, so no ATP is made</td></tr>
+</table>
+
+<h2>6. Evidence for chemiosmosis</h2>
+
+<p>Thylakoids were soaked in acid until the inside was at pH 4. They were then moved to a solution at pH 8 with ADP and Pi, in the dark. ATP was made. There was no light and no electron flow, so the <strong>gradient alone</strong> must have driven the reaction.</p>
+
+<h2>7. Practical: dehydrogenase activity</h2>
+
+<p>Dehydrogenases remove hydrogen from respiratory substrates. An artificial hydrogen acceptor can take the place of NAD.</p>
+
+<table>
+    <tr><th>Acceptor</th><th>Oxidised</th><th>Reduced</th></tr>
+    <tr><td><strong>Methylene blue</strong></td><td>Blue</td><td>Colourless</td></tr>
+    <tr><td><strong>DCPIP</strong></td><td>Blue</td><td>Colourless</td></tr>
+    <tr><td><strong>Tetrazolium (TTC)</strong></td><td>Colourless</td><td>Red or pink</td></tr>
+</table>
+
+<h3>Method</h3>
+
+<ol>
+    <li>Put yeast suspension with glucose in tubes at a set temperature.</li>
+    <li>Leave the tubes for five minutes so that they reach that temperature.</li>
+    <li>Add methylene blue and mix once. Do <strong>not</strong> shake again. Oxygen would turn the dye blue.</li>
+    <li>Time how long the blue colour takes to go.</li>
+    <li>Repeat at each temperature and find means. Rate = 1 ÷ time.</li>
+</ol>
+
+<p>A <strong>boiled yeast</strong> control shows that living enzymes are needed.</p>
+
+<div class="exam-tip">Say that the protons move "down an electrochemical gradient through ATP synthetase". "They move across the membrane" is too vague.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>What gives proton pumps their energy?</li>
+    <li>Why does reduced FAD lead to less ATP than reduced NAD?</li>
+    <li>Where do protons build up in a chloroplast?</li>
+    <li>Why does DNP raise body temperature?</li>
+</ul>
+
+</div>
+</body>
+</html>

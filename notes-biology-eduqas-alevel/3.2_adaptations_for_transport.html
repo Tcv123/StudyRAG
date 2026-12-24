@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 3.2 — Adaptations for Transport</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #15803d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #15803d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdf4; border: 1px solid #dcfce7; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.2 Adaptations for Transport</h1>
+<p class="spec-ref">Eduqas A-Level Biology (A400) &mdash; Component 3: Requirements for Life</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know the transport systems of animals, how the heart works, how blood carries oxygen and carbon dioxide, and how plants move water, minerals and sugars.</p>
+
+<h2>1. Transport systems compared</h2>
+
+<table>
+    <tr><th>Animal</th><th>System</th><th>Features</th></tr>
+    <tr><td><strong>Earthworm</strong></td><td>Closed</td><td>Blood in vessels, moved by five pairs of "pseudohearts". Has haemoglobin.</td></tr>
+    <tr><td><strong>Insect</strong></td><td>Open</td><td>A long tubular heart pumps blood into the body space (<strong>haemocoel</strong>). It carries no oxygen, as tracheae do this.</td></tr>
+    <tr><td><strong>Fish</strong></td><td>Closed, single</td><td>Blood passes through the heart <strong>once</strong> in each circuit. Pressure falls in the gills.</td></tr>
+    <tr><td><strong>Mammal</strong></td><td>Closed, double</td><td>Blood passes through the heart <strong>twice</strong>. It is pumped again after the lungs, so pressure to the body is high.</td></tr>
+</table>
+
+<h3>The Heart</h3>
+<p>The heart is a muscular double pump with four chambers. The <strong>right side</strong> pumps deoxygenated blood to the lungs via the pulmonary artery (pulmonary circulation). The <strong>left side</strong> pumps oxygenated blood to the body via the aorta (systemic circulation). The two sides are completely separated by the <strong>septum</strong>, preventing mixing of oxygenated and deoxygenated blood.</p>
+
+<table>
+<tr><th>Feature</th><th>Significance</th></tr>
+<tr><td>Left ventricle wall much thicker than right</td><td>Generates much higher pressure needed to pump blood around the entire body (systemic circulation). The right ventricle only needs to pump blood the short distance to the lungs.</td></tr>
+<tr><td>Atria have thin walls</td><td>Only need to push blood a short distance downward into the ventricles below — do not need to generate high pressure.</td></tr>
+<tr><td>Atrioventricular (AV) valves: tricuspid (right) and bicuspid/mitral (left)</td><td>Prevent backflow of blood from ventricles into atria during ventricular systole. Close when ventricular pressure exceeds atrial pressure.</td></tr>
+<tr><td>Semilunar valves: aortic and pulmonary</td><td>Prevent backflow of blood from the aorta/pulmonary artery back into the ventricles during diastole. Close when arterial pressure exceeds ventricular pressure.</td></tr>
+<tr><td>Coronary arteries (branch from base of aorta)</td><td>Supply the heart muscle (myocardium) itself with oxygenated blood and nutrients. Blockage causes myocardial infarction (heart attack).</td></tr>
+</table>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 500 420" style="max-width: 600px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <style>text { font-family: system-ui; font-size: 11px; fill: #1a1a2e; }</style>
+  <text x="240" y="20" text-anchor="middle" font-weight="bold" font-size="13" fill="#1a73e8">Heart Cross-Section</text>
+  <path d="M 140,60 Q 80,60 80,130 L 80,250 Q 80,340 240,390 Q 400,340 400,250 L 400,130 Q 400,60 340,60 Z" fill="#DC2626" opacity="0.04" stroke="#DC2626" stroke-width="2.5"/>
+  <line x1="240" y1="80" x2="240" y2="370" stroke="#DC2626" stroke-width="3" opacity="0.3"/>
+  <text x="240" y="400" text-anchor="middle" font-size="9" fill="#DC2626">Septum</text>
+  <rect x="100" y="80" width="130" height="90" rx="8" fill="#1a73e8" opacity="0.08" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="165" y="115" text-anchor="middle" font-weight="bold" font-size="11" fill="#1a73e8">Right</text>
+  <text x="165" y="130" text-anchor="middle" font-weight="bold" font-size="11" fill="#1a73e8">Atrium</text>
+  <text x="165" y="145" text-anchor="middle" font-size="9" fill="#1a73e8">(deoxygenated)</text>
+  <rect x="250" y="80" width="130" height="90" rx="8" fill="#DC2626" opacity="0.08" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="315" y="115" text-anchor="middle" font-weight="bold" font-size="11" fill="#DC2626">Left</text>
+  <text x="315" y="130" text-anchor="middle" font-weight="bold" font-size="11" fill="#DC2626">Atrium</text>
+  <text x="315" y="145" text-anchor="middle" font-size="9" fill="#DC2626">(oxygenated)</text>
+  <path d="M 130,175 L 165,185 L 200,175" fill="none" stroke="#D97706" stroke-width="2"/>
+  <text x="165" y="200" text-anchor="middle" font-size="8" fill="#D97706">Tricuspid valve</text>
+  <path d="M 280,175 L 315,185 L 350,175" fill="none" stroke="#D97706" stroke-width="2"/>
+  <text x="315" y="200" text-anchor="middle" font-size="8" fill="#D97706">Bicuspid valve</text>
+  <path d="M 100,210 L 100,310 Q 100,360 170,370 L 230,370 L 230,210 Z" fill="#1a73e8" opacity="0.06" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="165" y="275" text-anchor="middle" font-weight="bold" font-size="11" fill="#1a73e8">Right</text>
+  <text x="165" y="290" text-anchor="middle" font-weight="bold" font-size="11" fill="#1a73e8">Ventricle</text>
+  <text x="165" y="310" text-anchor="middle" font-size="8" fill="#1a73e8">(thinner wall)</text>
+  <path d="M 250,210 L 250,370 L 310,370 Q 380,360 380,310 L 380,210 Z" fill="#DC2626" opacity="0.06" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="315" y="275" text-anchor="middle" font-weight="bold" font-size="11" fill="#DC2626">Left</text>
+  <text x="315" y="290" text-anchor="middle" font-weight="bold" font-size="11" fill="#DC2626">Ventricle</text>
+  <text x="315" y="310" text-anchor="middle" font-size="8" fill="#DC2626">(thicker wall)</text>
+  <rect x="375" y="220" width="12" height="130" rx="3" fill="#DC2626" opacity="0.15"/>
+  <rect x="92" y="220" width="6" height="120" rx="2" fill="#1a73e8" opacity="0.15"/>
+  <path d="M 50,90 L 100,90 L 100,110" fill="none" stroke="#1a73e8" stroke-width="3" opacity="0.5"/>
+  <text x="40" y="80" font-size="9" fill="#1a73e8" font-weight="bold">Vena</text>
+  <text x="40" y="92" font-size="9" fill="#1a73e8" font-weight="bold">cava</text>
+  <path d="M 140,210 L 140,60 L 100,40" fill="none" stroke="#1a73e8" stroke-width="3" opacity="0.5"/>
+  <text x="80" y="38" font-size="9" fill="#1a73e8" font-weight="bold">Pulmonary</text>
+  <text x="80" y="50" font-size="9" fill="#1a73e8" font-weight="bold">artery</text>
+  <path d="M 133,68 L 140,60 L 147,68" fill="none" stroke="#D97706" stroke-width="1.5"/>
+  <path d="M 430,90 L 380,90 L 380,110" fill="none" stroke="#DC2626" stroke-width="3" opacity="0.5"/>
+  <text x="435" y="80" font-size="9" fill="#DC2626" font-weight="bold">Pulmonary</text>
+  <text x="435" y="92" font-size="9" fill="#DC2626" font-weight="bold">vein</text>
+  <path d="M 340,210 L 340,60 L 380,40" fill="none" stroke="#DC2626" stroke-width="4" opacity="0.5"/>
+  <text x="390" y="38" font-size="9" fill="#DC2626" font-weight="bold">Aorta</text>
+  <path d="M 333,68 L 340,60 L 347,68" fill="none" stroke="#D97706" stroke-width="1.5"/>
+  <path d="M 340,80 Q 390,150 360,230" fill="none" stroke="#D97706" stroke-width="1.5" stroke-dasharray="4"/>
+  <text x="405" y="170" font-size="8" fill="#D97706">Coronary artery</text>
+</svg>
+</div>
+
+<h3>Blood Vessels</h3>
+<table>
+<tr><th>Vessel</th><th>Structure</th><th>Function</th></tr>
+<tr><td><strong>Arteries</strong></td><td>Thick muscular wall with thick elastic layer, narrow lumen relative to wall thickness, no valves, endothelium lining</td><td>Carry blood <strong>away</strong> from heart at high, pulsatile pressure. Thick elastic tissue stretches during systole and recoils during diastole (elastic recoil), smoothing blood flow and maintaining pressure between heartbeats.</td></tr>
+<tr><td><strong>Arterioles</strong></td><td>Proportionally more smooth muscle than arteries; can constrict or dilate</td><td>Control blood flow to specific tissues. <strong>Vasoconstriction</strong> reduces blood flow (e.g. to skin in cold); <strong>vasodilation</strong> increases it (e.g. to muscles during exercise). Main site of peripheral resistance.</td></tr>
+<tr><td><strong>Capillaries</strong></td><td>Wall is one cell thick (endothelium only, no muscle or elastic tissue); very narrow lumen (~8 &#181;m, just wide enough for one red blood cell); thin basement membrane; pores between endothelial cells</td><td>Site of substance exchange between blood and tissues. One-cell-thick wall = shortest possible diffusion distance. Slow blood flow and vast total cross-sectional area maximise time for exchange. Pores allow plasma filtration (forming tissue fluid).</td></tr>
+<tr><td><strong>Veins</strong></td><td>Thin walls with relatively little smooth muscle and elastic tissue; wide lumen; <strong>valves</strong> present; endothelium lining</td><td>Return blood to the heart at <strong>low pressure</strong>. Wide lumen offers low resistance to blood flow. Valves prevent backflow. Blood is pushed through veins by: skeletal muscle contraction (skeletal muscle pump), the respiratory pump (pressure changes in thorax during breathing), and smooth muscle in vein walls.</td></tr>
+</table>
+
+<div class="exam-tip">
+When comparing arteries and veins, always relate structure to function. Do not just list differences — explain <em>why</em> each structural feature is important. For example: "Arteries have a thick elastic layer because they must withstand and smooth out the high, pulsatile pressure of blood leaving the heart. Veins have valves because blood pressure is low and there is a risk of backflow due to gravity."
+</div>
+
+<h3>Cardiac Cycle</h3>
+<p>The cardiac cycle is the sequence of events in one complete heartbeat (~0.8 seconds at rest, ~75 bpm):</p>
+<ol>
+<li><strong>Atrial systole (~0.1 s):</strong> Both atria contract simultaneously, raising atrial pressure above ventricular pressure. Blood is pushed through the open AV valves into the ventricles (topping them up — ventricles are already ~80% full from passive filling during diastole).</li>
+<li><strong>Ventricular systole (~0.3 s):</strong> Both ventricles contract simultaneously. Ventricular pressure rapidly exceeds atrial pressure, causing AV valves to close (producing the first heart sound — "lub"). Pressure continues to rise until it exceeds arterial pressure, forcing semilunar valves open. Blood is ejected into the aorta (left) and pulmonary artery (right).</li>
+<li><strong>Diastole (~0.4 s):</strong> All chambers relax. Ventricular pressure drops below arterial pressure — semilunar valves close (producing the second heart sound — "dub"), preventing backflow. Ventricular pressure drops below atrial pressure — AV valves open and blood flows passively from veins into atria and through into ventricles.</li>
+</ol>
+
+<p><strong>The heart is myogenic</strong> — the cardiac cycle is initiated by the heart's own pacemaker, not by nervous stimulation:</p>
+<ol>
+<li>The <strong>SAN (sinoatrial node)</strong> in the wall of the right atrium generates spontaneous electrical impulses at a regular rate. These impulses spread as a wave of depolarisation across both atrial walls, causing <strong>atrial systole</strong>.</li>
+<li>The impulse reaches the <strong>AVN (atrioventricular node)</strong> at the base of the right atrium. The AVN introduces a brief delay (~0.1 s), allowing the atria to fully empty before the ventricles contract.</li>
+<li>The impulse then travels rapidly down the <strong>Bundle of His</strong> (in the interventricular septum) and divides into left and right bundle branches.</li>
+<li><strong>Purkinje fibres</strong> carry the impulse upward through the ventricular walls from the apex, ensuring the ventricles contract from the bottom upward — this squeezes blood upward and out through the arteries at the top.</li>
+</ol>
+
+<p>The heart rate is modulated by the autonomic nervous system: the <strong>sympathetic nerve</strong> (releases noradrenaline) increases heart rate, while the <strong>vagus nerve</strong> (parasympathetic, releases acetylcholine) decreases it. The cardiovascular centre in the medulla oblongata integrates signals from chemoreceptors (detecting blood CO<sub>2</sub>/pH) and baroreceptors (detecting blood pressure).</p>
+
+<h3>Myogenic Stimulation of the Heart</h3>
+
+<p>Cardiac muscle is <strong>myogenic</strong>: it contracts and relaxes rhythmically without needing impulses from nerves. Nerves and hormones only change the rate that the heart sets for itself.</p>
+<ol>
+  <li>The <strong>sinoatrial node (SAN)</strong>, a patch of specialised tissue in the wall of the right atrium, acts as the pacemaker. It spontaneously sends out waves of electrical excitation (depolarisation) at regular intervals.</li>
+  <li>The wave spreads across both atria, causing them to contract (atrial systole).</li>
+  <li>A layer of non-conducting fibrous tissue between the atria and ventricles stops the wave passing straight into the ventricles. The only route is through the <strong>atrioventricular node (AVN)</strong>, which delays the impulse by about 0.1 s. The delay lets the atria finish emptying before the ventricles contract.</li>
+  <li>The AVN passes the excitation down the <strong>bundle of His</strong>, conducting fibres in the septum, to the apex of the heart.</li>
+  <li>The bundle branches into <strong>Purkinje fibres</strong> in the ventricle walls, which carry the excitation upwards through the ventricle muscle. The ventricles contract from the apex upwards, squeezing blood up and out into the arteries.</li>
+</ol>
+
+<div class="exam-tip">
+  Describe the SAN as sending out a &ldquo;wave of electrical excitation&rdquo; or &ldquo;wave of depolarisation&rdquo;, not a nerve impulse, and say it is in the <em>right atrium</em>. Explain <em>why</em> there is a delay at the AVN (so the atria empty before the ventricles contract) and <em>why</em> the ventricles contract from the apex (to push blood upwards towards the arteries).
+</div>
+
+<h3>Interpreting ECG Traces and Pressure Changes</h3>
+
+<p>An <strong>electrocardiogram (ECG)</strong> records the electrical activity of the heart using electrodes on the skin. A normal trace has three features:</p>
+<ul>
+  <li><strong>P wave:</strong> depolarisation of the atria, leading to atrial systole.</li>
+  <li><strong>QRS complex:</strong> depolarisation of the ventricles, leading to ventricular systole. It is large because the ventricles have much more muscle than the atria. (Atrial repolarisation happens at the same time and is hidden.)</li>
+  <li><strong>T wave:</strong> repolarisation of the ventricles, as they return to rest before diastole.</li>
+</ul>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 600 380" style="max-width:600px; width:100%; height:auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="300" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">ECG and Pressure Changes in the Left Side of the Heart</text>
+  
+  <path d="M70,80 L72,80 Q80,64 88,80 L102,80 L106,86 L114,40 L122,96 L128,80 L240,80 Q262,60 284,80 L550,80" fill="none" stroke="#16A34A" stroke-width="1.8"/>
+  <text x="80" y="58" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#16A34A">P</text>
+  <text x="114" y="34" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#16A34A">QRS</text>
+  <text x="262" y="56" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#16A34A">T</text>
+  <text x="560" y="84" font-family="system-ui" font-size="9" fill="#666">ECG</text>
+  
+  <line x1="70" y1="330" x2="560" y2="330" stroke="#1a1a2e" stroke-width="1"/>
+  <line x1="70" y1="110" x2="70" y2="330" stroke="#1a1a2e" stroke-width="1"/>
+  <text x="62" y="334" text-anchor="end" font-family="system-ui" font-size="9" fill="#1a1a2e">0</text>
+  <text x="62" y="249" text-anchor="end" font-family="system-ui" font-size="9" fill="#1a1a2e">50</text>
+  <text x="62" y="164" text-anchor="end" font-family="system-ui" font-size="9" fill="#1a1a2e">100</text>
+  <line x1="66" y1="245" x2="70" y2="245" stroke="#1a1a2e" stroke-width="1"/>
+  <line x1="66" y1="160" x2="70" y2="160" stroke="#1a1a2e" stroke-width="1"/>
+  <text x="26" y="230" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e" transform="rotate(-90 26 230)">Pressure / mmHg</text>
+  <text x="70" y="346" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">0</text>
+  <text x="190" y="346" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">0.2</text>
+  <text x="310" y="346" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">0.4</text>
+  <text x="430" y="346" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">0.6</text>
+  <text x="550" y="346" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">0.8</text>
+  <text x="310" y="362" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Time / s</text>
+  
+  <line x1="130" y1="100" x2="130" y2="330" stroke="#94a3b8" stroke-width="0.8" stroke-dasharray="3,3"/>
+  <line x1="159" y1="100" x2="159" y2="330" stroke="#94a3b8" stroke-width="0.8" stroke-dasharray="3,3"/>
+  <line x1="310" y1="100" x2="310" y2="330" stroke="#94a3b8" stroke-width="0.8" stroke-dasharray="3,3"/>
+  <line x1="340" y1="100" x2="340" y2="330" stroke="#94a3b8" stroke-width="0.8" stroke-dasharray="3,3"/>
+  <text x="126" y="108" text-anchor="end" font-family="system-ui" font-size="8" fill="#1a1a2e">A</text>
+  <text x="163" y="108" font-family="system-ui" font-size="8" fill="#1a1a2e">B</text>
+  <text x="306" y="108" text-anchor="end" font-family="system-ui" font-size="8" fill="#1a1a2e">C</text>
+  <text x="344" y="108" font-family="system-ui" font-size="8" fill="#1a1a2e">D</text>
+  
+  <polyline points="70.0,187.2 73.0,187.4 76.0,187.7 79.0,187.9 82.0,188.1 85.0,188.3 88.0,188.6 91.0,188.8 94.0,189.0 97.0,189.2 100.0,189.5 103.0,189.7 106.0,189.9 109.0,190.1 112.0,190.4 115.0,190.6 118.0,190.8 121.0,191.1 124.0,191.3 127.0,191.5 130.0,191.7 133.0,192.0 136.0,192.2 139.0,192.4 142.0,192.6 145.0,192.9 148.0,193.1 151.0,193.3 154.0,193.5 157.0,193.8 160.0,194.0 163.0,188.9 166.0,183.8 169.0,178.7 172.0,173.6 175.0,168.5 178.0,163.4 181.0,158.3 184.0,153.2 187.0,148.1 190.0,143.0 193.0,141.3 196.0,139.6 199.0,137.9 202.0,136.2 205.0,134.5 208.0,132.8 211.0,131.1 214.0,129.4 217.0,127.7 220.0,126.0 223.0,127.0 226.0,127.9 229.0,128.9 232.0,129.9 235.0,130.9 238.0,131.8 241.0,132.8 244.0,133.8 247.0,134.7 250.0,135.7 253.0,136.7 256.0,137.7 259.0,138.6 262.0,139.6 265.0,141.3 268.0,143.0 271.0,144.7 274.0,146.4 277.0,148.1 280.0,149.8 283.0,151.5 286.0,153.2 289.0,154.9 292.0,156.6 295.0,158.3 298.0,160.0 301.0,161.7 304.0,163.4 307.0,165.1 310.0,166.8 313.0,169.1 316.0,171.3 319.0,173.6 322.0,170.8 325.0,167.9 328.0,165.1 331.0,165.5 334.0,165.8 337.0,166.2 340.0,166.6 343.0,166.9 346.0,167.3 349.0,167.7 352.0,168.0 355.0,168.4 358.0,168.7 361.0,169.1 364.0,169.5 367.0,169.8 370.0,170.2 373.0,170.5 376.0,170.8 379.0,171.1 382.0,171.3 385.0,171.6 388.0,171.9 391.0,172.2 394.0,172.5 397.0,172.8 400.0,173.0 403.0,173.3 406.0,173.6 409.0,173.9 412.0,174.2 415.0,174.5 418.0,174.7 421.0,175.0 424.0,175.3 427.0,175.6 430.0,175.9 433.0,176.2 436.0,176.4 439.0,176.7 442.0,177.0 445.0,177.3 448.0,177.6 451.0,177.8 454.0,178.1 457.0,178.4 460.0,178.7 463.0,179.0 466.0,179.3 469.0,179.6 472.0,179.8 475.0,180.1 478.0,180.4 481.0,180.7 484.0,181.0 487.0,181.2 490.0,181.5 493.0,181.8 496.0,182.1 499.0,182.4 502.0,182.7 505.0,183.0 508.0,183.2 511.0,183.5 514.0,183.8 517.0,184.1 520.0,184.4 523.0,184.7 526.0,184.9 529.0,185.2 532.0,185.5 535.0,185.8 538.0,186.1 541.0,186.3 544.0,186.6 547.0,186.9 550.0,187.2" fill="none" stroke="#DC2626" stroke-width="1.8"/>
+  <polyline points="70.0,326.6 73.0,325.9 76.0,325.2 79.0,324.6 82.0,323.9 85.0,323.2 88.0,322.5 91.0,321.8 94.0,321.2 97.0,320.5 100.0,319.8 103.0,320.1 106.0,320.3 109.0,320.6 112.0,320.8 115.0,321.1 118.0,321.3 121.0,321.6 124.0,321.8 127.0,322.1 130.0,322.4 133.0,309.2 136.0,296.0 139.0,282.8 142.0,269.7 145.0,256.5 148.0,243.3 151.0,230.1 154.0,216.9 157.0,203.8 160.0,190.6 163.0,185.2 166.0,179.7 169.0,174.3 172.0,168.8 175.0,163.4 178.0,158.0 181.0,152.5 184.0,147.1 187.0,141.6 190.0,136.2 193.0,134.8 196.0,133.5 199.0,132.1 202.0,130.8 205.0,129.4 208.0,128.0 211.0,126.7 214.0,125.3 217.0,124.0 220.0,122.6 223.0,123.7 226.0,124.8 229.0,125.9 232.0,127.0 235.0,128.1 238.0,129.2 241.0,130.2 244.0,131.3 247.0,132.4 250.0,133.5 253.0,134.6 256.0,135.7 259.0,136.8 262.0,137.9 265.0,139.7 268.0,141.6 271.0,143.4 274.0,145.3 277.0,147.1 280.0,149.0 283.0,150.8 286.0,152.6 289.0,154.5 292.0,156.3 295.0,158.2 298.0,160.0 301.0,161.7 304.0,163.4 307.0,165.1 310.0,166.8 313.0,182.7 316.0,198.5 319.0,214.4 322.0,230.3 325.0,246.1 328.0,262.0 331.0,276.4 334.0,290.9 337.0,305.4 340.0,319.8 343.0,320.6 346.0,321.5 349.0,322.4 352.0,323.2 355.0,324.1 358.0,324.9 361.0,325.8 364.0,326.6 367.0,327.4 370.0,328.3 373.0,328.3 376.0,328.2 379.0,328.2 382.0,328.1 385.0,328.1 388.0,328.0 391.0,328.0 394.0,328.0 397.0,327.9 400.0,327.9 403.0,327.8 406.0,327.8 409.0,327.7 412.0,327.7 415.0,327.7 418.0,327.6 421.0,327.6 424.0,327.5 427.0,327.5 430.0,327.4 433.0,327.4 436.0,327.4 439.0,327.4 442.0,327.4 445.0,327.3 448.0,327.3 451.0,327.3 454.0,327.3 457.0,327.3 460.0,327.2 463.0,327.2 466.0,327.2 469.0,327.2 472.0,327.2 475.0,327.1 478.0,327.1 481.0,327.1 484.0,327.1 487.0,327.0 490.0,327.0 493.0,327.0 496.0,327.0 499.0,327.0 502.0,326.9 505.0,326.9 508.0,326.9 511.0,326.9 514.0,326.9 517.0,326.8 520.0,326.8 523.0,326.8 526.0,326.8 529.0,326.7 532.0,326.7 535.0,326.7 538.0,326.7 541.0,326.7 544.0,326.6 547.0,326.6 550.0,326.6" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+  <polyline points="70.0,324.9 73.0,324.1 76.0,323.2 79.0,322.4 82.0,321.5 85.0,320.6 88.0,319.8 91.0,318.9 94.0,318.1 97.0,317.2 100.0,316.4 103.0,316.9 106.0,317.4 109.0,317.9 112.0,318.4 115.0,318.9 118.0,319.5 121.0,320.0 124.0,320.5 127.0,321.0 130.0,321.5 133.0,322.4 136.0,323.2 139.0,324.1 142.0,324.9 145.0,324.7 148.0,324.6 151.0,324.4 154.0,324.3 157.0,324.1 160.0,324.0 163.0,323.8 166.0,323.7 169.0,323.5 172.0,323.4 175.0,323.2 178.0,323.1 181.0,322.9 184.0,322.8 187.0,322.6 190.0,322.5 193.0,322.3 196.0,322.2 199.0,322.0 202.0,321.9 205.0,321.7 208.0,321.6 211.0,321.4 214.0,321.3 217.0,321.1 220.0,321.0 223.0,320.8 226.0,320.6 229.0,320.5 232.0,320.3 235.0,320.2 238.0,320.0 241.0,319.9 244.0,319.7 247.0,319.6 250.0,319.4 253.0,319.3 256.0,319.1 259.0,319.0 262.0,318.8 265.0,318.7 268.0,318.5 271.0,318.4 274.0,318.2 277.0,318.1 280.0,317.9 283.0,317.8 286.0,317.6 289.0,317.5 292.0,317.3 295.0,317.2 298.0,317.0 301.0,316.9 304.0,316.7 307.0,316.6 310.0,316.4 313.0,316.7 316.0,317.1 319.0,317.4 322.0,317.8 325.0,318.1 328.0,318.4 331.0,318.8 334.0,319.1 337.0,319.5 340.0,319.8 343.0,320.3 346.0,320.8 349.0,321.3 352.0,321.8 355.0,322.4 358.0,322.9 361.0,323.4 364.0,323.9 367.0,324.4 370.0,324.9 373.0,324.9 376.0,324.9 379.0,324.9 382.0,324.9 385.0,324.9 388.0,324.9 391.0,324.9 394.0,324.9 397.0,324.9 400.0,324.9 403.0,324.9 406.0,324.9 409.0,324.9 412.0,324.9 415.0,324.9 418.0,324.9 421.0,324.9 424.0,324.9 427.0,324.9 430.0,324.9 433.0,324.9 436.0,324.9 439.0,324.9 442.0,324.9 445.0,324.9 448.0,324.9 451.0,324.9 454.0,324.9 457.0,324.9 460.0,324.9 463.0,324.9 466.0,324.9 469.0,324.9 472.0,324.9 475.0,324.9 478.0,324.9 481.0,324.9 484.0,324.9 487.0,324.9 490.0,324.9 493.0,324.9 496.0,324.9 499.0,324.9 502.0,324.9 505.0,324.9 508.0,324.9 511.0,324.9 514.0,324.9 517.0,324.9 520.0,324.9 523.0,324.9 526.0,324.9 529.0,324.9 532.0,324.9 535.0,324.9 538.0,324.9 541.0,324.9 544.0,324.9 547.0,324.9 550.0,324.9" fill="none" stroke="#D97706" stroke-width="1.8"/>
+  
+  <line x1="410" y1="130" x2="430" y2="130" stroke="#DC2626" stroke-width="2"/>
+  <text x="435" y="134" font-family="system-ui" font-size="10" fill="#1a1a2e">Aorta</text>
+  <line x1="410" y1="146" x2="430" y2="146" stroke="#2563eb" stroke-width="2"/>
+  <text x="435" y="150" font-family="system-ui" font-size="10" fill="#1a1a2e">Left ventricle</text>
+  <line x1="410" y1="162" x2="430" y2="162" stroke="#D97706" stroke-width="2"/>
+  <text x="435" y="166" font-family="system-ui" font-size="10" fill="#1a1a2e">Left atrium</text>
+</svg>
+</div>
+
+<p><strong>Reading the pressure graph</strong> (points A&ndash;D on the diagram):</p>
+<ul>
+  <li><strong>A &ndash; AV valve closes:</strong> ventricular pressure rises above atrial pressure at the start of ventricular systole, just after the QRS complex.</li>
+  <li><strong>B &ndash; semilunar valve opens:</strong> ventricular pressure rises above aortic pressure and blood is ejected. Between A and B all valves are closed.</li>
+  <li><strong>C &ndash; semilunar valve closes:</strong> ventricular pressure falls below aortic pressure after the T wave. The small dip and rebound in the aortic trace here (the dicrotic notch) is caused by the valve closing and the elastic recoil of the aorta.</li>
+  <li><strong>D &ndash; AV valve opens:</strong> ventricular pressure falls below atrial pressure, and the ventricle starts to fill again. Between C and D all valves are closed.</li>
+</ul>
+<p>Aortic pressure never falls close to zero, because the elastic aortic wall recoils during diastole. The right ventricle follows the same pattern but reaches a much lower peak pressure, since it pumps only to the lungs.</p>
+
+<p><strong>Heart rate from an ECG:</strong> measure the time between two consecutive R peaks (the R&ndash;R interval) and use heart rate = 60 / R&ndash;R interval in seconds. For an interval of 0.8 s, heart rate = 60 / 0.8 = 75 beats per minute. On ECG paper, first work out the time represented by each square from the paper speed. You may also be shown abnormal traces: a resting rate above 100 beats per minute (tachycardia) or below 60 (bradycardia), or an irregular trace with no clear P waves (atrial fibrillation).</p>
+
+<div class="exam-tip">
+  When asked to &ldquo;explain&rdquo; a valve event from a graph, name the two pressures being compared and which is higher, for example &ldquo;the semilunar valve closes because the pressure in the ventricle falls below the pressure in the aorta&rdquo;. Do not say the valves open because the chamber contracts; it is always the pressure difference.
+</div>
+
+<h2>2. Blood</h2>
+
+<ul>
+    <li><strong>Red blood cells</strong> are biconcave discs with no nucleus. They hold haemoglobin.</li>
+    <li><strong>White blood cells</strong> defend the body.</li>
+    <li><strong>Plasma</strong> carries food, hormones, urea, antibodies, heat and most of the carbon dioxide.</li>
+</ul>
+
+<h3>Haemoglobin and Oxygen Transport</h3>
+
+<div class="definition">
+<strong>Haemoglobin (Hb):</strong> A globular protein with quaternary structure, found inside red blood cells. It consists of four polypeptide subunits (2 alpha, 2 beta chains), each containing an iron-containing <strong>haem</strong> prosthetic group that can reversibly bind one O<sub>2</sub> molecule. Fully saturated Hb carries 4 O<sub>2</sub> molecules (as oxyhaemoglobin, HbO<sub>8</sub>).
+</div>
+
+<div class="equation">
+Hb + 4O<sub>2</sub> &#8652; HbO<sub>8</sub> (oxyhaemoglobin) — loading in the lungs, unloading in tissues
+</div>
+
+<p><strong>Cooperative binding (positive cooperativity):</strong> When the first O<sub>2</sub> molecule binds to one of the four haem groups, it causes a conformational change in the haemoglobin molecule that makes it easier for the second O<sub>2</sub> to bind, and easier still for the third and fourth. Conversely, when O<sub>2</sub> starts to dissociate, the remaining O<sub>2</sub> molecules are released more readily. This produces the characteristic <strong>S-shaped (sigmoid) oxygen dissociation curve</strong>, rather than a simple hyperbolic curve.</p>
+
+<p>The sigmoid curve means that:</p>
+<ul>
+<li>At the lungs (high pO<sub>2</sub>, ~13 kPa): Hb is nearly 100% saturated — efficient loading.</li>
+<li>At resting tissues (moderate pO<sub>2</sub>, ~5 kPa): Hb releases some O<sub>2</sub> (~25% of its load) — adequate for resting metabolic needs.</li>
+<li>At actively respiring tissues (low pO<sub>2</sub>, ~2 kPa): Hb releases much more O<sub>2</sub> — the steep part of the curve means even a small drop in pO<sub>2</sub> causes a large release of O<sub>2</sub>.</li>
+</ul>
+
+<p><strong>The Bohr Effect:</strong> In actively respiring tissues, increased CO<sub>2</sub> production leads to more carbonic acid formation (CO<sub>2</sub> + H<sub>2</sub>O &#8594; H<sub>2</sub>CO<sub>3</sub>, catalysed by carbonic anhydrase in red blood cells), which dissociates to release H<sup>+</sup> ions, lowering local pH. The H<sup>+</sup> ions bind to haemoglobin, causing a conformational change that <strong>reduces its affinity for oxygen</strong>. This means haemoglobin releases O<sub>2</sub> more readily to the tissues that need it most. On the dissociation curve, this is seen as a <strong>shift to the right</strong>.</p>
+
+<h3>Dissociation curves of different animals</h3>
+
+<table>
+    <tr><th>Haemoglobin</th><th>Curve</th><th>Why</th></tr>
+    <tr><td><strong>Foetus</strong></td><td>Left of the adult</td><td>Has a higher affinity, so it takes oxygen from the mother's blood in the placenta</td></tr>
+    <tr><td><strong>Llama</strong></td><td>Left</td><td>Loads oxygen at the low pressures of high mountains</td></tr>
+    <tr><td><strong>Lugworm</strong></td><td>Far left</td><td>Lives in burrows with little oxygen. Its haemoglobin acts as a store.</td></tr>
+</table>
+
+<p><strong>Myoglobin</strong> in muscle is even further left. It gives up oxygen only when pressure is very low.</p>
+
+<div class="definition">
+    <strong>The Bohr effect:</strong> when there is more carbon dioxide, haemoglobin has a lower affinity for oxygen. The curve moves to the <strong>right</strong>, and more oxygen is released to respiring tissues.
+</div>
+
+<h2>3. How carbon dioxide is carried</h2>
+
+<p>About 85% travels as <strong>hydrogencarbonate ions</strong> in the plasma. The rest is dissolved or joined to haemoglobin.</p>
+
+<ol>
+    <li>Carbon dioxide diffuses into a red blood cell.</li>
+    <li><strong>Carbonic anhydrase</strong> joins it to water to form carbonic acid.</li>
+    <li>The acid splits into H⁺ and HCO₃⁻.</li>
+    <li>HCO₃⁻ diffuses out to the plasma.</li>
+    <li>Chloride ions move in to balance the charge. This is the <strong>chloride shift</strong>.</li>
+    <li>H⁺ joins haemoglobin, which lets go of oxygen. This is why the Bohr effect happens.</li>
+</ol>
+
+<h3>Formation and Reabsorption of Tissue Fluid</h3>
+
+<p>Cells are not in direct contact with blood. They are bathed in <strong>tissue fluid</strong>, which is formed from plasma and has a similar composition, except that it has almost no plasma proteins or red blood cells, as these are too large to pass through the capillary wall. Exchange between blood and cells happens through this fluid. Two opposing pressures decide which way fluid moves across the capillary wall:</p>
+<ul>
+  <li><strong>Hydrostatic pressure</strong> is the pressure of the blood pushing outwards on the capillary wall. It comes from the pumping of the heart and is highest at the arterial end of the capillary.</li>
+  <li><strong>Oncotic pressure</strong> is the osmotic effect of the plasma proteins (mainly albumin) that stay in the blood. They lower the water potential of the plasma, tending to draw water back into the capillary. It stays roughly constant along the capillary.</li>
+</ul>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 600 260" style="max-width:600px; width:100%; height:auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="300" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Formation and Reabsorption of Tissue Fluid</text>
+  <rect x="60" y="90" width="480" height="50" rx="25" fill="#FECACA" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="80" y="119" font-family="system-ui" font-size="10" font-weight="bold" fill="#1a1a2e">Arterial end</text>
+  <text x="520" y="119" text-anchor="end" font-family="system-ui" font-size="10" font-weight="bold" fill="#1a1a2e">Venous end</text>
+  <text x="300" y="119" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Blood flow &#8594; (plasma proteins stay in capillary)</text>
+  
+  <path d="M130,88 L130,52" stroke="#2563eb" stroke-width="2" marker-end="url(#arrowN4b)"/>
+  <path d="M170,88 L170,52" stroke="#2563eb" stroke-width="2" marker-end="url(#arrowN4b)"/>
+  <text x="150" y="42" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Fluid pushed out</text>
+  
+  <path d="M430,52 L430,86" stroke="#2563eb" stroke-width="2" marker-end="url(#arrowN4b)"/>
+  <path d="M470,52 L470,86" stroke="#2563eb" stroke-width="2" marker-end="url(#arrowN4b)"/>
+  <text x="450" y="42" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Fluid drawn back in</text>
+  <text x="300" y="66" text-anchor="middle" font-family="system-ui" font-size="10" fill="#666">Tissue fluid bathing cells</text>
+  
+  <text x="150" y="160" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Hydrostatic (out) about 35 mmHg</text>
+  <text x="150" y="173" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Oncotic (in) about 25 mmHg</text>
+  <text x="150" y="186" text-anchor="middle" font-family="system-ui" font-size="9" font-weight="bold" fill="#2563eb">Net: outwards</text>
+  <text x="450" y="160" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Hydrostatic (out) about 15 mmHg</text>
+  <text x="450" y="173" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Oncotic (in) about 25 mmHg</text>
+  <text x="450" y="186" text-anchor="middle" font-family="system-ui" font-size="9" font-weight="bold" fill="#2563eb">Net: inwards</text>
+  
+  <rect x="220" y="205" width="200" height="26" rx="13" fill="#F0FDF4" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="320" y="222" text-anchor="middle" font-family="system-ui" font-size="10" fill="#16A34A" font-weight="bold">Lymph capillary</text>
+  <path d="M300,152 L300,200" stroke="#16A34A" stroke-width="1.5" stroke-dasharray="4,2" marker-end="url(#arrowN4c)"/>
+  <text x="308" y="196" font-family="system-ui" font-size="9" fill="#666">excess tissue fluid</text>
+  <text x="300" y="250" text-anchor="middle" font-family="system-ui" font-size="9" fill="#666">Pressures are typical approximate values.</text>
+  <defs>
+    <marker id="arrowN4b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowN4c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#16A34A"/>
+    </marker>
+  </defs>
+</svg>
+</div>
+
+<ol>
+  <li><strong>At the arterial end</strong>, hydrostatic pressure is greater than oncotic pressure, so there is a net outward force. Water and small solutes (glucose, amino acids, fatty acids, ions, O<sub>2</sub>) are forced out through gaps between the endothelial cells, forming tissue fluid. This process is sometimes called pressure filtration.</li>
+  <li>Cells take what they need from the tissue fluid and release waste such as CO<sub>2</sub> and urea into it.</li>
+  <li>Hydrostatic pressure falls along the capillary because fluid has been lost and because of resistance to flow.</li>
+  <li><strong>At the venous end</strong>, hydrostatic pressure is now lower than oncotic pressure, so there is a net inward force. Water moves back into the capillary by osmosis, carrying dissolved wastes with it.</li>
+</ol>
+
+<p>If blood pressure is raised, more fluid is forced out and less returns, so tissue fluid builds up and the tissues swell (<strong>oedema</strong>). If plasma protein concentration falls, for example in severe protein deficiency, oncotic pressure is lower and less fluid is reabsorbed, again causing oedema.</p>
+
+<h2>4. Transport in plants</h2>
+
+<h3>Where the tissues are</h3>
+
+<table>
+    <tr><th>Part</th><th>Arrangement</th></tr>
+    <tr><td><strong>Root</strong></td><td>Xylem in a star in the centre, with phloem between its arms. This resists pulling.</td></tr>
+    <tr><td><strong>Stem</strong></td><td>Bundles in a ring, with xylem on the inside. This resists bending.</td></tr>
+    <tr><td><strong>Leaf</strong></td><td>Xylem above phloem in the veins</td></tr>
+</table>
+
+<h3>Apoplastic and Symplastic Pathways</h3>
+
+<p>Water enters root hair cells by osmosis, because the cell sap has a lower water potential than the soil water (root hair cells actively take up mineral ions). It then crosses the root cortex to the xylem, moving down a water potential gradient, by two main routes:</p>
+<ul>
+  <li><strong>Apoplastic pathway:</strong> water moves through the cellulose <strong>cell walls</strong> and the spaces between cells, without crossing any membrane. It is drawn along by cohesion between water molecules as water moves into the xylem. This route offers little resistance and carries most of the water in the cortex.</li>
+  <li><strong>Symplastic pathway:</strong> water moves through the <strong>cytoplasm</strong> of cells, passing from cell to cell through <strong>plasmodesmata</strong> (strands of cytoplasm through the cell walls). It enters the first cell by osmosis across its membrane.</li>
+</ul>
+<p>Some descriptions add a vacuolar pathway, in which water also passes through the vacuoles of cells.</p>
+<p>At the <strong>endodermis</strong>, the layer of cells around the vascular tissue, the apoplastic pathway is blocked by the <strong>Casparian strip</strong>, a band of waterproof suberin in the cell walls. Water must now cross the cell surface membrane into the cytoplasm and continue by the symplastic route. This lets the plant control which mineral ions enter the xylem, since they must pass through membrane proteins. Endodermal cells actively transport mineral ions into the xylem, lowering its water potential so that water follows by osmosis. This creates <strong>root pressure</strong>, which makes a small contribution to moving water upwards.</p>
+
+<h3>The endodermis and Casparian strip</h3>
+
+<p>The <strong>Casparian strip</strong> is a band of waterproof <strong>suberin</strong> in the walls of endodermis cells. It blocks the apoplast pathway. Water must cross a membrane into the cytoplasm, so the plant can control which ions enter. Ions are pumped into the xylem by active transport. This lowers the water potential there, so water follows by osmosis. The effect is called <strong>root pressure</strong>.</p>
+
+<h3>Transpiration and the Cohesion-Tension Theory</h3>
+
+<div class="definition">
+<strong>Transpiration:</strong> The loss of water vapour from the aerial parts of a plant, primarily through stomata in leaves. It is a consequence of gas exchange — when stomata open for CO<sub>2</sub> uptake, water vapour inevitably escapes because the atmosphere usually has a lower water potential than the air spaces inside the leaf.
+</div>
+
+<p>The <strong>cohesion-tension theory</strong> explains how water moves from roots to leaves in the xylem:</p>
+<ol>
+<li><strong>Transpiration pull:</strong> Water evaporates from the wet surfaces of mesophyll cells into the air spaces within the leaf, then diffuses out through open stomata (down a water potential gradient). This water loss lowers the water potential in the mesophyll cells.</li>
+<li><strong>Osmosis from xylem:</strong> The reduced water potential in mesophyll cells draws water from neighbouring cells and ultimately from the xylem vessels in the leaf veins, by osmosis.</li>
+<li><strong>Tension (negative pressure):</strong> Water removal from the top of the xylem creates a tension (negative pressure) that is transmitted downward through the continuous water column in the xylem.</li>
+<li><strong>Cohesion:</strong> Water molecules are held together by hydrogen bonds (cohesion), preventing the water column from breaking under tension. <strong>Adhesion</strong> between water molecules and the hydrophilic lignified xylem walls also helps support the column and counteracts gravity.</li>
+<li><strong>Water uptake from roots:</strong> The tension is transmitted all the way down to the roots, pulling water from the soil into the root hair cells by osmosis and through the root cortex into the xylem.</li>
+</ol>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 400 450" style="max-width: 600px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <style>text { font-family: system-ui; font-size: 11px; fill: #1a1a2e; }</style>
+  <text x="200" y="20" text-anchor="middle" font-weight="bold" font-size="13" fill="#16A34A">Transpiration Stream</text>
+  <rect x="120" y="35" width="160" height="40" rx="8" fill="#1a73e8" opacity="0.06" stroke="#1a73e8" stroke-width="1"/>
+  <text x="200" y="55" text-anchor="middle" font-size="10" fill="#1a73e8">Atmosphere</text>
+  <text x="200" y="68" text-anchor="middle" font-size="9" fill="#1a73e8">(lowest water potential)</text>
+  <line x1="200" y1="75" x2="200" y2="50" stroke="#1a73e8" stroke-width="1.5" marker-end="url(#arrowTup)"/>
+  <defs><marker id="arrowTup" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1a73e8"/></marker></defs>
+  <text x="290" y="70" font-size="9" fill="#1a73e8">Water vapour lost</text>
+  <text x="290" y="82" font-size="9" fill="#1a73e8">through stomata</text>
+  <path d="M 120,100 Q 200,80 280,100 Q 260,130 200,140 Q 140,130 120,100 Z" fill="#16A34A" opacity="0.12" stroke="#16A34A" stroke-width="2"/>
+  <text x="200" y="118" text-anchor="middle" font-weight="bold" font-size="11" fill="#16A34A">Leaf</text>
+  <ellipse cx="170" cy="132" rx="8" ry="4" fill="none" stroke="#16A34A" stroke-width="1.5"/>
+  <ellipse cx="230" cy="132" rx="8" ry="4" fill="none" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="310" y="132" font-size="9" fill="#16A34A">Stomata</text>
+  <line x1="295" y1="132" x2="240" y2="132" stroke="#16A34A" stroke-width="0.8" stroke-dasharray="3"/>
+  <text x="80" y="108" font-size="9" fill="#16A34A">Evaporation from</text>
+  <text x="80" y="120" font-size="9" fill="#16A34A">mesophyll walls</text>
+  <rect x="185" y="145" width="30" height="180" rx="4" fill="#D97706" opacity="0.1" stroke="#D97706" stroke-width="1.5"/>
+  <text x="250" y="230" font-size="10" fill="#D97706" font-weight="bold">Stem</text>
+  <rect x="193" y="150" width="14" height="170" rx="2" fill="#1a73e8" opacity="0.1" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="255" y="245" font-size="9" fill="#1a73e8">Xylem vessel</text>
+  <line x1="248" y1="245" x2="210" y2="245" stroke="#1a73e8" stroke-width="0.8" stroke-dasharray="3"/>
+  <line x1="200" y1="310" x2="200" y2="160" stroke="#1a73e8" stroke-width="2" marker-end="url(#arrowTup)"/>
+  <rect x="270" y="260" width="115" height="55" rx="6" fill="#1a73e8" opacity="0.06" stroke="#1a73e8" stroke-width="1"/>
+  <text x="327" y="278" text-anchor="middle" font-size="9" fill="#1a73e8" font-weight="bold">Cohesion-tension:</text>
+  <text x="327" y="292" text-anchor="middle" font-size="9" fill="#1a73e8">H-bonds between</text>
+  <text x="327" y="305" text-anchor="middle" font-size="9" fill="#1a73e8">water molecules</text>
+  <path d="M 200,330 L 200,380 M 200,350 L 160,390 M 200,350 L 240,390 M 160,390 L 140,410 M 160,390 L 175,415 M 240,390 L 225,415 M 240,390 L 260,410" fill="none" stroke="#D97706" stroke-width="2.5" opacity="0.5"/>
+  <text x="200" y="440" text-anchor="middle" font-weight="bold" font-size="11" fill="#D97706">Roots</text>
+  <line x1="140" y1="410" x2="115" y2="420" stroke="#D97706" stroke-width="1"/>
+  <line x1="140" y1="410" x2="120" y2="405" stroke="#D97706" stroke-width="1"/>
+  <line x1="260" y1="410" x2="280" y2="420" stroke="#D97706" stroke-width="1"/>
+  <line x1="260" y1="410" x2="275" y2="400" stroke="#D97706" stroke-width="1"/>
+  <text x="310" y="405" font-size="9" fill="#D97706">Root hair cells</text>
+  <text x="80" y="390" font-size="9" fill="#1a73e8">Water enters by</text>
+  <text x="80" y="403" font-size="9" fill="#1a73e8">osmosis from soil</text>
+  <line x1="110" y1="410" x2="135" y2="410" stroke="#1a73e8" stroke-width="1.5" marker-end="url(#arrowTright)"/>
+  <defs><marker id="arrowTright" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1a73e8"/></marker></defs>
+  <rect x="15" y="200" width="120" height="55" rx="6" fill="#DC2626" opacity="0.06" stroke="#DC2626" stroke-width="1"/>
+  <text x="75" y="218" text-anchor="middle" font-size="9" fill="#DC2626" font-weight="bold">Transpiration pull:</text>
+  <text x="75" y="232" text-anchor="middle" font-size="9" fill="#DC2626">Water loss creates</text>
+  <text x="75" y="246" text-anchor="middle" font-size="9" fill="#DC2626">tension, pulling water up</text>
+</svg>
+</div>
+
+<h3>Factors Affecting Transpiration Rate</h3>
+<table>
+<tr><th>Factor</th><th>Effect on Rate</th><th>Explanation</th></tr>
+<tr><td>Light intensity</td><td>Increases rate</td><td>Stomata open in light (for photosynthesis), allowing more water vapour to escape. In darkness, stomata close and transpiration is minimal.</td></tr>
+<tr><td>Temperature</td><td>Increases rate</td><td>Higher temperature increases kinetic energy of water molecules (faster evaporation from mesophyll surfaces), increases the water vapour capacity of air (lowering external humidity relative to the leaf), and widens the diffusion gradient.</td></tr>
+<tr><td>Wind / air movement</td><td>Increases rate</td><td>Wind removes the layer of humid air (boundary layer) from the leaf surface, maintaining a steep concentration gradient for water vapour diffusion out of the leaf. In still air, humidity builds up around the leaf and slows diffusion.</td></tr>
+<tr><td>Humidity</td><td>Decreases rate</td><td>High external humidity reduces the water potential gradient between the moist air spaces inside the leaf and the atmosphere outside, slowing the rate of water vapour diffusion through stomata.</td></tr>
+<tr><td>Soil water availability</td><td>Decreases rate if low</td><td>If the soil dries out, less water is available for absorption by roots. Guard cells lose turgor and stomata close, reducing transpiration (and photosynthesis).</td></tr>
+</table>
+
+<div class="exam-tip">
+A <strong>potometer</strong> measures the rate of <em>water uptake</em> by a plant shoot, which is closely related to (but not exactly the same as) transpiration rate — a small proportion of water taken up is used for photosynthesis, cell expansion, and other metabolic processes. Always state this distinction in exam answers about experimental methods. Also: when setting up a potometer, ensure no air bubbles are in the system and that all joints are sealed — any leak will give inaccurate results.
+</div>
+
+<h3>Using a potometer</h3>
+
+<ol>
+    <li>Cut the shoot under water, at a slant, so that no air gets into the xylem.</li>
+    <li>Fill the potometer under water and fit the shoot. Seal the joints with petroleum jelly.</li>
+    <li>Dry the leaves. Let the shoot settle.</li>
+    <li>Let in one air bubble and time how far it moves along the scale.</li>
+    <li>Volume = πr² × distance. Divide by time for the rate.</li>
+</ol>
+
+<p>A potometer measures the <strong>uptake</strong> of water. This is a little more than transpiration, as some is used in photosynthesis and to keep cells turgid.</p>
+
+<h3>Hydrophytes</h3>
+<p>A <strong>hydrophyte</strong> such as the water lily lives in water. It has many stomata on the upper surface of floating leaves, air spaces (<strong>aerenchyma</strong>) for buoyancy and for carrying oxygen to the roots, a thin waxy cuticle and little xylem or support tissue.</p>
+
+<h2>5. Xerophytes: Limiting Water Loss</h2>
+<p>Xerophytic plants live where water is scarce. Each adaptation either reduces the water potential gradient at the stomata or lowers the surface for water loss.</p>
+<table>
+  <tr><th>Adaptation</th><th>How it reduces water loss</th></tr>
+  <tr><td>Thick waxy cuticle</td><td>Longer diffusion path for water vapour</td></tr>
+  <tr><td>Rolled leaves, hairs, sunken stomata</td><td>Trap moist air, so the water potential gradient is smaller</td></tr>
+  <tr><td>Small leaves or spines</td><td>Smaller surface area to volume ratio</td></tr>
+  <tr><td>Fewer stomata</td><td>Less surface for diffusion</td></tr>
+</table>
+<p>Terrestrial insects balance gas exchange and water loss in a similar way: a waterproof waxy exoskeleton, spiracles that close, and hairs around the spiracles.</p>
+
+<p><strong>Mesophytes</strong> are plants that live where there is a moderate supply of water. They close their stomata at night, shed leaves in winter, and survive cold periods underground or as seeds.</p>
+
+<h3>Translocation (Mass Flow in Phloem)</h3>
+
+<div class="definition">
+<strong>Translocation:</strong> The transport of dissolved organic solutes (assimilates) — mainly sucrose and amino acids — through the phloem sieve tubes from <strong>sources</strong> (where sugars are produced or mobilised, e.g. photosynthesising leaves, germinating seeds, storage organs releasing reserves) to <strong>sinks</strong> (where sugars are used or stored, e.g. growing roots, fruits, developing seeds, storage organs accumulating reserves).
+</div>
+
+<p>Phloem structure:</p>
+<ul>
+<li><strong>Sieve tube elements:</strong> Living cells arranged end-to-end, connected by <strong>sieve plates</strong> (perforated end walls that allow mass flow of phloem sap). They lack a nucleus, ribosomes, and most organelles to maximise space for flow.</li>
+<li><strong>Companion cells:</strong> Metabolically active cells adjacent to sieve tube elements, connected by many plasmodesmata. They have dense cytoplasm, many mitochondria (for ATP), and a nucleus. They carry out the metabolic functions for the sieve tube elements and are responsible for actively loading sucrose into the phloem.</li>
+</ul>
+
+<p>The <strong>mass flow (pressure flow) hypothesis</strong> explains translocation:</p>
+<ol>
+<li><strong>Loading at the source:</strong> Sucrose is actively loaded into sieve tube elements at the source. Companion cells use ATP to pump H<sup>+</sup> ions out of the cell (via a proton pump). H<sup>+</sup> ions then flow back in through sucrose-H<sup>+</sup> co-transporters, carrying sucrose with them against its concentration gradient. Sucrose then passes from companion cells into sieve tube elements through plasmodesmata. This active loading lowers the water potential (&#936;) in the sieve tube at the source.</li>
+<li>Water enters the sieve tube by <strong>osmosis</strong> from nearby xylem vessels (down the water potential gradient), increasing the <strong>hydrostatic pressure</strong> at the source end.</li>
+<li><strong>Unloading at the sink:</strong> Sucrose is actively or passively unloaded from sieve tube elements into sink cells (e.g. for respiration, conversion to starch for storage, or incorporation into cellulose for cell walls). Removing sucrose raises the water potential in the sieve tube at the sink.</li>
+<li>Water leaves the sieve tube at the sink by osmosis (back into the xylem), <strong>lowering</strong> hydrostatic pressure at the sink end.</li>
+<li>The <strong>pressure difference</strong> between source (high pressure) and sink (low pressure) drives the bulk flow (mass flow) of phloem sap from source to sink through the sieve plates.</li>
+</ol>
+
+<p>Evidence supporting the mass flow hypothesis includes: phloem sap flows from high to low pressure (shown by aphid stylet experiments and pressure measurements), radioactive tracer studies showing movement from source to sink, and the requirement for ATP (metabolic inhibitors block loading). Evidence against includes: sucrose and amino acids travel at different rates (unexpected for mass flow of a single solution) and sieve plates present resistance to flow.</p>
+
+<div class="exam-tip">
+Do not confuse xylem transport with phloem transport. Xylem carries water and mineral ions <em>upward</em> only (unidirectional), driven by transpiration pull (passive, no ATP). Phloem carries organic solutes in <em>any direction</em> (bidirectional, source to sink — which can be upward or downward depending on where the source and sink are), driven by a pressure gradient created by active loading (requires ATP). A common exam question asks you to compare the two systems in a table.
+</div>
+
+<h3>Evidence for translocation</h3>
+
+<ul>
+    <li><strong>Ringing:</strong> if a ring of bark with phloem is removed, sugar collects above it.</li>
+    <li><strong>Aphids:</strong> the mouthpart of an aphid goes into a sieve tube. If the insect is cut off, sap leaks out under pressure.</li>
+    <li><strong>Radioactive tracers:</strong> ¹⁴CO₂ is given to a leaf. <strong>Autoradiographs</strong> show labelled sucrose moving up and down in the phloem.</li>
+</ul>
+
+<h3>Is mass flow the full story?</h3>
+
+<p>It explains flow from source to sink. But it does not explain why sucrose and amino acids move at different speeds, why flow can go both ways at once, or why companion cells need so much ATP. Other ideas include <strong>cytoplasmic streaming</strong> and protein filaments that pass through the sieve pores.</p>
+
+<div class="exam-tip">In questions about dissociation curves, say how the curve moves, what this does to affinity, and how it helps that animal.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Why is double circulation useful to a mammal?</li>
+    <li>What is the Bohr effect?</li>
+    <li>What does the Casparian strip do?</li>
+    <li>Give one piece of evidence that sugar moves in the phloem.</li>
+</ul>
+
+</div>
+</body>
+</html>

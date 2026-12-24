@@ -1,0 +1,5 @@
+a A cell has 24 chromosomes in G1. How many DNA molecules are in its nucleus at the end of S phase? || 48 || 24 || 12 || 96
+r A nucleus contains 12 units of DNA in G1. How much DNA is in one cell at the end of meiosis II? || 6 units || 12 units || 3 units || 24 units
+r Colchicine stops spindle fibres from forming. In which stage would dividing root tip cells build up? || Metaphase || Anaphase || Telophase || Cytokinesis
+r In a root tip, 9 of 150 cells are in metaphase. The cell cycle takes 20 hours. How long does metaphase last? || 72 minutes || 54 minutes || 120 minutes || 18 minutes
+wr 9 Compare mitosis with meiosis and explain the importance of each. || Mitosis has one division and makes two cells; meiosis has two divisions and makes four; mitosis keeps the diploid number and meiosis halves it; homologous chromosomes pair only in meiosis; crossing over and independent assortment make meiosis products genetically different; mitosis makes identical cells for growth, repair and asexual reproduction; if it is not controlled, cancer can result; meiosis keeps the chromosome number constant after fertilisation and gives variation for natural selection

@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.5 — Population Size and Ecosystems</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #15803d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #15803d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdf4; border: 1px solid #dcfce7; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.5 Population Size and Ecosystems</h1>
+<p class="spec-ref">Eduqas A-Level Biology (A400) &mdash; Component 1: Energy for Life</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know what controls the size of a population, how energy and nutrients move through ecosystems, how ecosystems change, and how people affect the carbon and nitrogen cycles.</p>
+
+<h2>1. What changes the size of a population?</h2>
+
+<div class="definition">
+    <strong>Population growth = (births + immigration) − (deaths + emigration)</strong>
+</div>
+
+<h3>The growth curve</h3>
+
+<table>
+    <tr><th>Phase</th><th>What happens</th></tr>
+    <tr><td><strong>Lag</strong></td><td>Slow growth. Few individuals can breed, or cells are making enzymes.</td></tr>
+    <tr><td><strong>Exponential (log)</strong></td><td>Numbers double at a steady rate. Nothing is in short supply.</td></tr>
+    <tr><td><strong>Stationary</strong></td><td>Birth rate equals death rate. The population has reached its <strong>carrying capacity</strong>.</td></tr>
+    <tr><td><strong>Death</strong></td><td>More die than are born. In a flask, food runs out and waste builds up.</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Carrying capacity</strong> is the largest population that an environment can support over time.
+</div>
+
+<p>A few species, such as some insects, have a <strong>J-shaped</strong> curve. Numbers rise fast, then crash.</p>
+
+<h3>Density-dependent and density-independent factors</h3>
+
+<table>
+    <tr><th>Density-dependent</th><th>Density-independent</th></tr>
+    <tr><td>Effect gets stronger as the population gets denser</td><td>Effect is the same at any density</td></tr>
+    <tr><td>Disease, parasites, competition, predation, build-up of waste</td><td>Fire, flood, frost, storms</td></tr>
+</table>
+
+<p>These factors hold a population near a <strong>set point</strong>. If numbers rise above it, more die. If numbers fall below it, more survive.</p>
+
+<h3>Techniques for Measuring Abundance and Distribution</h3>
+
+<p><strong>Abundance</strong> is how many individuals of a species there are in an area. <strong>Distribution</strong> is where the species is found within the area. Because it is rarely possible to count every organism, ecologists take <strong>samples</strong> and use them to estimate values for the whole area.</p>
+
+<p><strong>Types of quadrat</strong></p>
+<ul>
+  <li><strong>Frame quadrat:</strong> a square frame (commonly 0.25 m &times; 0.25 m, 0.5 m &times; 0.5 m or 1 m &times; 1 m) placed on the ground; the organisms inside are counted or their cover estimated.</li>
+  <li><strong>Gridded quadrat:</strong> a frame quadrat divided by strings into 100 small squares. Counting the squares that are at least half filled by a species gives an estimate of its percentage cover, and recording presence or absence in each square gives a local frequency.</li>
+  <li><strong>Point quadrat:</strong> a frame holding a row of pins (often 10) that are lowered to the ground one at a time. Every plant that each pin touches is recorded. It is the most objective way to measure cover of low, dense vegetation such as grassland, and it can record plants in layers.</li>
+</ul>
+
+<p><strong>Transects</strong> are used when conditions change across an area (an environmental gradient), for example from the sea up a shore, from a pond edge on to dry land, or from under a tree canopy into open ground.</p>
+<ul>
+  <li><strong>Line transect:</strong> a tape is laid out and every organism touching it (or touching it at set intervals) is recorded. It is quick but gives only presence and position, not abundance.</li>
+  <li><strong>Belt transect:</strong> quadrats are placed along the tape, either end to end (continuous) or at regular intervals (interrupted). This records abundance as well as position, so changes in abundance along the gradient can be shown as a kite diagram.</li>
+</ul>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 600 250" style="max-width:600px; width:100%; height:auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="300" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Quadrats and an Interrupted Belt Transect</text>
+  
+  <text x="85" y="45" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#1e3a5f">Gridded quadrat</text>
+  <rect x="35" y="55" width="100" height="100" fill="none" stroke="#1a1a2e" stroke-width="1.5"/>
+  <g stroke="#94a3b8" stroke-width="0.5">
+    <line x1="45" y1="55" x2="45" y2="155"/><line x1="55" y1="55" x2="55" y2="155"/><line x1="65" y1="55" x2="65" y2="155"/><line x1="75" y1="55" x2="75" y2="155"/><line x1="85" y1="55" x2="85" y2="155"/><line x1="95" y1="55" x2="95" y2="155"/><line x1="105" y1="55" x2="105" y2="155"/><line x1="115" y1="55" x2="115" y2="155"/><line x1="125" y1="55" x2="125" y2="155"/>
+    <line x1="35" y1="65" x2="135" y2="65"/><line x1="35" y1="75" x2="135" y2="75"/><line x1="35" y1="85" x2="135" y2="85"/><line x1="35" y1="95" x2="135" y2="95"/><line x1="35" y1="105" x2="135" y2="105"/><line x1="35" y1="115" x2="135" y2="115"/><line x1="35" y1="125" x2="135" y2="125"/><line x1="35" y1="135" x2="135" y2="135"/><line x1="35" y1="145" x2="135" y2="145"/>
+  </g>
+  <ellipse cx="70" cy="90" rx="26" ry="22" fill="#16A34A" opacity="0.3"/>
+  <ellipse cx="112" cy="135" rx="14" ry="12" fill="#16A34A" opacity="0.3"/>
+  <text x="85" y="172" text-anchor="middle" font-family="system-ui" font-size="8" fill="#666">100 squares: count squares</text>
+  <text x="85" y="183" text-anchor="middle" font-family="system-ui" font-size="8" fill="#666">at least half covered = % cover</text>
+  
+  <text x="235" y="45" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#1e3a5f">Point quadrat</text>
+  <rect x="180" y="70" width="110" height="8" fill="#D97706" opacity="0.3" stroke="#D97706" stroke-width="1"/>
+  <line x1="185" y1="78" x2="185" y2="150" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="285" y1="78" x2="285" y2="150" stroke="#1a1a2e" stroke-width="1.5"/>
+  <g stroke="#DC2626" stroke-width="1">
+    <line x1="195" y1="62" x2="195" y2="140"/><line x1="205" y1="62" x2="205" y2="140"/><line x1="215" y1="62" x2="215" y2="140"/><line x1="225" y1="62" x2="225" y2="140"/><line x1="235" y1="62" x2="235" y2="140"/><line x1="245" y1="62" x2="245" y2="140"/><line x1="255" y1="62" x2="255" y2="140"/><line x1="265" y1="62" x2="265" y2="140"/><line x1="275" y1="62" x2="275" y2="140"/><line x1="280" y1="62" x2="280" y2="140"/>
+  </g>
+  <path d="M190,150 Q200,120 208,150 M228,150 Q236,112 244,150 M258,150 Q266,125 272,150" fill="none" stroke="#16A34A" stroke-width="2"/>
+  <line x1="175" y1="150" x2="295" y2="150" stroke="#D97706" stroke-width="1.5"/>
+  <text x="235" y="172" text-anchor="middle" font-family="system-ui" font-size="8" fill="#666">10 pins lowered; record every</text>
+  <text x="235" y="183" text-anchor="middle" font-family="system-ui" font-size="8" fill="#666">species each pin touches</text>
+  
+  <text x="455" y="45" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#1e3a5f">Interrupted belt transect</text>
+  <rect x="330" y="60" width="250" height="110" fill="#1a73e8" opacity="0.05" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="330" y="60" width="40" height="110" fill="#1a73e8" opacity="0.15"/>
+  <text x="350" y="75" text-anchor="middle" font-family="system-ui" font-size="8" fill="#1a73e8">pond</text>
+  <line x1="340" y1="115" x2="570" y2="115" stroke="#1a1a2e" stroke-width="1.5"/>
+  <rect x="345" y="105" width="20" height="20" fill="none" stroke="#DC2626" stroke-width="1.2"/>
+  <rect x="395" y="105" width="20" height="20" fill="none" stroke="#DC2626" stroke-width="1.2"/>
+  <rect x="445" y="105" width="20" height="20" fill="none" stroke="#DC2626" stroke-width="1.2"/>
+  <rect x="495" y="105" width="20" height="20" fill="none" stroke="#DC2626" stroke-width="1.2"/>
+  <rect x="545" y="105" width="20" height="20" fill="none" stroke="#DC2626" stroke-width="1.2"/>
+  <text x="455" y="100" text-anchor="middle" font-family="system-ui" font-size="8" fill="#DC2626">quadrat every 2 m along the tape</text>
+  <text x="355" y="145" text-anchor="middle" font-family="system-ui" font-size="8" fill="#666">wet</text>
+  <text x="555" y="145" text-anchor="middle" font-family="system-ui" font-size="8" fill="#666">dry</text>
+  <text x="455" y="160" text-anchor="middle" font-family="system-ui" font-size="8" fill="#666">record species abundance + abiotic factor at each</text>
+  
+  <rect x="100" y="200" width="400" height="36" rx="6" fill="#16A34A" opacity="0.08" stroke="#16A34A" stroke-width="1"/>
+  <text x="300" y="215" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#16A34A">ACFOR scale</text>
+  <text x="300" y="229" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Abundant &#8226; Common &#8226; Frequent &#8226; Occasional &#8226; Rare</text>
+</svg>
+</div>
+
+<p><strong>Measures of abundance</strong></p>
+<table>
+  <tr><th>Measure</th><th>How it is recorded</th><th>Best used for</th><th>Limitations</th></tr>
+  <tr><td><strong>Individual counts (density)</strong></td><td>Count the individuals in each quadrat; density = number per m<sup>2</sup></td><td>Organisms that are easy to tell apart, e.g. daisies, dandelions, limpets</td><td>Impossible for plants that grow as mats or spread by runners (grasses, mosses), where individuals cannot be distinguished</td></tr>
+  <tr><td><strong>Percentage cover</strong></td><td>Estimate the proportion of the quadrat area covered by each species, often using a gridded or point quadrat</td><td>Plants and sessile animals where individuals cannot be separated</td><td>Subjective when estimated by eye; layers of overlapping plants can make totals exceed 100%</td></tr>
+  <tr><td><strong>Frequency</strong></td><td>Record the percentage of quadrats (or small squares) in which a species is present</td><td>A quick survey of many species</td><td>Gives no information about how many individuals, or how large they are</td></tr>
+  <tr><td><strong>ACFOR scale</strong></td><td>Give each species a category: Abundant, Common, Frequent, Occasional or Rare</td><td>Rapid surveys of large areas or many species</td><td>Semi-quantitative and subjective; different people may assign different categories, so results are hard to compare or analyse statistically</td></tr>
+</table>
+
+<h3>Calculating Population Estimates</h3>
+
+<div class="equation">
+  Estimated population = mean number per quadrat &times; (area of site &divide; area of one quadrat)
+</div>
+
+<p><em>Worked example:</em> a mean of 3.2 daisies per 0.25 m<sup>2</sup> quadrat in a 100 m<sup>2</sup> lawn gives 3.2 &times; (100 &divide; 0.25) = 3.2 &times; 400 = <strong>1280 daisies</strong>.</p>
+
+<div class="equation">
+  Lincoln index: N = (M &times; n) &divide; m
+</div>
+
+<p>Here M is the number caught and marked in the first sample, n is the total caught in the second sample and m is the number of marked animals in the second sample. <em>Worked example:</em> 40 woodlice are marked and released; a day later 50 are caught, of which 8 are marked. N = (40 &times; 50) &divide; 8 = <strong>250 woodlice</strong>. The estimate is only valid if marking does not harm the animals or make them easier for predators to see, marked animals mix fully with the rest of the population, and there is no significant birth, death, immigration or emigration between the two samples.</p>
+
+<h2>2. What is an ecosystem?</h2>
+
+<div class="definition">
+    An <strong>ecosystem</strong> is a community of organisms and the non-living parts of their environment, which interact. It can be as small as a puddle or as large as an ocean.
+</div>
+
+<ul>
+    <li><strong>Habitat:</strong> the place where an organism lives.</li>
+    <li><strong>Community:</strong> all the populations of different species in one place.</li>
+    <li><strong>Biotic factors</strong> are living. <strong>Abiotic factors</strong> are not.</li>
+</ul>
+
+<h3>How Biomass and Energy Are Transferred</h3>
+
+<p>Biomass and the chemical energy it contains move up a food chain when one organism eats another. Only part of what is available at one level becomes biomass at the next level. Some of the producer is never eaten (roots, woody tissue); some of what is eaten is not digested and absorbed but is egested in faeces; and of the material that is absorbed, much is broken down in respiration to release energy for movement, active transport and, in mammals and birds, keeping the body warm. Only the energy that ends up in new tissue (growth and reproduction) is available to the next trophic level. The energy in dead organisms, faeces and urine is passed to decomposers instead.</p>
+
+<div class="exam-tip">
+  A common error is to say that energy is &ldquo;used up&rdquo; or &ldquo;lost in respiration&rdquo; without saying where it goes. Energy is not destroyed: it is transferred to the surroundings as <strong>heat</strong>, which cannot be used by other organisms. Also, never say that energy is &ldquo;produced&rdquo; by respiration; respiration <strong>releases</strong> energy from organic molecules.
+</div>
+
+<h3>Ecological Pyramids</h3>
+
+<p>Pyramids show the relative size of each trophic level, drawn as horizontal bars with producers at the bottom. There are three kinds, and each has strengths and weaknesses.</p>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 600 270" style="max-width:600px; width:100%; height:auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="300" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Pyramid of Numbers vs Pyramid of Energy (same food chain)</text>
+  
+  <text x="150" y="45" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#1e3a5f">Pyramid of numbers</text>
+  <rect x="120" y="200" width="60" height="28" fill="#16A34A" opacity="0.25" stroke="#16A34A" stroke-width="1.2"/>
+  <text x="150" y="218" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">1 oak tree</text>
+  <rect x="40" y="165" width="220" height="28" fill="#1a73e8" opacity="0.15" stroke="#1a73e8" stroke-width="1.2"/>
+  <text x="150" y="183" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">thousands of caterpillars</text>
+  <rect x="95" y="130" width="110" height="28" fill="#D97706" opacity="0.18" stroke="#D97706" stroke-width="1.2"/>
+  <text x="150" y="148" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">tens of small birds</text>
+  <rect x="135" y="95" width="30" height="28" fill="#DC2626" opacity="0.15" stroke="#DC2626" stroke-width="1.2"/>
+  <text x="150" y="88" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">1 hawk</text>
+  <text x="150" y="250" text-anchor="middle" font-family="system-ui" font-size="9" fill="#666">Shape distorted: one large producer</text>
+  
+  <line x1="300" y1="40" x2="300" y2="255" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,3"/>
+  
+  <text x="450" y="45" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#1e3a5f">Pyramid of energy</text>
+  <rect x="330" y="200" width="240" height="28" fill="#16A34A" opacity="0.25" stroke="#16A34A" stroke-width="1.2"/>
+  <text x="450" y="218" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Producers</text>
+  <rect x="405" y="165" width="90" height="28" fill="#1a73e8" opacity="0.15" stroke="#1a73e8" stroke-width="1.2"/>
+  <text x="450" y="183" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Primary</text>
+  <rect x="432" y="130" width="36" height="28" fill="#D97706" opacity="0.18" stroke="#D97706" stroke-width="1.2"/>
+  <text x="478" y="148" font-family="system-ui" font-size="9" fill="#1a1a2e">Secondary</text>
+  <rect x="444" y="95" width="12" height="28" fill="#DC2626" opacity="0.15" stroke="#DC2626" stroke-width="1.2"/>
+  <text x="464" y="113" font-family="system-ui" font-size="9" fill="#1a1a2e">Tertiary</text>
+  <text x="450" y="250" text-anchor="middle" font-family="system-ui" font-size="9" fill="#666">Always upright: energy falls at each step (kJ m<tspan baseline-shift="super" font-size="6">&#8722;2</tspan> yr<tspan baseline-shift="super" font-size="6">&#8722;1</tspan>)</text>
+</svg>
+</div>
+
+<table>
+  <tr><th>Pyramid</th><th>What is measured</th><th>Advantages</th><th>Disadvantages</th></tr>
+  <tr><td><strong>Numbers</strong></td><td>Number of individual organisms at each level in a given area</td><td>Quick and easy to obtain by counting; no organisms need to be killed</td><td>Ignores size, so one tree counts the same as one blade of grass; can be inverted (a single oak supporting many insects) or distorted by parasites; numbers can be too large to count or draw to scale</td></tr>
+  <tr><td><strong>Biomass (dry)</strong></td><td>Dry mass of organisms at each level per unit area, e.g. g m<sup>&minus;2</sup></td><td>Allows for size differences; dry mass removes the variable water content, which would otherwise distort the comparison</td><td>Organisms must be killed and dried to constant mass, so samples are small and may not be representative; shows the standing crop at one moment only, so seasonal changes are missed; can be inverted where producers reproduce very quickly (e.g. at times a small mass of phytoplankton supports a larger mass of zooplankton); equal masses of different tissues do not contain equal energy</td></tr>
+  <tr><td><strong>Energy</strong></td><td>Energy passing through each level per unit area per unit time, e.g. kJ m<sup>&minus;2</sup> yr<sup>&minus;1</sup></td><td>Takes account of time and of the energy content of tissues; never inverted, because each level receives less energy than the level below; allows fair comparison of different ecosystems and of the efficiency of transfer</td><td>Difficult and time-consuming to collect: it needs biomass measured over a whole year plus the energy content of samples (by calorimetry); an organism may feed at more than one level, which is hard to allocate</td></tr>
+</table>
+
+<h2>3. Energy Transfer Through Ecosystems</h2>
+
+
+<h3>Gross and Net Primary Productivity</h3>
+
+<div class="definition">
+  <strong>Gross primary productivity (GPP):</strong> The rate at which producers convert light energy into chemical energy in organic molecules by photosynthesis, per unit area per unit time (e.g. kJ m<sup>&minus;2</sup> yr<sup>&minus;1</sup>).<br>
+  <strong>Net primary productivity (NPP):</strong> The rate at which energy is stored in new producer biomass, after the energy released by the producers&rsquo; own respiration has been subtracted. It is the energy available to primary consumers and decomposers.
+</div>
+
+<div class="equation">
+  NPP = GPP &minus; R &nbsp;&nbsp;&nbsp; (R = energy released by respiration of the producers)
+</div>
+
+<p>Only a small percentage of the sunlight reaching a plant ends up in GPP. Much of it is reflected, passes straight through leaves, falls on non-photosynthetic parts or on bare ground, or is of a wavelength that chlorophyll does not absorb well (green light). Photosynthesis is also restricted by limiting factors such as carbon dioxide concentration, temperature and water supply. Productivity is highest in warm, wet, well-lit ecosystems such as tropical rainforests and some wetlands, and lowest in deserts and the open ocean, where water or mineral ions are limiting.</p>
+
+<p>The same idea applies to consumers. The energy a consumer takes in as food is partly lost in faeces; the rest is absorbed. Of the absorbed energy, some is released by respiration and lost as heat, and some is lost in urine; what remains becomes new consumer biomass and is available to the next level.</p>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 600 260" style="max-width:600px; width:100%; height:auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="300" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Energy Flow From Producers to Primary Consumers</text>
+  <defs>
+    <marker id="arrowN10a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrowN10b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#DC2626"/>
+    </marker>
+  </defs>
+  
+  <circle cx="45" cy="100" r="22" fill="#D97706" opacity="0.3" stroke="#D97706" stroke-width="1.5"/>
+  <text x="45" y="104" text-anchor="middle" font-family="system-ui" font-size="9" font-weight="bold" fill="#D97706">Light</text>
+  <path d="M68,100 L100,100" fill="none" stroke="#D97706" stroke-width="1.5" marker-end="url(#arrowN10a)"/>
+  <text x="84" y="130" text-anchor="middle" font-family="system-ui" font-size="7" fill="#666">most reflected,</text>
+  <text x="84" y="139" text-anchor="middle" font-family="system-ui" font-size="7" fill="#666">transmitted or</text>
+  <text x="84" y="148" text-anchor="middle" font-family="system-ui" font-size="7" fill="#666">wrong wavelength</text>
+  
+  <rect x="105" y="75" width="90" height="50" rx="6" fill="#16A34A" opacity="0.15" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="150" y="97" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#16A34A">GPP</text>
+  <text x="150" y="112" text-anchor="middle" font-family="system-ui" font-size="8" fill="#666">photosynthesis</text>
+  
+  <path d="M150,75 L150,45" fill="none" stroke="#DC2626" stroke-width="1.2" marker-end="url(#arrowN10b)"/>
+  <text x="158" y="50" font-family="system-ui" font-size="8" fill="#DC2626">R: heat from plant respiration</text>
+  <path d="M195,100 L230,100" fill="none" stroke="#16A34A" stroke-width="1.5" marker-end="url(#arrowN10a)"/>
+  
+  <rect x="235" y="75" width="90" height="50" rx="6" fill="#16A34A" opacity="0.25" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="280" y="97" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#16A34A">NPP</text>
+  <text x="280" y="112" text-anchor="middle" font-family="system-ui" font-size="8" fill="#666">= GPP &#8722; R</text>
+  
+  <path d="M280,125 L280,180" fill="none" stroke="#D97706" stroke-width="1" stroke-dasharray="3,2" marker-end="url(#arrowN10a)"/>
+  <text x="287" y="160" font-family="system-ui" font-size="8" fill="#D97706">not eaten / dies</text>
+  <path d="M325,100 L360,100" fill="none" stroke="#1a73e8" stroke-width="1.5" marker-end="url(#arrowN10a)"/>
+  <text x="342" y="92" text-anchor="middle" font-family="system-ui" font-size="8" fill="#1a73e8">eaten</text>
+  
+  <rect x="365" y="75" width="110" height="50" rx="6" fill="#1a73e8" opacity="0.12" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="420" y="97" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#1a73e8">Primary consumer</text>
+  <text x="420" y="112" text-anchor="middle" font-family="system-ui" font-size="8" fill="#666">absorbs digested food</text>
+  <path d="M420,75 L420,45" fill="none" stroke="#DC2626" stroke-width="1.2" marker-end="url(#arrowN10b)"/>
+  <text x="428" y="50" font-family="system-ui" font-size="8" fill="#DC2626">heat from respiration</text>
+  <path d="M400,125 L380,180" fill="none" stroke="#D97706" stroke-width="1" stroke-dasharray="3,2" marker-end="url(#arrowN10a)"/>
+  <text x="330" y="140" font-family="system-ui" font-size="8" fill="#D97706">faeces, urine,</text>
+  <text x="330" y="150" font-family="system-ui" font-size="8" fill="#D97706">death</text>
+  <path d="M475,100 L520,100" fill="none" stroke="#1a73e8" stroke-width="1.5" marker-end="url(#arrowN10a)"/>
+  <text x="550" y="96" text-anchor="middle" font-family="system-ui" font-size="8" font-weight="bold" fill="#1a1a2e">new biomass</text>
+  <text x="550" y="108" text-anchor="middle" font-family="system-ui" font-size="8" fill="#666">to next level</text>
+  
+  <rect x="220" y="185" width="200" height="34" rx="6" fill="#D97706" opacity="0.12" stroke="#D97706" stroke-width="1.2"/>
+  <text x="320" y="206" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#D97706">Decomposers and detritivores</text>
+  <path d="M420,202 L470,202" fill="none" stroke="#DC2626" stroke-width="1.2" marker-end="url(#arrowN10b)"/>
+  <text x="475" y="205" font-family="system-ui" font-size="8" fill="#DC2626">heat</text>
+  <text x="300" y="245" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Energy flows one way and ends as heat; the elements in biomass are recycled</text>
+</svg>
+</div>
+
+<h3>Efficiency of Energy Transfer</h3>
+
+<div class="equation">
+  Efficiency of transfer (%) = (energy transferred to the higher trophic level &divide; energy available at the lower trophic level) &times; 100
+</div>
+
+<p>Make sure both values are in the same units and cover the same area and time. <em>Worked example:</em> in a grassland, GPP = 32 000 kJ m<sup>&minus;2</sup> yr<sup>&minus;1</sup> and producer respiration releases 12 000 kJ m<sup>&minus;2</sup> yr<sup>&minus;1</sup>.</p>
+<ul>
+  <li>NPP = 32 000 &minus; 12 000 = <strong>20 000 kJ m<sup>&minus;2</sup> yr<sup>&minus;1</sup></strong></li>
+  <li>If primary consumers gain 1800 kJ m<sup>&minus;2</sup> yr<sup>&minus;1</sup> as new biomass, the efficiency from producers (NPP) to primary consumers = (1800 &divide; 20 000) &times; 100 = <strong>9%</strong></li>
+  <li>If secondary consumers gain 144 kJ m<sup>&minus;2</sup> yr<sup>&minus;1</sup>, the efficiency from primary to secondary consumers = (144 &divide; 1800) &times; 100 = <strong>8%</strong></li>
+</ul>
+
+<p>Transfer efficiencies between consumer levels are commonly in the region of 10%, though they vary widely. The energy that is not transferred is accounted for by:</p>
+<ul>
+  <li><strong>Parts not eaten:</strong> roots, bark and woody stems, bones, fur and shells are often left.</li>
+  <li><strong>Parts not digested:</strong> cellulose and lignin in plants, and hair, feathers and bone in prey, pass out as faeces (egestion). Herbivores lose a larger proportion this way than carnivores, because plant material is harder to digest.</li>
+  <li><strong>Excretion:</strong> energy in nitrogenous waste such as urea in urine.</li>
+  <li><strong>Respiration:</strong> the largest loss. Energy released for movement, active transport and synthesis is eventually transferred to the surroundings as heat.</li>
+  <li><strong>Body temperature:</strong> endotherms (mammals and birds) respire rapidly to keep warm, so less of their food becomes new biomass. Ectotherms, such as fish and insects, generally convert a larger proportion of their food into biomass.</li>
+</ul>
+
+<p>These losses at every step explain why food chains are short, why there are far fewer top predators than herbivores, and why pyramids of energy always narrow towards the top.</p>
+
+<div class="exam-tip">
+  When you are asked to <strong>calculate</strong> an efficiency, show the working, give units where needed and check the answer is sensible (a transfer efficiency above 100% means the numbers are upside down). When asked to <strong>explain</strong> why the efficiency is low, give specific losses (respiration releasing heat, egestion of indigestible material, parts not eaten, excretion) rather than just &ldquo;energy is lost&rdquo;.
+</div>
+
+<h3>Colonisation, Succession and Climax Communities</h3>
+
+<div class="definition">
+  <strong>Colonisation:</strong> The arrival and establishment of species in an area where they were not previously present.<br>
+  <strong>Succession:</strong> The directional change in the species composition of a community over time, as each group of species alters the conditions so that other species can establish and outcompete them.<br>
+  <strong>Climax community:</strong> A relatively stable community at the end of succession, whose make-up stays roughly the same over time unless conditions change.
+</div>
+
+<p><strong>Primary succession</strong> starts on a surface that has never had soil or a community, such as bare rock after a glacier retreats, cooled lava, newly formed sand dunes or a new volcanic island. <strong>Secondary succession</strong> starts where a community has been removed but soil remains, for example after a fire, after a field is abandoned or after trees are felled. Secondary succession is faster, because soil, seeds, roots and spores are already present.</p>
+
+<p><strong>The stages of primary succession</strong></p>
+<ol>
+  <li><strong>Pioneer species colonise.</strong> They are adapted to harsh conditions: lichens and mosses on rock, or marram grass on sand dunes. Typical adaptations include tolerance of drought and extreme temperatures, the ability to photosynthesise and to obtain mineral ions where soil is lacking (some fix nitrogen), rapid growth and reproduction, and large numbers of wind-dispersed spores or seeds.</li>
+  <li><strong>Soil begins to form.</strong> Pioneers help break the rock down by weathering, and when they die, decomposers add humus. This thin soil holds a little water and some mineral ions. Marram grass stabilises moving sand with its extensive roots and underground stems.</li>
+  <li><strong>New species arrive.</strong> Small plants such as grasses and ferns can now grow. They shade and outcompete the pioneers. Their death adds more organic matter, so the soil gets deeper, holds more water and contains more nutrients.</li>
+  <li><strong>Larger plants follow.</strong> Shrubs, then fast-growing trees such as birch, then slower-growing trees. Each seral stage changes the abiotic conditions (more shade, deeper soil, more shelter), allowing species that are better competitors under the new conditions to replace it.</li>
+  <li><strong>A climax community is reached.</strong> Across most of lowland Britain this would be mixed deciduous woodland, often dominated by oak.</li>
+</ol>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 600 250" style="max-width:600px; width:100%; height:auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="300" y="20" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">How Conditions Change During Primary Succession</text>
+  <defs>
+    <marker id="arrowN10d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1a1a2e"/>
+    </marker>
+  </defs>
+  
+  <line x1="70" y1="200" x2="560" y2="200" stroke="#1a1a2e" stroke-width="1.2" marker-end="url(#arrowN10d)"/>
+  <line x1="70" y1="200" x2="70" y2="40" stroke="#1a1a2e" stroke-width="1.2" marker-end="url(#arrowN10d)"/>
+  <text x="315" y="240" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Time</text>
+  <text x="30" y="120" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e" transform="rotate(-90,30,120)">Relative value</text>
+  
+  <text x="110" y="215" text-anchor="middle" font-family="system-ui" font-size="8" fill="#666">Pioneers</text>
+  <text x="210" y="215" text-anchor="middle" font-family="system-ui" font-size="8" fill="#666">Grasses, herbs</text>
+  <text x="315" y="215" text-anchor="middle" font-family="system-ui" font-size="8" fill="#666">Shrubs</text>
+  <text x="415" y="215" text-anchor="middle" font-family="system-ui" font-size="8" fill="#666">Young woodland</text>
+  <text x="515" y="215" text-anchor="middle" font-family="system-ui" font-size="8" fill="#666">Climax</text>
+  <line x1="160" y1="197" x2="160" y2="203" stroke="#1a1a2e" stroke-width="1"/>
+  <line x1="262" y1="197" x2="262" y2="203" stroke="#1a1a2e" stroke-width="1"/>
+  <line x1="365" y1="197" x2="365" y2="203" stroke="#1a1a2e" stroke-width="1"/>
+  <line x1="465" y1="197" x2="465" y2="203" stroke="#1a1a2e" stroke-width="1"/>
+  
+  <path d="M75,192 C180,185 300,110 420,70 C470,58 520,55 555,55" fill="none" stroke="#16A34A" stroke-width="2.2"/>
+  <text x="440" y="50" font-family="system-ui" font-size="9" font-weight="bold" fill="#16A34A">Biomass, soil depth, humus</text>
+  
+  <path d="M75,190 C170,170 280,95 380,88 C440,86 500,100 555,105" fill="none" stroke="#1a73e8" stroke-width="2.2" stroke-dasharray="6,3"/>
+  <text x="440" y="120" font-family="system-ui" font-size="9" font-weight="bold" fill="#1a73e8">Species diversity</text>
+  
+  <path d="M75,60 C170,80 280,150 400,175 C470,185 520,187 555,188" fill="none" stroke="#DC2626" stroke-width="2.2" stroke-dasharray="2,3"/>
+  <text x="95" y="55" font-family="system-ui" font-size="9" font-weight="bold" fill="#DC2626">Harshness of abiotic conditions</text>
+</svg>
+</div>
+
+<p>During succession the soil becomes deeper and richer in humus and mineral ions, it retains more water, total biomass increases, food webs become more complex and conditions become less extreme. Species diversity usually rises through the middle stages; in some climax communities it falls slightly, because a few dominant species (such as large trees) outcompete others.</p>
+
+<p><strong>Types of climax community</strong></p>
+<ul>
+  <li><strong>Climatic climax:</strong> the climax is determined mainly by climate (temperature and rainfall). Examples include tropical rainforest in hot, wet regions, temperate deciduous woodland in much of Britain, coniferous (boreal) forest in cold northern regions, and tundra where it is too cold for trees.</li>
+  <li><strong>Plagioclimax (deflected climax):</strong> human activity stops succession before the natural climax is reached, so a stable but different community is maintained. Grazing by sheep or rabbits keeps chalk downland as grassland by eating tree seedlings; regular burning maintains heather moorland; mowing keeps lawns and hay meadows. If the activity stops, succession resumes towards woodland.</li>
+</ul>
+
+<p>Succession is used in conservation. Some valued habitats, such as heathland, hay meadows and chalk grassland, are plagioclimaxes that disappear if management stops, so conservation involves continuing to graze, cut, burn or coppice them.</p>
+
+<div class="exam-tip">
+  Pioneer species are not simply &ldquo;the first plants&rdquo;: to gain the marks, explain how they <strong>change the abiotic conditions</strong> (weathering rock, adding humus, stabilising sand, fixing nitrogen) so that other species can survive, and how those species then <strong>outcompete</strong> them. When asked to <strong>describe</strong> succession, give the sequence; when asked to <strong>explain</strong> it, give the reasons for each change.
+</div>
+
+<h3>Words you need</h3>
+
+<ul>
+    <li><strong>Primary succession</strong> starts on bare ground, such as cooled lava. There is no soil.</li>
+    <li><strong>Secondary succession</strong> starts where there is already soil, such as after a fire. It is much faster.</li>
+    <li><strong>Sere:</strong> the whole series of stages. Each stage is a <strong>seral stage</strong>.</li>
+    <li><strong>Pioneers</strong>, such as lichens, are the first to arrive.</li>
+    <li><strong>Climax community:</strong> the final, stable stage. In much of the UK it is woodland.</li>
+    <li><strong>Facilitation:</strong> one species changes the place so that others can live there.</li>
+    <li>Grazing, burning or mowing can stop succession before the climax.</li>
+</ul>
+
+<h3>Nutrient Cycles</h3>
+
+<p><strong>The Carbon Cycle:</strong></p>
+<ul>
+<li>CO<sub>2</sub> enters living systems via <strong>photosynthesis</strong> (carbon fixation by RuBisCO in producers)</li>
+<li>Carbon passes through food chains as organic molecules (glucose, amino acids, lipids, nucleic acids)</li>
+<li>CO<sub>2</sub> returned to atmosphere by <strong>respiration</strong> (all organisms), <strong>combustion</strong> of fossil fuels, and <strong>decomposition</strong> (saprobionts release CO<sub>2</sub> through respiration as they break down dead organic matter)</li>
+<li>Carbon stored long-term as fossil fuels (coal, oil, natural gas — formed from ancient organisms), limestone (CaCO<sub>3</sub>), and dissolved ocean carbonates</li>
+<li>Human combustion of fossil fuels is releasing stored carbon faster than it can be re-fixed, causing rising atmospheric CO<sub>2</sub> and climate change</li>
+</ul>
+
+<p><strong>The Nitrogen Cycle:</strong></p>
+<ul>
+<li><strong>Nitrogen fixation:</strong> N<sub>2</sub> &rarr; NH<sub>4</sub><sup>+</sup> (ammonium) by <em>Rhizobium</em> bacteria in root nodules of leguminous plants (mutualistic relationship). Also by free-living <em>Azotobacter</em>, and industrially by the Haber process (for fertiliser). Lightning can also fix small amounts.</li>
+<li><strong>Nitrification:</strong> NH<sub>4</sub><sup>+</sup> &rarr; NO<sub>2</sub><sup>&minus;</sup> (by <em>Nitrosomonas</em>) &rarr; NO<sub>3</sub><sup>&minus;</sup> (by <em>Nitrobacter</em>). These are <strong>chemoautotrophic</strong> nitrifying bacteria that require <strong>aerobic conditions</strong>.</li>
+<li><strong>Assimilation:</strong> Plants absorb NO<sub>3</sub><sup>&minus;</sup> or NH<sub>4</sub><sup>+</sup> via active transport in root hairs. These are used to make amino acids, nucleotides, and chlorophyll. Animals obtain nitrogen by eating plants/other animals.</li>
+<li><strong>Ammonification:</strong> Decomposers (saprobionts) break down organic nitrogen compounds (proteins, nucleic acids) in dead organisms and excretory products &rarr; NH<sub>4</sub><sup>+</sup> released into soil.</li>
+<li><strong>Denitrification:</strong> NO<sub>3</sub><sup>&minus;</sup> &rarr; N<sub>2</sub> (gas lost to atmosphere) by denitrifying bacteria (e.g. <em>Pseudomonas</em>) under <strong>anaerobic conditions</strong> (waterlogged soil). This is a loss of useful nitrogen from the soil.</li>
+</ul>
+
+<div class="exam-tip">
+Remember the conditions: nitrification requires aerobic conditions (well-aerated soil), while denitrification occurs under anaerobic conditions (waterlogged soil). Farmers plough soil to increase aeration, promoting nitrification and reducing denitrification — this keeps nitrogen available as nitrate for plant uptake.
+</div>
+
+<p><strong>The Phosphorus Cycle:</strong></p>
+<ul>
+<li>Phosphorus is found in rocks as phosphate minerals; released by <strong>weathering</strong> over geological timescales</li>
+<li>Phosphate ions (PO<sub>4</sub><sup>3&minus;</sup>) absorbed by plants from soil solution via active transport</li>
+<li>Passes through food chains in nucleic acids, ATP, phospholipids, bone</li>
+<li>Returned to soil by decomposition of dead organisms and excretion</li>
+<li>Leached into rivers and eventually deposited in ocean sediments; re-incorporated into sedimentary rock over millions of years</li>
+<li>Phosphorus has no gaseous phase — unlike carbon and nitrogen, it does not cycle through the atmosphere</li>
+</ul>
+
+<h2>4. People and the carbon cycle</h2>
+
+<ul>
+    <li>Burning fossil fuels and clearing forests add carbon dioxide to the air.</li>
+    <li>More heat is trapped, so the climate warms. This is the <strong>enhanced greenhouse effect</strong>.</li>
+    <li>Species that cannot move or adapt fast enough may die out.</li>
+    <li>More carbon dioxide in the sea makes it more acidic. Corals and shellfish then find it harder to build skeletons and shells.</li>
+    <li>Farmers may need crops that cope with heat, drought or salt.</li>
+</ul>
+
+<div class="definition">
+    A <strong>carbon footprint</strong> is the total amount of carbon dioxide (and other greenhouse gases) that a person, product or service causes in a year.
+</div>
+
+<h2>5. People and the nitrogen cycle</h2>
+
+<table>
+    <tr><th>Bacteria</th><th>Process</th></tr>
+    <tr><td><em><strong>Azotobacter</strong></em> (free-living) and <em><strong>Rhizobium</strong></em> (in root nodules)</td><td><strong>Nitrogen fixation:</strong> nitrogen gas to ammonium</td></tr>
+    <tr><td><em><strong>Nitrosomonas</strong></em></td><td><strong>Nitrification:</strong> ammonium to nitrite</td></tr>
+    <tr><td><em><strong>Nitrobacter</strong></em></td><td><strong>Nitrification:</strong> nitrite to nitrate</td></tr>
+    <tr><td><em><strong>Pseudomonas</strong></em></td><td><strong>Denitrification:</strong> nitrate to nitrogen gas, where there is no oxygen</td></tr>
+</table>
+
+<h3>How farmers help</h3>
+
+<ul>
+    <li><strong>Ploughing and drainage</strong> let air into the soil. Nitrifying bacteria need oxygen. Denitrifying bacteria do not do well when it is present.</li>
+    <li>They add manure, sewage sludge or artificial fertiliser.</li>
+    <li>They grow crops such as clover, which have nodules with <em>Rhizobium</em>.</li>
+</ul>
+
+<h3>Harmful effects</h3>
+
+<ul>
+    <li><strong>Drainage</strong> of wetlands destroys habitats, such as peat bogs and fens.</li>
+    <li>Fertiliser helps a few strong plants to grow and shade out others, so diversity falls.</li>
+    <li><strong>Eutrophication</strong> happens when nitrate is washed into rivers and lakes.</li>
+</ul>
+
+<ol>
+    <li>Nitrate makes algae grow fast (an <strong>algal bloom</strong>).</li>
+    <li>Light cannot reach plants below, so they die.</li>
+    <li>Bacteria decay the dead matter. Their respiration uses up the oxygen.</li>
+    <li>Fish and other aerobic animals die.</li>
+    <li>Anaerobic bacteria then reduce nitrate and release gases such as hydrogen sulfide.</li>
+</ol>
+
+<h2>6. Practical: Distribution of a Species (Quadrats &amp; Transects)</h2>
+
+<p><strong>Aim:</strong> Investigate the effect of a named environmental factor (e.g. light intensity or soil moisture) on the distribution of a given species, using appropriate sampling techniques.</p>
+
+<p>The distribution of organisms is influenced by both abiotic factors (light, temperature, soil pH, moisture, exposure) and biotic factors (competition, predation). Sampling must be done appropriately to give a representative picture of the community.</p>
+
+<h3>Apparatus</h3>
+<ul>
+<li>Quadrats (e.g. 0.5 m x 0.5 m frame, possibly subdivided into 25 smaller squares for % cover estimation)</li>
+<li>Tape measure (30 m or longer) for transect line</li>
+<li>Random number generator or random number table (for random quadrat placement)</li>
+<li>Species identification keys, recording sheets, pencil</li>
+<li>Abiotic measurement tools: light meter, soil pH probe/meter or BDH soil test kit, soil moisture meter, thermometer, anemometer (wind speed)</li>
+</ul>
+
+<h3>Two Sampling Approaches</h3>
+<table>
+<tr><th>Method</th><th>When to Use</th><th>How</th></tr>
+<tr><td><strong>Random quadrat sampling</strong></td><td>Estimating the abundance/density of species in a <strong>uniform habitat</strong> (e.g. a field)</td><td>Use random number pairs as x,y coordinates to position each quadrat. This avoids sampling bias. Count organisms or estimate % cover in each quadrat. Repeat many times (at least 10-20).</td></tr>
+<tr><td><strong>Systematic sampling along a transect</strong></td><td>Studying <strong>changes in species distribution along an environmental gradient</strong> (e.g. from seashore to cliff top, from woodland edge to interior, from path to field centre)</td><td>Lay a tape measure along the gradient. Place quadrats at regular intervals (e.g. every 2 metres). Record species and abundance + abiotic factors at each position.</td></tr>
+</table>
+
+<h3>Method (Interrupted Belt Transect Example)</h3>
+<ol>
+<li>Lay a tape measure in a straight line across the habitat, along the environmental gradient of interest (e.g. from the high water mark up a rocky shore).</li>
+<li>Place a quadrat at regular intervals along the transect (e.g. every 2 metres, or every 5 metres for longer transects).</li>
+<li>At each quadrat position:
+  <ul>
+    <li>Identify and record all species present (use identification keys)</li>
+    <li>Estimate % cover for each plant species (or count individuals for animals)</li>
+    <li>Measure relevant abiotic factors at the same point (light intensity, soil pH, soil moisture, temperature, wind speed)</li>
+  </ul>
+</li>
+<li>Record all data in a prepared table. Repeat the transect in parallel (if possible) for reliability.</li>
+</ol>
+
+<h3>Safety</h3>
+<ul>
+<li>Conduct a <strong>risk assessment</strong> for fieldwork: assess terrain (uneven ground, cliffs, slippery rocks), weather conditions, tidal risks (on a seashore), and lone working policy.</li>
+<li>Work in pairs or groups. Carry a mobile phone. Inform someone of your location and expected return time.</li>
+<li>Wash hands after handling soil (may contain tetanus bacteria, Weil's disease from rat urine).</li>
+<li>Be aware of hazardous plants (stinging nettles, thorns, giant hogweed) and animals (ticks, adders).</li>
+<li>Wear appropriate clothing and footwear for the habitat.</li>
+</ul>
+
+<h3>Analysis</h3>
+<ul>
+<li>Calculate <strong>species density</strong> = mean count per quadrat / quadrat area (number per m<sup>2</sup>).</li>
+<li>Calculate <strong>% frequency</strong> = (number of quadrats containing the species / total number of quadrats) x 100.</li>
+<li>Use a <strong>kite diagram</strong> or bar chart to display species distribution along a transect.</li>
+<li>If several species are recorded, calculate <strong>Simpson's Diversity Index</strong>: D = 1 &minus; &Sigma;n(n &minus; 1) / N(N &minus; 1), where N = total number of organisms of all species and n = number of organisms of each species.</li>
+<li>Use <strong>Spearman's rank correlation</strong> to test for a significant correlation between species abundance and an abiotic factor (e.g. "Is there a significant correlation between % cover of a plant species and light intensity?").</li>
+<li>Spearman's r<sub>s</sub> ranges from -1 (perfect negative correlation) through 0 (no correlation) to +1 (perfect positive correlation). Compare r<sub>s</sub> to the critical value for your sample size at p = 0.05.</li>
+</ul>
+
+<h3>Sources of Error and Improvements</h3>
+<table>
+<tr><th>Error</th><th>Effect</th><th>Improvement</th></tr>
+<tr><td>Non-random placement of quadrats (e.g. choosing "interesting" spots)</td><td>Sampling bias — results not representative of the whole habitat</td><td>Use a random number table/generator for coordinates; place quadrats without looking</td></tr>
+<tr><td>Too few quadrats</td><td>Unrepresentative data; poor statistical power</td><td>Use at least 10-20 quadrats per area; pool class data</td></tr>
+<tr><td>Misidentification of species</td><td>Inaccurate species count and diversity calculation</td><td>Use reliable identification keys; take photographs for verification; have an expert check</td></tr>
+<tr><td>Seasonal/time-of-day variation</td><td>Different results at different times</td><td>Sample at the same time of day and same season for valid comparisons</td></tr>
+<tr><td>Trampling or disturbing the habitat</td><td>Alters the community being studied</td><td>Approach carefully; use a random walk pattern; minimise time in each area</td></tr>
+</table>
+
+<div class="exam-tip"><strong>Random sampling</strong> avoids bias — always explain how you would achieve randomness (random number coordinates from a baseline and side-line). For <strong>transects</strong>, explain why systematic sampling is appropriate: you want to detect changes in distribution along a gradient, which random sampling might miss. Know when to use each statistical test: <strong>chi-squared</strong> for comparing observed vs expected frequencies (categories); <strong>Spearman's rank correlation</strong> for testing the relationship between two continuous variables (e.g. species abundance vs distance along transect); <strong>Student's t-test</strong> for comparing means of two groups.</div>
+
+<div class="exam-tip">In a graph question, use the terms for each phase and give figures. Then say which factor is limiting.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>What is carrying capacity?</li>
+    <li>Why is so little energy passed to the next trophic level?</li>
+    <li>How does primary succession differ from secondary succession?</li>
+    <li>Why does draining a field raise the nitrate in its soil?</li>
+</ul>
+
+</div>
+</body>
+</html>

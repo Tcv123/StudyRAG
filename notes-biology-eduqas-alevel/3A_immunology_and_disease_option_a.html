@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 3A — Immunology and Disease (Option A)</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #15803d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #15803d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdf4; border: 1px solid #dcfce7; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3A Immunology and Disease (Option A)</h1>
+<p class="spec-ref">Eduqas A-Level Biology (A400) &mdash; Component 3: Requirements for Life</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is <strong>Option A</strong> in Component 3. You answer on <strong>one</strong> of the three options. You need to know how certain diseases spread, how they can be controlled, how antibiotics work, and how the immune system responds.</p>
+
+<h2>1. Key words</h2>
+
+<table>
+    <tr><th>Word</th><th>Meaning</th></tr>
+    <tr><td><strong>Pathogen</strong></td><td>An organism or virus that causes disease</td></tr>
+    <tr><td><strong>Infectious</strong></td><td>Can be passed from one person to another</td></tr>
+    <tr><td><strong>Carrier</strong></td><td>A person who has the pathogen but no symptoms, and can pass it on</td></tr>
+    <tr><td><strong>Vector</strong></td><td>A living thing that carries a pathogen between hosts</td></tr>
+    <tr><td><strong>Reservoir</strong></td><td>Where a pathogen lives in the long term. It can be a person, an animal or a place.</td></tr>
+    <tr><td><strong>Toxin</strong></td><td>A poison made by a pathogen</td></tr>
+    <tr><td><strong>Antigen</strong></td><td>A molecule that causes an immune response</td></tr>
+    <tr><td><strong>Endemic</strong></td><td>Always present in a population</td></tr>
+    <tr><td><strong>Epidemic</strong></td><td>A quick rise in cases in one area</td></tr>
+    <tr><td><strong>Pandemic</strong></td><td>An epidemic that spreads across the world</td></tr>
+</table>
+
+<h2>2. Diseases to know</h2>
+
+<table>
+    <tr><th>Disease</th><th>Cause</th><th>Spread</th><th>Effects</th></tr>
+    <tr><td><strong>Cholera</strong></td><td><em>Vibrio cholerae</em>, a Gram-negative bacterium</td><td>Water or food with infected faeces</td><td>A toxin acts on the gut. Chloride ions and water leave cells, so there is severe diarrhoea.</td></tr>
+    <tr><td><strong>Tuberculosis (TB)</strong></td><td><em>Mycobacterium tuberculosis</em>, a bacterium</td><td>Droplets in the air, mostly in crowded homes</td><td>Tubercles in the lungs, coughing (sometimes with blood), weight loss</td></tr>
+    <tr><td><strong>Smallpox</strong></td><td><em>Variola major</em>, a virus</td><td>Droplets and contact</td><td>Fever, blisters, scars. Often fatal.</td></tr>
+    <tr><td><strong>Influenza</strong></td><td>A virus with types A, B and C</td><td>Droplets</td><td>Fever, sore throat, cough. It attacks the lining of the airways.</td></tr>
+    <tr><td><strong>Malaria</strong></td><td><em>Plasmodium</em>, a protoctist</td><td>Female <em>Anopheles</em> mosquitoes</td><td>Regular bouts of fever as red blood cells burst</td></tr>
+</table>
+
+<h3>Prevention and treatment</h3>
+
+<table>
+    <tr><th>Disease</th><th>Prevention</th><th>Treatment</th></tr>
+    <tr><td><strong>Cholera</strong></td><td>Clean water, sewage treatment, washing hands, vaccine (short-lived)</td><td>Fluids with salts and glucose. Antibiotics in severe cases.</td></tr>
+    <tr><td><strong>TB</strong></td><td>BCG vaccine, better housing, tracing contacts</td><td>A long course of several antibiotics</td></tr>
+    <tr><td><strong>Smallpox</strong></td><td>Wiped out worldwide by 1980</td><td>None needed now</td></tr>
+    <tr><td><strong>Influenza</strong></td><td>A new vaccine each year, isolation, washing hands</td><td>Rest and fluids. Antibiotics help only with bacterial infections that follow.</td></tr>
+    <tr><td><strong>Malaria</strong></td><td>Nets, insecticides, draining pools, fish that eat larvae, drugs to prevent it</td><td>Drugs such as artemisinin combinations</td></tr>
+</table>
+
+<h3>Why was smallpox easier to defeat than influenza?</h3>
+
+<ul>
+    <li>Its antigens hardly changed, so one vaccine worked for years.</li>
+    <li>It lived only in humans, so there was no animal reservoir.</li>
+    <li>Symptoms were easy to see, so patients could be isolated.</li>
+    <li>The vaccine could be freeze-dried and sent to hot countries.</li>
+</ul>
+
+<p>The influenza virus mutates often, so its antigens change. It also infects birds and pigs.</p>
+
+<h3>The life cycle of <em>Plasmodium</em></h3>
+
+<ol>
+    <li>An infected mosquito bites. <strong>Sporozoites</strong> enter the blood and go to the liver.</li>
+    <li>They multiply in liver cells and leave as <strong>merozoites</strong>.</li>
+    <li>Merozoites enter red blood cells, multiply and burst out. This causes fever.</li>
+    <li>Some become <strong>gametocytes</strong>. A mosquito takes these in when it bites.</li>
+    <li>They fuse in the mosquito, and new sporozoites reach its salivary glands.</li>
+</ol>
+
+<p>A vaccine is hard to make because the parasite has many stages, each with different antigens, and it hides inside cells.</p>
+
+<h2>3. Viruses and virulence</h2>
+
+<p>A virus takes over the cell it infects. It can cause harm in four ways:</p>
+
+<ul>
+    <li><strong>Cell lysis:</strong> cells burst when new viruses leave.</li>
+    <li><strong>Toxins:</strong> some viral parts are poisonous.</li>
+    <li><strong>Cell transformation:</strong> viral DNA can lead to cancer. HPV can cause cervical cancer.</li>
+    <li><strong>Immune suppression:</strong> HIV destroys helper T cells.</li>
+</ul>
+
+<h2>4. Action of Antibiotics</h2>
+
+
+<div class="definition">
+  <strong>Antibiotic:</strong> A chemical, originally produced by a microorganism (many are now modified or made synthetically), that kills bacteria or stops them growing, while doing little harm to the host's cells. Antibiotics do not act against viruses.
+</div>
+
+<p>Antibiotics can be used against bacteria because they target structures or processes that differ between bacterial and human cells. Bacteria have peptidoglycan cell walls (human cells have none) and 70S ribosomes (human cytoplasm has 80S ribosomes). Antibiotics are grouped by their effect:</p>
+
+<ul>
+  <li><strong>Bactericidal</strong> antibiotics kill bacteria.</li>
+  <li><strong>Bacteriostatic</strong> antibiotics stop bacteria growing and dividing without killing them. The population stays in check while the immune system, especially phagocytes, destroys the bacteria. If the drug is stopped too early, or the patient's immune system is weak, the bacteria can start multiplying again.</li>
+</ul>
+
+<h3>Penicillin: Bactericidal</h3>
+
+<p>Penicillin inhibits the enzymes (transpeptidases, also called penicillin-binding proteins) that form the cross-links between peptidoglycan chains while a bacterium is building new cell wall. The bacterium keeps growing, but the new wall is weak. Water enters the cell by osmosis, because the cytoplasm has a lower water potential than the surroundings, and without a strong wall to resist the pressure the cell bursts (osmotic lysis). Penicillin therefore works best on bacteria that are actively growing and dividing, and is most effective against Gram-positive bacteria, whose thick peptidoglycan layer is exposed on the outside.</p>
+
+<h3>Tetracycline: Bacteriostatic</h3>
+
+<p>Tetracycline binds to the small (30S) subunit of the bacterial 70S ribosome and blocks the site where tRNA molecules carrying amino acids attach, so the polypeptide cannot be extended. Without protein synthesis the bacteria cannot make the enzymes and proteins needed to grow and divide, so the population stops increasing. It is broad-spectrum, and affects human cells much less because bacteria actively take up the drug and it binds 80S ribosomes less strongly.</p>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 600 240" style="max-width:600px; width:100%; height:auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="300" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">How Penicillin and Tetracycline Act</text>
+  <defs>
+    <marker id="arrowN6b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1a73e8"/>
+    </marker>
+  </defs>
+  
+  <text x="150" y="46" text-anchor="middle" font-family="system-ui" font-size="12" font-weight="bold" fill="#DC2626">Penicillin (bactericidal)</text>
+  <rect x="75" y="70" width="150" height="80" rx="38" fill="#FEE2E2" stroke="#DC2626" stroke-width="3" stroke-dasharray="10,6"/>
+  <rect x="85" y="80" width="130" height="60" rx="30" fill="#FEF2F2" stroke="#DC2626" stroke-width="1"/>
+  <text x="150" y="114" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">water enters by osmosis</text>
+  <path d="M60,110 L80,110" stroke="#1a73e8" stroke-width="1.5" marker-end="url(#arrowN6b)"/>
+  <path d="M240,110 L220,110" stroke="#1a73e8" stroke-width="1.5" marker-end="url(#arrowN6b)"/>
+  <text x="150" y="170" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Cross-links in peptidoglycan wall</text>
+  <text x="150" y="184" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">not formed, so the wall is weak</text>
+  <text x="150" y="206" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#DC2626">Cell bursts (osmotic lysis)</text>
+  
+  <text x="450" y="46" text-anchor="middle" font-family="system-ui" font-size="12" font-weight="bold" fill="#1a73e8">Tetracycline (bacteriostatic)</text>
+  <line x1="360" y1="100" x2="540" y2="100" stroke="#16A34A" stroke-width="2"/>
+  <text x="548" y="104" font-family="system-ui" font-size="9" fill="#16A34A">mRNA</text>
+  <ellipse cx="450" cy="88" rx="36" ry="16" fill="#DBEAFE" stroke="#1a73e8" stroke-width="1.2"/>
+  <ellipse cx="450" cy="114" rx="30" ry="11" fill="#BFDBFE" stroke="#1a73e8" stroke-width="1.2"/>
+  <text x="450" y="92" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">50S</text>
+  <text x="450" y="118" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">30S</text>
+  <rect x="476" y="116" width="26" height="14" rx="3" fill="#DC2626" opacity="0.8"/>
+  <text x="489" y="126" text-anchor="middle" font-family="system-ui" font-size="8" fill="#fff">Tet</text>
+  <text x="520" y="150" text-anchor="middle" font-family="system-ui" font-size="9" fill="#666">binds 30S subunit</text>
+  <text x="450" y="170" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">tRNA carrying amino acids</text>
+  <text x="450" y="184" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">cannot bind; no protein synthesis</text>
+  <text x="450" y="206" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#1a73e8">Growth and division stop</text>
+  <line x1="300" y1="40" x2="300" y2="220" stroke="#cbd5e1" stroke-width="1"/>
+</svg>
+</div>
+
+<div class="exam-tip">
+  Be exact about penicillin. It does not "break down" or "dissolve" the cell wall; it stops cross-links forming in <em>new</em> wall, so the wall becomes weak as the cell grows, and water entering by osmosis bursts the cell. It also has little effect on bacteria that are not growing. For tetracycline, the key words are "binds to the 30S (small) ribosomal subunit" and "prevents tRNA binding", which "stops protein synthesis". If asked to <em>compare</em> the two, give a point about each drug in the same sentence.
+</div>
+
+<h3>Penicillin and tetracycline compared</h3>
+
+<table>
+    <tr><th></th><th>Penicillin</th><th>Tetracycline</th></tr>
+    <tr><td><strong>Effect</strong></td><td>Bactericidal (kills)</td><td>Bacteriostatic (stops growth)</td></tr>
+    <tr><td><strong>Target</strong></td><td>The enzyme that makes cross-links in peptidoglycan. The wall is weak, and the cell bursts by osmosis.</td><td>70S ribosomes. It stops tRNA from joining, so no protein is made.</td></tr>
+    <tr><td><strong>Range</strong></td><td>Narrow: mostly Gram-positive</td><td>Broad: Gram-positive and Gram-negative</td></tr>
+</table>
+
+<p>Human cells have no peptidoglycan, and their cytoplasm has 80S ribosomes. This is why these drugs do little harm to us. Viruses have neither target, so antibiotics do not work on them.</p>
+
+<h2>5. Antibiotic Resistance</h2>
+
+
+<h3>Development and Spread of Resistance</h3>
+
+<p>Antibiotic resistance evolves by natural selection:</p>
+
+<ol>
+  <li><strong>Variation arises by mutation.</strong> In a large population of bacteria, random mutations happen during DNA replication. By chance, a mutation may give a cell resistance, for example by producing an enzyme that breaks down the antibiotic (penicillinases, or &beta;-lactamases, destroy penicillin), a pump that removes the drug from the cell, or an altered target molecule that the drug can no longer bind to. The mutation is present before the antibiotic is used; the antibiotic does not cause it.</li>
+  <li><strong>The antibiotic is a selection pressure.</strong> When the antibiotic is used, susceptible bacteria are killed or stop dividing. Resistant bacteria survive.</li>
+  <li><strong>Resistant bacteria reproduce.</strong> With less competition, the survivors divide by binary fission and pass the resistance allele to their offspring (vertical transmission).</li>
+  <li><strong>The allele frequency increases.</strong> Over many generations, which may be only 20&ndash;30 minutes each, the proportion of resistant bacteria in the population rises.</li>
+</ol>
+
+<p>Resistance genes are often on <strong>plasmids</strong>, which can pass between bacteria, even of different species (horizontal gene transfer), mainly by <strong>conjugation</strong> through a connecting pilus. One plasmid may carry resistance to several antibiotics. Examples include <strong>MRSA</strong> (meticillin-resistant <em>Staphylococcus aureus</em>), <em>Clostridioides difficile</em> (which multiplies when broad-spectrum antibiotics kill a patient's normal gut bacteria) and multidrug-resistant <em>M. tuberculosis</em>.</p>
+
+<div class="exam-tip">
+  Never say bacteria "become resistant", "adapt to the antibiotic" or "build up immunity". Examiners penalise this. Say that a random mutation gave some bacteria resistance, the antibiotic killed the non-resistant ones, and the resistant ones survived, reproduced and passed on the allele, so the frequency of the allele increased. Bacteria do not have an immune system.
+</div>
+
+<h3>Controlling the Spread of Resistance, and Why It Is Difficult</h3>
+
+<table>
+  <tr><th>Method</th><th>How it helps</th><th>Difficulties</th></tr>
+  <tr><td>Prescribe antibiotics only when needed, never for viral infections</td><td>Less use means less selection pressure</td><td>Patients may expect antibiotics; doctors may prescribe "just in case"; in some countries they can be bought without prescription</td></tr>
+  <tr><td>Identify the bacterium first, then use a narrow-spectrum antibiotic</td><td>Less selection pressure on other bacteria</td><td>Testing takes time, and a seriously ill patient may need treatment at once</td></tr>
+  <tr><td>Take the correct dose for the prescribed time</td><td>Reduces the chance that partly resistant bacteria survive</td><td>People stop when they feel better or keep leftover tablets</td></tr>
+  <tr><td>Hospital infection control: hand hygiene, cleaning, screening and isolating patients</td><td>Stops resistant strains passing between patients</td><td>Many vulnerable patients close together; compliance is not always complete; isolation rooms are limited</td></tr>
+  <tr><td>Limit antibiotic use in farming</td><td>Routine use in animals selects for resistant bacteria that can reach humans</td><td>Farmers use them to prevent disease and boost growth; rules vary between countries</td></tr>
+  <tr><td>Develop new antibiotics</td><td>Bacteria have not yet met them</td><td>Slow and expensive, and new drugs would be held in reserve, so companies have little financial incentive</td></tr>
+</table>
+
+<p>International travel, rapid bacterial reproduction and horizontal gene transfer make control harder still.</p>
+
+<h3>Non-Specific (Innate) Immunity</h3>
+
+<p>Non-specific defences provide immediate, general protection against all pathogens. They include:</p>
+<ul>
+  <li><strong>Physical barriers:</strong> Skin (keratinised epithelium), mucous membranes, cilia in airways, stomach acid (pH 1-2 denatures proteins).</li>
+  <li><strong>Chemical barriers:</strong> Lysozyme in tears and saliva (breaks down bacterial cell walls), sebum on skin (lowers pH), antimicrobial peptides.</li>
+  <li><strong>Skin and gut flora:</strong> Harmless commensal bacteria on the skin and in the gut compete with pathogens for nutrients and space, and some secrete substances (e.g. lactic acid) that inhibit pathogens. Broad-spectrum antibiotics can kill this flora and allow infections such as <em>C. difficile</em> to take hold.</li>
+  <li><strong>Phagocytosis:</strong> Neutrophils and macrophages recognise, engulf, and destroy pathogens in phagosomes. Lysosomes fuse with the phagosome and release hydrolytic enzymes that digest the pathogen. Macrophages also act as antigen-presenting cells.</li>
+  <li><strong>Inflammation:</strong> Damaged cells release histamine, causing vasodilation and increased capillary permeability. This brings more white blood cells and plasma (containing antibodies and complement) to the infected area.</li>
+  <li><strong>Interferon:</strong> Cells infected by viruses release interferons, which bind to nearby cells and inhibit viral replication in them (e.g. by stopping viral protein synthesis), slowing the spread of the virus. Interferons also activate other immune cells.</li>
+</ul>
+
+<h3>Barriers that keep pathogens out</h3>
+
+<ul>
+    <li>Skin with tough keratin, and harmless bacteria that compete with pathogens</li>
+    <li>Clotting, which seals wounds</li>
+    <li>Mucus and cilia in the airways</li>
+    <li>Lysozyme in tears and saliva</li>
+    <li>Acid in the stomach</li>
+</ul>
+
+<h3>Humoral Immunity (B Cells)</h3>
+
+<p>B lymphocytes mature in the bone marrow and produce antibodies. When a B cell encounters its specific antigen and is activated by T helper cells, it undergoes clonal expansion (rapid mitotic division) and differentiates into:</p>
+<ul>
+  <li><strong>B effector cells &rarr; plasma cells:</strong> B effector cells differentiate into plasma cells, short-lived cells that secrete large quantities of antibodies (immunoglobulins) into the blood and tissue fluid. Each plasma cell produces one specific antibody.</li>
+  <li><strong>Memory B cells:</strong> Long-lived cells that persist after infection and enable a rapid secondary immune response (more antibodies produced more quickly upon re-exposure).</li>
+</ul>
+
+<h3>Antibody Structure and Function</h3>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 600 280" style="max-width:600px; width:100%; height:auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="300" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Antibody (Immunoglobulin) Structure</text>
+  
+  
+  <path d="M200,80 Q200,140 250,160 L250,240" fill="none" stroke="#1a73e8" stroke-width="6" opacity="0.4" stroke-linecap="round"/>
+  
+  <path d="M350,80 Q350,140 300,160 L300,240" fill="none" stroke="#1a73e8" stroke-width="6" opacity="0.4" stroke-linecap="round"/>
+  
+  <path d="M190,80 Q190,130 230,148" fill="none" stroke="#D97706" stroke-width="5" opacity="0.4" stroke-linecap="round"/>
+  
+  <path d="M360,80 Q360,130 320,148" fill="none" stroke="#D97706" stroke-width="5" opacity="0.4" stroke-linecap="round"/>
+  
+  <rect x="178" y="60" width="32" height="30" rx="8" fill="#DC2626" opacity="0.2" stroke="#DC2626" stroke-width="1.2"/>
+  <rect x="340" y="60" width="32" height="30" rx="8" fill="#DC2626" opacity="0.2" stroke="#DC2626" stroke-width="1.2"/>
+  
+  <path d="M182,62 Q194,50 206,62" fill="none" stroke="#DC2626" stroke-width="1.5"/>
+  <path d="M344,62 Q356,50 368,62" fill="none" stroke="#DC2626" stroke-width="1.5"/>
+  
+  <circle cx="194" cy="52" r="6" fill="#16A34A" opacity="0.4" stroke="#16A34A" stroke-width="1"/>
+  <circle cx="356" cy="52" r="6" fill="#16A34A" opacity="0.4" stroke="#16A34A" stroke-width="1"/>
+  
+  <line x1="248" y1="170" x2="302" y2="170" stroke="#D97706" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <line x1="248" y1="180" x2="302" y2="180" stroke="#D97706" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <text x="275" y="195" text-anchor="middle" font-family="system-ui" font-size="8" fill="#D97706">S-S bonds</text>
+  
+  <ellipse cx="275" cy="158" rx="30" ry="8" fill="none" stroke="#1a1a2e" stroke-width="0.8" stroke-dasharray="3,2"/>
+  <text x="275" y="152" text-anchor="middle" font-family="system-ui" font-size="7" fill="#666">Hinge region</text>
+  
+  <line x1="310" y1="220" x2="370" y2="220" stroke="#1a1a2e" stroke-width="0.6"/>
+  <text x="375" y="218" font-family="system-ui" font-size="9" font-weight="bold" fill="#1a73e8">Constant region</text>
+  <text x="375" y="230" font-family="system-ui" font-size="8" fill="#666">Same for all antibodies</text>
+  <text x="375" y="240" font-family="system-ui" font-size="8" fill="#666">of same class</text>
+  
+  <line x1="175" y1="75" x2="130" y2="75" stroke="#1a1a2e" stroke-width="0.6"/>
+  <text x="125" y="68" text-anchor="end" font-family="system-ui" font-size="9" font-weight="bold" fill="#DC2626">Variable region</text>
+  <text x="125" y="80" text-anchor="end" font-family="system-ui" font-size="8" fill="#666">Antigen-binding site</text>
+  <text x="125" y="90" text-anchor="end" font-family="system-ui" font-size="8" fill="#666">Specific to one antigen</text>
+  
+  <line x1="362" y1="52" x2="400" y2="45" stroke="#1a1a2e" stroke-width="0.6"/>
+  <text x="405" y="42" font-family="system-ui" font-size="8" fill="#16A34A">Antigen</text>
+  
+  <line x1="218" y1="120" x2="150" y2="120" stroke="#1a1a2e" stroke-width="0.6"/>
+  <text x="145" y="117" text-anchor="end" font-family="system-ui" font-size="8" fill="#D97706">Light chain</text>
+  <line x1="230" y1="165" x2="150" y2="150" stroke="#1a1a2e" stroke-width="0.6"/>
+  <text x="145" y="148" text-anchor="end" font-family="system-ui" font-size="8" fill="#1a73e8">Heavy chain</text>
+  
+  <text x="300" y="262" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Functions: <tspan fill="#1a73e8">Neutralisation</tspan> | <tspan fill="#DC2626">Agglutination</tspan> | <tspan fill="#16A34A">Opsonisation</tspan> | <tspan fill="#D97706">Complement activation</tspan></text>
+</svg>
+</div>
+
+<p>Antibodies are Y-shaped glycoproteins with two heavy chains and two light chains held together by disulfide bonds. The variable regions at the tips of the Y are complementary in shape to a specific antigen (the antigen-binding site). The constant region determines the class of antibody and how it functions. Antibodies neutralise pathogens by:</p>
+<ul>
+  <li><strong>Neutralisation:</strong> Binding to toxins or viral attachment proteins, preventing them from interacting with host cells.</li>
+  <li><strong>Agglutination:</strong> Cross-linking pathogens together, making them easier for phagocytes to engulf.</li>
+  <li><strong>Opsonisation:</strong> Coating pathogens with antibodies, tagging them for phagocytosis.</li>
+  <li><strong>Complement activation:</strong> Triggering the complement system, which forms membrane attack complexes (pores) that lyse pathogen cells.</li>
+</ul>
+
+<h3>Cell-Mediated Immunity (T Cells)</h3>
+
+<p>T lymphocytes mature in the thymus and respond to antigens presented on the surface of infected cells by antigen-presenting cells (APCs). Types of T cell include:</p>
+<ul>
+  <li><strong>T helper cells (T<sub>H</sub>):</strong> Recognise antigens on APCs and release cytokines that activate B cells, cytotoxic T cells, and macrophages. Essential for coordinating the immune response.</li>
+  <li><strong>Cytotoxic T cells (T<sub>C</sub> / killer T cells):</strong> Directly kill infected body cells by releasing perforin (creates pores in cell membrane) and granzymes (trigger apoptosis).</li>
+  <li><strong>Regulatory T cells (T<sub>reg</sub>):</strong> Suppress the immune response after infection is cleared, preventing autoimmune reactions.</li>
+  <li><strong>Memory T cells:</strong> Remain in the body long-term and enable a faster, stronger secondary response upon re-infection.</li>
+</ul>
+
+<h3>Primary and secondary responses</h3>
+
+<table>
+    <tr><th></th><th>Primary</th><th>Secondary</th></tr>
+    <tr><td><strong>When</strong></td><td>First time the antigen is met</td><td>The same antigen again</td></tr>
+    <tr><td><strong>Start</strong></td><td>A <strong>latent period</strong> of several days</td><td>Almost at once</td></tr>
+    <tr><td><strong>Antibodies</strong></td><td>Fewer</td><td>Up to 100 times more, and they last longer</td></tr>
+    <tr><td><strong>Symptoms</strong></td><td>Often</td><td>Rarely</td></tr>
+    <tr><td><strong>Why</strong></td><td>Few cells match the antigen</td><td><strong>Memory cells</strong> divide quickly</td></tr>
+</table>
+
+<h3>Natural and Artificial, Active and Passive Immunity</h3>
+
+<p><strong>Active immunity</strong> is when a person's own immune system responds to an antigen, producing antibodies and memory cells; it takes time to develop but is long-lasting. <strong>Passive immunity</strong> is when a person is given ready-made antibodies produced by another individual; it is immediate but short-lived, because no memory cells are made and the antibodies are gradually broken down. Either can be <strong>natural</strong> (happening through normal life) or <strong>artificial</strong> (resulting from deliberate medical intervention).</p>
+
+<table>
+  <tr><th></th><th>Natural</th><th>Artificial</th></tr>
+  <tr><td><strong>Active</strong> (own antibodies and memory cells; long-lasting)</td><td>Catching an infection and recovering from it</td><td>Vaccination with antigens</td></tr>
+  <tr><td><strong>Passive</strong> (antibodies from elsewhere; immediate but temporary)</td><td>Antibodies crossing the placenta from mother to foetus, or passed to a baby in breast milk (especially colostrum)</td><td>Injection of antibodies, for example antitoxins after a snake bite or tetanus-prone wound, or antibodies given after exposure to rabies</td></tr>
+</table>
+
+<h3>Rubella and rabies</h3>
+
+<ul>
+    <li><strong>Rubella</strong> is mild in children but can harm a foetus. The vaccine is part of <strong>MMR</strong>. It gives <strong>active</strong> immunity.</li>
+    <li><strong>Rabies</strong> can kill quickly. After a bite, a person is given antibodies at once (<strong>passive</strong> immunity) and also a vaccine (<strong>active</strong> immunity).</li>
+</ul>
+
+<h3>Vaccination and Herd Immunity</h3>
+
+<div class="definition">
+  <strong>Vaccination:</strong> Deliberately introducing antigens into the body, usually by injection or by mouth, to stimulate a primary immune response and the production of memory cells without causing the disease. A later infection with the same pathogen then meets a rapid secondary response.
+</div>
+
+<p>Vaccines may contain killed or weakened (attenuated) pathogens, inactivated toxins, purified antigens, or genetic material that makes body cells produce the antigen. A later <strong>booster</strong> dose triggers a secondary response, increasing memory cells and antibody levels.</p>
+
+<p><strong>Herd immunity</strong> arises when so many people in a population are immune that a pathogen cannot spread easily: an infected person is unlikely to meet anyone who is susceptible, so chains of transmission die out. This protects people who cannot be vaccinated, such as newborn babies, people with weakened immune systems and those with allergies to vaccine components, as well as the small proportion in whom a vaccine does not work. The proportion of the population that needs to be immune depends on how infectious the disease is. For a disease in which each case would, in a fully susceptible population, infect R<sub>0</sub> others on average, the threshold is approximately:</p>
+
+<div class="equation">
+  Proportion immune needed &asymp; 1 &minus; 1 / R<sub>0</sub>
+</div>
+
+<p>Measles is extremely infectious, with R<sub>0</sub> usually quoted as 12&ndash;18. That gives a threshold of about 92&ndash;94%, which is why coverage of around 95% is the target for measles vaccine. A disease with R<sub>0</sub> of 2 would need only about 50% immunity.</p>
+
+<p>Vaccination works best where the pathogen's antigens are stable (unlike influenza), there is no animal reservoir, and the vaccine is cheap and easy to give so coverage can be high. Smallpox met all of these, and was declared eradicated in 1980 after a worldwide vaccination campaign.</p>
+
+<h2>6. Should vaccination be compulsory?</h2>
+
+<p><strong>For:</strong> it protects people who cannot be vaccinated, and it costs less than treating the disease.</p>
+
+<p><strong>Against:</strong> people have a right to choose, and there can be side effects, though serious ones are rare.</p>
+
+<div class="exam-tip">Use exact terms. An <strong>antigen</strong> causes the response. An <strong>antibody</strong> is the protein that binds to it. An <strong>antibiotic</strong> is a drug.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>How does cholera toxin cause diarrhoea?</li>
+    <li>Why is there a new influenza vaccine each year?</li>
+    <li>Why does penicillin not harm human cells?</li>
+    <li>Why is the secondary response faster?</li>
+</ul>
+
+</div>
+</body>
+</html>

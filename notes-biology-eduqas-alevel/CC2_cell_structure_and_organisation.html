@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas CC2 — Cell Structure and Organisation</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #15803d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #15803d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdf4; border: 1px solid #dcfce7; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>CC2 Cell Structure and Organisation</h1>
+<p class="spec-ref">Eduqas A-Level Biology (A400) &mdash; Core Concepts (all components)</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is a <strong>core concept</strong>. You need to know the parts of animal, plant and prokaryotic cells and of viruses, how to recognise them in electron micrographs, how cells are organised, and how to measure them with a microscope.</p>
+
+<h2>1. Eukaryotic and Prokaryotic Cell Structure and Function</h2>
+
+
+<h3>Cell Theory</h3>
+
+<div class="definition">
+  <strong>Cell theory:</strong> The idea that every living organism is made of one or more cells, that the cell is the basic unit of structure, function and organisation in living things, and that new cells only arise by the division of existing cells.
+</div>
+
+<p>Cell theory is described as a <strong>unifying concept</strong> because it applies to every organism, from a single bacterium to a blue whale. It developed over roughly two centuries as microscopes improved: Robert Hooke described and named "cells" in cork in 1665; Schleiden (1838, plants) and Schwann (1839, animals) proposed that all organisms are built from cells; and Virchow (1855) popularised the principle that cells come only from pre-existing cells. It is a good example of how scientific ideas change as new technology produces new evidence.</p>
+
+<p>Viruses sit outside cell theory: they are not made of cells and cannot carry out metabolism or reproduce on their own.</p>
+
+<h3>Levels of Organisation</h3>
+
+<p>In multicellular organisms, cells become <strong>specialised</strong> (differentiated) for particular roles, and specialised cells are grouped into higher levels of organisation:</p>
+
+<table>
+  <tr><th>Level</th><th>Meaning</th><th>Animal example</th><th>Plant example</th></tr>
+  <tr><td>Cell</td><td>Basic unit of life, specialised for a function</td><td>Ciliated epithelial cell</td><td>Palisade mesophyll cell</td></tr>
+  <tr><td>Tissue</td><td>A group of similar cells (plus any intercellular material) working together to carry out a particular function</td><td>Ciliated epithelium lining the trachea</td><td>Xylem; palisade mesophyll</td></tr>
+  <tr><td>Organ</td><td>A structure made of several tissues working together to perform one or more functions</td><td>Lung; heart</td><td>Leaf; root</td></tr>
+  <tr><td>Organ system</td><td>A group of organs working together to carry out a major function</td><td>Gas exchange system; circulatory system</td><td>Shoot system</td></tr>
+</table>
+
+<p>Organisation into tissues and organs allows division of labour: each cell type can be highly efficient at one job, but the cells depend on each other and on transport systems to supply them.</p>
+
+<h3>Prokaryotic Cell Ultrastructure</h3>
+
+<p>Prokaryotes (bacteria and archaea) are usually 0.5&ndash;5 &mu;m long, roughly ten times smaller than a typical eukaryotic cell. They have no nucleus and no membrane-bound organelles, but they carry out all the processes of life.</p>
+
+<table>
+  <tr><th>Structure</th><th>Description</th><th>Function</th></tr>
+  <tr><td>Nucleoid</td><td>Region of cytoplasm containing a single, circular DNA molecule; not surrounded by a membrane; DNA not wound around histones in the way eukaryotic DNA is</td><td>Carries the genes needed for the cell to survive and reproduce</td></tr>
+  <tr><td>Plasmids</td><td>Small, circular DNA molecules separate from the main chromosome; replicate independently</td><td>Carry extra genes (e.g. antibiotic resistance); can be passed between bacteria; used as vectors in genetic engineering</td></tr>
+  <tr><td>70S ribosomes</td><td>Smaller than eukaryotic ribosomes; made of rRNA and protein (50S + 30S subunits)</td><td>Protein synthesis (translation)</td></tr>
+  <tr><td>Cell wall</td><td>Rigid layer outside the cell membrane made of <strong>peptidoglycan</strong> (murein) &mdash; polysaccharide chains cross-linked by short peptides</td><td>Supports the cell and stops it bursting when water enters by osmosis</td></tr>
+  <tr><td>Cell surface membrane</td><td>Phospholipid bilayer with proteins</td><td>Controls what enters and leaves; site of respiration enzymes (no mitochondria)</td></tr>
+  <tr><td>Capsule (some species)</td><td>Slimy polysaccharide layer outside the wall</td><td>Protects against drying out and phagocytosis; helps bacteria stick to surfaces</td></tr>
+  <tr><td>Flagellum (some species)</td><td>Long protein filament rotated at its base</td><td>Movement</td></tr>
+  <tr><td>Pili (some species)</td><td>Short protein projections from the surface</td><td>Attachment to host cells or surfaces; sex pili are used to transfer plasmids</td></tr>
+</table>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 600 260" style="max-width:600px; width:100%; height:auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="300" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Generalised Prokaryotic Cell (Bacterium)</text>
+  
+  <rect x="120" y="70" width="300" height="130" rx="65" ry="65" fill="#FEF3C7" stroke="#D97706" stroke-width="1.2" stroke-dasharray="4,3"/>
+  
+  <rect x="132" y="82" width="276" height="106" rx="53" ry="53" fill="#DCFCE7" stroke="#16A34A" stroke-width="3"/>
+  
+  <rect x="140" y="90" width="260" height="90" rx="45" ry="45" fill="#EFF6FF" stroke="#1a73e8" stroke-width="1.2"/>
+  
+  <path d="M230,120 q15,-15 30,0 t30,0 q10,20 -10,25 t-30,5 q-25,0 -20,-30 z" fill="none" stroke="#7C3AED" stroke-width="1.5"/>
+  
+  <circle cx="330" cy="115" r="8" fill="none" stroke="#DC2626" stroke-width="1.3"/>
+  <circle cx="345" cy="155" r="6" fill="none" stroke="#DC2626" stroke-width="1.3"/>
+  
+  <circle cx="180" cy="120" r="2.5" fill="#1a1a2e"/><circle cx="190" cy="150" r="2.5" fill="#1a1a2e"/><circle cx="205" cy="110" r="2.5" fill="#1a1a2e"/><circle cx="300" cy="160" r="2.5" fill="#1a1a2e"/><circle cx="310" cy="105" r="2.5" fill="#1a1a2e"/><circle cx="370" cy="135" r="2.5" fill="#1a1a2e"/>
+  
+  <path d="M420,135 q20,-20 40,0 t40,0 t40,0" fill="none" stroke="#1a1a2e" stroke-width="1.5"/>
+  
+  <line x1="200" y1="72" x2="195" y2="52" stroke="#1a1a2e" stroke-width="1"/>
+  <line x1="260" y1="70" x2="260" y2="50" stroke="#1a1a2e" stroke-width="1"/>
+  <line x1="330" y1="72" x2="336" y2="52" stroke="#1a1a2e" stroke-width="1"/>
+  
+  <line x1="262" y1="145" x2="262" y2="228" stroke="#1a1a2e" stroke-width="0.7"/>
+  <text x="262" y="240" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Nucleoid (circular DNA)</text>
+  <line x1="338" y1="115" x2="440" y2="80" stroke="#1a1a2e" stroke-width="0.7"/>
+  <text x="444" y="80" font-family="system-ui" font-size="10" fill="#1a1a2e">Plasmid</text>
+  <line x1="190" y1="150" x2="95" y2="225" stroke="#1a1a2e" stroke-width="0.7"/>
+  <text x="40" y="238" font-family="system-ui" font-size="10" fill="#1a1a2e">70S ribosome</text>
+  <line x1="140" y1="135" x2="80" y2="135" stroke="#1a1a2e" stroke-width="0.7"/>
+  <text x="10" y="128" font-family="system-ui" font-size="10" fill="#1a1a2e">Cell surface</text>
+  <text x="10" y="140" font-family="system-ui" font-size="10" fill="#1a1a2e">membrane</text>
+  <line x1="150" y1="100" x2="70" y2="75" stroke="#1a1a2e" stroke-width="0.7"/>
+  <text x="15" y="70" font-family="system-ui" font-size="10" fill="#16A34A">Peptidoglycan wall</text>
+  <line x1="125" y1="165" x2="70" y2="185" stroke="#1a1a2e" stroke-width="0.7"/>
+  <text x="20" y="197" font-family="system-ui" font-size="10" fill="#D97706">Capsule</text>
+  <text x="480" y="160" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Flagellum</text>
+  <text x="262" y="45" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Pili</text>
+</svg>
+</div>
+
+<h3>Eukaryotic Cell Ultrastructure</h3>
+
+<p>Eukaryotic cells (animals, plants, fungi and protoctists) are typically 10&ndash;100 &mu;m across. Their DNA is in a nucleus and they contain membrane-bound organelles, which divide the cell into compartments so that different reactions can happen in different conditions at the same time.</p>
+
+<table>
+  <tr><th>Organelle</th><th>Structure</th><th>Function</th></tr>
+  <tr><td>Nucleus</td><td>Surrounded by a double membrane (nuclear envelope) with nuclear pores; contains chromatin (DNA wound round histone proteins)</td><td>Stores genetic information; controls the cell by regulating which genes are transcribed; site of DNA replication and transcription</td></tr>
+  <tr><td>Nucleolus</td><td>Dense, darkly staining region inside the nucleus; not membrane-bound</td><td>Makes ribosomal RNA and assembles ribosome subunits</td></tr>
+  <tr><td>80S ribosomes</td><td>Two subunits (60S + 40S) of rRNA and protein; free in the cytoplasm or attached to RER</td><td>Translation of mRNA into polypeptides</td></tr>
+  <tr><td>Rough endoplasmic reticulum (RER)</td><td>System of flattened membrane sacs (cisternae) studded with ribosomes; continuous with the nuclear envelope</td><td>Proteins made on its ribosomes enter the lumen, where they are folded and transported, often to the Golgi apparatus</td></tr>
+  <tr><td>Smooth endoplasmic reticulum (SER)</td><td>Network of membrane tubules with no ribosomes</td><td>Makes and processes lipids, including phospholipids and steroids such as cholesterol</td></tr>
+  <tr><td>Golgi apparatus</td><td>Stack of flattened, curved membrane sacs with vesicles budding off</td><td>Modifies proteins (e.g. adds carbohydrate to make glycoproteins), packages them into vesicles for secretion or for use in the cell; makes lysosomes</td></tr>
+  <tr><td>Mitochondria</td><td>Double membrane; inner membrane folded into cristae; matrix contains enzymes, circular DNA and 70S ribosomes</td><td>Site of the link reaction, Krebs cycle and oxidative phosphorylation in aerobic respiration, making ATP</td></tr>
+  <tr><td>Centrioles</td><td>Pair of hollow cylinders of microtubules at right angles to each other; found in animal cells but not in flowering plant cells</td><td>Organise the spindle fibres during nuclear division; form the bases of cilia and flagella</td></tr>
+  <tr><td>Lysosomes</td><td>Small vesicles bounded by a single membrane, containing hydrolytic enzymes</td><td>Digest material taken in by phagocytosis, break down worn-out organelles, and can release enzymes outside the cell</td></tr>
+  <tr><td>Cell wall (plants)</td><td>Layer of cellulose microfibrils outside the membrane; freely permeable</td><td>Supports the cell, resists turgor pressure so it does not burst, gives the plant strength</td></tr>
+  <tr><td>Chloroplasts (plants, algae)</td><td>Double membrane (envelope); stacks of thylakoids called grana in a fluid stroma; circular DNA, 70S ribosomes, starch grains</td><td>Site of photosynthesis: light-dependent reactions on the thylakoid membranes, light-independent reactions in the stroma</td></tr>
+  <tr><td>Vacuole (plants)</td><td>Large permanent sac filled with cell sap</td><td>Stores water, ions, sugars and pigments; keeps the cell turgid, which supports non-woody plants</td></tr>
+  <tr><td>Tonoplast</td><td>The partially permeable membrane surrounding the vacuole</td><td>Controls movement of substances into and out of the vacuole</td></tr>
+</table>
+
+<p><strong>How organelles work together &mdash; the secretory pathway:</strong> genes for an extracellular enzyme are transcribed in the nucleus; mRNA leaves through a nuclear pore; ribosomes on the RER translate it and the polypeptide enters the RER lumen; it is carried in a vesicle to the Golgi apparatus and modified; a secretory vesicle then moves to the cell surface membrane and fuses with it, releasing the protein by exocytosis. Mitochondria supply the ATP for this movement and synthesis.</p>
+
+<table>
+  <tr><th>Feature</th><th>Prokaryotic cell</th><th>Eukaryotic cell</th></tr>
+  <tr><td>Typical size</td><td>0.5&ndash;5 &mu;m</td><td>10&ndash;100 &mu;m</td></tr>
+  <tr><td>DNA</td><td>Circular, in a nucleoid, plus plasmids</td><td>Linear chromosomes, with histones, in a nucleus</td></tr>
+  <tr><td>Ribosomes</td><td>70S</td><td>80S in cytoplasm (70S inside mitochondria and chloroplasts)</td></tr>
+  <tr><td>Membrane-bound organelles</td><td>None</td><td>Present</td></tr>
+  <tr><td>Cell wall</td><td>Peptidoglycan</td><td>Cellulose in plants, chitin in fungi, none in animals</td></tr>
+</table>
+
+<div class="exam-tip">
+  When asked to <em>identify</em> organelles in an electron micrograph, use features you can see: cristae (mitochondrion), grana (chloroplast), ribosome-covered cisternae (RER), a curved stack of sacs with vesicles (Golgi). Do not say that plant cells lack mitochondria, or that ribosomes are membrane-bound &mdash; both are frequent errors.
+</div>
+
+<h3>Magnification and Resolution: Light and Electron Microscopy</h3>
+
+<div class="definition">
+  <strong>Magnification:</strong> How many times larger the image is than the real object. <strong>Resolution:</strong> The smallest distance between two points at which they can still be seen as two separate points. Resolution sets how much detail can be seen; magnifying beyond the resolution limit just gives a bigger, blurred image.
+</div>
+
+<div class="equation">
+  magnification = image size &divide; actual size &nbsp;&nbsp;&nbsp; so &nbsp; actual size = image size &divide; magnification
+</div>
+
+<p>Resolution is limited by the wavelength of the radiation used: the shorter the wavelength, the smaller the details that can be separated. Visible light has wavelengths of roughly 400&ndash;700 nm, which limits a light microscope to a resolution of about 200 nm (0.2 &mu;m). A beam of electrons has a far shorter wavelength, so electron microscopes can resolve structures well below 1 nm in principle; in biological specimens the practical limit is a few nanometres.</p>
+
+<table>
+  <tr><th>Feature</th><th>Light microscope</th><th>Transmission electron microscope (TEM)</th><th>Scanning electron microscope (SEM)</th></tr>
+  <tr><td>How the image forms</td><td>Light passes through the specimen and is focused by glass lenses</td><td>Electrons pass through a very thin section and are focused by electromagnets</td><td>Electrons are scanned across the surface and those bounced or emitted from the surface are detected</td></tr>
+  <tr><td>Useful magnification</td><td>Up to about &times;1500</td><td>Up to about &times;500 000 or more</td><td>Up to about &times;100 000 or more</td></tr>
+  <tr><td>Resolution</td><td>About 200 nm</td><td>About 0.5 nm or better</td><td>A few nm (lower than TEM)</td></tr>
+  <tr><td>Specimen</td><td>Living or dead; can show colour</td><td>Dead; fixed, dehydrated, thin-sectioned, in a vacuum</td><td>Dead; coated with a thin metal layer, in a vacuum</td></tr>
+  <tr><td>Image</td><td>Colour, 2D</td><td>Black and white, 2D, shows internal ultrastructure</td><td>Black and white, 3D appearance of surfaces</td></tr>
+</table>
+
+<p><strong>Worked example (changing the subject; units):</strong> A mitochondrion is 36 mm long in a micrograph and is actually 12 &mu;m long. Convert to the same unit: 36 mm = 36 000 &mu;m. Magnification = 36 000 &divide; 12 = <strong>&times;3000</strong>. Remember 1 mm = 1000 &mu;m and 1 &mu;m = 1000 nm.</p>
+
+<p><strong>Order of magnitude:</strong> a cell 20 &mu;m across is 20 000 nm, which is 200 times a 100 nm virus &mdash; a difference of about two orders of magnitude (10<sup>2</sup>). Sizes are often written in standard form, e.g. 2 &times; 10<sup>&minus;5</sup> m for the cell and 1 &times; 10<sup>&minus;7</sup> m for the virus.</p>
+
+<h3>Why Specimens Are Stained</h3>
+
+<p>Most cell components are colourless and nearly transparent, so they give very little contrast. Stains bind selectively to particular chemicals or structures, making them visible and allowing different parts to be told apart.</p>
+<ul>
+  <li><strong>Light microscopy:</strong> iodine solution stains starch blue-black; methylene blue stains nuclei in animal cells; toluidine blue or acetic orcein stain DNA, making chromosomes visible in root tip squashes; the Gram stain distinguishes bacterial wall types. Differential stains colour different tissues differently.</li>
+  <li><strong>Electron microscopy:</strong> specimens are treated with compounds of heavy metals (e.g. lead or uranium salts, osmium tetroxide) that scatter electrons, so stained structures such as membranes appear dark.</li>
+</ul>
+<p>Staining usually requires fixing, which kills the cells, and the preparation can introduce <strong>artefacts</strong> (structures that are not present in the living cell).</p>
+
+<p><strong>Calibration example:</strong> A stage micrometer 1 mm long is divided into 100 divisions, so each division is 10 &mu;m. At &times;400, 25 eyepiece divisions line up exactly with 10 stage divisions (100 &mu;m). One eyepiece division = 100 &divide; 25 = <strong>4 &mu;m</strong> at this magnification. A cell that spans 12 eyepiece divisions is 12 &times; 4 = <strong>48 &mu;m</strong> long. The graticule must be recalibrated for every objective lens.</p>
+
+<div class="exam-tip">
+  Biological drawings should use a sharp pencil, clear continuous lines with no shading, correct proportions, ruled label lines that do not cross, and a title with the magnification. Only draw what you can see. If a question says <em>calculate</em>, show every step, including the unit conversion; if it says <em>explain</em>, you need to give reasons (e.g. why electron microscopes resolve finer detail: shorter wavelength).
+</div>
+
+<h2>2. How organelles work together</h2>
+
+<p>A cell that secretes a protein, such as an enzyme, uses many organelles in turn.</p>
+
+<ol>
+    <li>The <strong>nucleus</strong> holds the gene. mRNA is made there and leaves through a nuclear pore.</li>
+    <li><strong>Ribosomes</strong> on the rough ER make the polypeptide.</li>
+    <li>The polypeptide moves through the <strong>rough ER</strong>, where it is folded.</li>
+    <li>A vesicle carries it to the <strong>Golgi body</strong>, which modifies and packages it.</li>
+    <li>A secretory vesicle takes it to the plasma membrane. It leaves by <strong>exocytosis</strong>.</li>
+    <li><strong>Mitochondria</strong> supply ATP for these steps.</li>
+</ol>
+
+<h2>3. Viruses</h2>
+
+<div class="definition">
+    A <strong>virus</strong> is a particle of nucleic acid inside a protein coat (<strong>capsid</strong>). It has no cytoplasm, organelles or metabolism, and can replicate only inside a host cell.
+</div>
+
+<p>Some viruses, such as HIV and influenza, also have a lipid envelope taken from the host cell. The nucleic acid can be DNA or RNA. A <strong>bacteriophage</strong> is a virus that infects bacteria.</p>
+
+<h3>Three types compared</h3>
+
+<table>
+    <tr><th>Feature</th><th>Prokaryotic cell</th><th>Eukaryotic cell</th><th>Virus</th></tr>
+    <tr><td><strong>Size</strong></td><td>About 1–10 µm</td><td>About 10–100 µm</td><td>About 20–300 nm</td></tr>
+    <tr><td><strong>Nucleic acid</strong></td><td>Circular DNA, plus plasmids</td><td>Linear DNA with histones, in a nucleus</td><td>DNA or RNA</td></tr>
+    <tr><td><strong>Ribosomes</strong></td><td>70S</td><td>80S (70S in mitochondria and chloroplasts)</td><td>None</td></tr>
+    <tr><td><strong>Organelles with membranes</strong></td><td>None</td><td>Present</td><td>None</td></tr>
+    <tr><td><strong>Cell wall</strong></td><td>Peptidoglycan (murein)</td><td>Cellulose in plants, chitin in fungi, none in animals</td><td>None</td></tr>
+</table>
+
+<h2>4. Tissues</h2>
+
+<div class="definition">
+    A <strong>tissue</strong> is a group of similar cells that work together to carry out a function.
+</div>
+
+<table>
+    <tr><th>Tissue</th><th>Structure</th><th>Where</th></tr>
+    <tr><td><strong>Squamous epithelium</strong></td><td>Thin, flat cells</td><td>Alveoli, Bowman's capsule</td></tr>
+    <tr><td><strong>Cuboidal epithelium</strong></td><td>Cube-shaped cells</td><td>Proximal tubule of the kidney</td></tr>
+    <tr><td><strong>Ciliated columnar epithelium</strong></td><td>Tall cells with cilia</td><td>Trachea and oviduct</td></tr>
+    <tr><td><strong>Skeletal muscle</strong></td><td>Long fibres with stripes and many nuclei</td><td>Attached to bones</td></tr>
+    <tr><td><strong>Smooth muscle</strong></td><td>Spindle-shaped cells with one nucleus</td><td>Walls of the gut and blood vessels</td></tr>
+    <tr><td><strong>Cardiac muscle</strong></td><td>Branched, striped cells joined end to end</td><td>Heart only</td></tr>
+    <tr><td><strong>Connective tissue</strong></td><td>Cells and fibres in a matrix</td><td>Bone, cartilage, blood, tendons</td></tr>
+</table>
+
+<h2>5. Practical: calibrate a microscope and measure cells</h2>
+
+<ol>
+    <li>Put a <strong>stage micrometer</strong> on the stage. Its divisions are often 0.01 mm (10 µm).</li>
+    <li>Line it up with the scale in the eyepiece (the <strong>graticule</strong>).</li>
+    <li>Count how many eyepiece units match a known length.</li>
+    <li>Work out the length of one eyepiece unit.</li>
+    <li>Take away the micrometer and measure your cells in eyepiece units.</li>
+    <li>Calibrate again if you change the objective lens.</li>
+</ol>
+
+<h3>Worked example</h3>
+
+<p>At ×400, 40 eyepiece units match 10 stage divisions of 10 µm each.</p>
+
+<ul>
+    <li>10 × 10 µm = 100 µm, so 1 eyepiece unit = 100 ÷ 40 = <strong>2.5 µm</strong>.</li>
+    <li>An onion cell is 84 units long. Its length is 84 × 2.5 = <strong>210 µm</strong>.</li>
+</ul>
+
+<div class="definition">
+    <strong>Magnification = image size ÷ actual size.</strong> Change both to the same unit first. 1 mm = 1,000 µm and 1 µm = 1,000 nm.
+</div>
+
+<div class="exam-tip">In a drawing, use clear single lines, no shading, and labels that touch the structure. State the magnification.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Which organelles have a double membrane?</li>
+    <li>How does a prokaryotic ribosome differ from one in the cytoplasm of a eukaryote?</li>
+    <li>Why is a virus not a cell?</li>
+    <li>Why must you calibrate again when you change lens?</li>
+</ul>
+
+</div>
+</body>
+</html>

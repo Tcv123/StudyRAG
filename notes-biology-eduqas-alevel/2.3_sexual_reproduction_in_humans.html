@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.3 — Sexual Reproduction in Humans</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #15803d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #15803d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdf4; border: 1px solid #dcfce7; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.3 Sexual Reproduction in Humans</h1>
+<p class="spec-ref">Eduqas A-Level Biology (A400) &mdash; Component 2: Continuity of Life</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know the structure of the reproductive systems, how gametes form, what happens at fertilisation and implantation, and how hormones control the menstrual cycle, pregnancy, birth and lactation.</p>
+
+<h2>1. The male reproductive system</h2>
+
+<table>
+    <tr><th>Part</th><th>Function</th></tr>
+    <tr><td><strong>Testis</strong></td><td>Makes sperm in the seminiferous tubules, and testosterone</td></tr>
+    <tr><td><strong>Epididymis</strong></td><td>Stores sperm while they mature and become able to swim</td></tr>
+    <tr><td><strong>Vas deferens</strong></td><td>Carries sperm to the urethra</td></tr>
+    <tr><td><strong>Seminal vesicles</strong></td><td>Add fluid with fructose, which gives sperm energy</td></tr>
+    <tr><td><strong>Prostate gland</strong></td><td>Adds alkaline fluid with zinc ions. It helps to neutralise acid in the vagina and traces of urine.</td></tr>
+    <tr><td><strong>Penis</strong></td><td>Places semen in the vagina</td></tr>
+</table>
+
+<h3>Cells in the testis</h3>
+
+<ul>
+    <li><strong>Germinal epithelium</strong> lines the edge of each tubule. It divides to make spermatogonia.</li>
+    <li><strong>Sertoli cells</strong> feed developing sperm and protect them from the man's own immune system.</li>
+    <li><strong>Interstitial (Leydig) cells</strong> lie between the tubules. They secrete <strong>testosterone</strong>.</li>
+</ul>
+
+<h2>2. The female reproductive system</h2>
+
+<table>
+    <tr><th>Part</th><th>Function</th></tr>
+    <tr><td><strong>Ovary</strong></td><td>Makes oocytes, oestrogen and progesterone</td></tr>
+    <tr><td><strong>Oviduct</strong></td><td>Carries the oocyte to the uterus. Its cilia sweep it along. Fertilisation happens here.</td></tr>
+    <tr><td><strong>Uterus</strong></td><td>Has a muscular wall (<strong>myometrium</strong>) and a lining (<strong>endometrium</strong>)</td></tr>
+    <tr><td><strong>Cervix</strong></td><td>A narrow ring at the neck of the uterus</td></tr>
+    <tr><td><strong>Vagina</strong></td><td>Receives sperm and forms the birth canal</td></tr>
+</table>
+
+<p>In a slide of an ovary, look for small <strong>primary follicles</strong>, a large <strong>Graafian follicle</strong> full of fluid, and a <strong>corpus luteum</strong>.</p>
+
+<h3>Spermatogenesis and Oogenesis</h3>
+
+<p>Gametogenesis in both sexes follows the same pattern: diploid germ cells multiply by mitosis, grow, and then undergo meiosis to produce haploid cells. The differences lie in timing and in how the cytoplasm is shared.</p>
+
+<p><strong>Spermatogenesis</strong> takes place in the walls of the seminiferous tubules of the testes, supported and nourished by Sertoli cells:</p>
+<ol>
+  <li>Diploid <strong>spermatogonia</strong> near the outer edge of the tubule divide repeatedly by mitosis.</li>
+  <li>Some grow into diploid <strong>primary spermatocytes</strong>.</li>
+  <li>Each primary spermatocyte completes meiosis I to form two haploid <strong>secondary spermatocytes</strong>.</li>
+  <li>Meiosis II gives four haploid <strong>spermatids</strong>.</li>
+  <li>Spermatids mature into <strong>spermatozoa</strong>, developing an acrosome, a mitochondria-rich midpiece and a flagellum, and they are released into the lumen of the tubule.</li>
+</ol>
+<p>Sperm production continues throughout life from puberty onwards, producing millions of sperm every day.</p>
+
+<p><strong>Oogenesis</strong> takes place in the ovaries:</p>
+<ol>
+  <li>Before birth, diploid <strong>oogonia</strong> in the foetal ovary divide by mitosis and grow into diploid <strong>primary oocytes</strong>, each surrounded by follicle cells (a primary follicle).</li>
+  <li>The primary oocytes start meiosis I but stop in prophase I. A baby girl is born with all the primary oocytes she will ever have.</li>
+  <li>From puberty, in each menstrual cycle, a follicle develops and its primary oocyte completes meiosis I. The cytoplasm divides unequally, forming a large haploid <strong>secondary oocyte</strong> and a small <strong>first polar body</strong>.</li>
+  <li>The secondary oocyte starts meiosis II but stops at metaphase II. It is released from the ovary at ovulation.</li>
+  <li>Meiosis II is completed only if a sperm enters, producing the <strong>ovum</strong> and a <strong>second polar body</strong>. Polar bodies eventually degenerate.</li>
+</ol>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 600 270" style="max-width:600px; width:100%; height:auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="300" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Spermatogenesis and Oogenesis Compared</text>
+  <g font-family="system-ui" font-size="10" fill="#1a1a2e">
+    <text x="150" y="45" text-anchor="middle" font-size="12" font-weight="bold" fill="#1a73e8">Spermatogenesis</text>
+    <text x="450" y="45" text-anchor="middle" font-size="12" font-weight="bold" fill="#DC2626">Oogenesis</text>
+    
+    <text x="300" y="72" text-anchor="middle" fill="#666">mitosis</text>
+    <text x="300" y="117" text-anchor="middle" fill="#666">growth</text>
+    <text x="300" y="162" text-anchor="middle" fill="#666">meiosis I</text>
+    <text x="300" y="207" text-anchor="middle" fill="#666">meiosis II</text>
+    
+    <circle cx="150" cy="70" r="11" fill="#DBEAFE" stroke="#1a73e8"/><text x="132" y="74" text-anchor="end">Spermatogonium (2n)</text>
+    <line x1="150" y1="81" x2="150" y2="101" stroke="#1a1a2e" stroke-width="0.8"/>
+    <circle cx="150" cy="115" r="14" fill="#DBEAFE" stroke="#1a73e8"/><text x="130" y="112" text-anchor="end">Primary</text><text x="130" y="124" text-anchor="end">spermatocyte (2n)</text>
+    <line x1="140" y1="128" x2="120" y2="150" stroke="#1a1a2e" stroke-width="0.8"/><line x1="160" y1="128" x2="180" y2="150" stroke="#1a1a2e" stroke-width="0.8"/>
+    <circle cx="115" cy="160" r="10" fill="#DBEAFE" stroke="#1a73e8"/><circle cx="185" cy="160" r="10" fill="#DBEAFE" stroke="#1a73e8"/>
+    <text x="98" y="158" text-anchor="end">Secondary</text><text x="98" y="170" text-anchor="end">spermatocytes (n)</text>
+    <circle cx="80" cy="210" r="8" fill="#DBEAFE" stroke="#1a73e8"/><circle cx="125" cy="210" r="8" fill="#DBEAFE" stroke="#1a73e8"/><circle cx="175" cy="210" r="8" fill="#DBEAFE" stroke="#1a73e8"/><circle cx="220" cy="210" r="8" fill="#DBEAFE" stroke="#1a73e8"/>
+    <line x1="112" y1="170" x2="84" y2="202" stroke="#1a1a2e" stroke-width="0.8"/><line x1="118" y1="170" x2="123" y2="202" stroke="#1a1a2e" stroke-width="0.8"/>
+    <line x1="182" y1="170" x2="177" y2="202" stroke="#1a1a2e" stroke-width="0.8"/><line x1="188" y1="170" x2="216" y2="202" stroke="#1a1a2e" stroke-width="0.8"/>
+    <text x="150" y="238" text-anchor="middle">4 spermatids (n)</text>
+    <text x="150" y="252" text-anchor="middle" fill="#666">mature into 4 sperm</text>
+    
+    <circle cx="450" cy="70" r="11" fill="#FEE2E2" stroke="#DC2626"/><text x="475" y="74">Oogonium (2n)</text>
+    <line x1="450" y1="81" x2="450" y2="97" stroke="#1a1a2e" stroke-width="0.8"/>
+    <circle cx="450" cy="115" r="18" fill="#FEE2E2" stroke="#DC2626"/><text x="474" y="112">Primary oocyte (2n)</text><text x="474" y="124" fill="#666">arrested in prophase I</text>
+    <line x1="445" y1="133" x2="435" y2="145" stroke="#1a1a2e" stroke-width="0.8"/><line x1="462" y1="130" x2="505" y2="152" stroke="#1a1a2e" stroke-width="0.8"/>
+    <circle cx="430" cy="162" r="16" fill="#FEE2E2" stroke="#DC2626"/><circle cx="510" cy="158" r="5" fill="#FEE2E2" stroke="#DC2626"/>
+    <text x="360" y="166" text-anchor="middle">Secondary</text><text x="360" y="178" text-anchor="middle">oocyte (n)</text>
+    <text x="545" y="162" text-anchor="middle">1st polar</text><text x="545" y="174" text-anchor="middle">body</text>
+    <line x1="430" y1="178" x2="430" y2="195" stroke="#1a1a2e" stroke-width="0.8"/><line x1="440" y1="175" x2="485" y2="205" stroke="#1a1a2e" stroke-width="0.8"/>
+    <circle cx="430" cy="212" r="16" fill="#FEE2E2" stroke="#DC2626"/><circle cx="490" cy="210" r="5" fill="#FEE2E2" stroke="#DC2626"/>
+    <text x="430" y="242" text-anchor="middle">Ovum (n)</text>
+    <text x="500" y="230" text-anchor="start">2nd polar body</text>
+    <text x="450" y="258" text-anchor="middle" fill="#666">meiosis II completed only after sperm entry</text>
+  </g>
+</svg>
+</div>
+
+<table>
+  <tr><th>Feature</th><th>Spermatogenesis</th><th>Oogenesis</th></tr>
+  <tr><td>Where</td><td>Seminiferous tubules of testes</td><td>Ovaries (meiosis II completed in the oviduct after fertilisation)</td></tr>
+  <tr><td>Functional gametes per meiosis</td><td>Four sperm</td><td>One ovum (plus polar bodies)</td></tr>
+  <tr><td>Division of cytoplasm</td><td>Equal</td><td>Unequal, so the ovum keeps most of the cytoplasm and food reserves</td></tr>
+  <tr><td>Timing</td><td>Continuous from puberty</td><td>Begins before birth; pauses; one secondary oocyte usually released per cycle from puberty to menopause</td></tr>
+  <tr><td>Gamete size and motility</td><td>Small, motile</td><td>Large, not motile</td></tr>
+</table>
+
+<h3>Fertilisation</h3>
+
+<p>Fertilisation in humans normally takes place in the oviduct. The sequence, from first contact to the fusion of nuclei, is:</p>
+<ol>
+  <li><strong>Capacitation:</strong> while in the female reproductive tract, chemical changes to the sperm cell surface membrane (such as removal of cholesterol and glycoproteins) make the sperm more active and able to undergo the acrosome reaction.</li>
+  <li><strong>Passing the follicle cells:</strong> the sperm swims through the layer of follicle cells (corona radiata) around the secondary oocyte.</li>
+  <li><strong>Acrosome reaction:</strong> when the sperm head binds to receptors on the <strong>zona pellucida</strong> (a glycoprotein layer around the oocyte), the acrosome releases hydrolytic (protease) enzymes by exocytosis. These digest a path through the zona pellucida.</li>
+  <li><strong>Fusion of membranes:</strong> the sperm cell surface membrane fuses with the oocyte membrane, and the sperm nucleus enters the oocyte cytoplasm.</li>
+  <li><strong>Cortical reaction:</strong> cortical granules just under the oocyte membrane release their contents by exocytosis into the space beneath the zona pellucida. Enzymes change the zona so that it hardens and its sperm receptors are destroyed, preventing further sperm entering (preventing <strong>polyspermy</strong>).</li>
+  <li><strong>Completion of meiosis II:</strong> sperm entry triggers the secondary oocyte to finish meiosis II, forming the ovum nucleus and the second polar body.</li>
+  <li><strong>Fusion of nuclei:</strong> the haploid male and female nuclei move together and fuse, forming a diploid <strong>zygote</strong>.</li>
+</ol>
+
+<div class="exam-tip">
+  Remember the correct order: acrosome reaction <em>then</em> membrane fusion <em>then</em> cortical reaction. The acrosome reaction happens in the <em>sperm</em>; the cortical reaction happens in the <em>oocyte</em>. The cell released at ovulation is a secondary oocyte, not a mature ovum. The cortical reaction does not "kill" other sperm &mdash; it changes the zona pellucida so that no more can bind or get through.
+</div>
+
+<h3>Capacitation</h3>
+
+<p>Sperm must spend several hours in the female tract before they can fertilise. Cholesterol and glycoproteins are removed from the membrane over the acrosome. It becomes more fluid, so it can release its enzymes. This is <strong>capacitation</strong>.</p>
+
+<h3>Early Development to the Blastocyst</h3>
+
+<p>After fertilisation the zygote moves down the oviduct towards the uterus, dividing by mitosis as it goes. These first divisions are called <strong>cleavage</strong>: the cells do not grow between divisions, so the embryo stays about the same overall size while its cells get smaller.</p>
+<ul>
+  <li>The zygote divides to form 2, then 4, then 8 cells, and so on.</li>
+  <li>After roughly 3&ndash;4 days a solid ball of about 16 or more cells, the <strong>morula</strong>, reaches the uterus.</li>
+  <li>By about day 5 fluid collects inside it and a hollow <strong>blastocyst</strong> forms, with three parts:
+    <ul>
+      <li>an outer layer of cells, the <strong>trophoblast</strong>, which will help implant the embryo and form part of the placenta;</li>
+      <li>the <strong>inner cell mass</strong>, a cluster of cells at one side that will develop into the embryo (these are embryonic stem cells);</li>
+      <li>a fluid-filled cavity (the <strong>blastocoel</strong>).</li>
+    </ul>
+  </li>
+  <li>The blastocyst breaks out of the zona pellucida and, about 6&ndash;7 days after fertilisation, begins to <strong>implant</strong> in the endometrium (lining) of the uterus.</li>
+</ul>
+
+<h3>Implantation</h3>
+
+<p>After about a week the blastocyst reaches the uterus. Its outer layer, the <strong>trophoblast</strong>, grows villi into the endometrium. The blastocyst sinks in and is covered. The villi take in food from the mother's blood.</p>
+
+<h2>3. The menstrual cycle</h2>
+
+<table>
+    <tr><th>Hormone</th><th>Made by</th><th>Effects</th></tr>
+    <tr><td><strong>FSH</strong></td><td>Anterior pituitary</td><td>Makes a follicle develop and secrete oestrogen</td></tr>
+    <tr><td><strong>Oestrogen</strong></td><td>Follicle</td><td>Repairs the endometrium. Inhibits FSH at first. A high level triggers LH.</td></tr>
+    <tr><td><strong>LH</strong></td><td>Anterior pituitary</td><td>A surge causes ovulation. The empty follicle becomes the corpus luteum.</td></tr>
+    <tr><td><strong>Progesterone</strong></td><td>Corpus luteum</td><td>Keeps the endometrium thick with blood vessels. Inhibits FSH and LH.</td></tr>
+</table>
+
+<h3>What happens when</h3>
+
+<ol>
+    <li><strong>Days 1–5:</strong> the endometrium is shed (menstruation). FSH starts to rise.</li>
+    <li><strong>Days 5–13:</strong> a follicle grows. Oestrogen rises and the endometrium is repaired.</li>
+    <li><strong>About day 14:</strong> high oestrogen leads to a surge of LH. The oocyte is released (<strong>ovulation</strong>).</li>
+    <li><strong>Days 15–24:</strong> the corpus luteum secretes progesterone. The endometrium is ready for an embryo.</li>
+    <li><strong>Days 25–28:</strong> if there is no pregnancy, the corpus luteum breaks down. Progesterone falls, so the lining is shed. FSH is no longer inhibited, and a new cycle begins.</li>
+</ol>
+
+<p>Oestrogen shows both <strong>negative feedback</strong> (it inhibits FSH) and <strong>positive feedback</strong> (a high level sets off the LH surge).</p>
+
+<h2>4. Pregnancy</h2>
+
+<p>The embryo secretes <strong>hCG</strong> (human chorionic gonadotrophin). It keeps the corpus luteum active for about the first 12 weeks. Pregnancy tests use antibodies to detect hCG in urine. After this the <strong>placenta</strong> makes progesterone and oestrogen.</p>
+
+<ul>
+    <li><strong>Progesterone</strong> stops the uterus from contracting and maintains the lining.</li>
+    <li><strong>Oestrogen</strong> helps the uterus and the milk ducts to grow.</li>
+    <li>Both inhibit FSH and LH, so no more follicles develop.</li>
+</ul>
+
+<h2>5. The placenta</h2>
+
+<div class="definition">
+    The <strong>placenta</strong> joins the embryo to the wall of the uterus. Substances pass between the blood of the mother and foetus, but the two bloods do not mix.
+</div>
+
+<table>
+    <tr><th>To the foetus</th><th>To the mother</th></tr>
+    <tr><td>Oxygen, glucose, amino acids, water, antibodies</td><td>Carbon dioxide, urea</td></tr>
+</table>
+
+<h3>How it is adapted</h3>
+
+<ul>
+    <li><strong>Villi and microvilli</strong> give a large surface area.</li>
+    <li>Foetal capillaries lie close to the surface, so the <strong>diffusion path is short</strong>.</li>
+    <li>Blood flows in opposite directions in places, which keeps <strong>concentration gradients</strong> steep.</li>
+    <li>Many <strong>mitochondria</strong> supply ATP for active transport.</li>
+</ul>
+
+<h3>How it protects the foetus</h3>
+
+<ul>
+    <li>It keeps the mother's higher blood pressure away from delicate vessels.</li>
+    <li>It is a barrier to many, but not all, pathogens and chemicals. Alcohol, nicotine and the rubella virus can cross.</li>
+    <li>Antibodies cross it and give <strong>passive immunity</strong>.</li>
+    <li>It helps to stop the mother's immune system from attacking the foetus.</li>
+</ul>
+
+<p>The <strong>amniotic fluid</strong> acts as a shock absorber and keeps the temperature steady.</p>
+
+<h2>6. Birth and lactation</h2>
+
+<ol>
+    <li>Near the end of pregnancy, progesterone falls. The uterus can now contract.</li>
+    <li><strong>Oxytocin</strong> from the posterior pituitary makes the myometrium contract.</li>
+    <li>The baby's head stretches the cervix. This leads to more oxytocin and stronger contractions. This is <strong>positive feedback</strong>.</li>
+    <li>After birth, oestrogen and progesterone are low. <strong>Prolactin</strong> from the anterior pituitary now makes the glands produce milk.</li>
+    <li>When the baby suckles, <strong>oxytocin</strong> makes muscle round the milk glands contract, and milk is ejected.</li>
+</ol>
+
+<div class="exam-tip">Learn hormones as a chain: where it is made, what it acts on, what it does, and what it inhibits.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>What do Sertoli cells do?</li>
+    <li>Which hormone causes ovulation?</li>
+    <li>Why does the corpus luteum last longer if there is a pregnancy?</li>
+    <li>How is the placenta adapted for exchange?</li>
+</ul>
+
+</div>
+</body>
+</html>

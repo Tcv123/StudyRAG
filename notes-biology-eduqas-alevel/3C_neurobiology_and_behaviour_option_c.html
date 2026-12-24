@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 3C — Neurobiology and Behaviour (Option C)</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #15803d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #15803d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdf4; border: 1px solid #dcfce7; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3C Neurobiology and Behaviour (Option C)</h1>
+<p class="spec-ref">Eduqas A-Level Biology (A400) &mdash; Component 3: Requirements for Life</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is <strong>Option C</strong> in Component 3. You answer on <strong>one</strong> of the three options. You need to know the parts of the brain, how it is studied, how it develops, and how behaviour is learned, inherited and shared in groups.</p>
+
+<h2>1. Parts of the brain</h2>
+
+<table>
+    <tr><th>Part</th><th>What it controls</th></tr>
+    <tr><td><strong>Cerebrum</strong></td><td>Conscious thought, memory, senses, voluntary movement</td></tr>
+    <tr><td><strong>Cerebellum</strong></td><td>Balance, posture and smooth, skilled movement</td></tr>
+    <tr><td><strong>Medulla oblongata</strong></td><td>Breathing, heart rate, blood pressure</td></tr>
+    <tr><td><strong>Hypothalamus</strong></td><td>Temperature, water balance, hunger. It links the brain to the pituitary gland.</td></tr>
+    <tr><td><strong>Hippocampus</strong></td><td>Turns short-term memory into long-term memory. Part of the <strong>limbic system</strong> (emotion, learning and memory).</td></tr>
+    <tr><td><strong>Thalamus</strong></td><td>Relays signals from the senses to the cortex</td></tr>
+    <tr><td><strong>Corpus callosum</strong></td><td>Joins the two hemispheres</td></tr>
+</table>
+
+<p>The brain is protected by the skull, three <strong>meninges</strong> and <strong>cerebrospinal fluid</strong>. The fluid is made in the ventricles. It acts as a shock absorber and brings food.</p>
+
+<h3>The autonomic nervous system</h3>
+
+<table>
+    <tr><th></th><th>Sympathetic</th><th>Parasympathetic</th></tr>
+    <tr><td><strong>General effect</strong></td><td>Prepares for action</td><td>Rest and digestion</td></tr>
+    <tr><td><strong>Neurotransmitter at the effector</strong></td><td>Noradrenaline</td><td>Acetylcholine</td></tr>
+    <tr><td><strong>Heart rate</strong></td><td>Up</td><td>Down</td></tr>
+    <tr><td><strong>Gut movement</strong></td><td>Down</td><td>Up</td></tr>
+    <tr><td><strong>Pupil</strong></td><td>Wider</td><td>Narrower</td></tr>
+</table>
+
+<h2>2. The cerebral cortex</h2>
+
+<p>The cortex is a thin, folded layer of <strong>grey matter</strong>. Folding gives it a large area.</p>
+
+<table>
+    <tr><th>Lobe</th><th>Main roles</th></tr>
+    <tr><td><strong>Frontal</strong></td><td>Reasoning, planning, speech, movement</td></tr>
+    <tr><td><strong>Parietal</strong></td><td>Touch, taste, position of the body</td></tr>
+    <tr><td><strong>Temporal</strong></td><td>Hearing, language, memory</td></tr>
+    <tr><td><strong>Occipital</strong></td><td>Vision</td></tr>
+</table>
+
+<ul>
+    <li><strong>Sensory areas</strong> receive impulses from receptors.</li>
+    <li><strong>Motor areas</strong> send impulses to muscles.</li>
+    <li><strong>Association areas</strong> make sense of the information and link it to memory.</li>
+</ul>
+
+<p>Each side of the body is controlled by the <strong>opposite</strong> hemisphere.</p>
+
+<h3>The homunculus</h3>
+
+<div class="definition">
+    A <strong>homunculus</strong> is a drawing of the body with each part shown in proportion to its share of the cortex.
+</div>
+
+<p>There are two: <strong>sensory</strong> and <strong>motor</strong>. The lips, tongue and hands are large in both. They have many receptors, or need very fine control. The size does not match the real size of that part.</p>
+
+<h3>Language</h3>
+
+<table>
+    <tr><th>Area</th><th>Role</th><th>If it is damaged</th></tr>
+    <tr><td><strong>Broca's area</strong> (left frontal lobe)</td><td>Controls the muscles used for speech</td><td>The person understands, but speaks slowly and with difficulty</td></tr>
+    <tr><td><strong>Wernicke's area</strong> (left temporal lobe)</td><td>Understands speech and writing</td><td>Speech is fluent, but makes little sense</td></tr>
+</table>
+
+<p>They are joined by a bundle of axons, the <strong>arcuate fasciculus</strong>. To answer a question, signals pass from the ear to the auditory cortex, then to Wernicke's area, Broca's area and the motor cortex.</p>
+
+<h3>Methods of Studying the Brain</h3>
+
+<ul>
+  <li><strong>fMRI (functional magnetic resonance imaging):</strong> Detects changes in blood oxygenation to map active brain regions during tasks. Non-invasive, good spatial resolution, but temporal resolution is limited and it shows correlation not causation.</li>
+  <li><strong>CT/MRI scans:</strong> Structural imaging showing anatomy, tumours, damage. MRI provides better soft tissue contrast than CT.</li>
+  <li><strong>How they work:</strong> CT uses many thin X-ray beams from different angles to build up cross-sectional images; it shows dense structures and bleeding clearly (e.g. after a stroke). MRI uses a strong magnetic field and radio waves and gives detailed images of soft tissue, e.g. to locate tumours. fMRI works on the same principle but detects the higher proportion of oxyhaemoglobin in blood flowing to active brain regions.</li>
+  <li><strong>PET (positron emission tomography):</strong> A radioactive tracer (e.g. radiolabelled glucose) is injected; active brain areas take up more tracer, and the positrons it emits are detected to build images of brain activity. Used to investigate brain function and diagnose conditions such as Alzheimer's disease, tumours and epilepsy.</li>
+  <li><strong>EEG (electroencephalography):</strong> Records electrical activity across the scalp. Good temporal resolution; used to study sleep, epilepsy. Poor spatial resolution.</li>
+  <li><strong>Studies of brain damage:</strong> Patients with specific lesions reveal function of damaged areas (e.g., Broca's area damage causes speech production problems).</li>
+  <li><strong>Electrical stimulation:</strong> Direct stimulation during surgery can map motor and sensory cortex.</li>
+</ul>
+
+<h3>Which method?</h3>
+
+<table>
+    <tr><th>Method</th><th>Shows</th><th>Good points</th><th>Limits</th></tr>
+    <tr><td><strong>EEG</strong></td><td>Electrical activity from electrodes on the scalp</td><td>Cheap, safe, very fast changes seen</td><td>Poor detail of position</td></tr>
+    <tr><td><strong>CT</strong></td><td>Structure, using X-rays</td><td>Quick. Shows bleeds and tumours.</td><td>Uses radiation. Does not show activity.</td></tr>
+    <tr><td><strong>MRI</strong></td><td>Structure, using a magnetic field</td><td>Fine detail with no radiation</td><td>Slow. Not for people with some metal implants.</td></tr>
+    <tr><td><strong>fMRI</strong></td><td>Activity, from oxygen in the blood</td><td>Links tasks to areas of the brain</td><td>Costly. Blood flow lags behind activity.</td></tr>
+    <tr><td><strong>PET</strong></td><td>Activity, from a radioactive tracer such as labelled glucose</td><td>Shows activity and some diseases</td><td>Uses radiation</td></tr>
+</table>
+
+<h2>3. How the brain develops</h2>
+
+<div class="definition">
+    <strong>Neuroplasticity</strong> is the ability of the brain to change its connections as a result of experience.
+</div>
+
+<ul>
+    <li>Babies have a huge number of synapses. Those that are not used are lost. This is <strong>synaptic pruning</strong>.</li>
+    <li>Learning a skill makes some connections stronger.</li>
+    <li>After a stroke, other areas may take over some lost functions.</li>
+</ul>
+
+<h3>The Critical Period and Visual Development</h3>
+
+<p>There is a critical period in early development during which visual experience is essential for normal development of the visual cortex. Lack of stimulation during this period (e.g., due to cataracts or strabismus) can lead to permanent visual impairment (amblyopia) even if the physical defect is later corrected. This demonstrates neural plasticity during development &mdash; connections that are used are strengthened while unused connections are pruned.</p>
+
+<p>Language has a sensitive period too. Children who hear no language in their early years find it very hard to learn grammar later.</p>
+
+<h3>Genes and the environment</h3>
+
+<p>Stress in early life can change <strong>gene expression</strong> in the brain. For example, methyl groups may be added to the gene for the receptor that detects the stress hormone cortisol. With fewer receptors, cortisol levels stay high. This may raise the risk of depression.</p>
+
+<p>Children who suffer abuse or neglect are more likely to have mental illness later. But not all do, so other genes and experiences must also matter. Studies like these show a <strong>link</strong>. They do not prove a cause.</p>
+
+<h2>4. Behaviour</h2>
+
+<div class="definition">
+    <strong>Innate behaviour</strong> is inherited. It does not have to be learned, and is much the same in all members of the species.
+</div>
+
+<table>
+    <tr><th>Innate behaviour</th><th>What it is</th><th>Example</th></tr>
+    <tr><td><strong>Reflex</strong></td><td>A fast, automatic response</td><td>Blinking</td></tr>
+    <tr><td><strong>Kinesis</strong></td><td>Movement at random. Speed or turning changes with the strength of the stimulus.</td><td>Woodlice move faster in dry air</td></tr>
+    <tr><td><strong>Taxis</strong></td><td>Movement towards or away from a stimulus</td><td><em>Euglena</em> swims towards light</td></tr>
+    <tr><td><strong>Fixed action pattern</strong></td><td>A set sequence set off by a <strong>sign stimulus</strong></td><td>A herring gull chick pecks at the red spot on its parent's beak</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Learned behaviour</strong> changes with experience.
+</div>
+
+<table>
+    <tr><th>Learned behaviour</th><th>What it is</th><th>Example</th></tr>
+    <tr><td><strong>Habituation</strong></td><td>Ignoring a stimulus that does no harm</td><td>Birds stop fearing a scarecrow</td></tr>
+    <tr><td><strong>Imprinting</strong></td><td>Young follow the first large moving thing they see, in a short critical period</td><td>Lorenz's geese</td></tr>
+    <tr><td><strong>Classical conditioning</strong></td><td>A new stimulus is linked to an automatic response</td><td>Pavlov's dogs salivated at the sound of a bell</td></tr>
+    <tr><td><strong>Operant conditioning</strong></td><td>Behaviour is linked to a reward or punishment</td><td>Skinner's rats pressed a lever for food</td></tr>
+    <tr><td><strong>Latent (exploratory) learning</strong></td><td>Learning with no reward at the time</td><td>Rats that explored a maze later found food faster</td></tr>
+    <tr><td><strong>Insight learning</strong></td><td>Solving a problem by thinking</td><td>Köhler's chimpanzees stacked boxes to reach a banana</td></tr>
+    <tr><td><strong>Imitation</strong></td><td>Copying others</td><td>Japanese macaques wash sweet potatoes</td></tr>
+</table>
+
+<h2>5. Living in groups</h2>
+
+<p><strong>Benefits:</strong> more eyes to spot predators, help in raising young, and help in finding food. <strong>Costs:</strong> more competition for food and mates, and disease spreads faster.</p>
+
+<h3>Social insects: the honeybee</h3>
+
+<table>
+    <tr><th>Caste</th><th>Role</th></tr>
+    <tr><td><strong>Queen</strong></td><td>The only fertile female. She lays all the eggs.</td></tr>
+    <tr><td><strong>Workers</strong></td><td>Sterile females. They clean, feed larvae, guard the hive and collect food.</td></tr>
+    <tr><td><strong>Drones</strong></td><td>Males. They mate with a queen.</td></tr>
+</table>
+
+<p>Bees use <strong>pheromones</strong> and <strong>dances</strong> to share information.</p>
+
+<ul>
+    <li><strong>Round dance:</strong> food is near, within about 70 m.</li>
+    <li><strong>Waggle dance:</strong> food is further away. The angle of the straight run, compared with vertical, shows the direction compared with the Sun. The length of the waggle shows the distance.</li>
+</ul>
+
+<h3>Social primates</h3>
+
+<p>Chimpanzees and other primates live in groups with complex links. They groom each other, which removes parasites and builds bonds. They use calls, faces and posture to communicate, and young learn by copying.</p>
+
+<h3>Dominance hierarchies</h3>
+
+<div class="definition">
+    In a <strong>dominance hierarchy</strong>, each animal has a rank. Those of higher rank get food and mates first.
+</div>
+
+<p>Hens have a <strong>pecking order</strong>. Red deer stags roar and walk side by side before they fight. Once ranks are settled, there are fewer fights, so fewer are hurt. Ranks may change as animals grow old.</p>
+
+<h3>Territory</h3>
+
+<p>A <strong>territory</strong> is an area that an animal or group defends. It gives food, a nest site and mates. Owners mark it with scent or song. Defending it uses energy, so its size is a balance of cost and benefit.</p>
+
+<h2>6. Courtship and sexual selection</h2>
+
+<p><strong>Courtship</strong> helps animals to find a mate of the same species and the opposite sex, shows that both are ready to breed, and builds a bond. The male stickleback has a zigzag dance. Each step is the sign stimulus for the next.</p>
+
+<div class="definition">
+    <strong>Sexual selection</strong> favours features that help an animal to gain mates.
+</div>
+
+<table>
+    <tr><th>Type</th><th>How it works</th><th>Example</th></tr>
+    <tr><td><strong>Intrasexual selection</strong></td><td>Males compete with each other. The winner mates. Males become large, with weapons.</td><td>Red deer, elephant seals</td></tr>
+    <tr><td><strong>Intersexual selection</strong></td><td>Females choose. Bright males or good displays are favoured.</td><td>Peacocks</td></tr>
+</table>
+
+<p><strong>Sexual dimorphism</strong> means that males and females look different. Two ideas explain why females choose showy males:</p>
+
+<ul>
+    <li><strong>Physical attractiveness:</strong> sons inherit the feature and will be attractive too.</li>
+    <li><strong>Male handicap:</strong> a male that survives with a large tail must be healthy and have good alleles.</li>
+</ul>
+
+<div class="exam-tip">Say whether a behaviour is innate or learned, and give a reason. If animals raised alone still do it, it is likely to be innate.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>What does the hippocampus do?</li>
+    <li>How do fMRI and CT scans differ?</li>
+    <li>What is the difference between a kinesis and a taxis?</li>
+    <li>How does the waggle dance show direction?</li>
+</ul>
+
+</div>
+</body>
+</html>

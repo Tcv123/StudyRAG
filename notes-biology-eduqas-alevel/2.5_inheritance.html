@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.5 — Inheritance</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #15803d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #15803d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdf4; border: 1px solid #dcfce7; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.5 Inheritance</h1>
+<p class="spec-ref">Eduqas A-Level Biology (A400) &mdash; Component 2: Continuity of Life</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know how alleles are passed on, how to work out genetic crosses, how to use the chi-squared test, and how mutation and epigenetics change phenotypes.</p>
+
+<h2>1. Transfer of Genetic Information</h2>
+
+
+<h3>Key terms</h3>
+
+<table>
+  <tr><th>Term</th><th>Meaning</th><th>Example</th></tr>
+  <tr><td>Gene</td><td>A length of DNA at a particular locus that codes for a polypeptide (or a functional RNA)</td><td>The gene for the ABO antigen</td></tr>
+  <tr><td>Allele</td><td>One of the different versions of a gene, with a different base sequence</td><td>I<sup>A</sup>, I<sup>B</sup>, I<sup>O</sup></td></tr>
+  <tr><td>Genotype</td><td>The alleles an organism carries for the gene(s) being considered</td><td>Tt</td></tr>
+  <tr><td>Phenotype</td><td>The characteristics an organism shows, which result from its genotype interacting with its environment</td><td>Tall pea plant</td></tr>
+  <tr><td>Homozygote</td><td>An individual with two identical alleles at a locus</td><td>TT or tt</td></tr>
+  <tr><td>Heterozygote</td><td>An individual with two different alleles at a locus</td><td>Tt</td></tr>
+  <tr><td>Dominant</td><td>An allele whose effect shows in the phenotype of a heterozygote</td><td>T in Tt gives a tall plant</td></tr>
+  <tr><td>Recessive</td><td>An allele whose effect shows only when no dominant allele is present (in a homozygote)</td><td>tt gives a dwarf plant</td></tr>
+  <tr><td>Codominance</td><td>Both alleles in a heterozygote contribute to the phenotype, each being expressed</td><td>I<sup>A</sup>I<sup>B</sup> gives blood group AB</td></tr>
+  <tr><td>Multiple alleles</td><td>A gene with three or more alleles in the population (each diploid individual still carries only two)</td><td>I<sup>A</sup>, I<sup>B</sup>, I<sup>O</sup> for the ABO system</td></tr>
+</table>
+
+<h3>Codominance and multiple alleles: ABO blood groups</h3>
+
+<p>The ABO blood group gene has three alleles. I<sup>A</sup> codes for an enzyme that adds the A antigen to red blood cell membranes, I<sup>B</sup> codes for one that adds the B antigen, and I<sup>O</sup> produces no working enzyme, so no A or B antigen is made. I<sup>A</sup> and I<sup>B</sup> are codominant with each other, and both are dominant to I<sup>O</sup>.</p>
+
+<table>
+  <tr><th>Blood group (phenotype)</th><th>Possible genotypes</th><th>Antigens on red cells</th></tr>
+  <tr><td>A</td><td>I<sup>A</sup>I<sup>A</sup> or I<sup>A</sup>I<sup>O</sup></td><td>A</td></tr>
+  <tr><td>B</td><td>I<sup>B</sup>I<sup>B</sup> or I<sup>B</sup>I<sup>O</sup></td><td>B</td></tr>
+  <tr><td>AB</td><td>I<sup>A</sup>I<sup>B</sup></td><td>A and B</td></tr>
+  <tr><td>O</td><td>I<sup>O</sup>I<sup>O</sup></td><td>Neither</td></tr>
+</table>
+
+<p>So a group A parent (I<sup>A</sup>I<sup>O</sup>) and a group B parent (I<sup>B</sup>I<sup>O</sup>) can have children of all four groups, each with a probability of &frac14;.</p>
+
+<div class="exam-tip">
+  Codominance is not the same as &ldquo;blending&rdquo;. In a codominant heterozygote both allele products are present (group AB cells carry both antigens); the alleles themselves are unchanged and separate again in the next generation. Also remember that &ldquo;multiple alleles&rdquo; describes the population: no single diploid person can carry all three ABO alleles.
+</div>
+
+<h3>Constructing genetic crosses</h3>
+
+<p>Examiners give marks for a clear, logical layout. Use the same steps every time:</p>
+<ol>
+  <li>Write a <strong>key</strong> for the allele symbols (a capital letter for the dominant allele and the same letter in lower case for the recessive one; superscripts for codominant or sex-linked alleles).</li>
+  <li>State the <strong>parental phenotypes and genotypes</strong>.</li>
+  <li>List the possible <strong>gametes</strong> from each parent (circle them). Each gamete carries one allele of each gene.</li>
+  <li>Combine the gametes in a <strong>Punnett square</strong>.</li>
+  <li>State the <strong>offspring genotypes and phenotypes</strong> with their ratio, probability or percentage, as the question asks.</li>
+</ol>
+
+<p><strong>Monohybrid example.</strong> In pea plants, T (tall) is dominant to t (dwarf). Crossing two heterozygotes (Tt &times; Tt) gives gametes T and t from each parent. The Punnett square gives 1 TT : 2 Tt : 1 tt, so the phenotypic ratio is 3 tall : 1 dwarf. A <strong>test cross</strong> (crossing an individual with the dominant phenotype to a homozygous recessive) reveals an unknown genotype: TT &times; tt gives all tall offspring, while Tt &times; tt gives 1 tall : 1 dwarf.</p>
+
+<p><strong>Probability rules.</strong> A ratio is just a set of probabilities. The chance of two independent events <em>both</em> happening is found by multiplying their probabilities (for example, the chance that two children of Tt &times; Tt parents are both dwarf is &frac14; &times; &frac14; = 1/16). Each fertilisation is independent, so a couple who already have one affected child still have the same probability for the next child.</p>
+
+<h3>Two unlinked, non-interacting genes (dihybrid inheritance)</h3>
+
+<p>A dihybrid cross follows two genes at once. Here the genes are on <strong>different chromosomes</strong> (unlinked), so they assort independently at meiosis; and they are <strong>non-interacting</strong>, meaning each gene controls a separate characteristic and neither affects the expression of the other.</p>
+
+<p>Mendel&rsquo;s peas are the classic example. Round seed (R) is dominant to wrinkled (r), and yellow seed (Y) is dominant to green (y). A plant heterozygous for both genes (RrYy) makes four kinds of gamete in equal numbers: RY, Ry, rY and ry.</p>
+
+<table>
+  <tr><th>Gametes</th><th>RY</th><th>Ry</th><th>rY</th><th>ry</th></tr>
+  <tr><th>RY</th><td>RRYY</td><td>RRYy</td><td>RrYY</td><td>RrYy</td></tr>
+  <tr><th>Ry</th><td>RRYy</td><td>RRyy</td><td>RrYy</td><td>Rryy</td></tr>
+  <tr><th>rY</th><td>RrYY</td><td>RrYy</td><td>rrYY</td><td>rrYy</td></tr>
+  <tr><th>ry</th><td>RrYy</td><td>Rryy</td><td>rrYy</td><td>rryy</td></tr>
+</table>
+
+<p>Counting the phenotypes in the 16 squares gives <strong>9 round yellow : 3 round green : 3 wrinkled yellow : 1 wrinkled green</strong>. The same answer comes from multiplying the separate monohybrid ratios: (3 round : 1 wrinkled) &times; (3 yellow : 1 green) = 9 : 3 : 3 : 1.</p>
+
+<p>A dihybrid <strong>test cross</strong> (RrYy &times; rryy) gives four phenotypes in a <strong>1 : 1 : 1 : 1</strong> ratio, because the double recessive parent only makes ry gametes, so each offspring&rsquo;s phenotype directly shows which gamete came from the heterozygous parent.</p>
+
+<div class="exam-tip">
+  The two ratios to memorise for unlinked genes are 9:3:3:1 (double heterozygote selfed or crossed with another double heterozygote) and 1:1:1:1 (double heterozygote test-crossed). When results depart clearly from these, think about <strong>linkage</strong> and test the difference with chi squared. A common slip is giving a gamete two alleles of the same gene (e.g. &ldquo;Rr&rdquo;): each gamete carries one allele of <em>each</em> gene.
+</div>
+
+<h3>Autosomal linkage</h3>
+
+<div class="definition">
+  <strong>Autosomal linkage:</strong> Two genes whose loci are on the same autosome (a chromosome other than a sex chromosome) are linked. Their alleles tend to be passed on together in the same gamete, so they do not assort independently.
+</div>
+
+<p>If genes were completely linked, a double heterozygote would only pass on the two combinations of alleles it inherited from its parents (the <strong>parental</strong> combinations). In practice, crossing over in prophase I sometimes exchanges sections of non-sister chromatids between the two loci. Gametes that receive one of these chromatids carry a new, <strong>recombinant</strong> combination. A chiasma only forms between two particular loci in some meioses, so recombinant gametes are always fewer than parental ones. The further apart two loci are on the chromosome, the more likely a crossover between them, and the more recombinants appear.</p>
+
+<h3>Drosophila: body colour and wing length</h3>
+
+<p>In the fruit fly <em>Drosophila melanogaster</em>, grey body (G) is dominant to black body (g) and long wings (L) are dominant to vestigial wings (l). Both genes are on the same autosome (chromosome 2). In a test cross, a female heterozygous for both genes, who received GL from one parent and gl from the other (written GL/gl), is crossed with a black, vestigial-winged male (gl/gl).</p>
+
+<p>If the genes were unlinked, you would expect four phenotypes in a 1:1:1:1 ratio. Instead, the results from a classic cross of this kind, widely quoted in textbooks, were:</p>
+
+<table>
+  <tr><th>Offspring phenotype</th><th>Gamete from female</th><th>Type</th><th>Number</th></tr>
+  <tr><td>Grey body, long wings</td><td>GL</td><td>Parental</td><td>965</td></tr>
+  <tr><td>Black body, vestigial wings</td><td>gl</td><td>Parental</td><td>944</td></tr>
+  <tr><td>Grey body, vestigial wings</td><td>Gl</td><td>Recombinant</td><td>206</td></tr>
+  <tr><td>Black body, long wings</td><td>gL</td><td>Recombinant</td><td>185</td></tr>
+  <tr><th>Total</th><td></td><td></td><th>2300</th></tr>
+</table>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 600 290" style="max-width:600px; width:100%; height:auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="300" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Linked Genes in Drosophila: Test Cross Offspring</text>
+  
+  <text x="95" y="48" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#1e3a5f">Female GL/gl</text>
+  <rect x="60" y="60" width="14" height="130" rx="7" fill="#2563eb" opacity="0.35" stroke="#2563eb"/>
+  <rect x="116" y="60" width="14" height="130" rx="7" fill="#DC2626" opacity="0.3" stroke="#DC2626"/>
+  <line x1="56" y1="85" x2="78" y2="85" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="56" y1="160" x2="78" y2="160" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="112" y1="85" x2="134" y2="85" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="112" y1="160" x2="134" y2="160" stroke="#1a1a2e" stroke-width="1.5"/>
+  <text x="48" y="89" text-anchor="end" font-family="system-ui" font-size="11" font-weight="bold" fill="#2563eb">G</text>
+  <text x="48" y="164" text-anchor="end" font-family="system-ui" font-size="11" font-weight="bold" fill="#2563eb">L</text>
+  <text x="142" y="89" font-family="system-ui" font-size="11" font-weight="bold" fill="#DC2626">g</text>
+  <text x="142" y="164" font-family="system-ui" font-size="11" font-weight="bold" fill="#DC2626">l</text>
+  <text x="95" y="210" text-anchor="middle" font-family="system-ui" font-size="8" fill="#666">both loci on chromosome 2</text>
+  <text x="95" y="222" text-anchor="middle" font-family="system-ui" font-size="8" fill="#666">crossover between them in</text>
+  <text x="95" y="234" text-anchor="middle" font-family="system-ui" font-size="8" fill="#666">some meioses only</text>
+  
+  <line x1="220" y1="250" x2="580" y2="250" stroke="#1a1a2e" stroke-width="1"/>
+  <line x1="220" y1="250" x2="220" y2="50" stroke="#1a1a2e" stroke-width="1"/>
+  <text x="200" y="150" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e" transform="rotate(-90 200 150)">Number of offspring</text>
+  <text x="214" y="253" text-anchor="end" font-family="system-ui" font-size="8" fill="#666">0</text>
+  <text x="214" y="153" text-anchor="end" font-family="system-ui" font-size="8" fill="#666">500</text>
+  <text x="214" y="53" text-anchor="end" font-family="system-ui" font-size="8" fill="#666">1000</text>
+  <line x1="220" y1="150" x2="580" y2="150" stroke="#cbd5e1" stroke-width="0.6" stroke-dasharray="3,3"/>
+  <line x1="220" y1="135" x2="580" y2="135" stroke="#D97706" stroke-width="1" stroke-dasharray="5,3"/>
+  <text x="578" y="130" text-anchor="end" font-family="system-ui" font-size="8" fill="#D97706">expected if unlinked (575 each)</text>
+  
+  <rect x="240" y="57" width="60" height="193" fill="#2563eb" opacity="0.45" stroke="#2563eb"/>
+  <text x="270" y="52" text-anchor="middle" font-family="system-ui" font-size="9" font-weight="bold" fill="#1a1a2e">965</text>
+  <rect x="325" y="61" width="60" height="189" fill="#2563eb" opacity="0.45" stroke="#2563eb"/>
+  <text x="355" y="56" text-anchor="middle" font-family="system-ui" font-size="9" font-weight="bold" fill="#1a1a2e">944</text>
+  <rect x="410" y="209" width="60" height="41" fill="#16A34A" opacity="0.45" stroke="#16A34A"/>
+  <text x="440" y="204" text-anchor="middle" font-family="system-ui" font-size="9" font-weight="bold" fill="#1a1a2e">206</text>
+  <rect x="495" y="213" width="60" height="37" fill="#16A34A" opacity="0.45" stroke="#16A34A"/>
+  <text x="525" y="208" text-anchor="middle" font-family="system-ui" font-size="9" font-weight="bold" fill="#1a1a2e">185</text>
+  <text x="270" y="264" text-anchor="middle" font-family="system-ui" font-size="8" fill="#1a1a2e">grey long</text>
+  <text x="355" y="264" text-anchor="middle" font-family="system-ui" font-size="8" fill="#1a1a2e">black vestigial</text>
+  <text x="440" y="264" text-anchor="middle" font-family="system-ui" font-size="8" fill="#1a1a2e">grey vestigial</text>
+  <text x="525" y="264" text-anchor="middle" font-family="system-ui" font-size="8" fill="#1a1a2e">black long</text>
+  <text x="312" y="280" text-anchor="middle" font-family="system-ui" font-size="9" font-weight="bold" fill="#2563eb">parental</text>
+  <text x="482" y="280" text-anchor="middle" font-family="system-ui" font-size="9" font-weight="bold" fill="#16A34A">recombinant</text>
+</svg>
+</div>
+
+<p><strong>Explaining the results with meiosis.</strong> Most of the female&rsquo;s gametes carried an unaltered chromosome, either GL or gl, giving the two large parental classes in roughly equal numbers. In a minority of meioses a chiasma formed between the two loci, producing Gl and gL chromatids; these gave the two small recombinant classes, also in roughly equal numbers (each crossover makes one of each).</p>
+
+<div class="equation">
+  Recombination frequency = (number of recombinant offspring &divide; total offspring) &times; 100
+</div>
+
+<p>Here: (206 + 185) &divide; 2300 &times; 100 = 391 &divide; 2300 &times; 100 = <strong>17%</strong>. A recombination frequency well below 50% shows the genes are linked. Unlinked genes give 50% recombinants (the 1:1:1:1 ratio), so 50% is the maximum.</p>
+
+<div class="exam-tip">
+  To spot linkage in data, look for two large classes and two small classes. The large classes show the parental combinations; the small ones are the recombinants. Use a key that shows which alleles are on which chromosome (for example GL/gl, or draw the two chromosomes with the alleles marked). In a <em>Drosophila</em> linkage cross the heterozygous parent is normally the female, because crossing over does not happen during meiosis in male fruit flies.
+</div>
+
+<h3>Sex linkage on the X chromosome</h3>
+
+<p>In humans, sex is determined by the sex chromosomes: females are XX and males are XY. The X chromosome is much larger than the Y and carries many genes that have no equivalent locus on the Y. A gene with its locus on the X chromosome is <strong>sex-linked</strong> (X-linked).</p>
+
+<ul>
+  <li>A female has two copies of each X-linked gene, so she can be homozygous or heterozygous. A heterozygous female with one recessive allele is a <strong>carrier</strong>: she does not show the condition but can pass the allele on.</li>
+  <li>A male has only one copy of each X-linked gene (he is <strong>hemizygous</strong>). A single recessive allele on his X chromosome is therefore expressed, as there is no second allele to mask it.</li>
+  <li>A son always gets his X from his mother (his father gives him the Y). A daughter gets one X from each parent.</li>
+</ul>
+
+<h3>Haemophilia</h3>
+
+<p>Haemophilia A is a disorder in which blood clots very slowly because a clotting protein, factor VIII, is missing or does not work. The allele that causes it is recessive and is carried on the X chromosome. Using X<sup>H</sup> for the normal allele and X<sup>h</sup> for the haemophilia allele:</p>
+
+<table>
+  <tr><th>Genotype</th><th>Phenotype</th></tr>
+  <tr><td>X<sup>H</sup>X<sup>H</sup></td><td>Unaffected female</td></tr>
+  <tr><td>X<sup>H</sup>X<sup>h</sup></td><td>Carrier female (unaffected)</td></tr>
+  <tr><td>X<sup>h</sup>X<sup>h</sup></td><td>Female with haemophilia (rare)</td></tr>
+  <tr><td>X<sup>H</sup>Y</td><td>Unaffected male</td></tr>
+  <tr><td>X<sup>h</sup>Y</td><td>Male with haemophilia</td></tr>
+</table>
+
+<p><strong>Cross: carrier mother &times; unaffected father</strong> (X<sup>H</sup>X<sup>h</sup> &times; X<sup>H</sup>Y). Mother&rsquo;s gametes: X<sup>H</sup> and X<sup>h</sup>. Father&rsquo;s gametes: X<sup>H</sup> and Y.</p>
+
+<table>
+  <tr><th>Gametes</th><th>X<sup>H</sup> (father)</th><th>Y (father)</th></tr>
+  <tr><th>X<sup>H</sup> (mother)</th><td>X<sup>H</sup>X<sup>H</sup> unaffected female</td><td>X<sup>H</sup>Y unaffected male</td></tr>
+  <tr><th>X<sup>h</sup> (mother)</th><td>X<sup>H</sup>X<sup>h</sup> carrier female</td><td>X<sup>h</sup>Y male with haemophilia</td></tr>
+</table>
+
+<p>Each child has a &frac14; chance of having haemophilia; all affected children in this cross are sons. Of the sons, &frac12; are affected. Of the daughters, &frac12; are carriers and none is affected. Note the difference between &ldquo;the probability that a child is an affected son&rdquo; (&frac14;) and &ldquo;the probability that a son is affected&rdquo; (&frac12;).</p>
+
+<p><strong>Cross: unaffected mother &times; affected father</strong> (X<sup>H</sup>X<sup>H</sup> &times; X<sup>h</sup>Y). All daughters are carriers (X<sup>H</sup>X<sup>h</sup>) and all sons are unaffected (X<sup>H</sup>Y). An affected father cannot pass an X-linked allele to his sons.</p>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 600 280" style="max-width:600px; width:100%; height:auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="300" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Pedigree for an X-Linked Recessive Condition (e.g. Haemophilia)</text>
+  
+  <text x="30" y="70" font-family="system-ui" font-size="12" font-weight="bold" fill="#1e3a5f">I</text>
+  <text x="30" y="150" font-family="system-ui" font-size="12" font-weight="bold" fill="#1e3a5f">II</text>
+  <text x="30" y="230" font-family="system-ui" font-size="12" font-weight="bold" fill="#1e3a5f">III</text>
+  
+  <circle cx="200" cy="65" r="14" fill="#ffffff" stroke="#1a1a2e" stroke-width="1.5"/>
+  <circle cx="200" cy="65" r="4" fill="#1a1a2e"/>
+  <rect x="286" y="51" width="28" height="28" fill="#ffffff" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="214" y1="65" x2="286" y2="65" stroke="#1a1a2e" stroke-width="1.2"/>
+  <text x="200" y="98" text-anchor="middle" font-family="system-ui" font-size="8" fill="#666">1</text>
+  <text x="300" y="98" text-anchor="middle" font-family="system-ui" font-size="8" fill="#666">2</text>
+  <line x1="250" y1="65" x2="250" y2="110" stroke="#1a1a2e" stroke-width="1.2"/>
+  <line x1="130" y1="110" x2="370" y2="110" stroke="#1a1a2e" stroke-width="1.2"/>
+  
+  <line x1="130" y1="110" x2="130" y2="131" stroke="#1a1a2e" stroke-width="1.2"/>
+  <rect x="116" y="131" width="28" height="28" fill="#DC2626" opacity="0.75" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="210" y1="110" x2="210" y2="131" stroke="#1a1a2e" stroke-width="1.2"/>
+  <circle cx="210" cy="145" r="14" fill="#ffffff" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="290" y1="110" x2="290" y2="131" stroke="#1a1a2e" stroke-width="1.2"/>
+  <rect x="276" y="131" width="28" height="28" fill="#ffffff" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="370" y1="110" x2="370" y2="131" stroke="#1a1a2e" stroke-width="1.2"/>
+  <circle cx="370" cy="145" r="14" fill="#ffffff" stroke="#1a1a2e" stroke-width="1.5"/>
+  <circle cx="370" cy="145" r="4" fill="#1a1a2e"/>
+  <text x="130" y="175" text-anchor="middle" font-family="system-ui" font-size="8" fill="#666">1</text>
+  <text x="210" y="175" text-anchor="middle" font-family="system-ui" font-size="8" fill="#666">2</text>
+  <text x="290" y="175" text-anchor="middle" font-family="system-ui" font-size="8" fill="#666">3</text>
+  <text x="370" y="175" text-anchor="middle" font-family="system-ui" font-size="8" fill="#666">4</text>
+  
+  <rect x="436" y="131" width="28" height="28" fill="#ffffff" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="384" y1="145" x2="436" y2="145" stroke="#1a1a2e" stroke-width="1.2"/>
+  <text x="450" y="175" text-anchor="middle" font-family="system-ui" font-size="8" fill="#666">5</text>
+  <line x1="410" y1="145" x2="410" y2="190" stroke="#1a1a2e" stroke-width="1.2"/>
+  <line x1="360" y1="190" x2="460" y2="190" stroke="#1a1a2e" stroke-width="1.2"/>
+  <line x1="360" y1="190" x2="360" y2="211" stroke="#1a1a2e" stroke-width="1.2"/>
+  <rect x="346" y="211" width="28" height="28" fill="#ffffff" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="460" y1="190" x2="460" y2="211" stroke="#1a1a2e" stroke-width="1.2"/>
+  <rect x="446" y="211" width="28" height="28" fill="#DC2626" opacity="0.75" stroke="#1a1a2e" stroke-width="1.5"/>
+  <text x="360" y="255" text-anchor="middle" font-family="system-ui" font-size="8" fill="#666">1</text>
+  <text x="460" y="255" text-anchor="middle" font-family="system-ui" font-size="8" fill="#666">2</text>
+  
+  <rect x="495" y="45" width="95" height="105" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="542" y="60" text-anchor="middle" font-family="system-ui" font-size="9" font-weight="bold" fill="#1a1a2e">Key</text>
+  <rect x="503" y="68" width="12" height="12" fill="#ffffff" stroke="#1a1a2e"/>
+  <text x="520" y="78" font-family="system-ui" font-size="8" fill="#1a1a2e">unaffected male</text>
+  <rect x="503" y="86" width="12" height="12" fill="#DC2626" opacity="0.75" stroke="#1a1a2e"/>
+  <text x="520" y="96" font-family="system-ui" font-size="8" fill="#1a1a2e">affected male</text>
+  <circle cx="509" cy="110" r="6" fill="#ffffff" stroke="#1a1a2e"/>
+  <text x="520" y="114" font-family="system-ui" font-size="8" fill="#1a1a2e">unaffected female</text>
+  <circle cx="509" cy="128" r="6" fill="#ffffff" stroke="#1a1a2e"/>
+  <circle cx="509" cy="128" r="2" fill="#1a1a2e"/>
+  <text x="520" y="132" font-family="system-ui" font-size="8" fill="#1a1a2e">carrier female</text>
+  <text x="300" y="272" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1e3a5f">Carrier mothers (I-1, II-4) pass the allele to sons (II-1, III-2); no male-to-male transmission.</text>
+</svg>
+</div>
+
+<div class="exam-tip">
+  For sex-linked crosses, always write the alleles as superscripts on the X (X<sup>H</sup>, X<sup>h</sup>) and write the Y with no allele. Writing &ldquo;Hh&rdquo; for a sex-linked gene loses the marks. When asked to <em>explain</em> why a condition is more common in males, say that males have only one X chromosome, so a single recessive allele is expressed, whereas females need two copies. The Y chromosome does not carry a matching allele, which is why the recessive allele is not masked.
+</div>
+
+<h3>The chi squared test</h3>
+
+<p>Observed results from a cross rarely match the expected ratio exactly, because fertilisation is random. The chi squared (&chi;<sup>2</sup>) test tells you whether the difference between observed and expected numbers is small enough to be explained by chance, or whether it is <strong>significant</strong>.</p>
+
+<div class="equation">
+  &chi;<sup>2</sup> = &Sigma; (O &minus; E)<sup>2</sup> &divide; E
+</div>
+
+<p>O is the observed number in a category and E is the expected number. The test must be used on raw counts (not percentages or means), and each category needs a reasonable expected number (an expected value of at least 5 is a common guideline).</p>
+
+<ol>
+  <li>State the <strong>null hypothesis</strong>: there is no significant difference between the observed and expected numbers (any difference is due to chance).</li>
+  <li>Calculate the <strong>expected numbers</strong> from the total and the predicted ratio.</li>
+  <li>For each category work out (O &minus; E)<sup>2</sup> &divide; E, then add them up to get &chi;<sup>2</sup>.</li>
+  <li>Find the <strong>degrees of freedom</strong>: number of categories &minus; 1.</li>
+  <li>Compare &chi;<sup>2</sup> with the <strong>critical value</strong> at p = 0.05 for that number of degrees of freedom.</li>
+  <li>If &chi;<sup>2</sup> is <strong>less than</strong> the critical value, accept the null hypothesis: the difference is not significant and can be put down to chance. If &chi;<sup>2</sup> is <strong>equal to or greater than</strong> the critical value, reject the null hypothesis: there is a significant difference, so something other than chance (such as linkage) is affecting the results.</li>
+</ol>
+
+<table>
+  <tr><th>Degrees of freedom</th><th>1</th><th>2</th><th>3</th><th>4</th></tr>
+  <tr><th>Critical value (p = 0.05)</th><td>3.84</td><td>5.99</td><td>7.82</td><td>9.49</td></tr>
+</table>
+
+<p><strong>Worked example 1: Mendel&rsquo;s dihybrid pea cross.</strong> Mendel crossed RrYy plants together and counted 556 seeds. The expected ratio is 9:3:3:1, so each expected value is 556 &times; (ratio part &divide; 16).</p>
+
+<table>
+  <tr><th>Phenotype</th><th>O</th><th>E</th><th>(O &minus; E)<sup>2</sup> &divide; E</th></tr>
+  <tr><td>Round yellow</td><td>315</td><td>312.75</td><td>0.016</td></tr>
+  <tr><td>Round green</td><td>108</td><td>104.25</td><td>0.135</td></tr>
+  <tr><td>Wrinkled yellow</td><td>101</td><td>104.25</td><td>0.101</td></tr>
+  <tr><td>Wrinkled green</td><td>32</td><td>34.75</td><td>0.218</td></tr>
+  <tr><th>Total</th><th>556</th><th>556</th><th>&chi;<sup>2</sup> = 0.47</th></tr>
+</table>
+
+<p>There are 4 categories, so 3 degrees of freedom and a critical value of 7.82. Since 0.47 &lt; 7.82, the null hypothesis is accepted: the results fit a 9:3:3:1 ratio, consistent with two unlinked genes that assort independently.</p>
+
+<p><strong>Worked example 2: the Drosophila test cross.</strong> If the body-colour and wing genes were unlinked, the 2300 offspring would be expected in a 1:1:1:1 ratio, 575 in each class. Then &chi;<sup>2</sup> = (965 &minus; 575)<sup>2</sup>/575 + (944 &minus; 575)<sup>2</sup>/575 + (206 &minus; 575)<sup>2</sup>/575 + (185 &minus; 575)<sup>2</sup>/575 &asymp; 1003. With 3 degrees of freedom this is far above 7.82, so the null hypothesis is rejected. The difference is significant, and the pattern (two large parental classes, two small recombinant classes) is explained by the genes being linked.</p>
+
+<div class="exam-tip">
+  Chi squared never &ldquo;proves&rdquo; anything. Say the results are or are not <em>significantly different</em> from the expected ratio, quote the calculated value, the critical value, the degrees of freedom and p = 0.05, and then link the conclusion back to the biology (for example, &ldquo;so the genes are likely to be linked&rdquo;). A p = 0.05 critical value means there is a 5% probability that a difference this large could arise by chance alone.
+</div>
+
+<h2>2. Duchenne muscular dystrophy</h2>
+
+<p><strong>Duchenne muscular dystrophy (DMD)</strong> is caused by a recessive allele on the X chromosome. The gene codes for <strong>dystrophin</strong>, a protein that supports muscle fibres. Without it, muscles waste away. It affects mostly boys. A female carrier has the genotype XᴺXⁿ.</p>
+
+<h3>Worked cross: a carrier mother and an unaffected father</h3>
+
+<table>
+    <tr><th></th><th>Xᴺ (father)</th><th>Y (father)</th></tr>
+    <tr><td><strong>Xᴺ (mother)</strong></td><td>XᴺXᴺ unaffected girl</td><td>XᴺY unaffected boy</td></tr>
+    <tr><td><strong>Xⁿ (mother)</strong></td><td>XᴺXⁿ carrier girl</td><td>XⁿY affected boy</td></tr>
+</table>
+
+<p>The chance that a child is an affected boy is <strong>1 in 4</strong>. The chance that a son is affected is <strong>1 in 2</strong>. A father cannot pass an X-linked allele to his son, because he gives him a Y chromosome.</p>
+
+<h2>3. Mutations</h2>
+
+<div class="definition">
+<strong>Gene mutation:</strong> A change in the nucleotide base sequence of DNA. This may alter the amino acid sequence of the polypeptide and therefore its tertiary structure and function. Mutations are the ultimate source of genetic variation.
+</div>
+
+<h3>Types of Point Mutation</h3>
+<table>
+<tr><th>Type</th><th>Description</th><th>Effect on Protein</th></tr>
+<tr><td><strong>Substitution</strong></td><td>One base replaced by another</td><td><strong>Silent:</strong> same amino acid (due to degenerate code, often at 3rd base position)<br><strong>Missense:</strong> different amino acid incorporated<br><strong>Nonsense:</strong> creates a premature stop codon, producing a truncated, usually non-functional protein</td></tr>
+<tr><td><strong>Insertion</strong></td><td>One or more extra bases added</td><td><strong>Frameshift</strong> — all codons downstream of the insertion are altered; usually produces a completely non-functional protein</td></tr>
+<tr><td><strong>Deletion</strong></td><td>One or more bases removed</td><td><strong>Frameshift</strong> — all codons downstream are altered; usually non-functional protein</td></tr>
+</table>
+
+<p><strong>Note:</strong> Insertions or deletions of 3 bases (or multiples of 3) add or remove whole amino acids without causing a frameshift — the rest of the protein may be unaffected.</p>
+
+<h3>Sickle Cell Anaemia — A Case Study</h3>
+<p>Sickle cell anaemia results from a single base substitution (point mutation) in the beta-globin gene on chromosome 11:</p>
+<ul>
+<li>DNA codon changes from <strong>GAG to GTG</strong> (in the template strand, CTC to CAC)</li>
+<li>mRNA codon changes from <strong>GAG to GUG</strong></li>
+<li>This causes <strong>glutamic acid</strong> (hydrophilic, charged) to be replaced by <strong>valine</strong> (hydrophobic) at position 6 of the beta-globin polypeptide</li>
+<li>The hydrophobic valine residue causes haemoglobin S molecules to polymerise into rigid fibres under low O<sub>2</sub> conditions, distorting red blood cells into a sickle shape</li>
+<li>Sickled cells block capillaries, are fragile (haemolysis), and carry less oxygen — causing pain crises, anaemia, and organ damage</li>
+</ul>
+
+<h3>Chromosome Mutations</h3>
+<p>These involve changes in chromosome structure or number:</p>
+<ul>
+<li><strong>Non-disjunction:</strong> Failure of chromosomes to separate properly during meiosis I or II, producing gametes with too many or too few chromosomes. Example: Down syndrome (trisomy 21) results from an extra copy of chromosome 21.</li>
+<li><strong>Polyploidy:</strong> Having more than two complete sets of chromosomes (e.g. 3n, 4n). Common in plants; can lead to speciation (sympatric speciation). Important in agriculture — many crop species are polyploid (e.g. bread wheat is hexaploid, 6n).</li>
+<li><strong>Deletions, duplications, inversions, translocations</strong> of chromosome segments can also occur.</li>
+</ul>
+
+<h2>4. Chromosome mutation: Down's syndrome</h2>
+
+<p>In <strong>non-disjunction</strong>, a pair of chromosomes does not separate in meiosis. One gamete has an extra copy. If a gamete with two copies of chromosome 21 is fertilised, the child has three (<strong>trisomy 21</strong>) and 47 chromosomes in all. The risk rises with the mother's age.</p>
+
+<p><strong>Polyploidy</strong> means having extra whole sets of chromosomes. It is common in flowering plants, such as wheat.</p>
+
+<h2>5. Mutagens, carcinogens and oncogenes</h2>
+
+<ul>
+    <li>A <strong>mutagen</strong> raises the rate of mutation. Examples are ultraviolet light, X-rays and some chemicals.</li>
+    <li>A <strong>carcinogen</strong> is a mutagen that causes cancer. Tobacco smoke contains many.</li>
+    <li><strong>Proto-oncogenes</strong> help to control cell division. If one mutates into an <strong>oncogene</strong>, cells divide without control.</li>
+    <li>A <strong>tumour suppressor gene</strong> slows cell division. If it is damaged, a tumour may form.</li>
+</ul>
+
+<h3>Epigenetic Modification</h3>
+
+<div class="definition">
+  <strong>Epigenetics:</strong> Heritable changes in gene expression that happen without any change to the base sequence of the DNA. Chemical tags on DNA and on histones, and regulatory RNA molecules, change how easily genes can be transcribed or translated. The tags are copied when a cell divides, so the pattern of gene activity passes to daughter cells.
+</div>
+
+<p>In the nucleus, DNA is wound around proteins called <strong>histones</strong> to form chromatin. When chromatin is loosely packed (euchromatin), transcription factors and RNA polymerase can reach the DNA and genes can be expressed. When it is tightly packed (heterochromatin), the DNA is inaccessible and the genes are silenced. Epigenetic modifications work largely by changing this packing.</p>
+
+<table>
+  <tr><th>Modification</th><th>What happens</th><th>Effect on gene expression</th></tr>
+  <tr><td><strong>DNA methylation</strong></td><td>Methyl groups (&ndash;CH<sub>3</sub>) are added to cytosine bases, usually where a cytosine is followed by a guanine (CpG sites), often in or near promoters.</td><td>Usually silences the gene: methylated DNA attracts proteins that make the chromatin condense, and it can prevent transcription factors from binding to the promoter.</td></tr>
+  <tr><td><strong>Histone acetylation</strong></td><td>Acetyl groups are added to the positively charged amino acids (such as lysine) in histone tails.</td><td>Reduces the positive charge, so the histones bind less tightly to negatively charged DNA. The chromatin loosens and transcription is <em>increased</em>.</td></tr>
+  <tr><td><strong>Histone deacetylation</strong></td><td>Acetyl groups are removed by histone deacetylase enzymes.</td><td>Histones bind DNA more tightly, chromatin condenses and transcription is <em>reduced</em>.</td></tr>
+  <tr><td><strong>Histone methylation</strong></td><td>Methyl groups are added to histones.</td><td>Can either activate or repress, depending on which amino acid is methylated.</td></tr>
+  <tr><td><strong>Non-coding RNA</strong></td><td>RNA molecules that are transcribed but not translated, such as microRNA (miRNA), small interfering RNA (siRNA) and long non-coding RNAs.</td><td>miRNA and siRNA bind to complementary sequences in a target mRNA, leading to its breakdown or blocking its translation. Some long non-coding RNAs help condense chromatin and silence whole regions of DNA.</td></tr>
+</table>
+
+<p>A clear example of non-coding RNA in action is <strong>X-chromosome inactivation</strong> in female mammals. In each cell, one of the two X chromosomes produces a long non-coding RNA called <em>Xist</em>, which coats that chromosome and leads to it becoming condensed and almost entirely inactive. The inactive X is then passed on in the same state each time the cell divides.</p>
+
+<p>Epigenetic tags can be affected by the environment, such as diet, stress or smoking, which helps explain why identical twins become more different with age. Abnormal methylation is seen in many cancers, for example when tumour suppressor genes are silenced.</p>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 600 260" style="max-width:600px; width:100%; height:auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="300" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Epigenetic Control of Chromatin Packing</text>
+  <defs>
+    <marker id="arrowEpi7" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1a1a2e"/>
+    </marker>
+  </defs>
+  
+  <rect x="20" y="40" width="260" height="180" rx="10" fill="#16A34A" opacity="0.06" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="150" y="60" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#16A34A">Loosely packed: gene ON</text>
+  <circle cx="60" cy="120" r="18" fill="#D97706" opacity="0.3" stroke="#D97706" stroke-width="1"/>
+  <circle cx="150" cy="120" r="18" fill="#D97706" opacity="0.3" stroke="#D97706" stroke-width="1"/>
+  <circle cx="240" cy="120" r="18" fill="#D97706" opacity="0.3" stroke="#D97706" stroke-width="1"/>
+  <path d="M30,120 Q45,95 60,102 Q80,110 78,125 Q95,145 132,120 Q140,100 150,102 Q170,110 168,125 Q190,145 222,120 Q230,100 240,102 Q260,110 258,125 L275,125" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="60" y="95" text-anchor="middle" font-family="system-ui" font-size="8" font-weight="bold" fill="#16A34A">Ac</text>
+  <text x="150" y="95" text-anchor="middle" font-family="system-ui" font-size="8" font-weight="bold" fill="#16A34A">Ac</text>
+  <text x="240" y="95" text-anchor="middle" font-family="system-ui" font-size="8" font-weight="bold" fill="#16A34A">Ac</text>
+  <text x="150" y="170" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Histones acetylated, DNA unmethylated</text>
+  <text x="150" y="185" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Transcription factors and RNA</text>
+  <text x="150" y="198" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">polymerase can reach the promoter</text>
+  
+  <path d="M288,110 L312,110" fill="none" stroke="#1a1a2e" stroke-width="1.2" marker-end="url(#arrowEpi7)"/>
+  <path d="M312,140 L288,140" fill="none" stroke="#1a1a2e" stroke-width="1.2" marker-end="url(#arrowEpi7)"/>
+  
+  <rect x="320" y="40" width="260" height="180" rx="10" fill="#DC2626" opacity="0.06" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="450" y="60" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#DC2626">Tightly packed: gene OFF</text>
+  <circle cx="410" cy="115" r="18" fill="#D97706" opacity="0.3" stroke="#D97706" stroke-width="1"/>
+  <circle cx="448" cy="115" r="18" fill="#D97706" opacity="0.3" stroke="#D97706" stroke-width="1"/>
+  <circle cx="486" cy="115" r="18" fill="#D97706" opacity="0.3" stroke="#D97706" stroke-width="1"/>
+  <path d="M345,115 Q380,95 392,115 Q400,135 430,115 Q440,95 468,115 Q478,135 504,115 L560,115" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="392" y="140" text-anchor="middle" font-family="system-ui" font-size="8" font-weight="bold" fill="#DC2626">CH&#8323;</text>
+  <text x="468" y="140" text-anchor="middle" font-family="system-ui" font-size="8" font-weight="bold" fill="#DC2626">CH&#8323;</text>
+  <text x="450" y="170" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Histones deacetylated, DNA methylated</text>
+  <text x="450" y="185" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Promoter inaccessible,</text>
+  <text x="450" y="198" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">gene not transcribed</text>
+  <text x="300" y="245" text-anchor="middle" font-family="system-ui" font-size="9" fill="#666">Ac = acetyl group on histone &#160;&#160; CH&#8323; = methyl group on cytosine &#160;&#160; orange circles = histones</text>
+</svg>
+</div>
+
+<div class="exam-tip">
+  The two chemical changes have opposite typical effects, and students often mix them up. Remember: <em>acetylation activates</em>, while <em>DNA methylation mutes</em>. Never say that epigenetic changes alter the base sequence or are mutations; the sequence stays the same and only its accessibility changes.
+</div>
+
+<h3>Effects of epigenetic change</h3>
+
+<ul>
+    <li>Cells with the same DNA can do different jobs, because different genes are switched on.</li>
+    <li>Diet, stress and chemicals can change the pattern.</li>
+    <li>In <strong>genomic imprinting</strong>, a gene is silenced depending on which parent it came from.</li>
+    <li>In female mammals one X chromosome in each cell is <strong>inactivated</strong>. This gives tortoiseshell cats their patches.</li>
+    <li>Some changes can be passed on to offspring, even though the base sequence is the same.</li>
+</ul>
+
+<h2>6. Practical: gene segregation</h2>
+
+<p>Use seedlings, such as tobacco or maize, from a cross between two heterozygotes. Count the green and white seedlings. Compare the numbers with the expected 3:1 ratio, and use a chi-squared test.</p>
+
+<h3>Worked example</h3>
+
+<p>150 seedlings: 120 green and 30 white. Expected at 3:1: 112.5 and 37.5.</p>
+
+<ol>
+    <li>Green: (120 − 112.5)² ÷ 112.5 = 0.50.</li>
+    <li>White: (30 − 37.5)² ÷ 37.5 = 1.50.</li>
+    <li>χ² = 0.50 + 1.50 = <strong>2.00</strong>.</li>
+    <li>Degrees of freedom = 2 classes − 1 = 1. The critical value at p = 0.05 is <strong>3.84</strong>.</li>
+    <li>2.00 is less than 3.84, so accept the null hypothesis. Any difference is due to chance.</li>
+</ol>
+
+<div class="exam-tip">Set out crosses in full: parent phenotypes, genotypes, gametes, offspring genotypes, phenotypes and ratio. You can gain marks for each line.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>What ratio do you expect from a dihybrid cross of two heterozygotes?</li>
+    <li>How does linkage change that ratio?</li>
+    <li>Why are more boys than girls affected by haemophilia?</li>
+    <li>What does a chi-squared value above the critical value show?</li>
+</ul>
+
+</div>
+</body>
+</html>

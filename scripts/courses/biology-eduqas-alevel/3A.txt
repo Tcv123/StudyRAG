@@ -1,0 +1,13 @@
+g Which organism causes cholera? || Vibrio cholerae || Mycobacterium tuberculosis || Plasmodium || Variola major
+g Which disease was wiped out worldwide by vaccination? || Smallpox || Malaria || Influenza || Tuberculosis
+a How does cholera toxin cause diarrhoea? || Chloride ions leave gut cells, so water follows by osmosis || Sodium ions enter gut cells, so water follows by osmosis || It breaks down the wall of the colon, so blood leaks out || It stops the stomach from making acid, so food is not digested
+a Why are people bitten by an animal with rabies given antibodies? || They give protection at once, before the person's own response || They give protection for life, because memory cells are made || They stop the virus from ever changing its surface antigens || They make T cells divide, so the wound heals more quickly
+r Smallpox was wiped out but influenza has not been. Which difference explains this best? || The smallpox antigens did not change, but those of influenza do || The smallpox virus lived in birds, but influenza lives only in humans || Smallpox was treated with antibiotics, but influenza cannot be || Smallpox spread only in water, but influenza spreads in the air
+wa 4 Explain why girls were first given the rubella vaccine and why boys are now included too. || Rubella in early pregnancy can harm the foetus, causing deafness or heart defects; vaccinated girls make memory cells, so they are protected later; boys can carry the virus to pregnant women; vaccinating both gives herd immunity, which protects people who cannot be vaccinated
+c What causes cholera, and how does it spread? ~~ The bacterium Vibrio cholerae. It spreads in water or food contaminated by faeces.
+c How is cholera treated? ~~ With oral rehydration therapy to replace water and ions, and antibiotics in serious cases.
+c Why could smallpox be wiped out? ~~ The virus did not change, had no animal host, was easy to recognise, and the vaccine was effective and cheap.
+c Which cells does Plasmodium infect in humans? ~~ Liver cells first, and then red blood cells.
+c What is the difference between bactericidal and bacteriostatic antibiotics? ~~ Bactericidal ones, such as penicillin, kill bacteria. Bacteriostatic ones, such as tetracycline, stop them from growing.
+c Why does the influenza vaccine change each year? ~~ The virus mutates often, so its surface antigens change and memory cells no longer recognise it.
+c What do we call an organism that has a pathogen but no symptoms? ~~ A carrier.

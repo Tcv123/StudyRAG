@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.3 — Respiration</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #15803d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #15803d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdf4; border: 1px solid #dcfce7; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.3 Respiration</h1>
+<p class="spec-ref">Eduqas A-Level Biology (A400) &mdash; Component 1: Energy for Life</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know how cells release energy from food, where each stage happens, how much ATP is made with and without oxygen, and how lipids and proteins can be used.</p>
+
+<div class="definition">
+    <strong>Respiration</strong> is a set of enzyme-controlled reactions that release energy from organic molecules to make ATP. It goes on in every living cell, all the time.
+</div>
+
+<h2>1. Glycolysis</h2>
+
+
+<h3>Converting Hexose to Pyruvate</h3>
+
+<p>Glycolysis ("sugar splitting") is the first stage of both aerobic and anaerobic respiration and happens in the cytoplasm of every living cell. It does not use oxygen. It converts one hexose (6C) monosaccharide such as glucose into two molecules of pyruvate (3C). You need only the key steps, not the names of every intermediate:</p>
+
+<ol>
+  <li><strong>Phosphorylation of the hexose.</strong> Two ATP molecules are hydrolysed, and their phosphate groups are added to the hexose to give a hexose bisphosphate. This raises the energy level of the sugar, making it more reactive and easier to split. The charged phosphorylated sugar also cannot diffuse back out of the cell.</li>
+  <li><strong>Splitting into two 3C molecules.</strong> The hexose bisphosphate is split into two three-carbon sugar phosphates (triose phosphate).</li>
+  <li><strong>Oxidation to glycerate 3-phosphate (GP).</strong> Each triose phosphate is oxidised: hydrogen is removed by the coenzyme NAD, which becomes <strong>reduced NAD (NADH)</strong>. A phosphate group is added and the molecule is then converted to glycerate 3-phosphate. During this step ATP is made directly from ADP (substrate-level phosphorylation).</li>
+  <li><strong>Conversion to pyruvate.</strong> GP is converted to pyruvate, and a further ATP is made from each 3C molecule by substrate-level phosphorylation.</li>
+</ol>
+
+<table>
+  <tr><th>Per glucose molecule</th><th>Number</th></tr>
+  <tr><td>ATP used (phosphorylation)</td><td>2</td></tr>
+  <tr><td>ATP made (substrate-level phosphorylation)</td><td>4 (2 from each 3C molecule)</td></tr>
+  <tr><td><strong>Net ATP</strong></td><td><strong>2</strong></td></tr>
+  <tr><td>Reduced NAD (NADH) made</td><td>2</td></tr>
+  <tr><td>Pyruvate made</td><td>2</td></tr>
+</table>
+
+<p>The pyruvate still contains most of the chemical energy of the original glucose. What happens next depends on oxygen. With oxygen, pyruvate is actively transported into the mitochondrial matrix for the link reaction. Without oxygen, pyruvate is converted to lactate or ethanol in the cytoplasm, which regenerates the NAD that glycolysis needs.</p>
+
+<div class="definition">
+  <strong>Substrate-level phosphorylation:</strong> Formation of ATP by the direct transfer of a phosphate group from a phosphorylated intermediate to ADP, catalysed by an enzyme. It happens in glycolysis and the Krebs cycle and does not involve an electron transport chain.
+</div>
+
+<div class="exam-tip">
+  "Net" matters. Glycolysis makes 4 ATP but uses 2, so the net yield is 2 ATP per glucose. Questions often ask for the net figure. Also remember that "NAD is reduced" (it gains hydrogen) at the same time as the triose phosphate "is oxidised" (it loses hydrogen); a good answer names both halves of the redox reaction.
+</div>
+
+<h2>2. The Link Reaction and Krebs Cycle</h2>
+
+
+<h3>Location: the Mitochondrial Matrix</h3>
+
+<p>Both the link reaction and the Krebs cycle happen in the <strong>matrix</strong>, the gel-like fluid enclosed by the inner mitochondrial membrane. The matrix contains the enzymes for these reactions, a supply of the coenzymes NAD and FAD and coenzyme A, as well as mitochondrial DNA and ribosomes. Keeping these reactions in the matrix places them right next to the inner membrane, where the reduced coenzymes they produce are reoxidised.</p>
+
+<h3>Complete Oxidation of Pyruvate</h3>
+
+<p><strong>The link reaction.</strong> Each pyruvate (3C) is:</p>
+<ul>
+  <li><strong>decarboxylated</strong>: one carbon atom is removed as carbon dioxide;</li>
+  <li><strong>oxidised</strong>: hydrogen is removed and used to reduce NAD to NADH;</li>
+  <li>left as a 2C <strong>acetyl</strong> group, which combines with <strong>coenzyme A</strong> to form <strong>acetyl coenzyme A</strong>.</li>
+</ul>
+
+<div class="equation">
+  pyruvate (3C) + NAD + CoA &rarr; acetyl CoA (2C) + CO<sub>2</sub> + reduced NAD
+</div>
+
+<p>No ATP is made in the link reaction. It happens twice for each glucose, because glycolysis gives two pyruvate.</p>
+
+<p><strong>The Krebs cycle.</strong> Coenzyme A delivers the acetyl group to the cycle and is released to be reused. The 2C acetyl group combines with a 4C compound to form a 6C compound. In a series of enzyme-catalysed steps, this 6C compound is broken back down to the 4C compound, so the cycle can continue. During one turn of the cycle:</p>
+<ul>
+  <li>two carbon atoms are removed as two molecules of <strong>CO<sub>2</sub></strong> (decarboxylation);</li>
+  <li>hydrogen atoms are removed (dehydrogenation) and passed to coenzymes: three <strong>reduced NAD</strong> and one reduced FAD are formed;</li>
+  <li>one <strong>ATP</strong> is formed by substrate-level phosphorylation.</li>
+</ul>
+
+<p>The intermediate compounds of the Krebs cycle do not need to be named. The important point is where the carbon atoms go: of the six carbon atoms in glucose, two leave as CO<sub>2</sub> in the two link reactions and four leave as CO<sub>2</sub> in the two turns of the Krebs cycle. After the Krebs cycle, the glucose has been completely oxidised. Its energy is now held mainly in the reduced coenzymes, which carry hydrogen (protons and electrons) to the electron transport chain.</p>
+
+<table>
+  <tr><th>Per glucose (two pyruvate)</th><th>CO<sub>2</sub></th><th>Reduced NAD</th><th>Reduced FAD</th><th>ATP (substrate level)</th></tr>
+  <tr><td>Glycolysis</td><td>0</td><td>2</td><td>0</td><td>2 (net)</td></tr>
+  <tr><td>Link reaction (&times;2)</td><td>2</td><td>2</td><td>0</td><td>0</td></tr>
+  <tr><td>Krebs cycle (&times;2 turns)</td><td>4</td><td>6</td><td>2</td><td>2</td></tr>
+  <tr><td><strong>Total</strong></td><td><strong>6</strong></td><td><strong>10</strong></td><td><strong>2</strong></td><td><strong>4</strong></td></tr>
+</table>
+
+<div class="exam-tip">
+  Candidates often say the link reaction or Krebs cycle "needs oxygen". They do not use oxygen directly. They stop in the absence of oxygen because the electron transport chain stops, so reduced NAD cannot be reoxidised and there is no free NAD left to accept hydrogen. Link the absence of O<sub>2</sub> to "NAD not regenerated" for the mark. Also, be careful to say "per turn" or "per glucose": the Krebs cycle turns twice for every glucose molecule.
+</div>
+
+<h3>What does one glucose give?</h3>
+
+<table>
+    <tr><th>Stage</th><th>Where</th><th>ATP made directly</th><th>Reduced NAD</th><th>Reduced FAD</th><th>CO₂</th></tr>
+    <tr><td><strong>Glycolysis</strong></td><td>Cytoplasm</td><td>2 (net)</td><td>2</td><td>0</td><td>0</td></tr>
+    <tr><td><strong>Link reaction (×2)</strong></td><td>Matrix</td><td>0</td><td>2</td><td>0</td><td>2</td></tr>
+    <tr><td><strong>Krebs cycle (×2)</strong></td><td>Matrix</td><td>2</td><td>6</td><td>2</td><td>4</td></tr>
+    <tr><td><strong>Total</strong></td><td></td><td><strong>4</strong></td><td><strong>10</strong></td><td><strong>2</strong></td><td><strong>6</strong></td></tr>
+</table>
+
+<h2>3. The electron transport chain</h2>
+
+<p>Reduced NAD and reduced FAD carry hydrogen to the inner membrane of the mitochondrion. The hydrogen splits into protons and electrons. The electrons drive proton pumps, and ATP is made by chemiosmosis. Oxygen accepts the electrons at the end and forms water.</p>
+
+<h2>4. The energy budget</h2>
+
+<table>
+    <tr><th>Source</th><th>ATP</th></tr>
+    <tr><td>Made directly (substrate-level phosphorylation)</td><td>4</td></tr>
+    <tr><td>10 reduced NAD × 3</td><td>30</td></tr>
+    <tr><td>2 reduced FAD × 2</td><td>4</td></tr>
+    <tr><td><strong>Total possible</strong></td><td><strong>38</strong></td></tr>
+</table>
+
+<p>Cells make fewer than this, often about 30 to 32. Some ATP is used to move pyruvate and ADP into the mitochondrion. Some protons leak back across the membrane.</p>
+
+<h3>How efficient is it?</h3>
+
+<p>One mole of glucose holds about 2,880 kJ. 38 moles of ATP hold 38 × 30.6 = 1,163 kJ. So efficiency = 1,163 ÷ 2,880 × 100 = <strong>40%</strong>. The rest is released as heat. Anaerobic respiration gives 2 × 30.6 = 61 kJ, or about <strong>2%</strong>.</p>
+
+<h2>5. Anaerobic Respiration</h2>
+
+
+<h3>Partial Breakdown of Hexoses</h3>
+
+<div class="definition">
+  <strong>Anaerobic respiration:</strong> Respiration without oxygen. The hexose is only partly broken down, to lactate (in mammals) or to ethanol and carbon dioxide (in plants and yeast). Only glycolysis produces ATP, so the yield is small.
+</div>
+
+<p>Without oxygen the electron transport chain stops (5.4 iii), and so do the link reaction and Krebs cycle. Glycolysis can continue, but only if the NADH it makes is reoxidised so that NAD is available to accept hydrogen again. Anaerobic pathways do exactly this: pyruvate, or a product made from it, accepts hydrogen from reduced NAD. The pathway itself makes no ATP; its purpose is to regenerate NAD so that glycolysis can keep going.</p>
+
+<h3>Comparing ATP Yields</h3>
+
+<table>
+  <tr><th>Condition</th><th>Stages running</th><th>ATP per hexose</th></tr>
+  <tr><td>Aerobic</td><td>Glycolysis, link reaction, Krebs cycle, oxidative phosphorylation</td><td>About 30 to 32 (theoretical maximum often quoted as 38)</td></tr>
+  <tr><td>Anaerobic</td><td>Glycolysis only</td><td>2 (net)</td></tr>
+</table>
+
+<p>The difference arises because in anaerobic conditions the pyruvate is not oxidised further. Most of the energy in the hexose stays in lactate or ethanol, and the reduced NAD from glycolysis is used to reduce pyruvate instead of passing its electrons to the ETC. Taking 32 ATP as the aerobic figure, anaerobic respiration releases only 2 &divide; 32 &times; 100 &asymp; 6% as much ATP per hexose. Using 30 ATP, aerobic respiration yields 15 times as much; using 38, the anaerobic figure is about 5%.</p>
+
+<h3>Lactate and Mammalian Muscle Contraction</h3>
+
+<p>During intense exercise, oxygen cannot be delivered to muscle fibres fast enough to meet the demand for ATP. Muscle cells then rely more on anaerobic respiration:</p>
+
+<div class="equation">
+  pyruvate + reduced NAD &rarr; lactate + NAD &nbsp;&nbsp;(enzyme: lactate dehydrogenase)
+</div>
+
+<p>This lets muscles keep contracting for a short time when oxygen is limiting, but it has costs:</p>
+<ul>
+  <li>Lactate and hydrogen ions build up in the muscle and blood, lowering the pH. The fall in pH can affect enzymes involved in respiration and contraction, reducing the force of contraction. Along with low ATP levels, this contributes to <strong>muscle fatigue</strong> and pain.</li>
+  <li>ATP yield is small, so muscles cannot sustain maximum effort for long.</li>
+  <li>After exercise, extra oxygen is taken in (the oxygen debt, or excess post-exercise oxygen consumption). Lactate is carried in the blood to the liver, where it is converted back to pyruvate. Some pyruvate is oxidised aerobically; the rest is converted to glucose and glycogen.</li>
+</ul>
+
+<p>Because lactate can be converted back to pyruvate, the lactate pathway is reversible. No carbon dioxide is lost in forming lactate.</p>
+
+<h3>Ethanol Formation in Plants</h3>
+
+<p>In plant cells (for example in waterlogged roots) and in yeast, anaerobic respiration produces ethanol in two steps:</p>
+
+<div class="equation">
+  pyruvate &rarr; ethanal + CO<sub>2</sub> &nbsp;&nbsp;(decarboxylation)<br>
+  ethanal + reduced NAD &rarr; ethanol + NAD &nbsp;&nbsp;(reduction)
+</div>
+
+<p>Here ethanal, not pyruvate, is the hydrogen acceptor that regenerates NAD. Because a carbon atom is lost as CO<sub>2</sub>, the pathway cannot be reversed. Ethanol is toxic at high concentrations, so tissues can survive this way only for a limited time. Some plants that live in waterlogged soils, such as rice, tolerate ethanol better or have air spaces (aerenchyma) that bring oxygen to the roots.</p>
+
+<table>
+  <tr><th>Feature</th><th>Mammals (lactate)</th><th>Plants and yeast (ethanol)</th></tr>
+  <tr><td>Product(s)</td><td>Lactate</td><td>Ethanol and CO<sub>2</sub></td></tr>
+  <tr><td>Hydrogen acceptor</td><td>Pyruvate</td><td>Ethanal</td></tr>
+  <tr><td>CO<sub>2</sub> released?</td><td>No</td><td>Yes</td></tr>
+  <tr><td>Reversible?</td><td>Yes (lactate back to pyruvate in the liver)</td><td>No</td></tr>
+  <tr><td>Net ATP per hexose</td><td>2</td><td>2</td></tr>
+</table>
+
+<div class="exam-tip">
+  The key idea in every anaerobic question is <em>regenerating NAD</em> so glycolysis can continue. Saying "lactate is made to produce ATP" is wrong; the ATP comes from glycolysis. Also use "lactate" rather than "lactic acid" when describing the product in cells, and do not claim that mammals make ethanol or that plants make lactate in these pathways.
+</div>
+
+<h3>Respiratory Substrates</h3>
+<p>Cells can respire substrates other than glucose:</p>
+<ul>
+<li><strong>Lipids:</strong> Glycerol enters glycolysis as triose phosphate. Fatty acids undergo beta-oxidation in the matrix to produce acetyl CoA (which enters the Krebs cycle) and reduced NAD/FAD. Lipids yield more ATP per gram than carbohydrates (~9 kcal/g vs ~4 kcal/g) because they are more reduced (more C-H bonds to oxidise).</li>
+<li><strong>Proteins:</strong> Amino acids are deaminated (amino group removed as urea). The remaining carbon skeleton enters respiration as pyruvate, acetyl CoA, or a Krebs cycle intermediate, depending on the amino acid.</li>
+</ul>
+
+<p>The <strong>respiratory quotient (RQ)</strong> indicates which substrate is being respired:</p>
+<div class="equation">
+RQ = CO<sub>2</sub> produced / O<sub>2</sub> consumed
+</div>
+<table>
+<tr><th>Substrate</th><th>RQ</th></tr>
+<tr><td>Carbohydrate (glucose)</td><td>1.0</td></tr>
+<tr><td>Protein</td><td>~0.9</td></tr>
+<tr><td>Lipid (fat)</td><td>~0.7</td></tr>
+<tr><td>Anaerobic respiration</td><td>&gt; 1.0 (CO<sub>2</sub> produced without O<sub>2</sub> consumption)</td></tr>
+</table>
+
+<h2>6. Lipids and amino acids</h2>
+
+<table>
+    <tr><th>Substrate</th><th>How it enters respiration</th></tr>
+    <tr><td><strong>Glycerol</strong></td><td>Becomes triose phosphate and joins glycolysis</td></tr>
+    <tr><td><strong>Fatty acids</strong></td><td>Split into 2-carbon pieces, which enter the Krebs cycle as acetyl CoA</td></tr>
+    <tr><td><strong>Amino acids</strong></td><td>The amine group is removed in the liver (<strong>deamination</strong>). The rest becomes pyruvate, acetyl CoA or a Krebs cycle acid.</td></tr>
+</table>
+
+<p>Lipids give about twice as much energy per gram as carbohydrate, because they have more hydrogen. They need more oxygen too, and make more metabolic water. The body uses its proteins only when carbohydrate and fat have run low.</p>
+
+<h2>7. Practical: respiration in yeast</h2>
+
+<p>Use the time for methylene blue to lose its colour, or the volume of carbon dioxide made, to compare rates. Change one factor, such as temperature or type of sugar.</p>
+
+<ul>
+    <li>Glucose gives a fast rate because it is respired straight away.</li>
+    <li>Sucrose must first be hydrolysed, so it is slower.</li>
+    <li>Most yeasts cannot respire lactose, as they lack lactase.</li>
+</ul>
+
+<div class="exam-tip">Oxygen is used only at the very end. When it runs out, NAD is not made again in the chain, so the link reaction and Krebs cycle stop too.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Where does each stage of respiration happen?</li>
+    <li>Why must pyruvate be reduced when there is no oxygen?</li>
+    <li>How do 38 ATP arise from one glucose?</li>
+    <li>How can a fatty acid be respired?</li>
+</ul>
+
+</div>
+</body>
+</html>

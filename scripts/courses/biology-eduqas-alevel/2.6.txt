@@ -1,0 +1,13 @@
+g What is a gene pool? || All the alleles in a population at one time || All the genes in one body cell of an organism || All the species found in one habitat || All the chromosomes in one gamete
+g What is intraspecific competition? || Competition between members of the same species || Competition between members of different species || Competition between a predator and its prey || Competition between plants and animals
+g Which type of variation does human blood group show? || Discontinuous || Continuous || Environmental || Seasonal
+g What is a selective agency? || A factor that affects the chance of survival || A gene that is passed on to all offspring || A tool that is used to choose a sample || A group of organisms that cannot breed
+g What does q² stand for in the Hardy–Weinberg equation? || Frequency of homozygous recessive individuals || Frequency of heterozygous individuals || Frequency of the recessive allele || Frequency of the dominant allele
+g Which statistical test compares the means of two samples? || Student's t-test || Chi-squared test || Simpson's index || Spearman's rank
+g What is geographical isolation? || Populations are kept apart by a physical barrier || Populations breed at different times of the year || Populations have different courtship displays || Populations produce sterile hybrid offspring
+g Which of these is a sterile hybrid? || A mule || A donkey || A horse || A zebra
+wg 2 State two causes of heritable variation. || Mutation; crossing over; independent assortment; random mating; random fertilisation (any two)
+wg 2 State two conditions that must be met for the Hardy–Weinberg principle to apply. || Large population; random mating; no selection; no mutation; no migration (any two)
+c What is heritable variation? ~~ Variation caused by genes, so it can be passed on to offspring.
+c What is hybrid sterility? ~~ Two species may produce offspring that cannot breed, because their chromosomes cannot pair in meiosis.
+c What is seasonal isolation? ~~ Populations breed at different times of the year, so they cannot mate.

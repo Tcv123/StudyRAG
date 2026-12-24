@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.4 — Microbiology</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #15803d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #15803d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdf4; border: 1px solid #dcfce7; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.4 Microbiology</h1>
+<p class="spec-ref">Eduqas A-Level Biology (A400) &mdash; Component 1: Energy for Life</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know how bacteria are classified, how to do and explain the Gram stain, how to grow bacteria safely, and how to count them.</p>
+
+<h2>1. Classifying bacteria by shape</h2>
+
+<table>
+    <tr><th>Shape</th><th>Name</th><th>Example</th></tr>
+    <tr><td><strong>Sphere</strong></td><td>Coccus (cocci)</td><td><em>Staphylococcus</em>, <em>Streptococcus</em></td></tr>
+    <tr><td><strong>Rod</strong></td><td>Bacillus (bacilli)</td><td><em>Escherichia coli</em>, <em>Bacillus</em></td></tr>
+    <tr><td><strong>Spiral</strong></td><td>Spirillum (spirilla)</td><td><em>Spirillum</em></td></tr>
+</table>
+
+<p>Cocci may be found in pairs (<em>Diplococcus</em>), chains (<em>Streptococcus</em>) or clusters (<em>Staphylococcus</em>).</p>
+
+<p>Bacteria can also be grouped by their needs for oxygen, by the substances they use for food, and by their antigens or genes.</p>
+
+<h2>2. The Gram stain</h2>
+
+<table>
+    <tr><th>Step</th><th>What you add</th><th>Gram-positive</th><th>Gram-negative</th></tr>
+    <tr><td><strong>1</strong></td><td>Crystal violet</td><td>Violet</td><td>Violet</td></tr>
+    <tr><td><strong>2</strong></td><td>Iodine, which binds the dye in the cell</td><td>Violet</td><td>Violet</td></tr>
+    <tr><td><strong>3</strong></td><td>Alcohol or acetone</td><td>Violet</td><td>Colourless</td></tr>
+    <tr><td><strong>4</strong></td><td>Safranin (the counterstain)</td><td><strong>Violet</strong></td><td><strong>Red</strong></td></tr>
+</table>
+
+<h3>Why do the results differ?</h3>
+
+<h3>Gram Positive and Gram Negative Cell Walls</h3>
+
+<p>The <strong>Gram stain</strong> (devised by Hans Christian Gram in 1884) sorts bacteria into two groups according to the structure of their cell walls. The smear is stained with crystal violet, treated with iodine (which forms a large complex with the dye), washed with alcohol, then counterstained with a red dye such as safranin.</p>
+
+<table>
+  <tr><th>Feature</th><th>Gram positive</th><th>Gram negative</th></tr>
+  <tr><td>Peptidoglycan layer</td><td>Thick (many layers)</td><td>Thin (one or a few layers)</td></tr>
+  <tr><td>Outer membrane</td><td>Absent</td><td>Present outside the peptidoglycan; contains lipopolysaccharide</td></tr>
+  <tr><td>Effect of alcohol wash</td><td>Crystal violet&ndash;iodine complex is trapped in the thick wall</td><td>Alcohol disrupts the outer membrane and the thin wall cannot hold the complex, so the violet washes out</td></tr>
+  <tr><td>Colour seen</td><td>Purple / violet</td><td>Red / pink (takes up the counterstain)</td></tr>
+  <tr><td>Examples</td><td><em>Staphylococcus aureus</em>, <em>Streptococcus</em></td><td><em>Escherichia coli</em>, <em>Salmonella</em></td></tr>
+</table>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 600 220" style="max-width:600px; width:100%; height:auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="300" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Cell Wall Structure (outside at top)</text>
+  
+  <text x="150" y="45" text-anchor="middle" font-family="system-ui" font-size="12" font-weight="bold" fill="#7C3AED">Gram positive</text>
+  <rect x="50" y="60" width="200" height="70" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+  <line x1="50" y1="78" x2="250" y2="78" stroke="#16A34A" stroke-width="0.6"/>
+  <line x1="50" y1="95" x2="250" y2="95" stroke="#16A34A" stroke-width="0.6"/>
+  <line x1="50" y1="112" x2="250" y2="112" stroke="#16A34A" stroke-width="0.6"/>
+  <rect x="50" y="140" width="200" height="14" fill="#DBEAFE" stroke="#1a73e8" stroke-width="1.2"/>
+  <text x="150" y="99" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Thick peptidoglycan</text>
+  <text x="150" y="172" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Cell surface membrane</text>
+  <text x="150" y="200" text-anchor="middle" font-family="system-ui" font-size="10" fill="#666">Retains crystal violet: purple</text>
+  
+  <text x="450" y="45" text-anchor="middle" font-family="system-ui" font-size="12" font-weight="bold" fill="#DC2626">Gram negative</text>
+  <rect x="350" y="60" width="200" height="16" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.2"/>
+  <text x="450" y="72" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Outer membrane (lipopolysaccharide)</text>
+  <rect x="350" y="100" width="200" height="12" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.2"/>
+  <text x="450" y="95" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Thin peptidoglycan</text>
+  <rect x="350" y="140" width="200" height="14" fill="#DBEAFE" stroke="#1a73e8" stroke-width="1.2"/>
+  <text x="450" y="172" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Cell surface membrane</text>
+  <text x="450" y="200" text-anchor="middle" font-family="system-ui" font-size="10" fill="#666">Loses violet, takes counterstain: red</text>
+</svg>
+</div>
+
+<p><strong>Why they respond differently to antibiotics:</strong> <strong>Penicillin</strong> (and other &beta;-lactam antibiotics) stops the enzymes that build the peptide cross-links in peptidoglycan. As a growing bacterium makes new wall, the wall becomes weak; water enters by osmosis and the cell bursts (osmotic lysis). In Gram positive bacteria the peptidoglycan is exposed on the surface, so penicillin reaches its target easily. In Gram negative bacteria the <strong>outer membrane acts as a barrier</strong>, keeping many antibiotics (including penicillin G) and the enzyme lysozyme away from the peptidoglycan, so Gram negative bacteria are generally less sensitive. Some antibiotics, such as tetracyclines, act on the 70S ribosome instead and work on both groups. Knowing a pathogen&rsquo;s Gram type therefore helps doctors choose an effective drug quickly.</p>
+
+<div class="exam-tip">
+  A common mistake is to say that Gram negative bacteria have "no peptidoglycan" or that "the thick wall stops penicillin". It is the other way round: Gram positive bacteria have a thick, exposed peptidoglycan wall that penicillin can attack; Gram negative bacteria have a thin peptidoglycan layer <em>protected</em> by an outer membrane. Penicillin does not harm human cells because they have no peptidoglycan.
+</div>
+
+<table>
+    <tr><th></th><th>Gram-positive</th><th>Gram-negative</th></tr>
+    <tr><td><strong>Peptidoglycan</strong></td><td>Thick</td><td>Thin</td></tr>
+    <tr><td><strong>Outer layer</strong></td><td>None</td><td>Lipoprotein and lipopolysaccharide</td></tr>
+    <tr><td><strong>Effect of alcohol</strong></td><td>The wall holds the dye–iodine complex</td><td>The outer layer dissolves and the dye is lost</td></tr>
+    <tr><td><strong>Lysozyme and penicillin</strong></td><td>Easily harmed</td><td>Better protected</td></tr>
+    <tr><td><strong>Example</strong></td><td><em>Staphylococcus</em>, <em>Streptococcus</em></td><td><em>Escherichia coli</em>, <em>Salmonella</em></td></tr>
+</table>
+
+<div class="definition">
+    <strong>Peptidoglycan</strong> (murein) is made of chains of polysaccharide linked by short chains of amino acids. It makes the wall strong and stops the cell from bursting.
+</div>
+
+<h2>3. What bacteria need to grow</h2>
+
+<table>
+    <tr><th>Need</th><th>Why</th></tr>
+    <tr><td><strong>Carbon source</strong>, such as glucose</td><td>For energy and to build molecules</td></tr>
+    <tr><td><strong>Nitrogen source</strong>, such as amino acids or nitrate</td><td>For proteins and nucleic acids</td></tr>
+    <tr><td><strong>Water and mineral ions</strong></td><td>For reactions and enzymes</td></tr>
+    <tr><td><strong>Growth factors</strong>, such as vitamins</td><td>Some species cannot make these</td></tr>
+    <tr><td><strong>Suitable temperature</strong></td><td>For enzymes. Many grow best at 25–45 °C. Those that live in humans grow best at 37 °C.</td></tr>
+    <tr><td><strong>Suitable pH</strong></td><td>Many grow best near pH 7</td></tr>
+</table>
+
+<h3>Oxygen</h3>
+
+<table>
+    <tr><th>Type</th><th>What it needs</th></tr>
+    <tr><td><strong>Obligate aerobe</strong></td><td>Must have oxygen</td></tr>
+    <tr><td><strong>Facultative anaerobe</strong></td><td>Grows best with oxygen but can live without it, such as <em>E. coli</em></td></tr>
+    <tr><td><strong>Obligate anaerobe</strong></td><td>Cannot grow in oxygen, such as <em>Clostridium</em></td></tr>
+</table>
+
+<h3>Aseptic Technique</h3>
+
+<div class="definition">
+  <strong>Aseptic technique:</strong> A set of working practices that stop unwanted microorganisms from getting into a culture (contamination) and stop the cultured microorganisms from escaping into the environment or infecting the person doing the work.
+</div>
+
+<p>Even a harmless strain is handled as if it could be a pathogen, because a culture can be contaminated from the air, the bench or the worker's skin. The standard steps, and the reason for each, are:</p>
+
+<ul>
+  <li><strong>Disinfect the bench</strong> before and after the work, to kill microorganisms on the surface.</li>
+  <li><strong>Work close to a lit Bunsen burner.</strong> The rising hot air carries airborne microorganisms and dust up and away from open cultures.</li>
+  <li><strong>Sterilise equipment and media before use</strong> in an autoclave (steam under pressure, typically 121 &deg;C for about 15 minutes), which kills all microorganisms including bacterial spores.</li>
+  <li><strong>Flame the wire inoculating loop</strong> until it glows red before and after every transfer, then let it cool so it does not kill the cells being transferred.</li>
+  <li><strong>Flame the neck of a culture bottle</strong> immediately after removing the lid and again before replacing it. This kills microorganisms on the rim and creates an upward air current out of the bottle.</li>
+  <li><strong>Open lids as little as possible</strong>, lifting a Petri dish lid only at an angle, to reduce entry of airborne microorganisms.</li>
+  <li><strong>Secure, but do not fully seal, plates.</strong> Two short strips of tape hold the lid on. Sealing all the way round would allow anaerobic conditions to develop, which favours some dangerous anaerobes.</li>
+  <li><strong>Incubate at no more than about 25 &deg;C</strong> in a school laboratory. Many human pathogens are adapted to grow best near body temperature (37 &deg;C), so a lower temperature reduces the risk of growing them.</li>
+  <li><strong>Dispose of cultures safely:</strong> do not open plates after incubation, autoclave everything before disposal, and wash hands.</li>
+</ul>
+
+<div class="exam-tip">
+  Questions on aseptic technique usually carry a mark for the step and a mark for the reason. "Flame the loop" earns little on its own; "flame the loop until red hot to kill any microorganisms on it, and allow it to cool so that the bacteria being transferred are not killed" earns both. Keep two purposes separate in your answer: preventing contamination of the culture, and protecting the worker and the environment.
+</div>
+
+<h3>Principles of Culturing Microorganisms</h3>
+
+<p>Culturing means providing the conditions a microorganism needs to grow and reproduce. Bacteria increase in number by <strong>binary fission</strong>, in ideal conditions as often as every 20&ndash;30 minutes. They need:</p>
+
+<ul>
+  <li><strong>Nutrients and water:</strong> a carbon and energy source (often glucose), a nitrogen source for amino acids and nucleotides (such as peptones or yeast extract), mineral ions and sometimes vitamins.</li>
+  <li><strong>A suitable temperature and pH:</strong> both affect enzyme activity. Too cold and growth is slow; too hot, or the wrong pH, and enzymes denature. Buffers may be added to the medium.</li>
+  <li><strong>Oxygen, or its absence:</strong> obligate aerobes need oxygen; obligate anaerobes are killed by it; facultative anaerobes grow either way. Liquid cultures of aerobes are often shaken or stirred to keep them aerated.</li>
+</ul>
+
+<p>The general procedure is to prepare and sterilise a medium, <strong>inoculate</strong> it with a small number of cells using aseptic technique, then <strong>incubate</strong> it at a controlled temperature for a set time. In a closed container with no nutrients added and no waste removed, this is a <strong>batch culture</strong>, and the population follows the usual growth curve.</p>
+
+<h3>Measuring the Growth of a Bacterial Culture</h3>
+
+<p>There are four main approaches. The key distinction is between methods that count <strong>all cells</strong> (a total count) and methods that count only <strong>living cells</strong> (a viable count).</p>
+
+<table>
+  <tr><th>Method</th><th>How it works</th><th>Counts</th><th>Advantages / limitations</th></tr>
+  <tr><td>Cell count (haemocytometer)</td><td>Cells in a counting chamber of known volume are counted under a microscope</td><td>Total (live and dead)</td><td>Quick and direct; bacteria are small and hard to count; small sample</td></tr>
+  <tr><td>Dilution plating (viable count)</td><td>The culture is serially diluted and spread on agar; each colony is assumed to come from one living cell</td><td>Living cells only</td><td>Counts only viable cells; slow (24&ndash;48 h); clumped cells give one colony, so it can underestimate</td></tr>
+  <tr><td>Mass</td><td>Cells from a known volume are centrifuged or filtered, then weighed wet or dried to constant mass</td><td>Total biomass</td><td>Useful for fungi and large cultures; needs a large sample; drying kills the cells</td></tr>
+  <tr><td>Optical method (turbidity)</td><td>A colorimeter, zeroed with sterile broth, measures absorbance, which rises as more cells make the broth cloudier; a calibration curve converts readings to cell numbers</td><td>Total (live and dead)</td><td>Fast and can be repeated often; cannot tell live cells from dead ones</td></tr>
+</table>
+
+<h3>Serial Dilution and Calculating a Viable Count</h3>
+
+<p>A culture is diluted in tenfold steps: 1.0 cm<sup>3</sup> into 9.0 cm<sup>3</sup> of sterile water gives a 10<sup>&minus;1</sup> dilution, 1.0 cm<sup>3</sup> of that into another 9.0 cm<sup>3</sup> gives 10<sup>&minus;2</sup>, and so on. A known volume of each is spread on agar, and only plates with roughly 30&ndash;300 separate colonies are counted: fewer gives large random error, more and colonies merge.</p>
+
+<div class="equation">
+  Cells per cm<sup>3</sup> of original culture = number of colonies &times; dilution factor &divide; volume plated (cm<sup>3</sup>)
+</div>
+
+<p><strong>Worked example:</strong> A plate spread with 0.1 cm<sup>3</sup> of the 10<sup>&minus;5</sup> dilution grows 47 colonies. The dilution factor is 10<sup>5</sup>, so the original culture contained 47 &times; 10<sup>5</sup> &divide; 0.1 = 4.7 &times; 10<sup>7</sup> living cells per cm<sup>3</sup>.</p>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 600 230" style="max-width:600px; width:100%; height:auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="300" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Tenfold Serial Dilution and Plating</text>
+  <defs>
+    <marker id="arrowN6a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#D97706"/>
+    </marker>
+  </defs>
+  
+  <g font-family="system-ui" font-size="10" fill="#1a1a2e" text-anchor="middle">
+    <rect x="40" y="50" width="34" height="80" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-width="1.2"/>
+    <text x="57" y="146">Culture</text>
+    <rect x="150" y="50" width="34" height="80" rx="6" fill="#FEF9E7" stroke="#D97706" stroke-width="1.2"/>
+    <text x="167" y="146">10&#8315;&#185;</text>
+    <rect x="260" y="50" width="34" height="80" rx="6" fill="#FFFDF5" stroke="#D97706" stroke-width="1.2"/>
+    <text x="277" y="146">10&#8315;&#178;</text>
+    <rect x="370" y="50" width="34" height="80" rx="6" fill="#FFFFFF" stroke="#D97706" stroke-width="1.2"/>
+    <text x="387" y="146">10&#8315;&#179;</text>
+    <text x="167" y="44" font-size="9" fill="#666">9 cm&#179; water</text>
+    <text x="277" y="44" font-size="9" fill="#666">9 cm&#179; water</text>
+    <text x="387" y="44" font-size="9" fill="#666">9 cm&#179; water</text>
+  </g>
+  <path d="M78,70 Q112,50 146,70" fill="none" stroke="#D97706" stroke-width="1.5" marker-end="url(#arrowN6a)"/>
+  <path d="M188,70 Q222,50 256,70" fill="none" stroke="#D97706" stroke-width="1.5" marker-end="url(#arrowN6a)"/>
+  <path d="M298,70 Q332,50 366,70" fill="none" stroke="#D97706" stroke-width="1.5" marker-end="url(#arrowN6a)"/>
+  <text x="112" y="80" text-anchor="middle" font-family="system-ui" font-size="9" fill="#b45309">1 cm&#179;</text>
+  <text x="222" y="80" text-anchor="middle" font-family="system-ui" font-size="9" fill="#b45309">1 cm&#179;</text>
+  <text x="332" y="80" text-anchor="middle" font-family="system-ui" font-size="9" fill="#b45309">1 cm&#179;</text>
+  
+  <path d="M277,152 L277,170" fill="none" stroke="#1a73e8" stroke-width="1.2" marker-end="url(#arrowN6a)"/>
+  <path d="M387,152 L387,170" fill="none" stroke="#1a73e8" stroke-width="1.2" marker-end="url(#arrowN6a)"/>
+  <ellipse cx="277" cy="192" rx="36" ry="16" fill="#DBEAFE" stroke="#1a73e8" stroke-width="1.2"/>
+  <g fill="#1a73e8">
+    <circle cx="262" cy="188" r="2"/><circle cx="270" cy="196" r="2"/><circle cx="280" cy="186" r="2"/><circle cx="288" cy="194" r="2"/><circle cx="266" cy="182" r="2"/><circle cx="294" cy="188" r="2"/><circle cx="276" cy="200" r="2"/><circle cx="258" cy="195" r="2"/><circle cx="284" cy="202" r="2"/><circle cx="298" cy="197" r="2"/><circle cx="272" cy="190" r="2"/><circle cx="286" cy="180" r="2"/><circle cx="252" cy="190" r="2"/><circle cx="302" cy="190" r="2"/><circle cx="279" cy="193" r="2"/>
+  </g>
+  <ellipse cx="387" cy="192" rx="36" ry="16" fill="#DBEAFE" stroke="#1a73e8" stroke-width="1.2"/>
+  <g fill="#1a73e8">
+    <circle cx="375" cy="188" r="2"/><circle cx="395" cy="196" r="2"/><circle cx="388" cy="184" r="2"/><circle cx="402" cy="189" r="2"/>
+  </g>
+  <text x="277" y="222" text-anchor="middle" font-family="system-ui" font-size="9" fill="#666">Plate 0.1 cm&#179;</text>
+  <text x="387" y="222" text-anchor="middle" font-family="system-ui" font-size="9" fill="#666">Plate 0.1 cm&#179;</text>
+  
+  <text x="450" y="176" font-family="system-ui" font-size="10" fill="#1a1a2e">Choose the plate</text>
+  <text x="450" y="190" font-family="system-ui" font-size="10" fill="#1a1a2e">with 30&#8211;300 separate</text>
+  <text x="450" y="204" font-family="system-ui" font-size="10" fill="#1a1a2e">colonies</text>
+  <text x="40" y="186" font-family="system-ui" font-size="10" fill="#1a1a2e">Each step dilutes</text>
+  <text x="40" y="200" font-family="system-ui" font-size="10" fill="#1a1a2e">the cells tenfold</text>
+</svg>
+</div>
+
+<h2>4. Total count or viable count?</h2>
+
+<table>
+    <tr><th></th><th>Total count</th><th>Viable count</th></tr>
+    <tr><td><strong>Counts</strong></td><td>Living and dead cells</td><td>Only cells that can form colonies</td></tr>
+    <tr><td><strong>Method</strong></td><td>Microscope with a haemocytometer, or cloudiness</td><td>Serial dilution and plating</td></tr>
+    <tr><td><strong>Speed</strong></td><td>Quick</td><td>At least a day</td></tr>
+    <tr><td><strong>Problem</strong></td><td>Too high if many cells are dead</td><td>Too low if cells clump together</td></tr>
+</table>
+
+<h2>5. Practical: bacteria in fresh and stale milk</h2>
+
+<ol>
+    <li>Make tenfold dilutions of each milk, down to about 10⁻⁶. Use a <strong>new sterile pipette</strong> for each step.</li>
+    <li>Spread 0.1 cm³ of each dilution on nutrient agar with a sterile spreader.</li>
+    <li>Tape the lid on with two short strips. Turn the plate upside down.</li>
+    <li>Incubate at <strong>25 °C</strong> for 24 to 48 hours.</li>
+    <li>Count a plate with <strong>30 to 300</strong> colonies.</li>
+    <li>Work out the number in 1 cm³ of milk.</li>
+</ol>
+
+<h3>Worked example</h3>
+
+<p>A plate from the 10⁻⁵ dilution has 72 colonies from 0.1 cm³.</p>
+
+<ol>
+    <li>In 1 cm³ of the dilution: 72 × 10 = 720.</li>
+    <li>In 1 cm³ of milk: 720 × 10⁵ = <strong>7.2 × 10⁷ bacteria</strong>.</li>
+</ol>
+
+<div class="exam-tip">Assume that each colony grew from one bacterium. Say so, and say that clumps would make the count too low.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>What does each step of the Gram stain do?</li>
+    <li>Why does penicillin have less effect on Gram-negative bacteria?</li>
+    <li>What is a facultative anaerobe?</li>
+    <li>Why do we count plates with 30 to 300 colonies?</li>
+</ul>
+
+</div>
+</body>
+</html>

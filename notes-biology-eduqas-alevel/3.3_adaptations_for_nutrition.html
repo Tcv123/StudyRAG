@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 3.3 — Adaptations for Nutrition</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #15803d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #15803d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdf4; border: 1px solid #dcfce7; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.3 Adaptations for Nutrition</h1>
+<p class="spec-ref">Eduqas A-Level Biology (A400) &mdash; Component 3: Requirements for Life</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know the types of nutrition, how the human gut digests and absorbs food, how the guts and teeth of herbivores and carnivores are adapted, and how parasites live.</p>
+
+<h2>1. Types of nutrition</h2>
+
+<table>
+    <tr><th>Type</th><th>How it works</th><th>Example</th></tr>
+    <tr><td><strong>Photoautotrophic</strong></td><td>Uses light to make organic molecules from CO₂ and water</td><td>Green plants, some bacteria</td></tr>
+    <tr><td><strong>Chemoautotrophic</strong></td><td>Uses energy from chemical reactions</td><td>Nitrifying bacteria</td></tr>
+    <tr><td><strong>Holozoic</strong> (heterotrophic)</td><td>Takes in food and digests it inside the body</td><td>Most animals</td></tr>
+    <tr><td><strong>Saprotrophic</strong> (heterotrophic)</td><td>Secretes enzymes on dead matter, then absorbs the products</td><td>Fungi, some bacteria</td></tr>
+    <tr><td><strong>Parasitic</strong> (heterotrophic)</td><td>Feeds on a living host and harms it</td><td><em>Taenia</em>, <em>Pediculus</em></td></tr>
+</table>
+
+<h2>2. From one cell to a tube</h2>
+
+<ul>
+    <li><em><strong>Amoeba</strong></em> takes in food by <strong>phagocytosis</strong>. Lysosomes join the food vacuole and digest the contents.</li>
+    <li><em><strong>Hydra</strong></em> has a sac with <strong>one opening</strong>. Its tentacles sting prey and push it in. Enzymes are secreted into the sac, and waste leaves by the same opening.</li>
+    <li>More complex animals have a <strong>tube</strong> with a mouth and an anus. Food moves one way, so each part can do a different job.</li>
+</ul>
+
+<h2>3. Four stages</h2>
+
+<div class="definition">
+    <strong>Ingestion</strong> takes food in. <strong>Digestion</strong> breaks large insoluble molecules into small soluble ones. <strong>Absorption</strong> moves them into the blood. <strong>Egestion</strong> removes food that was not digested.
+</div>
+
+<h2>4. The human gut</h2>
+
+<table>
+    <tr><th>Part</th><th>What happens</th></tr>
+    <tr><td><strong>Mouth</strong></td><td>Teeth chew. Saliva has amylase, which starts to digest starch.</td></tr>
+    <tr><td><strong>Oesophagus</strong></td><td>Food moves by <strong>peristalsis</strong> (waves of muscle contraction)</td></tr>
+    <tr><td><strong>Stomach</strong></td><td>Gastric juice at pH 2 has acid, which kills bacteria, and pepsin, which starts to digest protein. Mucus protects the wall.</td></tr>
+    <tr><td><strong>Duodenum</strong></td><td>Bile and pancreatic juice are added</td></tr>
+    <tr><td><strong>Ileum</strong></td><td>Digestion ends. Food is absorbed.</td></tr>
+    <tr><td><strong>Large intestine</strong></td><td>Water and mineral ions are absorbed. Faeces form.</td></tr>
+</table>
+
+<h3>Layers of the wall</h3>
+
+<p>From outside to inside: <strong>serosa</strong> (tough connective tissue), <strong>muscle</strong> (longitudinal outside, circular inside), <strong>submucosa</strong> (blood and lymph vessels and nerves), <strong>mucosa</strong> (epithelium that secretes and absorbs).</p>
+
+<h2>5. Enzymes and products</h2>
+
+<table>
+    <tr><th>Food</th><th>Enzyme</th><th>Product</th></tr>
+    <tr><td><strong>Starch</strong></td><td>Amylase</td><td>Maltose</td></tr>
+    <tr><td><strong>Maltose, sucrose, lactose</strong></td><td>Maltase, sucrase, lactase</td><td>Glucose, fructose, galactose</td></tr>
+    <tr><td><strong>Protein</strong></td><td><strong>Endopeptidases</strong> cut bonds inside the chain</td><td>Shorter chains, with more ends</td></tr>
+    <tr><td><strong>Short chains</strong></td><td><strong>Exopeptidases</strong> cut at the ends</td><td>Dipeptides and amino acids</td></tr>
+    <tr><td><strong>Dipeptides</strong></td><td>Dipeptidases</td><td>Amino acids</td></tr>
+    <tr><td><strong>Lipids</strong></td><td>Lipase</td><td>Fatty acids and monoglycerides (or glycerol)</td></tr>
+</table>
+
+<p><strong>Bile</strong> is made in the liver and stored in the gall bladder. Bile salts <strong>emulsify</strong> fat into small drops, which gives lipase a larger surface. Bile is alkaline and neutralises stomach acid. It has no enzymes.</p>
+
+<h3>Absorption in the Ileum</h3>
+<p>The ileum (final section of the small intestine) is the primary site of nutrient absorption. It is highly adapted with <strong>villi</strong> (finger-like projections ~0.5-1 mm long) and <strong>microvilli</strong> (microscopic membrane folds on the apical surface of epithelial cells, forming the "brush border") that together increase the absorptive surface area by a factor of ~600.</p>
+
+<p>Each villus has:</p>
+<ul>
+<li><strong>Single layer of columnar epithelial cells:</strong> Thin barrier — short diffusion distance.</li>
+<li><strong>Microvilli (brush border):</strong> Increase surface area by ~20-fold. Also contain membrane-bound digestive enzymes (maltase, sucrase, lactase, dipeptidases) for final-stage digestion.</li>
+<li><strong>Dense capillary network:</strong> Maintains a steep concentration gradient for glucose and amino acids by rapidly carrying absorbed nutrients away in the blood (to the liver via the hepatic portal vein).</li>
+<li><strong>Central lacteal:</strong> A blind-ended lymph vessel that absorbs lipids. Fatty acids and glycerol are recombined into triglycerides in the epithelial cells, packaged with cholesterol and proteins into <strong>chylomicrons</strong> (lipoprotein particles), and exported into the lacteal by exocytosis. Lipids travel via the lymphatic system rather than the blood because chylomicrons are too large for blood capillaries.</li>
+<li><strong>Numerous mitochondria:</strong> Epithelial cells are packed with mitochondria to provide the ATP needed for active transport (Na<sup>+</sup>/K<sup>+</sup> ATPase) and co-transport of glucose and amino acids.</li>
+</ul>
+
+<p><strong>Glucose absorption</strong> occurs by sodium-glucose co-transport (SGLT1) on the apical membrane and facilitated diffusion (GLUT2) on the basal membrane.</p>
+
+<p><strong>Amino acid absorption</strong> occurs by a similar co-transport mechanism — different amino acid transporters couple amino acid uptake to the sodium gradient.</p>
+
+<h3>What are the products used for?</h3>
+
+<ul>
+    <li><strong>Glucose:</strong> respiration, or stored as glycogen or fat.</li>
+    <li><strong>Amino acids:</strong> to make proteins. The liver deaminates any extra, because it cannot be stored.</li>
+    <li><strong>Lipids:</strong> membranes, hormones, energy stores.</li>
+</ul>
+
+<h2>6. Teeth and guts</h2>
+
+<table>
+    <tr><th></th><th>Herbivore, such as a sheep</th><th>Carnivore, such as a dog</th></tr>
+    <tr><td><strong>Incisors</strong></td><td>Lower ones cut against a horny pad</td><td>Sharp. They pull meat from bone.</td></tr>
+    <tr><td><strong>Canines</strong></td><td>Small, like incisors. There is a gap (<strong>diastema</strong>) behind them.</td><td>Large and pointed. They seize and kill.</td></tr>
+    <tr><td><strong>Molars</strong></td><td>Interlocking W and M ridges that grind</td><td><strong>Carnassials</strong> slide past each other like scissors</td></tr>
+    <tr><td><strong>Growth of teeth</strong></td><td>Open roots. They keep growing.</td><td>Closed roots. They stop growing.</td></tr>
+    <tr><td><strong>Jaw movement</strong></td><td>Side to side</td><td>Up and down only</td></tr>
+    <tr><td><strong>Gut</strong></td><td>Long, as cellulose is hard to digest</td><td>Short, as protein is easy to digest</td></tr>
+</table>
+
+<h2>7. Ruminants</h2>
+
+<p>Cows and sheep cannot make <strong>cellulase</strong>. They depend on microbes in the <strong>rumen</strong>. This is <strong>mutualism</strong>: both gain.</p>
+
+<ol>
+    <li>Grass is chewed, mixed with saliva and swallowed into the <strong>rumen</strong>.</li>
+    <li>Microbes make cellulase and digest cellulose to glucose. They ferment it to <strong>organic acids</strong>, which the cow absorbs for energy. Carbon dioxide and methane are waste.</li>
+    <li>The grass passes to the <strong>reticulum</strong>, forms cud, and goes back to the mouth to be chewed again.</li>
+    <li>In the <strong>omasum</strong> water is absorbed.</li>
+    <li>In the <strong>abomasum</strong>, the true stomach, pepsin and acid digest protein, including that of the microbes.</li>
+    <li>Products are absorbed in the small intestine.</li>
+</ol>
+
+<h2>8. Parasites</h2>
+
+<div class="definition">
+    A <strong>parasite</strong> lives on or in a host. It gains food, and the host is harmed.
+</div>
+
+<h3>The pork tapeworm, <em>Taenia solium</em></h3>
+
+<p>An adult lives in the human gut (the <strong>primary host</strong>). Pigs are the <strong>secondary host</strong>. People catch it from pork that is not cooked enough.</p>
+
+<table>
+    <tr><th>Problem in the gut</th><th>Adaptation</th></tr>
+    <tr><td><strong>Food is pushed along by peristalsis</strong></td><td>Suckers and hooks hold on to the wall</td></tr>
+    <tr><td><strong>Digestive enzymes</strong></td><td>A thick cuticle, and inhibitors against enzymes</td></tr>
+    <tr><td><strong>Immune response</strong></td><td>The cuticle protects it</td></tr>
+    <tr><td><strong>Little oxygen</strong></td><td>It respires anaerobically</td></tr>
+    <tr><td><strong>Hard to reach a new host</strong></td><td>Each segment has male and female organs. It makes huge numbers of eggs with resistant shells.</td></tr>
+</table>
+
+<p>Its food is already digested, so it has no gut. It absorbs food through its large surface. It also has little need for sense organs or for moving.</p>
+
+<h3>The head louse, <em>Pediculus</em></h3>
+
+<p>Lice live on the outside of the body (<strong>ectoparasites</strong>) and suck blood from the scalp. They have claws that hold hair, and they glue their eggs (<strong>nits</strong>) to it. They cannot fly or jump, so they spread when heads touch. The whole life cycle takes place on one host.</p>
+
+<div class="exam-tip">Learn one herbivore and one carnivore in detail. Link each tooth to the food it deals with.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>How is a saprotroph different from a parasite?</li>
+    <li>Why are endopeptidases and exopeptidases more effective together?</li>
+    <li>How does a cow gain from the microbes in its rumen?</li>
+    <li>Give three ways in which <em>Taenia</em> is adapted to the gut.</li>
+</ul>
+
+</div>
+</body>
+</html>

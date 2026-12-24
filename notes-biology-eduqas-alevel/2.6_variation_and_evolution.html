@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.6 — Variation and Evolution</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #15803d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #15803d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdf4; border: 1px solid #dcfce7; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.6 Variation and Evolution</h1>
+<p class="spec-ref">Eduqas A-Level Biology (A400) &mdash; Component 2: Continuity of Life</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know what causes variation, how selection and chance change allele frequencies, how to use the Hardy–Weinberg equation, and how new species form.</p>
+
+<h2>1. Types of variation</h2>
+
+<table>
+    <tr><th></th><th>Continuous</th><th>Discontinuous</th></tr>
+    <tr><td><strong>Pattern</strong></td><td>A range of values with no gaps</td><td>Separate groups</td></tr>
+    <tr><td><strong>Genes</strong></td><td>Many genes (<strong>polygenic</strong>), each with a small effect</td><td>One or a few genes</td></tr>
+    <tr><td><strong>Environment</strong></td><td>Large effect</td><td>Little or no effect</td></tr>
+    <tr><td><strong>Graph</strong></td><td>Bell-shaped curve</td><td>Bar chart</td></tr>
+    <tr><td><strong>Example</strong></td><td>Height, mass</td><td>Blood group</td></tr>
+</table>
+
+<table>
+    <tr><th></th><th>Heritable</th><th>Non-heritable</th></tr>
+    <tr><td><strong>Cause</strong></td><td>Genes: mutation, crossing over, independent assortment, random fertilisation</td><td>The environment, such as diet or light</td></tr>
+    <tr><td><strong>Passed on?</strong></td><td>Yes</td><td>No (though some epigenetic changes can be)</td></tr>
+</table>
+
+<h2>2. Competition and selective agencies</h2>
+
+<ul>
+    <li><strong>Intraspecific competition</strong> is between members of the <strong>same</strong> species. It is usually fiercest, because they need exactly the same things. It is the basis of natural selection.</li>
+    <li><strong>Interspecific competition</strong> is between <strong>different</strong> species. Two species cannot fill the same niche for long. This is the <strong>competitive exclusion principle</strong>.</li>
+</ul>
+
+<div class="definition">
+    A <strong>selective agency</strong> is a factor that affects the chance of survival, such as food supply, breeding sites, climate, predators or human action.
+</div>
+
+<h3>Darwin's Theory of Natural Selection</h3>
+<ol>
+<li><strong>Variation exists</strong> within a population due to genetic differences (caused by mutation, meiosis, and sexual reproduction).</li>
+<li><strong>Overproduction:</strong> Organisms produce more offspring than the environment can support.</li>
+<li><strong>Struggle for existence:</strong> There is competition for limited resources (food, territory, mates) — <strong>intraspecific competition</strong>.</li>
+<li><strong>Differential survival:</strong> Individuals with alleles conferring advantageous phenotypes for the current environment are more likely to survive (they have greater <strong>fitness</strong>).</li>
+<li><strong>Differential reproduction:</strong> Survivors reproduce and pass on their advantageous alleles to offspring at a higher frequency.</li>
+<li><strong>Cumulative change:</strong> Over many generations, the frequency of advantageous alleles increases in the population — the population <strong>evolves</strong>.</li>
+</ol>
+
+<div class="exam-tip">
+When describing natural selection in exam answers: (1) start with variation existing within a population due to mutation; (2) mention a specific selection pressure; (3) explain which phenotype has a survival/reproductive advantage; (4) state that advantageous alleles are passed to offspring; (5) conclude that allele frequency changes over generations. Never say organisms "choose" to evolve or "try" to adapt — evolution is not directed or intentional.
+</div>
+
+<h3>Types of Selection</h3>
+<table>
+<tr><th>Type</th><th>Description</th><th>Effect on Variation</th><th>Example</th></tr>
+<tr><td><strong>Directional</strong></td><td>Individuals at one extreme of the phenotype range have higher fitness; the mean phenotype shifts in one direction</td><td>Reduces variation; shifts allele frequency towards the favoured extreme</td><td>Antibiotic resistance in bacteria — resistant individuals survive and increase in frequency; industrial melanism in peppered moths</td></tr>
+<tr><td><strong>Stabilising</strong></td><td>Individuals with the intermediate (average) phenotype are favoured; both extremes are selected against</td><td>Reduces variation; maintains the mean; narrows the distribution</td><td>Human birth weight — very low or very high birth weights have higher mortality; clutch size in birds</td></tr>
+<tr><td><strong>Disruptive</strong></td><td>Individuals at both extremes of the range are favoured over intermediates</td><td>Increases variation; can produce a bimodal distribution; may lead to speciation</td><td>Beak size in seed-cracking finches — large beaks for large seeds, small beaks for small seeds; intermediate beaks are less efficient at either</td></tr>
+</table>
+
+<h3>An example: the peppered moth</h3>
+
+<p>Before the 1800s most peppered moths in the UK were pale. In towns, soot blackened the trees. Birds saw pale moths more easily, so dark moths survived and bred. The allele for dark colour became common. When air became cleaner, pale moths became common again.</p>
+
+<h3>Chance: genetic drift</h3>
+
+<div class="definition">
+  <strong>Genetic drift:</strong> A change in allele frequencies from one generation to the next that happens by chance, not because one allele gives an advantage.
+</div>
+
+<p>Each generation, only some individuals reproduce, and each offspring receives a random sample of each parent&rsquo;s alleles. So the alleles passed on are a random sample of the gene pool. In a large population these chance effects are tiny and tend to cancel out. In a small population, the random sample is small, so allele frequencies can change a lot from one generation to the next purely by luck (for example, if a few individuals carrying a particular allele happen to die in an accident or happen to leave no offspring).</p>
+
+<ul>
+  <li>Drift can increase or decrease the frequency of any allele, including advantageous ones.</li>
+  <li>Over many generations it can lead to an allele being <strong>lost</strong> (frequency 0) or <strong>fixed</strong> (frequency 1), which reduces genetic diversity.</li>
+  <li>Drift does not make a population better adapted, unlike natural selection.</li>
+  <li>It has the greatest effect in small, isolated populations, which is why it matters for rare and endangered species.</li>
+</ul>
+
+<h3>Population bottlenecks and the founder effect</h3>
+
+<p>Two situations make populations small and therefore let chance have a large effect on allele frequencies.</p>
+
+<p><strong>Population bottleneck.</strong> An event such as a natural disaster, disease outbreak or heavy hunting kills most of a population, regardless of the alleles individuals carry. The few survivors carry only a sample of the original gene pool, so some alleles are lost and others may become much more (or less) common by chance. Even when the population grows again, its genetic diversity stays low for many generations, because new alleles only arise slowly by mutation.</p>
+
+<p><strong>Example:</strong> the northern elephant seal was hunted almost to extinction in the late nineteenth century, leaving a very small population. Although numbers have since recovered to many thousands, the species now shows very low genetic diversity.</p>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 600 250" style="max-width:600px; width:100%; height:auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="300" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Population Bottleneck</text>
+  <defs>
+    <marker id="arrowBN8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1a1a2e"/>
+    </marker>
+  </defs>
+  
+  <path d="M40,50 L230,50 L270,110 L330,110 L370,50 L560,50" fill="none" stroke="#1e3a5f" stroke-width="1.5"/>
+  <path d="M40,200 L230,200 L270,140 L330,140 L370,200 L560,200" fill="none" stroke="#1e3a5f" stroke-width="1.5"/>
+  
+  <circle cx="70" cy="75" r="7" fill="#2563eb"/><circle cx="95" cy="95" r="7" fill="#DC2626"/><circle cx="120" cy="70" r="7" fill="#16A34A"/><circle cx="145" cy="100" r="7" fill="#D97706"/>
+  <circle cx="170" cy="75" r="7" fill="#2563eb"/><circle cx="195" cy="95" r="7" fill="#16A34A"/><circle cx="75" cy="125" r="7" fill="#D97706"/><circle cx="100" cy="150" r="7" fill="#2563eb"/>
+  <circle cx="125" cy="125" r="7" fill="#DC2626"/><circle cx="150" cy="150" r="7" fill="#16A34A"/><circle cx="175" cy="125" r="7" fill="#DC2626"/><circle cx="200" cy="150" r="7" fill="#2563eb"/>
+  <circle cx="70" cy="175" r="7" fill="#16A34A"/><circle cx="120" cy="178" r="7" fill="#D97706"/><circle cx="170" cy="178" r="7" fill="#2563eb"/><circle cx="215" cy="125" r="7" fill="#D97706"/>
+  
+  <circle cx="285" cy="125" r="7" fill="#2563eb"/><circle cx="305" cy="125" r="7" fill="#2563eb"/><circle cx="325" cy="125" r="7" fill="#DC2626"/>
+  
+  <circle cx="400" cy="75" r="7" fill="#2563eb"/><circle cx="425" cy="95" r="7" fill="#2563eb"/><circle cx="450" cy="70" r="7" fill="#DC2626"/><circle cx="475" cy="100" r="7" fill="#2563eb"/>
+  <circle cx="500" cy="75" r="7" fill="#2563eb"/><circle cx="525" cy="95" r="7" fill="#DC2626"/><circle cx="405" cy="125" r="7" fill="#2563eb"/><circle cx="430" cy="150" r="7" fill="#2563eb"/>
+  <circle cx="455" cy="125" r="7" fill="#2563eb"/><circle cx="480" cy="150" r="7" fill="#DC2626"/><circle cx="505" cy="125" r="7" fill="#2563eb"/><circle cx="530" cy="150" r="7" fill="#2563eb"/>
+  <circle cx="400" cy="175" r="7" fill="#DC2626"/><circle cx="450" cy="178" r="7" fill="#2563eb"/><circle cx="500" cy="178" r="7" fill="#2563eb"/><circle cx="545" cy="125" r="7" fill="#2563eb"/>
+  
+  <text x="140" y="222" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#1a1a2e">Original population</text>
+  <text x="140" y="236" text-anchor="middle" font-family="system-ui" font-size="8" fill="#666">four alleles, all fairly common</text>
+  <text x="300" y="222" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#1a1a2e">Few survivors</text>
+  <text x="300" y="236" text-anchor="middle" font-family="system-ui" font-size="8" fill="#666">chance, not fitness</text>
+  <text x="470" y="222" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#1a1a2e">Recovered population</text>
+  <text x="470" y="236" text-anchor="middle" font-family="system-ui" font-size="8" fill="#666">two alleles lost; frequencies changed</text>
+  <path d="M240,40 L360,40" fill="none" stroke="#1a1a2e" stroke-width="1" marker-end="url(#arrowBN8)"/>
+  <text x="300" y="36" text-anchor="middle" font-family="system-ui" font-size="8" fill="#1a1a2e">time</text>
+</svg>
+</div>
+
+<p><strong>Founder effect.</strong> A small group of individuals leaves a large population and starts a new, isolated population (for example, colonising an island or a religious community that marries only within the group). The founders carry only a small, random sample of the original gene pool, so the new population&rsquo;s allele frequencies can be very different from those of the parent population. An allele that was rare in the original population may, by chance, be common among the founders.</p>
+
+<p><strong>Example:</strong> the Old Order Amish community of Lancaster County, Pennsylvania, descends from a small number of founders and has mostly married within the group. Ellis&ndash;van Creveld syndrome, a recessive condition that is very rare in most populations, occurs at a much higher frequency in this community.</p>
+
+<div class="exam-tip">
+  Bottlenecks and the founder effect are both forms of genetic drift, and in both cases the key word is <strong>chance</strong>: the surviving or founding individuals are not selected for their alleles. The difference is the cause. A bottleneck is a sharp fall in the size of an existing population; the founder effect is a new population being started by a few individuals. In both, a reduced gene pool means less genetic diversity, which can reduce a population&rsquo;s ability to adapt to future change (for example a new disease).
+</div>
+
+<h3>The Hardy&ndash;Weinberg equation</h3>
+
+<p>The Hardy&ndash;Weinberg principle predicts that allele and genotype frequencies in a population stay constant from generation to generation, provided certain conditions are met. For a gene with two alleles, a dominant allele A with frequency <em>p</em> and a recessive allele a with frequency <em>q</em>:</p>
+
+<div class="equation">
+  p + q = 1
+</div>
+<div class="equation">
+  p<sup>2</sup> + 2pq + q<sup>2</sup> = 1
+</div>
+
+<p>where p<sup>2</sup> is the frequency of the AA genotype, 2pq the frequency of heterozygotes (Aa), and q<sup>2</sup> the frequency of aa. The second equation comes from random mating: the chance of an offspring getting A from both parents is p &times; p, a from both is q &times; q, and one of each is pq + qp = 2pq.</p>
+
+<p><strong>Conditions for Hardy&ndash;Weinberg equilibrium:</strong></p>
+<ul>
+  <li>a very large population, so genetic drift is negligible;</li>
+  <li>random mating;</li>
+  <li>no selection (all genotypes survive and reproduce equally well);</li>
+  <li>no mutation at that locus;</li>
+  <li>no migration into or out of the population (no gene flow).</li>
+</ul>
+
+<h3>When does it apply?</h3>
+
+<p>The equation assumes that allele frequencies stay the same from one generation to the next. This is true only if:</p>
+
+<ul>
+    <li>the population is large</li>
+    <li>mating is random</li>
+    <li>there is no mutation</li>
+    <li>there is no migration in or out</li>
+    <li>there is no selection: all genotypes are equally fertile</li>
+</ul>
+
+<p>If the frequencies <strong>do</strong> change, the population is evolving.</p>
+
+<h3>Worked example 1: estimating carrier frequency</h3>
+
+<p>Cystic fibrosis is caused by a recessive allele. In populations of northern European descent, about 1 in 2500 babies is born with the condition.</p>
+<ol>
+  <li>Affected people are homozygous recessive, so q<sup>2</sup> = 1/2500 = 0.0004.</li>
+  <li>q = &radic;0.0004 = 0.02.</li>
+  <li>p = 1 &minus; q = 0.98.</li>
+  <li>Carrier frequency = 2pq = 2 &times; 0.98 &times; 0.02 = 0.0392, which is about 3.9%, or roughly 1 in 25 people.</li>
+</ol>
+<p>So although the condition affects only 0.04% of babies, around one person in 25 carries the allele. Most copies of a rare recessive allele are hidden in heterozygotes.</p>
+
+<h2>3. Isolation and new species</h2>
+
+<div class="definition">
+    <strong>Speciation</strong> is the forming of new species. It can happen when populations are isolated, so that genes no longer flow between them.
+</div>
+
+<table>
+    <tr><th>Isolation</th><th>How it works</th></tr>
+    <tr><td><strong>Geographical</strong></td><td>A river, sea or mountain range splits the population (<strong>allopatric</strong> speciation)</td></tr>
+    <tr><td><strong>Behavioural</strong></td><td>Songs or courtship displays differ</td></tr>
+    <tr><td><strong>Morphological (mechanical)</strong></td><td>Sex organs do not fit together</td></tr>
+    <tr><td><strong>Seasonal</strong></td><td>They breed at different times of year</td></tr>
+    <tr><td><strong>Gametic</strong></td><td>Pollen or sperm cannot reach or fuse with the egg</td></tr>
+    <tr><td><strong>Hybrid sterility</strong></td><td>Offspring are infertile. A <strong>mule</strong> has 63 chromosomes, and they cannot pair in meiosis.</td></tr>
+</table>
+
+<p>Speciation without a physical barrier is <strong>sympatric</strong>.</p>
+
+<h3>Steps in speciation</h3>
+
+<ol>
+    <li>A population is split into isolated groups.</li>
+    <li>Different mutations happen in each group.</li>
+    <li>Selection pressures differ, so different alleles become common.</li>
+    <li>Over many generations the groups become very different.</li>
+    <li>If they meet again, they cannot breed to give fertile offspring. They are now separate species.</li>
+</ol>
+
+<h3>Allopatric Speciation</h3>
+<ol>
+<li>A population is geographically separated by a physical barrier (mountain range, river, ocean, glacier, human development).</li>
+<li>The two sub-populations experience <strong>different selection pressures</strong> and <strong>different mutations</strong> occur randomly in each.</li>
+<li><strong>Genetic drift</strong> (especially if populations are small) further increases divergence.</li>
+<li>No gene flow between the populations (they cannot interbreed because of the barrier).</li>
+<li>Over many generations, the allele frequencies diverge so much that the populations develop <strong>reproductive isolation</strong> — they can no longer interbreed successfully even if the barrier is removed.</li>
+<li>Two new species have formed.</li>
+</ol>
+
+<p><strong>Example:</strong> Darwin's finches on the Galapagos Islands — ancestral finch population colonised different islands, each with different food sources. Different beak shapes evolved through natural selection on each island, eventually producing ~18 different species.</p>
+
+<h3>Sympatric Speciation</h3>
+<p>Speciation without geographic isolation. This can occur through:</p>
+<ul>
+<li><strong>Polyploidy</strong> (especially in plants): A mutation error during cell division produces offspring with extra sets of chromosomes (e.g. 4n instead of 2n). These cannot breed with the original 2n population (meiosis fails to produce viable gametes when crossed). Common in plants — up to 70% of flowering plant species are polyploid. Many crop species are polyploid (wheat is 6n, strawberry is 8n).</li>
+<li><strong>Ecological niche differentiation:</strong> Populations exploit different food sources or habitats within the same area, reducing gene flow between them.</li>
+<li><strong>Temporal reproductive isolation:</strong> Populations breed at different times (different seasons, different times of day).</li>
+<li><strong>Behavioural isolation:</strong> Different courtship behaviours prevent interbreeding.</li>
+</ul>
+
+<h2>4. Practical: continuous variation and the t-test</h2>
+
+<p>Measure a feature, such as the length of leaves in the sun and in the shade. Take at least 30 random samples from each place. Find the mean and standard deviation.</p>
+
+<p><strong>Student's t-test</strong> compares two means.</p>
+
+<ol>
+    <li><strong>Null hypothesis:</strong> there is no significant difference between the means.</li>
+    <li>Calculate t from the means, standard deviations and sample sizes.</li>
+    <li>Degrees of freedom = n₁ + n₂ − 2.</li>
+    <li>If t is larger than the critical value at p = 0.05, reject the null hypothesis. The probability that the difference is due to chance is less than 5%.</li>
+</ol>
+
+<div class="exam-tip">Organisms do not mutate "in order to" survive. Mutations are random. Selection then acts on the variation that is already there.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>What makes genetic drift important in small populations?</li>
+    <li>If q² = 0.09, what is the frequency of heterozygotes?</li>
+    <li>Why is a mule sterile?</li>
+    <li>What does a t-test compare?</li>
+</ul>
+
+</div>
+</body>
+</html>

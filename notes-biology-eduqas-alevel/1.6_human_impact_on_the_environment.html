@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.6 — Human Impact on the Environment</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #15803d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #15803d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdf4; border: 1px solid #dcfce7; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.6 Human Impact on the Environment</h1>
+<p class="spec-ref">Eduqas A-Level Biology (A400) &mdash; Component 1: Energy for Life</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know why species are lost, how gene pools can be saved, how farming and fishing conflict with conservation, and what planetary boundaries are.</p>
+
+<h2>1. Why do species become extinct?</h2>
+
+<div class="definition">
+    A species is <strong>extinct</strong> when no living member is left. It is <strong>endangered</strong> when it is likely to become extinct soon.
+</div>
+
+<table>
+    <tr><th>Cause</th><th>Example</th></tr>
+    <tr><td><strong>Loss of habitat</strong></td><td>Forests cleared, wetlands drained, hedgerows removed</td></tr>
+    <tr><td><strong>Overhunting and overfishing</strong></td><td>Rhinos killed for horn, cod caught faster than they breed</td></tr>
+    <tr><td><strong>Introduced species</strong></td><td>Rats and goats on islands</td></tr>
+    <tr><td><strong>Pollution</strong></td><td>Oil spills, pesticides, plastic</td></tr>
+    <tr><td><strong>Climate change</strong></td><td>Polar bears lose the sea ice they hunt on</td></tr>
+    <tr><td><strong>Natural selection</strong></td><td>Species that do not adapt have always been lost</td></tr>
+</table>
+
+<h2>2. Why conserve gene pools?</h2>
+
+<ul>
+    <li><strong>Future use:</strong> wild relatives of crops may hold alleles for resistance to disease or drought.</li>
+    <li><strong>Medicines:</strong> many drugs first came from plants.</li>
+    <li><strong>Stability:</strong> ecosystems with many species cope better with change.</li>
+    <li><strong>Ethics:</strong> many people think that we have a duty to protect other species.</li>
+</ul>
+
+<h3>Conservation Strategies</h3>
+
+<p><strong>In-situ conservation:</strong> Protecting species in their natural habitat. Examples include national parks, nature reserves, Sites of Special Scientific Interest (SSSIs), wildlife corridors, and marine protected areas. This maintains natural ecological interactions and allows evolution to continue.</p>
+
+<p><strong>Ex-situ conservation:</strong> Protecting species outside their natural habitat. Examples include zoos, botanic gardens, seed banks (e.g., Svalbard Global Seed Vault), captive breeding programmes, and frozen zoos (storing genetic material). These are important for critically endangered species but cannot conserve entire ecosystems.</p>
+
+<h3>Evaluating Zoos and Seed Banks</h3>
+
+<p><strong>Zoos</strong> help conserve endangered species and their genetic diversity through:</p>
+<ul>
+  <li><strong>Captive breeding programmes:</strong> Records of each animal's ancestry (studbooks) are kept and animals are exchanged between zoos (or artificial insemination is used) to avoid inbreeding and maintain genetic diversity.</li>
+  <li><strong>Reintroduction programmes:</strong> Animals bred in captivity are released into the wild to restore populations (e.g. Arabian oryx).</li>
+  <li><strong>Scientific research:</strong> Into the species' reproduction, behaviour, nutrition and disease, which supports breeding and conservation in the wild.</li>
+  <li><strong>Education:</strong> Raising public awareness of conservation and raising funds.</li>
+</ul>
+<p>Limitations: captive populations are small, so genetic diversity can still be lost; some animals do not breed well in captivity; reintroduced animals may lack survival skills (finding food, avoiding predators), may carry or lack resistance to diseases, and will fail unless the original threats to their habitat have been removed; programmes are expensive.</p>
+
+<p><strong>Seed banks</strong> (e.g. the Millennium Seed Bank at Wakehurst) store seeds that have been dried and kept at about &minus;20 &deg;C, so they remain viable for many years. Seeds are collected from many plants and populations to capture genetic diversity. Samples are tested periodically for germination and, if viability falls, plants are grown to produce fresh seed. Research is done into the conditions needed for germination and storage. Advantages: large numbers of species and seeds can be stored cheaply in a small space, for a long time, with little risk of disease. Limitations: some seeds (recalcitrant seeds) cannot survive drying or freezing; stored seeds do not evolve in response to changing environmental conditions; seeds collected may not represent all of the species' genetic diversity; reintroduction needs suitable habitat.</p>
+
+<div class="exam-tip">
+  In essay questions about conservation, discuss reasons for conserving biodiversity (ecological, economic, ethical, aesthetic), the advantages and limitations of both in-situ and ex-situ approaches, and suggest how the two can work together (e.g., captive breeding followed by reintroduction to protected habitats).
+</div>
+
+<h2>3. Conflict: farming</h2>
+
+<table>
+    <tr><th>Farming practice</th><th>Harm</th><th>Ways to reduce it</th></tr>
+    <tr><td><strong>Removing hedgerows</strong></td><td>Habitat, food and wildlife corridors are lost</td><td>Pay farmers to keep or replant them</td></tr>
+    <tr><td><strong>Monoculture</strong></td><td>One crop supports few species. Soil loses the same minerals each year.</td><td>Rotate crops, leave wide field margins</td></tr>
+    <tr><td><strong>Overgrazing</strong></td><td>Plants are eaten faster than they grow. Hooves press the soil down, so water runs off.</td><td>Fewer animals, moved often</td></tr>
+    <tr><td><strong>Pesticides</strong></td><td>Useful insects die too</td><td>Use biological control or resistant crops</td></tr>
+</table>
+
+<h2>4. Conflict: deforestation</h2>
+
+<p>Trees are cleared for timber, fuel, roads, homes and farmland.</p>
+
+<ul>
+    <li>Roots no longer hold the soil, so it <strong>erodes</strong> and can cause floods.</li>
+    <li>Fewer leaves fall, so the soil loses humus and minerals.</li>
+    <li>Less water is transpired, so the local climate becomes drier.</li>
+    <li>Less carbon dioxide is taken in, and burning releases more.</li>
+</ul>
+
+<p><strong>Managed woodland</strong> can last for ever. In <strong>coppicing</strong>, trees are cut near the ground and grow new shoots. In <strong>selective cutting</strong>, only large trees are felled. In <strong>long rotation</strong>, each area is left for many years.</p>
+
+<h2>5. Conflict: overfishing</h2>
+
+<p>If fish are caught before they can breed, the stock falls and may crash.</p>
+
+<table>
+    <tr><th>Rule</th><th>How it helps</th></tr>
+    <tr><td><strong>Quotas</strong></td><td>Limit the mass of each species that can be landed</td></tr>
+    <tr><td><strong>Larger mesh</strong></td><td>Young fish escape and can breed later</td></tr>
+    <tr><td><strong>Exclusion zones and closed seasons</strong></td><td>Protect places and times where fish spawn</td></tr>
+    <tr><td><strong>Smaller fleets</strong></td><td>Fewer boats means less fishing</td></tr>
+    <tr><td><strong>Fish farms</strong></td><td>Supply fish without catching wild ones</td></tr>
+</table>
+
+<p>Fish farms have problems too. Disease spreads quickly, waste causes eutrophication, escaped fish may breed with wild ones, and wild fish are caught to feed the farmed ones.</p>
+
+<h2>6. Sustainability and decisions</h2>
+
+<div class="definition">
+    <strong>Sustainable</strong> use meets our needs today without stopping people in the future from meeting theirs.
+</div>
+
+<p>Governments should use <strong>sound science</strong>. This means good data, collected over time, that other scientists have checked. An <strong>environmental impact assessment</strong> lists the habitats and species at a site before building starts, and says how harm can be reduced.</p>
+
+<h2>7. Planetary boundaries</h2>
+
+<div class="definition">
+    <strong>Planetary boundaries</strong> are limits to nine Earth systems. Within them, people can live safely. If we go past them, there may be sudden and lasting harm.
+</div>
+
+<p>The idea was first put forward in <strong>2009</strong>. Scientists have updated the values since then.</p>
+
+<table>
+    <tr><th>Boundary</th><th>State</th><th>Notes</th></tr>
+    <tr><td><strong>Climate change</strong></td><td>Crossed</td><td>Carbon dioxide and other gases trap more heat</td></tr>
+    <tr><td><strong>Biosphere integrity</strong> (biodiversity)</td><td>Crossed</td><td>Species are being lost far faster than in the past</td></tr>
+    <tr><td><strong>Land-system change</strong></td><td>Crossed</td><td>Too much forest has become farmland</td></tr>
+    <tr><td><strong>Biogeochemical flows</strong> (nitrogen and phosphorus)</td><td>Crossed</td><td>Fertiliser causes eutrophication</td></tr>
+    <tr><td><strong>Fresh water</strong></td><td>Judged crossed in recent studies</td><td>Too much is taken from rivers and the ground</td></tr>
+    <tr><td><strong>Novel entities</strong> (new chemicals and plastics)</td><td>Judged crossed in recent studies</td><td>Many are made faster than they can be tested</td></tr>
+    <tr><td><strong>Ocean acidification</strong></td><td>Close to the limit, and recent studies suggest that it has been crossed</td><td>The sea takes in carbon dioxide</td></tr>
+    <tr><td><strong>Aerosol loading</strong> (particles in the air)</td><td>Not crossed worldwide</td><td>High in some regions, such as South Asia</td></tr>
+    <tr><td><strong>Stratospheric ozone</strong></td><td>Not crossed</td><td>It is recovering since CFCs were banned</td></tr>
+</table>
+
+<p>The first four in the table are the <strong>core</strong> examples to learn. The ozone boundary shows that countries can act together and succeed.</p>
+
+<h3>Biofuels: a difficult choice</h3>
+
+<p>Biofuels, such as bioethanol, release carbon dioxide that plants took in not long before. But growing the crops uses land, water and fertiliser. Forest may be cleared, and food may cost more. Solving one boundary problem can make another worse.</p>
+
+<div class="exam-tip">Give both sides. A good answer names the evidence, says who gains and who loses, and then makes a judgement.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Give three human causes of extinction.</li>
+    <li>How do seed banks protect a gene pool?</li>
+    <li>How does mesh size affect fish stocks?</li>
+    <li>Name four planetary boundaries that have been crossed.</li>
+</ul>
+
+</div>
+</body>
+</html>

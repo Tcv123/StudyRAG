@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 3.4 — Homeostasis and the Kidney</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #15803d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #15803d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdf4; border: 1px solid #dcfce7; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.4 Homeostasis and the Kidney</h1>
+<p class="spec-ref">Eduqas A-Level Biology (A400) &mdash; Component 3: Requirements for Life</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know how the body keeps conditions steady, how the kidney filters blood and controls water, how kidney failure is treated, and how other animals are adapted.</p>
+
+<h2>1. Homeostasis</h2>
+
+<div class="definition">
+<strong>Homeostasis:</strong> The maintenance of a relatively constant internal environment within tolerable limits, despite changes in the external environment. It involves <strong>receptors</strong> detecting deviations from a set point, a <strong>coordination centre</strong> processing information, and <strong>effectors</strong> bringing about corrective responses. Most homeostatic mechanisms use <strong>negative feedback</strong>.
+</div>
+
+<h3>Negative Feedback</h3>
+<p>Negative feedback is the mechanism by which a deviation from a set point triggers a response that <strong>returns the system to the set point</strong> (opposes the original change). It maintains stability but cannot maintain a perfectly constant value — there is always a slight oscillation around the set point.</p>
+
+<div class="definition">
+<strong>Positive feedback:</strong> A deviation from the set point triggers a response that <strong>amplifies the change further</strong>. This is destabilising but useful in specific situations: action potential generation (Na<sup>+</sup> influx opens more Na<sup>+</sup> channels), blood clotting cascade, oxytocin during childbirth (contractions stimulate more oxytocin release), and fruit ripening (ethylene production stimulates more ethylene).
+</div>
+
+<h3>Positive feedback</h3>
+
+<p>In <strong>positive feedback</strong> a change leads to more of the same change. Examples are the release of oxytocin in birth and the clotting of blood. It moves conditions away from the set point.</p>
+
+<h2>2. Excretion</h2>
+
+<div class="definition">
+    <strong>Excretion</strong> is the removal of waste made by the body's own metabolism.
+</div>
+
+<p>The body cannot store extra amino acids. In the liver, the amine group is removed (<strong>deamination</strong>). This forms <strong>ammonia</strong>, which is very toxic. The liver joins it with carbon dioxide to make <strong>urea</strong>, which is less toxic. The kidneys then remove it.</p>
+
+<h3>Gross and Microscopic Structure of the Kidney</h3>
+
+<p>Humans have two kidneys at the back of the abdomen. Blood reaches each kidney in a <strong>renal artery</strong> and leaves in a <strong>renal vein</strong>. Urine drains from each kidney down a <strong>ureter</strong> to the bladder.</p>
+
+<p><strong>Gross structure</strong> (seen in a longitudinal section):</p>
+<ul>
+  <li><strong>Capsule:</strong> a tough outer layer.</li>
+  <li><strong>Cortex:</strong> the outer region, containing the glomeruli, Bowman's capsules and convoluted tubules.</li>
+  <li><strong>Medulla:</strong> the inner region, arranged in cone-shaped <strong>renal pyramids</strong>, containing the loops of Henle and collecting ducts.</li>
+  <li><strong>Pelvis:</strong> the space where urine collects from the collecting ducts before entering the ureter.</li>
+</ul>
+
+<p><strong>Microscopic structure.</strong> Each kidney contains around a million <strong>nephrons</strong>. A nephron consists of:</p>
+<ol>
+  <li><strong>Bowman's capsule</strong> (renal capsule), a cup surrounding a knot of capillaries, the <strong>glomerulus</strong>. Blood enters the glomerulus in an afferent arteriole and leaves in a narrower efferent arteriole.</li>
+  <li>The <strong>proximal convoluted tubule</strong> (PCT), in the cortex.</li>
+  <li>The <strong>loop of Henle</strong>, with a descending limb and an ascending limb dipping into the medulla.</li>
+  <li>The <strong>distal convoluted tubule</strong> (DCT), back in the cortex.</li>
+  <li>The <strong>collecting duct</strong>, shared by several nephrons, running down through the medulla to the pelvis.</li>
+</ol>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 600 320" style="max-width:600px; width:100%; height:auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arrowN6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+  <text x="300" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">A Nephron</text>
+  
+  <rect x="20" y="35" width="560" height="100" fill="#FEF3C7" opacity="0.6"/>
+  <rect x="20" y="135" width="560" height="175" fill="#FDE2E2" opacity="0.6"/>
+  <text x="30" y="52" font-family="system-ui" font-size="10" font-weight="bold" fill="#92400E">CORTEX</text>
+  <text x="30" y="152" font-family="system-ui" font-size="10" font-weight="bold" fill="#991B1B">MEDULLA</text>
+  <line x1="20" y1="135" x2="580" y2="135" stroke="#64748b" stroke-width="1" stroke-dasharray="5,3"/>
+  
+  <circle cx="110" cy="85" r="26" fill="#fff" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="110" cy="85" r="15" fill="#FCA5A5" stroke="#DC2626" stroke-width="1.2"/>
+  <line x1="60" y1="70" x2="96" y2="80" stroke="#DC2626" stroke-width="3"/>
+  <line x1="96" y1="92" x2="62" y2="100" stroke="#DC2626" stroke-width="1.8"/>
+  
+  <path d="M136,85 C160,60 180,110 200,80 C215,60 235,110 250,85 C262,68 272,80 280,95" fill="none" stroke="#2563eb" stroke-width="5"/>
+  
+  <path d="M280,95 L280,285" fill="none" stroke="#2563eb" stroke-width="5"/>
+  
+  <path d="M280,285 Q295,300 310,285 L310,110" fill="none" stroke="#2563eb" stroke-width="5"/>
+  
+  <path d="M310,110 C330,70 350,110 370,80 C385,60 400,100 420,80 L440,75" fill="none" stroke="#2563eb" stroke-width="5"/>
+  
+  <path d="M440,75 L470,75 L470,300" fill="none" stroke="#7C3AED" stroke-width="6"/>
+  <line x1="470" y1="250" x2="470" y2="295" stroke="#7C3AED" stroke-width="1" marker-end="url(#arrowN6)"/>
+  
+  <text x="110" y="128" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Bowman's capsule</text>
+  <text x="110" y="52" text-anchor="middle" font-family="system-ui" font-size="9" fill="#DC2626">glomerulus</text>
+  <text x="48" y="68" text-anchor="end" font-family="system-ui" font-size="8" fill="#DC2626">afferent</text>
+  <text x="50" y="108" text-anchor="end" font-family="system-ui" font-size="8" fill="#DC2626">efferent</text>
+  <text x="205" y="50" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Proximal convoluted tubule</text>
+  <text x="272" y="210" text-anchor="end" font-family="system-ui" font-size="9" fill="#1a1a2e">Descending limb</text>
+  <text x="272" y="222" text-anchor="end" font-family="system-ui" font-size="8" fill="#666">(permeable to water)</text>
+  <text x="318" y="210" font-family="system-ui" font-size="9" fill="#1a1a2e">Ascending limb</text>
+  <text x="318" y="222" font-family="system-ui" font-size="8" fill="#666">(pumps out Na<tspan baseline-shift="super" font-size="6">+</tspan>, Cl<tspan baseline-shift="super" font-size="6">&#8722;</tspan>;</text>
+  <text x="318" y="233" font-family="system-ui" font-size="8" fill="#666">impermeable to water)</text>
+  <text x="295" y="306" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Loop of Henle</text>
+  <text x="378" y="126" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Distal convoluted tubule</text>
+  <text x="480" y="180" font-family="system-ui" font-size="9" fill="#7C3AED">Collecting duct</text>
+  <text x="480" y="192" font-family="system-ui" font-size="8" fill="#666">(permeability to water</text>
+  <text x="480" y="203" font-family="system-ui" font-size="8" fill="#666">controlled by ADH)</text>
+  <text x="480" y="290" font-family="system-ui" font-size="9" fill="#1a1a2e">to pelvis</text>
+</svg>
+</div>
+
+<h3>Urea Production and Ultrafiltration</h3>
+
+<p>Amino acids cannot be stored in the body. Excess amino acids are broken down in the liver by <strong>deamination</strong>: the amino group (&ndash;NH<sub>2</sub>) is removed and forms ammonia (NH<sub>3</sub>). Ammonia is very soluble and highly toxic, so the liver immediately combines it with carbon dioxide to make <strong>urea</strong>, which is much less toxic. (The detailed pathway, the ornithine cycle, is not required.) The rest of the amino acid (a keto acid) can be respired or converted into carbohydrate or fat for storage.</p>
+
+<div class="equation">
+  2NH<sub>3</sub> + CO<sub>2</sub> &rarr; CO(NH<sub>2</sub>)<sub>2</sub> + H<sub>2</sub>O &nbsp;&nbsp; (ammonia + carbon dioxide &rarr; urea + water)
+</div>
+
+<p>Urea passes into the blood and is carried to the kidneys, where it is removed by <strong>ultrafiltration</strong> in the glomerulus:</p>
+<ul>
+  <li>The afferent arteriole is wider than the efferent arteriole, so blood pressure in the glomerular capillaries is high.</li>
+  <li>This hydrostatic pressure forces small molecules out of the blood into the Bowman's capsule through three layers: the capillary <strong>endothelium</strong>, which has pores (fenestrations); the <strong>basement membrane</strong>, a mesh of collagen and glycoproteins that acts as the main filter; and the <strong>podocytes</strong>, cells of the capsule wall with foot-like processes separated by filtration slits.</li>
+  <li>The filtrate contains water, glucose, amino acids, urea, mineral ions and other small molecules. Blood cells and most plasma proteins are too large to pass through the basement membrane and stay in the blood.</li>
+</ul>
+<p>In an adult, roughly 125 cm<sup>3</sup> of filtrate is formed per minute, about 180 dm<sup>3</sup> per day, yet only about 1.5 dm<sup>3</sup> of urine is produced. So over 99% of the filtered volume must be reabsorbed.</p>
+
+<div class="equation">
+  % reabsorbed = (volume filtered &minus; volume of urine) &divide; volume filtered &times; 100 = (180 &minus; 1.5) &divide; 180 &times; 100 &asymp; 99.2%
+</div>
+
+<h3>What helps filtration?</h3>
+
+<ul>
+    <li>The <strong>afferent arteriole</strong> is wider than the efferent one, so pressure in the glomerulus is high.</li>
+    <li>Capillary walls have pores.</li>
+    <li>The <strong>basement membrane</strong> is the filter. It stops large proteins and blood cells.</li>
+    <li><strong>Podocytes</strong> have gaps between their "feet".</li>
+</ul>
+
+<h3>Selective Reabsorption and the Loop of Henle</h3>
+
+<p><strong>Selective reabsorption in the proximal tubule.</strong> The PCT reabsorbs all the glucose and amino acids, and most of the water and Na<sup>+</sup>, back into the blood. Its cells are adapted with <strong>microvilli</strong> on the side facing the lumen (large surface area), many <strong>mitochondria</strong> (ATP for active transport) and a close association with capillaries.</p>
+<ol>
+  <li>Na<sup>+</sup>/K<sup>+</sup> pumps in the membrane on the blood side of the cell actively transport Na<sup>+</sup> out of the cell into the tissue fluid, from where it enters the capillaries. This keeps the Na<sup>+</sup> concentration inside the cell low.</li>
+  <li>Na<sup>+</sup> therefore diffuses into the cell from the filtrate, through <strong>co-transporter proteins</strong> in the membrane facing the lumen. These carry glucose or amino acids in with the Na<sup>+</sup>, even against their concentration gradient.</li>
+  <li>Glucose and amino acids then diffuse out of the other side of the cell into the blood, by facilitated diffusion.</li>
+  <li>The removal of solutes lowers the water potential of the tissue fluid and blood, so water follows by osmosis.</li>
+</ol>
+<p>This is "selective" because only certain substances are taken back. Urea is not actively reabsorbed (a little diffuses back), so its concentration in the filtrate increases along the nephron.</p>
+
+<p><strong>The loop of Henle as a counter-current multiplier.</strong> The loop makes the tissue fluid of the medulla very concentrated, with the highest concentration at the tip of the loop, deep in the medulla. This gradient is then used to draw water out of the collecting ducts.</p>
+<ol>
+  <li>The cells of the <strong>ascending limb</strong> actively transport Na<sup>+</sup> and Cl<sup>&minus;</sup> out of the filtrate into the tissue fluid of the medulla. The ascending limb is impermeable to water, so water cannot follow. The filtrate in it becomes more dilute as it rises.</li>
+  <li>This lowers the water potential of the medulla tissue fluid.</li>
+  <li>The <strong>descending limb</strong> is permeable to water. As filtrate flows down, water leaves it by osmosis into the concentrated tissue fluid, and is carried away by the blood. The filtrate becomes more concentrated as it goes down, reaching its highest concentration at the bottom of the loop.</li>
+  <li>This very concentrated filtrate then enters the ascending limb, where there are more ions available to pump out. Because the two limbs carry fluid in opposite directions (counter-current), the effect is multiplied along the length of the loop, building up a steep concentration gradient from the cortex to the inner medulla.</li>
+  <li>The <strong>collecting duct</strong> runs down through this gradient. Wherever its walls are permeable, water moves out by osmosis into the increasingly concentrated tissue fluid and is reabsorbed into the blood. This is how the loop of Henle increases water reabsorption and allows urine more concentrated than blood plasma to be produced.</li>
+</ol>
+
+<p>The longer the loop of Henle, the steeper the gradient that can be built up and the more concentrated the urine that can be produced.</p>
+
+<div class="exam-tip">
+  The loop of Henle itself does not reabsorb most of the water that ends up in the blood; its main job is to set up the salt gradient in the medulla. Water is then drawn out of the collecting duct. Keep the permeabilities straight: descending limb permeable to water; ascending limb impermeable to water but actively pumps out Na<sup>+</sup> and Cl<sup>&minus;</sup>.
+</div>
+
+<h3>Changes along the nephron</h3>
+
+<table>
+    <tr><th>Region</th><th>Main event</th></tr>
+    <tr><td><strong>Proximal convoluted tubule</strong></td><td>All the glucose and amino acids, and most of the salt and water, go back to the blood</td></tr>
+    <tr><td><strong>Loop of Henle</strong></td><td>Makes the medulla very salty</td></tr>
+    <tr><td><strong>Distal convoluted tubule</strong></td><td>Adjusts ions and pH, and some water</td></tr>
+    <tr><td><strong>Collecting duct</strong></td><td>Water leaves by osmosis if ADH is present</td></tr>
+</table>
+
+<p>If blood glucose is very high, the carriers are all in use. Some glucose is then left in the urine. This is a sign of diabetes.</p>
+
+<h3>ADH and Negative Feedback Control of Plasma Concentration</h3>
+
+<p>The concentration of the blood plasma is monitored by <strong>osmoreceptors</strong> in the <strong>hypothalamus</strong>. The hormone that responds is <strong>antidiuretic hormone (ADH)</strong>. ADH is made by neurosecretory cells in the hypothalamus, passes down their axons to the <strong>posterior pituitary gland</strong>, and is stored there until released into the blood.</p>
+
+<p><strong>If the blood becomes too concentrated</strong> (water potential falls, for example after sweating or eating salty food):</p>
+<ol>
+  <li>Osmoreceptor cells lose water by osmosis and shrink. This stimulates the neurosecretory cells.</li>
+  <li>More ADH is released from the posterior pituitary into the blood.</li>
+  <li>ADH binds to receptors on the cells of the collecting ducts (and DCT). Through a second messenger (cAMP), this causes vesicles containing water channel proteins called <strong>aquaporins</strong> to fuse with the membrane facing the lumen.</li>
+  <li>The walls become more permeable to water, so more water moves out by osmosis into the concentrated medulla and back into the blood.</li>
+  <li>A small volume of concentrated urine is produced. The water potential of the blood rises back towards normal, so the osmoreceptors are stimulated less and ADH release falls. This is negative feedback.</li>
+</ol>
+
+<p><strong>If the blood becomes too dilute</strong> (for example after drinking a lot of water), the osmoreceptors are stimulated less, less ADH is released, aquaporins are removed from the collecting duct membranes, the walls become less permeable to water, and a large volume of dilute urine is produced.</p>
+
+<div class="exam-tip">
+  ADH is <em>released</em> from the posterior pituitary, but it is <em>made</em> in the hypothalamus, and the osmoreceptors are in the hypothalamus, not the pituitary. ADH makes the collecting duct more permeable to <em>water</em>; it does not "cause the kidney to reabsorb salt". Describe the effect on urine in terms of both volume and concentration.
+</div>
+
+<h2>3. Kidney failure</h2>
+
+<h3>Causes</h3>
+
+<p>Diabetes, high blood pressure, infection, crush injuries and autoimmune disease can all harm the kidneys.</p>
+
+<h3>Treatments</h3>
+
+<table>
+    <tr><th>Treatment</th><th>How it works</th><th>Drawbacks</th></tr>
+    <tr><td><strong>Diet and drugs</strong></td><td>Less protein, salt and potassium. Drugs lower blood pressure.</td><td>Helps only in the early stages</td></tr>
+    <tr><td><strong>Haemodialysis</strong></td><td>Blood flows past dialysis fluid, with a partly permeable membrane between. The two flow in opposite directions.</td><td>About three times a week for several hours. Heparin is needed to stop clots.</td></tr>
+    <tr><td><strong>Peritoneal dialysis</strong></td><td>Fluid is put in the abdomen. The peritoneum acts as the membrane.</td><td>Can be done at home, but there is a risk of infection</td></tr>
+    <tr><td><strong>Transplant</strong></td><td>A healthy kidney is placed in the groin</td><td>It must match in blood group and tissue type. Drugs that suppress the immune system are needed for life.</td></tr>
+</table>
+
+<p>Dialysis fluid has the <strong>same glucose concentration</strong> as healthy blood, so no glucose is lost. It has <strong>no urea</strong>, so urea diffuses out quickly.</p>
+
+<h2>4. Other animals</h2>
+
+<table>
+    <tr><th>Waste</th><th>Who makes it</th><th>Why</th></tr>
+    <tr><td><strong>Ammonia</strong></td><td>Most fish and <em>Amoeba</em></td><td>Very toxic, but there is plenty of water to dilute it</td></tr>
+    <tr><td><strong>Urea</strong></td><td>Mammals</td><td>Less toxic, so it needs less water</td></tr>
+    <tr><td><strong>Uric acid</strong></td><td>Birds and insects</td><td>Almost insoluble, so very little water is lost. This helps flight, but costs energy to make.</td></tr>
+</table>
+
+<h3>Loops of Henle</h3>
+
+<p>A <strong>longer</strong> loop makes the medulla saltier, so more water can be reabsorbed. Beavers live in fresh water and have short loops. Desert animals, such as the <strong>kangaroo rat</strong>, have very long ones. It also gets most of its water from respiration (<strong>metabolic water</strong>) and stays in a cool burrow by day.</p>
+
+<h2>5. Practical: the kidney</h2>
+
+<p>Cut a kidney in half lengthways. Find the <strong>cortex</strong> (outer, darker), the <strong>medulla</strong> (inner, with pyramids) and the <strong>pelvis</strong>, which leads to the ureter. Under a microscope, look for glomeruli as round clusters in the cortex.</p>
+
+<div class="exam-tip">Use the full chain for ADH: receptors in the hypothalamus, posterior pituitary, collecting duct, aquaporins, water moves by osmosis, less urine, set point reached.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Why is urea made in the liver?</li>
+    <li>How is the proximal tubule adapted for reabsorption?</li>
+    <li>What does ADH do to the wall of the collecting duct?</li>
+    <li>Why does dialysis fluid contain glucose?</li>
+</ul>
+
+</div>
+</body>
+</html>

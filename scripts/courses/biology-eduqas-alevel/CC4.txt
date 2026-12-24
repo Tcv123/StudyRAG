@@ -1,0 +1,16 @@
+g What is a metabolic pathway? || A series of reactions, each controlled by an enzyme || A route by which blood carries enzymes to a tissue || A single reaction that makes many products at once || A channel in a membrane through which enzymes pass
+g What is activation energy? || The energy needed to start a reaction || The energy released by a reaction || The energy stored in an enzyme || The energy lost as heat by a cell
+g What type of molecule is an enzyme? || A globular protein || A fibrous protein || A polysaccharide || A phospholipid
+g What is an extracellular enzyme? || One that acts outside the cell that made it || One that acts inside the cell that made it || One that is made in a cell without a nucleus || One that is attached to the cell membrane
+g Which bonds does lysozyme break in bacterial cell walls? || Bonds in polysaccharide chains || Bonds between amino acids || Bonds between two DNA strands || Bonds between fatty acids
+g What is an immobilised enzyme? || One that is fixed to an inert support || One that has lost its tertiary structure || One that is stored at a low temperature || One that works without a substrate
+g Which material is often used to trap enzymes in beads? || Calcium alginate || Magnesium sulfate || Cellulose nitrate || Sodium chloride
+g Where does a competitive inhibitor bind? || At the active site || At an allosteric site || To the product || To the cell membrane
+g What does a buffer do in an enzyme experiment? || Keeps the pH constant || Keeps the temperature constant || Increases the enzyme concentration || Removes the product as it forms
+g What happens to an enzyme at the end of a reaction? || It is unchanged and can be used again || It is broken down into amino acids || It becomes part of the product || It is changed into the substrate
+c What is an immobilised enzyme? ~~ An enzyme fixed to an inert support, such as alginate beads or a gel membrane, so that the substrate passes over it.
+c Give three benefits of immobilised enzymes. ~~ They can be reused, the product is free of enzyme, and they are stable over a wider range of temperature and pH.
+c How does lysozyme show induced fit? ~~ The polysaccharide of the bacterial wall slides into a groove. The enzyme changes shape slightly round it and strains its bonds.
+c How are immobilised enzymes used in dairy foods? ~~ Milk is passed over immobilised lactase, which breaks lactose down into glucose and galactose.
+c Why is the rate lower with enzyme in alginate beads than with free enzyme? ~~ The substrate must first diffuse into the beads to reach the active sites.
+g Which part of an enzyme binds to its substrate? || The active site || The peptide bond || The allosteric site || The prosthetic group

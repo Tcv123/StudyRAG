@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.2 — Cell Division: Mitosis and Meiosis</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #15803d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #15803d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdf4; border: 1px solid #dcfce7; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.2 Cell Division: Mitosis and Meiosis</h1>
+<p class="spec-ref">Eduqas A-Level Biology (A400) &mdash; Component 2: Continuity of Life</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know how cells copy and share out their DNA in mitosis and meiosis, why each type of division matters, and how to recognise the stages.</p>
+
+<h2>1. Eukaryotic Cell Cycle and Division</h2>
+
+
+<h3>The Cell Cycle</h3>
+
+<div class="definition">
+  <strong>Cell cycle:</strong> The controlled sequence of events by which a eukaryotic cell grows, copies its DNA and divides to give two genetically identical daughter cells. It has three main stages: <strong>interphase</strong>, <strong>mitosis</strong> (nuclear division) and <strong>cytokinesis</strong> (division of the cytoplasm).
+</div>
+
+<ul>
+  <li><strong>G1 (first growth phase):</strong> the cell grows, makes proteins and organelles, and carries out its normal functions.</li>
+  <li><strong>S phase (synthesis):</strong> DNA is replicated semi-conservatively, so each chromosome becomes two identical <strong>sister chromatids</strong> joined at a <strong>centromere</strong>.</li>
+  <li><strong>G2 (second growth phase):</strong> the cell continues to grow and makes the proteins needed for division, such as tubulin for the spindle; organelles such as mitochondria are replicated.</li>
+  <li><strong>Mitosis</strong> then <strong>cytokinesis</strong>.</li>
+</ul>
+
+<p>The cycle is <strong>regulated</strong> at checkpoints (for example at the end of G1 and before mitosis) where the cell checks that it is large enough, that DNA is undamaged and that replication is complete. Cells that stop dividing leave the cycle into a resting state (G0), as many nerve and muscle cells do. When the controls fail, cells may divide uncontrollably and form a tumour.</p>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 600 260" style="max-width:600px; width:100%; height:auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="300" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">The Cell Cycle</text>
+  <g transform="translate(200,140)">
+    
+    <path d="M0,0 L0,-95 A95,95 0 0,1 47.5,82.3 Z" fill="#DBEAFE" stroke="#fff" stroke-width="2"/>
+    <path d="M0,0 L47.5,82.3 A95,95 0 0,1 -89.3,32.5 Z" fill="#DCFCE7" stroke="#fff" stroke-width="2"/>
+    <path d="M0,0 L-89.3,32.5 A95,95 0 0,1 -72.8,-61.1 Z" fill="#FEF3C7" stroke="#fff" stroke-width="2"/>
+    <path d="M0,0 L-72.8,-61.1 A95,95 0 0,1 0,-95 Z" fill="#FECACA" stroke="#fff" stroke-width="2"/>
+    <circle r="40" fill="#f8fafc"/>
+    <text x="55" y="-10" text-anchor="middle" font-family="system-ui" font-size="12" font-weight="bold" fill="#1a1a2e">G1</text>
+    <text x="-5" y="72" text-anchor="middle" font-family="system-ui" font-size="12" font-weight="bold" fill="#1a1a2e">S</text>
+    <text x="-68" y="-5" text-anchor="middle" font-family="system-ui" font-size="12" font-weight="bold" fill="#1a1a2e">G2</text>
+    <text x="-24" y="-62" text-anchor="middle" font-family="system-ui" font-size="12" font-weight="bold" fill="#DC2626">M</text>
+    <text x="0" y="-3" text-anchor="middle" font-family="system-ui" font-size="10" fill="#666">Interphase</text>
+    <text x="0" y="10" text-anchor="middle" font-family="system-ui" font-size="10" fill="#666">= G1 + S + G2</text>
+  </g>
+  
+  <rect x="340" y="60" width="12" height="12" fill="#DBEAFE"/><text x="358" y="70" font-family="system-ui" font-size="10" fill="#1a1a2e">G1: growth, protein synthesis</text>
+  <rect x="340" y="90" width="12" height="12" fill="#DCFCE7"/><text x="358" y="100" font-family="system-ui" font-size="10" fill="#1a1a2e">S: DNA replication</text>
+  <rect x="340" y="120" width="12" height="12" fill="#FEF3C7"/><text x="358" y="130" font-family="system-ui" font-size="10" fill="#1a1a2e">G2: growth, preparation for division</text>
+  <rect x="340" y="150" width="12" height="12" fill="#FECACA"/><text x="358" y="160" font-family="system-ui" font-size="10" fill="#1a1a2e">M: mitosis, then cytokinesis</text>
+  <text x="340" y="195" font-family="system-ui" font-size="10" fill="#666">Interphase is usually by far the</text>
+  <text x="340" y="208" font-family="system-ui" font-size="10" fill="#666">longest part of the cycle.</text>
+</svg>
+</div>
+
+<h3>Genetic Material During the Cell Cycle and the Stages of Mitosis</h3>
+
+<p>During interphase the DNA is spread out as chromatin, so individual chromosomes cannot be seen. After S phase the amount of DNA per nucleus has doubled (from 2x to 4x), though the chromosome number (2n) is unchanged, because each chromosome now has two chromatids. Mitosis shares these chromatids equally so each daughter nucleus returns to 2x with the full diploid set.</p>
+
+<table>
+  <tr><th>Stage</th><th>What happens</th></tr>
+  <tr><td>Prophase</td><td>Chromosomes condense (supercoil) so they become shorter, thicker and visible, each as two sister chromatids joined at the centromere. The nucleolus disappears and the nuclear envelope breaks down. In animal cells the centrioles move to opposite poles; spindle fibres (microtubules) form between the poles.</td></tr>
+  <tr><td>Metaphase</td><td>Spindle fibres attach to the centromere of each chromosome, and the chromosomes line up individually across the equator of the spindle.</td></tr>
+  <tr><td>Anaphase</td><td>The centromeres split; spindle fibres shorten and pull the sister chromatids apart to opposite poles, centromere first (giving a V shape).</td></tr>
+  <tr><td>Telophase</td><td>The separated chromatids (now chromosomes) reach the poles and uncoil; a nuclear envelope forms around each set and nucleoli reappear; the spindle breaks down.</td></tr>
+  <tr><td>Cytokinesis</td><td>Animal cells: the membrane is pulled inwards to form a cleavage furrow that pinches the cell in two. Plant cells: vesicles from the Golgi apparatus gather at the equator and fuse to form a cell plate, which becomes the new cell wall.</td></tr>
+</table>
+
+<div class="exam-tip">
+  Distinguish between a <em>chromosome</em>, a <em>chromatid</em> and <em>chromatin</em>. DNA replication happens in <strong>S phase of interphase</strong>, not in prophase. In metaphase of mitosis, chromosomes line up <em>singly</em>; in metaphase I of meiosis they line up in <em>homologous pairs</em>. Examiners also penalise "the chromosomes split" &mdash; say the centromeres divide and the sister chromatids separate.
+</div>
+
+<h3>Roles of Mitosis</h3>
+
+<ul>
+  <li><strong>Growth:</strong> a multicellular organism develops from one zygote by repeated mitosis, all cells having the same genetic information. In plants, growth by mitosis happens in meristems, such as those at root and shoot tips.</li>
+  <li><strong>Repair and replacement:</strong> damaged tissue is repaired and worn-out cells (skin, gut lining, blood cells) are replaced with identical cells that can do the same job.</li>
+  <li><strong>Asexual reproduction:</strong> a single parent produces genetically identical offspring (clones) &mdash; for example budding in yeast and <em>Hydra</em>, and vegetative propagation in plants such as strawberry runners and potato tubers. This is fast and does not need a mate, but produces no genetic variation, so a whole population may be vulnerable to the same disease or environmental change.</li>
+</ul>
+
+<div class="equation">
+  mitotic index = number of cells in mitosis &divide; total number of cells counted
+</div>
+
+<p><strong>Worked example:</strong> In a field of view of a root tip, 24 of 200 cells are in a stage of mitosis. Mitotic index = 24 &divide; 200 = 0.12, or 12%. The proportion of cells in each stage is proportional to the time that stage lasts, so if the whole cycle takes 20 hours and 5% of cells are in metaphase, metaphase lasts about 0.05 &times; 20 = 1 hour.</p>
+
+<h2>2. Why mitosis matters</h2>
+
+<ul>
+    <li><strong>Growth:</strong> more cells are made that are genetically identical.</li>
+    <li><strong>Replacing cells:</strong> skin and gut cells are replaced all the time.</li>
+    <li><strong>Repair:</strong> wounds heal.</li>
+    <li><strong>Asexual reproduction:</strong> one parent makes identical offspring, as in yeast or strawberry runners. It is quick but gives no variation.</li>
+</ul>
+
+<h3>Mitosis and cancer</h3>
+
+<p>Genes control how often a cell divides. If they mutate, a cell may divide again and again and form a <strong>tumour</strong>. Some of these genes are <strong>proto-oncogenes</strong>. A mutation can turn one into an <strong>oncogene</strong>, which keeps telling the cell to divide. <strong>Tumour suppressor genes</strong> normally slow division down. Radiation, some chemicals and some viruses raise the risk.</p>
+
+<h2>3. Meiosis and Genetic Diversity</h2>
+
+<div class="definition">
+<strong>Meiosis:</strong> A type of cell division that produces <strong>four genetically different haploid</strong> (n) daughter cells from one diploid (2n) parent cell. It involves two successive divisions: <strong>meiosis I</strong> (homologous chromosomes separate — the reduction division) and <strong>meiosis II</strong> (sister chromatids separate — similar to mitosis).
+</div>
+
+<h3>Key Events in Meiosis</h3>
+<table>
+<tr><th>Stage</th><th>Key Events</th><th>Significance</th></tr>
+<tr><td><strong>Prophase I</strong></td><td>Homologous chromosomes pair up forming <strong>bivalents</strong>. Non-sister chromatids exchange segments at <strong>chiasmata</strong> (crossing over)</td><td>Produces recombinant chromosomes with new allele combinations</td></tr>
+<tr><td><strong>Metaphase I</strong></td><td>Bivalents line up randomly at the cell equator (<strong>independent assortment</strong>)</td><td>Random orientation means each gamete gets a different combination of maternal/paternal chromosomes</td></tr>
+<tr><td><strong>Anaphase I</strong></td><td>Homologous pairs separate (one from each pair to each pole). Centromeres do NOT divide</td><td>Reduction division: chromosome number halved (2n to n)</td></tr>
+<tr><td><strong>Meiosis II</strong></td><td>Sister chromatids separate (centromeres divide). Similar to mitosis but with haploid cells</td><td>Produces 4 haploid cells from the 2 cells made in meiosis I</td></tr>
+</table>
+
+<h3>Sources of Genetic Variation in Meiosis</h3>
+<ul>
+<li><strong>Crossing over (prophase I):</strong> Homologous chromosomes form bivalents; non-sister chromatids exchange genetic material at chiasmata, producing <strong>recombinant chromosomes</strong> with new combinations of alleles. This occurs at random positions.</li>
+<li><strong>Independent assortment (metaphase I):</strong> Homologous pairs line up randomly at the cell equator. The orientation of each pair is independent of all others. With n pairs of chromosomes, there are <strong>2<sup>n</sup></strong> possible combinations of chromosomes in the gametes. In humans (n = 23), this gives 2<sup>23</sup> = 8,388,608 combinations.</li>
+<li><strong>Random fertilisation:</strong> Any sperm can fuse with any egg, multiplying possible genetic combinations. In humans: 8.4 million x 8.4 million = over 70 trillion combinations (before considering crossing over).</li>
+</ul>
+
+<div class="equation">
+Total combinations from independent assortment alone = 2<sup>n</sup> (where n = haploid number)
+</div>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 520 400" style="max-width: 600px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <style>text { font-family: system-ui; font-size: 11px; fill: #1a1a2e; }</style>
+  <text x="260" y="20" text-anchor="middle" font-weight="bold" font-size="13" fill="#1a73e8">Meiosis Overview</text>
+  
+  <ellipse cx="260" cy="60" rx="60" ry="28" fill="#1a73e8" opacity="0.08" stroke="#1a73e8" stroke-width="2"/>
+  <text x="260" y="57" text-anchor="middle" font-weight="bold" font-size="11" fill="#1a73e8">Diploid cell (2n)</text>
+  <text x="260" y="72" text-anchor="middle" font-size="9" fill="#1a73e8">DNA replicated in S phase</text>
+  
+  <line x1="235" y1="50" x2="235" y2="65" stroke="#DC2626" stroke-width="3" stroke-linecap="round"/>
+  <line x1="242" y1="50" x2="242" y2="65" stroke="#DC2626" stroke-width="3" opacity="0.5" stroke-linecap="round"/>
+  <line x1="275" y1="50" x2="275" y2="65" stroke="#16A34A" stroke-width="3" stroke-linecap="round"/>
+  <line x1="282" y1="50" x2="282" y2="65" stroke="#16A34A" stroke-width="3" opacity="0.5" stroke-linecap="round"/>
+  
+  <line x1="260" y1="88" x2="260" y2="105" stroke="#D97706" stroke-width="2" marker-end="url(#arrowM)"/>
+  <defs><marker id="arrowM" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#D97706"/></marker></defs>
+  
+  <rect x="100" y="108" width="320" height="120" rx="8" fill="#DC2626" opacity="0.04" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="260" y="125" text-anchor="middle" font-weight="bold" font-size="12" fill="#DC2626">MEIOSIS I — Separation of Homologous Pairs</text>
+  
+  <text x="150" y="148" font-size="10" fill="#DC2626" font-weight="bold">Prophase I:</text>
+  <text x="150" y="162" font-size="9" fill="#DC2626">Crossing over at chiasmata</text>
+  <line x1="145" y1="170" x2="145" y2="200" stroke="#DC2626" stroke-width="3" stroke-linecap="round"/>
+  <line x1="155" y1="170" x2="155" y2="200" stroke="#DC2626" stroke-width="3" opacity="0.5" stroke-linecap="round"/>
+  <line x1="145" y1="185" x2="155" y2="180" stroke="#D97706" stroke-width="2"/>
+  <line x1="155" y1="185" x2="145" y2="180" stroke="#D97706" stroke-width="2"/>
+  <text x="170" y="190" font-size="8" fill="#D97706">Chiasma</text>
+  
+  <text x="300" y="148" font-size="10" fill="#1a73e8" font-weight="bold">Metaphase I:</text>
+  <text x="300" y="162" font-size="9" fill="#1a73e8">Independent assortment</text>
+  <line x1="290" y1="172" x2="290" y2="195" stroke="#DC2626" stroke-width="3" stroke-linecap="round"/>
+  <line x1="300" y1="172" x2="300" y2="195" stroke="#16A34A" stroke-width="3" opacity="0.5" stroke-linecap="round"/>
+  <text x="315" y="178" font-size="8" fill="#1a1a2e">OR</text>
+  <line x1="335" y1="172" x2="335" y2="195" stroke="#16A34A" stroke-width="3" stroke-linecap="round"/>
+  <line x1="345" y1="172" x2="345" y2="195" stroke="#DC2626" stroke-width="3" opacity="0.5" stroke-linecap="round"/>
+  <text x="260" y="220" text-anchor="middle" font-size="9" fill="#DC2626">Homologous pairs separate (reduction division: 2n to n)</text>
+  
+  <line x1="200" y1="228" x2="160" y2="250" stroke="#D97706" stroke-width="2" marker-end="url(#arrowM)"/>
+  <line x1="320" y1="228" x2="360" y2="250" stroke="#D97706" stroke-width="2" marker-end="url(#arrowM)"/>
+  
+  <ellipse cx="140" cy="270" rx="50" ry="22" fill="#16A34A" opacity="0.08" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="140" y="274" text-anchor="middle" font-size="10" fill="#16A34A">Haploid (n)</text>
+  <ellipse cx="380" cy="270" rx="50" ry="22" fill="#16A34A" opacity="0.08" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="380" y="274" text-anchor="middle" font-size="10" fill="#16A34A">Haploid (n)</text>
+  
+  <text x="260" y="310" text-anchor="middle" font-weight="bold" font-size="11" fill="#1a73e8">MEIOSIS II — Sister chromatids separate (like mitosis)</text>
+  
+  <line x1="110" y1="292" x2="80" y2="330" stroke="#D97706" stroke-width="1.5" marker-end="url(#arrowM)"/>
+  <line x1="170" y1="292" x2="200" y2="330" stroke="#D97706" stroke-width="1.5" marker-end="url(#arrowM)"/>
+  <line x1="350" y1="292" x2="320" y2="330" stroke="#D97706" stroke-width="1.5" marker-end="url(#arrowM)"/>
+  <line x1="410" y1="292" x2="440" y2="330" stroke="#D97706" stroke-width="1.5" marker-end="url(#arrowM)"/>
+  
+  <circle cx="70" cy="355" r="22" fill="#D97706" opacity="0.08" stroke="#D97706" stroke-width="1.5"/>
+  <circle cx="200" cy="355" r="22" fill="#D97706" opacity="0.08" stroke="#D97706" stroke-width="1.5"/>
+  <circle cx="320" cy="355" r="22" fill="#D97706" opacity="0.08" stroke="#D97706" stroke-width="1.5"/>
+  <circle cx="450" cy="355" r="22" fill="#D97706" opacity="0.08" stroke="#D97706" stroke-width="1.5"/>
+  
+  <text x="260" y="395" text-anchor="middle" font-weight="bold" font-size="11" fill="#D97706">4 genetically different haploid daughter cells (gametes)</text>
+</svg>
+</div>
+
+<div class="exam-tip">
+Be clear about the difference between meiosis I and meiosis II. In meiosis I, homologous pairs separate (reduction division) — this is where independent assortment and crossing over introduce variation. In meiosis II, sister chromatids separate — this is essentially a mitotic division of haploid cells. A common mistake is saying "chromosomes separate" without specifying which type of separation occurs at each stage.
+</div>
+
+<h3>Comparison: Mitosis vs Meiosis</h3>
+<table>
+<tr><th>Feature</th><th>Mitosis</th><th>Meiosis</th></tr>
+<tr><td>Number of divisions</td><td>1</td><td>2</td></tr>
+<tr><td>Daughter cells produced</td><td>2 (diploid, genetically identical)</td><td>4 (haploid, genetically different)</td></tr>
+<tr><td>Crossing over</td><td>No (rare)</td><td>Yes (prophase I)</td></tr>
+<tr><td>Independent assortment</td><td>No</td><td>Yes (metaphase I)</td></tr>
+<tr><td>Bivalent formation</td><td>No</td><td>Yes (prophase I)</td></tr>
+<tr><td>Function</td><td>Growth, repair, asexual reproduction</td><td>Gamete production</td></tr>
+<tr><td>Chromosome number</td><td>Maintained (2n to 2n)</td><td>Halved (2n to n)</td></tr>
+</table>
+
+<h2>4. Following the DNA</h2>
+
+<p>A cell has 2n = 8 chromosomes. In G1 it has 1 unit of DNA for each chromosome.</p>
+
+<table>
+    <tr><th>Stage</th><th>Chromosomes in each cell</th><th>DNA in each cell</th></tr>
+    <tr><td><strong>G1</strong></td><td>8</td><td>8 units</td></tr>
+    <tr><td><strong>G2, prophase and metaphase of mitosis</strong></td><td>8</td><td>16 units</td></tr>
+    <tr><td><strong>After mitosis</strong></td><td>8</td><td>8 units</td></tr>
+    <tr><td><strong>After meiosis I</strong></td><td>4 (each with two chromatids)</td><td>8 units</td></tr>
+    <tr><td><strong>After meiosis II</strong></td><td>4</td><td>4 units</td></tr>
+</table>
+
+<h2>5. Practical: Stained Squashes of Root Tip Cells (Mitosis)</h2>
+
+<p><strong>Aim:</strong> Observe mitosis in root tip cells and calculate the mitotic index.</p>
+
+<p>The mitotic index can indicate how rapidly a tissue is growing and has clinical relevance — a high mitotic index in tumour tissue indicates aggressive cancer.</p>
+
+<h3>Apparatus</h3>
+<ul>
+<li>Garlic or onion root tips (grown in water for 3-5 days; garlic is often preferred as it has large chromosomes and a fast growth rate)</li>
+<li>Acetic orcein stain (or toluidine blue / Feulgen stain) — stains chromosomes dark red/purple</li>
+<li>1 M hydrochloric acid, watch glass, water bath (or Bunsen burner with care)</li>
+<li>Microscope slides, coverslips, filter paper</li>
+<li>Optical microscope (x100 and x400 magnification), mounted needle, pencil eraser or thumb</li>
+</ul>
+
+<h3>Method</h3>
+<ol>
+<li>Cut approximately 2 mm of the <strong>growing root tip</strong> (the meristematic region where cells are actively dividing) and place on a watch glass.</li>
+<li>Add a few drops of 1 M HCl and warm gently at ~60&#176;C for 5 minutes in a water bath. This <strong>hydrolyses the middle lamella</strong> (breaks down pectin between cell walls), softening the tissue and separating cells so they form a single layer when squashed.</li>
+<li>Carefully blot dry with filter paper, then add a few drops of <strong>acetic orcein stain</strong>. Leave for <strong>10-15 minutes</strong>. The stain binds to DNA, making chromosomes visible (darkly stained).</li>
+<li>Transfer to a clean microscope slide. Add a coverslip. Place filter paper over the coverslip and <strong>squash firmly</strong> with a pencil eraser (press vertically, do not twist — this would smear cells). This spreads cells into a single layer.</li>
+<li>View under microscope: start at <strong>low power (x100)</strong> to locate a good region of well-spread cells, then switch to <strong>high power (x400)</strong> to identify individual cells.</li>
+<li>Identify and count cells in each stage of mitosis (prophase, metaphase, anaphase, telophase) and those in interphase. Count at least <strong>200 cells</strong> from multiple fields of view for reliability.</li>
+</ol>
+
+<h3>Safety</h3>
+<ul>
+<li>HCl is corrosive — wear gloves and eye protection. Handle hot HCl with extra care.</li>
+<li>Acetic orcein stains skin and clothing permanently — handle carefully, wear gloves and lab coat.</li>
+<li>Care with hot water or Bunsen burner. Water bath is safer than direct heating.</li>
+<li>Sharp instruments (scalpels, needles) — cut away from body on a tile.</li>
+</ul>
+
+<h3>Analysis</h3>
+<div class="equation">
+Mitotic index = number of cells undergoing mitosis / total number of cells observed
+</div>
+<ul>
+<li>Record the number of cells at each stage: interphase, prophase, metaphase, anaphase, telophase.</li>
+<li>The <strong>proportion of cells at each stage reflects the relative duration of that phase</strong>. Prophase is the longest phase of mitosis, so most dividing cells will be in prophase. Anaphase is the shortest, so fewest cells will be seen in this stage.</li>
+<li>A higher mitotic index indicates faster cell division (more cells in mitosis at any one time).</li>
+<li>Clinically, mitotic index is used to assess <strong>tumour aggressiveness</strong> — higher values indicate faster growth.</li>
+</ul>
+
+<h3>Sources of Error and Improvements</h3>
+<table>
+<tr><th>Error</th><th>Effect</th><th>Improvement</th></tr>
+<tr><td>Cells overlapping after squash</td><td>Difficult to identify individual cells and stages</td><td>Squash more firmly (but do not twist); use thinner tip sections; ensure adequate HCl treatment</td></tr>
+<tr><td>Insufficient staining time</td><td>Chromosomes not visible; difficult to identify stages</td><td>Leave stain for at least 10-15 minutes; ensure fresh stain is used</td></tr>
+<tr><td>Counting non-meristematic cells</td><td>Lower mitotic index (mature cells do not divide)</td><td>Only cut and use the very tip (2 mm) where the meristem is located</td></tr>
+<tr><td>Small sample size</td><td>Unreliable and unrepresentative mitotic index</td><td>Count at least 200 cells from multiple fields of view across the slide</td></tr>
+<tr><td>Difficulty distinguishing phases</td><td>Misidentification of stages</td><td>Use reference images; practise identification; use higher magnification</td></tr>
+<tr><td>Air bubbles under coverslip</td><td>Distort image; obscure cells</td><td>Lower coverslip at an angle; add more stain if needed</td></tr>
+</table>
+
+<div class="exam-tip">Prophase typically has the most cells (longest phase), anaphase the fewest (shortest). Always state the formula: <em>mitotic index = cells in mitosis / total cells observed</em>. If asked to identify stages from a photograph: prophase = chromosomes visible but scattered; metaphase = chromosomes aligned at equator; anaphase = chromosomes being pulled apart to poles (V-shaped); telophase = two groups of chromosomes at poles, cell beginning to divide. Interphase cells show a dark nucleus with no visible individual chromosomes.</div>
+
+
+
+<div class="practical-card" id="rp3">
+
+</div>
+
+<h2>6. Practical: meiosis in anthers</h2>
+
+<p>Look at a prepared slide of a young lily anther. Cells inside the pollen sacs may be in several stages. Look for <strong>bivalents</strong> (pairs of chromosomes) in prophase I and <strong>tetrads</strong> (groups of four cells) after meiosis II.</p>
+
+<h3>Mitotic index</h3>
+
+<div class="definition">
+    <strong>Mitotic index = cells in mitosis ÷ total cells × 100</strong>
+</div>
+
+<p>If 18 of 240 cells are in mitosis, the index is 18 ÷ 240 × 100 = <strong>7.5%</strong>. If the cell cycle lasts 24 hours, mitosis lasts about 0.075 × 24 = <strong>1.8 hours</strong>.</p>
+
+<div class="exam-tip">Do not mix up "chromatids separate" (mitosis, meiosis II) and "homologous chromosomes separate" (meiosis I).</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>What happens in S phase?</li>
+    <li>How can you recognise anaphase in a photograph?</li>
+    <li>Which two events in meiosis cause variation?</li>
+    <li>How can a mutation lead to cancer?</li>
+</ul>
+
+</div>
+</body>
+</html>

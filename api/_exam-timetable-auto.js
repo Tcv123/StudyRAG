@@ -157,6 +157,7 @@ const SPECS = [
   eduqas('Psychology',       'Eduqas', 'alevel', [['Component 1 — Psychology: Past to Present', 'A290U10-1'], ['Component 2 — Psychology: Investigating Behaviour', 'A290U20-1'], ['Component 3 — Psychology: Implications in the Real World', 'A290U30-1']]),
   eduqas('Sociology',        'Eduqas', 'alevel', [['Component 1 — Socialisation and Culture', 'A200U10-1'], ['Component 2 — Methods of Sociological Enquiry', 'A200U20-1'], ['Component 3 — Power and Stratification', 'A200U30-1']]),
   eduqas('Geography',        'Eduqas', 'alevel', [['Component 1 — Changing Landscapes & Changing Places', 'A110U10-1'], ['Component 2 — Global Systems & Global Governance', 'A110U20-1'], ['Component 3 — Contemporary Themes', 'A110U30-1']]),
+  eduqas('Biology',          'Eduqas', 'alevel', [['Component 1 — Energy for Life', 'A400U10-1'], ['Component 2 — Continuity of Life', 'A400U20-1'], ['Component 3 — Requirements for Life', 'A400U30-1']]),
   eduqas('Business Studies', 'Eduqas', 'alevel', [['Component 1 — Business Opportunities and Functions', 'A510U10-1'], ['Component 2 — Business Analysis and Strategy', 'A510U20-1'], ['Component 3 — Business in a Changing World', 'A510U30-1']]),
   eduqas('Mathematics',      'Eduqas', 'gcse',   [['Component 1 — Non-calculator', 'C300U10-1', 'C300UA0-1'], ['Component 2 — Calculator allowed', 'C300U20-1', 'C300UB0-1']]),
   eduqas('Computer Science', 'Eduqas', 'gcse',   [['Component 1 — Understanding Computer Science', 'C500U10-1'], ['Component 2 — Computer Programming (on screen)', 'C500U20-1']]),

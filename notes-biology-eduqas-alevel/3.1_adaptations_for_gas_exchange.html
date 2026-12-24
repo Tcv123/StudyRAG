@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 3.1 — Adaptations for Gas Exchange</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #15803d; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #15803d; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdf4; border: 1px solid #dcfce7; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.1 Adaptations for Gas Exchange</h1>
+<p class="spec-ref">Eduqas A-Level Biology (A400) &mdash; Component 3: Requirements for Life</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know how animals of different size exchange gases, how fish, insects and mammals are adapted, and how a leaf lets gases in while it limits the loss of water.</p>
+
+<h2>1. Size and shape</h2>
+
+<p>Small organisms have a large surface area compared with their volume. As an organism gets bigger, volume grows faster than surface area, so this ratio falls.</p>
+
+<table>
+    <tr><th>Animal</th><th>How it exchanges gases</th></tr>
+    <tr><td><em><strong>Amoeba</strong></em> (one cell)</td><td>Diffusion through the cell membrane. The distance is short and its needs are low.</td></tr>
+    <tr><td><strong>Flatworm</strong> (many cells)</td><td>Its flat body keeps every cell close to the surface. No special organ is needed.</td></tr>
+    <tr><td><strong>Earthworm</strong> (many cells)</td><td>Diffusion through moist skin into blood with haemoglobin. It is long and thin, moves slowly and has a low metabolic rate.</td></tr>
+    <tr><td><strong>Fish, insect, mammal</strong></td><td>Special surfaces inside the body, with ventilation</td></tr>
+</table>
+
+<div class="definition">
+    A good exchange surface has a <strong>large area</strong>, is <strong>thin</strong>, is <strong>permeable</strong> and <strong>moist</strong>, and has a <strong>steep concentration gradient</strong>.
+</div>
+
+<h3>Worked example</h3>
+
+<p>A cube has sides of 2 cm. Surface area = 6 × 2 × 2 = 24 cm². Volume = 8 cm³. Ratio = 24 ÷ 8 = <strong>3 : 1</strong>. With sides of 4 cm the ratio is 96 ÷ 64 = <strong>1.5 : 1</strong>.</p>
+
+<h3>Gas Exchange in Fish</h3>
+<p>Fish exchange gases using gills, which consist of gill filaments bearing numerous lamellae that provide a large surface area. Water flows over the lamellae in the opposite direction to blood flow within them, establishing a <strong>countercurrent exchange system</strong>. This maintains a concentration gradient for oxygen along the entire length of the lamella, achieving up to 80% oxygen extraction from water (compared to approximately 25% in concurrent flow).</p>
+
+<p>The countercurrent mechanism works because at every point along the lamella, the water adjacent to the blood has a higher oxygen concentration than the blood. This means a diffusion gradient exists along the entire length of the exchange surface, not just at the beginning. Without this arrangement, equilibrium would be reached partway along and net diffusion would cease.</p>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 560 300" style="max-width: 600px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <style>text { font-family: system-ui, sans-serif; }</style>
+  <text x="280" y="22" text-anchor="middle" font-size="13" font-weight="600" fill="#1a1a2e">Fish Gill — Countercurrent Exchange</text>
+  
+  <rect x="60" y="60" width="420" height="40" rx="6" fill="#1a73e8" opacity="0.1" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="40" y="83" text-anchor="end" font-size="11" fill="#1a73e8" font-weight="600">Water</text>
+  <line x1="470" y1="80" x2="500" y2="80" stroke="#1a73e8" stroke-width="2" marker-end="url(#arrCC1)"/>
+  <defs><marker id="arrCC1" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6" fill="#1a73e8"/></marker></defs>
+  <text x="505" y="84" font-size="10" fill="#1a73e8">Flow</text>
+  
+  <text x="100" y="55" text-anchor="middle" font-size="11" fill="#1a73e8" font-weight="700">100%</text>
+  <text x="210" y="55" text-anchor="middle" font-size="11" fill="#1a73e8">70%</text>
+  <text x="320" y="55" text-anchor="middle" font-size="11" fill="#1a73e8">40%</text>
+  <text x="430" y="55" text-anchor="middle" font-size="11" fill="#1a73e8">15%</text>
+  
+  <rect x="60" y="150" width="420" height="40" rx="6" fill="#DC2626" opacity="0.1" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="40" y="173" text-anchor="end" font-size="11" fill="#DC2626" font-weight="600">Blood</text>
+  <line x1="70" y1="170" x2="40" y2="170" stroke="#DC2626" stroke-width="2" marker-end="url(#arrCC2)"/>
+  <defs><marker id="arrCC2" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6" fill="#DC2626"/></marker></defs>
+  <text x="505" y="174" font-size="10" fill="#DC2626">Flow</text>
+  <line x1="500" y1="170" x2="480" y2="170" stroke="#DC2626" stroke-width="2" marker-end="url(#arrCC2)"/>
+  
+  <text x="100" y="210" text-anchor="middle" font-size="11" fill="#DC2626" font-weight="700">85%</text>
+  <text x="210" y="210" text-anchor="middle" font-size="11" fill="#DC2626">55%</text>
+  <text x="320" y="210" text-anchor="middle" font-size="11" fill="#DC2626">25%</text>
+  <text x="430" y="210" text-anchor="middle" font-size="11" fill="#DC2626">5%</text>
+  
+  <line x1="100" y1="100" x2="100" y2="145" stroke="#16A34A" stroke-width="2" marker-end="url(#arrCC3)"/>
+  <defs><marker id="arrCC3" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6" fill="#16A34A"/></marker></defs>
+  <line x1="210" y1="100" x2="210" y2="145" stroke="#16A34A" stroke-width="2" marker-end="url(#arrCC3)"/>
+  <line x1="320" y1="100" x2="320" y2="145" stroke="#16A34A" stroke-width="2" marker-end="url(#arrCC3)"/>
+  <line x1="430" y1="100" x2="430" y2="145" stroke="#16A34A" stroke-width="2" marker-end="url(#arrCC3)"/>
+  
+  <text x="130" y="130" font-size="9" fill="#16A34A" font-weight="600">15% diff</text>
+  <text x="240" y="130" font-size="9" fill="#16A34A" font-weight="600">15% diff</text>
+  <text x="350" y="130" font-size="9" fill="#16A34A" font-weight="600">15% diff</text>
+  <text x="453" y="130" font-size="9" fill="#16A34A" font-weight="600">10% diff</text>
+  
+  <text x="280" y="140" text-anchor="middle" font-size="9" fill="#6b7280" font-style="italic">Gill lamella surface</text>
+  
+  <rect x="80" y="230" width="400" height="55" rx="8" fill="#16A34A" opacity="0.07" stroke="#16A34A" stroke-width="1"/>
+  <text x="280" y="250" text-anchor="middle" font-size="11" fill="#16A34A" font-weight="600">Countercurrent = gradient maintained along ENTIRE length</text>
+  <text x="280" y="268" text-anchor="middle" font-size="10" fill="#1a1a2e">Blood always encounters water with a higher O₂ concentration,</text>
+  <text x="280" y="282" text-anchor="middle" font-size="10" fill="#1a1a2e">achieving up to 80% O₂ extraction efficiency</text>
+</svg>
+</div>
+
+<h3>Bony and cartilaginous fish</h3>
+
+<table>
+    <tr><th></th><th>Bony fish, such as salmon</th><th>Cartilaginous fish, such as sharks</th></tr>
+    <tr><td><strong>Flow</strong></td><td><strong>Counter-current:</strong> blood and water flow in opposite directions</td><td><strong>Parallel flow:</strong> they flow in the same direction</td></tr>
+    <tr><td><strong>Gradient</strong></td><td>Kept along the whole gill plate</td><td>Lost once the two are equal</td></tr>
+    <tr><td><strong>Oxygen taken from the water</strong></td><td>About 80%</td><td>About 50%</td></tr>
+    <tr><td><strong>Ventilation</strong></td><td>Mouth and operculum pump water</td><td>Many must keep swimming</td></tr>
+</table>
+
+<h3>Bony fish</h3>
+<p>To take water in, the floor of the <strong>buccal cavity</strong> lowers, so its volume rises, its pressure falls and water enters the mouth. The mouth then closes and the floor rises, which pushes water over the gills. The <strong>operculum</strong> (gill cover) moves outwards to help draw water across and then opens to let it leave. Blood and water flow in opposite directions (<strong>countercurrent flow</strong>), so a diffusion gradient is kept along the whole lamella.</p>
+
+<h3>Gas Exchange in Insects</h3>
+<p>Insects have a tracheal system consisting of spiracles (openings on the body surface that can open and close to regulate water loss), tracheae (tubes reinforced with chitin rings to prevent collapse), and tracheoles (tiny blind-ended tubes that penetrate individual cells). Oxygen diffuses directly from the air in tracheoles to respiring cells, and carbon dioxide diffuses in the reverse direction. This system is effective for small organisms but limits maximum body size because diffusion is only efficient over short distances.</p>
+
+<p>During high metabolic demand (e.g., flight), muscles contract to ventilate the tracheal system, and tracheole fluid is withdrawn by osmosis (as lactic acid accumulates in active cells, lowering water potential), bringing air closer to respiring tissues and reducing diffusion distance.</p>
+
+<h3>Insects</h3>
+<p>Air enters through spiracles and passes along tracheae to tracheoles, where oxygen dissolves in tracheal fluid. During activity the fluid moves into the tissues, which exposes more surface. Some insects pump air by moving the abdomen or by using air sacs.</p>
+
+<h3>Gas Exchange in Humans (Lungs)</h3>
+<p>The lungs provide a vast surface area for gas exchange between inhaled air and blood. The gas exchange surface is the <strong>alveolar epithelium</strong> — approximately 300 million alveoli provide a combined surface area of about 70 m<sup>2</sup> (roughly the area of half a tennis court).</p>
+
+<p>Adaptations of alveoli for efficient gas exchange:</p>
+<ul>
+<li><strong>Enormous total surface area:</strong> ~70 m<sup>2</sup> from ~300 million alveoli — maximises the area available for diffusion.</li>
+<li><strong>Extremely thin walls:</strong> Alveolar epithelium is a single layer of squamous (flat) cells; the capillary endothelium is also one cell thick. Total diffusion distance is only ~0.5 micrometres, minimising the barrier thickness.</li>
+<li><strong>Rich blood supply:</strong> Each alveolus is surrounded by a dense network of capillaries. Deoxygenated blood arriving has low pO<sub>2</sub> and high pCO<sub>2</sub>; the alveolar air has high pO<sub>2</sub> and low pCO<sub>2</sub>. The constant blood flow removes O<sub>2</sub> and delivers CO<sub>2</sub>, maintaining steep concentration gradients.</li>
+<li><strong>Ventilation:</strong> Breathing continuously refreshes the air in alveoli, maintaining the gradient. Without ventilation, the air in the alveoli would equilibrate with the blood and gas exchange would stop.</li>
+<li><strong>Moist lining:</strong> Alveoli are lined with a thin layer of fluid (surfactant) — gases dissolve in this fluid before diffusing across the epithelium. Surfactant also reduces surface tension, preventing alveolar collapse.</li>
+</ul>
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 520 320" style="max-width: 600px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <style>text { font-family: system-ui; font-size: 11px; fill: #1a1a2e; }</style>
+  <text x="260" y="20" text-anchor="middle" font-weight="bold" font-size="13" fill="#1a73e8">Gas Exchange at the Alveolus</text>
+  <circle cx="200" cy="170" r="100" fill="#1a73e8" opacity="0.05" stroke="#1a73e8" stroke-width="2"/>
+  <text x="200" y="100" text-anchor="middle" font-size="12" fill="#1a73e8" font-weight="bold">Alveolus</text>
+  <text x="200" y="115" text-anchor="middle" font-size="9" fill="#1a73e8">(air space)</text>
+  <line x1="280" y1="120" x2="320" y2="95" stroke="#1a73e8" stroke-width="1" stroke-dasharray="3"/>
+  <text x="325" y="90" font-size="9" fill="#1a73e8">Alveolar epithelium</text>
+  <text x="325" y="102" font-size="9" fill="#1a73e8">(squamous, one cell thick)</text>
+  <path d="M 340,140 Q 310,170 310,200 Q 310,230 340,260" fill="none" stroke="#DC2626" stroke-width="8" opacity="0.15"/>
+  <path d="M 340,140 Q 310,170 310,200 Q 310,230 340,260" fill="none" stroke="#DC2626" stroke-width="2"/>
+  <text x="370" y="145" font-size="10" fill="#DC2626" font-weight="bold">Capillary</text>
+  <line x1="320" y1="200" x2="365" y2="200" stroke="#DC2626" stroke-width="1" stroke-dasharray="3"/>
+  <text x="370" y="195" font-size="9" fill="#DC2626">Capillary endothelium</text>
+  <text x="370" y="207" font-size="9" fill="#DC2626">(one cell thick)</text>
+  <line x1="355" y1="140" x2="355" y2="125" stroke="#DC2626" stroke-width="1.5" marker-end="url(#arrowT3r)"/>
+  <defs>
+    <marker id="arrowT3r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#DC2626"/></marker>
+    <marker id="arrowT3b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1a73e8"/></marker>
+  </defs>
+  <text x="380" y="130" font-size="9" fill="#DC2626">Deoxygenated</text>
+  <text x="380" y="142" font-size="9" fill="#DC2626" transform="translate(0 14)">blood in</text>
+  <line x1="355" y1="260" x2="355" y2="275" stroke="#DC2626" stroke-width="1.5" marker-end="url(#arrowT3r)"/>
+  <text x="380" y="272" font-size="9" fill="#DC2626">Oxygenated</text>
+  <text x="380" y="284" font-size="9" fill="#DC2626">blood out</text>
+  <line x1="230" y1="155" x2="295" y2="170" stroke="#1a73e8" stroke-width="2" marker-end="url(#arrowT3b)"/>
+  <text x="240" y="148" font-size="11" fill="#1a73e8" font-weight="bold">O&#8322;</text>
+  <line x1="230" y1="175" x2="295" y2="185" stroke="#1a73e8" stroke-width="2" marker-end="url(#arrowT3b)"/>
+  <line x1="295" y1="210" x2="230" y2="200" stroke="#DC2626" stroke-width="2" marker-end="url(#arrowT3r2)"/>
+  <defs><marker id="arrowT3r2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#DC2626"/></marker></defs>
+  <text x="240" y="218" font-size="11" fill="#DC2626" font-weight="bold">CO&#8322;</text>
+  <line x1="295" y1="225" x2="230" y2="218" stroke="#DC2626" stroke-width="2" marker-end="url(#arrowT3r2)"/>
+  <line x1="295" y1="240" x2="310" y2="240" stroke="#D97706" stroke-width="1.5"/>
+  <line x1="295" y1="235" x2="295" y2="245" stroke="#D97706" stroke-width="1.5"/>
+  <line x1="310" y1="235" x2="310" y2="245" stroke="#D97706" stroke-width="1.5"/>
+  <text x="302" y="255" text-anchor="middle" font-size="8" fill="#D97706">~0.5 &#181;m</text>
+  <text x="200" y="250" text-anchor="middle" font-size="9" fill="#16A34A">Moist lining (surfactant)</text>
+  <rect x="20" y="270" width="260" height="42" rx="6" fill="#16A34A" opacity="0.08" stroke="#16A34A" stroke-width="1"/>
+  <text x="30" y="285" font-size="9" fill="#16A34A" font-weight="bold">Key adaptations (Fick's Law):</text>
+  <text x="30" y="298" font-size="9" fill="#16A34A">Large SA | Thin walls | Rich blood supply | Ventilation | Moist</text>
+</svg>
+</div>
+
+<h3>Ventilation Mechanism</h3>
+<p>Ventilation (breathing) is a mechanical process that moves air into and out of the lungs, maintaining concentration gradients for gas exchange. It relies on pressure changes in the thoracic cavity:</p>
+
+<table>
+<tr><th>Feature</th><th>Inspiration (Breathing in)</th><th>Expiration (Breathing out)</th></tr>
+<tr><td>Diaphragm</td><td>Contracts and <strong>flattens</strong> (moves downward)</td><td>Relaxes and <strong>domes upward</strong></td></tr>
+<tr><td>External intercostal muscles</td><td>Contract — ribs pivot upward and outward</td><td>Relax — ribs fall downward and inward under gravity</td></tr>
+<tr><td>Internal intercostal muscles</td><td>Relaxed</td><td>Contract during <strong>forced</strong> expiration only (not quiet breathing)</td></tr>
+<tr><td>Thoracic volume</td><td>Increases</td><td>Decreases</td></tr>
+<tr><td>Intrapulmonary pressure</td><td>Decreases (below atmospheric) — Boyle's Law</td><td>Increases (above atmospheric)</td></tr>
+<tr><td>Air movement</td><td>Air drawn <strong>into</strong> lungs (pressure gradient)</td><td>Air pushed <strong>out</strong> of lungs</td></tr>
+<tr><td>Process type</td><td><strong>Active</strong> (requires muscle contraction and ATP)</td><td><strong>Passive</strong> during quiet breathing (elastic recoil of lungs); <strong>active</strong> during forced expiration</td></tr>
+</table>
+
+<h3>The pleural membranes and surfactant</h3>
+
+<ul>
+    <li>The <strong>pleural membranes</strong> line the chest and cover the lungs. Fluid between them cuts friction and makes the lungs follow the chest wall.</li>
+    <li><strong>Surfactant</strong> covers the inside of the alveoli. It lowers surface tension, so they do not collapse when we breathe out.</li>
+</ul>
+
+<h2>2. Leaves</h2>
+
+<h3>Gas Exchange in Plants (Leaves)</h3>
+<p>Gas exchange in plants occurs primarily through <strong>stomata</strong> — small pores mostly on the lower epidermis of leaves, each flanked by two kidney-shaped <strong>guard cells</strong> that control stomatal opening and closing.</p>
+<ul>
+<li>During the day: stomata are open for CO<sub>2</sub> uptake (photosynthesis) and O<sub>2</sub> release. Water vapour is also lost (transpiration).</li>
+<li>At night: stomata typically close (no photosynthesis), reducing water loss. O<sub>2</sub> is consumed and CO<sub>2</sub> is released by respiration only.</li>
+<li>The spongy mesophyll has a large internal surface area with extensive air spaces between loosely packed cells, facilitating CO<sub>2</sub> diffusion to photosynthesising cells.</li>
+<li>Guard cells open stomata when K<sup>+</sup> ions are actively pumped in, lowering the water potential. Water enters by osmosis, the guard cells swell and become turgid, and their thickened inner walls cause them to bow apart, opening the pore.</li>
+</ul>
+
+<h3>The leaf as an organ of photosynthesis</h3>
+
+<table>
+    <tr><th>Feature</th><th>How it helps</th></tr>
+    <tr><td><strong>Large, thin blade</strong></td><td>Catches light. Gases diffuse a short way.</td></tr>
+    <tr><td><strong>Clear cuticle and epidermis</strong></td><td>Light passes through</td></tr>
+    <tr><td><strong>Palisade cells</strong></td><td>Upright, packed together and full of chloroplasts</td></tr>
+    <tr><td><strong>Spongy mesophyll</strong></td><td>Air spaces let gases move around</td></tr>
+    <tr><td><strong>Veins</strong></td><td>Bring water and take sucrose away</td></tr>
+</table>
+
+<h3>How stomata open</h3>
+
+<ol>
+    <li>In the light, guard cells make ATP by photosynthesis.</li>
+    <li>ATP is used to pump <strong>potassium ions</strong> in by active transport.</li>
+    <li>Stored starch is changed to <strong>malate</strong>.</li>
+    <li>The water potential of the guard cells falls, so water enters by osmosis.</li>
+    <li>The guard cells become turgid. Their inner walls are thicker and stretch less, so the cells curve apart and the pore opens.</li>
+</ol>
+
+<p>At night this is reversed, which saves water. In hot, dry weather many plants close their stomata in the day.</p>
+
+<h2>3. Practical: stomata in leaves</h2>
+
+<p>Paint clear nail varnish on a leaf. When it is dry, peel it off and look at it under a microscope. Count the stomata in several fields of view. Divide the mean by the area of the field of view to give stomata per mm².</p>
+
+<p><strong>Example:</strong> the field of view has a diameter of 0.4 mm. Area = π × 0.2² = 0.126 mm². With a mean of 15 stomata, density = 15 ÷ 0.126 = <strong>119 per mm²</strong>.</p>
+
+<p>Most leaves have more stomata on the lower surface, where it is cooler and more shaded.</p>
+
+<div class="exam-tip">For ventilation, give the steps in order: muscles, volume, pressure, air. Many answers miss out the pressure change.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Why does an earthworm not need lungs?</li>
+    <li>Why is counter-current flow better than parallel flow?</li>
+    <li>How do insects get air to their muscles?</li>
+    <li>What makes guard cells turgid?</li>
+</ul>
+
+</div>
+</body>
+</html>

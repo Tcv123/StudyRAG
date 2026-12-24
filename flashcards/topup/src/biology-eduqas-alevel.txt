@@ -1,0 +1,833 @@
+deck: Biology|Eduqas|alevel
+
+## CC1
+What is a glycosidic bond? ~~ A covalent bond between two monosaccharides, formed by condensation with the loss of water.
+Which monosaccharides form maltose, sucrose and lactose? ~~ Maltose: glucose + glucose. Sucrose: glucose + fructose. Lactose: glucose + galactose.
+What is an ester bond? ~~ The bond formed between the –OH of glycerol and the –COOH of a fatty acid in a condensation reaction.
+How does glycogen's structure suit its function? ~~ It is highly branched, so it can be hydrolysed rapidly at many ends to release glucose. It is insoluble and compact, so it is a good store in animals.
+Distinguish saturated and unsaturated fatty acids. ~~ Saturated: no C=C double bonds, straight chains. Unsaturated: one or more C=C bonds, causing kinks in the chain.
+What is the structure of haemoglobin? ~~ A globular protein of four polypeptide chains (quaternary structure), each with a haem group containing Fe2+ that binds O2.
+What are monosaccharides, disaccharides and polysaccharides? ~~ Monosaccharides are single sugar units (glucose); disaccharides are two joined by a glycosidic bond (maltose); polysaccharides are many joined (starch, glycogen).
+How does cellulose's structure give plant cell walls strength? ~~ β-glucose chains are straight and linked by many hydrogen bonds into microfibrils, which provide high tensile strength.
+What is the primary structure of a protein? ~~ The sequence of amino acids in a polypeptide chain, held by peptide bonds.
+What is the Benedict's test for reducing sugars? ~~ Heat with Benedict's reagent; the colour changes from blue to green, yellow, orange or brick-red depending on concentration.
+What is the role of collagen? ~~ A fibrous protein that provides strength in tendons, skin and bone, made of three polypeptide chains wound into a triple helix.
+Describe the structure of amylose and amylopectin. ~~ Amylose: unbranched chains of α-glucose with 1,4-glycosidic bonds, coiling into a helix. Amylopectin: branched, with 1,6-glycosidic bonds as well.
+How is a test for non-reducing sugars carried out? ~~ After a negative Benedict's test, boil with dilute HCl, neutralise with sodium hydrogencarbonate, then repeat Benedict's. A brick-red precipitate shows a non-reducing sugar.
+What is the biuret test for proteins? ~~ Add biuret reagent; the colour changes from blue to lilac/purple if protein is present.
+What is the difference between α-glucose and β-glucose? ~~ In α-glucose the –OH on carbon 1 is below the ring; in β-glucose it is above.
+How does glycogen differ from amylopectin? ~~ Glycogen has more branches and shorter chains, so it can be hydrolysed faster to release glucose.
+What is a peptide bond and how is it formed? ~~ A bond between the amine group of one amino acid and the carboxyl group of another, formed by condensation.
+What is the emulsion test for lipids? ~~ Shake with ethanol, then add water; a white emulsion forms if lipid is present.
+How is a triglyceride formed? ~~ By condensation of one glycerol and three fatty acids, forming three ester bonds and releasing three water molecules.
+Give the general structure of an amino acid. ~~ A central carbon bonded to an amine group (–NH2), a carboxyl group (–COOH), a hydrogen atom and a variable R group.
+What is the role of inorganic ions such as Ca2+ and NH4+? ~~ Ca2+: nerve transmission, muscle contraction, bone. NH4+: nitrogen for amino acid production.
+What are the properties of water that matter to living organisms? ~~ High specific heat capacity (buffers temperature), high latent heat of vaporisation (cooling), a good solvent, cohesion (water columns in xylem) and a metabolite.
+What is the monomer of a protein? ~~ Amino acid.
+How does the structure of β-glucose differ from that of α-glucose? ~~ The H and OH groups on carbon 1 are the other way up.
+What type of reaction joins two monosaccharides? ~~ Condensation.
+What is the function of haemoglobin? ~~ Transport oxygen.
+What colour does iodine turn in the presence of starch? ~~ Blue-black.
+What feature is found in the hydrocarbon chain of an unsaturated fatty acid? ~~ At least one C=C double bond.
+Why is glycogen more branched than starch? ~~ Allows rapid glucose release for respiration.
+What type of bonds maintain the secondary structure of proteins? ~~ Hydrogen bonds.
+
+## CC2
+What is the function of the mitochondria? ~~ The site of aerobic respiration (link reaction, Krebs cycle and oxidative phosphorylation), producing ATP.
+What is the role of ribosomes? ~~ The site of translation (protein synthesis). 80S in eukaryotes, 70S in prokaryotes.
+What is the role of the cytoskeleton? ~~ A network of protein fibres (microfilaments and microtubules) that supports the cell, moves organelles and vesicles, and allows cell movement.
+What is the role of the nucleolus? ~~ It makes ribosomal RNA and assembles ribosomes.
+What is the structure of a bacterium and a virus? ~~ Bacterium: prokaryotic cell with a cell wall, circular DNA, plasmids and ribosomes. Virus: nucleic acid in a protein capsid, sometimes with a lipid envelope.
+What is the function of the Golgi apparatus? ~~ It modifies proteins (e.g. adding carbohydrates), packages them into vesicles, and forms lysosomes.
+What is the role of the cell wall in plants? ~~ It provides support and strength and prevents the cell bursting when turgid; it is made of cellulose microfibrils.
+What is the role of centrioles? ~~ Hollow cylinders of microtubules involved in forming the spindle during cell division (in animal cells).
+What is the role of chloroplasts? ~~ The site of photosynthesis; they contain chlorophyll in thylakoid membranes.
+What is the role of rough endoplasmic reticulum? ~~ It has ribosomes on its surface, and it transports and folds proteins made on them.
+How are proteins secreted from a cell? ~~ Made on the RER, transported in vesicles to the Golgi to be modified and packaged, then carried in vesicles to fuse with the cell membrane (exocytosis).
+How do viruses differ from living cells? ~~ They are acellular and non-living: genetic material (DNA or RNA) in a capsid, sometimes with an envelope and attachment proteins. They can only replicate inside host cells.
+What is the role of the vacuole in plant cells? ~~ It stores cell sap, maintains turgor pressure to support the cell, and is surrounded by the tonoplast.
+What is the structure of a prokaryotic cell? ~~ No nucleus or membrane-bound organelles; circular DNA, plasmids, 70S ribosomes, a cell wall, and sometimes a capsule, pili and flagella.
+How do prokaryotic cells divide? ~~ By binary fission: the circular DNA and plasmids replicate, the cell grows, and the cytoplasm divides into two daughter cells.
+What is plasmolysis? ~~ Water leaves a plant cell in a solution with lower water potential, and the cytoplasm and membrane pull away from the cell wall.
+What is the difference between a closed and an open circulatory system? ~~ Closed: blood stays in vessels (mammals). Open: blood bathes the tissues directly in a body cavity (insects).
+How are cells organised into tissues, organs and systems? ~~ Similar cells form tissues, tissues form organs, and organs work together as organ systems.
+What is the function of ribosomes? ~~ Protein synthesis.
+What is a tissue? ~~ A group of similar cells working together to carry out a particular function.
+What type of ribosome is found in the cytoplasm of a prokaryotic cell? ~~ 70S.
+What is the resolution advantage of an electron microscope over a light microscope? ~~ It can distinguish between objects closer together.
+What is the main structural component of a bacterial cell wall? ~~ Peptidoglycan.
+What is the nucleoid of a bacterial cell? ~~ The region of cytoplasm containing the single circular DNA molecule, with no membrane around it.
+What is the role of the nucleus? ~~ Contains DNA and controls cell activities.
+What is the function of the nucleolus? ~~ Makes ribosomal RNA and assembles ribosome subunits.
+What is the difference between the smooth and rough endoplasmic reticulum? ~~ Rough ER has ribosomes for protein transport; smooth ER synthesises lipids.
+What evidence supports the endosymbiotic theory? ~~ Mitochondria and chloroplasts have their own DNA and double membranes.
+What happens to a protein in the Golgi apparatus before it is secreted from the cell? ~~ It is modified, e.g. by adding carbohydrate, and packed into vesicles.
+Why do viruses not fit into the cell theory? ~~ They are acellular and cannot reproduce independently.
+
+## CC3
+What is water potential? ~~ The tendency of water to leave a system. It is measured in kPa, and pure water has the highest value, zero.
+What is the equation for the water potential of a plant cell? ~~ ψ = ψs + ψp: water potential = solute potential + pressure potential.
+What is incipient plasmolysis? ~~ The point at which the membrane just begins to pull away from the wall. Pressure potential is zero, so ψ = ψs.
+How is incipient plasmolysis found in an experiment? ~~ Find the solution in which 50% of the cells are plasmolysed.
+How does cyanide affect active transport? ~~ It stops aerobic respiration, so no ATP is made and active transport stops.
+What is the difference between pinocytosis and phagocytosis? ~~ Pinocytosis takes in droplets of liquid. Phagocytosis takes in solid particles.
+How do lipid-soluble molecules cross a membrane? ~~ They dissolve in the phospholipid bilayer and diffuse through it.
+How does ethanol affect membrane permeability? ~~ It dissolves phospholipids, so the membrane becomes leaky and pigment escapes from beetroot.
+What is facilitated diffusion? ~~ Passive movement of polar molecules or ions through channel or carrier proteins, down a concentration gradient.
+What is a vesicle? ~~ A small sac of membrane that carries substances within the cell or to its surface.
+What is the role of cholesterol in cell membranes? ~~ It binds to phospholipid tails, reducing fluidity and making the membrane more stable.
+What is the role of phospholipids? ~~ They form the bilayer of cell membranes: hydrophilic phosphate heads face outwards and hydrophobic fatty acid tails face inwards.
+What is osmosis? ~~ The net movement of water from a region of higher water potential to a region of lower water potential across a partially permeable membrane.
+What is the effect of placing an animal cell in pure water? ~~ Water enters by osmosis and the cell swells and may burst (lysis) because there is no cell wall.
+What are the factors affecting the rate of diffusion? ~~ Surface area, concentration gradient, thickness of the exchange surface, and temperature.
+What is exocytosis? ~~ Vesicles fuse with the cell surface membrane to release substances out of the cell, requiring ATP.
+What is endocytosis? ~~ The membrane surrounds a substance and pinches off to form a vesicle inside the cell, requiring ATP.
+What are the roles of the cell surface membrane? ~~ It controls what enters and leaves, and is involved in cell signalling, recognition and attachment.
+What is the fluid mosaic model? ~~ A model describing membrane structure.
+What is the structure of a phospholipid? ~~ Two fatty acid tails and a phosphate head.
+What is diffusion? ~~ Net movement of particles from an area of high concentration to low concentration.
+What is active transport? ~~ Movement of molecules against a concentration gradient using energy from ATP.
+What moves by osmosis? ~~ Water.
+What type of transport moves substances across membranes against a concentration gradient? ~~ Active transport.
+What is the role of channel proteins in the membrane? ~~ Allow specific ions to pass through by facilitated diffusion.
+How does facilitated diffusion differ from simple diffusion? ~~ It uses channel or carrier proteins but moves down the concentration gradient without energy.
+Why do cells placed in a hypertonic solution undergo crenation? ~~ Water moves out by osmosis causing the cell to shrink.
+What is the role of carrier proteins in active transport? ~~ They change shape using ATP to move substances against a gradient.
+What happens to an animal cell placed in a hypotonic solution? ~~ It swells and may burst (lysis).
+What happens to a plant cell in a hypertonic solution? ~~ The cell membrane pulls away from the cell wall (plasmolysis).
+
+## CC4
+What is an immobilised enzyme? ~~ An enzyme fixed to an inert support, such as alginate beads or a gel membrane, so that the substrate passes over it.
+Give three benefits of immobilised enzymes. ~~ They can be reused, the product is free of enzyme, and they are stable over a wider range of temperature and pH.
+How does lysozyme show induced fit? ~~ The polysaccharide of the bacterial wall slides into a groove. The enzyme changes shape slightly round it and strains its bonds.
+How are immobilised enzymes used in dairy foods? ~~ Milk is passed over immobilised lactase, which breaks lactose down into glucose and galactose.
+Why is the rate lower with enzyme in alginate beads than with free enzyme? ~~ The substrate must first diffuse into the beads to reach the active sites.
+Why is glycogen more branched than amylopectin? ~~ More branches give more ends for enzymes to act on, so glucose can be released quickly to meet animals' high energy demands.
+What is a globular protein? Give an example. ~~ A compact, spherical, soluble protein with a specific shape, e.g. haemoglobin or enzymes.
+What is the role of lysosomes? ~~ Vesicles containing hydrolytic enzymes that break down waste, worn-out organelles and pathogens.
+Explain how enzymes lower activation energy. ~~ They form an enzyme–substrate complex, which puts strain on bonds or brings reactants together, making the reaction easier.
+What factors affect the permeability of a membrane? ~~ Temperature, solvents such as ethanol, and pH, which can disrupt phospholipids and denature proteins.
+How is the initial rate of an enzyme reaction calculated? ~~ Draw a tangent to the curve at t = 0 and calculate its gradient.
+Why does temperature above the optimum reduce enzyme activity? ~~ Hydrogen and ionic bonds in the tertiary structure break, changing the active site shape so substrates no longer fit (denaturation).
+What is a cofactor? ~~ A non-protein substance needed for an enzyme to work, e.g. Cl− for amylase. A coenzyme is an organic cofactor (e.g. NAD).
+What is the purpose of a control experiment? ~~ It shows that the results are due to the independent variable and not other factors, e.g. using boiled enzyme.
+How does pH affect enzyme activity? ~~ Changes in H+ concentration alter the charges on amino acids in the active site and break ionic and hydrogen bonds, changing its shape.
+What is a prosthetic group? ~~ A cofactor permanently bound to an enzyme, e.g. Zn2+ in carbonic anhydrase.
+How does substrate concentration affect the rate of an enzyme-controlled reaction? ~~ Rate increases as more enzyme–substrate complexes form, until all active sites are occupied; then enzyme concentration becomes limiting.
+How does a non-competitive inhibitor work? ~~ It binds to an allosteric site, changing the shape of the active site so the substrate no longer fits. Adding more substrate doesn't reverse it.
+What is the effect of enzyme concentration on the rate of reaction? ~~ Rate increases in proportion to enzyme concentration, provided substrate is in excess.
+How does temperature affect enzyme-controlled processes in organisms? ~~ Rates increase up to an optimum; above it, enzymes denature. The Q10 value describes the change for a 10 °C rise.
+What is end-product inhibition? ~~ The final product of a metabolic pathway inhibits an enzyme earlier in the pathway, regulating production.
+How is Q10 calculated? ~~ Q10 = rate at (T + 10 °C) ÷ rate at T.
+What is biotechnology? ~~ The use of living organisms or their parts in industrial processes, e.g. brewing, baking, penicillin and enzyme production.
+What is a metabolic pathway? ~~ A series of reactions, each controlled by an enzyme.
+What is activation energy? ~~ The energy needed to start a reaction.
+What type of molecule is an enzyme? ~~ A globular protein.
+What is an extracellular enzyme? ~~ One that acts outside the cell that made it.
+Where does a competitive inhibitor bind? ~~ At the active site.
+What does a buffer do in an enzyme experiment? ~~ Keeps the pH constant.
+What happens to an enzyme at the end of a reaction? ~~ It is unchanged and can be used again.
+
+## CC5
+What is the one gene, one polypeptide hypothesis? ~~ Each gene codes for one polypeptide. A protein such as haemoglobin needs more than one gene.
+What happens to a polypeptide after translation? ~~ It is folded and changed in the Golgi body. Carbohydrate, lipid or phosphate may be added, or chains may be combined.
+What are exons and introns? ~~ Exons are parts of a gene that code for amino acids. Introns do not, and are removed from pre-mRNA.
+What is the difference between a purine and a pyrimidine? ~~ Purines (A and G) have two rings. Pyrimidines (C, T and U) have one ring.
+How can DNA be extracted from living material? ~~ Break up the cells with detergent and salt, filter, add protease, then add ice-cold ethanol so that the DNA forms a precipitate.
+Why is ATP called the universal energy currency? ~~ It is used in all cells and for almost all reactions that need energy.
+What are the three parts of ATP? ~~ Adenine, ribose and three phosphate groups.
+How much energy is released when ATP is hydrolysed? ~~ About 30.6 kJ per mole.
+What does it mean to say that the genetic code is degenerate? ~~ Most amino acids are coded for by more than one triplet.
+What is the role of DNA polymerase? ~~ It joins free DNA nucleotides complementary to a template strand, forming a new strand.
+What is splicing? ~~ Removing introns from pre-mRNA and joining exons together to form mature mRNA.
+What is the role of tRNA? ~~ It carries specific amino acids to the ribosome and matches its anticodon to the mRNA codon.
+Describe the structure of tRNA. ~~ A single-stranded, cloverleaf-shaped RNA with an anticodon at one end and an amino acid binding site at the other, held by hydrogen bonds.
+What is the role of mRNA? ~~ It carries a copy of the genetic code from DNA in the nucleus to the ribosomes in the cytoplasm.
+What is the role of RNA polymerase in transcription? ~~ It joins free RNA nucleotides complementary to the template DNA strand, forming phosphodiester bonds to make pre-mRNA.
+What is the secondary structure of a protein? ~~ Folding of the polypeptide into α-helices or β-pleated sheets, held by hydrogen bonds.
+What is a phosphodiester bond? ~~ The bond linking the phosphate of one nucleotide to the sugar of the next, forming the sugar–phosphate backbone.
+What is the role of DNA helicase and DNA polymerase in replication? ~~ Helicase breaks hydrogen bonds between bases to unwind the strands. DNA polymerase joins free nucleotides by condensation, forming phosphodiester bonds.
+How did Meselson and Stahl show DNA replication is semi-conservative? ~~ Bacteria grown in 15N were transferred to 14N. After one generation, DNA was all intermediate density; after two, half intermediate and half light.
+Why is ATP a suitable immediate energy source? ~~ It releases energy in small, manageable amounts; hydrolysis is a single step; it is easily resynthesised; and it can phosphorylate other molecules.
+What is a gene? ~~ A section of DNA that codes for a particular polypeptide/protein.
+What is the name of the bond between complementary bases in DNA? ~~ Hydrogen bond.
+Where does transcription occur? ~~ Nucleus.
+What is the role of ATP in cells? ~~ Immediate energy currency for cellular reactions.
+What is transcription? ~~ Copying DNA to mRNA in the nucleus.
+What is translation? ~~ Assembly of amino acids into a polypeptide at a ribosome.
+What is the function of tRNA? ~~ Carries amino acids to the ribosome.
+What happens during the S phase of the cell cycle? ~~ DNA replication.
+What is the central dogma of molecular biology? ~~ DNA → RNA → protein (transcription then translation).
+What is the role of mRNA splicing in eukaryotic gene expression? ~~ Introns (non-coding regions) are removed and exons are joined together before translation — alternative splicing allows one gene to produce different proteins.
+
+## 1.1
+What is an electrochemical gradient? ~~ A difference in both concentration and charge of ions on the two sides of a membrane.
+Which membranes carry out chemiosmosis? ~~ The inner mitochondrial membrane, thylakoid membranes and the plasma membrane of bacteria.
+What supplies high-energy electrons in photosynthesis? ~~ Chlorophyll, after it absorbs light.
+What supplies high-energy electrons in respiration? ~~ Reduced NAD and reduced FAD.
+How many proton pumps does the mitochondrial chain have? ~~ Three. Electrons from reduced FAD miss the first pump.
+What does methylene blue show? ~~ It turns colourless when it accepts hydrogen, so it shows dehydrogenase activity.
+Why must air be kept out when methylene blue is used? ~~ Oxygen oxidises the dye and turns it blue again.
+How does cyanide stop ATP synthesis? ~~ It blocks the last electron carrier, so electrons stop flowing and no protons are pumped.
+What colour change does DCPIP show when it is reduced? ~~ Blue to colourless.
+What is ATP synthetase made of? ~~ It is a protein with a channel for protons through the membrane and a head that joins ADP and phosphate.
+What is the role of NAD in respiration? ~~ It accepts hydrogen (becoming reduced NAD) and carries it to the electron transport chain.
+What is photophosphorylation? ~~ The production of ATP from ADP and Pi using light energy, via an electron transport chain in the thylakoid membrane.
+What is the role of the electron transport chain? ~~ Electrons pass along carriers, releasing energy to pump H+ into the intermembrane space. H+ flows back through ATP synthetase, making ATP.
+Why do mitochondria have folded inner membranes (cristae)? ~~ To increase the surface area for the electron transport chain and ATP synthetase.
+What is photolysis of water? ~~ The splitting of water by light energy into protons, electrons and oxygen.
+What is the role of ATP synthetase? ~~ An enzyme in the inner mitochondrial membrane (and thylakoid) that uses the flow of protons to phosphorylate ADP to ATP.
+What happens in the thylakoid membranes? ~~ The light-dependent reactions: light absorption, photolysis, electron transport, and ATP and reduced NADP production.
+How is the role of chemiosmosis similar in chloroplasts and mitochondria? ~~ In both, an electron transport chain pumps protons across a membrane, and they flow back through ATP synthetase to make ATP.
+What drives ATP synthetase to make ATP? ~~ Protons flowing down a gradient.
+What is the source of the electrons that drive proton pumps in mitochondria? ~~ Reduced NAD and reduced FAD.
+Where is the electron transport chain of aerobic respiration found? ~~ Inner mitochondrial membrane.
+What is the final electron acceptor in aerobic respiration? ~~ Oxygen.
+Where does oxidative phosphorylation take place? ~~ Inner mitochondrial membrane (cristae).
+What is ATP? ~~ Adenosine triphosphate — the universal energy currency of cells.
+What are the products of the hydrolysis of ATP? ~~ ADP and inorganic phosphate, with energy released.
+What is the structure that increases the surface area for oxidative phosphorylation in mitochondria? ~~ Cristae (inner membrane folds).
+Where does oxidative phosphorylation occur? ~~ Inner mitochondrial membrane (cristae).
+What is formed when oxygen accepts electrons and protons at the end of the electron transport chain? ~~ Water.
+What is oxidative phosphorylation? ~~ The production of ATP using energy from the electron transport chain on the inner mitochondrial membrane.
+How does the light-dependent reaction produce ATP? ~~ Excited electrons from chlorophyll pass along an electron transport chain, pumping H+ across thylakoid membrane; H+ flows back through ATP synthetase (chemiosmosis) generating ATP.
+
+## 1.2
+Why do plants need nitrogen? ~~ To make amino acids, proteins, nucleotides and chlorophyll. Without it, growth is stunted and older leaves turn yellow.
+Why do plants need magnesium? ~~ It is part of the chlorophyll molecule. Without it, leaves turn yellow between the veins (chlorosis).
+What is an antenna complex? ~~ A group of pigments and proteins in the thylakoid that passes light energy to the reaction centre.
+What is chlorosis? ~~ Yellowing of leaves because they lack chlorophyll, for example when magnesium is short.
+What is the role of chlorophyll in photosynthesis? ~~ It absorbs light energy, which excites electrons in photosystems, starting the light-dependent reaction.
+What are the products of the light-dependent reactions? ~~ ATP, reduced NADP and oxygen (a by-product).
+What is photolysis? ~~ The splitting of water by light: 2H2O → 4H+ + 4e− + O2. It replaces electrons lost from chlorophyll.
+What is the role of chlorophyll a and accessory pigments? ~~ Chlorophyll a is the primary pigment at the reaction centre. Accessory pigments (chlorophyll b, carotenoids) absorb other wavelengths and pass energy to it.
+What are the products of the light-dependent reaction used for? ~~ ATP and reduced NADP are used in the light-independent reaction (Calvin cycle) to reduce GP to triose phosphate.
+What happens to GALP produced in the Calvin cycle? ~~ Most is used to regenerate RuBP; some is used to make glucose, starch, cellulose, amino acids and lipids.
+What is the limiting factor principle? ~~ The rate of a process is limited by the factor in shortest supply.
+What is the role of RuBisCO? ~~ It catalyses the fixation of CO2 with ribulose bisphosphate (RuBP) to form two molecules of glycerate-3-phosphate (GP).
+Why does the concentration of RuBP rise and GP fall when CO2 is limited? ~~ Less RuBP is used to fix CO2, while RuBP is still regenerated from triose phosphate, and less GP is formed.
+What is gross primary productivity? ~~ The total rate at which energy is fixed as chemical energy by producers through photosynthesis.
+Where do the light-dependent and light-independent reactions take place? ~~ The light-dependent reaction takes place in the thylakoid membranes; the light-independent reaction takes place in the stroma.
+What is the role of photosystems I and II? ~~ They contain chlorophyll that absorbs light, exciting electrons. PSII feeds electrons to the chain; PSI re-excites them to reduce NADP.
+Why does the rate of photosynthesis plateau at high light intensity? ~~ Another factor, such as CO2 concentration or temperature, becomes limiting.
+What happens in the stroma? ~~ The Calvin cycle (light-independent reactions), where CO2 is fixed and reduced to make GALP.
+What is the Hill reaction? ~~ Isolated chloroplasts reduce an artificial electron acceptor (e.g. DCPIP, blue to colourless) in light, showing the light-dependent reaction.
+What is the word equation for photosynthesis? ~~ Carbon dioxide + Water → Glucose + Oxygen.
+What is photosynthesis? ~~ Converting light energy into chemical energy (glucose) using CO₂ and water.
+Where do the light-dependent reactions of photosynthesis occur? ~~ Thylakoid membranes.
+Where does the Calvin cycle take place? ~~ Stroma of the chloroplast.
+What is produced during the light-dependent reactions? ~~ ATP, reduced NADP, and oxygen.
+What is the first product of CO2 fixation in the Calvin cycle? ~~ Glycerate-3-phosphate (GP).
+What does an action spectrum show? ~~ The rate of photosynthesis at each wavelength of light.
+What is the light-independent reaction also called? ~~ The Calvin cycle.
+What is the light-dependent reaction of photosynthesis? ~~ The stage that uses light energy to split water (photolysis), producing ATP and reduced NADP, and releasing O₂.
+How does RuBisCO function in the Calvin cycle? ~~ It catalyses the fixation of CO₂ by combining it with RuBP (5C) to form two molecules of GP (3C).
+What is the role of photosystem II in the light-dependent reaction? ~~ It absorbs light energy, causing photoionisation of chlorophyll, and splits water (photolysis) to replace lost electrons, releasing O₂ and H⁺.
+
+## 1.3
+How do amino acids enter respiration? ~~ The amine group is removed in the liver. The rest is changed to pyruvate, acetyl CoA or a Krebs cycle compound.
+How do fatty acids enter respiration? ~~ They are split into two-carbon pieces that join coenzyme A and enter the Krebs cycle.
+What is the role of coenzyme A? ~~ It carries acetyl groups from the link reaction to the Krebs cycle.
+What happens to pyruvate in the absence of oxygen in animals? ~~ It is reduced to lactate by reduced NAD, regenerating NAD so glycolysis can continue.
+Where does glycolysis take place and what is produced? ~~ In the cytoplasm: glucose is converted into 2 pyruvate, with a net gain of 2 ATP and 2 reduced NAD.
+What is substrate-level phosphorylation? ~~ ATP produced directly from a phosphorylated intermediate transferring a phosphate to ADP, e.g. in glycolysis and the Krebs cycle.
+What happens to lactate after anaerobic respiration? ~~ It is carried to the liver and converted back to pyruvate (or glucose), using oxygen, which repays the oxygen debt.
+What is the respiratory quotient? ~~ RQ = CO2 produced ÷ O2 consumed. Carbohydrates give about 1.0, lipids about 0.7 and proteins about 0.9.
+What is the role of the Krebs cycle? ~~ It oxidises acetyl coenzyme A, producing CO2, reduced NAD, reduced FAD and ATP.
+What is the total ATP yield of aerobic respiration? ~~ About 30–32 ATP per glucose molecule.
+What is the net ATP yield from glycolysis per glucose? ~~ 2 ATP (4 made minus 2 used), plus 2 reduced NAD and 2 pyruvate.
+What happens in the link reaction? ~~ Pyruvate is decarboxylated and oxidised to acetate, which combines with coenzyme A to form acetyl coenzyme A; reduced NAD and CO2 are produced.
+What is the role of oxygen in respiration? ~~ It is the final electron acceptor at the end of the electron transport chain, combining with electrons and protons to form water.
+Why is anaerobic respiration less efficient? ~~ Only glycolysis produces ATP (2 per glucose); the link reaction, Krebs cycle and oxidative phosphorylation can't occur without oxygen.
+What is the role of NAD and FAD? ~~ Coenzymes that accept hydrogen (become reduced) in glycolysis, the link reaction and Krebs cycle, carrying it to the electron transport chain.
+How can farming practices increase efficiency of energy transfer? ~~ Reducing respiratory losses (restricting movement, keeping animals warm), and removing competitors and pests.
+Where does glycolysis occur? ~~ Cytoplasm.
+What is aerobic respiration? ~~ The release of energy from glucose using oxygen, producing CO2 and water.
+What is the net gain of ATP from glycolysis? ~~ 2.
+Where do the link reaction and the Krebs cycle take place? ~~ Mitochondrial matrix.
+Where does the Krebs cycle occur? ~~ Matrix of the mitochondria.
+What is the terminal electron acceptor in the electron transport chain of aerobic respiration? ~~ Oxygen.
+What happens to a hexose sugar at the very start of glycolysis? ~~ It is phosphorylated using ATP.
+What is anaerobic respiration in animals? ~~ Incomplete oxidation of glucose without oxygen, producing lactate.
+How many molecules of CO₂ are released from one glucose molecule by the link reactions and Krebs cycle together? ~~ 6.
+Why does oxygen debt occur after exercise? ~~ Extra oxygen is needed to oxidise accumulated lactate back to pyruvate.
+How does lactate accumulation during anaerobic respiration affect muscle function? ~~ Lactate lowers pH, inhibiting enzyme activity and interfering with Ca2+ binding; this reduces contraction efficiency and causes fatigue; lactate is later oxidised in the liver (Cori cycle) or used as respiratory substrate.
+What is the main function of converting pyruvate to lactate in a muscle cell short of oxygen? ~~ To regenerate NAD so that glycolysis can continue.
+What is a respiratory substrate and how does the RQ differ for fats vs carbohydrates? ~~ Any organic molecule broken down in respiration; RQ for carbohydrates ≈ 1.0, for fats ≈ 0.7 (fats need more O₂ per CO₂ produced).
+Why is FAD used as well as NAD in the Krebs cycle? ~~ Different dehydrogenase enzymes require different coenzymes.
+
+## 1.4
+How are bacteria classified by shape? ~~ Cocci are spheres, bacilli are rods and spirilla are spirals.
+List the steps of the Gram stain. ~~ Crystal violet, iodine, alcohol to remove unbound dye, then safranin as a counterstain.
+Why do Gram-positive bacteria stay violet? ~~ Their thick peptidoglycan holds the crystal violet and iodine when alcohol is added.
+Why do Gram-negative bacteria turn red? ~~ Alcohol removes their outer lipid layer and the violet dye. Safranin then stains them red.
+Give one example of a Gram-positive and a Gram-negative bacterium. ~~ Staphylococcus is Gram-positive. Escherichia coli is Gram-negative.
+What is the difference between a total count and a viable count? ~~ A total count includes dead cells. A viable count includes only cells that can divide and form colonies.
+How do you work out a viable count? ~~ Number of colonies × dilution factor ÷ volume plated in cm³.
+What is an obligate aerobe? ~~ A microbe that can grow only when oxygen is present.
+What is a facultative anaerobe? ~~ A microbe that grows best with oxygen but can also grow without it.
+What is an obligate anaerobe? ~~ A microbe that cannot grow when oxygen is present, such as Clostridium.
+Why is equipment sterilised in an autoclave? ~~ Steam under pressure at 121 °C for 15 minutes kills all microbes and their spores.
+Why are school cultures incubated at 25 °C and not 37 °C? ~~ To lower the chance of growing bacteria that can cause disease in humans.
+Why are plates used from a range of dilutions? ~~ At least one should give separate colonies in a number that can be counted.
+Why can a viable count be too low? ~~ Two or more bacteria may clump and form one colony, and some may not grow on that agar.
+What do bacteria use nitrogen for? ~~ To make amino acids, proteins and nucleic acids.
+What are vitamins and mineral salts called in a culture medium? ~~ Growth factors.
+How are bacteria spread on a plate? ~~ With a sterile glass spreader, after a known volume of culture is added.
+How do you dispose of cultures safely? ~~ Autoclave the sealed plates before they are thrown away.
+What is a nutrient medium? ~~ A substance containing the nutrients needed for microorganisms to grow, e.g. nutrient agar or broth.
+What are the phases of a bacterial growth curve? ~~ Lag, log (exponential), stationary and death (decline).
+Why does growth stop in the stationary phase? ~~ Nutrients run out and toxic waste builds up, so the birth rate equals the death rate.
+What is the difference between Gram-positive and Gram-negative cell walls? ~~ Gram-positive: thick peptidoglycan layer, stains purple. Gram-negative: thin peptidoglycan with an outer lipid membrane, stains red/pink.
+What is a haemocytometer used for? ~~ Counting cells (total count) in a known volume under a microscope.
+How does turbidimetry measure bacterial growth? ~~ A colorimeter measures cloudiness (absorbance) of a culture, which increases with the number of cells (both living and dead).
+What shape is a coccus? ~~ Spherical.
+What shape is a bacillus? ~~ Rod-shaped.
+What colour are Gram-positive bacteria after a Gram stain? ~~ Violet.
+What is the job of iodine in the Gram stain? ~~ It binds the violet dye in the cell.
+What is the main reason for flaming the neck of a culture bottle? ~~ To stop microbes in the air from falling in.
+What does a viable count measure? ~~ Living cells only.
+
+## 1.5
+What is a food web? ~~ A diagram showing the interconnected feeding relationships between organisms in an ecosystem.
+What is productivity? ~~ The rate at which energy is converted into biomass, per unit area per unit time.
+What is the role of decomposers? ~~ They break down dead organic matter and waste, releasing nutrients back into the ecosystem.
+What is nitrification? ~~ The conversion of ammonium into nitrites and then nitrates by nitrifying bacteria (Nitrosomonas and Nitrobacter).
+What is denitrification? ~~ Anaerobic bacteria convert nitrates back into nitrogen gas.
+What is the carbon cycle? ~~ The movement of carbon through photosynthesis, respiration, feeding, decomposition, fossilisation and combustion.
+Why is energy lost between trophic levels? ~~ Energy is lost through respiration (heat), excretion, egestion, and parts not eaten.
+How does deforestation affect the carbon cycle? ~~ It reduces CO2 uptake by photosynthesis, and burning or decaying trees releases CO2.
+How is efficiency of energy transfer calculated? ~~ (Energy in the higher trophic level ÷ energy in the lower trophic level) × 100%.
+What is a genetic bottleneck? ~~ A large fall in population size that reduces the gene pool, so genetic diversity is lower in the new population.
+What is a density-dependent factor? ~~ A factor whose effect depends on population density, e.g. disease, competition and predation.
+What is the greenhouse effect? ~~ Greenhouse gases absorb infrared radiation re-emitted from the Earth's surface and re-radiate it, warming the atmosphere.
+What is the role of decomposers in the nitrogen cycle? ~~ They convert nitrogen in dead organisms and waste into ammonium ions (ammonification).
+What is a niche? ~~ The role of a species within its habitat, including its biotic and abiotic interactions.
+What is intraspecific competition? ~~ Competition between members of the same species for resources.
+How are dendrochronology and ice cores used as evidence for climate change? ~~ Tree ring widths show past growing conditions; air bubbles in ice cores show past atmospheric CO2 and temperature.
+What is eutrophication? ~~ Excess nutrients cause algal blooms, which block light; plants die, decomposers use up oxygen, and aquatic animals die.
+What are bacteriostatic and bactericidal antibiotics? ~~ Bacteriostatic antibiotics prevent bacterial growth (e.g. tetracycline); bactericidal antibiotics kill bacteria (e.g. penicillin).
+What is interspecific competition? ~~ Competition between different species for the same resources, which can reduce population sizes or exclude one species.
+What is the Lincoln index? ~~ The population estimate from mark–recapture: N = (number marked first × total caught second) ÷ number marked in second sample.
+How is pollination different from fertilisation in plants? ~~ Pollination is the transfer of pollen to a stigma; fertilisation is the fusion of male and female gametes.
+What is a keystone species? ~~ A species that has a disproportionately large effect on its ecosystem, e.g. sea otters controlling sea urchins.
+What is primary productivity measured in? ~~ Energy per unit area per unit time, e.g. kJ m^-2 yr^-1.
+What is a pioneer species? ~~ The first species to colonise bare ground in succession, e.g. lichens, which can survive in harsh abiotic conditions.
+What is conservation? ~~ The protection and management of species and habitats to maintain biodiversity.
+What is a population growth curve? ~~ An S-shaped (sigmoid) curve with lag, exponential (log) and stationary phases as a population approaches carrying capacity.
+What is the role of hedgerows in biodiversity? ~~ They provide habitats and food, and act as corridors for wildlife between habitats.
+What is a climax community? ~~ The final stable community in succession, with high biodiversity.
+What is a biotic and an abiotic factor? ~~ Biotic: living factors (predation, competition, disease). Abiotic: non-living factors (temperature, light, pH, water).
+What is carrying capacity? ~~ The maximum population size an environment can support sustainably.
+
+## 1.6
+What is a planetary boundary? ~~ A limit to change in one of the Earth's systems. Beyond it there is a risk of sudden harm.
+Name four planetary boundaries that scientists judge to have been crossed. ~~ Climate change, biosphere integrity, land-system change and biogeochemical flows (nitrogen and phosphorus).
+Which planetary boundary was crossed and has been improving since CFCs were banned? ~~ Stratospheric ozone.
+How does overgrazing harm land? ~~ It removes plant cover and compacts soil, so soil washes or blows away.
+Give two effects of deforestation on soil. ~~ More erosion, because roots no longer hold it, and fewer nutrients, because less leaf litter falls.
+What is environmental monitoring? ~~ Collecting data over time to see how an ecosystem is changing and to check that laws are obeyed.
+Why are methane and CO2 levels rising? ~~ CO2: burning fossil fuels and deforestation. Methane: cattle farming, rice paddies and landfill.
+What is genetic engineering used for in agriculture? ~~ Creating pest-resistant crops (Bt maize), herbicide-resistant crops and nutritionally enhanced crops (Golden Rice).
+What is the effect of monoculture on biodiversity? ~~ Growing one crop over large areas reduces habitat and species diversity and increases pest outbreaks.
+What is the role of the Millennium Seed Bank? ~~ It stores seeds of many plant species at low temperature and humidity to conserve genetic diversity for future reintroduction.
+What is sustainable management? ~~ Using resources in a way that meets current needs without preventing future generations from meeting theirs, e.g. coppicing or fishing quotas.
+How does human activity affect biodiversity? ~~ Habitat destruction, pollution, overexploitation, climate change and introducing non-native species.
+What is sustainable fishing? ~~ Using quotas, larger mesh sizes and no-fishing zones to keep fish stocks at a level that allows populations to recover.
+What are the problems with captive breeding? ~~ Small populations have low genetic diversity, animals may not adapt to the wild, and it is expensive.
+What is the Galapagos Islands example of human impact? ~~ Introduced species (goats, rats) and tourism have threatened native species; conservation projects remove invasive species and protect habitats.
+How can reintroduction programmes succeed? ~~ Habitat restoration, community involvement, monitoring, and gradual acclimatisation of animals.
+What are planetary boundaries? ~~ Limits within which humanity can live safely.
+What does a species become when its last member dies? ~~ Extinct.
+What is sustainability? ~~ Meeting current needs without compromising the ability of future generations to meet theirs.
+What is deforestation? ~~ The large-scale removal of trees/forest habitat.
+What gas is increasing in the atmosphere due to human activity and contributes to climate change? ~~ Carbon dioxide.
+What is a plagioclimax? ~~ A stable community kept by human activity, such as grazing, before the natural climax.
+What is a biofuel? ~~ A fuel derived from biological material (biomass), e.g., bioethanol from fermentation of crops.
+What does the CITES treaty control? ~~ International trade in wild animals, plants and their products.
+What is ex situ conservation? ~~ Conservation outside natural habitats, such as in zoos, seed banks, or botanical gardens.
+What is the control on trade for a species listed in Appendix I of CITES? ~~ International commercial trade is banned.
+What is conservation? ~~ The management and protection of biodiversity and natural resources for sustainable use.
+Why are seeds dried and stored at around −20 °C in a seed bank? ~~ To slow their metabolism so that they stay viable for many years.
+How do zoos contribute to conservation through captive breeding programmes? ~~ They maintain genetically diverse breeding populations of endangered species, with potential for reintroduction; they also fund research and educate the public.
+How does climate change threaten biodiversity? ~~ Changing temperatures and weather patterns alter habitats faster than many species can adapt or migrate, causing range shifts, phenological mismatches, and increased extinction risk.
+
+## 2.1
+What is a genus? ~~ A group of closely related species. It is the first word in a binomial name.
+What is phylogeny? ~~ The evolutionary history and relationships of organisms.
+What is a cladogram? ~~ A branching diagram showing evolutionary relationships based on shared derived characteristics.
+What is an adaptation? ~~ A feature that increases an organism's chance of survival and reproduction in its environment.
+Why do molecular data give better classification than physical features? ~~ Physical features can be similar due to convergent evolution; DNA and protein sequences give more objective evidence of relatedness.
+Distinguish behavioural, physiological and anatomical adaptations. ~~ Behavioural: actions (migration). Physiological: internal processes (hibernation). Anatomical: structures (thick fur).
+What is species richness? ~~ The number of different species in an area.
+What are the domains Archaea, Bacteria and Eukarya? ~~ Archaea: prokaryotes with unique membranes, often in extreme environments. Bacteria: prokaryotes with peptidoglycan cell walls. Eukarya: cells with a nucleus.
+What is a behavioural adaptation? ~~ A way an organism acts to increase survival, e.g. birds migrating.
+How is heterozygosity index calculated? ~~ H = number of heterozygotes ÷ number of individuals in the population.
+What is a physiological adaptation? ~~ An internal process that increases survival, e.g. hibernation or producing venom.
+What is an anatomical adaptation? ~~ A structural feature that increases survival, e.g. a thick blubber layer in whales.
+What is a phylogenetic tree? ~~ A diagram showing the evolutionary relationships between organisms and their common ancestors.
+What is endemism? ~~ A species found only in one particular geographic location.
+How many different gamete combinations can independent segregation produce? ~~ 2^n, where n is the number of homologous pairs (2^23 in humans).
+What evidence is used to classify organisms today? ~~ DNA and protein sequences, embryology and anatomy, and the fossil record.
+What is biodiversity? ~~ The variety of living organisms: species diversity, genetic diversity and habitat diversity.
+What is the evidence for evolution? ~~ Fossils, comparative anatomy (homologous structures) and comparative biochemistry (DNA and protein sequences).
+How does courtship behaviour help classification? ~~ Courtship is species-specific, so it allows members of the same species to recognise each other and mate.
+What is phylogenetic classification? ~~ Grouping organisms by their evolutionary relationships and common ancestry.
+What are the reasons for maintaining biodiversity? ~~ Ecological (stability), economic (medicines, food, tourism) and aesthetic or ethical reasons.
+What is a species? ~~ A group of organisms that can interbreed to produce fertile offspring.
+What is the binomial system of naming organisms? ~~ A two-part Latin name: genus and species.
+What is taxonomy? ~~ The classification of organisms into groups based on shared characteristics.
+What is the correct order of taxonomic hierarchy from largest to smallest? ~~ Domain, Kingdom, Phylum, Class, Order, Family, Genus, Species.
+What is an endemic species? ~~ A species found only in one particular geographic area.
+What is classification? ~~ Organising organisms into groups based on shared characteristics (taxonomy).
+What are the main domains of life in the three-domain system? ~~ Bacteria, Archaea, Eukarya.
+How does natural selection lead to adaptation? ~~ Individuals with advantageous traits survive and reproduce more, passing alleles to offspring; over generations the population becomes better adapted.
+Why does placing all prokaryotes in one kingdom misrepresent evolutionary relationships? ~~ Molecular differences between the two prokaryote groups exceed those between plants and animals.
+
+## 2.2
+What is a checkpoint in the cell cycle? ~~ A control point where the cell checks conditions (e.g. DNA damage, correct replication) before moving to the next phase.
+What is the role of p53? ~~ A tumour suppressor protein that stops the cell cycle if DNA is damaged and can trigger apoptosis.
+What is cytokinesis? ~~ The division of the cytoplasm to form two daughter cells.
+What happens in meiosis I? ~~ Homologous chromosomes pair up (crossing over can occur) and are separated into two cells.
+What happens in the S phase of interphase? ~~ DNA is replicated.
+What happens during metaphase of mitosis? ~~ Chromosomes line up at the equator and attach to spindle fibres by their centromeres.
+What is a chromatid? ~~ One of two identical copies of a replicated chromosome, joined at the centromere.
+How does crossing over produce variation? ~~ Homologous chromosomes pair up and exchange sections of chromatids at chiasmata, producing new combinations of alleles.
+Why is mitosis important? ~~ Growth, repair, asexual reproduction, and producing genetically identical cells.
+How does independent segregation produce variation? ~~ Homologous pairs line up randomly at the equator in meiosis I, so different combinations of maternal and paternal chromosomes go into each gamete.
+What is the mitotic index? ~~ The proportion of cells in a sample undergoing mitosis: cells in mitosis ÷ total cells.
+What is a homologous pair of chromosomes? ~~ Two chromosomes (one maternal, one paternal) with the same genes at the same loci, but possibly different alleles.
+What happens in anaphase of mitosis? ~~ Spindle fibres shorten, separating the chromatids at the centromere and pulling them to opposite poles.
+What is clonal selection? ~~ The specific B or T cell with complementary receptors binds to an antigen and divides by mitosis to form a clone.
+How does cell division by meiosis produce haploid cells? ~~ Two divisions: homologous chromosomes separate in meiosis I, then chromatids separate in meiosis II, giving four haploid cells.
+What is mitosis? ~~ Division producing two genetically identical diploid cells.
+What is meiosis? ~~ Division producing four genetically different haploid cells.
+What is a chiasma? ~~ A point where non-sister chromatids have broken and rejoined.
+What is a tumour? ~~ A mass of cells resulting from uncontrolled cell division.
+How many chromosomes are in a human diploid cell? ~~ 46.
+What is the difference between benign and malignant tumours? ~~ Benign tumours do not spread (metastasise); malignant tumours can invade other tissues.
+What happens during interphase? ~~ The cell grows, organelles replicate, and DNA is copied.
+What is crossing over? ~~ Exchange of genetic material between homologous chromosomes.
+What is the role of tumour suppressor genes? ~~ They slow or stop the cell cycle, and their inactivation can lead to cancer.
+How does independent assortment of chromosomes during meiosis produce genetic variation? ~~ Homologous pairs line up randomly at metaphase I, so each gamete receives a different combination of maternal and paternal chromosomes.
+How does meiosis produce genetic variation? ~~ Through independent assortment of chromosomes and crossing over during prophase I.
+What is independent assortment? ~~ Homologous pairs line up randomly at metaphase I, so each gamete gets a different combination.
+How does the cell cycle ensure genetic consistency during mitosis? ~~ DNA replication in S phase produces identical copies; checkpoints verify accuracy; mitosis separates sister chromatids equally to daughter cells.
+Why is meiosis important for generating genetic variation? ~~ Crossing over and independent assortment create new allele combinations.
+What is metastasis? ~~ The spread of cancer cells from the primary tumour to other parts of the body via blood or lymph.
+
+## 2.3
+Name the parts that sperm pass through from the testis to outside the body. ~~ Seminiferous tubule, vasa efferentia, epididymis, vas deferens, urethra.
+What do Sertoli cells do? ~~ They nourish developing sperm and protect them from the immune system.
+What do interstitial (Leydig) cells do? ~~ They secrete testosterone when stimulated by LH.
+What is a Graafian follicle? ~~ A mature follicle that holds the secondary oocyte before ovulation.
+What is the corpus luteum? ~~ The structure left after ovulation. It secretes progesterone and some oestrogen.
+What does FSH do in the female cycle? ~~ It stimulates a follicle to develop.
+What does LH do in the female cycle? ~~ A surge triggers ovulation. The empty follicle then becomes the corpus luteum.
+What does oestrogen do in the first half of the cycle? ~~ It repairs the endometrium, inhibits FSH, and at a high level triggers the LH surge.
+What does progesterone do? ~~ It maintains the endometrium and inhibits FSH and LH.
+What does hCG do? ~~ It keeps the corpus luteum active in early pregnancy, so progesterone stays high.
+What is capacitation? ~~ Changes in the sperm membrane inside the female tract that make the acrosome reaction possible.
+What is implantation? ~~ The blastocyst sinks into the endometrium, about a week after fertilisation.
+Which hormones control lactation? ~~ Prolactin makes milk. Oxytocin ejects it when the baby suckles.
+What does the placenta secrete? ~~ hCG, progesterone and oestrogen.
+What three stages make up spermatogenesis? ~~ Mitosis of spermatogonia, growth into primary spermatocytes, then meiosis. Spermatids then mature.
+When does oogenesis begin? ~~ Before birth. Primary oocytes then stop in prophase I until puberty.
+What is a polar body? ~~ A tiny cell with little cytoplasm made when an oocyte divides unequally in meiosis.
+What does the trophoblast do? ~~ It is the outer layer of the blastocyst. It forms villi that grow into the endometrium.
+Give four substances that cross the placenta to the foetus. ~~ Oxygen, glucose, amino acids and antibodies.
+What are the functions of the acrosome and zona pellucida? ~~ The acrosome releases enzymes that digest the zona pellucida (the glycoprotein layer around the egg) so sperm can penetrate.
+What is the cortical reaction? ~~ After a sperm enters, cortical granules release enzymes that harden the zona pellucida, preventing polyspermy.
+What is spermatogenesis? ~~ The production of sperm in the seminiferous tubules of the testes by mitosis, meiosis and differentiation.
+What is the role of FSH and LH in the menstrual cycle? ~~ FSH stimulates follicle development and oestrogen production. The LH surge triggers ovulation and corpus luteum formation.
+What is the role of progesterone? ~~ It maintains the uterine lining (endometrium); falling levels cause menstruation.
+What happens in the acrosome reaction? ~~ When sperm meet the zona pellucida, the acrosome releases digestive enzymes that allow the sperm to penetrate it.
+What is the function of the epididymis? ~~ To store sperm while they mature.
+Where does fertilisation normally take place in humans? ~~ In the oviduct.
+What forms from the Graafian follicle after ovulation? ~~ The corpus luteum.
+What is the lining of the uterus called? ~~ Endometrium.
+What does the embryo consist of when it implants? ~~ A blastocyst.
+
+## 2.4
+Name the male and female parts of a flower. ~~ The male part is the stamen (anther and filament). The female part is the carpel (stigma, style and ovary).
+What is dehiscence? ~~ The anther dries out and splits open to release pollen.
+What is the job of the tapetum? ~~ It feeds the developing pollen grains and helps to form their walls.
+What two nuclei are in a pollen grain? ~~ The tube nucleus and the generative nucleus.
+What are the male gametes in a flowering plant? ~~ Two haploid nuclei formed when the generative nucleus divides by mitosis.
+How does the embryo sac form? ~~ A megaspore mother cell divides by meiosis. One cell survives, and three mitotic divisions give eight haploid nuclei.
+What are polar nuclei? ~~ Two haploid nuclei in the middle of the embryo sac. They fuse with a male nucleus to form the endosperm nucleus.
+What is double fertilisation? ~~ One male nucleus fuses with the egg nucleus. The other fuses with two polar nuclei.
+What does the zygote become? ~~ The embryo: radicle, plumule and one or two cotyledons.
+What does the endosperm do? ~~ It stores food for the embryo. In maize it stays in the seed, but in the broad bean it is absorbed.
+What is the hilum? ~~ A scar on the testa where the seed was joined to the ovary.
+What is self-pollination? ~~ Pollen moves to a stigma in the same flower, or in another flower on the same plant.
+What is cross-pollination? ~~ Pollen moves to a stigma on a different plant of the same species.
+Give three ways in which plants avoid self-pollination. ~~ Anthers and stigmas ripen at different times, male and female flowers are on separate plants, or a plant's own pollen is rejected.
+Give three features of insect-pollinated flowers. ~~ Large bright petals, nectar or scent, and sticky or spiky pollen.
+Give three features of wind-pollinated flowers. ~~ Small green petals, hanging anthers with feathery stigmas, and large amounts of light pollen.
+What does gibberellin do in a cereal seed? ~~ It switches on genes in the aleurone layer, so amylase and protease are made.
+What is the aleurone layer? ~~ A layer rich in protein round the endosperm of a cereal grain. It makes the enzymes for germination.
+What conditions are needed for germination? ~~ Water, oxygen and a suitable temperature.
+Why does a seed swell and split its testa? ~~ It takes in water by osmosis (imbibition).
+What happens to starch when a seed germinates? ~~ Amylase breaks it down to maltose, then maltase makes glucose for respiration and cellulose.
+Why does the plumule of a broad bean stay hooked? ~~ The hook protects the delicate tip as it grows up through the soil.
+How can you show that seeds secrete amylase? ~~ Put cut soaked seeds on starch agar, then add iodine. Clear areas show that starch has been digested.
+What does the ovary become? ~~ The fruit, which protects the seeds and helps to spread them.
+Why are seeds and fruits important to flowering plants? ~~ They protect the embryo, store food and let the plant spread to new places.
+Which form of pollination gives more variation? ~~ Cross-pollination, because it combines alleles from two plants.
+What is the role of gibberellins? ~~ They stimulate seed germination and stem elongation.
+Where are pollen grains made? ~~ In the anther.
+What is pollination? ~~ Transfer of pollen from an anther to a stigma.
+What does the ovule become after fertilisation? ~~ The seed.
+
+## 2.5
+What is a mutation? ~~ A change in the base sequence of DNA.
+What is codominance? ~~ Both alleles are expressed in the phenotype of a heterozygote, e.g. the AB blood group.
+What are the types of mutation and their effects? ~~ Substitution (may be silent, missense or nonsense), insertion and deletion (frameshift). Effects can be neutral, harmful or beneficial.
+What is a point mutation? ~~ A change in a single base: a substitution, insertion or deletion.
+What are multiple alleles? ~~ A gene with more than two alleles, e.g. IA, IB and IO for ABO blood groups.
+What is epigenetics? ~~ Heritable changes in gene function without changes to the base sequence of DNA, e.g. methylation and histone acetylation.
+What is a chromosome mutation? ~~ A change in the structure or number of chromosomes, e.g. deletion, duplication or translocation.
+Why does a dihybrid cross with linked genes not give a 9:3:3:1 ratio? ~~ Linked genes are on the same chromosome and usually inherited together, so fewer recombinant phenotypes appear (unless crossing over occurs).
+How does increased methylation affect transcription? ~~ Methyl groups on the DNA (usually at CpG sites) prevent transcription factors from binding, silencing the gene.
+What is dominant and recessive? ~~ Dominant: an allele always expressed in the phenotype if present. Recessive: expressed only when two copies are present.
+How does acetylation of histones affect transcription? ~~ Acetylation loosens chromatin, allowing transcription factors to bind and increasing transcription.
+What is a heterozygote advantage? ~~ When heterozygotes have a survival advantage, e.g. sickle cell carriers are more resistant to malaria.
+What is a dihybrid cross? ~~ A cross involving two genes, each with two alleles, e.g. AaBb × AaBb gives a 9:3:3:1 ratio if the genes are unlinked.
+What is linkage? ~~ Genes on the same chromosome that tend to be inherited together unless separated by crossing over.
+What is a sex-linked characteristic? ~~ A characteristic controlled by a gene on a sex chromosome (usually X), e.g. colour blindness.
+What is a mutagenic agent? Give two examples. ~~ A factor that increases the rate of gene mutation, e.g. ionising radiation (X-rays, UV) and chemicals such as benzene.
+What is sex determination in humans? ~~ Females are XX, males are XY. The SRY gene on the Y chromosome triggers male development.
+What is a frameshift mutation? ~~ An addition or deletion of a base (not a multiple of three) that shifts the reading frame, changing every codon after it.
+Why are males more likely to show X-linked recessive conditions? ~~ They have only one X chromosome, so a single recessive allele is expressed.
+What is non-disjunction? ~~ The failure of chromosomes or chromatids to separate in meiosis, giving gametes with an extra or missing chromosome (e.g. Down's syndrome).
+What is the role of DNA sequencing? ~~ Determining the order of bases in DNA, used to identify genes, mutations and evolutionary relationships.
+What is a tumour suppressor gene? ~~ A gene that slows cell division or triggers apoptosis.
+What is the difference between genotype and phenotype? ~~ Genotype is the genetic makeup (alleles); phenotype is the observable characteristics expressed.
+What is an oncogene? ~~ A mutated proto-oncogene that promotes uncontrolled cell division.
+What is a heterozygote? ~~ An individual with two different alleles at a locus.
+What is the genotype? ~~ The genetic makeup of an organism (alleles present).
+What is the phenotype? ~~ The observable characteristics resulting from genotype and environment.
+What is the genotype of a person with blood group O? ~~ IᴼIᴼ.
+What is a test cross? ~~ Crossing an individual of dominant phenotype with a homozygous recessive.
+Why do frameshift mutations usually have a more severe effect than substitution mutations? ~~ They change every codon after the mutation point.
+
+## 2.6
+What is heritable variation? ~~ Variation caused by genes, so it can be passed on to offspring.
+What is hybrid sterility? ~~ Two species may produce offspring that cannot breed, because their chromosomes cannot pair in meiosis.
+What is seasonal isolation? ~~ Populations breed at different times of the year, so they cannot mate.
+What is natural selection? ~~ Individuals with advantageous alleles are more likely to survive and reproduce, passing on those alleles, so allele frequency increases over generations.
+In the Hardy–Weinberg equations, what do p and q represent? ~~ p is the frequency of the dominant allele and q the frequency of the recessive allele; p + q = 1.
+What is continuous variation? ~~ Variation with a range of values and no distinct categories, controlled by many genes and the environment, e.g. height.
+What is ring species? ~~ Populations where neighbouring groups can interbreed, but those at the ends of the ring cannot, showing speciation in progress.
+What conditions are required for Hardy–Weinberg equilibrium? ~~ A large population, random mating, no mutation, no migration and no selection.
+What is genetic diversity? ~~ The variety of alleles in the gene pool of a species or population.
+What is discontinuous variation? ~~ Variation in distinct categories, controlled by one or a few genes, e.g. blood group.
+What is genetic drift? ~~ A random change in allele frequency, most significant in small populations.
+What is a gene pool? ~~ All the alleles of all the genes in a population at a given time.
+What is directional selection? ~~ Selection that favours one extreme phenotype, shifting the mean, e.g. antibiotic resistance.
+What are the three types of variation? ~~ Genetic (alleles), environmental and a combination of both. Variation can be continuous or discontinuous.
+What is speciation? ~~ The formation of new species when populations become reproductively isolated and diverge genetically.
+What is allele frequency? ~~ The proportion of a particular allele in a population's gene pool.
+Give two types of reproductive isolation. ~~ Prezygotic (e.g. different mating seasons or courtship behaviour) and postzygotic (e.g. hybrid sterility).
+How does genetic drift differ from natural selection? ~~ Genetic drift is random and not related to fitness; natural selection is non-random, favouring advantageous alleles.
+What are the Hardy–Weinberg equations? ~~ p + q = 1 and p^2 + 2pq + q^2 = 1.
+Give two examples of evolution through natural selection. ~~ Antibiotic resistance in bacteria and pesticide resistance in insects (also peppered moths).
+What is a genetic bottleneck? ~~ A sharp fall in population size that reduces genetic diversity, e.g. northern elephant seals.
+What is the founder effect? ~~ A few individuals establish a new population, carrying only a small part of the original gene pool, which reduces genetic diversity.
+What is polygenic inheritance? ~~ A characteristic controlled by many genes, giving continuous variation, e.g. height.
+What is intraspecific competition? ~~ Competition between members of the same species.
+What is a selective agency? ~~ A factor that affects the chance of survival.
+What does q² stand for in the Hardy–Weinberg equation? ~~ Frequency of homozygous recessive individuals.
+What is geographical isolation? ~~ Populations are kept apart by a physical barrier.
+How is biodiversity within a species assessed at the genetic level? ~~ By looking at the variety of alleles in the gene pool of a population.
+What type of variation is shown by blood groups? ~~ Discontinuous.
+How does antibiotic resistance develop in bacterial populations? ~~ Random mutations may confer resistance; resistant bacteria survive antibiotic exposure (selection pressure), reproduce, and pass on the resistance allele — the proportion of resistant bacteria increases over generations.
+
+## 2.7
+What is a DNA probe? ~~ A short, single strand of labelled DNA complementary to a target sequence, used to find specific genes.
+What is the role of restriction enzymes? ~~ They cut DNA at specific recognition sequences, often producing sticky ends.
+What is gel electrophoresis? ~~ A method that separates DNA fragments by size using an electric current; smaller fragments move further towards the positive electrode.
+What is gene sequencing? ~~ Determining the order of bases in a gene or genome, e.g. by Sanger sequencing or next-generation methods.
+What is the role of primers in PCR? ~~ Short DNA sequences complementary to the start of the target region, providing a starting point for DNA polymerase.
+What is a gene library? ~~ A collection of DNA fragments of an organism's genome, stored in vectors such as bacteria.
+Why is PCR carried out at 95 °C, 55 °C and 72 °C? ~~ 95 °C separates the strands; 55 °C lets primers anneal; 72 °C is the optimum for Taq polymerase to extend.
+What is the latent (lysogenic) cycle? ~~ Viral DNA integrates into the host genome and stays dormant, replicating with the host, until triggered to enter the lytic cycle.
+What are the advantages of using microorganisms in biotechnology? ~~ Fast growth, simple nutritional needs, easy to genetically modify, and they can be grown in large fermenters.
+What is a gene? ~~ A sequence of bases on DNA that codes for the amino acid sequence of a polypeptide.
+What is the role of stem cells in plants? ~~ Meristems contain stem cells that divide by mitosis to produce new cells for growth.
+What is the Human Genome Project and one benefit of it? ~~ The mapping of the complete human DNA sequence. It helps identify disease-causing mutations and develop personalised medicine.
+Why is it difficult to translate the genome of complex organisms into a proteome? ~~ They have non-coding DNA and regulatory genes, and alternative splicing produces many proteins from one gene.
+What is a vector in genetic engineering? ~~ A carrier, such as a plasmid or virus, used to transfer DNA into a host cell.
+What are sticky ends? ~~ Short single-stranded overhangs produced by restriction enzymes cutting at palindromic sequences, allowing complementary DNA fragments to join.
+What is the role of marker genes? ~~ They identify cells that have taken up recombinant DNA, e.g. antibiotic resistance or fluorescence genes.
+How is reverse transcriptase used to make a gene? ~~ It makes complementary DNA (cDNA) from mRNA, so the gene has no introns and can be expressed in bacteria.
+What are stem cells used for in medicine? ~~ Replacing damaged cells or tissues, e.g. treating Parkinson's disease, spinal cord injury and type 1 diabetes.
+What is the role of DNA ligase? ~~ It joins the sugar–phosphate backbones of DNA fragments by forming phosphodiester bonds.
+Why are embryonic stem cells controversial? ~~ Obtaining them destroys an embryo, which some people consider a potential human life.
+How can hospitals reduce antibiotic resistance? ~~ Prescribing antibiotics only when necessary, completing courses, hand hygiene, and screening and isolating infected patients.
+Give two uses of recombinant DNA technology. ~~ Production of human insulin in bacteria, and GM crops (e.g. Golden Rice with added vitamin A).
+What is gene therapy for cystic fibrosis? ~~ Inserting normal CFTR alleles into the epithelial cells of the lungs using viral vectors or liposomes.
+What are VNTRs and why are they useful in DNA profiling? ~~ Variable number tandem repeats: non-coding repeated sequences that vary between individuals, so they give a unique profile.
+How is genetic screening used? ~~ Labelled DNA probes identify specific alleles, e.g. BRCA1 mutations or cystic fibrosis, to inform decisions and treatment.
+What is the Human Genome Project's role in developing drugs? ~~ It helps identify target genes and proteins, and personalised medicine based on genotype (pharmacogenomics).
+What are the ethical issues of GM crops? ~~ Concerns over biodiversity, cross-pollination with wild plants, farmers' dependence on seed companies, and consumer choice.
+How are GM organisms used to produce drugs? ~~ Genes for human proteins are inserted into microorganisms, plants or animals, which produce the proteins (e.g. insulin by bacteria).
+What is the role of gel electrophoresis in DNA profiling? ~~ It separates DNA fragments by length: smaller fragments move faster through the gel towards the positive electrode.
+What is a gene mutation? ~~ A change in the nucleotide sequence of DNA.
+
+## 3.1
+How do Amoeba, flatworms and earthworms exchange gases? ~~ Through their body surface. Amoeba has a large surface area to volume ratio, a flatworm is flat, and an earthworm has moist skin and blood capillaries.
+How is surface area to volume ratio calculated and why does it matter? ~~ Surface area ÷ volume. As organisms get larger the ratio decreases, so diffusion across the body surface is too slow to meet their needs.
+How does the structure of the alveolus maximise gas exchange? ~~ Large surface area, thin walls (one cell thick), moist lining, good blood supply and ventilation maintain steep concentration gradients.
+What is the role of the intercostal muscles and diaphragm in breathing? ~~ Inhalation: external intercostals and the diaphragm contract, increasing thorax volume. Exhalation: they relax (forced exhalation uses internal intercostals).
+Describe the pathway of air into the lungs. ~~ Trachea → bronchi → bronchioles → alveoli.
+What is the role of surfactant? ~~ It reduces surface tension in the alveoli, preventing them collapsing during exhalation.
+Describe the mechanism of inspiration. ~~ External intercostal muscles contract and the diaphragm contracts and flattens. Thorax volume increases, pressure falls below atmospheric, and air moves in.
+How does counter-current flow in fish gills work? ~~ Blood and water flow in opposite directions, maintaining a concentration gradient along the whole gill lamella.
+Define tidal volume and ventilation rate. ~~ Tidal volume: the volume of air breathed in or out in one normal breath. Ventilation rate: breaths per minute. Pulmonary ventilation = tidal volume × ventilation rate.
+How does emphysema affect gas exchange? ~~ Alveolar walls break down, reducing surface area, and elastin is lost, reducing recoil. Less oxygen diffuses into the blood.
+What is the role of bile in lipid digestion? ~~ Bile salts emulsify lipids into small droplets, increasing surface area for lipase.
+What are the adaptations of hydrophytes? ~~ Stomata on the upper surface, air spaces (aerenchyma) for buoyancy, thin cuticle and reduced xylem.
+Why is ventilation needed in mammals? ~~ To maintain a steep concentration gradient of O2 and CO2 between the alveoli and blood.
+What is the function of the alveoli? ~~ Gas exchange.
+What do fish use for gas exchange? ~~ Gills.
+What is the role of the diaphragm in breathing? ~~ It contracts to increase thorax volume for inspiration.
+What maintains the concentration gradient in alveoli? ~~ Blood flow and ventilation.
+What is the trachea lined with? ~~ Ciliated epithelial cells and goblet cells.
+Why do larger organisms need specialised exchange surfaces? ~~ Their surface area to volume ratio is too small for diffusion alone.
+What is ventilation? ~~ The movement of air in and out of the lungs.
+Why is the countercurrent system more efficient than a concurrent system? ~~ It maintains a concentration gradient along the entire gill lamella.
+How is the structure of the alveoli adapted for efficient gas exchange? ~~ Large surface area, thin walls (one cell thick), rich blood supply maintaining a steep concentration gradient, and moist surface.
+Why does a large mammal need a mass transport system, when a single-celled organism does not? ~~ Its low surface area to volume ratio and long diffusion distances mean diffusion alone could not supply its inner cells.
+Why do insects have spiracles? ~~ To control water loss while allowing gas exchange.
+How does the counter-current system in fish gills maximise gas exchange? ~~ Blood flows in the opposite direction to water, maintaining a concentration gradient along the entire length of the gill lamella.
+Why does countercurrent flow increase the oxygen uptake of fish gills? ~~ Blood always meets water with a higher oxygen concentration, so a gradient exists along the whole lamella.
+How does the structure of a root hair cell aid water absorption? ~~ Long extension increases surface area for osmosis; thin cell wall reduces distance for water to travel; many mitochondria for active mineral uptake.
+How does surface area to volume ratio affect the rate of diffusion into a cell? ~~ A larger SA:V ratio increases rate of exchange as more membrane is available per unit volume.
+Why is ventilation important for maintaining gas exchange? ~~ It maintains a steep concentration gradient between air and blood.
+What is the role of the intercostal muscles in ventilation? ~~ External intercostals raise ribs for inspiration; internal lower ribs for expiration.
+
+## 3.2
+Describe the structure of an artery and relate it to function. ~~ Thick muscular and elastic walls withstand and maintain high pressure, and recoil to smooth blood flow; the lumen is narrow.
+How are cells specialised for their function? Give an example. ~~ Red blood cells have no nucleus and a biconcave shape for more haemoglobin and a large surface area.
+What is the role of the sinoatrial node? ~~ It generates electrical impulses that start each heartbeat, making the atria contract.
+What is an open circulatory system? ~~ Blood is pumped into a body cavity and bathes the organs directly, e.g. in insects.
+Why is there a delay at the atrioventricular node? ~~ It gives the atria time to empty into the ventricles before the ventricles contract.
+What is a closed double circulatory system? ~~ Blood is contained in vessels and passes through the heart twice per circuit (pulmonary and systemic), e.g. in mammals.
+What is the role of the chordae tendineae? ~~ They attach the AV valves to the ventricle walls and prevent the valves inverting when the ventricles contract.
+What happens to the oxygen dissociation curve during exercise? ~~ It shifts to the right (the Bohr effect) as CO2 increases, so haemoglobin releases more oxygen to muscles.
+What does an ECG show? ~~ The heart's electrical activity: P wave (atrial depolarisation), QRS complex (ventricular depolarisation) and T wave (ventricular repolarisation).
+What is the Bohr effect? ~~ Higher CO2 concentration lowers blood pH, reducing haemoglobin's affinity for oxygen. The dissociation curve shifts right, so more oxygen is unloaded to respiring tissues.
+Why does foetal haemoglobin have a higher affinity for oxygen? ~~ It can load oxygen from the mother's blood in the placenta, where the partial pressure of oxygen is low.
+What is tachycardia and bradycardia? ~~ Tachycardia: a resting heart rate over 100 bpm. Bradycardia: a resting heart rate under 60 bpm.
+What is transpiration? ~~ The loss of water vapour from the leaves, mainly through the stomata.
+What is the chloride shift? ~~ HCO3− diffuses out of red blood cells into the plasma, and Cl− moves in to maintain electrical balance.
+How does cohesion–tension move water up the xylem? ~~ Water evaporates from leaves, pulling water molecules up because hydrogen bonds hold them together (cohesion); they also stick to xylem walls (adhesion).
+What is translocation? ~~ The movement of organic substances such as sucrose through the phloem from sources to sinks.
+What is the apoplast pathway? ~~ Water moves through cell walls and the spaces between cells until blocked by the Casparian strip.
+Why do veins have valves? ~~ Blood is at low pressure, so valves prevent backflow and keep blood returning to the heart.
+How are companion cells adapted? ~~ They have many mitochondria for active transport of sucrose into the sieve tubes.
+What is the symplast pathway? ~~ Water moves through the cytoplasm of cells, via plasmodesmata.
+What is the cardiac cycle? ~~ The sequence of events in one heartbeat: atrial systole, ventricular systole and diastole.
+What are the roles of the atrioventricular and semilunar valves? ~~ AV valves prevent backflow from ventricles to atria. Semilunar valves prevent backflow from the arteries into the ventricles.
+What is the role of the Casparian strip? ~~ A waterproof band of suberin in the endodermis that forces water into the symplast pathway, controlling what enters the xylem.
+What is the role of the lymphatic system? ~~ It drains excess tissue fluid (lymph) back into the blood, and lymph nodes contain lymphocytes.
+What is root pressure? ~~ Active transport of mineral ions into the xylem lowers the water potential, so water enters by osmosis and pushes water up the xylem.
+What is the function of red blood cells? ~~ They carry oxygen, bound to haemoglobin, from the lungs to the tissues.
+What evidence supports the mass-flow hypothesis? ~~ Sap is released when phloem is cut; the concentration of sucrose is higher in leaves than roots; ringing a stem causes swelling above the ring; aphid stylets show pressure.
+How do environmental factors affect the rate of transpiration? ~~ It increases with light intensity, temperature and air movement, and decreases with humidity.
+Why is the heart's left ventricle wall thicker than the right? ~~ It pumps blood around the whole body at high pressure, while the right ventricle only pumps to the nearby lungs.
+What is the name of the blood vessel that carries oxygenated blood away from the heart to the body? ~~ Aorta.
+
+## 3.3
+What is a photoautotroph? ~~ An organism that uses light energy to make organic molecules from carbon dioxide and water, such as a green plant.
+What is a chemoautotroph? ~~ An organism that uses energy from inorganic chemical reactions to make organic molecules, such as nitrifying bacteria.
+What is saprotrophic nutrition? ~~ Enzymes are secreted on to dead or decaying matter. The soluble products are then absorbed.
+What is holozoic nutrition? ~~ Food is taken in, digested inside the body, absorbed and assimilated. Waste is egested.
+What is parasitic nutrition? ~~ An organism lives on or in a living host, gains food from it and harms it.
+How does Amoeba feed? ~~ It takes in food by phagocytosis. Lysosomes fuse with the food vacuole and digest it inside the cell.
+How does Hydra digest food? ~~ In a sac-like gut with one opening. Digestion happens partly outside cells and partly inside them.
+What is the difference between egestion and excretion? ~~ Egestion removes undigested food. Excretion removes waste made by metabolism.
+Name the four layers of the gut wall, from the inside. ~~ Mucosa, submucosa, muscle layer and serosa.
+What does pepsin do? ~~ It is an endopeptidase that starts to digest protein in the acid of the stomach.
+How is trypsin activated? ~~ Enterokinase from the duodenum wall changes trypsinogen into trypsin.
+What is the difference between endopeptidases and exopeptidases? ~~ Endopeptidases cut bonds in the middle of a polypeptide. Exopeptidases cut bonds at the ends.
+What does bile do? ~~ It emulsifies fats and helps to neutralise stomach acid. It contains no enzymes.
+Where is bile made and stored? ~~ It is made in the liver and stored in the gall bladder.
+What do goblet cells do? ~~ They secrete mucus, which protects the gut wall and helps food to move.
+How are amino acids absorbed? ~~ By co-transport with sodium ions into epithelial cells, then into the blood capillaries.
+How are fats absorbed? ~~ Fatty acids and monoglycerides diffuse into epithelial cells, are made into triglycerides again, and enter the lacteals.
+What does the large intestine absorb? ~~ Water, mineral ions and vitamins made by bacteria.
+Name the four chambers of a ruminant's stomach. ~~ Rumen, reticulum, omasum and abomasum.
+What happens in the rumen? ~~ Microbes digest cellulose to glucose and ferment it to organic acids. Methane and carbon dioxide are also made.
+Which ruminant chamber is like a human stomach? ~~ The abomasum. It secretes acid and pepsin.
+How are herbivore teeth adapted? ~~ A horny pad and lower incisors cut grass. Ridged cheek teeth with open roots grind it and keep growing.
+How are carnivore teeth adapted? ~~ Sharp incisors, long canines for killing, and carnassials that slice meat like scissors.
+What are the two hosts of Taenia solium? ~~ Humans are the main host. Pigs are the secondary host and carry the larvae in muscle.
+How is Taenia adapted to its host? ~~ Hooks and suckers, a thick cuticle, a flat body for absorption, enzyme inhibitors and very many eggs.
+What are the problems of living in the gut? ~~ Digestive juices, peristalsis, changes in pH, the immune system, and finding a new host.
+How does Pediculus feed? ~~ It pierces the skin of the host and sucks blood.
+How do head lice spread? ~~ By direct contact, as they cannot fly or jump.
+Why does a carnivore have a short gut? ~~ Meat is mostly protein, which is digested quickly.
+How are monoglycerides and fatty acids absorbed? ~~ Micelles carry them to the epithelial cells, where they diffuse in and are reformed into triglycerides, packaged into chylomicrons and enter the lacteals.
+
+## 3.4
+What is dynamic equilibrium in homeostasis? ~~ Conditions change slightly all the time but stay close to a set point.
+What are the stages of a homeostatic response? ~~ Stimulus, receptor, coordinator, effector and response, with feedback.
+What is positive feedback? ~~ A change leads to more change in the same direction, such as oxytocin in birth.
+What are the two main roles of the kidney? ~~ Excretion of nitrogenous waste and osmoregulation (control of water potential).
+What are the parts of a nephron, in order? ~~ Bowman's capsule, proximal convoluted tubule, loop of Henle, distal convoluted tubule and collecting duct.
+What happens in ultrafiltration? ~~ High pressure forces small molecules from the glomerulus into Bowman's capsule. Cells and large proteins stay in the blood.
+What is reabsorbed in the proximal convoluted tubule? ~~ All the glucose and amino acids, and most of the ions and water.
+How are proximal tubule cells adapted? ~~ Microvilli, folds next to the capillaries, many mitochondria and many carrier proteins.
+What is the counter-current multiplier? ~~ The loop of Henle builds up a high concentration of ions in the medulla because fluid flows in opposite directions in its two limbs.
+Which limb of the loop of Henle is impermeable to water? ~~ The ascending limb. It pumps out sodium and chloride ions.
+What does ADH do? ~~ It makes the distal tubule and collecting duct more permeable to water, so more is reabsorbed.
+What are aquaporins? ~~ Channel proteins that let water through membranes.
+Where is ADH made and released? ~~ It is made in the hypothalamus and released from the posterior pituitary.
+How is urea made? ~~ In the liver. Amino acids lose their amine group, which becomes ammonia and then urea.
+What can cause kidney failure? ~~ Diabetes, high blood pressure, infection, autoimmune disease or crushing injuries.
+How does haemodialysis work? ~~ Blood flows past a selectively permeable membrane. Urea diffuses into the dialysis fluid, which flows the other way.
+How does CAPD (peritoneal dialysis) work? ~~ Dialysis fluid is put into the abdomen. Waste diffuses across the peritoneum, and the fluid is changed several times a day.
+What are the risks of a kidney transplant? ~~ Rejection, infection because of immunosuppressant drugs, and the risks of surgery.
+Which waste product costs the most energy to make? ~~ Uric acid. Ammonia costs the least.
+What is the role of ADH? ~~ Released from the posterior pituitary when blood water potential is low; it increases the permeability of the collecting duct to water, so more water is reabsorbed.
+What is the structure of the adrenal gland? ~~ The cortex secretes steroid hormones (e.g. cortisol, aldosterone); the medulla secretes adrenaline and noradrenaline.
+What is ultrafiltration in the kidney? ~~ High blood pressure in the glomerulus forces small molecules (water, glucose, urea, ions) through the capillary walls into the Bowman's capsule.
+What is selective reabsorption? ~~ The reabsorption of useful substances, such as glucose, amino acids and some water, back into the blood from the proximal convoluted tubule.
+Why is the loop of Henle longer in desert animals? ~~ A longer loop creates a steeper water potential gradient in the medulla, so more water is reabsorbed and urine is more concentrated.
+What is kidney failure and how is it treated? ~~ The kidneys can't filter the blood effectively. Treatment is dialysis or a kidney transplant.
+What is the role of the collecting duct? ~~ Water is reabsorbed in the collecting duct, controlled by ADH, which regulates the concentration of urine.
+What is negative feedback? ~~ A change from the norm triggers a response that restores the norm.
+What is a nephron? ~~ The functional unit of the kidney where blood is filtered and urine is formed.
+What is excretion? ~~ Removal of waste made by metabolism.
+Where are osmoreceptors found? ~~ Hypothalamus.
+
+## 3.5
+What is a nerve net? ~~ The simple nervous system of Cnidaria such as Hydra. Short neurones branch in all directions.
+What is grey matter in the spinal cord? ~~ The central H-shaped area. It contains cell bodies, relay neurones and synapses.
+What is white matter in the spinal cord? ~~ The outer area. It contains myelinated axons that carry impulses up and down the cord.
+Which root carries sensory neurones into the spinal cord? ~~ The dorsal root. Cell bodies lie in the dorsal root ganglion.
+Which root carries motor neurones out of the spinal cord? ~~ The ventral root.
+How do organophosphates affect synapses? ~~ They inhibit acetylcholinesterase, so acetylcholine stays in the cleft and stimulation goes on.
+What three factors affect the speed of an impulse? ~~ Myelination, axon diameter and temperature.
+What is hyperpolarisation? ~~ The inside of the axon is briefly more negative than at rest, because potassium channels are slow to close.
+What does an oscilloscope trace of an action potential show? ~~ Membrane potential against time: rest at about −70 mV, a peak near +40 mV, then repolarisation and hyperpolarisation.
+What does curare do? ~~ It blocks acetylcholine receptors, so muscles are paralysed.
+What is the structure of a sensory, relay and motor neurone? ~~ Sensory: long dendron and short axon, cell body in the middle. Relay: short, many connections, in the CNS. Motor: cell body in the CNS, long axon.
+What is the role of the sodium–potassium pump? ~~ It actively pumps 3 Na+ out of and 2 K+ into the axon, helping to maintain the resting potential.
+Describe depolarisation and repolarisation. ~~ Depolarisation: voltage-gated Na+ channels open, Na+ floods in. Repolarisation: Na+ channels close and K+ channels open, K+ diffuses out.
+How is insulin secretion triggered? ~~ High glucose enters β cells and increases ATP, which closes K+ channels, depolarising the cell. Ca2+ enters, triggering exocytosis of insulin.
+What is the refractory period and why is it important? ~~ After an action potential, the axon membrane can't be stimulated again. This makes impulses discrete, unidirectional, and limits their frequency.
+What is the all-or-nothing principle? ~~ An action potential is only generated if the stimulus reaches the threshold; all action potentials are the same size.
+What is saltatory conduction? ~~ Action potentials jump from one node of Ranvier to the next in myelinated neurones, speeding up transmission.
+What is a reflex arc? ~~ A rapid, involuntary response: receptor → sensory neurone → relay neurone → motor neurone → effector.
+What is a neurone? ~~ A nerve cell that transmits electrical impulses.
+What is a synapse? ~~ The junction between two neurones where signal transmission occurs via neurotransmitters.
+What causes depolarisation in a neurone? ~~ Sodium ions rushing in through voltage-gated channels.
+What is myelin? ~~ A fatty sheath around nerve fibres that insulates and speeds up impulse transmission.
+What is a neurotransmitter? ~~ A chemical messenger released at synapses that transmits signals between neurones.
+What does one cycle of the sodium–potassium pump in an axon membrane move? ~~ 3 Na⁺ ions out and 2 K⁺ ions in.
+What are the short uncovered gaps between Schwann cells along a myelinated axon called? ~~ Nodes of Ranvier.
+How does myelination increase the speed of nerve impulse transmission? ~~ The myelin sheath insulates the axon; depolarisation can only occur at nodes of Ranvier, so the impulse jumps between nodes (saltatory conduction), greatly increasing speed.
+What is the role of the myelin sheath? ~~ It insulates the axon and enables saltatory conduction (impulse jumps between nodes of Ranvier), increasing speed.
+Why does an action potential travel faster along a myelinated axon than along a non-myelinated axon of the same diameter? ~~ Depolarisation happens only at the nodes, so local currents pass from node to node.
+How does summation at synapses allow integration of signals? ~~ Temporal summation: rapid successive impulses from one neurone accumulate enough neurotransmitter to reach threshold; Spatial summation: multiple presynaptic neurones release neurotransmitter simultaneously; both or either can trigger postsynaptic action potential; allows decision-making at neural level.
+Why does nicotine keep postsynaptic neurones stimulated for longer than acetylcholine does? ~~ It binds to and opens ACh receptors but is not broken down by acetylcholinesterase.
+
+## 3A
+What causes cholera, and how does it spread? ~~ The bacterium Vibrio cholerae. It spreads in water or food contaminated by faeces.
+How is cholera treated? ~~ With oral rehydration therapy to replace water and ions, and antibiotics in serious cases.
+Why could smallpox be wiped out? ~~ The virus did not change, had no animal host, was easy to recognise, and the vaccine was effective and cheap.
+Which cells does Plasmodium infect in humans? ~~ Liver cells first, and then red blood cells.
+What is the difference between bactericidal and bacteriostatic antibiotics? ~~ Bactericidal ones, such as penicillin, kill bacteria. Bacteriostatic ones, such as tetracycline, stop them from growing.
+Why does the influenza vaccine change each year? ~~ The virus mutates often, so its surface antigens change and memory cells no longer recognise it.
+What do we call an organism that has a pathogen but no symptoms? ~~ A carrier.
+What is a communicable disease? ~~ A disease caused by a pathogen that can be passed from one organism to another.
+How does Mycobacterium tuberculosis cause disease? ~~ It infects lung macrophages and survives inside them, forming tubercles; the lung tissue is damaged and the immune system is weakened.
+What are plasmids and why are they important in bacteria? ~~ Small circular DNA loops separate from the main chromosome. They often carry genes such as antibiotic resistance and can be transferred between bacteria.
+Give examples of protoctist and fungal diseases. ~~ Protoctist: malaria, potato blight. Fungal: athlete's foot, black sigatoka (bananas), ringworm.
+What is an opsonin? ~~ A molecule (e.g. an antibody) that binds to a pathogen and makes it easier for phagocytes to engulf.
+What is the role of glycoproteins and glycolipids in membranes? ~~ Cell recognition and signalling (as receptors or antigens), and helping cells attach to each other.
+What is a pathogen? ~~ A microorganism that causes disease.
+What is inflammation? ~~ Mast cells release histamine, dilating blood vessels and increasing permeability, so phagocytes and plasma move into the tissue.
+How does a vector transmit disease? ~~ An organism (e.g. a mosquito) carries a pathogen from one host to another without being affected.
+What is the role of interferon? ~~ Proteins released by virus-infected cells that inhibit viral replication in neighbouring cells.
+What is the role of phagocytes in the immune response? ~~ They engulf and digest pathogens and present antigens to T cells.
+What are memory cells? ~~ Long-lived B and T cells that remain after infection and respond rapidly to the same antigen on reinfection.
+What is the role of the skin as a barrier? ~~ The keratinised outer layer prevents pathogen entry, and sebum inhibits microbial growth.
+What is antigen presentation? ~~ Phagocytes display a pathogen's antigens on their surface, activating T helper cells.
+What are the roles of B cells and T cells? ~~ B cells produce antibodies (humoral response). T cells activate other cells (helper) or kill infected cells (killer).
+What is an antigen? ~~ A molecule (usually a protein) on the surface of a cell or virus that triggers an immune response.
+What is the role of T helper cells? ~~ They release cytokines that activate B cells, T killer cells and phagocytes.
+What do plasma cells do? ~~ They secrete large amounts of antibodies specific to one antigen.
+How does a vaccine work? ~~ It contains antigens (weakened or dead pathogens or fragments) that stimulate a primary response and memory cells, without causing the disease.
+What happens in phagocytosis? ~~ A phagocyte engulfs a pathogen into a phagosome; a lysosome fuses with it and lysozymes hydrolyse the pathogen; antigens may be presented on the phagocyte's surface.
+What is the role of mosquito nets and insecticides against malaria? ~~ They prevent mosquitoes, the vectors of Plasmodium, from biting humans and transmitting the parasite.
+How does Plasmodium cause malaria? ~~ The parasite infects liver cells, then red blood cells, where it multiplies and bursts them, causing fever and anaemia.
+What is antibiotic resistance? ~~ A mutation gives bacteria resistance; they survive antibiotic treatment and reproduce, so the resistant allele increases in the population.
+
+## 3B
+Name the three types of cartilage and where each is found. ~~ Hyaline: ends of bones and trachea. Yellow elastic: outer ear. White fibrous: discs between vertebrae.
+What is compact bone made of? ~~ About 30% organic matter, mostly collagen, and 70% inorganic matter, mostly hydroxyapatite.
+What are osteoblasts and osteoclasts? ~~ Osteoblasts make bone. Osteoclasts break it down.
+What is a Haversian system? ~~ A central canal with blood vessels, surrounded by rings of bone (lamellae) that hold osteocytes.
+What is the difference between rickets and osteomalacia? ~~ Both come from a lack of calcium or vitamin D. Rickets affects children and osteomalacia affects adults.
+What is osteoporosis? ~~ Loss of bone density, so that bones break easily. It is common after the menopause.
+What is brittle bone disease? ~~ A genetic disorder in which collagen is faulty, so bones break very easily.
+What are the axial and appendicular skeletons? ~~ Axial: skull, spine, ribs and sternum. Appendicular: limbs and the girdles that join them.
+Name the four types of joint. ~~ Fused (immovable), gliding, hinge, and ball and socket.
+What are the three orders of lever? ~~ First: pivot in the middle. Second: load in the middle. Third: effort in the middle.
+How do skeletal muscles and joints work together? ~~ Muscles are attached to bones by tendons and work in antagonistic pairs across joints; ligaments hold bones together.
+What is the role of troponin and tropomyosin? ~~ At rest, tropomyosin blocks the myosin binding sites on actin. Ca2+ binds to troponin, moving tropomyosin and exposing the sites.
+What are the adaptations of slow-twitch muscle fibres? ~~ Many mitochondria, lots of myoglobin, and a rich capillary supply, suited to aerobic respiration and endurance.
+What is a neuromuscular junction? ~~ A synapse between a motor neurone and a muscle fibre, using acetylcholine to trigger muscle contraction.
+What is the role of calcium ions in muscle contraction? ~~ Ca2+ binds to troponin, moving tropomyosin to expose myosin binding sites on actin, so cross-bridges can form.
+What is the role of ATP in muscle contraction? ~~ ATP hydrolysis provides energy for the power stroke and allows myosin heads to detach from actin.
+What is the role of the cerebellum? ~~ It coordinates muscle movement, balance and posture.
+How can excessive exercise damage the body? ~~ Wear and tear on joints, and suppression of the immune system, increasing the risk of infection.
+Where is yellow elastic cartilage found? ~~ In the outer ear.
+What do osteoblasts do? ~~ Make new bone.
+What is an effector? ~~ A muscle or gland that carries out a response.
+What is a muscle fibre? ~~ A multinucleated cell formed from fused myoblasts, containing myofibrils.
+What are the two main protein filaments in muscle? ~~ Actin and myosin.
+What is the sliding filament theory? ~~ Actin filaments slide over myosin filaments (pulled by cross-bridges), shortening the sarcomere without the filaments themselves shortening.
+What ion triggers muscle contraction? ~~ Calcium.
+What is a sarcomere? ~~ The functional contractile unit of a muscle fibre, from one Z-line to the next.
+What type of muscle is voluntary? ~~ Skeletal muscle.
+Why does a person with rickets have legs that bend? ~~ Too little calcium phosphate is laid down in the bone matrix.
+What do osteoclasts do in osteoporosis? ~~ Break down bone faster than osteoblasts make it.
+Why does the A band stay the same length during contraction? ~~ It represents the length of the myosin filaments which do not change.
+
+## 3C
+Name five parts of the brain and one job of each. ~~ Cerebrum: thought. Hypothalamus: homeostasis. Hippocampus: memory. Cerebellum: balance. Medulla: breathing and heart rate.
+What is a homunculus? ~~ A model or map that shows how much cortex deals with each part of the body.
+What do Broca's and Wernicke's areas do? ~~ Broca's area produces speech. Wernicke's area understands it.
+What does a PET scan show? ~~ Which tissues are most active, by tracing a radioactive form of glucose.
+What does a CT scan show? ~~ Structure. X-rays are taken from many angles to build up slices of the body.
+What is a critical period? ~~ A time in early life when a stimulus is needed for normal development of the brain.
+What is synaptic pruning? ~~ Little-used synapses are lost, while those that are used often grow stronger.
+How can experience change gene expression in the brain? ~~ Methyl or acetyl groups are added or removed (epigenetics), so some genes are used more or less.
+How can childhood stress affect the brain? ~~ It can change expression of the gene for cortisol receptors, and may raise the risk of mental illness.
+What is habituation? ~~ Learning to ignore a stimulus that is repeated and has no good or bad result.
+What is imprinting? ~~ Young animals learn to follow the first large moving object they see in a critical period.
+What is insight learning? ~~ Solving a new problem by thinking, without trial and error, as Köhler saw in chimpanzees.
+What are the benefits of living in social groups? ~~ Finding food, spotting predators, defending territory and caring for young.
+What are the costs of living in social groups? ~~ More competition for food and mates, and faster spread of disease.
+What is a territory? ~~ An area that an animal defends for food, mates or raising young.
+What is sexual selection? ~~ Features that help an animal to win mates become more common, even if they lower its chance of survival.
+What is the difference between intrasexual and intersexual selection? ~~ In the first, members of one sex compete, such as stags that fight. In the second, one sex chooses, such as peahens.
+What are the components of a control system? ~~ A receptor, a coordinator (e.g. the brain) and an effector.
+What is a kinesis? ~~ A non-directional response in which the rate of movement changes with the intensity of a stimulus, e.g. woodlice moving faster in dry conditions.
+What is a taxis? ~~ A directional movement towards (positive) or away from (negative) a stimulus.
+Why do cones give higher visual acuity than rods? ~~ Each cone connects to its own bipolar neurone, so the brain receives separate impulses from each.
+What is the pupil reflex? ~~ Bright light is detected by the retina; impulses go to the brain, and circular muscles of the iris contract, making the pupil smaller.
+What is the critical window for visual development? ~~ A period in early life when the visual cortex must receive stimulation to develop normally, shown by Hubel and Wiesel's kittens.
+How do fMRI scans work? ~~ They detect changes in blood flow (oxygenated haemoglobin) to active brain areas, showing function.
+How does a drug like L-DOPA treat Parkinson's disease? ~~ It is converted to dopamine in the brain, replacing lost dopamine and reducing symptoms.
+What does the hippocampus do? ~~ Forms new memories.
+What does the medulla oblongata control? ~~ Breathing and heart rate.
+Who first described imprinting in young geese? ~~ Konrad Lorenz.
+What does an EEG record? ~~ Electrical activity of the brain.
+What is the cerebrum responsible for? ~~ Higher brain functions: thought, memory, language, consciousness, voluntary movement.
