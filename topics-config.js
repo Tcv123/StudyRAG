@@ -4604,7 +4604,7 @@
       emoji: '📜',
       page: 'diagnostics/history-ocr-alevel-diagnostic.html',
       examinedTotal: 18,
-      /* One unit from each of three groups, so 18 of these 237 topics are examined.
+      /* One unit from each of three groups, so 18 of these 241 topics are examined.
          Y106 and Y107 share the EQ enquiry, so a Unit 1 choice names what it hides.
          OCR has more units than these; they are added when their content is built. */
       optionGroups: [
@@ -4633,6 +4633,7 @@
           label: 'Unit 2: non-British period study',
           prompt: 'Which non-British unit are you taking?',
           choices: [
+            { value: 'Y201', label: 'Y201 The Rise of Islam c.550–750', prefix: 'Y201.' },
             { value: 'Y203', label: 'Y203 The Crusades and the Crusader States 1095–1192', prefix: 'Y203.' },
             { value: 'Y206', label: 'Y206 Spain 1469–1556', prefix: 'Y206.' },
             { value: 'Y207', label: 'Y207 The German Reformation and the Rule of Charles V 1500–1559', prefix: 'Y207.' },
@@ -4761,6 +4762,10 @@
         { id: 'Y113.5', name: 'Britain 1930–1997: Labour and Conservative Governments, 1964–79', sub: 'Wilson, Heath, Callaghan, the unions' },
         { id: 'Y113.6', name: 'Britain 1930–1997: Thatcher and the End of Consensus, 1979–97', sub: 'Thatcherism, miners, poll tax, Major, 1997' },
         { id: 'Y113.7', name: 'Britain 1930–1997: Britain’s Position in the World, 1951–97', sub: 'USA, Europe, empire, nuclear weapons, Falklands' },
+        { id: 'Y201.1', name: 'The Rise of Islam c.550–750: The Middle East, c.550–620', sub: 'Arabia, Mecca, the two empires and the first believers' },
+        { id: 'Y201.2', name: 'The Rise of Islam c.550–750: The establishment of Islam, c.620–32', sub: 'The hijra, the Constitution of Medina and the taking of Mecca' },
+        { id: 'Y201.3', name: 'The Rise of Islam c.550–750: The Rightly Guided Caliphs, 632–61', sub: 'Abu Bakr, Umar, Uthman, Ali and the first conquests' },
+        { id: 'Y201.4', name: 'The Rise of Islam c.550–750: The Umayyad Empire, 661–750', sub: 'Mu’awiya, Abd al-Malik, expansion and the Abbasid revolt' },
         { id: 'Y203.1', name: 'The Crusades: The First Crusade', sub: 'Clermont, Antioch, Jerusalem' },
         { id: 'Y203.2', name: 'The Crusades: The Crusader States in the 12th Century', sub: 'Kings, castles, Military Orders, succession' },
         { id: 'Y203.3', name: 'The Crusades: The Second Crusade', sub: 'Edessa, Bernard, Damascus' },
