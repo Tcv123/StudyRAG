@@ -325,11 +325,6 @@ const EXAM_DATES = {
   // OCR H505, from OCR's final June 2027 timetable.
   // OCR H505, from OCR's final June 2027 timetable.
   // OCR H505, from OCR's final June 2027 timetable.
-  'History_OCR|alevel': [
-    { paper: 'Unit 3 — Thematic Study and Historical Interpretations', date: '2027-05-19', time: 'PM', duration: '2h 30m' },
-    { paper: 'Unit 1 — British Period Study and Enquiry', date: '2027-05-26', time: 'AM', duration: '1h 30m' },
-    { paper: 'Unit 2 — Non-British Period Study', date: '2027-06-14', time: 'AM', duration: '1h' },
-  ],
   // Edexcel GCSE Religious Studies A 1RA0 (Catholic Christianity), from Pearson's June 2027 final timetable. Students take Paper 3 or Paper 4.
   'Religious Studies_Edexcel Catholic|gcse': [
     { paper: 'Paper 1 — Catholic Christianity', date: '2027-05-13', time: 'AM', duration: '1h 45m' },
@@ -346,6 +341,12 @@ const EXAM_DATES = {
     { paper: 'Component 1 — Foundational Catholic Theology', date: '2027-05-13', time: 'AM', duration: '1h 30m' },
     { paper: 'Component 2 — Applied Catholic Theology', date: '2027-05-21', time: 'AM', duration: '1h 30m' },
     { paper: 'Component 3 — Study of Judaism', date: '2027-06-07', time: 'AM', duration: '1h' },
+  ],
+  // OCR H505, from OCR's final June 2027 timetable.
+  'History_OCR|alevel': [
+    { paper: 'Unit 3 — Thematic Study and Historical Interpretations', date: '2027-05-19', time: 'PM', duration: '2h 30m' },
+    { paper: 'Unit 1 — British Period Study and Enquiry', date: '2027-05-26', time: 'AM', duration: '1h 30m' },
+    { paper: 'Unit 2 — Non-British Period Study', date: '2027-06-14', time: 'AM', duration: '1h' },
   ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
