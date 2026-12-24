@@ -43,8 +43,8 @@ How do you write a poem about a world in pieces? Eliot's answer was to write one
 
 ## Comparing
 
-- **With Hardy** (Eduqas): one voice against many; a named cliff against an unreal city; a missed faith against a missing one.
-- **Two Eliot poems** (Edexcel): pair an early poem with a later one, and ask what has changed in the *desert*.
+- **With Hardy**: one voice against many; a named cliff against an unreal city; a missed faith against a missing one.
+- **Two Eliot poems**: pair an early poem with a later one, and ask what has changed in the *desert*.
 
 ## Arguments to know
 

@@ -14959,12 +14959,12 @@ const ENGLISH_LITERATURE_AQA_A_ALEVEL_QUESTIONS = {
     "answer": 3
    },
    {
-    "q": "With whose \"Field Work\" is Skirrid Hill paired on the Eduqas course?",
+    "q": "Which Irish poet's \"Field Work\" is often studied beside Skirrid Hill?",
     "options": [
-     "Ted Hughes's",
-     "Philip Larkin's",
+     "W. B. Yeats's",
+     "Paul Muldoon's",
      "Seamus Heaney's",
-     "Dannie Abse's"
+     "Michael Longley's"
     ],
     "answer": 2
    }

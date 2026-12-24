@@ -29,7 +29,7 @@ What do a fallen soldier, a broken love affair and a closed steelworks have in c
 - **Mametz Wood, July 1916.** The **38th (Welsh) Division** took the wood at a cost of about four thousand men killed, wounded or missing. Its courage was doubted by some commanders at the time.
 - **Ebbw Vale.** The steelworks was once among the largest in Europe. It closed in **2002**.
 - **Welsh writing in English.** "Inheritance" replies to **R. S. Thomas**. Behind it stands a long argument about what it means to be Welsh in the English language.
-- **AQA students** read the book as part of *Modern times, 1945 to the present*. Think about gender, class and the effects of war.
+- **Britain since 1945.** The collection looks back on changing ideas of gender and class, and on the long effects of war.
 
 ## Ways of reading
 
@@ -41,8 +41,8 @@ What do a fallen soldier, a broken love affair and a closed steelworks have in c
 
 ## Comparing
 
-- **With Heaney's *Field Work*** (Eduqas). *The Farrier* sits well beside Heaney's craftsmen. *Mametz Wood* sits well beside the elegies. Heaney's dead belong to a conflict that is still going on.
-- **With a novel or play** (AQA Paper 2). Try *The Steelworks* or *The Farrier* for work and masculinity, and *Show* for the way in which women are watched.
+- **With Heaney's *Field Work***. *The Farrier* sits well beside Heaney's craftsmen. *Mametz Wood* sits well beside the elegies. Heaney's dead belong to a conflict that is still going on.
+- **With a novel or play**. Try *The Steelworks* or *The Farrier* for work and masculinity, and *Show* for the way in which women are watched.
 
 ## Arguments to know
 

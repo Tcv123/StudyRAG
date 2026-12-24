@@ -16915,7 +16915,7 @@ const ENGLISH_LITERATURE_EDUQAS_ALEVEL_QUESTIONS = {
     "answer": 3
    },
    {
-    "q": "Who selected the poems in the Faber edition set by Eduqas?",
+    "q": "Which poet chose the poems for a well-known Faber selection of Hughes?",
     "options": [
      "Philip Larkin",
      "Carol Ann Duffy",
@@ -16937,9 +16937,9 @@ const ENGLISH_LITERATURE_EDUQAS_ALEVEL_QUESTIONS = {
    {
     "q": "What is alliteration?",
     "options": [
-     "Repeated consonant sounds at the start of nearby words",
-     "Repeated vowel sounds inside words",
-     "Words that sound like their meaning",
+     "Repeated opening consonants in nearby words",
+     "Repeated vowel sounds inside nearby words",
+     "Words that sound like the thing they mean",
      "Two words with opposite meanings"
     ],
     "answer": 0
@@ -16999,7 +16999,7 @@ const ENGLISH_LITERATURE_EDUQAS_ALEVEL_QUESTIONS = {
     "options": [
      "The simple words taught in infant schools",
      "The first draft of each poem",
-     "The basic forces of nature, such as wind, rock and water",
+     "The basic forces of nature",
      "The laws of modern chemistry"
     ],
     "answer": 2
@@ -19031,12 +19031,12 @@ const ENGLISH_LITERATURE_EDUQAS_ALEVEL_QUESTIONS = {
     "answer": 3
    },
    {
-    "q": "With whose \"Field Work\" is Skirrid Hill paired on the Eduqas course?",
+    "q": "Which Irish poet's \"Field Work\" is often studied beside Skirrid Hill?",
     "options": [
-     "Ted Hughes's",
-     "Philip Larkin's",
+     "W. B. Yeats's",
+     "Paul Muldoon's",
      "Seamus Heaney's",
-     "Dannie Abse's"
+     "Michael Longley's"
     ],
     "answer": 2
    }

@@ -6,7 +6,7 @@ A shy man climbs a staircase and does not ask his question. A typist eats dinner
 
 The poems are in copyright, so we do not quote them here. Use the **Find it** list to mark key lines in your own copy.
 
-! Check your board's list. **Edexcel** names eleven poems, including *Gerontion*, *Sweeney Erect*, *Whispers of Immortality* and *Ash-Wednesday*. **Eduqas** sets *Prufrock and Other Observations*, *The Waste Land*, *The Hollow Men* and the *Ariel Poems*.
+! Check the list in your specification. Every course sets *Prufrock*, *The Waste Land*, *The Hollow Men* and *Journey of the Magi*. *Gerontion*, *Sweeney Erect*, *Whispers of Immortality* and *Ash-Wednesday* are set on some courses only.
 
 ## Prufrock and Other Observations (1917)
 

@@ -6,7 +6,7 @@ A baby wakes. Someone brings flowers to a hospital bed. A woman cuts her thumb i
 
 The poems are in copyright, so we do not quote them here. Use the **Find it** list to mark key lines in your own copy.
 
-! Eduqas sets *Sylvia Plath: Poems Selected by Ted Hughes*. AQA students use *Ariel*. The two books overlap but are not the same. **Check that a poem is in your edition** before you revise it.
+! Some courses set *Sylvia Plath: Poems Selected by Ted Hughes*, and others use *Ariel*. The two books overlap but are not the same. **Check that a poem is in your edition** before you revise it.
 
 ## Mothers and children
 
