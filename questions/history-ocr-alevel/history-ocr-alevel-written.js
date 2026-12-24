@@ -14356,6 +14356,552 @@ const HISTORY_OCR_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "Y304.1": {
+  "green": [
+   {
+    "q": "Outline two reasons for the growth of heresy after 1100.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Wealth\n• Reform\n• Towns\n• Piety\n• Weak control",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two beliefs held by the Cathars.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Dualism\n• Soul\n• Consolamentum\n• Food\n• Clergy",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two beliefs held by the Waldensians.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Poverty\n• Preaching\n• Bible\n• Oaths\n• Lay role",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three heretical movements of the period.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Cathars\n• Waldensians\n• Bogomils\n• Henricians\n• Patarenes\n• Fraticelli\n• Lollards\n• Hussites",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why lay piety could lead to heresy.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Poverty\n• Bible\n• Preaching\n• Clergy\n• Refusal",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why heresy took root in Languedoc.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Nobles\n• Clergy\n• Trade\n• Crown\n• Women",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the wealth of the Church was criticised.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Apostles\n• Tithes\n• Bishops\n• Poor\n• Reform",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why universities were important to later heresy.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Debate\n• Texts\n• Wycliffe\n• Prague\n• Travel",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The faults of the Church were the main cause of heresy in the period c.1100-1437.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: wealth, simony, Schism\n• Against: lay piety, dualism, politics, learning\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Heretical movements in the period c.1100-1437 had little in common with one another.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: dualism, universities, nation\n• Against: poverty, preaching, clergy\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y304.2": {
+  "green": [
+   {
+    "q": "Outline two reasons why people supported heretical movements.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Purity\n• Preaching\n• Family\n• Resentment\n• Protection",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons why women might join a heretical group.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Role\n• Family\n• Respect\n• Piety\n• Teaching",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons why heretical movements failed.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Crusade\n• Inquisition\n• Division\n• Leaders\n• Friars",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three people who led or protected heretics.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Raymond VI\n• Esclarmonde\n• Valdes\n• Dolcino\n• Gaunt\n• Oldcastle\n• Žižka",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why nobles protected heretics in Languedoc.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Tithes\n• Kin\n• Land\n• Independence\n• Respect",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Waldensians survived for so long.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Mountains\n• Secrecy\n• Teachers\n• Families\n• Poverty",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Hussites had more success than the Lollards.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Nobles\n• Nation\n• Army\n• Crown\n• Unity",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why weavers and other artisans were linked with heresy.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Travel\n• Towns\n• Talk\n• Reading\n• Independence",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Noble support was the most important reason for the success of heretical movements in the period c.1100-1437.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Languedoc, Bohemia\n• Against: leaders, belief, geography, organisation\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Heretical movements in the period c.1100-1437 appealed mainly to the poor.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: artisans, peasants\n• Against: nobles, scholars, merchants\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y304.3": {
+  "green": [
+   {
+    "q": "Outline two decisions of the Fourth Lateran Council.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Confession\n• Doctrine\n• Heretics\n• Clergy\n• Rulers",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two effects of the Albigensian Crusade.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Deaths\n• Crown\n• Nobles\n• Inquisition\n• Toulouse",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons why the Church feared heresy.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Souls\n• Unity\n• Authority\n• Order\n• Income",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three events in the Church's struggle against heresy.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 1184\n• 1209\n• 1215\n• 1229\n• 1244\n• 1415\n• 1420\n• 1436",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Innocent III called a crusade against the Cathars.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Castelnau\n• Raymond\n• Preaching\n• Nobles\n• Souls",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the crusades against the Hussites failed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Žižka\n• Wagons\n• Unity\n• Germans\n• Belief",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why heresy encouraged reform in the Church.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Preaching\n• Clergy\n• Friars\n• Confession\n• Example",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the French crown gained from the Albigensian Crusade.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Languedoc\n• Toulouse\n• Marriage\n• Nobles\n• Officials",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Heresy was never a serious threat to the Church in the period c.1100-1437.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: small numbers, defeat\n• Against: Languedoc, Bohemia, ideas\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Crusades were the most important response of the Church to heresy in the period c.1100-1437.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: 1209, Hussites\n• Against: inquisition, friars, councils\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y304.4": {
+  "green": [
+   {
+    "q": "Outline two methods used by inquisitors.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Grace\n• Questions\n• Records\n• Informers\n• Penance",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two punishments given to heretics.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Crosses\n• Prison\n• Pilgrimage\n• Property\n• Burning",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two ways in which popular religion supported the Church.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Saints\n• Pilgrimage\n• Guilds\n• Feasts\n• Mass",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three churchmen who defended the Church against heresy.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Bernard\n• Caesarius\n• Innocent III\n• Dominic\n• Francis\n• Gui\n• Fournier\n• Arundel",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the friars were effective against heresy.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Poverty\n• Preaching\n• Learning\n• Towns\n• Obedience",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the inquisition was set up.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Bishops\n• Survivors\n• Expertise\n• Papacy\n• Order",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Church produced literature against heresy.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Warn\n• Train\n• Clergy\n• Fear\n• Answer",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the secular authorities were needed by the Church.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Arrest\n• Execution\n• Law\n• Land\n• Example",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The inquisition was the most effective means of maintaining the authority of the Church in the period c.1100-1437.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: records, Cathars\n• Against: friars, piety, crusade, rulers\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Popular support did more than force to maintain the authority of the Church in the period c.1100-1437.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: saints, parish, friars\n• Against: crusade, burning, law\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y304.5": {
+  "green": [
+   {
+    "q": "Outline two beliefs of John Wycliffe.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Bible\n• Dominion\n• Church\n• Mass\n• Papacy",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two beliefs of the Lollards.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• English Bible\n• Images\n• Pilgrimage\n• Clergy\n• Mass",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons why Wycliffe gained political support.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Gaunt\n• Tax\n• Church wealth\n• Papacy\n• War",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three people important in the story of Wycliffe and the Lollards.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Gaunt\n• Courtenay\n• Hereford\n• Swinderby\n• Arundel\n• Badby\n• Oldcastle\n• Henry V",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Wycliffe's views on the Mass were so controversial.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Priests\n• Doctrine\n• Friars\n• Heresy\n• Support",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Blackfriars Council was called in 1382.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Revolt\n• Oxford\n• Courtenay\n• Mass\n• Preachers",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Lollards valued the English Bible.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Truth\n• Lay people\n• Priests\n• Reading\n• Preaching",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Oldcastle's rising failed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Numbers\n• Spies\n• Plan\n• Nobles\n• Henry V",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: In the 1380s and 1390s England came close to a reformation. Wycliffe's ideas were heard at court, taught at Oxford and preached in market towns. Hundreds of copies of the English Bible were made by hand at great cost. Only the full force of Church and crown, with fire and new laws, could hold back the tide.\nPassage B: We hear so much of the Lollards because their judges wrote so much about them. There were never many. While a few artisans read by candlelight, tens of thousands of people paid for new church towers, joined guilds and walked to Canterbury. Lollardy was a fever in a few places, and the body of the English Church was healthy.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the strength of Lollardy",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: a powerful movement\n• Support: knights, Bibles, Twelve Conclusions, 1401\n• Passage B: a small minority\n• Support: guilds, church building, 1414\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"Lollardy failed mainly because it lost the support of the powerful.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: 1381, 1414, knights\n• Against: law, popular piety, organisation, doctrine\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
+ "Y304.6": {
+  "green": [
+   {
+    "q": "Outline two features of the Dominican order.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Preaching\n• Study\n• Poverty\n• Chapters\n• Augustine",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of the life of St Francis.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Assisi\n• Poverty\n• Preaching\n• Nature\n• Stigmata",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two effects of the friars on towns.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Sermons\n• Churches\n• Schools\n• Charity\n• Confession",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three people important in the history of the Mendicant Orders.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Dominic\n• Francis\n• Clare\n• Honorius III\n• Bonaventure\n• Aquinas\n• Joachim\n• John XXII",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Dominic founded an order of preachers.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Cathars\n• Diego\n• Learning\n• Poverty\n• Toulouse",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Franciscans attracted so many followers.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Francis\n• Poverty\n• Joy\n• Towns\n• Pope",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Franciscan order split.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Property\n• Growth\n• Rule\n• Joachim\n• Papacy",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Dominicans became important at universities.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Study\n• Paris\n• Aquinas\n• Heresy\n• Teachers",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: The friars were the children of the towns. Francis was a merchant's son, and his words made sense to people who handled money and felt guilty about it. In city after city the brothers settled by the gates among the newly arrived poor. They gave the towns a religion that spoke their language.\nPassage B: We should not make the friars into social workers. Dominic went into the hills of Languedoc to save souls from error, and his sons became inquisitors. Popes gave them privileges because they were obedient and could be sent anywhere. They served Rome first, and the towns were simply the places where they were sent.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the friars and the towns",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: response to urban needs\n• Support: Francis, sermons, confession\n• Passage B: agents of the papacy\n• Support: Prouille, inquisition, privileges\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"The Mendicant Orders were founded mainly to deal with the threat of heresy.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Dominic, Cathars, papal support\n• Against: Francis, towns, lay piety, learning\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
+ "Y304.7": {
+  "green": [
+   {
+    "q": "Outline two criticisms made by Huss of the Church.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Simony\n• Indulgences\n• Morals\n• Papacy\n• Scripture",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two demands in the Four Articles of Prague.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Preaching\n• Chalice\n• Poverty\n• Sin\n• Law",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons for Hussite military success.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Žižka\n• Wagons\n• Guns\n• Faith\n• Discipline",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three people important in the Hussite movement or its defeat.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Huss\n• Jerome\n• Wenceslas\n• Sigismund\n• Žižka\n• Želivský\n• Prokop\n• Rokycana",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Huss was burned at Constance.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Wycliffe\n• Church\n• Refusal\n• Unity\n• Sigismund",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why war broke out in Bohemia after 1419.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Huss\n• Defenestration\n• Wenceslas\n• Sigismund\n• Crusade",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the radicals and moderates quarrelled.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Mass\n• Property\n• Peace\n• Leadership\n• War",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Compacts of 1436 were agreed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Lipany\n• Exhaustion\n• Basel\n• Sigismund\n• Chalice",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: The Hussite revolution was the first national rising in modern Europe. Czechs had watched Germans take the best posts in the Church, the richest houses in the towns and the votes in the university. When the Germans of Constance burned the finest Czech of his age, the nation rose as one. The chalice was its flag.\nPassage B: No one marches behind a cup for the sake of a language. The men and women of Tabor left their farms because they believed that Christ was coming. They fought Czech Catholics as fiercely as Germans, and some Germans fought beside them. Take away the love of God's law, and there would have been riots, but no revolution.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of nation and faith in the Hussite movement",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: nationalism\n• Support: 1409, protest of the nobles, German crusaders\n• Passage B: religion\n• Support: Tabor, Four Articles, Czech Catholics\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"Divisions among the Hussites were the main reason why the movement did not achieve all of its aims.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Lipany, Taborites\n• Against: crusades, Church, nobles, exhaustion\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
  "Y305.1": {
   "green": [
    {
