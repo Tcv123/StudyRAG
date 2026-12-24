@@ -4604,7 +4604,7 @@
       emoji: '📜',
       page: 'diagnostics/history-ocr-alevel-diagnostic.html',
       examinedTotal: 18,
-      /* One unit from each of three groups, so 18 of these 324 topics are examined.
+      /* One unit from each of three groups, so 18 of these 331 topics are examined.
          Y106 and Y107 share the EQ enquiry, so a Unit 1 choice names what it hides.
          OCR has more units than these; they are added when their content is built. */
       optionGroups: [
@@ -4664,6 +4664,7 @@
           label: 'Unit 3: thematic study',
           prompt: 'Which thematic unit are you taking?',
           choices: [
+            { value: 'Y301', label: 'Y301 The Early Anglo-Saxons', prefix: 'Y301.' },
             { value: 'Y302', label: 'Y302 The Viking Age', prefix: 'Y302.' },
             { value: 'Y303', label: 'Y303 English Government and the Church', prefix: 'Y303.' },
             { value: 'Y304', label: 'Y304 The Church and Medieval Heresy', prefix: 'Y304.' },
@@ -4872,6 +4873,13 @@
         { id: 'Y224.2', name: 'Apartheid and Reconciliation: Apartheid and Growing Resistance, 1955–78', sub: 'Verwoerd, Sharpeville, Rivonia, Soweto' },
         { id: 'Y224.3', name: 'Apartheid and Reconciliation: The Collapse of Apartheid, 1978–89', sub: 'Botha, the UDF, sanctions, de Klerk' },
         { id: 'Y224.4', name: 'Apartheid and Reconciliation: A New South Africa, 1989–99', sub: 'The 1994 election, Mandela, truth and rights' },
+        { id: 'Y301.1', name: 'The Early Anglo-Saxons c.400–800: Kingship and kingdoms, c.400–800', sub: 'Vortigern, Bretwaldas, Northumbria and Mercia' },
+        { id: 'Y301.2', name: 'The Early Anglo-Saxons c.400–800: Religion and the Christian Church, c.400–800', sub: 'Paganism, Iona, Whitby, Theodore and the minsters' },
+        { id: 'Y301.3', name: 'The Early Anglo-Saxons c.400–800: Economic and social life, c.400–800', sub: 'Wics, coins, bookland, wergild, feud and burial' },
+        { id: 'Y301.4', name: 'The Early Anglo-Saxons c.400–800: Cultural change, c.400–800', sub: 'Gildas, Beowulf, Bede, language and the Gospels' },
+        { id: 'Y301.5', name: 'The Early Anglo-Saxons c.400–800: Athelbald, Offa and the Mercian supremacy', sub: 'Kent, Lichfield, coins, the dyke and Charlemagne' },
+        { id: 'Y301.6', name: 'The Early Anglo-Saxons c.400–800: Augustine and the process of Christianisation', sub: '597, apostasy, Aidan, Whitby and Theodore' },
+        { id: 'Y301.7', name: 'The Early Anglo-Saxons c.400–800: Communities and kinship', sub: 'Folk areas, kindred, lordship, status and disputes' },
         { id: 'Y302.1', name: 'The Viking Age c.790–1066: Viking society, administration and livelihood, c.790–1066', sub: 'Kings, jarls, karls, thralls, farms, trade and ships' },
         { id: 'Y302.2', name: 'The Viking Age c.790–1066: Warfare and raids, c.790–1066', sub: 'Motives, the 860s, Danegeld, conquest and expansion' },
         { id: 'Y302.3', name: 'The Viking Age c.790–1066: Settlements, c.790–1066', sub: 'York, Iceland, Normandy, the Rus and English unity' },
