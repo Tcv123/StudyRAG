@@ -92,6 +92,7 @@ module.exports = {
     ...list('Y107', 'Later Tudors', ['Elizabeth and Religion', 'Monarchy, Government and Parliament', 'Finance, Trade and Social Policy', 'The Later Years, 1588–1603']),
     ...list('EQ', 'Mid Tudor Crises', ['The Stability of the Monarchy', 'Religious Changes', 'Rebellion and Unrest']),
     ...list('Y113', 'Britain 1930–1997', ['Churchill’s View of Events, 1929–40', 'Churchill as Wartime Prime Minister', 'Churchill and International Diplomacy, 1939–51', 'Conservative Domination, 1951–64', 'Labour and Conservative Governments, 1964–79', 'Thatcher and the End of Consensus, 1979–97', 'Britain’s Position in the World, 1951–97']),
+    ...list('Y213', 'French Revolution and Napoleon', ['Causes and the Events of 1789', 'October 1789 to the Directory, 1795', 'Napoleon Bonaparte to 1807', 'Decline and Fall, 1807–15']),
     ...list('Y219', 'Russia', ['The Rule of Nicholas II', 'The 1917 Revolutions', 'The Civil War and Lenin', 'The Rule of Stalin']),
     ...list('Y221', 'Germany', ['The Weimar Republic, 1919–33', 'The Nazi Dictatorship, 1933–39', 'War and Defeat, 1939–49', 'Divided Germany, 1949–63']),
     ...list('Y223', 'Cold War in Europe', ['Origins to 1945', 'Development, 1946–55', 'The Cold War, 1956–84', 'The End, 1984–95']),

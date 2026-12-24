@@ -61,6 +61,7 @@ module.exports = {
     ...list('1H', 'Tsarist and Communist Russia', ['Preserving Autocracy, 1855–94', 'Collapse of Autocracy, 1894–1917', 'Communist Dictatorship, 1917–41', 'Stalinism and Reaction, 1941–64']),
     ...list('1K', 'USA', ['The Gilded Age, 1865–90', 'Populism, Progressivism and Imperialism, 1890–1920', 'Crisis of Identity, 1920–45', 'The Superpower, 1945–75']),
     ...list('1L', 'Quest for Stability: Germany', ['The Kaiserreich, 1871–1914', 'Empire to Democracy, 1914–29', 'The Nazi Experiment, 1929–49', 'Division to Unity, 1949–91']),
+    ...list('2H', 'France in Revolution', ['The Origins of the Revolution, 1774–89', 'Constitutional Monarchy, 1789–92', 'The Terror, 1792–95', 'The Directory and Napoleon’s Rise, 1795–99', 'Napoleon’s Impact on France, 1799–1815', 'Napoleon’s Impact on Europe, 1799–1815']),
     ...list('2N', 'Revolution and Dictatorship', ['Dissent and Revolution, 1917', 'Bolshevik Consolidation, 1918–24', 'Stalin’s Rise to Power, 1924–29', 'Economy and Society, 1929–41', 'Stalinism, Politics and Control, 1929–41', 'War and Dictatorship, 1941–53']),
     ...list('2O', 'Democracy and Nazism', ['Early Years of Weimar, 1918–24', 'The Golden Age of Weimar, 1924–28', 'The Collapse of Democracy, 1928–33', 'The Nazi Dictatorship, 1933–39', 'The Racial State, 1933–41', 'The Impact of War, 1939–45']),
     ...list('2Q', 'The American Dream', ['Truman, 1945–52', 'Eisenhower, 1952–60', 'Kennedy, 1960–63', 'Johnson, 1963–68', 'Nixon, 1968–74', 'The USA after Nixon, 1974–80']),

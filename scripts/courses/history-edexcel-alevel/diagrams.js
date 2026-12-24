@@ -52,4 +52,8 @@ module.exports = Object.fromEntries([
   line('E1H3', 'a changing society', [['1918','First women','vote'],['1928','Equal vote'],['1948','Windrush'],['1967','Liberal','reforms'],['1976','Race Relations','Act']]),
   line('E1H4', 'the quality of life', [['1922','BBC radio'],['1938','Paid holidays'],['1945','Austerity'],['1953','TV boom'],['1959','M1 and','the Mini']]),
   line('E1H5', 'the impact of Thatcher', [['1979','Elected'],['1984','Miners strike'],['1986','Big Bang'],['1990','Poll tax;','she falls'],['1997','Blair wins']]),
+  line('2C11', 'France, 1774 to 1789', [['1776', 'Turgot', 'dismissed'], ['1781', 'Compte', 'rendu'], ['1787', 'Notables', 'refuse'], ['May 1789', 'Estates-', 'General'], ['July 1789', 'Bastille']]),
+  line('2C12', 'the end of the monarchy', [['Aug 1789', 'Rights', 'of Man'], ['1790', 'Clergy', 'reform'], ['June 1791', 'Varennes'], ['Aug 1792', 'King', 'removed'], ['Jan 1793', 'King', 'executed']]),
+  line('2C13', 'the Terror', [['Mar 1793', 'Vendée'], ['June 1793', 'Girondins', 'fall'], ['Sept 1793', 'Terror', 'begins'], ['Apr 1794', 'Danton', 'executed'], ['July 1794', 'Thermidor']]),
+  line('2C14', 'the Directory', [['May 1795', 'Prairial'], ['Oct 1795', 'Directory', 'begins'], ['Sept 1797', 'Fructidor'], ['1798–99', 'Egypt'], ['Nov 1799', 'Brumaire']]),
 ]);

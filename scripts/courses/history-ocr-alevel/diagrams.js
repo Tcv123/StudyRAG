@@ -43,4 +43,8 @@ module.exports = Object.fromEntries([
   line('Y3195', 'The Gilded Age', [['1877', 'Great strike;', 'troops leave'], ['1886', 'Haymarket'], ['1887', 'Dawes Act'], ['1890', 'Wounded Knee;', 'NAWSA'], ['1894', 'Pullman']]),
   line('Y3196', 'Civil rights and the New Deal', [['1933', 'NIRA'], ['1934', 'Indian Act'], ['1935', 'Wagner Act'], ['1936–37', 'Flint'], ['1938', 'Minimum', 'wage']]),
   line('Y3197', 'Malcolm X and Black Power', [['1964', 'Mecca'], ['1965', 'Malcolm shot;', 'Watts'], ['1966', 'Slogan;', 'Panthers'], ['1968', 'King killed'], ['1971', 'Panthers', 'split']]),
+  line('Y2131', 'France to October 1789', [['1778', 'War in', 'America'], ['1787–88', 'Reform', 'blocked'], ['May 1789', 'Estates-', 'General'], ['July 1789', 'Bastille'], ['Oct 1789', 'King moved', 'to Paris']]),
+  line('Y2132', 'the Revolution to 1795', [['1790', 'Clergy', 'reform'], ['June 1791', 'Varennes'], ['1792', 'War; the', 'Republic'], ['1793–94', 'Terror'], ['1795', 'Directory']]),
+  line('Y2133', 'Napoleon to 1807', [['1796–97', 'Italy'], ['1799', 'Brumaire'], ['1801–04', 'Concordat,', 'Civil Code'], ['1804', 'Emperor'], ['1805–07', 'Austerlitz', 'to Tilsit']]),
+  line('Y2134', 'the fall of Napoleon', [['1808', 'Spain', 'rises'], ['1812', 'Russia'], ['1813', 'Leipzig'], ['1814', 'Paris falls;', 'Elba'], ['1815', 'Waterloo']]),
 ]);

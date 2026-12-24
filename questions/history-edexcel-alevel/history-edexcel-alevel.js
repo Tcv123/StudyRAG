@@ -10184,6 +10184,2042 @@ const HISTORY_EDEXCEL_ALEVEL_QUESTIONS = {
    }
   ]
  },
+ "2C.1.1": {
+  "name": "France in Revolution: Origins and Onset, 1774–89",
+  "green": [
+   {
+    "q": "Who became King of France in 1774?",
+    "options": [
+     "Louis XVI",
+     "Louis XV",
+     "Louis XIV",
+     "Louis XVIII"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was Louis XVI's queen?",
+    "options": [
+     "Marie Leszczynska",
+     "Madame de Pompadour",
+     "Joséphine de Beauharnais",
+     "Marie Antoinette"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Ancien Régime?",
+    "options": [
+     "The new constitution that was accepted by the King in 1791",
+     "The royal bodyguard that protected the palace at Versailles",
+     "The old order of society and government in France before 1789",
+     "The group of nobles who left France after the Revolution"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which group made up the Second Estate?",
+    "options": [
+     "The clergy",
+     "The nobility",
+     "The merchants",
+     "The army"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which group made up the Third Estate?",
+    "options": [
+     "Everyone who was not a noble or a cleric",
+     "Only the peasants who owned their own land",
+     "Only the wealthy bankers and lawyers of Paris",
+     "Everyone who worked for the royal government"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the taille?",
+    "options": [
+     "A tax on salt that varied from region to region",
+     "A tax of one tenth that was paid to the Church",
+     "A fee that was paid when a judge took up his post",
+     "The main direct tax, paid mostly by commoners"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the gabelle?",
+    "options": [
+     "The land tax",
+     "The bread tax",
+     "The salt tax",
+     "The wine tax"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the tithe?",
+    "options": [
+     "A payment to the army",
+     "A payment to the Church",
+     "A payment to a judge",
+     "A payment to the Queen"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were lettres de cachet?",
+    "options": [
+     "Royal orders for arrest without trial",
+     "Royal letters that granted noble status",
+     "Secret messages sent by foreign spies",
+     "Lists of complaints that peasants sent in"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which war did France enter in 1778?",
+    "options": [
+     "The War of the Spanish Succession",
+     "The Seven Years War",
+     "The War of the Austrian Succession",
+     "The American War of Independence"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which finance minister served from 1774 to 1776?",
+    "options": [
+     "Necker",
+     "Calonne",
+     "Turgot",
+     "Brienne"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Necker publish in 1781?",
+    "options": [
+     "The Social Contract, a book about government",
+     "The Compte rendu, an account of royal finances",
+     "The Encyclopédie, a guide to all knowledge",
+     "The Tennis Court Oath, a promise by deputies"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which minister called the Assembly of Notables in 1787?",
+    "options": [
+     "Calonne",
+     "Turgot",
+     "Necker",
+     "Maurepas"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What were the cahiers de doléances?",
+    "options": [
+     "Registers of the taxes that were owed",
+     "Pamphlets that attacked the Queen",
+     "Orders that were sent to local governors",
+     "Lists of grievances drawn up in 1789"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "When did the Estates-General meet at Versailles?",
+    "options": [
+     "July 1789",
+     "May 1788",
+     "May 1789",
+     "August 1792"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "When had the Estates-General last met before 1789?",
+    "options": [
+     "1715",
+     "1614",
+     "1661",
+     "1763"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Third Estate call itself on 17 June 1789?",
+    "options": [
+     "The National Assembly",
+     "The National Convention",
+     "The Committee of Public Safety",
+     "The Paris Commune"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the deputies swear in the Tennis Court Oath?",
+    "options": [
+     "Not to obey any order that came from Paris",
+     "To remove the King and to set up a republic",
+     "To pay no taxes until bread was cheaper",
+     "Not to part until France had a constitution"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "When was the Bastille stormed?",
+    "options": [
+     "20 June 1789",
+     "4 August 1789",
+     "14 July 1789",
+     "5 October 1789"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the Great Fear?",
+    "options": [
+     "Killings of prisoners in Paris in the autumn of 1792",
+     "Panic and attacks on châteaux in the countryside in summer 1789",
+     "A plague that spread through the army camps in 1790",
+     "A rumour in Versailles that the Queen had left France"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why was Louis XVI's power less absolute than it seemed?",
+    "options": [
+     "Parlements, privileges and local customs limited what he could do",
+     "An elected parliament could refuse to pass any of his laws",
+     "The army was controlled by the Church and not by the Crown",
+     "The constitution had given all of his powers to his ministers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the tax system seen as unfair?",
+    "options": [
+     "The poorest groups had many exemptions from direct tax",
+     "All groups paid the same amount, whatever they earned",
+     "Only people who lived in towns had to pay any tax",
+     "The richest groups had many exemptions from direct tax"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the problem with tax farming?",
+    "options": [
+     "Farmers were allowed to pay their tax in crops only",
+     "The King's officials were forbidden to enter farms",
+     "Private collectors kept a large share of the money",
+     "Taxes were collected only once in every ten years"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Turgot's reform of the grain trade in 1774 cause trouble?",
+    "options": [
+     "A good harvest pushed down prices and ruined many farmers",
+     "A poor harvest pushed up prices and led to the Flour War",
+     "It banned bread from Paris and led to a strike by bakers",
+     "It gave the Church control of grain and angered the nobles"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was Turgot's warning about helping the American colonists?",
+    "options": [
+     "The cost of war would ruin the royal finances",
+     "The war would make the King too popular",
+     "The colonists would invade French territory",
+     "The army would refuse to leave France"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Necker pay for the war in America?",
+    "options": [
+     "He raised direct taxes heavily and did not borrow",
+     "He sold most of the royal palaces and forests",
+     "He took the gold and silver of the Church",
+     "He borrowed heavily and did not raise direct taxes"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was the Compte rendu misleading?",
+    "options": [
+     "It claimed a huge debt and hid a large surplus",
+     "It left out all of the spending on the royal court",
+     "It claimed a surplus and hid the cost of the war",
+     "It gave figures for a year that had not yet begun"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What share of royal spending went on debt interest by 1788?",
+    "options": [
+     "About a tenth",
+     "About half",
+     "About a twentieth",
+     "Nearly all of it"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Calonne propose in 1786?",
+    "options": [
+     "A land tax to be paid by all landowners",
+     "A salt tax to be paid by the nobles alone",
+     "An end to all direct taxes on land",
+     "A tax on the wages of Parisian workers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the Assembly of Notables reject Calonne's plan?",
+    "options": [
+     "They wanted a much heavier tax on their own land",
+     "They had been ordered to do so by the Queen's family",
+     "They had already agreed to set up a republic",
+     "They wanted to see the accounts and distrusted him"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Paris Parlement claim about new taxes in 1787?",
+    "options": [
+     "Only the King could agree to them in private",
+     "Only the Church could be asked to pay them",
+     "Only the Estates-General could agree to them",
+     "Only the peasants should have to pay them"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Day of the Tiles show in June 1788?",
+    "options": [
+     "The army was loyal and could restore order at once",
+     "Attacks on the parlements could cause violent protest",
+     "Peasants were ready to march on the royal palace",
+     "The clergy supported all of the King's reforms"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the Crown suspend payments in August 1788?",
+    "options": [
+     "The Treasury was empty and lenders had lost confidence",
+     "The Treasury was full and lenders had been paid in advance",
+     "The King wanted to punish the bankers who lent to nobles",
+     "The new constitution did not allow the King to borrow"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which ideas is Montesquieu known for?",
+    "options": [
+     "The general will of the people",
+     "The end of all private property",
+     "Religious toleration by force",
+     "Separation of powers to limit a ruler"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which ideas is Rousseau known for?",
+    "options": [
+     "Sovereignty lies with the king alone, by the will of God",
+     "Government is best left to a small group of philosophers",
+     "Sovereignty lies with the people and the general will",
+     "Government should be divided among the three estates"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Voltaire criticise most sharply?",
+    "options": [
+     "The study of science and of history",
+     "The power and intolerance of the Church",
+     "The freedom of the press in England",
+     "The trade in books and newspapers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the American Revolution influence some of the French?",
+    "options": [
+     "Soldiers returned with an example of liberty and a constitution",
+     "Soldiers returned with a plan to make Lafayette the new king",
+     "It proved that a republic could never defeat a monarchy",
+     "It ended all French interest in ideas about natural rights"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the abbé Sieyès argue in \"What is the Third Estate?\"",
+    "options": [
+     "It was too poor to be trusted with a vote of its own",
+     "It should obey the First Estate in matters of law",
+     "It should be divided into several smaller estates",
+     "It was the nation, and had been treated as nothing"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the harvest of 1788 matter?",
+    "options": [
+     "It was so good that farmers could not sell their grain for profit",
+     "It allowed the Crown to pay back its loans in time for the elections",
+     "It failed, so bread prices rose just as politics reached a crisis",
+     "It was sold to Britain, so that France could buy new warships"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the Estates-General reach deadlock in May 1789?",
+    "options": [
+     "The First Estate refused to allow the King to make a speech",
+     "The Third Estate refused to meet separately and vote by order",
+     "The Second Estate demanded that voting should be by head",
+     "The King had not yet told the deputies what the debt was"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "Which statement best explains why reform failed before 1789?",
+    "options": [
+     "Privileged groups blocked change, and the King did not back his ministers for long",
+     "Peasants blocked change, and the King always backed his ministers against the nobles",
+     "Ministers had no plans for change, and the King had asked them for ideas every year",
+     "Foreign powers blocked change, and the King had to do as his allies instructed him"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why is the American war seen as both a success and a disaster for the French Crown?",
+    "options": [
+     "It strengthened Britain, but brought new colonies to the French",
+     "It ended in defeat, but gave the French navy a better reputation",
+     "It cost very little, but it made the King hated in the provinces",
+     "It weakened Britain, but added over a billion livres to the debt"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How far did Enlightenment ideas cause the Revolution?",
+    "options": [
+     "They had no influence, since no books that criticised the Crown were read in France",
+     "They were the only cause, since most peasants had read Rousseau's work by 1789",
+     "They gave critics a language of rights, but the crisis itself came from finance and politics",
+     "They made the monarchy stronger, since all of the philosophes wanted absolute rule"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the \"revolt of the nobles\" of 1787 to 1788 achieve?",
+    "options": [
+     "It forced the Crown to end all privilege, which satisfied the Third Estate at once",
+     "It forced the Crown to call the Estates-General, which opened the way for others",
+     "It allowed the nobles to rule through the parlements until the Revolution ended",
+     "It ended with the arrest of the leading nobles and a return to absolute power"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did opinion turn against the Paris Parlement in September 1788?",
+    "options": [
+     "It ruled that the Estates-General should meet as in 1614, with voting by order",
+     "It ruled that the Estates-General should never meet, since the King could rule alone",
+     "It ruled that the Third Estate should have more votes than the other two together",
+     "It ruled that the clergy should be removed, since the Church paid no direct taxes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was unsettled by the royal decision of December 1788 to double the Third Estate?",
+    "options": [
+     "Whether the clergy would be allowed to attend",
+     "Whether the King would open the first meeting",
+     "Whether nobles could sit for the towns",
+     "Whether voting would be by head or by order"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which is the best argument that the problem was political and not only financial?",
+    "options": [
+     "France was very poor, and no form of government could have raised any more money",
+     "The Crown had no debts, but the King's ministers claimed that it was bankrupt",
+     "France was wealthy, but its government could not tax that wealth without consent",
+     "The Crown had plenty of money, but its officials did not know how to spend it"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why should the cahiers be used with care as evidence of public opinion?",
+    "options": [
+     "All of them were written by the royal ministers, though they claim to be from villages",
+     "Many were based on models and written by educated men, though they show real grievances",
+     "None of them has survived, though we know from later books what they are said to contain",
+     "They were written after the King's death, though they are dated to the spring of 1789"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the widespread loyalty to the King in the cahiers suggest?",
+    "options": [
+     "Few people wanted a republic in early 1789, and hopes of reform centred on Louis",
+     "Most people wanted a republic in early 1789, but were afraid to put it in writing",
+     "The King had written the lists himself, and the villages had simply signed them",
+     "The Third Estate had no complaints, and the Estates-General had no work to do"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which best sums up the position in May 1789?",
+    "options": [
+     "A wealthy Crown, united elites, contented people and no interest in reform",
+     "A military dictatorship that had closed the courts and banned all meetings",
+     "A constitutional monarchy that worked well until the harvest had failed",
+     "A bankrupt Crown, divided elites, hungry people and high hopes of reform"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "2C.1.2": {
+  "name": "France in Revolution: The Failure of Constitutional Monarchy, 1789–93",
+  "green": [
+   {
+    "q": "What did the deputies swear in the Tennis Court Oath?",
+    "options": [
+     "Not to obey any order that came from Paris",
+     "Not to part until France had a constitution",
+     "To remove the King and to set up a republic",
+     "To pay no taxes until bread was cheaper"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "When was the Bastille stormed?",
+    "options": [
+     "14 July 1789",
+     "20 June 1789",
+     "4 August 1789",
+     "5 October 1789"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which minister's dismissal helped to spark the rising in Paris in July 1789?",
+    "options": [
+     "Calonne",
+     "Turgot",
+     "Brienne",
+     "Necker"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Great Fear?",
+    "options": [
+     "Killings of prisoners in Paris in the autumn of 1792",
+     "A plague that spread through the army camps in 1790",
+     "Panic and attacks on châteaux in the countryside in summer 1789",
+     "A rumour in Versailles that the Queen had left France"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Assembly do on the night of 4 August 1789?",
+    "options": [
+     "It voted to put the King on trial for treason",
+     "It voted to end feudal dues and privileges",
+     "It voted to declare war on the Austrians",
+     "It voted to close all of the churches"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Declaration of the Rights of Man state?",
+    "options": [
+     "Men are born free and equal in rights",
+     "Men and women must have the same wages",
+     "All land must be shared among the poor",
+     "The King's power was given to him by God"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What happened in the October Days of 1789?",
+    "options": [
+     "Parisian soldiers marched to Austria, and the royal family moved to Vienna",
+     "The King dissolved the Assembly, and the deputies went back to their homes",
+     "The Assembly voted for a republic, and the King was put into prison",
+     "Parisian women marched to Versailles, and the royal family moved to Paris"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What were assignats?",
+    "options": [
+     "Coins made from gold and silver taken from the nobles",
+     "Certificates that allowed a priest to say Mass in public",
+     "Bonds, later used as paper money, backed by Church land",
+     "Tickets that gave the poor a fixed ration of bread"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Civil Constitution of the Clergy do in 1790?",
+    "options": [
+     "Made priests and bishops pay a tax to the Pope each year",
+     "Made priests and bishops elected and paid by the state",
+     "Gave the Church back the land that it had lost in 1789",
+     "Gave the Pope the right to choose all of the bishops"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were refractory priests?",
+    "options": [
+     "Priests who refused the oath to the constitution",
+     "Priests who were elected by the local people",
+     "Priests who served as deputies in the Assembly",
+     "Priests who had left the Church to get married"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where was the King stopped in June 1791?",
+    "options": [
+     "Valmy",
+     "Versailles",
+     "Vincennes",
+     "Varennes"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What happened at the Champs de Mars in July 1791?",
+    "options": [
+     "The King swore an oath to the constitution in front of a silent crowd",
+     "The Assembly met in the open air to vote for a war against Austria",
+     "The National Guard fired on a crowd that had come to sign a petition",
+     "The sans-culottes attacked a prison and killed hundreds of priests"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who were the sans-culottes?",
+    "options": [
+     "Nobles who had left the country and joined armies on the border",
+     "Urban workers, shopkeepers and craftsmen who were politically active",
+     "Deputies from the south-west who wanted a war against Austria",
+     "Peasants from the west who supported the King and the Church"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which country did France declare war on in April 1792?",
+    "options": [
+     "Austria",
+     "Britain",
+     "Spain",
+     "Russia"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Brunswick Manifesto threaten?",
+    "options": [
+     "To invade Britain if it did not join the war",
+     "To close the Assembly if it did not pay the army",
+     "To free the prisoners if bread was not made cheaper",
+     "To destroy Paris if the royal family were harmed"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What happened on 10 August 1792?",
+    "options": [
+     "The Bastille was stormed and the governor was killed",
+     "The King was executed in the centre of Paris",
+     "The Tuileries was stormed and the King was suspended",
+     "The Convention met and declared a republic"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What happened in Paris in early September 1792?",
+    "options": [
+     "More than a thousand nobles were given pardons",
+     "More than a thousand prisoners were killed",
+     "The King was tried and found guilty of treason",
+     "The first performance of a new anthem took place"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the National Convention declare in September 1792?",
+    "options": [
+     "A republic",
+     "A regency",
+     "A new monarchy",
+     "An empire"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When was Louis XVI executed?",
+    "options": [
+     "August 1792",
+     "July 1794",
+     "October 1793",
+     "January 1793"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the main charge against the King?",
+    "options": [
+     "Theft from the royal treasury",
+     "Murder of his Swiss guards",
+     "Treason against the nation",
+     "Refusal to pay the new taxes"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "What did the King's royal session of 23 June 1789 show?",
+    "options": [
+     "He offered no reforms, but agreed that the estates should be joined",
+     "He offered some reforms, but wanted to keep the three estates apart",
+     "He agreed to all the demands, but the deputies had gone home",
+     "He announced that he would step down, but changed his mind"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Parisians attack the Bastille?",
+    "options": [
+     "They wanted gunpowder and feared an attack by royal troops",
+     "They wanted bread and had heard that it was stored there",
+     "They wanted to free hundreds of political prisoners",
+     "They wanted to capture the King and his ministers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the fall of the Bastille so important?",
+    "options": [
+     "It ended the monarchy and gave the sans-culottes control of France",
+     "It freed the leaders of the Assembly, who had been held there for a week",
+     "It ended the shortage of bread, which had been stored there by nobles",
+     "It saved the Assembly and showed that the King had lost control of Paris"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the August Decrees limit the end of feudalism?",
+    "options": [
+     "Peasants were to pay a new tax to their former lords",
+     "Nobles were to keep all of their rights for ten years",
+     "Peasants were to buy out many of the dues tied to land",
+     "Nobles were to be paid by the state for their titles"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What veto did the King have under the constitution of 1791?",
+    "options": [
+     "An absolute veto, which could stop any law for good",
+     "A suspensive veto, which could delay a law",
+     "A veto on money bills, but not on any other law",
+     "No veto, since the Assembly had complete power"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the difference between active and passive citizens?",
+    "options": [
+     "Active citizens paid enough tax to vote",
+     "Active citizens served in the regular army",
+     "Passive citizens refused to pay their taxes",
+     "Passive citizens lived outside the towns"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How was local government changed?",
+    "options": [
+     "France was divided into 12 provinces with royal governors",
+     "All local councils were closed and run from Versailles",
+     "All towns became republics with their own laws",
+     "France was divided into 83 departments with elected councils"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the clerical oath divide France so deeply?",
+    "options": [
+     "Nearly all parish priests agreed, but the Assembly did not trust them",
+     "The Pope supported it, but the King ordered priests to refuse",
+     "About half of parish priests refused, and many people supported them",
+     "It applied to nobles as well, and most of them left the Church"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What effect did the flight to Varennes have?",
+    "options": [
+     "It increased trust in the King and ended talk of a republic",
+     "It destroyed trust in the King and raised talk of a republic",
+     "It gave the King command of an army on the border",
+     "It led the Assembly to put the King on trial at once"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Assembly claim after the flight to Varennes?",
+    "options": [
+     "That the King had been kidnapped",
+     "That the King had been ill for weeks",
+     "That the King had gone to lead the army",
+     "That the King had resigned the throne"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What split the Jacobin Club in July 1791?",
+    "options": [
+     "Radicals left to form the Girondins over what to do with the Church",
+     "Nobles left to form the émigré army over what to do with their land",
+     "Priests left to form the Cordeliers over what to do with the oath",
+     "Moderates left to form the Feuillants over what to do with the King"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the King want war in 1792?",
+    "options": [
+     "He hoped that victory would pay the royal debts",
+     "He wanted to help Austria to take land from Prussia",
+     "He hoped that defeat would restore his power",
+     "He wanted to give the Jacobins control of the army"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Brissot and his allies want war?",
+    "options": [
+     "To please the Emperor and to win back the land of the Church",
+     "To unite the nation and expose traitors, the King included",
+     "To make Lafayette king and to restore the old provinces",
+     "To avoid an election and to end the use of paper money"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which leading Jacobin opposed the war?",
+    "options": [
+     "Robespierre",
+     "Brissot",
+     "Dumouriez",
+     "Roland"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the war weaken the monarchy?",
+    "options": [
+     "Early victories made the generals popular rivals",
+     "It forced the Queen to leave for Vienna in May",
+     "It allowed the King to rule without the Assembly",
+     "Early defeats were blamed on treason at court"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What demands were made by the Paris sections in the summer of 1792?",
+    "options": [
+     "The return of Necker and votes for the clergy",
+     "The end of the war and the return of the émigrés",
+     "The removal of the King and votes for passive citizens",
+     "The closing of the clubs and the arrest of Danton"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the King's trial divide the Convention?",
+    "options": [
+     "Montagnards sought to delay or soften the sentence, and Girondins wanted death",
+     "Girondins sought to delay or soften the sentence, and Montagnards wanted death",
+     "Both groups wanted him freed, but the people of Paris had demanded a trial",
+     "Neither group wanted a trial, but the foreign powers had asked for one to be held"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the iron chest found in the Tuileries contain?",
+    "options": [
+     "Papers that showed the King's contacts with enemies of the Revolution",
+     "Gold that the King had hidden to pay for the war against the Prussians",
+     "Letters in which the King agreed to give up his throne to his cousin",
+     "A list of the deputies who had voted for a republic in the spring of 1792"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What part did the fédérés play in August 1792?",
+    "options": [
+     "Nobles from the provinces who defended the King in the Tuileries",
+     "Swiss soldiers who refused to fire on the crowd at the Tuileries",
+     "Deputies who walked out of the Assembly to protest at the attack",
+     "National Guards from the provinces who joined the attack on the Tuileries"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What triggered the September Massacres?",
+    "options": [
+     "Joy that the Prussians had been defeated at Valmy",
+     "Anger that the King had been given a fair trial",
+     "Fear that prisoners would break out as the Prussians advanced",
+     "News that the harvest had failed for the third year"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "Which argument best explains the failure of the constitutional monarchy?",
+    "options": [
+     "It needed an elected assembly, and France had not yet held any elections",
+     "It needed a king who accepted it, and Louis never truly did",
+     "It needed a written constitution, and the deputies never agreed on one",
+     "It needed the support of Austria, and the Emperor had refused to give it"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why is religious reform often called the Assembly's greatest mistake?",
+    "options": [
+     "It forced a choice between faith and Revolution, and gave the opposition mass support",
+     "It cost more than the Church's land was worth, and made the national debt much larger",
+     "It gave the Pope control over the elections, and made the Assembly weaker than before",
+     "It closed every church in France, and left the deputies with no buildings to meet in"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How revolutionary was the settlement of 1791?",
+    "options": [
+     "Legal privilege remained, but every man and woman now had the right to vote",
+     "Nothing had changed, since the King still chose all of the deputies himself",
+     "Everything had changed, since private property had been abolished in full",
+     "Legal privilege had gone, but wealth still decided who could vote and be elected"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does the shooting at the Champs de Mars reveal?",
+    "options": [
+     "The leaders of 1789 had decided to share power with the poorest workers",
+     "The King had won back control of the National Guard and of the Assembly",
+     "The leaders of 1789 now feared popular protest as much as royal power",
+     "The people of Paris had lost interest in politics after the King's flight"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the significance of popular action in July and October 1789?",
+    "options": [
+     "Crowds twice attacked the Assembly and forced its members to leave the city for good",
+     "Crowds twice rescued the Assembly and gained a power that deputies could not ignore",
+     "Crowds played no part, since both events were arranged by the King's own ministers",
+     "Crowds ended the shortage of bread, and so had no reason to act again after 1789"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which is the best judgement on the August Decrees?",
+    "options": [
+     "They were a response to rural revolt, made in panic and then partly limited in law",
+     "They were a gift from the King, planned for years and then given to a grateful people",
+     "They were a plan by the Church, designed to increase the value of the tithe",
+     "They were an empty promise, since feudal dues were increased again a week later"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did war change the direction of the Revolution?",
+    "options": [
+     "It turned enemies into friends and made a compromise with the King much easier",
+     "It took attention away from politics and allowed the constitution to work well",
+     "It ended quickly in a French victory and gave the King a new popularity",
+     "It turned disagreement into treason and made a compromise with the King impossible"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which evidence best supports the view that Louis was to blame for his own fall?",
+    "options": [
+     "His acceptance of the constitution in September 1791",
+     "His decision to call the Estates-General in 1788",
+     "His letter condemning the Revolution, left behind in June 1791",
+     "His move from Versailles to Paris in October 1789"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why does the violence of September 1792 divide historians?",
+    "options": [
+     "Some see an attack by the Prussians, and others an attack by the King's Swiss guards",
+     "Some see panic in the face of invasion, and others a planned step towards the Terror",
+     "Some see it as an accident in a prison fire, and others as an outbreak of disease",
+     "Some see it as a royalist revenge, and others as a riot caused by the price of bread"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which best sums up the change between July 1789 and August 1792?",
+    "options": [
+     "The Revolution moved from limiting the King to removing him",
+     "The Revolution moved from removing the King to limiting him",
+     "The Revolution moved from Paris to the countryside, where it ended",
+     "The Revolution moved from violence to peaceful debate in the Assembly"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "2C.1.3": {
+  "name": "France in Revolution: The Convention, Jacobins and Terror, 1793–94",
+  "green": [
+   {
+    "q": "Which group in the Convention sat on the high benches and drew support from Paris?",
+    "options": [
+     "The Girondins",
+     "The Feuillants",
+     "The Montagnards",
+     "The Thermidorians"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which group in the Convention distrusted the power of Paris?",
+    "options": [
+     "The Montagnards",
+     "The Girondins",
+     "The Hébertists",
+     "The sans-culottes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Where did a large royalist and Catholic revolt start in March 1793?",
+    "options": [
+     "The Vendée",
+     "Alsace",
+     "Provence",
+     "Champagne"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Committee of Public Safety do?",
+    "options": [
+     "It ran the hospitals and the prisons of Paris",
+     "It collected the tithe for the state Church",
+     "It wrote the Civil Constitution of the Clergy",
+     "It acted as the war government of the Republic"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who joined the Committee of Public Safety in July 1793 and became its best known voice?",
+    "options": [
+     "Brissot",
+     "Sieyès",
+     "Robespierre",
+     "Barras"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who led the Committee of Public Safety before July 1793?",
+    "options": [
+     "Marat",
+     "Danton",
+     "Saint-Just",
+     "Carnot"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who killed Marat in July 1793?",
+    "options": [
+     "Charlotte Corday",
+     "Olympe de Gouges",
+     "Madame Roland",
+     "Théroigne de Méricourt"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the levée en masse of August 1793?",
+    "options": [
+     "A tax on all goods sold in the towns",
+     "A festival held in honour of Reason",
+     "A ban on public meetings in Paris",
+     "A call-up of the whole nation for war"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Law of the General Maximum set?",
+    "options": [
+     "Limits on the size of farms",
+     "Limits on the number of trials",
+     "Limits on prices and wages",
+     "Limits on the size of the army"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Law of Suspects of September 1793 allow?",
+    "options": [
+     "The arrest of anyone who was found without a job or a home",
+     "The arrest of anyone thought to be an enemy of the Revolution",
+     "The search of all ships that arrived in the ports of France",
+     "The sale of all property that belonged to foreign residents"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who organised the armies of the Republic and was called the \"organiser of victory\"?",
+    "options": [
+     "Carnot",
+     "Hébert",
+     "Couthon",
+     "Fouché"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did dechristianisation involve?",
+    "options": [
+     "Sending priests to teach in the village schools",
+     "Asking the Pope to choose new French bishops",
+     "Building new churches for the armies at the front",
+     "Closing churches and attacking Christian symbols"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Cult of the Supreme Being?",
+    "options": [
+     "A secret royalist society that met in the Vendée",
+     "A group of priests who had sworn the oath of 1790",
+     "A state religion promoted by Robespierre in 1794",
+     "A plan to make Louis XVI into a national saint"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Law of 22 Prairial (June 1794) do?",
+    "options": [
+     "It ended the Terror and freed most of the prisoners",
+     "It sped up trials and left death as the only punishment",
+     "It gave each prisoner a lawyer and a right to appeal",
+     "It closed the Revolutionary Tribunal in Paris for good"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "When was Robespierre overthrown?",
+    "options": [
+     "9 Thermidor (27 July 1794)",
+     "10 August (10 August 1792)",
+     "18 Brumaire (9 November 1799)",
+     "13 Vendémiaire (5 October 1795)"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What were the Hébertists known for?",
+    "options": [
+     "Calling for the Terror to be relaxed and for peace talks",
+     "Calling for the return of the King and of the old clergy",
+     "Calling for power to be moved from Paris to the provinces",
+     "Calling for more extreme measures and attacking the Church"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who were the Indulgents?",
+    "options": [
+     "Priests, who forgave those who had sworn the oath",
+     "Generals, who had let the Austrians cross the border",
+     "Danton's allies, who wanted the Terror to be relaxed",
+     "Nobles, who had been given a pardon by the Convention"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the Plain?",
+    "options": [
+     "The open field where public executions were held",
+     "The large middle group of deputies in the Convention",
+     "The army that defended the border with Belgium",
+     "The newspaper that was read by the sans-culottes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the Revolutionary Tribunal?",
+    "options": [
+     "A special court that tried enemies of the Republic",
+     "A council of generals that planned the war",
+     "A school that trained the officials of the state",
+     "A committee that decided the price of bread"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When did the new republican calendar begin its Year I?",
+    "options": [
+     "July 1789",
+     "January 1793",
+     "August 1789",
+     "September 1792"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "What crisis did the Republic face in the spring of 1793?",
+    "options": [
+     "A wider peace, a revolt in the army, falling prices and the King's escape",
+     "A plague in Paris, a strike by the deputies and the loss of the French navy",
+     "A wider war, a revolt in the west, rising prices and a general's treason",
+     "A split in the clergy, the return of the King and an invasion by the Russians"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which general deserted to the Austrians in April 1793?",
+    "options": [
+     "Lafayette",
+     "Dumouriez",
+     "Hoche",
+     "Jourdan"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the Vendée rise in 1793?",
+    "options": [
+     "Conscription came on top of anger over the Church and new taxes",
+     "Conscription ended, and so thousands of soldiers lost their pay",
+     "Nobles had freed the peasants and asked them to join the Republic",
+     "British troops had landed and forced the peasants to fight the Convention"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How were the Girondins removed in June 1793?",
+    "options": [
+     "They lost a general election and went back to their homes in the south",
+     "The King's supporters attacked the Convention and drove them out of Paris",
+     "They resigned in protest at the treason of Dumouriez and joined the army",
+     "Armed sans-culottes surrounded the Convention and forced their arrest"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Federalist Revolt?",
+    "options": [
+     "Risings by peasants in the Vendée to bring back the King and the clergy",
+     "A plan by Girondins to join France with America under one president",
+     "Risings in cities such as Lyon and Marseille against control by Paris",
+     "A protest by the National Guard in Paris over late pay and poor food"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What were représentants en mission?",
+    "options": [
+     "Priests sent to the provinces to win support for the oath",
+     "Deputies sent to the provinces and armies with wide powers",
+     "Generals sent to other countries to arrange a peace treaty",
+     "Workers sent to the countryside to bring in the harvest"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the sans-culottes influence policy in September 1793?",
+    "options": [
+     "A march on the Convention led to price controls and revolutionary armies",
+     "A march on Versailles led to the return of the King and the Assembly",
+     "A strike by bakers led to the closing of markets and to rationing",
+     "A petition from the sections led to peace talks with the Austrians"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Law of 14 Frimaire (December 1793) do?",
+    "options": [
+     "It gave local government tight control over the Committees",
+     "It gave the sections of Paris a veto on every new law",
+     "It gave the Church control of schools in each department",
+     "It gave the Committees tight control over local government"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was the constitution of 1793 important, though never used?",
+    "options": [
+     "It promised votes for all women and the end of private property",
+     "It restored the monarchy and the veto of the King over new laws",
+     "It promised votes for all men and rights to work and to education",
+     "It made Robespierre head of state for the rest of his natural life"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why were the Hébertists executed in March 1794?",
+    "options": [
+     "They pressed for an end to the Terror and for peace with Austria",
+     "They pressed for more extreme measures and threatened a new rising",
+     "They had taken part in a plan to free the Queen from her prison",
+     "They had led the armies that were defeated on the Belgian border"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why were Danton and his allies executed in April 1794?",
+    "options": [
+     "They called for the Terror to be relaxed and were accused of corruption",
+     "They called for the Terror to be increased and were accused of cruelty",
+     "They had voted against the death of the King and refused to apologise",
+     "They had refused to serve in the army and had hidden from the police"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What victory in June 1794 made the Terror seem less necessary?",
+    "options": [
+     "Valmy",
+     "Jemappes",
+     "Toulon",
+     "Fleurus"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did deputies turn on Robespierre in July 1794?",
+    "options": [
+     "His speech of 26 July named every deputy who would be arrested",
+     "He had proposed that the Convention should bring back the King",
+     "His speech of 26 July hinted at new enemies without naming them",
+     "He had offered to share his power with the leaders in the Vendée"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the sans-culottes fail to save Robespierre?",
+    "options": [
+     "Many were away in the Vendée and did not hear of his arrest",
+     "Many resented the wage limits and the loss of their leaders",
+     "Many had been given the vote and no longer had any complaints",
+     "Many had joined the royalists and wanted the return of a king"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "About how many people were formally sentenced to death in the Terror?",
+    "options": [
+     "About 17,000",
+     "About 1,700",
+     "About 170,000",
+     "About 1.7 million"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the job of the Committee of General Security?",
+    "options": [
+     "Supplying bread to the army and Paris",
+     "Writing the laws on marriage and divorce",
+     "Running the festivals of the new religion",
+     "Police work, spying and arrests"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the purpose of the \"revolutionary armies\" of autumn 1793?",
+    "options": [
+     "To invade Belgium and to win back the coast",
+     "To guard the King's family in their prison",
+     "To force farmers to give up grain for the towns",
+     "To train the officers who had replaced nobles"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Committee of Public Safety do about the Vendée in early 1794?",
+    "options": [
+     "It let General Turreau make a treaty that gave the rebels their own council",
+     "It let General Turreau send columns that burned villages and killed thousands",
+     "It sent priests to offer a pardon and to reopen all of the churches at once",
+     "It left the area alone and moved all of its troops to the border with Spain"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the aim of the Ventôse Decrees of March 1794?",
+    "options": [
+     "To give the property of suspects to poor patriots",
+     "To give the property of the poor to the state bank",
+     "To end price controls on grain, meat and candles",
+     "To end the trials of nobles and to open the prisons"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the link between the Terror and the war economy?",
+    "options": [
+     "Free trade and low taxes kept cheap bread and arms flowing",
+     "Loans from Britain and Spain paid for bread and arms",
+     "Church land was sold abroad in return for bread and arms",
+     "Controls and threats kept cheap bread and arms flowing"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "Which is the strongest evidence that war and revolt drove the Terror?",
+    "options": [
+     "Most death sentences were passed in quiet areas that were far from the borders",
+     "Death sentences were spread evenly across all of the departments of France",
+     "Most death sentences were passed in areas of civil war or near the borders",
+     "Death sentences ended on the day that the Vendée rebels were first defeated"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which is the strongest evidence that ideology also drove the Terror?",
+    "options": [
+     "Executions in Paris stopped in June and July 1794, when the military danger was rising",
+     "Executions in Paris rose in June and July 1794, when the military danger was fading",
+     "Executions in Paris began only when the Prussian army had come close to the city",
+     "Executions in Paris were ordered by generals and not by members of the committees"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Robespierre mean by joining \"virtue\" and \"terror\"?",
+    "options": [
+     "Terror was swift justice that would protect a moral republic",
+     "Terror was a crime that no moral republic could ever allow",
+     "Virtue was a weakness that a republic could not afford in war",
+     "Virtue was a religious idea that had no place in a republic"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How far was Robespierre a dictator?",
+    "options": [
+     "He had complete power, and neither the Committee nor the Convention ever met in 1794",
+     "He had no influence, and was only a clerk who wrote down the Committee's decisions",
+     "He was given the title of dictator, and the army swore an oath of loyalty to him",
+     "He had great influence, but shared power with colleagues who could and did remove him"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Committee of Public Safety achieve by the summer of 1794?",
+    "options": [
+     "It had lost the war and the Vendée, although very few people had died as a result",
+     "It had restored the monarchy and the Church, and had ended the war with the Austrians",
+     "It had saved the Republic from invasion and internal revolt, at a terrible human cost",
+     "It had given power back to the departments, and had never made use of force against them"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was the alliance between Jacobins and sans-culottes unstable?",
+    "options": [
+     "Jacobins opposed popular pressure at first, then handed over power to the sections",
+     "Jacobins used popular pressure to win power, then limited it in order to govern",
+     "The sans-culottes wanted free trade in grain, but Jacobins wanted fixed prices",
+     "The sans-culottes supported the Girondins, but Jacobins wanted to restore the King"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the best explanation of Thermidor?",
+    "options": [
+     "A union of deputies who feared for their lives, once the danger that justified Terror had passed",
+     "A royalist plot led by exiled nobles, once the danger of invasion by Austria had passed",
+     "A rising by the sans-culottes, who wanted Robespierre to make the Terror more severe",
+     "A military coup led by Carnot, who wanted to make himself the ruler of the Republic"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How should the killing in the Vendée be seen in a judgement on the Terror?",
+    "options": [
+     "It caused very few deaths, so figures for the guillotine give a full picture of the total cost",
+     "It took place before the Revolution, so it should not be counted as a part of the Terror",
+     "It was carried out by the Austrians, so the Convention cannot be blamed for what happened",
+     "It caused far more deaths than the courts did, so figures for the guillotine understate the cost"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which best sums up the years 1792 to 1795?",
+    "options": [
+     "A monarchy restored in war used mild force to survive, then handed power to the men who had saved it",
+     "A republic born in peace avoided all force, and then collapsed when its neighbours chose to attack it",
+     "A republic born in war used extreme force to survive, then turned against the men who had used it",
+     "A military state born in war gave power to its generals, who then set up a new royal family"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the use of deputies on mission reveal about the Terror?",
+    "options": [
+     "It was controlled in every detail by Robespierre, through daily orders",
+     "It was partly shaped by local agents, and not only by orders from Paris",
+     "It was run by the Church, which sent its own agents into each village",
+     "It was limited to Paris, since no deputies ever left the Convention"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "2C.1.4": {
+  "name": "France in Revolution: From the Directory to Brumaire, 1795–99",
+  "green": [
+   {
+    "q": "How many Directors led the government from 1795?",
+    "options": [
+     "Three",
+     "Seven",
+     "Twelve",
+     "Five"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What were the two chambers of the legislature called?",
+    "options": [
+     "The House of Peers and the Chamber of Deputies",
+     "The Senate and the Tribunate",
+     "The Council of Ancients and the Council of Five Hundred",
+     "The Convention and the Commune"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which constitution set up the Directory?",
+    "options": [
+     "The Constitution of 1791",
+     "The Constitution of Year III",
+     "The Constitution of 1793",
+     "The Constitution of Year VIII"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What happened in the Vendémiaire rising of October 1795?",
+    "options": [
+     "A royalist rising in Paris was put down with cannon",
+     "A Jacobin rising in Lyon was put down with cannon",
+     "A peasant rising in Brittany was put down with bribes",
+     "An army rising in Italy was put down with promises"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which young general helped to crush the Vendémiaire rising?",
+    "options": [
+     "Lazare Hoche",
+     "Charles Dumouriez",
+     "Jean Moreau",
+     "Napoleon Bonaparte"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Where did Napoleon first win fame as an artillery officer in 1793?",
+    "options": [
+     "Valmy",
+     "Lyon",
+     "Toulon",
+     "Fleurus"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was Babeuf?",
+    "options": [
+     "The commander of the royalist army in exile",
+     "The leader of the Conspiracy of the Equals",
+     "The finance minister who ended the assignat",
+     "The Director who planned the coup of Brumaire"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Whom did Napoleon marry in 1796?",
+    "options": [
+     "Joséphine de Beauharnais",
+     "Marie-Louise of Austria",
+     "Thérésa Tallien",
+     "Pauline Fourès"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which army was Napoleon given command of in 1796?",
+    "options": [
+     "The Army of the Rhine",
+     "The Army of the North",
+     "The Army of England",
+     "The Army of Italy"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which treaty with Austria ended the Italian campaign in October 1797?",
+    "options": [
+     "Amiens",
+     "Tilsit",
+     "Campo Formio",
+     "Lunéville"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which country did Napoleon invade in 1798?",
+    "options": [
+     "Ireland",
+     "Egypt",
+     "Portugal",
+     "Greece"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who destroyed the French fleet at the Battle of the Nile?",
+    "options": [
+     "Nelson",
+     "Wellington",
+     "Jervis",
+     "Howe"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What happened in the coup of Fructidor in September 1797?",
+    "options": [
+     "The Directory used the police to arrest Napoleon's family",
+     "The Jacobins used the crowd to remove the Directors",
+     "The royalists used foreign troops to enter Paris",
+     "The Directory used the army to remove royalist deputies"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the \"bankruptcy of the two-thirds\" in 1797?",
+    "options": [
+     "The government doubled the tax on property",
+     "The banks refused to lend to the army",
+     "The government cancelled most of its debt",
+     "The Directors gave up most of their pay"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "When was the coup of Brumaire?",
+    "options": [
+     "September 1797",
+     "November 1799",
+     "July 1794",
+     "May 1804"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Director planned the coup of Brumaire with Napoleon?",
+    "options": [
+     "Sieyès",
+     "Barras",
+     "Carnot",
+     "La Révellière"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which of Napoleon's brothers helped him at Brumaire as president of the Five Hundred?",
+    "options": [
+     "Joseph",
+     "Louis",
+     "Jérôme",
+     "Lucien"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What new form of government followed the coup of Brumaire?",
+    "options": [
+     "The Empire",
+     "The Convention",
+     "The Consulate",
+     "The Commune"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which group of powers formed against France in 1798 to 1799?",
+    "options": [
+     "The Holy Alliance",
+     "The Second Coalition",
+     "The League of Armed Neutrality",
+     "The Quadruple Alliance"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the White Terror of 1795?",
+    "options": [
+     "Revenge attacks on former Jacobins",
+     "Executions of nobles by the Jacobins",
+     "Attacks on priests by the sans-culottes",
+     "The shooting of deserters by the army"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did the constitution of 1795 divide power so carefully?",
+    "options": [
+     "To prepare the way for the return of the royal family",
+     "To give the sans-culottes a larger share of the power",
+     "To allow one Director to take control in time of war",
+     "To prevent another dictatorship or rule by the crowd"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Two-Thirds Law of 1795?",
+    "options": [
+     "Two-thirds of the voters had to be owners of a large farm",
+     "Two-thirds of the Directors had to be serving army officers",
+     "Two-thirds of the new deputies had to come from the Convention",
+     "Two-thirds of all taxes had to be spent on the royal debt"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the Two-Thirds Law anger royalists?",
+    "options": [
+     "It forced them to join the army and to fight Austria",
+     "It blocked them from winning control through elections",
+     "It took away the land that had been given back to them",
+     "It banned the Catholic Church in all of the departments"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who could take a full part in elections under the Directory?",
+    "options": [
+     "Only wealthy electors, about 30,000 men",
+     "All adult men, about seven million people",
+     "Only army officers, about 10,000 men",
+     "All adults, both men and women over 25"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why were yearly elections a problem for the Directory?",
+    "options": [
+     "Results always favoured the Directors, so voters thought that they were fixed",
+     "They cost so much that the government could not afford to pay the army",
+     "They were held in winter, so that nobody could travel to the towns to vote",
+     "Results swung between royalists and Jacobins, so there was no steady majority"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the Directory cancel election results in 1797 and 1798?",
+    "options": [
+     "To keep out Jacobins first and then royalists",
+     "To punish towns which had refused to pay tax",
+     "To keep out royalists first and then Jacobins",
+     "To give the empty seats to generals and bishops"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Directory achieve in finance?",
+    "options": [
+     "It ended all indirect taxes and gave land to the poorest",
+     "It ended the worthless paper money and improved tax collection",
+     "It paid off all of the debt with money from new loans",
+     "It set up the Bank of France and paid for the Concordat"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What role did war play in the Directory's finances?",
+    "options": [
+     "Conquered lands were made to pay for the armies",
+     "Conquered lands were sold to buy grain for Paris",
+     "Peace treaties forced France to pay its enemies",
+     "The army paid its own costs through a wealth tax"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Napoleon win the loyalty of the Army of Italy?",
+    "options": [
+     "He won slowly and let the soldiers go home in winter",
+     "He promised to make every soldier an officer",
+     "He refused to allow any punishment for theft",
+     "He won quickly and paid part of the wages in coin"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Napoleon show at Campo Formio?",
+    "options": [
+     "He was willing to obey every order that he was sent by the Directors",
+     "He was willing to give up all of the land that he had won in Italy",
+     "He was willing to make peace terms without waiting for the Directors",
+     "He was willing to let the Austrians keep their hold over Belgium"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the Directory agree to the Egyptian expedition?",
+    "options": [
+     "To win back the American colonies and to please the Austrians",
+     "To threaten British trade and to keep an ambitious general away",
+     "To find new land for peasants and to end the shortage of bread",
+     "To convert the people and to win the support of the Pope"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the Egyptian campaign still help Napoleon's reputation?",
+    "options": [
+     "His victories were reported before the scale of the failure was known",
+     "His losses were reported first, so that people felt sorry for him",
+     "He came back with the whole army and with a treaty of peace",
+     "He captured Nelson's fleet and brought it back to Toulon"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Law of Hostages of 1799 allow?",
+    "options": [
+     "The exchange of prisoners with the Austrians",
+     "The sale of land that belonged to deputies",
+     "The trial of generals who had lost battles",
+     "The arrest of relatives of émigrés and rebels"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was the Directory unpopular by 1799?",
+    "options": [
+     "High wages, low taxes, victories and honest ministers",
+     "An alliance with the Pope and the return of the nobles",
+     "Conscription, a forced loan, defeats and corruption",
+     "Votes for all men and the return of the Jacobin Terror"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Sieyès want a coup in 1799?",
+    "options": [
+     "He wanted to restore the Bourbons as absolute rulers",
+     "He wanted a stronger executive and a new constitution",
+     "He wanted to bring back the Committee of Public Safety",
+     "He wanted to give all power to the Council of Five Hundred"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Sieyès need from Napoleon?",
+    "options": [
+     "A popular general who could supply force",
+     "A clever lawyer who could write new laws",
+     "A rich banker who could pay the deputies",
+     "A loyal royalist who could win the west"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What went wrong for Napoleon at Saint-Cloud on 10 November 1799?",
+    "options": [
+     "Soldiers refused to march and returned to their barracks",
+     "A crowd from Paris arrived to protect the two chambers",
+     "Sieyès changed his mind and warned the other Directors",
+     "Deputies shouted him down and called for him to be outlawed"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How was the coup saved?",
+    "options": [
+     "Barras told the troops that they would receive double pay",
+     "Joséphine told the deputies that the coup had been called off",
+     "Lucien told the troops that deputies had tried to kill his brother",
+     "Fouché told the crowd that the King had returned to Paris"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did most people in Paris do during the coup?",
+    "options": [
+     "They rose up and fought for several days for the Directory",
+     "They stayed calm and did little to defend the Directory",
+     "They left the city and joined the royalists in the west",
+     "They marched on Saint-Cloud to demand the Bourbons' return"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was the military position in October 1799 important for the coup?",
+    "options": [
+     "France had already begun to win again, so fear was not the only cause",
+     "France had lost the war already, so the Austrians were in Paris",
+     "France was at peace, so the army had no other work to do",
+     "France had lost its last army, so Napoleon had to act alone"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "Which is the best judgement on the Directory?",
+    "options": [
+     "It gave France no stability at all, but kept strictly to the rules of its constitution",
+     "It gave France a strong and popular government, which was then destroyed by the voters",
+     "It gave France a royal government in secret, which was then destroyed by the Jacobins",
+     "It gave France four years of some stability, but broke its own rules in order to survive"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the coup of Fructidor weaken the constitution?",
+    "options": [
+     "It showed that the government would accept any result of the elections",
+     "It showed that soldiers would refuse to take part in politics at all",
+     "It showed that the government would use soldiers to overturn elections",
+     "It showed that the constitution could be changed easily and by legal means"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the career of Napoleon to 1799 owe to the Revolution?",
+    "options": [
+     "It closed high command to talent, so he had to rise through the royal court",
+     "It opened high command to talent and gave him wars in which to use it",
+     "It ended all wars, so he had to make his name as a writer and a politician",
+     "It gave him a noble title, so that he could enter the officers' school at Brienne"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How far was Napoleon the leader of the coup of Brumaire?",
+    "options": [
+     "Sieyès planned it as his own, but Napoleon took control of the result",
+     "Napoleon planned it alone, and Sieyès learned of it from the newspapers",
+     "Barras led it, and both Napoleon and Sieyès had tried to prevent it",
+     "The Paris crowd led it, and Napoleon was asked to restore order later"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the Directory depend more and more on its generals?",
+    "options": [
+     "War had ended, and so generals were the only people without any other work to do",
+     "The generals had been elected, and so were the only legal rulers left in France",
+     "The generals had lent money to the state, and so had a legal right to be ministers",
+     "War paid the bills and the army kept order, while voters gave no firm support"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which is the best argument that the Directory's failure was not inevitable?",
+    "options": [
+     "By autumn 1799 armies were losing, finances were worse and most of France was in revolt",
+     "By autumn 1799 the constitution had been changed to allow a stronger executive power",
+     "By autumn 1799 armies were winning, finances were better and most of France was calm",
+     "By autumn 1799 the royalists had agreed to accept the Republic and to disband their army"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What do the Conspiracy of the Equals and its defeat show?",
+    "options": [
+     "Radical ideas had died, since no one had read Babeuf's newspaper",
+     "Radical ideas survived, but they had little mass support by 1796",
+     "Radical ideas ruled France, since Babeuf became one of the Directors",
+     "Radical ideas won over the army, which then forced the Directors to resign"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why should bulletins from the Italian campaign be treated with care by historians?",
+    "options": [
+     "Napoleon used them to build his own legend, as well as to report events",
+     "Napoleon had no part in them, as they were written by his Austrian enemies",
+     "They were secret, and so tell us nothing about how the public saw events",
+     "They were written years later, and so contain no details about the battles"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did property owners most want by 1799?",
+    "options": [
+     "A new Terror to finish the work which had begun in 1793",
+     "The return of feudal dues and of land to the old nobility",
+     "War without end, so that the price of grain would stay high",
+     "Order and safety for the gains they had made since 1789"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which best explains why Brumaire succeeded?",
+    "options": [
+     "Few people had heard of Napoleon, so they did not know what he wanted",
+     "Many people had taken up arms for Sieyès and his plan for a new king",
+     "Few people would defend a regime that had so often broken its own laws",
+     "Many deputies had been elected in order to vote for a military government"
+    ],
+    "answer": 2
+   }
+  ]
+ },
  "2C.2.1": {
   "name": "Russia in Revolution: The Rule of Nicholas II, 1894–1905",
   "green": [

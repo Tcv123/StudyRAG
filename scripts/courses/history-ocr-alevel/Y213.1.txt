@@ -1,0 +1,30 @@
+# The causes of the French Revolution and the events of 1789
+## green
+@history-aqa-alevel/2H.1.green 1,3-9,13,15,17-19
+@history-aqa-alevel/2H.2.green 1-3,6-9
+## amber
+@history-aqa-alevel/2H.1.amber 1,2,5,7,9-13,16,19,20
+@history-aqa-alevel/2H.2.amber 1-5
+What did the word "privilege" mean in France before 1789? | A legal right or exemption held by a group or a region | A royal gift of money that was given to a poor family | A licence to print books that criticised the government | A promise that a debt to the Crown would be paid in full
+What was the effect of Necker's dismissal on 11 July 1789? | Parisians took it as a sign that the King would use force | Bankers took it as a sign that the debt would soon be paid | Deputies took it as a chance to choose a minister themselves | Peasants took it as a reason to pay their feudal dues again
+Why did the King give way on 27 June 1789? | He had lost control of the deputies and wanted time to bring up troops | He had been persuaded by the Queen that the Third Estate was right | He had been told by the Paris Parlement that he had no legal choice | He had won the vote and no longer needed to keep the estates apart
+## red
+@history-aqa-alevel/2H.1.red 1,2,3,4,7,9,10
+@history-aqa-alevel/2H.2.red 5,6
+Which is the best link between the long-term and short-term causes of the Revolution? | Old weaknesses in the state meant that a money crisis became a political collapse | Old weaknesses in the state had been cured, so the crisis came as a total surprise | New ideas had removed the social divisions, so only the bad harvest was important | New taxes had made the Crown rich, so the crisis was about how to spend the money
+## w-green
+@history-aqa-alevel/2H.1.w-green 1-3
+@history-aqa-alevel/2H.2.w-green 3
+## w-amber
+@history-aqa-alevel/2H.1.w-amber 1,3,4
+@history-aqa-alevel/2H.2.w-amber 1
+## w-red
+@history-aqa-alevel/2H.1.w-red 1
+W10 | Which of the following did more to cause the French Revolution? ~ The financial problems of the Crown ~ The ideas of the Enlightenment | (i) Debt, American war, tax exemptions, payments stopped in August 1788; (ii) Rights and nation, Sieyès, but few readers among the poor; Money forced the crisis and ideas gave it a direction; Judgement
+## practice
+@history-aqa-alevel/2H.1.practice 1,2,4,5,6,8,10,12,13,14,17
+@history-aqa-alevel/2H.2.practice 1,2,6,8,12
+W10 | Which of the following was more important in the events of 1789? ~ The Tennis Court Oath ~ The storming of the Bastille | (i) Claim to speak for the nation, defiance of the King; (ii) Saved the Assembly, King lost Paris, National Guard; The oath made a claim and the Bastille protected it; Judgement
+W10 | Which of the following was the more serious weakness of the Ancien Régime? ~ The tax system ~ The character of Louis XVI | (i) Exemptions, tax farming, debt; (ii) Dropped Turgot and Calonne, slow to act in 1789; The system needed a strong king to change it; Judgement
+W10 | Which of the following did more to end the old order in 1789? ~ The peasants ~ The people of Paris | (i) Great Fear, end of feudal dues in August; (ii) Bastille, October Days, King brought to Paris; Judgement
+W10 | Which of the following had the greater impact on France? ~ French involvement in the American War of Independence ~ The harvest of 1788 | (i) Over a billion livres, ideas of liberty; (ii) Bread prices, unemployment, riots, crowds of 1789; Long-term debt against short-term anger; Judgement

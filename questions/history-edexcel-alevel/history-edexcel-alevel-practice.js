@@ -2504,6 +2504,506 @@ const HISTORY_EDEXCEL_ALEVEL_PRACTICE = {
    }
   ]
  },
+ "2C.1.1": {
+  "name": "France in Revolution: Origins and Onset, 1774–89",
+  "questions": [
+   {
+    "q": "Outline two weaknesses of Louis XVI as a ruler.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Lacked confidence\nChanged his mind\nDropped ministers under pressure\nInfluenced by the court\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two reasons why Marie Antoinette was unpopular.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Austrian\nSeen as extravagant\nDiamond Necklace affair, 1785\nThought to influence appointments\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two ways in which new ideas spread in France before 1789.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Salons\nEncyclopédie\nPamphlets\nMasonic lodges\nCafés and reading rooms\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two effects of the bad harvest of 1788.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Bread prices rose\nLess money for other goods\nUnemployment in textiles\nRiots in spring 1789\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three groups within the Third Estate and their complaints.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Peasants: dues and taxes\nUrban workers: bread prices\nBourgeoisie: blocked from high office and honours\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three steps that led from the Assembly of Notables to the Estates-General.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Notables refuse, 1787\nParlements resist Brienne\nMay Edicts and Day of the Tiles, 1788\nPayments suspended, August 1788\nEstates-General called for May 1789\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three ideas of the philosophes that challenged the Ancien Régime.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Separation of powers\nPopular sovereignty\nReligious toleration\nReason over tradition\nNatural rights\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the nobility was not a united group.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Court and provincial nobles\nSword and robe\nRich and poor\nSome liberal nobles\nQuarrels over office\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the bourgeoisie resented the Ancien Régime.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Wealth without status\nSegur law on army officers, 1781\nTaxes\nNew ideas\nCost of buying office\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why France's part in the American war weakened the monarchy.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Debt\nIdeas of liberty\nExample of a republic\nNecker's loans\nNo gain in land worth the cost\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Third Estate was angry in late 1788.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Ruling of the Parlement\nForms of 1614\nSieyès's pamphlet\nDoubling without voting by head\nFood prices\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"Louis XVI was more to blame than any other person or group for the crisis of 1789.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: weak, dropped reforming ministers, joined the American war\nAgainst: inherited debt, privileged orders, structure of government\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The privileged orders brought the crisis of 1789 on themselves.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: blocked land tax, revolt of 1787 to 1788, forms of 1614\nAgainst: some nobles backed reform, Crown mismanaged, harvest\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Enlightenment ideas did more than money troubles to weaken the French monarchy in the years 1774 to 1789.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: criticism of Church and Crown, language of rights, Sieyès\nAgainst: limited readership, debt forced the crisis\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Ancien Régime could have been reformed if Turgot had stayed in office.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: wide plans, warned against war\nAgainst: opposition of parlements and court, Flour War, privilege\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The involvement of France in the American War of Independence was the key turning point in the fall of the Ancien Régime.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: cost, ideas\nAgainst: long-term debts, social divisions, events of 1787 to 1788\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Social divisions were the most important cause of discontent in France by 1789.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: privileges, dues, blocked careers\nAgainst: finance, politics, bread prices, divisions within each estate\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"There was no revolutionary situation in France before 1787.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: loyalty to the King, reforms still possible\nAgainst: debt, ideas, social tension already present\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a list of grievances agreed by a village near Rouen, March 1789. \"We ask that the tax on salt be ended, that lords' rabbits be shut in, and that the good King know what is done in his name.\"\nSource 2: From a pamphlet by a Paris lawyer, February 1789. \"Twenty-four million are counted for nothing, so that four hundred thousand may be counted twice.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the grievances of the Third Estate in 1789? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: direct rural concerns, loyal, may follow a model\nSource 2: political demand of the educated, aims to persuade\nTogether: dues and taxes in the villages, votes in the towns\nKnowledge: cahiers, doubling of the Third, Sieyès\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a report by a police inspector, 28 April 1789. \"The crowd broke into Réveillon's house and threw everything from the windows. They shouted for bread at two sous and long life to the Third Estate.\"\nSource 2: From the journal of a bookseller, May 1789. \"Every hour brings a new pamphlet. I have sold ninety-two this week, and most were bought by men who then borrowed a candle to read them.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the mood in Paris in the spring of 1789? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: official and on the spot, joins hunger and politics\nHostile to crowds\nSource 2: neutral trader, shows appetite for ideas\nOne shop\nTogether: bread and politics fed each other\nKnowledge: prices, Estates-General, censorship fading\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2C.1.2": {
+  "name": "France in Revolution: The Failure of Constitutional Monarchy, 1789–93",
+  "questions": [
+   {
+    "q": "Outline two steps by which the Third Estate became the National Assembly.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Refused to meet alone\nName on 17 June\nTennis Court Oath\nKing told other estates to join, 27 June\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two reasons for the Great Fear.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Rumours of brigands\nHunger\nNews from Paris\nAnger over dues\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two features of the constitution of 1791.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Limited monarchy\nSuspensive veto\nSingle assembly\nTax qualification to vote\nSeparation of powers\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two reasons why the assignats lost value.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Too many printed\nWar\nLack of trust\nCoins hoarded\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three political clubs and what they stood for.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Jacobins: became radical\nFeuillants: constitutional monarchy\nCordeliers: open to the poor, direct democracy\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three results of the October Days.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "King in Paris\nAssembly followed\nDecrees approved\nInfluence of the crowd\nModerates alarmed\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three effects of the war on France between April and September 1792.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Defeats\nPrice rises\nSuspicion of the court\nCall for fédérés\nFall of the King\nSeptember Massacres\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the Assembly sold the lands of the Church.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Debt\nChurch seen as national property\nBacking for assignats\nTied buyers to the Revolution\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Champs de Mars marked a split among revolutionaries.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Petition\nLafayette's Guard\nAbout 50 dead\nClubs pursued\nProperty owners against the crowd\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the sans-culottes became politically powerful by 1792.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Sections\nNumbers and arms\nFood prices\nWar\nAllies in the clubs\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"The events of 1789 owed more to hunger than to political ideas.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: bread prices, October Days, Great Fear\nAgainst: Third Estate's claims, Declaration, role of deputies\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The National Assembly had created a fairer France by September 1791.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: equality before the law, taxes, local government\nAgainst: passive citizens, Le Chapelier law, Church, women, slavery\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Civil Constitution of the Clergy did more than any other reform to divide France.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: oath, refractory priests, west\nAgainst: war, treatment of the King, land and dues\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The flight to Varennes made the fall of the monarchy inevitable.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: trust gone, declaration, republicans\nAgainst: restored in September 1791, war and defeats decisive\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"War was the main reason for the collapse of the constitutional monarchy.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: defeats, treason, Brunswick Manifesto\nAgainst: Varennes, vetoes, religion, prices\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The people of Paris mattered more than the deputies in shaping the Revolution in the years 1789 to 1792.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: July and October 1789, August 1792\nAgainst: Assembly wrote the reforms, peasants also mattered\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The September Massacres were caused by fear and not by hatred.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Verdun lost, prison plots\nAgainst: speeches and newspapers, revenge for August, Commune's inaction\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The execution of Louis XVI did more harm than good to the Republic.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: wider war, Vendée, division\nAgainst: ended hope of compromise, republic affirmed, war already begun\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a speech by a Girondin deputy, January 1792 (adapted). \"A people that has won its liberty needs a war to make it safe. It will show us who our friends are, and above all who they are not.\"\nSource 2: From a secret letter by the Queen, December 1791 (adapted). \"The best way to help us is for the powers to speak loudly and to have an army behind them.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the reasons why France went to war in April 1792? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: public argument, shows hopes of exposing traitors\nSource 2: secret, shows that the suspicion was fair\nTogether: opposite hopes that led to one decision\nKnowledge: Pillnitz, émigrés, Robespierre's opposition\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a speech by a Montagnard in the Convention, December 1792 (adapted). \"Louis cannot be judged. He has been judged already, or the Republic is not innocent.\"\nSource 2: From the diary of a servant who was with the King in prison, January 1793. \"He asked whether the crowd was cold, and if there was news of his brothers. He read his sentence as one reads a bill.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the trial of Louis XVI? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: argues that a trial puts the Revolution in doubt, political pressure\nSource 2: close and sympathetic, tells of character rather than guilt\nTogether: principle against pity\nKnowledge: iron chest, narrow vote\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2C.1.3": {
+  "name": "France in Revolution: The Convention, Jacobins and Terror, 1793–94",
+  "questions": [
+   {
+    "q": "Outline two differences between Girondins and Montagnards.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Provinces or Paris\nFree trade or controls\nKing's fate\nAttitude to the sans-culottes\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two features of dechristianisation.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Churches closed\nNew calendar\nTemples of Reason\nPriests forced out\nStatues and bells removed\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two reasons for French military recovery by 1794.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Levée en masse\nCarnot\nState workshops\nYoung generals\nMixing of old and new troops\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three institutions of revolutionary government.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Committee of Public Safety: war and policy\nCommittee of General Security: police\nRevolutionary Tribunal: trials\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three rebellions within France in 1793.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Vendée: Church, conscription\nLyon and Marseille: against Paris\nToulon: let in the British\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the Convention set up the Committee of Public Safety.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "War widened\nDumouriez\nVendée\nNeed for speed\nConvention too large to govern\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why price controls were brought in during 1793.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Falling assignat\nWar demand\nHoarding\nMarch of 5 September\nNeed for sans-culotte support\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Danton was executed in April 1794.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Called for mercy\nCorruption\nBalance after Hébert\nThreat as a speaker\nFear of peace talks\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"The sans-culottes were the real masters of France in the years 1792 to 1794.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: June and September 1793, Maximum\nAgainst: Committee limited sections, Hébert executed, no saviour at Thermidor\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Robespierre was personally responsible for the Terror.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: speeches, Prairial, attacks on rivals\nAgainst: shared committee, Convention's votes, deputies on mission\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The most serious threat to the Republic in 1793 came from inside France.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Vendée, federalists, prices\nAgainst: Austria, Prussia, Britain, Spain, links between the two\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Committee of Public Safety was an effective government.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: armies, food, order\nAgainst: repression, narrow support, internal quarrels\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Fear explains more than belief in the actions of the revolutionary government in the years 1793 to 1794.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: plots, treason, invasion\nAgainst: virtue, new calendar, Supreme Being\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Explain why the Committee of Public Safety turned against Hébert and Danton in 1794.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Threat of a rising\nCall for mercy\nNeed for unity\nCorruption\nRobespierre's ideas of virtue\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"The Jacobins held power in the years 1793 to 1794 only through the support of the sans-culottes.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: June 1793, Maximum, armies\nAgainst: Committees, Plain's votes, war success, control of sections\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Terror was at its most dangerous when France was safest.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Prairial, Fleurus, 1,400 deaths in Paris\nAgainst: Vendée and Lyon in 1793, most deaths before spring 1794\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Outline three methods used to control the economy in 1793 to 1794.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "General Maximum\nDeath for hoarders\nRevolutionary armies\nState workshops\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two reasons why Robespierre opposed dechristianisation.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Atheism seen as immoral\nMade enemies among peasants\nHurt France's name abroad\nLinked to Hébert\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Source 1: From a speech in the Convention, 27 July 1794 (adapted). \"Yesterday I saw the army of the new Cromwell being formed. I have armed myself with a dagger, if the Convention has not the courage to accuse him.\"\nSource 2: From the notes of a Paris police spy, 28 July 1794. \"In the bakers' queues they speak of the wage limits. Some said that the Maximum had gone to the scaffold with him.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the reasons for the fall of Robespierre? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: an enemy who was in danger himself, shows fear and drama\nSource 2: official ear on the street, shows economic anger\nTogether: elite fear and popular coldness\nKnowledge: Prairial, speech of 26 July, July wage rates\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From an order by a deputy on mission, October 1793 (adapted). \"On the gates of cemeteries shall be written: Death is an eternal sleep.\"\nSource 2: From a letter by a widow in Burgundy, December 1793. \"They took the bell for cannon and the priest for a soldier. I say my prayers to the clock, which they left.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate dechristianisation in 1793 to 1794? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: official and radical, shows aims in one region\nSource 2: private, shows loss and quiet resistance\nTogether: change from above, faith below\nKnowledge: calendar, Temples of Reason, Robespierre's doubts\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2C.1.4": {
+  "name": "France in Revolution: From the Directory to Brumaire, 1795–99",
+  "questions": [
+   {
+    "q": "Outline two groups that opposed the Directory.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Royalists\nJacobins\nBabeuf's Equals\nRefractory priests\nPeasants who hated conscription\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two features of Napoleon's early life.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Corsican\nMinor noble family\nTrained at Brienne\nArtillery officer\nJacobin links\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two gains made by France at Campo Formio.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Belgium\nCisalpine Republic\nPromise of the left bank of the Rhine\nAustria left the war\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two causes of discontent in France in 1799.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Forced loan\nConscription\nLaw of Hostages\nDefeats\nBrigands on the roads\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three coups of the Directory years.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Fructidor 1797: royalists removed\nFloréal 1798: Jacobins removed\nPrairial 1799: Councils removed Directors\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three events that brought Napoleon to power between 1795 and 1799.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Vendémiaire\nItaly\nCampo Formio\nEgypt\nReturn in October 1799\nBrumaire\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three financial measures of the Directory.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Assignats and mandats ended\nTwo-thirds bankruptcy\nNew taxes on doors and windows\nLevies on conquered lands\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the Thermidorians wrote a new constitution in 1795.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Fear of dictatorship\nFear of the crowd\nProtection of property\nEnd of the Convention\nRejection of 1793\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why royalism was still a force in France after 1795.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Religion\nEconomic hardship\nMemories of the Terror\nElections of 1797\nVendée\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Directory carried out the coup of Fructidor.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Royalist gains\nFear of a restoration\nGenerals' support\nSplit among the Directors\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Napoleon left Egypt in 1799.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Cut off by the British\nFailure at Acre\nNews of defeats in Europe\nPolitical chance\nAmbition\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"The constitution of 1795 was the main reason for the instability of the Directory.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: annual elections, no way to end deadlock\nAgainst: legacy of the Terror, war, finances, choices of Directors\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Directory was a failure at home.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: coups, unpopular taxes, disorder\nAgainst: finances, currency, four years of survival\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Military success was the only thing that kept the Directory in power.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: money from conquests, Fructidor, order\nAgainst: fear of extremes, support of property owners, finance reforms\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Napoleon owed his rise to luck more than to ability.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Vendémiaire, escape from Egypt, Lucien\nAgainst: Toulon, Italy, propaganda, political sense\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Italian campaign was the most important step in Napoleon's rise to power.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: fame, money, independence\nAgainst: Toulon, Vendémiaire, Egypt, state of France in 1799\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Directory had lost its purpose by 1799.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: broken elections, few defenders\nAgainst: victories in autumn, reforms, order\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Royalists were a greater danger to the Directory than Jacobins.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Vendémiaire, 1797, Vendée\nAgainst: Babeuf, 1798, 1799 laws\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a report by a treasury official, February 1796. \"It now costs more to print the note than the note will buy. The printers ask to be paid in flour.\"\nSource 2: From a speech by a deputy in the Council of Five Hundred, September 1797 (adapted). \"This morning I counted the empty benches. We have saved the constitution by sending home those who were elected under it.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the problems of the Directory? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: expert, shows collapse of paper money\nEarly in the period, before reform\nSource 2: insider, irony about Fructidor\nTogether: money and politics\nKnowledge: coin restored in 1797, 177 deputies removed\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a newspaper paid for by Napoleon, Milan, 1797 (adapted). \"He flies like lightning and strikes like thunder. He is everywhere and sees everything.\"\nSource 2: From a letter by an officer left in Egypt, September 1799. \"He has gone, and taken the best frigate. He left us a kind note and a debt of eleven million.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate Napoleon's reputation by 1799? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: propaganda, useful for how the legend was made\nSource 2: angry but informed, hidden from the public in France\nTogether: the gap between image and fact\nKnowledge: Nile, Acre, return in October\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
  "2C.2.1": {
   "name": "Russia in Revolution: The Rule of Nicholas II, 1894–1905",
   "questions": [

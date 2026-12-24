@@ -53,4 +53,10 @@ module.exports = Object.fromEntries([
   line('1D2', 'revolution, 1629 to 1649', [['1637', 'Prayer book', 'in Scotland'], ['1640', 'Long', 'Parliament'], ['1642', 'War begins'], ['1645', 'Naseby'], ['1649', 'King executed']]),
   line('1D3', 'republic and Restoration', [['1649', 'Republic'], ['1653', 'Cromwell is', 'Protector'], ['1660', 'Charles II', 'returns'], ['1670', 'Treaty of', 'Dover'], ['1673', 'Test Act']]),
   line('1D4', 'the monarchy, 1678 to 1702', [['1678–81', 'Popish Plot;', 'Exclusion'], ['1685', 'James II'], ['1688–89', 'Glorious', 'Revolution'], ['1694', 'Bank of', 'England'], ['1701', 'Act of', 'Settlement']]),
+  line('2H1', 'France, 1774 to 1789', [['1774', 'Louis XVI', 'is king'], ['1778', 'War in', 'America'], ['1787', 'Notables', 'refuse'], ['Aug 1788', 'Payments', 'stop'], ['May 1789', 'Estates-', 'General']]),
+  line('2H2', 'the fall of the monarchy', [['July 1789', 'Bastille'], ['Aug 1789', 'Rights', 'of Man'], ['1790', 'Clergy', 'reform'], ['June 1791', 'Varennes'], ['Aug 1792', 'King', 'removed']]),
+  line('2H3', 'the Republic and the Terror', [['Jan 1793', 'King', 'executed'], ['June 1793', 'Girondins', 'fall'], ['Sept 1793', 'Terror', 'begins'], ['July 1794', 'Thermidor'], ['May 1795', 'Prairial', 'fails']]),
+  line('2H4', 'the Directory and Napoleon', [['1795', 'Directory', 'set up'], ['1796–97', 'Italian', 'campaign'], ['Sept 1797', 'Fructidor'], ['1798', 'Egypt'], ['Nov 1799', 'Brumaire']]),
+  line('2H5', 'Napoleon in France', [['1799', 'First', 'Consul'], ['1801', 'Concordat'], ['1804', 'Civil Code;', 'Emperor'], ['1810–12', 'Economic', 'crisis'], ['1814–15', 'Fall']]),
+  line('2H6', 'Napoleon in Europe', [['1805', 'Austerlitz;', 'Trafalgar'], ['1807', 'Tilsit'], ['1808', 'Spain', 'rises'], ['1812', 'Russia'], ['1815', 'Waterloo']]),
 ]);

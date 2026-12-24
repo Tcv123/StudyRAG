@@ -1,0 +1,31 @@
+# Napoleon Bonaparte to 1807
+## green
+@history-aqa-alevel/2H.4.green 5-7,10-13,16
+@history-aqa-alevel/2H.5.green 1,3,7-10,12,13
+@history-aqa-alevel/2H.6.green 1,4-6
+## amber
+@history-aqa-alevel/2H.4.amber 9,10,12,15,16,18
+@history-aqa-alevel/2H.5.amber 1,2,5-7,9,10,12,14
+@history-aqa-alevel/2H.6.amber 1-5
+## red
+@history-aqa-alevel/2H.4.red 1,3,4,10
+@history-aqa-alevel/2H.5.red 1-3,5
+Which best explains why the French were so successful between 1800 and 1807? | A strong army and commander met enemies who could not work together | A strong navy and allies met enemies who had never fought a war before | A small army of volunteers met enemies who had no wish to defend themselves | A large group of allies met enemies who had been weakened by a revolution
+Which is the best judgement on Napoleon's rise to power in 1799? | It needed his fame, the plans of Sieyès and the weakness of the Directory | It needed only his fame, since the Directory was strong and well supported | It needed only the plans of Sieyès, since Napoleon was unknown in Paris | It needed only luck, since nobody had thought of a change of government
+## w-green
+@history-aqa-alevel/2H.4.w-green 1,3
+@history-aqa-alevel/2H.5.w-green 1,3
+## w-amber
+@history-aqa-alevel/2H.4.w-amber 2,4
+@history-aqa-alevel/2H.5.w-amber 1
+@history-aqa-alevel/2H.6.w-amber 1
+## w-red
+@history-aqa-alevel/2H.4.w-red 1
+W10 | Which of the following was the more important achievement of Napoleon in France to 1807? ~ The Concordat ~ The Civil Code | (i) Ended religious conflict, weakened royalism, but later quarrel; (ii) One law, equality, property, lasted for generations; Judgement
+## practice
+@history-aqa-alevel/2H.4.practice 1,2,6,7,8,13,15,16
+@history-aqa-alevel/2H.5.practice 1,2,6,8,9,12,13
+@history-aqa-alevel/2H.6.practice 8,12
+W10 | Which of the following did more to help Napoleon to power by 1799? ~ The Italian campaign ~ The weaknesses of the Directory | (i) Fame, money, loyal troops, Campo Formio; (ii) Cancelled elections, no defenders, need for a general; Judgement
+W10 | Which of the following did more to keep Napoleon in control of France to 1807? ~ Police and censorship ~ Reforms and rewards | (i) Fouché, newspapers cut, spies; (ii) Code, Concordat, Legion of Honour, order; Consent of the notables mattered most; Judgement
+W10 | Which of the following was the more important battle? ~ Austerlitz ~ Trafalgar | (i) Destroyed the Third Coalition, French control of central Europe; (ii) Ended the threat to Britain, led to the blockade; Short-term against long-term effects; Judgement

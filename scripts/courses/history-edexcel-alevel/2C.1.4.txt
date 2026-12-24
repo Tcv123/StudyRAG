@@ -1,0 +1,19 @@
+# From the Directory to Brumaire, 1795-99
+## green
+@history-aqa-alevel/2H.4.green 1-4,5,7-20
+@history-aqa-alevel/2H.3.green 20
+## amber
+@history-aqa-alevel/2H.4.amber 1-20
+## red
+@history-aqa-alevel/2H.4.red 1-10
+## w-green
+@history-aqa-alevel/2H.4.w-green 1-4
+## w-amber
+@history-aqa-alevel/2H.4.w-amber 1-4
+## w-red
+@history-aqa-alevel/2H.4.w-red 1
+S20 | the reasons for the coup of Brumaire. ~ From a conversation recorded by a friend of Sieyès, summer 1799 (adapted). "I need a head and a sword. The head I have." ~ From a letter by a cloth merchant in Lyon, October 1799. "The general has landed and the town is lit up. We do not know what he will do, and we are delighted that someone will do it." | Source 1: insider, shows a planned change led by politicians; second-hand; Source 2: private, shows public hope and tiredness; one city; Together: a plan from above and a welcome from below; Knowledge: forced loan, Saint-Cloud, Lucien; Judgement on the enquiry
+## practice
+@history-aqa-alevel/2H.4.practice 1-18
+S20 | the problems of the Directory. ~ From a report by a treasury official, February 1796. "It now costs more to print the note than the note will buy. The printers ask to be paid in flour." ~ From a speech by a deputy in the Council of Five Hundred, September 1797 (adapted). "This morning I counted the empty benches. We have saved the constitution by sending home those who were elected under it." | Source 1: expert, shows collapse of paper money; early in the period, before reform; Source 2: insider, irony about Fructidor; Together: money and politics; Knowledge: coin restored in 1797, 177 deputies removed; Judgement on the enquiry
+S20 | Napoleon's reputation by 1799. ~ From a newspaper paid for by Napoleon, Milan, 1797 (adapted). "He flies like lightning and strikes like thunder. He is everywhere and sees everything." ~ From a letter by an officer left in Egypt, September 1799. "He has gone, and taken the best frigate. He left us a kind note and a debt of eleven million." | Source 1: propaganda, useful for how the legend was made; Source 2: angry but informed, hidden from the public in France; Together: the gap between image and fact; Knowledge: Nile, Acre, return in October; Judgement on the enquiry

@@ -1,0 +1,20 @@
+# The origins and onset of revolution, 1774-89
+## green
+@history-aqa-alevel/2H.1.green 1-3,5-9,12-14,16-20
+@history-aqa-alevel/2H.2.green 1-3,6
+## amber
+@history-aqa-alevel/2H.1.amber 1-4,6-20
+@history-aqa-alevel/2H.2.amber 1
+## red
+@history-aqa-alevel/2H.1.red 1-10
+## w-green
+@history-aqa-alevel/2H.1.w-green 1-4
+## w-amber
+@history-aqa-alevel/2H.1.w-amber 1-4
+## w-red
+@history-aqa-alevel/2H.1.w-red 1
+S20 | the reasons for the failure of royal finance before 1789. ~ From a speech by a royal minister to the Assembly of Notables, February 1787 (adapted). "One cannot go on borrowing for ever, nor tax more heavily those who are already crushed. What remains? The abuses." ~ From a letter by a provincial noble who sat in the Assembly, March 1787. "He asks us to pay for a hole that he will not let us measure. Last time a minister printed the accounts, we were told that there was a surplus." | Source 1: insider with full knowledge, but wants support; names privilege as the cause; Source 2: private view of the opposition, shows distrust and the effect of the Compte rendu; Together: real need and lost trust; Knowledge: Calonne, Necker, land tax; Judgement on the enquiry
+## practice
+@history-aqa-alevel/2H.1.practice 1-18
+S20 | the grievances of the Third Estate in 1789. ~ From a list of grievances agreed by a village near Rouen, March 1789. "We ask that the tax on salt be ended, that lords' rabbits be shut in, and that the good King know what is done in his name." ~ From a pamphlet by a Paris lawyer, February 1789. "Twenty-four million are counted for nothing, so that four hundred thousand may be counted twice." | Source 1: direct rural concerns, loyal, may follow a model; Source 2: political demand of the educated, aims to persuade; Together: dues and taxes in the villages, votes in the towns; Knowledge: cahiers, doubling of the Third, Sieyès; Judgement on the enquiry
+S20 | the mood in Paris in the spring of 1789. ~ From a report by a police inspector, 28 April 1789. "The crowd broke into Réveillon's house and threw everything from the windows. They shouted for bread at two sous and long life to the Third Estate." ~ From the journal of a bookseller, May 1789. "Every hour brings a new pamphlet. I have sold ninety-two this week, and most were bought by men who then borrowed a candle to read them." | Source 1: official and on the spot, joins hunger and politics; hostile to crowds; Source 2: neutral trader, shows appetite for ideas; one shop; Together: bread and politics fed each other; Knowledge: prices, Estates-General, censorship fading; Judgement on the enquiry

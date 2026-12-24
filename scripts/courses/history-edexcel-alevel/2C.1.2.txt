@@ -1,0 +1,23 @@
+# Revolution and the failure of constitutional monarchy, 1789-93
+## green
+@history-aqa-alevel/2H.2.green 2,3,4,6-14,16-20
+@history-aqa-alevel/2H.3.green 1,3,4
+## amber
+@history-aqa-alevel/2H.2.amber 2-8,10-18
+@history-aqa-alevel/2H.3.amber 1,2
+@history-aqa-alevel/2H.2.amber 19,20
+## red
+@history-aqa-alevel/2H.2.red 1-10
+## w-green
+@history-aqa-alevel/2H.2.w-green 1-4
+## w-amber
+@history-aqa-alevel/2H.2.w-amber 2-4
+@history-aqa-alevel/2H.3.w-amber 1
+## w-red
+@history-aqa-alevel/2H.2.w-red 1
+S20 | the effects of the flight to Varennes. ~ From a report by a deputy sent to bring the King back, June 1791 (adapted). "The crowds along the road kept their hats on. No one insulted him. It was the silence that I noticed." ~ From a petition signed at the Champs de Mars, July 1791 (adapted). "The King has left his post. The nation must take him at his word, and judge him." | Source 1: eyewitness, shows loss of respect; he sat close to the family and may have wanted to please; Source 2: public aim of the radical clubs, not the view of all; Together: loss of trust, but no agreement on a republic; Knowledge: Feuillants, 17 July, constitution of September 1791; Judgement on the enquiry
+## practice
+@history-aqa-alevel/2H.2.practice 1-7,9-18
+@history-aqa-alevel/2H.3.practice 12
+S20 | the reasons why France went to war in April 1792. ~ From a speech by a Girondin deputy, January 1792 (adapted). "A people that has won its liberty needs a war to make it safe. It will show us who our friends are, and above all who they are not." ~ From a secret letter by the Queen, December 1791 (adapted). "The best way to help us is for the powers to speak loudly and to have an army behind them." | Source 1: public argument, shows hopes of exposing traitors; Source 2: secret, shows that the suspicion was fair; Together: opposite hopes that led to one decision; Knowledge: Pillnitz, émigrés, Robespierre's opposition; Judgement on the enquiry
+S20 | the trial of Louis XVI. ~ From a speech by a Montagnard in the Convention, December 1792 (adapted). "Louis cannot be judged. He has been judged already, or the Republic is not innocent." ~ From the diary of a servant who was with the King in prison, January 1793. "He asked whether the crowd was cold, and if there was news of his brothers. He read his sentence as one reads a bill." | Source 1: argues that a trial puts the Revolution in doubt, political pressure; Source 2: close and sympathetic, tells of character rather than guilt; Together: principle against pity; Knowledge: iron chest, narrow vote; Judgement on the enquiry

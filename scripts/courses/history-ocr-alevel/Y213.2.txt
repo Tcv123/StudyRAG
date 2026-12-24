@@ -1,0 +1,27 @@
+# From October 1789 to the Directory, 1795
+## green
+@history-aqa-alevel/2H.2.green 9-14,16-20
+@history-aqa-alevel/2H.3.green 1,3,7-9,12-14,19
+## amber
+@history-aqa-alevel/2H.2.amber 6,7,10,11,14,15,18
+@history-aqa-alevel/2H.3.amber 1,3,5-7,9,10,12,13,15-17
+What did the Convention fear when it wrote the constitution of 1795? | Both a new dictator and a new rising by the crowd | Both a new Pope and a new council of the Church | Both a new peace and a new loss of French trade | Both a new harvest and a new rise in the birth rate
+## red
+@history-aqa-alevel/2H.2.red 1,2,7,10
+@history-aqa-alevel/2H.3.red 1,2,4,5,7,9
+## w-green
+@history-aqa-alevel/2H.2.w-green 1,2
+@history-aqa-alevel/2H.3.w-green 1,2
+## w-amber
+@history-aqa-alevel/2H.2.w-amber 2,3
+@history-aqa-alevel/2H.3.w-amber 1,4
+## w-red
+@history-aqa-alevel/2H.3.w-red 1
+W10 | Which of the following did more to bring down the monarchy in 1792? ~ The flight to Varennes ~ War with Austria and Prussia | (i) Trust destroyed, declaration, republican petitions; (ii) Defeats, fear of treason, Brunswick Manifesto, 10 August; The King was restored after Varennes but not after defeat; Judgement
+## practice
+@history-aqa-alevel/2H.2.practice 3,4,5,9,11,14,15,16
+@history-aqa-alevel/2H.3.practice 1,2,5,6,8,10,13,14
+W10 | Which of the following was the greater threat to the Republic in 1793? ~ The Vendée ~ The Federalist Revolt | (i) Mass Catholic and royalist army, very high death toll; (ii) Great cities, Toulon opened to the British, but no common plan; Judgement
+W10 | Which of the following had more influence on the Revolution between 1792 and 1794? ~ The sans-culottes ~ Robespierre | (i) August 1792, June and September 1793, Maximum; (ii) Committee, speeches, purges, Prairial; He used their force and then controlled it; Judgement
+W10 | Which of the following did more to divide France between 1789 and 1795? ~ The Civil Constitution of the Clergy ~ The execution of Louis XVI | (i) Oath, half of priests refused, Vendée; (ii) Wider war, split in the Convention; Religion reached every village; Judgement
+W10 | Which of the following is the better explanation for the fall of Robespierre? ~ The victory at Fleurus ~ The Law of 22 Prairial | (i) Danger over, Terror seemed pointless; (ii) Deputies feared for their lives; Safety abroad and fear at home worked together; Judgement

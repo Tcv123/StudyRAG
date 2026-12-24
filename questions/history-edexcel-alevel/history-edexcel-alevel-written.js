@@ -1564,6 +1564,318 @@ const HISTORY_EDEXCEL_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "2C.1.1": {
+  "green": [
+   {
+    "q": "Outline two privileges of the nobility in France before 1789.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Exempt from the taille\n• Feudal dues from peasants\n• Top posts in Church, army and government\n• Own courts and hunting rights",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two burdens on the peasants before 1789.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Taille\n• Gabelle\n• Tithe\n• Feudal dues\n• Corvée",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons for the royal debt by 1788.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• War in America\n• Borrowing by Necker\n• Unfair and inefficient taxes\n• Interest of about half of spending",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three attempts to reform the royal finances between 1774 and 1788.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Turgot: free grain trade, end of the corvée\n• Necker: loans and cuts to offices\n• Calonne: land tax, Notables\n• Brienne: revised land tax, clash with the parlements",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the French Crown was close to bankruptcy by 1788.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• War costs\n• Tax exemptions\n• Tax farming\n• Loans at high interest\n• Failed reforms",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Turgot fell from power in 1776.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Six Edicts\n• Opposition of the parlements and court\n• Flour War\n• Queen's dislike\n• King withdrew support",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Assembly of Notables did not solve the crisis.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Distrust of Calonne\n• Conflict with Necker's figures\n• Defence of privilege\n• Claim that only the Estates-General could agree\n• Calonne dismissed",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the calling of the Estates-General raised hopes and fears.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• First since 1614\n• Voting by order or head\n• Cahiers\n• Sieyès\n• Bread prices",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The financial problems of the French Crown were the main cause of the crisis of 1789.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: debt, cost of the American war, end of payments in August 1788\n• Against: privilege, weak royal leadership, Enlightenment ideas, harvest, revolt of the nobles\n• Judgement: the debt opened the crisis, but politics decided its shape",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a speech by a royal minister to the Assembly of Notables, February 1787 (adapted). \"One cannot go on borrowing for ever, nor tax more heavily those who are already crushed. What remains? The abuses.\"\nSource 2: From a letter by a provincial noble who sat in the Assembly, March 1787. \"He asks us to pay for a hole that he will not let us measure. Last time a minister printed the accounts, we were told that there was a surplus.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the reasons for the failure of royal finance before 1789? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Source 1: insider with full knowledge, but wants support\n• Names privilege as the cause\n• Source 2: private view of the opposition, shows distrust and the effect of the Compte rendu\n• Together: real need and lost trust\n• Knowledge: Calonne, Necker, land tax\n• Judgement on the enquiry",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2C.1.2": {
+  "green": [
+   {
+    "q": "Outline two reforms made by the National Assembly between 1789 and 1791.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• End of privilege\n• Declaration of Rights\n• 83 departments\n• Civil Constitution\n• Equal taxes\n• Elected judges",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two results of the flight to Varennes.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Loss of trust in the King\n• Republican petitions\n• Split in the Jacobins\n• Champs de Mars",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two events that showed the power of the Paris crowd in 1789.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Attack on the Bastille\n• October Days\n• Pressure over bread\n• National Guard formed",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three groups with a part in the fall of the monarchy in 1792.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Sans-culottes\n• Fédérés\n• Jacobins and Cordeliers\n• Girondin ministers\n• Paris Commune",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Civil Constitution of the Clergy caused such division.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• No talks with the Pope\n• Oath\n• About half refused\n• Link with counter-revolution\n• Strong faith in the west",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why France went to war in April 1792.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• King's hopes of defeat\n• Girondins' hopes of unity\n• Émigrés\n• Declaration of Pillnitz\n• Economic pressures",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the King was overthrown in August 1792.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Varennes\n• Vetoes\n• War defeats\n• Brunswick Manifesto\n• Radical sections and fédérés",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Louis XVI was tried and executed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Overthrow in August 1792\n• Iron chest\n• Montagnard pressure\n• Fear of plots\n• Vote for death by a narrow margin",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The constitutional monarchy failed because of the actions of Louis XVI.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: royal session, Varennes, vetoes, hopes for defeat\n• Against: religious split, war, economic problems, radical clubs and crowds\n• Judgement: his actions were central, but war made the break final",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a report by a deputy sent to bring the King back, June 1791 (adapted). \"The crowds along the road kept their hats on. No one insulted him. It was the silence that I noticed.\"\nSource 2: From a petition signed at the Champs de Mars, July 1791 (adapted). \"The King has left his post. The nation must take him at his word, and judge him.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the effects of the flight to Varennes? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Source 1: eyewitness, shows loss of respect\n• He sat close to the family and may have wanted to please\n• Source 2: public aim of the radical clubs, not the view of all\n• Together: loss of trust, but no agreement on a republic\n• Knowledge: Feuillants, 17 July, constitution of September 1791\n• Judgement on the enquiry",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2C.1.3": {
+  "green": [
+   {
+    "q": "Outline two measures used by the government in the Terror.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Law of Suspects\n• Revolutionary Tribunal\n• General Maximum\n• Levée en masse\n• Représentants en mission",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two threats to the Republic in 1793.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Foreign armies\n• The Vendée\n• Federalist Revolt\n• Prices and hunger\n• Treason of Dumouriez",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two groups or people destroyed by the Committee of Public Safety.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Girondins\n• Hébertists\n• Dantonists\n• Marie Antoinette\n• Rebels in the Vendée",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three stages in the fall of Robespierre in 1794.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Hébert and Danton executed\n• Law of Prairial\n• Fleurus\n• Speech of 26 July\n• Arrest on 27 July and execution",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Girondins fell from power in June 1793.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Vacillation over the King\n• Linked to Dumouriez\n• Distrust of Paris\n• Prices\n• Sans-culotte rising",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Vendée rose in revolt in 1793.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Conscription of 300,000 men\n• Refractory priests\n• Taxes\n• Bourgeois buyers of Church land\n• Hatred of the towns",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Robespierre was overthrown in July 1794.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Fear among deputies\n• Law of Prairial\n• Fleurus\n• Divisions in the committees\n• Lost support of the sans-culottes",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Terror was most severe in some regions.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Civil war\n• Border areas\n• Zealous deputies\n• Local feuds\n• Little trouble elsewhere",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Terror of 1793 to 1794 was a necessary response to the dangers facing the Republic.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: war, Vendée, Federalist Revolt, food supply\n• Against: Great Terror after Fleurus, killing of rivals, ideology\n• Judgement: explains 1793 better than the summer of 1794",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a decree of the Convention, September 1793 (adapted). \"Suspects are those who by their conduct, their contacts, their words or their writings have shown themselves to be friends of tyranny.\"\nSource 2: From a letter by a member of a village watch committee, winter 1793. \"We were told to find suspects. We have two. One waters his wine and the other is my brother-in-law.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the aims of the Terror? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Source 1: official, shows how wide the net was\n• Source 2: private and ironic, shows how orders worked on the ground\n• One village\n• Together: broad aims, uneven practice\n• Knowledge: Law of Suspects, regional pattern\n• Judgement on the enquiry",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2C.1.4": {
+  "green": [
+   {
+    "q": "Outline two weaknesses of the constitution of 1795.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Yearly elections\n• No way to settle disputes\n• Slow to change\n• Narrow electorate\n• Weak link between Directors and Councils",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two achievements of the Directory.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• New currency\n• Better tax collection\n• Victories and conquests\n• Order in much of France\n• Schools and science",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons for Napoleon's fame by 1799.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Toulon\n• Vendémiaire\n• Italy\n• Campo Formio\n• Egypt and his own publicity",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three threats that the Directory faced from the left and the right.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Right: Vendémiaire, elections of 1797, Vendée\n• Left: Babeuf, elections of 1798, Jacobins in 1799",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Directory was politically unstable.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Annual elections\n• Royalists and Jacobins\n• Coups of Fructidor and Floréal\n• Narrow support\n• Dependence on the army",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Napoleon was successful in Italy in 1796 to 1797.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Speed\n• Divided enemies\n• Morale and pay\n• Able officers\n• Austrian slowness",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the French expedition to Egypt failed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Battle of the Nile\n• Cut off\n• Disease\n• Siege of Acre\n• Turkish entry into the war",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the coup of Brumaire succeeded in November 1799.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Weak Directory\n• Sieyès's plans\n• Napoleon's fame\n• Lucien and the troops\n• No popular defence",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Directory fell because of its own weaknesses rather than because of Napoleon's ambition.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: constitution, cancelled elections, reliance on the army, unpopularity\n• Against: Napoleon's fame and choices, Sieyès, luck at Saint-Cloud\n• Judgement: weakness made a coup likely, and ambition decided who gained",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a conversation recorded by a friend of Sieyès, summer 1799 (adapted). \"I need a head and a sword. The head I have.\"\nSource 2: From a letter by a cloth merchant in Lyon, October 1799. \"The general has landed and the town is lit up. We do not know what he will do, and we are delighted that someone will do it.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the reasons for the coup of Brumaire? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Source 1: insider, shows a planned change led by politicians\n• Second-hand\n• Source 2: private, shows public hope and tiredness\n• One city\n• Together: a plan from above and a welcome from below\n• Knowledge: forced loan, Saint-Cloud, Lucien\n• Judgement on the enquiry",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
  "2C.2.1": {
   "green": [
    {

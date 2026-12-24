@@ -96,6 +96,7 @@ module.exports = {
     ...list('1E', 'Russia 1917–91', ['Communist Government', 'Industry and Agriculture', 'Control of the People', 'Social Developments', 'Why did the USSR Fall?']),
     ...list('1G', 'Germany 1918–89', ['Government', 'Opposition, Control and Consent', 'Economy', 'Life in Germany', 'Hitler and the Second World War']),
     ...list('1H', 'Britain 1918–97', ['Politics and Economy', 'The Welfare State', 'Society in Transition', 'Quality of Life', 'The Impact of Thatcher']),
+    ...list('2C.1', 'France in Revolution', ['Origins and Onset, 1774–89', 'The Failure of Constitutional Monarchy, 1789–93', 'The Convention, Jacobins and Terror, 1793–94', 'From the Directory to Brumaire, 1795–99']),
     ...list('2C.2', 'Russia in Revolution', ['The Rule of Nicholas II, 1894–1905', 'The End of Romanov Rule, 1906–17', 'The Provisional Government, 1917', 'Defending the Revolution, 1917–24']),
     ...list('2E.1', 'Mao’s China', ['Establishing Communist Rule', 'Agriculture and Industry, 1949–65', 'The Cultural Revolution, 1966–76', 'Social and Cultural Changes']),
     ...list('2G.1', 'Fascism in Italy', ['The Liberal State, c1911–18', 'The Rise of Mussolini, 1919–26', 'The Fascist State, 1925–40', 'The Fall of Fascism, c1935–46']),
