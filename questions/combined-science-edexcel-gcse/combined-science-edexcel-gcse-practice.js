@@ -2726,7 +2726,7 @@ const COMBINED_SCIENCE_EDEXCEL_GCSE_PRACTICE = {
     "q": "A teacher mixes barium chloride solution with sodium sulfate solution in a test tube. A white precipitate forms immediately.\n\nName the white precipitate.",
     "marks": 1,
     "command": "Name",
-    "markScheme": "barium sulfate (1)\nAccept BaSO₄\nDo not accept sodium chloride / barium sulphide"
+    "markScheme": "barium sulfate (1)\nAccept BaSO₄\nDo not accept sodium chloride / barium sulfide"
    },
    {
     "q": "A student tries to electrolyse some solid lead bromide using graphite electrodes. No current flows until the lead bromide is heated until it melts.\n\nState why solid lead bromide does not conduct electricity.",

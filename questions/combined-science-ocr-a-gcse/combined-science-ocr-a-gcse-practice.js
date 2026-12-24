@@ -2065,7 +2065,7 @@ const COMBINED_SCIENCE_OCR_A_GCSE_PRACTICE = {
     "q": "This question is about reactions of acids.\nZinc reacts with dilute sulfuric acid.\n\nComplete the word equation for the reaction.\nzinc + sulfuric acid → ______ + ______",
     "marks": 2,
     "command": "Complete",
-    "markScheme": "zinc sulfate (1)\nhydrogen (1)\neither order\ndo not accept zinc sulphide"
+    "markScheme": "zinc sulfate (1)\nhydrogen (1)\neither order\ndo not accept zinc sulfide"
    },
    {
     "q": "A student measured the temperature rise when an acid reacts with an alkali.\nThe value in a data book was higher than the student's value.\n\nSuggest one reason for the difference, and one way to improve the experiment.",

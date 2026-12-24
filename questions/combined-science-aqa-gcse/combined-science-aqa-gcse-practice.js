@@ -2504,7 +2504,7 @@ const COMBINED_SCIENCE_AQA_GCSE_PRACTICE = {
     "q": "This question is about reactions of acids.\nZinc reacts with dilute sulfuric acid.\n\nComplete the word equation for the reaction.\nzinc + sulfuric acid → ______ + ______",
     "marks": 2,
     "command": "Complete",
-    "markScheme": "zinc sulfate (1)\nhydrogen (1)\neither order\ndo not accept zinc sulphide"
+    "markScheme": "zinc sulfate (1)\nhydrogen (1)\neither order\ndo not accept zinc sulfide"
    },
    {
     "q": "This question is about displacement reactions.\nA student put an iron nail into blue copper sulfate solution and left it for 30 minutes.\nIron is more reactive than copper.\n\nGive two observations the student would make.",

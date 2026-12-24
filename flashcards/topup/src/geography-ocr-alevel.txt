@@ -168,7 +168,7 @@ What is the difference between greenhouse and icehouse Earth? ~~ Greenhouse: lit
 When and why did ice sheets form on Antarctica? ~~ About 35 million years ago. Carbon dioxide fell, and a cold ocean current formed around the continent.
 What are the Quaternary and the Holocene? ~~ Quaternary: the last 2.6 million years, with glacials and interglacials. Holocene: the current interglacial, from 11 700 years ago.
 Name the three Milankovitch cycles and their lengths. ~~ Eccentricity (about 100 000 years), obliquity (about 41 000 years) and precession (about 23 000 years).
-How do volcanoes affect climate? ~~ Sulphur droplets cool it for one or two years. Over millions of years, carbon dioxide from volcanoes warms it.
+How do volcanoes affect climate? ~~ Sulfur droplets cool it for one or two years. Over millions of years, carbon dioxide from volcanoes warms it.
 How does plate tectonics affect climate? ~~ It moves continents, changes ocean currents and builds mountains. Weathering of new rock removes carbon dioxide.
 What is the Anthropocene? ~~ A proposed name for the current time, in which people have become a main influence on climate and ecosystems.
 How has carbon dioxide changed since before industry? ~~ From about 280 ppm to about 428 ppm in 2026, an increase of over 50%.

@@ -4956,9 +4956,9 @@ From 0 to about 5 cm the band is comparatively stiff: 3 N produces only 5 cm of 
 From about 5 cm to about 15 cm the graph is much shallower: the next 3 N produces 10 cm of extension, a gradient of only about 0.3 N cm⁻¹, so the band is far less stiff here and stretches very easily.
 Beyond about 15 cm the graph steepens again: the last 2 N produces only about 3–3.5 cm more extension, a gradient of about 0.6 N cm⁻¹, so the band becomes stiff again, roughly as stiff as it was at the start.
 
-This pattern follows from the structure of rubber. Rubber is a polymer: it is made of very long chain molecules of many repeated units. In an unstretched band these chains are coiled up and tangled together, pointing in random directions, and they are joined here and there to neighbouring chains by cross-links (sulphur atoms introduced by vulcanisation).
+This pattern follows from the structure of rubber. Rubber is a polymer: it is made of very long chain molecules of many repeated units. In an unstretched band these chains are coiled up and tangled together, pointing in random directions, and they are joined here and there to neighbouring chains by cross-links (sulfur atoms introduced by vulcanisation).
 
-In the first, steep section the applied force has to begin untangling the coiled chains, which means breaking the many weak bonds that link neighbouring chains to one another, while the sulphur cross-links resist the chains moving apart, so a fairly large force gives only a small extension.
+In the first, steep section the applied force has to begin untangling the coiled chains, which means breaking the many weak bonds that link neighbouring chains to one another, while the sulfur cross-links resist the chains moving apart, so a fairly large force gives only a small extension.
 In the shallow middle section the chains are free to uncoil and straighten out and to slide over one another, so a large extension is obtained for only a small extra force.
 In the final, steep section almost all the chains have been pulled straight and lined up along the direction of the force. Any further extension now has to come from stretching the strong covalent C–C bonds along the chains themselves, so a large force produces only a very small extension and the band becomes very stiff; increasing the force much further would break the band.
 
