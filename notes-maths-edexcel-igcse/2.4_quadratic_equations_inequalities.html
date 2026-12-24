@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edexcel IGCSE Mathematics 2.4 — Quadratic Equations &amp; Inequalities</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        .worked-example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .worked-example::before { content: "Worked Example: "; font-weight: 700; color: #166534; }
+        .formula-box { background: #faf5ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag { display: inline-block; background: #7c3aed; color: #fff; font-size: 0.75rem; font-weight: 700; padding: 2px 8px; border-radius: 4px; margin-left: 8px; vertical-align: middle; }
+        .sohcahtoa { display: flex; gap: 12px; flex-wrap: wrap; margin: 16px 0; }
+        .soh-card { flex: 1 1 140px; background: #eff6ff; border: 2px solid #2563eb; border-radius: 8px; padding: 14px; text-align: center; }
+        .soh-card .label { font-size: 1.6rem; font-weight: 800; color: #1e40af; letter-spacing: 2px; }
+        .soh-card .formula { font-size: 0.95rem; color: #374151; margin-top: 6px; }
+        .katex-display { margin: 16px 0; }
+        @media print { body { padding: 20px; font-size: 11pt; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    </style>
+</head>
+<body>
+<div class="container">
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning</a></div>
+
+<h1>2.4 Quadratic Equations &amp; Inequalities</h1>
+<p class="spec-ref">Pearson Edexcel International GCSE Mathematics A (4MA1) &mdash; Equations, formulae and identities &mdash; calculator allowed in both papers</p>
+
+<h2>2.4.1 Quadratic Equations</h2>
+
+<div class="definition">
+  A <strong>quadratic equation</strong> can be written in the form $ax^2 + bx + c = 0$ where $a \neq 0$. It has <strong>two</strong>, <strong>one</strong> (repeated) or <strong>no</strong> real solutions, which are the $x$-coordinates where the graph of $y = ax^2 + bx + c$ meets the $x$-axis.
+</div>
+
+<h3>Solving by factorising</h3>
+<p>If $A \times B = 0$ then $A = 0$ or $B = 0$. So with the equation equal to zero, factorise and set each factor equal to zero. At Foundation tier the equations are of the form $x^2 + bx + c = 0$ (including $x^2 + bx = 0$ and the difference of two squares).</p>
+
+<div class="worked-example">
+  Solve $x^2 - 11x + 24 = 0$.<br><br>
+  Find two numbers with product $+24$ and sum $-11$: $-3$ and $-8$.<br>
+  $(x - 3)(x - 8) = 0 \Rightarrow x = \mathbf{3}$ or $x = \mathbf{8}$
+</div>
+
+<div class="worked-example">
+  Solve (a) $x^2 - 7x = 0$ &nbsp; (b) $x^2 - 36 = 0$.<br><br>
+  (a) Common factor: $x(x - 7) = 0 \Rightarrow x = \mathbf{0}$ or $x = \mathbf{7}$ (never divide by $x$ &mdash; that loses $x = 0$).<br>
+  (b) Difference of two squares: $(x - 6)(x + 6) = 0 \Rightarrow x = \mathbf{6}$ or $x = \mathbf{-6}$
+</div>
+
+<h3>Rearranging first, and $a \neq 1$ <span class="higher-tag">Higher</span></h3>
+<div class="worked-example">
+  Solve $x^2 = 3x + 28$.<br><br>
+  Make one side zero: $x^2 - 3x - 28 = 0$<br>
+  $(x - 7)(x + 4) = 0 \Rightarrow x = \mathbf{7}$ or $x = \mathbf{-4}$
+</div>
+
+<div class="worked-example">
+  Solve $3x^2 + 10x - 8 = 0$.<br><br>
+  $ac = 3 \times (-8) = -24$: two numbers with product $-24$ and sum $10$ are $12$ and $-2$.<br>
+  $3x^2 + 12x - 2x - 8 = 3x(x + 4) - 2(x + 4) = (3x - 2)(x + 4) = 0$<br>
+  $x = \mathbf{\tfrac{2}{3}}$ or $x = \mathbf{-4}$
+</div>
+
+<h3>Completing the square <span class="higher-tag">Higher</span></h3>
+<div class="formula-box">
+  $$x^2 + bx + c = \left(x + \frac{b}{2}\right)^2 - \left(\frac{b}{2}\right)^2 + c$$
+  The number in the bracket is half the coefficient of $x$; subtract its square to keep the expression equal.
+</div>
+
+<div class="worked-example">
+  Solve $x^2 + 8x + 3 = 0$, giving your answers in surd form.<br><br>
+  $(x + 4)^2 - 16 + 3 = 0 \Rightarrow (x + 4)^2 = 13$<br>
+  $x + 4 = \pm\sqrt{13} \Rightarrow x = \mathbf{-4 \pm \sqrt{13}}$
+</div>
+
+<p>If $a \neq 1$, factor $a$ out of the $x^2$ and $x$ terms first: $3x^2 + 12x - 5 = 3(x^2 + 4x) - 5 = 3[(x + 2)^2 - 4] - 5 = 3(x + 2)^2 - 17$.</p>
+
+<h3>The quadratic formula <span class="higher-tag">Higher</span></h3>
+<div class="formula-box">
+  For $ax^2 + bx + c = 0$:
+  $$x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}$$
+  The <strong>discriminant</strong> $b^2 - 4ac$ tells you how many roots: $&gt; 0$ two roots; $= 0$ one repeated root; $&lt; 0$ no real roots. The formula is on the Higher formula sheet.
+</div>
+
+<div class="worked-example">
+  Solve $3x^2 + 4x - 2 = 0$. Give your solutions correct to 2 decimal places.<br><br>
+  $a = 3,\ b = 4,\ c = -2$<br>
+  $x = \dfrac{-4 \pm \sqrt{4^2 - 4(3)(-2)}}{2(3)} = \dfrac{-4 \pm \sqrt{16 + 24}}{6} = \dfrac{-4 \pm \sqrt{40}}{6}$<br>
+  $x = \mathbf{0.39}$ or $x = \mathbf{-1.72}$ (2 d.p.)
+</div>
+
+<div class="exam-tip">
+  "Give your answers correct to 2 decimal places" or "in the form $a \pm \sqrt{b}$" is a signal that the quadratic will not factorise. Write the substitution out in full with negative values in brackets &mdash; that line alone earns the first M1.
+</div>
+
+<h3>Approximate solutions from a graph</h3>
+<p>To solve $x^2 - 4x + 1 = 0$ from the graph of $y = x^2 - 4x + 1$, read the $x$-values where the curve crosses the $x$-axis: approximately $x \approx 0.3$ and $x \approx 3.7$. To solve a different equation such as $x^2 - 4x + 1 = 2$ from the same graph, read where the curve meets the line $y = 2$ instead.</p>
+
+<h2>2.4.2 One linear and one quadratic equation <span class="higher-tag">Higher</span></h2>
+<p>Make $y$ (or $x$) the subject of the <strong>linear</strong> equation and <strong>substitute</strong> it into the quadratic. Solve the resulting quadratic, then put each value back into the linear equation. A line can meet a curve at two points, so expect <strong>two pairs</strong> of answers.</p>
+
+<div class="worked-example">
+  Solve $y = x + 1$ and $y = x^2 - 2x - 3$.<br><br>
+  $x^2 - 2x - 3 = x + 1 \Rightarrow x^2 - 3x - 4 = 0 \Rightarrow (x - 4)(x + 1) = 0$<br>
+  $x = 4 \Rightarrow y = 5$; &nbsp; $x = -1 \Rightarrow y = 0$<br>
+  Solutions: $\mathbf{(4, 5)}$ and $\mathbf{(-1, 0)}$
+</div>
+
+<div class="worked-example">
+  Solve $x^2 + y^2 = 17$ and $y = x + 3$.<br><br>
+  $x^2 + (x + 3)^2 = 17 \Rightarrow 2x^2 + 6x + 9 = 17 \Rightarrow 2x^2 + 6x - 8 = 0 \Rightarrow x^2 + 3x - 4 = 0$<br>
+  $(x + 4)(x - 1) = 0 \Rightarrow x = -4$ or $x = 1$<br>
+  $x = 1 \Rightarrow y = 4$; &nbsp; $x = -4 \Rightarrow y = -1$. Solutions: $\mathbf{(1, 4)}$ and $\mathbf{(-4, -1)}$
+</div>
+
+<div class="exam-tip">
+  Present answers as matched pairs, e.g. "$x = 1, y = 4$ and $x = -4, y = -1$". Find the partner values from the <em>linear</em> equation; using $x^2 + y^2 = 17$ would give $y = \pm 4$ and introduce a wrong pair.
+</div>
+
+<h2>2.4.3 Quadratic Inequalities <span class="higher-tag">Higher</span></h2>
+
+<ol>
+  <li>Rearrange so that one side is 0, then solve the equation to find the <strong>critical values</strong>.</li>
+  <li>Sketch the graph (∪-shaped when the $x^2$ coefficient is positive) through the critical values.</li>
+  <li>"$&lt; 0$" is where the curve is <strong>below</strong> the $x$-axis (between the critical values, one inequality); "$&gt; 0$" is where it is <strong>above</strong> (outside the critical values, two inequalities).</li>
+</ol>
+
+<svg width="420" height="250" viewBox="0 0 420 250" xmlns="http://www.w3.org/2000/svg" style="border:1px solid #e5e7eb; border-radius:8px; background:#fafafa; margin: 16px 0; max-width:100%;">
+  <line x1="40" y1="150" x2="400" y2="150" stroke="#374151" stroke-width="1.5"/>
+  <line x1="200" y1="20" x2="200" y2="240" stroke="#374151" stroke-width="1.5"/>
+  <line x1="110" y1="150" x2="350" y2="150" stroke="#dc2626" stroke-width="5"/>
+  <polyline fill="none" stroke="#2563eb" stroke-width="2.5" points="65.0,85.9 72.5,98.0 80.0,109.5 87.5,120.5 95.0,130.9 102.5,140.7 110.0,150.0 117.5,158.7 125.0,166.9 132.5,174.5 140.0,181.5 147.5,188.0 155.0,193.9 162.5,199.2 170.0,204.0 177.5,208.2 185.0,211.9 192.5,215.0 200.0,217.5 207.5,219.5 215.0,220.9 222.5,221.7 230.0,222.0 237.5,221.7 245.0,220.9 252.5,219.5 260.0,217.5 267.5,215.0 275.0,211.9 282.5,208.2 290.0,204.0 297.5,199.2 305.0,193.9 312.5,188.0 320.0,181.5 327.5,174.5 335.0,166.9 342.5,158.7 350.0,150.0 357.5,140.7 365.0,130.9 372.5,120.5 380.0,109.5 387.5,98.0 395.0,85.9"/>
+  <g font-family="sans-serif" font-size="12" fill="#374151">
+    <text x="96" y="168">−3</text><text x="352" y="168">5</text>
+    <text x="276" y="40" fill="#2563eb">y = x² − 2x − 15</text>
+    <text x="130" y="244" fill="#dc2626">y &lt; 0 for −3 &lt; x &lt; 5</text>
+    <text x="44" y="120" fill="#16a34a">y &gt; 0</text><text x="362" y="142" fill="#16a34a">y &gt; 0</text>
+  </g>
+</svg>
+
+<div class="worked-example">
+  Solve $x^2 - 2x - 15 &lt; 0$.<br><br>
+  $(x - 5)(x + 3) = 0$ gives critical values $x = -3$ and $x = 5$.<br>
+  The curve is below the $x$-axis between them: $\mathbf{-3 &lt; x &lt; 5}$, or $\{x : -3 &lt; x &lt; 5\}$
+</div>
+
+<div class="worked-example">
+  Solve $3x^2 + 5x - 2 \ge 0$. Give your answer in set notation.<br><br>
+  $(3x - 1)(x + 2) = 0 \Rightarrow x = \tfrac{1}{3}$ or $x = -2$<br>
+  On or above the axis outside the critical values: $x \le -2$ or $x \ge \tfrac{1}{3}$<br>
+  Set notation: $\mathbf{\{x : x \le -2\} \cup \{x : x \ge \tfrac{1}{3}\}}$
+</div>
+
+<div class="exam-tip">
+  "$-3 &gt; x &gt; 5$" is a common wrong way to write an outside region &mdash; no number satisfies it. Use "or" (or $\cup$). Likewise $x^2 &lt; 16$ means $-4 &lt; x &lt; 4$, not just $x &lt; 4$.
+</div>
+
+<h2>2.4.4 Turning Points by Completing the Square <span class="higher-tag">Higher</span></h2>
+
+<div class="formula-box">
+  $$x^2 + bx + c = \left(x + \frac{b}{2}\right)^2 - \left(\frac{b}{2}\right)^2 + c$$
+  When $y = (x + p)^2 + q$, the turning point is $\mathbf{(-p,\ q)}$. It is a minimum because $(x + p)^2$ can never be negative.
+</div>
+
+<div class="worked-example">
+  Find the turning point of $y = x^2 - 10x + 30$ and decide whether the graph crosses the $x$-axis.<br><br>
+  $x^2 - 10x + 30 = (x - 5)^2 - 25 + 30 = (x - 5)^2 + 5$<br>
+  Turning point $\mathbf{(5, 5)}$. The lowest value of $y$ is 5, which is above the $x$-axis, so there are <strong>no real roots</strong>.
+</div>
+
+<div class="worked-example">
+  Find the turning point of $y = x^2 + 4x - 3$.<br><br>
+  $(x + 2)^2 - 4 - 3 = (x + 2)^2 - 7$, so the turning point is $\mathbf{(-2, -7)}$.
+</div>
+
+<div class="worked-example">
+  Find the turning point of $y = 3x^2 - 12x + 7$.<br><br>
+  Take out the 3 from the $x$ terms: $3(x^2 - 4x) + 7 = 3\big[(x - 2)^2 - 4\big] + 7 = 3(x - 2)^2 - 5$<br>
+  Turning point $\mathbf{(2, -5)}$.
+</div>
+
+<div class="exam-tip">
+  Only the $x$-coordinate changes sign: $(x - 5)^2 + 5$ gives $(5, 5)$, $(x + 2)^2 - 7$ gives $(-2, -7)$.
+</div>
+
+<h2>Summary</h2>
+<ul>
+  <li>Make one side 0 before factorising.</li>
+  <li>Each bracket gives one solution.</li>
+  <li>Higher: $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$</li>
+  <li>Higher: $x^2 + bx = (x + \frac{b}{2})^2 - (\frac{b}{2})^2$</li>
+  <li>Higher: for a quadratic inequality, find the critical values and sketch the graph.</li>
+  <li>Higher: with one linear and one quadratic equation, substitute and give the answers in pairs.</li>
+</ul>
+
+</div>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+        delimiters: [{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}]
+    });
+});
+</script>
+</body>
+</html>

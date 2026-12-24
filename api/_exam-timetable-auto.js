@@ -215,7 +215,8 @@ const SPECS = [
   edexcel('French',              'Edexcel',       'gcse', [['Paper 2 — Listening', '1FR1/2F', '1FR1/2H'], ['Paper 3 — Reading', '1FR1/3F', '1FR1/3H'], ['Paper 4 — Writing', '1FR1/4F', '1FR1/4H']]),
   edexcel('German',              'Edexcel',       'gcse', [['Paper 2 — Listening', '1GN1/2F', '1GN1/2H'], ['Paper 3 — Reading', '1GN1/3F', '1GN1/3H'], ['Paper 4 — Writing', '1GN1/4F', '1GN1/4H']]),
   edexcel('Spanish',             'Edexcel',       'gcse', [['Paper 2 — Listening', '1SP1/2F', '1SP1/2H'], ['Paper 3 — Reading', '1SP1/3F', '1SP1/3H'], ['Paper 4 — Writing', '1SP1/4F', '1SP1/4H']]),
-  edexcel('Biology',             'Edexcel IGCSE', 'gcse', [['Paper 1 (1B)', '4BI1/1B'], ['Paper 2 (2B)', '4BI1/2B']])
+  edexcel('Biology',             'Edexcel IGCSE', 'gcse', [['Paper 1 (1B)', '4BI1/1B'], ['Paper 2 (2B)', '4BI1/2B']]),
+  edexcel('Mathematics',         'Edexcel IGCSE', 'gcse', [['Paper 1 (1F or 1H)', '4MA1/1F', '4MA1/1H'], ['Paper 2 (2F or 2H)', '4MA1/2F', '4MA1/2H']])
 ];
 
 function aqa(subject, board, level, papers)    { return spec('AQA', subject, board, level, papers); }

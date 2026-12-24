@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edexcel IGCSE Mathematics 1.3 — Set Language &amp; Venn Diagrams</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        .worked-example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .worked-example::before { content: "Worked Example: "; font-weight: 700; color: #166534; }
+        .formula-box { background: #faf5ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag { display: inline-block; background: #7c3aed; color: #fff; font-size: 0.75rem; font-weight: 700; padding: 2px 8px; border-radius: 4px; margin-left: 8px; vertical-align: middle; }
+        .sohcahtoa { display: flex; gap: 12px; flex-wrap: wrap; margin: 16px 0; }
+        .soh-card { flex: 1 1 140px; background: #eff6ff; border: 2px solid #2563eb; border-radius: 8px; padding: 14px; text-align: center; }
+        .soh-card .label { font-size: 1.6rem; font-weight: 800; color: #1e40af; letter-spacing: 2px; }
+        .soh-card .formula { font-size: 0.95rem; color: #374151; margin-top: 6px; }
+        .katex-display { margin: 16px 0; }
+        @media print { body { padding: 20px; font-size: 11pt; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    </style>
+</head>
+<body>
+<div class="container">
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning</a></div>
+
+<h1>1.3 Set Language &amp; Venn Diagrams</h1>
+<p class="spec-ref">Pearson Edexcel International GCSE Mathematics A (4MA1) &mdash; Numbers and the number system &mdash; calculator allowed in both papers</p>
+
+<h2>1.3.1 Sets and Set Notation</h2>
+<div class="definition">
+  A <strong>set</strong> is a collection of different objects, called its <strong>members</strong> or <strong>elements</strong>. We list them in curly brackets: $A = \{2, 4, 6, 8\}$. The order does not matter and nothing is written twice.
+</div>
+
+<table>
+<thead><tr><th>Symbol</th><th>Meaning</th><th>Example with $A = \{2, 4, 6, 8\}$</th></tr></thead>
+<tbody>
+<tr><td>$\in$</td><td>is a member of</td><td>$6 \in A$</td></tr>
+<tr><td>$\notin$</td><td>is not a member of</td><td>$5 \notin A$</td></tr>
+<tr><td>ℰ</td><td>the universal set: everything being considered</td><td>ℰ $= \{1, 2, 3, \ldots, 10\}$</td></tr>
+<tr><td>$\varnothing$</td><td>the empty set, which has no members</td><td>$\{\text{odd numbers in } A\} = \varnothing$</td></tr>
+<tr><td>$A'$</td><td>the complement: members of ℰ that are not in $A$</td><td>$A' = \{1, 3, 5, 7, 9, 10\}$</td></tr>
+</tbody></table>
+<p>A set can also be described in words, such as $P = \{\text{prime numbers less than } 10\}$. Write out the members before you do anything else: $P = \{2, 3, 5, 7\}$.</p>
+
+<h2>1.3.2 Intersection and Union</h2>
+<ul>
+<li>The <strong>intersection</strong> $A \cap B$ is the set of members in <strong>both</strong> $A$ and $B$.</li>
+<li>The <strong>union</strong> $A \cup B$ is the set of members in $A$ <strong>or</strong> $B$ <strong>or both</strong>.</li>
+</ul>
+<div style="display:flex;flex-wrap:wrap;justify-content:center">
+<svg viewBox="0 0 220 150" width="200" style="margin:8px"><defs><clipPath id="ca1"><circle cx="85" cy="72" r="45"/></clipPath><mask id="na1"><rect width="220" height="150" fill="#fff"/><circle cx="85" cy="72" r="45" fill="#000"/></mask><mask id="nb1"><rect width="220" height="150" fill="#fff"/><circle cx="135" cy="72" r="45" fill="#000"/></mask></defs><rect x="5" y="5" width="210" height="125" fill="#fff"/><g clip-path="url(#ca1)"><circle cx="135" cy="72" r="45" fill="#93c5fd"/></g><rect x="5" y="5" width="210" height="125" fill="none" stroke="#1e293b" stroke-width="1.5"/><circle cx="85" cy="72" r="45" fill="none" stroke="#1e293b" stroke-width="1.5"/><circle cx="135" cy="72" r="45" fill="none" stroke="#1e293b" stroke-width="1.5"/><text x="48" y="28" font-size="14">A</text><text x="166" y="28" font-size="14">B</text><text x="12" y="24" font-size="14">ℰ</text><text x="110" y="146" font-size="14" text-anchor="middle">A ∩ B</text></svg>
+<svg viewBox="0 0 220 150" width="200" style="margin:8px"><defs><clipPath id="ca2"><circle cx="85" cy="72" r="45"/></clipPath><mask id="na2"><rect width="220" height="150" fill="#fff"/><circle cx="85" cy="72" r="45" fill="#000"/></mask><mask id="nb2"><rect width="220" height="150" fill="#fff"/><circle cx="135" cy="72" r="45" fill="#000"/></mask></defs><rect x="5" y="5" width="210" height="125" fill="#fff"/><circle cx="85" cy="72" r="45" fill="#93c5fd"/><circle cx="135" cy="72" r="45" fill="#93c5fd"/><rect x="5" y="5" width="210" height="125" fill="none" stroke="#1e293b" stroke-width="1.5"/><circle cx="85" cy="72" r="45" fill="none" stroke="#1e293b" stroke-width="1.5"/><circle cx="135" cy="72" r="45" fill="none" stroke="#1e293b" stroke-width="1.5"/><text x="48" y="28" font-size="14">A</text><text x="166" y="28" font-size="14">B</text><text x="12" y="24" font-size="14">ℰ</text><text x="110" y="146" font-size="14" text-anchor="middle">A ∪ B</text></svg>
+<svg viewBox="0 0 220 150" width="200" style="margin:8px"><defs><clipPath id="ca3"><circle cx="85" cy="72" r="45"/></clipPath><mask id="na3"><rect width="220" height="150" fill="#fff"/><circle cx="85" cy="72" r="45" fill="#000"/></mask><mask id="nb3"><rect width="220" height="150" fill="#fff"/><circle cx="135" cy="72" r="45" fill="#000"/></mask></defs><rect x="5" y="5" width="210" height="125" fill="#fff"/><rect x="5" y="5" width="210" height="125" fill="#93c5fd" mask="url(#na3)"/><rect x="5" y="5" width="210" height="125" fill="none" stroke="#1e293b" stroke-width="1.5"/><circle cx="85" cy="72" r="45" fill="none" stroke="#1e293b" stroke-width="1.5"/><circle cx="135" cy="72" r="45" fill="none" stroke="#1e293b" stroke-width="1.5"/><text x="48" y="28" font-size="14">A</text><text x="166" y="28" font-size="14">B</text><text x="12" y="24" font-size="14">ℰ</text><text x="110" y="146" font-size="14" text-anchor="middle">A′</text></svg>
+<svg viewBox="0 0 220 150" width="200" style="margin:8px"><defs><clipPath id="ca4"><circle cx="85" cy="72" r="45"/></clipPath><mask id="na4"><rect width="220" height="150" fill="#fff"/><circle cx="85" cy="72" r="45" fill="#000"/></mask><mask id="nb4"><rect width="220" height="150" fill="#fff"/><circle cx="135" cy="72" r="45" fill="#000"/></mask></defs><rect x="5" y="5" width="210" height="125" fill="#fff"/><circle cx="85" cy="72" r="45" fill="#93c5fd" mask="url(#nb4)"/><rect x="5" y="5" width="210" height="125" fill="none" stroke="#1e293b" stroke-width="1.5"/><circle cx="85" cy="72" r="45" fill="none" stroke="#1e293b" stroke-width="1.5"/><circle cx="135" cy="72" r="45" fill="none" stroke="#1e293b" stroke-width="1.5"/><text x="48" y="28" font-size="14">A</text><text x="166" y="28" font-size="14">B</text><text x="12" y="24" font-size="14">ℰ</text><text x="110" y="146" font-size="14" text-anchor="middle">A ∩ B′</text></svg>
+</div>
+<div class="worked-example">
+  ℰ $= \{1, 2, 3, \ldots, 10\}$, &nbsp; $A = \{\text{even numbers}\}$, &nbsp; $B = \{\text{factors of } 12\}$. List the members of $A \cap B$, $A \cup B$ and $A \cap B'$.<br><br>
+  $A = \{2, 4, 6, 8, 10\}$. &nbsp; $B = \{1, 2, 3, 4, 6\}$, because 12 is not in ℰ.<br>
+  $A \cap B = \{2, 4, 6\}$<br>
+  $A \cup B = \{1, 2, 3, 4, 6, 8, 10\}$<br>
+  $A \cap B' = \{8, 10\}$ (in $A$ but not in $B$)
+</div>
+<div class="exam-tip">
+  Check the universal set first. A member that is not in ℰ cannot be in any of the sets. If two sets have no members in common, write $A \cap B = \varnothing$.
+</div>
+
+<h2>1.3.3 Solving Problems with Venn Diagrams</h2>
+<p>A Venn diagram can show the members themselves, or just <strong>how many</strong> there are in each region. For problems with numbers of people:</p>
+<ol><li>Fill in the overlap first.</li><li>Subtract the overlap from each total to get the &ldquo;only&rdquo; regions.</li><li>Put the number in neither set outside the circles.</li><li>Check that all the regions add up to the total.</li></ol>
+<div class="worked-example">
+  There are 40 people in a gym class. 24 have a towel, 19 have a water bottle and 5 have neither. How many have both? One person is picked at random. Find the probability that they have only a towel.<br><br>
+  $40 - 5 = 35$ people have at least one item.<br>
+  $24 + 19 = 43$, which counts the people with both twice. Both $= 43 - 35 = \mathbf{8}$.<br>
+  Only a towel $= 24 - 8 = 16$, so the probability is $\frac{16}{40} = \mathbf{\frac{2}{5}}$.
+</div>
+<div class="exam-tip">
+  &ldquo;24 have a towel&rdquo; includes the people who have both. Writing 24 in the &ldquo;towel only&rdquo; region is the most common mistake.
+</div>
+
+<h2>1.3.4 Subsets, n(A) and Set-Builder Notation <span class="higher-tag">Higher</span></h2>
+<table>
+<thead><tr><th>Notation</th><th>Meaning</th></tr></thead><tbody>
+<tr><td>$n(A)$</td><td>the number of members in $A$</td></tr>
+<tr><td>$B \subset A$</td><td>$B$ is a subset of $A$: every member of $B$ is also in $A$</td></tr>
+<tr><td>$\{x : x \text{ is an integer}, \, 2 \le x < 6\}$</td><td>the set of all $x$ such that $x$ is an integer from 2 up to but not including 6: $\{2, 3, 4, 5\}$</td></tr>
+<tr><td>$\{(x, y) : y = 2x + 1\}$</td><td>all the points on the line $y = 2x + 1$</td></tr>
+</tbody></table>
+<div class="formula-box">
+  $n(A \cup B) = n(A) + n(B) - n(A \cap B)$
+</div>
+<div class="worked-example">
+  $n(ℰ) = 60$, $n(A) = 34$, $n(B) = 27$ and $n((A \cup B)') = 8$. Find $n(A \cap B)$ and $n(A \cap B')$.<br><br>
+  $n(A \cup B) = 60 - 8 = 52$<br>
+  $52 = 34 + 27 - n(A \cap B)$, so $n(A \cap B) = \mathbf{9}$<br>
+  $n(A \cap B') = 34 - 9 = \mathbf{25}$
+</div>
+<p>When $B \subset A$, the circle for $B$ is drawn inside the circle for $A$. Then $A \cap B = B$ and $A \cup B = A$.</p>
+
+<h2>1.3.5 Describing Regions and Three Sets <span class="higher-tag">Higher</span></h2>
+<table><thead><tr><th>Region</th><th>Notation</th></tr></thead><tbody>
+<tr><td>In $A$ but not in $B$</td><td>$A \cap B'$</td></tr>
+<tr><td>Outside both circles</td><td>$(A \cup B)'$, which is the same as $A' \cap B'$</td></tr>
+<tr><td>Everything except the overlap</td><td>$(A \cap B)'$, which is the same as $A' \cup B'$</td></tr>
+</tbody></table>
+<p>With three sets, work from the <strong>centre outwards</strong>: all three first, then each pair, then each single set, then outside. &ldquo;In $A$ and $B$&rdquo; includes the people in all three, so subtract the centre.</p>
+<div class="worked-example">
+  80 people were asked whether they like tennis (T), football (F) and golf (G). 5 like all three. 14 like T and F, 9 like F and G, 11 like T and G. 38 like T, 40 like F, 25 like G. How many like none?<br><br>
+  Exactly two: T and F only $= 14 - 5 = 9$; &nbsp; F and G only $= 9 - 5 = 4$; &nbsp; T and G only $= 11 - 5 = 6$<br>
+  T only $= 38 - 9 - 6 - 5 = 18$; &nbsp; F only $= 40 - 9 - 4 - 5 = 22$; &nbsp; G only $= 25 - 4 - 6 - 5 = 10$<br>
+  Total $= 18 + 22 + 10 + 9 + 4 + 6 + 5 = 74$, so $80 - 74 = \mathbf{6}$ like none.
+</div>
+<div class="exam-tip">
+  If the regions contain expressions in $x$, add every region, put the sum equal to $n(ℰ)$ and solve. Then read the question again: it may not be asking for $x$.
+</div>
+
+<h2>Summary</h2>
+<ul>
+  <li>$\cap$ means in both. $\cup$ means in one or the other or both. $A'$ means not in $A$.</li>
+  <li>ℰ is the universal set and $\varnothing$ is the empty set.</li>
+  <li>In a Venn diagram, fill in the overlap first and subtract it from each total.</li>
+  <li>Higher: $n(A \cup B) = n(A) + n(B) - n(A \cap B)$</li>
+  <li>Higher: $B \subset A$ means every member of $B$ is also in $A$.</li>
+</ul>
+
+</div>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+        delimiters: [{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}]
+    });
+});
+</script>
+</body>
+</html>

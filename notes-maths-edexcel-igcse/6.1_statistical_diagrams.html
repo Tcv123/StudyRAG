@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edexcel IGCSE Mathematics 6.1 — Statistical Diagrams</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        .worked-example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .worked-example::before { content: "Worked Example: "; font-weight: 700; color: #166534; }
+        .formula-box { background: #faf5ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag { display: inline-block; background: #7c3aed; color: #fff; font-size: 0.75rem; font-weight: 700; padding: 2px 8px; border-radius: 4px; margin-left: 8px; vertical-align: middle; }
+        .sohcahtoa { display: flex; gap: 12px; flex-wrap: wrap; margin: 16px 0; }
+        .soh-card { flex: 1 1 140px; background: #eff6ff; border: 2px solid #2563eb; border-radius: 8px; padding: 14px; text-align: center; }
+        .soh-card .label { font-size: 1.6rem; font-weight: 800; color: #1e40af; letter-spacing: 2px; }
+        .soh-card .formula { font-size: 0.95rem; color: #374151; margin-top: 6px; }
+        .katex-display { margin: 16px 0; }
+        @media print { body { padding: 20px; font-size: 11pt; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    </style>
+</head>
+<body>
+<div class="container">
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning</a></div>
+
+<h1>6.1 Statistical Diagrams</h1>
+<p class="spec-ref">Pearson Edexcel International GCSE Mathematics A (4MA1) &mdash; Statistics and probability &mdash; calculator allowed in both papers</p>
+
+<h2>6.1.1 Frequency Tables and Two-Way Tables</h2>
+
+<div class="definition">
+  <strong>Categorical data</strong> &mdash; non-numerical categories (e.g. type of phone, eye colour).<br>
+  <strong>Discrete numerical data</strong> &mdash; numbers that can only take particular values, usually counted (e.g. number of siblings).<br><br>
+  A <strong>frequency table</strong> shows how often each category or value occurs. In a <strong>tally</strong>, every fifth mark is drawn across the previous four to make a "gate".
+</div>
+
+<div class="worked-example">
+  The number of siblings of 24 pupils:<br><br>
+  <table>
+    <tr><th>Siblings</th><th>Tally</th><th>Frequency</th></tr>
+    <tr><td>0</td><td>||||</td><td>5</td></tr>
+    <tr><td>1</td><td>|||| ||||</td><td>9</td></tr>
+    <tr><td>2</td><td>|||| |</td><td>6</td></tr>
+    <tr><td>3</td><td>|||</td><td>3</td></tr>
+    <tr><td>4</td><td>|</td><td>1</td></tr>
+    <tr><td><strong>Total</strong></td><td></td><td><strong>24</strong></td></tr>
+  </table>
+  Check: $5 + 9 + 6 + 3 + 1 = 24$. &nbsp; Pupils with at least 2 siblings: $6 + 3 + 1 = 10$, which is $\tfrac{10}{24} = \tfrac{5}{12}$ of the pupils.
+</div>
+
+<div class="worked-example">
+  <strong>Two-way table.</strong> 50 students were asked how they travel to school.<br><br>
+  <table>
+    <tr><th></th><th>Bus</th><th>Walk</th><th>Total</th></tr>
+    <tr><td>Year 10</td><td>12</td><td>14</td><td>26</td></tr>
+    <tr><td>Year 11</td><td>15</td><td><strong>9</strong></td><td>24</td></tr>
+    <tr><td>Total</td><td>27</td><td>23</td><td>50</td></tr>
+  </table>
+  If only some cells are given, use the totals: e.g. Year 11 walkers $= 24 - 15 = 9$, and check $14 + 9 = 23$.
+</div>
+
+<h2>6.1.2 Bar Charts and Vertical Line Charts</h2>
+
+<div class="definition">
+  <strong>Bar chart</strong> &mdash; bars of <strong>equal width</strong> separated by <strong>equal gaps</strong>; bar heights show frequencies. Used for categorical data and ungrouped discrete data.<br><br>
+  <strong>Dual bar chart</strong> &mdash; bars for two groups side by side in each category, with a key.<br>
+  <strong>Composite bar chart</strong> &mdash; one bar per group, split into sections that add up to the group total.<br>
+  <strong>Vertical line chart</strong> &mdash; thin vertical lines instead of bars; used for <strong>ungrouped discrete numerical data</strong>.
+</div>
+
+
+<svg width="520" height="300" viewBox="0 0 520 300" xmlns="http://www.w3.org/2000/svg" aria-label="Dual bar chart of lunch choice for Year 10 and Year 11" style="display:block;margin:16px auto;">
+  <text x="260" y="20" text-anchor="middle" font-size="13" font-weight="600" fill="#374151">Dual bar chart — lunch choice</text>
+  <line x1="60" y1="250" x2="480" y2="250" stroke="#374151" stroke-width="2"/>
+  <line x1="60" y1="250" x2="60" y2="40" stroke="#374151" stroke-width="2"/>
+  
+  <text x="52" y="254" text-anchor="end" font-size="11" fill="#374151">0</text>
+  <text x="52" y="204" text-anchor="end" font-size="11" fill="#374151">5</text>
+  <text x="52" y="154" text-anchor="end" font-size="11" fill="#374151">10</text>
+  <text x="52" y="104" text-anchor="end" font-size="11" fill="#374151">15</text>
+  <text x="52" y="54" text-anchor="end" font-size="11" fill="#374151">20</text>
+  <line x1="60" y1="200" x2="480" y2="200" stroke="#e5e7eb"/>
+  <line x1="60" y1="150" x2="480" y2="150" stroke="#e5e7eb"/>
+  <line x1="60" y1="100" x2="480" y2="100" stroke="#e5e7eb"/>
+  <line x1="60" y1="50" x2="480" y2="50" stroke="#e5e7eb"/>
+  <text x="20" y="150" text-anchor="middle" font-size="12" fill="#374151" transform="rotate(-90,20,150)">Frequency</text>
+  
+  <rect x="90" y="130" width="40" height="120" fill="#3b82f6"/>
+  <rect x="130" y="90" width="40" height="160" fill="#f59e0b"/>
+  <text x="130" y="270" text-anchor="middle" font-size="12" fill="#374151">Hot meal</text>
+  
+  <rect x="230" y="70" width="40" height="180" fill="#3b82f6"/>
+  <rect x="270" y="150" width="40" height="100" fill="#f59e0b"/>
+  <text x="270" y="270" text-anchor="middle" font-size="12" fill="#374151">Sandwich</text>
+  
+  <rect x="370" y="190" width="40" height="60" fill="#3b82f6"/>
+  <rect x="410" y="170" width="40" height="80" fill="#f59e0b"/>
+  <text x="410" y="270" text-anchor="middle" font-size="12" fill="#374151">Salad</text>
+  
+  <rect x="360" y="34" width="12" height="12" fill="#3b82f6"/><text x="376" y="44" font-size="11" fill="#374151">Year 10</text>
+  <rect x="425" y="34" width="12" height="12" fill="#f59e0b"/><text x="441" y="44" font-size="11" fill="#374151">Year 11</text>
+</svg>
+
+<div class="worked-example">
+  Using the dual bar chart: Year 10 &mdash; hot meal 12, sandwich 18, salad 6; Year 11 &mdash; hot meal 16, sandwich 10, salad 8.<br><br>
+  (a) How many students were surveyed? $\;(12 + 18 + 6) + (16 + 10 + 8) = 36 + 34 = 70$.<br>
+  (b) What fraction of Year 11 chose a hot meal? $\;\dfrac{16}{34} = \dfrac{8}{17}$.<br>
+  (c) Compare the two years: Year 10's most popular choice was a sandwich; Year 11's was a hot meal.
+</div>
+
+
+<svg width="420" height="230" viewBox="0 0 420 230" xmlns="http://www.w3.org/2000/svg" aria-label="Vertical line chart of number of siblings" style="display:block;margin:16px auto;">
+  <text x="210" y="20" text-anchor="middle" font-size="13" font-weight="600" fill="#374151">Vertical line chart — number of siblings</text>
+  <line x1="50" y1="190" x2="390" y2="190" stroke="#374151" stroke-width="2"/>
+  <line x1="50" y1="190" x2="50" y2="35" stroke="#374151" stroke-width="2"/>
+  
+  <text x="42" y="194" text-anchor="end" font-size="11" fill="#374151">0</text>
+  <text x="42" y="149" text-anchor="end" font-size="11" fill="#374151">3</text>
+  <text x="42" y="104" text-anchor="end" font-size="11" fill="#374151">6</text>
+  <text x="42" y="59" text-anchor="end" font-size="11" fill="#374151">9</text>
+  <line x1="100" y1="190" x2="100" y2="115" stroke="#2563eb" stroke-width="4"/>
+  <line x1="160" y1="190" x2="160" y2="55" stroke="#2563eb" stroke-width="4"/>
+  <line x1="220" y1="190" x2="220" y2="100" stroke="#2563eb" stroke-width="4"/>
+  <line x1="280" y1="190" x2="280" y2="145" stroke="#2563eb" stroke-width="4"/>
+  <line x1="340" y1="190" x2="340" y2="175" stroke="#2563eb" stroke-width="4"/>
+  <text x="100" y="207" text-anchor="middle" font-size="11" fill="#374151">0</text>
+  <text x="160" y="207" text-anchor="middle" font-size="11" fill="#374151">1</text>
+  <text x="220" y="207" text-anchor="middle" font-size="11" fill="#374151">2</text>
+  <text x="280" y="207" text-anchor="middle" font-size="11" fill="#374151">3</text>
+  <text x="340" y="207" text-anchor="middle" font-size="11" fill="#374151">4</text>
+  <text x="220" y="225" text-anchor="middle" font-size="12" fill="#374151">Number of siblings</text>
+</svg>
+
+<div class="exam-tip">
+  When drawing a chart: label both axes, use an even scale that starts at 0, keep bars the same width, and leave equal gaps between bars for categories. Add a key to any dual or composite bar chart.
+</div>
+
+<h2>6.1.3 Pictograms</h2>
+
+<div class="definition">
+  A <strong>pictogram</strong> uses a symbol to stand for a fixed number of items. It must have a <strong>key</strong>. A fraction of a symbol stands for the same fraction of that number.
+</div>
+
+<div class="worked-example">
+  Key: one cup symbol represents 8 cups of coffee sold.<br><br>
+  <ul style="margin-bottom:0;">
+    <li>Wednesday shows $3\tfrac{3}{4}$ symbols: $3.75 \times 8 = 30$ cups.</li>
+    <li>Thursday sold 20 cups: $20 \div 8 = 2.5$, so draw 2 whole cups and half a cup.</li>
+    <li>Friday sold 14 cups: $14 \div 8 = 1.75$, so draw 1 whole cup and three-quarters of a cup.</li>
+  </ul>
+</div>
+
+<div class="exam-tip">
+  Work out what <em>one</em> symbol represents before reading anything else; if the key is missing, use a row where the frequency is given (e.g. 3 symbols $= 24$, so 1 symbol $= 8$).
+</div>
+
+<h2>6.1.4 Pie Charts</h2>
+
+<div class="definition">
+  A <strong>pie chart</strong> shows how a total is shared between categories. Each sector's <strong>angle</strong> is proportional to its frequency, and the angles add up to $360^\circ$. Pie charts show <em>proportions</em>; they do not show the actual numbers unless the total is known.
+</div>
+
+<div class="formula-box">
+  $$\text{Angle} = \frac{\text{frequency}}{\text{total}} \times 360^\circ \qquad \text{Frequency} = \frac{\text{angle}}{360^\circ} \times \text{total}$$
+</div>
+
+<div class="worked-example">
+  40 people were asked for their favourite drink: tea 15, coffee 11, juice 8, water 6.<br><br>
+  $360 \div 40 = 9^\circ$ per person.
+  <table>
+    <tr><th>Drink</th><th>Frequency</th><th>Angle</th></tr>
+    <tr><td>Tea</td><td>15</td><td>$15 \times 9 = 135^\circ$</td></tr>
+    <tr><td>Coffee</td><td>11</td><td>$11 \times 9 = 99^\circ$</td></tr>
+    <tr><td>Juice</td><td>8</td><td>$8 \times 9 = 72^\circ$</td></tr>
+    <tr><td>Water</td><td>6</td><td>$6 \times 9 = 54^\circ$</td></tr>
+    <tr><td><strong>Total</strong></td><td><strong>40</strong></td><td><strong>$360^\circ$</strong></td></tr>
+  </table>
+</div>
+
+
+<svg width="460" height="300" viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" aria-label="Pie chart of favourite drinks" style="display:block;margin:16px auto;">
+  <path d="M150,150 L150.0,40.0 A110,110 0 0,1 227.8,227.8 Z" fill="#3b82f6" stroke="#fff" stroke-width="2"/>
+  <path d="M150,150 L227.8,227.8 A110,110 0 0,1 61.0,214.7 Z" fill="#f59e0b" stroke="#fff" stroke-width="2"/>
+  <path d="M150,150 L61.0,214.7 A110,110 0 0,1 61.0,85.3 Z" fill="#16a34a" stroke="#fff" stroke-width="2"/>
+  <path d="M150,150 L61.0,85.3 A110,110 0 0,1 150.0,40.0 Z" fill="#a855f7" stroke="#fff" stroke-width="2"/>
+  <text x="210" y="129" text-anchor="middle" font-size="12" fill="#fff" font-weight="700">135°</text>
+  <text x="145" y="219" text-anchor="middle" font-size="12" fill="#fff" font-weight="700">99°</text>
+  <text x="85" y="154" text-anchor="middle" font-size="12" fill="#fff" font-weight="700">72°</text>
+  <text x="120" y="96" text-anchor="middle" font-size="12" fill="#fff" font-weight="700">54°</text>
+  <rect x="300" y="90" width="14" height="14" fill="#3b82f6"/><text x="320" y="102" font-size="12" fill="#374151">Tea (15)</text>
+  <rect x="300" y="115" width="14" height="14" fill="#f59e0b"/><text x="320" y="127" font-size="12" fill="#374151">Coffee (11)</text>
+  <rect x="300" y="140" width="14" height="14" fill="#16a34a"/><text x="320" y="152" font-size="12" fill="#374151">Juice (8)</text>
+  <rect x="300" y="165" width="14" height="14" fill="#a855f7"/><text x="320" y="177" font-size="12" fill="#374151">Water (6)</text>
+</svg>
+
+<div class="worked-example">
+  <strong>Reading a sector.</strong> A pie chart shows 200 people. The "cycle" sector is $81^\circ$.<br>
+  $\dfrac{81}{360} \times 200 = 45$ people.<br><br>
+  <strong>Finding the total.</strong> A $54^\circ$ sector represents 21 people. Then $1^\circ$ represents $21 \div 54 = \tfrac{7}{18}$ of a person, so the total is $\tfrac{7}{18} \times 360 = 140$ people. (Or: $360 \div 54 = \tfrac{20}{3}$, and $21 \times \tfrac{20}{3} = 140$.)
+</div>
+
+<div class="worked-example">
+  <strong>Comparing pie charts.</strong> School X (300 students) has a $72^\circ$ sector for "drama club". School Y (720 students) has a $40^\circ$ sector.<br><br>
+  X: $\dfrac{72}{360} \times 300 = 60$ students. &nbsp; Y: $\dfrac{40}{360} \times 720 = 80$ students.<br><br>
+  School Y has <strong>more</strong> students in drama club even though its sector is smaller &mdash; it is a smaller <em>proportion</em> of a much larger total.
+</div>
+
+<h2>6.1.5 Cumulative Frequency Graphs <span class="higher-tag">Higher</span></h2>
+
+<div class="definition">
+  <strong>Cumulative frequency</strong> is a running total of the frequencies. Plot each cumulative frequency at the <strong>upper class boundary</strong>, start at the lowest boundary with cumulative frequency 0, and join the points with a smooth curve or straight lines.<br><br>
+  With $n$ values: <strong>median</strong> at $\tfrac{n}{2}$, <strong>LQ</strong> at $\tfrac{n}{4}$, <strong>UQ</strong> at $\tfrac{3n}{4}$ on the cumulative frequency axis.
+</div>
+
+<div class="worked-example">
+  Heights of 100 seedlings:<br><br>
+  <table>
+    <tr><th>Height $h$ (cm)</th><th>Frequency</th><th>Cumulative frequency</th><th>Point to plot</th></tr>
+    <tr><td>$0 &lt; h \leq 5$</td><td>8</td><td>8</td><td>$(5, 8)$</td></tr>
+    <tr><td>$5 &lt; h \leq 10$</td><td>22</td><td>30</td><td>$(10, 30)$</td></tr>
+    <tr><td>$10 &lt; h \leq 15$</td><td>35</td><td>65</td><td>$(15, 65)$</td></tr>
+    <tr><td>$15 &lt; h \leq 20$</td><td>25</td><td>90</td><td>$(20, 90)$</td></tr>
+    <tr><td>$20 &lt; h \leq 25$</td><td>10</td><td>100</td><td>$(25, 100)$</td></tr>
+  </table>
+  Start the graph at $(0, 0)$.
+</div>
+
+
+<svg width="560" height="360" viewBox="0 0 560 360" xmlns="http://www.w3.org/2000/svg" aria-label="Cumulative frequency graph of seedling heights with median and quartiles" style="display:block;margin:16px auto;">
+  <text x="280" y="20" text-anchor="middle" font-size="13" font-weight="600" fill="#374151">Cumulative frequency graph (n = 100)</text>
+  <line x1="70" y1="310" x2="500" y2="310" stroke="#374151" stroke-width="2"/>
+  <line x1="70" y1="310" x2="70" y2="30" stroke="#374151" stroke-width="2"/>
+  
+  <text x="70" y="328" text-anchor="middle" font-size="11" fill="#374151">0</text>
+  <text x="150" y="328" text-anchor="middle" font-size="11" fill="#374151">5</text>
+  <text x="230" y="328" text-anchor="middle" font-size="11" fill="#374151">10</text>
+  <text x="310" y="328" text-anchor="middle" font-size="11" fill="#374151">15</text>
+  <text x="390" y="328" text-anchor="middle" font-size="11" fill="#374151">20</text>
+  <text x="470" y="328" text-anchor="middle" font-size="11" fill="#374151">25</text>
+  <text x="62" y="314" text-anchor="end" font-size="11" fill="#374151">0</text>
+  <text x="62" y="260" text-anchor="end" font-size="11" fill="#374151">20</text>
+  <text x="62" y="206" text-anchor="end" font-size="11" fill="#374151">40</text>
+  <text x="62" y="152" text-anchor="end" font-size="11" fill="#374151">60</text>
+  <text x="62" y="98" text-anchor="end" font-size="11" fill="#374151">80</text>
+  <text x="62" y="44" text-anchor="end" font-size="11" fill="#374151">100</text>
+  <text x="285" y="348" text-anchor="middle" font-size="12" fill="#374151">Height (cm)</text>
+  <text x="20" y="175" text-anchor="middle" font-size="12" fill="#374151" transform="rotate(-90,20,175)">Cumulative frequency</text>
+  <polyline points="70,310 150,288.4 230,229 310,134.5 390,67 470,40" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+  <g fill="#2563eb">
+    <circle cx="70" cy="310" r="4"/><circle cx="150" cy="288.4" r="4"/><circle cx="230" cy="229" r="4"/>
+    <circle cx="310" cy="134.5" r="4"/><circle cx="390" cy="67" r="4"/><circle cx="470" cy="40" r="4"/>
+  </g>
+  
+  <line x1="70" y1="242.5" x2="211.8" y2="242.5" stroke="#f59e0b" stroke-dasharray="5,3" stroke-width="1.5"/>
+  <line x1="211.8" y1="242.5" x2="211.8" y2="310" stroke="#f59e0b" stroke-dasharray="5,3" stroke-width="1.5"/>
+  <text x="205" y="302" text-anchor="end" font-size="11" fill="#b45309" font-weight="600">LQ ≈ 8.9</text>
+  
+  <line x1="70" y1="175" x2="275.7" y2="175" stroke="#dc2626" stroke-dasharray="5,3" stroke-width="1.5"/>
+  <line x1="275.7" y1="175" x2="275.7" y2="310" stroke="#dc2626" stroke-dasharray="5,3" stroke-width="1.5"/>
+  <text x="281" y="298" font-size="11" fill="#dc2626" font-weight="600">Median ≈ 12.9</text>
+  
+  <line x1="70" y1="107.5" x2="342" y2="107.5" stroke="#16a34a" stroke-dasharray="5,3" stroke-width="1.5"/>
+  <line x1="342" y1="107.5" x2="342" y2="310" stroke="#16a34a" stroke-dasharray="5,3" stroke-width="1.5"/>
+  <text x="348" y="270" font-size="11" fill="#16a34a" font-weight="600">UQ ≈ 17</text>
+</svg>
+
+<p>Reading the graph: LQ $\approx 8.9$ cm, median $\approx 12.9$ cm, UQ $\approx 17$ cm, so IQR $\approx 17 - 8.9 = 8.1$ cm. (A curve drawn by hand gives slightly different readings; mark schemes accept a range.)</p>
+
+<div class="worked-example">
+  <strong>"How many are more than&hellip;?"</strong> Estimate how many seedlings are taller than 18 cm.<br><br>
+  Read up from 18 cm: cumulative frequency $\approx 80$. So about $100 - 80 = 20$ seedlings are taller than 18 cm.
+</div>
+
+<div class="exam-tip">
+  Plot at the <strong>upper</strong> boundary, never the midpoint. Leave your reading lines on the graph &mdash; they earn method marks. For "more than" questions, subtract your reading from the total.
+</div>
+
+<h2>6.1.6 Histograms <span class="higher-tag">Higher</span></h2>
+
+<div class="definition">
+  A <strong>histogram</strong> shows grouped continuous data on a continuous horizontal scale, with <strong>no gaps</strong> between bars. The <strong>area</strong> of each bar represents its frequency, so the vertical axis is <strong>frequency density</strong>. When all classes have the same width, bar heights are in proportion to the frequencies; with <strong>unequal</strong> widths you must use frequency density.
+</div>
+
+<div class="formula-box">
+  $$\text{Frequency density} = \frac{\text{frequency}}{\text{class width}} \qquad \text{Frequency} = \text{frequency density} \times \text{class width}$$
+</div>
+
+<div class="worked-example">
+  Masses of 65 letters:<br><br>
+  <table>
+    <tr><th>Mass $m$ (g)</th><th>Frequency</th><th>Class width</th><th>Frequency density</th></tr>
+    <tr><td>$0 &lt; m \leq 20$</td><td>12</td><td>20</td><td>$12 \div 20 = 0.6$</td></tr>
+    <tr><td>$20 &lt; m \leq 30$</td><td>18</td><td>10</td><td>$18 \div 10 = 1.8$</td></tr>
+    <tr><td>$30 &lt; m \leq 35$</td><td>14</td><td>5</td><td>$14 \div 5 = 2.8$</td></tr>
+    <tr><td>$35 &lt; m \leq 40$</td><td>11</td><td>5</td><td>$11 \div 5 = 2.2$</td></tr>
+    <tr><td>$40 &lt; m \leq 60$</td><td>10</td><td>20</td><td>$10 \div 20 = 0.5$</td></tr>
+  </table>
+</div>
+
+
+<svg width="540" height="320" viewBox="0 0 540 320" xmlns="http://www.w3.org/2000/svg" aria-label="Histogram of letter masses with unequal class widths" style="display:block;margin:16px auto;">
+  <text x="280" y="20" text-anchor="middle" font-size="13" font-weight="600" fill="#374151">Histogram — masses of letters</text>
+  <line x1="60" y1="270" x2="500" y2="270" stroke="#374151" stroke-width="2"/>
+  <line x1="60" y1="270" x2="60" y2="40" stroke="#374151" stroke-width="2"/>
+  
+  <text x="60" y="286" text-anchor="middle" font-size="11" fill="#374151">0</text>
+  <text x="200" y="286" text-anchor="middle" font-size="11" fill="#374151">20</text>
+  <text x="270" y="286" text-anchor="middle" font-size="11" fill="#374151">30</text>
+  <text x="340" y="286" text-anchor="middle" font-size="11" fill="#374151">40</text>
+  <text x="410" y="286" text-anchor="middle" font-size="11" fill="#374151">50</text>
+  <text x="480" y="286" text-anchor="middle" font-size="11" fill="#374151">60</text>
+  <text x="54" y="274" text-anchor="end" font-size="11" fill="#374151">0</text>
+  <text x="54" y="204" text-anchor="end" font-size="11" fill="#374151">1</text>
+  <text x="54" y="134" text-anchor="end" font-size="11" fill="#374151">2</text>
+  <text x="54" y="64" text-anchor="end" font-size="11" fill="#374151">3</text>
+  <text x="280" y="306" text-anchor="middle" font-size="12" fill="#374151">Mass m (grams)</text>
+  <text x="18" y="160" text-anchor="middle" font-size="12" fill="#374151" transform="rotate(-90,18,160)">Frequency density</text>
+  <rect x="60" y="228" width="140" height="42" fill="#93c5fd" stroke="#1e40af" stroke-width="1.5"/>
+  <rect x="200" y="144" width="70" height="126" fill="#3b82f6" stroke="#1e40af" stroke-width="1.5"/>
+  <rect x="270" y="74" width="35" height="196" fill="#2563eb" stroke="#1e40af" stroke-width="1.5"/>
+  <rect x="305" y="116" width="35" height="154" fill="#3b82f6" stroke="#1e40af" stroke-width="1.5"/>
+  <rect x="340" y="235" width="140" height="35" fill="#93c5fd" stroke="#1e40af" stroke-width="1.5"/>
+  <text x="130" y="222" text-anchor="middle" font-size="10" fill="#1e3a5f" font-weight="600">0.6</text>
+  <text x="235" y="138" text-anchor="middle" font-size="10" fill="#1e3a5f" font-weight="600">1.8</text>
+  <text x="287.5" y="68" text-anchor="middle" font-size="10" fill="#1e3a5f" font-weight="600">2.8</text>
+  <text x="322.5" y="110" text-anchor="middle" font-size="10" fill="#1e3a5f" font-weight="600">2.2</text>
+  <text x="410" y="229" text-anchor="middle" font-size="10" fill="#1e3a5f" font-weight="600">0.5</text>
+</svg>
+
+<div class="worked-example">
+  <strong>Part of a class.</strong> Estimate how many letters have a mass between 25 g and 50 g.<br><br>
+  25 to 30: $5 \times 1.8 = 9$; &nbsp; 30 to 40: $14 + 11 = 25$; &nbsp; 40 to 50: $10 \times 0.5 = 5$.<br>
+  Estimate $= 9 + 25 + 5 = 39$ letters (assuming the values are spread evenly within each class).
+</div>
+
+<div class="worked-example">
+  <strong>Finding the total.</strong> A histogram has bars $0$&ndash;$10$ with FD 1.4, $10$&ndash;$25$ with FD 2 and $25$&ndash;$45$ with FD 0.65.<br><br>
+  Frequencies: $10 \times 1.4 = 14$, $15 \times 2 = 30$, $20 \times 0.65 = 13$. Total $= 57$.
+</div>
+
+<div class="exam-tip">
+  If the frequency density axis has no numbers, use a class whose frequency you know to find the scale (frequency $\div$ width $=$ FD for that bar's height). Label the axis "Frequency density", never "Frequency".
+</div>
+
+<h3>Choosing a diagram for grouped data</h3>
+<table>
+  <tr><th>Diagram</th><th>Use it to&hellip;</th></tr>
+  <tr><td>Frequency polygon</td><td>Show the shape of grouped data and compare two distributions on one grid</td></tr>
+  <tr><td>Histogram <span class="higher-tag">Higher</span></td><td>Display continuous data, especially with unequal class widths</td></tr>
+  <tr><td>Cumulative frequency graph <span class="higher-tag">Higher</span></td><td>Estimate the median, quartiles and "how many above/below" a value</td></tr>
+  <tr><td>Box plot <span class="higher-tag">Higher</span></td><td>Compare medians and IQRs of two or more data sets at a glance</td></tr>
+</table>
+
+<h2>Summary</h2>
+<ul>
+  <li>Pie chart angle $= \dfrac{\text{frequency}}{\text{total}} \times 360°$</li>
+  <li>Check the scale and the key before reading a chart.</li>
+  <li>Higher: plot cumulative frequency at the top end of each class.</li>
+  <li>Higher: read the median at half the total frequency.</li>
+  <li>Higher: frequency density = frequency ÷ class width, and the area of a histogram bar stands for frequency.</li>
+</ul>
+
+</div>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+        delimiters: [{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}]
+    });
+});
+</script>
+</body>
+</html>

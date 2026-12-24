@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RAG Learning — Edexcel IGCSE Mathematics Notes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.117.2/dist/umd/supabase.js" integrity="sha384-Rj26LVGvoeRVR6+mwQmFfcR3QOBEwT+ZmuCWpuiqeTzJpCs0ER4ITAWGb4Hiy3Ok" crossorigin="anonymous"></script>
+  <script src="../level-config.js"></script>
+  <script src="../supabase-config.js"></script>
+  <script src="../study-tracker.js"></script>
+  <script src="../nav-gating.js"></script>
+  <script src="../admin-nav.js"></script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #EAF2FC;
+      --surface: #FFFFFF;
+      --surface2: #F0F6FD;
+      --border: #B8D0E8;
+      --border-hover: #2563EB;
+      --text: #0B1E3F;
+      --muted: #445F85;
+      --muted2: #7891B0;
+      --accent: #2563EB;
+      --accent-dark: #1D4ED8;
+      --accent-dim: rgba(37,99,235,0.1);
+      --accent-glow: rgba(37,99,235,0.2);
+      --font-display: 'DM Serif Display', serif;
+      --font-body: 'DM Sans', sans-serif;
+      --sidebar-w: 240px;
+      --topics-w: 300px;
+    }
+
+    html, body { height: 100%; background: var(--bg); color: var(--text); font-family: var(--font-body); font-size: 15px; -webkit-font-smoothing: antialiased; }
+
+    .app { display: flex; height: 100vh; overflow: hidden; }
+
+    .sidebar {
+      width: var(--sidebar-w); background: var(--surface);
+      border-right: 1px solid var(--border);
+      display: flex; flex-direction: column;
+      padding: 24px 0; flex-shrink: 0;
+      box-shadow: 2px 0 16px rgba(37,99,235,0.08);
+      overflow-y: auto;
+    }
+    .sidebar::-webkit-scrollbar { width: 4px; }
+    .sidebar::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
+
+    .sidebar-logo {
+      display: flex; align-items: center; gap: 10px;
+      padding: 0 20px 24px; border-bottom: 1px solid var(--border); margin-bottom: 16px;
+    }
+    .logo-img { width: 24px; height: 24px; display: inline-block; vertical-align: middle; flex-shrink: 0; }
+    .logo-text { font-family: var(--font-display); font-size: 18px; }
+
+    .nav-section { padding: 0 12px; margin-bottom: 8px; }
+    .nav-label { font-size: 10px; font-weight: 600; color: var(--muted2); text-transform: uppercase; letter-spacing: 0.1em; padding: 0 8px; margin-bottom: 4px; }
+    .nav-item {
+      display: flex; align-items: center; gap: 10px;
+      padding: 9px 10px; border-radius: 8px; font-size: 14px; color: var(--muted);
+      cursor: pointer; transition: all 0.15s; text-decoration: none;
+      border: none; background: none; width: 100%; text-align: left; font-family: var(--font-body);
+    }
+    .nav-item:hover { background: var(--surface2); color: var(--text); }
+    .nav-item.active { background: var(--accent-dim); color: var(--accent-dark); font-weight: 500; }
+    .nav-icon { width: 18px; text-align: center; font-size: 15px; flex-shrink: 0; }
+
+    .sidebar-bottom { margin-top: auto; padding: 16px 12px 0; border-top: 1px solid var(--border); }
+    .user-chip { display: flex; align-items: center; gap: 10px; padding: 10px; border-radius: 10px; background: var(--surface2); border: 1px solid var(--border); }
+    .avatar { width: 32px; height: 32px; border-radius: 50%; background: var(--accent-dim); border: 2px solid var(--accent); display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 600; color: var(--accent-dark); flex-shrink: 0; }
+    .user-info { flex: 1; min-width: 0; }
+    .user-name  { font-size: 13px; font-weight: 500; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .user-email { font-size: 11px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .logout-btn { background: none; border: none; color: var(--muted); cursor: pointer; padding: 4px; border-radius: 6px; font-size: 14px; transition: color 0.15s; flex-shrink: 0; }
+    .logout-btn:hover { color: #DC2626; }
+
+    /* ── SIGN-OUT CONFIRM MODAL ── */
+    .signout-overlay { position: fixed; inset: 0; background: rgba(11,30,63,0.45); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); display: none; align-items: center; justify-content: center; z-index: 1000; }
+    .signout-overlay.active { display: flex; }
+    .signout-modal { background: var(--surface, #fff); border: 1px solid var(--border, #B8D0E8); border-radius: 16px; padding: 28px; width: 90%; max-width: 400px; box-shadow: 0 20px 60px rgba(11,30,63,0.25); text-align: center; animation: signoutPop 0.22s cubic-bezier(0.16,1,0.3,1) both; }
+    @keyframes signoutPop { from { opacity: 0; transform: scale(0.94) translateY(8px); } to { opacity: 1; transform: scale(1) translateY(0); } }
+    .signout-icon { width: 52px; height: 52px; border-radius: 50%; background: var(--red-bg, rgba(220,38,38,0.07)); border: 1px solid var(--red-border, rgba(220,38,38,0.18)); display: flex; align-items: center; justify-content: center; font-size: 24px; color: var(--red-text, #B91C1C); margin: 0 auto 14px; }
+    .signout-title { font-family: var(--font-display, 'DM Serif Display', serif); font-size: 22px; color: var(--text, #0B1E3F); margin-bottom: 6px; }
+    .signout-msg { font-size: 14px; color: var(--muted, #445F85); margin-bottom: 22px; line-height: 1.5; }
+    .signout-actions { display: flex; gap: 10px; }
+    .signout-btn { flex: 1; padding: 11px 16px; border-radius: 10px; font-size: 14px; font-weight: 500; font-family: var(--font-body, 'DM Sans', sans-serif); cursor: pointer; transition: all 0.15s; border: 1px solid transparent; }
+    .signout-btn.cancel { background: var(--surface2, #F0F6FD); color: var(--text, #0B1E3F); border-color: var(--border, #B8D0E8); }
+    .signout-btn.cancel:hover { background: var(--surface3, #DBE8F6); border-color: var(--border-hover, #2563EB); }
+    .signout-btn.confirm { background: var(--red, #DC2626); color: #fff; }
+    .signout-btn.confirm:hover { background: var(--red-text, #B91C1C); }
+
+
+    .topics-panel {
+      width: var(--topics-w); background: var(--surface);
+      border-right: 1px solid var(--border);
+      display: flex; flex-direction: column;
+      flex-shrink: 0; overflow: hidden;
+    }
+
+    .topics-header {
+      padding: 28px 22px 20px;
+      border-bottom: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+    .topics-subject { font-size: 11px; font-weight: 600; color: var(--accent); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 6px; }
+    .topics-title { font-family: var(--font-display); font-size: 21px; letter-spacing: -0.01em; }
+    .topics-board {
+      display: inline-flex; align-items: center; gap: 6px;
+      margin-top: 10px; padding: 4px 12px; border-radius: 20px;
+      background: var(--accent-dim); border: 1px solid rgba(37,99,235,0.25);
+      font-size: 11px; font-weight: 600; color: var(--accent-dark);
+    }
+
+    .topics-body { flex: 1; overflow-y: auto; padding: 14px; }
+    .topics-body::-webkit-scrollbar { width: 4px; }
+    .topics-body::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
+
+    .paper-label {
+      font-size: 10px; font-weight: 600; color: var(--muted2);
+      text-transform: uppercase; letter-spacing: 0.1em;
+      padding: 10px 10px 6px; margin-top: 10px;
+    }
+    .paper-label:first-child { margin-top: 0; }
+
+    .topic-btn {
+      display: flex; flex-direction: column;
+      width: 100%; padding: 12px 14px;
+      border: 1px solid transparent; border-radius: 12px;
+      background: none; cursor: pointer; text-align: left;
+      font-family: var(--font-body); transition: all 0.15s;
+      margin-bottom: 6px;
+    }
+    .topic-btn:hover { background: var(--surface2); border-color: var(--border); }
+    .topic-btn.active { background: var(--accent-dim); border-color: rgba(37,99,235,0.3); }
+
+    .topic-main { display: flex; align-items: center; gap: 12px; width: 100%; }
+
+    .topic-num {
+      width: 30px; height: 30px; border-radius: 9px; flex-shrink: 0;
+      background: var(--surface2); border: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 10px; font-weight: 700; color: var(--muted);
+    }
+    .topic-btn.active .topic-num { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+    .topic-info { flex: 1; min-width: 0; }
+    .topic-name { font-size: 13.5px; font-weight: 500; color: var(--text); line-height: 1.4; }
+    .topic-btn.active .topic-name { color: var(--accent-dark); font-weight: 600; }
+    .topic-sub  { font-size: 11.5px; color: var(--muted); margin-top: 3px; }
+
+    .rag-dot {
+      width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0;
+      background: var(--border); transition: background 0.3s;
+    }
+    .rag-dot.green { background: #22C55E; box-shadow: 0 0 6px rgba(34,197,94,0.4); }
+    .rag-dot.amber { background: #F59E0B; box-shadow: 0 0 6px rgba(245,158,11,0.4); }
+    .rag-dot.red   { background: #EF4444; box-shadow: 0 0 6px rgba(239,68,68,0.4); }
+
+    .viewer { flex: 1; display: flex; flex-direction: column; overflow: hidden; }
+
+    .viewer-header {
+      padding: 20px 32px; border-bottom: 1px solid var(--border);
+      background: var(--surface); display: flex; align-items: center; justify-content: space-between;
+      flex-shrink: 0;
+    }
+    .viewer-title { font-family: var(--font-display); font-size: 22px; letter-spacing: -0.01em; }
+    .viewer-sub   { font-size: 13px; color: var(--muted); margin-top: 3px; }
+    .viewer-actions { display: flex; gap: 8px; }
+    .viewer-btn {
+      display: flex; align-items: center; gap: 6px;
+      padding: 8px 14px; border-radius: 8px;
+      font-size: 13px; font-weight: 500; cursor: pointer;
+      text-decoration: none; transition: all 0.15s;
+      border: 1px solid var(--border); background: var(--surface2); color: var(--muted);
+      font-family: var(--font-body);
+    }
+    .viewer-btn:hover { border-color: var(--border-hover); color: var(--text); }
+    .viewer-btn.primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+      color: #fff; border-color: var(--accent);
+      box-shadow: 0 2px 8px var(--accent-glow);
+    }
+    .viewer-btn.primary:hover { filter: brightness(1.05); }
+
+    .pdf-frame { flex: 1; border: none; display: block; }
+
+    .empty-state {
+      flex: 1; display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      gap: 14px; padding: 48px; text-align: center;
+    }
+    .empty-icon { font-size: 52px; opacity: 0.5; }
+    .empty-title { font-family: var(--font-display); font-size: 22px; color: var(--text); }
+    .empty-sub { font-size: 14px; color: var(--muted); line-height: 1.6; max-width: 320px; }
+  
+    .mobile-menu-btn {
+      display: none; width: 36px; height: 36px; border-radius: 10px;
+      background: var(--surface); border: 1px solid var(--border);
+      align-items: center; justify-content: center; cursor: pointer;
+      font-size: 18px;
+    }
+    .mobile-overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.3); z-index: 99; }
+    .mobile-overlay.active { display: block; }
+    @media (max-width: 768px) {
+      .mobile-menu-btn { display: flex; }
+      .sidebar { position: fixed; transform: translateX(-100%); transition: transform 0.3s ease; z-index: 100; top: 0; left: 0; bottom: 0; }
+      .sidebar.open { transform: translateX(0); }
+      .main { margin-left: 0 !important; padding: 16px 14px !important; }
+    }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+  </style>
+  <script src="../notes-mobile.js" defer></script>
+</head>
+<body>
+<div class="app">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <a href="../Dashboard.html" class="sidebar-logo" style="text-decoration:none;color:inherit;cursor:pointer;">
+      <img src="../favicon.svg" alt="RAG Learning" class="logo-img" />
+      <div class="logo-text">RAG Learning</div>
+    </a>
+
+    <div class="nav-section">
+      <div class="nav-label">Menu</div>
+      <a class="nav-item" href="../Dashboard.html"><span class="nav-icon">⊞</span> Dashboard</a>
+      <a class="nav-item" href="../breakdown.html"><span class="nav-icon">📊</span> Breakdown</a>
+      <a class="nav-item active" href="../notes.html"><span class="nav-icon">📄</span> Notes</a>
+      <a class="nav-item" href="../Dashboard.html#diagnostic"><span class="nav-icon">◎</span> Diagnostic</a>
+      <a class="nav-item" href="../medals.html"><span class="nav-icon">🏅</span> Medals</a>
+      <a class="nav-item" href="../practice.html"><span class="nav-icon">✦</span> Practice questions</a>
+    </div>
+
+    <div class="nav-section" style="margin-top:8px;">
+      <div class="nav-label">Premium</div>
+      <a class="nav-item" href="#" style="opacity:0.5;"><span class="nav-icon">📆</span> Revision timetable <span style="margin-left:auto;font-size:10px;color:#D97706;font-weight:600;">PRO</span></a>
+      <a class="nav-item" href="#" style="opacity:0.5;"><span class="nav-icon">🃏</span> Flashcards <span style="margin-left:auto;font-size:10px;color:#D97706;font-weight:600;">PRO</span></a>
+      <a class="nav-item" href="#" style="opacity:0.5;"><span class="nav-icon">📜</span> Test history <span style="margin-left:auto;font-size:10px;color:#D97706;font-weight:600;">PRO</span></a>
+      <a class="nav-item" href="#" style="opacity:0.5;"><span class="nav-icon">🤖</span> AI feedback <span style="margin-left:auto;font-size:10px;color:#D97706;font-weight:600;">PRO</span></a>
+      <a class="nav-item" href="#" style="opacity:0.5;"><span class="nav-icon">📄</span> Past papers <span style="margin-left:auto;font-size:10px;color:#D97706;font-weight:600;">PRO</span></a>
+      <a class="nav-item" href="#" style="opacity:0.5;"><span class="nav-icon">📋</span> Mark schemes <span style="margin-left:auto;font-size:10px;color:#D97706;font-weight:600;">PRO</span></a>
+    </div>
+
+    <div class="nav-section" style="margin-top:8px;">
+      <div class="nav-label">Account</div>
+      <a class="nav-item" href="../auth/setup.html"><span class="nav-icon">✏️</span> Edit subjects</a>
+      <a class="nav-item" href="../settings.html"><span class="nav-icon">⚙</span> Settings</a>
+    </div>
+
+    <div class="sidebar-bottom">
+      <div class="user-chip">
+        <div class="avatar" id="avatarInitials" onclick="location.href='../settings.html'" style="cursor:pointer" title="Account settings">?</div>
+        <div class="user-info" onclick="location.href='../settings.html'" style="cursor:pointer" title="Account settings">
+          <div class="user-name"  id="sidebarName">Loading…</div>
+        </div>
+        <button class="logout-btn" onclick="confirmSignOut()" title="Sign out">⏻</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Topics panel -->
+  <div class="topics-panel">
+    <div class="topics-header">
+      <div class="topics-subject">Mathematics</div>
+      <div class="topics-title">Revision Notes</div>
+      <div class="topics-board">🔢 Edexcel IGCSE · GCSE</div>
+    </div>
+
+    <div class="topics-body">
+
+      <div class="paper-label">Section 1: Numbers and the Number System</div>
+
+      <button class="topic-btn" id="topicBtn-1.1" onclick="openTopic(this, '1.1', 'Integers, Fractions & Decimals', '../notes-maths-edexcel-igcse/1.1_integers_fractions_decimals.html')">
+        <div class="topic-main">
+          <div class="topic-num">1.1</div>
+          <div class="topic-info">
+            <div class="topic-name">Integers, Fractions & Decimals</div>
+            <div class="topic-sub">Four operations, negative numbers, order of operations, primes, HCF and LCM, fractions, recurring decimals (Higher)</div>
+          </div>
+          <span class="rag-dot" id="rag-1.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-1.2" onclick="openTopic(this, '1.2', 'Powers, Roots & Standard Form', '../notes-maths-edexcel-igcse/1.2_powers_roots_standard_form.html')">
+        <div class="topic-main">
+          <div class="topic-num">1.2</div>
+          <div class="topic-info">
+            <div class="topic-name">Powers, Roots & Standard Form</div>
+            <div class="topic-sub">Squares, cubes and roots, index laws, standard form, surds and fractional indices (Higher)</div>
+          </div>
+          <span class="rag-dot" id="rag-1.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-1.3" onclick="openTopic(this, '1.3', 'Set Language & Venn Diagrams', '../notes-maths-edexcel-igcse/1.3_set_language_venn_diagrams.html')">
+        <div class="topic-main">
+          <div class="topic-num">1.3</div>
+          <div class="topic-info">
+            <div class="topic-name">Set Language & Venn Diagrams</div>
+            <div class="topic-sub">Set notation, union, intersection and complement, Venn diagram problems, subsets and n(A) (Higher)</div>
+          </div>
+          <span class="rag-dot" id="rag-1.3"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-1.4" onclick="openTopic(this, '1.4', 'Percentages, Interest & Depreciation', '../notes-maths-edexcel-igcse/1.4_percentages_interest_depreciation.html')">
+        <div class="topic-main">
+          <div class="topic-num">1.4</div>
+          <div class="topic-info">
+            <div class="topic-name">Percentages, Interest & Depreciation</div>
+            <div class="topic-sub">Percentages of amounts, percentage change, reverse percentages, compound interest, depreciation</div>
+          </div>
+          <span class="rag-dot" id="rag-1.4"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-1.5" onclick="openTopic(this, '1.5', 'Ratio & Proportion', '../notes-maths-edexcel-igcse/1.5_ratio_proportion.html')">
+        <div class="topic-main">
+          <div class="topic-num">1.5</div>
+          <div class="topic-info">
+            <div class="topic-name">Ratio & Proportion</div>
+            <div class="topic-sub">Simplifying and sharing ratios, map scales, recipes, best buys, exchange rates, inverse proportion problems</div>
+          </div>
+          <span class="rag-dot" id="rag-1.5"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-1.6" onclick="openTopic(this, '1.6', 'Accuracy, Bounds & Units', '../notes-maths-edexcel-igcse/1.6_accuracy_bounds_units.html')">
+        <div class="topic-main">
+          <div class="topic-num">1.6</div>
+          <div class="topic-info">
+            <div class="topic-name">Accuracy, Bounds & Units</div>
+            <div class="topic-sub">Rounding, estimating, upper and lower bounds, metric units, time and money, calculating with bounds (Higher)</div>
+          </div>
+          <span class="rag-dot" id="rag-1.6"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">Section 2: Equations, Formulae and Identities</div>
+
+      <button class="topic-btn" id="topicBtn-2.1" onclick="openTopic(this, '2.1', 'Algebraic Manipulation', '../notes-maths-edexcel-igcse/2.1_algebraic_manipulation.html')">
+        <div class="topic-main">
+          <div class="topic-num">2.1</div>
+          <div class="topic-info">
+            <div class="topic-name">Algebraic Manipulation</div>
+            <div class="topic-sub">Substitution, index laws, expanding and factorising, algebraic fractions and three brackets (Higher)</div>
+          </div>
+          <span class="rag-dot" id="rag-2.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-2.2" onclick="openTopic(this, '2.2', 'Formulae & Proof', '../notes-maths-edexcel-igcse/2.2_formulae_proof.html')">
+        <div class="topic-main">
+          <div class="topic-num">2.2</div>
+          <div class="topic-info">
+            <div class="topic-name">Formulae & Proof</div>
+            <div class="topic-sub">Writing and using formulae, changing the subject, harder rearranging and algebraic proof (Higher)</div>
+          </div>
+          <span class="rag-dot" id="rag-2.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-2.3" onclick="openTopic(this, '2.3', 'Linear & Simultaneous Equations, Inequalities', '../notes-maths-edexcel-igcse/2.3_linear_simultaneous_equations_inequalities.html')">
+        <div class="topic-main">
+          <div class="topic-num">2.3</div>
+          <div class="topic-info">
+            <div class="topic-name">Linear & Simultaneous Equations, Inequalities</div>
+            <div class="topic-sub">Linear equations, simultaneous equations, linear inequalities, number lines and regions</div>
+          </div>
+          <span class="rag-dot" id="rag-2.3"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-2.4" onclick="openTopic(this, '2.4', 'Quadratic Equations & Inequalities', '../notes-maths-edexcel-igcse/2.4_quadratic_equations_inequalities.html')">
+        <div class="topic-main">
+          <div class="topic-num">2.4</div>
+          <div class="topic-info">
+            <div class="topic-name">Quadratic Equations & Inequalities</div>
+            <div class="topic-sub">Factorising, the formula and completing the square (Higher), quadratic inequalities (Higher), linear and quadratic simultaneous equations (Higher)</div>
+          </div>
+          <span class="rag-dot" id="rag-2.4"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-2.5" onclick="openTopic(this, '2.5', 'Direct & Inverse Proportion Equations', '../notes-maths-edexcel-igcse/2.5_direct_inverse_proportion_equations.html')">
+        <div class="topic-main">
+          <div class="topic-num">2.5</div>
+          <div class="topic-info">
+            <div class="topic-name">Direct & Inverse Proportion Equations</div>
+            <div class="topic-sub">Higher: finding and using y = kx, y = kx², y = kx³, y = k/x and y = k/x²</div>
+          </div>
+          <span class="rag-dot" id="rag-2.5"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">Section 3: Sequences, Functions and Graphs</div>
+
+      <button class="topic-btn" id="topicBtn-3.1" onclick="openTopic(this, '3.1', 'Sequences & Arithmetic Series', '../notes-maths-edexcel-igcse/3.1_sequences_arithmetic_series.html')">
+        <div class="topic-main">
+          <div class="topic-num">3.1</div>
+          <div class="topic-info">
+            <div class="topic-name">Sequences & Arithmetic Series</div>
+            <div class="topic-sub">Term-to-term rules, the nth term, first term and common difference (Higher), sum of an arithmetic series (Higher)</div>
+          </div>
+          <span class="rag-dot" id="rag-3.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-3.2" onclick="openTopic(this, '3.2', 'Function Notation', '../notes-maths-edexcel-igcse/3.2_function_notation.html')">
+        <div class="topic-main">
+          <div class="topic-num">3.2</div>
+          <div class="topic-info">
+            <div class="topic-name">Function Notation</div>
+            <div class="topic-sub">Higher: f(x) and f : x →, domain and range, composite functions, inverse functions</div>
+          </div>
+          <span class="rag-dot" id="rag-3.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-3.3" onclick="openTopic(this, '3.3', 'Straight-Line Graphs', '../notes-maths-edexcel-igcse/3.3_straight_line_graphs.html')">
+        <div class="topic-main">
+          <div class="topic-num">3.3</div>
+          <div class="topic-info">
+            <div class="topic-name">Straight-Line Graphs</div>
+            <div class="topic-sub">Coordinates, midpoints, gradient, y = mx + c, real-life graphs, parallel and perpendicular lines (Higher)</div>
+          </div>
+          <span class="rag-dot" id="rag-3.3"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-3.4" onclick="openTopic(this, '3.4', 'Curves & Transforming Graphs', '../notes-maths-edexcel-igcse/3.4_curves_transforming_graphs.html')">
+        <div class="topic-main">
+          <div class="topic-num">3.4</div>
+          <div class="topic-info">
+            <div class="topic-name">Curves & Transforming Graphs</div>
+            <div class="topic-sub">Quadratic graphs, travel graphs, cubic, reciprocal and trigonometric graphs, transformations, tangents (Higher)</div>
+          </div>
+          <span class="rag-dot" id="rag-3.4"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-3.5" onclick="openTopic(this, '3.5', 'Calculus', '../notes-maths-edexcel-igcse/3.5_calculus.html')">
+        <div class="topic-main">
+          <div class="topic-num">3.5</div>
+          <div class="topic-info">
+            <div class="topic-name">Calculus</div>
+            <div class="topic-sub">Higher: differentiating powers of x, gradients, turning points, greatest and least values, velocity and acceleration</div>
+          </div>
+          <span class="rag-dot" id="rag-3.5"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">Section 4: Geometry and Trigonometry</div>
+
+      <button class="topic-btn" id="topicBtn-4.1" onclick="openTopic(this, '4.1', 'Angles, Polygons & Constructions', '../notes-maths-edexcel-igcse/4.1_angles_polygons_constructions.html')">
+        <div class="topic-main">
+          <div class="topic-num">4.1</div>
+          <div class="topic-info">
+            <div class="topic-name">Angles, Polygons & Constructions</div>
+            <div class="topic-sub">Angle facts, parallel lines, polygons, symmetry, bearings, scale drawings, ruler and compass constructions</div>
+          </div>
+          <span class="rag-dot" id="rag-4.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-4.2" onclick="openTopic(this, '4.2', 'Circle Theorems & Intersecting Chords', '../notes-maths-edexcel-igcse/4.2_circle_theorems_intersecting_chords.html')">
+        <div class="topic-main">
+          <div class="topic-num">4.2</div>
+          <div class="topic-info">
+            <div class="topic-name">Circle Theorems & Intersecting Chords</div>
+            <div class="topic-sub">Parts of a circle, tangents and chords, circle theorems (Higher), intersecting chords (Higher)</div>
+          </div>
+          <span class="rag-dot" id="rag-4.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-4.3" onclick="openTopic(this, '4.3', 'Pythagoras\' Theorem & Trigonometry', '../notes-maths-edexcel-igcse/4.3_pythagoras_theorem_trigonometry.html')">
+        <div class="topic-main">
+          <div class="topic-num">4.3</div>
+          <div class="topic-info">
+            <div class="topic-name">Pythagoras' Theorem & Trigonometry</div>
+            <div class="topic-sub">Pythagoras, sine, cosine and tangent, sine and cosine rules (Higher), 3D problems (Higher)</div>
+          </div>
+          <span class="rag-dot" id="rag-4.3"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-4.4" onclick="openTopic(this, '4.4', 'Area, Volume & Surface Area', '../notes-maths-edexcel-igcse/4.4_area_volume_surface_area.html')">
+        <div class="topic-main">
+          <div class="topic-num">4.4</div>
+          <div class="topic-info">
+            <div class="topic-name">Area, Volume & Surface Area</div>
+            <div class="topic-sub">Perimeter and area, circles, prisms and cylinders, arcs and sectors (Higher), cones and spheres (Higher)</div>
+          </div>
+          <span class="rag-dot" id="rag-4.4"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-4.5" onclick="openTopic(this, '4.5', 'Similar Shapes', '../notes-maths-edexcel-igcse/4.5_similar_shapes.html')">
+        <div class="topic-main">
+          <div class="topic-num">4.5</div>
+          <div class="topic-info">
+            <div class="topic-name">Similar Shapes</div>
+            <div class="topic-sub">Scale factors and missing lengths, areas and volumes of similar shapes (Higher)</div>
+          </div>
+          <span class="rag-dot" id="rag-4.5"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-4.6" onclick="openTopic(this, '4.6', 'Speed, Density & Pressure', '../notes-maths-edexcel-igcse/4.6_speed_density_pressure.html')">
+        <div class="topic-main">
+          <div class="topic-num">4.6</div>
+          <div class="topic-info">
+            <div class="topic-name">Speed, Density & Pressure</div>
+            <div class="topic-sub">Average speed, density, pressure, rates, changing units</div>
+          </div>
+          <span class="rag-dot" id="rag-4.6"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">Section 5: Vectors and Transformation Geometry</div>
+
+      <button class="topic-btn" id="topicBtn-5.1" onclick="openTopic(this, '5.1', 'Vectors', '../notes-maths-edexcel-igcse/5.1_vectors.html')">
+        <div class="topic-main">
+          <div class="topic-num">5.1</div>
+          <div class="topic-info">
+            <div class="topic-name">Vectors</div>
+            <div class="topic-sub">Higher: column vectors, magnitude, adding and subtracting, vector proof</div>
+          </div>
+          <span class="rag-dot" id="rag-5.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-5.2" onclick="openTopic(this, '5.2', 'Transformations', '../notes-maths-edexcel-igcse/5.2_transformations.html')">
+        <div class="topic-main">
+          <div class="topic-num">5.2</div>
+          <div class="topic-info">
+            <div class="topic-name">Transformations</div>
+            <div class="topic-sub">Rotations, reflections, translations, enlargements, combining transformations</div>
+          </div>
+          <span class="rag-dot" id="rag-5.2"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">Section 6: Statistics and Probability</div>
+
+      <button class="topic-btn" id="topicBtn-6.1" onclick="openTopic(this, '6.1', 'Statistical Diagrams', '../notes-maths-edexcel-igcse/6.1_statistical_diagrams.html')">
+        <div class="topic-main">
+          <div class="topic-num">6.1</div>
+          <div class="topic-info">
+            <div class="topic-name">Statistical Diagrams</div>
+            <div class="topic-sub">Pictograms, bar charts, pie charts, two-way tables, cumulative frequency and histograms (Higher)</div>
+          </div>
+          <span class="rag-dot" id="rag-6.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-6.2" onclick="openTopic(this, '6.2', 'Averages & Spread', '../notes-maths-edexcel-igcse/6.2_averages_spread.html')">
+        <div class="topic-main">
+          <div class="topic-num">6.2</div>
+          <div class="topic-info">
+            <div class="topic-name">Averages & Spread</div>
+            <div class="topic-sub">Mean, median, mode and range, grouped data, quartiles and interquartile range (Higher)</div>
+          </div>
+          <span class="rag-dot" id="rag-6.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-6.3" onclick="openTopic(this, '6.3', 'Probability', '../notes-maths-edexcel-igcse/6.3_probability.html')">
+        <div class="topic-main">
+          <div class="topic-num">6.3</div>
+          <div class="topic-info">
+            <div class="topic-name">Probability</div>
+            <div class="topic-sub">Probability scale, sample spaces, relative and expected frequency, tree diagrams and conditional probability (Higher)</div>
+          </div>
+          <span class="rag-dot" id="rag-6.3"></span>
+        </div>
+      </button>
+
+    </div>
+  </div>
+
+  <!-- PDF Viewer -->
+  <div class="viewer" id="viewer">
+
+    <div class="empty-state" id="emptyState">
+      <div class="empty-icon">📄</div>
+      <div class="empty-title">Select a topic</div>
+      <div class="empty-sub">Choose a topic from the list on the left to open your revision notes.</div>
+    </div>
+
+    <div id="viewerContent" style="display:none; flex:1; flex-direction:column; overflow:hidden;">
+      <div class="viewer-header">
+        <div>
+          <div class="viewer-title" id="viewerTitle">Topic</div>
+          <div class="viewer-sub" id="viewerSub">Edexcel IGCSE GCSE Mathematics</div>
+        </div>
+        <div class="viewer-actions">
+          <a id="downloadBtn" href="#" download class="viewer-btn">⬇ Download PDF</a>
+          <a id="openBtn" href="#" target="_blank" class="viewer-btn primary">↗ Open full screen</a>
+        </div>
+      </div>
+      <iframe id="pdfFrame" class="pdf-frame" src=""></iframe>
+    </div>
+
+  </div>
+
+</div>
+
+<script>
+(async () => {
+  const { data: { user } } = await supabaseClient.auth.getUser();
+  if (!user) { window.location = '../auth/login.html'; return; }
+
+  const { data: profile } = await supabaseClient
+    .from('profiles').select('first_name, last_name, avatar_url').eq('id', user.id).single();
+  const first = profile?.first_name || '';
+  const last  = profile?.last_name  || '';
+  document.getElementById('sidebarName').textContent    = `${first} ${last}`.trim() || user.email;
+  queueMicrotask(() => { if (profile?.avatar_url) { const _av = document.getElementById('avatarInitials'), _img = document.createElement('img'); _img.src = profile.avatar_url; _img.alt = ''; _img.style.cssText = 'width:100%;height:100%;border-radius:50%;object-fit:cover;display:block;'; _av.replaceChildren(_img); } });
+  document.getElementById('avatarInitials').textContent = ((first[0]||'')+(last[0]||'')).toUpperCase() || '?';
+
+  const { data: rows } = await supabaseClient
+    .from('topic_progress')
+    .select('topic, rag_status')
+    .eq('user_id', user.id).eq('subject', 'Mathematics').eq('exam_board', 'Edexcel IGCSE');
+
+  if (rows) {
+    rows.forEach(row => {
+      const dot = document.getElementById(`rag-${row.topic}`);
+      if (dot) dot.className = `rag-dot ${row.rag_status}`;
+    });
+  }
+})();
+
+function confirmSignOut(){document.getElementById('signoutOverlay').classList.add('active');}
+function cancelSignOut(){document.getElementById('signoutOverlay').classList.remove('active');}
+async function logout() {
+  await supabaseClient.auth.signOut();
+  window.location = '../auth/login.html';
+}
+
+function openTopic(btn, num, name, path) {
+  document.querySelectorAll('.topic-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+
+  document.getElementById('emptyState').style.display = 'none';
+  document.getElementById('viewerContent').style.display = 'flex';
+
+  document.getElementById('viewerTitle').textContent = `${num} — ${name}`;
+  document.getElementById('viewerSub').textContent   = 'Edexcel IGCSE GCSE Mathematics';
+
+  document.getElementById('pdfFrame').src     = path;
+  document.getElementById('downloadBtn').href = path.replace(/.html$/, '.pdf');
+  document.getElementById('openBtn').href     = path;
+}
+</script>
+<div class="mobile-overlay" onclick="document.querySelector('.sidebar').classList.remove('open');this.classList.remove('active');"></div>
+
+<!-- ── SIGN-OUT CONFIRM MODAL ── -->
+<div class="signout-overlay" id="signoutOverlay" onclick="if(event.target===this)cancelSignOut()">
+  <div class="signout-modal" role="dialog" aria-modal="true" aria-labelledby="signoutTitle">
+    <div class="signout-icon">&#x23FB;</div>
+    <div class="signout-title" id="signoutTitle">Sign out?</div>
+    <div class="signout-msg">Are you sure you want to sign out? You'll need to log back in to access your notes, diagnostics and practice.</div>
+    <div class="signout-actions">
+      <button class="signout-btn cancel" onclick="cancelSignOut()">Cancel</button>
+      <button class="signout-btn confirm" onclick="logout()">Sign out</button>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

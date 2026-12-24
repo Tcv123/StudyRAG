@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edexcel IGCSE Mathematics 3.5 — Calculus</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        .worked-example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .worked-example::before { content: "Worked Example: "; font-weight: 700; color: #166534; }
+        .formula-box { background: #faf5ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag { display: inline-block; background: #7c3aed; color: #fff; font-size: 0.75rem; font-weight: 700; padding: 2px 8px; border-radius: 4px; margin-left: 8px; vertical-align: middle; }
+        .sohcahtoa { display: flex; gap: 12px; flex-wrap: wrap; margin: 16px 0; }
+        .soh-card { flex: 1 1 140px; background: #eff6ff; border: 2px solid #2563eb; border-radius: 8px; padding: 14px; text-align: center; }
+        .soh-card .label { font-size: 1.6rem; font-weight: 800; color: #1e40af; letter-spacing: 2px; }
+        .soh-card .formula { font-size: 0.95rem; color: #374151; margin-top: 6px; }
+        .katex-display { margin: 16px 0; }
+        @media print { body { padding: 20px; font-size: 11pt; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    </style>
+</head>
+<body>
+<div class="container">
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning</a></div>
+
+<h1>3.5 Calculus</h1>
+<p class="spec-ref">Pearson Edexcel International GCSE Mathematics A (4MA1) &mdash; Sequences, functions and graphs &mdash; Higher tier only &mdash; calculator allowed in both papers</p>
+
+<h2>3.5.1 What Differentiation Tells You <span class="higher-tag">Higher</span></h2>
+<p>A straight line has the same gradient everywhere. A curve does not. <strong>Differentiating</strong> the equation of a curve gives a formula for its gradient at any point. We write the result as $\dfrac{dy}{dx}$.</p>
+<div class="formula-box">
+  If $y = ax^n$ then $\dfrac{dy}{dx} = anx^{n-1}$<br><br><strong>Multiply by the power, then take 1 off the power.</strong>
+</div>
+<table><thead><tr><th>$y$</th><th>$\frac{dy}{dx}$</th><th>Why</th></tr></thead><tbody>
+<tr><td>$x^4$</td><td>$4x^3$</td><td>the rule with $a = 1$</td></tr>
+<tr><td>$5x^3$</td><td>$15x^2$</td><td>$5 \times 3 = 15$</td></tr>
+<tr><td>$7x$</td><td>$7$</td><td>the line $y = 7x$ has gradient 7</td></tr>
+<tr><td>$9$</td><td>$0$</td><td>a horizontal line has gradient 0</td></tr>
+<tr><td>$x^{-1}$</td><td>$-x^{-2}$</td><td>$-1 - 1 = -2$</td></tr></tbody></table>
+<p>Differentiate a sum one term at a time: if $y = 2x^3 - 5x^2 + 4x - 9$ then $\frac{dy}{dx} = 6x^2 - 10x + 4$.</p>
+<h3>Getting the equation ready</h3>
+<p>The rule only works on separate terms of the form $ax^n$, so rewrite the equation first.</p>
+<ul><li>Fractions with $x$ on the bottom: $y = \dfrac{3}{x^2} = 3x^{-2}$, so $\dfrac{dy}{dx} = -6x^{-3} = -\dfrac{6}{x^3}$.</li>
+<li>Brackets: $y = (x + 3)(x - 5) = x^2 - 2x - 15$, so $\dfrac{dy}{dx} = 2x - 2$.</li>
+<li>Division by one term: $y = \dfrac{x^3 + 4x}{x} = x^2 + 4$, so $\dfrac{dy}{dx} = 2x$.</li></ul>
+<div class="exam-tip">
+  Never differentiate each bracket, or the top and bottom of a fraction, separately. Expand or divide first.
+</div>
+
+<h2>3.5.2 Gradients and Tangents <span class="higher-tag">Higher</span></h2>
+<div class="worked-example">
+  Find the gradient of $y = x^3 - 2x$ at the point where $x = 2$.<br><br>
+  $\frac{dy}{dx} = 3x^2 - 2$. At $x = 2$ the gradient is $3 \times 4 - 2 = \mathbf{10}$.
+</div>
+<div class="worked-example">
+  Find the point on $y = 3x^2 - 4x + 2$ where the gradient is 14.<br><br>
+  $\frac{dy}{dx} = 6x - 4 = 14$, so $x = 3$.<br>
+  $y = 27 - 12 + 2 = 17$. The point is $\mathbf{(3, 17)}$.
+</div>
+<div class="worked-example">
+  Find the equation of the tangent to $y = x^2 - 5x + 9$ at $(4, 5)$.<br><br>
+  $\frac{dy}{dx} = 2x - 5$, so the gradient at $x = 4$ is 3.<br>
+  $5 = 3 \times 4 + c$, so $c = -7$. The tangent is $\mathbf{y = 3x - 7}$.
+</div>
+<div class="exam-tip">
+  Put $x$ into $\frac{dy}{dx}$ to get a <strong>gradient</strong>. Put $x$ into the original equation to get a <strong>$y$-coordinate</strong>.
+</div>
+
+<h2>3.5.3 Turning Points <span class="higher-tag">Higher</span></h2>
+<svg viewBox="0 0 420 170" width="420" style="display:block;margin:12px auto"><path d="M20 160 C70 -40 130 10 190 85 S 310 190 390 10" fill="none" stroke="#2563eb" stroke-width="3"/><line x1="55" y1="36" x2="135" y2="36" stroke="#dc2626" stroke-width="2"/><line x1="235" y1="132" x2="315" y2="132" stroke="#dc2626" stroke-width="2"/><text x="95" y="56" font-size="13" text-anchor="middle">maximum: gradient 0</text><text x="275" y="122" font-size="13" text-anchor="middle">minimum: gradient 0</text></svg>
+<p>At a <strong>turning point</strong> the tangent is horizontal, so $\dfrac{dy}{dx} = 0$.</p>
+<ol><li>Differentiate.</li><li>Set $\frac{dy}{dx} = 0$ and solve for $x$.</li><li>Put each $x$ into the equation of the curve to find $y$.</li><li>Use the shape of the graph to say which is a maximum and which is a minimum.</li></ol>
+<table><thead><tr><th>Curve</th><th>Shape</th><th>Turning points</th></tr></thead><tbody>
+<tr><td>Quadratic, positive $x^2$ term</td><td>U</td><td>one minimum</td></tr><tr><td>Quadratic, negative $x^2$ term</td><td>∩</td><td>one maximum</td></tr>
+<tr><td>Cubic, positive $x^3$ term</td><td>starts low, ends high</td><td>maximum on the left, minimum on the right</td></tr><tr><td>Cubic, negative $x^3$ term</td><td>starts high, ends low</td><td>minimum on the left, maximum on the right</td></tr></tbody></table>
+<div class="worked-example">
+  Find the turning points of $y = 2x^3 - 9x^2 + 12x - 1$ and say which is the maximum.<br><br>
+  $\frac{dy}{dx} = 6x^2 - 18x + 12 = 6(x - 1)(x - 2) = 0$, so $x = 1$ or $x = 2$.<br>
+  $x = 1$: $y = 2 - 9 + 12 - 1 = 4$. &nbsp; $x = 2$: $y = 16 - 36 + 24 - 1 = 3$.<br>
+  Turning points $\mathbf{(1, 4)}$ and $\mathbf{(2, 3)}$. The $x^3$ term is positive, so $(1, 4)$ on the left is the maximum.
+</div>
+
+<h2>3.5.4 Greatest and Least Values <span class="higher-tag">Higher</span></h2>
+<p>To find the greatest area, the least cost and so on, write the quantity in terms of <strong>one</strong> letter, then find its turning point.</p>
+<div class="worked-example">
+  A sheep pen is a rectangle against a wall. The other three sides use 60 m of fencing. Find the greatest area.<br><br>
+  Let the two sides that meet the wall be $x$ m. The side parallel to the wall is $60 - 2x$.<br>
+  $A = x(60 - 2x) = 60x - 2x^2$, so $\frac{dA}{dx} = 60 - 4x = 0$ and $x = 15$.<br>
+  $A = 15 \times 30 = \mathbf{450 \text{ m}^2}$. The $x^2$ term is negative, so this is a maximum.
+</div>
+<div class="exam-tip">
+  These questions often start &ldquo;Show that&hellip;&rdquo;. If you cannot do that part, use the given formula for the rest: the later marks are still available.
+</div>
+
+<h2>3.5.5 Rates of Change and Motion <span class="higher-tag">Higher</span></h2>
+<p>$\frac{dy}{dx}$ is the rate at which $y$ changes as $x$ changes. If $V$ is the volume of water after $t$ minutes, $\frac{dV}{dt}$ is the rate of flow.</p>
+<div class="formula-box">
+  Displacement $s$ &nbsp;&rarr;&nbsp; velocity $v = \dfrac{ds}{dt}$ &nbsp;&rarr;&nbsp; acceleration $a = \dfrac{dv}{dt}$
+</div>
+<div class="worked-example">
+  A particle moves in a straight line so that $s = t^3 - 9t^2 + 24t$ ($s$ in metres, $t$ in seconds). Find when it is at rest, and its acceleration when $t = 2$.<br><br>
+  $v = 3t^2 - 18t + 24$. At rest means $v = 0$: $3(t - 2)(t - 4) = 0$, so $t = \mathbf{2}$ and $t = \mathbf{4}$.<br>
+  $a = 6t - 18$. When $t = 2$, $a = \mathbf{-6 \text{ m/s}^2}$.
+</div>
+<div class="exam-tip">
+  Velocity can be negative, which means the particle is moving back the other way. <strong>Speed</strong> is the size of the velocity and is never negative.
+</div>
+
+<h2>Summary</h2>
+<ul>
+  <li>If $y = ax^n$ then $\frac{dy}{dx} = anx^{n-1}$.</li>
+  <li>Rewrite $\frac{1}{x}$ as $x^{-1}$, and expand brackets, before differentiating.</li>
+  <li>$\frac{dy}{dx}$ is the gradient. At a turning point it is 0.</li>
+  <li>Use the shape of the graph to decide between a maximum and a minimum.</li>
+  <li>$v = \frac{ds}{dt}$ and $a = \frac{dv}{dt}$</li>
+</ul>
+
+</div>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+        delimiters: [{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}]
+    });
+});
+</script>
+</body>
+</html>

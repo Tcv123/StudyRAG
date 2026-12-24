@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edexcel IGCSE Mathematics 6.2 — Averages &amp; Spread</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        .worked-example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .worked-example::before { content: "Worked Example: "; font-weight: 700; color: #166534; }
+        .formula-box { background: #faf5ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag { display: inline-block; background: #7c3aed; color: #fff; font-size: 0.75rem; font-weight: 700; padding: 2px 8px; border-radius: 4px; margin-left: 8px; vertical-align: middle; }
+        .sohcahtoa { display: flex; gap: 12px; flex-wrap: wrap; margin: 16px 0; }
+        .soh-card { flex: 1 1 140px; background: #eff6ff; border: 2px solid #2563eb; border-radius: 8px; padding: 14px; text-align: center; }
+        .soh-card .label { font-size: 1.6rem; font-weight: 800; color: #1e40af; letter-spacing: 2px; }
+        .soh-card .formula { font-size: 0.95rem; color: #374151; margin-top: 6px; }
+        .katex-display { margin: 16px 0; }
+        @media print { body { padding: 20px; font-size: 11pt; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    </style>
+</head>
+<body>
+<div class="container">
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning</a></div>
+
+<h1>6.2 Averages &amp; Spread</h1>
+<p class="spec-ref">Pearson Edexcel International GCSE Mathematics A (4MA1) &mdash; Statistics and probability &mdash; calculator allowed in both papers</p>
+
+<h2>6.2.1 Types of Data</h2>
+
+<div class="definition">
+  <strong>Discrete data</strong> &mdash; can only take certain values, usually found by <em>counting</em> (number of texts sent, shoe size).<br>
+  <strong>Continuous data</strong> &mdash; can take any value within a range, found by <em>measuring</em> (mass, time, length).<br>
+  <strong>Grouped data</strong> &mdash; values sorted into classes such as $10 &lt; t \leq 20$, used when there are many different values.<br><br>
+  Inequalities matter: in $10 &lt; t \leq 20$, a time of exactly 10 belongs to the class <em>below</em>, and exactly 20 belongs in this class.
+</div>
+
+<h2>6.2.2 Mean, Median, Mode and Range</h2>
+
+<div class="formula-box">
+  $$\text{Mean} = \frac{\text{total of the values}}{\text{number of values}} \qquad \text{Median} = \text{the }\left(\tfrac{n+1}{2}\right)\text{th value once the data is in order}$$
+  <strong>Mode</strong> = the most common value. &nbsp; <strong>Range</strong> = largest value $-$ smallest value (a measure of spread).
+</div>
+
+<div class="worked-example">
+  Data: 12, 7, 15, 9, 7, 18, 10, 14.<br><br>
+  Mean $= \dfrac{92}{8} = 11.5$<br>
+  In order: 7, 7, 9, 10, 12, 14, 15, 18. With $n = 8$ the median is the $4.5$th value, halfway between 10 and 12, so median $= 11$.<br>
+  Mode $= 7$. &nbsp; Range $= 18 - 7 = 11$.
+</div>
+
+<h3>Working backwards from a mean</h3>
+<p>Use $\text{total} = \text{mean} \times \text{number of values}$.</p>
+
+<div class="worked-example">
+  The mean of five numbers is 16. A sixth number is added and the mean becomes 17. Work out the sixth number.<br><br>
+  Old total $= 5 \times 16 = 80$. New total $= 6 \times 17 = 102$. Sixth number $= 102 - 80 = 22$.
+</div>
+
+<div class="worked-example">
+  14 boys did a mean of 6.5 hours of homework; 16 girls did a mean of 8 hours. Work out the mean for all 30 pupils.<br><br>
+  $\dfrac{14 \times 6.5 + 16 \times 8}{30} = \dfrac{91 + 128}{30} = \dfrac{219}{30} = 7.3$ hours.<br>
+  (Averaging the two means gives 7.25, which is wrong because the groups are different sizes.)
+</div>
+
+<h3>Outliers and choosing an average</h3>
+<div class="definition">
+  An <strong>outlier</strong> is a value that is much bigger or smaller than the rest. It may be a mistake or a genuine extreme value. Outliers have a big effect on the <strong>mean</strong> and the <strong>range</strong>, but very little effect on the median (or the IQR).
+</div>
+
+<table>
+  <tr><th>Average</th><th>Best when&hellip;</th><th>Weakness</th></tr>
+  <tr><td>Mean</td><td>Numerical data without outliers; uses every value</td><td>Pulled towards outliers</td></tr>
+  <tr><td>Median</td><td>Data has outliers or is skewed (rents, salaries, house prices)</td><td>Ignores most of the values</td></tr>
+  <tr><td>Mode</td><td>Categorical data, or the most popular item is needed (sizes to stock)</td><td>May not exist, or there may be several</td></tr>
+</table>
+
+<div class="worked-example">
+  Monthly rents on a street: £650, £700, £720, £740, £780, £2400.<br><br>
+  Mean $= 5990 \div 6 = 998.33$, i.e. £998.33. &nbsp; Median $= \dfrac{720 + 740}{2} = 730$, i.e. £730.<br>
+  The median is more typical: five of the six rents are below the mean, which has been dragged up by the outlier £2400.
+</div>
+
+<h2>6.2.3 Averages from a Frequency Table</h2>
+
+<div class="formula-box">
+  $$\text{Mean} = \frac{\sum fx}{\sum f} = \frac{\text{total of (value} \times \text{frequency)}}{\text{total frequency}}$$
+</div>
+
+<div class="worked-example">
+  Goals scored by a team in 25 matches:<br><br>
+  <table>
+    <tr><th>Goals $x$</th><th>Frequency $f$</th><th>$fx$</th><th>Running total</th></tr>
+    <tr><td>0</td><td>6</td><td>0</td><td>6</td></tr>
+    <tr><td>1</td><td>8</td><td>8</td><td>14</td></tr>
+    <tr><td>2</td><td>7</td><td>14</td><td>21</td></tr>
+    <tr><td>3</td><td>3</td><td>9</td><td>24</td></tr>
+    <tr><td>4</td><td>1</td><td>4</td><td>25</td></tr>
+    <tr><td><strong>Total</strong></td><td><strong>25</strong></td><td><strong>35</strong></td><td></td></tr>
+  </table>
+  Mean $= 35 \div 25 = 1.4$ goals. &nbsp; Mode $= 1$ goal.<br>
+  Median $=$ 13th value; the running total passes 13 in the "1" row (values 7 to 14), so median $= 1$ goal. &nbsp; Range $= 4 - 0 = 4$.
+</div>
+
+<div class="exam-tip">
+  Divide by the <strong>total frequency</strong> (25), not the number of rows (5). The mode is the <em>value</em> with the highest frequency (1 goal), not the frequency itself (8).
+</div>
+
+<h2>6.2.4 Grouped Frequency Tables</h2>
+
+<div class="definition">
+  With grouped data the individual values are lost, so:
+  <ul style="margin-bottom:0;">
+    <li>the mean can only be <strong>estimated</strong>, using the <strong>midpoint</strong> of each class;</li>
+    <li>we give the <strong>modal class</strong> (highest frequency) rather than a mode;</li>
+    <li>we find the <strong>class that contains the median</strong> using running totals.</li>
+  </ul>
+</div>
+
+<div class="worked-example">
+  Times taken by 50 people to solve a puzzle:<br><br>
+  <table>
+    <tr><th>Time $t$ (min)</th><th>$f$</th><th>Midpoint $x$</th><th>$fx$</th><th>Running total</th></tr>
+    <tr><td>$0 &lt; t \leq 4$</td><td>7</td><td>2</td><td>14</td><td>7</td></tr>
+    <tr><td>$4 &lt; t \leq 8$</td><td>16</td><td>6</td><td>96</td><td>23</td></tr>
+    <tr><td>$8 &lt; t \leq 12$</td><td>18</td><td>10</td><td>180</td><td>41</td></tr>
+    <tr><td>$12 &lt; t \leq 16$</td><td>9</td><td>14</td><td>126</td><td>50</td></tr>
+    <tr><td><strong>Total</strong></td><td><strong>50</strong></td><td></td><td><strong>416</strong></td><td></td></tr>
+  </table>
+  Estimated mean $= 416 \div 50 = 8.32$ minutes.<br>
+  Modal class: $8 &lt; t \leq 12$. &nbsp; The median is the $25.5$th value; running totals 23 then 41, so it lies in $8 &lt; t \leq 12$.
+</div>
+
+<div class="exam-tip">
+  Sense-check: an estimated mean must lie between the smallest and largest possible values (0 and 16 here). Getting 104 means you divided by 4 classes instead of 50 people.
+</div>
+
+<h2>6.2.5 Comparing Distributions</h2>
+
+<div class="definition">
+  A full comparison has <strong>two</strong> parts, each using numbers and written in context:
+  <ol style="margin-bottom:0;">
+    <li><strong>Average</strong> (mean or median): which group is higher or lower on average?</li>
+    <li><strong>Spread</strong> (range, or IQR on Higher): which group is more consistent? A smaller spread means more consistent.</li>
+  </ol>
+</div>
+
+<div class="worked-example">
+  Morning group's quiz scores: 14, 18, 15, 20, 17, 16, 19. Afternoon group: median 15, range 11.<br><br>
+  Morning: in order 14, 15, 16, 17, 18, 19, 20, so median $= 17$ and range $= 20 - 14 = 6$.<br>
+  The morning group had the higher median (17 vs 15), so they scored better on average.<br>
+  The morning group had the smaller range (6 vs 11), so their scores were more consistent.
+</div>
+
+<div class="exam-tip">
+  Write comparisons like "Group A's median is higher, so on average Group A ..." and "Group B's range is smaller, so Group B's ... were more consistent." Be careful with context: for race times, a <em>lower</em> average means <em>faster</em>.
+</div>
+
+<h2>6.2.6 Quartiles and Inter-Quartile Range <span class="higher-tag">Higher</span></h2>
+
+<div class="definition">
+  For ordered data with $n$ values:
+  <ul style="margin-bottom:0;">
+    <li><strong>Lower quartile (LQ)</strong> &mdash; the $\left(\tfrac{n+1}{4}\right)$th value; a quarter of the data is below it.</li>
+    <li><strong>Median</strong> &mdash; the $\left(\tfrac{n+1}{2}\right)$th value.</li>
+    <li><strong>Upper quartile (UQ)</strong> &mdash; the $\left(\tfrac{3(n+1)}{4}\right)$th value; three quarters of the data is below it.</li>
+  </ul>
+</div>
+
+<div class="formula-box">
+  $$\text{IQR} = \text{UQ} - \text{LQ}$$
+  The IQR is the spread of the <strong>middle half</strong> of the data, so extreme values do not affect it.
+</div>
+
+<div class="worked-example">
+  Reaction times (hundredths of a second) of 11 students: 13, 15, 18, 20, 21, 24, 26, 27, 30, 33, 36.<br><br>
+  $n + 1 = 12$: LQ $=$ 3rd value $= 18$; median $=$ 6th value $= 24$; UQ $=$ 9th value $= 30$.<br>
+  IQR $= 30 - 18 = 12$. &nbsp; Range $= 36 - 13 = 23$.
+</div>
+
+<div class="worked-example">
+  <strong>Testing for outliers.</strong> A common rule: a value is an outlier if it is more than $1.5 \times \text{IQR}$ above the UQ or below the LQ.<br>
+  Data: 2, 5, 6, 8, 9, 10, 12, 13, 14, 16, 31. &nbsp; LQ $= 6$, UQ $= 14$, IQR $= 8$, and $1.5 \times 8 = 12$.<br>
+  Upper limit $= 14 + 12 = 26$; lower limit $= 6 - 12 = -6$. Since $31 &gt; 26$, 31 is an outlier; no value is below $-6$.
+</div>
+
+<h2>Summary</h2>
+<ul>
+  <li>Mean = total ÷ how many. From a table, use $\frac{\sum fx}{\sum f}$.</li>
+  <li>For grouped data use midpoints. The answer is an estimate.</li>
+  <li>The median is the middle value when the data are in order.</li>
+  <li>To compare two sets of data, compare an average and a measure of spread, in context.</li>
+  <li>Higher: interquartile range = upper quartile − lower quartile. Extreme values do not affect it.</li>
+</ul>
+
+</div>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+        delimiters: [{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}]
+    });
+});
+</script>
+</body>
+</html>

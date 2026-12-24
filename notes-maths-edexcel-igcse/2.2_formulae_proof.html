@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edexcel IGCSE Mathematics 2.2 — Formulae &amp; Proof</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        .worked-example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .worked-example::before { content: "Worked Example: "; font-weight: 700; color: #166534; }
+        .formula-box { background: #faf5ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag { display: inline-block; background: #7c3aed; color: #fff; font-size: 0.75rem; font-weight: 700; padding: 2px 8px; border-radius: 4px; margin-left: 8px; vertical-align: middle; }
+        .sohcahtoa { display: flex; gap: 12px; flex-wrap: wrap; margin: 16px 0; }
+        .soh-card { flex: 1 1 140px; background: #eff6ff; border: 2px solid #2563eb; border-radius: 8px; padding: 14px; text-align: center; }
+        .soh-card .label { font-size: 1.6rem; font-weight: 800; color: #1e40af; letter-spacing: 2px; }
+        .soh-card .formula { font-size: 0.95rem; color: #374151; margin-top: 6px; }
+        .katex-display { margin: 16px 0; }
+        @media print { body { padding: 20px; font-size: 11pt; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    </style>
+</head>
+<body>
+<div class="container">
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning</a></div>
+
+<h1>2.2 Formulae &amp; Proof</h1>
+<p class="spec-ref">Pearson Edexcel International GCSE Mathematics A (4MA1) &mdash; Equations, formulae and identities &mdash; calculator allowed in both papers</p>
+
+<h2>2.2.1 Using Standard Formulae</h2>
+
+<p>A <strong>formula</strong> connects two or more variables. You will meet formulae written in symbols and described in words, from maths, science and everyday contexts. Some formulae have to be learned (area of a trapezium, volume of a prism, Pythagoras); others are printed in the question or on the formulae page.</p>
+
+<div class="definition">
+  <strong>Subject:</strong> the variable written on its own on one side of a formula. In $F = ma$, $F$ is the subject.<br><br>
+  <strong>Substitution:</strong> replacing each letter with its value, then evaluating in the correct order of operations.
+</div>
+
+<div class="formula-box">
+  <strong>Kinematics formulae</strong> (given in the exam when needed), where $u$ = initial velocity, $v$ = final velocity, $a$ = constant acceleration, $t$ = time taken, $s$ = displacement:
+  $$v = u + at \qquad s = ut + \tfrac{1}{2}at^2 \qquad v^2 = u^2 + 2as$$
+</div>
+
+<div class="worked-example">
+  Use $s = ut + \tfrac{1}{2}at^2$ to work out $s$ when $u = 4$, $t = 5$ and $a = 1.2$.<br><br>
+  <div class="step">$ut = 4 \times 5 = 20$</div>
+  <div class="step">$\tfrac{1}{2}at^2 = \tfrac{1}{2} \times 1.2 \times 25 = 15$ &nbsp;(square $t$ before multiplying)</div>
+  <div class="step">$s = 20 + 15 = 35$ m</div>
+</div>
+
+<div class="worked-example">
+  A taxi charges £3 plus £1.50 for every mile. Write a formula for the cost, £$C$, of a journey of $m$ miles and work out the cost of an 8-mile journey.<br><br>
+  <div class="step">$C = 3 + 1.5m$</div>
+  <div class="step">$C = 3 + 1.5 \times 8 = 3 + 12 = 15$, so the journey costs £15</div>
+</div>
+
+<div class="worked-example">
+  Use $v^2 = u^2 + 2as$ to work out $v$ when $u = 6$, $a = 2$ and $s = 7$, given $v &gt; 0$.<br><br>
+  <div class="step">$v^2 = 6^2 + 2 \times 2 \times 7 = 36 + 28 = 64$</div>
+  <div class="step">$v = \sqrt{64} = 8$</div>
+</div>
+
+<div class="exam-tip">
+  Write down the formula with the numbers substituted before you press any calculator keys. If the final answer is wrong, the substitution can still earn M1.
+</div>
+
+<h2>2.2.2 Changing the Subject of a Formula</h2>
+
+<p>Rearranging uses the same balancing method as solving an equation: apply the <strong>inverse operation to both sides</strong>. Undo the operations on the new subject in the reverse of the order they were applied.</p>
+
+<table>
+  <thead><tr><th>Done to the subject</th><th>Undo by&hellip;</th></tr></thead>
+  <tbody>
+    <tr><td>adding $k$</td><td>subtracting $k$</td></tr>
+    <tr><td>multiplying by $k$</td><td>dividing by $k$</td></tr>
+    <tr><td>dividing by $k$</td><td>multiplying by $k$</td></tr>
+    <tr><td>squaring</td><td>square-rooting ($\pm$ unless the variable is known to be positive)</td></tr>
+    <tr><td>square-rooting</td><td>squaring</td></tr>
+    <tr><td>cubing</td><td>cube-rooting</td></tr>
+  </tbody>
+</table>
+
+<div class="worked-example">
+  Make $a$ the subject of $v = u + at$.<br><br>
+  <div class="step">Subtract $u$: $v - u = at$</div>
+  <div class="step">Divide by $t$: $a = \dfrac{v - u}{t}$</div>
+</div>
+
+<div class="worked-example">
+  Make $x$ the subject of $y = \dfrac{2x + 7}{3} - 4$.<br><br>
+  <div class="step">Add 4: $y + 4 = \dfrac{2x + 7}{3}$</div>
+  <div class="step">Multiply by 3: $3y + 12 = 2x + 7$</div>
+  <div class="step">Subtract 7: $3y + 5 = 2x$</div>
+  <div class="step">Divide by 2: $x = \dfrac{3y + 5}{2}$</div>
+</div>
+
+<h3>Powers and roots</h3>
+
+<div class="worked-example">
+  The surface area of a sphere is $A = 4\pi r^2$. Make $r$ the subject, where $r &gt; 0$.<br><br>
+  <div class="step">Divide by $4\pi$: $r^2 = \dfrac{A}{4\pi}$</div>
+  <div class="step">Square root: $r = \sqrt{\dfrac{A}{4\pi}}$</div>
+</div>
+
+<div class="worked-example">
+  Make $v$ the subject of $E = \tfrac{1}{2}mv^2$, where $v &gt; 0$.<br><br>
+  <div class="step">Multiply by 2: $2E = mv^2$</div>
+  <div class="step">Divide by $m$: $v^2 = \dfrac{2E}{m}$</div>
+  <div class="step">Square root: $v = \sqrt{\dfrac{2E}{m}}$</div>
+</div>
+
+<div class="exam-tip">
+  Get the squared term on its own <em>before</em> taking the square root, and keep the whole of the other side under the root sign. $\sqrt{a + b}$ is not $\sqrt{a} + \sqrt{b}$.
+</div>
+
+<h2>2.2.3 When the Subject Appears More Than Once <span class="higher-tag">Higher</span></h2>
+
+<p>If the new subject appears in two terms, gather those terms together and factorise:</p>
+<ol>
+  <li>Remove fractions by multiplying both sides by the denominator; expand any brackets.</li>
+  <li>Move every term containing the subject to one side and all other terms to the other side.</li>
+  <li>Factorise out the subject.</li>
+  <li>Divide by the bracket.</li>
+</ol>
+
+<div class="worked-example">
+  Make $x$ the subject of $px + 5 = qx - 2$.<br><br>
+  <div class="step">Collect $x$ terms: $px - qx = -2 - 5 = -7$</div>
+  <div class="step">Factorise: $x(p - q) = -7$</div>
+  <div class="step">Divide: $x = \dfrac{-7}{p - q} = \dfrac{7}{q - p}$</div>
+</div>
+
+<div class="worked-example">
+  Make $x$ the subject of $y = \dfrac{2x - 1}{x + 3}$.<br><br>
+  <div class="step">Multiply by $(x + 3)$: $y(x + 3) = 2x - 1$</div>
+  <div class="step">Expand: $xy + 3y = 2x - 1$</div>
+  <div class="step">Collect $x$ terms: $xy - 2x = -1 - 3y$</div>
+  <div class="step">Factorise: $x(y - 2) = -1 - 3y$</div>
+  <div class="step">Divide (and tidy the signs): $x = \dfrac{1 + 3y}{2 - y}$</div>
+</div>
+
+<div class="exam-tip">
+  Test your answer with a number. If $x = 2$, then $y = \dfrac{3}{5} = 0.6$, and $\dfrac{1 + 3(0.6)}{2 - 0.6} = \dfrac{2.8}{1.4} = 2$ ✓.
+</div>
+
+<h2>2.2.4 Algebraic Argument and Proof</h2>
+
+<p>At both tiers you may be asked to use algebra to support or construct an argument, for example to show that a result always holds. The Higher specification adds formal <strong>proof</strong>. Checking a few numerical examples is never enough: the algebra must cover every case.</p>
+
+<div class="formula-box">
+  <strong>Standard forms</strong> (where $n$ and $m$ are integers):<br>
+  Even number: $2n$ &nbsp;&nbsp; Odd number: $2n + 1$ &nbsp;&nbsp; Consecutive integers: $n,\ n + 1,\ n + 2,\ \ldots$<br>
+  Consecutive even numbers: $2n,\ 2n + 2$ &nbsp;&nbsp; Consecutive odd numbers: $2n + 1,\ 2n + 3$<br>
+  Multiple of $k$: $k \times (\text{an integer})$ &nbsp;&nbsp; Any two odd numbers: use different letters, $2m + 1$ and $2n + 1$
+</div>
+
+<div class="worked-example">
+  Show that the sum of any five consecutive integers is a multiple of 5.<br><br>
+  <div class="step">Let the integers be $n,\ n + 1,\ n + 2,\ n + 3,\ n + 4$</div>
+  <div class="step">Sum $= 5n + 10 = 5(n + 2)$</div>
+  <div class="step">$n + 2$ is an integer, so the sum is 5 times an integer and therefore a multiple of 5.</div>
+</div>
+
+<h3>Algebraic proof <span class="higher-tag">Higher</span></h3>
+
+<div class="worked-example">
+  Prove that the sum of two consecutive odd numbers is always a multiple of 4.<br><br>
+  <div class="step">Let the numbers be $2n + 1$ and $2n + 3$</div>
+  <div class="step">Sum $= 4n + 4 = 4(n + 1)$</div>
+  <div class="step">$n + 1$ is an integer, so the sum is a multiple of 4.</div>
+</div>
+
+<div class="worked-example">
+  Prove that $(n + 4)^2 - n^2$ is a multiple of 8 for every integer $n$.<br><br>
+  <div class="step">$(n + 4)^2 - n^2 = n^2 + 8n + 16 - n^2 = 8n + 16$</div>
+  <div class="step">$= 8(n + 2)$, which is 8 times an integer, so it is a multiple of 8.</div>
+</div>
+
+<h2>Summary</h2>
+<ul>
+  <li>Do the same thing to both sides to change the subject.</li>
+  <li>Undo a square with a square root, and a root with a square.</li>
+  <li>Higher: if the new subject appears twice, collect its terms on one side and factorise.</li>
+  <li>Higher: even number $2n$, odd number $2n + 1$, consecutive integers $n$ and $n + 1$.</li>
+  <li>Higher: a proof must work for every number. Examples are not a proof.</li>
+</ul>
+
+</div>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+        delimiters: [{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}]
+    });
+});
+</script>
+</body>
+</html>

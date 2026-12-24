@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edexcel IGCSE Mathematics 4.5 — Similar Shapes</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        .worked-example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .worked-example::before { content: "Worked Example: "; font-weight: 700; color: #166534; }
+        .formula-box { background: #faf5ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag { display: inline-block; background: #7c3aed; color: #fff; font-size: 0.75rem; font-weight: 700; padding: 2px 8px; border-radius: 4px; margin-left: 8px; vertical-align: middle; }
+        .sohcahtoa { display: flex; gap: 12px; flex-wrap: wrap; margin: 16px 0; }
+        .soh-card { flex: 1 1 140px; background: #eff6ff; border: 2px solid #2563eb; border-radius: 8px; padding: 14px; text-align: center; }
+        .soh-card .label { font-size: 1.6rem; font-weight: 800; color: #1e40af; letter-spacing: 2px; }
+        .soh-card .formula { font-size: 0.95rem; color: #374151; margin-top: 6px; }
+        .katex-display { margin: 16px 0; }
+        @media print { body { padding: 20px; font-size: 11pt; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    </style>
+</head>
+<body>
+<div class="container">
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning</a></div>
+
+<h1>4.5 Similar Shapes</h1>
+<p class="spec-ref">Pearson Edexcel International GCSE Mathematics A (4MA1) &mdash; Geometry and trigonometry &mdash; calculator allowed in both papers</p>
+
+<h2>4.5.1 Similar Shapes and Missing Lengths</h2>
+
+<div class="definition">
+  Two shapes are <strong>similar</strong> if one is an enlargement of the other: all corresponding <strong>angles are equal</strong> and all corresponding <strong>lengths are in the same ratio</strong>, the scale factor $k$.
+</div>
+
+<p>Two triangles are similar if you can show any one of: all angles equal (two pairs are enough); all three pairs of sides in the same ratio; or two pairs of sides in the same ratio with the included angles equal.</p>
+
+
+<svg width="300" height="200" viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg" style="border:1px solid #e5e7eb; border-radius:8px; background:#fafafa; margin: 16px 0;">
+  <polygon points="150,20 40,180 260,180" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <polygon points="150,20 106,84 194,84" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="146" y="14" font-size="13" fill="#374151" font-family="sans-serif" font-weight="700">A</text>
+  <text x="26" y="190" font-size="13" fill="#374151" font-family="sans-serif" font-weight="700">B</text>
+  <text x="266" y="190" font-size="13" fill="#374151" font-family="sans-serif" font-weight="700">C</text>
+  <text x="90" y="88" font-size="13" fill="#374151" font-family="sans-serif" font-weight="700">D</text>
+  <text x="200" y="88" font-size="13" fill="#374151" font-family="sans-serif" font-weight="700">E</text>
+  <text x="150" y="80" font-size="11" fill="#92400e" font-family="sans-serif" text-anchor="middle">DE ∥ BC</text>
+  <text x="150" y="140" font-size="12" fill="#1e40af" font-family="sans-serif" text-anchor="middle">Triangle ADE ~ triangle ABC</text>
+</svg>
+
+<p>A line drawn parallel to one side of a triangle cuts off a smaller triangle similar to the whole one: the angle at A is shared and the other two pairs are corresponding angles.</p>
+
+<div class="worked-example">
+  In the diagram, $AE = 6$ cm, $EC = 3$ cm and $DE = 8$ cm. Work out $BC$.<br><br>
+  $AC = 6 + 3 = 9$ cm, so the scale factor from ADE to ABC is $9 \div 6 = 1.5$.<br>
+  $BC = 8 \times 1.5 = \mathbf{12}$ <strong>cm</strong>.
+</div>
+
+<div class="exam-tip">
+  Find the scale factor from a pair of <strong>whole</strong> corresponding sides ($AC$ with $AE$), never from the extra piece $EC$. Redraw the two triangles separately, the same way round, before matching sides.
+</div>
+
+<div class="worked-example">
+  The lines AE and BD cross at C, and AB is parallel to DE. $AB = 6$ cm, $DE = 15$ cm, $BC = 4$ cm and $CE = 12.5$ cm. Work out $CD$ and $AC$.<br><br>
+  Angle $ACB$ = angle $ECD$ (vertically opposite) and angle $ABC$ = angle $EDC$ (alternate), so triangles ABC and EDC are similar with $A \leftrightarrow E$, $B \leftrightarrow D$.<br>
+  Scale factor from ABC to EDC $= 15 \div 6 = 2.5$.<br>
+  $CD = 4 \times 2.5 = \mathbf{10}$ <strong>cm</strong>; &nbsp; $AC = 12.5 \div 2.5 = \mathbf{5}$ <strong>cm</strong>.
+</div>
+
+<h2>4.5.2 Areas and Volumes of Similar Figures <span class="higher-tag">Higher</span></h2>
+
+<p>If corresponding lengths are in the ratio $1 : k$, then corresponding areas are in the ratio $1 : k^2$ and volumes in the ratio $1 : k^3$. "Area" includes surface area and the area of any face or label; "volume" includes capacity, and mass when the objects are made of the same material.</p>
+
+<div class="formula-box">
+  Length scale factor $k$ &nbsp;&rArr;&nbsp; area scale factor $k^2$ &nbsp;&rArr;&nbsp; volume scale factor $k^3$<br><br>
+  Working back: $k = \sqrt{\text{area scale factor}} = \sqrt[3]{\text{volume scale factor}}$
+</div>
+
+<table>
+  <thead><tr><th>Lengths</th><th>Areas</th><th>Volumes</th></tr></thead>
+  <tbody>
+    <tr><td>1 : 4</td><td>1 : 16</td><td>1 : 64</td></tr>
+    <tr><td>2 : 5</td><td>4 : 25</td><td>8 : 125</td></tr>
+    <tr><td>3 : 4</td><td>9 : 16</td><td>27 : 64</td></tr>
+    <tr><td>3 : 5</td><td>9 : 25</td><td>27 : 125</td></tr>
+  </tbody>
+</table>
+
+<div class="worked-example">
+  Two mathematically similar vases are 12 cm and 20 cm tall. The smaller vase holds 324 cm³ and the larger has surface area 450 cm². Work out the capacity of the larger vase and the surface area of the smaller vase.<br><br>
+  $k = \dfrac{20}{12} = \dfrac{5}{3}$.<br>
+  Capacity of larger $= 324 \times \left(\dfrac{5}{3}\right)^3 = 324 \times \dfrac{125}{27} = \mathbf{1500}$ <strong>cm³</strong>.<br>
+  Surface area of smaller $= 450 \div \left(\dfrac{5}{3}\right)^2 = 450 \times \dfrac{9}{25} = \mathbf{162}$ <strong>cm²</strong>.
+</div>
+
+<div class="worked-example">
+  Two similar statues are made from the same metal. They have masses 2 kg and 16 kg. The smaller statue is 15 cm tall and needs 0.3 litres of paint. Work out the height of the larger statue and how much paint it needs.<br><br>
+  Mass scale factor $= 16 \div 2 = 8$ is the volume scale factor, so $k = \sqrt[3]{8} = 2$.<br>
+  Height $= 15 \times 2 = \mathbf{30}$ <strong>cm</strong>. Paint covers area, so multiply by $k^2 = 4$: $0.3 \times 4 = \mathbf{1.2}$ <strong>litres</strong>.
+</div>
+
+<div class="exam-tip">
+  Always convert to the <strong>length</strong> scale factor first. Given areas and asked for a volume: square root, then cube. Multiplying a volume by the area scale factor (or vice versa) is the most common error in these questions.
+</div>
+
+<h2>Summary</h2>
+<ul>
+  <li>Similar shapes have equal angles and sides in the same ratio.</li>
+  <li>Scale factor = new length ÷ matching old length.</li>
+  <li>Match the sides carefully. Redraw the triangles separately if they overlap.</li>
+  <li>Higher: length factor $k$ gives area factor $k^2$ and volume factor $k^3$.</li>
+  <li>Higher: to go from areas to volumes, square root to get back to lengths first, then cube.</li>
+</ul>
+
+</div>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+        delimiters: [{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}]
+    });
+});
+</script>
+</body>
+</html>

@@ -247,6 +247,11 @@ const EXAM_DATES = {
     { paper: 'Component 2 — Drama', date: '2027-05-20', time: 'AM', duration: '2h' },
     { paper: 'Component 3 — Unseen Texts', date: '2027-05-28', time: 'AM', duration: '2h' },
   ],
+  // Pearson Edexcel International GCSE Mathematics A 4MA1, from Pearson's final summer 2027 timetable. Foundation and Higher sit at the same time. A calculator is allowed in both papers.
+  'Mathematics_Edexcel IGCSE|gcse': [
+    { paper: 'Paper 1 (1F or 1H)', date: '2027-05-14', time: 'AM', duration: '2h' },
+    { paper: 'Paper 2 (2F or 2H)', date: '2027-05-27', time: 'AM', duration: '2h' },
+  ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Government and Politics of the USA & Comparative', date: '2027-05-24', time: 'PM', duration: '2h' },

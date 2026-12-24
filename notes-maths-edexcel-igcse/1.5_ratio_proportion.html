@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edexcel IGCSE Mathematics 1.5 — Ratio &amp; Proportion</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        .worked-example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .worked-example::before { content: "Worked Example: "; font-weight: 700; color: #166534; }
+        .formula-box { background: #faf5ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag { display: inline-block; background: #7c3aed; color: #fff; font-size: 0.75rem; font-weight: 700; padding: 2px 8px; border-radius: 4px; margin-left: 8px; vertical-align: middle; }
+        .sohcahtoa { display: flex; gap: 12px; flex-wrap: wrap; margin: 16px 0; }
+        .soh-card { flex: 1 1 140px; background: #eff6ff; border: 2px solid #2563eb; border-radius: 8px; padding: 14px; text-align: center; }
+        .soh-card .label { font-size: 1.6rem; font-weight: 800; color: #1e40af; letter-spacing: 2px; }
+        .soh-card .formula { font-size: 0.95rem; color: #374151; margin-top: 6px; }
+        .katex-display { margin: 16px 0; }
+        @media print { body { padding: 20px; font-size: 11pt; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    </style>
+</head>
+<body>
+<div class="container">
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning</a></div>
+
+<h1>1.5 Ratio &amp; Proportion</h1>
+<p class="spec-ref">Pearson Edexcel International GCSE Mathematics A (4MA1) &mdash; Numbers and the number system &mdash; calculator allowed in both papers</p>
+
+<h2>1.5.1 Ratio Notation and Simplest Form</h2>
+
+<div class="definition">
+  A <strong>ratio</strong> $a : b$ tells you how two (or more) quantities compare: for every $a$ of the first there are $b$ of the second. The order of the parts must match the order of the words &mdash; adults : children $= 2 : 7$ is a different statement from children : adults $= 2 : 7$.
+</div>
+
+<p>A ratio is in its <strong>simplest form</strong> when all the parts are whole numbers with no common factor except 1. Divide every part by the highest common factor (HCF), or keep dividing by common factors until none are left.</p>
+
+<ul>
+  <li><strong>Units first:</strong> both parts must be in the same unit, e.g. $1.8\text{ kg} : 600\text{ g} = 1800 : 600$.</li>
+  <li><strong>Decimals:</strong> multiply every part by 10 or 100 to make whole numbers, e.g. $0.6 : 2.4 = 6 : 24 = 1 : 4$.</li>
+  <li><strong>Fractions:</strong> multiply every part by the lowest common denominator, e.g. $\tfrac{3}{4} : \tfrac{5}{6} = 9 : 10$ (multiply by 12).</li>
+</ul>
+
+<div class="worked-example">
+  Write $1.8\text{ kg} : 600\text{ g}$ in its simplest form.<br><br>
+  In grams: $1800 : 600$. The HCF is 600, so the ratio is $\mathbf{3 : 1}$.
+</div>
+
+<div class="worked-example">
+  Write $24 : 40 : 56$ in its simplest form.<br><br>
+  Every part is a multiple of 8: $24 : 40 : 56 = \mathbf{3 : 5 : 7}$.
+</div>
+
+<h3>Writing a ratio in the form $1 : n$ or $n : 1$</h3>
+<p>Divide every part by the part that must become 1. Here $n$ can be a decimal &mdash; the form $1 : n$ is used to compare ratios quickly (for example, map scales or the strength of two mixtures).</p>
+<div class="worked-example">
+  Write $4 : 9$ in the form $1 : n$.<br><br>
+  Divide both parts by 4: $\mathbf{1 : 2.25}$.
+</div>
+
+<div class="exam-tip">
+  If the question says &ldquo;simplest form&rdquo;, an answer such as $1 : 2.25$ will not score &mdash; give $4 : 9$. Only use decimals when the question asks for the form $1 : n$.
+</div>
+
+<h2>1.5.2 Fractions, Ratios and Linear Functions</h2>
+
+<h3>Expressing one quantity as a fraction of another</h3>
+<p>Write the first quantity over the second, in the same units, and cancel. If the first quantity is larger, the fraction is <strong>greater than 1</strong> &mdash; that is fine.</p>
+<div class="worked-example">
+  (a) Write 21 as a fraction of 56: $\dfrac{21}{56} = \mathbf{\dfrac{3}{8}}$.<br>
+  (b) Write 75 cm as a fraction of 30 cm: $\dfrac{75}{30} = \mathbf{\dfrac{5}{2}}$, so the first length is $2\tfrac{1}{2}$ times the second.
+</div>
+
+<h3>From a ratio to fractions</h3>
+<p>Suppose adults : children on a trip $= 2 : 7$. There are $2 + 7 = 9$ parts in total, so:</p>
+<ul>
+  <li>$\tfrac{2}{9}$ of the group are adults and $\tfrac{7}{9}$ are children (part : whole);</li>
+  <li>the number of adults is $\tfrac{2}{7}$ of the number of children, and the number of children is $\tfrac{7}{2}$ times the number of adults (part : part).</li>
+</ul>
+
+<div class="formula-box">
+  <strong>Multiplicative relationship</strong><br>
+  If $A : B = a : b$, then $A = \dfrac{a}{b} \times B$, and $A$ makes up $\dfrac{a}{a+b}$ of the total.
+</div>
+
+<h3>Ratios and straight-line graphs</h3>
+<p>If $x : y = 2 : 5$ then $\dfrac{y}{x} = \dfrac{5}{2}$, so $y = 2.5x$. Plotting every pair in this ratio gives a <strong>straight line through the origin</strong> with gradient 2.5. A fixed ratio is the same thing as direct proportion (section 3.1.5).</p>
+
+<div class="exam-tip">
+  A very common error: with adults : children $= 2 : 7$, the fraction of adults is $\tfrac{2}{9}$, <em>not</em> $\tfrac{2}{7}$. Add the parts to get the whole.
+</div>
+
+<h2>1.5.3 Sharing in a Ratio and Ratio Problems</h2>
+
+<div class="formula-box">
+  <strong>Dividing a quantity in the ratio $a : b : c$</strong><br>
+  1. Add the parts: $a + b + c$<br>
+  2. Find one part: quantity $\div$ total number of parts<br>
+  3. Multiply one part by each number in the ratio
+</div>
+
+<div class="worked-example">
+  Share £540 in the ratio $5 : 7$.<br><br>
+  $5 + 7 = 12$ parts, so one part $= 540 \div 12 = £45$.<br>
+  Shares: $5 \times 45 = \mathbf{£225}$ and $7 \times 45 = \mathbf{£315}$. Check: $225 + 315 = 540$. ✓
+</div>
+
+<h3>Given one share or the difference</h3>
+<p>When the question gives you a <strong>share</strong> or the <strong>difference between shares</strong> rather than the total, use that to find one part.</p>
+
+
+<div style="margin: 20px 0;">
+<svg width="520" height="130" viewBox="0 0 520 130" xmlns="http://www.w3.org/2000/svg" style="border:1px solid #e5e7eb; border-radius:8px; background:#fafafa; max-width:100%;">
+  <text x="10" y="38" font-size="14" fill="#7c3aed" font-family="sans-serif" font-weight="700">Girls</text>
+  <g fill="#ede9fe" stroke="#7c3aed" stroke-width="2">
+    <rect x="70" y="20" width="40" height="28"/><rect x="110" y="20" width="40" height="28"/><rect x="150" y="20" width="40" height="28"/><rect x="190" y="20" width="40" height="28"/>
+  </g>
+  <text x="10" y="88" font-size="14" fill="#1e40af" font-family="sans-serif" font-weight="700">Boys</text>
+  <g fill="#dbeafe" stroke="#2563eb" stroke-width="2">
+    <rect x="70" y="70" width="40" height="28"/><rect x="110" y="70" width="40" height="28"/><rect x="150" y="70" width="40" height="28"/><rect x="190" y="70" width="40" height="28"/><rect x="230" y="70" width="40" height="28"/><rect x="270" y="70" width="40" height="28"/><rect x="310" y="70" width="40" height="28"/><rect x="350" y="70" width="40" height="28"/><rect x="390" y="70" width="40" height="28"/>
+  </g>
+  <line x1="230" y1="34" x2="430" y2="34" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,4"/>
+  <text x="330" y="122" font-size="13" fill="#dc2626" font-family="sans-serif" text-anchor="middle">5 extra parts = 35 more boys</text>
+</svg>
+</div>
+
+<div class="worked-example">
+  In a club, girls : boys $= 4 : 9$. There are 35 more boys than girls. How many members are there?<br><br>
+  Difference $= 9 - 4 = 5$ parts, so 5 parts $= 35$ and 1 part $= 7$.<br>
+  Total $= 13$ parts $= 13 \times 7 = \mathbf{91}$ members.
+</div>
+
+<h3>Combining two ratios</h3>
+<div class="worked-example">
+  $A : B = 5 : 6$ and $B : C = 4 : 3$. Find $A : B : C$.<br><br>
+  The LCM of the two $B$ values (6 and 4) is 12.<br>
+  $A : B = 10 : 12$ and $B : C = 12 : 9$, so $A : B : C = \mathbf{10 : 12 : 9}$.
+</div>
+
+<h3>Proportion as equality of ratios &mdash; changing ratios</h3>
+<p>Two ratios are <strong>in proportion</strong> when they simplify to the same ratio. When a ratio changes because items are added or removed, write the original amounts as $2x$, $5x$, &hellip; and set the new ratios equal.</p>
+<div class="worked-example">
+  A box holds red and green pens in the ratio $2 : 5$. Nine red pens are added and the ratio becomes $1 : 2$. How many pens were in the box at first?<br><br>
+  Red $= 2x$, green $= 5x$. After: $(2x + 9) : 5x = 1 : 2$, so $2(2x + 9) = 5x$.<br>
+  $4x + 18 = 5x \Rightarrow x = 18$. Original total $= 7x = \mathbf{126}$ pens. (Check: $45 : 90 = 1 : 2$ ✓)
+</div>
+
+<h3>Real contexts: mixing, recipes and limiting quantities</h3>
+<p>When several ingredients are needed, find how much each one would allow you to make; the <strong>smallest</strong> answer is the most you can make.</p>
+<div class="worked-example">
+  Mortar uses cement : lime : sand $= 1 : 1 : 6$ (8 parts). A builder has 30 kg cement, 25 kg lime and 180 kg sand.<br><br>
+  Cement: 1 part $= 30$ kg $\Rightarrow 240$ kg mortar. Lime: 1 part $= 25$ kg $\Rightarrow 200$ kg. Sand: 1 part $= 30$ kg $\Rightarrow 240$ kg.<br>
+  Greatest amount $= \mathbf{200\text{ kg}}$ &mdash; the lime runs out first.
+</div>
+
+<div class="exam-tip">
+  Edexcel ratio questions often hide the key information in the wording (&ldquo;3 times as many&rdquo;, &ldquo;£120 more than&rdquo;). Write the ratio down first, then decide whether you know the total, one share or a difference.
+</div>
+
+<h2>1.5.4 Unitary Method, Best Buys, Scale Factors and Maps</h2>
+
+<h3>Unitary method and best buys</h3>
+<p>Find the cost (or amount) for <strong>one</strong> unit, then scale up. To compare value, work out the <strong>price per unit</strong> (lowest wins) or the <strong>amount per £1</strong> (highest wins), and write a clear conclusion.</p>
+
+<div class="worked-example">
+  Pasta: 500 g for £1.15, 1.2 kg for £2.64, 3 kg for £6.75. Which is the best value?<br><br>
+  Price per kg: $1.15 \div 0.5 = £2.30$, $2.64 \div 1.2 = £2.20$, $6.75 \div 3 = £2.25$.<br>
+  The <strong>1.2 kg</strong> bag is the best value.
+</div>
+
+<div class="worked-example">
+  The exchange rate is £1 $=$ €1.18. Convert €472 into pounds.<br><br>
+  Euros to pounds means divide: $472 \div 1.18 = \mathbf{£400}$.
+</div>
+
+<h3>Scale factors, scale drawings and maps</h3>
+<div class="definition">
+  A scale of $1 : n$ means that 1 unit on the drawing or map stands for $n$ of the <strong>same unit</strong> in real life. Real length $=$ drawing length $\times n$; drawing length $=$ real length $\div n$.
+</div>
+
+<table>
+  <thead><tr><th>Scale</th><th>1 cm on the map represents</th></tr></thead>
+  <tbody>
+    <tr><td>1 : 200</td><td>200 cm $=$ 2 m</td></tr>
+    <tr><td>1 : 10 000</td><td>10 000 cm $=$ 100 m</td></tr>
+    <tr><td>1 : 25 000</td><td>25 000 cm $=$ 250 m</td></tr>
+    <tr><td>1 : 200 000</td><td>200 000 cm $=$ 2 km</td></tr>
+  </tbody>
+</table>
+
+<div class="worked-example">
+  A map has a scale of $1 : 25\,000$. Two churches are 3.4 km apart. How far apart are they on the map?<br><br>
+  $3.4\text{ km} = 340\,000\text{ cm}$. Map distance $= 340\,000 \div 25\,000 = \mathbf{13.6\text{ cm}}$.
+</div>
+
+<div class="worked-example">
+  A plan of a car park uses a scale of $1 : 400$. On the plan the car park is a rectangle 7 cm by 3.5 cm. Work out the real area.<br><br>
+  Real lengths: $7 \times 400 = 2800$ cm $= 28$ m and $3.5 \times 400 = 1400$ cm $= 14$ m.<br>
+  Area $= 28 \times 14 = \mathbf{392\text{ m}^2}$. (Scale the lengths, not the area.)
+</div>
+
+<div class="exam-tip">
+  Scale drawings often appear with bearings and loci on Edexcel papers. Convert carefully: 1 m $=$ 100 cm and 1 km $=$ 100 000 cm.
+</div>
+
+<h2>1.5.5 Direct and Inverse Proportion</h2>
+
+<div class="definition">
+  $y$ is <strong>directly proportional</strong> to $x$ ($y \propto x$) when $y = kx$ for some constant $k$: multiplying $x$ by any number multiplies $y$ by the same number.<br>
+  $y$ is <strong>inversely proportional</strong> to $x$ when $y \propto \dfrac{1}{x}$, i.e. $y = \dfrac{k}{x}$ or $xy = k$: doubling $x$ halves $y$.
+</div>
+
+
+<div style="margin: 20px 0; display:flex; gap:20px; flex-wrap:wrap;">
+<svg width="230" height="190" viewBox="0 0 230 190" xmlns="http://www.w3.org/2000/svg" style="border:1px solid #e5e7eb; border-radius:8px; background:#fafafa;">
+  <line x1="30" y1="160" x2="215" y2="160" stroke="#374151" stroke-width="1.5"/>
+  <line x1="30" y1="160" x2="30" y2="15" stroke="#374151" stroke-width="1.5"/>
+  <line x1="30" y1="160" x2="200" y2="30" stroke="#2563eb" stroke-width="3"/>
+  <text x="205" y="176" font-size="13" fill="#374151" font-family="sans-serif">x</text>
+  <text x="14" y="22" font-size="13" fill="#374151" font-family="sans-serif">y</text>
+  <text x="80" y="60" font-size="13" fill="#1e40af" font-family="sans-serif" font-weight="700">y = kx</text>
+  <text x="120" y="182" font-size="11" fill="#6b7280" font-family="sans-serif" text-anchor="middle">Direct: straight line through O</text>
+</svg>
+<svg width="230" height="190" viewBox="0 0 230 190" xmlns="http://www.w3.org/2000/svg" style="border:1px solid #e5e7eb; border-radius:8px; background:#fafafa;">
+  <line x1="30" y1="160" x2="215" y2="160" stroke="#374151" stroke-width="1.5"/>
+  <line x1="30" y1="160" x2="30" y2="15" stroke="#374151" stroke-width="1.5"/>
+  <path d="M 42,20 Q 55,120 90,135 Q 130,150 210,154" fill="none" stroke="#7c3aed" stroke-width="3"/>
+  <text x="205" y="176" font-size="13" fill="#374151" font-family="sans-serif">x</text>
+  <text x="14" y="22" font-size="13" fill="#374151" font-family="sans-serif">y</text>
+  <text x="95" y="100" font-size="13" fill="#7c3aed" font-family="sans-serif" font-weight="700">y = k/x</text>
+  <text x="120" y="182" font-size="11" fill="#6b7280" font-family="sans-serif" text-anchor="middle">Inverse: curve, never meets axes</text>
+</svg>
+</div>
+
+<h3>Numerical and graphical problems</h3>
+<div class="worked-example">
+  <strong>Direct:</strong> $y$ is directly proportional to $x$, and $y = 27$ when $x = 6$. Find $y$ when $x = 14$.<br><br>
+  $\dfrac{y}{x}$ is constant: $27 \div 6 = 4.5$, so $y = 4.5x$. When $x = 14$: $y = \mathbf{63}$.
+</div>
+
+<div class="worked-example">
+  <strong>Inverse:</strong> 4 identical machines complete an order in 18 hours. How long would 6 machines take?<br><br>
+  Total work $= 4 \times 18 = 72$ machine-hours. Time $= 72 \div 6 = \mathbf{12}$ <strong>hours</strong>.<br>
+  To finish in 8 hours you would need $72 \div 8 = 9$ machines.
+</div>
+
+<table>
+  <thead><tr><th></th><th>Direct proportion</th><th>Inverse proportion</th></tr></thead>
+  <tbody>
+    <tr><td>Notation</td><td>$y \propto x$</td><td>$y \propto \dfrac{1}{x}$</td></tr>
+    <tr><td>Equation</td><td>$y = kx$</td><td>$y = \dfrac{k}{x}$</td></tr>
+    <tr><td>Constant</td><td>$y \div x$</td><td>$x \times y$</td></tr>
+    <tr><td>$x$ is trebled</td><td>$y$ is trebled</td><td>$y$ is divided by 3</td></tr>
+    <tr><td>Graph</td><td>straight line through the origin</td><td>reciprocal curve</td></tr>
+  </tbody>
+</table>
+
+<div class="exam-tip">
+  Before calculating, decide the type: &ldquo;more machines &rarr; less time&rdquo; is inverse; &ldquo;more litres &rarr; more cost&rdquo; is direct. Inverse proportion questions on Foundation papers are usually about workers, machines or speed and time.
+</div>
+
+<h2>Summary</h2>
+<ul>
+  <li>Put quantities in the same units before simplifying a ratio.</li>
+  <li>Sharing: add the parts, find the value of one part, then multiply.</li>
+  <li>If you are given one share or the difference, find how many parts it stands for.</li>
+  <li>Best buys: compare the cost per unit, or the amount per £1.</li>
+  <li>More workers, less time: multiply to find the total work, then divide.</li>
+</ul>
+
+</div>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+        delimiters: [{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}]
+    });
+});
+</script>
+</body>
+</html>

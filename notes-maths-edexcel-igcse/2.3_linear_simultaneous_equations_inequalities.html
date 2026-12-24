@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edexcel IGCSE Mathematics 2.3 — Linear &amp; Simultaneous Equations, Inequalities</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        .worked-example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .worked-example::before { content: "Worked Example: "; font-weight: 700; color: #166534; }
+        .formula-box { background: #faf5ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag { display: inline-block; background: #7c3aed; color: #fff; font-size: 0.75rem; font-weight: 700; padding: 2px 8px; border-radius: 4px; margin-left: 8px; vertical-align: middle; }
+        .sohcahtoa { display: flex; gap: 12px; flex-wrap: wrap; margin: 16px 0; }
+        .soh-card { flex: 1 1 140px; background: #eff6ff; border: 2px solid #2563eb; border-radius: 8px; padding: 14px; text-align: center; }
+        .soh-card .label { font-size: 1.6rem; font-weight: 800; color: #1e40af; letter-spacing: 2px; }
+        .soh-card .formula { font-size: 0.95rem; color: #374151; margin-top: 6px; }
+        .katex-display { margin: 16px 0; }
+        @media print { body { padding: 20px; font-size: 11pt; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    </style>
+</head>
+<body>
+<div class="container">
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning</a></div>
+
+<h1>2.3 Linear &amp; Simultaneous Equations, Inequalities</h1>
+<p class="spec-ref">Pearson Edexcel International GCSE Mathematics A (4MA1) &mdash; Equations, formulae and identities &mdash; calculator allowed in both papers</p>
+
+<h2>2.3.1 Solving Linear Equations</h2>
+
+<div class="definition">
+  An <strong>equation</strong> says that two expressions have the same value. It is only true for certain values of the unknown, and <strong>solving</strong> means finding those values. In a <strong>linear</strong> equation the highest power of $x$ is 1, so there is exactly one solution (unless the equation is impossible or always true).<br><br>
+  <strong>Balance method:</strong> keep the equation balanced by doing the same inverse operation to both sides, one step per line.
+</div>
+
+<h3>Two-step equations and brackets</h3>
+<div class="worked-example">
+  Solve $6x - 7 = 29$.<br><br>
+  Add 7 to both sides: $6x = 36$ &nbsp;&nbsp; Divide both sides by 6: $x = \mathbf{6}$
+</div>
+
+<div class="worked-example">
+  Solve $5(x + 4) = 45$.<br><br>
+  Method 1 &mdash; expand first: $5x + 20 = 45 \Rightarrow 5x = 25 \Rightarrow x = \mathbf{5}$<br>
+  Method 2 &mdash; divide first: $x + 4 = 9 \Rightarrow x = \mathbf{5}$
+</div>
+
+<h3>Unknown on both sides</h3>
+<p>Remove the <em>smaller</em> $x$ term from both sides so that the $x$ coefficient stays positive, then deal with the numbers.</p>
+<div class="worked-example">
+  Solve $8x - 3 = 5x + 18$.<br><br>
+  Subtract $5x$: $3x - 3 = 18$<br>
+  Add 3: $3x = 21$<br>
+  $x = \mathbf{7}$ &nbsp;&nbsp; Check: $8(7) - 3 = 53$ and $5(7) + 18 = 53$ ✓
+</div>
+
+<h3>Equations with fractions</h3>
+<p>Multiply <em>every</em> term on both sides by the lowest common multiple of the denominators. Put each numerator in a bracket so that the multiplication reaches every term in it.</p>
+<div class="worked-example">
+  Solve $\dfrac{3x + 2}{4} = \dfrac{x + 6}{2}$.<br><br>
+  Multiply both sides by 4: $3x + 2 = 2(x + 6)$<br>
+  $3x + 2 = 2x + 12$<br>
+  $x = \mathbf{10}$
+</div>
+
+<div class="worked-example">
+  Solve $\dfrac{x + 1}{4} + \dfrac{x + 2}{3} = 5$.<br><br>
+  Multiply every term by 12: $3(x + 1) + 4(x + 2) = 60$<br>
+  $3x + 3 + 4x + 8 = 60 \Rightarrow 7x + 11 = 60 \Rightarrow 7x = 49 \Rightarrow x = \mathbf{7}$
+</div>
+
+<h3>Approximate solutions from a graph</h3>
+<p>The equation $3x - 2 = 7$ is solved where the line $y = 3x - 2$ crosses the horizontal line $y = 7$, at $x = 3$. When the crossing point is not on a grid line, read the $x$-coordinate as accurately as the scale allows and say it is an <strong>estimate</strong>.</p>
+
+<h2>2.3.2 Forming and Solving Equations</h2>
+
+<p>Problem-solving questions expect you to <strong>set up</strong> the algebra yourself, <strong>solve</strong> it and then <strong>interpret</strong> the result in context.</p>
+
+<ol>
+  <li>Define the unknown, e.g. "let $d$ be Dev's age now".</li>
+  <li>Write every quantity in terms of that unknown.</li>
+  <li>Use a known fact (angle sum, perimeter, total cost, equal amounts) to write an equation.</li>
+  <li>Solve it, then answer the question that was actually asked, with units.</li>
+</ol>
+
+<div class="worked-example">
+  The angles of a quadrilateral are $x°$, $3x°$, $(2x + 15)°$ and $(x + 30)°$. Work out the size of the largest angle.<br><br>
+  Angles in a quadrilateral add to 360°: $x + 3x + 2x + 15 + x + 30 = 360$<br>
+  $7x + 45 = 360 \Rightarrow 7x = 315 \Rightarrow x = 45$<br>
+  Angles: 45°, 135°, 105°, 75°. Largest angle $= \mathbf{135°}$.
+</div>
+
+<div class="worked-example">
+  Carla is four times as old as Dev. In 6 years' time the sum of their ages will be 52. How old is Dev now?<br><br>
+  Let Dev be $d$, so Carla is $4d$. In 6 years: $(d + 6) + (4d + 6) = 52$<br>
+  $5d + 12 = 52 \Rightarrow 5d = 40 \Rightarrow d = 8$. Dev is $\mathbf{8}$ years old.
+</div>
+
+<div class="exam-tip">
+  In age problems both people get older, so add the years to <em>each</em> person. Finish with a sentence that answers the question &mdash; "$x = 45$" alone would not score the final mark for "the largest angle".
+</div>
+
+<h2>2.3.3 Simultaneous Equations</h2>
+
+<div class="definition">
+  <strong>Simultaneous equations</strong> are a pair of equations in two unknowns that must both be satisfied at once. The solution is a pair of values, which is the <strong>point of intersection</strong> of their graphs.
+</div>
+
+<h3>Elimination method</h3>
+<p>Multiply one or both equations so that one variable has the same coefficient in each. If the signs are the same, subtract; if they are different, add.</p>
+
+<div class="worked-example">
+  Solve $3x + 2y = 12$ and $4x - 3y = 33$.<br><br>
+  Multiply the first by 3: $9x + 6y = 36$<br>
+  Multiply the second by 2: $8x - 6y = 66$<br>
+  Add (the $y$ terms have different signs): $17x = 102 \Rightarrow x = \mathbf{6}$<br>
+  Substitute: $3(6) + 2y = 12 \Rightarrow 2y = -6 \Rightarrow y = \mathbf{-3}$<br>
+  Check in the second equation: $4(6) - 3(-3) = 24 + 9 = 33$ ✓
+</div>
+
+<h3>Substitution method</h3>
+<div class="worked-example">
+  Solve $y = 2x + 3$ and $3x + 2y = 20$.<br><br>
+  Substitute for $y$: $3x + 2(2x + 3) = 20 \Rightarrow 7x + 6 = 20 \Rightarrow x = \mathbf{2}$, &nbsp; $y = 2(2) + 3 = \mathbf{7}$
+</div>
+
+<h3>Graphical solution</h3>
+<svg width="380" height="290" viewBox="0 0 380 290" xmlns="http://www.w3.org/2000/svg" style="border:1px solid #e5e7eb; border-radius:8px; background:#fafafa; margin: 16px 0; max-width:100%;">
+  <g stroke="#e5e7eb" stroke-width="1">
+    <line x1="90" y1="20" x2="90" y2="260"/><line x1="140" y1="20" x2="140" y2="260"/><line x1="190" y1="20" x2="190" y2="260"/><line x1="240" y1="20" x2="240" y2="260"/><line x1="290" y1="20" x2="290" y2="260"/><line x1="340" y1="20" x2="340" y2="260"/>
+    <line x1="40" y1="230" x2="350" y2="230"/><line x1="40" y1="200" x2="350" y2="200"/><line x1="40" y1="170" x2="350" y2="170"/><line x1="40" y1="140" x2="350" y2="140"/><line x1="40" y1="110" x2="350" y2="110"/><line x1="40" y1="80" x2="350" y2="80"/><line x1="40" y1="50" x2="350" y2="50"/><line x1="40" y1="20" x2="350" y2="20"/>
+  </g>
+  <line x1="40" y1="260" x2="355" y2="260" stroke="#374151" stroke-width="1.5"/>
+  <line x1="40" y1="265" x2="40" y2="15" stroke="#374151" stroke-width="1.5"/>
+  <g font-size="11" fill="#374151" font-family="sans-serif" text-anchor="middle">
+    <text x="40" y="276">0</text><text x="90" y="276">1</text><text x="140" y="276">2</text><text x="190" y="276">3</text><text x="240" y="276">4</text><text x="290" y="276">5</text><text x="340" y="276">6</text>
+    <text x="30" y="204">2</text><text x="30" y="144">4</text><text x="30" y="84">6</text><text x="30" y="24">8</text>
+  </g>
+  <line x1="40" y1="200" x2="340" y2="20" stroke="#2563eb" stroke-width="2.5"/>
+  <line x1="40" y1="20" x2="240" y2="260" stroke="#dc2626" stroke-width="2.5"/>
+  <circle cx="140" cy="140" r="5" fill="#16a34a"/>
+  <text x="150" y="156" font-size="13" fill="#166534" font-family="sans-serif" font-weight="700">(2, 4)</text>
+  <text x="262" y="60" font-size="12" fill="#2563eb" font-family="sans-serif">y = x + 2</text>
+  <text x="196" y="230" font-size="12" fill="#dc2626" font-family="sans-serif">y = 8 − 2x</text>
+</svg>
+<p>The lines $y = x + 2$ and $y = 8 - 2x$ intersect at $(2, 4)$, so the simultaneous equations have solution $x = 2$, $y = 4$. If the lines cross between grid lines, the graphical answer is only an approximation.</p>
+
+<h2>2.3.4 Linear Inequalities</h2>
+
+<div class="definition">
+  An <strong>inequality</strong> uses $&lt;$ (less than), $&gt;$ (greater than), $\le$ (less than or equal to) or $\ge$ (greater than or equal to). Its solution is a <strong>range</strong> of values rather than a single value.
+</div>
+
+<h3>Solving linear inequalities</h3>
+<p>Use the same steps as for an equation, with one extra rule: when you <strong>multiply or divide by a negative number</strong>, <strong>reverse</strong> the inequality sign. (Adding or subtracting never changes the sign.)</p>
+
+<div class="worked-example">
+  Solve $7 - 3x \le 19$.<br><br>
+  Subtract 7: $-3x \le 12$<br>
+  Divide by $-3$ and reverse the sign: $x \ge \mathbf{-4}$
+</div>
+
+<div class="worked-example">
+  $n$ is an integer such that $-9 \le 3n &lt; 6$. Write down all the possible values of $n$.<br><br>
+  Divide every part by 3: $-3 \le n &lt; 2$<br>
+  $n = \mathbf{-3, -2, -1, 0, 1}$ (include $-3$ because of $\le$; exclude 2 because of $&lt;$)
+</div>
+
+<h3>Number lines</h3>
+<svg width="460" height="170" viewBox="0 0 460 170" xmlns="http://www.w3.org/2000/svg" style="border:1px solid #e5e7eb; border-radius:8px; background:#fafafa; margin: 16px 0; max-width:100%;">
+  <g font-family="sans-serif" font-size="12" fill="#374151">
+    <text x="12" y="40">x &gt; 1</text>
+    <text x="12" y="95">x ≤ −2</text>
+    <text x="12" y="150">−3 ≤ x &lt; 2</text>
+  </g>
+  <g stroke="#9ca3af" stroke-width="1.5">
+    <line x1="100" y1="36" x2="440" y2="36"/><line x1="100" y1="91" x2="440" y2="91"/><line x1="100" y1="146" x2="440" y2="146"/>
+  </g>
+  <g font-family="sans-serif" font-size="10" fill="#6b7280" text-anchor="middle">
+    <text x="120" y="52">−4</text><text x="160" y="52">−3</text><text x="200" y="52">−2</text><text x="240" y="52">−1</text><text x="280" y="52">0</text><text x="320" y="52">1</text><text x="360" y="52">2</text><text x="400" y="52">3</text>
+    <text x="120" y="107">−4</text><text x="160" y="107">−3</text><text x="200" y="107">−2</text><text x="240" y="107">−1</text><text x="280" y="107">0</text><text x="320" y="107">1</text><text x="360" y="107">2</text><text x="400" y="107">3</text>
+    <text x="120" y="162">−4</text><text x="160" y="162">−3</text><text x="200" y="162">−2</text><text x="240" y="162">−1</text><text x="280" y="162">0</text><text x="320" y="162">1</text><text x="360" y="162">2</text><text x="400" y="162">3</text>
+  </g>
+  <line x1="326" y1="36" x2="432" y2="36" stroke="#2563eb" stroke-width="3"/>
+  <polygon points="442,36 430,30 430,42" fill="#2563eb"/>
+  <circle cx="320" cy="36" r="6" fill="#fff" stroke="#2563eb" stroke-width="2.5"/>
+  <line x1="110" y1="91" x2="200" y2="91" stroke="#dc2626" stroke-width="3"/>
+  <polygon points="98,91 110,85 110,97" fill="#dc2626"/>
+  <circle cx="200" cy="91" r="6" fill="#dc2626" stroke="#dc2626" stroke-width="2.5"/>
+  <line x1="160" y1="146" x2="354" y2="146" stroke="#16a34a" stroke-width="3"/>
+  <circle cx="160" cy="146" r="6" fill="#16a34a" stroke="#16a34a" stroke-width="2.5"/>
+  <circle cx="360" cy="146" r="6" fill="#fff" stroke="#16a34a" stroke-width="2.5"/>
+</svg>
+
+<table>
+  <thead><tr><th>Symbol</th><th>Meaning</th><th>Number line</th></tr></thead>
+  <tbody>
+    <tr><td>$&lt;$ or $&gt;$</td><td>strict &mdash; the end value is <strong>not</strong> included</td><td>open (empty) circle</td></tr>
+    <tr><td>$\le$ or $\ge$</td><td>the end value <strong>is</strong> included</td><td>closed (filled) circle</td></tr>
+  </tbody>
+</table>
+
+<h2>2.3.5 Inequalities in Two Variables (Regions)</h2>
+
+<p>An inequality such as $x + y \le 5$ describes a <strong>region</strong> of the grid. Draw the boundary line $x + y = 5$, then test a point that is not on the line (the origin is usually easiest: $0 + 0 \le 5$ is true, so the region is on the origin's side). Edexcel questions often ask you to shade and label the region R, or to list integer coordinates inside it.</p>
+
+<div class="formula-box">
+  <strong>Boundary lines:</strong> solid for $\le$ or $\ge$ (points on the line are included); dashed (broken) for $&lt;$ or $&gt;$ (points on the line are not included).
+</div>
+
+<svg width="370" height="320" viewBox="0 0 370 320" xmlns="http://www.w3.org/2000/svg" style="border:1px solid #e5e7eb; border-radius:8px; background:#fafafa; margin: 16px 0; max-width:100%;">
+  <polygon points="65,230 240,230 123.3,113.3" fill="#bbf7d0" stroke="none"/>
+  <line x1="40" y1="280" x2="350" y2="280" stroke="#374151" stroke-width="1.5"/>
+  <line x1="40" y1="290" x2="40" y2="20" stroke="#374151" stroke-width="1.5"/>
+  <g font-size="11" fill="#374151" font-family="sans-serif" text-anchor="middle">
+    <text x="40" y="296">0</text><text x="90" y="296">1</text><text x="140" y="296">2</text><text x="190" y="296">3</text><text x="240" y="296">4</text><text x="290" y="296">5</text><text x="340" y="296">6</text>
+    <text x="30" y="234">1</text><text x="30" y="184">2</text><text x="30" y="134">3</text><text x="30" y="84">4</text><text x="30" y="34">5</text>
+  </g>
+  <line x1="40" y1="230" x2="350" y2="230" stroke="#2563eb" stroke-width="2"/>
+  <line x1="40" y1="30" x2="290" y2="280" stroke="#dc2626" stroke-width="2"/>
+  <line x1="40" y1="280" x2="165" y2="30" stroke="#7c3aed" stroke-width="2" stroke-dasharray="7,5"/>
+  <g font-family="sans-serif" font-size="12">
+    <text x="296" y="224" fill="#2563eb">y = 1</text>
+    <text x="230" y="140" fill="#dc2626">x + y = 5</text>
+    <text x="170" y="40" fill="#7c3aed">y = 2x</text>
+    <text x="138" y="196" fill="#166534" font-weight="700">R</text>
+  </g>
+</svg>
+<p>Region R satisfies $y \ge 1$, $x + y \le 5$ and $y &lt; 2x$. The point $(2, 2)$ is in R: $2 \ge 1$ ✓, $2 + 2 = 4 \le 5$ ✓, $2 &lt; 4$ ✓. The point $(1, 2)$ is <em>not</em> in R because it lies on the dashed line $y = 2x$.</p>
+
+<div class="exam-tip">
+  For integer points, test every candidate in <em>every</em> inequality. Points on a solid line count; points on a dashed line do not.
+</div>
+
+<h2>Summary</h2>
+<ul>
+  <li>Clear fractions and brackets first, then collect the unknown on one side.</li>
+  <li>Simultaneous equations: match a coefficient, then add or subtract. Show every step.</li>
+  <li>Solve an inequality like an equation, but turn the sign round if you multiply or divide by a negative.</li>
+  <li>On a number line, an open circle is &lt; or &gt;, and a filled circle is ≤ or ≥.</li>
+  <li>For regions, test a point such as (0, 0) to see which side of the line you need.</li>
+</ul>
+
+</div>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+        delimiters: [{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}]
+    });
+});
+</script>
+</body>
+</html>
