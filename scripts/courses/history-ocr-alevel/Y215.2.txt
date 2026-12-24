@@ -1,0 +1,27 @@
+# The revolutions of 1848-1849 and their aftermath
+## green
+@history-edexcel-alevel/2D.1.1.green 15,16,17,18,19,20
+@history-edexcel-alevel/2D.1.2.green 1,2,3,4,5,6,7,8,9,10,11,12,13,14
+## amber
+@history-edexcel-alevel/2D.1.1.amber 11,12,13,14,15,16,17,18,19,20
+@history-edexcel-alevel/2D.1.2.amber 1,2,3,4,5,6,7,8,9,10
+## red
+@history-edexcel-alevel/2D.1.1.red 1,2,3,4,5,6,7
+@history-edexcel-alevel/2D.1.2.red 1,2,6
+## w-green
+@history-edexcel-alevel/2D.1.1.w-green 3,4
+@history-edexcel-alevel/2D.1.2.w-green 1,2
+## w-amber
+@history-edexcel-alevel/2D.1.1.w-amber 2,3,4
+@history-edexcel-alevel/2D.1.2.w-amber 1
+## w-red
+@history-edexcel-alevel/2D.1.1.w-red 1
+W10 | Which of the following did more to weaken the revolutions of 1848 to 1849? ~ Pius IX ~ Charles Albert | (i) Allocution, flight, call for foreign help; (ii) Slow, distrusted republicans, Custoza, Novara; Judgement
+## practice
+@history-edexcel-alevel/2D.1.1.practice 3,4,7,10,11,13,15,16,17
+@history-edexcel-alevel/2D.1.2.practice 1,2,5,8,9,13
+W10 | Which of the following played the greater part in the events of 1848 to 1849? ~ Mazzini ~ Garibaldi | (i) Rome's government, ideas; (ii) Defence of Rome, legend, retreat; Judgement
+W10 | Which of the following states offered the stronger resistance in 1849? ~ Venice ~ The Roman Republic | (i) Manin, siege to August; (ii) Reforms, French army, symbol; Judgement
+W10 | Which of the following was the more important result of the revolutions? ~ The survival of the Statuto ~ The change in the papacy's position | (i) Piedmont as model, exiles; (ii) End of Gioberti's plan, French troops; Judgement
+W10 | Which of the following did more to strengthen Piedmont after 1849? ~ Cavour's economic policy ~ The Statuto | (i) Railways, trade, debt; (ii) Parliament, prestige, exiles; Judgement
+W10 | Which of the following was the greater cause of the revolutions of 1848? ~ Economic hardship ~ Austrian rule | (i) Harvests, prices, towns; (ii) Milan, Venice, tobacco; Judgement

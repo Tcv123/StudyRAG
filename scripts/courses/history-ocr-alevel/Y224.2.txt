@@ -1,0 +1,38 @@
+# The development of apartheid and growing resistance 1955-1978
+## green
+@history-edexcel-alevel/2F.2.1.green 5,14,15,16,18,20
+@history-edexcel-alevel/2F.2.2.green 1,2,3,5,6,8,9,11,12,18
+@history-edexcel-alevel/2F.2.3.green 1,2,4,7
+## amber
+@history-edexcel-alevel/2F.2.1.amber 5,15,16,18
+@history-edexcel-alevel/2F.2.2.amber 1,2,4,6,13,14,15,16
+@history-edexcel-alevel/2F.2.3.amber 1,2,3,4,5,6,7
+What did the Bantu Self-Government Act of 1959 do? | It named separate African "nations" and ended the few white MPs who spoke for Africans | It gave all Africans the vote for one Parliament and ended the system of passes in towns | It returned the land taken in 1913 to the chiefs and ended the use of migrant labour | It joined the reserves into a single free state and ended South African control over it
+## red
+@history-edexcel-alevel/2F.2.1.red 5,9
+@history-edexcel-alevel/2F.2.2.red 1,2,3,6,7
+@history-edexcel-alevel/2F.2.3.red 1,2,3
+## w-green
+@history-edexcel-alevel/2F.2.1.w-green 3
+@history-edexcel-alevel/2F.2.2.w-green 1
+@history-edexcel-alevel/2F.2.3.w-green 2
+@history-edexcel-alevel/2F.2.2.w-green 4
+## w-amber
+@history-edexcel-alevel/2F.2.1.w-amber 4
+@history-edexcel-alevel/2F.2.2.w-amber 1,3
+@history-edexcel-alevel/2F.2.3.w-amber 1
+## w-red
+E25 | The Soweto uprising of 1976 was the most serious challenge to apartheid in the years 1955 to 1978. | For: length, spread, recruits, world opinion; Against: Sharpeville, armed struggle, strikes, Black Consciousness; Judgement
+W10 | Which of the following had greater consequences for South Africa? ~ The Sharpeville Massacre ~ The Soweto uprising | (i) Bans, armed struggle, Commonwealth; (ii) Hundreds dead, new generation, arms ban; Judgement
+## practice
+@history-edexcel-alevel/2F.2.1.practice 6,11
+@history-edexcel-alevel/2F.2.2.practice 3,5,7,11,14,16
+@history-edexcel-alevel/2F.2.3.practice 1,2,5,18
+O4 | ways in which women resisted apartheid. | Pretoria march; Passes burned; Black Sash; Beer hall protests; Crossroads
+P10 | Explain why the government passed the Bantu Self-Government Act in 1959. | Decolonisation; Critics; Divide; End representation; Verwoerd's theory
+E25 | Repression was more important than reform in keeping apartheid strong between 1955 and 1978. | Repression: bans, 90 days, BOSS; Reform: Bantustans, growth; Judgement
+W10 | Which of the following had more influence on resistance to apartheid? ~ Nelson Mandela ~ Steve Biko | (i) Congress, armed struggle, trial speech; (ii) SASO, pride, Soweto, death; Judgement
+W10 | Which of the following did more to strengthen apartheid? ~ Hendrik Verwoerd ~ John Vorster | (i) Theory, Bantustans, republic; (ii) Security laws, BOSS, outward policy; Judgement
+W10 | Which of the following was the more effective form of resistance? ~ Civil disobedience ~ Armed struggle | (i) Women's march, passes, numbers; (ii) Sabotage, publicity, few results; Judgement
+W10 | Which of the following put more pressure on the South African government? ~ The United Nations ~ The sports boycott | (i) Votes, arms ban 1977, vetoes; (ii) Olympics, tours, white feelings; Judgement
+W10 | Which of the following affected the lives of Black South Africans more? ~ Forced removals ~ Security laws | (i) Sophiatown, District Six, Bantustans; (ii) Detention, bans, fear; Judgement

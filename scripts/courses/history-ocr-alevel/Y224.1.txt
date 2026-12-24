@@ -1,0 +1,52 @@
+# Establishing apartheid 1948-1954
+## green
+@history-edexcel-alevel/2F.2.1.green 1,2,3,6,7,8,9,10,11,12,13,17,19
+Which act of 1953 made separate parks, buses and beaches legal even if they were unequal? | The Separate Amenities Act | The Group Areas Act | The Bantu Education Act | The Natives Land Act
+Which act of 1950 divided towns into areas for different racial groups? | The Group Areas Act | The Immorality Act | The Bantu Authorities Act | The Tomlinson Act
+Who led the United Party into the election of 1948? | Jan Smuts | D. F. Malan | J. G. Strijdom | J. B. M. Hertzog
+Which commission of 1948 accepted that Black people would live in towns for good? | The Fagan Commission | The Sauer Commission | The Tomlinson Commission | The Wiehahn Commission
+Which National Party report of 1948 proposed apartheid as a policy? | The Sauer Report | The Fagan Report | The Freedom Charter | The Tomlinson Report
+Which act of 1953 put the schooling of Black children under state control? | The Bantu Education Act | The Extension of University Education Act | The Population Registration Act | The Abolition of Passes Act
+Which industry had brought huge numbers of Black workers to the Witwatersrand? | Gold mining | Car making | Ship building | Wine making
+## amber
+@history-edexcel-alevel/2F.2.1.amber 1,2,3,4,6,7,8,9,10,11,12,13,14,17
+What did the Fagan Report say, and why did it matter in 1948? | It said that total separation was impossible, and so Smuts looked weak to anxious whites | It said that total separation was easy, and so Smuts promised to carry it out at once | It said that all Africans should have the vote, and so the ANC supported the National Party | It said that the mines should be closed, and so white workers voted against the National Party
+What was influx control? | A system of permits that limited which Africans could live and work in towns | A tax on goods that came into South Africa from other parts of the Empire | A limit on the number of white settlers allowed to come in from Europe | A plan to move factories away from the cities and into the African reserves
+What was the Immorality Amendment Act of 1950? | It made sexual relationships between white people and all other groups a crime | It made drinking and gambling illegal in all townships near the gold mines | It allowed Church courts to judge anyone who broke the rules of marriage | It ended the ban on mixed marriages that had been brought in the year before
+What was the Programme of Action of 1949? | An ANC plan for boycotts, strikes and civil disobedience | A National Party plan for homes, jobs and new schools | A United Party plan to share power with African chiefs | A British plan to bring back rule by a Governor-General
+Why was the Suppression of Communism Act so useful to the government? | It defined communism so widely that almost any opponent could be banned | It applied only to foreign spies, so nobody in South Africa could object | It gave the Communist Party seats in Parliament in return for its silence | It was popular with Africans, who had asked for the party to be outlawed
+How did the government try to remove Coloured voters in the Cape after 1951? | It passed a law to put them on a separate roll, and fought the courts over it | It moved them all to the Transvaal, and gave their homes to white farmers | It paid them to give up the vote, and most of them had accepted by 1952 | It asked them in a referendum, and lost by a very small number of votes
+## red
+@history-edexcel-alevel/2F.2.1.red 1,2,3,4
+How important was the economy in the creation of apartheid? | White farmers and workers wanted cheap labour under control, but fear and identity mattered too | It explains everything, because race was not mentioned in any of the laws passed before 1955 | It explains nothing, because white farmers and workers had asked for Africans to be paid more | It worked against apartheid, because all the mine owners closed their mines when the laws passed
+How far was apartheid a finished plan in 1948? | It was a slogan with broad aims, and the details were worked out law by law | It was a complete plan, and every law had been written and printed in advance | It was an idea from the United Party, and Malan had promised never to use it | It was a British plan, and the National Party had been ordered to carry it out
+How successful was resistance between 1948 and 1954? | It did not stop a single major law, but it built a mass movement and a shared cause | It stopped most of the major laws, but it left the ANC with fewer members than before | It overthrew Malan's government, but it could not agree on who should take his place | It had no results at all, because nobody outside the leadership had taken any part in it
+Why did the Defiance Campaign come to an end? | New laws brought long prison terms and whipping, and violence broke out in some towns | The pass laws were ended, and most of the volunteers felt that they had won their aims | The leaders had joined the government, and they asked their members to obey the laws | The British sent troops, and the volunteers agreed to wait for a vote in the next year
+Which feature of 1948 best shows how fragile the National Party's victory was? | It won a small majority of seats with fewer votes than the parties that opposed it | It won almost every seat but had only a few hundred members in the whole country | It lost the election but was asked to govern because Smuts had died that morning | It won the support of most Africans but was rejected by most of the Afrikaners
+Which overall judgement on 1948 to 1954 is best supported? | The foundations of apartheid were laid quickly on top of older segregation, against growing protest | Apartheid was already complete by 1950, and there was no further need for any more laws after that | Segregation was reduced in these years, and most Africans were better off in 1954 than in 1948 | The government failed to pass its main laws, because the courts and the opposition blocked them
+## w-green
+@history-edexcel-alevel/2F.2.1.w-green 1,2
+O4 | features of petty apartheid. | Beaches; Buses; Parks; Entrances; Separate Amenities Act
+O6 | ways in which the government dealt with resistance between 1948 and 1954. | Suppression of Communism Act; Bans; Police; Public Safety Act; Whipping; Informers
+## w-amber
+@history-edexcel-alevel/2F.2.1.w-amber 1
+@history-edexcel-alevel/2F.2.1.practice 8,9
+P10 | Explain why the Defiance Campaign was launched in 1952. | Youth League; Programme of Action; New laws; Gandhi's example; Indian Congress
+## w-red
+E25 | Fear was the main reason why white South Africans supported apartheid in the years 1948 to 1954. | For: towns, jobs, numbers, communism; Against: Afrikaner identity, economic interest, older habits; Judgement
+W10 | Which of the following was more important in establishing apartheid? ~ The Population Registration Act ~ The Group Areas Act | (i) Foundation, every person classified, families split; (ii) Homes and businesses lost, towns divided, visible; Judgement
+## practice
+@history-edexcel-alevel/2F.2.1.practice 1,2,3,4,5,12,14
+O4 | groups that voted for the National Party in 1948. | Farmers; White workers; Civil servants; Church members; Transvaal voters
+O4 | effects of the Bantu Education Act. | Mission schools lost; Low spending; Tribal content; Large classes; Boycott
+O6 | conditions that made South Africa unequal in 1948. | Land; Votes; Wages; Passes; Schools; Housing; Health
+P10 | Explain why the United Party lost the election of 1948. | Smuts; Fagan; War; Rural seats; Weak organisation
+P10 | Explain why the ANC became more radical after 1948. | Youth League; Laws; Older leaders replaced; War ideas; 1949
+P10 | Explain why the government wanted to control the movement of Africans. | Towns; Farm labour; Jobs; Fear; Reserves
+E25 | The laws of 1949 to 1953 changed South Africa completely. | For: classification, homes, schools; Against: Land Act, passes, colour bar; Judgement
+E25 | Opposition to the National Party was weak in the years 1948 to 1954. | For: divisions, bans; Against: 1952, membership, Torch Commando; Judgement
+W10 | Which of the following did more to help the National Party win in 1948? ~ Fear of African workers in towns ~ Afrikaner nationalism | (i) Fagan, strikes, slogan; (ii) Broederbond, Church, 1938 trek, Malan; Judgement
+W10 | Which of the following had the greater effect on Black South Africans? ~ The pass laws ~ The Bantu Education Act | (i) Arrests, daily control, families; (ii) A generation's chances, mission schools closed; Judgement
+W10 | Which of the following was the greater obstacle to resistance? ~ The Suppression of Communism Act ~ Divisions among opponents | (i) Bans, wide wording; (ii) Race, methods, small Coloured and white groups; Judgement
+W10 | Which of the following mattered more to the National Party's hold on power by 1954? ~ Changes to the voting system ~ Jobs for Afrikaners | (i) New seats, Coloured vote; (ii) Civil service, railways, loyalty; Judgement
+W10 | Which of the following played the greater part in resistance to 1954? ~ The ANC Youth League ~ The Indian Congress | (i) Programme of Action, new leaders; (ii) Passive resistance, volunteers, alliance; Judgement

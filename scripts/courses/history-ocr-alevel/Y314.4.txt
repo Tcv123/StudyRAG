@@ -1,0 +1,70 @@
+# The extent of unification 1789-1919
+## green
+@history-edexcel-alevel/2D.2.1.green 1,2,3,12
+@history-aqa-alevel/1L.1.green 3,5,6,9
+About how many separate territories were there in the Holy Roman Empire in 1789? | More than 300 | About 39 | Exactly 25 | Fewer than 10
+How many states made up the German Empire of 1871? | 25, plus Alsace-Lorraine | 39, plus Austria | 12, plus Luxemburg | 7, plus Bavaria
+Which southern kingdom kept its own army in peacetime, railways and postal service after 1871? | Bavaria | Hanover | Saxony | Denmark
+Which national minority was the largest in the eastern provinces of Prussia? | The Poles | The Danes | The French | The Czechs
+Which minority lived in North Schleswig? | Danes | Poles | Sorbs | Lithuanians
+Which territory taken from France was ruled directly as an imperial land? | Alsace-Lorraine | The Rhineland | The Saar | Luxemburg
+Which German-speaking people were left outside the Empire of 1871? | The Germans of Austria | The Germans of Bavaria | The Germans of Saxony | The Germans of Baden
+What was the Prussian voting system that favoured the rich called? | The three-class system | The secret ballot | The Reichstag list | The estates system
+Which law code, for the whole Empire, came into force in 1900? | The Civil Code | The Carlsbad Decrees | The May Laws | The Code Napoléon
+Which party drew its support from Catholics across the Empire? | The Centre Party | The Conservative Party | The SPD | The National Liberals
+Which office was usually held by the same man as the Chancellorship? | Minister-President of Prussia | Mayor of Berlin | King of Bavaria | President of the Reichstag
+Which two groups formed soldiers' and workers' councils in November 1918? | Sailors or soldiers, and workers | Priests and students | Junkers and officers | Bankers and farmers
+## amber
+@history-edexcel-alevel/2D.2.1.amber 1
+@history-aqa-alevel/1L.1.amber 1,2,3,7,8
+What was Germany like in 1789? | A patchwork of states, free cities and Church lands under a weak Emperor | A single kingdom under Prussia with a strong and popular national parliament | A group of French provinces under a governor who had been sent from Paris | An empty land of forests and small villages without any rulers or large towns
+How did the settlement of 1815 both help and limit unity? | It kept fewer states and gave them a common Diet, but left the princes in charge | It gave Germany a king and a common army, but left the Diet without a building | It brought back all the old states, but ordered them to elect a single president | It joined Germany and Austria in one state, but banned the use of German in law
+How far did the constitution of 1871 give power to the states? | They kept schools, police and most direct taxes, but the army and foreign policy were imperial | They lost schools, police and all taxes, but kept separate armies and their own foreign policy | They kept every power, because the Emperor had no more than a ceremonial part in the Empire | They lost every power, because the states were abolished on the day that the Empire was formed
+Why did Prussia dominate the Empire? | It had about two thirds of the land and people, the Kaiser, the army and a veto in the Bundesrat | It had about one tenth of the land and people, but it owned all of the newspapers in the Empire | It was the only state with a railway, and the other states had to pay to send any goods to Berlin | It had been given control for fifty years by the Reichstag, and this period was to end in 1921
+How were Poles in the Empire treated? | German was forced on schools and offices, and the state bought land for German settlers | Polish was made an official language, and the state gave land to the Polish peasants | They were given their own parliament, and the state let them join Russia if they wished | They were all moved to the Ruhr, and the state sold their land to the French and Danes
+How did the people of Alsace-Lorraine feel about German rule? | Many resented military rule, and the Zabern affair showed the distance that remained | Nearly all welcomed it, and the Zabern affair showed their love of the army | They had been allowed to vote to return to France in 1890, but had chosen to stay | They had all left for Paris in 1871, and the land was then settled by Bavarians
+What helped to unite Germans in daily life after 1871? | Army service, schools, one currency, a common law, railways and national elections | One Church, one dialect, equal wages, a common diet and the end of local customs | The end of the states, the closing of local papers and a ban on regional songs | The Kaiser's yearly visit to every village and the end of class differences
+What was the Mittelstand's place in the nation? | Small traders and craftsmen felt squeezed by big business and labour, and many turned to nationalism | Small traders and craftsmen ruled the Empire and had closed both the big firms and the trade unions | They were nobles with small estates, and most of them had joined the SPD in order to win land reform | They were foreign workers, and most of them had left Germany before the Empire was founded in 1871
+How did socialists stand in relation to the nation? | They were called enemies of the Empire, but most voted for war credits in 1914 | They were the Kaiser's favourites, but most voted against war credits in 1914 | They had no seats in the Reichstag, and so they were never asked about the war | They wanted Prussia to rule Europe, and so they had asked for a war since 1890
+How did the First World War affect unity? | It brought unity in 1914, then deep division over hunger, war aims and reform | It brought division in 1914, then complete unity over hunger and war aims | It had no effect on politics, because parties had agreed to close until 1919 | It ended regional feeling for good, because all states fought in one uniform
+What did 1918 to 1919 show about regional feeling? | Bavaria set up its own republic for a time, and some Rhinelanders wanted to break away | Bavaria became the leader of Germany, and all of the Rhinelanders moved to Munich | All the states voted to join Austria, and Prussia was the only one that had refused | No region wanted any change, and the old princes stayed on their thrones until 1933
+How did the Weimar constitution change the nation? | It made Germany a republic with votes for women, though the states and civil service remained | It made Germany a monarchy with votes for princes, though women had been given the army | It broke Germany into independent states, though they shared a common flag and one anthem | It gave all power to the workers' councils, though the Reichstag was allowed to give advice
+Why did Germany's constitution of 1871 satisfy few people fully? | Liberals wanted ministers answerable to parliament, and conservatives disliked votes for all men | Liberals wanted no votes at all, and conservatives had asked for ministers to be elected | Everyone was content with it, and no party had asked for any change to it before 1918 | It had been written by the French, and Germans of all parties had refused to obey it
+How did conservatives view a united Germany? | Many Prussian Junkers feared at first that Prussia would be swallowed up by Germany | Many Prussian Junkers had led the national movement since the Wartburg Festival | They had wanted union with Austria, and left Prussia when the Empire was founded | They wanted a republic, and accepted the Kaiser only until the first election
+## red
+@history-aqa-alevel/1L.1.red 1,2,4,6
+Was the Empire of 1871 a "Greater Prussia"? | Largely in power and institutions, though the states and the Reichstag gave others a voice | Completely, because no person from outside Prussia was allowed to live in the new Empire | Not at all, because Prussia had been abolished and its king had given up his crown in 1871 | Not at all, because Bavaria had more votes and more soldiers than all of the other states
+Did Germans feel more united in 1914 than in 1871? | Yes, for most, although Poles, Danes, Alsatians and many workers still felt like outsiders | No, because the southern states had left the Empire after the quarrel over the Kulturkampf | Yes, completely, because there were no longer any religious, class or regional differences | No, because most Germans did not know in 1914 that they were living in a united country
+Which division in Germany was the most lasting? | Class, because religious tension eased after 1887 while the gap with the workers' movement grew | Religion, because the Kulturkampf was still at its height when war broke out in the year 1914 | Region, because Bavaria and Prussia had fought three wars against each other since unification | Language, because most of the people in the Empire could not speak or understand any German
+How far was unity achieved by 1919 compared with 1789? | A single nation state existed and survived defeat, but it did not include all Germans or satisfy all citizens | A single nation state had never existed, and in 1919 there were once more over three hundred territories | A single nation state included every German speaker in Europe, and nobody questioned the new constitution | A single nation state had existed since 1789, and the events of the period had made no difference to it
+Why is "unification" a better word for 1871 than "unity"? | States were joined by treaty and war, but shared feeling and equal belonging came slowly | People were already equal and content, but the states had not yet been joined by treaty | The Empire was a federation, but its member states had refused to share a common army | The princes had been removed, but the people had asked for them to be brought back again
+Which overall judgement on the role of Prussia is best supported? | It made unity possible and shaped it in its own image, which left a strong but narrow state | It delayed unity by a century and then left it to the southern states to finish the work | It had no special role, because each state had contributed equally to the wars and the law | It had been a liberal model, because its parliament was chosen by equal votes for all men
+## w-green
+@history-aqa-alevel/1L.1.w-green 1
+O4 | minorities in the German Empire. | Poles; Danes; Alsatians; Jews; Sorbs
+O4 | forces that helped to unite Germans after 1871. | Army; Schools; Mark; Law; Railways; Elections
+O6 | divisions within the German Empire between 1871 and 1919. | Religion; Class; Region; Minorities; Town and country; Politics
+## w-amber
+@history-aqa-alevel/1L.1.w-amber 1,2
+P10 | Explain why Prussia dominated the German Empire. | Size; King; Bundesrat; Army; Economy
+P10 | Explain why minorities did not feel part of the German nation. | Language; Land; Church; Army; Seen as enemies
+## w-red
+E25 | Germany was united in name only throughout the period from 1871 to 1919. | For: Church, class, minorities; Against: army, economy, 1914, survival in 1919; Judgement
+E25 | Prussia was always the greatest obstacle to a genuinely united Germany in the period from 1789 to 1919. | For: 1849, dominance, voting; Against: 1866, 1871, Austria, princes; Judgement
+## practice
+@history-aqa-alevel/1L.1.practice 1,2,6,12,16
+O4 | powers kept by the German states after 1871. | Schools; Police; Taxes; Churches; Bavaria's army
+O6 | constitutional changes in Germany between 1806 and 1919. | 1806; 1815; 1849; 1867; 1871; 1918; 1919
+P10 | Explain why Austria was left out of a united Germany. | Empire; 1848; Prussia; 1866; Religion
+P10 | Explain why southern Germans accepted the Empire but kept their own identity. | War; Treaties; Catholic; Kings; Beer, post and army
+P10 | Explain why the SPD was seen as an enemy of the nation. | Marx; Republic; Bebel; Law of 1878; Strikes
+E25 | The constitution of 1871 did more to divide than to unite Germany. | For: Kaiser, Prussia; Against: votes, states; Judgement
+E25 | Religion was a greater barrier than class to a united Germany between 1789 and 1919. | Religion: 1870s, south; Class: 1848, 1918; Judgement
+E25 | The extent of unity achieved in 1871 has been exaggerated. | For: states, minorities, Austria; Against: army, law, market; Judgement
+E25 | War united Germans only for short periods. | For: 1813, 1870, 1914; Against: lasting state, memory; Judgement
+E25 | The treatment of minorities shows the weakness of the German nation state. | For: Poles, Alsace; Against: common in Europe, small share; Judgement
+E25 | Liberals contributed more than conservatives to a united Germany. | Liberals: 1848, laws of 1870s; Conservatives: Bismarck, army; Judgement
+E25 | Germany was more truly united in 1919 than in 1871. | For: republic, votes; Against: loss, revolt; Judgement
+E25 | Regional loyalty had disappeared from Germany by 1914. | For: army, towns; Against: Bavaria, dialect, states; Judgement
+E25 | The princes were the main obstacle to German unity before 1866. | For: 1815, 1849; Against: Austria, weak nationalism; Judgement
+E25 | Socialists did more for the unity of the German people than nationalists did. | For: workers across states; Against: Class conflict, 1871; Judgement

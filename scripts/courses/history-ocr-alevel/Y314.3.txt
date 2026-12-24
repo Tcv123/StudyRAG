@@ -1,0 +1,65 @@
+# Political and military forces 1789-1919
+## green
+@history-edexcel-alevel/2D.2.3.green 2,3,11,12,13,14,16,17,19,20
+Which old empire came to an end in 1806? | The Holy Roman Empire | The Austrian Empire | The Ottoman Empire | The French Empire
+Which group of German states did Napoleon create in 1806? | The Confederation of the Rhine | The North German Confederation | The Hanseatic League | The Erfurt Union
+At which battle of 1806 was Prussia crushed by Napoleon? | Jena | Leipzig | Waterloo | Austerlitz
+What was the great battle of October 1813, called the "Battle of the Nations"? | Leipzig | Jena | Sedan | Königgrätz
+Which two men led reforms in Prussia after its defeat by Napoleon? | Stein and Hardenberg | Roon and Moltke | Bülow and Tirpitz | Gagern and Radowitz
+Which two generals dominated Germany from 1916? | Hindenburg and Ludendorff | Moltke and Roon | Blücher and Gneisenau | Schlieffen and Falkenhayn
+On which date did the Kaiser's abdication become public? | 9 November 1918 | 28 June 1919 | 4 August 1914 | 18 January 1871
+Who became the first leader of the new republican government in November 1918? | Friedrich Ebert | Philipp Scheidemann | Karl Liebknecht | Max of Baden
+Which communist-led rising took place in Berlin in January 1919? | The Spartacist rising | The Kapp Putsch | The March days | The Kiel mutiny
+Where did the assembly that wrote the new constitution of 1919 meet? | Weimar | Frankfurt | Versailles | Potsdam
+## amber
+@history-edexcel-alevel/2D.2.3.amber 1,2,7,9,11,13,15,17,19,20
+How did Napoleon simplify the map of Germany? | He ended hundreds of small states and left fewer than forty | He joined all of the states into one kingdom under Prussia | He divided the large states into hundreds of small free cities | He gave each of the states to Austria apart from Bavaria
+Why did reformers change Prussia after 1806? | Defeat showed that the state needed free subjects, better schools and a citizen army | Victory showed that the state needed no army, fewer schools and more serfs on the land | Napoleon had ordered them to end the monarchy and to set up a council of the people | The peasants had seized Berlin and had asked for a written constitution and a republic
+How did Metternich manage nationalism after 1815? | He worked through the Diet, censorship, spies and agreement with Prussia | He worked through elections, a free press, student clubs and public debate | He gave in to it, and let the states form a union under the King of Bavaria | He ignored it, and spent all of his time on the affairs of Spain and Italy
+How did Bismarck manage nationalism between 1862 and 1871? | He used it when it helped Prussia, above all in 1870, and ignored it when it did not | He followed it at every step, and never acted without a vote of the national movement | He opposed it to the end, and accepted the Empire only because he was forced to do so | He had invented it, because no German had thought about national unity before 1862
+How did Bismarck treat "enemies of the Empire" after 1871? | He attacked Catholics, socialists and minorities in turn to rally support around the state | He gave Catholics, socialists and minorities the main posts so that they would be loyal | He sent all of them to the colonies and replaced them with settlers from Austria | He left them alone, because the constitution had banned any kind of political debate
+How did Wilhelm II's approach to nationalism differ from Bismarck's? | He encouraged demands for world power, while Bismarck had said that Germany was satisfied | He discouraged demands for world power, while Bismarck had hoped to conquer a large empire | He refused to speak about the nation, while Bismarck had given a national speech each week | He wanted Germany to rejoin Austria, while Bismarck had wanted it to become a part of Russia
+What effect did wars have on unity between 1813 and 1871? | They gave Prussia prestige and land, and shared fighting drew other Germans to its side | They ruined Prussia for good, and shared fighting drew other Germans towards Denmark | They had no effect, because no two German states ever fought on the same side in a war | They ended national feeling, because the losses had been too great for people to accept
+What was the challenge from the left by 1917 to 1918? | Strikes, a split in the SPD and demands for peace and democracy | A new party of Junkers that wanted a longer war and higher rents | A plan by the Centre Party to restore the Pope's rule in the Rhineland | A refusal by all the workers to vote in the elections of those years
+Why did the monarchy fall in November 1918? | Military defeat, naval mutiny, hunger and demands for peace left it without support | Military victory, high wages and good harvests made people feel that it had done its work | The Kaiser had died without an heir, and no other prince was willing to take his place | The Allies had captured Berlin, and their generals chose a president for the country
+Why did the Treaty of Versailles anger German nationalists? | It took land, limited the army, blamed Germany for the war and barred union with Austria | It gave land, enlarged the army, blamed France for the war and forced a union with Austria | It let the Kaiser return to Berlin, although he had promised to give up the throne for ever | It divided Germany into four zones, although the Allies had promised to leave it untouched
+## red
+@history-edexcel-alevel/2D.2.3.red 2,4,5,9
+Who did most to shape German nationalism: Napoleon, Metternich, Bismarck or Wilhelm II? | Bismarck, because he gave it a state, though he worked with forces that others had set free | Metternich, because he led the movement for unity and was cheered by students in 1848 | Wilhelm II, because he had planned the wars of 1864 and 1866 before he came to the throne | Napoleon, because he had created the German Empire at Versailles and chose its first ruler
+How important was the decline of Austria? | Very, since unity under Prussia needed Austria to be isolated and beaten | Not at all, since Austria had left Germany of its own free will in 1815 | Very, since Austria's collapse in 1809 had led to a united Germany at once | Not at all, since Austria was still the leader of the Empire after 1871
+Was war or diplomacy more important in making and breaking the German Empire? | War decided both 1871 and 1918, though diplomacy settled who stood on each side | Diplomacy decided both, because Germany fought no important wars after 1815 | War decided only 1918, because the Empire had been created by a peaceful vote | Neither mattered, because economic forces alone decided when it began and ended
+How far did external forces drive German nationalism? | French threats, Austrian decline and Russian neutrality all mattered, but Germans chose how to use them | External forces decided everything, and no German leader ever made a free choice in the whole period | External forces had no role, because the other powers took no interest in what happened in Germany | External forces mattered only in 1919, because before then no German state had a foreign policy
+Did the political left or right do more to threaten the Empire by 1918? | The left led the strikes and revolution, but the right's refusal of reform and its war aims prepared the fall | The left had supported the war until the end, and the right alone led the revolution of November 1918 | Neither was a threat, because the Kaiser had stepped down for reasons of health while still popular | The right had joined the communists in 1914, and together they had forced the Kaiser to make peace
+Which overall judgement on political and military forces is best supported? | The power of states and armies turned national feeling into reality, and then into disaster | National feeling was so strong that states and armies had played no real part in the outcome | States and armies had always opposed unity, and it was achieved only after they were disbanded | Armies mattered only before 1815, and all later changes came through elections and the courts
+## w-green
+@history-edexcel-alevel/2D.2.1.practice 1
+O4 | effects of Napoleon's rule on Germany. | Fewer states; Rhine Confederation; Prussian reform; Resentment; Codes
+O4 | terms of the Treaty of Versailles that angered Germans. | War guilt; Land; Army; Reparations; No union with Austria
+O6 | wars between 1806 and 1918 and one effect of each on Germany. | 1806; 1813; 1864; 1866; 1870; 1914
+## w-amber
+@history-edexcel-alevel/2D.2.3.w-amber 1,3
+P10 | Explain why Austria lost control of Germany between 1848 and 1866. | Italy; Crimea; Debt; Zollverein; Bismarck
+P10 | Explain why the German monarchy collapsed in November 1918. | Defeat; Kiel; Hunger; Wilson; Loss of army support
+## w-red
+E25 | Bismarck managed German nationalism more effectively than anyone else in the period from 1789 to 1919. | Bismarck: 1866, 1870; Others: Metternich to 1848, Napoleon, Wilhelm II; Judgement
+E25 | Warfare was the most important factor in the development of a united Germany between 1789 and 1919. | For: 1813, 1866, 1870; Against: economy, ideas, 1918; Judgement
+## practice
+@history-edexcel-alevel/2D.2.3.practice 5,7
+O4 | reforms made in Prussia after 1806. | Serfs freed; Towns; Army; Schools; Ministers
+O4 | methods used by Metternich to control Germany. | Diet; Carlsbad; Spies; Prussia; Troops
+P10 | Explain why Prussia joined the war against Napoleon in 1813. | Russia; Humiliation; Reform; Public feeling; King's call
+P10 | Explain why Metternich was able to hold back nationalism until 1848. | Diet; Princes; Police; Prussia; Weak movement
+P10 | Explain why the army had such influence in Germany. | Unification; Kaiser; Prestige; No control; War
+P10 | Explain why the "stab in the back" myth was believed. | Censorship; No invasion; Armistice; Generals; Bitterness
+E25 | Metternich was the most successful opponent of German nationalism in the period from 1789 to 1919. | For: 1819, 1832; Against: 1848, French, Allies in 1919; Judgement
+E25 | The decline of Austria was more important than the rise of Prussia in the unification of Germany. | Austria: 1859, debts; Prussia: army, economy; Judgement
+E25 | Wilhelm II destroyed what Bismarck had built. | For: navy, 1914; Against: Bismarck's own system, others; Judgement
+E25 | External forces explain the course of German nationalism in the period. | For: Napoleon, France, Versailles; Against: economy, Bismarck, ideas; Judgement
+E25 | The political left was a greater threat than the political right to German governments between 1789 and 1919. | Left: 1848, SPD, 1918; Right: Pan-Germans, generals; Judgement
+E25 | The Battle of Königgrätz was the most important military event in the period. | For: Austria out; Against: Leipzig, Sedan, 1918; Judgement
+E25 | Prussian kings contributed little to the unification of Germany. | For: 1849, William I's doubts; Against: army reform, appointment; Judgement
+E25 | Bismarck used nationalism but was never its servant. | For: 1862 to 1870; Against: 1870 to 1871, colonies; Judgement
+E25 | The Treaty of Versailles was a greater turning point than the creation of the Empire. | 1919: loss, republic; 1871: state; Judgement
+E25 | Political change in Germany always came from above. | For: 1807, 1871; Against: 1848, 1918; Judgement
+E25 | Napoleon was the true founder of modern Germany. | For: states, reform; Against: aims, Bismarck; Judgement
+E25 | Force was more important than consent in uniting Germany. | For: 1866; Against: 1870, votes, trade; Judgement

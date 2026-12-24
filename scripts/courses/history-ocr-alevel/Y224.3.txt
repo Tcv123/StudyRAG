@@ -1,0 +1,29 @@
+# The collapse of apartheid 1978-1989
+## green
+@history-edexcel-alevel/2F.2.3.green 8,9,10,13,14,15,18,20
+@history-edexcel-alevel/2F.2.4.green 1,3,4,5,7,8,9,10,11,16,17,18
+## amber
+@history-edexcel-alevel/2F.2.3.amber 8,9,10,14,16,17,18,20
+@history-edexcel-alevel/2F.2.4.amber 1,2,3,4,5,7,8,14,15,16,17,18
+## red
+@history-edexcel-alevel/2F.2.3.red 5,6,7,8
+@history-edexcel-alevel/2F.2.4.red 1,2,3,4,6,7
+## w-green
+@history-edexcel-alevel/2F.2.4.w-green 1,2,3
+@history-edexcel-alevel/2F.2.3.w-green 4
+## w-amber
+@history-edexcel-alevel/2F.2.3.w-amber 4
+@history-edexcel-alevel/2F.2.4.w-amber 1,2
+@history-edexcel-alevel/2F.2.3.practice 10
+## w-red
+@history-edexcel-alevel/2F.2.4.w-red 1
+W10 | Which of the following did more to weaken apartheid in the 1980s? ~ The United Democratic Front ~ Economic sanctions | (i) Mass support, boycotts, townships; (ii) Loans, rand, business; Judgement
+## practice
+@history-edexcel-alevel/2F.2.3.practice 4,7,9,11,17
+@history-edexcel-alevel/2F.2.4.practice 1,2,3,7,8,9,13,14,15
+E25 | Botha's "total strategy" did more to weaken than to strengthen white rule. | Weaken: cost, 1983 constitution, revolt; Strengthen: army, raids, some reform; Judgement
+W10 | Which of the following was the greater threat to P. W. Botha's government? ~ Unrest in the townships ~ The Conservative Party | (i) Ungovernable, emergency, cost; (ii) White votes, limits on reform; Judgement
+W10 | Which of the following did more to bring about the end of apartheid? ~ F. W. de Klerk ~ Nelson Mandela | (i) Speech of 1990, unbanning, courage; (ii) Talks from prison, trust, leadership; Judgement
+W10 | Which of the following played the greater part in opposition in the 1980s? ~ Church leaders ~ Trade unions | (i) Tutu, funerals, moral voice, sanctions; (ii) COSATU, strikes, numbers; Judgement
+W10 | Which of the following had more effect on the South African economy? ~ The debt crisis of 1985 ~ The cost of war and security | (i) Chase Manhattan, rand, confidence; (ii) Angola, army, long-term drain; Judgement
+W10 | Which of the following was more important in persuading the government to negotiate? ~ The end of the Cold War ~ The State of Emergency | (i) Less fear of communism, ANC lost arms; (ii) Force had reached its limit; Judgement

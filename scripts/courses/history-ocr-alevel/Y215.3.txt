@@ -1,0 +1,25 @@
+# The Risorgimento and the Kingdom of Italy 1850-1861
+## green
+@history-edexcel-alevel/2D.1.2.green 15,17,18,19
+@history-edexcel-alevel/2D.1.3.green 1,3,4,5,7,8,9,10,12,13,14,15,17,18,19,20
+## amber
+@history-edexcel-alevel/2D.1.2.amber 13,15,18
+@history-edexcel-alevel/2D.1.3.amber 1,2,3,4,5,6,7,8,9,10,11,12,13,15,18,19,20
+## red
+@history-edexcel-alevel/2D.1.2.red 4,5
+@history-edexcel-alevel/2D.1.3.red 1,2,3,4,5,6,7,10
+## w-green
+@history-edexcel-alevel/2D.1.3.w-green 1,2,3,4
+## w-amber
+@history-edexcel-alevel/2D.1.3.w-amber 1,2,3,4
+## w-red
+@history-edexcel-alevel/2D.1.3.w-red 1
+W10 | Which of the following did more to bring about the Kingdom of Italy? ~ The war of 1859 ~ The expedition of the Thousand | (i) Lombardy, Austria weakened, centre; (ii) South, speed, forced Cavour's hand; Judgement
+## practice
+@history-edexcel-alevel/2D.1.2.practice 11,15
+@history-edexcel-alevel/2D.1.3.practice 1,3,4,5,8,9,10,11,12,14,15,17,18
+W10 | Which of the following gave more help to Italian unification? ~ France ~ Britain | (i) War, troops, Villafranca, price; (ii) Diplomacy, Straits, sympathy; Judgement
+W10 | Which of the following was the greater setback to Cavour? ~ The armistice of Villafranca ~ Garibaldi's landing in Sicily | (i) Resignation, Venetia; (ii) Loss of control, republicans, France; Judgement
+W10 | Which of the following contributed more to unification? ~ Victor Emmanuel II ~ The National Society | (i) Figurehead, Garibaldi's loyalty, war; (ii) Centre, propaganda, members; Judgement
+W10 | Which of the following was more useful to Cavour? ~ The Crimean War ~ The meeting at Plombières | (i) Place at Paris, contacts; (ii) Firm promise, war plan; Judgement
+W10 | Which of the following better explains Garibaldi's success in 1860? ~ His own leadership ~ The weakness of the Kingdom of the Two Sicilies | (i) Tactics, courage, appeal; (ii) Revolt, young king, poor officers; Judgement

@@ -1,0 +1,41 @@
+# Wilhelmine Germany and the growth of nationalism 1884-1914
+## green
+@history-aqa-alevel/1L.1.green 12,13,14,15,16,18,19,20
+@history-aqa-alevel/2K.1.green 16,19
+@history-aqa-alevel/2K.2.green 4,10,14,16,18,20
+@history-aqa-alevel/2K.3.green 4,20
+In which years did Bismarck's Germany gain most of its first colonies in Africa? | 1884 to 1885 | 1871 to 1872 | 1897 to 1898 | 1911 to 1912
+Which Chinese port did Germany take in 1897? | Kiaochow | Hong Kong | Port Arthur | Shanghai
+## amber
+@history-aqa-alevel/1L.1.amber 9,11,13,14,15,16,17,18,20
+@history-aqa-alevel/2K.1.amber 20
+@history-aqa-alevel/2K.2.amber 2,3,5,14,17,18,19
+@history-aqa-alevel/2K.3.amber 4,6
+Why did Bismarck, who distrusted colonies, support them in 1884? | They pleased voters and business, and could be used against Britain and its friends at court | They were needed at once to feed the army, and France had asked him to share its own empire | They had been left to Germany by treaty in 1871, and the Reichstag would not let him refuse | They were the main aim of his whole career, and he had fought the war of 1870 to win them
+## red
+@history-aqa-alevel/1L.1.red 3,5,8,9
+@history-aqa-alevel/2K.1.red 6,7
+@history-aqa-alevel/2K.2.red 3,5,6
+@history-aqa-alevel/2K.3.red 1
+## w-green
+@history-aqa-alevel/2K.1.w-green 1,3
+@history-aqa-alevel/1L.1.w-green 3
+@history-aqa-alevel/2K.2.practice 7
+## w-amber
+@history-aqa-alevel/1L.1.w-amber 3,4
+@history-aqa-alevel/2K.2.w-amber 3
+@history-aqa-alevel/1L.1.practice 8
+## w-red
+C30 | Wilhelm II's responsibility for German policy ~ The Kaiser was the greatest danger to German peace, and he lived in the palace. He appointed the Chancellor, commanded the army and the navy and could be stopped by no one. He wanted ships because his cousins had them. He landed at Tangier, telegraphed to Kruger and told a London newspaper that his own people hated the English. Ministers rose by flattering him and fell by telling him the truth. When a restless man holds such power, a restless policy must follow. ~ To blame Wilhelm for everything is to take him as seriously as he took himself. He made speeches, and others made policy. Bülow and Tirpitz planned the fleet, the generals wrote the war plans, and the leagues howled for more whenever a Chancellor spoke of peace. In a crisis he usually lost his nerve. In July 1914 he read the Serbian reply, decided that there was no longer a reason for war, and was politely ignored. He was the flag on the ship and not the man at the wheel. | Passage A: personal rule; support: powers, Kruger, Daily Telegraph; Passage B: elites and structures; support: Tirpitz, generals, July 1914; Judgement
+E25 | Nationalism was the main cause of German foreign policy in the years 1890 to 1914. | For: leagues, navy, world power; Against: Kaiser, fear of encirclement, domestic politics, alliances; weigh the debate; Judgement
+## practice
+C30 | the purpose of the German navy ~ The fleet was built against the socialists as much as against the British. Every ship gave work to the Ruhr, pride to the shopkeeper and a reason to vote for the government. Tirpitz said openly that a great national task was the best medicine against Social Democrats. It gathered industrialists, Junkers and patriots around the throne. Had Britain vanished beneath the sea, a reason would still have been found to launch the next battleship. ~ Tirpitz meant what he said. His fleet had short range and heavy armour because it was designed for one stretch of water, between Heligoland and the Thames. He believed that when it was large enough Britain would have to come to terms and let Germany have its place in the world. He was wrong, but it was a strategy and not an election trick. In fact the navy split the parties, emptied the treasury and helped the socialists to win in 1912. | Passage A: domestic purpose; support: Sammlungspolitik, leagues, contracts; Passage B: strategy against Britain; support: risk theory, ship design, cost; Judgement
+C30 | the role of the army in Germany before 1914 ~ In most countries the state has an army. In Prussia, it was said, the army had a state. Its officers swore loyalty to the Kaiser and not to the constitution. The Reichstag could vote on its budget only once in several years and could ask about its plans not at all. When a lieutenant insulted the people of Zabern in 1913, the colonel was acquitted and decorated. Schlieffen decided to invade Belgium, and no one thought it necessary to discuss it with the Foreign Office for years. ~ The picture of a nation in spiked helmets has been drawn too sharply. The army lived on the money that parliament gave it, and until 1912 it was the navy that was favoured. War ministers were slow to ask for more men, since they feared having to accept officers from the middle class and soldiers from the slums. After Zabern nearly three hundred deputies voted against the government. One German in three voted for a party that despised everything the officers stood for. | Passage A: militarism; support: oath, budget, Zabern, war plan; Passage B: limits; support: SPD, vote of 293, army size; Judgement
+C30 | Germany and the outbreak of war in 1914 ~ Germany wanted this war, or at least wanted it now and not later. The generals said that by 1917 Russia would be too strong. The industrialists had their lists of mines, and the professors had their maps. On 5 July the Kaiser gave Vienna a blank cheque, and for three weeks Berlin urged its ally to hurry. When London offered a conference, it was refused. A government does not do all this by accident. ~ In July 1914 every capital took risks and none of them believed that it was starting a world war. Vienna wanted to punish Serbia. St Petersburg called up its army first of the great powers. Paris promised support without conditions, and London said nothing clear until it was too late. Berlin gambled on a local war to save its only ally. It was reckless and it was wrong, but it was the act of frightened men and not of conquerors. | Passage A: deliberate; support: blank cheque, preventive war, leagues; Passage B: shared, defensive gamble; support: Russian mobilisation, alliances; Judgement
+@history-aqa-alevel/1L.1.practice 3,4,5,9,10,11,13,15,18
+@history-aqa-alevel/2K.1.practice 11,15
+@history-aqa-alevel/2K.2.practice 4,13
+E25 | The fall of Bismarck in 1890 was the most important turning point in German foreign policy between 1884 and 1914. | For: Reinsurance Treaty, Weltpolitik; Against: 1897, 1905, 1911; Judgement
+E25 | The German government was led by public opinion in the years 1890 to 1914. | For: leagues, press, Agadir; Against: Kaiser, generals, secrecy; Judgement
+E25 | Economic growth made Germany more nationalistic in the years 1884 to 1914. | For: pride, markets, navy; Against: SPD, trade links; Judgement
+E25 | German nationalism was more dangerous in 1914 than at any time since 1871. | For: leagues, encirclement, army; Against: SPD, 1870s fears; Judgement

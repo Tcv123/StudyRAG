@@ -1,0 +1,52 @@
+# Italy 1861-1896
+## green
+@history-edexcel-alevel/2D.1.4.green 1,3,4,5,6,7,10,12,13,15,18,19
+What was the policy of building majorities by winning over opponents with favours called? | Trasformismo | Irredentism | Connubio | Risorgimento
+Which Prime Minister is most closely linked with that policy after 1876? | Agostino Depretis | Bettino Ricasoli | Marco Minghetti | Giovanni Giolitti
+Which former follower of Garibaldi was Prime Minister in 1887 to 1891 and 1893 to 1896? | Francesco Crispi | Quintino Sella | Giovanni Lanza | Benedetto Cairoli
+Which alliance did Italy join in 1882? | The Triple Alliance | The Triple Entente | The Holy Alliance | The Balkan League
+Which North African land, wanted by Italy, was taken by France in 1881? | Tunisia | Libya | Egypt | Morocco
+In which country was the Italian army defeated in March 1896? | Ethiopia | Libya | Somalia | Sudan
+What was that battle of 1896 called? | Adowa | Dogali | Custoza | Lissa
+What is the Italian South often called? | The Mezzogiorno | The Risorgimento | The Papal States | The Trentino
+## amber
+@history-edexcel-alevel/2D.1.4.amber 1,2,3,4,8,11,12,14,17,18
+What did the Pope tell Catholics to do in national elections after 1870? | Not to vote or stand, a rule often known by the words "non expedit" | To vote only for the Left, a rule known by the words "Risorgimento" | To take over the government and give Rome back to the papacy by law | To vote for Austrian candidates in the lands of the north and centre
+What reforms did the Left bring in after 1876? | Wider voting rights, two years of compulsory schooling and an end to the grist tax | Votes for women, free universities and an end to every one of the customs duties | A republic, a new capital in Milan and an end to the power of the landowners | A return to separate states, Church schools and an end to elections by voters
+How did the electoral reform of 1882 change politics? | The number of voters rose from about 600,000 to about two million | The number of voters fell from about two million to about 600,000 | All adult men and women could vote from then on in every election | Only priests and landowners could vote from then on in the South
+Why has trasformismo been criticised? | It blurred party lines and led to deals and favours in place of clear policies | It made party lines so sharp that no government could last for a full month | It gave power to the King alone and meant that parliament no longer met | It let Catholics control the government and meant that schools were closed
+Why did Italy join Germany and Austria in 1882? | Anger with France over Tunisia and a wish for security and status | Anger with Germany over Alsace and a wish for a war with Britain | Friendship with France over Rome and a wish for more land in Spain | Friendship with Russia over Serbia and a wish to protect the Pope
+Why was alliance with Austria awkward for Italian nationalists? | Austria still held Trentino and Trieste, which they wanted for Italy | Austria still held Rome and Naples, which they wanted for the Pope | Austria had helped Garibaldi in 1860, which they had never forgiven | Austria had no army of its own, which made it a very weak partner
+What problems did the Mezzogiorno face? | Poor soil, malaria, great estates, illiteracy and few industries | Rich soil, too many factories, high wages and a lack of workers | A cold climate, heavy snow, empty towns and a lack of any ports | Foreign rule, free land, large armies and a ban on emigration
+Why did so many Italians emigrate after about 1880? | Falling grain prices, poverty and lack of land drove them to the Americas and Europe | Rising wages, new factories and cheap land drew them from the North to the South | The government paid them to leave so that it could give their land to the Church | The Pope had ordered Catholics to leave because Rome had been taken in 1870
+What did the tariff war with France after 1887 do? | It cut exports of wine and silk and hurt southern farmers above all | It raised exports of wine and silk and helped southern farmers above all | It led to an invasion of Piedmont and the loss of the city of Turin | It ended after one day because neither side had any trade to lose
+How did Crispi govern at home in the 1890s? | He used troops against the Sicilian Fasci and dissolved the Socialist Party | He gave land to the Sicilian Fasci and invited the Socialists into office | He resigned over the Sicilian Fasci and handed over power to the Pope | He made peace with every party and brought in votes for all adult men
+## red
+@history-edexcel-alevel/2D.1.4.red 1,2,3,4,9
+How far had Italy become a great power by 1896? | It had great-power ambitions and alliances, but not the money or army to support them | It was the strongest power in Europe, and had beaten both Austria and France in war | It had no wish to be a great power, and had refused every offer of alliance or colonies | It had been a great power in 1861, but it had lost this position when it took Rome
+Did the Left bring real change after 1876? | It widened the vote and schooling, but politics stayed in the hands of a small elite | It changed nothing at all, because it kept the same voters, taxes and school laws | It carried out a social revolution, because the great estates had been divided up | It restored the old rulers, because it had been elected by priests and by nobles
+Why was Adowa so damaging? | A European army had been beaten by an African state, Crispi fell and imperial hopes collapsed | A small patrol had been lost, but nobody in Italy heard of it until several years afterwards | An African army had landed in Sicily, and Italy had to give up the whole of the South for ten years | A German army had been beaten, and the Triple Alliance came to an end on the following day
+Was the quarrel with the Church more damaging than the problem of the South? | The Church cost the state loyalty, but the South's poverty was deeper and lasted longer | The Church was a loyal ally, and the South was the richest part of the whole kingdom | Neither did any damage, because both had been settled by laws passed before 1871 | The South had left the kingdom, and so only the quarrel with the Church remained
+Which overall judgement on Italy from 1861 to 1896 is best supported? | A state had been made and had survived, but many of its people did not feel that it was theirs | A state had been made and had won the love of all its people by 1871, with no serious divisions left | No state had been made, because each region had kept its own king, army, laws and foreign policy | A state had been made, but it had been handed over to Austria again in return for help in Africa
+## w-green
+@history-edexcel-alevel/2D.1.4.w-green 1,2,4
+O4 | features of trasformismo. | Majorities; Favours; Depretis; Weak parties; Southern deputies
+## w-amber
+@history-edexcel-alevel/2D.1.4.w-amber 1,3,4
+P10 | Explain why Italy joined the Triple Alliance in 1882. | Tunisia; Isolation; Status; Monarchy; Pope
+## w-red
+E25 | The poverty of the South was the most serious problem facing Italian governments in the years 1861 to 1896. | For: brigands, emigration, Fasci; Against: Church, debt, weak parties, foreign failure; Judgement
+W10 | Which of the following was the greater obstacle to Italian unity after 1861? ~ The Roman Catholic Church ~ The divide between North and South | (i) Pope in Vatican, Catholics kept out; (ii) Economy, language, war; Judgement
+## practice
+@history-edexcel-alevel/2D.1.4.practice 1,2,3,5,8,10,12,13,14
+O4 | reasons why Italy wanted colonies. | Prestige; Emigrants; Tunisia lost; Trade; Crispi
+P10 | Explain why the Left came to power in 1876. | Grist tax; Railways; Tuscans; South; Right divided
+P10 | Explain why Italy was defeated at Adowa in 1896. | Menelik; Numbers; Poor maps; Pressure from Crispi; Divided columns
+E25 | Italian foreign policy between 1870 and 1896 was a failure. | For: Tunisia, Adowa, cost; Against: alliance, Eritrea, security; Judgement
+E25 | Trasformismo did more harm than good to Italy. | For: corruption, South; Against: stability, reforms; Judgement
+E25 | By 1896 Italy was no more united than it had been in 1861. | For: South, Church, vote; Against: Rome, railways, schools, army; Judgement
+W10 | Which of the following did more for Italian unity between 1866 and 1870? ~ The gain of Venetia ~ The gain of Rome | (i) Land, border, Prussian help; (ii) Capital, symbol, quarrel with Pope; Judgement
+W10 | Which of the following leaders had the greater impact on Italy? ~ Agostino Depretis ~ Francesco Crispi | (i) 1876 reforms, trasformismo, alliance; (ii) Africa, repression, legal reform; Judgement
+W10 | Which of the following did more to help Italy complete its unification? ~ The Austro-Prussian War ~ The Franco-Prussian War | (i) Venetia; (ii) Rome open; Judgement
+W10 | Which of the following caused more resentment in the South? ~ Taxation ~ Conscription | (i) Grist tax, sale of land; (ii) Sons taken, flight to brigands; Judgement
+W10 | Which of the following was the greater failure of Italian governments? ~ Relations with the Church ~ Colonial policy | (i) Half a century of quarrel; (ii) Dogali, Adowa, cost; Judgement
