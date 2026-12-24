@@ -1,0 +1,46 @@
+# Reform and challenge, c1851-c1886
+## green
+@history-aqa-alevel/1F.4.green 1-3,6-18,20
+In which year did Gladstone bring in his first Home Rule Bill? | 1886 | 1867 | 1874 | 1893
+What did Home Rule mean? | A parliament in Dublin to run Irish affairs | A return to rule by local landlords in Ireland | An Irish king who would be crowned in Dublin | A vote for all Irish men in London elections
+What phrase described Britain's lead in making goods in the 1850s? | The workshop of the world | The sick man of Europe | The bread basket of the world | The arsenal of democracy
+## amber
+@history-aqa-alevel/1F.4.amber 1-3,7-10,12-20
+Why did Gladstone's Home Rule Bill of 1886 fail in the Commons? | Over 90 Liberals voted with the Conservatives against it | The House of Lords had voted against it before the Commons met | Irish Nationalists voted against it because they wanted a republic | Queen Victoria refused to let the Commons discuss it at all
+Which two groups left the Liberals over Home Rule? | Whigs under Hartington and Radicals under Chamberlain | Peelites under Disraeli and Tories under Lord Derby | Irish members under Parnell and Scots under Keir Hardie | Trade unionists under Applegarth and Chartists under Jones
+How did Parnell use his position after the election of 1885? | He held the balance of power and could put either party in office | He became Prime Minister and brought in his own Home Rule Bill | He gave up politics and led an armed rising against the landlords | He joined the Conservatives and voted for the union to continue
+How far did unions gain a secure place in law by the mid-1870s? | They could own funds, strike and use peaceful picketing | They were legal, but their members were not allowed to strike | They were banned, but the police took no action against them | They could strike only with the consent of their employers
+## red
+@history-aqa-alevel/1F.4.red 1,4-7,9
+Why did 1886 matter so much for party politics? | It split the Liberals and helped the Conservatives to twenty years of dominance | It destroyed the Conservatives and helped the Liberals to twenty years of power | It created the Labour Party and ended the contest between the two older parties | It gave Ireland its own parliament and took all the Irish members out of London
+How should self-help be judged as an answer to poverty? | It suited skilled workers in steady jobs, but could not protect the casual poor | It suited casual workers with low pay, but was of no use to any skilled worker | It ended poverty in the large towns, but never reached the farming counties | It was never tried in practice, since the poor were not allowed to save money
+How united was the working class in the years 1851 to 1886? | It was divided by skill, pay, sex, region and religion | It was united behind one party and one trade union leader | It was divided only between those with and without the vote | It was united by a shared belief in a violent revolution
+What best explains the change from Whigs and Tories to Liberals and Conservatives? | New voters and national issues made organised parties and leaders matter more | New laws ended the old parties and forced their members to choose fresh names | New kings and queens refused to work with parties that had existed before 1851 | New taxes made the old parties too poor to put up candidates at elections
+## w-green
+@history-aqa-alevel/1F.4.w-green 1-3
+O6 | stages in the campaign for Irish land and Home Rule by 1886. | Tenant right; Land Act, 1870; Land League; Land Act, 1881; Kilmainham; Parnell in 1885; Home Rule Bill
+## w-amber
+@history-aqa-alevel/1F.4.w-amber 1,3
+P10 | Explain why Gladstone took up the cause of Home Rule. | Failure of coercion; Land war; Election of 1885; Moral belief; Hope for calm
+P10 | Explain why the Home Rule Bill of 1886 split the Liberal Party. | Whigs; Chamberlain; Ulster; Empire; Gladstone's secrecy
+## w-red
+E25 | Gladstone was a more successful Prime Minister than Disraeli in the years 1868 to 1886. | Gladstone: reforms, 1881, 1884; but Ireland, 1886; Disraeli: social laws, party; Judgement: he changed more, but he left his party broken
+X30 | the reasons for political reform in the years 1851 to 1886. ~ Reform was won by the people. The crowd that broke down the railings of Hyde Park in 1866 frightened ministers who had ignored polite requests for years. ~ Reform was a game played at Westminster. Disraeli accepted almost any change in 1867 so long as it kept Gladstone out of office. The voters were counters on the board. ~ Reform grew from respect. The sober, saving workman of the 1860s, with his union card and his chapel, had persuaded his betters that he could be trusted with a vote. | A: Hyde Park and Reform League helped, but the crowd was mild and the Bill's detail came from MPs; B: strong for 1867 amendments; weaker for 1872 and 1884, and ignores principle; C: fits Gladstone's view and new unions; too neat, since many poorer men were let in too; Judge each
+## practice
+@history-aqa-alevel/1F.4.practice 2,3
+O4 | reasons why Britain led the world in industry in the 1850s. | Coal; Machines; Railways; Shipping; Capital; Free trade
+O4 | results of the Liberal split of 1886. | Liberal Unionists; Conservative government; Gladstone still leader; No Home Rule
+@history-aqa-alevel/1F.4.practice 7
+O6 | laws that improved working people's lives between 1851 and 1886. | Factory Acts; Education Act; Public Health; Artisans' Dwellings; Union Acts; Employers' Liability
+O6 | ways in which working people tried to help themselves. | Friendly societies; Co-operatives; New model unions; Savings banks; Temperance; Evening classes
+@history-aqa-alevel/1F.4.practice 8,10,11
+P10 | Explain why Irish tenants supported the Land League. | Bad harvests; Rents; Evictions; Parnell and Davitt; American money
+E25 | Britain was a democracy by 1886. | For: 1867, 1872, 1884; Against: 40 per cent of men, all women, Lords, plural votes; Judgement
+E25 | Economic success hid serious social problems in the years 1851 to 1886. | For: slums, casual labour, farm slump; Against: wages, health, schools; Judgement
+E25 | Irish issues did more than any others to shape British politics in the years 1868 to 1886. | For: 1868, 1881, 1885, 1886; Against: reform, empire, economy; Judgement
+E25 | Disraeli created the modern Conservative Party. | For: 1867, party machine, social reform; Against: Peel, Derby, luck in 1886; Judgement
+E25 | The state took on responsibility for the welfare of the people in the years 1851 to 1886. | For: health, schools, housing; Against: optional laws, Poor Law, self-help; Judgement
+E25 | Trade unions made great progress in the years 1851 to 1886. | For: TUC, laws of 1871 and 1875; Against: skilled men only, slump; Judgement
+X30 | the condition of the working class in the years 1851 to 1886. ~ These were golden years for labour. Wages rose, bread was cheap, and the excursion train carried families to the sea. ~ Prosperity stopped at the edge of the skilled trades. Beneath them lay a mass of dockers, sweated seamstresses and farm hands whose lives had scarcely changed. ~ The great gain was not in money but in dignity. Clubs, chapels, unions and the vote made the workman a citizen. | A: real wages did rise, above all after 1865; ignores 1870s jobs and casual poor; B: supported by later surveys; underrates cheap food; C: convincing for skilled men; little on women and the unskilled; Judge each
+X30 | the Irish question in the years 1851 to 1886. ~ Land was the root of everything. Give the tenant his farm, and he would have had no time for speeches about parliaments. ~ The Irish wanted a nation. No land act could satisfy a people who had watched a million starve under the rule of strangers. ~ It was British politics that made the crisis. Neither party cared about Ireland until its votes were needed. | A: Land War supports it; but demand grew after the 1881 Act; B: Fenians and 1885 vote support it; most backed Home Rule and not a full break; C: 1885 to 1886 fits; unfair to Gladstone's work since 1868; Judge each
+X30 | the economy in the years 1851 to 1886. ~ Free trade made Britain rich. It opened the world to her cloth and brought cheap food to her tables. ~ Britain was rich because she had been first. When others learned to make steel and machines, the advantage melted away. ~ The so-called depression after 1873 is a myth. Output went on rising, and most people were better off in 1886 than ever before. | A: trade did grow; but head start and railways mattered too; B: German and American growth supports it; Britain still led in ships and finance; C: true for wages and output; not for farming and profits; Judge each

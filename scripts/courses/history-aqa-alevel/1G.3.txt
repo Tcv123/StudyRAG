@@ -1,0 +1,47 @@
+# The Great War and its impact, 1914-39
+## green
+@history-aqa-alevel/2M.2.green 2,3,11,13-17,20
+@history-aqa-alevel/2M.3.green 1-3,13
+@history-aqa-alevel/2M.4.green 1,2,4,10,13,16,18
+## amber
+@history-aqa-alevel/2M.2.amber 3,4,8-10,14,17,19
+@history-aqa-alevel/2M.3.amber 1-3,11
+@history-aqa-alevel/2M.4.amber 2-4,7,12,15-17
+## red
+@history-aqa-alevel/2M.2.red 1,2,4,6
+@history-aqa-alevel/2M.3.red 1,2,8
+@history-aqa-alevel/2M.4.red 1,5,7
+## w-green
+O4 | effects of the First World War on British politics. | Coalition; Liberal split; Labour's rise; Votes for women; Bigger state
+O4 | industries that grew between the wars. | Cars; Chemicals; Electricity; Aircraft; Radio
+O4 | terms of the Anglo-Irish Treaty of 1921. | Free State; Dominion status; Oath; Boundary; Naval ports
+O6 | governments between 1916 and 1939. | Lloyd George coalition; Bonar Law and Baldwin; MacDonald, 1924; Baldwin, 1924 to 1929; Labour, 1929; National
+## w-amber
+P10 | Explain why Labour replaced the Liberals as the main rival to the Conservatives. | War split; 1918 voters; Unions; Clause IV; First past the post
+P10 | Explain why the government went back to the Gold Standard in 1925. | Confidence; City; Pre-war order; Trade; Churchill's advisers
+P10 | Explain why Ireland was divided in the years 1920 to 1922. | Ulster; 1920 Act; War; Treaty; British politics
+P10 | Explain why some regions suffered far more than others in the 1930s. | Staples; Exports; New industries in south; Housing; Weak policy
+## w-red
+E25 | The First World War changed Britain less than has often been claimed in the years 1914 to 1939. | For: class, women's work, limits of state; Against: votes, Ireland, Liberals, taxes; Judgement: politics and Ireland were transformed, but society changed along lines already drawn
+X30 | Britain in the 1930s. ~ The thirties belong to the hunger marcher. In Jarrow and Merthyr a generation grew up with no work and no hope, while ministers looked away. ~ For most families the thirties were the best years that they had known: a new house, a wireless set, cheap food and a week by the sea. ~ The decade is remembered through the eyes of its writers. Orwell and his friends saw what they went to look for. | A: right for the distressed areas; about three quarters or more were in work; B: strong for the Midlands and south; ignores the means test and lasting poverty; C: useful warning about sources; but statistics confirm mass unemployment; Judge each
+## practice
+O4 | changes in the lives of women between 1914 and 1939. | Votes; War work; Smaller families; Office jobs; Marie Stopes; Divorce law of 1937
+O4 | reasons why the General Strike failed. | Government plans; TUC fear; Volunteers; Moderate leaders
+O4 | features of the welfare system between the wars. | Dole; Means test; Council houses; Pensions; Health insurance
+O4 | reasons why the abdication did little lasting harm. | Baldwin; George VI; Press silence; Quick settlement
+O6 | ways in which the media changed between the wars. | BBC; Cinema; Newsreels; Mass papers; Advertising; Royal broadcasts
+O6 | effects of the war on the economy. | Debt; Lost markets; State control; Taxes; Staples; Dependence on USA
+O6 | events in Ireland between 1914 and 1922. | Home Rule delayed; Easter Rising; 1918 election; War; 1920 Act; Treaty; Civil war
+P10 | Explain why Lloyd George lost power in 1922. | Conservatives; Honours; Chanak; Ireland; Economy
+P10 | Explain why the National Government was formed in 1931. | Gold crisis; Cuts; Split Cabinet; King; MacDonald
+P10 | Explain why extreme parties won so little support in Britain. | Recovery; Stable system; National Government; Violence; Empire and monarchy
+P10 | Explain why governments built council houses between the wars. | War promises; Slums; Addison; Wheatley; Votes
+E25 | The First World War destroyed the Liberal Party. | For: split of 1916, coupon; Against: earlier strains, voters of 1918, leaders' choices; Judgement
+E25 | Governments managed the economy badly in the years 1918 to 1939. | For: gold, cuts, regions; Against: cheap money, tariffs, recovery; Judgement
+E25 | Women gained more from the peace than from the war in the years 1914 to 1939. | War: work, vote; Peace: 1928, family size, jobs; Judgement
+E25 | The Conservatives were the natural party of government in the years 1918 to 1939. | For: in office for most of it, Baldwin; Against: Labour in 1924 and 1929, coalitions; Judgement
+E25 | British policy in Ireland failed in the years 1914 to 1922. | For: 1916, Black and Tans, partition; Against: treaty, end of war; Judgement
+E25 | The General Strike was the most serious challenge to British governments in the years 1918 to 1939. | For: scale, class; Against: Ireland, 1931, slump; Judgement
+X30 | the decline of the Liberal Party. ~ A bus ran it over. The party was in good health in 1914, and the war, which offended every one of its beliefs, killed it. ~ The bus only struck a dying man. Class politics had already made the Liberals out of date before the war began. ~ It was murder by its own leaders. Asquith and Lloyd George preferred the ruin of their party to the triumph of each other. | A: 1916 split and conscription support it; ignores problems of 1910 to 1914; B: Labour growth supports it; but Liberals still held off Labour before 1914; C: coupon election and funds quarrel support it; personal causes only; Judge each
+X30 | the General Strike. ~ It was a class war that the workers lost because their generals ran away. ~ It was a very British affair. Strikers played football with the police, and everyone went back to work. ~ It was a trap. The government had bought nine months, stocked its coal, and chosen its moment. | A: union leaders did fear victory; but most strikers had limited aims; B: some truth, yet there was violence, and miners starved for months; C: 1925 subsidy and OMS support it; Baldwin had also hoped for a deal; Judge each
+X30 | the National Government. ~ MacDonald put his country before his party, and saved the pound and perhaps the constitution. ~ It was a Conservative government in a borrowed coat, and it kept Labour from power for a decade. ~ It did little harm and little good. The recovery that it claimed was the work of builders and low interest rates. | A: crisis was real; but gold was abandoned within weeks; B: Conservative majority supports it; voters chose it twice; C: housing and cheap money support it; yet cheap money was partly policy; Judge each

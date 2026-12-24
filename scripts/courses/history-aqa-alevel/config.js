@@ -59,6 +59,7 @@ module.exports = {
     ...list('1C', 'Tudors', ['Henry VII, 1485–1509', 'Henry VIII, 1509–47', 'Mid-Tudor Crisis, 1547–63', 'Triumph of Elizabeth, 1563–1603']),
     ...list('1D', 'Stuart Britain', ['Monarchs and Parliaments, 1603–29', 'Revolution, 1629–49', 'Republic to Restored Monarchy, 1649–78', 'Constitutional Monarchy, 1678–1702']),
     ...list('1F', 'Industrial Britain', ['Pressure for Change, 1783–1812', 'Government and a Changing Society, 1812–32', 'Political Change and Social Reform, 1832–46', 'Economy, Society and Politics, 1846–85']),
+    ...list('1G', 'Challenge and Transformation', ['Reform and Challenge, 1851–86', 'Challenges to the Status Quo, 1886–1914', 'The Great War and its Impact, 1914–39', 'Transformation and Change, 1939–64']),
     ...list('1H', 'Tsarist and Communist Russia', ['Preserving Autocracy, 1855–94', 'Collapse of Autocracy, 1894–1917', 'Communist Dictatorship, 1917–41', 'Stalinism and Reaction, 1941–64']),
     ...list('1J', 'British Empire', ['The Development of Imperialism, 1857–90', 'Imperial Consolidation, 1890–1914', 'Imperialism Challenged, 1914–47', 'The Winds of Change, 1947–67']),
     ...list('1K', 'USA', ['The Gilded Age, 1865–90', 'Populism, Progressivism and Imperialism, 1890–1920', 'Crisis of Identity, 1920–45', 'The Superpower, 1945–75']),

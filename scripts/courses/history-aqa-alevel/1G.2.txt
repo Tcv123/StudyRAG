@@ -1,0 +1,52 @@
+# Challenges to the status quo, c1886-1914
+## green
+@history-aqa-alevel/2M.1.green 1-6,9,11,12,15,16,18
+Which Conservative was Prime Minister for most of the years 1886 to 1902? | Lord Salisbury | Lord Rosebery | Benjamin Disraeli | Stanley Baldwin
+Which strike of 1889 won a wage of sixpence an hour? | The London Dock Strike | The Taff Vale strike | The matchgirls' strike | The Tonypandy strike
+Which group of socialists, including the Webbs, wanted gradual change? | The Fabian Society | The Reform League | The Primrose League | The Fenian Brotherhood
+Who was the first leader of the Independent Labour Party in 1893? | Keir Hardie | Ramsay MacDonald | Arthur Henderson | John Burns
+What was formed in 1900 to get workers' candidates into Parliament? | The Labour Representation Committee | The Trades Union Congress | The Women's Labour League | The Social Democratic Federation
+Which minister launched the campaign for tariff reform in 1903? | Joseph Chamberlain | David Lloyd George | Arthur Balfour | Winston Churchill
+Which court case of 1901 made unions pay for losses caused by strikes? | Taff Vale | Osborne | Donoghue | Tolpuddle
+Which Education Act gave control of schools to local councils? | The Act of 1902 | The Act of 1870 | The Act of 1944 | The Act of 1918
+## amber
+@history-aqa-alevel/2M.1.amber 1-6,8,11,13,15,16,18,20
+Why were the Conservatives so strong between 1886 and 1905? | The Liberals were divided, and the middle classes and Unionists backed Salisbury | The Liberals had been banned, and only landowners were allowed to stand for election | The working class had lost the vote, and only the rich were left on the registers | The Irish members supported them, and gave them a majority in each new Parliament
+Why did the Second Home Rule Bill fail in 1893? | The Lords rejected it by a huge majority after the Commons had passed it | The Commons rejected it by a huge majority after the Lords had passed it | Parnell opposed it because he wanted Ireland to leave the empire at once | Queen Victoria refused to sign it because she feared a civil war in Ulster
+How did "new unionism" differ from the older unions? | It recruited unskilled workers, charged low fees and was readier to strike | It recruited only skilled workers, charged high fees and avoided all strikes | It recruited only women, who had been kept out of all of the older unions | It recruited employers as well as workers, so that disputes could be avoided
+Why was tariff reform so controversial? | It meant taxes on imported food, so critics warned of dearer bread | It meant a ban on all foreign goods, so critics warned of a trade war | It meant lower wages for miners, so critics warned of a general strike | It meant free trade with Germany, so critics warned of an invasion
+Why was foreign competition a worry by 1900? | Germany and the USA had passed Britain in steel and led in newer industries | France and Italy had passed Britain in coal and had taken all of its colonies | Russia and Japan had passed Britain in cotton and had closed all of its mills | Spain and Portugal had passed Britain in shipping and controlled world trade
+How did Conservatives try to "kill Home Rule with kindness"? | They helped Irish tenants to buy their farms, above all by the Act of 1903 | They gave Dublin its own parliament, but without any power to raise taxes | They paid for Irish families to move to Canada and set up new farms there | They let Irish members sit in the Cabinet and choose their own ministers
+How did living standards change between 1886 and 1914? | Prices fell until about 1896, but after 1900 they rose faster than many wages | Prices rose until about 1896, but after 1900 they fell faster than most wages | Wages and prices did not change at all, so living standards were the same | Wages fell in every year, so living standards were lower than they had been in 1850
+## red
+@history-aqa-alevel/2M.1.red 1-3,5-7
+Why did a separate Labour Party appear? | Unions wanted legal protection, and Liberals were slow to choose working men | Unions wanted a revolution, and Liberals had promised to lead one with them | Employers wanted a new party, and Conservatives had refused to defend them | Marxists had taken over the unions, and had expelled all of their old leaders
+Was the British economy in decline by 1914? | Its lead had shrunk, but trade, shipping and overseas investment were at a peak | Its trade had collapsed, and it now depended on loans from Germany and the USA | Its lead had grown, and no other country could make steel or chemicals as cheaply | Its factories had closed, and most people had gone back to work on the land
+What limits should be put on the idea of Conservative dominance in 1886 to 1905? | It relied on allies and Liberal weakness, and ended in the landslide of 1906 | It relied on Irish votes, and it ended when Parnell joined the Liberal Party | It lasted for only three years, and it had ended before the Boer War began | It relied on women voters, and it ended when their right to vote was removed
+How far had women's lives changed by 1914? | They had gained in education, work and local politics, but could not vote for MPs | They had gained the vote for Parliament, but were not allowed to attend school | They had lost all of their property rights, but had gained equal pay with men | They had gained nothing at all, since every campaign had been stopped by the police
+## w-green
+@history-aqa-alevel/2M.1.w-green 1,3,4
+O6 | groups that made up the early Labour movement. | Fabians; Social Democratic Federation; Independent Labour Party; New unions; TUC; Labour Representation Committee
+## w-amber
+@history-aqa-alevel/2M.1.w-amber 1,2,4
+P10 | Explain why the Conservatives dominated politics in the years 1886 to 1905. | Liberal split; Salisbury; Villa Toryism; Empire; Irish issue; Organisation
+## w-red
+E25 | The Labour Party grew mainly because of the weakness of the Liberals in the years 1886 to 1914. | For: slow to choose workers, pact; Against: Taff Vale, unions, socialism; Judgement: Liberal failings opened the door, but court rulings pushed the unions through it
+X30 | the condition of Britain in the years 1886 to 1914. ~ Beneath the glitter, the old order was breaking apart. Peers, workers, women and Ulstermen had each stopped believing that Parliament could settle their quarrels. ~ Edwardian Britain was sound. Its strikes were about wages, its suffragettes were few, and its institutions bent without breaking. ~ The real danger lay abroad. While politicians argued, German laboratories and American mills were taking Britain's place. | A: 1910 to 1914 supports it; but no revolution and most protest was limited; B: convincing on strikes and reform; weak on Ulster; C: true in steel and chemicals; ignores finance, shipping and record exports; Judge each
+## practice
+@history-aqa-alevel/2M.1.practice 1,2
+O4 | reasons why Joseph Chamberlain wanted tariffs. | Protect industry; Bind the empire; Pay for reform; Foreign rivals
+O4 | features of new unionism. | Unskilled; Low fees; Strikes; Socialist leaders; Dockers
+@history-aqa-alevel/2M.1.practice 5,7
+O6 | gains made by women between 1886 and 1914. | Local votes; Office jobs; Teaching; University places; Smaller families; Suffrage societies
+@history-aqa-alevel/2M.1.practice 9-11
+P10 | Explain why the Liberal Party was weak in the years 1886 to 1905. | Home Rule; Gladstone's age; Boer War; Money; Leaders
+E25 | Conservative governments did little for working people in the years 1886 to 1905. | For: Taff Vale, few pensions; Against: councils, 1891 schools, 1902, 1897 compensation; Judgement
+E25 | The Irish question caused more trouble for British governments than any other in the years 1886 to 1914. | For: 1886, 1893, 1912; Against: Lords, strikes, women; Judgement
+E25 | The Liberal reforms of 1906 to 1914 laid the foundations of the welfare state. | For: pensions, insurance; Against: small, Poor Law; Judgement
+E25 | British industry failed to respond to foreign competition in the years 1886 to 1914. | For: steel, chemicals; Against: ships, coal, finance, new goods; Judgement
+E25 | Trade unions became a powerful force in the years 1886 to 1914. | For: numbers, 1906 Act, strikes; Against: legal defeats, divisions; Judgement
+E25 | The House of Lords was the main obstacle to change in the years 1886 to 1914. | For: 1893, 1909; Against: Conservatives in office, voters, divisions; Judgement
+X30 | the Liberal welfare reforms. ~ Compassion moved them. Ministers had read what Booth and Rowntree had found, and they could not sleep. ~ They were a bribe. Pensions and insurance were the price of keeping working men out of the arms of Labour. ~ They were about national strength. A country that could not find fit soldiers to fight farmers in Africa would not survive a war in Europe. | A: Lloyd George and Churchill did use this evidence; ignores politics; B: Labour gains matter, but only 29 seats and many reforms were not popular at first; C: 1904 committee supports it for children; less so for pensions; Judge each
+X30 | votes for women. ~ Militants made the question impossible to ignore. Without the broken windows there would have been no debate. ~ The militants lost the argument that quiet women had almost won. Every fire gave Mr Asquith another excuse. ~ The obstacle was party advantage. Each side asked only which women would vote for whom. | A: publicity after 1905 is clear; but support in the Commons fell by 1912; B: 1912 vote supports it; yet peaceful methods had failed for 40 years; C: Liberal fears about propertied women support it; underrates real prejudice; Judge each
+X30 | the rise of Labour before 1914. ~ Labour was the child of the law courts. Taff Vale did more for it than all the works of Karl Marx. ~ Labour rose because class had become the chief division in Britain, and the Liberals were the party of the employers. ~ Labour in 1914 was only a pressure group that lived by Liberal permission. | A: union membership of the party doubled after 1901; ignores earlier ILP; B: growing unions support it; many workers still voted Liberal or Conservative; C: pact and lost by-elections support it; underrates local strength; Judge each

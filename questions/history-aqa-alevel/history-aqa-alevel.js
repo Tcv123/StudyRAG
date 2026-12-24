@@ -6112,6 +6112,2042 @@ const HISTORY_AQA_ALEVEL_QUESTIONS = {
    }
   ]
  },
+ "1G.1": {
+  "name": "Challenge and Transformation: Reform and Challenge, 1851–86",
+  "green": [
+   {
+    "q": "Which organisation campaigned from 1865 for votes for all men?",
+    "options": [
+     "The Reform League",
+     "The National Reform Union",
+     "The Liberal Registration Association",
+     "The Hampden Clubs"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which Conservative guided the Second Reform Act through the Commons?",
+    "options": [
+     "William Gladstone",
+     "Robert Lowe",
+     "Lord Palmerston",
+     "Benjamin Disraeli"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which year was the Second Reform Act passed?",
+    "options": [
+     "1832",
+     "1872",
+     "1867",
+     "1884"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which city did the Trades Union Congress first meet in 1868?",
+    "options": [
+     "London",
+     "Manchester",
+     "Glasgow",
+     "Leeds"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who wrote \"Self-Help\", published in 1859?",
+    "options": [
+     "Samuel Smiles",
+     "Charles Dickens",
+     "Henry Mayhew",
+     "Thomas Carlyle"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which party did Whigs, Radicals and Peelites come together to form in 1859?",
+    "options": [
+     "The Labour Party",
+     "The Unionist Party",
+     "The Chartist Party",
+     "The Liberal Party"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was Prime Minister for most of the years 1855 to 1865?",
+    "options": [
+     "Lord Melbourne",
+     "William Gladstone",
+     "Lord Palmerston",
+     "Lord Salisbury"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was Prime Minister from 1868 to 1874?",
+    "options": [
+     "Benjamin Disraeli",
+     "William Gladstone",
+     "Lord Derby",
+     "Lord Palmerston"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Forster's Education Act of 1870 set up?",
+    "options": [
+     "School boards",
+     "Free universities",
+     "Church courts",
+     "Training colleges"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Ballot Act of 1872 introduce?",
+    "options": [
+     "Votes for women",
+     "Annual elections",
+     "Payment of Members",
+     "Secret voting"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which Conservative Prime Minister passed the Public Health Act of 1875?",
+    "options": [
+     "Sir Robert Peel",
+     "Lord Derby",
+     "Benjamin Disraeli",
+     "Lord Salisbury"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who led the Irish Home Rule party from 1880?",
+    "options": [
+     "Daniel O'Connell",
+     "Charles Stewart Parnell",
+     "Isaac Butt",
+     "Michael Collins"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Act gave the vote to many farm workers?",
+    "options": [
+     "The Third Reform Act, 1884",
+     "The Second Reform Act, 1867",
+     "The Ballot Act, 1872",
+     "The Corrupt Practices Act, 1883"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was held in the Crystal Palace in 1851?",
+    "options": [
+     "The first TUC",
+     "The last Chartist meeting",
+     "A peace conference",
+     "The Great Exhibition"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What name is given to the years of falling prices after 1873?",
+    "options": [
+     "The Hungry Forties",
+     "The Golden Age",
+     "The Great Depression",
+     "The Long Boom"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which Irish organisation was founded in 1879 to fight for tenants?",
+    "options": [
+     "The Orange Order",
+     "The Land League",
+     "The Catholic Association",
+     "The United Irishmen"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Radical mayor cleared slums in Birmingham in the 1870s?",
+    "options": [
+     "Joseph Chamberlain",
+     "Richard Cross",
+     "Charles Dilke",
+     "John Bright"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which year did Gladstone bring in his first Home Rule Bill?",
+    "options": [
+     "1867",
+     "1874",
+     "1893",
+     "1886"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Home Rule mean?",
+    "options": [
+     "A return to rule by local landlords in Ireland",
+     "An Irish king who would be crowned in Dublin",
+     "A parliament in Dublin to run Irish affairs",
+     "A vote for all Irish men in London elections"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What phrase described Britain's lead in making goods in the 1850s?",
+    "options": [
+     "The sick man of Europe",
+     "The workshop of the world",
+     "The bread basket of the world",
+     "The arsenal of democracy"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did the Liberal reform bill of 1866 fail?",
+    "options": [
+     "A group of Liberals led by Robert Lowe joined the Conservatives against it",
+     "A group of Conservatives led by Disraeli said that it did not go far enough",
+     "The Queen refused to sign it, since she had not been asked for her opinion",
+     "The Reform League opposed it and stopped Members from entering Parliament"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Disraeli accept such a wide borough franchise in 1867?",
+    "options": [
+     "He wanted to destroy his own party so as to form one with Gladstone",
+     "He had been ordered to do so by the Queen and by Napoleon III",
+     "He had promised the Chartists in 1848 that he would carry the Charter",
+     "He wanted to win a triumph for his party and to \"dish the Whigs\""
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the effect of the 1867 Act on the electorate?",
+    "options": [
+     "It fell by half, because many people in small towns lost their votes",
+     "It stayed the same, because the Act changed only the number of seats",
+     "It roughly doubled, to about two million men in England and Wales",
+     "It rose to include all adult men, but not women, in the whole country"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What made the \"new model\" unions different from earlier ones?",
+    "options": [
+     "Low fees, no officials, no benefits and members from every kind of work",
+     "High fees, paid officials, benefits and members from the skilled trades",
+     "Secret oaths, armed members, violent strikes and leaders from the clergy",
+     "Free entry, elected Members, land plans and leaders from the aristocracy"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Samuel Smiles teach?",
+    "options": [
+     "People could improve their lives through hard work, thrift and character",
+     "People could improve their lives only if the state gave them land and money",
+     "People could not improve their lives, because poverty was the will of God",
+     "People could improve their lives by joining together to overthrow the rich"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the repeal of the Corn Laws change party politics?",
+    "options": [
+     "The Whigs split, and Peel became the leader of the Radicals until his death in 1850",
+     "The Conservatives were united, and they stayed in office for the next twenty years",
+     "The Whigs were destroyed, and the Chartists became the second party in Parliament",
+     "The Conservatives split, and Peel's followers moved over time towards the Liberals"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What ideas held the Liberal Party together?",
+    "options": [
+     "High tariffs, a strong Church, a large army and no reform",
+     "State ownership, high wages, free housing and an elected king",
+     "Free trade, low taxes, religious freedom and careful reform",
+     "Rule by landowners, war with France and an end to free trade"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Britain enjoy a boom between about 1850 and 1873?",
+    "options": [
+     "It had stopped trading abroad and grew all of the food that its people needed",
+     "It led the world in industry, transport and finance while trade was growing fast",
+     "It had won large areas of Europe in war and closed their factories to rivals",
+     "It had fewer people to feed, because most of the workers had moved to America"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was Gladstone's first government seen as a great reforming ministry?",
+    "options": [
+     "It reformed the civil service, army, schools, voting and Irish Church and land",
+     "It reformed housing, food, health and factories and gave pensions to the old",
+     "It ended the monarchy, the Lords, the Empire and the Union with Ireland",
+     "It repealed the Corn Laws, abolished slavery and passed the new Poor Law"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Gladstone lose the election of 1874?",
+    "options": [
+     "His reforms had been so popular that Liberals did not think that they needed to vote",
+     "He had promised higher taxes, a new war and a larger navy, which nobody had wanted",
+     "He had refused all reform, so that Radicals, workers and the Irish voted against him",
+     "His reforms had offended many groups, such as brewers, Nonconformists and army officers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What social reforms did Disraeli's government pass in 1875 to 1876?",
+    "options": [
+     "Laws on old age pensions, sick pay, free meals and votes for women",
+     "Laws on slavery, factory children, the poor and town corporations",
+     "Laws on housing, public health, food and drugs, and trade unions",
+     "Laws on Home Rule, Irish land, the Irish Church and universities"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How is \"Tory democracy\" usually explained?",
+    "options": [
+     "The idea that Conservatives should let workers choose the leader and all of the ministers",
+     "The idea that Conservatives should win workers by reform and pride in nation and Empire",
+     "The idea that Conservatives should give up the monarchy in return for the votes of workers",
+     "The idea that Conservatives should join with the Liberals against the Irish and the Radicals"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was British farming in difficulty after the mid-1870s?",
+    "options": [
+     "Cheap grain from America and a run of wet harvests cut prices and incomes",
+     "High tariffs on foreign grain and a run of fine harvests raised prices",
+     "The Corn Laws were brought back, and so nobody abroad would buy British grain",
+     "Farm workers had been given land, and so there were no large farms any longer"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Gladstone's Irish Land Act of 1881 grant?",
+    "options": [
+     "The \"three Rs\": reading, writing and arithmetic for tenants",
+     "Home Rule, with a parliament in Dublin for Irish affairs only",
+     "Free land, taken from English landlords without any payment",
+     "The \"three Fs\": fair rents, fixity of tenure and free sale"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Redistribution Act of 1885 do?",
+    "options": [
+     "It gave two extra Members to each of the small boroughs",
+     "It gave votes to women who owned property in the towns",
+     "It created mostly single-member seats of more equal size",
+     "It took all seats from Ireland and gave them to London"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How were regions of Britain divided by the 1880s?",
+    "options": [
+     "Rural areas in the South had grown fast, while northern towns had lost most of their people and industry",
+     "Industrial areas in the North and Midlands had grown fast, while parts of the rural South lagged behind",
+     "All regions had the same wages, jobs and housing, so that people no longer moved from place to place",
+     "Wales and Scotland had no industry, so that coal and iron were found only in the south-east of England"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Gladstone's Home Rule Bill of 1886 fail in the Commons?",
+    "options": [
+     "Over 90 Liberals voted with the Conservatives against it",
+     "The House of Lords had voted against it before the Commons met",
+     "Irish Nationalists voted against it because they wanted a republic",
+     "Queen Victoria refused to let the Commons discuss it at all"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which two groups left the Liberals over Home Rule?",
+    "options": [
+     "Peelites under Disraeli and Tories under Lord Derby",
+     "Irish members under Parnell and Scots under Keir Hardie",
+     "Trade unionists under Applegarth and Chartists under Jones",
+     "Whigs under Hartington and Radicals under Chamberlain"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Parnell use his position after the election of 1885?",
+    "options": [
+     "He became Prime Minister and brought in his own Home Rule Bill",
+     "He gave up politics and led an armed rising against the landlords",
+     "He held the balance of power and could put either party in office",
+     "He joined the Conservatives and voted for the union to continue"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How far did unions gain a secure place in law by the mid-1870s?",
+    "options": [
+     "They were legal, but their members were not allowed to strike",
+     "They could own funds, strike and use peaceful picketing",
+     "They were banned, but the police took no action against them",
+     "They could strike only with the consent of their employers"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "Which best explains why reform came in 1867 and not in the 1850s?",
+    "options": [
+     "Palmerston, who had opposed it, was dead, and both parties saw something to gain",
+     "Palmerston, who had supported it, had become Prime Minister for the first time",
+     "Chartist armies were more powerful in 1867 than they had been at any time before",
+     "Most Members had been elected in 1865 with a promise to give votes to all adults"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Gladstone or Disraeli: who did more for working people?",
+    "options": [
+     "Gladstone did nothing at all, while Disraeli gave the working class pensions, homes and free schools",
+     "Neither passed any laws, as both of them believed that Parliament should deal only with foreign affairs",
+     "Both passed exactly the same laws, as their parties had agreed on a single programme in the year 1868",
+     "Gladstone opened up opportunity, while Disraeli's laws touched daily life, though many were optional"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Was the \"Great Depression\" of 1873 to 1896 really a depression?",
+    "options": [
+     "Prices and profits rose and farming boomed, but output and real wages both collapsed",
+     "All production stopped for over twenty years, and most of the banks had to close",
+     "Prices and profits fell and farming suffered, but output and real wages went on rising",
+     "Nothing changed, since the term was invented by historians for an earlier period"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the Irish question become so central by 1885?",
+    "options": [
+     "Ireland had left the Union in 1870, and both parties were hoping to persuade it to return",
+     "Land, nationalism and Parnell's disciplined party could no longer be ignored at Westminster",
+     "Irish landlords had led a rising against the Crown, and the army had not been able to stop it",
+     "Irish voters had all supported the Conservatives, who had promised Home Rule since 1846"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How democratic was Britain by 1885?",
+    "options": [
+     "About two in three men could vote in secret, but women and many poorer men could not",
+     "All adults could vote in secret, and the Lords had been abolished in the year before",
+     "Only a few landowners could vote in public, as they had been able to do since 1783",
+     "All men could vote, but there had been no elections since the Ballot Act of 1872"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the best judgement on mid-Victorian prosperity?",
+    "options": [
+     "It was enjoyed only by landowners, as the wages of all workers had fallen in each year since 1850",
+     "It was shared equally, as the richest and the poorest had the same income by the end of the period",
+     "It was an illusion, as Britain produced less coal, iron and cloth in 1873 than it had done in 1846",
+     "It was real and spread wider than before, but old age, illness or loss of work still meant poverty"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did 1886 matter so much for party politics?",
+    "options": [
+     "It destroyed the Conservatives and helped the Liberals to twenty years of power",
+     "It created the Labour Party and ended the contest between the two older parties",
+     "It split the Liberals and helped the Conservatives to twenty years of dominance",
+     "It gave Ireland its own parliament and took all the Irish members out of London"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How should self-help be judged as an answer to poverty?",
+    "options": [
+     "It suited casual workers with low pay, but was of no use to any skilled worker",
+     "It suited skilled workers in steady jobs, but could not protect the casual poor",
+     "It ended poverty in the large towns, but never reached the farming counties",
+     "It was never tried in practice, since the poor were not allowed to save money"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How united was the working class in the years 1851 to 1886?",
+    "options": [
+     "It was divided by skill, pay, sex, region and religion",
+     "It was united behind one party and one trade union leader",
+     "It was divided only between those with and without the vote",
+     "It was united by a shared belief in a violent revolution"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What best explains the change from Whigs and Tories to Liberals and Conservatives?",
+    "options": [
+     "New laws ended the old parties and forced their members to choose fresh names",
+     "New kings and queens refused to work with parties that had existed before 1851",
+     "New taxes made the old parties too poor to put up candidates at elections",
+     "New voters and national issues made organised parties and leaders matter more"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "1G.2": {
+  "name": "Challenge and Transformation: Challenges to the Status Quo, 1886–1914",
+  "green": [
+   {
+    "q": "Which party won a landslide in the general election of January 1906?",
+    "options": [
+     "The Conservatives",
+     "The Liberals",
+     "Labour",
+     "The Irish Nationalists"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was Prime Minister from December 1905 to April 1908?",
+    "options": [
+     "Henry Campbell-Bannerman",
+     "Herbert Asquith",
+     "Arthur Balfour",
+     "David Lloyd George"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was Prime Minister from 1908 to 1916?",
+    "options": [
+     "David Lloyd George",
+     "Arthur Balfour",
+     "Andrew Bonar Law",
+     "Herbert Asquith"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who introduced the People's Budget in April 1909?",
+    "options": [
+     "Winston Churchill",
+     "Herbert Asquith",
+     "David Lloyd George",
+     "John Burns"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which law of 1908 gave a weekly payment to poor people over 70?",
+    "options": [
+     "The National Insurance Act",
+     "The Old Age Pensions Act",
+     "The Workmen's Compensation Act",
+     "The Children Act"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the National Insurance Act of 1911 cover?",
+    "options": [
+     "Sickness, and unemployment in some trades",
+     "Old age and the funeral costs of the poor",
+     "The cost of schools for all poor children",
+     "House building in the large northern towns"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which law of 1911 cut the power of the House of Lords?",
+    "options": [
+     "The Trade Disputes Act",
+     "The Home Rule Act",
+     "The Reform Act",
+     "The Parliament Act"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who led the Women's Social and Political Union?",
+    "options": [
+     "Millicent Fawcett",
+     "Annie Besant",
+     "Emmeline Pankhurst",
+     "Beatrice Webb"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who led the National Union of Women's Suffrage Societies?",
+    "options": [
+     "Emmeline Pankhurst",
+     "Millicent Fawcett",
+     "Emily Davison",
+     "Christabel Pankhurst"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who led the Unionists of Ulster against Home Rule?",
+    "options": [
+     "Edward Carson",
+     "John Redmond",
+     "Arthur Balfour",
+     "Patrick Pearse"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who led the Irish Nationalist MPs at Westminster?",
+    "options": [
+     "Edward Carson",
+     "Michael Collins",
+     "James Craig",
+     "John Redmond"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What name is given to the wave of strikes in 1910 to 1914?",
+    "options": [
+     "The General Strike",
+     "The Triple Entente",
+     "The Great Unrest",
+     "The Winter of Discontent"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which Conservative was Prime Minister for most of the years 1886 to 1902?",
+    "options": [
+     "Lord Rosebery",
+     "Lord Salisbury",
+     "Benjamin Disraeli",
+     "Stanley Baldwin"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which strike of 1889 won a wage of sixpence an hour?",
+    "options": [
+     "The London Dock Strike",
+     "The Taff Vale strike",
+     "The matchgirls' strike",
+     "The Tonypandy strike"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which group of socialists, including the Webbs, wanted gradual change?",
+    "options": [
+     "The Reform League",
+     "The Primrose League",
+     "The Fenian Brotherhood",
+     "The Fabian Society"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was the first leader of the Independent Labour Party in 1893?",
+    "options": [
+     "Ramsay MacDonald",
+     "Arthur Henderson",
+     "Keir Hardie",
+     "John Burns"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was formed in 1900 to get workers' candidates into Parliament?",
+    "options": [
+     "The Trades Union Congress",
+     "The Labour Representation Committee",
+     "The Women's Labour League",
+     "The Social Democratic Federation"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which minister launched the campaign for tariff reform in 1903?",
+    "options": [
+     "Joseph Chamberlain",
+     "David Lloyd George",
+     "Arthur Balfour",
+     "Winston Churchill"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which court case of 1901 made unions pay for losses caused by strikes?",
+    "options": [
+     "Osborne",
+     "Donoghue",
+     "Tolpuddle",
+     "Taff Vale"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which Education Act gave control of schools to local councils?",
+    "options": [
+     "The Act of 1870",
+     "The Act of 1944",
+     "The Act of 1902",
+     "The Act of 1918"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did the Conservatives lose the election of 1906 so heavily?",
+    "options": [
+     "They were split over Ireland, and had upset landowners and the Church",
+     "They were split over tariffs, and had upset workers and Nonconformists",
+     "They were split over India, and had upset the army and the merchants",
+     "They were split over the vote for women, and had upset the suffragettes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the pact of 1903 with Labour help the Liberals?",
+    "options": [
+     "It stopped the two parties from competing in many seats",
+     "It joined the two parties together under a single leader",
+     "It gave the Liberals all of the money held by the unions",
+     "It promised the Liberals that Labour would not hold strikes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was \"New Liberalism\"?",
+    "options": [
+     "The belief that the state should leave people alone and keep taxes very low",
+     "The belief that the state should own all of the factories, land and railways",
+     "The belief that the state should protect farmers with high taxes on imports",
+     "The belief that the state should act to give people a fair chance in life"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the work of Booth and Rowntree show?",
+    "options": [
+     "About 5 per cent of people in the towns they studied lived in poverty",
+     "Most poverty was caused by drink and by people who refused to work",
+     "About 30 per cent of people in the towns they studied lived in poverty",
+     "Most poverty was found in the countryside and not in the large towns"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the Boer War increase interest in social reform?",
+    "options": [
+     "Many soldiers refused to fight until they had been given the vote",
+     "Many men who tried to join the army were found to be unfit",
+     "It cost so little that there was plenty of money left for welfare",
+     "It ended with a treaty that made Britain improve its housing"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the aim of the People's Budget?",
+    "options": [
+     "To pay for pensions and battleships by taxing the rich and land",
+     "To pay for railways and schools by taxing bread and all imports",
+     "To pay for a war in Ireland by taxing the trade unions and mills",
+     "To pay for lower taxes by selling the navy and the crown lands"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Asquith get the Parliament Act through the Lords?",
+    "options": [
+     "The army agreed to surround Parliament until it had been passed",
+     "The Labour Party agreed to call a general strike if it was refused",
+     "The Conservatives agreed to it in return for a promise on tariffs",
+     "The king agreed to create enough Liberal peers if it was refused"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Ulster Unionists oppose Home Rule?",
+    "options": [
+     "They feared that Ireland would become part of the German Empire",
+     "They wanted full independence and thought Home Rule too weak",
+     "They feared rule by a Catholic majority and harm to their industry",
+     "They wanted to join Scotland and thought Dublin too far away"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did suffragettes turn to violence after 1908?",
+    "options": [
+     "They had been told to do so by leaders of the Labour Party",
+     "Peaceful methods and private bills had brought no result",
+     "They had lost all interest in winning the vote for women",
+     "They had been allowed to vote, but not to stand as MPs"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why were there so many strikes in 1910 to 1914?",
+    "options": [
+     "Prices rose faster than wages, and jobs were plentiful enough for unions to be bold",
+     "Prices fell faster than wages, and jobs were so few that unions had nothing to lose",
+     "The government had banned trade unions, and workers were fighting to bring them back",
+     "The government had raised wages, and employers had closed their factories in protest"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was \"syndicalism\"?",
+    "options": [
+     "The idea that workers should win seats in Parliament and pass new laws",
+     "The idea that employers should join together to fix the price of goods",
+     "The idea that the state should pay a pension to every trade unionist",
+     "The idea that workers should use mass strikes to take control of industry"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What were the limits of the Liberal welfare reforms?",
+    "options": [
+     "Benefits were so large that few people went back to work after they had been ill",
+     "They helped only children, and nothing was done for the old, sick or unemployed",
+     "Benefits were small, and many people such as wives and farm workers were left out",
+     "They were never put into practice, as the Lords had refused to pass any of them"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What were \"invisible earnings\"?",
+    "options": [
+     "Income that rich people had hidden from the tax collectors",
+     "Income from shipping, banking, insurance and foreign investment",
+     "Money that was earned by women and children in their homes",
+     "Money that was sent to Britain in secret by other countries"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why were the Conservatives so strong between 1886 and 1905?",
+    "options": [
+     "The Liberals were divided, and the middle classes and Unionists backed Salisbury",
+     "The Liberals had been banned, and only landowners were allowed to stand for election",
+     "The working class had lost the vote, and only the rich were left on the registers",
+     "The Irish members supported them, and gave them a majority in each new Parliament"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the Second Home Rule Bill fail in 1893?",
+    "options": [
+     "The Commons rejected it by a huge majority after the Lords had passed it",
+     "Parnell opposed it because he wanted Ireland to leave the empire at once",
+     "Queen Victoria refused to sign it because she feared a civil war in Ulster",
+     "The Lords rejected it by a huge majority after the Commons had passed it"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did \"new unionism\" differ from the older unions?",
+    "options": [
+     "It recruited only skilled workers, charged high fees and avoided all strikes",
+     "It recruited only women, who had been kept out of all of the older unions",
+     "It recruited unskilled workers, charged low fees and was readier to strike",
+     "It recruited employers as well as workers, so that disputes could be avoided"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was tariff reform so controversial?",
+    "options": [
+     "It meant a ban on all foreign goods, so critics warned of a trade war",
+     "It meant taxes on imported food, so critics warned of dearer bread",
+     "It meant lower wages for miners, so critics warned of a general strike",
+     "It meant free trade with Germany, so critics warned of an invasion"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was foreign competition a worry by 1900?",
+    "options": [
+     "Germany and the USA had passed Britain in steel and led in newer industries",
+     "France and Italy had passed Britain in coal and had taken all of its colonies",
+     "Russia and Japan had passed Britain in cotton and had closed all of its mills",
+     "Spain and Portugal had passed Britain in shipping and controlled world trade"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Conservatives try to \"kill Home Rule with kindness\"?",
+    "options": [
+     "They gave Dublin its own parliament, but without any power to raise taxes",
+     "They paid for Irish families to move to Canada and set up new farms there",
+     "They let Irish members sit in the Cabinet and choose their own ministers",
+     "They helped Irish tenants to buy their farms, above all by the Act of 1903"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did living standards change between 1886 and 1914?",
+    "options": [
+     "Prices rose until about 1896, but after 1900 they fell faster than most wages",
+     "Wages and prices did not change at all, so living standards were the same",
+     "Prices fell until about 1896, but after 1900 they rose faster than many wages",
+     "Wages fell in every year, so living standards were lower than they had been in 1850"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "Which is the best explanation of the Liberal welfare reforms?",
+    "options": [
+     "Fear of a revolution was the only reason, as the poor had taken up arms in several towns",
+     "Real concern about poverty was mixed with fear of Labour and worry over national strength",
+     "A wish to copy Germany was the only reason, as no one in Britain had studied poverty",
+     "A wish to please the House of Lords, which had called for pensions since the 1890s"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Did the reforms create a welfare state?",
+    "options": [
+     "No, but they accepted that the state had a duty to help certain groups",
+     "Yes, since every citizen was covered from the cradle to the grave",
+     "No, since they were only plans, and nothing was in force by 1914",
+     "Yes, since they had ended the Poor Law and closed the workhouses"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How serious was the crisis over the House of Lords?",
+    "options": [
+     "It was a small dispute over a tax on beer, and most people did not know about it",
+     "It was a revolution, as the Lords were abolished and the king lost his powers",
+     "It was a fake quarrel, as the two party leaders had agreed on the result in secret",
+     "It was a real clash over who should rule, but it was settled by law and by elections"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How convincing is the view that Liberal England was dying before 1914?",
+    "options": [
+     "Fully, for the party had already lost office, and most of its members had joined the Labour Party",
+     "Not at all, for there were no strikes, protests or quarrels of any importance between 1906 and 1914",
+     "Partly, for there were several crises at once, but the party still held power and could pass reforms",
+     "Fully, for the Liberals had lost every election since 1906 and had no policies left to put forward"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Did the militant campaign help or hinder votes for women?",
+    "options": [
+     "It won the vote before the war, but only for women who had joined the WSPU",
+     "It made the issue impossible to ignore, but gave opponents an excuse to refuse",
+     "It had no effect of any kind, since newspapers were banned from reporting it",
+     "It persuaded Asquith to change his mind, but the king would not give consent"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How strong was the Labour Party by 1914?",
+    "options": [
+     "It had about 40 MPs and influence, but depended on its pact with the Liberals",
+     "It had more MPs than the Liberals, and was ready to form its first government",
+     "It had no MPs at all, since the unions had decided to support the Conservatives",
+     "It had about 40 MPs, and had refused to work with the Liberals on any matter"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did a separate Labour Party appear?",
+    "options": [
+     "Unions wanted a revolution, and Liberals had promised to lead one with them",
+     "Employers wanted a new party, and Conservatives had refused to defend them",
+     "Marxists had taken over the unions, and had expelled all of their old leaders",
+     "Unions wanted legal protection, and Liberals were slow to choose working men"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Was the British economy in decline by 1914?",
+    "options": [
+     "Its trade had collapsed, and it now depended on loans from Germany and the USA",
+     "Its lead had grown, and no other country could make steel or chemicals as cheaply",
+     "Its lead had shrunk, but trade, shipping and overseas investment were at a peak",
+     "Its factories had closed, and most people had gone back to work on the land"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What limits should be put on the idea of Conservative dominance in 1886 to 1905?",
+    "options": [
+     "It relied on Irish votes, and it ended when Parnell joined the Liberal Party",
+     "It relied on allies and Liberal weakness, and ended in the landslide of 1906",
+     "It lasted for only three years, and it had ended before the Boer War began",
+     "It relied on women voters, and it ended when their right to vote was removed"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How far had women's lives changed by 1914?",
+    "options": [
+     "They had gained in education, work and local politics, but could not vote for MPs",
+     "They had gained the vote for Parliament, but were not allowed to attend school",
+     "They had lost all of their property rights, but had gained equal pay with men",
+     "They had gained nothing at all, since every campaign had been stopped by the police"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "1G.3": {
+  "name": "Challenge and Transformation: The Great War and its Impact, 1914–39",
+  "green": [
+   {
+    "q": "Who replaced Asquith as Prime Minister in December 1916?",
+    "options": [
+     "Andrew Bonar Law",
+     "Winston Churchill",
+     "David Lloyd George",
+     "Arthur Balfour"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did DORA stand for?",
+    "options": [
+     "Department of Royal Arms",
+     "Defence of the Realm Act",
+     "Defence of Railways Act",
+     "Duty on Rent and Alcohol"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which act gave the vote to women over 30 who met a property test?",
+    "options": [
+     "The Representation of the People Act, 1918",
+     "The Equal Franchise Act, 1928",
+     "The Parliament Act, 1911",
+     "The Sex Disqualification Act, 1919"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Clause IV of Labour's 1918 constitution support?",
+    "options": [
+     "Votes for all women at 21",
+     "Home Rule for all of Ireland",
+     "An end to all trade with Russia",
+     "Common ownership of industry"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which city did the Easter Rising of 1916 take place?",
+    "options": [
+     "Belfast",
+     "Cork",
+     "Dublin",
+     "Derry"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which party won most Irish seats in the 1918 election?",
+    "options": [
+     "The Irish Parliamentary Party",
+     "Sinn Féin",
+     "The Ulster Unionists",
+     "Labour"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who led the Irish side in the talks for the treaty of 1921, with Arthur Griffith?",
+    "options": [
+     "Michael Collins",
+     "Éamon de Valera",
+     "John Redmond",
+     "James Connolly"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Anglo-Irish Treaty of December 1921 create?",
+    "options": [
+     "The Irish Republic",
+     "The Dublin Protectorate",
+     "The Union of Great Britain and Ireland",
+     "The Irish Free State"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "At which club did Conservative MPs vote to end the coalition in October 1922?",
+    "options": [
+     "The Reform Club",
+     "The Savoy Hotel",
+     "The Carlton Club",
+     "The Garrick Club"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who became Britain's first Labour Prime Minister in 1924?",
+    "options": [
+     "Clement Attlee",
+     "Ramsay MacDonald",
+     "Keir Hardie",
+     "Arthur Henderson"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "When did the General Strike take place?",
+    "options": [
+     "May 1926",
+     "March 1921",
+     "August 1931",
+     "February 1947"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which year could women first vote on the same terms as men?",
+    "options": [
+     "1918",
+     "1945",
+     "1969",
+     "1928"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Britain return to in April 1925?",
+    "options": [
+     "Conscription",
+     "Food rationing",
+     "The Gold Standard",
+     "Free trade with Russia"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the National Government, formed in 1931?",
+    "options": [
+     "A government of the Labour Party and the trade unions",
+     "A coalition set up to deal with the financial crisis",
+     "A government chosen by the King without any election",
+     "A coalition formed to fight the war against Germany"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the Jarrow March of 1936?",
+    "options": [
+     "A walk to London by unemployed men to ask for work",
+     "A parade by the British Union of Fascists in London",
+     "A strike march by coal miners from South Wales",
+     "A protest by women who wanted the same pay as men"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the means test of 1931?",
+    "options": [
+     "An exam taken by children at the age of 11",
+     "A medical check made before a man joined the army",
+     "A test of eyesight for those who drove a car",
+     "A check on a family's income before benefit was paid"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Britain leave in September 1931?",
+    "options": [
+     "The League of Nations",
+     "The Commonwealth",
+     "The Gold Standard",
+     "The naval treaty with the USA"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which party did Oswald Mosley found in 1932?",
+    "options": [
+     "The National Labour Party",
+     "The British Union of Fascists",
+     "The Communist Party",
+     "The Independent Labour Party"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which king gave up the throne in December 1936?",
+    "options": [
+     "Edward VIII",
+     "George V",
+     "George VI",
+     "Edward VII"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who wrote \"The Road to Wigan Pier\" (1937)?",
+    "options": [
+     "J. B. Priestley",
+     "Walter Greenwood",
+     "W. H. Auden",
+     "George Orwell"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did Lloyd George replace Asquith in December 1916?",
+    "options": [
+     "Many in politics and the press thought that Asquith was too hard on the generals and unions",
+     "Asquith had asked for a rest, and he had chosen Lloyd George as the best man to follow him",
+     "Many in politics and the press thought that Asquith was not running the war with enough energy",
+     "Asquith had lost a general election, and Lloyd George was the leader of the winning party"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the change of 1916 affect the Liberal Party?",
+    "options": [
+     "It united behind Lloyd George and gained many new members",
+     "It split into followers of Asquith and followers of Lloyd George",
+     "It joined the Labour Party in a new party of the left",
+     "It gave up politics until the war had been won"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the war help the Labour Party?",
+    "options": [
+     "Its leaders gained experience in office, and the Liberals were divided",
+     "Its leaders all opposed the war, and this was popular with the soldiers",
+     "It was given control of Parliament while the other leaders were abroad",
+     "It won the election of 1918 with the votes of soldiers and of women"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did some women gain the vote in 1918?",
+    "options": [
+     "Their threat to begin a campaign of violence again had frightened the generals",
+     "Their votes were needed at once to choose a new wartime Prime Minister",
+     "Their right to vote had been promised to them by King Edward VII in 1909",
+     "Their war work helped, and the law on male voting had to be changed in any case"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How far did the war change work for women?",
+    "options": [
+     "Many entered new jobs, and nearly all kept them after 1919",
+     "Few entered new jobs, as the unions had banned them all",
+     "Many entered new jobs, but most had to leave them in 1919",
+     "Few entered new jobs, as only nurses were allowed to work"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What were the hopes and the reality of \"homes fit for heroes\"?",
+    "options": [
+     "The Addison Act built about 2 million homes, and was extended in 1921",
+     "The Addison Act built about 200,000 homes, but was cut back in 1921",
+     "No homes at all were built, as the law was rejected by the Commons",
+     "Soldiers were given farms abroad, as no land could be found in Britain"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the Easter Rising change Irish opinion?",
+    "options": [
+     "The execution of its leaders turned them into heroes",
+     "The rebels had won control of most of southern Ireland",
+     "The British had offered independence as soon as it began",
+     "The rebels had been supported by most people from the start"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the treaty of 1921 divide Irish republicans?",
+    "options": [
+     "It gave full independence, and many wanted to stay in the United Kingdom",
+     "It gave all of Ulster to the Free State, and many wanted to keep it out",
+     "It was written in English, and many had asked for it to be in Irish only",
+     "It kept an oath to the king and left six northern counties in the United Kingdom"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the Liberal Party decline after 1918?",
+    "options": [
+     "It had been banned from fighting elections after it opposed the war in 1914",
+     "It joined with the Communist Party, which frightened its richer supporters",
+     "It was split between Asquith and Lloyd George, and Labour won over workers",
+     "It refused to let women vote and lost their support in each of the elections"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the Conservatives do so well between the wars?",
+    "options": [
+     "They promised to nationalise the mines and to double the pay of all workers",
+     "They were united, well funded and trusted by the middle class and many workers",
+     "They were the only party allowed to use the radio during the election campaigns",
+     "They had led Britain throughout the First World War without any help"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the General Strike fail after nine days?",
+    "options": [
+     "The government was prepared, and the TUC feared losing control",
+     "The miners had gone back to work before the strike began",
+     "The army had arrested all of the leaders of the TUC",
+     "The mine owners had agreed to all of the miners' demands"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the return to gold at the pre-war rate criticised?",
+    "options": [
+     "It made exports about 10 per cent too cheap and led to a rise in wages",
+     "It let the Bank of England print too much money and led to high inflation",
+     "It forced Britain to give up trade with the empire and to buy from the USA",
+     "It made exports about 10 per cent too dear and led to pressure on wages"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What helped Britain to recover from the Depression after 1932?",
+    "options": [
+     "High interest rates, large pay rises and a return to the gold standard",
+     "A large programme of public works like the New Deal in the USA",
+     "Low interest rates, house building and new industries in the South",
+     "The opening of new coal mines and shipyards in the North East"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the old staple industries decline between the wars?",
+    "options": [
+     "They had been moved to the colonies by order of the government",
+     "They faced foreign rivals and had old methods and falling demand",
+     "They had run out of coal, wool and iron to use as raw materials",
+     "They had lost all of their workers to the armed forces since 1918"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was the means test hated?",
+    "options": [
+     "Officials looked into family life, and a child's wage could cut a father's benefit",
+     "It made everyone pay the same amount of tax, whether they were rich or poor",
+     "It was a written exam that people had to pass before they were given a job",
+     "It gave more money to families in the South than to families in the North"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did MacDonald agree to lead a National Government?",
+    "options": [
+     "He believed that his party had asked him to do it by a large majority",
+     "He had lost his seat and had no other way to return to Parliament",
+     "He had joined the Conservatives in secret at the end of the year 1930",
+     "He believed that it was his duty to save the pound in an emergency"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did some people do well in the 1930s?",
+    "options": [
+     "Wages had doubled, so even those out of work could buy a new house",
+     "Taxes had been ended, so all families could afford a car and a servant",
+     "Prices had fallen faster than wages, so those in work could buy more",
+     "The state had given out shares, so workers owned part of their firms"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the BUF fail to win power?",
+    "options": [
+     "It was banned in 1932, its leader left the country and it had no money at all",
+     "The economy recovered, its violence put people off and democracy was trusted",
+     "It had no uniform, no newspaper and no leader who could speak well in public",
+     "It joined the Conservatives in 1934, and its members were given seats in Parliament"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the Communist Party win few votes?",
+    "options": [
+     "Most workers trusted Labour and the unions, and it was linked with Moscow",
+     "Most workers had joined the BUF, and it was led by members of the nobility",
+     "It had been banned by law, and all of its leaders were in prison until 1939",
+     "It refused to stand in elections, and told its supporters to vote Liberal"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the king's wish to marry Wallis Simpson cause a crisis?",
+    "options": [
+     "She was a German citizen, and the army, the Cabinet and the newspapers objected",
+     "She was a Catholic, and the law said that a king could marry only a Protestant",
+     "She was a commoner, and the law said that a king could marry only a princess",
+     "She was twice divorced, and the Church, the Cabinet and the dominions objected"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "Was the war the main cause of Liberal decline?",
+    "options": [
+     "It had no effect, since the party had already lost all its seats before the war",
+     "It helped the party, which was stronger in 1922 than it had been in the year 1914",
+     "It turned weaknesses into a split at the top from which the party never recovered",
+     "It ended the party at once, and no Liberal sat in Parliament after December 1918"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How far did the state change as a result of the war?",
+    "options": [
+     "It took on wide powers, and kept all of them after 1918",
+     "It took on wide powers, but gave most of them up after 1918",
+     "It took on no new powers, and left the war to the generals",
+     "It took on few powers, and passed them to local councils"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Did the war make British society more equal?",
+    "options": [
+     "Class and gender barriers moved a little, but wealth and attitudes changed much less",
+     "Class and gender barriers disappeared, and wealth had been shared out by 1920",
+     "Class barriers grew much higher, since only the rich had been allowed to serve",
+     "Nothing changed at all, since all wartime laws were cancelled in November 1918"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What best explains the settlement in Ireland by 1922?",
+    "options": [
+     "Britain had won outright, so it was able to impose the terms it wanted",
+     "The IRA had won outright, so it was able to impose the terms it wanted",
+     "The USA had stepped in, so both sides had to accept its army of occupation",
+     "Neither side could win outright, so each accepted less than it wanted"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which best explains the changes in party politics between 1918 and 1931?",
+    "options": [
+     "The Liberals grew until they had replaced Labour as the party of the workers",
+     "Voters turned to extreme parties, which won most of the seats in the Commons",
+     "A wider vote and class loyalty made Labour the main rival to the Conservatives",
+     "Party politics had ended, because all governments were coalitions until 1931"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How significant was the General Strike in the history of industrial relations?",
+    "options": [
+     "It won the miners higher pay and led to a series of successful general strikes",
+     "It weakened the unions for years, but union leaders also learned to prefer talks",
+     "It led at once to a revolution, which was put down only after many months",
+     "It made all strikes illegal in Britain until the Labour government of 1964"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How far did the lives of women change in the 1920s?",
+    "options": [
+     "Legal rights and fashions changed more than jobs, pay or ideas about marriage",
+     "Jobs, pay and ideas about marriage changed more than legal rights or fashions",
+     "Everything changed, since women had gained full equality in each area of life",
+     "Nothing changed, since the laws passed after the war had all been cancelled"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How far was Britain \"two nations\" in the 1930s?",
+    "options": [
+     "All regions suffered in the same way, because unemployment was equal everywhere",
+     "The South suffered most, because the new industries there collapsed after 1931",
+     "Few people suffered anywhere, as the government paid high benefits to all",
+     "Old industrial areas suffered greatly, while the South and Midlands often did well"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What best explains recovery after 1932?",
+    "options": [
+     "A huge plan of public works did more than cheap money, housing or consumer demand",
+     "The return of the old export trades did more than new industry or rising home demand",
+     "Cheap money, housing and consumer demand did more than any planned policy for jobs",
+     "The Special Areas Act did more than anything else, since it created millions of jobs"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did extremism stay weak in Britain in the 1930s?",
+    "options": [
+     "A secret police, strict censorship and prison camps had left it with no way to organise",
+     "A solid National Government, partial recovery and faith in Parliament left it little room",
+     "A strong army had taken power in 1931 and had banned all political parties until the war",
+     "A complete lack of poverty meant that nobody had any reason to complain about anything"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "1G.4": {
+  "name": "Challenge and Transformation: Transformation and Change, 1939–64",
+  "green": [
+   {
+    "q": "Who became Prime Minister after the election of July 1945?",
+    "options": [
+     "Winston Churchill",
+     "Ernest Bevin",
+     "Harold Macmillan",
+     "Clement Attlee"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does \"nationalisation\" mean?",
+    "options": [
+     "The government selling a public industry to private buyers",
+     "An industry moving all of its factories to other countries",
+     "The government taking an industry into public ownership",
+     "Workers in an industry all joining a single trade union"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who wrote the report of 1942 on social insurance?",
+    "options": [
+     "Aneurin Bevan",
+     "William Beveridge",
+     "Rab Butler",
+     "John Maynard Keynes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "On what date did the National Health Service begin?",
+    "options": [
+     "5 July 1948",
+     "8 May 1945",
+     "1 January 1947",
+     "2 June 1953"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which minister set up the National Health Service?",
+    "options": [
+     "Ernest Bevin",
+     "Herbert Morrison",
+     "Hugh Dalton",
+     "Aneurin Bevan"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which politician is most closely linked with the Education Act of 1944?",
+    "options": [
+     "Ellen Wilkinson",
+     "Anthony Crosland",
+     "Rab Butler",
+     "Margaret Thatcher"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the Blitz?",
+    "options": [
+     "The landing in Normandy in 1944",
+     "The German bombing of British cities",
+     "The attack on the USSR in 1941",
+     "The war at sea against U-boats"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was Chancellor at the height of austerity, from 1947 to 1950?",
+    "options": [
+     "Stafford Cripps",
+     "Hugh Dalton",
+     "Hugh Gaitskell",
+     "Ernest Bevin"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who became Prime Minister after the election of October 1951?",
+    "options": [
+     "Anthony Eden",
+     "Clement Attlee",
+     "Harold Macmillan",
+     "Winston Churchill"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who said in 1957 that most people had \"never had it so good\"?",
+    "options": [
+     "Hugh Gaitskell",
+     "Harold Wilson",
+     "Harold Macmillan",
+     "Anthony Eden"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who followed Macmillan as Prime Minister in October 1963?",
+    "options": [
+     "R. A. Butler",
+     "Alec Douglas-Home",
+     "Edward Heath",
+     "Lord Hailsham"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the \"post-war consensus\"?",
+    "options": [
+     "Broad agreement between the parties on main policies",
+     "A secret deal between the parties to share power",
+     "A promise by the trade unions not to go on strike",
+     "An agreement with the USA on how to run the economy"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was \"stop-go\"?",
+    "options": [
+     "A new system of traffic lights in the cities",
+     "Strikes that began and ended on the same day",
+     "A plan to open and close factories each year",
+     "Switching between growth and limits on spending"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which scandal of 1963 involved the Minister for War?",
+    "options": [
+     "The Vassall affair",
+     "The Poulson affair",
+     "The Profumo affair",
+     "The Westland affair"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which ship brought about 500 people from the Caribbean in 1948?",
+    "options": [
+     "The Queen Mary",
+     "The Empire Windrush",
+     "The Mayflower",
+     "The Ark Royal"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which law of 1962 first limited immigration from the Commonwealth?",
+    "options": [
+     "The Commonwealth Immigrants Act",
+     "The British Nationality Act",
+     "The Race Relations Act",
+     "The Aliens Act"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the \"Establishment\"?",
+    "options": [
+     "The set of laws that created the National Health Service",
+     "The buildings in London where Parliament used to meet",
+     "The group of new universities that opened in the 1960s",
+     "The small group of well-connected people who ran Britain"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the name of the parliament building of Northern Ireland?",
+    "options": [
+     "Holyrood",
+     "The Dáil",
+     "Stormont",
+     "Leinster House"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who became Prime Minister of Northern Ireland in 1963?",
+    "options": [
+     "Ian Paisley",
+     "Terence O'Neill",
+     "Edward Carson",
+     "Gerry Fitt"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What sparked riots in Belfast in the autumn of 1964?",
+    "options": [
+     "The removal of an Irish flag from an election office",
+     "The closing of a shipyard in the east of the city",
+     "The arrest of the Prime Minister of Northern Ireland",
+     "The arrival of British soldiers in the city's streets"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did Labour win the election of 1945?",
+    "options": [
+     "People were unhappy with the way in which Churchill had led the war",
+     "People wanted to end rationing at once and to cut all taxes by half",
+     "People feared that the Conservatives would make peace with Germany",
+     "People wanted social reform and blamed the Conservatives for the 1930s"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the Second World War change the role of government?",
+    "options": [
+     "It gave up its control of industry and left the war to private firms",
+     "It handed its powers to local councils until the war was over",
+     "It directed workers, industry and food supplies as never before",
+     "It passed control of the economy to the government of the USA"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the Second World War increase support for state welfare?",
+    "options": [
+     "Defeat by Germany had led people to copy the German system",
+     "Shared danger, rationing and evacuation showed what the state could do",
+     "Most of the voters had become richer and wished to pay more tax",
+     "Churchill had promised to set up the whole system before the war ended"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was new about the Beveridge plan?",
+    "options": [
+     "It covered everyone, in return for one flat weekly payment",
+     "It covered only the poor and was paid for by a tax on the rich",
+     "It gave help only to those who had fought in the armed forces",
+     "It replaced state insurance with help from local charities"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did many doctors oppose the NHS at first?",
+    "options": [
+     "They thought that medicine should be free only for rich people",
+     "They wanted all hospitals to be run by local councils instead",
+     "They believed that the new service would have too few patients",
+     "They feared becoming state employees who had lost their freedom"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Education Act of 1944 provide?",
+    "options": [
+     "Free university places for all",
+     "Free private schools for the poor",
+     "Free secondary education for all",
+     "Free nursery places for all"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the Second World War change the lives of women?",
+    "options": [
+     "They were banned from all paid work until the war was over",
+     "They were called up for war work, but many went home after 1945",
+     "They were sent to fight on the front line in France and Italy",
+     "They were given the same pay as men by law from 1940 onwards"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was 1947 a crisis year for Labour?",
+    "options": [
+     "A terrible winter, a coal shortage and a run on the pound all came together",
+     "A hot summer, too much coal and a rise in the pound all came together",
+     "A general strike, a mutiny and the death of the king all came together",
+     "A lost election, a war in Korea and the end of the NHS all came together"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Labour lose power in 1951?",
+    "options": [
+     "A scandal over spies, a war with Egypt and a slump lost it working-class votes",
+     "It had promised to end the NHS, and most voters wanted to keep it",
+     "It had promised to join Europe, and most voters wanted to keep the empire",
+     "Tired leaders, a split over charges and rationing lost it middle-class votes"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Conservatives keep from Labour's reforms?",
+    "options": [
+     "Food rationing and high taxes until the year 1964",
+     "Identity cards and the control of all wages",
+     "The welfare state and most nationalised industries",
+     "State ownership of steel and of road transport"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did \"Butskellism\" mean?",
+    "options": [
+     "The two parties had joined together to form one government",
+     "The two parties' Chancellors had similar economic policies",
+     "The Conservatives had promised to end the welfare state",
+     "Labour had promised to nationalise all of the large firms"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the Conservatives win three elections in a row?",
+    "options": [
+     "Rising living standards and a divided Labour Party",
+     "Falling prices and the support of the trade unions",
+     "Success in the Suez Crisis and entry into the EEC",
+     "A change in the law that gave them more safe seats"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the Labour Party divided in the 1950s?",
+    "options": [
+     "It argued over whether to keep the National Health Service",
+     "It argued over whether to give women equal voting rights",
+     "It argued over a plan to join with the Conservatives",
+     "It argued over nuclear weapons and nationalisation"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was wrong with the economy in spite of affluence?",
+    "options": [
+     "Britain had the highest unemployment in western Europe",
+     "British wages had been falling since the end of the war",
+     "Britain grew more slowly than its main competitors",
+     "British firms could not find anyone to buy their goods"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What usually happened when the government encouraged spending?",
+    "options": [
+     "Imports fell, and the pound became too strong to use",
+     "Imports rose, and the balance of payments got worse",
+     "Wages fell, and the unions asked for a new election",
+     "Exports rose so fast that factories could not keep up"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did immigration change Britain in the 1950s?",
+    "options": [
+     "It filled jobs, but many migrants met prejudice",
+     "It ended the shortage of houses in the big cities",
+     "It led to a law that banned all racial discrimination",
+     "It fell each year as jobs were hard to find"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did women's lives change in the 1950s?",
+    "options": [
+     "Most women gave up work, as wages for men had doubled",
+     "Equal pay was given in all jobs by a law passed in 1955",
+     "Women took over most of the top posts in business and politics",
+     "More married women worked, but the ideal was still the housewife"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did many Catholics in Northern Ireland feel like second-class citizens?",
+    "options": [
+     "They were not allowed to attend any church or to teach their own children",
+     "They were forced to serve in the army, while Protestants were free to choose",
+     "They faced unfair treatment in housing, jobs and the drawing of voting areas",
+     "They had to pay a special tax, which was then sent to the Dublin government"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the Second World War affect relations with Ireland?",
+    "options": [
+     "The south joined Germany, while the north declared that it would stay neutral",
+     "The south stayed neutral, while Belfast was bombed and drew closer to Britain",
+     "The two parts of Ireland united, and they both fought under British command",
+     "The two parts of Ireland went to war with each other over the port of Derry"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the Welfare State affect Northern Ireland?",
+    "options": [
+     "Better schools and health care helped to create an educated Catholic middle class",
+     "It was never introduced there, so that thousands of families moved to England",
+     "It was open only to Protestants, so that Catholics had to rely on Dublin for help",
+     "It led to the end of the Stormont parliament and to direct rule from London"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "How far did Labour create the welfare state in 1945 to 1951?",
+    "options": [
+     "It invented every part of it, since no state help had existed before",
+     "It did very little, since the main laws had been passed before 1939",
+     "It blocked it, and the Conservatives set it up when they won in 1951",
+     "It turned plans and earlier schemes into a full system open to all"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How convincing is the view that war created the welfare state?",
+    "options": [
+     "It is fully convincing, as no politician had thought about welfare before 1939",
+     "It is not convincing, as the war had made people less willing to pay any taxes",
+     "It built support and plans, but earlier reform and Labour's victory mattered too",
+     "It is not convincing, as all the main laws were passed by Lloyd George in 1918"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Did the war bring about a social revolution?",
+    "options": [
+     "It swept away class and gender roles, and nothing was left of the Britain of the 1930s",
+     "It speeded up reform and changed hopes, but class and gender roles largely survived",
+     "It made no difference at all, since all the reforms had been passed before it started",
+     "It stopped all reform, and nothing more was done to help ordinary people until 1964"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How radical was the Labour government of 1945 to 1951?",
+    "options": [
+     "It made large changes to welfare and ownership, but left private schools, the Lords and most industry",
+     "It took all property into state hands, closed the private schools and abolished the House of Lords",
+     "It changed nothing of importance, and it kept to the policies of the Conservatives of the 1930s",
+     "It made large changes to the empire and foreign policy, but had no interest in welfare or industry"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How real was the affluence of the 1950s?",
+    "options": [
+     "It was a myth, as wages and living standards had fallen each year",
+     "It was complete, as poverty had been ended by the welfare state",
+     "It was real only for the rich, as workers bought no new goods",
+     "Living standards did rise, but growth was weak beside that of rivals"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which best explains the phrase \"thirteen wasted years\"?",
+    "options": [
+     "The Conservatives' own view of the Labour years after 1945",
+     "The historians' view that no homes had been built in that time",
+     "Labour's claim that the Conservatives had failed to modernise",
+     "The view of the unions about the years they had spent on strike"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Was there really a consensus in these years?",
+    "options": [
+     "Yes, as the two parties had exactly the same policies and beliefs",
+     "On main policies yes, but there were still real differences of aim",
+     "No, as each government undid all the work of the one before",
+     "No, as the Conservatives closed the NHS and sold all industry"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which was the most important reason for Conservative success to 1959?",
+    "options": [
+     "The feeling of growing prosperity among voters",
+     "The popularity of Eden after the Suez Crisis",
+     "The support of most of the newspapers and the BBC",
+     "The promise of an early entry into the EEC"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How far did class matter less by 1964?",
+    "options": [
+     "It had disappeared, as all pupils went to comprehensive schools",
+     "It mattered more, as the gap in wages had doubled since 1951",
+     "It had never mattered in Britain before the end of the war",
+     "Styles of life were closer, but class still shaped schools and jobs"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How far had Britain changed between 1851 and 1964?",
+    "options": [
+     "Industry had grown without a break, though nobody had gained any political rights",
+     "Class had vanished altogether, though the monarchy had recovered all its old power",
+     "Democracy and welfare had been transformed, though class and region still mattered",
+     "Nothing important had changed, though Ireland had become fully independent"
+    ],
+    "answer": 2
+   }
+  ]
+ },
  "1H.1": {
   "name": "Tsarist and Communist Russia: Preserving Autocracy, 1855–94",
   "green": [
