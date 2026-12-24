@@ -57,8 +57,10 @@ module.exports = {
   colours: ['#b45309', '#92400e', '#78350f', '#fef3c7', '#fffbeb'],
   topics: {
     ...list('1A', 'The Crusades', ['The First Crusade, c1071–99', 'The Crusader States and the Second Crusade, c1099–1149', 'The Muslim Counter-Crusade, 1149–87', 'The Third and Fourth Crusades, 1187–1204']),
+    ...list('1B', 'Golden Age Spain', ['The Forging of a New State, 1469–1516', 'The Drive to “Great Power” Status, 1516–56', 'Philip II: the “Golden Age”, 1556–98', 'Philip II: Spain the “Great Power”, 1556–98']),
     ...list('1C', 'Tudors', ['Henry VII, 1485–1509', 'Henry VIII, 1509–47', 'Mid-Tudor Crisis, 1547–63', 'Triumph of Elizabeth, 1563–1603']),
     ...list('1D', 'Stuart Britain', ['Monarchs and Parliaments, 1603–29', 'Revolution, 1629–49', 'Republic to Restored Monarchy, 1649–78', 'Constitutional Monarchy, 1678–1702']),
+    ...list('1E', 'Russia 1682–1796', ['Establishing Authority, 1682–1707', 'Increasing the Glory of Russia, 1707–25', 'The Era of Palace Coups, 1725–62', 'Catherine the Great, 1762–96']),
     ...list('1F', 'Industrial Britain', ['Pressure for Change, 1783–1812', 'Government and a Changing Society, 1812–32', 'Political Change and Social Reform, 1832–46', 'Economy, Society and Politics, 1846–85']),
     ...list('1G', 'Challenge and Transformation', ['Reform and Challenge, 1851–86', 'Challenges to the Status Quo, 1886–1914', 'The Great War and its Impact, 1914–39', 'Transformation and Change, 1939–64']),
     ...list('1H', 'Tsarist and Communist Russia', ['Preserving Autocracy, 1855–94', 'Collapse of Autocracy, 1894–1917', 'Communist Dictatorship, 1917–41', 'Stalinism and Reaction, 1941–64']),

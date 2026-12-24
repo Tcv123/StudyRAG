@@ -1,0 +1,72 @@
+# The drive to "Great Power" status, 1516-56
+## green
+@history-edexcel-gcse/P1.2.green 1,4,7,14,17
+@history-edexcel-gcse/P1.3.green 1,14,19
+Who became king of Spain in 1516? | Charles I | Philip II | Ferdinand II | Philip I
+Which title did Charles win in 1519? | Holy Roman Emperor | King of Portugal | King of France | Duke of Milan
+What was the revolt of the Comuneros? | A rising of Castilian towns in 1520 to 1521 | A rising of nobles in Naples in 1547 | A rising of Muslims in Granada in 1499 | A rising of settlers in Peru in 1544
+Where were the Comuneros defeated in April 1521? | Villalar | Toro | Pavia | Mühlberg
+In which kingdom did the Germanía revolt begin? | Valencia | Castile | Navarre | Naples
+Who was Charles's most important secretary in Spain? | Francisco de los Cobos | Antonio Pérez | Tomás de Torquemada | Hernando de Talavera
+Which king of France was Charles's great rival? | Francis I | Henry IV | Louis XI | Charles VIII
+At which battle in 1525 was the French king captured? | Pavia | Villalar | Cerignola | Lepanto
+Which Ottoman sultan did Charles face? | Suleiman | Mehmed II | Selim II | Murad III
+Which North African city did Charles capture in 1535? | Tunis | Algiers | Tripoli | Cairo
+Which Ottoman ally raided the coasts of Spain and Italy? | Barbarossa | Andrea Doria | Boabdil | Don John
+Whom did Charles marry in 1526? | Isabella of Portugal | Mary of England | Germaine de Foix | Margaret of Austria
+## amber
+@history-edexcel-gcse/P1.2.amber 4,5,13,16
+@history-edexcel-gcse/P1.3.amber 1,8,10,13,14
+Why was Charles unpopular when he arrived in Spain in 1517? | He was a foreigner who gave high offices to his Flemish advisers | He was a Protestant who refused to go to Mass with the court | He was an old man who had no son and wanted to give away Spain | He was a soldier who ended the Cortes and ruled only by force
+What did the towns object to in 1520? | A new grant of tax for a king who was leaving Spain | A new law that closed the markets on feast days | A new council that was to be led by the Inquisition | A new war to win back Granada from the Ottomans
+Why did the nobles turn against the Comuneros? | The revolt spread to their lands and became a social threat | The revolt ended quickly and left the towns in full control | The rebels had asked the French king to rule over Castile | The rebels had promised to give all power to the monasteries
+What was the Germanía? | A brotherhood of craftsmen that attacked nobles and their Muslim workers | A company of German bankers that lent large sums to the king of Spain | A league of nobles that wanted Charles to remain in the German lands | A group of friars that wanted to reform the monasteries of Valencia
+How did Charles treat Spain after his return in 1522? | He pardoned most rebels, learned the language and used Spaniards | He punished every town, closed the Cortes and used only Germans | He gave the crown to his brother and lived quietly in a monastery | He moved the capital to Brussels and never came to Spain again
+How was Charles's Spanish monarchy governed? | By councils for different areas and subjects, with letters to an often absent king | By one parliament for the whole empire, which met every year in the city of Madrid | By the Inquisition, which chose the king's ministers and collected all the taxes | By the nobles in turn, who each ruled the whole country for a period of one year
+Who ruled Spain as regent during many of Charles's absences? | His wife Isabella and later his son Philip | His mother Joanna and later his uncle Ferdinand | His brother Ferdinand and later the Duke of Alba | His minister Cobos and later the Inquisitor General
+Why did Charles fight so many wars with France? | Both rulers claimed lands in Italy and Burgundy, and France felt surrounded | Both rulers claimed the throne of England, and neither would accept Henry VIII | Both rulers wanted to lead the Protestants, and the Pope had refused to choose | Both rulers claimed the Americas, and France had founded colonies in Mexico
+How were Charles's wars paid for? | By Castilian taxes, American silver and loans at high interest | By taxes on the French, the Portuguese and the German princes | By the sale of the Americas to bankers from Genoa and Augsburg | By the Pope, who paid for each war with a tax on pilgrims
+What does the word "juros" mean? | Bonds that paid interest out of royal income | Judges who worked for the royal councils | Muslims who had converted to Christianity | Ships that brought silver from America
+Who were the alumbrados? | Spaniards who sought God through inner prayer and were suspected of heresy | Spaniards who had fought for the towns and were later pardoned by the king | Muslims who had kept their faith in secret and were protected by the nobles | Sailors who had travelled round the world and were rewarded by the king
+## red
+@history-edexcel-gcse/P1.2.red 4,6
+@history-edexcel-gcse/P1.3.red 1,4,8
+How serious was the revolt of the Comuneros? | It was the greatest threat of the reign, but it also taught Charles how to rule Castile | It was a minor local quarrel, and it ended before Charles had heard anything about it | It was a complete success, and it forced Charles to give the Cortes control of taxes | It was the work of France, and it had no real support in any of the towns of Castile
+Was the empire of Charles V a benefit to Spain? | It brought prestige and leadership in Europe, but Castile paid for wars that were not its own | It brought peace and low taxes, and Castile gained new lands in Germany and the Netherlands | It brought no change at all, since Charles kept Spain apart from all of his other lands | It brought ruin at once, since Castile lost control of the Americas and of southern Italy
+How successful was Charles against the Ottomans? | He won Tunis, but he failed at Algiers and never controlled the Mediterranean | He won Algiers, and he drove the Ottoman navy from the whole Mediterranean | He avoided every battle, and he signed a lasting alliance with the sultan | He lost Naples and Sicily, and he had to pay a yearly tribute to the sultan
+Why did Protestant ideas make little progress in Spain? | The Inquisition acted early, and the Church had already begun to reform itself | The people could not read, and no foreign book had ever been brought to Spain | Charles himself was a Protestant, and he let people choose their own beliefs | The Cortes had banned all preaching, and churches were closed until 1556
+Which statement best describes Spain in 1556? | A leading power with a large empire, a loyal nobility and a dangerous debt | A weak power with a small empire, a rebellious nobility and no debts at all | A united state with a single parliament, a strong economy and few enemies | A divided state with two rival kings, no empire and a bankrupt Church
+## w-green
+O4 | lands that Charles inherited or won by 1519. | Castile; Aragon; Naples; Netherlands; Austria; Empire
+O4 | causes of the revolt of the Comuneros. | Foreigners; Taxes; Absence; Offices; Cortes
+O4 | enemies whom Charles faced in his foreign policy. | France; Ottomans; German princes; Popes
+O6 | stages in the Spanish conquest of the Americas between 1519 and 1556. | Cortés; Tenochtitlan; Pizarro; Cuzco; Civil war; New Laws; Potosí; Viceroys
+## w-amber
+P10 | Explain why the Comuneros were defeated. | Nobles; Divided towns; Concessions; Villalar; Leadership
+P10 | Explain why Charles was often short of money. | Wars; Loans; Exemptions; Inflation; Interest
+P10 | Explain why Cortés was able to conquer the Aztec Empire. | Allies; Smallpox; Weapons; Leadership; Tribute
+P10 | Explain why Castile accepted Charles after 1522. | Pardons; Language; Marriage; Offices; Empire
+## w-red
+E25 | Charles I strengthened the Spanish monarchy in the years 1516 to 1556. | For: order after 1522, councils, Americas, nobles loyal; Against: debt, absence, taxes on the poor, dependence on silver; Judgement: he left the crown safer at home and much weaker in its finances
+X30 | the effect of Charles's empire on Spain. ~ Castile paid for the glory of others. Its taxes bought soldiers for Germany and Italy, its merchants lost their capital to forced loans, and its king spent fewer than sixteen of his forty years in the country. The empire was a burden that Spain had never asked for. ~ Under Charles Spain entered the centre of European life. Its soldiers were the finest of the age, its nobles governed Italian states, and its thinkers wrote to Erasmus. A country on the edge of Europe became its leader. ~ The empire changed Spain less than either its critics or its admirers suppose. Villages lived by the harvest, towns by their old laws and nobles by their rents. Government grew at the top, but it scarcely touched the life below. | A: taxes, loans, seized silver / nobles exempt, trade grew; B: tercios, viceroys / Erasmians later attacked; C: local law / sales tax and prices reached all; Judge each
+## practice
+O4 | features of the government of Spain under Charles. | Councils; Secretaries; Regents; Cortes; Letters
+O4 | results of the revolt of the Germanía. | Nobles restored; Forced baptisms; Fines; Order
+O4 | reasons why American silver mattered to the crown. | Potosí; Loans; Fifth; War
+O4 | ways in which native peoples of the Americas were affected by conquest. | Disease; Labour; Religion; Land; Population
+O6 | successes and failures in Charles's wars. | Pavia; Rome; Tunis; Algiers; Milan; Mühlberg; Metz
+O6 | changes in religion in Spain between 1516 and 1556. | Alumbrados; Erasmians; Moriscos; Inquisition; Jesuits; Trent; Index
+O6 | ways in which the crown tried to control the Americas. | House of Trade; Council; Viceroys; Audiencias; New Laws; Fleets; Church
+P10 | Explain why Charles depended so much on bankers. | Speed; Distance; Silver late; Wars; Credit
+P10 | Explain why the Ottomans were a threat to Spain. | Barbarossa; Coasts; Moriscos; North Africa; France
+P10 | Explain why the crown issued the New Laws of 1542. | Las Casas; Settlers' power; Conscience; Labour
+P10 | Explain why Charles gave up his Spanish throne in 1556. | Health; Metz; Debt; Philip; Religion
+E25 | The revolt of the Comuneros was a protest against foreign rule. | For: Flemings; Against: tax, local rivalry, social anger; Judgement
+E25 | Charles put the interests of his dynasty before those of Spain. | For: wars, money; Against: Tunis, defence, Portuguese marriage; Judgement
+E25 | The conquest of the Americas was the work of individuals and not of the crown. | For: Cortés, Pizarro; Against: licences, viceroys; Judgement
+E25 | Silver from the New World did Spain more harm than good before 1556. | For: prices, wars; Against: trade, credit; Judgement
+E25 | Charles was more successful against France than against the Ottomans. | For: Pavia, Milan; Against: Metz, Tunis; Judgement
+E25 | Spain was a stable country in the years 1522 to 1556. | For: no revolt; Against: debt, Moriscos, Cortes complaints; Judgement
+X30 | the revolt of the Comuneros. ~ The Comuneros fought for the liberty of Castile. They asked that taxes be agreed by a free Cortes, that offices go to natives and that the king live among his people. Their defeat was the end of a chance for shared government. ~ This was a backward-looking revolt. The towns wanted the days of Isabella to return and spoke of ancient custom, not of new rights. Their leaders were local gentlemen who disliked paying for a foreign crown. ~ What began as a protest about taxes became a war of poor against rich. When peasants attacked their lords in 1520 the nobles, who had watched with some pleasure, reached for their swords. Fear of revolution saved the king. | A: demands of the Junta / limited to towns; B: Isabella's will, custom / Cortes demands were new; C: attacks on estates / main leaders were not poor; Judge each
+X30 | the Spanish conquest of the Americas. ~ The conquerors were few, but they were bold, united by faith and hardened by war. Men such as Cortés and Pizarro took risks that no sensible commander would have taken, and they won because their enemies could not imagine such daring. ~ Germs and allies conquered the Americas. Smallpox killed rulers and soldiers alike, and tens of thousands of Tlaxcalans marched with Cortés. The Spanish took the credit for a civil war that they had joined. ~ The crown was the real victor. Within a generation the conquerors were dead, disgraced or in debt, and lawyers sent from Spain sat in their place. The true conquest was carried out with paper. | A: capture of rulers / letters exaggerate; B: 1520, Tlaxcala, Inca civil war / leadership still mattered; C: viceroys 1535, 1544 / Peru revolt, New Laws weakened; Judge each
+X30 | royal finances under Charles. ~ Charles's finances were a disaster of his own making. He spent money that he did not have on wars that he could not win, and he left his son a debt that led to bankruptcy within a year. ~ No ruler of the age could have done better. War cost several times more than in 1500, France and the Ottomans would not wait, and every prince in Europe borrowed. Castile's credit was good because its income was rising. ~ The real fault lay in the structure of the state. Nobles and clergy paid little, Aragon gave almost nothing, and the weight fell on Castilian peasants and craftsmen. Charles did not create this unfairness, but he did not dare to change it. | A: loans, 1557 / some wars forced on him; B: cost of war, silver / interest grew each decade; C: 1538 Cortes, exemptions / some Church money raised; Judge each

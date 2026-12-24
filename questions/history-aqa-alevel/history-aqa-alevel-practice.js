@@ -504,6 +504,506 @@ const HISTORY_AQA_ALEVEL_PRACTICE = {
    }
   ]
  },
+ "1B.1": {
+  "name": "Golden Age Spain: The Forging of a New State, 1469–1516",
+  "questions": [
+   {
+    "q": "Outline two terms or features of the marriage of Isabella and Ferdinand.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "1469\nSecret\nAgreement\nJoint rule\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two features of the Spanish Inquisition.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Royal\nSecret evidence\nConversos\nAutos de fe\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two sources of royal income in Castile.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Sales tax\nChurch money\nCrusade tax\nOrders\nCortes\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two reasons why the wool trade was important to Castile.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Mesta\nExports\nFlanders\nTax\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three gains made in foreign policy by 1516.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Roussillon\nNaples\nNavarre\nNorth Africa\nMarriages\nTordesillas\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three changes in the Church under Cisneros and the monarchs.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Bishops\nDiscipline\nFriars\nAlcalá\nBible\nPatronage\nGranada\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three effects of the early voyages to the Americas by 1516.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Hispaniola\nCuba\nGold\nEncomienda\nTainos\nHouse of Trade\nLaws of Burgos\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why Isabella won the civil war of 1474 to 1479.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Ferdinand\nToro\nNobles\nPortugal\nLegitimacy\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the promises made to the Muslims of Granada were broken.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Cisneros\nSlow conversion\nRevolt\nFear\nUniformity\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why marriage was important in foreign policy.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "France\nBurgundy\nPortugal\nEngland\nHeirs\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Ferdinand returned to govern Castile in 1507.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Philip dies\nJoanna\nCisneros\nDisorder\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"The conquest of Granada was the most important event in the reign of Isabella and Ferdinand.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: crusade, unity\nAgainst: 1469, 1480, Americas\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Religious policy in Spain before 1516 was driven by politics and not by faith.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: control, money\nAgainst: Isabella's belief, reform\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The nobles had lost their power in Castile by 1516.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: council, castles\nAgainst: land, 1504\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Ferdinand's foreign policy brought more benefits than costs.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Naples, Navarre\nAgainst: money, Habsburg inheritance\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Spanish economy was strong by 1516.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: wool, fairs, trade\nAgainst: corn, taxes, lost skills\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Americas mattered little to Spain before 1516.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: small income\nAgainst: claims, model of rule\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Extract A: From 1479 we may properly speak of Spain. One foreign policy, one Inquisition and one faith gave the peninsula a common direction. The separate parliaments were relics that did not stop the monarchs from acting as rulers of a single power.\nExtract B: The union was a marriage and no more. Merchants paid customs at the border between the kingdoms, Aragonese could not trade freely with America, and each people kept its own coin and law. If Ferdinand's child by his second wife had lived, the crowns would have parted.\nExtract C: This was a partnership of unequal members. Castile supplied the soldiers, the taxes and the empire, and Aragon supplied experience of Europe. The result was not a united Spain, but a Castile that had begun to speak for the whole.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to the nature of the union between Castile and Aragon..",
+    "marks": 30,
+    "command": "How convincing are the extracts?",
+    "markScheme": "A: Inquisition, foreign policy / separate law and tax\nB: customs, 1509 birth / shared rule for decades\nC: population, taxes / Aragonese officials and Italy\nJudge each\n\nLevel 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   },
+   {
+    "q": "Extract A: The decision was religious. The monarchs believed the inquisitors, who told them that conversos would never be true Christians while they lived beside their former neighbours. They knew that they would lose taxpayers and they accepted the loss.\nExtract B: The expulsion was an act of state. Fresh from victory at Granada, the rulers wished to show that there was one law and one loyalty in their kingdoms. Religion supplied the language, but power supplied the motive.\nExtract C: The crown followed its people. A century of riots, town laws and sermons had already pushed Jewish communities to the edge. The edict of 1492 completed what popular hatred had begun in 1391.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to the expulsion of the Jews in 1492..",
+    "marks": 30,
+    "command": "How convincing are the extracts?",
+    "markScheme": "A: text of the edict, Torquemada / timing suggests politics\nB: Granada, uniformity / crown had protected Jews before\nC: 1391, town laws / monarchs had resisted popular pressure\nJudge each\n\nLevel 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   },
+   {
+    "q": "Extract A: The Inquisition was an instrument of royal power. It answered to a royal council, crossed the borders of the kingdoms and struck down rich families whose money and influence might have rivalled the crown.\nExtract B: The tribunal arose from a real religious worry. Many conversos had been baptised in fear and kept their old customs. To people who believed that heresy destroyed souls, an inquiry was a duty and not a tool.\nExtract C: Its importance has been exaggerated. It had few officials, worked mainly in towns and, after a savage first twenty years, dealt with a small number of cases. Most Spaniards in 1516 had never seen an inquisitor.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to the Spanish Inquisition before 1516..",
+    "marks": 30,
+    "command": "How convincing are the extracts?",
+    "markScheme": "A: Suprema, Aragon / money was modest, faith sincere\nB: conversions after 1391 / evidence often malicious\nC: small staff / about 2,000 deaths, fear and social effects\nJudge each\n\nLevel 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   }
+  ]
+ },
+ "1B.2": {
+  "name": "Golden Age Spain: The Drive to “Great Power” Status, 1516–56",
+  "questions": [
+   {
+    "q": "Outline two features of the government of Spain under Charles.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Councils\nSecretaries\nRegents\nCortes\nLetters\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two results of the revolt of the Germanía.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Nobles restored\nForced baptisms\nFines\nOrder\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two reasons why American silver mattered to the crown.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Potosí\nLoans\nFifth\nWar\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two ways in which native peoples of the Americas were affected by conquest.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Disease\nLabour\nReligion\nLand\nPopulation\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three successes and failures in Charles's wars.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Pavia\nRome\nTunis\nAlgiers\nMilan\nMühlberg\nMetz\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three changes in religion in Spain between 1516 and 1556.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Alumbrados\nErasmians\nMoriscos\nInquisition\nJesuits\nTrent\nIndex\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three ways in which the crown tried to control the Americas.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "House of Trade\nCouncil\nViceroys\nAudiencias\nNew Laws\nFleets\nChurch\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why Charles depended so much on bankers.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Speed\nDistance\nSilver late\nWars\nCredit\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Ottomans were a threat to Spain.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Barbarossa\nCoasts\nMoriscos\nNorth Africa\nFrance\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the crown issued the New Laws of 1542.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Las Casas\nSettlers' power\nConscience\nLabour\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Charles gave up his Spanish throne in 1556.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Health\nMetz\nDebt\nPhilip\nReligion\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"The revolt of the Comuneros was a protest against foreign rule.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Flemings\nAgainst: tax, local rivalry, social anger\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Charles put the interests of his dynasty before those of Spain.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: wars, money\nAgainst: Tunis, defence, Portuguese marriage\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The conquest of the Americas was the work of individuals and not of the crown.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Cortés, Pizarro\nAgainst: licences, viceroys\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Silver from the New World did Spain more harm than good before 1556.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: prices, wars\nAgainst: trade, credit\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Charles was more successful against France than against the Ottomans.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Pavia, Milan\nAgainst: Metz, Tunis\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Spain was a stable country in the years 1522 to 1556.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: no revolt\nAgainst: debt, Moriscos, Cortes complaints\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Extract A: The Comuneros fought for the liberty of Castile. They asked that taxes be agreed by a free Cortes, that offices go to natives and that the king live among his people. Their defeat was the end of a chance for shared government.\nExtract B: This was a backward-looking revolt. The towns wanted the days of Isabella to return and spoke of ancient custom, not of new rights. Their leaders were local gentlemen who disliked paying for a foreign crown.\nExtract C: What began as a protest about taxes became a war of poor against rich. When peasants attacked their lords in 1520 the nobles, who had watched with some pleasure, reached for their swords. Fear of revolution saved the king.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to the revolt of the Comuneros..",
+    "marks": 30,
+    "command": "How convincing are the extracts?",
+    "markScheme": "A: demands of the Junta / limited to towns\nB: Isabella's will, custom / Cortes demands were new\nC: attacks on estates / main leaders were not poor\nJudge each\n\nLevel 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   },
+   {
+    "q": "Extract A: The conquerors were few, but they were bold, united by faith and hardened by war. Men such as Cortés and Pizarro took risks that no sensible commander would have taken, and they won because their enemies could not imagine such daring.\nExtract B: Germs and allies conquered the Americas. Smallpox killed rulers and soldiers alike, and tens of thousands of Tlaxcalans marched with Cortés. The Spanish took the credit for a civil war that they had joined.\nExtract C: The crown was the real victor. Within a generation the conquerors were dead, disgraced or in debt, and lawyers sent from Spain sat in their place. The true conquest was carried out with paper.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to the Spanish conquest of the Americas..",
+    "marks": 30,
+    "command": "How convincing are the extracts?",
+    "markScheme": "A: capture of rulers / letters exaggerate\nB: 1520, Tlaxcala, Inca civil war / leadership still mattered\nC: viceroys 1535, 1544 / Peru revolt, New Laws weakened\nJudge each\n\nLevel 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   },
+   {
+    "q": "Extract A: Charles's finances were a disaster of his own making. He spent money that he did not have on wars that he could not win, and he left his son a debt that led to bankruptcy within a year.\nExtract B: No ruler of the age could have done better. War cost several times more than in 1500, France and the Ottomans would not wait, and every prince in Europe borrowed. Castile's credit was good because its income was rising.\nExtract C: The real fault lay in the structure of the state. Nobles and clergy paid little, Aragon gave almost nothing, and the weight fell on Castilian peasants and craftsmen. Charles did not create this unfairness, but he did not dare to change it.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to royal finances under Charles..",
+    "marks": 30,
+    "command": "How convincing are the extracts?",
+    "markScheme": "A: loans, 1557 / some wars forced on him\nB: cost of war, silver / interest grew each decade\nC: 1538 Cortes, exemptions / some Church money raised\nJudge each\n\nLevel 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   }
+  ]
+ },
+ "1B.3": {
+  "name": "Golden Age Spain: Philip II: the “Golden Age”, 1556–98",
+  "questions": [
+   {
+    "q": "Outline two reasons why Madrid became the centre of government.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Central\nSpace\nHunting\nNo rival bishop\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two effects of the revolt of the Alpujarras.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Deaths\nMoved\nSilk\nFear\nCost\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two ways in which Philip II supported the Catholic Church in Spain.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Trent\nInquisition\nBishops\nSeminaries\nEscorial\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two taxes and other sources of income used by Philip II.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Alcabala\nSilver\nChurch\nMillones\nJuros\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three features of religious life in Spain between 1556 and 1598.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Inquisition\nIndex\nTrent\nJesuits\nTeresa\nMoriscos\nAutos de fe\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three causes of rising prices and hardship by the 1590s.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Population\nSilver\nTaxes\nHarvests\nPlague\nDebt\nImports\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three strengths of Spain in 1598.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Empire\nSilver\nArmy\nLoyalty\nPortugal\nCulture\nFaith\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why Philip II trusted few of his ministers.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Father's advice\nPérez\nFactions\nCharacter\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Protestantism failed to take root in Spain.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Inquisition\nEarly action\nFew printers\nReform\nLoyalty\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the arts flourished under Philip II.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Patronage\nChurch\nWealth\nItaly\nUniversities\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Philip II did not end the privileges of Aragon.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Law\nPromise\nNetherlands\nLimits\nSuccess of small changes\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"The Moriscos were the most serious threat to Philip II within Spain.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: war, Ottomans\nAgainst: Aragon, debt\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Inquisition was the key to royal control in the reign of Philip II.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: reach, fear\nAgainst: small staff, nobles, loyalty\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Philip II was responsible for the economic problems of Spain by 1598.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: war, taxes\nAgainst: population, inherited debt, climate\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The reign of Philip II deserves to be called a \"Golden Age\".\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: art, power\nAgainst: poor, debt, censorship\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Faction weakened the government of Philip II.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Pérez, Netherlands advice\nAgainst: king decided, factions balanced\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Philip II was a loyal servant of the Church.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Trent, wars\nAgainst: popes, control\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Extract A: Fear was the glue of Philip's Spain. The Inquisition had agents in every town, listened to children and servants, and shut the country off from the thought of Europe. Conformity was bought at the price of silence.\nExtract B: The Inquisition was milder and weaker than its fame. It had a few dozen inquisitors for millions of people, used torture less than royal courts, and spent most of its time on bad language and bad behaviour.\nExtract C: Its real importance was social. By asking about ancestors as well as beliefs, it turned Christian descent into a badge of honour. It lived on the prejudice of ordinary people, who used it against their neighbours.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to the Inquisition under Philip II..",
+    "marks": 30,
+    "command": "How convincing are the extracts?",
+    "markScheme": "A: 1559 to 1562, Index / books still came in\nB: case records / minorities suffered far more\nC: purity laws / crown did not always support them\nJudge each\n\nLevel 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   },
+   {
+    "q": "Extract A: Silver ruined Spain. It raised prices until Spanish goods could not be sold, taught the nobles to despise work, and passed through Seville on its way to the bankers of Genoa.\nExtract B: War, not silver, was the disease. The crown taxed the productive people of Castile to pay for armies in Flanders. If the treasure had stayed at home, it would have built roads and workshops.\nExtract C: It is wrong to write of decline before 1580. Population grew, land was cleared, fairs were busy and Seville doubled in size. Trouble came late, with bad harvests, the millones and the plague of the 1590s.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to the Spanish economy in the sixteenth century..",
+    "marks": 30,
+    "command": "How convincing are the extracts?",
+    "markScheme": "A: price rise, imports / prices rose before large silver\nB: debt, alcabala / private trade also mattered\nC: growth to the 1570s / weak farming was already clear\nJudge each\n\nLevel 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   },
+   {
+    "q": "Extract A: Aragon rose to defend its liberty. Its laws protected a man from royal anger, and its people would not see them broken by a trick of the Inquisition. It was a small Netherlands within Spain.\nExtract B: The revolt was a riot of one city. The countryside did not stir, Catalonia and Valencia sent no help, and the rebels fled when the king's army came near. Its importance lies in how easily it was put down.\nExtract C: Philip showed great restraint. With an army in Zaragoza he could have ended the laws of Aragon. He changed a few offices, held a Cortes and went home, because he saw himself as a king of many kingdoms.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to the revolt of Aragon in 1591..",
+    "marks": 30,
+    "command": "How convincing are the extracts?",
+    "markScheme": "A: fueros, crowds of May and September / Pérez used them\nB: little support / army of about 14,000 needed\nC: Tarazona 1592 / Justiciar was executed\nJudge each\n\nLevel 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   }
+  ]
+ },
+ "1B.4": {
+  "name": "Golden Age Spain: Philip II: Spain the “Great Power”, 1556–98",
+  "questions": [
+   {
+    "q": "Outline two features of Spanish military power.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Tercios\nSpanish Road\nGalleys\nFleets\nMoney\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two gains made by Philip II from the union with Portugal.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Lisbon\nShips\nBrazil\nSpice trade\nUnity\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two actions of the Duke of Alba in the Netherlands.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Council of Troubles\nEgmont and Hoorn\nTenth Penny\nHaarlem\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two ways in which Spanish power in the New World grew under Philip II.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Viceroys\nPotosí\nPhilippines\nTowns\nMissions\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three stages of the Dutch Revolt between 1566 and 1598.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "1566\nAlba\nBrielle\nAntwerp\nGhent\nArras and Utrecht\nOrange dies\nParma\nMaurice\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three events in the conflict between Spain and England.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "1568\nDrake\nNonsuch\nCádiz\nArmada\nLater fleets\nCádiz 1596\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three reasons why Spain's power was overstretched by 1598.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Dutch\nEngland\nFrance\nDebt\nDistance\nTaxes\nManpower\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why Philip II wanted peace with France in 1559.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Bankruptcy\nProtestants\nMediterranean\nMarriage\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Duke of Parma was successful in the south.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Skill\nTerms\nCatholic nobles\nSieges\nAntwerp\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Philip II supported the Catholic League in France.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Navarre\nDutch\nFaith\nDaughter's claim\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Spanish crown bothered to colonise the Philippines.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Spices\nChina\nMissions\nPortugal\nSilver\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"The Dutch Revolt was the most damaging event of the reign of Philip II.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: cost, England, France\nAgainst: Armada, debt already\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Spain's success as a great power depended on the weakness of France.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: civil wars\nAgainst: army, silver, Ottomans\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Religion was the main influence on the foreign policy of Philip II.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Dutch, England\nAgainst: Portugal, Italy, truces\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Ottomans were a greater threat to Philip II than Protestant states.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: before 1571\nAgainst: Dutch, England after\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Armada was the turning point in the power of Spain.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: prestige\nAgainst: navy rebuilt, silver peaks\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Spain's power was an illusion by 1598.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: debts, failures\nAgainst: army, empire, Portugal\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Extract A: Philip caused the revolt. He ruled from Spain a people whom he did not understand, ignored the warnings of his sister, and sent soldiers when he should have come himself.\nExtract B: Religion turned a dispute into a revolution. Without the Calvinist preachers of 1566 the nobles would have gone on writing petitions. It was faith that gave ordinary people a reason to die in the siege of Leiden.\nExtract C: The nobles and towns defended old freedoms against a modern state. New bishops, new taxes and new courts all pointed the same way. The quarrel had begun under Charles, and religion only made it sharper.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to the causes of the Dutch Revolt..",
+    "marks": 30,
+    "command": "How convincing are the extracts?",
+    "markScheme": "A: 1565 letters, Alba / he offered concessions late\nB: image-breaking, Sea Beggars / Calvinists were a minority\nC: charters, Tenth Penny / Charles kept loyalty\nJudge each\n\nLevel 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   },
+   {
+    "q": "Extract A: The Armada was a sound plan badly carried out. A fleet was to protect the crossing of the best army in Europe, and England had few trained soldiers. A better link with Parma would have brought the Spanish to London.\nExtract B: The plan could never have worked. Parma had no deep port, the Dutch held the shallow water, and the two commanders could not speak to each other for weeks. Philip was told all this and replied that God would provide.\nExtract C: Storms and English seamen gave the Protestants a legend, but little changed. Spain sent new fleets in 1596 and 1597, silver reached Seville in record amounts, and the war went on for sixteen years.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to the Spanish Armada..",
+    "marks": 30,
+    "command": "How convincing are the extracts?",
+    "markScheme": "A: size, weak English army / no port\nB: Parma's warnings / fleet did reach Calais\nC: later fleets / cost and prestige mattered\nJudge each\n\nLevel 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   },
+   {
+    "q": "Extract A: By 1598 the giant was hollow. Its king had stopped payment for the last time in 1596, its armies mutinied each year, and its enemies had grown rich on the war.\nExtract B: Spain in 1598 was still the only world power. It held Portugal, half of Italy, the Americas and the Philippines, and no enemy had taken a major province by force. Decline belongs to the next century.\nExtract C: Spain was strong in everything but purpose. It could win battles in five countries and finish none of its wars. Philip had taught his people to defend everything, and so they could never choose.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to the power of Spain in 1598..",
+    "marks": 30,
+    "command": "How convincing are the extracts?",
+    "markScheme": "A: debts, mutinies / credit was restored in 1597\nB: empire intact / northern Netherlands were lost in fact\nC: too many fronts / Vervins and the grant of the Netherlands to Isabella show choice\nJudge each\n\nLevel 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   }
+  ]
+ },
  "1C.1": {
   "name": "Tudors: Henry VII, 1485–1509",
   "questions": [
@@ -1501,6 +2001,506 @@ const HISTORY_AQA_ALEVEL_PRACTICE = {
     "marks": 30,
     "command": "How convincing are the extracts?",
     "markScheme": "A: his control of foreign policy and limits support it\nB: size of army and debt support it\nCivil List limits\nC: small electorate supports it\nLaw protected more people\nJudge each\n\nLevel 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   }
+  ]
+ },
+ "1E.1": {
+  "name": "Russia 1682–1796: Establishing Authority, 1682–1707",
+  "questions": [
+   {
+    "q": "Outline two features of Russian society in 1682.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Serfs\nNobles\nChurch\nFew towns\nService\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two results of the Great Embassy.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Experts\nIdeas\nNo alliance\nStreltsy\nAugustus\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two groups that opposed Peter before 1707.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Streltsy\nOld Believers\nClergy\nSome nobles\nAstrakhan\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two steps taken to rebuild the army after Narva.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Recruits\nGuns\nTraining\nForeign officers\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three early reforms introduced by Peter before 1707.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Calendar\nDress\nTown councils\nSchool of Mathematics\nNewspaper\nNavy\nMonasteries office\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three reasons why Peter was able to establish his personal rule.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Guards\nMother\nIvan V\nAzov\nTerror\nFriends\nChurch weak\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three stages in the Great Northern War up to 1707.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Alliance\nNarva\nNöteborg\nNeva\nDorpat and Narva 1704\nGrodno\nAugustus defeated\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why Sophia became regent in 1682.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Streltsy\nTwo tsars\nMiloslavsky\nAbility\nAges\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Peter's changes to dress were resented.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Faith\nTradition\nCost\nForce\nForeign\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Peter wanted to capture Azov.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Black Sea\nTrade\nTatars\nPrestige\nAllies\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Peter relied on foreigners and new men.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Skills\nLoyalty\nOld nobles\nFriendship\nMenshikov\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"The Great Embassy was the most important influence on Peter's early reforms.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: ships, dress, experts\nAgainst: German Suburb, Narva\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Peter's rule before 1707 depended on terror.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Streltsy, Romodanovsky\nAgainst: reward, success, tradition of obedience\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Russia was a backward country in 1682.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: serfdom, schools\nAgainst: size, contacts, stable dynasty\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Westernisation affected only the nobility before 1707.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: dress, court\nAgainst: recruits, taxes, calendar\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The regency of Sophia was a failure.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Crimea\nAgainst: peace with Poland, treaty with China\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Peter's foreign policy was unsuccessful in the years 1695 to 1707.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Narva, no allies\nAgainst: Azov, Neva, St Petersburg\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Extract A: The Streltsy were defending more than their pay. They stood for the old Moscow, for the true faith and for Sophia, and Peter was right to see in them the enemies of everything that he hoped to build.\nExtract B: The rising was a small protest by tired men far from home. They had marched for years without wages. Peter turned a mutiny into a treason because he needed an excuse to break the old regiments.\nExtract C: The executions mattered more than the revolt. By swinging the axe himself, and by leaving bodies outside his sister's window, Peter told Russia what kind of ruler had come home.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to the revolt of the Streltsy in 1698..",
+    "marks": 30,
+    "command": "How convincing are the extracts?",
+    "markScheme": "A: 1682, Old Believers / little proof of Sophia's part\nB: petitions, defeat in an hour / letters to Sophia were claimed\nC: over 1,000 killed / terror was not new\nJudge each\n\nLevel 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   },
+   {
+    "q": "Extract A: St Petersburg was Peter's dream in stone. On an empty marsh, far from the bells of Moscow, he could build a Russia without a past. No other act shows so clearly what he wanted.\nExtract B: The city began as a fort. In 1703 Peter needed guns at the mouth of the Neva, and nothing more is certain. The capital, the palaces and the legend came after Poltava made the place safe.\nExtract C: For ordinary Russians the city was a grave. Tens of thousands were marched north each year to dig in cold water, and many did not return. Its beauty was paid for by people who never lived there.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to the foundation of St Petersburg..",
+    "marks": 30,
+    "command": "How convincing are the extracts?",
+    "markScheme": "A: Western plan, Admiralty / early plans were modest\nB: Peter and Paul Fortress / he called it \"paradise\" early\nC: forced labour / numbers of deaths are uncertain\nJudge each\n\nLevel 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   },
+   {
+    "q": "Extract A: In 1682 Russia was an Asian state with a Christian Church. It had no science, no navy and no wish to learn. It was cut off from the great movements that had made Europe.\nExtract B: Russia in 1682 was already changing. It had won Kiev, reached the Pacific and hired foreign officers. Its first academy opened in 1687. It was poor, but it was not asleep.\nExtract C: Russia's real weakness was not ignorance but structure. A thin line of nobles held down a mass of serfs across a vast land. Peter did not solve this problem; he made it work harder.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to Russia before Peter..",
+    "marks": 30,
+    "command": "How convincing are the extracts?",
+    "markScheme": "A: no ports, few schools / exaggerates isolation\nB: 1667, regiments / limited to a small elite\nC: 1649 code, distances / some state growth already\nJudge each\n\nLevel 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   }
+  ]
+ },
+ "1E.2": {
+  "name": "Russia 1682–1796: Increasing the Glory of Russia, 1707–25",
+  "questions": [
+   {
+    "q": "Outline two features of Peter's army by 1725.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Size\nRecruits\nGuards\nTraining\nManual\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two reasons why Peter was short of money.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "War\nNavy\nCity\nCorruption\nFew towns\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two ways in which Peter changed the life of the nobility.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Service\nDress\nEducation\nInheritance\nCapital\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two reasons for the failure of the Bulavin revolt.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Divided\nAzov\nArmy\nNo Swedish link\nLeader's death\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three stages of the Great Northern War between 1707 and 1721.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Invasion\nLesnaya\nPoltava\nPruth\nFinland\nHangö\nRaids\nNystad\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three changes in education and culture under Peter.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Naval Academy\nCipher schools\nAlphabet\nNewspaper\nMuseum\nAssemblies\nAcademy\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three features of the economy under Peter.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Iron\nUrals\nState works\nCanals\nTrade\nForced labour\nTariff 1724\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why the Pruth campaign was a failure.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Supplies\nNumbers\nAllies\nOverconfidence\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Peter replaced the old departments with colleges.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Confusion\nSweden\nShared decisions\nCorruption\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Peter changed the law of succession in 1722.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Alexis\nNo son\nReforms\nPower\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why corruption was so hard to stop.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Pay\nDistance\nMenshikov\nFew trained men\nFear\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"The victory at Poltava was the most important event of Peter's reign.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Sweden, status\nAgainst: reforms, Nystad, Narva\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Peter strengthened serfdom more than any other ruler before 1725.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: soul tax, passports\nAgainst: 1649 code\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Peter's treatment of Alexis was a political necessity.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: opposition hopes\nAgainst: cruelty, no plot, succession\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Church lost all its power under Peter.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Synod, income\nAgainst: belief, parish life\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Opposition was never a serious threat to Peter after 1707.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: divided, far away\nAgainst: Mazeppa, Bulavin, war\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Peter's search for glory brought little benefit to the Russian people.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: tax, deaths\nAgainst: security, trade, skills\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Extract A: Alexis was the victim of a father who had never loved him. Raised by strangers and taught to hate the memory of his mother, he wished only to be left alone. There was no plot, and Peter knew it.\nExtract B: Alexis was a real danger. Old families, priests and even foreign courts were waiting for his reign, and he had said that he would let St Petersburg fall. Peter chose his country above his son.\nExtract C: The tragedy lay in the system. In an autocracy the heir is always the hope of the unhappy. Peter solved the problem by making the throne a gift, and in doing so he handed it to the Guards.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to Peter and Alexis..",
+    "marks": 30,
+    "command": "How convincing are the extracts?",
+    "markScheme": "A: confession under torture / he fled to a foreign power\nB: words about the fleet and capital / no organised plot found\nC: 1722 law, 1725 / Guards' role grew for other reasons\nJudge each\n\nLevel 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   },
+   {
+    "q": "Extract A: In 1700 the courts of Europe laughed at Russia. In 1721 they feared it. No other state in modern history has risen so fast, and it was the work of one man.\nExtract B: Russia's rise was made possible by the fall of others. Sweden was a small country with too large an empire, Poland had collapsed and the Turks were tired. Peter pushed at doors that were already loose.\nExtract C: Russia was a great power only in uniform. Behind the regiments stood a poor, half-empty country where nine people in ten were bound to the soil. It could win a war, but it could hardly afford one.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to Russia as a great power by 1725..",
+    "marks": 30,
+    "command": "How convincing are the extracts?",
+    "markScheme": "A: Nystad, embassies / long war with failures\nB: Swedish manpower / Charles was dangerous until 1709\nC: most income spent on forces / resources proved lasting\nJudge each\n\nLevel 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   },
+   {
+    "q": "Extract A: With one law Peter replaced blood by merit. From 1722 a man was what he did, and the sons of clerks could look princes in the face.\nExtract B: The Table did not weaken the nobles; it organised them. Families with money, serfs and schooling climbed fastest, and the few newcomers quickly learned to act like the old.\nExtract C: The true effect of the Table was to make rank the measure of all things. Russians of education no longer served a master or a region but a state, and they looked to it for honour, income and identity.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to the Table of Ranks..",
+    "marks": 30,
+    "command": "How convincing are the extracts?",
+    "markScheme": "A: hereditary nobility at the eighth rank / birth still helped\nB: great families in 1730 / Menshikov, Shafirov\nC: long life of the system to 1917 / local ties remained\nJudge each\n\nLevel 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   }
+  ]
+ },
+ "1E.3": {
+  "name": "Russia 1682–1796: The Era of Palace Coups, 1725–62",
+  "questions": [
+   {
+    "q": "Outline two reasons why Menshikov fell from power in 1727.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Ambition\nDaughter\nIllness\nDolgorukys\nPeter II\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two features of Anna's government.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Cabinet\nBiron\nSecret Chancellery\nTaxes\nGermans\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two economic changes in the reign of Elizabeth.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Customs\nBanks\nIron exports\nFactories\nIndirect taxes\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two grievances of serfs in the years 1725 to 1762.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Labour\nDues\nSale\nRecruitment\nSiberia\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three Russia's gains and losses in foreign policy between 1725 and 1762.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Persia\nPoland\nAzov\nSweden 1743\nPrussia\nBerlin\nPeace 1762\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three features of Elizabeth's reign.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Guards\nSenate\nPalaces\nChurch\nDeath penalty\nUniversity\nWar\nFavourites\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three events in the rise of Catherine II to power in 1762.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Marriage\nPaul\nOrlov\nPeter's peace\nGuards\nSenate\nAbdication\nDeath\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why the attempt to limit the monarchy in 1730 failed.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Secret\nFew families\nLesser nobles\nGuards\nFear\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Russia became involved in Poland in the 1730s.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "France\nBorder\nAustria\nCandidate\nBuffer\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the nobles wanted to end compulsory service.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Estates\nLength\nCost\nEurope\nStatus\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Elizabeth hated and feared Frederick the Great.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Silesia\nBaltic\nInsults\nPower\nAllies\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"Peter the Great was responsible for the instability after 1725.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: 1722 law, Alexis\nAgainst: Guards, family deaths, nobles\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The nobles were the real rulers of Russia in the years 1725 to 1762.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Guards, council\nAgainst: autocracy kept, favourites\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Elizabeth was a successful ruler.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: war, culture, trade\nAgainst: spending, serfs, neglect\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Anna's reign deserves its bad reputation.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Biron, police\nAgainst: Azov, Cadet Corps, reforms\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Westernisation went further under Elizabeth than under Peter the Great.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: university, French culture\nAgainst: smaller group, less force\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The condition of the serfs was the greatest problem that faced Russia by 1762.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: revolts, 1760\nAgainst: succession, finance, war\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Extract A: The men of the Council wanted what the English had won in 1688. If Anna had kept her word, Russia might have moved slowly from the rule of one to the rule of some, and in the end to the rule of many.\nExtract B: The Conditions were a plot by two families, the Golitsyns and the Dolgorukys, to steal the crown without wearing it. The other nobles saw this at once. They did not choose slavery; they chose one master in place of eight.\nExtract C: The affair showed how deep autocracy lay. Even the nobles who wrote their own plans for reform in those weeks had no habit of acting together. When the empress tore the paper they went home relieved.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to the crisis of 1730..",
+    "marks": 30,
+    "command": "How convincing are the extracts?",
+    "markScheme": "A: Dmitry Golitsyn's ideas / no wider rights offered\nB: eight members, secrecy / Golitsyn's aims were partly serious\nC: rival plans failed / shows that ideas existed\nJudge each\n\nLevel 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   },
+   {
+    "q": "Extract A: Elizabeth danced while Russia paid. She left thousands of dresses, a mountain of debt and papers that she had not signed for months. Whatever was done in her reign was done by others.\nExtract B: Beneath the silk was a shrewd ruler. She chose able men, balanced one against another, kept her throne for twenty years without executions, and led Russia into the heart of European affairs.\nExtract C: Her reign was a bridge. The university, the banks, the end of internal customs and the long talks on a new law code prepared the ground on which Catherine would build and for which she would take the credit.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to the reign of Elizabeth..",
+    "marks": 30,
+    "command": "How convincing are the extracts?",
+    "markScheme": "A: dresses, delays / war was won\nB: Shuvalovs, Bestuzhev / Lopukhina affair was cruel\nC: 1753, 1754, 1755 / little helped the serfs\nJudge each\n\nLevel 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   },
+   {
+    "q": "Extract A: Peter III was a fool in uniform. He wept for the king of Prussia, mocked priests in church and threw away the prizes of a victorious war. Russia had no choice but to be rid of him.\nExtract B: History has been written by his wife. In six months he freed the nobles, ended the secret chancellery and took over the Church's lands, and Catherine kept almost all of it. His fault was to act without friends.\nExtract C: The coup was about the Guards. He planned to use them in a war for his small German duchy and spoke of breaking up regiments. Men who had made two empresses saw no reason why they should not make a third.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to the fall of Peter III..",
+    "marks": 30,
+    "command": "How convincing are the extracts?",
+    "markScheme": "A: peace of 1762 / memoirs are hostile\nB: decrees / he ignored warnings\nC: Denmark, Orlovs / Church and court also mattered\nJudge each\n\nLevel 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   }
+  ]
+ },
+ "1E.4": {
+  "name": "Russia 1682–1796: Catherine the Great, 1762–96",
+  "questions": [
+   {
+    "q": "Outline two ideas contained in the Nakaz.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Absolute ruler\nLaw\nNo torture\nEducation\nEquality before law\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two ways in which the position of nobles improved under Catherine.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "1775\n1785\nAssemblies\nSerfs\nLand bank\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two groups who took part in the Legislative Commission.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Nobles\nTowns\nState peasants\nCossacks\nNon-Russians\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two terms of the Treaty of Kuchuk-Kainardzhi.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Crimea\nKerch and Kinburn\nShips\nOrthodox\nMoney\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three changes in the Russian economy under Catherine.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Iron\nTrade\nSettlers\nSouth\nPaper money\nDebt\nSalt\nInternal market\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three reasons for the failure of the Pugachev revolt.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Untrained\nRegions\nWar ends\nRewards\nSuvorov\nBetrayed\nNo plan\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three important people in Catherine's reign and what they did.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Orlov\nPanin\nPotemkin\nSuvorov\nBetskoi\nDashkova\nRadishchev\nZubov\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why Catherine took over the lands of the Church.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Money\nPeter III\nEnlightenment\nControl\nPeasants\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Russia wanted to control the Crimea.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Raids\nPorts\nBlack Sea\nTurkey\nFarmland\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Catherine became more conservative after 1789.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "France\nLouis's death\nRadishchev\nAge\nPoland\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Charter of the Nobility was issued in 1785.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Loyalty\nPugachev\nWestern model\nLocal work\n1762\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"The Pugachev revolt was the turning point of Catherine's reign.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: 1775, nobles\nAgainst: earlier views, Commission, war\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Catherine's reign was a golden age for the Russian nobility.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: charter, culture\nAgainst: poor nobles, debt, service still expected\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Catherine's foreign policy was more successful than that of Peter the Great.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Crimea, Poland\nAgainst: Baltic, start from nothing\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Legislative Commission was only for show.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: no code, title \"the Great\"\nAgainst: instructions, later laws\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Serfdom was the main obstacle to progress in Russia in the years 1762 to 1796.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: revolt, economy\nAgainst: size, officials, war\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Russia in 1796 was a strong state.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: army, land, order\nAgainst: debt, serfs, Poland\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Extract A: This was a peasants' war against serfdom. Wherever Pugachev went, manor houses burned and lords were hanged, and his words of July 1774 gave the people everything that the Nakaz had only discussed.\nExtract B: The revolt belonged to the frontier. It began with Cossacks who had lost their freedoms and fed on the anger of Bashkirs and miners. Only in its last weeks, when it was already beaten, did it become a rising of serfs.\nExtract C: The revolt's greatest effect was on the empress. She had begun as a pupil of the philosophers and ended as the first landowner of Russia. After 1774 the nobles and the throne knew that they would stand or fall together.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to the Pugachev revolt..",
+    "marks": 30,
+    "command": "How convincing are the extracts?",
+    "markScheme": "A: manifesto, over 1,000 nobles killed / core lands of the centre quiet\nB: Yaik, Urals works / serfs joined in great numbers\nC: 1775, 1785 / she had favoured nobles before\nJudge each\n\nLevel 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   },
+   {
+    "q": "Extract A: Catherine wanted Poland weak and whole, under a king whom she had chosen. The first partition was forced on her by Prussia and Austria, and she lost by it a country that she had ruled without paying for it.\nExtract B: Catherine destroyed Poland step by step. When the Poles reformed themselves in 1791 she sent an army, and when they rose under Kosciuszko she wiped their state from the map. The aim had been there from the start.\nExtract C: Poland destroyed itself. Any noble could stop a law, any neighbour could buy a noble, and there was no army to speak of. If Catherine had not acted, others would have taken it all.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to the partitions of Poland..",
+    "marks": 30,
+    "command": "How convincing are the extracts?",
+    "markScheme": "A: 1764 election, 1772 / she took part willingly later\nB: 1793, 1795 / earlier policy preferred control\nC: veto / 1791 reform shows recovery was possible\nJudge each\n\nLevel 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   },
+   {
+    "q": "Extract A: Catherine was the servant of those who had made her empress. The nobles gave her a stolen throne, and she paid for it for thirty-four years in land, in charters and in human beings.\nExtract B: Catherine led the nobles where she wished them to go. She freed them from forced service and then persuaded them to serve in the provinces for honour. No earlier ruler had won so much work for so few threats.\nExtract C: The alliance was one of equals. The state could not reach the villages without the landlord, and the landlord could not hold the villages without the state. The Charter of 1785 put into words a partnership that was already old.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to the relationship between Catherine and the nobility..",
+    "marks": 30,
+    "command": "How convincing are the extracts?",
+    "markScheme": "A: 1762, gifts of serfs / she chose her ministers freely\nB: 1775 offices / many nobles avoided service\nC: tax collection, Pugachev / great and poor nobles differed\nJudge each\n\nLevel 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
    }
   ]
  },
