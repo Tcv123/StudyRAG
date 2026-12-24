@@ -1,0 +1,77 @@
+# Influences on Parliament
+## green
+@history-ocr-alevel/Y110.1.green 13
+@history-ocr-alevel/Y110.5.green 7,8,2,17
+@history-aqa-alevel/2M.1.green 9,10,19
+@history-aqa-alevel/1G.2.green 16,17,19
+@history-ocr-alevel/Y111.3.green 12
+@history-aqa-alevel/2M.3.green 1
+What did Dunning's motion of 1780 say should be reduced? | The influence of the Crown | The number of rotten boroughs | The power of the bishops | The cost of the navy
+Who led the campaign for "economical reform" in 1782? | Edmund Burke | William Cobbett | Lord Liverpool | John Wilkes
+What was abolished for Members of Parliament in 1858? | The property qualification | The oath of loyalty | The payment of a salary | The right to resign
+What yearly payment for Members was agreed in 1911? | £400 | £40 | £1,000 | £4,000
+Which body was set up in Birmingham in 1877 to link local Liberal groups? | The National Liberal Federation | The Reform Club | The Primrose League | The Liberation Society
+Which minister was the last peer to serve as Prime Minister for a whole government? | Lord Salisbury | Lord Rosebery | Lord Melbourne | Lord Curzon
+How many seats did Labour win in the election of 1906? | 29 | 2 | 92 | 191
+## amber
+@history-ocr-alevel/Y110.1.amber 3,4
+@history-ocr-alevel/Y110.5.amber 2,13
+@history-aqa-alevel/2M.1.amber 2,7,8
+@history-aqa-alevel/2M.2.amber 8
+@history-aqa-alevel/2M.3.amber 6
+What was "economical reform" meant to do? | Cut the jobs and pensions that the Crown used to win votes | Cut the price of bread by ending the taxes on foreign corn | Cut the cost of elections by limiting what each side could spend | Cut the number of Members so that Parliament was cheaper to run
+How did patronage give aristocrats power over the Commons before 1832? | They could name the Member for seats that they controlled | They could vote in the Commons as well as in the Lords | They could cancel any election result that they disliked | They could choose which bills the Speaker would allow
+What did the dismissal of Melbourne in 1834 show in the end? | A king could no longer keep a ministry without Commons support | A king could still choose any ministry and be sure of keeping it | The Lords could remove a Prime Minister by a simple vote | The voters could remove a Prime Minister between elections
+Why did political parties organise in the constituencies after 1867? | There were many more voters to register and persuade | The law now required each party to have local branches | Members were no longer allowed to pay for their own campaigns | The secret ballot had made meetings in towns illegal
+What happened to the independence of ordinary Members by the 1880s? | It shrank, as they were expected to vote with their party | It grew, as they no longer needed a party to be elected | It ended, as the Crown now told Members how to vote | It stayed the same, as parties had no way to control votes
+Why did ending the property qualification in 1858 make little difference at first? | Members had no pay, so only men with money could serve | Members still needed to own land in the county they served | The Lords refused to let poorer men take their seats | The law did not apply to Members from borough seats
+Why did the Osborne Judgment lead to the payment of Members? | Unions could no longer easily fund Labour Members | Unions had stopped sending any Members to Parliament | Judges had ordered the government to pay all Members | Liberal Members had lost their own incomes in the case
+How did the Parliament Act of 1911 change the length of a Parliament? | The limit was cut from seven years to five | The limit was raised from five years to seven | The limit was fixed at four years exactly | The limit was removed for a government in war
+Why was the choice of Baldwin over Lord Curzon in 1923 important? | It suggested that a Prime Minister should sit in the Commons | It showed that the king could ignore the largest party | It proved that peers were banned from the Cabinet | It ended the right of the Lords to delay new laws
+What did the Labour Party's constitution of 1918 set up? | Local branches that individuals could join | A rule that all Members had to be manual workers | An agreement to merge with the Liberal Party | A ban on money from the trade unions
+What helped Labour to replace the Liberals as a main party after 1918? | More working-class voters and a split in the Liberal Party | A new law that gave extra seats to parties with union links | The support of the king and most of the national newspapers | A promise by the Liberals not to fight in industrial seats
+## red
+@history-aqa-alevel/2M.1.red 3
+@history-aqa-alevel/1G.2.red 7
+@history-aqa-alevel/2M.3.red 9
+Which best describes the decline of royal influence between c1780 and 1928? | A long loss of patronage and choice, while a right to advise remained | A sudden end in 1832, after which monarchs took no part in politics | A steady growth, as monarchs became more popular with the voters | A slow start, followed by the abolition of royal powers in 1911
+Which evidence best shows that aristocratic influence survived 1832? | Peers still filled most Cabinets for at least fifty years | Peers still chose more than half of the Members of the Commons | Peers still had the right to reject any budget without a crisis | Peers still paid the salaries of ministers in the Commons
+Did party replace patronage as the main influence on the Commons? | Largely, as voters grew in number and Members needed a party machine | Not at all, as most Members in 1928 still owed their seats to a peer | Completely in 1832, as the Reform Act banned the use of patronage | Only for Labour, as the older parties had no national organisation
+Why is 1911 seen as a turning point for the House of Lords? | It lost its veto over money bills and could only delay other bills | It lost all its hereditary members, who were replaced by elections | It lost the right to debate bills that came from the Commons | It lost its role as a court, which passed to new judges
+What does the rise of Labour show about reform of the franchise? | Votes mattered fully only when workers also had money and organisation | Votes alone gave workers a party of their own as soon as 1867 | Votes had no effect, as Labour depended on support from the Lords | Votes helped Labour less than the backing of the Crown did
+Which change did most to open Parliament to working men? | Payment of Members, since it removed the need for a private income | The Ballot Act, since it let working men stand for the first time | The Tamworth Manifesto, since it promised seats to workers | The Bedchamber Crisis, since it ended the rule of the landowners
+Which overall judgement on influences on Parliament is best supported? | Power moved from Crown and landowners to parties that needed mass votes | Power moved from the parties to the Crown as the electorate grew | Power stayed with the House of Lords until women gained the vote | Power passed directly to the people, as parties lost their hold
+## w-green
+O4 | ways in which the Crown influenced Parliament in the 1780s. | Choice of ministers; Jobs and pensions; Royal support at elections; Creation of peers
+O4 | measures of economical reform in 1782. | Useless posts ended; Contractors barred from the Commons; Revenue officers lost the vote; Pensions limited
+O4 | steps in the growth of the Labour Party by 1924. | LRC 1900; 29 seats 1906; Constitution 1918; Official opposition 1922; Government 1924
+O6 | dates in the decline of aristocratic influence on Parliament. | 1832; Ballot Act 1872; Corrupt Practices 1883; Seats 1885; Salisbury retires 1902; Parliament Act 1911; Baldwin 1923
+## w-amber
+P10 | Explain why the influence of the Crown declined between 1780 and 1841. | Economical reform; Illness of George III; Fewer paid posts; 1832; 1834 to 1835; Party loyalty
+P10 | Explain why national party machines grew up after 1867. | Million new voters; Registration; Ballot Act; Defeat as a lesson; Gorst and Chamberlain; Spending limits need volunteers
+P10 | Explain why Members of Parliament were first paid in 1911. | Osborne Judgment; Labour support needed; End of property qualification not enough; Old Chartist demand; Working-class members
+P10 | Explain why the House of Lords lost its veto in 1911. | People's Budget; Two elections in 1910; Threat of new peers; King's promise; Tory "ditchers" beaten
+## w-red
+E25 | The growth of political parties was the most important change in the way Parliament was influenced in the years c1780 to 1928. | For: clubs, national machines, whips, Labour; Against: decline of Crown and Lords, size of the electorate; Judgement
+E25 | The aristocracy lost its influence over Parliament very slowly in the years c1780 to 1928. | For: Cabinets, county seats, Lords' veto until 1911; Against: sharp breaks in 1832, 1885 and 1911; Judgement
+## practice
+O4 | features of the Tamworth Manifesto of 1834. | Accepted the 1832 Act; Reform of proven abuses; Defence of Church and Crown; National appeal
+O4 | ways in which parties organised after 1867. | Central Office; National Union; National Liberal Federation; Paid agents; Primrose League
+@history-aqa-alevel/2M.1.practice 2
+O4 | reasons why few working men sat in Parliament before 1900. | No pay; Cost of elections; Liberal selection committees; Few safe seats
+O6 | stages in the decline of the Crown's political influence. | Dunning 1780; Economical reform 1782; Pitt's economies; 1834 to 1835; Bedchamber 1839; Limited role under Victoria; George V in 1911
+O6 | people who helped to change how Parliament was influenced. | Burke; Peel; Bonham; Gorst; Chamberlain; Keir Hardie; Lloyd George
+P10 | Explain why George III was able to remove the Fox-North coalition. | India Bill; Lords; Choice of ministers; Pitt ready; Election influence
+P10 | Explain why the Carlton Club mattered to the Conservatives. | Base in London; Registration; Links with local agents; Funds; Recovery after 1832
+P10 | Explain why the unions helped to set up the Labour Representation Committee. | Taff Vale; Liberal candidates; New unionism; Socialists; Need for a voice in law
+@history-ocr-alevel/Y110.1.practice 5
+E25 | The Parliament Act of 1911 ended the power of the House of Lords. | For: no veto, money bills; Against: two-year delay, peers in Cabinet; Judgement
+E25 | The 1832 Reform Act did more to weaken the Crown than to weaken the aristocracy. | For: fewer seats to manage, 1835; Against: Crown already weak, landowners still strong; Judgement
+E25 | Payment of Members was the most important step in opening Parliament to working people. | For: income, Labour growth; Against: unions, 1884, 1918, party; Judgement
+E25 | The Labour Party changed the influences on Parliament more than any other party in the years c1780 to 1928. | For: unions, class, workers as members; Against: Peel's party, Liberal caucus; Judgement
+E25 | Royal influence on Parliament had disappeared by 1901. | For: party majorities, Victoria's failures; Against: advice, choice in 1894, honours; Judgement
+E25 | Party organisation mattered more than policy in winning elections in the years 1832 to 1928. | For: registration, agents, 1874; Against: Corn Laws, Home Rule, tariffs; Judgement
+E25 | Economical reform achieved very little. | For: some posts survived, George III still beat Fox; Against: long-term loss of patronage; Judgement
+E25 | The influence of money on Parliament was ended by the reforms of 1858 to 1911. | For: qualification, 1883, pay; Against: party funds, press, unions, honours; Judgement
+E25 | The years 1909 to 1911 were the main turning point in the balance between Lords and Commons in the years c1780 to 1928. | For: budget, Act; Against: 1832, custom on money bills; Judgement
+E25 | Mass political parties made Members of Parliament less independent. | For: whips, caucus, manifestos; Against: patrons before 1832, revolts in 1846 and 1886; Judgement

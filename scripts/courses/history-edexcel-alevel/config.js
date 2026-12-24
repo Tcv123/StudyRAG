@@ -97,6 +97,7 @@ module.exports = {
   subject: 'History', board: 'Edexcel', level: 'alevel', levelName: 'A-level', code: '9HI0',
   colours: ['#b45309', '#92400e', '#78350f', '#fef3c7', '#fffbeb'],
   topics: {
+    ...list('36.1', 'Protest and Reform', ['Reform of Parliament', 'Changing Influences on Parliament', 'Radical Reformers, c1790–1819', 'Chartism, c1838–c1850', 'Contagious Diseases Acts, 1862–86', 'The WSPU, 1903–14', 'Trades Union Militancy, 1915–27']),
     ...list('2B.2', 'The Dutch Revolt', ['Origins, c1563–67', 'Alva and Orange, 1567–73', 'Spain and the Reconquest, 1573–85', 'Securing Independence, 1585–1609']),
     ...list('2A.2', 'Henry II', ['Royal Authority Restored, 1154–72', 'Reforms in England, 1154–89', 'The English Church, 1154–74', 'Crises of the Angevin Empire, 1170–89']),
     ...list('2A.1', 'Conquest England', ['Late Anglo-Saxon England, c1053–66', 'Conquest and Control, 1066–93', 'State, Church and Society, 1066–1106', 'Normandy, 1066–1106']),

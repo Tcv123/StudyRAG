@@ -2,6 +2,230 @@ deck: History|Edexcel|alevel
 # Edexcel A-level History (9HI0).
 # Made by scripts/build-course.js from scripts/courses/history-edexcel-alevel/.
 
+## 36.1.1
+What was a "rotten borough"? ~~ A seat with very few voters.
+Which rotten borough was little more than a grassy mound? ~~ Old Sarum.
+What was a "pocket borough"? ~~ A seat that was controlled by a patron.
+Which large town had no Member of its own before 1832? ~~ Manchester.
+What was the county voting qualification before 1832? ~~ Freehold land worth 40 shillings a year.
+Which Prime Minister proposed a small reform of Parliament in 1785? ~~ William Pitt the Younger.
+Which Prime Minister carried the Great Reform Act of 1832? ~~ Earl Grey.
+Who led the Birmingham Political Union? ~~ Thomas Attwood.
+Which organisation campaigned from 1865 for votes for all men? ~~ The Reform League.
+Which Conservative guided the Second Reform Act through the Commons? ~~ Benjamin Disraeli.
+What did boroughs give to working men in 1867? ~~ The vote for all householders who paid rates.
+Which Whig minister introduced the first Reform Bill in the Commons in March 1831? ~~ Lord John Russell.
+What was the main voting qualification in boroughs after 1832? ~~ Occupying property worth £10 a year.
+What did the Ballot Act of 1872 introduce? ~~ Secret voting.
+Which Act gave the vote to many farm workers? ~~ The Third Reform Act, 1884.
+What did the Corrupt Practices Act of 1883 limit? ~~ Spending on elections.
+What phrase did Derby use for the Reform Act of 1867? ~~ A leap in the dark.
+Which act gave the vote to women over 30 who met a property test? ~~ The Representation of the People Act, 1918.
+Why did supporters of the old system defend it before 1832? ~~ They said that it represented interests, such as land and trade, and not numbers.
+What was meant by "virtual representation"? ~~ Members spoke for the whole nation, even for places that did not elect them.
+Which events of 1828 to 1830 opened the way to reform? ~~ Catholic emancipation split the Tories, and Wellington refused all reform.
+What happened after the Lords rejected the Reform Bill in October 1831? ~~ There were riots in Bristol, Nottingham and Derby.
+What were the "Days of May" in 1832? ~~ A crisis in which Wellington could not form a ministry and the King gave way over new peers.
+What did the 1832 Act do to seats? ~~ It took them from 56 small boroughs and gave new ones to towns and counties.
+Who gained the vote in the boroughs in 1832? ~~ Men in property worth at least £10 a year.
+Which events abroad encouraged reform in the 1860s? ~~ The American Civil War and Garibaldi's visit to London in 1864.
+How did the National Reform Union differ from the Reform League? ~~ It was mostly middle class and wanted votes for ratepayers.
+Why did the Liberal reform bill of 1866 fail? ~~ A group of Liberals led by Robert Lowe joined the Conservatives against it.
+What happened in Hyde Park in July 1866? ~~ Railings were pushed down when a reform meeting was banned.
+Why did Disraeli accept such a wide borough franchise in 1867? ~~ He wanted to win a triumph for his party and to "dish the Whigs".
+
+## 36.1.2
+Which two former enemies formed the coalition that George III dismissed in 1783? ~~ Charles James Fox and Lord North.
+Which club, founded in 1832, became the centre of the Conservative Party? ~~ The Carlton Club.
+Who managed party organisation for Peel in the 1830s? ~~ Francis Bonham.
+Who issued the Tamworth Manifesto in 1834? ~~ Sir Robert Peel.
+What was the "Bedchamber Crisis" of 1839 about? ~~ The queen refused to change the ladies of her household.
+Which law of 1911 cut the power of the House of Lords? ~~ The Parliament Act.
+Which court ruling of 1909 stopped unions from paying money to a party? ~~ The Osborne Judgement.
+Who was the first leader of the Independent Labour Party in 1893? ~~ Keir Hardie.
+What was formed in 1900 to get workers' candidates into Parliament? ~~ The Labour Representation Committee.
+Which court case of 1901 made unions pay for losses caused by strikes? ~~ Taff Vale.
+What was the Conservative Central Office, set up in 1870, for? ~~ Organising the party for elections.
+Who became Britain's first Labour Prime Minister in 1924? ~~ Ramsay MacDonald.
+What did Dunning's motion of 1780 say should be reduced? ~~ The influence of the Crown.
+Who led the campaign for "economical reform" in 1782? ~~ Edmund Burke.
+What was abolished for Members of Parliament in 1858? ~~ The property qualification.
+What yearly payment for Members was agreed in 1911? ~~ £400.
+Which body was set up in Birmingham in 1877 to link local Liberal groups? ~~ The National Liberal Federation.
+Which minister was the last peer to serve as Prime Minister for a whole government? ~~ Lord Salisbury.
+How many seats did Labour win in the election of 1906? ~~ 29.
+What power did the monarch still have over government in 1783? ~~ The King chose his ministers and could use honours and posts to win votes in Parliament.
+Why did George III dismiss the Fox-North coalition in 1783? ~~ He hated Fox and used the India Bill to bring the ministry down.
+What did the Tamworth Manifesto say? ~~ The Conservatives accepted the 1832 Act and would reform proven abuses.
+Why did voter registration matter after 1832? ~~ Parties needed local agents to make sure that supporters were on the list.
+How did the pact of 1903 with Labour help the Liberals? ~~ It stopped the two parties from competing in many seats.
+Why did the House of Lords reject the budget in November 1909? ~~ Its Conservative majority said that it was an attack on property.
+How did Asquith get the Parliament Act through the Lords? ~~ The king agreed to create enough Liberal peers if it was refused.
+How did the war help the Labour Party? ~~ Its leaders gained experience in office, and the Liberals were divided.
+How did Labour come to office in January 1924 without a majority? ~~ The Conservatives lost their majority, and Asquith chose not to keep them in power.
+What was "economical reform" meant to do? ~~ Cut the jobs and pensions that the Crown used to win votes.
+How did patronage give aristocrats power over the Commons before 1832? ~~ They could name the Member for seats that they controlled.
+
+## 36.1.3
+Who wrote "Rights of Man"? ~~ Thomas Paine.
+What was founded in 1792 to demand votes for working men? ~~ The London Corresponding Society.
+Where were peaceful protesters killed by cavalry in August 1819? ~~ St Peter's Field, Manchester.
+Who was secretary of the London Corresponding Society, tried for treason in 1794? ~~ Thomas Hardy.
+Who wrote "Reflections on the Revolution in France"? ~~ Edmund Burke.
+Which meeting of December 1816 ended with an attempt to seize the Tower of London? ~~ Spa Fields.
+What did the marchers from Manchester carry in March 1817, which gave them their name? ~~ Blankets.
+Which government spy encouraged the Pentrich rising of 1817? ~~ "Oliver".
+Who was Home Secretary from 1812 to 1822? ~~ Lord Sidmouth.
+Who was the main speaker at St Peter's Field in 1819? ~~ Henry Hunt.
+Which paper did William Cobbett publish? ~~ The Political Register.
+Which former naval officer founded the first Hampden Club? ~~ Major John Cartwright.
+What was the job of Thomas Hardy, who founded the London Corresponding Society? ~~ Shoemaker.
+What was the nickname of Henry Hunt? ~~ Orator.
+Who led the Pentrich rising and was hanged for it? ~~ Jeremiah Brandreth.
+What did the government suspend in 1794 and again in 1817? ~~ Habeas corpus.
+Which city hosted a "British Convention" of radicals in 1793? ~~ Edinburgh.
+What did the Combination Acts of 1799 and 1800 limit? ~~ Trade unions.
+What were the "Gagging Acts" of 1795? ~~ Laws that limited public meetings and widened the law of treason.
+Why did some historians speak of "Pitt's reign of terror"? ~~ Habeas corpus was suspended, radicals were tried and public meetings were limited.
+Why did the war with France cause hardship after 1793? ~~ Trade was disrupted, taxes and food prices rose, and harvests failed in several years.
+How did loyalist groups help the government in the 1790s? ~~ They spread patriotic pamphlets and put pressure on local radicals.
+Why was habeas corpus suspended in 1794? ~~ So that suspected radicals could be held without trial.
+What were the Six Acts of 1819? ~~ Laws passed after Peterloo to limit meetings, drilling and cheap newspapers.
+Why did unrest rise so sharply between 1815 and 1820? ~~ Peace brought unemployment, returning soldiers, dear bread and taxes on goods for the poor.
+How did Liverpool's government respond to unrest before 1821? ~~ It suspended habeas corpus, used spies and soldiers and passed the Six Acts.
+Why did Peterloo become such a powerful symbol? ~~ A peaceful crowd was attacked, and the government thanked the magistrates.
+Why was cheap political printing important in this period? ~~ Papers such as Cobbett's spread radical ideas among working people.
+What did Paine argue in "Rights of Man"? ~~ Government should rest on the people and not on birth.
+What was new about the London Corresponding Society? ~~ It was open to ordinary working men for a penny a week.
+
+## 36.1.4
+How many points did the People's Charter have? ~~ Six.
+Which Chartist leader owned the "Northern Star"? ~~ Feargus O'Connor.
+Which Welsh town saw a Chartist rising in November 1839? ~~ Newport.
+Who led the London Working Men's Association and drafted the Charter? ~~ William Lovett.
+What was the "Plug Plot" of 1842? ~~ Strikes in which plugs were pulled from boilers.
+Where did the Chartists hold their mass meeting in April 1848? ~~ Kennington Common.
+Who led the Newport Rising? ~~ John Frost.
+Which general was sent to command troops in the North in 1839? ~~ Charles Napier.
+What was O'Connor's scheme to settle workers on small farms? ~~ The Land Plan.
+Which new device helped the government to send orders quickly in the 1840s? ~~ The electric telegraph.
+How many people were said to have signed the petition of 1842? ~~ Over 3 million.
+Which national body did the Chartists set up in Manchester in 1840? ~~ The National Charter Association.
+Which former hero of Waterloo took charge of the defence of London in April 1848? ~~ The Duke of Wellington.
+What happened to the sentence of death passed on John Frost? ~~ It became transportation for life.
+What did about 85,000 Londoners volunteer to be in April 1848? ~~ Special constables.
+Which were three of the six points of the Charter? ~~ Secret ballot, votes for all men and annual parliaments.
+What was the difference between "moral force" and "physical force" Chartists? ~~ One trusted in petitions and education, and the other in the threat of violence.
+Why did the Chartist meeting on Kennington Common in 1848 fail? ~~ The government was well prepared, the crowd was smaller than hoped and false names were found.
+How did the end of the Corn Laws in 1846 affect Chartism? ~~ It suggested that Parliament could act for the people, which weakened the case for the Charter.
+What was the "grand national holiday"? ~~ A plan for a general strike to win the Charter.
+Why was support for Chartism strongest in years such as 1839, 1842 and 1848? ~~ High unemployment and dear bread brought people into the movement.
+Who took part in Chartism? ~~ Handloom weavers, factory workers, artisans and many women.
+What part did women play in Chartism? ~~ They formed associations, raised money and marched, though the Charter asked only for men's votes.
+How did Lovett's ideas differ from O'Connor's? ~~ Lovett trusted in education and reason, while O'Connor used mass meetings and strong words.
+What happened at Newport in November 1839? ~~ Soldiers fired on several thousand marchers, and more than 20 were killed.
+How did the Whig government respond to Chartism in 1839? ~~ It moved troops north, arrested leaders and avoided needless violence.
+How did Peel's reforms weaken Chartism? ~~ Cheaper food and better trade reduced the anger that fed it.
+Why did the middle classes mostly stay away from Chartism? ~~ They feared violence and preferred the Anti-Corn Law League.
+Why did the Complete Suffrage Union of 1842 fail? ~~ Middle-class and working-class reformers could not agree on the name and leadership.
+What happened when the Convention met in 1839? ~~ It split over what to do if the petition was turned down.
+
+## 36.1.5
+Whose health were the Acts meant to protect? ~~ Soldiers and sailors.
+Who led the Ladies' National Association? ~~ Josephine Butler.
+Which campaigner first asked Josephine Butler to lead the fight against the Acts? ~~ Elizabeth Wolstenholme.
+What was a "lock hospital"? ~~ A hospital for people with sexually transmitted diseases.
+Which force enforced the Acts in most towns? ~~ Plain-clothes Metropolitan Police.
+What did the LNA publish in a national newspaper on 1 January 1870? ~~ A protest signed by leading women.
+What was the name of the weekly paper of the repeal campaign? ~~ The Shield.
+Which former minister led the repeal campaign in the Commons from 1874? ~~ James Stansfeld.
+Which famous nurse opposed the Acts? ~~ Florence Nightingale.
+What was set up in 1870 to 1871 to look into how the Acts worked? ~~ A Royal Commission.
+Which part of the system did the Commons vote to end in 1883? ~~ Forced examination.
+Which journalist exposed child prostitution in London in 1885? ~~ W. T. Stead.
+What kind of work had Josephine Butler done in Liverpool before 1869? ~~ Helping poor women in the workhouse.
+What did the Act of 1869 do? ~~ Extended the system to more towns.
+Why did the government bring in the Acts in the 1860s? ~~ Disease was making a large share of the army unfit for duty.
+What could happen to a woman whom the police suspected? ~~ She could be ordered to have a medical examination.
+What happened to a woman who was found to be infected? ~~ She was held in a lock hospital for treatment.
+What happened to a woman who refused an examination? ~~ She could be sent to prison by a magistrate.
+Why did critics say that the Acts applied a double standard? ~~ Women were examined and held, but the men were not.
+Why were regular checks on soldiers given up? ~~ Officers thought that they were degrading and hurt morale.
+Why did campaigners say the Acts broke civil liberties? ~~ A woman could be held on suspicion, without a jury trial.
+Why did Elizabeth Wolstenholme ask Butler to lead? ~~ A married, religious speaker would be hard to dismiss.
+Why was the LNA set up apart from the main repeal association? ~~ Women had at first been shut out of the men's body.
+Why was the campaign so shocking to many Victorians? ~~ Respectable women spoke in public about sex.
+Which groups gave the LNA much of its support? ~~ Nonconformists and working men in northern towns.
+How did the LNA use by-elections? ~~ It urged voters to reject candidates who backed the Acts.
+What did the Royal Commission of 1871 suggest? ~~ Ending compulsory regular examinations.
+Why did Bruce's bill of 1872 fail? ~~ It pleased neither the repealers nor the supporters of the Acts.
+What did the death of Mrs Percy of Aldershot in 1875 do for the campaign? ~~ It gave the campaigners a tragic case that won wide sympathy.
+How did supporters defend the Acts? ~~ They said that disease had fallen and the forces were fitter.
+
+## 36.1.6
+Who led the Women's Social and Political Union? ~~ Emmeline Pankhurst.
+Who led the National Union of Women's Suffrage Societies? ~~ Millicent Fawcett.
+Who died after stepping in front of the king's horse in 1913? ~~ Emily Davison.
+What was the "Cat and Mouse Act" of 1913? ~~ A law to free hunger strikers and then arrest them again.
+What was the motto of the suffragettes? ~~ Deeds not words.
+Which daughter of Emmeline Pankhurst directed the campaign from Paris after 1912? ~~ Christabel.
+Which mill worker was arrested with Christabel Pankhurst in October 1905? ~~ Annie Kenney.
+What were the colours of the WSPU? ~~ Purple, white and green.
+What was the name of the first WSPU newspaper, started in 1907? ~~ Votes for Women.
+Which couple ran the WSPU's paper and money until 1912? ~~ The Pethick-Lawrences.
+Which newspaper first used the word "suffragette"? ~~ The Daily Mail.
+Where did the WSPU hold its giant meeting of June 1908? ~~ Hyde Park.
+Who began the first suffragette hunger strike in July 1909? ~~ Marion Wallace Dunlop.
+What did prison doctors do to hunger strikers from September 1909? ~~ Fed them by force.
+Which Labour Member resigned his seat to fight a by-election on votes for women in 1912? ~~ George Lansbury.
+Which group did Sylvia Pankhurst lead in the East End of London? ~~ The East London Federation.
+Which painting did Mary Richardson slash in March 1914? ~~ The Rokeby Venus.
+Whose half-built house was damaged by a suffragette bomb in 1913? ~~ Lloyd George's.
+What did the WSPU do when war broke out in August 1914? ~~ It ended its militant campaign.
+Why did suffragettes turn to violence after 1908? ~~ Peaceful methods and private bills had brought no result.
+Why did Asquith's government not give women the vote? ~~ He was against it, and Liberals feared that richer women would vote Conservative.
+How did the methods of suffragists and suffragettes differ? ~~ Suffragists used peaceful persuasion, while suffragettes broke the law.
+Why did suffragettes go on hunger strike in prison? ~~ To protest at not being treated as political prisoners.
+What did some people say against votes for women? ~~ That women's place was at home and men could speak for them.
+What happened on "Black Friday" in November 1910? ~~ Suffragettes were hurt by police outside Parliament.
+What did suffragettes do from 1912? ~~ They broke windows and burned empty buildings.
+How did the authorities deal with hunger strikers at first? ~~ They fed them by force.
+What did the Conciliation Bills of 1910–12 try to do? ~~ Give the vote to some women with property.
+Why did Emmeline Pankhurst set up a new society in 1903? ~~ She was tired of years of polite requests that had led nowhere.
+What happened at the Free Trade Hall in October 1905? ~~ Two members were arrested after they interrupted a Liberal meeting.
+
+## 36.1.7
+When did the General Strike take place? ~~ May 1926.
+Who led the miners' union in 1926 with the slogan "Not a penny off the pay"? ~~ A. J. Cook.
+What was the government's newspaper in the General Strike? ~~ The British Gazette.
+Which commission of 1919 looked into the ownership of the mines? ~~ The Sankey Commission.
+What was "Black Friday" in April 1921? ~~ The day when other unions failed to support the miners.
+Which three groups made up the Triple Alliance of unions? ~~ Miners, railwaymen and transport workers.
+Which law of 1927 banned sympathetic strikes? ~~ The Trade Disputes Act.
+What did TUC stand for? ~~ Trades Union Congress.
+What was the area of Glasgow protest around the River Clyde called? ~~ Red Clydeside.
+Who led the rent strike in the Govan district of Glasgow in 1915? ~~ Mary Barbour.
+Which seamen's leader was jailed after the Glasgow strike of 1919? ~~ Emanuel Shinwell.
+Which Glasgow teacher was jailed in 1916 for urging a strike? ~~ James Maxton.
+Who became the first general secretary of the Transport and General Workers' Union? ~~ Ernest Bevin.
+Which union did J. H. Thomas lead? ~~ The National Union of Railwaymen.
+What does AEU stand for? ~~ Amalgamated Engineering Union.
+Which war did the Council of Action of 1920 aim to prevent? ~~ War with Soviet Russia.
+How many days did the General Strike last? ~~ Nine.
+What was the strikers' own newspaper in 1926 called? ~~ The British Worker.
+Why did the General Strike fail after nine days? ~~ The government was prepared, and the TUC feared losing control.
+What problems did the coal industry face in the 1920s? ~~ Old methods, many small pits, lost export markets and falling prices.
+What happened on "Red Friday", 31 July 1925? ~~ The government gave the mine owners a subsidy for nine months to avoid a strike.
+How did the government prepare for the General Strike? ~~ It set up supply centres, stocked coal and signed up volunteers.
+What happened to the miners after the General Strike? ~~ They stayed out until the winter, and went back to longer hours and lower pay.
+What did the Sankey Commission recommend, and what happened? ~~ A majority wanted public ownership of the mines, but Lloyd George refused.
+What did the Treasury Agreement of March 1915 say? ~~ Union leaders would give up strikes in war industries.
+What was "dilution"? ~~ Using less skilled workers to do parts of skilled jobs.
+Why did rent strikes break out in Glasgow in 1915? ~~ Landlords raised rents as war workers crowded into the city.
+What did the rent strikers win? ~~ An Act of 1915 that held rents at their pre-war level.
+Why did leaders such as those of the Clyde Workers' Committee matter? ~~ They spoke for the shop floor when official leaders backed the truce.
+What did the Glasgow strikers want in January 1919? ~~ A forty-hour week, to share out the work.
+
 ## 2B.2.1
 Who governed the Netherlands for Philip from 1559 to 1567? ~~ Margaret of Parma.
 What happened in the Netherlands in summer 1566? ~~ Crowds destroyed images in churches.

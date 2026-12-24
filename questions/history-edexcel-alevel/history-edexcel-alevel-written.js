@@ -4,6 +4,552 @@
  */
 
 const HISTORY_EDEXCEL_ALEVEL_WRITTEN = {
+ "36.1.1": {
+  "green": [
+   {
+    "q": "Outline two terms of the Third Reform Act of 1884 and the Redistribution Act of 1885.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Same vote in counties as boroughs\n• Electorate about 5 million\n• Mostly single-member seats\n• Small boroughs lost seats",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two terms of the Representation of the People Act of 1918.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Men at 21\n• Women over 30 with a property test\n• Six months' residence\n• Polling on one day",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons why the Ballot Act of 1872 was needed.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Open voting\n• Pressure from landlords\n• Pressure from employers\n• Bribery and treating",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three Acts that changed the electoral system between 1832 and 1928.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 1832\n• 1867\n• Ballot Act 1872\n• Corrupt Practices 1883\n• 1884 to 1885\n• 1918\n• 1928",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the unreformed system lasted so long.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Patronage\n• Property\n• War\n• Fear\n• Lack of united pressure\n• Prosperity of the elite",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Great Reform Act was passed in 1832.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Tory split\n• Whig government\n• Distress\n• Political unions\n• Riots\n• King gave way on peers",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Parliament extended the vote in 1867.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Reform League\n• Hyde Park\n• Bright\n• Party rivalry\n• Disraeli\n• Respectable workers",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why women gained the vote in stages, in 1918 and 1928.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• War work\n• Fear of a female majority\n• Property test\n• End of militancy\n• Party calculation\n• Little protest left by 1928",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Reform Act of 1832 was the most important change to the electoral system in the years c1780 to 1928.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: first break, new towns, showed that change was possible\n• Against: few new voters, 1867 and 1918 larger, 1872 and 1883 freed the vote\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Fair distribution of seats changed more slowly than the right to vote in the years c1780 to 1928.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: 1832 and 1867 left small boroughs, big step only in 1885\n• Against: 56 boroughs gone in 1832, women waited until 1928\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "36.1.2": {
+  "green": [
+   {
+    "q": "Outline two ways in which the Crown influenced Parliament in the 1780s.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Choice of ministers\n• Jobs and pensions\n• Royal support at elections\n• Creation of peers",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two measures of economical reform in 1782.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Useless posts ended\n• Contractors barred from the Commons\n• Revenue officers lost the vote\n• Pensions limited",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two steps in the growth of the Labour Party by 1924.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• LRC 1900\n• 29 seats 1906\n• Constitution 1918\n• Official opposition 1922\n• Government 1924",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three dates in the decline of aristocratic influence on Parliament.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 1832\n• Ballot Act 1872\n• Corrupt Practices 1883\n• Seats 1885\n• Salisbury retires 1902\n• Parliament Act 1911\n• Baldwin 1923",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the influence of the Crown declined between 1780 and 1841.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Economical reform\n• Illness of George III\n• Fewer paid posts\n• 1832\n• 1834 to 1835\n• Party loyalty",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why national party machines grew up after 1867.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Million new voters\n• Registration\n• Ballot Act\n• Defeat as a lesson\n• Gorst and Chamberlain\n• Spending limits need volunteers",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Members of Parliament were first paid in 1911.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Osborne Judgment\n• Labour support needed\n• End of property qualification not enough\n• Old Chartist demand\n• Working-class members",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the House of Lords lost its veto in 1911.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• People's Budget\n• Two elections in 1910\n• Threat of new peers\n• King's promise\n• Tory \"ditchers\" beaten",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The growth of political parties was the most important change in the way Parliament was influenced in the years c1780 to 1928.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: clubs, national machines, whips, Labour\n• Against: decline of Crown and Lords, size of the electorate\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The aristocracy lost its influence over Parliament very slowly in the years c1780 to 1928.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Cabinets, county seats, Lords' veto until 1911\n• Against: sharp breaks in 1832, 1885 and 1911\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "36.1.3": {
+  "green": [
+   {
+    "q": "Outline two aims of the London Corresponding Society.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Votes for all men\n• Yearly Parliaments\n• Cheaper government\n• Contact between reform clubs",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two features of the meeting at St Peter's Field in 1819.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• About 60,000 people\n• Hunt\n• Banners and bands\n• Women and children\n• Yeomanry charge",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two terms of the Six Acts of 1819.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Limits on meetings\n• Ban on drilling\n• Search for arms\n• Higher stamp duty\n• Quicker trials",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three laws used against radicals between 1794 and 1819.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Habeas corpus suspended 1794\n• Treason and Seditious Meetings Acts 1795\n• Corresponding Societies Act 1799\n• Combination Acts\n• 1817 Acts\n• Six Acts",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the government feared radicals in the 1790s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• France\n• Paine\n• Corresponding Societies\n• Hunger\n• Ireland",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Peterloo Massacre was important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Deaths\n• Press\n• Six Acts\n• Radical memory\n• Middle-class shock",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the radical movement revived after 1815.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Unemployment\n• Corn Law\n• Bad harvest\n• Cobbett\n• Hampden Clubs\n• End of war fears",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Thomas Paine's ideas had such an influence.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Plain style\n• Cheap copies\n• France\n• Attack on birth\n• Welfare ideas\n• Government ban",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Government repression was the main reason for the failure of the radicals in the years c1790 to 1819.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: trials, Acts, spies, troops\n• Against: loyalism, divisions, war, property\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by a Manchester businessman who watched from a nearby window, written in August 1819. \"I saw no stones thrown before the horsemen rode in. The people had come in their Sunday clothes with their wives and children, singing as they walked. The yeomanry cut at all in their way, and seemed to have lost all order. In ten minutes the field was empty but for hats, shawls and the wounded.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the mood of the crowd at Peterloo and the actions of the yeomanry. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Mood: peaceful, families\n• Actions: attack without order, swords used on all\n• Origin: eye-witness of some standing, with a good view, not a radical by class\n• Limits: one window, may have friends hurt, does not explain the warrant for Hunt\n• Knowledge: about 18 dead, hundreds hurt, other witnesses claimed stones",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "36.1.4": {
+  "green": [
+   {
+    "q": "Outline two reasons for the failure of Chartism.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Hostile Parliament\n• Divided leaders\n• Strong police and army\n• Better trade\n• Lack of middle-class help",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three points or methods of the Chartist movement.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Votes for men\n• Secret ballot\n• No property test\n• Payment of Members\n• Equal districts\n• Annual parliaments\n• Petitions\n• Northern Star\n• Land plan\n• Strikes",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two events in the history of Chartism.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Charter, 1838\n• Newport, 1839\n• Plug Plot, 1842\n• Kennington, 1848",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two features of the meeting at Kennington Common in 1848.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• 10 April\n• Perhaps 20,000 people\n• Procession banned\n• Special constables\n• Petition sent by cab",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Chartism won mass support after 1838.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Disappointment of 1832\n• New Poor Law\n• Trade depression\n• Northern Star\n• Speakers\n• Failure of unions",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Chartist petition of 1848 was rejected.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• False signatures\n• Kennington\n• Property fears\n• Revolutions abroad\n• Majority in the Commons",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the government was able to control Chartism.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Railways\n• Troops\n• Police\n• Napier\n• Spies\n• Arrests",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Chartist Convention of 1839 achieved so little.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Split over force\n• Arrests\n• Petition rejected\n• Sacred month called off\n• Lack of funds",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Chartist movement was never a serious threat to the government in the years c1838 to c1850.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: divided, peaceful majority, troops, railways\n• Against: Newport, 1842 strikes, 1848 and France\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a speech reported in a northern newspaper after a torchlight meeting near Manchester, autumn 1838. The speaker was a local weaver. \"We were promised plenty by the Reform Bill, and we were given the workhouse. We shall ask for the Charter with our names on a petition as long as this road. If they will not read our names, they may hear our feet.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the reasons why working people joined the Chartists and the methods that they planned to use. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Reasons: 1832 let workers down, new Poor Law\n• Methods: petition, then the threat of numbers\n• Origin: weaver to a large crowd, soon after the Charter\n• Limits: reported by a newspaper, emotional setting, one area\n• Knowledge: torchlight meetings banned in December 1838, moral and physical force",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "36.1.5": {
+  "green": [
+   {
+    "q": "Outline two powers given by the Contagious Diseases Acts.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Police could name suspects\n• Medical examination\n• Detention in a lock hospital\n• Prison for refusal",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two arguments used by the Ladies' National Association.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Double standard\n• Civil liberty\n• Cruelty\n• State approval of vice\n• Danger to innocent women",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two methods used by the campaigners for repeal.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Public meetings\n• Petitions\n• The Shield\n• By-elections\n• Lobbying Members",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three dates in the history of the Acts and their repeal.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 1862 inquiry\n• 1864\n• 1866\n• 1869\n• LNA and protest 1869 to 1870\n• Royal Commission 1871\n• 1883\n• 1886",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Contagious Diseases Acts were passed in the 1860s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Army health\n• Crimea\n• Soldiers not allowed to marry freely\n• Doctors' advice\n• Example of Europe",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Ladies' National Association was formed in 1869.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• 1869 extension\n• Women shut out\n• Double standard\n• Wolstenholme\n• Butler's experience",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Acts had strong defenders.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Forces' health\n• Medical opinion\n• Order in port towns\n• Cost of sickness\n• Prejudice against the women",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Acts were repealed in 1886.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Stansfeld\n• 1883 vote\n• Petitions\n• Liberal opinion\n• Nonconformists\n• Stead and public mood",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Josephine Butler was the main reason for the repeal of the Contagious Diseases Acts.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: speeches, courage, moral case\n• Against: Wolstenholme, Stansfeld, working men, Nonconformists, 1883 vote\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a statement given by a dockyard worker's daughter in Plymouth to a repeal campaigner, 1871. \"The man had no uniform. He said that my name was on his list, and that I must come on the Tuesday or see the magistrate. I am a dressmaker. I had walked home with a sailor, and he was my cousin. My mistress will not have me back.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing how the Acts were enforced and how they affected the women concerned. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Enforced: plain clothes, lists, threat of court\n• Affected: mistake, shame, lost job\n• Origin: first-hand account by a working woman\n• Limits: collected by campaigners who wanted such cases, cannot be checked\n• Knowledge: Metropolitan Police, 1869 extension, The Shield",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "36.1.6": {
+  "green": [
+   {
+    "q": "Outline two features of the WSPU.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Founded in Manchester\n• Women only\n• Led by the Pankhursts\n• \"Deeds not words\"\n• Purple, white and green",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two militant methods used after 1911.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Window-breaking\n• Arson\n• Cutting telegraph wires\n• Damage to paintings\n• Bombs in empty buildings",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two ways in which the government dealt with the suffragettes.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Arrest\n• Prison without special status\n• Forced feeding\n• Cat and Mouse Act\n• Raids on offices",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three events in the campaign of the WSPU between 1903 and 1914.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 1903 founded\n• 1905 arrests\n• 1908 Hyde Park\n• 1909 hunger strikes\n• 1910 Black Friday\n• 1912 windows\n• 1913 Davison",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the suffragettes became more militant.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Failed bills\n• Police violence\n• Publicity\n• Asquith\n• Force-feeding",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the WSPU was founded in 1903.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Slow progress\n• NUWSS caution\n• Labour links\n• Pankhurst family\n• Women textile workers",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the WSPU split several times between 1907 and 1914.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Control by the Pankhursts\n• Tactics\n• Attacks on property\n• Links with Labour\n• Class",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the government used forced feeding.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Fear of deaths\n• Law must be served\n• Doctors' advice\n• King's view\n• No martyrs",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The militancy of the WSPU did more harm than good to the cause of votes for women in the years 1903 to 1914.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: 1912 vote, press anger, excuse for Asquith\n• Against: publicity, money, growth of all societies, earlier neglect\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter written by a schoolteacher after her release from Holloway, October 1909. \"For eleven years I signed petitions, and nobody read them. I threw one stone, and I have been in every newspaper. Four wardresses held me while the doctor put the tube down. I could not speak for two days. I shall go back if I am asked.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing why women joined the militant campaign and how they were treated in prison. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Joined: petitions ignored, publicity\n• Treated: force, pain\n• Origin: first-hand, soon after\n• Limits: one prisoner, written to move the reader\n• Knowledge: hunger strikes from July 1909, NUWSS methods, Cat and Mouse Act later",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "36.1.7": {
+  "green": [
+   {
+    "q": "Outline two features of Red Clydeside during the war.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Engineers' strike 1915\n• Rent strikes\n• Clyde Workers' Committee\n• Arrests of leaders 1916",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two trade union mergers or new bodies of the years 1920 to 1924.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• AEU 1920\n• TUC General Council 1921\n• TGWU 1922\n• General and Municipal Workers 1924",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two terms of the Trade Disputes Act of 1927.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• No sympathetic strikes\n• No mass picketing\n• Civil servants\n• Members had to opt in to the political levy",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three steps to the General Strike.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Mines returned, 1921\n• Gold\n• Pay cuts\n• Red Friday\n• Samuel\n• Lock-out\n• TUC calls strike",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the General Strike took place.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Coal\n• Pay cuts\n• Samuel Report\n• TUC support\n• Daily Mail incident\n• Red Friday",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why there was so much industrial unrest in 1919 to 1921.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Prices\n• Union strength\n• Mines returned\n• Fear of revolution\n• Slump",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why there was unrest on Clydeside in 1915 and 1916.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Rents\n• Prices\n• Dilution\n• Munitions Act\n• Anti-war socialists",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Triple Alliance collapsed on Black Friday.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Slump\n• Hodges's offer\n• Thomas\n• Miners refuse talks\n• Different aims",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The General Strike failed because of the weakness of trade union leaders.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: no plan, fear of losing control, miners left alone\n• Against: OMS, emergency powers, press and BBC, coal stocks\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From the diary of a railway signalman in Derby, May 1926. \"Came out at midnight to a man. We have no quarrel with our own company. It is for the miners, since if they are beaten we shall be next. Played cricket with the constables in the afternoon. Mr Thomas looks like a man at his own funeral.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the causes of the General Strike and the attitudes of the strikers. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Causes: miners' wages, fear of cuts for all\n• Attitudes: solidarity, good humour, doubt about leaders\n• Origin: private diary by a striker\n• Limits: one town, calm place, first days\n• Knowledge: Samuel Report, nine days, violence elsewhere",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
  "2B.2.1": {
   "green": [
    {

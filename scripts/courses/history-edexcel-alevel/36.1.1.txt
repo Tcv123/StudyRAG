@@ -1,0 +1,55 @@
+# Reform of Parliament
+## green
+@1D.1.green 2-7,11,12,17-20
+@history-ocr-alevel/Y110.4.green 14,19
+@history-aqa-alevel/1F.4.green 12,15
+@history-ocr-alevel/Y111.4.green 7
+@history-ocr-alevel/Y111.3.green 8
+@history-aqa-alevel/2M.2.green 11
+@history-aqa-alevel/2M.3.green 3
+## amber
+@1D.1.amber 1,2,6-10,15-20
+@history-ocr-alevel/Y110.4.amber 18-20
+@history-aqa-alevel/1F.4.amber 19
+@history-ocr-alevel/Y111.2.amber 12
+How did the parties settle their quarrel over the Third Reform Act in 1884? | Party leaders agreed to a new share-out of seats as well | The Lords were threatened with hundreds of new peers | The government gave up the bill and called an election | The queen vetoed the bill until the two sides agreed
+Why did nearly all adult men gain the vote in 1918? | Soldiers and war workers could not fairly be left out | Chartists had led a new petition during the war | The king made it a condition of the peace treaty | Labour had won a majority and demanded the change
+## red
+@1D.1.red 1-3,6,7,9
+Which Act added the largest share of adults to the electorate? | The Act of 1918, which raised it from under 8 million to over 21 million | The Act of 1832, which gave the vote to nearly all of the middle class | The Act of 1867, which gave the vote to every man in every town | The Act of 1928, which gave the vote to women for the first time
+Why might 1872 and 1883 matter as much as the Acts that widened the vote? | They cut bribery and pressure, so votes became freer | They ended the power of the Lords to block bills | They gave seats to large towns that had none before | They removed the property test for women voters
+Why were women under 30 left out in 1918? | Politicians feared that women would outnumber men among voters | Few women under 30 had done any work during the war | Women's groups had asked for the vote only for older women | The law still treated women under 30 as children
+Which overall judgement on reform between c1780 and 1928 is best supported? | Change came in cautious steps, and each step made the next harder to refuse | Change came in one great leap in 1832, and later Acts only tidied it up | Change was forced on Parliament each time by violence in the streets | Change was planned from the start by leaders who believed in democracy
+## w-green
+O4 | terms of the Third Reform Act of 1884 and the Redistribution Act of 1885. | Same vote in counties as boroughs; Electorate about 5 million; Mostly single-member seats; Small boroughs lost seats
+O4 | terms of the Representation of the People Act of 1918. | Men at 21; Women over 30 with a property test; Six months' residence; Polling on one day
+O4 | reasons why the Ballot Act of 1872 was needed. | Open voting; Pressure from landlords; Pressure from employers; Bribery and treating
+O6 | Acts that changed the electoral system between 1832 and 1928. | 1832; 1867; Ballot Act 1872; Corrupt Practices 1883; 1884 to 1885; 1918; 1928
+## w-amber
+@history-ocr-alevel/Y110.1.practice 3
+@1D.1.w-amber 2,4
+P10 | Explain why women gained the vote in stages, in 1918 and 1928. | War work; Fear of a female majority; Property test; End of militancy; Party calculation; Little protest left by 1928
+## w-red
+E25 | The Reform Act of 1832 was the most important change to the electoral system in the years c1780 to 1928. | For: first break, new towns, showed that change was possible; Against: few new voters, 1867 and 1918 larger, 1872 and 1883 freed the vote; Judgement
+E25 | Fair distribution of seats changed more slowly than the right to vote in the years c1780 to 1928. | For: 1832 and 1867 left small boroughs, big step only in 1885; Against: 56 boroughs gone in 1832, women waited until 1928; Judgement
+## practice
+O4 | features of the electoral system in the 1780s. | County 40 shilling freeholders; Many borough franchises; Rotten boroughs; Open voting
+O4 | terms of the Representation of the People Act of 1928. | Women at 21; Same terms as men; About 5 million added; Women a majority of voters
+O4 | limits of the electoral system that remained after 1885. | No women; About four men in ten without a vote; Plural voting; University seats
+O4 | parts of the Corrupt Practices Act of 1883. | Spending limits; Fines and prison; Bribery defined; Election agents must account
+O6 | steps in the redistribution of seats from 1821 to 1918. | Grampound 1821; 56 boroughs 1832; 45 seats moved 1867; 1885 single members; 1918 equal districts; Growth of city seats
+O6 | arguments used against widening the vote between 1780 and 1928. | Property as a stake; Virtual representation; Mob rule; Ignorance; Women's place; Fear of socialism
+P10 | Explain why William Pitt's reform bill failed in 1785. | King; Lack of party support; Compensation for boroughs; Little public pressure; Many members gained from the system
+P10 | Explain why the Third Reform Act was passed in 1884. | Counties unfairly treated; Liberal gain; Chamberlain; Precedent of 1867; Deal with Salisbury
+P10 | Explain why corruption was attacked by law in 1883. | Cost of the 1880 election; Ballot not enough; Scandals; Middle-class opinion; Party machines
+E25 | The Act of 1918 was the true beginning of democracy in Britain. | For: all men, most women over 30; Against: 1867, 1884, women under 30 left out; Judgement
+E25 | Governments reformed Parliament only when it helped their own party. | For: 1832, 1867, 1884; Against: 1918 coalition, pressure, principle; Judgement
+E25 | Bribery and influence were a greater barrier to fair elections than the narrow franchise in the years c1780 to 1885. | For: open voting, treating, pocket seats; Against: most men had no vote at all; Judgement
+E25 | The Second Reform Act was a leap in the dark. | For: borough electorate more than doubled, Derby's words; Against: counties unchanged, seats favoured Conservatives; Judgement
+E25 | The Reform Act of 1884 completed the work begun in 1832. | For: counties and boroughs equal, 1885 seats; Against: women, many men, plural votes; Judgement
+E25 | The secret ballot did more than any extension of the vote to change elections in the years 1832 to 1928. | For: Ireland, tenants, workers; Against: 1867, 1884, 1918, spending law; Judgement
+E25 | The electoral system changed more between 1867 and 1885 than at any other time between c1780 and 1928. | For: two Acts, ballot, corruption, seats; Against: 1832 principle, 1918 numbers; Judgement
+E25 | War was the main reason for the extension of the vote in 1918. | For: soldiers, women workers, coalition; Against: earlier campaigns, trend since 1832; Judgement
+E25 | Members of Parliament represented the people of Britain fairly by 1928. | For: equal vote, equal districts; Against: plural votes, first past the post, few women members; Judgement
+E25 | Reform of Parliament owed more to politicians than to protest in the years c1780 to 1928. | For: Grey, Disraeli, Gladstone, Lloyd George; Against: unions of 1832, Hyde Park, suffrage campaigns; Judgement
+E25 | Landowners lost control of the House of Commons in 1832. | For: nomination boroughs cut, new towns; Against: county seats, open voting, members' backgrounds until the 1880s; Judgement

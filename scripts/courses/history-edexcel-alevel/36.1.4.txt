@@ -1,0 +1,44 @@
+# Chartism, c1838–c1850
+## green
+@history-ocr-alevel/Y110.7.green 1-4,13-20
+How many people were said to have signed the petition of 1842? | Over 3 million | Over 30,000 | About 300,000 | Over 13 million
+In which city was the Northern Star first printed? | Leeds | London | Newport | Edinburgh
+Which national body did the Chartists set up in Manchester in 1840? | The National Charter Association | The Anti-Corn Law League | The Reform League | The National Union
+To which city did the Convention move in May 1839? | Birmingham | Glasgow | Bristol | Norwich
+At which hotel in Newport did soldiers fire on the marchers? | The Westgate | The Bull | The Royal Oak | The Crown
+Which former hero of Waterloo took charge of the defence of London in April 1848? | The Duke of Wellington | Sir Charles Napier | Lord Raglan | Sir John Moore
+What happened to the sentence of death passed on John Frost? | It became transportation for life | It was carried out in public at Newport | It became a small fine | It was set aside as unlawful
+What did about 85,000 Londoners volunteer to be in April 1848? | Special constables | Petition collectors | Railway guards | Militia officers
+## amber
+@history-ocr-alevel/Y110.7.amber 1-4,10-19
+What happened when the Convention met in 1839? | It split over what to do if the petition was turned down | It agreed at once on a rising to start on the same day | It was broken up by soldiers before it could open | It voted to work with the Whigs for a smaller reform
+Why did the railways matter in the defeat of Chartism? | Troops could reach a trouble spot in hours and not days | Chartists were banned from travelling to their meetings | Railway jobs ended unemployment in the northern towns | Railway owners paid for a private army of guards
+What did the National Charter Association give the movement? | A national body with members, dues and local branches | A national bank that paid wages to all of its members | A formal link with the leaders of the Liberal Party | A trained force that could take on the regular army
+What did a close look at the petition of 1848 show? | About 2 million signatures, some of them false | About 6 million signatures, nearly all of them real | About 200,000 signatures, all from one town | About 1 million signatures, mostly from abroad
+Why did the Land Plan collapse? | It was badly run, and too few plots could ever be bought | It was so popular that the government took it over | It was opposed by O'Connor from the very start | It gave land only to those who had fought at Newport
+Why did General Napier's approach work so well? | He showed his strength but avoided needless bloodshed | He arrested every Chartist in the North in one night | He let the local magistrates do as they pleased | He joined the Chartists so as to divide their leaders
+## red
+@history-ocr-alevel/Y110.7.red 1,2,4-10
+Which overall judgement on Chartism is best supported? | It failed as a campaign but succeeded as a political education | It succeeded at once, as Parliament accepted most of the Charter | It failed because it had support in only one region of Britain | It succeeded only in 1848, when it forced a change of ministers
+## w-green
+@history-ocr-alevel/Y110.7.w-green 1,2,4
+O4 | features of the meeting at Kennington Common in 1848. | 10 April; Perhaps 20,000 people; Procession banned; Special constables; Petition sent by cab
+## w-amber
+@history-ocr-alevel/Y110.7.w-amber 1,2,4
+P10 | Explain why the Chartist Convention of 1839 achieved so little. | Split over force; Arrests; Petition rejected; Sacred month called off; Lack of funds
+## w-red
+E25 | The Chartist movement was never a serious threat to the government in the years c1838 to c1850. | For: divided, peaceful majority, troops, railways; Against: Newport, 1842 strikes, 1848 and France; Judgement
+V20 | the reasons why working people joined the Chartists and the methods that they planned to use. ~ From a speech reported in a northern newspaper after a torchlight meeting near Manchester, autumn 1838. The speaker was a local weaver. "We were promised plenty by the Reform Bill, and we were given the workhouse. We shall ask for the Charter with our names on a petition as long as this road. If they will not read our names, they may hear our feet." | Reasons: 1832 let workers down, new Poor Law; Methods: petition, then the threat of numbers; Origin: weaver to a large crowd, soon after the Charter; Limits: reported by a newspaper, emotional setting, one area; Knowledge: torchlight meetings banned in December 1838, moral and physical force
+## practice
+@history-ocr-alevel/Y110.7.practice 1,2,5,7,8,20
+O4 | ways in which women took part in Chartism. | Female associations; Fund-raising; Signing petitions; Banners; Boycotts of hostile shops
+O6 | leaders of Chartism and what each one did. | Lovett; O'Connor; Attwood; Stephens; Frost; Bronterre O'Brien; Ernest Jones
+O6 | steps in the government's response to Chartism. | Torchlight ban 1838; Napier 1839; Arrests; Frost transported; Arrests in 1842; Constables 1848; Trials of 1848
+P10 | Explain why the petition of 1839 was rejected. | Property; Whig view that 1832 was final; Fear; Commons vote 235 to 46; Talk of force
+@history-ocr-alevel/Y110.7.practice 9,11,13,15
+E25 | Feargus O'Connor did Chartism more harm than good. | For: quarrels, Land Plan, threats; Against: Northern Star, national tour, energy; Judgement
+E25 | The use of railways and the telegraph explains why Chartism was controlled. | For: troops moved fast; Against: Napier's skill, police, middle class, recovery; Judgement
+E25 | The Kennington Common meeting of 1848 was a humiliation for the Chartists. | For: small crowd, petition mocked; Against: orderly, fear in government, plots later in 1848; Judgement
+V20 | the strength of the Chartists in 1839 and the way in which the army dealt with them. ~ From the private letter of a staff officer in the northern district, summer 1839. "They have pikes, but few muskets, and no notion of how to stand against artillery. The General lets their leaders see our guns at drill, and says that he would weep to use them on hungry men. Most of them, I think, will go home." | Strength: numbers but few arms; Army: display of power, sympathy, restraint; Origin: trained soldier writing privately; Limits: loyal to his general, before Newport; Knowledge: Napier, spread of troops, Newport in November
+V20 | the hopes and fears raised by the meeting on Kennington Common. ~ From the diary of a London clerk who served as a special constable, 10 April 1848. "We stood with our white bands and staves from eight o'clock. All the talk was of Paris. By two it was raining, and we heard that O'Connor had told them to go home quietly. A baker beside me laughed, but he had been as pale as his flour that morning." | Hopes and fears: fear of revolution as in France, relief; Origin: private diary, middle-class volunteer; Limits: saw nothing of the meeting itself, one side only; Knowledge: procession banned, Wellington's plans, petition in cabs
+V20 | why the Land Plan was popular and why it had problems. ~ From a letter by a Lancashire spinner to a Chartist newspaper, 1847. "I have paid my shillings these eighteen months, for a man with four acres calls no one master. My name has not yet come up in the ballot. My neighbour says there are seventy thousand of us, and he asks how many cottages have been built." | Popular: escape from the factory, independence; Problems: slow, ballot, too few plots; Origin: ordinary subscriber, trusting but worried; Limits: one voice, letter chosen by the editor; Knowledge: about 250 settled, closed in 1851

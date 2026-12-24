@@ -3,6 +3,13 @@ const { chain } = require('../sociology-aqa-alevel/diagrams.js');
 const recolour = svg => svg.replace(/#115e59/g, '#92400e').replace(/#ccfbf1/g, '#fef3c7');
 const line = (key, title, items) => [key, recolour(chain(`hist_${key}`, `Timeline: ${title}`, items))];
 module.exports = Object.fromEntries([
+  line('E3611', 'Reform of Parliament', [['1832', 'Great Reform', 'Act'], ['1867', 'Second Reform', 'Act'], ['1872', 'Secret', 'ballot'], ['1884–85', 'Counties and', 'new seats'], ['1918', 'Women over 30', 'and all men'], ['1928', 'Equal vote', 'at 21']]),
+  line('E3612', 'Who influenced Parliament?', [['1782', 'Economical', 'reform'], ['1832', 'Patronage', 'cut back'], ['1834–35', 'King fails to', 'choose ministry'], ['1867–77', 'Party', 'machines'], ['1911', 'Lords lose', 'their veto'], ['1924', 'First Labour', 'government']]),
+  line('E3613', 'Radical reformers', [['1792', 'Corresponding', 'Society'], ['1794', 'Treason', 'trials'], ['1795', 'Gagging', 'Acts'], ['1816', 'Spa', 'Fields'], ['1817', 'Pentrich', 'rising'], ['1819', 'Peterloo and', 'the Six Acts']]),
+  line('E3614', 'Chartism', [['1838', 'The', 'Charter'], ['1839', 'Convention', 'and Newport'], ['1840', 'National Charter', 'Association'], ['1842', 'Petition and', 'strikes'], ['1845', 'Land', 'Plan'], ['1848', 'Kennington', 'Common']]),
+  line('E3615', 'The Contagious Diseases Acts', [['1864', 'First', 'Act'], ['1869', 'Extended; LNA', 'is formed'], ['1871', 'Royal', 'Commission'], ['1874', 'Stansfeld', 'joins'], ['1883', 'Compulsion', 'ends'], ['1886', 'Acts', 'repealed']]),
+  line('E3616', 'The WSPU', [['1903', 'Founded in', 'Manchester'], ['1905', 'First', 'arrests'], ['1909', 'Hunger', 'strikes'], ['1910', 'Black', 'Friday'], ['1912', 'Window', 'smashing'], ['1913', 'Cat and Mouse;', 'Davison dies']]),
+  line('E3617', 'Trade union militancy', [['1915', 'Rent strikes', 'on the Clyde'], ['1919', 'George', 'Square'], ['1920', 'Council of', 'Action'], ['1921', 'Black', 'Friday'], ['1926', 'General', 'Strike'], ['1927', 'Trade Disputes', 'Act']]),
   line('E2B21', 'the origins of the revolt', [['1564', 'Granvelle', 'goes'], ['Oct 1565', 'Segovia', 'letters'], ['Apr 1566', 'Petition'], ['Aug 1566', 'Images', 'broken'], ['Mar 1567', 'Order', 'restored']]),
   line('E2B22', 'Alva and Orange', [['1567', 'Alva', 'arrives'], ['1568', 'Egmont', 'executed'], ['1571', 'Tenth', 'Penny'], ['Apr 1572', 'Brielle'], ['1573', 'Haarlem,', 'Alkmaar']]),
   line('E2B23', 'division and reconquest', [['1574', 'Leiden', 'saved'], ['1576', 'Antwerp,', 'Ghent'], ['1579', 'Arras and', 'Utrecht'], ['1581', 'Abjuration'], ['1585', 'Antwerp', 'falls']]),
