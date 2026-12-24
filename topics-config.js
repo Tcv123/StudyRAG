@@ -5139,7 +5139,7 @@
       emoji: '📖',
       page: 'diagnostics/english-literature-aqa-a-alevel-diagnostic.html',
       examinedTotal: 14,
-      /* Students study one route through these 42 topics: about 14 are examined.
+      /* Students study one route through these 44 topics: about 14 are examined.
          A choice names one text (prefix) or the texts it hides. */
       optionGroups: [
         {
@@ -5179,7 +5179,7 @@
           label: 'Paper 2: Texts in shared contexts',
           prompt: 'Which Paper 2 option are you taking?',
           choices: [
-            { value: '2A', label: '2A WW1 and its aftermath', hides: ['HMT.', 'SCD.', 'FEM.', 'SKI.', 'PLA.'] },
+            { value: '2A', label: '2A WW1 and its aftermath', hides: ['HMT.', 'PUR.', 'SCD.', 'FEM.', 'SKI.', 'PLA.'] },
             { value: '2B', label: '2B Modern times, 1945 to the present', hides: ['JNE.', 'REG.', 'BIR.', 'WAR.'] },
           ],
         },
@@ -5217,6 +5217,8 @@
         { id: 'WAR.2', name: 'First World War Poetry: Scars Upon My Heart and Critics', sub: 'Brittain, Pope, Mew, home and front' },
         { id: 'HMT.1', name: 'The Handmaid’s Tale: Plot, Characters and Structure', sub: 'Offred, Serena, the Commander, Moira' },
         { id: 'HMT.2', name: 'The Handmaid’s Tale: Themes, Context and Critics', sub: 'Control, language, resistance, critics' },
+        { id: 'PUR.1', name: 'The Color Purple: Plot, Characters and Structure', sub: 'Celie, Shug, Sofia, Nettie and Albert' },
+        { id: 'PUR.2', name: 'The Color Purple: Themes, Context and Critics', sub: 'Voice, race, faith, womanism, critics' },
         { id: 'SCD.1', name: 'A Streetcar Named Desire: Plot, Characters and Structure', sub: 'Scene by scene, Blanche, Stanley, Stella' },
         { id: 'SCD.2', name: 'A Streetcar Named Desire: Themes, Context and Critics', sub: 'Desire, class, the South, critics' },
         { id: 'FEM.1', name: 'Feminine Gospels: The Key Poems', sub: 'The Long Queen, Beautiful, Tall and more' },
@@ -5234,7 +5236,7 @@
       emoji: '📖',
       page: 'diagnostics/english-literature-edexcel-alevel-diagnostic.html',
       examinedTotal: 14,
-      /* Students study one route through these 54 topics: about 14 are examined.
+      /* Students study one route through these 56 topics: about 14 are examined.
          A choice names one text (prefix) or the texts it hides. */
       optionGroups: [
         {
@@ -5267,9 +5269,9 @@
           label: 'Paper 2: Prose',
           prompt: 'Which prose theme are you studying?',
           choices: [
-            { value: 'SCI', label: 'Science and Society', hides: ['DRA.', 'DOR.', 'BEL.', 'TES.', 'WUT.', 'MRS.', 'ATO.'] },
-            { value: 'SUP', label: 'The Supernatural', hides: ['FRA.', 'HMT.', 'NLG.', 'TES.', 'WUT.', 'MRS.', 'ATO.'] },
-            { value: 'WOM', label: 'Women and Society', hides: ['FRA.', 'HMT.', 'NLG.', 'DRA.', 'DOR.', 'BEL.', 'ATO.'] },
+            { value: 'SCI', label: 'Science and Society', hides: ['DRA.', 'DOR.', 'BEL.', 'TES.', 'WUT.', 'MRS.', 'ATO.', 'PUR.'] },
+            { value: 'SUP', label: 'The Supernatural', hides: ['FRA.', 'HMT.', 'NLG.', 'TES.', 'WUT.', 'MRS.', 'ATO.', 'PUR.'] },
+            { value: 'WOM', label: 'Women and Society', hides: ['FRA.', 'HMT.', 'NLG.', 'DRA.', 'DOR.', 'BEL.', 'ATO.', 'PUR.'] },
             { value: 'CHI', label: 'Childhood', hides: ['FRA.', 'HMT.', 'NLG.', 'DRA.', 'DOR.', 'BEL.', 'TES.', 'WUT.', 'MRS.'] },
           ],
         },
@@ -5328,6 +5330,8 @@
         { id: 'MRS.2', name: 'Mrs Dalloway: Themes, Context and Critics', sub: 'Time, war, sanity, critics' },
         { id: 'ATO.1', name: 'Atonement: Plot, Characters and Structure', sub: 'Part by part, Briony, Cecilia, Robbie' },
         { id: 'ATO.2', name: 'Atonement: Themes, Context and Critics', sub: 'Guilt, storytelling, class, war' },
+        { id: 'PUR.1', name: 'The Color Purple: Plot, Characters and Structure', sub: 'Celie, Shug, Sofia, Nettie and Albert' },
+        { id: 'PUR.2', name: 'The Color Purple: Themes, Context and Critics', sub: 'Voice, race, faith, womanism, critics' },
         { id: 'POD.1', name: 'Poems of the Decade: Agbabi to Feaver', sub: 'Eat Me to The Gun: ten set poems' },
         { id: 'POD.2', name: 'Poems of the Decade: Flynn to Turnbull', sub: 'Flynn to Turnbull, unseen comparison' },
         { id: 'DON.1', name: 'John Donne: The Key Poems', sub: 'Love poems, Holy Sonnets, hymns' },
@@ -5347,7 +5351,7 @@
       emoji: '📖',
       page: 'diagnostics/english-literature-ocr-alevel-diagnostic.html',
       examinedTotal: 12,
-      /* Students study one route through these 46 topics: about 12 are examined.
+      /* Students study one route through these 50 topics: about 12 are examined.
          A choice names one text (prefix) or the texts it hides. */
       optionGroups: [
         {
@@ -5358,6 +5362,7 @@
             { value: 'HAM', label: 'Hamlet', prefix: 'HAM.' },
             { value: 'LEA', label: 'King Lear', prefix: 'LEA.' },
             { value: 'OTH', label: 'Othello', prefix: 'OTH.' },
+            { value: 'RIC', label: 'Richard III', prefix: 'RIC.' },
             { value: 'SHR', label: 'The Taming of the Shrew', prefix: 'SHR.' },
             { value: 'TEM', label: 'The Tempest', prefix: 'TEM.' },
           ],
@@ -5387,9 +5392,9 @@
           prompt: 'Which topic are you studying?',
           choices: [
             { value: 'AME', label: 'American Literature 1880 to 1940', hides: ['DRA.', 'BCH.', 'FRA.', 'DOR.', 'BEL.', 'HMT.', 'NEF.', 'SEN.', 'MRS.', 'JEY.', 'TES.'] },
-            { value: 'GOT', label: 'The Gothic', hides: ['GAT.', 'HMT.', 'NEF.', 'SEN.', 'MRS.', 'JEY.', 'TES.'] },
-            { value: 'DYS', label: 'Dystopia', hides: ['GAT.', 'DRA.', 'BCH.', 'FRA.', 'DOR.', 'BEL.', 'SEN.', 'MRS.', 'JEY.', 'TES.'] },
-            { value: 'WOM', label: 'Women in Literature', hides: ['GAT.', 'DRA.', 'BCH.', 'FRA.', 'DOR.', 'BEL.', 'HMT.', 'NEF.'] },
+            { value: 'GOT', label: 'The Gothic', hides: ['GAT.', 'GOW.', 'HMT.', 'NEF.', 'SEN.', 'MRS.', 'JEY.', 'TES.'] },
+            { value: 'DYS', label: 'Dystopia', hides: ['GAT.', 'GOW.', 'DRA.', 'BCH.', 'FRA.', 'DOR.', 'BEL.', 'SEN.', 'MRS.', 'JEY.', 'TES.'] },
+            { value: 'WOM', label: 'Women in Literature', hides: ['GAT.', 'GOW.', 'DRA.', 'BCH.', 'FRA.', 'DOR.', 'BEL.', 'HMT.', 'NEF.'] },
           ],
         },
       ],
@@ -5400,6 +5405,8 @@
         { id: 'LEA.2', name: 'King Lear: Themes, Context and Critics', sub: 'Power, madness, justice, critics' },
         { id: 'OTH.1', name: 'Othello: Plot, Characters and Structure', sub: 'Act by act, Othello, Iago, Desdemona' },
         { id: 'OTH.2', name: 'Othello: Themes, Context and Critics', sub: 'Jealousy, race, tragedy, critics' },
+        { id: 'RIC.1', name: 'Richard III: Plot, Characters and Structure', sub: 'Richard, Margaret, Anne and Buckingham' },
+        { id: 'RIC.2', name: 'Richard III: Themes, Context and Critics', sub: 'Power, conscience, Tudor history, critics' },
         { id: 'SHR.1', name: 'The Taming of the Shrew: Plot, Characters and Structure', sub: 'Act by act, Katherina, Petruchio, Bianca' },
         { id: 'SHR.2', name: 'The Taming of the Shrew: Themes, Context and Critics', sub: 'Marriage, disguise, power, critics' },
         { id: 'TEM.1', name: 'The Tempest: Plot, Characters and Structure', sub: 'Act by act, Prospero, Miranda, Caliban' },
@@ -5416,6 +5423,8 @@
         { id: 'MER.2', name: 'The Merchant’s Tale: Themes, Context and Critics', sub: 'Marriage, blindness, satire, critics' },
         { id: 'GAT.1', name: 'The Great Gatsby: Plot, Characters and Structure', sub: 'Chapter by chapter, Gatsby, Daisy, Nick' },
         { id: 'GAT.2', name: 'The Great Gatsby: Themes, Context and Critics', sub: 'Money, love, the 1920s, critics' },
+        { id: 'GOW.1', name: 'The Grapes of Wrath: Plot, Characters and Structure', sub: 'Ma, Tom, Casy and the road west' },
+        { id: 'GOW.2', name: 'The Grapes of Wrath: Themes, Context and Critics', sub: 'I to we, Dust Bowl, faith, with Gatsby' },
         { id: 'DRA.1', name: 'Dracula: Plot, Characters and Structure', sub: 'Harker, Mina, Lucy, Van Helsing, Dracula' },
         { id: 'DRA.2', name: 'Dracula: Themes, Context and Critics', sub: 'Fear, desire, invasion, critics' },
         { id: 'BCH.1', name: 'The Bloody Chamber: Plot, Characters and Structure', sub: 'The ten stories, heroines and beasts' },
@@ -5447,7 +5456,7 @@
       emoji: '📖',
       page: 'diagnostics/english-literature-eduqas-alevel-diagnostic.html',
       examinedTotal: 14,
-      /* Students study one route through these 42 topics: about 14 are examined.
+      /* Students study one route through these 44 topics: about 14 are examined.
          A choice names one text (prefix) or the texts it hides. */
       optionGroups: [
         {
@@ -5467,9 +5476,9 @@
           label: 'Component 1: Poetry post-1900',
           prompt: 'Which poets are you studying?',
           choices: [
-            { value: 'LD', label: 'Philip Larkin and Carol Ann Duffy', hides: ['HAR.', 'TSE.', 'HUG.', 'PLA.', 'SKI.'] },
-            { value: 'HE', label: 'Thomas Hardy and T. S. Eliot', hides: ['LAR.', 'DMT.', 'HUG.', 'PLA.', 'SKI.'] },
-            { value: 'HP', label: 'Ted Hughes and Sylvia Plath', hides: ['LAR.', 'DMT.', 'HAR.', 'TSE.', 'SKI.'] },
+            { value: 'LD', label: 'Philip Larkin and Carol Ann Duffy', hides: ['HAR.', 'TSE.', 'HUG.', 'PLA.', 'FWK.', 'SKI.'] },
+            { value: 'HE', label: 'Thomas Hardy and T. S. Eliot', hides: ['LAR.', 'DMT.', 'HUG.', 'PLA.', 'FWK.', 'SKI.'] },
+            { value: 'HP', label: 'Ted Hughes and Sylvia Plath', hides: ['LAR.', 'DMT.', 'HAR.', 'TSE.', 'FWK.', 'SKI.'] },
             { value: 'HS', label: 'Seamus Heaney and Owen Sheers', hides: ['LAR.', 'DMT.', 'HAR.', 'TSE.', 'HUG.', 'PLA.'] },
           ],
         },
@@ -5517,6 +5526,8 @@
         { id: 'HUG.2', name: 'Ted Hughes: Themes, Methods and Critics', sub: 'Instinct, war, myth, critics' },
         { id: 'PLA.1', name: 'Sylvia Plath: The Key Poems', sub: 'Daddy, Tulips, Mirror, Ariel and more' },
         { id: 'PLA.2', name: 'Sylvia Plath: Themes, Methods and Critics', sub: 'Identity, rebirth, voices, critics' },
+        { id: 'FWK.1', name: 'Field Work: The Key Poems', sub: 'Casualty, Oysters, The Harvest Bow' },
+        { id: 'FWK.2', name: 'Field Work: Themes, Methods and Critics', sub: 'Art, guilt, the Troubles, with Sheers' },
         { id: 'SKI.1', name: 'Skirrid Hill: The Key Poems', sub: 'Mametz Wood, Winter Swans and more' },
         { id: 'SKI.2', name: 'Skirrid Hill: Themes, Methods and Critics', sub: 'Separation, fathers, Wales, comparing' },
         { id: 'LEA.1', name: 'King Lear: Plot, Characters and Structure', sub: 'Act by act, Lear, Cordelia, Gloucester' },

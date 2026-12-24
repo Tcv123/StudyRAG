@@ -12366,20 +12366,20 @@ const ENGLISH_LITERATURE_OCR_ALEVEL_QUESTIONS = {
    {
     "q": "What attracts the family to California?",
     "options": [
-     "A letter from a rich cousin",
-     "An advertisement for gold mines",
+     "A letter that offers them a cousin's farm",
+     "An advertisement for work in gold mines",
      "Handbills that promise work picking fruit",
-     "A job in a film studio"
+     "A radio programme about the film studios"
     ],
     "answer": 2
    },
    {
     "q": "What was a Hooverville?",
     "options": [
-     "A government office",
+     "An office of the federal government",
      "A camp of poor and homeless people",
-     "A rich suburb",
-     "A fruit farm"
+     "A suburb for the owners of farms",
+     "A town that was built for soldiers"
     ],
     "answer": 1
    },
@@ -12406,20 +12406,20 @@ const ENGLISH_LITERATURE_OCR_ALEVEL_QUESTIONS = {
    {
     "q": "How does Casy die?",
     "options": [
-     "He drowns in the river",
-     "He dies of thirst in the desert",
+     "He is drowned in the river while washing",
+     "He dies of thirst while crossing the desert",
      "He is struck on the head by a strike-breaker",
-     "He is hanged by a court"
+     "He is hanged after a trial in California"
     ],
     "answer": 2
    },
    {
     "q": "What does Rose of Sharon do in the last scene?",
     "options": [
-     "She finds her husband",
+     "She finds her husband on the highway",
      "She feeds a starving man with her milk",
-     "She buries Ma Joad",
-     "She drives the truck home"
+     "She buries Ma beside the railway line",
+     "She drives the truck back to Oklahoma"
     ],
     "answer": 1
    }

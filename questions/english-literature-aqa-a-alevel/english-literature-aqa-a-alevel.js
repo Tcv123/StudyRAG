@@ -12746,9 +12746,9 @@ const ENGLISH_LITERATURE_AQA_A_ALEVEL_QUESTIONS = {
     "q": "What is an epistolary novel?",
     "options": [
      "A novel told through letters",
-     "A novel about the Bible",
-     "A novel about school",
-     "A novel told backwards"
+     "A novel based on the Bible",
+     "A novel about life at school",
+     "A novel that is told backwards"
     ],
     "answer": 0
    },
@@ -12815,10 +12815,10 @@ const ENGLISH_LITERATURE_AQA_A_ALEVEL_QUESTIONS = {
    {
     "q": "What is a bildungsroman?",
     "options": [
-     "A novel about crime",
+     "A novel about a crime",
      "A novel about growing up",
-     "A novel set at sea",
-     "A novel for children only"
+     "A novel set on a ship",
+     "A novel for young children"
     ],
     "answer": 1
    },
@@ -12855,9 +12855,9 @@ const ENGLISH_LITERATURE_AQA_A_ALEVEL_QUESTIONS = {
    {
     "q": "What does \"colonialism\" mean?",
     "options": [
-     "People choosing to live by the sea",
+     "People choosing to live beside the sea",
      "One country taking control of another",
-     "A love of old buildings",
+     "A great love of very old buildings",
      "The study of ancient languages"
     ],
     "answer": 1
@@ -12915,9 +12915,9 @@ const ENGLISH_LITERATURE_AQA_A_ALEVEL_QUESTIONS = {
    {
     "q": "What does Shug say that God wants people to notice?",
     "options": [
-     "The size of a church",
+     "The great size of a church",
      "The words of the preacher",
-     "The clothes of the rich",
+     "The clothes that the rich wear",
      "The colour purple in a field"
     ],
     "answer": 3

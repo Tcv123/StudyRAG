@@ -21907,10 +21907,10 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
    {
     "q": "What is an epistolary novel?",
     "options": [
-     "A novel about the Bible",
-     "A novel about school",
+     "A novel based on the Bible",
+     "A novel about life at school",
      "A novel told through letters",
-     "A novel told backwards"
+     "A novel that is told backwards"
     ],
     "answer": 2
    },
@@ -21977,9 +21977,9 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
    {
     "q": "What is a bildungsroman?",
     "options": [
-     "A novel about crime",
-     "A novel set at sea",
-     "A novel for children only",
+     "A novel about a crime",
+     "A novel set on a ship",
+     "A novel for young children",
      "A novel about growing up"
     ],
     "answer": 3
@@ -22017,8 +22017,8 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
    {
     "q": "What does \"colonialism\" mean?",
     "options": [
-     "People choosing to live by the sea",
-     "A love of old buildings",
+     "People choosing to live beside the sea",
+     "A great love of very old buildings",
      "The study of ancient languages",
      "One country taking control of another"
     ],
@@ -22077,10 +22077,10 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
    {
     "q": "What does Shug say that God wants people to notice?",
     "options": [
-     "The size of a church",
+     "The great size of a church",
      "The colour purple in a field",
      "The words of the preacher",
-     "The clothes of the rich"
+     "The clothes that the rich wear"
     ],
     "answer": 1
    },
