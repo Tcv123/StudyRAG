@@ -17694,6 +17694,26 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
      "He was beaten outside Damascus and lost control of northern Syria"
     ],
     "answer": 1
+   },
+   {
+    "q": "Why did Manuel I make a truce with the Turks in 1147?",
+    "options": [
+     "He feared an attack on Greece by Roger of Sicily and did not trust the crusaders",
+     "He wanted the Turks to help him to win back Jerusalem and to rule it himself",
+     "He had been defeated by Conrad III and needed to protect what was left of his army",
+     "He had become an ally of Zengi and had promised to stop all Christian pilgrims"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Conrad split up his army at Nicaea?",
+    "options": [
+     "He sent half of his men back to Germany because he had no money left to pay them",
+     "He sent half of his men to capture Edessa while the others marched on Jerusalem",
+     "He sent the knights by sea because the Byzantine emperor had offered them ships",
+     "He sent those who could not fight by the longer coast road and led the rest inland"
+    ],
+    "answer": 3
    }
   ],
   "red": [
@@ -23053,54 +23073,44 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
     "answer": 2
    },
    {
-    "q": "From which year was the first census of male taxpayers carried out?",
+    "q": "Which region became the centre of the iron industry?",
     "options": [
-     "1698 to 1699",
-     "1718 to 1719",
-     "1709 to 1710",
-     "1724 to 1725"
+     "The Crimea",
+     "The Urals",
+     "Finland",
+     "Ukraine"
     ],
     "answer": 1
    },
    {
-    "q": "Which region became the centre of the iron industry?",
-    "options": [
-     "The Urals",
-     "The Crimea",
-     "Finland",
-     "Ukraine"
-    ],
-    "answer": 0
-   },
-   {
     "q": "What was simplified by Peter in 1708 to 1710?",
     "options": [
+     "The alphabet used for books",
      "The list of Orthodox saints",
      "The laws about serfdom",
-     "The uniform of the clergy",
-     "The alphabet used for books"
+     "The uniform of the clergy"
     ],
-    "answer": 3
+    "answer": 0
    },
    {
     "q": "Who wrote the Spiritual Regulation for the Church?",
     "options": [
      "Patriarch Adrian",
      "Stefan Yavorsky",
-     "Feofan Prokopovich",
-     "Avvakum"
+     "Avvakum",
+     "Feofan Prokopovich"
     ],
-    "answer": 2
+    "answer": 3
    },
    {
     "q": "Who was the first Procurator General?",
     "options": [
      "Alexander Menshikov",
-     "Pavel Yaguzhinsky",
      "Peter Tolstoy",
+     "Pavel Yaguzhinsky",
      "Boris Sheremetev"
     ],
-    "answer": 1
+    "answer": 2
    }
   ],
   "amber": [

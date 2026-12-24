@@ -293,11 +293,6 @@ const EXAM_DATES = {
   ],
   // AQA 7042, from AQA's key-dates page for the May/June 2027 series.
   // OCR H505, from OCR's final June 2027 timetable.
-  'History_OCR|alevel': [
-    { paper: 'Unit 3 — Thematic Study and Historical Interpretations', date: '2027-05-19', time: 'PM', duration: '2h 30m' },
-    { paper: 'Unit 1 — British Period Study and Enquiry', date: '2027-05-26', time: 'AM', duration: '1h 30m' },
-    { paper: 'Unit 2 — Non-British Period Study', date: '2027-06-14', time: 'AM', duration: '1h' },
-  ],
   // Edexcel 9HI0, from Pearson's final June 2027 GCE timetable.
   // Edexcel 9HI0, from Pearson's final June 2027 GCE timetable.
   // Edexcel 9HI0, from Pearson's final June 2027 GCE timetable.
@@ -318,6 +313,12 @@ const EXAM_DATES = {
   'History_AQA|alevel': [
     { paper: 'Component 1 — Breadth Study', date: '2027-05-19', time: 'PM', duration: '2h 30m' },
     { paper: 'Component 2 — Depth Study', date: '2027-05-26', time: 'AM', duration: '2h 30m' },
+  ],
+  // OCR H505, from OCR's final June 2027 timetable.
+  'History_OCR|alevel': [
+    { paper: 'Unit 3 — Thematic Study and Historical Interpretations', date: '2027-05-19', time: 'PM', duration: '2h 30m' },
+    { paper: 'Unit 1 — British Period Study and Enquiry', date: '2027-05-26', time: 'AM', duration: '1h 30m' },
+    { paper: 'Unit 2 — Non-British Period Study', date: '2027-06-14', time: 'AM', duration: '1h' },
   ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
