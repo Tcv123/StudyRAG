@@ -2,6 +2,230 @@ deck: History|Edexcel|alevel
 # Edexcel A-level History (9HI0).
 # Made by scripts/build-course.js from scripts/courses/history-edexcel-alevel/.
 
+## 39.2.1
+What did the Abortion Act of 1967 do? ~~ Made abortion legal in some conditions.
+Which law of 1975 banned unequal treatment of women at work and in education? ~~ The Sex Discrimination Act.
+What age did a woman have to be to vote under the Act of 1918? ~~ 30.
+Who was the first woman to take her seat as an MP? ~~ Nancy Astor.
+Who opened a birth control clinic in London in 1921? ~~ Marie Stopes.
+What was the marriage bar? ~~ A rule that made women leave some jobs when they married.
+Which act of 1970 dealt with women's wages? ~~ The Equal Pay Act.
+Which form of birth control became available in 1961? ~~ The pill.
+Who led the campaign for the vote by the WSPU? ~~ Emmeline Pankhurst.
+What were "munitionettes"? ~~ Women who made shells and weapons in the First World War.
+What did the second National Service Act of December 1941 do? ~~ Conscripted unmarried women aged 20 to 30.
+Which minister helped to settle the Dagenham strike and backed the Equal Pay Act? ~~ Barbara Castle.
+Which service, begun in 1948, gave free health care to women who had not been insured before? ~~ The National Health Service.
+What did a court ruling of 1991 make clear? ~~ A husband could be guilty of raping his wife.
+How did women's lives change in the 1950s? ~~ More married women worked, but the ideal was still the housewife.
+How did the women's movement develop by 1970? ~~ Ford strikers won better pay, and an Equal Pay Act was passed.
+Why was the vote of 1918 limited to women over 30? ~~ MPs did not want women to be the majority of voters.
+What happened to many women workers after the First World War? ~~ They had to give up their jobs to men who came back.
+How did the Second World War change the lives of women? ~~ They were called up for war work, but many went home after 1945.
+Why were there so few women MPs before 1979? ~~ Local parties rarely chose women for seats that they could win.
+What was the main purpose of the Divorce Reform Act of 1969? ~~ It allowed divorce when a marriage had broken down.
+What had happened to a wife's property before the reforms of 1870 and 1882? ~~ It had passed to the control of her husband on marriage.
+Who gained most from the Married Women's Property Act of 1882? ~~ Women who earned wages or had savings, goods or land.
+Why did the matchgirls strike? ~~ Low pay, fines and dangerous work with phosphorus.
+Why was the matchgirls' strike important? ~~ Unskilled women won public support and formed a lasting union.
+What effect did Marie Stopes have after 1918? ~~ She made birth control for married women something that could be discussed.
+What did the family allowance of 1945 change for mothers? ~~ Money for second and later children was paid straight to them.
+What was the limit of the NHS and the pill for women at first? ~~ The pill was at first prescribed mainly to married women.
+What did the Dagenham strikers of 1968 object to? ~~ Their work was graded as unskilled and paid at a lower rate.
+Why did the Equal Pay Act not end the pay gap? ~~ Women were often in different and lower-paid jobs, and employers had time to avoid it.
+
+## 39.2.2
+Which television channel began in September 1955? ~~ ITV.
+Which organisation began radio broadcasts in Britain in 1922? ~~ The BBC.
+What was the first British film with sound to be a great success, directed by Alfred Hitchcock in 1929? ~~ Blackmail.
+Who opened a holiday camp at Skegness in 1936? ~~ Billy Butlin.
+Which act of 1938 encouraged paid holidays? ~~ The Holidays with Pay Act.
+Which event of 1953 led many people to buy or rent a television? ~~ The coronation of Elizabeth II.
+Which pirate radio station broadcast from a ship from 1964? ~~ Radio Caroline.
+What was the first long stretch of motorway, opened in 1959? ~~ The M1.
+Which small car was launched in 1959? ~~ The Mini.
+What was the "safety bicycle" of the 1880s? ~~ A bicycle with two wheels of equal size and a chain.
+What was the Clarion Cycling Club, founded in 1894, linked with? ~~ Socialism.
+How did most working families travel to the seaside for a day trip in the 1890s? ~~ By excursion train.
+Which type of holiday combined flight, hotel and meals at one price? ~~ Package holiday.
+Which company offered cheap transatlantic "Skytrain" flights from 1977? ~~ Laker Airways.
+Which satellite television service was launched in Britain in 1989? ~~ Sky.
+Which British scientist invented the World Wide Web, around 1989 to 1991? ~~ Tim Berners-Lee.
+What did video recorders let people do from the late 1970s? ~~ Record programmes and watch films at home.
+Which budget airline was founded in Britain in 1995? ~~ easyJet.
+Why did cinema become so popular between the wars? ~~ It was cheap, warm and exciting, and there was one in each town.
+What did John Reith believe that radio should do? ~~ Inform, educate and entertain.
+What effect did television have on cinema? ~~ Cinema audiences fell sharply from the late 1950s.
+Why did package holidays grow in the 1960s and 1970s? ~~ Jet planes, rising wages and longer paid holidays made them affordable.
+How did wider car ownership change daily life? ~~ People could live further from work and take more trips.
+Why did cycling matter to women in the 1890s? ~~ It gave them freedom to travel alone and encouraged more practical clothes.
+What limited holidays for most workers before 1938? ~~ They had few days off, and these were usually without pay.
+What did Butlin's camps offer? ~~ Low-cost chalets, meals and entertainment for a week's pay.
+Why did cinema admissions reach a peak in 1946? ~~ People had money and few other things to spend it on, and hardly anyone had television.
+How did ITV change television? ~~ It brought adverts, regional companies and more popular shows.
+How did cars change family leisure? ~~ Families could take day trips and holidays wherever and whenever they liked.
+Why did resorts such as Blackpool lose visitors from the 1970s? ~~ Cheap flights offered better weather in Spain for a similar price.
+
+## 39.2.3
+Which newspaper did Alfred Harmsworth, later Lord Northcliffe, start in 1896? ~~ The Daily Mail.
+Which respected newspaper did Northcliffe buy in 1908? ~~ The Times.
+What was Lord Beaverbrook's name before he became a peer? ~~ Max Aitken.
+Which newspaper was Beaverbrook's main title? ~~ The Daily Express.
+Which press baron was the brother of Northcliffe? ~~ Lord Rothermere.
+Which newspaper supported the Labour movement? ~~ The Daily Herald.
+Who edited the Daily Herald and later became leader of the Labour Party? ~~ George Lansbury.
+Which war shortage did Northcliffe's papers attack in May 1915? ~~ Shells.
+Which Prime Minister was weakened by press attacks and replaced in December 1916? ~~ Herbert Asquith.
+What post did Beaverbrook hold in 1918? ~~ Minister of Information.
+What was the "Zinoviev letter", printed by the Daily Mail in October 1924? ~~ A letter, probably forged, that seemed to link Labour with Soviet plans.
+What did the Empire Free Trade campaign want? ~~ Taxes on foreign goods, with free trade inside the Empire.
+Which party did Beaverbrook and Rothermere set up in 1930? ~~ The United Empire Party.
+Which Conservative leader fought back against the press barons in 1931? ~~ Stanley Baldwin.
+Which fascist leader did Rothermere's Daily Mail support for a time in 1934? ~~ Oswald Mosley.
+Which company took over the running of the Daily Herald in 1929? ~~ Odhams Press.
+What did the Daily Herald become the first British daily to do in 1933? ~~ Sell two million copies a day.
+What did newspapers offer to win readers in the "circulation wars"? ~~ Free gifts, insurance and sets of books.
+Which royal crisis did British papers keep quiet about until December 1936? ~~ Edward VIII and Mrs Simpson.
+What made the Daily Mail new in 1896? ~~ It cost a halfpenny, had short articles and aimed at the lower middle class.
+Why were newspapers so powerful in the years 1914 to 1936? ~~ Most adults read one, and radio was new and careful about politics.
+What was the shell scandal of 1915? ~~ Reports that a lack of the right shells was costing lives at the front.
+What was the result of the shell scandal? ~~ It helped to bring about a coalition and a new Ministry of Munitions.
+How did many readers react to Northcliffe's attack on Kitchener? ~~ They were angry, and copies of the Daily Mail were burned.
+What part did the press play in the fall of Asquith? ~~ It attacked him as weak and praised Lloyd George, but politicians decided his fate.
+Why did Lloyd George give jobs to press barons? ~~ He wanted their skills and hoped to keep their papers friendly.
+How far did the Zinoviev letter cause Labour's defeat in 1924? ~~ It hurt, but Labour's vote rose and the Liberal collapse helped the Conservatives.
+How did the press treat the General Strike of 1926? ~~ Most owners opposed it, but printers were on strike and few papers appeared.
+Why did Beaverbrook and Rothermere attack Baldwin? ~~ They disliked his moderate leadership and wanted Empire Free Trade.
+What did Baldwin mean when he spoke of "power without responsibility"? ~~ The barons wanted to decide policy without answering to voters.
+
+## 39.2.4
+What did people in Britain usually call a radio set in the 1940s? ~~ The wireless.
+What happened to BBC television in September 1939? ~~ It was shut down for the war.
+Which single national radio service did the BBC provide at the start of the war? ~~ The Home Service.
+Which lighter station began in 1940 for the troops and became popular at home? ~~ The Forces Programme.
+Which ministry was in charge of news, propaganda and morale? ~~ The Ministry of Information.
+Who was Minister of Information from July 1941? ~~ Brendan Bracken.
+Which writer gave the popular Sunday "Postscripts" talks in 1940? ~~ J. B. Priestley.
+Which comedy show, starring Tommy Handley, was known by four letters? ~~ ITMA.
+Which programme was broadcast to factories from June 1940? ~~ Music While You Work.
+What was "The Kitchen Front" about? ~~ Making good meals from rationed food.
+What was "The Brains Trust"? ~~ A panel of experts who answered listeners' questions.
+Which singer was called the "Forces' Sweetheart"? ~~ Vera Lynn.
+What was the nickname of William Joyce? ~~ Lord Haw-Haw.
+What did Lord Haw-Haw's programmes usually open with? ~~ "Germany Calling".
+Who made an appeal to the French people on the BBC on 18 June 1940? ~~ Charles de Gaulle.
+Which journalist ran "black" radio stations aimed at Germans? ~~ Sefton Delmer.
+What is "black propaganda"? ~~ Material that hides who really made it.
+Which letter did BBC broadcasts to occupied Europe turn into a sign of resistance? ~~ V.
+Which programme gave front-line reports from D-Day onwards? ~~ War Report.
+Why was radio so important in Britain by 1939? ~~ About nine million homes had a licence, and news could reach them all at once.
+Why was television closed down in 1939? ~~ Its signal might guide enemy aircraft, and few homes had a set.
+Why was the BBC's output criticised in the first weeks of the war? ~~ It was dull, with many records, organ music and official notices.
+How was radio news controlled during the war? ~~ The BBC stayed formally independent but followed official guidance and censors.
+Why did the BBC usually report defeats and losses? ~~ Being trusted over time was worth more than hiding bad news.
+Why did newsreaders start to give their names in 1940? ~~ So that listeners would know a real voice from an enemy one.
+What was special about Churchill's broadcasts in 1940? ~~ He was honest about danger and gave a sense of shared purpose.
+What should be remembered about Churchill's Commons speech of 4 June 1940? ~~ It was not broadcast live, and a newsreader read parts of it out that evening.
+Why were Priestley's talks popular? ~~ He had a warm northern voice and spoke of ordinary people and a better future.
+Why did some Conservatives object to Priestley? ~~ They thought that his talk of social change was too left-wing.
+How did the wireless help factories? ~~ Lively music eased dull work and was thought to raise output.
+
+## 39.2.5
+Which campaigner led protests against sex and bad language on television? ~~ Mary Whitehouse.
+Which book by D. H. Lawrence was the subject of a trial in 1960? ~~ Lady Chatterley's Lover.
+Which stage show of 1960 to 1961 starred Peter Cook, Dudley Moore, Alan Bennett and Jonathan Miller? ~~ Beyond the Fringe.
+Which satirical magazine began in 1961? ~~ Private Eye.
+Which BBC satire show was presented by David Frost from 1962? ~~ That Was the Week That Was.
+Who was Director-General of the BBC from 1960 to 1969? ~~ Hugh Greene.
+Which minister resigned after a scandal in June 1963? ~~ John Profumo.
+Which television play of 1966 was about a homeless family? ~~ Cathy Come Home.
+Which soap opera about a northern street began on ITV in December 1960? ~~ Coronation Street.
+Which comedy starred the bigoted character Alf Garnett? ~~ Till Death Us Do Part.
+Which organisation did Mary Whitehouse help to found in 1965? ~~ The National Viewers' and Listeners' Association.
+Which American magazine wrote about London as a "swinging city" in April 1966? ~~ Time.
+Which designer helped to make the miniskirt popular? ~~ Mary Quant.
+Which street in Soho was famous for new fashions for men? ~~ Carnaby Street.
+Which photographer took portraits of the famous faces of the 1960s? ~~ David Bailey.
+Which new television channel opened in April 1964? ~~ BBC Two.
+Which weekly pop music show did the BBC start in January 1964? ~~ Top of the Pops.
+What began on British television in 1967? ~~ Regular colour programmes.
+What did the Theatres Act of 1968 end? ~~ The censorship of plays by the Lord Chamberlain.
+What was a "kitchen sink" drama? ~~ A realistic story of working-class life.
+What did Mary Whitehouse and her supporters fear? ~~ That new freedoms were damaging family life and morals.
+What did "deference" mean, and how did it change by the 1960s? ~~ Respect for social superiors, which became weaker.
+How did the BBC change its music policy in 1967? ~~ It started Radio 1 after pirate stations were banned.
+What does "satire" do? ~~ It uses humour to mock people and ideas and show their faults.
+Why did satire become popular in the early 1960s? ~~ Leaders looked old and out of touch, and scandals weakened respect.
+Why was "That Was the Week That Was" taken off after December 1963? ~~ An election was due, and the BBC was worried about political balance.
+How did the Profumo affair change the press? ~~ Papers became bolder in reporting the private lives of the powerful.
+How did Hugh Greene see the role of the BBC? ~~ It should be open to new ideas and willing to provoke.
+What did "Cathy Come Home" achieve? ~~ It shocked viewers and gave publicity to homelessness.
+What was the link between "Cathy Come Home" and Shelter? ~~ The charity was launched soon afterwards and gained from public concern.
+
+## 39.2.6
+Who became Britain's first woman Prime Minister? ~~ Margaret Thatcher.
+Which islands did Argentina invade in April 1982? ~~ The Falkland Islands.
+Who led the miners in the strike of 1984 to 1985? ~~ Arthur Scargill.
+Which television soap opera was shown on Channel 4 from its first night? ~~ Brookside.
+Who was Thatcher's press secretary for almost all of her time in office? ~~ Bernard Ingham.
+Which advertising agency worked for the Conservatives in 1979? ~~ Saatchi and Saatchi.
+Who owned The Sun in the 1980s and bought The Times in 1981? ~~ Rupert Murdoch.
+Which Argentine ship was sunk on 2 May 1982? ~~ The General Belgrano.
+Which puppet show mocked politicians from 1984? ~~ Spitting Image.
+Which satellite company was formed by a merger in November 1990? ~~ BSkyB.
+What did radio stations such as Capital and LBC use to pay their costs? ~~ Adverts.
+Whose voices were banned from British broadcasts in October 1988? ~~ Leaders of Sinn Féin and other groups linked to violence.
+Which 1988 programme questioned the shooting of three IRA members in Gibraltar? ~~ Death on the Rock.
+Which BBC Director-General was forced out in January 1987? ~~ Alasdair Milne.
+Which committee reported on paying for the BBC in 1986? ~~ The Peacock Committee.
+Which law of 1990 opened up commercial television and radio to more competition? ~~ The Broadcasting Act.
+What was Channel 4 asked to do? ~~ Serve tastes and groups that other channels neglected.
+How was Channel 4 different in the way it worked? ~~ It bought most of its programmes from independent companies.
+Why did some people object to Channel 4? ~~ They thought that some programmes were too radical or offensive.
+Why did local radio grow in the 1980s? ~~ More licences were given out, and advertisers wanted local audiences.
+What did Channel 4 do for British film? ~~ It paid for films such as "My Beautiful Laundrette".
+Why did Thatcher's advisers care about her image? ~~ Television now shaped how most voters judged a leader.
+How did Thatcher change her style with the help of advisers? ~~ She lowered her voice and appeared at events planned for cameras.
+What did the lobby system allow Ingham to do? ~~ Give reporters the government's view without being named as the source.
+Why did most national newspapers support Thatcher? ~~ Their owners liked her policies, and many of their readers did too.
+How did the government control news from the Falklands? ~~ Reporters travelled with the navy, and their reports were checked and delayed.
+Why were there so few television pictures during the fighting in the Falklands? ~~ Film had to come home by ship, and the forces gave little help to send it.
+Why did the government attack the BBC during the Falklands War? ~~ It spoke of "British" troops and gave the Argentine view as well.
+What did critics say about press reports of the miners' strike? ~~ They stressed violence by pickets more than the strikers' case.
+Why did the BBC's film of Orgreave cause anger? ~~ It showed events in an order that made the miners seem to attack first.
+
+## 39.2.7
+When did the invasion of Iraq begin? ~~ March 2003.
+What does "WMD" stand for? ~~ Weapons of mass destruction.
+What was "spin"? ~~ Managing news to make the government look good.
+Who was Blair's Director of Communications until August 2003? ~~ Alastair Campbell.
+Which dossier became known as the "dodgy dossier"? ~~ The one given to reporters in February 2003.
+Which programme showed that parts of the February dossier had been copied? ~~ Channel 4 News.
+What had parts of the February dossier been copied from? ~~ An article based on a student's research.
+Which BBC reporter broadcast claims about the September dossier in May 2003? ~~ Andrew Gilligan.
+What was Dr David Kelly's job? ~~ Government scientist and expert on biological weapons.
+Which judge led the inquiry into the death of Dr Kelly? ~~ Lord Hutton.
+When was the Hutton Report published? ~~ January 2004.
+Who was Director-General of the BBC and resigned after the report? ~~ Greg Dyke.
+Who was Chairman of the BBC and resigned after the report? ~~ Gavyn Davies.
+Which report of July 2004 looked at intelligence about Iraq's weapons? ~~ The Butler Review.
+Which country's leader was Saddam Hussein? ~~ Iraq.
+Which intelligence committee's head was responsible for the September dossier? ~~ The Joint Intelligence Committee.
+What was found of the stockpiles of weapons described in 2002? ~~ No stockpiles were found.
+Why did Blair support the war in Iraq? ~~ He believed that Saddam was a threat and wanted to stand by the USA.
+Why was the Iraq War so controversial? ~~ There was no clear UN support, and no WMD were found.
+What was the size of the protest in London in February 2003? ~~ At least a million people by many estimates.
+Why did the government publish the September dossier? ~~ To persuade Parliament and the public that Iraq was a threat.
+What was unusual about the September dossier? ~~ Secret intelligence was used openly to make a public case.
+What was wrong with how the 45-minute claim was reported? ~~ Some papers suggested that long-range attack was possible, but it meant battlefield weapons.
+Why did the February dossier damage trust? ~~ It mixed copied material with intelligence and did not name its source.
+Why does it matter that Channel 4 News exposed the February dossier? ~~ It showed that independent journalists could check official claims.
+What did Gilligan report on 29 May 2003? ~~ That a source said the September dossier had been made more dramatic by Downing Street.
+Which part of Gilligan's early broadcast caused the greatest anger? ~~ The claim that the government probably knew that the 45-minute figure was wrong.
+How did Alastair Campbell respond to the story? ~~ He denied it strongly and demanded an apology from the BBC.
+How did the BBC respond to the government's complaints? ~~ It stood by its reporter before checking all of the details carefully.
+How did Dr Kelly's name become public? ~~ Officials confirmed it to reporters who guessed it correctly.
+
 ## 38.2.1
 When did the first Five-Year Plan begin? ~~ 1953.
 Which country helped China with its first Five-Year Plan? ~~ The USSR.

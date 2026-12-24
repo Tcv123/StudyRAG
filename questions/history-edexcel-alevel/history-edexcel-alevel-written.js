@@ -4,6 +4,552 @@
  */
 
 const HISTORY_EDEXCEL_ALEVEL_WRITTEN = {
+ "39.2.1": {
+  "green": [
+   {
+    "q": "Outline two gains in women's political rights between 1918 and 1928.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Vote at 30\n• Right to be MPs\n• Sex Disqualification Act\n• Equal vote 1928",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two rights gained by married women between 1882 and 1991.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Property\n• Custody\n• Divorce\n• Tax\n• Rape law",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two strikes and protests by women workers.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Matchgirls\n• Munitions\n• Dagenham\n• Grunwick\n• Leeds",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three laws that changed the position of women between 1882 and 2004.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 1882\n• 1918\n• 1919\n• 1928\n• 1945\n• 1967\n• 1970\n• 1975",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why most women did not have careers in the years 1918 to 1939.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Marriage bar\n• Low pay\n• Home\n• Education\n• Unions",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Married Women's Property Act of 1882 was important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Property\n• Wages\n• Contracts\n• Independence\n• Later reform",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the pill was important to many women after 1961.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Choice\n• Family size\n• Careers\n• Attitudes\n• NHS",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Equal Pay Act was passed in 1970.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Dagenham\n• Castle\n• Unions\n• EEC\n• Women's movement",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Changes in the law were the most important reason for the improvement in the position of women in the years 1882 to 2004.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: 1882, 1918, 1970\n• Against: pill, war, education, protest\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Women's experience of work changed more than their experience of family life in the years 1882 to 2004.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: munitions, careers\n• Against: pill, divorce, smaller families\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "39.2.2": {
+  "green": [
+   {
+    "q": "Outline two popular leisure activities between the wars.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Cinema\n• Dance halls\n• Radio\n• Football\n• Seaside",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two effects of the bicycle in the 1890s.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Women\n• Clubs\n• Clothes\n• Roads\n• Work",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two forms of mass media that became popular between 1896 and 2004.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Cinema\n• Radio\n• Television\n• Video\n• Internet",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three changes in transport and holidays between 1882 and 2004.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Excursion\n• Bicycle\n• Coach\n• Butlin's\n• Car\n• Motorway\n• Jet\n• Budget airline",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why television mattered in the years 1951 to 1964.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Coronation, 1953\n• ITV and adverts\n• Politics on screen\n• Satire",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the car changed Britain after 1951.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Affordable\n• Motorways\n• Suburbs\n• Railways cut\n• Shopping",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why paid holidays became law in 1938.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Unions\n• Health\n• Employers\n• Holiday trade\n• Inquiry",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why package holidays became so popular.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Jets\n• Sun\n• Cost\n• Wages\n• One price",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"New forms of transport did more than the mass media to change leisure in Britain in the years 1882 to 2004.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: bicycle, car, jets\n• Against: cinema, radio, television\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Leisure in Britain became more equal in the years 1882 to 2004.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: paid holidays, television, packages\n• Against: cost, class, region\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "39.2.3": {
+  "green": [
+   {
+    "q": "Outline two features of the popular press by 1914.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Halfpenny\n• Short stories\n• Pictures\n• Women's page\n• Adverts",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two events in which newspapers played a part between 1915 and 1936.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Shells\n• Asquith\n• Zinoviev\n• Empire Free Trade\n• Abdication",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two methods used by newspapers to win readers.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Gifts\n• Insurance\n• Competitions\n• Headlines\n• Sport",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three people involved in the press between 1914 and 1936.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Northcliffe\n• Rothermere\n• Beaverbrook\n• Lansbury\n• Elias\n• Dawson\n• Baldwin",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the shell scandal of 1915 mattered.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Northcliffe\n• Coalition\n• Munitions\n• Kitchener\n• Press power",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Baldwin defeated the press barons in 1931.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Speech\n• Candidate\n• Party\n• Voters\n• Slump",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Daily Herald became so successful after 1929.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Odhams\n• Popular style\n• Labour voters\n• Gifts\n• Price",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why politicians courted the owners of newspapers.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Readers\n• Elections\n• War\n• Leaks\n• Titles",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The press barons had too much political power in the years 1914 to 1936.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: 1915, 1916, 1924\n• Against: 1931, voters, radio\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From the private diary of a Conservative Member of Parliament, March 1931. \"A long lunch, given by one of the lords of the Press. He telephones to the office between the courses. Today it was that a certain minister's speech should go on page seven, and a certain duchess on page one. He is excellent company, and one comes away feeling that one has been measured. He told us that he makes opinion. He does not make it, he sells it, and he is always most careful to stock what the customers want. When it comes to St George's I think that he has got hold of the wrong counter. Half of our people are terrified of him, and dine with him, and the other half are terrified, and refuse. The leader has decided to say in public what we all say in the cloakroom. I hear that he has borrowed a very good phrase.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the methods and aims of newspaper owners and the attitudes of politicians towards them. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Enquiry 1: owner gives orders on placing of news, claims to make opinion, wants to please readers. Enquiry 2: fear, flattery, growing resistance. Origin: private, insider, witty and hostile\n• One owner on one day. Knowledge: Baldwin's speech of 17 March 1931, Duff Cooper's win, Empire Free Trade",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "39.2.4": {
+  "green": [
+   {
+    "q": "Outline two types of programme that helped morale on the home front.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Comedy\n• Music\n• Talks\n• News\n• Cookery",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two ways in which the government controlled information during the war.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• MOI\n• Censors\n• Guidance\n• Regulations\n• Posters",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two features of Lord Haw-Haw's broadcasts.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Germany Calling\n• Mockery\n• Rumours\n• Class\n• Accent",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three people linked with wartime broadcasting.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Churchill\n• Priestley\n• Handley\n• Lynn\n• Joyce\n• Delmer\n• Bracken",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Churchill's broadcasts of 1940 had such an effect.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Crisis\n• Honesty\n• Language\n• Shared listening\n• Contrast with Chamberlain",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why many people listened to Lord Haw-Haw in the first winter of the war.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Phoney war\n• Dull BBC\n• Curiosity\n• Rumour\n• Humour",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the BBC tried to tell the truth about the war.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Trust\n• Rumour\n• Europe\n• Haw-Haw\n• Reith tradition",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why entertainment on the wireless was thought to be important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Strain\n• Factories\n• Blackout\n• Troops\n• Unity",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The wireless was the most important means of keeping up British morale in the years 1939 to 1945.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Churchill, ITMA, news\n• Against: cinema, press, events, rationing\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From the diary of a schoolteacher in Norwich, written for a national survey, 14 January 1940. \"Everyone at the Misses Clare's stopped talking at a quarter past nine and the set was turned to Hamburg. No one is ashamed of it. He said that the poor of England have nothing to gain by the war, and Miss Clare said 'Hear, hear', and then looked very pink. He does ask what we are all wondering, and then one remembers who pays him. Mr Platt says that he told Eastbourne its town hall clock was slow. Nobody has met a person who heard him say it. On our own side there was an organ, then a man on the care of gas masks, then the organ again. I should like to be told something, even if it were bad. It is so odd to go to the enemy because he is less dull.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the appeal of Lord Haw-Haw to British listeners and the weaknesses of the BBC in the first months of the war. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Enquiry 1: social habit, awkward questions, jokes, rumours. Enquiry 2: organ music, notices, little news. Origin: diary for a survey, honest and observant\n• Middle-class group in one city. Knowledge: phoney war, six million regular listeners by early 1940, town clock rumours, Forces Programme",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "39.2.5": {
+  "green": [
+   {
+    "q": "Outline two examples of satire in the early 1960s.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Beyond the Fringe\n• Private Eye\n• Establishment Club\n• TW3\n• Profumo jokes",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two social issues raised by films and television in the 1960s.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Homelessness\n• Abortion\n• Homosexuality\n• Race\n• Nuclear war",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two complaints made by Mary Whitehouse about the BBC.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Swearing\n• Sex\n• Violence\n• Religion mocked\n• Greene",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three parts of the image of \"Swinging London\".",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Quant\n• Twiggy\n• Bailey\n• Carnaby Street\n• Beatles\n• Time\n• Blow-Up",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why satire flourished in the years 1960 to 1964.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Macmillan\n• Profumo\n• Education\n• Greene\n• Decline of deference",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why \"Cathy Come Home\" had such an impact.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Realism\n• Audience\n• Housing\n• Timing\n• Shelter",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Mary Whitehouse began her campaign.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Faith\n• School pupils\n• BBC plays\n• Greene\n• Law reform",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why London was called \"swinging\" by 1966.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Fashion\n• Pop\n• Money\n• Photographers\n• Foreign press",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The media did more to reflect change in British society than to cause it in the 1960s.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: affluence, law, youth\n• Against: satire, dramas, image\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by a parish clerk in Shropshire to her sister in Canada, November 1965. \"Three coaches went from here to the meeting. I am not a fanatic, and I like a play. But I had Father staying, who is eighty-one, and a man on the screen said a word that Father had last heard on the Somme. I wrote to the B.B.C. They sent a printed card to say that my views had been noted. I wrote again to ask by whom, and I had the same card. The vicar's daughter, who is at Leeds, says that it is only what people are like. I said that I know what people are like, I take the minutes. What I mind is that they think we are a joke. The lady who spoke is very brisk, and wears a hat. They will laugh at the hat.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the reasons why some people objected to television in the 1960s and the attitude of the BBC to its critics. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Enquiry 1: language, family viewing, feeling mocked, generation gap. Enquiry 2: printed replies, distance, no real answer. Origin: private and thoughtful, a supporter but not extreme\n• Rural, one side only. Knowledge: Clean Up TV 1964, NVLA 1965, Greene refused to meet Whitehouse, 1965 swearing row",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "39.2.6": {
+  "green": [
+   {
+    "q": "Outline two new developments in broadcasting between 1979 and 1990.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Channel 4\n• Breakfast TV\n• Local radio\n• Satellite\n• 1990 Act",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two ways in which Thatcher's image was managed.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Voice\n• Photographs\n• Saatchi\n• Ingham\n• Friendly interviews",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two ways in which news from the Falklands was controlled.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Ships\n• Minders\n• Delay\n• MOD briefings\n• Few pictures",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three clashes between the government and broadcasters from 1982 to 1990.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Falklands\n• Real Lives\n• Libya raid\n• Zircon\n• Death on the Rock\n• 1988 ban",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Channel 4 was important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• New voices\n• Independents\n• Film\n• News\n• Minorities",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the government was angry with the BBC during the Falklands War.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• \"British\"\n• Argentine view\n• Panorama\n• Losses\n• Loyalty",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the miners distrusted the media.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Press owners\n• Violence\n• Orgreave\n• Scargill\n• Police view",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Bernard Ingham was so powerful.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Trust\n• Lobby\n• Long service\n• Blunt\n• Leaks",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The media helped to keep Margaret Thatcher in power in the years 1979 to 1990.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Sun, Falklands, image\n• Against: divided Labour, BBC rows, fall in 1990\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From an account written by a member of a women's support group in a Yorkshire pit village for a local history booklet, 1986. \"We watched it at my mother's, six of us and the bairns. Our Terry had been stood in that field in his trainers. He said, 'That's the wrong way round, that is, the horses came first,' and he got up and went and stood in the yard. After that a lad with a camera came to the kitchen, very nice, southern. He filmed me doing two hundred dinners, and asked if I was frightened of the pickets. I said I was married to one. They showed four seconds of the dinners. I have nothing against the lad. But when the paper van came through in the morning some of them turned it round, and I can't say that I went out to stop them.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the way in which the miners' strike was reported and the feelings of mining communities about the media. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Enquiry 1: order of events questioned, violence stressed, support work cut short. Enquiry 2: anger, distrust, van turned back, fairness to the individual. Origin: first-hand, but written after defeat by a committed supporter\n• One village. Knowledge: Orgreave 18 June 1984, BBC later admitted a mistake in the order, press hostility to Scargill, women's groups",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "39.2.7": {
+  "green": [
+   {
+    "q": "Outline two reasons for opposition to the war in Iraq.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• No second UN resolution\n• Doubts over WMD\n• Fear for civilians\n• Distrust of Bush",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two features of the dossier of September 2002.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Intelligence\n• 45 minutes\n• Foreword\n• WMD\n• Published",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two faults of the dossier of February 2003.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Copied\n• Old\n• No source\n• Changed words\n• Embarrassment",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three events in the affair between September 2002 and July 2004.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• First dossier\n• Second dossier\n• Invasion\n• Broadcast\n• Inquiry\n• Hutton\n• Butler",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Blair took Britain to war in Iraq in 2003.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• 9/11\n• WMD claims\n• US alliance\n• Belief in intervention\n• Success in Kosovo",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the February dossier became known as the \"dodgy dossier\".",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Copied\n• Student\n• Channel 4\n• Changes\n• Trust",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the broadcast of 29 May 2003 led to such a serious quarrel.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Honesty\n• War\n• Campbell\n• BBC pride\n• No WMD",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why leading figures at the BBC resigned in January 2004.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Hutton\n• Defective checks\n• Governors\n• Honour\n• Pressure",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The media did more than Parliament to hold the government to account over Iraq in the years 2002 to 2004.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Channel 4 News, BBC\n• Against: Commons vote, committees, press support for war\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From the notebook of a producer on a daily radio news programme, February 2003. \"Handed a stapled thing on the plane, nineteen pages, no author. The press officer said, 'You'll like page nine,' as if it were a hotel. I asked who wrote it. He said 'us'. I asked which of us, and he went to get a coffee. Used forty seconds of it at one o'clock and felt all right. Then on Thursday the other side had it that half was out of a journal, commas and all. Nobody in the office was pleased, we had read the commas out. The calls came to three hundred by tea time. Mostly they were not about the commas. A woman in Hull said that if they could not be bothered to write their own reason, then she did not see why her lad should go.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the relationship between government press officers and journalists and the reasons for public doubt about the case for war. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Enquiry 1: gifts of material, evasive answers, reporters in a hurry who depend on officials. Enquiry 2: copied material, feeling of carelessness, families of soldiers. Origin: private and self-critical notes made at the time\n• One programme, callers not typical. Knowledge: Channel 4 News 6 February 2003, march of 15 February, 45 minutes, Commons vote in March",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
  "38.2.1": {
   "green": [
    {
