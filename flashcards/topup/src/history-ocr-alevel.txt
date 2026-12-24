@@ -2326,6 +2326,7 @@ Which northern city became the home of the car company Fiat in 1899? ~~ Turin.
 Why was Italy only partly a democracy in 1911? ~~ Most men could not vote, and governments were made by deals.
 What change did the electoral law of 1912 make? ~~ The vote went to nearly all men over 30 and to ex-soldiers.
 How did the size of the electorate change after 1912? ~~ It rose from about 3 million to about 8.5 million.
+Why was there bad feeling between the Church and the Italian state? ~~ The state had taken Rome from the Pope in 1870.
 How did northern and southern Italy differ in 1911? ~~ The north had growing industry, and the south had poor farms and low literacy.
 What did many poor southerners do in the years before 1914? ~~ They emigrated, mostly to the Americas.
 How did Giolitti try to win over the workers? ~~ He stayed neutral in many strikes and passed social laws.
@@ -2336,7 +2337,6 @@ Why did Giolitti resign in March 1914? ~~ The Radicals left his coalition over h
 What was "Red Week" in June 1914? ~~ Days of strikes and riots after police shot demonstrators in Ancona.
 Why did Italy stay out of the war in August 1914? ~~ Austria had attacked without consulting it, and the army was weak.
 What did the Treaty of London promise to Italy? ~~ Trentino, South Tyrol, Istria and part of Dalmatia.
-How did most deputies feel about joining the war in spring 1915? ~~ A majority was against it until street protests and the king's stand.
 
 ## Y220.2
 Which secret agreement brought Italy into the war? ~~ The Treaty of London.

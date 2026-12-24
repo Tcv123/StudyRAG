@@ -36888,164 +36888,174 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
     "answer": 2
    },
    {
-    "q": "How did northern and southern Italy differ in 1911?",
+    "q": "Why was there bad feeling between the Church and the Italian state?",
     "options": [
-     "The south had growing industry, and the north had poor farms and low literacy",
-     "The north had growing industry, and the south had poor farms and low literacy",
-     "The north was ruled by the Church, and the south by the king alone",
-     "The south had large cities, and the north had only small villages"
+     "The Pope had fought for Austria in the war of 1866",
+     "The state had taken Rome from the Pope in 1870",
+     "The state had closed every church in the south",
+     "The Pope had asked France to invade Italy in 1911"
     ],
     "answer": 1
    },
    {
-    "q": "What did many poor southerners do in the years before 1914?",
+    "q": "How did northern and southern Italy differ in 1911?",
     "options": [
-     "They emigrated, mostly to the Americas",
-     "They moved to Libya to work on farms",
-     "They took jobs in the factories of Rome",
-     "They joined the army for life"
+     "The north had growing industry, and the south had poor farms and low literacy",
+     "The south had growing industry, and the north had poor farms and low literacy",
+     "The north was ruled by the Church, and the south by the king alone",
+     "The south had large cities, and the north had only small villages"
     ],
     "answer": 0
+   },
+   {
+    "q": "What did many poor southerners do in the years before 1914?",
+    "options": [
+     "They moved to Libya to work on farms",
+     "They took jobs in the factories of Rome",
+     "They joined the army for life",
+     "They emigrated, mostly to the Americas"
+    ],
+    "answer": 3
    },
    {
     "q": "How did Giolitti try to win over the workers?",
     "options": [
      "He used the army to break every strike",
      "He gave trade unions seats in his cabinet",
-     "He banned private firms from cutting wages",
-     "He stayed neutral in many strikes and passed social laws"
+     "He stayed neutral in many strikes and passed social laws",
+     "He banned private firms from cutting wages"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Why did Giolitti invade Libya?",
     "options": [
      "To gain oil fields that had been found near Tripoli",
-     "To please the socialists, who had asked for more land",
      "To win over nationalists and to stop France from taking it",
+     "To please the socialists, who had asked for more land",
      "To help his ally Austria fight against the Turks"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did the Libyan War affect the Socialist Party?",
-    "options": [
-     "It joined the government and backed the war",
-     "It moved to the left and broke off work with Giolitti",
-     "It broke up and lost all its seats in 1913",
-     "It won control of the army through its new recruits"
     ],
     "answer": 1
    },
    {
-    "q": "How did the Libyan War affect the nationalists?",
+    "q": "How did the Libyan War affect the Socialist Party?",
     "options": [
-     "They took credit for it and complained that Giolitti had fought it badly",
-     "They opposed it as a waste of money and lost much of their support",
-     "They joined the socialists in a general strike against it",
-     "They left politics because Italy now had enough colonies"
+     "It moved to the left and broke off work with Giolitti",
+     "It joined the government and backed the war",
+     "It broke up and lost all its seats in 1913",
+     "It won control of the army through its new recruits"
     ],
     "answer": 0
+   },
+   {
+    "q": "How did the Libyan War affect the nationalists?",
+    "options": [
+     "They opposed it as a waste of money and lost much of their support",
+     "They joined the socialists in a general strike against it",
+     "They left politics because Italy now had enough colonies",
+     "They took credit for it and complained that Giolitti had fought it badly"
+    ],
+    "answer": 3
    },
    {
     "q": "Why did Giolitti resign in March 1914?",
     "options": [
      "He had lost a general election to the Socialist Party",
      "The king dismissed him for losing the war in Libya",
-     "He was too ill to go on after an attack on his life",
-     "The Radicals left his coalition over his deal with the Catholics"
+     "The Radicals left his coalition over his deal with the Catholics",
+     "He was too ill to go on after an attack on his life"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What was \"Red Week\" in June 1914?",
     "options": [
      "A festival held by socialists after they had won the election",
-     "A week in which nationalists attacked Austrian shops in Rome",
      "Days of strikes and riots after police shot demonstrators in Ancona",
+     "A week in which nationalists attacked Austrian shops in Rome",
      "A mutiny by soldiers who had been told to return to Libya"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why did Italy stay out of the war in August 1914?",
-    "options": [
-     "France had paid it to stay out until the spring of 1915",
-     "Austria had attacked without consulting it, and the army was weak",
-     "The king was married to the sister of the Serbian king",
-     "Parliament had voted to leave the Triple Alliance in July"
     ],
     "answer": 1
    },
    {
-    "q": "What did the Treaty of London promise to Italy?",
+    "q": "Why did Italy stay out of the war in August 1914?",
     "options": [
-     "Trentino, South Tyrol, Istria and part of Dalmatia",
-     "Corsica, Nice, Savoy and part of Tunisia",
-     "Albania, Greece, Cyprus and part of Egypt",
-     "Malta, Switzerland and all of Austria"
+     "Austria had attacked without consulting it, and the army was weak",
+     "France had paid it to stay out until the spring of 1915",
+     "The king was married to the sister of the Serbian king",
+     "Parliament had voted to leave the Triple Alliance in July"
     ],
     "answer": 0
+   },
+   {
+    "q": "What did the Treaty of London promise to Italy?",
+    "options": [
+     "Corsica, Nice, Savoy and part of Tunisia",
+     "Albania, Greece, Cyprus and part of Egypt",
+     "Malta, Switzerland and all of Austria",
+     "Trentino, South Tyrol, Istria and part of Dalmatia"
+    ],
+    "answer": 3
    },
    {
     "q": "How did most deputies feel about joining the war in spring 1915?",
     "options": [
      "Almost all of them had wanted war from the first day",
      "They had no view, because parliament had been closed",
-     "They wanted to fight on the side of Germany and Austria",
-     "A majority was against it until street protests and the king's stand"
+     "A majority was against it until street protests and the king's stand",
+     "They wanted to fight on the side of Germany and Austria"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What was \"non expedit\"?",
     "options": [
      "The King's instruction that generals should not take part in national politics",
-     "A law that stopped people who could not read from joining a trade union",
      "The Pope's instruction that Catholics should not take part in national politics",
+     "A law that stopped people who could not read from joining a trade union",
      "A law that stopped the Church from running any schools or hospitals"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why did industry grow fast in the \"industrial triangle\" from about 1896?",
-    "options": [
-     "Colonies in Africa supplied cheap coal and iron to the new factories",
-     "Banks, state orders and hydroelectric power supported new factories",
-     "The Church lent money and gave up its land to the new factories",
-     "High wages brought in thousands of skilled workers from Germany"
     ],
     "answer": 1
    },
    {
-    "q": "Why did the General Strike of September 1904 do little for the socialists?",
+    "q": "Why did industry grow fast in the \"industrial triangle\" from about 1896?",
     "options": [
-     "Giolitti waited for it to fade, then called an election and won",
-     "Giolitti sent in the army at once, and the leaders were all shot",
-     "The King gave way to all the demands, so the party was not needed",
-     "The strikers refused to stop, and the party had to ask for help"
+     "Banks, state orders and hydroelectric power supported new factories",
+     "Colonies in Africa supplied cheap coal and iron to the new factories",
+     "The Church lent money and gave up its land to the new factories",
+     "High wages brought in thousands of skilled workers from Germany"
     ],
     "answer": 0
+   },
+   {
+    "q": "Why did the General Strike of September 1904 do little for the socialists?",
+    "options": [
+     "Giolitti sent in the army at once, and the leaders were all shot",
+     "The King gave way to all the demands, so the party was not needed",
+     "The strikers refused to stop, and the party had to ask for help",
+     "Giolitti waited for it to fade, then called an election and won"
+    ],
+    "answer": 3
    },
    {
     "q": "Why did the defeat at Adowa matter so much?",
     "options": [
      "A large colony had been lost to the British, and Italian trade was badly hurt",
      "A peace treaty gave Tripoli to Abyssinia, and thousands of settlers had to leave",
-     "A royal prince had been captured, and the king had to give up his throne to free him",
-     "A European army had been beaten by Africans, and Italian pride was badly hurt"
+     "A European army had been beaten by Africans, and Italian pride was badly hurt",
+     "A royal prince had been captured, and the king had to give up his throne to free him"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Why did governments face a crisis in the years 1896 to 1900?",
     "options": [
      "Low bread prices, empty factories and a strike by soldiers brought the state close to ruin",
-     "A war with Austria, a new tax and a quarrel with the Pope had led to the loss of Rome",
      "High bread prices, riots and harsh laws brought conflict in the streets and in parliament",
+     "A war with Austria, a new tax and a quarrel with the Pope had led to the loss of Rome",
      "A plan to give land to peasants had failed, and the south had left the kingdom"
     ],
-    "answer": 2
+    "answer": 1
    }
   ],
   "red": [
