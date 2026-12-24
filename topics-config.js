@@ -4457,7 +4457,7 @@
       emoji: '📜',
       page: 'diagnostics/history-ocr-alevel-diagnostic.html',
       examinedTotal: 18,
-      /* One unit from each of three groups, so 18 of these 119 topics are examined.
+      /* One unit from each of three groups, so 18 of these 126 topics are examined.
          Y106 and Y107 share the EQ enquiry, so a Unit 1 choice names what it hides.
          OCR has more units than these; they are added when their content is built. */
       optionGroups: [
@@ -4466,13 +4466,14 @@
           label: 'Unit 1: British period study and enquiry',
           prompt: 'Which British unit are you taking?',
           choices: [
-            { value: 'Y105', label: 'Y105 England 1445–1509: Lancastrians, Yorkists and Henry VII', hides: ['Y106.', 'Y107.', 'Y108.', 'Y110.', 'Y112.', 'Y113.', 'EQ.'] },
-            { value: 'Y106', label: 'Y106 England 1485–1558: the Early Tudors', hides: ['Y105.', 'Y107.', 'Y108.', 'Y110.', 'Y112.', 'Y113.'] },
-            { value: 'Y107', label: 'Y107 England 1547–1603: the Later Tudors', hides: ['Y105.', 'Y106.', 'Y108.', 'Y110.', 'Y112.', 'Y113.'] },
-            { value: 'Y108', label: 'Y108 The Early Stuarts and the Origins of the Civil War 1603–1660', hides: ['Y105.', 'Y106.', 'Y107.', 'Y110.', 'Y112.', 'Y113.', 'EQ.'] },
-            { value: 'Y110', label: 'Y110 From Pitt to Peel 1783–1853', hides: ['Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y112.', 'Y113.', 'EQ.'] },
-            { value: 'Y112', label: 'Y112 Britain 1900–1951', hides: ['Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y110.', 'Y113.', 'EQ.'] },
-            { value: 'Y113', label: 'Y113 Britain 1930–1997', hides: ['Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y110.', 'Y112.', 'EQ.'] },
+            { value: 'Y105', label: 'Y105 England 1445–1509: Lancastrians, Yorkists and Henry VII', hides: ['Y106.', 'Y107.', 'Y108.', 'Y110.', 'Y111.', 'Y112.', 'Y113.', 'EQ.'] },
+            { value: 'Y106', label: 'Y106 England 1485–1558: the Early Tudors', hides: ['Y105.', 'Y107.', 'Y108.', 'Y110.', 'Y111.', 'Y112.', 'Y113.'] },
+            { value: 'Y107', label: 'Y107 England 1547–1603: the Later Tudors', hides: ['Y105.', 'Y106.', 'Y108.', 'Y110.', 'Y111.', 'Y112.', 'Y113.'] },
+            { value: 'Y108', label: 'Y108 The Early Stuarts and the Origins of the Civil War 1603–1660', hides: ['Y105.', 'Y106.', 'Y107.', 'Y110.', 'Y111.', 'Y112.', 'Y113.', 'EQ.'] },
+            { value: 'Y110', label: 'Y110 From Pitt to Peel 1783–1853', hides: ['Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y111.', 'Y112.', 'Y113.', 'EQ.'] },
+            { value: 'Y111', label: 'Y111 Liberals, Conservatives and the Rise of Labour 1846–1918', hides: ['Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y110.', 'Y112.', 'Y113.', 'EQ.'] },
+            { value: 'Y112', label: 'Y112 Britain 1900–1951', hides: ['Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y110.', 'Y111.', 'Y113.', 'EQ.'] },
+            { value: 'Y113', label: 'Y113 Britain 1930–1997', hides: ['Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y110.', 'Y111.', 'Y112.', 'EQ.'] },
           ],
         },
         {
@@ -4539,6 +4540,13 @@
         { id: 'Y110.5', name: 'Pitt to Peel: Peel and the Conservative Party, 1832–46', sub: 'Enquiry: Tamworth, 1841, the Corn Laws' },
         { id: 'Y110.6', name: 'Pitt to Peel: Peel and Social Reform, 1832–46', sub: 'Enquiry: factories, mines, the Poor Law' },
         { id: 'Y110.7', name: 'Pitt to Peel: Peel and Pressure Groups, 1832–48', sub: 'Enquiry: unions, Tolpuddle, the Chartists' },
+        { id: 'Y111.1', name: 'Britain 1846–1918: From Whigs to Liberals, 1846–68', sub: 'Repeal, Palmerston, Willis’s Rooms' },
+        { id: 'Y111.2', name: 'Britain 1846–1918: Gladstonian Liberalism, 1868–74', sub: 'Merit, schools, Ireland, defeat in 1874' },
+        { id: 'Y111.3', name: 'Britain 1846–1918: Disraelian Conservatism, 1846–80', sub: '1867, One Nation, reform, empire' },
+        { id: 'Y111.4', name: 'Britain 1846–1918: Late Victorian Politics, 1880–1902', sub: 'Home Rule, Salisbury, the Primrose League' },
+        { id: 'Y111.5', name: 'Britain 1846–1918: Political Issues, c1900–14', sub: 'Enquiry: 1906, the Lords, women, Ireland' },
+        { id: 'Y111.6', name: 'Britain 1846–1918: Social Issues, 1900–18', sub: 'Enquiry: poverty, pensions, insurance' },
+        { id: 'Y111.7', name: 'Britain 1846–1918: Britain at War, 1914–18', sub: 'Enquiry: coalition, DORA, the vote' },
         { id: 'Y112.1', name: 'Britain 1900–1951: Political Issues, c1900–14', sub: 'Enquiry: 1906, the Lords, women, Ireland' },
         { id: 'Y112.2', name: 'Britain 1900–1951: Social Issues, 1900–18', sub: 'Enquiry: poverty, pensions, insurance' },
         { id: 'Y112.3', name: 'Britain 1900–1951: Britain at War, 1914–18', sub: 'Enquiry: coalition, DORA, the vote' },
