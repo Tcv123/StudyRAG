@@ -20,7 +20,7 @@
 ═══════════════════════════════════════════════════════════════════════ */
 
 const path = require('path');
-const { DEFAULT_MODELS, modelCandidates, isModelUnavailable, createCompletion, classifyGroqError } =
+const { DEFAULT_MODELS, MAX_WAIT_MS, modelCandidates, isModelUnavailable, createCompletion, classifyGroqError } =
   require(path.join(__dirname, '..', 'api', '_groq.js'));
 
 /* ── tiny test runner ──────────────────────────────────────────────── */
@@ -207,7 +207,7 @@ test('classifyGroqError: the outage reads as 503 model_unavailable, not 500', ()
     const { code, body } = classifyGroqError(modelNotFound('nested'));
     check('status is 503', code === 503, String(code));
     check('error code is model_unavailable', body.error === 'model_unavailable', body.error);
-    check('message names the models tried', body.message.includes(DEFAULT_MODELS[0]), body.message);
+    check('message hides the model names', !body.message.includes(DEFAULT_MODELS[0]), body.message);
   });
 });
 
@@ -220,7 +220,78 @@ test('classifyGroqError: rate limits, bad keys and everything else keep their ol
 
   const other = classifyGroqError(new Error('socket hang up'));
   check('anything else is 500', other.code === 500 && other.body.error === 'internal_error', JSON.stringify(other));
-  check('and the detail is preserved', other.body.message === 'socket hang up', other.body.message);
+  check('and the detail stays in the log', !/socket/.test(other.body.message), other.body.message);
+});
+
+/* ── busy provider ─────────────────────────────────────────────────── */
+function busy(retryAfter, text = '') {
+  const err = new Error(`429 {"error":{"message":"Rate limit reached for model in organization org_abc123 on tokens per minute (TPM). ${text}"}}`);
+  err.status = 429;
+  err.headers = retryAfter === undefined ? {} : { 'retry-after': String(retryAfter) };
+  return err;
+}
+// Each entry is what one call does: an error to throw, or null to answer.
+function scripted(steps) {
+  const calls = [];
+  return { calls, chat: { completions: { create: async (params, options) => {
+    calls.push({ model: params.model, options });
+    const step = steps[calls.length - 1];
+    if (step) throw step;
+    return { choices: [{ message: { content: '{}' } }] };
+  } } } };
+}
+
+test('createCompletion: a busy model is passed over at once', async () => {
+  await withEnv(undefined, async () => {
+    const waits = [];
+    const groq = scripted([busy(20)]);
+    const out = await createCompletion(groq, { messages: [] }, async ms => { waits.push(ms); });
+    check('the next model answered', out._model === DEFAULT_MODELS[1], out._model);
+    check('without waiting', waits.length === 0, String(waits));
+    check('SDK retries are off', groq.calls.every(c => c.options?.maxRetries === 0));
+  });
+});
+
+test('createCompletion: all busy waits the shortest time asked, then tries again', async () => {
+  await withEnv(undefined, async () => {
+    const waits = [];
+    const groq = scripted([busy(9), busy(4)]);
+    const out = await createCompletion(groq, { messages: [] }, async ms => { waits.push(ms); });
+    check('best model answered on the second round', out._model === DEFAULT_MODELS[0], out._model);
+    check('one wait of 4 to 5 seconds', waits.length === 1 && waits[0] >= 4000 && waits[0] <= 5000, String(waits));
+  });
+});
+
+test('createCompletion: a long wait fails straight away with a clean message', async () => {
+  await withEnv(undefined, async () => {
+    const waits = [];
+    let thrown = null;
+    try { await createCompletion(scripted([busy(undefined, 'Please try again in 12m3.5s.'), busy(900)]), { messages: [] }, async ms => { waits.push(ms); }); }
+    catch (e) { thrown = e; }
+    check('it threw without waiting', !!thrown && waits.length === 0, String(waits));
+    const { code, body } = classifyGroqError(thrown);
+    check('still a 429 rate_limited', code === 429 && body.error === 'rate_limited');
+    check('says how long', /about 13 minutes/.test(body.message), body.message);
+    check('no provider detail', !/org_|TPM|model/i.test(body.message), body.message);
+  });
+});
+
+test('createCompletion: never waits past the limit', async () => {
+  await withEnv(undefined, async () => {
+    let total = 0, thrown = null;
+    try { await createCompletion(scripted(Array(40).fill(busy(9))), { messages: [] }, async ms => { total += ms; }); }
+    catch (e) { thrown = e; }
+    check('gave up', !!thrown);
+    check('within the limit', total > 0 && total <= MAX_WAIT_MS, String(total));
+  });
+});
+
+test('createCompletion: a provider fault tries the next model', async () => {
+  await withEnv(undefined, async () => {
+    const err = new Error('503 service unavailable'); err.status = 503;
+    const out = await createCompletion(scripted([err]), { messages: [] }, async () => {});
+    check('the next model answered', out._model === DEFAULT_MODELS[1], out._model);
+  });
 });
 
 test('the three endpoints all route through the shared chain', () => {

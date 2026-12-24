@@ -1119,9 +1119,9 @@
         const errBody = JSON.parse(raw);
         if (errBody?.error === 'daily_limit_reached') msg = errBody.message || "You've used today's AI requests. The limit resets at midnight UTC.";
         else if (errBody?.error === 'pro_required') msg = 'AI model answers are a Pro feature.';
-        else if (errBody?.error === 'rate_limited') msg = 'Too many requests right now — wait a moment.';
-        else if (errBody?.error === 'model_unavailable') msg = "Model answers are temporarily unavailable — the AI provider isn't reachable right now.";
-        else if (errBody?.error) msg = `${errBody.error}${errBody.message ? ` — ${errBody.message}` : ''}`;
+        else if (errBody?.error === 'rate_limited') msg = errBody.message || 'Lots of students are using the AI right now. Please try again in a minute.';
+        else if (errBody?.error === 'model_unavailable') msg = 'Model answers are unavailable right now. Please try again later.';
+        else if (errBody?.error) msg = errBody.message || httpErrorMessage(resp.status);
       } catch (_) {
         console.error('[ai-feedback] model answer failed', resp.status, raw);
         if (resp.status === 504 || /timeout|timed out/i.test(raw)) {
@@ -1250,11 +1250,11 @@
           const errBody = JSON.parse(raw);
           if (errBody?.error === 'daily_limit_reached') msg = errBody.message || "You've used today's AI requests. The limit resets at midnight UTC.";
           else if (errBody?.error === 'pro_required') msg = 'AI marking is a Pro feature. Please upgrade.';
-          else if (errBody?.error === 'rate_limited') msg = `Rate-limited by the AI provider${errBody.message ? `: ${errBody.message}` : ''}. Wait a moment and try again.`;
-          else if (errBody?.error === 'model_unavailable') msg = "AI marking is temporarily unavailable — the AI provider isn't reachable right now. Try again later; if it persists, it needs a look at the server config.";
+          else if (errBody?.error === 'rate_limited') msg = `${errBody.message || 'Lots of students are using the AI right now. Please try again in a minute.'} Your answer is still here.`;
+          else if (errBody?.error === 'model_unavailable') msg = 'AI marking is unavailable right now. Please try again later. Your answer is still here.';
           else if (errBody?.error === 'answer_too_long') msg = 'Your answer is too long — please trim it under 12,000 characters.';
           else if (errBody?.error === 'no_output') msg = errBody.message || 'The AI returned no output. Try a longer or more specific answer.';
-          else if (errBody?.error) msg = `Error: ${errBody.error}${errBody.message ? ` — ${errBody.message}` : ''}.`;
+          else if (errBody?.error) msg = errBody.message || httpErrorMessage(resp.status);
         } catch (_) {
           // Non-JSON body — likely an HTML error page from the host.
           console.error('[ai-feedback] marking failed', resp.status, raw);

@@ -7,7 +7,7 @@
  * is told to award marks ONLY for points present in the scheme, not on
  * general examiner vibes.
  *
- * Powered by Groq (Llama 3.3 70B). Required Vercel env vars:
+ * Powered by Groq (models listed in _groq.js). Required Vercel env vars:
  *   GROQ_API_KEY, SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY
  *
  * Pro-gated via Supabase (same pattern as /api/mark-essay).
@@ -20,9 +20,9 @@ const { consumeAiCall, quotaExceeded } = require('./_ai-quota');
 let groq = null;
 let supabaseAdmin = null;
 function initClients() {
-  if (!process.env.GROQ_API_KEY)              return { code: 502, body: { error: 'groq_api_key_missing',  message: 'GROQ_API_KEY env var is not set on Cloudflare.' } };
-  if (!process.env.SUPABASE_URL)              return { code: 502, body: { error: 'supabase_url_missing',    message: 'SUPABASE_URL env var is not set on Cloudflare.' } };
-  if (!process.env.SUPABASE_SERVICE_ROLE_KEY) return { code: 502, body: { error: 'supabase_key_missing',    message: 'SUPABASE_SERVICE_ROLE_KEY env var is not set on Cloudflare.' } };
+  if (!process.env.GROQ_API_KEY)              return { code: 502, body: { error: 'groq_api_key_missing',  message: 'AI marking is unavailable right now. Please try again later.' } };
+  if (!process.env.SUPABASE_URL)              return { code: 502, body: { error: 'supabase_url_missing',    message: 'AI marking is unavailable right now. Please try again later.' } };
+  if (!process.env.SUPABASE_SERVICE_ROLE_KEY) return { code: 502, body: { error: 'supabase_key_missing',    message: 'AI marking is unavailable right now. Please try again later.' } };
   if (!groq) groq = new Groq({ apiKey: process.env.GROQ_API_KEY });
   if (!supabaseAdmin) {
     supabaseAdmin = createClient(
@@ -191,13 +191,13 @@ module.exports = async function handler(req, res) {
 
     const text = completion.choices?.[0]?.message?.content || '';
     if (!text.trim()) {
-      return res.status(502).json({ error: 'no_output', message: 'Groq returned an empty response.' });
+      return res.status(502).json({ error: 'no_output', message: 'The AI did not return an answer. Please try again.' });
     }
     let result;
     try { result = JSON.parse(text); }
     catch (e) {
       console.error('mark-against-scheme: failed to parse Groq JSON', text.slice(0, 500));
-      return res.status(502).json({ error: 'parse_failed', message: 'Groq returned malformed JSON.' });
+      return res.status(502).json({ error: 'parse_failed', message: 'The AI did not return a clear answer. Please try again.' });
     }
 
     // Clamp + sanity-check

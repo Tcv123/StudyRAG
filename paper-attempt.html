@@ -1964,9 +1964,9 @@ builtins.input = __qbq_input
                     const j = JSON.parse(body);
                     if (j?.error === 'daily_limit_reached') msg = j.message || "You've used today's AI requests. The limit resets at midnight UTC.";
                     else if (j?.error === 'pro_required') msg = 'AI marking is a Pro feature.';
-                    else if (j?.error === 'rate_limited') msg = 'Rate-limited by the AI provider. Wait a moment and try again.';
-                    else if (j?.error === 'model_unavailable') msg = "AI marking is temporarily unavailable — the AI provider isn't reachable right now. Try again later; if it persists, it needs a look at the server config.";
-                    else if (j?.error) msg = `${j.error}${j.message ? ` — ${j.message}` : ''}`;
+                    else if (j?.error === 'rate_limited') msg = `${j.message || 'Lots of students are using the AI right now. Please try again in a minute.'} Your answer is saved.`;
+                    else if (j?.error === 'model_unavailable') msg = 'AI marking is unavailable right now. Please try again later. Your answer is saved.';
+                    else if (j?.error) msg = j.message || httpErrorMessage(resp.status);
                   } catch (_) {
                     // Usually a Vercel HTML error page — console only, never the UI.
                     console.error('[paper-attempt] AI marking failed', resp.status, body);

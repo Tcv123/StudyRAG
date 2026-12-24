@@ -1,7 +1,7 @@
 /**
  * AI essay marking — backend for ai-feedback.html.
  *
- * Powered by Groq (Llama 3.3 70B). Free tier on https://console.groq.com.
+ * Powered by Groq (models listed in _groq.js). Free tier on https://console.groq.com.
  * The API key MUST stay server-side; if it shipped in the browser, anyone
  * could extract it and burn through the daily quota.
  *
@@ -25,9 +25,9 @@ const { bandsFor, rubricRules, renderBands } = require('./_mark-bands');
 let groq = null;
 let supabaseAdmin = null;
 function initClients() {
-  if (!process.env.GROQ_API_KEY)              return { code: 502, body: { error: 'groq_api_key_missing',  message: 'GROQ_API_KEY env var is not set on Cloudflare.' } };
-  if (!process.env.SUPABASE_URL)              return { code: 502, body: { error: 'supabase_url_missing',    message: 'SUPABASE_URL env var is not set on Cloudflare.' } };
-  if (!process.env.SUPABASE_SERVICE_ROLE_KEY) return { code: 502, body: { error: 'supabase_key_missing',    message: 'SUPABASE_SERVICE_ROLE_KEY env var is not set on Cloudflare.' } };
+  if (!process.env.GROQ_API_KEY)              return { code: 502, body: { error: 'groq_api_key_missing',  message: 'AI marking is unavailable right now. Please try again later.' } };
+  if (!process.env.SUPABASE_URL)              return { code: 502, body: { error: 'supabase_url_missing',    message: 'AI marking is unavailable right now. Please try again later.' } };
+  if (!process.env.SUPABASE_SERVICE_ROLE_KEY) return { code: 502, body: { error: 'supabase_key_missing',    message: 'AI marking is unavailable right now. Please try again later.' } };
   if (!groq) groq = new Groq({ apiKey: process.env.GROQ_API_KEY });
   if (!supabaseAdmin) {
     supabaseAdmin = createClient(
@@ -187,7 +187,7 @@ module.exports = async function handler(req, res) {
     const text = completion.choices?.[0]?.message?.content || '';
     if (!text.trim()) {
       await refund();
-      return res.status(502).json({ error: 'no_output', message: 'Groq returned an empty response.' });
+      return res.status(502).json({ error: 'no_output', message: 'The AI did not return an answer. Please try again.' });
     }
 
     let feedback;
@@ -196,7 +196,7 @@ module.exports = async function handler(req, res) {
     } catch (e) {
       console.error('mark-essay: failed to parse Groq JSON', text.slice(0, 500));
       await refund();
-      return res.status(502).json({ error: 'parse_failed', message: 'Groq returned malformed JSON.' });
+      return res.status(502).json({ error: 'parse_failed', message: 'The AI did not return a clear answer. Please try again.' });
     }
 
     // Clamp awarded to [0, marks].
