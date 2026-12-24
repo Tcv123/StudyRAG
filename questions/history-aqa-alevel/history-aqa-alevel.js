@@ -4076,6 +4076,2042 @@ const HISTORY_AQA_ALEVEL_QUESTIONS = {
    }
   ]
  },
+ "1F.1": {
+  "name": "Industrial Britain: Pressure for Change, 1783–1812",
+  "green": [
+   {
+    "q": "Which body was made up of peers and bishops?",
+    "options": [
+     "The House of Lords",
+     "The House of Commons",
+     "The Privy Council",
+     "The Cabinet"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was a \"rotten borough\"?",
+    "options": [
+     "A town with bad drains",
+     "A county with no Member",
+     "A seat held by a Radical",
+     "A seat with very few voters"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was a \"pocket borough\"?",
+    "options": [
+     "A seat that cost nothing to contest",
+     "A seat that was won by a pickpocket",
+     "A seat that was controlled by a patron",
+     "A seat that was open to every man"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the county voting qualification before 1832?",
+    "options": [
+     "A house that was worth £10 a year in rent",
+     "Freehold land worth 40 shillings a year",
+     "Payment of a poll tax of one shilling",
+     "Service in the army for at least ten years"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Prime Minister proposed a small reform of Parliament in 1785?",
+    "options": [
+     "William Pitt the Younger",
+     "Lord Liverpool",
+     "Lord Melbourne",
+     "Charles James Fox"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who wrote \"Rights of Man\"?",
+    "options": [
+     "Edmund Burke",
+     "William Cobbett",
+     "Jeremy Bentham",
+     "Thomas Paine"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was founded in 1792 to demand votes for working men?",
+    "options": [
+     "The Anti-Corn Law League",
+     "The Reform League",
+     "The London Corresponding Society",
+     "The Primrose League"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does \"industrialisation\" mean?",
+    "options": [
+     "A change from town life to village life as people left their work in factories",
+     "A change from farming and craft work to large-scale production by machine",
+     "A change from private business to factories that were owned by the government",
+     "A change from the use of coal and iron to the use of wood and water power"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which industry led the way in the use of factories?",
+    "options": [
+     "Cotton",
+     "Shipbuilding",
+     "Pottery",
+     "Brewing"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which partner of Matthew Boulton improved the steam engine?",
+    "options": [
+     "George Stephenson",
+     "Richard Arkwright",
+     "Samuel Crompton",
+     "James Watt"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was King of Britain from 1760 to 1820?",
+    "options": [
+     "George IV",
+     "William IV",
+     "George III",
+     "George II"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How old was William Pitt when he became Prime Minister in December 1783?",
+    "options": [
+     "34",
+     "24",
+     "44",
+     "54"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was the leading Whig opponent of Pitt?",
+    "options": [
+     "Charles James Fox",
+     "Lord Liverpool",
+     "Henry Dundas",
+     "Spencer Perceval"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What fund did Pitt set up in 1786 to reduce the national debt?",
+    "options": [
+     "The Poor Rate",
+     "The War Chest",
+     "The Privy Purse",
+     "The Sinking Fund"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which new tax did Pitt bring in from 1799 to pay for war?",
+    "options": [
+     "Window tax",
+     "Land tax",
+     "Income tax",
+     "Salt tax"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which year did Britain go to war with revolutionary France?",
+    "options": [
+     "1789",
+     "1793",
+     "1801",
+     "1815"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which group led the Irish rebellion of 1798?",
+    "options": [
+     "The United Irishmen",
+     "The Fenians",
+     "The Orange Order",
+     "The Land League"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which Act joined Ireland to Great Britain from 1801?",
+    "options": [
+     "The Act of Settlement",
+     "The Catholic Relief Act",
+     "The Irish Church Act",
+     "The Act of Union"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which Prime Minister was shot dead in the House of Commons in 1812?",
+    "options": [
+     "William Pitt",
+     "Lord Grenville",
+     "Spencer Perceval",
+     "The Duke of Portland"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which political group was suspicious of royal power and more open to religious freedom?",
+    "options": [
+     "The Tories",
+     "The Whigs",
+     "The Luddites",
+     "The Loyalists"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did supporters of the old system defend it before 1832?",
+    "options": [
+     "They said that it represented interests, such as land and trade, and not numbers",
+     "They said that it gave every man a vote, so that no further change was needed",
+     "They said that it had been designed by the Whigs to weaken the House of Lords",
+     "They said that it kept the monarch out of politics and gave power to the people"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was meant by \"virtual representation\"?",
+    "options": [
+     "Members were chosen by letter, so that voters did not have to leave home",
+     "Members spoke only for those who had paid for their election expenses",
+     "Members were chosen by the King and were then approved by the Lords",
+     "Members spoke for the whole nation, even for places that did not elect them"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the French Revolution hold back reform in Britain?",
+    "options": [
+     "It removed the need for reform, because France gave the vote to Englishmen",
+     "It ended public interest in politics, as no news was allowed into Britain",
+     "It let ministers present all demands for change as a step towards revolution",
+     "It led to the closing of Parliament from 1793 until the peace of 1815"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What were the \"Gagging Acts\" of 1795?",
+    "options": [
+     "Laws that stopped Members from speaking for longer than an hour",
+     "Laws that limited public meetings and widened the law of treason",
+     "Laws that banned all newspapers that were sold outside London",
+     "Laws that prevented the King from choosing his own ministers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Where did most early factory owners find their capital?",
+    "options": [
+     "From family, partners and profits that were put back into the firm",
+     "From government grants that were paid to any man with a new idea",
+     "From the sale of shares to thousands of people on the stock market",
+     "From loans that were made by the King of France and by Dutch banks"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did industry gather in particular regions?",
+    "options": [
+     "Parliament told each region which goods it was allowed to make",
+     "Factory owners wished to be as near as possible to London",
+     "The climate in the south and east made machines rust quickly",
+     "Coal, water, ports and skilled labour were found close together"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Speenhamland system?",
+    "options": [
+     "Paupers were sent to a central workhouse and were paid according to their skill",
+     "Farmers were given land in return for employing the poor from the nearest town",
+     "Wages were topped up from the rates according to the price of bread and family size",
+     "Bread was sold at half price to those who could prove that they had been to church"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Malthus's ideas affect the debate on the Poor Law?",
+    "options": [
+     "They suggested that relief should be doubled so that population could grow faster",
+     "They suggested that relief encouraged large families and so made poverty worse",
+     "They suggested that poverty would end if all land were shared out among the poor",
+     "They suggested that factories should replace farms, so that food would be cheaper"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What power did the monarch still have over government in 1783?",
+    "options": [
+     "The King chose his ministers and could use honours and posts to win votes in Parliament",
+     "The King had no part in government and could not refuse any law that Parliament had passed",
+     "The King led debates in the Commons and could dismiss any Member who had voted against him",
+     "The King alone set taxes, and Parliament met only when he needed advice on foreign affairs"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did George III dismiss the Fox-North coalition in 1783?",
+    "options": [
+     "He wanted Fox to lead a new ministry without the help of North",
+     "He had been told to do so by the voters in a general election",
+     "He believed that the coalition was too friendly to the Tories",
+     "He hated Fox and used the India Bill to bring the ministry down"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Pitt win the election of 1784?",
+    "options": [
+     "He had promised votes for all men, while the coalition wanted to end all elections",
+     "He had won the American war, while the coalition had wanted to continue the fighting",
+     "He had the King's patronage and a good public name, while the coalition was unpopular",
+     "He had the support of Fox, while the King had tried to have him removed from office"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Pitt improve the nation's finances after 1783?",
+    "options": [
+     "He raised duties on tea so that people would drink beer that was made in Britain",
+     "He cut duties on goods such as tea to defeat smuggling and simplified customs",
+     "He stopped paying the army and the navy and sold most of the ships to France",
+     "He borrowed large sums from Spain and gave up all collection of customs duties"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the Eden Treaty of 1786?",
+    "options": [
+     "A trade agreement with France that lowered tariffs",
+     "A peace treaty with America that fixed the borders",
+     "An alliance with Prussia against the French king",
+     "A plan with Ireland for a single customs system"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the French Revolution divide the Whigs?",
+    "options": [
+     "Fox feared it, but Portland and others admired it and moved to live in Paris",
+     "All the Whigs admired it, but they could not agree on who should visit France",
+     "All the Whigs opposed it, but they could not agree on when war should begin",
+     "Fox welcomed it, but Portland and others were alarmed and joined Pitt in 1794"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did some historians speak of \"Pitt's reign of terror\"?",
+    "options": [
+     "Thousands of radicals were executed, and Parliament was closed for ten years",
+     "The army took over the running of each town, and all newspapers were abolished",
+     "Habeas corpus was suspended, radicals were tried and public meetings were limited",
+     "The King was put on trial, and members of the nobility were sent to prison"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did changes in farming support industry?",
+    "options": [
+     "Enclosure ended farming in most counties, so that all food had to be imported",
+     "Enclosure and better methods fed a growing population with fewer workers per acre",
+     "Common land was given to the poor, who no longer needed to look for paid work",
+     "Farmers gave up growing corn and used all of their fields to grow raw cotton"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the war with France cause hardship after 1793?",
+    "options": [
+     "Trade was disrupted, taxes and food prices rose, and harvests failed in several years",
+     "Trade increased, taxes and food prices fell, and harvests were good in every year",
+     "Wages rose so quickly that employers had to close down and workers went to France",
+     "The government stopped importing goods from the colonies in order to save its money"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Pitt want union with Ireland after 1798?",
+    "options": [
+     "He feared a Spanish landing and wanted to give Ireland away",
+     "He wanted Irish Members to help him pass laws against the King",
+     "He wanted to end the power of Protestant landowners in Britain",
+     "He feared a French landing and wanted closer control of Ireland"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Pitt resign in 1801?",
+    "options": [
+     "George III refused to allow the union of the two parliaments",
+     "The Commons had voted to make peace with Napoleon at once",
+     "George III refused to allow Catholics to sit in Parliament",
+     "The Whigs had won a general election with a large majority"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Orders in Council of 1807 do?",
+    "options": [
+     "They ended the war at sea with France, which helped exporters to reach new markets",
+     "They limited neutral trade with Napoleon's Europe, which hurt British exporters",
+     "They gave factory workers the right to strike, which hurt cotton manufacturers",
+     "They ended the slave trade in British ships, which hurt the port of Liverpool"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "Which is the best judgement on the role of banking in industrial growth?",
+    "options": [
+     "It helped the flow of credit, but most fixed capital came from families and profits",
+     "It provided nearly all the capital, since early factories were too costly for families",
+     "It had no role, since factory owners used only goods and never used money or credit",
+     "It held industry back, since the banks had agreed among themselves not to lend"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How secure was the political system in 1783?",
+    "options": [
+     "It was close to collapse, as the army and the navy had both joined the reformers",
+     "It was fully secure, as nobody in Britain had yet asked for any kind of change",
+     "It had already been reformed, so that critics had nothing left to complain about",
+     "It faced criticism after defeat in America, but the elite was still firmly in control"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Was Pitt a reformer?",
+    "options": [
+     "Yes in everything, since he had given the vote to working men and to Catholics by 1801",
+     "No, since he had opposed all change in finance, trade and Parliament since the year 1783",
+     "Yes in finance and administration, but he dropped political reform when it met resistance",
+     "No, since he left all decisions on policy to George III and to the House of Lords"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What best explains the weakness of radicalism in the 1790s?",
+    "options": [
+     "A lack of any grievances, since food was cheap and wages were high all through the war",
+     "Loyalism and repression together, at a time when France had made reform seem dangerous",
+     "The skill of Fox, who had persuaded radicals to join the army and to fight against France",
+     "The success of reform, since Parliament had already met most of the demands of the radicals"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How revolutionary were economic changes by 1812?",
+    "options": [
+     "Dramatic in cotton and iron, but most people still worked on farms or in small workshops",
+     "Complete, as most people already worked in large factories that were driven by steam",
+     "Hardly noticeable, as no factory, canal or steam engine had been built by that date",
+     "Limited to farming, as there had been no growth in industry since the war began in 1793"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How serious was the threat of revolution in Britain between 1792 and 1801?",
+    "options": [
+     "So serious that the royal family had to leave London and govern from the city of York",
+     "Entirely invented by ministers, as there were no radical groups anywhere in Britain",
+     "Greater than in France, as the British army had refused to obey its orders since 1789",
+     "Real enough to frighten ministers, but radicals were few, divided and closely watched"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Did the war with France help or harm the British economy?",
+    "options": [
+     "It helped every industry equally and led to a steady fall in the price of bread",
+     "It harmed every industry equally and led to the closing of all the coal mines",
+     "It helped iron, arms and farming but harmed some exports and living standards",
+     "It had no effect, because the British economy did not depend on foreign trade"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How should the Act of Union be judged?",
+    "options": [
+     "It solved the Irish question by giving Catholics full rights from the start",
+     "It met a military need but left Catholics with a grievance that would grow",
+     "It gave Ireland its own parliament and so satisfied most of the nationalists",
+     "It was reversed in the next year, so that it had no lasting effect on Ireland"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the most important change in government between 1783 and 1812?",
+    "options": [
+     "The Prime Minister and Cabinet grew stronger, though royal support still mattered greatly",
+     "The King took back full control and ruled without any ministers or meetings of Parliament",
+     "The Commons became democratic, as all the rotten boroughs had been abolished by the Tories",
+     "The Lords lost its powers, as peers were no longer allowed to serve in the Cabinet"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which overall judgement on 1783 to 1812 is best supported?",
+    "options": [
+     "Political change ran ahead of economic change, and war gave rulers a reason to extend the vote",
+     "There was no change in politics or in the economy, since the war had stopped all development",
+     "Economic and political change moved together, and by 1812 Britain was an industrial democracy",
+     "Economic change ran ahead of political change, and war gave rulers a reason to resist reform"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "1F.2": {
+  "name": "Industrial Britain: Government and a Changing Society, 1812–32",
+  "green": [
+   {
+    "q": "Which large town had no Member of its own before 1832?",
+    "options": [
+     "Bristol",
+     "Manchester",
+     "Liverpool",
+     "Norwich"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Where were peaceful protesters killed by cavalry in August 1819?",
+    "options": [
+     "St Peter's Field, Manchester",
+     "Newhall Hill, Birmingham",
+     "Kennington Common, London",
+     "Hyde Park, London"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which Prime Minister carried the Great Reform Act of 1832?",
+    "options": [
+     "The Duke of Wellington",
+     "Sir Robert Peel",
+     "Lord John Russell",
+     "Earl Grey"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who led the Birmingham Political Union?",
+    "options": [
+     "Feargus O'Connor",
+     "William Lovett",
+     "Thomas Attwood",
+     "John Bright"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which railway opened in 1830 to join two northern cities?",
+    "options": [
+     "Stockton and Darlington",
+     "Liverpool and Manchester",
+     "London and Birmingham",
+     "Leeds and Selby"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who were the Luddites?",
+    "options": [
+     "Workers who broke machines between 1811 and 1816",
+     "Farm workers who burned hayricks in the year 1830",
+     "Factory owners who refused to use steam engines",
+     "Members of Parliament who opposed all factory laws"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which name did rioting farm workers use in 1830?",
+    "options": [
+     "King Ludd",
+     "Rebecca",
+     "Robin Hood",
+     "Captain Swing"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Swing rioters destroy?",
+    "options": [
+     "Power looms",
+     "Railway lines",
+     "Threshing machines",
+     "Steam pumps"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Combination Acts of 1799 and 1800 ban?",
+    "options": [
+     "Factories joining together to build a canal or a railway",
+     "Workers joining together to ask for better pay or hours",
+     "Towns joining together to elect a Member of Parliament",
+     "Churches joining together to run a school or a hospital"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Radical tailor led the campaign to repeal the Combination Acts?",
+    "options": [
+     "Francis Place",
+     "Robert Owen",
+     "William Allan",
+     "George Howell"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who ran the model mill village of New Lanark?",
+    "options": [
+     "Titus Salt",
+     "Richard Arkwright",
+     "Francis Place",
+     "Robert Owen"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was Prime Minister from 1812 to 1827?",
+    "options": [
+     "Lord Grey",
+     "Lord Sidmouth",
+     "Lord Liverpool",
+     "George Canning"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Corn Law of 1815 do?",
+    "options": [
+     "Banned the sale of British wheat to all foreign countries in time of war",
+     "Banned foreign wheat until the home price reached 80 shillings a quarter",
+     "Set a low price for bread so that poor families in towns could afford it",
+     "Set a limit on the amount of wheat that a single farmer was able to grow"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which plot of 1820 aimed to murder the Cabinet?",
+    "options": [
+     "The Cato Street Conspiracy",
+     "The Gunpowder Plot",
+     "The Pentrich Rising",
+     "The Spa Fields Plot"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who, as Home Secretary, set up the Metropolitan Police in 1829?",
+    "options": [
+     "Lord Sidmouth",
+     "William Huskisson",
+     "Lord Palmerston",
+     "Robert Peel"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who won the County Clare election of 1828?",
+    "options": [
+     "Wolfe Tone",
+     "Charles Parnell",
+     "Daniel O'Connell",
+     "Isaac Butt"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Act of 1829 allow Catholics to do?",
+    "options": [
+     "Set up their own parliament in Dublin",
+     "Sit in Parliament and hold most public posts",
+     "Collect a tithe from the Protestants",
+     "Choose the bishops of the Church of England"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which minister lowered tariffs at the Board of Trade in the 1820s?",
+    "options": [
+     "William Huskisson",
+     "Lord Eldon",
+     "Lord Sidmouth",
+     "George Canning"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which religious movement was founded by John Wesley?",
+    "options": [
+     "Quakerism",
+     "Calvinism",
+     "Unitarianism",
+     "Methodism"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which King died in June 1830, which led to a general election?",
+    "options": [
+     "George III",
+     "William IV",
+     "George IV",
+     "Edward VII"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "What were the Six Acts of 1819?",
+    "options": [
+     "Laws passed after Peterloo to give seats in Parliament to six northern towns",
+     "Laws passed after Peterloo to limit meetings, drilling and cheap newspapers",
+     "Laws passed before Peterloo that gave workers the right to form trade unions",
+     "Laws passed before Peterloo to raise wages and to cut the price of bread"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which events of 1828 to 1830 opened the way to reform?",
+    "options": [
+     "Catholic emancipation split the Tories, and Wellington refused all reform",
+     "The Whigs lost their leaders, and the King asked Peel to extend the vote",
+     "The Lords voted to abolish themselves, and a new constitution was needed",
+     "The Radicals won a majority, and they forced Wellington to join with them"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What happened after the Lords rejected the Reform Bill in October 1831?",
+    "options": [
+     "There was a general strike that lasted for a year",
+     "The bill was given up until after the next reign",
+     "The Lords were closed until they voted in favour",
+     "There were riots in Bristol, Nottingham and Derby"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What were the \"Days of May\" in 1832?",
+    "options": [
+     "A festival in which reformers celebrated the passing of the Act in each of the new boroughs",
+     "A set of battles between the army and the political unions in the streets of Birmingham",
+     "A crisis in which Wellington could not form a ministry and the King gave way over new peers",
+     "A period of debate in which the Commons threw out the bill and the Lords then restored it"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the 1832 Act do to seats?",
+    "options": [
+     "It took them from all of the counties and gave them to the city of London",
+     "It took them from 56 small boroughs and gave new ones to towns and counties",
+     "It made every constituency equal in size, with one Member for each of them",
+     "It doubled the number of Members, so that no old borough had to lose a seat"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who gained the vote in the boroughs in 1832?",
+    "options": [
+     "Men in property worth at least £10 a year",
+     "Men who had worked for at least ten years",
+     "All men who had been born in that borough",
+     "All men and women who paid local taxes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the government respond to Luddism?",
+    "options": [
+     "It set up a minimum wage and closed the factories that used wide frames",
+     "It took no action, because it was too busy with the war against Napoleon",
+     "It gave each of the Luddites a pension and a passage to a new colony",
+     "It made machine breaking punishable by death and sent about 12,000 troops"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What were the main causes of the Swing riots?",
+    "options": [
+     "High wages, a shortage of workers, new railways and cheap foreign corn",
+     "The loss of the vote, the end of slavery, new schools and high rents",
+     "Low wages, winter unemployment, threshing machines and harsh poor relief",
+     "The Factory Act, the new workhouses, cholera and the Chartist petition"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Place and Hume want to repeal the Combination Acts?",
+    "options": [
+     "They believed that unions would take over the factories and run them for the workers",
+     "They believed that unions would fade away once they were legal and wages were free",
+     "They believed that unions would vote for the Tories if they were given legal rights",
+     "They believed that unions would fight for Britain in a new war against the French"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Owen do at New Lanark?",
+    "options": [
+     "He cut hours, employed no children under ten, and built a school and a fair shop",
+     "He raised hours, employed very young children, and paid them in beer and bread",
+     "He gave the mill to the workers, closed the school and moved to the south coast",
+     "He banned machines, made cloth by hand and sold it only to the people in the village"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the Corn Law of 1815 so unpopular in towns?",
+    "options": [
+     "It seemed to make bread so cheap that the bakers had to close",
+     "It put a tax on bread that was used to pay for the workhouses",
+     "It stopped farmers from selling their corn to anyone in a town",
+     "It seemed to keep bread dear to protect the income of landowners"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did unrest rise so sharply between 1815 and 1820?",
+    "options": [
+     "Peace brought high wages, a lack of workers, cheap bread and an end to taxes on the poor",
+     "War with America had begun again, and all young men were being called up to fight in it",
+     "Peace brought unemployment, returning soldiers, dear bread and taxes on goods for the poor",
+     "Parliament had been closed since the year 1815, and so there was no other way to protest"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Liverpool's government respond to unrest before 1821?",
+    "options": [
+     "It gave votes to the main towns, ended the Corn Law and freed all prisoners",
+     "It suspended habeas corpus, used spies and soldiers and passed the Six Acts",
+     "It resigned from office and let the Whigs hold an election on the question",
+     "It ignored the unrest, as ministers believed that it would end by itself"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why have the years after 1822 been called a time of \"Liberal Tory\" rule?",
+    "options": [
+     "New ministers such as Peel, Canning and Huskisson carried reforms in law and trade",
+     "New ministers from the Whig Party took all the main posts and gave votes to workers",
+     "The Tories changed their name to the Liberals and promised to abolish the monarchy",
+     "The Tories gave up office, although they agreed to support a Liberal government"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Peel do as Home Secretary in the 1820s?",
+    "options": [
+     "He raised the number of crimes punished by death, closed the prisons and used the army",
+     "He gave the magistrates a salary, ended trial by jury and brought in torture for thieves",
+     "He ended transportation, freed all prisoners and gave the work of police to the churches",
+     "He cut the number of crimes punished by death, improved prisons and set up a police force"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Wellington agree to Catholic emancipation in 1829?",
+    "options": [
+     "He wished to please George IV, who was himself a Catholic",
+     "He hoped to win the support of the Ultra Tories at last",
+     "He feared civil war in Ireland after O'Connell's victory",
+     "He had promised it to the voters in the election of 1826"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Catholic emancipation affect the Tory Party?",
+    "options": [
+     "It united the party, which then stayed in power without a break until the 1840s",
+     "It split the party, and the angry Ultras helped to bring down Wellington in 1830",
+     "It had no effect, as the Tories had always supported equal rights for Catholics",
+     "It made the party more popular, as most voters in England had been in favour"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was cheap political printing important in this period?",
+    "options": [
+     "Papers such as Cobbett's spread radical ideas among working people",
+     "Papers such as The Times were given away free by the government",
+     "Papers were read only by ministers, who learned about discontent",
+     "Papers were banned from printing news about Parliament or prices"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the importance of Methodism to working people?",
+    "options": [
+     "It gave them weapons and money for revolt, though its leaders were loyal to the French Republic",
+     "It taught them that religion was false, though its leaders remained ministers of the Church",
+     "It taught them to give up work, though its leaders owned most of the new cotton factories",
+     "It gave them self-respect and skills in speaking and organising, though its leaders urged obedience"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the campaign against slavery develop between 1823 and 1832?",
+    "options": [
+     "A new society asked for the slave trade to be brought back, since sugar had become too expensive",
+     "Slavery had been ended in 1807, so campaigners turned their attention to children in cotton mills",
+     "A new society used petitions, women's groups and pledges by candidates to press for an end to slavery",
+     "Campaigners gave up petitions and sent an armed force to set free the people held in Jamaica"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "Which is the best judgement on the 1832 Reform Act?",
+    "options": [
+     "A revolution that handed power to the workers and ended the influence of the landowners",
+     "A cautious measure that kept landed power but proved that the system could be changed",
+     "A minor change that nobody noticed, since the same people voted in the same places",
+     "A mistake that was put right in 1835, when the old rotten boroughs were brought back"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which evidence best shows continuity after 1832?",
+    "options": [
+     "There was still no secret ballot, and landowners still filled the Commons and Cabinets",
+     "There was a new Parliament in which over half of the Members were factory workers",
+     "There were no contested elections, since all the seats were in the hands of the King",
+     "There were annual elections, just as there had been all through the eighteenth century"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Was popular pressure or party politics more important in 1830 to 1832?",
+    "options": [
+     "Unrest had no effect at all, as ministers did not know that any meetings had been held",
+     "Party did not matter, because both Whigs and Tories had voted for the bill from the start",
+     "Party alone mattered, because the public was not interested in reform before the Act",
+     "Unrest frightened the elite, but it was the Whigs' control of government that carried the bill"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How far was Luddism blind opposition to progress?",
+    "options": [
+     "It was entirely blind, as workers broke every machine that they could find anywhere",
+     "It was not opposition at all, as the Luddites wanted more machines to be brought in",
+     "It was often a planned defence of wages and custom, aimed at particular employers",
+     "It was mostly a French plot, as the leaders had been trained and paid by Napoleon"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which best compares Luddism with the Swing riots?",
+    "options": [
+     "Both were led by the middle class, one in favour of free trade and one against it",
+     "Both defended workers against machines and hardship, one in textiles and one on farms",
+     "Both won a minimum wage from Parliament, one for weavers and one for farm workers",
+     "Both took place in the same villages, one in the summer and one in the winter"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Was Britain close to revolution between 1815 and 1820?",
+    "options": [
+     "Distress was deep, but protest was local, mostly peaceful and lacked united leadership",
+     "A national rising had already begun, and the government had lost control of most cities",
+     "There was no unrest of any kind, as the end of the war had brought prosperity to all",
+     "The army had joined the radicals, who failed only because the King agreed to abdicate"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How real was the change from \"reactionary\" to \"liberal\" Toryism in 1822?",
+    "options": [
+     "The change was complete, since every minister left office and the vote was given to all men",
+     "There was no change of any kind, since the same men did the same jobs from 1812 until 1830",
+     "The change went the other way, since policy was far more liberal before 1822 than after it",
+     "The tone and some ministers changed, but earlier policies continued and better trade helped"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the Tories lose power in 1830?",
+    "options": [
+     "A defeat in war, a royal scandal and Wellington's sudden support for the Whigs",
+     "The loss of the vote by landowners, who had always supported the Tory Party",
+     "Divisions over Catholics, distress and Wellington's flat refusal of any reform",
+     "The success of radicals, who had won more than half of the seats in Parliament"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What best explains the limited results of radical protest before 1830?",
+    "options": [
+     "Radicals had no followers, as most working people had already been given the vote",
+     "Property owners feared disorder and backed a government that was ready to use force",
+     "The government gave way each time, so that protest had no reason to become larger",
+     "Radicals had been banned from printing, so that nobody had heard of their demands"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which overall judgement on 1812 to 1832 is best supported?",
+    "options": [
+     "A narrow system survived by repression and then by timely concession, and it was changed but not overthrown",
+     "A narrow system was overthrown by a rising of workers, and it was replaced with votes for all adult men",
+     "A broad system was made narrower by the Tories, and it was changed back to its old form by the Whigs",
+     "A broad system stayed exactly as it was, since no important law was passed by Parliament in the period"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "1F.3": {
+  "name": "Industrial Britain: Political Change and Social Reform, 1832–46",
+  "green": [
+   {
+    "q": "How many points did the People's Charter have?",
+    "options": [
+     "Three",
+     "Ten",
+     "Six",
+     "Twelve"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which Chartist leader owned the \"Northern Star\"?",
+    "options": [
+     "William Lovett",
+     "Feargus O'Connor",
+     "Henry Vincent",
+     "Joseph Sturge"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Welsh town saw a Chartist rising in November 1839?",
+    "options": [
+     "Newport",
+     "Swansea",
+     "Cardiff",
+     "Merthyr Tydfil"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who wrote the 1830 letter on \"Yorkshire slavery\"?",
+    "options": [
+     "Michael Sadler",
+     "John Fielden",
+     "Edwin Chadwick",
+     "Richard Oastler"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which peer led the campaign for factory reform in the Commons from 1833?",
+    "options": [
+     "Lord Melbourne",
+     "Lord Brougham",
+     "Lord Ashley, later Shaftesbury",
+     "Lord John Russell"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the 1833 Factory Act create?",
+    "options": [
+     "A factory in each town",
+     "Four factory inspectors",
+     "A tax on all machines",
+     "A minimum wage for men"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which group was banned from working underground in 1842?",
+    "options": [
+     "Women, girls and boys under ten",
+     "All boys and men under the age of twenty",
+     "All men over sixty and all foreign workers",
+     "Irish workers and those who had no family"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who wrote the 1842 report on the sanitary condition of the working people?",
+    "options": [
+     "John Snow",
+     "Robert Owen",
+     "Samuel Smiles",
+     "Edwin Chadwick"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which thinker is linked with utilitarianism?",
+    "options": [
+     "Thomas Malthus",
+     "Samuel Smiles",
+     "Jeremy Bentham",
+     "Thomas Paine"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which year was the Poor Law Amendment Act passed?",
+    "options": [
+     "1795",
+     "1834",
+     "1847",
+     "1870"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were parishes grouped into by the 1834 Act?",
+    "options": [
+     "Poor Law unions",
+     "County councils",
+     "School districts",
+     "Health boards"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was a workhouse?",
+    "options": [
+     "A factory where skilled people were trained to use new machines",
+     "A hostel where travelling workers could stay for a small charge",
+     "A school where the children of mill workers were taught to read",
+     "A building where paupers lived and worked in return for relief"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did \"less eligibility\" mean?",
+    "options": [
+     "Only those who had paid the poor rate should be given help when they were ill",
+     "Women and children should receive less food than men who did the same work",
+     "Life in the workhouse should be worse than that of the poorest worker outside",
+     "Paupers from other parishes should be sent back to the place of their birth"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who led the Whig governments of 1834 and 1835 to 1841?",
+    "options": [
+     "Sir Robert Peel",
+     "Lord Melbourne",
+     "Lord Liverpool",
+     "Benjamin Disraeli"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who issued the Tamworth Manifesto in 1834?",
+    "options": [
+     "Sir Robert Peel",
+     "Lord John Russell",
+     "Lord Grey",
+     "The Duke of Wellington"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which Act of 1835 gave towns elected councils?",
+    "options": [
+     "The Public Health Act",
+     "The Factory Act",
+     "The Poor Law Amendment Act",
+     "The Municipal Corporations Act"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was ended in most of the British Empire by an Act of 1833?",
+    "options": [
+     "Transportation",
+     "Free trade",
+     "Slavery",
+     "Income tax"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who were the two main leaders of the Anti-Corn Law League?",
+    "options": [
+     "Feargus O'Connor and William Lovett",
+     "Richard Cobden and John Bright",
+     "Lord Ashley and Richard Oastler",
+     "Robert Peel and James Graham"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which year were the Corn Laws repealed?",
+    "options": [
+     "1846",
+     "1832",
+     "1841",
+     "1851"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What disaster struck Ireland from 1845?",
+    "options": [
+     "The Fenian Rising",
+     "A cholera epidemic",
+     "The Tithe War",
+     "The Great Famine"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "Which were three of the six points of the Charter?",
+    "options": [
+     "Free trade, votes for women and an elected House of Lords",
+     "Free schools, a shorter day and an end to the monarchy",
+     "Secret ballot, votes for all men and annual parliaments",
+     "Payment of voters, home rule and the end of the Poor Law"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the difference between \"moral force\" and \"physical force\" Chartists?",
+    "options": [
+     "One wanted religious reform, and the other wanted sport to be taught in schools",
+     "One trusted in petitions and education, and the other in the threat of violence",
+     "One was led by the clergy, and the other was led by officers in the regular army",
+     "One supported the 1832 Act, and the other wished to go back to the old system"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the end of the Corn Laws in 1846 affect Chartism?",
+    "options": [
+     "It suggested that Parliament could act for the people, which weakened the case for the Charter",
+     "It raised the price of bread, which brought many new members to the movement in the 1850s",
+     "It removed the vote from farmers, who then became the main supporters of the Charter",
+     "It was the first of the six points to be won, so that the leaders asked for the other five"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Bank Charter Act of 1844 do?",
+    "options": [
+     "It closed the Bank of England and gave its business to the country banks",
+     "It allowed any person to print money as long as the notes were signed",
+     "It gave factory owners the right to borrow without paying any interest",
+     "It limited the issue of notes and tied the Bank of England's notes to gold"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who supported the Ten-Hour Movement?",
+    "options": [
+     "Most economists, all mill owners, the Whig ministers and the Bank of England",
+     "Only the workers, because no one else in Britain had heard of the campaign",
+     "Workers, some Tory landowners, some mill owners and evangelical Christians",
+     "Only the Chartists, who made the ten-hour day one of the six points"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What were the main terms of the 1833 Factory Act for textile mills?",
+    "options": [
+     "No children under sixteen; those aged over sixteen limited to four hours, with some training",
+     "No children under nine; those aged nine to twelve limited to nine hours, with some schooling",
+     "No women at night; those with children limited to five hours, with a free meal at midday",
+     "No men over sixty; those aged under sixty limited to ten hours, with a paid holiday"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was the 1833 Act important in spite of its limits?",
+    "options": [
+     "Inspectors were paid by the state, so the law could at last be enforced",
+     "Inspectors were chosen by the workers, so owners lost all their power",
+     "It applied to every kind of workplace, so that nobody was left outside",
+     "It banned child labour completely, so that all the children went to school"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did utilitarians want from the Poor Law?",
+    "options": [
+     "A local, varied system that was run by the clergy and squires",
+     "A generous system that would remove all differences of wealth",
+     "A temporary system that would be closed down after five years",
+     "A uniform, efficient system run on rational rules by experts"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the 1834 Act intend for the able-bodied poor?",
+    "options": [
+     "Relief at home, with extra money for each child in the family",
+     "Free land in the colonies, with a paid passage for each of them",
+     "Relief only inside a workhouse, so that they would look for work",
+     "A job in a state factory, with a fixed wage and an eight-hour day"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was there strong opposition to the new Poor Law in the North?",
+    "options": [
+     "Factory workers had no slumps, so that they objected to any rates at all",
+     "Factory workers faced short slumps, for which the workhouse was unsuitable",
+     "Northern towns had no poor people, so that workhouses would stand empty",
+     "Northern landowners had already built workhouses that were far stricter"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Tamworth Manifesto say?",
+    "options": [
+     "The Conservatives accepted the 1832 Act and would reform proven abuses",
+     "The Conservatives would repeal the 1832 Act and restore rotten boroughs",
+     "The Conservatives would give votes to all men and pay their Members",
+     "The Conservatives would break up the Union and give up the Corn Laws"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the Whigs lose support in the later 1830s?",
+    "options": [
+     "They had ended all taxes, so that the army and the navy could not be paid",
+     "They had quarrelled with Queen Victoria, who refused to speak to Melbourne",
+     "They had repealed the Corn Laws, which made farmers vote for the Chartists",
+     "They depended on Irish and Radical votes and ran up a deficit in a trade slump"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Peel win the election of 1841?",
+    "options": [
+     "The party had promised to repeal the Corn Laws, and voters in the towns gave it their support",
+     "The Whigs did not take part, as Melbourne had died in the month before the election was held",
+     "The party was better organised, and voters trusted him on order, the Church and the economy",
+     "The Chartists were allowed to vote for the first time, and most of them were Conservatives"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Peel do in his budget of 1842?",
+    "options": [
+     "He ended income tax and raised duties on all goods from abroad",
+     "He brought back income tax and cut duties on hundreds of goods",
+     "He gave each worker a pension and paid for it by selling land",
+     "He closed the Bank of England and began to print paper money"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Peel cut tariffs?",
+    "options": [
+     "He believed that cheaper goods would raise demand, trade and living standards",
+     "He believed that dearer goods would protect factory owners from their rivals",
+     "He had been told to do so by the Chartists, who were a majority in the House",
+     "He wished to punish the factory owners who had voted for the Whigs in 1841"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the case made by the Anti-Corn Law League?",
+    "options": [
+     "Repeal would bring dearer bread, fewer imports, higher rents and a larger army",
+     "Repeal would protect farmers, close the ports and keep workers on the land",
+     "Repeal would give votes to workers, abolish the Lords and end the monarchy",
+     "Repeal would bring cheaper bread, more exports, fairer rents and peace among nations"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was the Anti-Corn Law League so effective as a pressure group?",
+    "options": [
+     "It had weapons, secret aims, foreign leaders and the support of the farm workers",
+     "It had the support of the Queen, the Church, the Lords and all the landowners",
+     "It had money, clear aims, trained speakers, cheap post and middle-class voters",
+     "It had seats in the Cabinet, control of the army and its own private police force"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the famine in Ireland affect the Corn Laws?",
+    "options": [
+     "It persuaded landowners that the Corn Laws should be made stricter",
+     "It gave Peel an urgent reason to do what he already thought was right",
+     "It proved to Peel that the Irish did not want any food from abroad",
+     "It led the League to give up its campaign so as to help the farmers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Conservative backbenchers rebel against Peel in 1846?",
+    "options": [
+     "They felt that he had betrayed the landed interest and the promises of 1841",
+     "They felt that he had not gone far enough and should give votes to workers",
+     "They felt that he had been too kind to Disraeli and to the Chartist leaders",
+     "They felt that he had been wrong to oppose repeal for such a long time"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the \"railway mania\" of the 1840s affect Britain?",
+    "options": [
+     "Investment stopped, jobs were lost and demand for iron fell, but road and canal owners grew rich",
+     "The state built and owned all the lines, which were then sold cheaply to the landowners",
+     "Few lines were built, since Parliament had refused to pass any railway bill until 1850",
+     "Investment, jobs and demand for iron rose, but many investors lost money when it collapsed"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "Why did Chartism fail in the short term?",
+    "options": [
+     "Parliament was weak and divided, but the Chartists had very few supporters in the North",
+     "Its demands had already been met by 1839, so that there was no need for the movement",
+     "Parliament was united against it, while its leaders were divided over aims and methods",
+     "Its leaders were paid by the government to give up the campaign in each of its regions"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How should the long-term importance of Chartism be judged?",
+    "options": [
+     "It had no importance, since not one of its six points has ever been made into law",
+     "It trained working people in politics, and five of its six points later became law",
+     "It was important only for its land plan, which gave farms to most of its members",
+     "It was important only in Wales, because no meetings were held in other places"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was factory reform passed even though many ministers believed in free markets?",
+    "options": [
+     "Evidence about children was shocking, and children could not be called free agents",
+     "Most ministers had worked in mills as children and wanted to punish the owners",
+     "Factory owners asked for strict laws, because these would raise the price of cloth",
+     "The Queen threatened to give up her throne if the factories were not inspected"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Was the 1834 Act mainly about saving money or changing behaviour?",
+    "options": [
+     "Neither: its only purpose was to provide free medical care and schooling for the poorest children",
+     "Only money: its authors said that they had no interest in how the poor lived or behaved",
+     "Only behaviour: its authors said that costs could rise without any limit if this improved morals",
+     "Both: ratepayers wanted lower costs, and reformers wanted independent, hard-working labourers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How far did the 1834 Act achieve its aims?",
+    "options": [
+     "Costs rose at once, and outdoor relief was given to more people than at any earlier time",
+     "Costs did not change, but outdoor relief was ended completely in all parts of the country",
+     "Costs fell at first, but outdoor relief went on and practice varied from place to place",
+     "Costs fell to nothing, because there were no longer any paupers to be found by the year 1840"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Were the Whig reforms of 1833 to 1841 inspired by principle?",
+    "options": [
+     "Entirely: cost and pressure had no influence, as ministers acted from religious belief alone",
+     "Partly: humanitarian and utilitarian ideas mattered, but so did cost, order and pressure",
+     "Not at all: the reforms were all written by the Tories and opposed by the Whig ministers",
+     "Only in Ireland: there were no reforms in any other part of the country until after 1841"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Did Peel betray his party in 1846?",
+    "options": [
+     "He put what he saw as the national interest first, but he failed to carry his party with him",
+     "He carried out the promise that he had made in 1841, and so most of his party was satisfied",
+     "He acted only to help the landowners, and so his party had no reason to be angry with him",
+     "He was forced by his party to repeal the laws, though he had wished to keep them for ever"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the most important reason for the repeal of the Corn Laws?",
+    "options": [
+     "The Chartists' violence, which had left the government with no choice",
+     "The Queen's order, which Peel was bound by the constitution to obey",
+     "The Whigs' refusal, which had made Peel look for allies in Ireland",
+     "Peel's belief in freer trade, which the League and the famine made urgent"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How fair is it to call Peel the founder of modern Conservatism?",
+    "options": [
+     "He set up all the local clubs, but he had no ideas about how to govern",
+     "He opposed all reform, but he held his party together until he died",
+     "He set out the idea of careful reform, but he left a broken party behind him",
+     "He gave votes to workers, but he lost each of the elections he fought"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which overall judgement on 1832 to 1846 is best supported?",
+    "options": [
+     "The reformed Parliament did nothing, since all of the reforms were made by the town councils",
+     "The reformed Parliament governed more actively, but still in the interests of those with property",
+     "The reformed Parliament was controlled by workers, who used it to take over land and factories",
+     "The reformed Parliament was closed by the Queen, who ruled through Melbourne and then Peel"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "1F.4": {
+  "name": "Industrial Britain: Economy, Society and Politics, 1846–85",
+  "green": [
+   {
+    "q": "Which organisation campaigned from 1865 for votes for all men?",
+    "options": [
+     "The National Reform Union",
+     "The Liberal Registration Association",
+     "The Hampden Clubs",
+     "The Reform League"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which Conservative guided the Second Reform Act through the Commons?",
+    "options": [
+     "William Gladstone",
+     "Robert Lowe",
+     "Benjamin Disraeli",
+     "Lord Palmerston"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which year was the Second Reform Act passed?",
+    "options": [
+     "1832",
+     "1867",
+     "1872",
+     "1884"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which engineer built London's great sewers after 1858?",
+    "options": [
+     "Joseph Bazalgette",
+     "Isambard Brunel",
+     "Thomas Telford",
+     "Robert Stephenson"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does ASE stand for?",
+    "options": [
+     "Association of Skilled Employers",
+     "Assembly of Scottish Economists",
+     "Alliance of Spinners in England",
+     "Amalgamated Society of Engineers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which city did the Trades Union Congress first meet in 1868?",
+    "options": [
+     "London",
+     "Glasgow",
+     "Manchester",
+     "Leeds"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who wrote \"Self-Help\", published in 1859?",
+    "options": [
+     "Charles Dickens",
+     "Samuel Smiles",
+     "Henry Mayhew",
+     "Thomas Carlyle"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which party did Whigs, Radicals and Peelites come together to form in 1859?",
+    "options": [
+     "The Liberal Party",
+     "The Labour Party",
+     "The Unionist Party",
+     "The Chartist Party"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was Prime Minister for most of the years 1855 to 1865?",
+    "options": [
+     "Lord Melbourne",
+     "William Gladstone",
+     "Lord Salisbury",
+     "Lord Palmerston"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was Prime Minister from 1868 to 1874?",
+    "options": [
+     "Benjamin Disraeli",
+     "Lord Derby",
+     "William Gladstone",
+     "Lord Palmerston"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Forster's Education Act of 1870 set up?",
+    "options": [
+     "Free universities",
+     "School boards",
+     "Church courts",
+     "Training colleges"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Ballot Act of 1872 introduce?",
+    "options": [
+     "Secret voting",
+     "Votes for women",
+     "Annual elections",
+     "Payment of Members"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which Conservative Prime Minister passed the Public Health Act of 1875?",
+    "options": [
+     "Sir Robert Peel",
+     "Lord Derby",
+     "Lord Salisbury",
+     "Benjamin Disraeli"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who led the Irish Home Rule party from 1880?",
+    "options": [
+     "Daniel O'Connell",
+     "Isaac Butt",
+     "Charles Stewart Parnell",
+     "Michael Collins"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which Act gave the vote to many farm workers?",
+    "options": [
+     "The Second Reform Act, 1867",
+     "The Third Reform Act, 1884",
+     "The Ballot Act, 1872",
+     "The Corrupt Practices Act, 1883"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was held in the Crystal Palace in 1851?",
+    "options": [
+     "The Great Exhibition",
+     "The first TUC",
+     "The last Chartist meeting",
+     "A peace conference"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What name is given to the years of falling prices after 1873?",
+    "options": [
+     "The Hungry Forties",
+     "The Golden Age",
+     "The Long Boom",
+     "The Great Depression"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which Irish organisation was founded in 1879 to fight for tenants?",
+    "options": [
+     "The Orange Order",
+     "The Catholic Association",
+     "The Land League",
+     "The United Irishmen"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who won fame for the Midlothian campaign of 1879 to 1880?",
+    "options": [
+     "Joseph Chamberlain",
+     "William Gladstone",
+     "Benjamin Disraeli",
+     "Lord Hartington"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Radical mayor cleared slums in Birmingham in the 1870s?",
+    "options": [
+     "Joseph Chamberlain",
+     "Richard Cross",
+     "Charles Dilke",
+     "John Bright"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did the Liberal reform bill of 1866 fail?",
+    "options": [
+     "A group of Conservatives led by Disraeli said that it did not go far enough",
+     "The Queen refused to sign it, since she had not been asked for her opinion",
+     "The Reform League opposed it and stopped Members from entering Parliament",
+     "A group of Liberals led by Robert Lowe joined the Conservatives against it"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Disraeli accept such a wide borough franchise in 1867?",
+    "options": [
+     "He wanted to destroy his own party so as to form one with Gladstone",
+     "He had been ordered to do so by the Queen and by Napoleon III",
+     "He wanted to win a triumph for his party and to \"dish the Whigs\"",
+     "He had promised the Chartists in 1848 that he would carry the Charter"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the effect of the 1867 Act on the electorate?",
+    "options": [
+     "It fell by half, because many people in small towns lost their votes",
+     "It roughly doubled, to about two million men in England and Wales",
+     "It stayed the same, because the Act changed only the number of seats",
+     "It rose to include all adult men, but not women, in the whole country"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the 1851 census show about towns?",
+    "options": [
+     "Over half of the people of England and Wales lived in them for the first time",
+     "About one in ten people lived in them, which was fewer than there had been in 1801",
+     "Everyone lived in them, since there were no longer any people working on the land",
+     "Fewer people lived in them than in 1831, because so many had died from cholera"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did living conditions change between 1848 and 1870?",
+    "options": [
+     "Conditions became worse in each year, because all public health laws had been repealed",
+     "All slums were cleared by 1850, and every family was given a new house with a garden",
+     "There was no change of any kind, because no law on public health was passed until 1875",
+     "Improvement was real but uneven: some towns built sewers while many slums remained"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was the 1848 Public Health Act of limited effect?",
+    "options": [
+     "It covered only London, where the vestries had already built a system of sewers",
+     "It was never passed by the Lords, so that no local board could ever be set up",
+     "Most towns could choose whether to act, and many ratepayers did not want to pay",
+     "It made all towns build sewers in a year, which was not possible with so few men"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What made the \"new model\" unions different from earlier ones?",
+    "options": [
+     "Low fees, no officials, no benefits and members from every kind of work",
+     "High fees, paid officials, benefits and members from the skilled trades",
+     "Secret oaths, armed members, violent strikes and leaders from the clergy",
+     "Free entry, elected Members, land plans and leaders from the aristocracy"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Samuel Smiles teach?",
+    "options": [
+     "People could improve their lives through hard work, thrift and character",
+     "People could improve their lives only if the state gave them land and money",
+     "People could not improve their lives, because poverty was the will of God",
+     "People could improve their lives by joining together to overthrow the rich"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the repeal of the Corn Laws change party politics?",
+    "options": [
+     "The Whigs split, and Peel became the leader of the Radicals until his death in 1850",
+     "The Conservatives were united, and they stayed in office for the next twenty years",
+     "The Whigs were destroyed, and the Chartists became the second party in Parliament",
+     "The Conservatives split, and Peel's followers moved over time towards the Liberals"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What ideas held the Liberal Party together?",
+    "options": [
+     "High tariffs, a strong Church, a large army and no reform",
+     "State ownership, high wages, free housing and an elected king",
+     "Free trade, low taxes, religious freedom and careful reform",
+     "Rule by landowners, war with France and an end to free trade"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was Gladstone's main success at the Treasury in the 1850s and 1860s?",
+    "options": [
+     "He raised tariffs again and spent the money on new railways",
+     "He cut tariffs further and kept public spending and taxes low",
+     "He ended free trade and brought in a tax on imported bread",
+     "He nationalised the banks and the largest cotton companies"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Britain enjoy a boom between about 1850 and 1873?",
+    "options": [
+     "It led the world in industry, transport and finance while trade was growing fast",
+     "It had stopped trading abroad and grew all of the food that its people needed",
+     "It had won large areas of Europe in war and closed their factories to rivals",
+     "It had fewer people to feed, because most of the workers had moved to America"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was Gladstone's first government seen as a great reforming ministry?",
+    "options": [
+     "It reformed housing, food, health and factories and gave pensions to the old",
+     "It ended the monarchy, the Lords, the Empire and the Union with Ireland",
+     "It repealed the Corn Laws, abolished slavery and passed the new Poor Law",
+     "It reformed the civil service, army, schools, voting and Irish Church and land"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Gladstone lose the election of 1874?",
+    "options": [
+     "His reforms had been so popular that Liberals did not think that they needed to vote",
+     "He had promised higher taxes, a new war and a larger navy, which nobody had wanted",
+     "His reforms had offended many groups, such as brewers, Nonconformists and army officers",
+     "He had refused all reform, so that Radicals, workers and the Irish voted against him"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What social reforms did Disraeli's government pass in 1875 to 1876?",
+    "options": [
+     "Laws on old age pensions, sick pay, free meals and votes for women",
+     "Laws on housing, public health, food and drugs, and trade unions",
+     "Laws on slavery, factory children, the poor and town corporations",
+     "Laws on Home Rule, Irish land, the Irish Church and universities"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How is \"Tory democracy\" usually explained?",
+    "options": [
+     "The idea that Conservatives should win workers by reform and pride in nation and Empire",
+     "The idea that Conservatives should let workers choose the leader and all of the ministers",
+     "The idea that Conservatives should give up the monarchy in return for the votes of workers",
+     "The idea that Conservatives should join with the Liberals against the Irish and the Radicals"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was British farming in difficulty after the mid-1870s?",
+    "options": [
+     "High tariffs on foreign grain and a run of fine harvests raised prices",
+     "The Corn Laws were brought back, and so nobody abroad would buy British grain",
+     "Farm workers had been given land, and so there were no large farms any longer",
+     "Cheap grain from America and a run of wet harvests cut prices and incomes"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Gladstone's Irish Land Act of 1881 grant?",
+    "options": [
+     "The \"three Rs\": reading, writing and arithmetic for tenants",
+     "Home Rule, with a parliament in Dublin for Irish affairs only",
+     "The \"three Fs\": fair rents, fixity of tenure and free sale",
+     "Free land, taken from English landlords without any payment"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Redistribution Act of 1885 do?",
+    "options": [
+     "It gave two extra Members to each of the small boroughs",
+     "It created mostly single-member seats of more equal size",
+     "It gave votes to women who owned property in the towns",
+     "It took all seats from Ireland and gave them to London"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How were regions of Britain divided by the 1880s?",
+    "options": [
+     "Industrial areas in the North and Midlands had grown fast, while parts of the rural South lagged behind",
+     "Rural areas in the South had grown fast, while northern towns had lost most of their people and industry",
+     "All regions had the same wages, jobs and housing, so that people no longer moved from place to place",
+     "Wales and Scotland had no industry, so that coal and iron were found only in the south-east of England"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "Which best explains why reform came in 1867 and not in the 1850s?",
+    "options": [
+     "Palmerston, who had supported it, had become Prime Minister for the first time",
+     "Chartist armies were more powerful in 1867 than they had been at any time before",
+     "Most Members had been elected in 1865 with a promise to give votes to all adults",
+     "Palmerston, who had opposed it, was dead, and both parties saw something to gain"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which best compares the Acts of 1832 and 1867?",
+    "options": [
+     "The first admitted rural workers, and the second the owners of factories",
+     "The first gave votes to all householders, and the second took them away",
+     "The first admitted the middle class, and the second many skilled urban workers",
+     "The first created the secret ballot, and the second gave votes to women"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which best describes the state's role in industrial society between 1785 and 1870?",
+    "options": [
+     "It moved from complete control of industry to leaving all things alone, even for children",
+     "It moved from leaving things alone to limited action, first for children and then for women",
+     "It stayed the same, because Parliament never passed any law about work or public health",
+     "It took over the ownership of mines and mills and then sold them back to private owners"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Gladstone or Disraeli: who did more for working people?",
+    "options": [
+     "Gladstone opened up opportunity, while Disraeli's laws touched daily life, though many were optional",
+     "Gladstone did nothing at all, while Disraeli gave the working class pensions, homes and free schools",
+     "Neither passed any laws, as both of them believed that Parliament should deal only with foreign affairs",
+     "Both passed exactly the same laws, as their parties had agreed on a single programme in the year 1868"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Was the \"Great Depression\" of 1873 to 1896 really a depression?",
+    "options": [
+     "Prices and profits rose and farming boomed, but output and real wages both collapsed",
+     "All production stopped for over twenty years, and most of the banks had to close",
+     "Nothing changed, since the term was invented by historians for an earlier period",
+     "Prices and profits fell and farming suffered, but output and real wages went on rising"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the Irish question become so central by 1885?",
+    "options": [
+     "Ireland had left the Union in 1870, and both parties were hoping to persuade it to return",
+     "Irish landlords had led a rising against the Crown, and the army had not been able to stop it",
+     "Land, nationalism and Parnell's disciplined party could no longer be ignored at Westminster",
+     "Irish voters had all supported the Conservatives, who had promised Home Rule since 1846"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How democratic was Britain by 1885?",
+    "options": [
+     "All adults could vote in secret, and the Lords had been abolished in the year before",
+     "About two in three men could vote in secret, but women and many poorer men could not",
+     "Only a few landowners could vote in public, as they had been able to do since 1783",
+     "All men could vote, but there had been no elections since the Ballot Act of 1872"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did public health improve more after 1866 than before?",
+    "options": [
+     "Laws began to compel councils to act, and medical knowledge and engineering had improved",
+     "Laws were repealed, so that private companies could at last build whatever they wished to",
+     "Cholera had disappeared by itself, so that sewers and clean water were no longer needed",
+     "Towns had stopped growing, since most of the workers had returned to live in the country"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the best judgement on mid-Victorian prosperity?",
+    "options": [
+     "It was enjoyed only by landowners, as the wages of all workers had fallen in each year since 1850",
+     "It was shared equally, as the richest and the poorest had the same income by the end of the period",
+     "It was an illusion, as Britain produced less coal, iron and cloth in 1873 than it had done in 1846",
+     "It was real and spread wider than before, but old age, illness or loss of work still meant poverty"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which overall judgement on 1846 to 1885 is best supported?",
+    "options": [
+     "Britain became poorer, worse governed and less democratic, though class and region had ceased to matter",
+     "Britain stayed as it had been in 1846, since neither party had been willing to pass any reforms at all",
+     "Britain became richer, better governed and more democratic, though class, region and Ireland still divided it",
+     "Britain became a republic with votes for all, though the Empire and the Church were left as they had been"
+    ],
+    "answer": 2
+   }
+  ]
+ },
  "1H.1": {
   "name": "Tsarist and Communist Russia: Preserving Autocracy, 1855–94",
   "green": [

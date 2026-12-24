@@ -58,6 +58,7 @@ module.exports = {
   topics: {
     ...list('1C', 'Tudors', ['Henry VII, 1485–1509', 'Henry VIII, 1509–47', 'Mid-Tudor Crisis, 1547–63', 'Triumph of Elizabeth, 1563–1603']),
     ...list('1D', 'Stuart Britain', ['Monarchs and Parliaments, 1603–29', 'Revolution, 1629–49', 'Republic to Restored Monarchy, 1649–78', 'Constitutional Monarchy, 1678–1702']),
+    ...list('1F', 'Industrial Britain', ['Pressure for Change, 1783–1812', 'Government and a Changing Society, 1812–32', 'Political Change and Social Reform, 1832–46', 'Economy, Society and Politics, 1846–85']),
     ...list('1H', 'Tsarist and Communist Russia', ['Preserving Autocracy, 1855–94', 'Collapse of Autocracy, 1894–1917', 'Communist Dictatorship, 1917–41', 'Stalinism and Reaction, 1941–64']),
     ...list('1K', 'USA', ['The Gilded Age, 1865–90', 'Populism, Progressivism and Imperialism, 1890–1920', 'Crisis of Identity, 1920–45', 'The Superpower, 1945–75']),
     ...list('1L', 'Quest for Stability: Germany', ['The Kaiserreich, 1871–1914', 'Empire to Democracy, 1914–29', 'The Nazi Experiment, 1929–49', 'Division to Unity, 1949–91']),

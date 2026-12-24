@@ -1,0 +1,80 @@
+# Economy, society and politics in Britain, 1846-85
+## green
+@history-edexcel-alevel/1D.1.green 17,18,19
+@history-edexcel-alevel/1D.2.green 20
+@history-edexcel-alevel/1D.3.green 10,13
+@history-edexcel-alevel/1D.4.green 18
+Which party did Whigs, Radicals and Peelites come together to form in 1859? | The Liberal Party | The Labour Party | The Unionist Party | The Chartist Party
+Who was Prime Minister for most of the years 1855 to 1865? | Lord Palmerston | Lord Melbourne | William Gladstone | Lord Salisbury
+Who was Prime Minister from 1868 to 1874? | William Gladstone | Benjamin Disraeli | Lord Derby | Lord Palmerston
+What did Forster's Education Act of 1870 set up? | School boards | Free universities | Church courts | Training colleges
+What did the Ballot Act of 1872 introduce? | Secret voting | Votes for women | Annual elections | Payment of Members
+Which Conservative Prime Minister passed the Public Health Act of 1875? | Benjamin Disraeli | Sir Robert Peel | Lord Derby | Lord Salisbury
+Who led the Irish Home Rule party from 1880? | Charles Stewart Parnell | Daniel O'Connell | Isaac Butt | Michael Collins
+Which Act gave the vote to many farm workers? | The Third Reform Act, 1884 | The Second Reform Act, 1867 | The Ballot Act, 1872 | The Corrupt Practices Act, 1883
+What was held in the Crystal Palace in 1851? | The Great Exhibition | The first TUC | The last Chartist meeting | A peace conference
+What name is given to the years of falling prices after 1873? | The Great Depression | The Hungry Forties | The Golden Age | The Long Boom
+Which Irish organisation was founded in 1879 to fight for tenants? | The Land League | The Orange Order | The Catholic Association | The United Irishmen
+Who won fame for the Midlothian campaign of 1879 to 1880? | William Gladstone | Joseph Chamberlain | Benjamin Disraeli | Lord Hartington
+Which Radical mayor cleared slums in Birmingham in the 1870s? | Joseph Chamberlain | Richard Cross | Charles Dilke | John Bright
+## amber
+@history-edexcel-alevel/1D.1.amber 17,19,20
+@history-edexcel-alevel/1D.2.amber 7,19,20
+@history-edexcel-alevel/1D.3.amber 8
+@history-edexcel-alevel/1D.4.amber 16
+How did the repeal of the Corn Laws change party politics? | The Conservatives split, and Peel's followers moved over time towards the Liberals | The Whigs split, and Peel became the leader of the Radicals until his death in 1850 | The Conservatives were united, and they stayed in office for the next twenty years | The Whigs were destroyed, and the Chartists became the second party in Parliament
+What ideas held the Liberal Party together? | Free trade, low taxes, religious freedom and careful reform | High tariffs, a strong Church, a large army and no reform | State ownership, high wages, free housing and an elected king | Rule by landowners, war with France and an end to free trade
+What was Gladstone's main success at the Treasury in the 1850s and 1860s? | He cut tariffs further and kept public spending and taxes low | He raised tariffs again and spent the money on new railways | He ended free trade and brought in a tax on imported bread | He nationalised the banks and the largest cotton companies
+Why did Britain enjoy a boom between about 1850 and 1873? | It led the world in industry, transport and finance while trade was growing fast | It had stopped trading abroad and grew all of the food that its people needed | It had won large areas of Europe in war and closed their factories to rivals | It had fewer people to feed, because most of the workers had moved to America
+Why was Gladstone's first government seen as a great reforming ministry? | It reformed the civil service, army, schools, voting and Irish Church and land | It reformed housing, food, health and factories and gave pensions to the old | It ended the monarchy, the Lords, the Empire and the Union with Ireland | It repealed the Corn Laws, abolished slavery and passed the new Poor Law
+Why did Gladstone lose the election of 1874? | His reforms had offended many groups, such as brewers, Nonconformists and army officers | His reforms had been so popular that Liberals did not think that they needed to vote | He had promised higher taxes, a new war and a larger navy, which nobody had wanted | He had refused all reform, so that Radicals, workers and the Irish voted against him
+What social reforms did Disraeli's government pass in 1875 to 1876? | Laws on housing, public health, food and drugs, and trade unions | Laws on old age pensions, sick pay, free meals and votes for women | Laws on slavery, factory children, the poor and town corporations | Laws on Home Rule, Irish land, the Irish Church and universities
+How is "Tory democracy" usually explained? | The idea that Conservatives should win workers by reform and pride in nation and Empire | The idea that Conservatives should let workers choose the leader and all of the ministers | The idea that Conservatives should give up the monarchy in return for the votes of workers | The idea that Conservatives should join with the Liberals against the Irish and the Radicals
+Why was British farming in difficulty after the mid-1870s? | Cheap grain from America and a run of wet harvests cut prices and incomes | High tariffs on foreign grain and a run of fine harvests raised prices | The Corn Laws were brought back, and so nobody abroad would buy British grain | Farm workers had been given land, and so there were no large farms any longer
+What did Gladstone's Irish Land Act of 1881 grant? | The "three Fs": fair rents, fixity of tenure and free sale | The "three Rs": reading, writing and arithmetic for tenants | Home Rule, with a parliament in Dublin for Irish affairs only | Free land, taken from English landlords without any payment
+What did the Redistribution Act of 1885 do? | It created mostly single-member seats of more equal size | It gave two extra Members to each of the small boroughs | It gave votes to women who owned property in the towns | It took all seats from Ireland and gave them to London
+How were regions of Britain divided by the 1880s? | Industrial areas in the North and Midlands had grown fast, while parts of the rural South lagged behind | Rural areas in the South had grown fast, while northern towns had lost most of their people and industry | All regions had the same wages, jobs and housing, so that people no longer moved from place to place | Wales and Scotland had no industry, so that coal and iron were found only in the south-east of England
+## red
+@history-edexcel-alevel/1D.1.red 6,7
+@history-edexcel-alevel/1D.2.red 9
+Gladstone or Disraeli: who did more for working people? | Gladstone opened up opportunity, while Disraeli's laws touched daily life, though many were optional | Gladstone did nothing at all, while Disraeli gave the working class pensions, homes and free schools | Neither passed any laws, as both of them believed that Parliament should deal only with foreign affairs | Both passed exactly the same laws, as their parties had agreed on a single programme in the year 1868
+Was the "Great Depression" of 1873 to 1896 really a depression? | Prices and profits fell and farming suffered, but output and real wages went on rising | Prices and profits rose and farming boomed, but output and real wages both collapsed | All production stopped for over twenty years, and most of the banks had to close | Nothing changed, since the term was invented by historians for an earlier period
+Why did the Irish question become so central by 1885? | Land, nationalism and Parnell's disciplined party could no longer be ignored at Westminster | Ireland had left the Union in 1870, and both parties were hoping to persuade it to return | Irish landlords had led a rising against the Crown, and the army had not been able to stop it | Irish voters had all supported the Conservatives, who had promised Home Rule since 1846
+How democratic was Britain by 1885? | About two in three men could vote in secret, but women and many poorer men could not | All adults could vote in secret, and the Lords had been abolished in the year before | Only a few landowners could vote in public, as they had been able to do since 1783 | All men could vote, but there had been no elections since the Ballot Act of 1872
+Why did public health improve more after 1866 than before? | Laws began to compel councils to act, and medical knowledge and engineering had improved | Laws were repealed, so that private companies could at last build whatever they wished to | Cholera had disappeared by itself, so that sewers and clean water were no longer needed | Towns had stopped growing, since most of the workers had returned to live in the country
+What is the best judgement on mid-Victorian prosperity? | It was real and spread wider than before, but old age, illness or loss of work still meant poverty | It was enjoyed only by landowners, as the wages of all workers had fallen in each year since 1850 | It was shared equally, as the richest and the poorest had the same income by the end of the period | It was an illusion, as Britain produced less coal, iron and cloth in 1873 than it had done in 1846
+Which overall judgement on 1846 to 1885 is best supported? | Britain became richer, better governed and more democratic, though class, region and Ireland still divided it | Britain became poorer, worse governed and less democratic, though class and region had ceased to matter | Britain stayed as it had been in 1846, since neither party had been willing to pass any reforms at all | Britain became a republic with votes for all, though the Empire and the Church were left as they had been
+## w-green
+O4 | reforms of Gladstone's first government, 1868 to 1874. | Irish Church; Land Act; Education; Civil service; Army; Ballot; Unions
+O4 | reforms of Disraeli's second government, 1874 to 1880. | Artisans' Dwellings; Public Health; Food and Drugs; Unions; Factories; Merchant shipping
+O4 | reasons for the mid-Victorian boom. | Free trade; Railways; Steam; Lead over rivals; Finance; New markets
+O6 | steps towards democracy between 1846 and 1885. | Property test ended, 1858; 1867 Act; Secret ballot, 1872; Corrupt Practices Act, 1883; 1884 Act; Redistribution, 1885
+## w-amber
+@history-edexcel-alevel/1D.1.w-amber 4
+P10 | Explain why the Liberal Party was formed in 1859. | Peelites; Free trade; Italy; Palmerston; Weak Conservatives
+P10 | Explain why the Conservatives won the election of 1874. | Liberal divisions; Disraeli's speeches; Organisation; Middle-class voters; Drink trade
+P10 | Explain why Irish nationalism grew in the years 1846 to 1885. | Famine; Fenians; Land; Butt; Parnell; Votes of 1884
+## w-red
+E25 | The Second Reform Act did more than the Third to change British politics. | 1867: towns, party clubs; 1884: counties, equal seats, Ireland; Judgement
+X30 | Disraeli's social reforms of 1874 to 1880. ~ Disraeli kept the promise that he had made in his novels. In two crowded years he gave the working man a cleaner street, a safer dinner and a lawful union. No Liberal had done as much. ~ Disraeli had no programme at all. His ministers were surprised to find that he had nothing prepared. The laws came from officials, and most of them allowed councils to act without making them do so. ~ The reforms were good politics. A party of land needed the votes of towns, and laws that cost the taxpayer little were a cheap way to win them. | A: Acts of 1875, praise from Alexander Macdonald; exaggerates; B: Cross's words, few towns used the Housing Act; but Public Health Act was compulsory; C: 1867 voters, Crystal Palace speech; but lost in 1880; Judge each
+## practice
+O4 | effects of the Great Depression on British farming. | Lower prices; Lower rents; Workers leave; Turn to meat and milk; Bankrupt farmers
+@history-edexcel-alevel/1D.1.practice 3
+O4 | actions of Gladstone over Ireland before 1885. | Church Act, 1869; Land Act, 1870; Land Act, 1881; Coercion; Kilmainham agreement
+O4 | improvements in public health by 1885. | Sewers; Piped water; Medical officers; Slum clearance; Food laws; Falling death rate
+O6 | people who shaped politics between 1846 and 1885. | Russell; Palmerston; Derby; Gladstone; Disraeli; Bright; Lowe; Chamberlain; Parnell; Cross
+O6 | changes in working people's lives between 1846 and 1885. | Real wages; Bank holidays; Schools; Unions; Football; Excursions; Ten-hour day; Votes; Seaside
+O6 | differences between Gladstone and Disraeli. | Party; Religion; Empire; Finance; Ireland; Style; Relations with the Queen
+@history-edexcel-alevel/1D.1.practice 11
+@history-edexcel-alevel/1D.3.w-amber 2
+P10 | Explain why Parliament passed the Education Act of 1870. | 1867 voters; Foreign rivals; Few places; Religion; Forster
+P10 | Explain why Gladstone won the election of 1880. | Midlothian; Depression; Wars; Party organisation; Irish vote
+E25 | Gladstone's domestic reforms were more important than those of Disraeli in the years 1868 to 1885. | Gladstone: schools, ballot, army; Disraeli: health, unions; Judgement
+E25 | The working class gained little from the prosperity of the years 1846 to 1885. | For: poverty, casual labour; Against: wages, food, leisure; Judgement
+E25 | Governments failed to deal with the Irish question in the years 1846 to 1885. | For: famine, coercion, Parnell; Against: Church, land, votes; Judgement
+E25 | Party competition was the main cause of the extension of the vote in the years 1846 to 1885. | For: 1867, 1884 deal; Against: pressure, Liberal belief; Judgement
+E25 | The Liberal Party depended on Gladstone for its success in the years 1859 to 1885. | For: 1868, 1880; Against: Palmerston, free trade, Nonconformists; Judgement
+E25 | Laissez-faire had been abandoned by 1885. | For: health, schools, factories; Against: low taxes, Poor Law, optional laws; Judgement
+X30 | the reasons for the Second Reform Act. ~ It was a leap in the dark made by a gambler. Disraeli cared little what was in the bill as long as it was his name on the cover. ~ It was the harvest of twenty years. The skilled workers, with their unions, savings and sober habits, had proved their case, and both parties had come to accept it. ~ It was forced through by the crowd. When the railings fell in Hyde Park, Parliament remembered 1832 and moved quickly. | A: accepted Hodgkinson's amendment; but Derby also led; B: Gladstone in 1864, Rochdale; but most Members in 1865 were not keen; C: Reform League meetings of 1866 and 1867; but the crowds were mostly peaceful; Judge each
+X30 | the condition of the economy after 1873. ~ Britain had begun to decline. Germany and America had newer machines and better schools, while British owners lived on their fathers' ideas. ~ There was no decline, only change. Money moved from wheat to milk, from iron to steel and from goods to banking, and most families ate better than ever. ~ The talk of depression was the complaint of a class. Landlords and owners suffered from lower prices, and as they wrote the letters to the newspapers, they were believed. | A: steel output of rivals, tariffs abroad; but Britain still led world trade; B: real wages, services; but farming regions and the unemployed suffered; C: Royal Commissions, falling rents; but unemployment rose in some years; Judge each
+X30 | the policy of Gladstone towards Ireland up to 1885. ~ "My mission is to pacify Ireland," Gladstone said, and he meant it. No other minister had taken Irish wrongs so seriously or done so much to put them right. ~ Each of his laws came too late. The Church Act answered the Fenians and the second Land Act answered the Land League. Ireland learned that only disorder would make London listen. ~ His mistake was to think that the question was about land and religion. It was about nationality, and no Land Act could answer that. | A: 1869, 1870, 1881; but also coercion; B: timing after 1867 and 1879 to 1881; but his interest was older; C: Parnell's rise; but land hunger drove mass support; Judge each

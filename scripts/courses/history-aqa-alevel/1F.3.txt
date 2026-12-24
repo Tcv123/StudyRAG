@@ -1,0 +1,69 @@
+# Political change and social reform in Britain, 1832-46
+## green
+@history-edexcel-alevel/1D.1.green 13,15,16
+@history-edexcel-alevel/1D.2.green 12,13,14,15,18
+@history-edexcel-alevel/1D.4.green 9,10,12,14,15
+Who led the Whig governments of 1834 and 1835 to 1841? | Lord Melbourne | Sir Robert Peel | Lord Liverpool | Benjamin Disraeli
+Who issued the Tamworth Manifesto in 1834? | Sir Robert Peel | Lord John Russell | Lord Grey | The Duke of Wellington
+Which Act of 1835 gave towns elected councils? | The Municipal Corporations Act | The Public Health Act | The Factory Act | The Poor Law Amendment Act
+What was ended in most of the British Empire by an Act of 1833? | Slavery | Transportation | Free trade | Income tax
+Who were the two main leaders of the Anti-Corn Law League? | Richard Cobden and John Bright | Feargus O'Connor and William Lovett | Lord Ashley and Richard Oastler | Robert Peel and James Graham
+In which year were the Corn Laws repealed? | 1846 | 1832 | 1841 | 1851
+What disaster struck Ireland from 1845? | The Great Famine | The Fenian Rising | A cholera epidemic | The Tithe War
+## amber
+@history-edexcel-alevel/1D.1.amber 11,12,14
+@history-edexcel-alevel/1D.2.amber 3,14,16,17
+@history-edexcel-alevel/1D.4.amber 6,9,11
+What did the Tamworth Manifesto say? | The Conservatives accepted the 1832 Act and would reform proven abuses | The Conservatives would repeal the 1832 Act and restore rotten boroughs | The Conservatives would give votes to all men and pay their Members | The Conservatives would break up the Union and give up the Corn Laws
+Why did the Whigs lose support in the later 1830s? | They depended on Irish and Radical votes and ran up a deficit in a trade slump | They had ended all taxes, so that the army and the navy could not be paid | They had quarrelled with Queen Victoria, who refused to speak to Melbourne | They had repealed the Corn Laws, which made farmers vote for the Chartists
+Why did Peel win the election of 1841? | The party was better organised, and voters trusted him on order, the Church and the economy | The party had promised to repeal the Corn Laws, and voters in the towns gave it their support | The Whigs did not take part, as Melbourne had died in the month before the election was held | The Chartists were allowed to vote for the first time, and most of them were Conservatives
+What did Peel do in his budget of 1842? | He brought back income tax and cut duties on hundreds of goods | He ended income tax and raised duties on all goods from abroad | He gave each worker a pension and paid for it by selling land | He closed the Bank of England and began to print paper money
+Why did Peel cut tariffs? | He believed that cheaper goods would raise demand, trade and living standards | He believed that dearer goods would protect factory owners from their rivals | He had been told to do so by the Chartists, who were a majority in the House | He wished to punish the factory owners who had voted for the Whigs in 1841
+What was the case made by the Anti-Corn Law League? | Repeal would bring cheaper bread, more exports, fairer rents and peace among nations | Repeal would bring dearer bread, fewer imports, higher rents and a larger army | Repeal would protect farmers, close the ports and keep workers on the land | Repeal would give votes to workers, abolish the Lords and end the monarchy
+Why was the Anti-Corn Law League so effective as a pressure group? | It had money, clear aims, trained speakers, cheap post and middle-class voters | It had weapons, secret aims, foreign leaders and the support of the farm workers | It had the support of the Queen, the Church, the Lords and all the landowners | It had seats in the Cabinet, control of the army and its own private police force
+How did the famine in Ireland affect the Corn Laws? | It gave Peel an urgent reason to do what he already thought was right | It persuaded landowners that the Corn Laws should be made stricter | It proved to Peel that the Irish did not want any food from abroad | It led the League to give up its campaign so as to help the farmers
+Why did Conservative backbenchers rebel against Peel in 1846? | They felt that he had betrayed the landed interest and the promises of 1841 | They felt that he had not gone far enough and should give votes to workers | They felt that he had been too kind to Disraeli and to the Chartist leaders | They felt that he had been wrong to oppose repeal for such a long time
+How did the "railway mania" of the 1840s affect Britain? | Investment, jobs and demand for iron rose, but many investors lost money when it collapsed | Investment stopped, jobs were lost and demand for iron fell, but road and canal owners grew rich | The state built and owned all the lines, which were then sold cheaply to the landowners | Few lines were built, since Parliament had refused to pass any railway bill until 1850
+## red
+@history-edexcel-alevel/1D.1.red 4,5
+@history-edexcel-alevel/1D.2.red 4
+@history-edexcel-alevel/1D.4.red 3,4
+Were the Whig reforms of 1833 to 1841 inspired by principle? | Partly: humanitarian and utilitarian ideas mattered, but so did cost, order and pressure | Entirely: cost and pressure had no influence, as ministers acted from religious belief alone | Not at all: the reforms were all written by the Tories and opposed by the Whig ministers | Only in Ireland: there were no reforms in any other part of the country until after 1841
+Did Peel betray his party in 1846? | He put what he saw as the national interest first, but he failed to carry his party with him | He carried out the promise that he had made in 1841, and so most of his party was satisfied | He acted only to help the landowners, and so his party had no reason to be angry with him | He was forced by his party to repeal the laws, though he had wished to keep them for ever
+What was the most important reason for the repeal of the Corn Laws? | Peel's belief in freer trade, which the League and the famine made urgent | The Chartists' violence, which had left the government with no choice | The Queen's order, which Peel was bound by the constitution to obey | The Whigs' refusal, which had made Peel look for allies in Ireland
+How fair is it to call Peel the founder of modern Conservatism? | He set out the idea of careful reform, but he left a broken party behind him | He set up all the local clubs, but he had no ideas about how to govern | He opposed all reform, but he held his party together until he died | He gave votes to workers, but he lost each of the elections he fought
+Which overall judgement on 1832 to 1846 is best supported? | The reformed Parliament governed more actively, but still in the interests of those with property | The reformed Parliament did nothing, since all of the reforms were made by the town councils | The reformed Parliament was controlled by workers, who used it to take over land and factories | The reformed Parliament was closed by the Queen, who ruled through Melbourne and then Peel
+## w-green
+O4 | reforms passed by the Whigs between 1833 and 1836. | Slavery abolished; Factory Act; School grant; New Poor Law; Municipal Corporations Act
+O4 | economic reforms made by Peel. | Income tax; Lower tariffs; Bank Charter Act; Companies Act; Repeal of the Corn Laws
+O4 | methods of the Anti-Corn Law League. | Lectures; Pamphlets by post; By-elections; Registering voters; Fund-raising
+@history-edexcel-alevel/1D.1.w-green 4
+## w-amber
+P10 | Explain why the Whigs carried out so many reforms in the 1830s. | 1832; Humanitarian ideas; Utilitarians; Cost; Pressure; Commissions
+P10 | Explain why Peel became Prime Minister in 1841. | Tamworth; Party organisation; Whig debts; Church; Counties; His name
+P10 | Explain why the Corn Laws were repealed in 1846. | Peel's ideas; League; Famine; Trade; Whig votes; Fear of unrest
+@history-edexcel-alevel/1D.4.w-amber 2
+## w-red
+E25 | The Whig reforms of the 1830s did little to improve the lives of working people. | For: Poor Law, weak Factory Act; Against: inspectors, schools, slavery, towns; Judgement
+X30 | Sir Robert Peel as Prime Minister from 1841 to 1846. ~ Peel was the greatest statesman of his age. He took over a deficit and left a surplus, made food cheaper and gave Britain the sound money on which its long prosperity was built. ~ Peel was a brilliant administrator and a disastrous leader. He treated his followers as clerks, scorned their fears and then seemed surprised when they turned on him. He won an election with a party and governed without one. ~ Peel saved the aristocracy from itself. By giving up the Corn Laws he took away the strongest weapon of its enemies, and landed men went on ruling Britain for another generation. | A: budgets of 1842 and 1845, Bank Charter Act; credit also due to trade upturn; B: Maynooth, factory and sugar votes of 1844, 1846 split; but party had gained from him in 1841; C: calm of 1848, landed Cabinets; but the split kept Conservatives weak for years; Judge each
+## practice
+@history-edexcel-alevel/1D.1.w-green 3
+@history-edexcel-alevel/1D.4.w-green 2
+O4 | effects of railways by 1846. | Jobs; Iron and coal; Cheaper goods; Faster post; Losses in the crash
+O4 | actions taken by Peel over Ireland. | Clontarf banned; O'Connell tried; Maynooth grant; Devon Commission; Maize bought
+O6 | social reforms or inquiries between 1833 and 1846. | Factory Act, 1833; School grant; Poor Law, 1834; Prisons Act, 1835; Mines Act, 1842; Chadwick's report, 1842; Factory Act, 1844
+O6 | pressure groups or movements active between 1832 and 1846. | Chartists; League; Ten-Hour Movement; Anti-Poor Law; Anti-slavery; Repeal Association in Ireland; Unions
+O6 | reasons why Conservatives distrusted Peel by 1846. | 1829; Tariffs; Maynooth; Party votes; Cold manner; Corn Laws; Factory question
+@history-edexcel-alevel/1D.1.w-amber 3
+@history-edexcel-alevel/1D.2.practice 10
+P10 | Explain why slavery was abolished in most of the Empire in 1833. | Campaign; Jamaica revolt; Reformed Parliament; Payment to owners; Religion
+P10 | Explain why the Anti-Corn Law League had more success than the Chartists. | Single aim; Money; Voters; Links in Parliament; Peel agreed
+E25 | Peel destroyed the party that he had created. | For: 1846, style; Against: backbenchers, Disraeli, deep divisions; Judgement
+E25 | Humanitarian feeling was the main cause of social reform in the years 1832 to 1846. | For: slavery, mines, factories; Against: cost, utilitarians, politics; Judgement
+E25 | The Chartist movement was a serious threat to governments in the years 1838 to 1846. | For: Newport, strikes of 1842, numbers; Against: divisions, army, property; Judgement
+E25 | The repeal of the Corn Laws was a victory for the middle class over the aristocracy. | For: League, free trade; Against: Peel's choice, land still ruled; Judgement
+E25 | The years 1832 to 1846 saw the creation of modern political parties. | For: Tamworth, registration, clubs; Against: 1846, loose discipline; Judgement
+E25 | Government did more to help the economy than to help the poor in the years 1832 to 1846. | Economy: tariffs, banks; Poor: factories, relief; Judgement
+X30 | the reasons for the failure of Chartism up to 1846. ~ Chartism was a politics of hunger. When mills were idle its meetings were vast, and when work came back they melted away. ~ Chartism was beaten by a stronger state. Railways carried soldiers north in hours, magistrates read the leaders' letters and juries of property owners sent them to prison. ~ Chartism was killed by its own leaders. While Lovett wrote lessons and O'Connor sold plots of land, no one was left to lead a movement of millions. | A: 1839 and 1842 slumps support it; ignores political ideas; B: General Napier, 1839 arrests; but Napier used restraint; C: quarrels, land plan of 1845; but O'Connor also held it together; Judge each
+X30 | the new Poor Law. ~ The new law was the cruellest measure of the century. It broke up families and made misfortune a crime, in order to save the ratepayer a few pennies. ~ The new law was a necessary reform. It replaced fifteen thousand small and careless parishes with a system that could be inspected, and it brought schooling and doctors to children who had never known them. ~ The new law changed far less than friends or enemies claimed. In most places the same local men gave the same few shillings to the same poor people, under a new name. | A: separation, Andover; ignores variety; B: unions, inspectors, some medical care; ignores stigma; C: outdoor relief continued; but fear was new; Judge each
+X30 | the reasons for the repeal of the Corn Laws. ~ The League won repeal. For seven years Cobden and Bright taught the country its economics, and by 1846 Peel was only repeating their lessons. ~ The potato won repeal. Until the autumn of 1845 the Corn Laws seemed safe for years. It was a disease in a field that changed history. ~ Peel won repeal. He had been moving towards free trade since the 1820s, and neither the League nor the famine told him anything that he did not already believe. | A: funds, by-elections; but League made landowners stubborn; B: timing; but repeal did little for Ireland; C: Huskisson years, budgets of 1842 and 1845; but he had hidden this from his party; Judge each
