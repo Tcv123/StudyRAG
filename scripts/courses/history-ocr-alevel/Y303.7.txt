@@ -1,0 +1,69 @@
+# The reign of Richard I in England, 1189-1199
+## green
+@history-aqa-alevel/2A.4.green 1,2,4,14,15,19
+How long did Richard spend in England during his reign? | About six months | About six years | Three years | No time at all
+Which tax of 1188 had been raised to help pay for a crusade? | The Saladin Tithe | The Danegeld | The Thirteenth | The Carucage
+How much did the king of Scotland pay in 1189 to be free of the Treaty of Falaise? | 10,000 marks | 100 marks | 1,000 marks | 100,000 marks
+Of which diocese was William Longchamp bishop? | Ely | Durham | Lincoln | London
+Who replaced Longchamp as head of the government in 1191? | Walter of Coutances | Ranulf Glanvill | Stephen Langton | Geoffrey fitz Peter
+Who led a rebellion against Richard's government in 1193 to 1194? | John | Arthur | Philip II | William Marshal
+Which castle did Richard himself besiege in March 1194? | Nottingham | Dover | Rochester | Lincoln
+Where did Richard hold a solemn crown-wearing in April 1194? | Winchester | York | Bristol | Durham
+Who led a protest of poorer Londoners in 1196? | William FitzOsbert | William Marshal | Wat Tyler | Robert Fitzwalter
+Which new land tax was collected in 1194 and 1198? | The carucage | The scutage | The geld | The relief
+What did an Assize of the 1190s try to make the same across the country? | Weights and measures | Church services | Castles and walls | Marriage customs
+Which bishop refused in 1197 to send knights to serve abroad? | Hugh of Lincoln | Hugh of Durham | Hubert Walter | William Longchamp
+Who followed Hubert Walter as justiciar in 1198? | Geoffrey fitz Peter | Walter of Coutances | Peter des Roches | Hubert de Burgh
+What name is given to the final part of a land agreement that was kept in the royal treasury from 1195? | The foot of the fine | The seal of the fief | The roll of the arms | The key of the chest
+## amber
+@history-aqa-alevel/2A.4.amber 1,2,5,6,13,14,17-20
+Why did Richard need so much money in 1189? | He had promised to go on crusade and wished to leave quickly with a strong army | He had promised to rebuild London and wished to buy the lands of the French king | He had lost the royal treasure in the sea and had to pay for a new crown | He had to pay the barons for electing him as king in place of his brother
+How did Richard try to keep John quiet in 1189? | He gave him great estates and counties, and at first made him promise to stay abroad | He gave him the office of justiciar and the command of all of the royal castles | He put him in prison in Normandy and gave his lands to the bishop of Ely | He took him on the crusade and made him the ruler of the island of Cyprus
+How had Longchamp offended the barons? | He was proud, took over castles and offices, and was seen as an outsider | He was humble, gave away his castles and refused to hold any office at all | He had joined with John in 1190 and had asked the French king to invade | He had refused to collect taxes and had sent back the money to the shires
+What event led directly to Longchamp's fall? | His men arrested Archbishop Geoffrey of York at Dover | His men lost the battle of Lincoln to a Scottish army | He was caught as he tried to steal the king's ransom | He refused to crown John as king in Westminster Abbey
+What did the instructions to the judges in 1194 cover? | Royal rights, crimes, wardships, Jewish loans, John's lands and local officials | Prayers, fasting, church music, pilgrimages, relics and the lives of the saints | The rules of tournaments, the price of horses and the training of new knights | The choice of bishops, the dates of councils and the building of cathedrals
+Why did Richard sell offices again in 1194? | He needed money for the war to win back land in France | He wished to give the old officials a long holiday from work | He wanted to punish Hubert Walter for his part in the revolt | He had decided to end taxation and needed another income
+How did Hubert Walter try to improve public order in 1195? | Knights took oaths from all men over fifteen to keep the peace and chase criminals | Knights were ordered to disarm all men over fifteen and to close the local courts | Each village had to pay for a stone prison and a judge who would live beside it | Bishops had to read out the names of all known criminals in church each Sunday
+What was FitzOsbert's complaint in 1196? | The rich of London were passing the burden of taxes on to the poor | The poor of London were not paying their share of taxes for the crusade | The king was spending too long in the city and was disturbing trade | The bishops had refused to let the citizens pray in the cathedral
+Why did FitzOsbert's end harm Hubert Walter? | He was dragged out of a church where he had taken shelter, which shocked the clergy | He was allowed to escape to France, where he joined the army of King Philip | He was made mayor of London, which angered the merchants and the king | He was found to be the archbishop's brother, which led to an inquiry in Rome
+What did the Forest Assize of 1198 do? | It restated harsh forest law and made heavy fines possible | It ended forest law and opened the forest to all people | It gave the royal forest to the Church as a thank offering | It ordered that new trees should be planted to build ships
+## red
+@history-aqa-alevel/2A.4.red 2,5,6,8-10
+How far was Richard an absentee king who neglected England? | He was hardly ever there, but he chose able deputies and kept control of key matters | He neglected it completely, since he had left no one in charge and never sent any orders | He was not absent, since he had lived in London for all but six months of his reign | He neglected only Normandy, since he had never crossed the Channel after 1194
+What was Hubert Walter's most important achievement? | He made government raise huge sums while its justice and records grew more expert | He ended all taxation while making sure that the king had enough for his wars | He led the crusade to victory while also ruling England from the Holy Land | He freed the Church from the Crown while refusing to take any royal office
+How serious was John's rebellion of 1193 to 1194? | It was dangerous because of French support, but most officials and barons stayed loyal | It was the end of the reign, since John had been crowned and had killed the justiciar | It was a slight quarrel, since John had never raised troops or held any castles | It was a success, since Richard had been forced to share the kingdom with him in 1194
+Which overall judgement on Richard's reign in England is best supported? | Strong administration survived an absent king, but financial pressure stored up trouble | Weak administration collapsed under an absent king, and England fell into civil war | Strong rule by a king who was always present brought low taxes and lasting peace | Weak rule by the archbishops ended in the conquest of England by the French king
+## w-green
+O4 | ways in which Richard raised money in England. | Offices; Charters; Carucage; Scutage; Ransom
+O4 | reasons for the fall of Longchamp. | Pride; Castles; John; Geoffrey; Barons
+O4 | reforms linked with Hubert Walter. | Coroners; Peace oaths; Records; Measures; Loans
+O6 | people important in the government of England under Richard I. | Longchamp; Puiset; Coutances; Hubert Walter; John; Eleanor; fitz Peter; Marshal
+## w-amber
+P10 | Explain why the ransom could be raised so quickly. | Exchequer; Eleanor; Tax; Church; Loyalty
+P10 | Explain why John rebelled in 1193. | Capture; Philip; Succession; Arthur; Ambition
+P10 | Explain why the eyre of 1194 was important. | Judges; Coroners; Money; John; Loans
+P10 | Explain why Hubert Walter resigned as justiciar in 1198. | Pope; Lincoln; FitzOsbert; Work; Taxes
+## w-red
+C30 | Richard I as king of England ~ Richard used England as a purse. He came twice, and each time he left with whatever could be carried. He joked that he would have sold London if he could have found a buyer. Sheriffs, castles, forests and even the lordship of Scotland went to anyone who could pay. He was a great knight and a bad king. ~ A king is not a clerk, and he does not need to sit at a desk. Richard ruled an empire, and its danger lay in France and not in Kent. He picked Hubert Walter, the best minister of the age, and he backed him. England was peaceful, its courts were busy and its people prayed for the king's return. | Passage A: exploiter; support: sales, ransom, taxes; Passage B: effective ruler through others; support: Walter, 1194 eyre, loyalty in 1193; Judgement
+E25 | Hubert Walter was the main reason for the stability of England in the reign of Richard I. | For: 1193-98, reforms; Against: Henry II's system, Eleanor, loyal barons, Coutances; weigh the debate; Judgement
+## practice
+C30 | William Longchamp ~ Longchamp was the enemy of everyone. He was a foreigner who despised the English, and he rode about with a thousand horsemen eating up the abbeys. When he ran away dressed as a woman, the whole country laughed. No minister ever fell with less pity. ~ We know Longchamp from the pens of his enemies. He was loyal to an absent king when others were already looking to John. He took castles because he saw treason coming, and he was right. Richard never lost faith in him, and he kept him as chancellor to the end of his life. | Passage A: arrogant failure; support: Dover, barons, Hugh of Nonant; Passage B: loyal servant; support: John's plans, later service; Judgement
+C30 | the cost of Richard's wars ~ The ransom and the wars broke the back of England. A quarter of every man's income went in one year, and it was followed by carucage, scutage and the sale of justice. By 1198 bishops refused knights and Londoners had risen. John inherited a country that was squeezed dry. ~ England paid, but it did not break. Trade was growing, prices were good and towns queued to buy their charters. Taxpayers grumbled under Richard as they had under his father. The great revolt came sixteen years after his death, and it was made by another king. | Passage A: ruinous burden; support: ransom, Lincoln, FitzOsbert; Passage B: affordable; support: charters, growth, John; Judgement
+C30 | Hubert Walter and the Church ~ The Church lost an archbishop when the king gained a minister. Hubert was too busy with taxes to pray. He had a man dragged from the altar and hanged, and the Pope himself had to tell him to give up the king's work. Monks of Canterbury detested him. ~ Few archbishops did more for the Church than Hubert Walter. As legate he held councils at York and at Westminster, protected Church lands and won back lost estates. He could defend the clergy because he had the king's ear. Saints like Becket brought exile, and Hubert brought peace. | Passage A: neglected the Church; support: FitzOsbert, resignation; Passage B: served it well; support: councils, lands; Judgement
+O4 | features of the government of England while Richard was on crusade. | Longchamp; Puiset; Coutances; Castles; John
+O4 | duties of coroners after 1194. | Deaths; Records; Crown; Goods; Sheriffs
+O4 | effects of the attacks on Jewish communities in 1189-1190. | Deaths; Debts; Archives; Exchequer; Fines
+O6 | events in England during the reign of Richard I. | 1189; 1190; 1191; 1193; 1194; 1195; 1196; 1198
+P10 | Explain why Richard sold offices in 1189. | Crusade; Speed; Money; Loyalty; Custom
+P10 | Explain why John's rebellion failed. | Marshal; Eleanor; Walter; Sieges; Return
+P10 | Explain why the Church was asked to contribute to the ransom. | Wealth; Crusader; Wool; Plate; Duty
+P10 | Explain why weights and measures were regulated. | Trade; Fraud; Towns; Crown; Order
+E25 | Richard I was a good king for England. | For: deputies; Against: taxes; Judgement
+E25 | Finance was the most important issue in the government of England in 1189-99. | For: ransom; Against: justice, John; Judgement
+E25 | Local government improved in the reign of Richard I. | For: coroners; Against: fines; Judgement
+E25 | Longchamp was unfairly blamed for the troubles of 1190-91. | For: John; Against: pride; Judgement
+E25 | John was never a serious threat to Richard's government. | For: failure; Against: Philip; Judgement
+E25 | Richard's relations with the Church in England were good. | For: crusade, Walter; Against: Lincoln, wool; Judgement
+E25 | England was governed better without Richard than it had been with Henry II. | For: records; Against: 1191; Judgement
+E25 | The sale of offices did lasting harm to royal government. | For: burden; Against: control; Judgement
+E25 | Hubert Walter was a greater royal servant than archbishop. | For: reforms; Against: councils; Judgement

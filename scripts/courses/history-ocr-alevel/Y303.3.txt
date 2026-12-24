@@ -1,0 +1,85 @@
+# The government of the Church in England, 1066-1216
+## green
+What was a parish? | The local area served by one church and its priest | The largest division of land ruled by an archbishop | The group of monks who worked in an abbey kitchen | The meeting at which bishops chose the next pope
+@Y102.4.green 10,11
+@Y102.6.green 17
+What is a diocese? | The area looked after by a bishop | The house in which monks sleep | The tax paid to a parish priest | The court of the king's forest
+How many archbishoprics were there in England? | Two | One | Four | Seven
+Which two sees were archbishoprics? | Canterbury and York | London and Winchester | Durham and Lincoln | Salisbury and Exeter
+What was the primacy dispute about? | Whether York had to obey Canterbury | Whether priests were allowed to marry | Whether the king could choose the Pope | Whether monks could own property
+Which official helped a bishop to supervise part of his diocese? | An archdeacon | A justiciar | A chamberlain | A coroner
+What is canon law? | The law of the Church | The law of the forest | The law of the sea | The law of the towns
+Which archbishop of York refused to submit to Canterbury in the years after 1114? | Thurstan | Lanfranc | Theobald | Walter Giffard
+Who claimed the primacy for Canterbury in the 1070s? | Lanfranc | Langton | Theobald | Hubert Walter
+What was a synod? | A meeting of clergy to discuss Church affairs | A meeting of barons to choose a new king | A payment made by monks to their abbot | A prayer said before a battle or a siege
+Which new diocese was created in 1109? | Ely | Durham | London | Exeter
+Which new diocese was created in the far north in 1133? | Carlisle | Lancaster | Chester | Ripon
+Which order of white-robed monks settled at Rievaulx and Fountains? | The Cistercians | The Cluniacs | The Templars | The Dominicans
+Which religious order was founded in England by Gilbert of Sempringham? | The Gilbertines | The Carthusians | The Augustinians | The Franciscans
+What is a cathedral chapter? | The body of clergy who serve a cathedral | The part of a Bible read at a funeral | The land that belongs to a parish church | The room where kings are crowned
+Which collection of Church law was made by Gratian in about 1140? | The Decretum | The Domesday Book | The Dialogue | The Summa
+What was a papal legate? | A representative sent or named by the Pope | A person who copied books for a monastery | A judge who worked in the royal forest | A knight who guarded a church on crusade
+## amber
+@Y102.4.amber 12,13,14
+@Y102.6.amber 19
+@history-aqa-alevel/2A.2.amber 3
+Why did Lanfranc want York to accept Canterbury's primacy? | To unite the Church under one leader and prevent the north from breaking away | To let York choose the king and stop the south from controlling the whole Church | To make sure that the Pope could never write to any bishop in the north of England | To bring the Scottish kings to Canterbury for their coronations and their burials
+Why did William I support Lanfranc's claim? | A separate northern Church might back a rival king | A separate northern Church might give him too much money | He wished York to become the capital of his kingdom | He wished to please the Pope, who had asked for it
+How was the primacy dispute eased in the 1120s? | The Pope favoured York's independence, but made Canterbury's archbishop his legate | The king joined the two sees together and gave them both to the abbot of Bury | York gave way and promised in writing to obey Canterbury for all time | Both archbishops resigned, and the sees were left empty until Becket's time
+How did the structure of dioceses change after 1066? | Archdeacons became normal, and chapters and parishes were better organised | Archdeacons were abolished, and all parish work was given over to the sheriffs | Dioceses were replaced by shires, and all bishops moved into royal castles | The number of dioceses was cut to two, and the parishes were closed down
+What kinds of case did Church courts hear? | Marriage, wills, morals, Church property and offences by clergy | Murder by laymen, treason, forest crimes and unpaid royal taxes | Quarrels between merchants, shipwrecks and the price of bread and ale | Disputes over castles, knight service and the succession to the Crown
+Why did appeals to Rome increase during the twelfth century? | Canon law was better known, and the papacy offered a higher court of justice | Canon law had been forgotten, and people wanted the Pope to write a new one | Kings had closed all English courts, so no other judge was left in the country | English bishops had moved to Rome and would hear cases only in that city
+Why did kings dislike such appeals? | They limited royal control and took money and decisions out of the kingdom | They increased royal control and brought too much money into the kingdom | They were always about the king's own marriage and embarrassed the court | They forced each king to travel to Rome in person at least once a year
+How did monasteries help with the government of the Church? | They supplied bishops, scholars and archbishops, and served some cathedrals | They supplied soldiers and ships, and collected taxes for the royal Exchequer | They were cut off from the Church and took no orders from any bishop or pope | They chose the Pope and decided which bishops could serve on the king's council
+What was unusual about some English cathedrals? | They were served by monks and not by ordinary clergy | They were owned by merchants and not by the Church | They had no bishops and were run by the local sheriff | They were built of wood and moved from town to town
+Why did the Cistercians appeal to patrons? | They were strict, prayed simply and could use poor land that cost patrons little | They were relaxed, dressed richly and paid their patrons a large sum each year | They promised to fight for their patrons and to garrison their castles in wartime | They let their patrons live in the abbey and choose what the monks should wear
+What effect did the Cistercians have on the economy? | They developed sheep farming and the wool trade on a large scale | They stopped all farming and lived by begging in the large towns | They opened banks in London and lent money to the kings of France | They built ports along the coast and traded with the Holy Land
+Why did some English monasteries resist their bishops? | They claimed papal privileges that freed them from the bishop's control | They wished to become castles and to take part in the king's wars | They had been told by the king to choose bishops for themselves | They refused to pray unless they were given a share of the taxes
+How did reform change parish clergy? | Celibacy, education and conduct were stressed more, though progress was slow | Celibacy and education were given up, and conduct was no longer a concern | All parish priests were replaced by monks within a few years of the Conquest | Priests were given noble titles and were expected to fight for their lord
+How did the Interdict of 1208 to 1214 affect Church government? | Most services stopped, bishops left and the king took Church income | Services became longer, bishops grew richer and the king lost income | The Pope sent new bishops, who crowned a different king at York | Monks took over the parishes, and the king paid for new churches
+What was meant by free elections in the Church? | Clergy should choose bishops and abbots without royal pressure | Lay people should choose bishops and abbots by a public vote | Kings should choose bishops and abbots without any advice | The Pope should choose kings and dukes by secret ballot
+## red
+@Y102.4.red 5
+How far did kings control the English Church in this period? | Royal control over major appointments stayed strong, though papal influence and Church law grew | Kings lost all control in 1070, since every bishop after that date had been chosen by the monks | Kings had complete control, since no pope had ever sent a letter or a legate into the country | Kings took no interest in the Church, since it had owned no land and had no political importance
+How important was the primacy dispute? | It took up much energy and drew in king and pope, but ordinary Church life went on | It destroyed the Church in the north, which had no bishops or priests for a century | It was of no importance, since neither archbishop had known that a dispute existed | It decided who would be king, since only the winner had been allowed to crown Rufus
+Which was more important for the Church, reform by bishops or the growth of monasteries? | Bishops shaped its government, while monasteries shaped its spiritual life and ideals | Neither was important, since the Church had been run by sheriffs from 1066 to 1216 | Monasteries alone, since there had been no bishops in England until after the year 1154 | Bishops alone, since every monastery in England had been closed by the Norman kings
+What was the main effect of the growth of canon law? | It gave the clergy a clearer sense of their rights and drew them closer to Rome | It ended the power of the papacy and placed all of the clergy under royal judges | It stopped all disputes, since its rules had been agreed by kings and by the popes | It had no effect in England, since no English clerk had ever studied Church law
+How did the Church in England compare in 1066 and 1216? | It was better organised and more closely tied to Rome, but still depended on royal goodwill | It was less organised and had no contact with Rome, but was free from royal influence | It was exactly the same, since no archbishop had made any changes to its structure | It had become a separate Church, since the Pope had cut it off for good in 1208
+Why did monastic orders grow so fast in the twelfth century? | Religious enthusiasm, noble patronage and new, stricter ideals came together | The kings had forced all younger sons of nobles to become monks at the age of ten | The Pope had closed all parish churches, so that people had to pray in monasteries | Monks were paid higher wages than knights and did not have to follow any rules
+Did the Norman Conquest or the papal reform movement change the Church more? | They worked together, since Norman bishops brought in many reforms that Rome was urging | The Conquest alone, since the papacy had shown no interest in England until after 1216 | Papal reform alone, since William I had left every English bishop and abbot in his post | Neither, since the English Church had already been reformed in full by Archbishop Stigand
+Were bishops mainly servants of the king or of the Church? | Most tried to serve both, and serious conflict was the exception | They served the king alone, since none had ever been in holy orders | They served the Church alone, since none had ever held a royal office | They served neither, since most had lived abroad and never visited England
+Which overall judgement on Church government 1066-1216 is best supported? | Stronger structures and links with Rome developed within limits that kings tried to set | Structures collapsed, since kings had taken over the courts and lands of all the bishops | The Church won full independence, since no king had been involved in elections after 1107 | The Church stayed as it was, since neither the kings nor the popes had wanted any change
+## w-green
+O4 | features of the primacy dispute. | York; Canterbury; Lanfranc; Thurstan; Pope
+O4 | officials or bodies that helped to govern the Church. | Bishops; Archdeacons; Chapters; Synods; Courts
+O4 | reasons for the growth of monasticism. | Piety; Patrons; Cistercians; Land; Prayer
+O6 | religious orders or abbeys important in England. | Benedictines; Cluniacs; Cistercians; Augustinians; Gilbertines; Carthusians; Rievaulx; Fountains
+## w-amber
+P10 | Explain why the archbishops of York refused to accept the primacy of Canterbury. | Tradition; Rank; Papacy; Scotland; Pride
+P10 | Explain why Church courts became a cause of conflict. | Clergy; Crime; Appeals; Money; Becket
+P10 | Explain why the Cistercians were so successful in England. | Strictness; Land; Wool; Patrons; Lay brothers
+P10 | Explain why Lanfranc's work changed the structure of the Church. | Councils; Sees; Archdeacons; Normans; Courts
+## w-red
+E25 | The growth of papal influence was the most important change in the government of the Church in England in the period 1066-1216. | For: appeals, legates, elections; Against: structure, monasteries, royal control; Judgement across the period
+E25 | The relationship between Canterbury and York was the main weakness of the Church in England in the period 1066-1216. | For: 1070s, Thurstan, 1170; Against: royal control, clergy, courts; Judgement across the period
+## practice
+O4 | changes made to dioceses after 1066. | Sees; Archdeacons; Chapters; Ely; Carlisle
+O4 | features of Church courts. | Marriage; Wills; Clergy; Penance; Appeals
+O4 | contributions of monasteries to English life. | Prayer; Learning; Wool; Hospitality; Bishops
+O4 | ways in which the papacy influenced the Church in England. | Legates; Appeals; Councils; Pallium; Privileges
+O6 | churchmen important in the government of the English Church. | Lanfranc; Thomas of Bayeux; Anselm; Thurstan; Theobald; Henry of Blois; Hubert Walter; Langton
+P10 | Explain why kings wanted to choose bishops. | Land; Loyalty; Knights; Advice; Reward
+P10 | Explain why the clergy valued canon law. | Rights; Rome; Order; Learning; Protection
+P10 | Explain why Church councils were held. | Reform; Celibacy; Primacy; Discipline; Authority
+P10 | Explain why reform of the parish clergy was slow. | Marriage; Poverty; Custom; Patrons; Education
+P10 | Explain why some monasteries wanted freedom from bishops. | Property; Privileges; Rome; Visits; Pride
+E25 | Monasticism was the most important feature of the Church in England in the period 1066-1216. | For: orders; Against: bishops; Judgement
+E25 | The structure of the English Church was created by the Normans. | For: Lanfranc; Against: Saxon sees; Judgement
+E25 | The Crown controlled the Church in England throughout the period 1066-1216. | For: elections; Against: 1107, 1172, 1213; Judgement
+E25 | Church courts strengthened the Church in England. | For: rights; Against: conflict; Judgement
+E25 | The primacy dispute was of little real importance. | For: local life; Against: coronation; Judgement
+E25 | The Church in England was well governed in the period 1066-1216. | For: councils; Against: vacancies; Judgement
+E25 | The reign of Henry II was the main turning point for the government of the Church in England. | For: Becket; Against: 1070, 1107; Judgement
+E25 | Bishops were royal officials first and churchmen second. | For: Roger, Walter; Against: Anselm; Judgement
+E25 | Papal reform had limited impact on the English Church in the period 1066-1216. | For: marriage; Against: law; Judgement
+E25 | The Church in England was stronger in 1216 than it had been in 1066. | For: law; Against: Interdict; Judgement

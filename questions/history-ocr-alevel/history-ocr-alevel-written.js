@@ -14356,6 +14356,552 @@ const HISTORY_OCR_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "Y303.1": {
+  "green": [
+   {
+    "q": "Outline two features of the Exchequer.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Audit\n• Sheriffs\n• Cloth\n• Pipe rolls\n• Barons",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two duties of the justiciar.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Deputy\n• Justice\n• Finance\n• Writs\n• Order",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of the royal household.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Travel\n• Chamber\n• Knights\n• Chapel\n• Clerks",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three officials important in central government.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Roger of Salisbury\n• Lucy\n• Glanvill\n• Longchamp\n• Hubert Walter\n• Geoffrey fitz Peter",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the continental possessions of the Crown mattered to English government.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Absence\n• Justiciar\n• Money\n• War\n• 1204",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Roger of Salisbury was important to central government.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Exchequer\n• Deputy\n• Family\n• Justice\n• Records",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Crown used churchmen in government.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Literacy\n• Loyalty\n• Cost\n• Skill\n• Tradition",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why rebellions affected central government.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Money\n• Castles\n• Officials\n• Reform\n• Concessions",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The absence of kings abroad was the main reason for the development of central government in the period 1066-1216.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: justiciar, writs, Exchequer\n• Against: money, war, able kings, English traditions\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Henry II did more than any other king to develop central government in the period 1066-1216.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: courts, Exchequer, records\n• Against: Henry I, William I, John\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y303.2": {
+  "green": [
+   {
+    "q": "Outline two duties of a sheriff.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Taxes\n• Courts\n• Order\n• Writs\n• Castles",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of Anglo-Saxon local government that survived 1066.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Shires\n• Hundreds\n• Oaths\n• Tithings\n• Geld",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two ways in which guilt or innocence could be decided.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Oath\n• Water\n• Iron\n• Battle\n• Jury",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three changes made to law and local government between 1066 and 1216.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Battle\n• Murdrum\n• Forest\n• Clarendon\n• Northampton\n• Assizes\n• Coroners\n• Magna Carta",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why kings sent judges to the shires.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Money\n• Sheriffs\n• Order\n• Uniformity\n• Power",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why sheriffs were unpopular.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Farm\n• Fines\n• Bribes\n• Forest\n• Power",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the possessory assizes were important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Speed\n• Jury\n• Free men\n• Crown\n• Lords",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Normans kept so much of local government.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Efficiency\n• Geld\n• Claim\n• Numbers\n• Custom",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The development of the Common Law was the most important change in local government in the period 1066-1216.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: assizes, judges, juries\n• Against: sheriffs, forest, Conquest, coroners\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Local government in the period 1066-1216 was shaped more by Anglo-Saxon tradition than by Norman and Angevin kings.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: shires, hundreds, oaths\n• Against: battle, assizes, eyres\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y303.3": {
+  "green": [
+   {
+    "q": "Outline two features of the primacy dispute.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• York\n• Canterbury\n• Lanfranc\n• Thurstan\n• Pope",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two officials or bodies that helped to govern the Church.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Bishops\n• Archdeacons\n• Chapters\n• Synods\n• Courts",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons for the growth of monasticism.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Piety\n• Patrons\n• Cistercians\n• Land\n• Prayer",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three religious orders or abbeys important in England.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Benedictines\n• Cluniacs\n• Cistercians\n• Augustinians\n• Gilbertines\n• Carthusians\n• Rievaulx\n• Fountains",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the archbishops of York refused to accept the primacy of Canterbury.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Tradition\n• Rank\n• Papacy\n• Scotland\n• Pride",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Church courts became a cause of conflict.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Clergy\n• Crime\n• Appeals\n• Money\n• Becket",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Cistercians were so successful in England.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Strictness\n• Land\n• Wool\n• Patrons\n• Lay brothers",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Lanfranc's work changed the structure of the Church.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Councils\n• Sees\n• Archdeacons\n• Normans\n• Courts",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The growth of papal influence was the most important change in the government of the Church in England in the period 1066-1216.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: appeals, legates, elections\n• Against: structure, monasteries, royal control\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The relationship between Canterbury and York was the main weakness of the Church in England in the period 1066-1216.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: 1070s, Thurstan, 1170\n• Against: royal control, clergy, courts\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y303.4": {
+  "green": [
+   {
+    "q": "Outline two achievements of Lanfranc as archbishop.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Councils\n• Primacy\n• Sees\n• Monks\n• Courts",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two aims of the papal reform movement.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Simony\n• Celibacy\n• Investiture\n• Papacy\n• Freedom",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons why the archbishop of Canterbury was powerful.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Coronation\n• Land\n• Advice\n• Primacy\n• Rome",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three archbishops of Canterbury between 1066 and 1216.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Stigand\n• Lanfranc\n• Anselm\n• William of Corbeil\n• Theobald\n• Becket\n• Hubert Walter\n• Langton",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Lanfranc was a successful archbishop.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• William\n• Law\n• Councils\n• Monks\n• Primacy",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Anselm quarrelled with two kings.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Pope\n• Property\n• Homage\n• Conscience\n• Reform",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Theobald was important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Stephen\n• Rome\n• Household\n• Canon law\n• Peace",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Langton's appointment caused a crisis.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Election\n• John\n• Innocent\n• Rights\n• Interdict",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The personality of the archbishop was the main influence on relations between Crown and Church in the period 1066-1216.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Anselm, Becket, Lanfranc\n• Against: king, papal reform, politics\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Lanfranc was the most successful archbishop of Canterbury in the period 1066-1216.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: reform, cooperation\n• Against: Theobald, Hubert Walter, Becket's memory, Langton\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y303.5": {
+  "green": [
+   {
+    "q": "Outline two features of Henry I's use of patronage.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Land\n• Marriage\n• Office\n• New men\n• Debt",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two developments in justice under Henry I.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Judges\n• Shires\n• Fines\n• Pleas\n• Moneyers",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two terms of the settlement of 1107 between Henry and Anselm.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Homage\n• Ring\n• Staff\n• Election\n• Land",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three people important in the reign of Henry I.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Robert\n• Clito\n• Roger\n• Anselm\n• Matilda\n• Thurstan\n• Louis VI\n• Fulk",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Henry I used \"new men\".",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Loyalty\n• Skill\n• Control\n• Reward\n• Barons",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Normandy was so important to Henry I.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Robert\n• Barons\n• France\n• Pride\n• Money",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Exchequer became important under Henry I.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Absence\n• Sheriffs\n• War\n• Roger\n• Records",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Henry I and Anselm quarrelled.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Homage\n• Investiture\n• Rome\n• Rights\n• Exile",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: The \"Lion of Justice\" gave England thirty-three years of peace. He sent judges into the shires, cut off the hands of false moneyers and made great lords answer for what they did. A man might walk with gold through his kingdom, and no one dared to touch him. Good order was the gift of an able and careful king.\nPassage B: Henry's peace was the peace of fear. His government was a machine for making money. The roll of 1130 is a list of men who owe the king for their land, their wives and their pleas. Judges travelled in order to fine, and clerks counted in order to squeeze. People were quiet because they did not dare to be anything else.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the government of Henry I",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: justice and order\n• Support: judges, moneyers, peace\n• Passage B: exploitation\n• Support: pipe roll, wardships, debts\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"Henry I's success as king was due mainly to the men who served him.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Roger, Basset, new men\n• Against: Henry's skill, inheritance, wealth, terror\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
+ "Y303.6": {
+  "green": [
+   {
+    "q": "Outline two reasons why Stephen became king in 1135.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Speed\n• London\n• Henry of Blois\n• Treasury\n• Matilda",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two effects of the civil war on royal government.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Money\n• Coins\n• Sheriffs\n• Earls\n• Justice",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two terms of the settlement of 1153.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Life\n• Heir\n• Castles\n• Lands\n• Homage",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three people important in the civil war.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Stephen\n• Matilda\n• Robert\n• Henry of Blois\n• David I\n• Geoffrey de Mandeville\n• Theobald\n• Henry of Anjou",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why civil war broke out in 1139.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Oaths\n• Gloucester\n• Bishops\n• Scotland\n• Landing",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Matilda failed to win the throne in 1141.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• London\n• Manner\n• Queen\n• Blois\n• Winchester",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Theobald was important in Stephen's reign.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Reims\n• Eustace\n• Canon law\n• Peace\n• Rome",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why barons minted their own coins.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Authority\n• Trade\n• Pay\n• Status\n• Supply",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: For nineteen winters England was given over to the wolves. Every rich man built a castle and filled it with devils. Villages stood empty, corn was dear and people starved who had once been well off. The monk who wrote at Peterborough had seen it with his own eyes, and we have no right to say that he was dreaming.\nPassage B: The monk of Peterborough lived in the worst corner of the kingdom at the worst time. In Kent the king's writ still ran, and in the north David of Scotland kept excellent order. Barons who are supposed to have loved war sat down together and made treaties to stop it. More abbeys were founded in this reign than in any other.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the extent of disorder in Stephen's reign",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: widespread anarchy\n• Support: Mandeville, castles, Exchequer losses\n• Passage B: limited disorder\n• Support: south-east, conventio, monasteries\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"Stephen's own mistakes were the main reason for the length of the civil war.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: 1139, earls, Ranulf\n• Against: Matilda, castles, Scotland, Normandy, barons\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
+ "Y303.7": {
+  "green": [
+   {
+    "q": "Outline two ways in which Richard raised money in England.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Offices\n• Charters\n• Carucage\n• Scutage\n• Ransom",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons for the fall of Longchamp.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Pride\n• Castles\n• John\n• Geoffrey\n• Barons",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reforms linked with Hubert Walter.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Coroners\n• Peace oaths\n• Records\n• Measures\n• Loans",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three people important in the government of England under Richard I.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Longchamp\n• Puiset\n• Coutances\n• Hubert Walter\n• John\n• Eleanor\n• Fitz Peter\n• Marshal",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the ransom could be raised so quickly.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Exchequer\n• Eleanor\n• Tax\n• Church\n• Loyalty",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why John rebelled in 1193.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Capture\n• Philip\n• Succession\n• Arthur\n• Ambition",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the eyre of 1194 was important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Judges\n• Coroners\n• Money\n• John\n• Loans",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Hubert Walter resigned as justiciar in 1198.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Pope\n• Lincoln\n• FitzOsbert\n• Work\n• Taxes",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: Richard used England as a purse. He came twice, and each time he left with whatever could be carried. He joked that he would have sold London if he could have found a buyer. Sheriffs, castles, forests and even the lordship of Scotland went to anyone who could pay. He was a great knight and a bad king.\nPassage B: A king is not a clerk, and he does not need to sit at a desk. Richard ruled an empire, and its danger lay in France and not in Kent. He picked Hubert Walter, the best minister of the age, and he backed him. England was peaceful, its courts were busy and its people prayed for the king's return.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of Richard I as king of England",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: exploiter\n• Support: sales, ransom, taxes\n• Passage B: effective ruler through others\n• Support: Walter, 1194 eyre, loyalty in 1193\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"Hubert Walter was the main reason for the stability of England in the reign of Richard I.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: 1193-98, reforms\n• Against: Henry II's system, Eleanor, loyal barons, Coutances\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
  "Y304.1": {
   "green": [
    {

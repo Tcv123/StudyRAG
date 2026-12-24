@@ -1,0 +1,76 @@
+# The archbishops of Canterbury, 1066-1216
+## green
+@Y102.4.green 8,9,20
+@Y102.6.green 3,4
+@history-aqa-alevel/2A.2.green 1,2,4,8,10
+@history-aqa-alevel/2A.5.green 8
+Which archbishop supported the future Henry II during the civil war? | Theobald | Lanfranc | Anselm | Langton
+Which archbishop had been a clerk in the household of Theobald? | Thomas Becket | Hubert Walter | Lanfranc | Anselm
+Which archbishop also served as justiciar in the 1190s? | Hubert Walter | Theobald | Stephen Langton | Thomas Becket
+Which pope chose Stephen Langton as archbishop? | Innocent III | Gregory VII | Urban II | Alexander III
+In which city had Langton taught before he became archbishop? | Paris | Oxford | Bologna | Durham
+What was the papal reform movement often called after Pope Gregory VII? | Gregorian reform | Benedictine reform | Lateran reform | Cistercian reform
+Of which Norman abbey had both Lanfranc and Anselm been members? | Bec | Cluny | Fécamp | Citeaux
+In which year was Becket made a saint? | 1173 | 1162 | 1189 | 1215
+Under which king did Anselm go into exile for a second time in 1103? | Henry I | William II | Stephen | John
+## amber
+Why was the choice of a new archbishop often disputed? | The king, the bishops, the monks of Canterbury and the Pope all claimed a part in it | The barons, the merchants, the judges and the French king all had an equal vote in it | No one wanted the post, since it had no land, no income and no influence at court | The law said that the oldest priest in England had to be chosen, and few knew their age
+@Y102.4.amber 11
+@Y102.6.amber 4,7
+@Y102.7.amber 17
+@history-aqa-alevel/2A.2.amber 1,2,8
+@history-aqa-alevel/2A.5.amber 12
+@history-aqa-alevel/2A.6.amber 18
+Why did Lanfranc and William I work well together? | They shared the aims of order and reform, and Lanfranc accepted royal control | They both wished to free the Church from the king, and William gave way easily | They rarely met, since Lanfranc stayed in Rome and wrote to the king each year | They were brothers and had agreed to share the income of all English abbeys
+What did the papal reform movement want? | A clergy free from lay control, simony and marriage, led by the Pope | A clergy controlled by kings, able to marry and free from the Pope | A clergy that lived in towns, carried weapons and paid royal taxes | A clergy chosen by the people and dismissed by a vote in each parish
+Why did reform make conflict with kings more likely? | It challenged their traditional rights over bishops and Church land | It gave them new rights over bishops that they did not want to use | It told kings to give up war and to live as monks for half the year | It asked kings to pay for a crusade in every year of their reigns
+Why did an archbishop of Canterbury matter in politics? | He crowned the king, held great estates and was a leading royal adviser | He led the navy, chose the sheriffs and collected all of the royal taxes | He was always the king's brother and next in line to the throne | He was the only person in England who was allowed to own a castle
+How did Theobald strengthen the Church? | He built up a skilled household, encouraged canon law and kept links with Rome | He sent away his household, banned canon law and cut all links with Rome | He gave Church land to the barons and allowed them to choose their own bishops | He moved the archbishopric to York and brought the primacy dispute to an end
+How did Theobald help to end the civil war? | He refused to crown Stephen's son and helped to arrange the settlement | He crowned Stephen's son and helped to raise an army against Matilda | He left England for good and asked the French king to rule in his place | He captured Stephen in battle and handed him over to Henry of Anjou
+How did Hubert Walter differ from Becket? | He combined royal service with his Church office without open conflict | He refused royal service and lived as a poor monk far away from the court | He quarrelled with the king at once and spent six years as an exile abroad | He gave up his Church office in order to lead an army on crusade to Egypt
+How did Langton's position differ from that of earlier archbishops? | He was chosen through the Pope against the king's will and was kept out for years | He was chosen by the king against the Pope's will and was crowned as his heir | He was chosen by the barons and had never been a priest or studied theology | He was chosen by the monks of York and refused to live in the south
+Why could archbishops not always rely on papal support? | Popes had wider political problems and needed the goodwill of English kings | Popes had no interest in England and refused to answer any English letters | Popes had been ordered by the emperor to support the English king in all disputes | Popes always favoured the archbishop of York and wished to close Canterbury
+Why was Archbishop Langton suspended by the Pope in 1215? | He was slow to act against the rebel barons whom the Pope had condemned | He had crowned Prince Louis as king of England in St Paul's Cathedral | He had joined King John in an attack on the lands of the northern barons | He had refused to go on crusade and had burned the Pope's letters in public
+## red
+@Y102.6.red 2,6
+@history-aqa-alevel/2A.2.red 1,2
+Which archbishop had the greatest effect on the English Church? | Lanfranc has a strong claim for reform and structure, while Becket had more effect as a symbol | Stigand, since his reforms had been copied by each of the archbishops who came after him | Hubert Walter, since he had given up all of his royal offices in order to reform the Church | None, since the archbishops had held no power over bishops, monks or parish priests at any time
+How should relations between archbishops and kings be described? | They were usually cooperative, with a few serious quarrels over rights that mattered to both | They were always hostile, since each archbishop from 1070 onwards had been sent into exile | They were always friendly, since each archbishop had been a close relative of the king | They hardly existed, since kings and archbishops had never met except at coronations
+What made serious conflict most likely? | A strong-minded king and an archbishop with firm principles, at a time of papal reform | A weak king and a weak archbishop at a time when the papacy had no interest in reform | A disagreement about farming, since all quarrels had been about the price of wool | A foreign invasion, since archbishops had always supported the enemies of the king
+Did papal reform change the role of the archbishop? | It gave him new principles and support to use, but also a second master to satisfy | It ended his role, since the Pope had governed each English diocese in person after 1075 | It had no effect, since English archbishops had never been told about the reforms | It made him a purely royal official, since popes had given up all claims over England
+How far did Becket's murder change relations between Crown and Church? | It won some gains such as rights for clergy, but kings still influenced appointments | It ended royal influence for good, since no king had been involved in a choice after 1170 | It changed nothing, since the king had refused to do penance or to make any concession | It ended Church rights, since clergy had lost their courts and the right to appeal
+Which overall judgement on the archbishops 1066-1216 is best supported? | Their importance depended on character, king and pope, and quiet work often achieved more than conflict | Their importance never changed, since each of them had held the same views and faced the same king | They were of no importance, since real power in the English Church had always been held by York | They were important only when in exile, since none had done any useful work while living in England
+## w-green
+O4 | achievements of Lanfranc as archbishop. | Councils; Primacy; Sees; Monks; Courts
+O4 | aims of the papal reform movement. | Simony; Celibacy; Investiture; Papacy; Freedom
+O4 | reasons why the archbishop of Canterbury was powerful. | Coronation; Land; Advice; Primacy; Rome
+O6 | archbishops of Canterbury between 1066 and 1216. | Stigand; Lanfranc; Anselm; William of Corbeil; Theobald; Becket; Hubert Walter; Langton
+## w-amber
+P10 | Explain why Lanfranc was a successful archbishop. | William; Law; Councils; Monks; Primacy
+P10 | Explain why Anselm quarrelled with two kings. | Pope; Property; Homage; Conscience; Reform
+P10 | Explain why Theobald was important. | Stephen; Rome; Household; Canon law; Peace
+P10 | Explain why Langton's appointment caused a crisis. | Election; John; Innocent; Rights; Interdict
+## w-red
+E25 | The personality of the archbishop was the main influence on relations between Crown and Church in the period 1066-1216. | For: Anselm, Becket, Lanfranc; Against: king, papal reform, politics; Judgement across the period
+E25 | Lanfranc was the most successful archbishop of Canterbury in the period 1066-1216. | For: reform, cooperation; Against: Theobald, Hubert Walter, Becket's memory, Langton; Judgement across the period
+## practice
+O4 | reasons why Becket became a popular saint. | Murder; Miracles; Pilgrims; Pope; Henry
+O4 | features of Hubert Walter's career. | Crusade; Ransom; Justiciar; Archbishop; Chancellor
+O4 | issues that divided kings and archbishops. | Investiture; Homage; Courts; Pope; Property
+O4 | ways in which archbishops served the Crown. | Coronation; Advice; Regency; Peace; Taxes
+O6 | events in relations between kings and archbishops. | 1070; 1095; 1107; 1164; 1170; 1172; 1207; 1213; 1215
+P10 | Explain why Theobald and Stephen quarrelled. | 1148; Eustace; Rome; Reform; Loyalty
+P10 | Explain why Becket's murder shocked Europe. | Cathedral; Archbishop; King; Saint; Pope
+P10 | Explain why Hubert Walter was able to serve both king and Church. | Skill; Richard; Law; Papacy; Pragmatism
+P10 | Explain why popes supported some archbishops more firmly than others. | Emperor; King; Money; Principle; Distance
+P10 | Explain why the monks of Canterbury were involved in disputes over archbishops. | Election; Bishops; King; Tradition; Rome
+E25 | Conflict was the normal relationship between kings and archbishops in the period 1066-1216. | For: Anselm, Becket, Langton; Against: Lanfranc, Walter; Judgement
+E25 | Papal reform was the main cause of disputes between archbishops and kings. | For: Anselm; Against: Becket, character; Judgement
+E25 | Becket achieved more for the Church than any other archbishop. | For: 1172; Against: Lanfranc; Judgement
+E25 | Archbishops who served the king did more for the Church than those who opposed him. | For: Lanfranc, Walter; Against: Anselm, Langton; Judgement
+E25 | The importance of the archbishop of Canterbury declined in the period 1066-1216. | For: papacy; Against: Langton; Judgement
+E25 | Kings usually defeated their archbishops in the period 1066-1216. | For: Rufus; Against: Henry II, John; Judgement
+E25 | Anselm was a greater archbishop than Lanfranc. | For: principle; Against: results; Judgement
+E25 | Langton's importance was political and not religious. | For: 1215; Against: teaching, reform; Judgement
+E25 | Relations between the archbishops and the papacy were usually good in the period 1066-1216. | For: Anselm; Against: Lanfranc, 1215; Judgement
+E25 | The appointment of Becket was the main turning point in relations between Crown and Church. | For: 1162-70; Against: 1093, 1207; Judgement

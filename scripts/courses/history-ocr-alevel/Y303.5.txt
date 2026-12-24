@@ -1,0 +1,74 @@
+# The reign of Henry I, 1100-1135
+## green
+@Y102.7.green 5-8,11,15,16,19
+Which chronicler said that Henry raised men "from the dust"? | Orderic Vitalis | Eadmer | Bede | Matthew Paris
+Which bishop led Henry's government in England? | Roger of Salisbury | Odo of Bayeux | Henry of Blois | Hugh of Lincoln
+What disaster of November 1120 killed Henry's son? | The wreck of the White Ship | The fire at Winchester | The battle of Lincoln | The collapse of a tower
+What was the name of the son who died? | William Adelin | William Clito | Robert | Eustace
+Whom did Henry make his barons accept as heir in 1127? | His daughter Matilda | His nephew Stephen | His brother Robert | His grandson Henry
+Which archbishop of York was consecrated by the Pope in 1119? | Thurstan | Lanfranc | Ralph d'Escures | William Giffard
+Who was Robert Curthose's son, the rival whom Henry feared? | William Clito | William Adelin | Theobald of Blois | Fulk of Anjou
+Which battle did Henry win against the French king in 1119? | Brémule | Tinchebrai | Lincoln | Bouvines
+What punishment was given to many moneyers in the winter of 1124 to 1125? | Mutilation | Exile | A short prison term | Service in the army
+Which archbishop became papal legate in 1126? | William of Corbeil | Anselm | Theobald | Thurstan
+Where was Duke Robert held during his last years? | Cardiff | London | Rouen | York
+In which year did Henry I die? | 1135 | 1120 | 1107 | 1154
+## amber
+@Y102.7.amber 8-10,15-18
+What kind of man was Henry I? | Able, patient and well informed, but also harsh and greedy | Simple, trusting and generous, but also lazy and careless | Pious, gentle and shy, but also weak and easily led by others | Brave, reckless and wasteful, but also poor and badly advised
+What was meant by "men raised from the dust"? | Men of modest birth who rose through royal service | Monks who had given up their land to live in the desert | Soldiers who had been brought back wounded from a crusade | Nobles who had lost everything by joining a rebellion
+How did Henry win and keep the loyalty of barons? | He used gifts of land, marriages and offices, and the threat of ruin | He gave up all of his rights and let barons keep the royal taxes | He moved his court to a different baron's castle every day of the year | He promised that no baron would ever have to pay a debt or fight
+Why did the Exchequer develop in this reign? | Henry needed money for Normandy and a way to check his sheriffs while abroad | Henry had given up Normandy and wished to share out money among the poor | The barons had asked for a new court in which they could try the king | The Pope had sent clerks to collect a tax for the First Crusade
+What does the pipe roll of 1130 show? | A detailed system of debts, fines and payments across the shires | A simple list of the gifts that were made at the king's coronation | A government that had almost no income from its lands or courts | A set of accounts for the French king's lands around the city of Paris
+How did Henry improve justice in the shires? | He sent out royal judges and insisted that the old local courts should meet | He closed the old local courts and gave all cases to the bishops | He let barons try every case and gave up his income from fines | He ordered that all disputes should be settled by a duel in London
+Why did Henry invade and hold Normandy? | A Norman duke who was hostile could shelter rebels and tempt English barons | A Norman duke who was friendly had offered him the land as a wedding gift | The Pope had asked him to destroy the churches that Robert had built there | The French king had asked him to drive out Robert and return the land to France
+Why were there rebellions in Normandy in 1118 to 1119 and 1123 to 1124? | Nobles backed William Clito with help from the kings of France and Anjou's count | Nobles backed Matilda with help from the king of Scotland and Welsh princes | Towns refused to accept English coins, and merchants raised their own army | Peasants wanted Robert to return, and the Pope had given them his blessing
+Why did the White Ship matter so much? | It took away the only legitimate son and threw the succession into doubt | It destroyed the royal treasure and left the king unable to pay his army | It killed the king's brother and brought the war in Normandy to an end | It carried the leaders of the Church and left England without any bishops
+How did Anselm press for reform after 1100? | He held councils in 1102 and 1108 against simony and married priests | He gave up all councils and allowed priests to marry if the king agreed | He moved the archbishopric to Rome and ruled the Church from there | He joined with Robert and asked the French king to choose the bishops
+How did Henry act as guardian of the Church? | He founded Reading Abbey and protected Church land, while he used its wealth and offices | He closed Reading Abbey and gave Church land to knights, while he refused to meet bishops | He became a monk in his last years and handed over the government to the Pope's legate | He paid no attention to the Church and left all its affairs to the archbishop of York
+How did Henry handle the papacy after 1107? | He kept legates out where he could and limited appeals, but avoided an open break | He invited legates to rule England and gave the Pope the right to choose his heir | He declared war on the Pope and led an army to Rome in support of the emperor | He refused to write to any pope and set up a separate Church with its own law
+What happened in the primacy dispute during this reign? | Thurstan refused to submit, was backed by the Pope and won York's independence in practice | Thurstan submitted at once, was attacked by the Pope and lost York's rights for ever | Canterbury gave way and agreed that York should lead the Church in all of England | The king ended it by joining the two archbishoprics together under Anselm's control
+## red
+@Y102.7.red 5,7
+Was Henry I a great administrator? | He used able men to build strong systems, though much depended on fear and constant war finance | He was a poor one, since he had left no records, judges or officials of any kind behind him | He was the only one, since no other medieval king had ever checked accounts or sent out judges | He had no interest in it, since he had spent the whole of his reign on crusade in the Holy Land
+How far was Henry's government new? | It drew on older English and Norman practice, but made it more regular, profitable and expert | It was wholly new, since the shires, writs, taxes and sheriffs had all been created after 1100 | It was not new at all, since he had done away with the Exchequer and gone back to earlier ways | It was a copy of Roman government, since he had brought lawyers from Italy to replace his clerks
+What does the idea of contractual kingship suggest about 1100? | Barons might hold the king to promises about custom, though he could later ignore them | Barons had elected the king for a fixed term, after which he had to stand down | The king had paid the barons a yearly wage in return for the right to give orders | The king had sold the Crown to the Pope and ruled only as his paid official
+How dangerous was Robert Curthose to Henry? | He was a serious rival until 1106, and his son kept the threat alive until 1128 | He was never a rival, since he had given up his claim before Rufus had died | He was more dangerous after 1106, since he had led armies from his prison | He was a loyal helper, since he had ruled Normandy for Henry until 1134
+How important was Roger of Salisbury to the reign? | He gave the system skill and stability, but worked under a king who kept firm control | He was the real king, since Henry had never made a decision or read a report | He was of no importance, since he had been dismissed at the start of the reign | He was important only as a builder, since he had held no office in the government
+Was Henry's reign peaceful? | England was largely peaceful after 1102, but Normandy needed costly defence | England was at war throughout, but Normandy never saw a single battle | Both lands were at peace, since Henry had made a treaty with all his rivals in 1100 | Both lands were in revolt, since no baron had ever accepted Henry as his lord
+How far was Henry to blame for the war after his death? | He pushed through an unpopular succession, but others chose to break their oaths | He was wholly to blame, since he had told his barons to choose Stephen in his will | He was not at all to blame, since he had never thought about who would follow him | He was to blame only for the loss of Normandy, since he had given it to the French
+Which overall judgement on Henry I is best supported? | He was a formidable ruler whose efficient, harsh system depended heavily on his own mastery | He was a weak ruler whose gentle, simple system had been run for him by the leading barons | He was a holy ruler whose main interest had been in monasteries, prayer and the crusades | He was a foreign ruler who had taken no interest in the government of England or Normandy
+## w-green
+O4 | features of Henry I's use of patronage. | Land; Marriage; Office; New men; Debt
+O4 | developments in justice under Henry I. | Judges; Shires; Fines; Pleas; Moneyers
+O4 | terms of the settlement of 1107 between Henry and Anselm. | Homage; Ring; Staff; Election; Land
+O6 | people important in the reign of Henry I. | Robert; Clito; Roger; Anselm; Matilda; Thurstan; Louis VI; Fulk
+## w-amber
+P10 | Explain why Henry I used "new men". | Loyalty; Skill; Control; Reward; Barons
+P10 | Explain why Normandy was so important to Henry I. | Robert; Barons; France; Pride; Money
+P10 | Explain why the Exchequer became important under Henry I. | Absence; Sheriffs; War; Roger; Records
+P10 | Explain why Henry I and Anselm quarrelled. | Homage; Investiture; Rome; Rights; Exile
+## w-red
+C30 | the government of Henry I ~ The "Lion of Justice" gave England thirty-three years of peace. He sent judges into the shires, cut off the hands of false moneyers and made great lords answer for what they did. A man might walk with gold through his kingdom, and no one dared to touch him. Good order was the gift of an able and careful king. ~ Henry's peace was the peace of fear. His government was a machine for making money. The roll of 1130 is a list of men who owe the king for their land, their wives and their pleas. Judges travelled in order to fine, and clerks counted in order to squeeze. People were quiet because they did not dare to be anything else. | Passage A: justice and order; support: judges, moneyers, peace; Passage B: exploitation; support: pipe roll, wardships, debts; Judgement
+E25 | Henry I's success as king was due mainly to the men who served him. | For: Roger, Basset, new men; Against: Henry's skill, inheritance, wealth, terror; weigh the debate; Judgement
+## practice
+C30 | Henry I and the Church ~ Henry gave Anselm a paper victory. He let go of the ring and staff, which cost him nothing, and kept the homage, which was worth everything. Bishops went on being chosen in his chapel from among his clerks. No king of England ever gave up less with a better grace. ~ In 1107 a king admitted that he did not make bishops. The old sacred kingship, in which a crowned ruler stood half inside the Church, was at an end. From that point popes sent legates, archbishops went to councils abroad, and York defied both Canterbury and the Crown. | Passage A: royal victory; support: homage, royal clerks; Passage B: real loss; support: investiture, legates, Thurstan; Judgement
+C30 | "men raised from the dust" ~ Orderic was right. Henry pulled down the great and set nobodies over them. Geoffrey de Clinton and Ralph Basset came from small families and died rich, feared and hated. The old nobility had to stand in the queue behind clerks. ~ Orderic loved a good phrase. Most of Henry's leading men were barons like any others. The great families of Beaumont and Clare did very well, and the king's nephew Stephen did best of all. New men were useful, but the king ruled through the old nobility, and rewarded it. | Passage A: rise of new men; support: Clinton, Basset, Roger; Passage B: nobility still favoured; support: Robert of Meulan, Stephen; Judgement
+C30 | Henry I and Normandy ~ The conquest of Normandy was the great success of the reign. It ended the split of 1087, freed the barons from serving two lords and protected England from invasion. Henry was right to say that he had brought peace to a land that his brother had ruined. ~ Normandy was a chain around Henry's neck. He spent more than half of his reign there, and fought the same enemies again and again. English silver was poured into Norman castles. When he died, the duchy was no safer than it had been in 1106. | Passage A: success; support: Tinchebrai, reunion; Passage B: burden; support: 1118-19, 1123-24, taxes; Judgement
+O4 | promises made in the coronation charter of Henry I. | Church; Reliefs; Marriage; Wardship; Law
+O4 | threats that Henry I faced in Normandy. | Robert; Clito; Louis VI; Anjou; Nobles
+O4 | reforms supported by Anselm under Henry I. | Simony; Celibacy; Councils; Monks; Elections
+O6 | events in the reign of Henry I. | 1100; 1101; 1106; 1107; 1120; 1124; 1127; 1130
+P10 | Explain why Henry I issued his coronation charter. | Speed; Robert; Rufus; Barons; Church
+P10 | Explain why Henry I defeated Robert by 1106. | Money; Allies; Robert; Planning; Battle
+P10 | Explain why the primacy dispute was not settled in Henry's favour. | Thurstan; Pope; Canterbury; France; Evidence
+P10 | Explain why the succession was a problem after 1120. | White Ship; Matilda; Anjou; Oaths; Clito
+E25 | Henry I was more interested in money than in justice. | For: 1130; Against: courts; Judgement
+E25 | The Exchequer was the most important development in Henry I's government. | For: audit; Against: judges, justiciar; Judgement
+E25 | Henry I kept none of the promises that he made in 1100. | For: vacancies; Against: some; Judgement
+E25 | Henry I dealt well with the threat from Robert Curthose. | For: 1101, 1106; Against: Clito; Judgement
+E25 | Anselm achieved little for the Church under Henry I. | For: homage; Against: investiture; Judgement
+E25 | Henry I's reign was a failure because he did not settle the succession. | For: 1135; Against: government; Judgement
+E25 | Henry I was a good guardian of the Church. | For: Reading; Against: vacancies; Judgement
+E25 | Fear was the main reason for the stability of Henry I's England. | For: punishments; Against: patronage; Judgement
+E25 | Henry I did more to change England than William II had done. | For: administration; Against: continuity; Judgement
