@@ -19445,6 +19445,869 @@ const HISTORY_OCR_ALEVEL_PRACTICE = {
    }
   ]
  },
+ "Y316.1": {
+  "name": "Britain and Ireland: Opposition to the Union, 1791–1921",
+  "questions": [
+   {
+    "q": "Explain why Gladstone took up the cause of Home Rule.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Failure of coercion\nLand war\nElection of 1885\nMoral belief\nHope for calm\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two ways in which the Catholic Church helped nationalist movements.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Priests\nMoney\nMeetings\nSchools\nRespectability\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two results of the Easter Rising.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Executions\nMartial law\nPrisoners\nSinn Féin\nDublin damaged\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three nationalist leaders and their methods.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Tone\nO'Connell\nDavis\nStephens\nParnell\nRedmond\nPearse\nCollins\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why most Irish risings failed.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Informers\nArms\nFrench help\nChurch\nBritish army\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why O'Connell's Repeal campaign failed.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Peel\nClontarf\nWhigs\nFamine\nYoung Ireland\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why cultural nationalism grew in the 1880s and 1890s.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Language\nParnell's fall\nHyde\nGAA\nEducation\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the British agreed to a truce in 1921.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Cost\nOpinion\nAmerica\nStalemate\nPartition done\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"The Easter Rising was the most important turning point in the history of Irish nationalism.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1918, martyrs\nAgainst: 1798, Famine, 1886, conscription\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The Roman Catholic Church strengthened Irish nationalism more than it weakened it.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1829, organisation\nAgainst: Fenians, Parnell, Ulster\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Revolutionary nationalists were always a small minority.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1803, 1848, 1867\nAgainst: 1798, 1919\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"British mistakes did more than Irish leaders to create opposition to the Union.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Famine, 1916, 1918\nAgainst: O'Connell, Parnell\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"O'Connell did more harm than good to the cause of Irish nationalism.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Catholic identity, Repeal\nAgainst: mass politics, 1829\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Cultural nationalism had little influence on the struggle for independence.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: land, war\nAgainst: Pearse, Davis\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The Land League was the most effective nationalist organisation of the period.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: mass support, 1881\nAgainst: Catholic Association, IRA\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The aims of Irish nationalists changed little between 1791 and 1921.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: self-rule\nAgainst: republic or Home Rule, language, land\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Irish nationalism failed to win over Protestants.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Ulster\nAgainst: Tone, Davis, Parnell\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Without the First World War Ireland would not have won independence by 1921.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1916, conscription\nAgainst: long growth, Ulster crisis\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Irish nationalism was strongest when it was led from Westminster.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1880s\nAgainst: 1820s, 1919\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Violence was the least successful method used by Irish nationalists.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1798 to 1867\nAgainst: 1919 to 1921, land war\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y316.2": {
+  "name": "Britain and Ireland: Support for the Union, 1791–1921",
+  "questions": [
+   {
+    "q": "Outline two ways in which the Conservatives defended the Union after 1886.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Coercion\nLand purchase\nLords' veto\nUlster\nLocal government\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two differences between Ulster Unionists and southern Unionists.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Numbers\nClass\nIndustry\nPartition\nMethods\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three stages in the growth of Ulster Unionism.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "1795\n1886\n1893\n1905 Council\n1912\n1913\n1920\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why the Orange Order became more important in the 1880s.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Home Rule\nClass unity\nLandlords\nParades\nConservatives\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Presbyterians changed their attitude to the Union after 1798.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Rebellion\nRevival\nIndustry\nO'Connell\nEquality\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Lords mattered to the Union before 1911.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "1893\nVeto\nLandlords\nConservatives\nParliament Act\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Carson was an effective leader.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Lawyer\nSpeeches\nCraig\nConservatives\nBluff\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"The Conservatives did more than the Ulster Unionists to preserve the Union.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Lords, money, reform\nAgainst: UVF, numbers\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Religion was the main reason why Ulster opposed Home Rule.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Rome Rule\nAgainst: economy, Empire\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The Union was maintained by coercion and not by consent.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Acts, police\nAgainst: reform, elections, Ulster\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Lord Randolph Churchill did more than anyone else to create Ulster Unionism.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1886\nAgainst: Orange Order, Craig, Gladstone\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The decline of the Protestant Ascendancy made the end of the Union certain.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: land, local power\nAgainst: Ulster, war\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"British politicians supported the Union only for their own advantage.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1886, 1912\nAgainst: Empire, belief, reform\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Unionists were more united than nationalists.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Covenant\nAgainst: south against Ulster, class\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The threat of force was the most effective strategy of the Ulster Unionists.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1914\nAgainst: Conservatives, votes, Somme\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The Protestant churches played a vital part in support for the Union.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Covenant, preaching\nAgainst: business, landlords\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The Liberal Party did more harm to the Union than any Irish movement.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1886, 1912\nAgainst: Parnell, Sinn Féin\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Unionism failed in its main aim.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: 26 counties lost\nAgainst: Northern Ireland\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Fear was the strongest force behind support for the Union.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1798, Rome Rule\nAgainst: trade, loyalty\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Support for the Union was at its strongest in 1914.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: UVF, Conservatives\nAgainst: 1886, 1801\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y316.3": {
+  "name": "Britain and Ireland: The Union and Reform, 1791–1921",
+  "questions": [
+   {
+    "q": "Outline two results of Catholic emancipation.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Catholic Members\nIrish vote narrowed\nTory split\nExample of change\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two actions of Gladstone over Ireland before 1885.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Church Act, 1869\nLand Act, 1870\nLand Act, 1881\nCoercion\nKilmainham agreement\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why the Home Rule Bill of 1886 split the Liberal Party.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Whigs\nChamberlain\nUlster\nEmpire\nGladstone's secrecy\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the second Home Rule Bill failed.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Lords\nSmall majority\nUlster\nEnglish opinion\nRosebery\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three main laws on Ireland between 1800 and 1921.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "1800\n1829\n1838\n1869\n1881\n1903\n1914\n1920\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why the Church of Ireland was disestablished in 1869.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Minority\nFenians\nLiberals\nJustice\nCatholic votes\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Conservative governments supported land purchase.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Kill Home Rule\nProperty\nOrder\nLandlords' exit\nLoans\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Lloyd George offered a treaty in 1921.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "War\nOpinion\nDominion\nPartition\nAmerica\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"The Act of Union was a mistake from the start.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Emancipation refused, no consent\nAgainst: security, trade, later reform\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Conservative governments did more than Liberal ones to reform Ireland.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "Conservatives: 1829, 1898, 1903\nLiberals: 1869, 1881, Home Rule\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Catholic emancipation was the most important change in Ireland under the Union.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: politics\nAgainst: land, Church, 1921\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Home Rule would have preserved the link between Britain and Ireland.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Redmond, limited powers\nAgainst: Ulster, growing demands\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Reforms in administration and education were more successful than land reforms.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: schools, councils\nAgainst: 1881, 1903\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Partition was the only practical solution by 1920.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Ulster\nAgainst: minorities, dominion status\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"British governments never understood Ireland.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Famine, 1800\nAgainst: Gladstone, Wyndham\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The years 1868 to 1886 were the most important in the history of the Union.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Church, land, Home Rule\nAgainst: 1829, 1840s, 1912 to 1921\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Reform killed the Union with kindness.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: confidence, councils\nAgainst: 1916, conscription\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The Union failed because of what was not done in 1801.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: emancipation\nAgainst: land, Famine, identity\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Westminster treated Ireland more as a colony than as part of the United Kingdom.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Castle, coercion\nAgainst: MPs, reforms, taxes\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The Home Rule Act of 1914 came too late.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Ulster, volunteers\nAgainst: war, near success\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y316.4": {
+  "name": "Britain and Ireland: The Irish Economy and Nationalism, 1791–1921",
+  "questions": [
+   {
+    "q": "Outline two methods used by the Land League.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Rent strikes\nBoycott\nMeetings\nLegal help\nShelter\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two measures of relief during the Famine.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Maize\nPublic works\nSoup kitchens\nWorkhouses\nCharity\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two ways in which British governments helped the Irish economy after 1880.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Land courts\nLoans\nCongested Districts\nRailways\nDepartment of Agriculture\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three differences between Ulster and the west of Ireland by 1900.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Industry\nReligion\nWealth\nFarms\nLanguage\nPolitics\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why landlords became unpopular.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Rents\nAbsentees\nEvictions\nReligion\nAgents\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why industry did not grow in most of Ireland.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Coal\nCompetition\nCapital\nMarkets\nSkills\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why government relief failed in 1846 to 1849.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Free market\nRates\nTrevelyan\nWorks\nGregory clause\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why farmers were better off by 1914.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Purchase\nPrices\nCo-operatives\nFewer people\nCourts\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"British economic policy was the main cause of Ireland's poverty.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: free trade, relief\nAgainst: population, land system, blight\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The Union damaged the Irish economy.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: industry, Famine\nAgainst: Ulster, markets, reform\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Without the land question there would have been no mass nationalism.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1879 to 1882\nAgainst: 1820s, 1918\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Industrial growth in Ulster was the main cause of partition.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: trade\nAgainst: religion, politics, UVF\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The Famine did more to end the Union than any nationalist leader.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: memory, Fenians\nAgainst: Parnell, Collins\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Irish landlords were more to blame than British governments for rural poverty.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: rent, evictions\nAgainst: law, relief, population\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Economic progress after 1890 came too late to save the Union.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: identity formed\nAgainst: calm to 1912, war\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Emigration weakened Irish nationalism.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: loss of youth\nAgainst: Fenians, money\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Differences between regions mattered more than differences between religions.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "Regions: economy\nReligions: identity\nOverlap\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Rural violence was more about land than about the nation.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: secret societies, 1830s\nAgainst: 1798, 1867\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The Irish economy changed more between 1845 and 1851 than in the rest of the period.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: deaths, farms\nAgainst: purchase, Ulster\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Nationalist leaders used economic distress for political ends.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Parnell\nAgainst: Davitt, O'Connell\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y316.5": {
+  "name": "Britain and Ireland: Rebellions and British Responses, 1791–1803",
+  "questions": [
+   {
+    "q": "Passage A: The Irish Parliament was not persuaded to die. It was bought. When it had voted against the Union in 1799, Castlereagh opened his purse. Sixteen new peerages were made, and others were raised. More than a million pounds was paid to men who owned seats as other men owned horses. Cornwallis, who had to do the work, wrote that he despised himself for it. A marriage that begins in this way should not surprise us by ending badly.\nPassage B: Every government of that age used rewards, and no one thought it strange that owners of boroughs should be paid for them. What changed minds in Dublin was not only money. The rising had taught the landlords how few they were and how much they depended on British soldiers. The Catholic bishops wanted the Union because they expected fair treatment from London. The corruption did not kill the settlement. What did so was the King's refusal, a year later, to keep his minister's word.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the making of the Act of Union",
+    "marks": 30,
+    "command": "Which interpretation is more convincing?",
+    "markScheme": "Passage A: corruption\nSupport: 1799 defeat, peerages\nPassage B: genuine reasons\nSupport: fear after 1798, bishops, emancipation refused\nJudgement\n\nLevel 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "Passage A: Without France there would have been no rebellion worth the name. It was French victories that made the United Irishmen believe in success, and it was in Paris that Tone found an army. If the wind had dropped for one day in Bantry Bay in 1796, almost 15,000 men would have landed where there was hardly a regiment to meet them. The history of Ireland was decided by the weather.\nPassage B: The French were always coming, and that was the trouble. Men who might have risen in 1797 with real hope were told to wait. When at last they rose they were alone. A thousand Frenchmen landed in Mayo when it was all over, won a race at Castlebar and then surrendered. To the Directory in Paris, Ireland was a way to annoy England cheaply. The rebels paid for that misunderstanding with their lives.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the importance of French help",
+    "marks": 30,
+    "command": "Which interpretation is more convincing?",
+    "markScheme": "Passage A: vital\nSupport: Bantry Bay, Tone\nPassage B: harmful or limited\nSupport: delay, Humbert\nJudgement\n\nLevel 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "Passage A: Emmet's rebellion lasted for two hours and disgraced the name. A crowd of perhaps a hundred men, many of them drunk, wandered up Thomas Street in search of Dublin Castle. They met the carriage of an old judge, Lord Kilwarden, and piked him to death. Their leader, in a fine green coat, went home in despair. It proved that the spirit of 1798 was dead and that the Union was safe.\nPassage B: Failure was Emmet's gift to Ireland. His plan was in fact careful, and it had been kept secret from a government full of spies. It was ruined by an explosion and by men from Kildare who went home. But it was in the dock that he won. When he asked that no man should write his epitaph until his country was free, he gave every later rebel his part to play. In 1916 Pearse knew the speech by heart.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of Emmet's rising of 1803",
+    "marks": 30,
+    "command": "Which interpretation is more convincing?",
+    "markScheme": "Passage A: farce\nSupport: numbers, Kilwarden\nPassage B: inspiration\nSupport: planning, speech, legacy\nJudgement\n\nLevel 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "Outline two aims of Wolfe Tone.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Break link with England\nUnite faiths\nRepublic\nFrench help\nEnd of Ascendancy\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two measures of repression used by the government before the rising.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Insurrection Act\nHabeas corpus\nYeomanry\nLake\nArrests\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two consequences of the rising of 1798.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Deaths\nUnion\nDivision\nExile\nMartyrs\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three people important in Ireland between 1791 and 1803.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Tone\nFitzgerald\nFitzwilliam\nLake\nCornwallis\nCastlereagh\nEmmet\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why the Catholic Relief Act of 1793 did not satisfy Catholics.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "No seats\nOffices\nAscendancy\nRaised hopes\nFitzwilliam\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Orange Order was formed.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Armagh\nLand\nDefenders\nDiamond\nLoyalty\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the French sent help to Ireland.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "War with Britain\nTone\nDistraction\nRevolution\nWeak point\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Pitt resigned in 1801.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Emancipation\nKing\nPromise\nHonour\nWar strain\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"The United Irishmen were the main cause of the rebellion of 1798.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: ideas, organisation\nAgainst: repression, Defenders, France\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"The rebellion of 1798 never had a real chance of success.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: arrests, spies\nAgainst: Bantry, Wexford\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"The Act of Union was the most important result of the rebellion of 1798.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1801\nAgainst: division, martyrs\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"Grattan's Parliament failed Ireland.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Catholics, corruption\nAgainst: 1782, 1793, trade\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"The recall of Fitzwilliam was the turning point in the 1790s.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Catholic hopes\nAgainst: 1794, Bantry, Lake\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"The rebellions of 1798 and 1803 weakened revolutionary nationalism.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: defeat, exile, Union\nAgainst: legend, republican idea\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"The government was right to act harshly in Ireland in 1797 to 1798.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: war, invasion\nAgainst: torture, alienation\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"The Union was passed only because of corruption.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: peerages\nAgainst: fear, bishops, trade\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"Religious hatred destroyed the hopes of the United Irishmen.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Armagh, Wexford\nAgainst: informers, French, army\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
+ "Y316.6": {
+  "name": "Britain and Ireland: O’Connell and British Governments, 1823–41",
+  "questions": [
+   {
+    "q": "Passage A: After 1835 the Liberator became a servant. For six years he kept Melbourne in office, and for six years he was paid in small change: a tithe law that left the tithe hidden in the rent, a Poor Law that he hated and a council bill cut to ribbons by the Lords. Meanwhile the great movement that he had built was allowed to rust. When he called for Repeal in 1840, there were empty chairs in the hall.\nPassage B: Those who sneer at the compact should ask what else he could have done with some thirty seats. He obtained something that Ireland had not had for a century, which was a government that did not regard most of the people as its enemies. Catholics became judges and police officers. The Orange Order was broken up. Drummond told the landlords of Tipperary that property had its duties as well as its rights. It was not freedom, but it was the first time that the Union had been tried.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of O'Connell's alliance with the Whigs",
+    "marks": 30,
+    "command": "Which interpretation is more convincing?",
+    "markScheme": "Passage A: failure\nSupport: 1838 tithe act, weak Repeal\nPassage B: real gains\nSupport: Drummond, appointments\nJudgement\n\nLevel 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "Passage A: He was the greatest demagogue of his age. He would promise a crowd anything and tell a committee something else. He called Wellington a stunted corporal and was then hurt when ministers did not trust him. He ran the Association as if it was his own farm, with sons and sons-in-law to help. He could raise a people to its feet, but he never quite knew in which direction he wanted them to walk.\nPassage B: O'Connell's genius was control. He took a peasantry that knew only two kinds of politics, silence and murder, and he taught it a third. Every insult in his speeches was measured, because it gave his hearers the pleasure of revenge without the danger. He could bring a hundred thousand angry people into a field, and send them home without a broken window. No one had done it before him in Europe, and few have since.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of O'Connell as a leader",
+    "marks": 30,
+    "command": "Which interpretation is more convincing?",
+    "markScheme": "Passage A: demagogue\nSupport: personal control, language\nPassage B: skilled and peaceful\nSupport: Clare, discipline\nJudgement\n\nLevel 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "Passage A: The Act of 1829 changed the lives of perhaps two hundred gentlemen. They could now sit in Parliament, wear a judge's robes or command a ship. The labourer who had paid his penny every month got nothing for it, unless we count the loss of his vote. He still paid his tithe to a parson he had never seen. For him, O'Connell had won the right to be represented by O'Connell.\nPassage B: After 1829 no one in Ireland could be told that nothing would ever change. That was the true meaning of the Act. The tenant had voted against his landlord and the sky had not fallen. The Protestant state had been forced to open its door, and those who had pushed it would push again: over tithes, over schools, over the land, over the Union itself. The Act freed few, but the campaign had already freed millions.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the effects of emancipation",
+    "marks": 30,
+    "command": "Which interpretation is more convincing?",
+    "markScheme": "Passage A: limited\nSupport: freeholders, tithes\nPassage B: psychological and political\nSupport: Tithe War, later campaigns\nJudgement\n\nLevel 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "Explain why Wellington and Peel faced such anger from their own party in 1829.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Betrayal\nChurch\nKing\nUltras\nBrunswick Clubs\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two arguments used against Catholic emancipation.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "King's oath\nProtestant state\nPope\nUnion\nProperty\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two reforms gained through the alliance with the Whigs.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Tithes\nPoor Law\nCouncils\nPolice\nAppointments\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three people important in Irish politics between 1823 and 1841.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "O'Connell\nPeel\nWellington\nGeorge IV\nGrey\nMelbourne\nDrummond\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why the Catholic Association grew so quickly after 1824.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Rent\nPriests\nHope\nO'Connell\nPress\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the tenants of Waterford defied their landlords in 1826.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Association\nPriests\nProtection\nVilliers Stuart\nOath\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the reform of the Irish Church divided the Whigs.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Appropriation\nStanley\nProperty\nLords\nO'Connell\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why O'Connell opposed the Irish Poor Law.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Workhouses\nCost\nCharity\nEnglish model\nPoverty\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"The use of the vote was O'Connell's most effective weapon.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Waterford, Clare\nAgainst: rent, priests, fear\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"Catholic emancipation was granted out of fear.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: civil war\nAgainst: Commons votes, principle\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"The Catholic Church was more important than O'Connell in winning emancipation.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: priests\nAgainst: leadership, law\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"The Whigs did more for Ireland than the Tories in the years 1823 to 1841.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "Whigs: 1831 to 1840\nTories: 1829\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"Peel was O'Connell's most dangerous opponent.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: police, 1825\nAgainst: Lords, landlords, King\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"The Tithe War achieved more than the Lichfield House compact.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "War: 1838\nCompact: Drummond\nLinks\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"O'Connell's career reached its height in 1829.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Act\nAgainst: 1835 to 1841, 1843\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"British governments handled Ireland badly in the years 1823 to 1841.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: delay, coercion\nAgainst: reforms\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
+ "Y316.7": {
+  "name": "Britain and Ireland: The Crisis over Home Rule, 1908–14",
+  "questions": [
+   {
+    "q": "Passage A: There was no mutiny at the Curragh. No order was disobeyed, for none had been given. A nervous general, Paget, asked his officers a foolish question, and they gave him an honest reply. General Gough and his friends were cavalrymen with cousins in Ulster, and not plotters. The matter was made serious in London, by a War Secretary who signed a promise that he had no right to give and then had to resign.\nPassage B: Call it what you like, the thing was a disaster for the government. From 20 March 1914 every person in Ireland knew that the army would not march against Ulster. Carson no longer had to fear it, and Redmond could no longer count on it. A month later the guns came into Larne, and nobody lifted a hand. Young nationalists drew the conclusion that there was one law for the north and another for the south, and that rifles counted for more than votes.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the Curragh incident",
+    "marks": 30,
+    "command": "Which interpretation is more convincing?",
+    "markScheme": "Passage A: misunderstanding\nSupport: Paget, Seely\nPassage B: turning point\nSupport: Larne, Howth contrast\nJudgement\n\nLevel 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "Passage A: Redmond had the prize in his hand. In 1914, for the first time, a Home Rule Act stood in the statute book, and it was his patience at Westminster that had put it there. He had given the Liberals his votes and had made them pay. He offered Ulster every guarantee except the right to leave. In September he offered Britain the thing that it needed most. He could not know that the war would last for four years, and no one else knew it either.\nPassage B: Redmond was a gentleman among gunmen. He lived half in London, and thought that Carson was making speeches when Carson was making war. He gave way on exclusion little by little, for three years, for six, and got nothing in return. The Volunteers were created without him, and he took them over only to break them in two. His Act was a cheque dated for the end of a war, and by that time the bank had closed.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of Redmond's leadership",
+    "marks": 30,
+    "command": "Which interpretation is more convincing?",
+    "markScheme": "Passage A: success, bad luck\nSupport: Parliament Act, Act passed\nPassage B: weak, out of touch\nSupport: exclusion, Volunteers\nJudgement\n\nLevel 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "Passage A: Ulster Day was a triumph of organisation. Craig had thought of everything: the special trains, the silver pen, the hymn, the oak table with a flag. It was meant to be seen in England, and it was. Behind the pictures was a business class that knew how to run a shipyard and now ran a rebellion in the same way, with insurance for the wounded and a petrol supply. No nationalist movement had ever been so well prepared.\nPassage B: Ulster was never as solid as it looked. Of its nine counties, five had Catholic majorities, and of its seventeen nationalist and sixteen Unionist members in 1913 it was the nationalists who had one more. Many of the Volunteers drilled with wooden guns. The strength of the movement came from outside, from the leader of the Conservative Party, from rich friends in London and from officers who would not march. Without England, Carson would have been a lawyer with a good voice.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the strength of Ulster Unionism",
+    "marks": 30,
+    "command": "Which interpretation is more convincing?",
+    "markScheme": "Passage A: internal strength\nSupport: Covenant, UVF, Craig\nPassage B: outside support\nSupport: Bonar Law, Curragh, by-election of 1913\nJudgement\n\nLevel 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "Outline two reasons why Bonar Law supported the Ulster Unionists.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Family\nParty unity\nEmpire\nLords\nElection hopes\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two weaknesses in Asquith's handling of the crisis.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Delay\nNo early exclusion\nPrivate armies\nCurragh\nConference\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two effects of the outbreak of war on Ireland.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Suspension\nRecruits\nVolunteers split\nCarson's offer\nDelay\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three people who played a part in the crisis of 1912 to 1914.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Asquith\nRedmond\nCarson\nCraig\nBonar Law\nMacNeill\nChurchill\nGeorge V\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why the Parliament Act of 1911 mattered to Ulster.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Veto\nDelay\nMajority\nOther methods\nConservatives\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Larne gun-running increased tension.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Rifles\nLaw\nNo arrests\nNationalists\nHowth\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why George V became involved in the crisis.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Civil war\nPetitions\nAssent\nConference\nNeutrality\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Redmond supported the British war effort.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Belgium\nAct\nUnity\nTrust\nShort war\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"The Conservative Party was more to blame than the Liberals for the Home Rule crisis.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "Conservatives: Blenheim\nLiberals: delay\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"The Ulster Volunteer Force was the most important factor in the crisis.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: threat\nAgainst: party politics, Curragh\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"Home Rule was doomed from the moment that the bill was introduced in 1912.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Ulster ignored\nAgainst: 1914 Act, talks\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"The Curragh incident was the turning point in the Home Rule crisis.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: army\nAgainst: Covenant, UVF, war\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"Only the outbreak of war prevented civil war in Ireland in 1914.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: arms, failed conference\nAgainst: leaders' caution, exclusion near\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"The crisis of 1912 to 1914 made the Easter Rising possible.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Volunteers, guns, example\nAgainst: war, IRB, 1916 executions\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"Partition was already certain by September 1914.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: exclusion accepted in principle\nAgainst: area, time limit, 1916 to 1920\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"Redmond achieved all that a constitutional leader could have achieved by 1914.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Act\nAgainst: Ulster, suspension\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
  "Y317.1": {
   "name": "China and its Rulers: Government and Rulers",
   "questions": [

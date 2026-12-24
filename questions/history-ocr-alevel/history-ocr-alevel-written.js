@@ -12094,6 +12094,552 @@ const HISTORY_OCR_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "Y316.1": {
+  "green": [
+   {
+    "q": "Outline two aims of the United Irishmen.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Reform\n• Unity of faiths\n• End of English control\n• Republic\n• French help",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two methods used by O'Connell.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Penny rent\n• Meetings\n• Priests\n• Elections\n• Alliance with Whigs",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of the Gaelic Revival.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Language\n• Sport\n• Theatre\n• Schools\n• History",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three risings or armed campaigns between 1791 and 1921.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 1798\n• 1803\n• 1848\n• 1867\n• 1916\n• 1919 to 1921",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Parnell was so important between 1880 and 1890.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Land League\n• Discipline\n• 1885\n• Gladstone\n• Fall",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Fenian movement won support after 1858.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Famine\n• America\n• Failure of 1848\n• Oath\n• Martyrs",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Easter Rising won sympathy after it had failed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Executions\n• Martial law\n• Prisoners\n• Conscription\n• Church",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Sinn Féin replaced the Irish Parliamentary Party by 1918.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• War\n• Conscription\n• Partition\n• Youth\n• 1916",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Constitutional nationalism achieved more than revolutionary nationalism in the period from 1791 to 1921.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• Constitutional: 1829, land, Home Rule Act\n• Revolutionary: 1867's effect, 1916, 1921\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Parnell was the most effective nationalist leader in the period from 1791 to 1921.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: party, land, Home Rule\n• Against: O'Connell, Collins, fall in 1890\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y316.2": {
+  "green": [
+   {
+    "q": "Outline two reasons why Ulster Protestants opposed Home Rule.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Religion\n• Trade\n• Empire\n• Identity\n• Fear of south",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two groups that supported the Union.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Landlords\n• Church of Ireland\n• Presbyterians\n• Conservatives\n• Orange Order",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two ways in which Ulster Unionists resisted Home Rule between 1912 and 1914.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Covenant\n• UVF\n• Guns\n• Plans for government\n• Conservatives",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three leaders who supported the Union between 1791 and 1921.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Pitt\n• Peel\n• Churchill\n• Salisbury\n• Carson\n• Craig\n• Bonar Law",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Protestant Ascendancy declined after 1870.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Church Act\n• Land Acts\n• Secret ballot\n• Local government\n• Sales",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Ulster Unionism became organised from 1886.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Home Rule Bill\n• Churchill\n• Orange Order\n• Businessmen\n• Religion",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Conservative Party supported Ulster so strongly from 1912.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Parliament Act\n• Empire\n• Votes\n• Bonar Law\n• Unity",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Ulster was treated separately from the rest of Ireland in 1920.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Majority\n• UVF\n• Somme\n• Conservatives\n• Sinn Féin",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Economic interests were the main reason for support for the Union in the period from 1791 to 1921.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Belfast, trade, land\n• Against: religion, identity, Empire, security\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Ulster Unionists were the most important supporters of the Union in the period from 1791 to 1921.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: 1886, 1912\n• Against: Ascendancy to 1870, British parties\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y316.3": {
+  "green": [
+   {
+    "q": "Outline two terms of the Act of Union of 1800.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• One Parliament\n• 100 MPs\n• Irish peers\n• United Church\n• Trade",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reforms made in Ireland by the Whigs in the 1830s.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Schools\n• Church\n• Tithes\n• Poor Law\n• Councils\n• Police",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reforms made by Conservative governments between 1886 and 1905.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Ashbourne Act\n• Congested Districts\n• Councils\n• Wyndham",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three stages in the Irish question between 1880 and 1893.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Land War\n• Land Act\n• Kilmainham\n• Bill of 1886\n• Parnell's fall\n• Bill of 1893",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Catholic emancipation was granted in 1829.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• O'Connell\n• Catholic Association\n• Clare\n• Fear of civil war\n• Wellington and Peel",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Pitt wanted a Union with Ireland.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• 1798\n• France\n• Catholics\n• Trade\n• Security",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why land reform was so important in Ireland.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Evictions\n• Rent\n• Votes\n• Violence\n• Prosperity",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Ireland was partitioned in 1920 to 1921.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Ulster\n• UVF\n• War\n• Sinn Féin\n• Lloyd George",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Reform within the Union was always a response to violence or the threat of it in the period from 1791 to 1921.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: 1829, 1869, 1881, 1920\n• Against: 1831 schools, 1898, 1903, principle\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Gladstone did more than any other British statesman to improve the government of Ireland in the period from 1791 to 1921.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: 1869, 1881, Home Rule\n• Against: Peel, Wyndham, Whigs, Lloyd George\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y316.4": {
+  "green": [
+   {
+    "q": "Outline two reasons why the Irish poor were at risk before 1845.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Potato\n• Plots\n• Population\n• Rent\n• No savings",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two effects of the Great Famine.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Deaths\n• Emigration\n• Larger farms\n• Language\n• Hatred",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two industries of Ulster by 1900.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Linen\n• Shipbuilding\n• Rope\n• Engineering\n• Tobacco",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three economic problems in Ireland between 1791 and 1921.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Population\n• Rents\n• Industry\n• Famine\n• 1879\n• West\n• 1913",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Famine was so severe.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Potato\n• Repeated blight\n• Relief\n• Evictions\n• Disease",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Land War broke out in 1879.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Harvests\n• Prices\n• Evictions\n• Davitt\n• New Departure",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Ulster developed differently from the rest of Ireland.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Linen\n• Custom\n• Capital\n• Port\n• Scots settlement",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why emigration mattered to Irish nationalism.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• America\n• Money\n• Fenians\n• Memory\n• Letters",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Famine was the most important turning point in the relationship between the economy and Irish nationalism in the period from 1791 to 1921.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: memory, America, farms\n• Against: 1879, 1903, 1798, 1916\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Land was the most important cause of support for Irish nationalism in the period from 1791 to 1921.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: 1879, O'Connell's tenants\n• Against: religion, culture, war\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y316.5": {
+  "green": [
+   {
+    "q": "Outline two effects of the French Revolution on Ireland.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Ideas\n• United Irishmen\n• Relief Acts\n• War\n• Repression",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons why the rising of 1798 failed.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Informers\n• Arrests\n• No coordination\n• French late\n• Troops",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two results of the Act of Union of 1800.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• 100 Irish Members\n• Irish peers\n• End of Dublin parliament\n• Catholic question\n• Pitt resigns",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three events from 1791 to 1803.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• United Irishmen\n• 1793\n• Fitzwilliam\n• Diamond\n• Bantry\n• Wexford\n• Union\n• Emmet",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Society of United Irishmen was founded in 1791.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• France\n• Paine\n• Presbyterians\n• Catholics\n• Parliament",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why General Lake's methods increased support for the rebels.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• House burning\n• Flogging\n• Yeomanry\n• Fear\n• Defenders",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the rising in Wexford was so serious.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Priest leaders\n• Local anger\n• Victories\n• Pikes\n• Massacres",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why many Catholics accepted the Union at first.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Promise\n• Bishops\n• Hatred of Dublin Parliament\n• Peace\n• Trade",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: The men who planned the rising of 1798 had read Paine and not the catechism. In Belfast, Presbyterian merchants toasted the fall of the Bastille. Their oath spoke of a brotherhood of affection among Irishmen of every religious persuasion. At Antrim and Ballynahinch it was Protestants who died for the republic. That the government called it a Popish plot tells us about the government. It was the first modern revolution that Ireland had known, and it was made of ideas.\nPassage B: Whatever Tone had dreamed in Paris, it was another war that was fought in the lanes of Wexford. The people there had been told that the Orangemen were coming to kill them, and they had seen enough of the yeomanry to believe it. At Scullabogue more than a hundred prisoners, most of them Protestants, were burned in a barn. The soldiers replied in kind. It was fear that brought out the pikes, and an old fear at that.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the nature of the 1798 rebellion",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: republican ideals\n• Support: Belfast, Tone, Antrim\n• Passage B: sectarian fear\n• Support: Wexford, Orange Order, Defenders\n• Regional differences\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"British policy was the main cause of rebellion in Ireland in the years 1791 to 1803.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Fitzwilliam, Lake, Union\n• Against: French ideas and help, religious conflict, land\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
+ "Y316.6": {
+  "green": [
+   {
+    "q": "Outline two features of the Catholic Association.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Penny rent\n• Priests\n• Local branches\n• Meetings\n• Elections",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two results of Catholic emancipation.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Catholic Members\n• Irish vote narrowed\n• Tory split\n• Example of change",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two grievances of Irish Catholics in the 1830s.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Tithes\n• Few posts\n• Rent\n• Councils\n• Poverty",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three steps from 1823 to emancipation in 1829.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Association\n• Rent\n• Ban 1825\n• Waterford\n• Clare\n• Brunswick Clubs\n• Act",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Catholic emancipation was granted in 1829.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• O'Connell\n• Catholic Association\n• Clare\n• Fear of civil war\n• Wellington and Peel",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Clare election was so important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Oath\n• Discipline\n• Freeholders\n• Fear\n• Wellington",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why there was a \"Tithe War\" in the 1830s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Church\n• Injustice\n• Poverty\n• Police\n• Emancipation's hopes",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why O'Connell made an agreement with the Whigs in 1835.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Peel\n• Votes\n• Reform\n• Drummond\n• Repeal weak",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: Emancipation was won in Ireland and only registered in London. A people without votes, arms or wealth had been formed into an army that never fired a shot. When sixty thousand men marched into Ennis behind their priests in July 1828, sober and in step, the old Ireland was finished. Wellington had beaten Napoleon, but he knew when he was beaten. He did not give the Catholics their rights. He surrendered them.\nPassage B: O'Connell had made a noise before and would make one again over Repeal, and on that occasion Parliament would not move an inch. What was different in 1829 was at Westminster. The Commons had already voted for relief more than once. The Tories were divided, and Canning's friends had gone. Only a Prime Minister whom Protestants trusted could have forced it past the King and the Lords, and Wellington chose to do it. Without him the men of Clare might have marched for another ten years.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the granting of Catholic emancipation",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: O'Connell and mass pressure\n• Support: rent, Waterford, Clare\n• Passage B: high politics\n• Support: Commons votes, Peel, failure of Repeal later\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"O'Connell achieved little for Ireland in the years 1829 to 1841.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Lords' cuts, tithes only reworked, no Repeal\n• Against: Drummond, Poor Law, councils, schools\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
+ "Y316.7": {
+  "green": [
+   {
+    "q": "Outline two terms of the third Home Rule Bill.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Two houses\n• Limited powers\n• Westminster MPs\n• Defence kept\n• Tax limits",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two actions of the Ulster Unionists between 1911 and 1914.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Craigavon\n• Covenant\n• UVF\n• Provisional government\n• Larne",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two ways in which nationalists reacted to the Ulster crisis.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Irish Volunteers\n• Howth\n• Redmond's control\n• Talks\n• IRB",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three events from the Parliament Act to September 1914.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 1911\n• Bill\n• Covenant\n• UVF\n• Volunteers\n• Curragh\n• Larne\n• Conference\n• Act",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the elections of 1910 were important for Ireland.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Balance\n• Lords\n• Redmond\n• Parliament Act\n• Pressure",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Ulster Unionists formed the Ulster Volunteer Force.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Bill\n• Discipline\n• Threat\n• Publicity\n• Parliament Act",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Irish Volunteers were founded in 1913.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• UVF\n• MacNeill\n• IRB\n• Defence of Home Rule\n• Dublin",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why no agreement was reached on exclusion by July 1914.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Counties\n• Time limit\n• Tyrone\n• One nation\n• Trust",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: Asquith had a genius for putting things off, and in Ireland it was fatal. He knew by 1911 that Ulster would not come quietly. His own ministers, Lloyd George and Churchill among them, had told him that the north-east must be left out. He brought in his bill as if Ulster did not exist, and for two years he waited for something to turn up. What turned up was ninety thousand men with rifles. By the time he offered a compromise, there was nobody left who could accept it.\nPassage B: It was not the Prime Minister who brought the gun back into Irish politics. The bill had been passed three times by the elected House of Commons. The answer of Carson and Bonar Law was to say that some laws need not be obeyed. A party that called itself the party of law and order encouraged officers to choose which commands they would follow. When the King's opposition behaves in this way, it is unfair to complain that the King's minister was too patient.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of responsibility for the crisis of 1912 to 1914",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: Asquith's delay\n• Support: no early exclusion, March 1914\n• Passage B: Unionist defiance\n• Support: Blenheim, Curragh, Larne\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"Ulster Unionists were in a stronger position than nationalists by the summer of 1914.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: UVF, Larne, army, Conservatives\n• Against: bill passed, Volunteers, majority\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
  "Y317.1": {
   "green": [
    {

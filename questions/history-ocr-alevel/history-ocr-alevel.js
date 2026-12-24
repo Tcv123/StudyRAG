@@ -78899,6 +78899,3569 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
    }
   ]
  },
+ "Y316.1": {
+  "name": "Britain and Ireland: Opposition to the Union, 1791–1921",
+  "green": [
+   {
+    "q": "Which group led the Irish rebellion of 1798?",
+    "options": [
+     "The Fenians",
+     "The Orange Order",
+     "The Land League",
+     "The United Irishmen"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who led the Irish Home Rule party from 1880?",
+    "options": [
+     "Daniel O'Connell",
+     "Isaac Butt",
+     "Charles Stewart Parnell",
+     "Michael Collins"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which Irish organisation was founded in 1879 to fight for tenants?",
+    "options": [
+     "The Orange Order",
+     "The Land League",
+     "The Catholic Association",
+     "The United Irishmen"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which scandal of 1890 ended Parnell's leadership?",
+    "options": [
+     "The O'Shea divorce case",
+     "The Phoenix Park murders",
+     "The Marconi affair",
+     "The Jameson Raid"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was the best-known leader of the United Irishmen?",
+    "options": [
+     "Daniel O'Connell",
+     "Henry Grattan",
+     "John Redmond",
+     "Wolfe Tone"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which city was the Society of United Irishmen founded in 1791?",
+    "options": [
+     "Cork",
+     "Galway",
+     "Belfast",
+     "Limerick"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Daniel O'Connell campaign for in the 1840s?",
+    "options": [
+     "A republic by force",
+     "Repeal of the Union",
+     "The partition of Ulster",
+     "The return of James II"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which newspaper was founded by Young Ireland in 1842?",
+    "options": [
+     "The Nation",
+     "The Times",
+     "The Freeman",
+     "The Patriot"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which leader of Young Ireland died in 1845?",
+    "options": [
+     "John Mitchel",
+     "Isaac Butt",
+     "Michael Collins",
+     "Thomas Davis"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Fenians want?",
+    "options": [
+     "A share in the running of the Empire",
+     "A separate parliament under the Queen",
+     "An independent republic won by force",
+     "Lower rents and nothing more"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the secret society behind the Fenian movement called?",
+    "options": [
+     "The Ulster Volunteer Force",
+     "The Irish Republican Brotherhood",
+     "The Catholic Association",
+     "The Orange Order"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who founded the Home Rule movement in 1870?",
+    "options": [
+     "Isaac Butt",
+     "Charles Stewart Parnell",
+     "Michael Davitt",
+     "William O'Brien"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who founded the Land League with Parnell as its president?",
+    "options": [
+     "John Dillon",
+     "Wolfe Tone",
+     "Arthur Griffith",
+     "Michael Davitt"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which organisation was founded in 1884 to promote Irish sports?",
+    "options": [
+     "The Gaelic League",
+     "The Abbey Theatre",
+     "The Gaelic Athletic Association",
+     "The Irish Volunteers"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which organisation, founded in 1893, worked to save the Irish language?",
+    "options": [
+     "The Land League",
+     "The Gaelic League",
+     "Sinn Féin",
+     "The Repeal Association"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who founded Sinn Féin in 1905?",
+    "options": [
+     "Arthur Griffith",
+     "Patrick Pearse",
+     "John Redmond",
+     "James Connolly"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who read out the proclamation of the Irish Republic in 1916?",
+    "options": [
+     "Éamon de Valera",
+     "Michael Collins",
+     "James Craig",
+     "Patrick Pearse"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who led the Irish Citizen Army in 1916?",
+    "options": [
+     "Thomas Clarke",
+     "Edward Carson",
+     "James Connolly",
+     "John MacBride"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the parliament set up by Sinn Féin in January 1919 called?",
+    "options": [
+     "Stormont",
+     "Dáil Éireann",
+     "The Senate",
+     "The Convention"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who directed intelligence for the IRA in the war of 1919 to 1921?",
+    "options": [
+     "Michael Collins",
+     "Arthur Griffith",
+     "Eoin MacNeill",
+     "Joseph Devlin"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "How did Parnell use his position after the election of 1885?",
+    "options": [
+     "He became Prime Minister and brought in his own Home Rule Bill",
+     "He gave up politics and led an armed rising against the landlords",
+     "He joined the Conservatives and voted for the union to continue",
+     "He held the balance of power and could put either party in office"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is the difference between revolutionary and constitutional nationalism?",
+    "options": [
+     "One used Parliament to win reform, and the other had no aims apart from the saving of the language",
+     "One was supported only by Protestants, and the other was made up only of members of the clergy",
+     "One used force to win a republic, and the other used Parliament and mass pressure to win reform",
+     "One wanted a stronger Union with Britain, and the other wanted Ireland to be ruled from France"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the Enlightenment influence the United Irishmen?",
+    "options": [
+     "They believed in the divine right of kings and wanted to restore the Stuarts",
+     "They believed in natural rights and wanted to unite Irish people of all faiths",
+     "They believed in Church rule and wanted to drive Protestants out of Ulster",
+     "They believed in free trade alone and had no interest in the way Ireland was governed"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did O'Connell use \"moral force\"?",
+    "options": [
+     "He organised huge peaceful meetings and used the threat of numbers",
+     "He organised secret armies and used the threat of a French landing",
+     "He asked priests to excommunicate each of the members of Parliament",
+     "He refused to speak in public and wrote all his demands in private"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did O'Connell call off the Clontarf meeting in 1843?",
+    "options": [
+     "Too few people had come, and he was short of money",
+     "The Pope had ordered him to do so in a public letter",
+     "Young Ireland had taken it over and planned to use guns",
+     "Peel banned it, and he would not risk bloodshed"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Young Ireland differ from O'Connell?",
+    "options": [
+     "It stressed trade and industry for the north, and all of its members supported the Union",
+     "It stressed the Catholic faith above all else, and its members were ruled by the bishops",
+     "It stressed culture and nationality for all faiths, and some of its members accepted force",
+     "It stressed loyalty to the Queen, and its members refused to take any part in politics"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the rising of 1848 fail?",
+    "options": [
+     "The French army arrived too early, and the leaders could not agree on a king",
+     "The people were weak from famine, and it had few arms and little planning",
+     "The bishops had joined it, and most people did not trust their leadership",
+     "The government gave way, and the leaders had no reason to go on fighting"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the Fenian rising of 1867 matter although it failed?",
+    "options": [
+     "It created martyrs and convinced Gladstone that Ireland needed reform",
+     "It drove British troops from Dublin and set up a republic for five years",
+     "It ended all secret societies and convinced the Irish to accept the Union",
+     "It won the support of the Pope and of most of the landlords in the west"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the \"New Departure\" of 1879?",
+    "options": [
+     "Fenians, landlords and Parnell's party agreed to give up politics",
+     "Irish members left Westminster and set up a parliament in Cork",
+     "Irish tenants left for America under a plan paid for by Gladstone",
+     "Fenians, land reformers and Parnell's party agreed to work together"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Parnell make the Irish party powerful?",
+    "options": [
+     "He gave it a private army, burned down landlords' houses and held Dublin in 1885",
+     "He joined it to the Conservatives, ended its quarrels and became Chief Secretary",
+     "He gave it discipline, delayed business in Parliament and held the balance in 1885",
+     "He kept it very small, refused all contact with tenants and lived in Paris"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the attitude of the Catholic Church to nationalism?",
+    "options": [
+     "It backed the Fenians openly but usually condemned O'Connell and the Home Rule party",
+     "It backed constitutional nationalism but usually condemned violence and secret societies",
+     "It backed the Union at all times and refused to let priests take part in any campaign",
+     "It took no interest in politics and left each priest to decide without any guidance"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was the Gaelic Revival important for politics?",
+    "options": [
+     "It taught a generation that Ireland was a separate nation with its own language and past",
+     "It taught a generation that Ireland was a part of England with the same language and past",
+     "It raised money for landlords and persuaded many of them to live on their estates again",
+     "It was a part of the government's plan to end nationalism by giving money to the theatres"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the Easter Rising of 1916 planned?",
+    "options": [
+     "Republicans believed that England's defeat in war would lead to a harsher rule",
+     "Home Rulers believed that a short revolt would please voters in the south",
+     "Workers believed that a strike in Dublin would bring down the price of food",
+     "Republicans believed that England's difficulty in war was Ireland's opportunity"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did public feeling turn towards Sinn Féin after 1916?",
+    "options": [
+     "The rebels won the battle, and their new government cut taxes and gave out land",
+     "The Home Rule party had joined the rising and been destroyed in the fighting",
+     "The executions, arrests and later the threat of conscription angered many people",
+     "The British withdrew their troops and asked Sinn Féin to run the country"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Sinn Féin's victory in the election of 1918 mean?",
+    "options": [
+     "It won every seat in Ireland and formed a government in London with Lloyd George",
+     "It won 73 seats, refused to sit at Westminster and claimed to speak for Ireland",
+     "It won only seven seats, but it used force to take over the rest of the country",
+     "It won a majority in Ulster, and so the Unionists agreed to join the new republic"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the IRA fight in 1919 to 1921?",
+    "options": [
+     "Ambushes by small units, attacks on police and good intelligence",
+     "Large battles in open country with cavalry and artillery",
+     "A naval blockade of Belfast and air raids on British cities",
+     "Hunger marches, petitions and speeches in the Commons"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who were the \"Black and Tans\"?",
+    "options": [
+     "Republican soldiers who guarded the Dáil and became known for their striking uniform",
+     "Ulster farmers who raised their own army and became known for their work on the land",
+     "Irish members at Westminster who left their party and became known for their speeches",
+     "Recruits from Britain who joined the Irish police and became known for brutal reprisals"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Anglo-Irish Treaty of December 1921 create?",
+    "options": [
+     "A united republic of 32 counties",
+     "A Home Rule parliament for Ulster alone",
+     "The Irish Free State, a dominion of 26 counties",
+     "A military government run from London"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did constitutional nationalism lose support after 1914?",
+    "options": [
+     "Home Rule had begun, the war was soon over and Redmond seemed too close to France",
+     "Home Rule was delayed, the war dragged on and Redmond seemed too close to Britain",
+     "Redmond had joined the rebels, and voters wanted a leader who was loyal to the King",
+     "Its leaders had been bought by landlords, and tenants had all lost their right to vote"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What role did Irish Americans play?",
+    "options": [
+     "They gave money, arms and refuge to nationalist movements, above all after the Famine",
+     "They gave money and arms to the Unionists, above all in the years before the Famine",
+     "They took no interest in Ireland, since most had left before the rising of 1798",
+     "They persuaded Congress to send an army to Ireland in support of the Land League"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "Did Conservative rule kill the demand for Home Rule by 1902?",
+    "options": [
+     "No, because Conservatives made no reforms and refused to discuss Irish land",
+     "Yes, because tenants who bought their land all began to vote for Unionists",
+     "Yes, because the Irish party had broken up and it never sat in Parliament again",
+     "No, reforms eased some grievances, but Irish seats still went to Home Rulers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which form of nationalism achieved more between 1791 and 1921?",
+    "options": [
+     "Force won every reform, and constitutional pressure had not gained a single law",
+     "Cultural nationalism won independence alone, and neither of the others had any effect",
+     "Constitutional pressure won most reforms, but force won the final break from Westminster",
+     "Neither achieved anything, because Ireland's position was the same in 1921 as in 1791"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Was there a single tradition of Irish nationalism?",
+    "options": [
+     "Yes, each leader from Tone to Collins had wanted the same thing and had used exactly the same methods",
+     "No, its aims and methods varied widely, although later movements claimed to be heirs of earlier ones",
+     "No, there was no link of any kind, because each new movement was unaware of those that came before it",
+     "Yes, all of the leaders were members of one secret society, which had been founded in the year 1691"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How important was O'Connell in the history of nationalism?",
+    "options": [
+     "He created mass politics in Ireland, though he failed over Repeal and tied the cause closely to Catholics",
+     "He created the first Irish army, though he failed at Clontarf and tied the cause closely to the French",
+     "He was of little importance, because few people outside Dublin had ever heard of him or paid the \"rent\"",
+     "He was the most successful leader of all, because he had ended the Union by peaceful means in 1843"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How far was the Easter Rising a turning point?",
+    "options": [
+     "It was a military success, but the Irish people had rejected its aims by a large majority in 1918",
+     "It changed nothing, because Sinn Féin had already won most Irish seats before the rising took place",
+     "It led at once to independence, because the British had agreed to leave Dublin within a week of it",
+     "It was a military failure, but the British reaction and the war made it the start of a new politics"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the Church matter so much to nationalism?",
+    "options": [
+     "It gave weapons and training, but made unity with the French government harder",
+     "It had no influence, because most nationalists were Protestants from the north-east",
+     "It gave organisation and moral weight, but made unity with Ulster Protestants harder",
+     "It led each rising in person, because the bishops had sworn an oath to the republic"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which best explains the success of the campaign of 1919 to 1921?",
+    "options": [
+     "A series of great battles in which the British army was destroyed and driven back to the coast",
+     "A guerrilla war backed by many people, and British unwillingness to pay the political cost of victory",
+     "A vote in the House of Commons in which most members had supported a fully independent republic",
+     "An American invasion, which had forced Lloyd George to give up both Dublin and Belfast"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How far did cultural nationalism lead to revolution?",
+    "options": [
+     "It shaped the ideas of men such as Pearse, but it needed politics and war to turn them into action",
+     "It was wholly separate, because nobody who had joined the Gaelic League took any part in politics",
+     "It was the only cause, because the rebels of 1916 were concerned only with the use of the language",
+     "It prevented revolution, because it had persuaded young people to be content with sport and music"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which had the weaker claim to success: Parnell or Redmond?",
+    "options": [
+     "Parnell, since he had won no reforms at all and had never had more than five members in the Commons",
+     "Redmond, since he had led the armed revolt of 1916 and had been the first president of the republic",
+     "Parnell, since he had joined the Conservatives in 1886 and voted against the first Home Rule Bill",
+     "Redmond, since Home Rule was passed but never put into force, though the war was beyond his control"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which overall judgement on opposition to the Union is best supported?",
+    "options": [
+     "It was strongest when it kept away from land, from faith and from Parliament",
+     "It was equally strong in each year, whatever the state of the economy or the law",
+     "It was strongest when land, faith and nation were joined in one movement",
+     "It was strongest in Ulster, where most people wanted a Catholic republic"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "Y316.2": {
+  "name": "Britain and Ireland: Support for the Union, 1791–1921",
+  "green": [
+   {
+    "q": "Which name was taken by Liberals who opposed Home Rule and left Gladstone?",
+    "options": [
+     "Liberal Unionists",
+     "Liberal Imperialists",
+     "National Liberals",
+     "Peelites"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the House of Lords do to Gladstone's second Home Rule Bill in 1893?",
+    "options": [
+     "Passed it",
+     "Delayed it for a year",
+     "Sent it to the Queen",
+     "Rejected it"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the \"Protestant Ascendancy\"?",
+    "options": [
+     "The movement of poor Protestants who had wanted to leave Ireland",
+     "The law that let only Protestants work in the linen mills of Belfast",
+     "The small group of Church of Ireland landowners who dominated Ireland",
+     "The army of volunteers that had been raised by Ulster farmers in 1912"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which society was founded in 1795 to defend Protestants in Ulster?",
+    "options": [
+     "The Defenders",
+     "The Orange Order",
+     "The White Star League",
+     "The Brunswick Guard"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Conservative played the \"Orange card\" in Belfast in 1886?",
+    "options": [
+     "Lord Randolph Churchill",
+     "Benjamin Disraeli",
+     "Lord Salisbury",
+     "Arthur Balfour"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who became leader of the Ulster Unionists in 1910?",
+    "options": [
+     "James Connolly",
+     "Andrew Bonar Law",
+     "Lord Londonderry",
+     "Sir Edward Carson"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which Belfast businessman organised Ulster's resistance with Carson?",
+    "options": [
+     "Joseph Chamberlain",
+     "Horace Plunkett",
+     "James Craig",
+     "Joseph Biggar"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which Protestant church was strongest among farmers and workers in Ulster?",
+    "options": [
+     "Methodist",
+     "Presbyterian",
+     "Baptist",
+     "Quaker"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which church was the established Church in Ireland until 1869?",
+    "options": [
+     "The Anglican Church of Ireland",
+     "The Roman Catholic Church",
+     "The Presbyterian Church",
+     "The Free Church"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was signed by nearly half a million people in September 1912?",
+    "options": [
+     "The Treaty of Limerick or the farmers' Declaration",
+     "The Proclamation of the Republic or the workers' Pledge",
+     "The Act of Union or the landlords' Petition",
+     "The Solemn League and Covenant or the women's Declaration"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was formed in January 1913 to resist Home Rule by force?",
+    "options": [
+     "The Irish Volunteers",
+     "The Black and Tans",
+     "The Ulster Volunteer Force",
+     "The Royal Irish Constabulary"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which leader of the Conservatives gave strong support to Ulster in 1912?",
+    "options": [
+     "Arthur Balfour",
+     "Andrew Bonar Law",
+     "Stanley Baldwin",
+     "Winston Churchill"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which port was used to land guns for the Ulster Volunteers in April 1914?",
+    "options": [
+     "Larne",
+     "Howth",
+     "Cork",
+     "Galway"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which Prime Minister created the Union in 1800?",
+    "options": [
+     "Robert Peel",
+     "Lord Liverpool",
+     "Charles James Fox",
+     "William Pitt"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which Prime Minister said that he would \"kill Repeal\" by banning Clontarf?",
+    "options": [
+     "Lord Melbourne",
+     "Lord John Russell",
+     "Robert Peel",
+     "William Gladstone"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which Chief Secretary was known as \"Bloody Balfour\"?",
+    "options": [
+     "Gerald Balfour",
+     "Arthur Balfour",
+     "George Wyndham",
+     "W. E. Forster"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which city was the centre of industrial Ulster?",
+    "options": [
+     "Belfast",
+     "Dublin",
+     "Derry",
+     "Armagh"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How many counties became Northern Ireland?",
+    "options": [
+     "Nine",
+     "Four",
+     "Twenty-six",
+     "Six"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who became the first Prime Minister of Northern Ireland in 1921?",
+    "options": [
+     "Edward Carson",
+     "Joseph Devlin",
+     "James Craig",
+     "W. T. Cosgrave"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which southern group supported the Union but was thinly spread?",
+    "options": [
+     "Southern Fenians, many of them shopkeepers",
+     "Southern Unionists, many of them landowners",
+     "Members of the Gaelic League in Munster",
+     "Dock workers in Dublin and in Cork"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "Which two groups left the Liberals over Home Rule?",
+    "options": [
+     "Whigs under Hartington and Radicals under Chamberlain",
+     "Peelites under Disraeli and Tories under Lord Derby",
+     "Irish members under Parnell and Scots under Keir Hardie",
+     "Trade unionists under Applegarth and Chartists under Jones"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Conservatives try to \"kill Home Rule with kindness\"?",
+    "options": [
+     "They gave Dublin its own parliament, but without any power to raise taxes",
+     "They paid for Irish families to move to Canada and set up new farms there",
+     "They let Irish members sit in the Cabinet and choose their own ministers",
+     "They helped Irish tenants to buy their farms, above all by the Act of 1903"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Joseph Chamberlain oppose Home Rule in 1886?",
+    "options": [
+     "He feared the loss of the farm workers' votes, and wanted Parnell to lead the Liberals",
+     "He wanted full independence for Ireland, and thought the bill offered far too little",
+     "He feared the break-up of the United Kingdom and empire, and resented being ignored",
+     "He wanted Ireland to be ruled by the army, and thought elections there should be ended"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the Protestant Ascendancy support the Union after 1800?",
+    "options": [
+     "It saw the link with Britain as a step towards an independent republic",
+     "It saw the link with Britain as protection against the Catholic majority",
+     "It had been promised the return of its own parliament within ten years",
+     "It had been paid to leave Ireland and to settle on estates in England"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the Ascendancy decline from the 1870s?",
+    "options": [
+     "It lost its Church's privileges, its political control and in time much of its land",
+     "It lost its right to vote, its titles and in time its right to live in the country",
+     "It lost all of its schools to the Presbyterians and moved to the factories of Belfast",
+     "It gave up its land in 1870 as a gift, and used the money to build new railways"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why were many Presbyterians opposed to the government in the 1790s?",
+    "options": [
+     "They too owned great estates, and many admired the rule of the bishops and of the king",
+     "They had been given special rights by law, and many had wished to keep these for themselves",
+     "They had been driven out of Ulster, and many had settled in the towns of the south-west",
+     "They too suffered legal limits, and many admired the revolutions in America and France"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did most Presbyterians become Unionists in the nineteenth century?",
+    "options": [
+     "They feared the Anglican bishops and gained from trade with the new French republic",
+     "They had been given seats in the Lords and wished to be close to the government",
+     "They feared Catholic power and gained from industry and trade within the Empire",
+     "They had lost their land in Ulster and wished to settle in England and Scotland"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was Ulster different from the rest of Ireland?",
+    "options": [
+     "It had fewer people, less industry and closer trade links with France",
+     "It had more Protestants, more industry and closer trade links with Britain",
+     "It had no Catholics at all, and had never been part of the Union",
+     "It had no landlords, and all of its people worked on their own farms"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did organised Unionism appear in 1885 to 1886?",
+    "options": [
+     "Gladstone's turn to Home Rule and Parnell's success made the threat seem real",
+     "The Famine and the death of O'Connell had left Ireland with no other parties",
+     "Queen Victoria asked for a new party that would support her visit to Dublin",
+     "Landlords had been given back the Church lands and wanted to defend them"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did \"Home Rule is Rome Rule\" mean?",
+    "options": [
+     "Catholics hoped that a Dublin parliament would be moved to the city of Rome in time",
+     "Protestants hoped that the Pope would help them to stop the plan for Home Rule",
+     "Catholics feared that the Pope would order them to accept the Act of Union",
+     "Protestants feared that a Dublin parliament would be controlled by the Catholic Church"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What economic arguments did Ulster Unionists use?",
+    "options": [
+     "Belfast's farms and fisheries depended on high tariffs against British goods",
+     "Dublin's factories were so strong that they would soon take over those of Belfast",
+     "Belfast's shipyards and linen depended on free trade with Britain and its Empire",
+     "Ulster was so poor that it could not pay the taxes that Britain had demanded"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the Conservatives support the Union?",
+    "options": [
+     "They linked it with free trade, trade unions, the Dutch and winning votes in Ireland",
+     "They linked it with property, the Church, the Empire and winning votes in Britain",
+     "They had promised O'Connell to protect it and feared the loss of his support",
+     "They had been told by the King that he would choose a Liberal if they did not"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the Liberal and Whig approach to Ireland before 1886?",
+    "options": [
+     "Reform to make the Union work, mixed with coercion when there was disorder",
+     "Complete neglect, because no Whig or Liberal minister took an interest in it",
+     "Home Rule from the start, mixed with grants of land to all of the tenants",
+     "A military government, because they thought that elections were too costly"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What strategies did Ulster Unionists use between 1912 and 1914?",
+    "options": [
+     "Hunger strikes, a boycott of trade, attacks on churches and an alliance with Sinn Féin",
+     "A single petition to the King, a day of prayer, a new newspaper and a vote for Labour",
+     "Mass emigration to Canada, the sale of shipyards and a refusal to serve in the army",
+     "Mass signing of a covenant, an armed force, gun-running and an alliance with Conservatives"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did southern Unionists feel betrayed by 1920?",
+    "options": [
+     "Ulster refused partition, which left them as a large majority under Belfast",
+     "They were made to move to Ulster, which had no houses or land to give them",
+     "Ulster accepted partition, which left them as a small minority under Dublin",
+     "They had voted for a republic, which the Ulster leaders then refused to join"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the effect of the Battle of the Somme on Ulster Unionists?",
+    "options": [
+     "A mutiny of the 36th (Ulster) Division became a reason for Britain to end the Union at once",
+     "Heavy losses of the 36th (Ulster) Division became a symbol of loyalty that Britain must repay",
+     "Few Ulstermen had served, so their leaders lost influence with the government in London",
+     "It persuaded most Unionists that Ulster should join with the rebels who had led the rising"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Unionists accept a six-county Northern Ireland in 1920?",
+    "options": [
+     "It gave them a secure majority, which nine counties would not have done",
+     "It gave them the richest farms in the south, which they had always wanted",
+     "It was forced on them by Sinn Féin, which controlled the city of Belfast",
+     "It was meant to last for only one year, after which all Ireland would vote"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did churches support the Union?",
+    "options": [
+     "Catholic bishops preached against Home Rule and helped to pay for Ulster's rifles",
+     "Protestant clergy refused to take part in politics and closed their halls to all parties",
+     "All of the churches had agreed in 1886 to support the Conservatives at each election",
+     "Protestant clergy preached against Home Rule and helped to organise the Covenant"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did British governments rely on to keep the Union before 1829?",
+    "options": [
+     "Elections, the support of the peasants and the presence of Catholics in the Cabinet",
+     "The payment of large pensions to each of the families that had taken part in 1798",
+     "Force, the support of the Ascendancy and the exclusion of Catholics from Parliament",
+     "A separate Irish parliament that met in Belfast and passed its own laws on trade"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did \"constructive Unionism\" include?",
+    "options": [
+     "Home Rule, a republican army and the return of the monasteries",
+     "Land purchase, the Congested Districts Board and county councils",
+     "High rents, the end of railways and a ban on all emigration",
+     "A new penal code, a tax on Catholics and the closing of schools"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "Was support for the Union based more on religion or on economics?",
+    "options": [
+     "Religion gave it passion and unity, while the economy gave Ulster a practical reason to agree",
+     "Economics alone, because Protestants and Catholics had always voted for the same parties",
+     "Religion alone, because Ulster was poorer than the south and gained nothing from trade",
+     "Neither, because most of its supporters had been ordered to vote for it by their landlords"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Unionism change between 1886 and 1921?",
+    "options": [
+     "It moved from securing Ulster alone to ruling the whole of Ireland",
+     "It moved from a mass movement to a small club of landlords in Dublin",
+     "It did not change, since its leaders refused any plan to divide Ireland",
+     "It moved from defending the whole Union to securing Ulster alone"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which British party did more to preserve the Union?",
+    "options": [
+     "The Liberals alone defended it, because the Conservatives had supported Home Rule since the year 1868",
+     "Neither did anything, because the Union was defended only by the army and by the bishops of Ulster",
+     "The Conservatives defended it in votes and in the Lords, though Liberal reforms also helped to prolong it",
+     "The Conservatives ended it, because they had passed the Home Rule Act against the wishes of the Lords"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How serious was Ulster's threat of force before 1914?",
+    "options": [
+     "Slight, because it had fewer than 200 men without arms and no support from anyone who mattered in Britain",
+     "Serious, because it had perhaps 90,000 men with arms and friends in the army and in the Conservative Party",
+     "Serious, because it had already driven the government out of Belfast and declared itself an independent state",
+     "Slight, because all of its leaders had been arrested in 1912 and were not set free until the war was over"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the Ascendancy lose power while Ulster Unionism grew?",
+    "options": [
+     "Landlords depended on law and land, while Ulster had numbers, industry and organisation",
+     "Landlords had the support of the peasants, while Ulster depended on a few old families",
+     "Landlords had joined the Land League, while Ulster had refused to take part in politics",
+     "Landlords moved to Belfast, while the people of Ulster had left to settle in Dublin"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Was partition a victory for Unionists?",
+    "options": [
+     "A complete one, since the whole of Ireland stayed under direct rule by London",
+     "A total defeat, since every Protestant was forced to live under a Dublin parliament",
+     "A meaningless one, since nobody in Ulster had ever wished to stay in the Union",
+     "A partial one, since Ulster was saved but the Union of all Ireland was lost"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How far did British opinion decide the fate of the Union?",
+    "options": [
+     "Not at all, since no British voter had ever been asked about it or taken any interest",
+     "Only in 1800, since after that date all Irish matters had been decided in Dublin Castle",
+     "A great deal, since both parties used Ireland to win votes and tired of the cost by 1921",
+     "Completely, since the end of the Union was decided by a referendum held in Britain"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which argument best supports the view that the Union was held together by force?",
+    "options": [
+     "Elections were held again and again, and Irish members were always present in the Commons",
+     "Coercion Acts were passed again and again, and troops and armed police were always present",
+     "Land was sold to tenants on easy terms, and local councils were given to the ratepayers",
+     "Prices for farm goods rose in wartime, and many Irish men and women found work in Britain"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the Whigs and Liberals find it so hard to keep Irish support?",
+    "options": [
+     "Their reforms were often late or limited, and went together with coercion",
+     "Their reforms were often early and generous, and went with a large pension",
+     "They refused to work with any Irish party, even when they had no majority",
+     "They had supported the landlords in every debate and never passed a Land Act"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which overall judgement on support for the Union is best supported?",
+    "options": [
+     "It was always a majority in Ireland, but scattered, uncertain and without friends",
+     "It had disappeared by 1870, and was then brought back by Sinn Féin for its own ends",
+     "It was strongest among Catholic farmers, who had gained most from the rule of landlords",
+     "It was always a minority in Ireland, but concentrated, determined and well connected"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "Y316.3": {
+  "name": "Britain and Ireland: The Union and Reform, 1791–1921",
+  "green": [
+   {
+    "q": "Which Act joined Ireland to Great Britain from 1801?",
+    "options": [
+     "The Act of Settlement",
+     "The Act of Union",
+     "The Catholic Relief Act",
+     "The Irish Church Act"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Act of 1829 allow Catholics to do?",
+    "options": [
+     "Sit in Parliament and hold most public posts",
+     "Set up their own parliament in Dublin",
+     "Collect a tithe from the Protestants",
+     "Choose the bishops of the Church of England"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which year did Gladstone bring in his first Home Rule Bill?",
+    "options": [
+     "1867",
+     "1874",
+     "1893",
+     "1886"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Home Rule mean?",
+    "options": [
+     "A return to rule by local landlords in Ireland",
+     "An Irish king who would be crowned in Dublin",
+     "A parliament in Dublin to run Irish affairs",
+     "A vote for all Irish men in London elections"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which year did Catholics in Ireland gain the right to vote on the same terms as Protestants?",
+    "options": [
+     "1829",
+     "1793",
+     "1801",
+     "1850"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How many Irish members sat in the House of Commons after the Union?",
+    "options": [
+     "100",
+     "30",
+     "300",
+     "658"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which system of elementary schools was set up in 1831?",
+    "options": [
+     "Charter Schools",
+     "Hedge Schools",
+     "Board Schools",
+     "National Schools"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which law of 1838 set up workhouses in Ireland?",
+    "options": [
+     "The Tithe Act",
+     "The Coercion Act",
+     "The Irish Poor Law",
+     "The Land Act"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which grant to a Catholic college did Peel increase in 1845?",
+    "options": [
+     "Trinity",
+     "Maynooth",
+     "Queen's",
+     "Clongowes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Church lost its official position in 1869?",
+    "options": [
+     "The Church of Ireland",
+     "The Roman Catholic Church",
+     "The Presbyterian Church",
+     "The Church of Scotland"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Gladstone say was his mission in 1868?",
+    "options": [
+     "To unite Ireland",
+     "To leave Ireland",
+     "To convert Ireland",
+     "To pacify Ireland"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What were the \"three Fs\" of 1881?",
+    "options": [
+     "Food, faith and freedom",
+     "Farms, fields and forests",
+     "Fair rent, fixity of tenure and free sale",
+     "Force, fines and floggings"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which act of 1903 helped tenants to buy their farms with government loans?",
+    "options": [
+     "Butt's Act",
+     "Wyndham's Act",
+     "Asquith's Act",
+     "Forster's Act"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which reform of 1898 gave local power to elected councils?",
+    "options": [
+     "The Irish Local Government Act",
+     "The Home Rule Act",
+     "The Poor Law Act",
+     "The Congested Districts Act"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which university was created in 1908 mainly for Catholics?",
+    "options": [
+     "Trinity College",
+     "Queen's University Belfast",
+     "St Patrick's University",
+     "The National University of Ireland"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which Prime Minister brought in the third Home Rule Bill in 1912?",
+    "options": [
+     "David Lloyd George",
+     "William Gladstone",
+     "H. H. Asquith",
+     "Henry Campbell-Bannerman"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which act of 1920 set up two parliaments in Ireland?",
+    "options": [
+     "The Act of Union",
+     "The Government of Ireland Act",
+     "The Parliament Act",
+     "The Coercion Act"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Prime Minister negotiated the treaty of 1921?",
+    "options": [
+     "David Lloyd George",
+     "H. H. Asquith",
+     "Andrew Bonar Law",
+     "Arthur Balfour"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which building was the centre of British government in Ireland?",
+    "options": [
+     "Leinster House",
+     "Belfast City Hall",
+     "Kilmainham",
+     "Dublin Castle"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was a Coercion Act?",
+    "options": [
+     "A law giving tenants the right to buy land",
+     "A law making children attend school",
+     "A law giving extra powers against disorder",
+     "A law forcing landlords to live in Ireland"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did Wellington agree to Catholic emancipation in 1829?",
+    "options": [
+     "He wished to please George IV, who was himself a Catholic",
+     "He feared civil war in Ireland after O'Connell's victory",
+     "He hoped to win the support of the Ultra Tories at last",
+     "He had promised it to the voters in the election of 1826"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Gladstone's Irish Land Act of 1881 grant?",
+    "options": [
+     "The \"three Fs\": fair rents, fixity of tenure and free sale",
+     "The \"three Rs\": reading, writing and arithmetic for tenants",
+     "Home Rule, with a parliament in Dublin for Irish affairs only",
+     "Free land, taken from English landlords without any payment"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Gladstone's Home Rule Bill of 1886 fail in the Commons?",
+    "options": [
+     "The House of Lords had voted against it before the Commons met",
+     "Irish Nationalists voted against it because they wanted a republic",
+     "Queen Victoria refused to let the Commons discuss it at all",
+     "Over 90 Liberals voted with the Conservatives against it"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the Second Home Rule Bill fail in 1893?",
+    "options": [
+     "The Commons rejected it by a huge majority after the Lords had passed it",
+     "Parnell opposed it because he wanted Ireland to leave the empire at once",
+     "The Lords rejected it by a huge majority after the Commons had passed it",
+     "Queen Victoria refused to sign it because she feared a civil war in Ulster"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was the Act of Union passed?",
+    "options": [
+     "The famine of 1798 and the loss of America made Britain wish to leave Ireland",
+     "The rising of 1798 and the war with France made Britain fear for its safety",
+     "The Irish people had voted for it, and Pitt had wanted to please the Catholics",
+     "The French king had asked for it, and Pitt had wanted to end the war quickly"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How was the Union pushed through the Irish Parliament?",
+    "options": [
+     "Peerages, jobs and money were used, and Catholics were led to expect emancipation",
+     "Troops arrested the members, and Catholics were told that they would lose the vote",
+     "A public vote was held, and the result was accepted by all sides without any debate",
+     "It was passed at the first attempt, and no rewards of any kind had been offered"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What went wrong with the Union at the start?",
+    "options": [
+     "George III refused to be King of Ireland, so the throne was given to his brother",
+     "Pitt refused to let Irish goods into Britain, so all trade between them stopped",
+     "The Irish members refused to take their seats, so new elections had to be held",
+     "George III refused Catholic emancipation, so most Irish people felt cheated"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the effect of emancipation in 1829?",
+    "options": [
+     "Catholics could vote for the first time, but they were not allowed to sit in either House",
+     "Catholics gained equal numbers of seats, but the Church of Ireland was closed for good",
+     "Catholics could sit in Parliament, but the vote was taken from the forty-shilling freeholders",
+     "Catholics could become King or Lord Chancellor, but all of their priests had to leave"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the Whigs reform Ireland in the 1830s?",
+    "options": [
+     "Home Rule, free land, a Catholic university, votes for all and an end to rents",
+     "National Schools, changes to Church, tithes, police, poor relief and town councils",
+     "New prisons, higher tithes, fewer schools, a larger garrison and a Catholic tax",
+     "Railways, shipyards, a new coinage, a stock exchange and a tax on absent landlords"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did reform in education matter?",
+    "options": [
+     "It spread reading, but the national system used English and speeded the decline of Irish",
+     "It spread the Irish language, but the system taught no reading and was unpopular",
+     "It was open only to Protestants, and so most of the people were unable to read by 1900",
+     "It was run by the landlords, and so it closed in the years when rents were not paid"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the aim of Gladstone's first reforms in Ireland?",
+    "options": [
+     "To remove Irish landlords and so win votes in the south",
+     "To prepare Ireland for full independence within ten years",
+     "To repay the Fenians for their support in the election",
+     "To remove Irish grievances and so win consent to the Union"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was the Land Act of 1870 limited?",
+    "options": [
+     "It gave land to all tenants, but did not stop them from selling it back to landlords at once",
+     "It applied only in Ulster, where tenants already had more rights than in the other provinces",
+     "It gave payment for improvements, but did not stop rises in rent or evictions for unpaid rent",
+     "It gave power to the Fenians, who used it to drive every landlord out of the west of Ireland"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the Land Act of 1881 change landlord and tenant relations?",
+    "options": [
+     "Landlords could now fix rents without limit, so the tenant had no protection at all",
+     "Courts could now fix rents, so the landlord was no longer sole master of his land",
+     "Tenants could now vote on their rent, so most of them chose to pay nothing for land",
+     "The state now owned all land, so both landlord and tenant had to pay it a yearly rent"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did land purchase mostly end the land question?",
+    "options": [
+     "By 1921 most farmers owned or were buying their land",
+     "By 1921 most farmers had left the land for factories",
+     "By 1921 the landlords had bought out all the tenants",
+     "By 1921 all farms had been taken over by the councils"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did local government reform affect Irish politics?",
+    "options": [
+     "Landlords won control of most councils and used them to raise the rents",
+     "Women were banned from councils, and so turned to the Land League",
+     "It had no effect, as the councils never met and had no money to spend",
+     "Nationalists won control of most councils and gained experience of power"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the third Home Rule Bill meant to do?",
+    "options": [
+     "Create an Irish republic with full powers, while London kept only the city of Belfast",
+     "Create four Irish parliaments with equal powers, while London kept control of the land",
+     "Create an Irish parliament with limited powers, while London kept defence and foreign policy",
+     "Create an Irish army and navy, while London kept the right to appoint every judge"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was Home Rule not put into effect in 1914?",
+    "options": [
+     "It was rejected by the Commons, and the King had refused to sign any later bill",
+     "It was suspended because of the war, and Ulster's position had not been settled",
+     "It was withdrawn by Redmond, and the Irish party had asked for a republic instead",
+     "It was replaced by a Land Act, and the Liberals had promised never to bring it back"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Government of Ireland Act of 1920 do?",
+    "options": [
+     "It partitioned Ireland and offered each part a Home Rule parliament",
+     "It united Ireland and offered the whole island its own army and navy",
+     "It ended elections in Ireland and put a general in charge of each part",
+     "It gave Ireland to a league of nations that was to rule it until 1930"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the treaty of 1921 divide nationalists?",
+    "options": [
+     "It gave the Free State a king of its own and a new flag",
+     "It ended the use of the Irish language in all the schools",
+     "It made de Valera the ruler of both parts of the island",
+     "It kept an oath to the Crown and left partition in place"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did reform and coercion go together?",
+    "options": [
+     "Governments always waited for a year of peace before they passed a reform or a harsh law",
+     "Governments used coercion only in Ulster and gave reforms only to the counties of the west",
+     "Governments often passed a harsh law against disorder beside a law to remove a grievance",
+     "Governments gave up coercion in 1801, and after that date relied on reforms and on elections"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "Was Gladstone's conversion to Home Rule principled or tactical?",
+    "options": [
+     "Mainly tactical, since he dropped the idea as soon as the bill of 1886 had failed",
+     "Mainly principled, though Parnell's hold on the balance of power made it urgent",
+     "Entirely tactical, since he had promised the Queen that he would not pass the bill",
+     "Entirely principled, since Irish votes had no effect on the parties in Parliament"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Did reform strengthen or weaken the Union?",
+    "options": [
+     "It removed many grievances, but also gave nationalists confidence and new places to use power",
+     "It created most of the grievances, but also took away all the places in which nationalists had power",
+     "It had no effect of any kind, because no Irish person had ever benefited from any of the new laws",
+     "It ended the demand for self-rule, because most Irish voters supported the Union by the year 1910"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which was the most important reform in Ireland under the Union?",
+    "options": [
+     "The National Schools, because they made sure that all children could speak and write in Irish",
+     "The Tithe Act of 1838, because it transferred the wealth of the landlords to the Catholic Church",
+     "The Maynooth grant, because it made Catholic priests into officials who had to support the Union",
+     "Land purchase, because it changed who owned the country, although it did not end nationalism"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Was emancipation in 1829 a turning point?",
+    "options": [
+     "Yes, because it gave every Catholic man the vote and led directly to an Irish parliament in the next year",
+     "No, because Catholics had been allowed to sit in both of the Houses of Parliament since the year 1793",
+     "Yes, because it showed that mass pressure could force change, though most Catholics gained little at first",
+     "No, because the law was never put into effect, and O'Connell was not allowed to take his seat in London"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did British governments so often reform \"too late\"?",
+    "options": [
+     "They tended to act before anyone asked, so that people did not value the change",
+     "They tended to act only when disorder or votes at Westminster forced them to",
+     "They were always short of time, because the Commons met for only a week each year",
+     "They had no information, because no reports had ever been written about Ireland"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Was partition the inevitable result of the Union?",
+    "options": [
+     "Not until 1912 or later, though economic and religious differences had made it more likely",
+     "Yes, since the Act of Union itself had said that Ulster would be governed separately from 1920",
+     "No, since the people of Ulster had always supported a united and independent Irish republic",
+     "Yes, since there had been a border and a separate parliament in the north since the year 1798"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which argument best supports the view that the Union failed?",
+    "options": [
+     "It never passed a single reform, and each of the landlords had kept all his land until 1921",
+     "It never had any Irish members at Westminster, and Dublin had been ruled by a French king",
+     "It never had supporters in Ireland, and the people of Belfast had voted for a republic in 1918",
+     "It never won the consent of most Irish people, and famine and coercion shaped its memory"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How should Gladstone's part in reform be judged?",
+    "options": [
+     "He gave Ireland all that it had asked for, though his measures were ended by O'Connell in 1886",
+     "He had no interest in Ireland, though his ministers persuaded him to sign a few minor laws",
+     "He changed British thinking about Ireland, though his measures were incomplete and split his party",
+     "He made the Union stronger than ever, though he had lost the support of the Church of Ireland"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which was the greater change, 1800 or 1921?",
+    "options": [
+     "1800 for most of the island, because each farm had then been given to its tenant by law",
+     "1921 for most of the island, though the changes to land and local power had come before it",
+     "Neither, because the government of Ireland was carried on in the same way after both dates",
+     "1921 for Ulster alone, because the other provinces had stayed within the United Kingdom"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which overall judgement on the Union and reform is best supported?",
+    "options": [
+     "Reform changed the economy and society deeply, but came too slowly to win lasting loyalty",
+     "Reform came so quickly that most people were unable to understand the new laws or use them",
+     "Reform was opposed by all nationalists, who had voted against every Land Act from 1870 on",
+     "Reform was never tried, because Britain had relied only on the army from 1801 until 1921"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "Y316.4": {
+  "name": "Britain and Ireland: The Irish Economy and Nationalism, 1791–1921",
+  "green": [
+   {
+    "q": "About how many people lived in Ireland in 1841?",
+    "options": [
+     "2 million",
+     "4 million",
+     "8 million",
+     "15 million"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the main food of the Irish poor before the Famine?",
+    "options": [
+     "Wheat bread",
+     "Potatoes",
+     "Rice",
+     "Fish"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What caused the potato crop to fail from 1845?",
+    "options": [
+     "A fungus-like disease called blight",
+     "A plague of insects from America",
+     "A drought that lasted for three years",
+     "A frost in the middle of summer"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "About how many people died in the Great Famine?",
+    "options": [
+     "100,000",
+     "3 million",
+     "10,000",
+     "1 million"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "About how many people left Ireland between 1845 and 1851?",
+    "options": [
+     "About 50,000",
+     "About 200,000",
+     "At least 1 million",
+     "At least 5 million"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which year is remembered as \"Black '47\"?",
+    "options": [
+     "1747",
+     "1847",
+     "1647",
+     "1907"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which British official at the Treasury controlled famine relief?",
+    "options": [
+     "Charles Trevelyan",
+     "John Mitchel",
+     "Lord Mountcashel",
+     "James Kay"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which Prime Minister bought maize from America in 1845 to 1846?",
+    "options": [
+     "Lord John Russell",
+     "Lord Palmerston",
+     "Lord Derby",
+     "Robert Peel"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the land held by a very poor family often called?",
+    "options": [
+     "A demesne",
+     "A borough",
+     "A smallholding or plot",
+     "A glebe"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was a landlord who lived away from his Irish estate called?",
+    "options": [
+     "A middleman",
+     "An absentee",
+     "A gombeen man",
+     "A bailiff"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did a \"middleman\" do?",
+    "options": [
+     "Rented land from a landlord and let it out in smaller pieces",
+     "Judged quarrels between tenants and priests",
+     "Carried grain from farms to the ports",
+     "Collected taxes for Dublin Castle"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was conacre?",
+    "options": [
+     "A tax on the sale of cattle",
+     "A type of spade used in bogs",
+     "A law on the sale of farms",
+     "A small plot rented for one crop"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does \"eviction\" mean?",
+    "options": [
+     "Raising the wages of a labourer",
+     "Selling grain to a foreign buyer",
+     "Removing a tenant from land or home",
+     "Giving land to the Church"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What new word came from the treatment of an agent in Mayo in 1880?",
+    "options": [
+     "Sabotage",
+     "Boycott",
+     "Lockout",
+     "Blackmail"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which industry made Belfast famous besides shipbuilding?",
+    "options": [
+     "Linen",
+     "Silk",
+     "Coal mining",
+     "Pottery"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which Belfast shipyard built the Titanic?",
+    "options": [
+     "Cammell Laird",
+     "John Brown",
+     "Vickers",
+     "Harland and Wolff"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the \"Plan of Campaign\" of 1886 to 1891?",
+    "options": [
+     "Landlords agreed to sell their land together to the government",
+     "Fenians planned a set of risings in the towns of the west coast",
+     "Tenants offered a fair rent together and withheld it if it was refused",
+     "Unionists planned to raise an army for the defence of Ulster"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which strike or lockout shook Dublin in 1913?",
+    "options": [
+     "The strike of Belfast dockers",
+     "The lockout of James Larkin's union",
+     "The strike of the railwaymen",
+     "The lockout of the linen women"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which custom gave tenants in the north more security?",
+    "options": [
+     "Ulster Custom",
+     "Gavelkind",
+     "Common Law",
+     "Border Right"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which movement did Horace Plunkett lead to help farmers?",
+    "options": [
+     "Rent strikes",
+     "Emigration clubs",
+     "The Land League",
+     "Co-operative creameries"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did the population rise so fast before 1845?",
+    "options": [
+     "Factories paid high wages, so people moved to Ireland from abroad",
+     "Landlords gave each child a farm, so people wanted large families",
+     "Potatoes fed a family from a small plot, so people could marry young",
+     "Doctors had ended most diseases, so few people died before old age"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was the system of small plots dangerous?",
+    "options": [
+     "Families grew too many crops and could not sell any of them",
+     "Families depended on one crop and had no savings if it failed",
+     "Landlords gave the land away and could not pay their own taxes",
+     "Tenants moved each year and never had time to plant a crop"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the end of the French wars affect Ireland after 1815?",
+    "options": [
+     "Farm prices fell, rents stayed high and many turned from crops to cattle",
+     "Farm prices rose, rents fell and many turned from cattle to crops",
+     "Trade with France grew, and most farmers became rich by selling wine",
+     "The army took over the land, and most farmers became soldiers in Spain"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did industry in the south decline after 1800?",
+    "options": [
+     "It was moved to France under the terms of the Union",
+     "It was closed by O'Connell to weaken the landlords",
+     "It was banned by law, as only Ulster could make cloth",
+     "It faced competition from cheaper British factory goods"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Ulster industrialise?",
+    "options": [
+     "It had large coalfields, gold mines, cheap oil and a border with Scotland",
+     "It had no farms, a poor port and a government grant that was paid each year",
+     "It had linen skills, capital, a good port and access to British coal and markets",
+     "It had been given all the machines that were taken away from Dublin in 1800"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the government respond to the Famine under Peel?",
+    "options": [
+     "He sent troops to close the ports and gave free land to the poor",
+     "He bought maize, set up public works and repealed the Corn Laws",
+     "He refused to act, because he did not believe that blight existed",
+     "He moved the hungry to workhouses in England at public expense"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was wrong with relief under Russell's government?",
+    "options": [
+     "It relied too much on public works, local rates and the free market",
+     "It gave out too much food and so ended all work on the farms",
+     "It was run by the Catholic Church and refused help to Protestants",
+     "It was paid for by France and stopped when the French asked for it back"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the \"Gregory clause\"?",
+    "options": [
+     "A family with less than a quarter of an acre was given free food for a year by its landlord",
+     "A landlord who had evicted a tenant had to give the family a passage on a ship to America",
+     "A priest who had fed the hungry could be fined unless he taught them in the English language",
+     "A family with more than a quarter of an acre could not get relief unless it gave up the land"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the Famine become so important to nationalism?",
+    "options": [
+     "Many believed that Britain had sent too much food and ruined the farmers",
+     "It killed most of the landlords, and so nationalists could take their place",
+     "Many believed that Britain had let people starve while food left the ports",
+     "It united Protestants and Catholics, and so led at once to a new republic"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did emigration affect Irish politics?",
+    "options": [
+     "It took away all the nationalists, and so no movement appeared again until 1916",
+     "It created communities abroad that sent money and kept anger against Britain alive",
+     "It brought back rich families, who bought the land and supported the Union",
+     "It filled Ulster with Catholics from the south, who took over the shipyards"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did farming change after the Famine?",
+    "options": [
+     "Farms became larger, with more cattle and fewer labourers",
+     "Farms became smaller, with more potatoes and more labourers",
+     "All farms were owned by the state, with fixed prices for corn",
+     "Farms were given up, and most of the land returned to forest"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What set off the Land War of 1879?",
+    "options": [
+     "Good harvests, rising prices and falling rents",
+     "A new tax on cattle and a ban on emigration",
+     "The death of Parnell and the end of the Land League",
+     "Bad harvests, falling prices and fear of eviction"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the Land League fight landlords?",
+    "options": [
+     "By paying higher rents, evicting poor families and helping those who had taken their land",
+     "By asking the army for help, closing the courts and selling the land of its own members",
+     "By refusing unfair rents, supporting evicted families and shunning those who took their land",
+     "By moving tenants to Belfast, building factories and leaving the farms without workers"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Parnell link land with Home Rule?",
+    "options": [
+     "Land brought the support of landlords to a cause that alone excited many poor farmers",
+     "Land brought mass support to a political cause that alone excited few poor farmers",
+     "He wanted to end interest in Home Rule and to turn people towards the price of land",
+     "He was told to do so by Gladstone, who had wished to split the Conservative Party"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Did rising prosperity after 1890 weaken nationalism?",
+    "options": [
+     "Not by itself, since farmers who owned land still wanted self-government",
+     "Yes, completely, since no nationalist won a seat in Ireland after 1890",
+     "Yes, since most farmers had joined the Unionists as soon as they owned land",
+     "No, since farmers had become poorer and hungrier in each year after 1890"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What differences were there between north-east and west by 1900?",
+    "options": [
+     "The north-east was poor, rural and Catholic, while the west was industrial and mostly Protestant",
+     "The north-east spoke Irish and lived by fishing, while the west spoke English and lived by trade",
+     "There were none, because both areas had the same industries, churches and standard of living",
+     "The north-east was industrial and mostly Protestant, while the west was poor, rural and Catholic"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the Congested Districts Board help the west?",
+    "options": [
+     "It closed poor farms, moved people to England and sold off the boats",
+     "It built new shipyards, opened coal mines and brought in Scottish miners",
+     "It bought land, improved farms and supported fishing and local crafts",
+     "It collected rents, evicted tenants and gave the land back to landlords"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the First World War affect the Irish economy?",
+    "options": [
+     "Farmers were ruined by low food prices, while town workers became very rich",
+     "Farmers did well from high food prices, while town workers faced rising costs",
+     "All trade with Britain stopped, and so people in Ireland faced a new famine",
+     "It had no effect, since Ireland sold nothing to Britain between 1914 and 1918"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was there little socialism in Irish politics?",
+    "options": [
+     "Outside Belfast and Dublin there was little industry, and land and nation came first",
+     "Outside Belfast and Dublin all workers were rich, and so had no need of trade unions",
+     "It was banned by the Union, and so no unions or parties were formed before 1921",
+     "The Catholic Church led the movement, and so Protestants refused to have any part in it"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Irish nationalists say about the economy under the Union?",
+    "options": [
+     "Union had created too many factories and too few farms",
+     "Union had kept food prices low and wages far too high",
+     "Union had made Ireland the richest country in Europe",
+     "Union had ruined Irish industry and drained money to England"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "How far was the Famine a turning point?",
+    "options": [
+     "It changed nothing for good, because the population had returned to its old level within five years",
+     "It changed only Ulster, because the potato disease had not reached the south or the west of Ireland",
+     "It changed population, farming and memory for good, though some of these trends had begun earlier",
+     "It changed only politics, because the number of people and the size of farms had stayed the same"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Was Britain to blame for the scale of the Famine deaths?",
+    "options": [
+     "Britain had brought the blight on purpose, and had then refused all kinds of relief",
+     "Blight was a natural disaster, but limited and rigid relief made its effects far worse",
+     "Britain had no blame, because it had fed every hungry family for the whole period",
+     "Ireland had its own government in 1845, and it had refused all offers of British help"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Were economic grievances or national feeling the stronger force?",
+    "options": [
+     "Economic grievance gave the movement numbers, while national feeling gave it a lasting aim",
+     "National feeling gave the movement numbers, while there were no economic grievances at all",
+     "Economic grievance alone mattered, because nationalism had ended once the land was sold",
+     "Neither mattered, because most people had been content with both their land and their rulers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Did Ulster's economy make partition more likely?",
+    "options": [
+     "No, since its industry had closed by 1900 and its people depended on the farms of the south",
+     "Yes, since it was so poor that neither Britain nor the south had been willing to pay for it",
+     "No, since its businessmen had been the main supporters of a Home Rule parliament in Dublin",
+     "Yes, since its industry tied it to Britain and gave its people a different view of the Union"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How accurate is the picture of the cruel landlord?",
+    "options": [
+     "All were harsh, and each of them had evicted every family on his estates between 1845 and 1850",
+     "None were harsh, and there is no reliable evidence of any eviction in Ireland before the year 1900",
+     "Some were harsh, and evictions were many in the Famine, but others were in debt or tried to help",
+     "It is a modern myth, because most of the land in Ireland belonged to the Church and not to landlords"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the solution of the land question not end nationalism?",
+    "options": [
+     "Ownership had been refused to Catholics, and so the grievance had grown even stronger",
+     "Ownership removed one grievance, but the wish for self-rule had its own roots in identity",
+     "Farmers had sold their land back at once, and so the problem had started all over again",
+     "The new owners were all English, and so the farmers had been driven out of the country"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does \"agrarian outrage\" tell historians?",
+    "options": [
+     "Rural violence was often about land and local quarrels, not always about the nation",
+     "Rural violence was always planned in Dublin by members of the Irish party",
+     "There was no violence in the countryside, since reports were invented by priests",
+     "Landlords had carried out most of the attacks to frighten the government"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which economic change did most to help nationalism?",
+    "options": [
+     "The growth of Belfast, because its workers were the main supporters of a republic",
+     "The spread of creameries, because they gave farmers a private army to fight with",
+     "The rise in food prices after 1914, because it made farmers support the Union",
+     "The Land War, because it joined tenants, Fenians and Parliament in one campaign"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did regional differences weaken nationalism?",
+    "options": [
+     "It could not speak for the rural south and west as it did for an industrial, Protestant north-east",
+     "It had support only in Dublin, because each of the other counties had its own separate movement",
+     "It could not speak for an industrial, Protestant north-east as it did for the rural south and west",
+     "It had to be led by the French, because no region would accept a leader who came from another one"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which overall judgement on economy and nationalism is best supported?",
+    "options": [
+     "Economic hardship made people Unionists, because they had hoped for better wages from London",
+     "Economic hardship made people listen to nationalists, but it did not decide what they would believe",
+     "Economic success made people revolutionaries, because the richest farmers led each of the risings",
+     "The economy had no link to politics, because nationalists had never spoken about land or food"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "Y316.5": {
+  "name": "Britain and Ireland: Rebellions and British Responses, 1791–1803",
+  "green": [
+   {
+    "q": "Which Irish parliament won more freedom to make laws in 1782?",
+    "options": [
+     "The Long Parliament",
+     "The Dáil",
+     "The Patriot Assembly",
+     "Grattan's Parliament"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who wrote \"An Argument on Behalf of the Catholics of Ireland\" in 1791?",
+    "options": [
+     "Lord Clare",
+     "Henry Grattan",
+     "Wolfe Tone",
+     "John Keogh"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which body campaigned for Catholic rights in the early 1790s?",
+    "options": [
+     "The Catholic Association",
+     "The Catholic Committee",
+     "The Repeal Association",
+     "The Brunswick Club"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which law of 1793 gave some Catholics the vote?",
+    "options": [
+     "The Catholic Relief Act",
+     "The Act of Union",
+     "The Convention Act",
+     "The Insurrection Act"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which Lord Lieutenant was called back to London in 1795 after supporting emancipation?",
+    "options": [
+     "Camden",
+     "Cornwallis",
+     "Westmorland",
+     "Fitzwilliam"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which Catholic secret society fought the Protestant Peep o' Day Boys?",
+    "options": [
+     "The Whiteboys",
+     "The Fenians",
+     "The Defenders",
+     "The Molly Maguires"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which clash in County Armagh in September 1795 led to the Orange Order?",
+    "options": [
+     "The Battle of the Boyne",
+     "The Battle of the Diamond",
+     "The Battle of Ballynahinch",
+     "The Battle of Aughrim"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "To which bay did a large French fleet sail in December 1796?",
+    "options": [
+     "Bantry Bay",
+     "Killala Bay",
+     "Galway Bay",
+     "Dublin Bay"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What stopped the French from landing in 1796?",
+    "options": [
+     "The Royal Navy's guns",
+     "A lack of soldiers",
+     "A peace treaty",
+     "Storms"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which general used harsh methods to disarm Ulster in 1797?",
+    "options": [
+     "Lord Cornwallis",
+     "Jean Humbert",
+     "Gerard Lake",
+     "Ralph Abercromby"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which United Irish leader was fatally wounded during his arrest in May 1798?",
+    "options": [
+     "Robert Emmet",
+     "Lord Edward Fitzgerald",
+     "Napper Tandy",
+     "Henry Joy McCracken"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which county did the rebels have their greatest success in 1798?",
+    "options": [
+     "Wexford",
+     "Kerry",
+     "Donegal",
+     "Clare"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Near which town was the rebel camp of Vinegar Hill?",
+    "options": [
+     "Belfast",
+     "Cork",
+     "Limerick",
+     "Enniscorthy"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which French general landed at Killala in August 1798?",
+    "options": [
+     "Hoche",
+     "Napoleon",
+     "Humbert",
+     "Ney"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which Chief Secretary managed the passing of the Union?",
+    "options": [
+     "Lord Grenville",
+     "Lord Castlereagh",
+     "Lord Fitzwilliam",
+     "Lord Hardwicke"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was Lord Lieutenant when the Union was passed?",
+    "options": [
+     "Lord Cornwallis",
+     "Lord Camden",
+     "Lord Liverpool",
+     "Lord Clare"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "On which date did the Union come into force?",
+    "options": [
+     "1 January 1799",
+     "14 July 1800",
+     "1 May 1803",
+     "1 January 1801"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which king refused to allow Catholic emancipation in 1801?",
+    "options": [
+     "George IV",
+     "William IV",
+     "George III",
+     "George II"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who led a small rising in Dublin in July 1803?",
+    "options": [
+     "Wolfe Tone",
+     "Robert Emmet",
+     "Michael Dwyer",
+     "Daniel O'Connell"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Wolfe Tone die?",
+    "options": [
+     "He cut his own throat after being condemned to hang",
+     "He was shot while leading an attack on Dublin Castle",
+     "He drowned with the French fleet in Bantry Bay",
+     "He died of old age while living in America"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did Pitt want union with Ireland after 1798?",
+    "options": [
+     "He feared a Spanish landing and wanted to give Ireland away",
+     "He wanted Irish Members to help him pass laws against the King",
+     "He wanted to end the power of Protestant landowners in Britain",
+     "He feared a French landing and wanted closer control of Ireland"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who held power in Ireland at the end of the eighteenth century?",
+    "options": [
+     "Presbyterian merchants of Belfast, under a government chosen by the Irish people",
+     "Catholic bishops, under a government chosen by the Pope with the King's approval",
+     "Protestant landowners of the Church of Ireland, under a government chosen in London",
+     "French officers, under a treaty that had been made at the end of the American war"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was Grattan's Parliament limited in practice?",
+    "options": [
+     "London had closed it in 1782 and allowed it to meet only during a famine",
+     "London still chose the ministers and used jobs and money to manage its votes",
+     "Catholics held most of the seats and could block all laws on trade and land",
+     "The Presbyterians ran it and refused to let members of other faiths speak"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the French Revolution affect Ireland?",
+    "options": [
+     "It spread hopes of equality and reform, above all in Belfast and Dublin",
+     "It ended all interest in politics, above all in Belfast and in Dublin",
+     "It turned the Catholic bishops into supporters of a new republic",
+     "It led the government to give the vote to every adult in the country"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the United Irishmen want at first?",
+    "options": [
+     "A Catholic king and the removal of all Protestants from Ulster",
+     "Union with Britain and a larger role for the Church of Ireland",
+     "A war against France and a new colony in the south of America",
+     "Reform of Parliament and equal rights for people of every faith"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the United Irishmen become revolutionary?",
+    "options": [
+     "They were given power in 1794, and reform seemed safe after Fitzwilliam's arrival",
+     "They were paid by Pitt from 1794, and they were told to provoke a rising in the south",
+     "They were banned in 1794, and reform seemed blocked after Fitzwilliam's recall",
+     "They were joined by the Orange Order in 1794, and they took over its aims and its rules"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the recall of Fitzwilliam matter?",
+    "options": [
+     "It ended Protestant hopes that the penal laws would soon be brought back",
+     "It ended Catholic hopes that emancipation would come from the government",
+     "It gave Ireland its first Catholic Lord Lieutenant and a new Parliament",
+     "It caused a war between Britain and France, which had not begun until then"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Bantry Bay expedition show?",
+    "options": [
+     "France was ready to help, and the coast was badly defended",
+     "France was too weak to send ships, and the coast was safe",
+     "Most of the Irish were ready to fight against the French",
+     "The British navy had blockaded every port in the west"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the government respond after 1796?",
+    "options": [
+     "It offered free land, emancipation and money to anyone who would hand in arms",
+     "It withdrew all troops to Dublin and left the counties to defend themselves",
+     "It asked Wolfe Tone to join the government and to disband the Orange Order",
+     "It used the Insurrection Act, arrests, house burning and torture to disarm people"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the effect of the Orange Order and the yeomanry?",
+    "options": [
+     "They joined the rebels in Ulster, but refused to serve beside Catholics in the south",
+     "They kept the peace between the faiths, but were banned by the government in 1797",
+     "They helped the government to hold Ulster, but increased fear and hatred between faiths",
+     "They fought against the landlords, but were beaten by the Defenders at the Diamond"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the rising of 1798 lack direction?",
+    "options": [
+     "Its leaders had all agreed to give up and leave for France in March",
+     "Informers led to the arrest of most of the Leinster leaders in March",
+     "The French had ordered the rebels to wait until the spring of 1799",
+     "Its members could not agree on whether to fight for George III or not"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How was the rising different from place to place?",
+    "options": [
+     "In the north it was mostly Presbyterian, while in Wexford it had a strong religious edge",
+     "In the north it was mostly Catholic, while in Wexford it was led only by French officers",
+     "In the north it lasted for years, while in Wexford it was over on the first day of the revolt",
+     "It was the same in all places, because a single leader had directed it from Dublin Castle"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the French landing at Killala fail?",
+    "options": [
+     "It was wrecked by a storm before it reached land",
+     "It was opposed by all of the people in the west",
+     "It landed in Scotland because of a bad mistake",
+     "It came too late and with only about 1,000 men"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How many people died in 1798?",
+    "options": [
+     "Perhaps 200 to 300, most of them soldiers from Britain",
+     "Perhaps half a million, most of them victims of hunger",
+     "Perhaps 10,000 to 30,000, most of them rebels or civilians",
+     "Perhaps a dozen, most of them leaders who were hanged"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What were Pitt's reasons for Union?",
+    "options": [
+     "Higher taxes in wartime, better control of Scotland and a way to end the power of the Church",
+     "Safety in wartime, better control of Ireland and a way to grant Catholic rights without danger",
+     "A new market for Irish wool, more seats for the Whigs and a way to please the French king",
+     "A wish to leave Ireland, lower costs and a way to give the country to the United Irishmen"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Castlereagh win the vote in 1800?",
+    "options": [
+     "He used titles, offices and compensation for owners of lost boroughs",
+     "He called a new election and gave the vote to all of the tenants",
+     "He arrested the opposition and held the vote with soldiers present",
+     "He promised an end to all taxes and gave free land to the members"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did some Protestants oppose the Union?",
+    "options": [
+     "They would lose the right to own land outside of Ulster",
+     "They would have to change their faith to sit in London",
+     "They would have to fight for France in the next war",
+     "They would lose their own Parliament and influence in Dublin"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Emmet's rising fail?",
+    "options": [
+     "It was large and well timed, but the French army that had landed refused to join in",
+     "It was betrayed by Napoleon, who had sent Emmet's plans to the government in London",
+     "It was small and badly timed, and an accident in an arms store forced it to begin early",
+     "It was stopped by the Catholic Association, which had put out the fires in Dublin"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was Emmet remembered?",
+    "options": [
+     "His victory in Dublin and his long rule made him a national leader",
+     "His speech from the dock and his execution made him a romantic hero",
+     "His letters to Pitt and his pardon made him a symbol of friendship",
+     "His novels and his plays made him the most famous writer in Ireland"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What happened to Michael Dwyer and other rebels in the Wicklow Mountains?",
+    "options": [
+     "They held out until 1803 and were then sent to Australia",
+     "They took Dublin in 1799 and then made peace with Pitt",
+     "They joined the British army and fought against Napoleon",
+     "They were all captured on the first night of the rising"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "What was the most important cause of the rising of 1798?",
+    "options": [
+     "The potato crop failed for three years, and hungry people attacked the ports in the west",
+     "The Catholic bishops had called for a holy war and led their people against the landlords",
+     "Napoleon had landed with a large army and had forced the people of Wexford to join him",
+     "Harsh government action met a movement that had lost hope of reform and looked to France"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How far was the rising of 1798 a war of religion?",
+    "options": [
+     "It was a war of religion from the start, because Tone had promised to drive all Protestants away",
+     "It had nothing to do with religion, because everyone who took part in it belonged to one Church",
+     "It began with ideals of unity, but killings in Wexford and by the yeomanry gave it that character",
+     "It was a war between Presbyterians and Anglicans, because no Catholics had taken any part in it"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the government defeat the rebels so quickly?",
+    "options": [
+     "It had the help of the French fleet, while the rebels had been abandoned by the Americans",
+     "It had good intelligence, more troops and an enemy whose risings were not coordinated",
+     "It had given in to most of the demands, so that few people were still ready to fight in June",
+     "It had moved its capital to Belfast, so that the rebels could not find any target to attack"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Did British policy cause the rebellion?",
+    "options": [
+     "Repression pushed many people to revolt, though the United Irishmen were already planning one",
+     "British policy had been generous, and the rebellion had no cause that a historian can explain",
+     "Repression had ended in 1795, so the rebellion was caused by the freedom that followed it",
+     "British policy had no effect, because no soldiers were sent to Ireland before the year 1799"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How significant was the rising of 1798?",
+    "options": [
+     "It led to a short republic, ended religious division and gave Britain a reason to leave",
+     "It was soon forgotten, because no songs, books or later movements ever referred to it",
+     "It led to emancipation in 1799, because the King had been impressed by the rebels",
+     "It led to the Union, hardened religious division and gave republicans a founding story"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How should the use of bribery to pass the Union be judged?",
+    "options": [
+     "It was unknown at the time, and it proves that every single member had been against the Union",
+     "It never happened, and it was invented by later nationalists who had not read any of the papers",
+     "It was heavy even by the standards of the time, but some members also changed sides from conviction",
+     "It was normal and minor, because only two or three members had received any reward for their vote"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Was Tone's vision of unity realistic?",
+    "options": [
+     "It worked everywhere, because the Orange Order and Defenders had joined together in 1795",
+     "It worked for a time in Belfast and Dublin, but fear and local hatreds were stronger elsewhere",
+     "It was never tried, because Tone had wanted Catholics and Protestants to live in separate states",
+     "It had been realised by 1800, because the new Parliament in London had members of every faith"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Did Emmet's rising have any lasting importance?",
+    "options": [
+     "Little in military terms, but it kept alive the republican tradition of sacrifice",
+     "A great deal in military terms, but it was forgotten as soon as he had been hanged",
+     "None at all, because it had taken place in France and was not reported in Ireland",
+     "A great deal at once, because it forced the government to repeal the Act of Union"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Was the Union mainly an act of defence?",
+    "options": [
+     "Not at all, since there was no war at the time and Ireland had been calm for over twenty years",
+     "Entirely, since Pitt had never spoken about trade, religion or the way Ireland was governed",
+     "Largely, since it was the Irish Parliament that had asked Britain to defend it against America",
+     "Largely, since invasion and rebellion made Pitt act, though he also hoped for lasting reform"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which overall judgement on the years 1791 to 1803 is best supported?",
+    "options": [
+     "A chance for revolution was lost, and the Union was built on trust and a promise that was kept",
+     "A long period of peace was ended by the Union, which had been forced on Britain by the Irish",
+     "A chance for peaceful reform was lost, and the Union was built on fear and an unkept promise",
+     "A successful revolution was ended by the Union, which had restored the power of the French king"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "Y316.6": {
+  "name": "Britain and Ireland: O’Connell and British Governments, 1823–41",
+  "green": [
+   {
+    "q": "What did the Act of 1829 allow Catholics to do?",
+    "options": [
+     "Sit in Parliament and hold most public posts",
+     "Set up their own parliament in Dublin",
+     "Collect a tithe from the Protestants",
+     "Choose the bishops of the Church of England"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who founded the Catholic Association in 1823?",
+    "options": [
+     "Thomas Davis",
+     "Henry Grattan",
+     "Lord Plunket",
+     "Daniel O'Connell"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the \"Catholic rent\"?",
+    "options": [
+     "A tax paid by Catholics to landlords",
+     "A fee for hiring a church for a meeting",
+     "A penny a month paid by ordinary people",
+     "A fine for missing Sunday worship"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was O'Connell's profession?",
+    "options": [
+     "Priest",
+     "Barrister",
+     "Soldier",
+     "Doctor"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which county did a by-election in 1826 defeat the powerful Beresford family?",
+    "options": [
+     "Waterford",
+     "Clare",
+     "Kerry",
+     "Antrim"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which county did O'Connell win a by-election in July 1828?",
+    "options": [
+     "Waterford",
+     "Mayo",
+     "Cork",
+     "Clare"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Whom did O'Connell defeat in that by-election?",
+    "options": [
+     "Robert Peel",
+     "George Beresford",
+     "Vesey Fitzgerald",
+     "Lord Anglesey"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which clubs were set up in 1828 to defend the Protestant constitution?",
+    "options": [
+     "Orange Lodges",
+     "Brunswick Clubs",
+     "Pitt Clubs",
+     "Carlton Clubs"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was Prime Minister when emancipation was passed?",
+    "options": [
+     "The Duke of Wellington",
+     "Lord Grey",
+     "George Canning",
+     "Lord Melbourne"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which Home Secretary changed his mind and brought in the emancipation bill?",
+    "options": [
+     "Lord John Russell",
+     "William Huskisson",
+     "Lord Stanley",
+     "Robert Peel"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which voters lost the vote in 1829?",
+    "options": [
+     "Ten-pound householders",
+     "Dublin freemen",
+     "Forty-shilling freeholders",
+     "Graduates of Trinity"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What nickname did O'Connell win from his supporters?",
+    "options": [
+     "The Uncrowned King",
+     "The Liberator",
+     "The Great Commoner",
+     "The Big Fellow"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were tithes?",
+    "options": [
+     "Payments to the Church of Ireland, even from Catholics",
+     "Rents paid to Catholic priests by all of the landlords",
+     "Taxes on salt and tea collected at the Irish ports",
+     "Fees for the use of the new National Schools"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "At which place in 1831 did police kill more than a dozen people in a tithe dispute?",
+    "options": [
+     "Clontarf",
+     "Kilmainham",
+     "Ballingarry",
+     "Newtownbarry"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which law of 1833 cut the number of Church of Ireland bishops?",
+    "options": [
+     "The Tithe Commutation Act",
+     "The Maynooth Act",
+     "The Church Temporalities Act",
+     "The Coercion Act"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the agreement of 1835 between O'Connell, the Whigs and Radicals called?",
+    "options": [
+     "The Kilmainham Treaty",
+     "The Lichfield House compact",
+     "The Tamworth Manifesto",
+     "The New Departure"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Under-Secretary governed Ireland fairly in the late 1830s?",
+    "options": [
+     "Thomas Drummond",
+     "Charles Trevelyan",
+     "Edward Carson",
+     "Lord Stanley"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was Prime Minister for most of the years 1835 to 1841?",
+    "options": [
+     "Robert Peel",
+     "Lord Grey",
+     "The Duke of Wellington",
+     "Lord Melbourne"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which body did O'Connell found in 1840?",
+    "options": [
+     "The Land League",
+     "The Catholic Association",
+     "The Repeal Association",
+     "The Gaelic League"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Municipal Corporations (Ireland) Act of 1840 let O'Connell become in 1841?",
+    "options": [
+     "Lord Lieutenant",
+     "Lord Mayor of Dublin",
+     "Chief Secretary",
+     "Archbishop of Dublin"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did Wellington agree to Catholic emancipation in 1829?",
+    "options": [
+     "He feared civil war in Ireland after O'Connell's victory",
+     "He wished to please George IV, who was himself a Catholic",
+     "He hoped to win the support of the Ultra Tories at last",
+     "He had promised it to the voters in the election of 1826"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Catholic emancipation affect the Tory Party?",
+    "options": [
+     "It united the party, which then stayed in power without a break until the 1840s",
+     "It had no effect, as the Tories had always supported equal rights for Catholics",
+     "It made the party more popular, as most voters in England had been in favour",
+     "It split the party, and the angry Ultras helped to bring down Wellington in 1830"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why had the campaign for Catholic rights been weak before 1823?",
+    "options": [
+     "It was led by armed rebels who refused to speak to ministers",
+     "It was led by the bishops, who had been paid to stay silent",
+     "It was led by a few better-off people who sent polite petitions",
+     "It had no aims, because Catholics already had equal rights"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was the penny rent so clever?",
+    "options": [
+     "It raised very little money but made landlords pay for the campaign",
+     "It raised money and made even poor people feel part of the movement",
+     "It forced priests to hand over the money that they collected in church",
+     "It let O'Connell buy land, which he then gave to the poorest tenants"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What part did priests play?",
+    "options": [
+     "They collected the rent, spread the message and led voters to the polls",
+     "They warned people not to join and refused to bury the Association's members",
+     "They trained volunteers in the use of arms and hid weapons in the churches",
+     "They stood for Parliament and won most of the Irish seats in the year 1826"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the government respond to the Association at first?",
+    "options": [
+     "It gave it money in 1825, but O'Connell refused to accept it",
+     "It ignored it until 1840, when its leaders were sent abroad",
+     "It arrested all its members and kept them in prison for life",
+     "It banned it in 1825, but O'Connell simply set up a new one"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the Waterford election of 1826 matter?",
+    "options": [
+     "Landlords voted against the government and showed that they wanted emancipation",
+     "O'Connell was elected for the first time and took his seat in the House of Commons",
+     "Tenants voted against their landlord's candidate and showed that they could be organised",
+     "It was the first election in which women and labourers were allowed to use their vote"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the Clare election create a crisis?",
+    "options": [
+     "O'Connell had lost, but he took his seat in Parliament by force with his followers",
+     "O'Connell had won, but as a Catholic he could not take the oath to sit in Parliament",
+     "Two members had been elected, and neither of them was willing to go to London",
+     "The vote was tied, and the King had to decide which man should have the seat"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why were the Brunswick Clubs a danger to the government?",
+    "options": [
+     "They showed that many Protestants would resist, so that civil conflict seemed possible",
+     "They showed that many Protestants supported O'Connell, so that reform was certain",
+     "They planned to kill the King, so that a new royal family from Germany could rule",
+     "They refused to pay taxes, so that the army in Ireland could no longer be paid"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did George IV react to emancipation?",
+    "options": [
+     "He welcomed it and had asked his ministers for it since he became King",
+     "He took no part, because he had given up his throne in the previous year",
+     "He refused to sign it, and it became law without him under an old custom",
+     "He resisted, wept and gave way only when his ministers threatened to resign"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What were the limits of emancipation for O'Connell's supporters?",
+    "options": [
+     "Many large farmers lost their land, and rents and tithes were doubled in return",
+     "All Catholics lost the vote, and only the bishops were allowed to sit in the Lords",
+     "Many small farmers lost the vote, and rents, tithes and poverty were unchanged",
+     "None, because it gave land and a vote to every man who had paid the penny rent"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the Tithe War?",
+    "options": [
+     "A battle between two groups of priests over the right to collect the penny rent",
+     "A campaign of refusal to pay tithes, which led to violence between 1831 and 1836",
+     "A war against the French, which was paid for by a tax on the Church of Ireland",
+     "A dispute in Parliament, which was settled by a vote without any violence at all"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How was the tithe question settled in 1838?",
+    "options": [
+     "Tithes were cut by a quarter and turned into a charge on landlords",
+     "Tithes were doubled and handed over to the Catholic Church",
+     "Tithes were abolished, and the Church of Ireland was closed",
+     "Tithes were left alone, but Catholics were paid them back"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did O'Connell work with the Whigs after 1835?",
+    "options": [
+     "They offered an Irish republic, and Peel had offered him a place in the Lords",
+     "They had no need of his votes, but he had wished to become Prime Minister",
+     "They had promised to end the Union, and Peel had promised to support them",
+     "They offered reforms and fair government, and Peel was the worse alternative"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Drummond change?",
+    "options": [
+     "He dismissed Catholics, armed the Orange Order and told landlords to raise their rents",
+     "He closed the schools, ended poor relief and told tenants to leave for America",
+     "He appointed Catholics, used the police fairly and told landlords that property had duties",
+     "He moved the government to Belfast and told the bishops to run the south"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Irish Poor Law of 1838 do?",
+    "options": [
+     "It gave money to every poor family at home",
+     "It set up workhouses paid for by local rates",
+     "It paid landlords to employ the poor on roads",
+     "It sent poor children to work in Lancashire"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did O'Connell turn to Repeal in 1840?",
+    "options": [
+     "The Whigs were weak, reforms had been watered down and Peel was likely to win",
+     "The Whigs were strong, reforms had been completed and Peel was likely to die",
+     "The Pope had asked him to do so, and the Whigs had promised to vote for it",
+     "The Queen had supported it, and Peel had agreed to write the bill with him"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the House of Lords limit reform in the 1830s?",
+    "options": [
+     "It passed each bill at once and forced the Commons to accept them",
+     "It closed itself in 1835, so that no bill could become law until 1841",
+     "It gave all of its powers over Ireland to the bishops of the Irish Church",
+     "It cut down or rejected bills on tithes, corporations and the Church"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Lord Stanley and others leave the Whigs in 1834?",
+    "options": [
+     "They would not accept that Catholics should be kept out of the House of Commons",
+     "They wanted immediate Repeal of the Union and an end to the power of the landlords",
+     "They would not accept that Church of Ireland money could be used for other purposes",
+     "They wanted O'Connell to be made the Lord Lieutenant and to live in Dublin Castle"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did O'Connell's language and style help him?",
+    "options": [
+     "He spoke only in Latin, and so was admired by the bishops and by lawyers",
+     "He mixed humour, insult and hope, and spoke to crowds as one of their own",
+     "He spoke very little, and so left others to explain what his plans were",
+     "He copied English lords, and so was trusted by the landlords in the west"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "Who deserves most credit for emancipation?",
+    "options": [
+     "O'Connell created the pressure, but Wellington and Peel chose to yield and carried it through",
+     "Wellington and Peel had supported it all their lives, and O'Connell's campaign had delayed it",
+     "George IV wanted it from the start, and he had persuaded both O'Connell and the Lords to agree",
+     "The Brunswick Clubs forced it through, because they had threatened to leave the United Kingdom"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How new were O'Connell's methods?",
+    "options": [
+     "He copied every method from the United Irishmen, above all secret oaths and help from the French",
+     "He used methods that were centuries old, because each Irish county had always had such a movement",
+     "He had no methods, because emancipation was won by a small group of nobles without any campaign",
+     "He created the first mass political movement of its kind, using peaceful organisation and the vote"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Did emancipation change much in Ireland?",
+    "options": [
+     "It changed daily life more than confidence or politics",
+     "It changed nothing, since no Catholic stood for election",
+     "It changed confidence and politics more than daily life",
+     "It changed everything, since rents and tithes had ended"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How successful was the alliance with the Whigs?",
+    "options": [
+     "It brought Repeal of the Union, but O'Connell lost the support of the Church by it",
+     "It brought useful reforms and fairer rule, but fewer than O'Connell had hoped for",
+     "It brought nothing at all, because the Whigs were out of office from 1835 to 1841",
+     "It brought Home Rule for Dublin, but the north and the west were left as they were"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Was O'Connell an extremist or a moderate?",
+    "options": [
+     "His words could be fierce, but he rejected violence and was ready to compromise",
+     "His words were always mild, but he had secretly paid for several armed risings",
+     "He wanted a republic without landlords and refused to speak to any ministers",
+     "He wanted no change, and he had been chosen as leader by the government itself"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Was the loss of the forty-shilling vote a price worth paying?",
+    "options": [
+     "It cost nothing, because none of the poor voters had ever taken part in an Irish election",
+     "It was a victory, because it had removed the landlords from any further part in politics",
+     "It had no link with emancipation, because it had already been taken away in the year 1800",
+     "It won the main aim, but it cost O'Connell the poor voters who had given him his victories"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Wellington and Peel change their minds?",
+    "options": [
+     "They had become Catholics, and faith mattered more to them than order or their party",
+     "They needed O'Connell's money, and an election would have been too costly for them",
+     "They thought that refusal risked civil war, and order mattered more to them than principle",
+     "They had been told by the French that Ireland would be invaded if they did not act"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How important was the Tithe War?",
+    "options": [
+     "It showed the strength of the army, and pushed the Whigs into giving up all kinds of reform",
+     "It showed the limits of force on both sides, and pushed the Whigs into reform of the Church",
+     "It was of no importance, because tithes were paid only by members of the Church of Ireland",
+     "It was the main reason for the Famine, because all of the crops had been burned by the police"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was O'Connell's greatest weakness by 1841?",
+    "options": [
+     "He depended on the goodwill of British parties, which had their own reasons to give or refuse",
+     "He depended on an army of volunteers, which had its own reasons to fight or to stay at home",
+     "He had no supporters outside Dublin, because the priests had turned against him in 1829",
+     "He had never sat in the Commons, because he would not take the oath even after the new law"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which overall judgement on O'Connell to 1841 is best supported?",
+    "options": [
+     "He made Irish Protestants into nationalists, although his gains before 1829 had been much more important",
+     "He failed in all that he tried, although he had been given every possible help by the government in London",
+     "He achieved full independence, although it was later given up by the leaders of the Young Ireland movement",
+     "He made Irish Catholics a force that no government could ignore, although his gains after 1829 were modest"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "Y316.7": {
+  "name": "Britain and Ireland: The Crisis over Home Rule, 1908–14",
+  "green": [
+   {
+    "q": "Who was Prime Minister from 1908?",
+    "options": [
+     "David Lloyd George",
+     "H. H. Asquith",
+     "Arthur Balfour",
+     "Henry Campbell-Bannerman"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who led the Irish Parliamentary Party from 1900 to 1918?",
+    "options": [
+     "John Redmond",
+     "Charles Stewart Parnell",
+     "Éamon de Valera",
+     "John Dillon"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which party held the balance of power after the elections of 1910?",
+    "options": [
+     "The Ulster Unionists",
+     "The Labour Party",
+     "Sinn Féin",
+     "The Irish Parliamentary Party"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which law of 1911 ended the Lords' power to block bills for ever?",
+    "options": [
+     "The People's Budget",
+     "The Home Rule Act",
+     "The Parliament Act",
+     "The Representation Act"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "For how long could the Lords delay a bill after 1911?",
+    "options": [
+     "Two months",
+     "Two years",
+     "Ten years",
+     "One week"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "When was the third Home Rule Bill brought in?",
+    "options": [
+     "April 1912",
+     "April 1908",
+     "April 1914",
+     "April 1916"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who led the Ulster Unionists in the campaign against the bill?",
+    "options": [
+     "John Redmond",
+     "Lord Randolph Churchill",
+     "Eoin MacNeill",
+     "Sir Edward Carson"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "At which palace did Bonar Law make a famous speech in support of Ulster in July 1912?",
+    "options": [
+     "Buckingham",
+     "Hampton Court",
+     "Blenheim",
+     "Windsor"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "On which day was the Solemn League and Covenant signed?",
+    "options": [
+     "24 April 1916",
+     "28 September 1912",
+     "4 August 1914",
+     "12 July 1910"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How many members did the Ulster Volunteer Force have by 1914?",
+    "options": [
+     "About 90,000",
+     "About 5,000",
+     "About 500,000",
+     "About 900"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which nationalist force was formed in Dublin in November 1913?",
+    "options": [
+     "The Black and Tans",
+     "The Dublin Fusiliers",
+     "The Ulster Volunteers",
+     "The Irish Volunteers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was the first leader of that nationalist force?",
+    "options": [
+     "John Redmond",
+     "James Craig",
+     "Eoin MacNeill",
+     "Augustine Birrell"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "At which army camp did officers threaten to resign in March 1914?",
+    "options": [
+     "Aldershot",
+     "The Curragh",
+     "Sandhurst",
+     "Catterick"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "At which port were guns landed for the nationalists in July 1914?",
+    "options": [
+     "Howth",
+     "Larne",
+     "Cobh",
+     "Bangor"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which Dublin street did soldiers kill people after that landing?",
+    "options": [
+     "O'Connell Street",
+     "Grafton Street",
+     "Thomas Street",
+     "Bachelor's Walk"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was Chief Secretary for Ireland from 1907 to 1916?",
+    "options": [
+     "Winston Churchill",
+     "George Wyndham",
+     "Augustine Birrell",
+     "Bonar Law"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "At which palace did the King call a conference in July 1914?",
+    "options": [
+     "Blenheim Palace",
+     "Buckingham Palace",
+     "Kensington Palace",
+     "Dublin Castle"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which two Ulster counties were most disputed at the talks of July 1914?",
+    "options": [
+     "Fermanagh and Tyrone",
+     "Antrim and Down",
+     "Donegal and Cavan",
+     "Armagh and Londonderry"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When did the Home Rule Bill become law?",
+    "options": [
+     "April 1912",
+     "January 1913",
+     "December 1918",
+     "September 1914"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Where did Redmond ask Irish men to serve \"wherever the firing line extends\"?",
+    "options": [
+     "Clontarf",
+     "Belfast",
+     "Woodenbridge",
+     "Westminster"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did the Liberals bring in Home Rule in 1912?",
+    "options": [
+     "They needed Unionist votes in the Lords, and it was an old Tory promise",
+     "They needed Irish votes in the Commons, and it was an old Liberal promise",
+     "They wanted to please the King, and he had asked for it in his first speech",
+     "They wanted to end the war in Ireland, and Sinn Féin had asked for a truce"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the Parliament Act make the crisis possible?",
+    "options": [
+     "The Lords could now only delay Home Rule, so its opponents looked for other means",
+     "The Lords could now pass Home Rule alone, so its opponents lost their seats",
+     "The Commons could no longer vote on Ireland, so the King had to decide on it",
+     "The Irish members had lost their seats, so they turned to the use of force"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What powers would the Dublin parliament have had?",
+    "options": [
+     "Control of defence and foreign policy, but not of schools, roads or farming",
+     "Control of all matters, with no link to London except for a shared king",
+     "Control of Ulster only, with the rest of Ireland to be ruled by London",
+     "Control of most home affairs, but not of defence, foreign policy or most taxes"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Ulster Unionists prepare to resist?",
+    "options": [
+     "They planned to move to Scotland, sold their factories and bought land in Canada",
+     "They took their case to the courts, refused to vote and asked the Pope for support",
+     "They planned a provisional government, drilled volunteers and bought guns from Germany",
+     "They joined the Irish Volunteers, closed the ports and asked the French for guns"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Bonar Law support Ulster so strongly?",
+    "options": [
+     "He had land in Munster, and the cause was popular with Irish voters",
+     "He had family links with Ulster, and the cause united a divided party",
+     "He had promised the King, and his party had asked him to be moderate",
+     "He wished to join Asquith, and the cause gave him a seat in the Cabinet"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Bonar Law say at Blenheim?",
+    "options": [
+     "He could imagine no length of resistance in Ulster that he would not support",
+     "He could imagine no reason for Ulster to be treated apart from the south",
+     "He would accept Home Rule if the Liberals gave the vote to more women",
+     "He would resign unless Carson agreed to disband the Volunteers at once"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the Covenant effective?",
+    "options": [
+     "It showed secrecy, small numbers and a wish to avoid publicity",
+     "It was signed by the King and so became a part of the law",
+     "It was signed by nationalists who had changed their minds",
+     "It showed discipline, numbers and a religious sense of purpose"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the idea of \"exclusion\"?",
+    "options": [
+     "Irish members would be left out of the Commons, for a time or for good",
+     "All Catholics would be left out of the new parliament until the year 1920",
+     "Some Ulster counties would be left out of Home Rule, for a time or for good",
+     "Dublin would be left out of the new Ireland and stay as a British colony"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Asquith offer in March 1914?",
+    "options": [
+     "Counties could vote to join Scotland for sixty years",
+     "Counties could vote to stay out of Home Rule for six years",
+     "Ulster could have an army and its own king for a year",
+     "Ulster could rule the whole of Ireland for six years"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Carson reject the offer of six years?",
+    "options": [
+     "He called it a sentence of death with a stay of execution",
+     "He called it a generous gift that came a little too early",
+     "He said that Ulster wanted sixty years and a new Church",
+     "He said that nobody in Ulster would ever wish to vote"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was it hard for Redmond to accept exclusion?",
+    "options": [
+     "Nationalists believed that Ulster was too poor and would become a burden",
+     "Nationalists had promised Ulster to the French in return for their support",
+     "Nationalists had wanted Ulster to rule the rest of the country from Belfast",
+     "Nationalists believed that Ireland was one nation and could not be divided"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What happened in the Curragh incident?",
+    "options": [
+     "About 6,000 soldiers shot their officers and then joined the Irish Volunteers in Dublin",
+     "The army marched into Belfast and arrested all the leaders of the Ulster Volunteer Force",
+     "About 60 cavalry officers said that they would rather be dismissed than act against Ulster",
+     "A group of nationalists stole guns from the camp and then used them to attack the police"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was the Curragh incident so serious?",
+    "options": [
+     "The government had lost its only army and had to ask France for some troops",
+     "The government could no longer be sure that the army would enforce its policy",
+     "The nationalists had now gained control of all of the cavalry in the country",
+     "The King had dismissed Asquith and had put the generals into the Cabinet"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the Larne gun-running succeed?",
+    "options": [
+     "About 25,000 rifles were landed and moved by motor car in one night without arrests",
+     "About 25 rifles were landed and then seized by the police before the morning came",
+     "The guns were sent by post in small parcels and were then given out in churches",
+     "The guns were a gift from the army and were brought to Larne by the Royal Navy"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did nationalists resent the events at Howth and Bachelor's Walk?",
+    "options": [
+     "Troops had helped them but had fired on the Ulster gun-runners first",
+     "Police had given their guns to the Ulster men and had closed the port",
+     "Redmond had ordered the troops to fire and had then blamed the crowd",
+     "Troops acted against them but had left the Ulster gun-runners alone"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Redmond take control of the Irish Volunteers in June 1914?",
+    "options": [
+     "He feared that the force would join with Carson and leave him on his own",
+     "He wanted to disband it at once and to give all its guns to the police",
+     "He feared that the force would fall into the hands of more extreme men",
+     "He wanted to lead it into Belfast and to take over the Ulster parliament"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the Buckingham Palace Conference fail?",
+    "options": [
+     "The two sides could not agree on who should be the king of the new Irish state",
+     "The two sides could not agree on which area should be excluded or for how long",
+     "The Liberals refused to come, and the King had spoken only to the Unionists",
+     "Germany had declared war on the first day, and all the talks were stopped at once"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What happened to Home Rule when war came?",
+    "options": [
+     "It became law but was suspended until after the war, with a promise to deal with Ulster",
+     "It was rejected and removed from the record, with a promise to try again after ten years",
+     "It came into effect at once, with a parliament that sat in Dublin for the whole of the war",
+     "It was replaced by an act of partition, which had been accepted by both Redmond and Carson"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Redmond hope to gain by supporting the war?",
+    "options": [
+     "A seat in the War Cabinet and command of the army in France",
+     "An early end to Home Rule and a return to rule by the Castle",
+     "Money from the Germans and guns for his own party's volunteers",
+     "Goodwill in Britain and unity between nationalists and Unionists"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the Volunteers split in September 1914?",
+    "options": [
+     "Most followed MacNeill, while a smaller group under Redmond joined the rebels",
+     "Most joined the Ulster force, while a smaller group returned to their farms",
+     "Most followed Redmond, while a smaller group under MacNeill kept the old name",
+     "They split in half, and the two groups fought each other in the streets of Cork"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "Who was most to blame for the crisis of 1912 to 1914?",
+    "options": [
+     "Redmond, because he had refused all talks and had started to arm the nationalists in 1910",
+     "Asquith's delay made matters worse, but Unionist defiance of Parliament created the danger",
+     "The King, because he had ordered Bonar Law to raise an army and to attack the government",
+     "Sinn Féin, because it had won most Irish seats and wanted to drive the Protestants out"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Was Ireland close to civil war in July 1914?",
+    "options": [
+     "Probably, since two private armies had arms and no compromise was in sight, though leaders still wished to avoid it",
+     "Not at all, since both of the private armies had handed in their weapons after the King's conference in June",
+     "Yes, since fighting had already begun in Belfast and Dublin, and thousands of people had been killed by that time",
+     "Not at all, since the Home Rule Bill had been dropped by Asquith, and Redmond had agreed to wait for ten years"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How should Asquith's policy of \"wait and see\" be judged?",
+    "options": [
+     "It solved the problem, since both of the sides became tired and lost interest",
+     "It was a policy of force, since he had sent the army into Ulster in 1912",
+     "It was Redmond's idea, since Asquith had wished to give up on Home Rule",
+     "It avoided an early clash, but let positions harden and private armies grow"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Were Carson and Craig bluffing?",
+    "options": [
+     "They had no followers, and they knew that the government would soon see through it",
+     "They wanted war at any price, and they had already set a date to attack Dublin",
+     "They hoped not to fight, but they had gone so far that they might have had no choice",
+     "They had secretly accepted Home Rule, and their speeches were written by Redmond"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Did the Conservatives act unconstitutionally?",
+    "options": [
+     "They acted with great care and had told Ulster to obey the law whatever it might say",
+     "They came close to supporting armed defiance of a law passed by the elected Commons",
+     "They could not have done so, because there was no Parliament sitting during the crisis",
+     "They did nothing, because Bonar Law had taken no interest in Ireland before the war"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How significant was the Curragh incident?",
+    "options": [
+     "It weakened the government's hand and convinced nationalists that the army was not neutral",
+     "It strengthened the government's hand and convinced Ulster that it would have to give way",
+     "It had no effect, because news of it was kept secret from the public until after the war",
+     "It ended the crisis, because the officers had persuaded Carson to accept the Home Rule Bill"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Did Redmond make a mistake in September 1914?",
+    "options": [
+     "His refusal to support the war looked popular at the time, but led to his arrest in 1915",
+     "He made no choice, because the Irish party had been closed by the government that month",
+     "He was wrong from the start, because no Irish people had been willing to join the army",
+     "His support for the war looked sensible at the time, but became costly as it dragged on"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Ulster Unionists settle for part of Ulster?",
+    "options": [
+     "They had been offered the west in return, and they thought that it was richer than the north-east",
+     "They had few supporters in Belfast, and so they chose the counties that had the most Catholics",
+     "They came to see that all of Ireland could not be held, but that a Protestant majority area could",
+     "They had been ordered to do so by the King, who had threatened to give up the throne of Ireland"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Did war in 1914 save Asquith?",
+    "options": [
+     "It solved the Irish question, because Home Rule came into effect in the same week",
+     "It ended the immediate danger, but only put off the Irish question in a harder form",
+     "It made the danger worse, because the two private armies began to fight that month",
+     "It had no effect, because the crisis had been settled at the Palace a week before it"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which overall judgement on 1908 to 1914 is best supported?",
+    "options": [
+     "A legal route to self-government was blocked by the threat of force, and others learned from this",
+     "A violent route to self-government was blocked by the courts, and both sides then disarmed",
+     "The question was settled fairly by a vote, and later events had nothing to do with these years",
+     "The crisis was invented by the press, and few people in Ireland had known that it was going on"
+    ],
+    "answer": 0
+   }
+  ]
+ },
  "Y317.1": {
   "name": "China and its Rulers: Government and Rulers",
   "green": [
@@ -78907,200 +82470,200 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
     "options": [
      "Politburo",
      "People's Liberation Army",
-     "The Red Guards",
-     "Guomindang (GMD)"
+     "Guomindang (GMD)",
+     "The Red Guards"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Who led the Nationalists?",
     "options": [
      "Mao Zedong",
-     "Zhou Enlai",
      "Jiang Jieshi (Chiang Kai-shek)",
+     "Zhou Enlai",
      "Deng Xiaoping"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Who led the Chinese Communist Party?",
-    "options": [
-     "Jiang Jieshi",
-     "Mao Zedong",
-     "Liu Shaoqi",
-     "Lin Biao"
     ],
     "answer": 1
    },
    {
-    "q": "When was the People's Republic of China declared?",
+    "q": "Who led the Chinese Communist Party?",
     "options": [
-     "1 October 1949",
-     "4 May 1919",
-     "9 September 1976",
-     "1 January 1945"
+     "Mao Zedong",
+     "Jiang Jieshi",
+     "Liu Shaoqi",
+     "Lin Biao"
     ],
     "answer": 0
+   },
+   {
+    "q": "When was the People's Republic of China declared?",
+    "options": [
+     "4 May 1919",
+     "9 September 1976",
+     "1 January 1945",
+     "1 October 1949"
+    ],
+    "answer": 3
    },
    {
     "q": "What was the Common Programme of 1949?",
     "options": [
      "A plan to share land among the peasants",
      "A treaty of friendship with the USSR",
-     "A list of heavy industry targets",
-     "A temporary constitution for the new state"
+     "A temporary constitution for the new state",
+     "A list of heavy industry targets"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What was the Politburo?",
     "options": [
      "The main law court in Beijing",
-     "The parliament elected by the people",
      "The small group of top CCP leaders",
+     "The parliament elected by the people",
      "The high command of the PLA"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What post did Zhou Enlai hold from 1949?",
-    "options": [
-     "Commander of the PLA",
-     "Premier of the government",
-     "Head of the secret police",
-     "Governor of Tibet"
     ],
     "answer": 1
    },
    {
-    "q": "Who became leader of China straight after Mao's death?",
+    "q": "What post did Zhou Enlai hold from 1949?",
     "options": [
-     "Hua Guofeng",
-     "Deng Xiaoping",
-     "Zhao Ziyang",
-     "Jiang Zemin"
+     "Premier of the government",
+     "Commander of the PLA",
+     "Head of the secret police",
+     "Governor of Tibet"
     ],
     "answer": 0
+   },
+   {
+    "q": "Who became leader of China straight after Mao's death?",
+    "options": [
+     "Deng Xiaoping",
+     "Zhao Ziyang",
+     "Jiang Zemin",
+     "Hua Guofeng"
+    ],
+    "answer": 3
    },
    {
     "q": "Which party meeting of December 1978 marked the start of reform?",
     "options": [
      "The Ninth Congress",
      "The Lushan Conference",
-     "The Seventh Congress",
-     "The Third Plenum"
+     "The Third Plenum",
+     "The Seventh Congress"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Who became General Secretary of the party in June 1989?",
     "options": [
      "Li Peng",
-     "Hu Jintao",
      "Jiang Zemin",
+     "Hu Jintao",
      "Zhao Ziyang"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which dynasty ruled China in 1839?",
-    "options": [
-     "The Ming",
-     "The Qing",
-     "The Han",
-     "The Tang"
     ],
     "answer": 1
    },
    {
-    "q": "From which region did the Manchu rulers come?",
+    "q": "Which dynasty ruled China in 1839?",
     "options": [
-     "Manchuria",
-     "Mongolia",
-     "Tibet",
-     "Xinjiang"
+     "The Qing",
+     "The Ming",
+     "The Han",
+     "The Tang"
     ],
     "answer": 0
+   },
+   {
+    "q": "From which region did the Manchu rulers come?",
+    "options": [
+     "Mongolia",
+     "Tibet",
+     "Xinjiang",
+     "Manchuria"
+    ],
+    "answer": 3
    },
    {
     "q": "What was the imperial court's residence in Beijing called?",
     "options": [
      "The Summer Garden",
      "The Great Wall",
-     "The Temple of Heaven",
-     "The Forbidden City"
+     "The Forbidden City",
+     "The Temple of Heaven"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which great rebellion of 1850 to 1864 was led by Hong Xiuquan?",
     "options": [
      "The Boxer Rebellion",
-     "The Nian Rebellion",
      "The Taiping Rebellion",
+     "The Nian Rebellion",
      "The White Lotus Rebellion"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which woman dominated Chinese government from 1861 to 1908?",
-    "options": [
-     "Jiang Qing",
-     "Cixi",
-     "Song Meiling",
-     "Wu Zetian"
     ],
     "answer": 1
    },
    {
-    "q": "Which emperor launched the Hundred Days' Reform of 1898?",
+    "q": "Which woman dominated Chinese government from 1861 to 1908?",
     "options": [
-     "Guangxu",
-     "Puyi",
-     "Daoguang",
-     "Xianfeng"
+     "Cixi",
+     "Jiang Qing",
+     "Song Meiling",
+     "Wu Zetian"
     ],
     "answer": 0
+   },
+   {
+    "q": "Which emperor launched the Hundred Days' Reform of 1898?",
+    "options": [
+     "Puyi",
+     "Daoguang",
+     "Xianfeng",
+     "Guangxu"
+    ],
+    "answer": 3
    },
    {
     "q": "Who was the last emperor of China?",
     "options": [
      "Guangxu",
      "Tongzhi",
-     "Yuan Shikai",
-     "Puyi"
+     "Puyi",
+     "Yuan Shikai"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Who was named the first provisional President of the Republic in January 1912?",
     "options": [
      "Yuan Shikai",
-     "Jiang Jieshi",
      "Sun Yat-sen",
+     "Jiang Jieshi",
      "Li Hongzhang"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which general took over as President in 1912 and tried to make himself emperor in 1915?",
-    "options": [
-     "Zhang Zuolin",
-     "Yuan Shikai",
-     "Wu Peifu",
-     "Lin Biao"
     ],
     "answer": 1
    },
    {
-    "q": "What name is given to the years from 1916 to 1928, when generals fought for control?",
+    "q": "Which general took over as President in 1912 and tried to make himself emperor in 1915?",
     "options": [
-     "The Warlord Era",
-     "The Nanjing Decade",
-     "The Self-Strengthening Era",
-     "The United Front"
+     "Yuan Shikai",
+     "Zhang Zuolin",
+     "Wu Peifu",
+     "Lin Biao"
     ],
     "answer": 0
+   },
+   {
+    "q": "What name is given to the years from 1916 to 1928, when generals fought for control?",
+    "options": [
+     "The Nanjing Decade",
+     "The Self-Strengthening Era",
+     "The United Front",
+     "The Warlord Era"
+    ],
+    "answer": 3
    }
   ],
   "amber": [
@@ -79109,200 +82672,200 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
     "options": [
      "Defeat the Japanese first, and then face the communists",
      "Fight neither, and wait for help from the League of Nations",
-     "Fight both, with the help of a large Soviet army",
-     "Defeat the communists first, and then face the Japanese"
+     "Defeat the communists first, and then face the Japanese",
+     "Fight both, with the help of a large Soviet army"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Why did the party divide China into six regions at first?",
     "options": [
      "To give land to six different leaders",
-     "To let each region leave China if it wished",
      "To make a huge country easier to control",
+     "To let each region leave China if it wished",
      "To prepare for elections in each region"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did mass campaigns help the party?",
-    "options": [
-     "They let ordinary people choose who should lead the party",
-     "They involved ordinary people in finding and shaming its enemies",
-     "They raised money for the party by selling newspapers",
-     "They gave jobs to people who had fought for Jiang Jieshi"
     ],
     "answer": 1
    },
    {
-    "q": "How did the CCP control the government in practice?",
+    "q": "How did mass campaigns help the party?",
     "options": [
-     "Party members held the key posts at every level and passed on party orders",
-     "The army chose all officials and reported only to the head of state",
-     "The people elected each official after open debate between the parties",
-     "Local leaders were free to follow or ignore decisions from Beijing"
+     "They involved ordinary people in finding and shaming its enemies",
+     "They let ordinary people choose who should lead the party",
+     "They raised money for the party by selling newspapers",
+     "They gave jobs to people who had fought for Jiang Jieshi"
     ],
     "answer": 0
+   },
+   {
+    "q": "How did the CCP control the government in practice?",
+    "options": [
+     "The army chose all officials and reported only to the head of state",
+     "The people elected each official after open debate between the parties",
+     "Local leaders were free to follow or ignore decisions from Beijing",
+     "Party members held the key posts at every level and passed on party orders"
+    ],
+    "answer": 3
    },
    {
     "q": "How did the danwei (work unit) help the CCP?",
     "options": [
      "It let workers choose their own bosses and set their pay",
      "It was a secret police unit that hunted foreign spies",
-     "It trained young people to fight in the Korean War",
-     "It gave out housing, food and permits, so people had to obey"
+     "It gave out housing, food and permits, so people had to obey",
+     "It trained young people to fight in the Korean War"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Why did Hua Guofeng lose power to Deng?",
     "options": [
      "He attacked Mao's name and had little support among ordinary people",
-     "He gave up his posts because of illness and named Deng as his heir",
      "He relied on Mao's name and had little support among senior leaders",
+     "He gave up his posts because of illness and named Deng as his heir",
      "He lost an election that had been called by the army and the unions"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What did Deng mean by \"Seek truth from facts\"?",
-    "options": [
-     "Policies should be judged by the party's past and by Mao's words",
-     "Policies should be judged by results and not by Mao's words",
-     "Newspapers should be free to print any story that they could prove",
-     "Schools should teach only science and should give up all politics"
     ],
     "answer": 1
    },
    {
-    "q": "What did the party decide about Mao in 1981?",
+    "q": "What did Deng mean by \"Seek truth from facts\"?",
     "options": [
-     "He had made serious mistakes, but his achievements came first",
-     "He had made no mistakes, and all criticism of him was a crime",
-     "He had done nothing of value, and his portrait had to come down",
-     "He had been misled by Deng, who was asked to make an apology"
+     "Policies should be judged by results and not by Mao's words",
+     "Policies should be judged by the party's past and by Mao's words",
+     "Newspapers should be free to print any story that they could prove",
+     "Schools should teach only science and should give up all politics"
     ],
     "answer": 0
+   },
+   {
+    "q": "What did the party decide about Mao in 1981?",
+    "options": [
+     "He had made no mistakes, and all criticism of him was a crime",
+     "He had done nothing of value, and his portrait had to come down",
+     "He had been misled by Deng, who was asked to make an apology",
+     "He had made serious mistakes, but his achievements came first"
+    ],
+    "answer": 3
    },
    {
     "q": "What were Deng's Four Cardinal Principles of 1979?",
     "options": [
      "Rights that protected free speech and independent courts",
      "Targets for grain, steel, coal and oil in the next plan",
-     "Rules on how foreign companies should pay their workers",
-     "Limits on debate that protected socialism and party rule"
+     "Limits on debate that protected socialism and party rule",
+     "Rules on how foreign companies should pay their workers"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What was the Mandate of Heaven?",
     "options": [
      "The belief that the emperor was a god who could not be removed at all",
-     "The written law that set out the powers of ministers and of governors",
      "The belief that a just ruler had divine approval, which he could lose",
+     "The written law that set out the powers of ministers and of governors",
      "The agreement that gave the Manchus the throne for three hundred years"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How were officials chosen in imperial China?",
-    "options": [
-     "By a vote of the landlords in each province",
-     "By examinations on the Confucian classics",
-     "By the choice of foreign advisers in Beijing",
-     "By drawing lots among the Manchu families"
     ],
     "answer": 1
    },
    {
-    "q": "Why did the Taiping Rebellion weaken the Qing?",
+    "q": "How were officials chosen in imperial China?",
     "options": [
-     "Over twenty million people died, and power passed to regional Chinese armies",
-     "Over twenty million people fled abroad, and power passed to French governors",
-     "It drove the emperor out of Beijing for good and set up a new court in Tibet",
-     "It led to the return of the Ming dynasty, which ruled the south until 1911"
+     "By examinations on the Confucian classics",
+     "By a vote of the landlords in each province",
+     "By the choice of foreign advisers in Beijing",
+     "By drawing lots among the Manchu families"
     ],
     "answer": 0
+   },
+   {
+    "q": "Why did the Taiping Rebellion weaken the Qing?",
+    "options": [
+     "Over twenty million people fled abroad, and power passed to French governors",
+     "It drove the emperor out of Beijing for good and set up a new court in Tibet",
+     "It led to the return of the Ming dynasty, which ruled the south until 1911",
+     "Over twenty million people died, and power passed to regional Chinese armies"
+    ],
+    "answer": 3
    },
    {
     "q": "What was the Self-Strengthening Movement of the 1860s to 1890s?",
     "options": [
      "An attempt to adopt Western democracy and religion while keeping the old army",
      "A campaign to drive all foreigners out of China by training a million peasants",
-     "A campaign to teach the emperor's bodyguard the skills of the old martial arts",
-     "An attempt to adopt Western weapons and industry while keeping Confucian values"
+     "An attempt to adopt Western weapons and industry while keeping Confucian values",
+     "A campaign to teach the emperor's bodyguard the skills of the old martial arts"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Why did the Hundred Days' Reform fail?",
     "options": [
      "Foreign powers invaded Beijing to stop it and put Puyi on the throne",
-     "The emperor lost interest in it and asked the reformers to go home",
      "Cixi and conservative officials stopped it and shut the emperor away",
+     "The emperor lost interest in it and asked the reformers to go home",
      "The peasants rose against it and burned the new schools in Beijing"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What did Cixi's \"New Policies\" after 1901 include?",
-    "options": [
-     "An end to the monarchy in 1905 and plans for a people's republic",
-     "An end to the old examinations in 1905 and plans for elected assemblies",
-     "A return to the old examinations and a ban on any provincial assembly",
-     "A ban on railways and the closing of all of the new military schools"
     ],
     "answer": 1
    },
    {
-    "q": "What set off the Revolution of October 1911?",
+    "q": "What did Cixi's \"New Policies\" after 1901 include?",
     "options": [
-     "A mutiny of soldiers in Wuchang, after anger at the plan to put railways under state control",
-     "A strike of students in Shanghai, after anger at the terms of the Treaty of Versailles",
-     "An invasion by Japan in the north, after the murder of the Dowager Empress in Beijing",
-     "A march by peasants on Nanjing, after the government had divided up the landlords' farms"
+     "An end to the old examinations in 1905 and plans for elected assemblies",
+     "An end to the monarchy in 1905 and plans for a people's republic",
+     "A return to the old examinations and a ban on any provincial assembly",
+     "A ban on railways and the closing of all of the new military schools"
     ],
     "answer": 0
+   },
+   {
+    "q": "What set off the Revolution of October 1911?",
+    "options": [
+     "A strike of students in Shanghai, after anger at the terms of the Treaty of Versailles",
+     "An invasion by Japan in the north, after the murder of the Dowager Empress in Beijing",
+     "A march by peasants on Nanjing, after the government had divided up the landlords' farms",
+     "A mutiny of soldiers in Wuchang, after anger at the plan to put railways under state control"
+    ],
+    "answer": 3
    },
    {
     "q": "What were Sun Yat-sen's Three Principles of the People?",
     "options": [
      "Liberty, equality and brotherhood of all peoples",
      "Land reform, atheism and the rule of the workers",
-     "Order, obedience and respect for the old customs",
-     "Nationalism, democracy and the people's livelihood"
+     "Nationalism, democracy and the people's livelihood",
+     "Order, obedience and respect for the old customs"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Why did the Republic fail to bring stable government after 1912?",
     "options": [
      "Real power lay with the emperor, who refused to leave the Forbidden City",
-     "Real power lay with foreign bankers, who had closed the first parliament",
      "Real power lay with generals who had armies and no respect for parliament",
+     "Real power lay with foreign bankers, who had closed the first parliament",
      "Real power lay with the peasants, who had voted to bring back the dynasty"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did the Guomindang reunite much of China by 1928?",
-    "options": [
-     "The Long March carried its rule into the northern provinces",
-     "The Northern Expedition defeated or won over the warlords",
-     "The Twenty-One Demands gave it the help of Japanese troops",
-     "The New Life Movement won a national election in the north"
     ],
     "answer": 1
    },
    {
-    "q": "What limited Jiang Jieshi's government in the Nanjing decade from 1928 to 1937?",
+    "q": "How did the Guomindang reunite much of China by 1928?",
     "options": [
-     "Warlords, Communists and Japan meant that he fully controlled only part of the country",
-     "The emperor, the Manchus and Britain meant that he fully controlled only one city",
-     "A strong parliament and free elections meant that he could not choose his ministers",
-     "A lack of any army or police meant that he had to rely on peasant volunteers"
+     "The Northern Expedition defeated or won over the warlords",
+     "The Long March carried its rule into the northern provinces",
+     "The Twenty-One Demands gave it the help of Japanese troops",
+     "The New Life Movement won a national election in the north"
     ],
     "answer": 0
+   },
+   {
+    "q": "What limited Jiang Jieshi's government in the Nanjing decade from 1928 to 1937?",
+    "options": [
+     "The emperor, the Manchus and Britain meant that he fully controlled only one city",
+     "A strong parliament and free elections meant that he could not choose his ministers",
+     "A lack of any army or police meant that he had to rely on peasant volunteers",
+     "Warlords, Communists and Japan meant that he fully controlled only part of the country"
+    ],
+    "answer": 3
    }
   ],
   "red": [
@@ -79311,100 +82874,100 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
     "options": [
      "They had more soldiers and weapons than the Nationalists from the start of the war",
      "They were given an army by the USSR that did almost all of the fighting for them",
-     "They persuaded the USA to change sides and to send its air force to help them",
-     "They won the support of peasants while the Nationalists lost the trust of the people"
+     "They won the support of peasants while the Nationalists lost the trust of the people",
+     "They persuaded the USA to change sides and to send its air force to help them"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Why did the party stop short of condemning Mao completely?",
     "options": [
      "To attack him would have broken the terms of a treaty with the USSR",
-     "His family still held most of the posts at the top of the government",
      "To attack him would have undermined the party's own right to rule",
+     "His family still held most of the posts at the top of the government",
      "His policies were still being followed in all of the country's farms"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What was the central tension in Deng's rule?",
-    "options": [
-     "He opened politics while he refused to open the economy",
-     "He opened the economy while he refused to open politics",
-     "He opened both politics and the economy, but too slowly",
-     "He closed the economy to the world and opened it to debate"
     ],
     "answer": 1
    },
    {
-    "q": "Why did the party survive in 1989 when others in Eastern Europe fell?",
+    "q": "What was the central tension in Deng's rule?",
     "options": [
-     "It had its own revolution, a loyal army, growing incomes and leaders ready to use force",
-     "It had Soviet troops, a new constitution, falling incomes and leaders ready to step down",
-     "It held free elections, which it won easily with the support of the students and workers",
-     "It gave way to all of the main demands, so that the protests ended before the summer"
+     "He opened the economy while he refused to open politics",
+     "He opened politics while he refused to open the economy",
+     "He opened both politics and the economy, but too slowly",
+     "He closed the economy to the world and opened it to debate"
     ],
     "answer": 0
+   },
+   {
+    "q": "Why did the party survive in 1989 when others in Eastern Europe fell?",
+    "options": [
+     "It had Soviet troops, a new constitution, falling incomes and leaders ready to step down",
+     "It held free elections, which it won easily with the support of the students and workers",
+     "It gave way to all of the main demands, so that the protests ended before the summer",
+     "It had its own revolution, a loyal army, growing incomes and leaders ready to use force"
+    ],
+    "answer": 3
    },
    {
     "q": "What is the best judgement on change and continuity in Chinese government from 1839 to 1989?",
     "options": [
      "Rulers and ideas stayed the same, but the people gained a free choice of government by 1949",
      "Government moved steadily towards democracy, and each new ruler gave up some of his powers",
-     "Government became weaker at each stage, and by 1989 the provinces were independent states",
-     "Rulers and ideas changed greatly, but strong central rule without real opposition continued"
+     "Rulers and ideas changed greatly, but strong central rule without real opposition continued",
+     "Government became weaker at each stage, and by 1989 the provinces were independent states"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which was the more important turning point, 1911 or 1949?",
     "options": [
      "1949 ended the monarchy, but 1911 brought a government able to reach every village",
-     "1911 created a lasting democracy, and 1949 only changed the name of the ruling party",
      "1911 ended the monarchy, but 1949 brought a government able to reach every village",
+     "1911 created a lasting democracy, and 1949 only changed the name of the ruling party",
      "Neither changed anything, because the Qing officials kept all of their posts to 1989"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How far was Cixi to blame for the fall of the Qing?",
-    "options": [
-     "She was wholly to blame, because the dynasty had faced no problems before she took power",
-     "She blocked reform at key moments, but rebellion, debt and foreign attack had deep causes",
-     "She had no part in it, because she had died before the first defeat by Britain in 1842",
-     "She tried to prevent it by inviting Sun Yat-sen to become her first minister in 1898"
     ],
     "answer": 1
    },
    {
-    "q": "What do Yuan Shikai and Jiang Jieshi have in common?",
+    "q": "How far was Cixi to blame for the fall of the Qing?",
     "options": [
-     "Both depended on military power more than on popular support",
-     "Both were elected by peasants and gave them land for free",
-     "Both had been Communists before they became rulers of China",
-     "Both had passed the old examinations and served as judges"
+     "She blocked reform at key moments, but rebellion, debt and foreign attack had deep causes",
+     "She was wholly to blame, because the dynasty had faced no problems before she took power",
+     "She had no part in it, because she had died before the first defeat by Britain in 1842",
+     "She tried to prevent it by inviting Sun Yat-sen to become her first minister in 1898"
     ],
     "answer": 0
+   },
+   {
+    "q": "What do Yuan Shikai and Jiang Jieshi have in common?",
+    "options": [
+     "Both were elected by peasants and gave them land for free",
+     "Both had been Communists before they became rulers of China",
+     "Both had passed the old examinations and served as judges",
+     "Both depended on military power more than on popular support"
+    ],
+    "answer": 3
    },
    {
     "q": "Why did the Communist government control China more fully than earlier governments?",
     "options": [
      "Its emperor had the loyalty of every landlord and army officer",
      "Its foreign allies supplied the officials for every province",
-     "Its laws gave the villages complete freedom to rule themselves",
-     "Its party had members in every village, workplace and army unit"
+     "Its party had members in every village, workplace and army unit",
+     "Its laws gave the villages complete freedom to rule themselves"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which argument best supports the view that Mao ruled like an emperor?",
     "options": [
      "He asked the National People's Congress to approve each decision before he acted",
-     "He shared power equally with the other parties and gave up all his posts in 1949",
      "He stood above the law, was treated as almost sacred and named his own successors",
+     "He shared power equally with the other parties and gave up all his posts in 1949",
      "He allowed newspapers to criticise him and lost an election to Liu in 1959"
     ],
-    "answer": 2
+    "answer": 1
    }
   ]
  },
@@ -79414,506 +82977,506 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
    {
     "q": "What is hyperinflation?",
     "options": [
-     "Prices rising so fast that money loses its value",
      "A shortage of workers in the cities",
      "A tax on goods from abroad",
-     "A rise in the number of births"
+     "A rise in the number of births",
+     "Prices rising so fast that money loses its value"
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "What was introduced in August 1948 in a failed attempt to stop inflation?",
     "options": [
      "The people's dollar",
      "The silver tael",
-     "The red yen",
-     "The gold yuan"
+     "The gold yuan",
+     "The red yen"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What was a mutual aid team?",
     "options": [
      "A group of doctors who visited villages",
-     "A party committee that ran a factory",
      "A small group of families who shared tools and animals",
+     "A party committee that ran a factory",
      "A band of soldiers who guarded crops"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What was a commune?",
-    "options": [
-     "A small shop run by one family",
-     "A very large group of households that farmed and lived together",
-     "A camp for prisoners in the north",
-     "A school for party members"
     ],
     "answer": 1
    },
    {
-    "q": "When did the first Five-Year Plan begin?",
+    "q": "What was a commune?",
     "options": [
-     "1953",
-     "1949",
-     "1958",
-     "1966"
+     "A very large group of households that farmed and lived together",
+     "A small shop run by one family",
+     "A camp for prisoners in the north",
+     "A school for party members"
     ],
     "answer": 0
+   },
+   {
+    "q": "When did the first Five-Year Plan begin?",
+    "options": [
+     "1949",
+     "1958",
+     "1966",
+     "1953"
+    ],
+    "answer": 3
    },
    {
     "q": "Which country helped China with its first Five-Year Plan?",
     "options": [
      "The USA",
      "Japan",
-     "Britain",
-     "The USSR"
+     "The USSR",
+     "Britain"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What did the first Five-Year Plan concentrate on?",
     "options": [
      "Toys and clothes for export",
-     "Farming and fishing",
      "Heavy industry such as coal and steel",
+     "Farming and fishing",
      "Hotels and tourism"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "In which year was the Great Leap Forward launched?",
-    "options": [
-     "1953",
-     "1958",
-     "1949",
-     "1966"
     ],
     "answer": 1
    },
    {
-    "q": "What was a higher-level cooperative (APC)?",
+    "q": "In which year was the Great Leap Forward launched?",
     "options": [
-     "200 to 300 families farming land that they no longer owned",
-     "Ten families who shared their tools at harvest time",
-     "A state farm run by paid workers from the city",
-     "A market where peasants sold spare crops"
+     "1958",
+     "1953",
+     "1949",
+     "1966"
     ],
     "answer": 0
+   },
+   {
+    "q": "What was a higher-level cooperative (APC)?",
+    "options": [
+     "Ten families who shared their tools at harvest time",
+     "A state farm run by paid workers from the city",
+     "A market where peasants sold spare crops",
+     "200 to 300 families farming land that they no longer owned"
+    ],
+    "answer": 3
    },
    {
     "q": "What were state-owned enterprises (SOEs)?",
     "options": [
      "Farms owned by groups of peasant families",
      "Factories owned jointly with Soviet firms",
-     "Shops run by the army for its soldiers",
-     "Businesses owned and run by the government"
+     "Businesses owned and run by the government",
+     "Shops run by the army for its soldiers"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What were the Four Modernisations?",
     "options": [
      "Agriculture, religion, defence, and free elections",
-     "Industry, education, tourism, and private housing",
      "Agriculture, industry, defence, and science and technology",
+     "Industry, education, tourism, and private housing",
      "Industry, health, transport, and women's rights"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What was the household responsibility system?",
-    "options": [
-     "Families shared canteens and nurseries in a large commune",
-     "Families farmed land by contract and sold what was left over",
-     "Families were made to report on their neighbours each week",
-     "Families were moved to the towns and given jobs in factories"
     ],
     "answer": 1
    },
    {
-    "q": "What were Special Economic Zones?",
+    "q": "What was the household responsibility system?",
     "options": [
-     "Areas opened to foreign investment with lower taxes",
-     "Areas closed to foreigners because of atomic tests",
-     "Areas where communes were kept to feed the army",
-     "Areas set aside for minorities to rule themselves"
+     "Families farmed land by contract and sold what was left over",
+     "Families shared canteens and nurseries in a large commune",
+     "Families were made to report on their neighbours each week",
+     "Families were moved to the towns and given jobs in factories"
     ],
     "answer": 0
+   },
+   {
+    "q": "What were Special Economic Zones?",
+    "options": [
+     "Areas closed to foreigners because of atomic tests",
+     "Areas where communes were kept to feed the army",
+     "Areas set aside for minorities to rule themselves",
+     "Areas opened to foreign investment with lower taxes"
+    ],
+    "answer": 3
    },
    {
     "q": "Which small town next to Hong Kong became the best known Special Economic Zone?",
     "options": [
      "Shanghai",
      "Harbin",
-     "Lhasa",
-     "Shenzhen"
+     "Shenzhen",
+     "Lhasa"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What was the main work of most Chinese people in 1839?",
     "options": [
      "Mining",
-     "Silk weaving",
      "Farming",
+     "Silk weaving",
      "Foreign trade"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which drink was China's most important export to Britain in the 1830s?",
-    "options": [
-     "Coffee",
-     "Tea",
-     "Rice wine",
-     "Cocoa"
     ],
     "answer": 1
    },
    {
-    "q": "In what form did foreign merchants have to pay for most Chinese goods before opium became important?",
+    "q": "Which drink was China's most important export to Britain in the 1830s?",
     "options": [
-     "Silver",
-     "Paper money",
-     "Copper",
-     "Cotton"
+     "Tea",
+     "Coffee",
+     "Rice wine",
+     "Cocoa"
     ],
     "answer": 0
+   },
+   {
+    "q": "In what form did foreign merchants have to pay for most Chinese goods before opium became important?",
+    "options": [
+     "Paper money",
+     "Copper",
+     "Cotton",
+     "Silver"
+    ],
+    "answer": 3
    },
    {
     "q": "Which city became the centre of modern industry and banking after 1842?",
     "options": [
      "Beijing",
      "Xi'an",
-     "Chongqing",
-     "Shanghai"
+     "Shanghai",
+     "Chongqing"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What were the cities opened to foreign trade by the Unequal Treaties called?",
     "options": [
      "Free zones",
-     "Trade forts",
      "Treaty ports",
+     "Trade forts",
      "Crown ports"
     ],
-    "answer": 2
+    "answer": 1
    },
    {
     "q": "Which currency did the Guomindang introduce in 1935?",
     "options": [
-     "The renminbi",
      "The fabi",
+     "The renminbi",
      "The rouble",
      "The tael"
     ],
-    "answer": 1
+    "answer": 0
    }
   ],
   "amber": [
    {
     "q": "Why did the communists begin with land reform?",
     "options": [
-     "It won peasant support and destroyed the power of landlords",
      "It gave the party large farms that could use tractors at once",
      "It was asked for by the USA in return for food and money",
-     "It let landlords keep their land if they joined the party"
+     "It let landlords keep their land if they joined the party",
+     "It won peasant support and destroyed the power of landlords"
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "What was the state of the Chinese economy in 1949?",
     "options": [
      "Industry was growing fast and prices were falling in every city",
      "Farming had recovered from the war but the ports were all closed",
-     "Factories were untouched by war but there was no money to pay for food",
-     "Industry was at a fraction of its best level and inflation was out of control"
+     "Industry was at a fraction of its best level and inflation was out of control",
+     "Factories were untouched by war but there was no money to pay for food"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Why did Mao launch the Great Leap Forward?",
     "options": [
      "He wanted China to slow down so that peasants could rest after the first plan",
-     "He wanted China to copy the USA by letting private firms run the economy",
      "He wanted China to catch up with the West quickly by using its huge population",
+     "He wanted China to copy the USA by letting private firms run the economy",
      "He wanted China to give up industry and to live by farming alone"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did Liu and Deng help farming to recover?",
-    "options": [
-     "They ended private plots and markets and made communes larger",
-     "They allowed private plots and markets and made communes smaller",
-     "They gave the land back to the landlords who had lost it in 1950",
-     "They sent all of the city workers back to live in the villages for good"
     ],
     "answer": 1
    },
    {
-    "q": "Why did the party move from voluntary to enforced collectivisation in 1955?",
+    "q": "How did Liu and Deng help farming to recover?",
     "options": [
-     "Mao thought that the pace was too slow and overruled his colleagues",
-     "The peasants had asked for it at meetings all over China",
-     "The USSR made it a condition of its loans to China",
-     "A flood had destroyed most of the private farms"
+     "They allowed private plots and markets and made communes smaller",
+     "They ended private plots and markets and made communes larger",
+     "They gave the land back to the landlords who had lost it in 1950",
+     "They sent all of the city workers back to live in the villages for good"
     ],
     "answer": 0
+   },
+   {
+    "q": "Why did the party move from voluntary to enforced collectivisation in 1955?",
+    "options": [
+     "The peasants had asked for it at meetings all over China",
+     "The USSR made it a condition of its loans to China",
+     "A flood had destroyed most of the private farms",
+     "Mao thought that the pace was too slow and overruled his colleagues"
+    ],
+    "answer": 3
    },
    {
     "q": "How did the state use collective farms to help industry?",
     "options": [
      "It moved most factories into the villages to save on transport",
      "It paid peasants high prices so that they could buy city goods",
-     "It gave peasants shares in the profits of the new steel works",
-     "It took grain at low prices to feed cities and pay for machines"
+     "It took grain at low prices to feed cities and pay for machines",
+     "It gave peasants shares in the profits of the new steel works"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What was the scale of Soviet help in the First Five-Year Plan?",
     "options": [
      "A gift of all the steel that China needed for five years",
-     "A few engineers who stayed for less than one year",
      "About 10,000 advisers and help with over 150 projects",
+     "A few engineers who stayed for less than one year",
      "A large army that built roads across the west of China"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How successful was the first Five-Year Plan?",
-    "options": [
-     "Heavy industry failed, but there were plenty of goods for ordinary people",
-     "Heavy industry grew fast, but few goods were made for ordinary people",
-     "Neither heavy industry nor farming grew at all during those five years",
-     "Farming grew much faster than industry, so food was sent to the USSR"
     ],
     "answer": 1
    },
    {
-    "q": "What was the effect of the Cultural Revolution on industry?",
+    "q": "How successful was the first Five-Year Plan?",
     "options": [
-     "Output fell in 1967–68, as workers fought and experts were removed",
-     "Output doubled in 1967–68, as workers and experts worked together",
-     "There was no effect, as the factories were all in private hands",
-     "All of the factories were closed, and none of them opened again"
+     "Heavy industry grew fast, but few goods were made for ordinary people",
+     "Heavy industry failed, but there were plenty of goods for ordinary people",
+     "Neither heavy industry nor farming grew at all during those five years",
+     "Farming grew much faster than industry, so food was sent to the USSR"
     ],
     "answer": 0
+   },
+   {
+    "q": "What was the effect of the Cultural Revolution on industry?",
+    "options": [
+     "Output doubled in 1967–68, as workers and experts worked together",
+     "There was no effect, as the factories were all in private hands",
+     "All of the factories were closed, and none of them opened again",
+     "Output fell in 1967–68, as workers fought and experts were removed"
+    ],
+    "answer": 3
    },
    {
     "q": "What was the result of the household responsibility system?",
     "options": [
      "Grain output and farm incomes fell sharply in the early 1980s",
      "Communes grew larger and took over most of the private markets",
-     "Families lost their land to the state and moved to the cities",
-     "Grain output and farm incomes rose sharply in the early 1980s"
+     "Grain output and farm incomes rose sharply in the early 1980s",
+     "Families lost their land to the state and moved to the cities"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What were Township and Village Enterprises?",
     "options": [
      "Large state steelworks that were moved from the coast inland",
-     "Foreign banks that lent money to farmers in the poorer areas",
      "Local businesses that gave work to millions in the countryside",
+     "Foreign banks that lent money to farmers in the poorer areas",
      "Party schools that trained the leaders of the village councils"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why were Special Economic Zones placed on the south coast?",
-    "options": [
-     "They were close to the Soviet border and to its heavy industry",
-     "They were close to Hong Kong and to overseas Chinese investors",
-     "They were far from the sea, so that they would be safe in a war",
-     "They were in areas where most of the people were not Chinese"
     ],
     "answer": 1
    },
    {
-    "q": "What did Deng mean by \"socialism with Chinese characteristics\"?",
+    "q": "Why were Special Economic Zones placed on the south coast?",
     "options": [
-     "Markets and foreign money under firm control by the party",
-     "Free elections and a free press under the control of the courts",
-     "A return to communes and mass campaigns under the army",
-     "A return to the Soviet model of plans and heavy industry"
+     "They were close to Hong Kong and to overseas Chinese investors",
+     "They were close to the Soviet border and to its heavy industry",
+     "They were far from the sea, so that they would be safe in a war",
+     "They were in areas where most of the people were not Chinese"
     ],
     "answer": 0
+   },
+   {
+    "q": "What did Deng mean by \"socialism with Chinese characteristics\"?",
+    "options": [
+     "Free elections and a free press under the control of the courts",
+     "A return to communes and mass campaigns under the army",
+     "A return to the Soviet model of plans and heavy industry",
+     "Markets and foreign money under firm control by the party"
+    ],
+    "answer": 3
    },
    {
     "q": "How did population growth affect farming in the nineteenth century?",
     "options": [
      "Farms were joined into larger plots and many families could stop working",
      "Farmers moved to the empty lands of the south coast and grew rich from tea",
-     "Farmers gave up rice and sold their land to the owners of the new railways",
-     "Farms were divided into smaller plots and many families lived close to hunger"
+     "Farms were divided into smaller plots and many families lived close to hunger",
+     "Farmers gave up rice and sold their land to the owners of the new railways"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What did the Self-Strengthening Movement build?",
     "options": [
      "Communes, dams, furnaces and a national bank",
-     "Schools for girls, theatres and a parliament house",
      "Arsenals, shipyards, mines and a steamship company",
+     "Schools for girls, theatres and a parliament house",
      "Oil wells, airfields and a network of motorways"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why did railways cause political anger before 1911?",
-    "options": [
-     "Many were owned by peasants, and the state then sold them to landlords",
-     "Many were paid for by foreign loans, and the state then took over local lines",
-     "They ran only to the Forbidden City, and the public was not let on board",
-     "They carried only soldiers, and all of the trade had to go by canal boat"
     ],
     "answer": 1
    },
    {
-    "q": "How did the Guomindang try to modernise the economy from 1928 to 1937?",
+    "q": "Why did railways cause political anger before 1911?",
     "options": [
-     "It took back control of tariffs, reformed the currency and built roads and railways",
-     "It took over all of the farms, banned private trade and built backyard furnaces",
-     "It gave land to the poorest peasants, ended all taxes and closed the treaty ports",
-     "It handed the economy to Soviet planners, who drew up its first Five-Year Plan"
+     "Many were paid for by foreign loans, and the state then took over local lines",
+     "Many were owned by peasants, and the state then sold them to landlords",
+     "They ran only to the Forbidden City, and the public was not let on board",
+     "They carried only soldiers, and all of the trade had to go by canal boat"
     ],
     "answer": 0
+   },
+   {
+    "q": "How did the Guomindang try to modernise the economy from 1928 to 1937?",
+    "options": [
+     "It took over all of the farms, banned private trade and built backyard furnaces",
+     "It gave land to the poorest peasants, ended all taxes and closed the treaty ports",
+     "It handed the economy to Soviet planners, who drew up its first Five-Year Plan",
+     "It took back control of tariffs, reformed the currency and built roads and railways"
+    ],
+    "answer": 3
    },
    {
     "q": "What was the greatest economic failure of the Guomindang?",
     "options": [
      "It did little to build roads, railways or factories in the cities",
      "It refused to take part in any trade with countries in the West",
-     "It paid its officials so much that no money was left for the army",
-     "It did little about high rents, debt and poverty in the villages"
+     "It did little about high rents, debt and poverty in the villages",
+     "It paid its officials so much that no money was left for the army"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What was the Third Front of the 1960s?",
     "options": [
      "A plan to build industry on the coast for foreign trade",
-     "A campaign to send workers from the towns to the USSR",
      "A plan to build industry deep inland, safe from attack",
+     "A campaign to send workers from the towns to the USSR",
      "A campaign to grow cotton on the borders with Vietnam"
     ],
-    "answer": 2
+    "answer": 1
    },
    {
     "q": "Which regions gained most from reform after 1978?",
     "options": [
-     "The far west and the deserts",
      "The southern and eastern coast",
+     "The far west and the deserts",
      "The old industrial north-east",
      "The mountains of the south-west"
     ],
-    "answer": 1
+    "answer": 0
    }
   ],
   "red": [
    {
     "q": "Which evidence best supports the view that collectivisation was driven by ideology?",
     "options": [
-     "It was speeded up although farm output was growing under cooperatives",
      "It was slowed down whenever the harvest was poor",
      "It was brought in only after peasants had asked for it",
-     "It copied farming methods used in the USA"
+     "It copied farming methods used in the USA",
+     "It was speeded up although farm output was growing under cooperatives"
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "Which best explains why China exported grain during the famine?",
     "options": [
      "Leaders had no use for grain because the cities grew their own",
      "Other countries had offered to return twice as much the next year",
-     "Peasants had voted to give their spare grain to poor nations",
-     "Leaders believed false figures and wanted to keep up payments and pride"
+     "Leaders believed false figures and wanted to keep up payments and pride",
+     "Peasants had voted to give their spare grain to poor nations"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "How far were farmers themselves the authors of reform?",
     "options": [
      "Household farming was refused by farmers until the army forced it on them",
-     "Household farming was invented in Beijing and tested first in the cities",
      "Household farming began in places such as Anhui before Beijing approved it",
+     "Household farming was invented in Beijing and tested first in the cities",
      "Household farming was copied from the USSR, where it had been a success"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What is the best evidence of Deng's economic success?",
-    "options": [
-     "Average incomes stayed the same, but the output of steel was the highest in the world",
-     "Average incomes rose several times over, and huge numbers left extreme poverty",
-     "State firms all became profitable, and no worker lost a job in the years to 1997",
-     "The gap between the coast and the inland areas had disappeared by the year 1997"
     ],
     "answer": 1
    },
    {
-    "q": "Which turning point changed the Chinese economy most in the period from 1839 to 1989?",
+    "q": "What is the best evidence of Deng's economic success?",
     "options": [
-     "1978, because market reform brought growth that reached both farms and factories",
-     "1911, because the new Republic took over all of the land and shared it out equally",
-     "1842, because the treaty of that year brought modern factories to every province",
-     "1928, because the new government ended rural poverty within its first ten years"
+     "Average incomes rose several times over, and huge numbers left extreme poverty",
+     "Average incomes stayed the same, but the output of steel was the highest in the world",
+     "State firms all became profitable, and no worker lost a job in the years to 1997",
+     "The gap between the coast and the inland areas had disappeared by the year 1997"
     ],
     "answer": 0
+   },
+   {
+    "q": "Which turning point changed the Chinese economy most in the period from 1839 to 1989?",
+    "options": [
+     "1911, because the new Republic took over all of the land and shared it out equally",
+     "1842, because the treaty of that year brought modern factories to every province",
+     "1928, because the new government ended rural poverty within its first ten years",
+     "1978, because market reform brought growth that reached both farms and factories"
+    ],
+    "answer": 3
    },
    {
     "q": "Did foreign trade help or harm China before 1949?",
     "options": [
      "It brought new skills and industry to every village, and the profits stayed with peasants",
      "It brought nothing at all, because the government did not allow any foreigners to land",
-     "It brought great wealth to the emperor, who used it to pay off all of the peasants' debts",
-     "It brought new skills and industry to the ports, but profits and control were often foreign"
+     "It brought new skills and industry to the ports, but profits and control were often foreign",
+     "It brought great wealth to the emperor, who used it to pay off all of the peasants' debts"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What problem did every government from 1839 to 1978 fail to solve?",
     "options": [
      "How to find a single ruler who could hold the title of emperor",
-     "How to stop the growth of cities along the northern frontier",
      "How to raise farm output enough to feed a growing population well",
+     "How to stop the growth of cities along the northern frontier",
      "How to persuade foreign merchants to buy any Chinese goods"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How should Mao's economic record be judged?",
-    "options": [
-     "Farming grew fast, but heavy industry was sacrificed and the towns emptied",
-     "Heavy industry grew fast, but farming was sacrificed and millions starved",
-     "Both grew faster than under Deng, and there was no hunger after the year 1950",
-     "Neither changed, because Mao left the economy to private owners until 1976"
     ],
     "answer": 1
    },
    {
-    "q": "Was state control a benefit to the economy?",
+    "q": "How should Mao's economic record be judged?",
     "options": [
-     "It could direct resources quickly, but its mistakes were then repeated across the country",
-     "It could never direct any resources, and so it had no effect on farms or on factories",
-     "It always led to growth, and the periods of private business were times of famine",
-     "It began in 1978, and so there is no earlier period with which it can be compared"
+     "Heavy industry grew fast, but farming was sacrificed and millions starved",
+     "Farming grew fast, but heavy industry was sacrificed and the towns emptied",
+     "Both grew faster than under Deng, and there was no hunger after the year 1950",
+     "Neither changed, because Mao left the economy to private owners until 1976"
     ],
     "answer": 0
+   },
+   {
+    "q": "Was state control a benefit to the economy?",
+    "options": [
+     "It could never direct any resources, and so it had no effect on farms or on factories",
+     "It always led to growth, and the periods of private business were times of famine",
+     "It began in 1978, and so there is no earlier period with which it can be compared",
+     "It could direct resources quickly, but its mistakes were then repeated across the country"
+    ],
+    "answer": 3
    },
    {
     "q": "What links the Self-Strengtheners with Deng Xiaoping?",
     "options": [
      "Both wanted democracy first and economic growth at some later time",
      "Both wanted to close the ports and to rely on Chinese inventions",
-     "Both wanted to end private business and to set up large communes",
-     "Both wanted foreign technology without giving up control of politics"
+     "Both wanted foreign technology without giving up control of politics",
+     "Both wanted to end private business and to set up large communes"
     ],
-    "answer": 3
+    "answer": 2
    }
   ]
  },
@@ -79923,506 +83486,506 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
    {
     "q": "What were cadres?",
     "options": [
-     "Soldiers who had fought for Japan",
      "Party workers who carried out its policies",
+     "Soldiers who had fought for Japan",
      "Landlords who had lost their land",
      "Foreign experts in factories"
     ],
-    "answer": 1
+    "answer": 0
    },
    {
     "q": "What were \"speak bitterness\" meetings?",
     "options": [
-     "Meetings where peasants accused their landlords",
      "Meetings where students criticised Mao",
      "Meetings where workers asked for higher pay",
-     "Meetings where soldiers told war stories"
+     "Meetings where soldiers told war stories",
+     "Meetings where peasants accused their landlords"
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "Between which years was the great famine?",
     "options": [
      "1949 and 1951",
      "1965 and 1968",
-     "1953 and 1955",
-     "1958 and 1962"
+     "1958 and 1962",
+     "1953 and 1955"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What did the Hundred Flowers campaign invite people to do?",
     "options": [
      "Plant trees in the cities",
-     "Join the army in Korea",
      "Criticise the party and offer ideas",
+     "Join the army in Korea",
      "Grow more flowers for sale"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which campaign followed the Hundred Flowers?",
-    "options": [
-     "The Three Antis",
-     "The Anti-Rightist campaign",
-     "The Five Antis",
-     "The Marriage campaign"
     ],
     "answer": 1
    },
    {
-    "q": "What was the one-child policy?",
+    "q": "Which campaign followed the Hundred Flowers?",
     "options": [
-     "Rules from about 1980 that limited most couples to one child",
-     "Rules from 1950 that let each couple choose the number of children",
-     "A plan to send one child from every family to work in the country",
-     "A law that gave a free education to the first child in each family"
+     "The Anti-Rightist campaign",
+     "The Three Antis",
+     "The Five Antis",
+     "The Marriage campaign"
     ],
     "answer": 0
+   },
+   {
+    "q": "What was the one-child policy?",
+    "options": [
+     "Rules from 1950 that let each couple choose the number of children",
+     "A plan to send one child from every family to work in the country",
+     "A law that gave a free education to the first child in each family",
+     "Rules from about 1980 that limited most couples to one child"
+    ],
+    "answer": 3
    },
    {
     "q": "Whose teachings were the basis of social order in imperial China?",
     "options": [
      "Buddha",
      "Laozi",
-     "Mencius",
-     "Confucius"
+     "Confucius",
+     "Mencius"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What painful custom was used on many girls until the early twentieth century?",
     "options": [
      "Head shaving",
-     "Tattooing",
      "Foot binding",
+     "Tattooing",
      "Tooth filing"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which hairstyle did the Manchus force Chinese men to wear?",
-    "options": [
-     "The topknot",
-     "The queue",
-     "The tonsure",
-     "The plait crown"
     ],
     "answer": 1
    },
    {
-    "q": "What was the scholar class of landowners and officials called?",
+    "q": "Which hairstyle did the Manchus force Chinese men to wear?",
     "options": [
-     "The gentry",
-     "The warlords",
-     "The cadres",
-     "The compradors"
+     "The queue",
+     "The topknot",
+     "The tonsure",
+     "The plait crown"
     ],
     "answer": 0
+   },
+   {
+    "q": "What was the scholar class of landowners and officials called?",
+    "options": [
+     "The warlords",
+     "The cadres",
+     "The compradors",
+     "The gentry"
+    ],
+    "answer": 3
    },
    {
     "q": "Which drug became a social disaster in nineteenth-century China?",
     "options": [
      "Tobacco",
      "Cocaine",
-     "Alcohol",
-     "Opium"
+     "Opium",
+     "Alcohol"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which student protest began in Beijing on 4 May 1919?",
     "options": [
      "The Boxer Movement",
-     "The New Life Movement",
      "The May Fourth Movement",
+     "The New Life Movement",
      "The Democracy Wall Movement"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which 1950 law banned arranged marriages and allowed women to divorce?",
-    "options": [
-     "The Agrarian Law",
-     "The Marriage Law",
-     "The Family Code",
-     "The Equality Law"
     ],
     "answer": 1
    },
    {
-    "q": "What campaign did Jiang Jieshi launch in 1934 to improve manners and morals?",
+    "q": "Which 1950 law banned arranged marriages and allowed women to divorce?",
     "options": [
-     "The New Life Movement",
-     "The Self-Strengthening Movement",
-     "The Hundred Flowers",
-     "The Three Antis"
+     "The Marriage Law",
+     "The Agrarian Law",
+     "The Family Code",
+     "The Equality Law"
     ],
     "answer": 0
+   },
+   {
+    "q": "What campaign did Jiang Jieshi launch in 1934 to improve manners and morals?",
+    "options": [
+     "The Self-Strengthening Movement",
+     "The Hundred Flowers",
+     "The Three Antis",
+     "The New Life Movement"
+    ],
+    "answer": 3
    },
    {
     "q": "What name was given to medical workers with basic training who served villages from the 1960s?",
     "options": [
      "Red nurses",
      "Village cadres",
-     "Model workers",
-     "Barefoot doctors"
+     "Barefoot doctors",
+     "Model workers"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What system tied each family to a town or village from the 1950s?",
     "options": [
      "The Mandate of Heaven",
-     "The examination list",
      "Household registration (hukou)",
+     "The examination list",
      "The treaty port pass"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What was the \"iron rice bowl\"?",
-    "options": [
-     "A daily ration for soldiers alone",
-     "A job for life with housing and care",
-     "A tax that was paid in cooking pots",
-     "A prize for the best harvest in a year"
     ],
     "answer": 1
    },
    {
-    "q": "Which saying of Mao is often used to describe his view of women?",
+    "q": "What was the \"iron rice bowl\"?",
     "options": [
-     "Women hold up half the sky",
-     "Women are the root of the state",
-     "Women must follow the father",
-     "Women are made of water"
+     "A job for life with housing and care",
+     "A daily ration for soldiers alone",
+     "A tax that was paid in cooking pots",
+     "A prize for the best harvest in a year"
     ],
     "answer": 0
+   },
+   {
+    "q": "Which saying of Mao is often used to describe his view of women?",
+    "options": [
+     "Women are the root of the state",
+     "Women must follow the father",
+     "Women are made of water",
+     "Women hold up half the sky"
+    ],
+    "answer": 3
    },
    {
     "q": "Which exams were brought back in 1977 so that young people could compete for places?",
     "options": [
      "Confucian classics exams",
      "Driving exams for workers",
-     "Party loyalty exams",
-     "University entrance exams"
+     "University entrance exams",
+     "Party loyalty exams"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which script reform helped more people to read after 1956?",
     "options": [
      "The Latin alphabet only",
-     "Classical Chinese",
      "Simplified characters",
+     "Classical Chinese",
      "The Russian alphabet"
     ],
-    "answer": 2
+    "answer": 1
    }
   ],
   "amber": [
    {
     "q": "How did the communists win support in their first years in power?",
     "options": [
-     "They let the Nationalists share power in a joint government",
      "They ended inflation and brought order after years of war",
+     "They let the Nationalists share power in a joint government",
      "They gave everyone the right to vote for any party they liked",
      "They ended taxes and gave free houses to people in the cities"
     ],
-    "answer": 1
+    "answer": 0
    },
    {
     "q": "What happened to many landlords during land reform?",
     "options": [
-     "They were beaten or killed after public meetings",
      "They were paid a fair price and moved to the cities",
      "They were made leaders of the new mutual aid teams",
-     "They were sent to the USSR to learn about farming"
+     "They were sent to the USSR to learn about farming",
+     "They were beaten or killed after public meetings"
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "Which areas suffered the worst famine?",
     "options": [
      "Coastal cities such as Shanghai, where grain was stored",
      "The capital, Beijing, and the villages around it",
-     "Border areas in the north-east near the USSR",
-     "Poor inland provinces with keen party leaders, such as Anhui"
+     "Poor inland provinces with keen party leaders, such as Anhui",
+     "Border areas in the north-east near the USSR"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Why did Mao end the Hundred Flowers campaign so quickly?",
     "options": [
      "Nobody had dared to say anything, and it was a failure",
-     "The USSR had threatened to invade unless it was stopped",
      "The criticism was much stronger than he had expected",
+     "The USSR had threatened to invade unless it was stopped",
      "The party had run out of paper and could not print posters"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What happened to those who were labelled as \"Rightists\"?",
-    "options": [
-     "Up to half a million or more were given better jobs in the government",
-     "Up to half a million or more lost jobs or were sent to work in the country",
-     "They were allowed to leave for Taiwan with their families and savings",
-     "They were asked to write a new constitution for the People's Republic"
     ],
     "answer": 1
    },
    {
-    "q": "What did Mao dislike about schools and hospitals by 1965?",
+    "q": "What happened to those who were labelled as \"Rightists\"?",
     "options": [
-     "They served the cities and educated families better than the peasants",
-     "They served the villages better than the educated families of the cities",
-     "They were run by the army and took no notice of the party's officials",
-     "They were free to all and cost more than the whole of the defence budget"
+     "Up to half a million or more lost jobs or were sent to work in the country",
+     "Up to half a million or more were given better jobs in the government",
+     "They were allowed to leave for Taiwan with their families and savings",
+     "They were asked to write a new constitution for the People's Republic"
     ],
     "answer": 0
+   },
+   {
+    "q": "What did Mao dislike about schools and hospitals by 1965?",
+    "options": [
+     "They served the villages better than the educated families of the cities",
+     "They were run by the army and took no notice of the party's officials",
+     "They were free to all and cost more than the whole of the defence budget",
+     "They served the cities and educated families better than the peasants"
+    ],
+    "answer": 3
    },
    {
     "q": "What did the students of 1989 ask for?",
     "options": [
      "The return of Mao's policies and the end of private farming",
      "The break-up of the party and a new war against Vietnam",
-     "The return of the Nationalists and the removal of all foreigners",
-     "Talks with leaders, action on corruption and more freedom"
+     "Talks with leaders, action on corruption and more freedom",
+     "The return of the Nationalists and the removal of all foreigners"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Why did the one-child policy cause harm?",
     "options": [
      "It led to food shortages, and many boys were not educated",
-     "It led to higher birth rates, and schools were overcrowded",
      "It led to forced abortions, and many girls were not wanted",
+     "It led to higher birth rates, and schools were overcrowded",
      "It led to empty villages, and the army had to bring in crops"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Who gained least from Deng's reforms?",
-    "options": [
-     "Business owners on the coast and officials with good contacts",
-     "Farmers in poor inland areas and workers in failing state firms",
-     "Skilled workers in Shenzhen and traders in the coastal cities",
-     "Overseas Chinese investors and managers of township businesses"
     ],
     "answer": 1
    },
    {
-    "q": "What did Confucian teaching expect of people?",
+    "q": "Who gained least from Deng's reforms?",
     "options": [
-     "Obedience within fixed relationships such as ruler and subject, or father and son",
-     "Equality between all people whatever their age, sex or position in the family",
-     "Freedom to choose any ruler, any religion and any place in which to live and work",
-     "Loyalty to the nation above the family, the village, the clan and the ancestors"
+     "Farmers in poor inland areas and workers in failing state firms",
+     "Business owners on the coast and officials with good contacts",
+     "Skilled workers in Shenzhen and traders in the coastal cities",
+     "Overseas Chinese investors and managers of township businesses"
     ],
     "answer": 0
+   },
+   {
+    "q": "What did Confucian teaching expect of people?",
+    "options": [
+     "Equality between all people whatever their age, sex or position in the family",
+     "Freedom to choose any ruler, any religion and any place in which to live and work",
+     "Loyalty to the nation above the family, the village, the clan and the ancestors",
+     "Obedience within fixed relationships such as ruler and subject, or father and son"
+    ],
+    "answer": 3
    },
    {
     "q": "How did foreigners affect Chinese society after 1842?",
     "options": [
      "Missionaries were banned, and the treaty ports were closed to all Chinese people",
      "New laws made every Chinese person learn English and wear Western clothes at once",
-     "Foreign landlords bought most of the farmland and moved the peasants to the towns",
-     "Missionaries, new ideas and city life challenged old customs in the treaty ports"
+     "Missionaries, new ideas and city life challenged old customs in the treaty ports",
+     "Foreign landlords bought most of the farmland and moved the peasants to the towns"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Why did the end of the examination system in 1905 matter?",
     "options": [
      "The educated class gained control of the army, and most turned against any kind of change",
-     "It gave poor peasants the right to choose officials, and most turned to the old religion",
      "The educated class lost its old path to office, and many turned to new schools or revolution",
+     "It gave poor peasants the right to choose officials, and most turned to the old religion",
      "It closed all of the schools in China, and very few people could read by the 1930s"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What did the New Culture and May Fourth movements attack?",
-    "options": [
-     "Science and democracy, in the name of Confucian tradition and the emperor's rule",
-     "Confucian tradition and national weakness, in the name of science and democracy",
-     "The new Communist Party, in the name of the warlords and the northern landlords",
-     "The new Soviet Union, in the name of Buddhism and the old village religion"
     ],
     "answer": 1
    },
    {
-    "q": "How did life for women change under the Guomindang?",
+    "q": "What did the New Culture and May Fourth movements attack?",
     "options": [
-     "New laws gave rights to divorce and property, but they had little effect in the villages",
-     "New laws banned women from all work, and the police enforced them in every village",
-     "Foot binding was made compulsory again, and girls were kept out of all the schools",
-     "Women gained equal pay and were given most of the leading posts in the government"
+     "Confucian tradition and national weakness, in the name of science and democracy",
+     "Science and democracy, in the name of Confucian tradition and the emperor's rule",
+     "The new Communist Party, in the name of the warlords and the northern landlords",
+     "The new Soviet Union, in the name of Buddhism and the old village religion"
     ],
     "answer": 0
+   },
+   {
+    "q": "How did life for women change under the Guomindang?",
+    "options": [
+     "New laws banned women from all work, and the police enforced them in every village",
+     "Foot binding was made compulsory again, and girls were kept out of all the schools",
+     "Women gained equal pay and were given most of the leading posts in the government",
+     "New laws gave rights to divorce and property, but they had little effect in the villages"
+    ],
+    "answer": 3
    },
    {
     "q": "How did the Marriage Law of 1950 work in practice?",
     "options": [
      "No divorces followed, because courts were not allowed to use the new law",
      "It was accepted by all at once, and arranged marriages had ended by 1951",
-     "It applied only to party members, and ordinary people did not know of it",
-     "Many divorces followed, but older villagers and some cadres resisted it"
+     "Many divorces followed, but older villagers and some cadres resisted it",
+     "It applied only to party members, and ordinary people did not know of it"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "How did the communes of 1958 affect family life?",
     "options": [
      "Families were given larger houses, and mothers were paid to stay at home with their children",
-     "Grandparents were put in charge of the communes, and young people had to obey them",
      "Canteens and nurseries took over cooking and childcare, and family meals ended for a time",
+     "Grandparents were put in charge of the communes, and young people had to obey them",
      "Families were allowed to leave, and most of them moved to the cities to look for work"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What did the Communists achieve in health and education by 1976?",
-    "options": [
-     "Life expectancy and literacy fell sharply, though hospitals in the towns were modern",
-     "Life expectancy and literacy rose sharply, though care and schooling were often basic",
-     "They built a university in every village, though most of the children could not read",
-     "They made no change, because both had been left to foreign churches and to charities"
     ],
     "answer": 1
    },
    {
-    "q": "How did the Communists treat religion after 1949?",
+    "q": "What did the Communists achieve in health and education by 1976?",
     "options": [
-     "Foreign missionaries were expelled, and faiths were controlled and later attacked",
-     "Foreign missionaries were welcomed, and new churches were built in each commune",
-     "All faiths were left alone, because the constitution placed them above the party",
-     "Buddhism was made the state religion, and its monks were given seats in Beijing"
+     "Life expectancy and literacy rose sharply, though care and schooling were often basic",
+     "Life expectancy and literacy fell sharply, though hospitals in the towns were modern",
+     "They built a university in every village, though most of the children could not read",
+     "They made no change, because both had been left to foreign churches and to charities"
     ],
     "answer": 0
+   },
+   {
+    "q": "How did the Communists treat religion after 1949?",
+    "options": [
+     "Foreign missionaries were welcomed, and new churches were built in each commune",
+     "All faiths were left alone, because the constitution placed them above the party",
+     "Buddhism was made the state religion, and its monks were given seats in Beijing",
+     "Foreign missionaries were expelled, and faiths were controlled and later attacked"
+    ],
+    "answer": 3
    },
    {
     "q": "How did the hukou system divide society?",
     "options": [
      "Villagers had rations and welfare that town residents did not have",
      "It let people move freely, but only between the largest of the cities",
-     "It gave party members the right to own land, but no one else had it",
-     "Town residents had rations and welfare that villagers did not have"
+     "Town residents had rations and welfare that villagers did not have",
+     "It gave party members the right to own land, but no one else had it"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Who made up the new middle class of the 1980s?",
     "options": [
      "Former landlords, Manchu nobles, monks and the families of missionaries",
-     "Red Guards, commune leaders, soldiers and the workers in the furnaces",
      "Private traders, managers, professionals and officials with business links",
+     "Red Guards, commune leaders, soldiers and the workers in the furnaces",
      "Foreign students, diplomats, tourists and the owners of the treaty ports"
     ],
-    "answer": 2
+    "answer": 1
    }
   ],
   "red": [
    {
     "q": "How should the death toll of June 1989 be treated?",
     "options": [
-     "The figure is known exactly, because the state published a full list of the names",
      "Estimates run from hundreds to thousands, because the state has blocked open research",
+     "The figure is known exactly, because the state published a full list of the names",
      "No one died, because the troops had been ordered not to carry any live ammunition",
      "It is known to be over a million, because the hospitals kept careful records of it"
     ],
-    "answer": 1
+    "answer": 0
    },
    {
     "q": "What was the long-term danger of the Anti-Rightist campaign?",
     "options": [
-     "Experts were silenced, so no one dared to warn Mao about mistakes",
      "Experts were promoted, so Mao had to follow their advice from then on",
      "Experts left the party, so Jiang Jieshi was able to return to Beijing",
-     "Experts joined the army, so there were no more soldiers from the villages"
+     "Experts joined the army, so there were no more soldiers from the villages",
+     "Experts were silenced, so no one dared to warn Mao about mistakes"
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "How far did the position of women improve between 1839 and 1989?",
     "options": [
      "Nothing changed, because foot binding and arranged marriage were still legal in 1989",
      "Women became fully equal in 1911, and they held half of the seats in every government",
-     "Things grew worse after 1949, because women lost the right to divorce and to own land",
-     "Law and work changed greatly, but old attitudes and unequal burdens remained strong"
+     "Law and work changed greatly, but old attitudes and unequal burdens remained strong",
+     "Things grew worse after 1949, because women lost the right to divorce and to own land"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which period saw the greatest attack on traditional Chinese society?",
     "options": [
      "The Self-Strengthening years, when the emperor banned all of the Confucian classics",
-     "The Warlord years, when generals abolished the family and set up large communes",
      "The Mao years, when landlords, clans, religion and Confucian values were all targets",
+     "The Warlord years, when generals abolished the family and set up large communes",
      "The Deng years, when the party closed the markets and burned the old temples"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Did the Communists end inequality?",
-    "options": [
-     "They kept the landlord class in place, but they removed every difference between the town and the countryside",
-     "They destroyed the landlord class, but party rank and the divide between town and country created new inequality",
-     "They ended every form of privilege by 1950, and it did not return at any time before the death of Deng",
-     "They made no attempt to do so, because the party had promised to protect the property of the richest people"
     ],
     "answer": 1
    },
    {
-    "q": "How deep was the effect of Western ideas on Chinese society before 1949?",
+    "q": "Did the Communists end inequality?",
     "options": [
-     "Strong among students and in the ports, but weak in most villages",
-     "Strong in most villages, but weak among students and in the ports",
-     "Equally strong everywhere, because schools taught only in English",
-     "Absent everywhere, because all Western books had been banned"
+     "They destroyed the landlord class, but party rank and the divide between town and country created new inequality",
+     "They kept the landlord class in place, but they removed every difference between the town and the countryside",
+     "They ended every form of privilege by 1950, and it did not return at any time before the death of Deng",
+     "They made no attempt to do so, because the party had promised to protect the property of the richest people"
     ],
     "answer": 0
+   },
+   {
+    "q": "How deep was the effect of Western ideas on Chinese society before 1949?",
+    "options": [
+     "Strong in most villages, but weak among students and in the ports",
+     "Equally strong everywhere, because schools taught only in English",
+     "Absent everywhere, because all Western books had been banned",
+     "Strong among students and in the ports, but weak in most villages"
+    ],
+    "answer": 3
    },
    {
     "q": "What best explains why social factors helped the Communists to power?",
     "options": [
      "Wealth, low rents and security made peasants eager to try out a new system",
      "A strong middle class wanted the party to protect its shops and its savings",
-     "Most peasants had read Marx and asked to be placed in communes before 1949",
-     "Poverty, rents and insecurity made land reform attractive to millions of peasants"
+     "Poverty, rents and insecurity made land reform attractive to millions of peasants",
+     "Most peasants had read Marx and asked to be placed in communes before 1949"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What do the Boxers, the May Fourth protesters and the students of 1989 have in common?",
     "options": [
      "Each group wanted to restore the Qing dynasty, though they used very different methods to do so",
-     "Each group was led by the Communist Party, though the party later denied that it had taken part",
      "Each group reacted to a sense that the nation was in crisis, though their aims were very different",
+     "Each group was led by the Communist Party, though the party later denied that it had taken part",
      "Each group was made up of peasants who wanted land, though they had travelled to the cities"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How should the social effect of reform after 1978 be judged?",
-    "options": [
-     "Less freedom and wealth came with equality, stability and a stronger welfare state",
-     "Greater freedom and wealth came with inequality, migration and weaker welfare",
-     "The countryside was left as it had been, and only foreign residents were affected",
-     "The old gentry returned to power, and Confucian examinations were held once more"
     ],
     "answer": 1
    },
    {
-    "q": "Which overall judgement on Chinese society from 1839 to 1989 is best supported?",
+    "q": "How should the social effect of reform after 1978 be judged?",
     "options": [
-     "The old order was slowly weakened before 1949 and violently broken after it, but family and custom survived",
-     "The old order was broken in a single year in 1911, and nothing of family life or custom survived beyond it",
-     "The old order was untouched until 1978, and it was foreign business that finally brought about social change",
-     "The old order grew stronger throughout, and by 1989 the gentry and the clans governed most of the villages"
+     "Greater freedom and wealth came with inequality, migration and weaker welfare",
+     "Less freedom and wealth came with equality, stability and a stronger welfare state",
+     "The countryside was left as it had been, and only foreign residents were affected",
+     "The old gentry returned to power, and Confucian examinations were held once more"
     ],
     "answer": 0
+   },
+   {
+    "q": "Which overall judgement on Chinese society from 1839 to 1989 is best supported?",
+    "options": [
+     "The old order was broken in a single year in 1911, and nothing of family life or custom survived beyond it",
+     "The old order was untouched until 1978, and it was foreign business that finally brought about social change",
+     "The old order grew stronger throughout, and by 1989 the gentry and the clans governed most of the villages",
+     "The old order was slowly weakened before 1949 and violently broken after it, but family and custom survived"
+    ],
+    "answer": 3
    }
   ]
  },
@@ -80433,201 +83996,201 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
     "q": "Which country invaded China in July 1937?",
     "options": [
      "Britain",
-     "Russia",
      "Japan",
+     "Russia",
      "France"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Where did fighting break out near Beijing in July 1937?",
-    "options": [
-     "The Luding Bridge",
-     "The Marco Polo Bridge",
-     "The Yalu River",
-     "The Shanhai Pass"
     ],
     "answer": 1
    },
    {
-    "q": "Which city suffered a terrible massacre by Japanese troops from December 1937?",
+    "q": "Where did fighting break out near Beijing in July 1937?",
     "options": [
-     "Nanjing",
-     "Tianjin",
-     "Chengdu",
-     "Canton"
+     "The Marco Polo Bridge",
+     "The Luding Bridge",
+     "The Yalu River",
+     "The Shanhai Pass"
     ],
     "answer": 0
+   },
+   {
+    "q": "Which city suffered a terrible massacre by Japanese troops from December 1937?",
+    "options": [
+     "Tianjin",
+     "Chengdu",
+     "Canton",
+     "Nanjing"
+    ],
+    "answer": 3
    },
    {
     "q": "What did the Japanese call their puppet state in Manchuria?",
     "options": [
      "Mengjiang",
      "Formosa",
-     "Kwantung",
-     "Manchukuo"
+     "Manchukuo",
+     "Kwantung"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Who was the American general sent to China to arrange a peace in December 1945?",
     "options": [
      "Joseph Stilwell",
-     "Douglas MacArthur",
      "George Marshall",
+     "Douglas MacArthur",
      "Patrick Hurley"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which river did UN troops approach before China entered the Korean War?",
-    "options": [
-     "The Yangtze",
-     "The Yalu",
-     "The Yellow River",
-     "The Mekong"
     ],
     "answer": 1
    },
    {
-    "q": "Who commanded the Chinese forces in Korea?",
+    "q": "Which river did UN troops approach before China entered the Korean War?",
     "options": [
-     "Peng Dehuai",
-     "Lin Biao",
-     "Zhou Enlai",
-     "Deng Xiaoping"
+     "The Yalu",
+     "The Yangtze",
+     "The Yellow River",
+     "The Mekong"
     ],
     "answer": 0
+   },
+   {
+    "q": "Who commanded the Chinese forces in Korea?",
+    "options": [
+     "Lin Biao",
+     "Zhou Enlai",
+     "Deng Xiaoping",
+     "Peng Dehuai"
+    ],
+    "answer": 3
    },
    {
     "q": "What did the Chinese call the troops they sent to Korea?",
     "options": [
      "The Red Guards",
      "The Eighth Route Army",
-     "The Workers' Militia",
-     "The People's Volunteers"
+     "The People's Volunteers",
+     "The Workers' Militia"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "When did China test its first atomic bomb?",
     "options": [
      "August 1949",
-     "July 1960",
      "October 1964",
+     "July 1960",
      "May 1966"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which country did China fight in a short border war in 1962?",
-    "options": [
-     "Vietnam",
-     "India",
-     "Japan",
-     "Mongolia"
     ],
     "answer": 1
    },
    {
-    "q": "Which US President visited China in February 1972?",
+    "q": "Which country did China fight in a short border war in 1962?",
     "options": [
-     "Richard Nixon",
-     "Lyndon Johnson",
-     "Gerald Ford",
-     "John F. Kennedy"
+     "India",
+     "Vietnam",
+     "Japan",
+     "Mongolia"
     ],
     "answer": 0
+   },
+   {
+    "q": "Which US President visited China in February 1972?",
+    "options": [
+     "Lyndon Johnson",
+     "Gerald Ford",
+     "John F. Kennedy",
+     "Richard Nixon"
+    ],
+    "answer": 3
    },
    {
     "q": "What does \"ping-pong diplomacy\" refer to?",
     "options": [
      "A set of secret talks held during the Olympic Games of 1972",
      "A quarrel with the USSR over who should host a sports event",
-     "A plan to trade sports goods with Japan in return for steel",
-     "A visit by American table tennis players that helped relations"
+     "A visit by American table tennis players that helped relations",
+     "A plan to trade sports goods with Japan in return for steel"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which Soviet leader visited Beijing in May 1989?",
     "options": [
      "Leonid Brezhnev",
-     "Boris Yeltsin",
      "Mikhail Gorbachev",
+     "Boris Yeltsin",
      "Yuri Andropov"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which territory did China give to Britain in 1842?",
-    "options": [
-     "Macao",
-     "Hong Kong",
-     "Taiwan",
-     "Shanghai"
     ],
     "answer": 1
    },
    {
-    "q": "Which palace did British and French troops loot and burn in 1860?",
+    "q": "Which territory did China give to Britain in 1842?",
     "options": [
-     "The Summer Palace",
-     "The Forbidden City",
-     "The Winter Palace",
-     "The Temple of Heaven"
+     "Hong Kong",
+     "Macao",
+     "Taiwan",
+     "Shanghai"
     ],
     "answer": 0
+   },
+   {
+    "q": "Which palace did British and French troops loot and burn in 1860?",
+    "options": [
+     "The Forbidden City",
+     "The Winter Palace",
+     "The Temple of Heaven",
+     "The Summer Palace"
+    ],
+    "answer": 3
    },
    {
     "q": "Which country defeated China in the war of 1894 to 1895?",
     "options": [
      "Russia",
      "France",
-     "Germany",
-     "Japan"
+     "Japan",
+     "Germany"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which treaty ended that war?",
     "options": [
      "Nanjing",
-     "Portsmouth",
      "Shimonoseki",
+     "Portsmouth",
      "Tianjin"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What did Japan present to China in January 1915?",
-    "options": [
-     "The Open Door Notes",
-     "The Twenty-One Demands",
-     "The Boxer Protocol",
-     "The Four Principles"
     ],
     "answer": 1
    },
    {
-    "q": "Which province did Japan seize in 1931?",
+    "q": "What did Japan present to China in January 1915?",
     "options": [
-     "Manchuria",
-     "Shandong",
-     "Taiwan",
-     "Guangdong"
+     "The Twenty-One Demands",
+     "The Open Door Notes",
+     "The Boxer Protocol",
+     "The Four Principles"
     ],
     "answer": 0
+   },
+   {
+    "q": "Which province did Japan seize in 1931?",
+    "options": [
+     "Shandong",
+     "Taiwan",
+     "Guangdong",
+     "Manchuria"
+    ],
+    "answer": 3
    },
    {
     "q": "Which Soviet leader signed a treaty with Mao in February 1950?",
     "options": [
      "Khrushchev",
      "Lenin",
-     "Brezhnev",
-     "Stalin"
+     "Stalin",
+     "Brezhnev"
     ],
-    "answer": 3
+    "answer": 2
    }
   ],
   "amber": [
@@ -80635,201 +84198,201 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
     "q": "Why did Stalin want Jiang to be released at Xi'an?",
     "options": [
      "He thought that Jiang would soon join the Communist Party",
-     "He thought that Jiang had promised him land in the north",
      "He thought that only Jiang could lead China against Japan",
+     "He thought that Jiang had promised him land in the north",
      "He thought that Mao was working with the Japanese army"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did the war with Japan weaken the GMD?",
-    "options": [
-     "It lost its peasant bases and all of its foreign support",
-     "It lost its best troops and the rich cities of the coast",
-     "It gained so much land that it could not be governed",
-     "It gained Soviet advisers who took over its leadership"
     ],
     "answer": 1
    },
    {
-    "q": "How did the war with Japan help the CCP?",
+    "q": "How did the war with Japan weaken the GMD?",
     "options": [
-     "It spread its bases behind Japanese lines and won patriotic support",
-     "It captured the great ports and used their trade to buy new weapons",
-     "It stayed neutral and was paid by both sides for food and transport",
-     "It won the main battles and marched its armies into Tokyo"
+     "It lost its best troops and the rich cities of the coast",
+     "It lost its peasant bases and all of its foreign support",
+     "It gained so much land that it could not be governed",
+     "It gained Soviet advisers who took over its leadership"
     ],
     "answer": 0
+   },
+   {
+    "q": "How did the war with Japan help the CCP?",
+    "options": [
+     "It captured the great ports and used their trade to buy new weapons",
+     "It stayed neutral and was paid by both sides for food and transport",
+     "It won the main battles and marched its armies into Tokyo",
+     "It spread its bases behind Japanese lines and won patriotic support"
+    ],
+    "answer": 3
    },
    {
     "q": "What did the USSR do in Manchuria after August 1945?",
     "options": [
      "It gave all of the machinery to Jiang and drove the CCP away",
      "It stayed for ten years and made Manchuria a Soviet republic",
-     "It handed the area back to Japan in return for a peace treaty",
-     "It removed machinery and let the CCP move into the countryside"
+     "It removed machinery and let the CCP move into the countryside",
+     "It handed the area back to Japan in return for a peace treaty"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Why did China and the USSR quarrel in public by 1963?",
     "options": [
      "China called Khrushchev a \"Stalinist\" who had gone too far in the arms race",
-     "The USSR refused to accept China's plan to open the coast to foreign firms",
      "China called Khrushchev a \"revisionist\" who had gone soft on the West",
+     "The USSR refused to accept China's plan to open the coast to foreign firms",
      "The USSR asked for the return of Mongolia and of the port at Shanghai"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why was the atomic test of 1964 important to China?",
-    "options": [
-     "It proved that the alliance with the USSR was still strong and still useful",
-     "It raised national pride and showed that China could manage without Soviet help",
-     "It ended the need for a large army and allowed millions of men to go home",
-     "It led the USA to recognise the People's Republic and to open an embassy"
     ],
     "answer": 1
    },
    {
-    "q": "Why did China improve its relations with the USA after 1969?",
+    "q": "Why was the atomic test of 1964 important to China?",
     "options": [
-     "It feared war with the USSR after fighting on their border",
-     "It wanted American troops to help to defeat the Red Guards",
-     "It had agreed to give up its claim to rule over Taiwan",
-     "It needed American help to end the war with Japan"
+     "It raised national pride and showed that China could manage without Soviet help",
+     "It proved that the alliance with the USSR was still strong and still useful",
+     "It ended the need for a large army and allowed millions of men to go home",
+     "It led the USA to recognise the People's Republic and to open an embassy"
     ],
     "answer": 0
+   },
+   {
+    "q": "Why did China improve its relations with the USA after 1969?",
+    "options": [
+     "It wanted American troops to help to defeat the Red Guards",
+     "It had agreed to give up its claim to rule over Taiwan",
+     "It needed American help to end the war with Japan",
+     "It feared war with the USSR after fighting on their border"
+    ],
+    "answer": 3
    },
    {
     "q": "What change took place at the United Nations in October 1971?",
     "options": [
      "China was expelled for sending troops into Vietnam",
      "China lost its veto as a result of its atomic tests",
-     "Taiwan and the People's Republic were given one seat each",
-     "The People's Republic took China's seat from Taiwan"
+     "The People's Republic took China's seat from Taiwan",
+     "Taiwan and the People's Republic were given one seat each"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "How did relations with the USA change in 1979?",
     "options": [
      "The two countries went to war over Taiwan's future",
-     "The two countries ended the trade begun by Nixon",
      "The two countries opened full diplomatic relations",
+     "The two countries ended the trade begun by Nixon",
      "The two countries signed a treaty to share the bomb"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What did China do in February 1979 that did little for its reputation?",
-    "options": [
-     "It invaded Taiwan and was driven back at sea",
-     "It invaded Vietnam and met strong resistance",
-     "It invaded India and lost control of Tibet",
-     "It invaded Korea and broke the ceasefire of 1953"
     ],
     "answer": 1
    },
    {
-    "q": "Why were the treaties of 1842 to 1860 called \"unequal\"?",
+    "q": "What did China do in February 1979 that did little for its reputation?",
     "options": [
-     "China gave up land, control of tariffs and legal power over foreigners and got nothing back",
-     "China gained land, control of tariffs and legal power over foreigners and paid only a small price",
-     "Each foreign power was given different rights, so that Britain and France felt badly treated",
-     "They were written only in English, so that no Chinese official could find out what they said"
+     "It invaded Vietnam and met strong resistance",
+     "It invaded Taiwan and was driven back at sea",
+     "It invaded India and lost control of Tibet",
+     "It invaded Korea and broke the ceasefire of 1953"
     ],
     "answer": 0
+   },
+   {
+    "q": "Why were the treaties of 1842 to 1860 called \"unequal\"?",
+    "options": [
+     "China gained land, control of tariffs and legal power over foreigners and paid only a small price",
+     "Each foreign power was given different rights, so that Britain and France felt badly treated",
+     "They were written only in English, so that no Chinese official could find out what they said",
+     "China gave up land, control of tariffs and legal power over foreigners and got nothing back"
+    ],
+    "answer": 3
    },
    {
     "q": "What was extraterritoriality?",
     "options": [
      "Foreigners in China were given Chinese nationality after living there for a year",
      "Chinese people overseas were tried by judges who had been sent out from Beijing",
-     "Chinese land beyond the Great Wall was ruled by a council of foreign generals",
-     "Foreigners in China were tried under their own laws and not under Chinese law"
+     "Foreigners in China were tried under their own laws and not under Chinese law",
+     "Chinese land beyond the Great Wall was ruled by a council of foreign generals"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What caused the Second Opium War of 1856 to 1860?",
     "options": [
      "The burning of the Summer Palace, a flood and a wish to end all trade in tea and silk",
-     "The murder of the emperor, a famine and a wish to put a British king on the throne",
      "The search of the ship Arrow, a missionary's death and a wish for wider trade rights",
+     "The murder of the emperor, a famine and a wish to put a British king on the throne",
      "The sale of Hong Kong, a strike and a wish to share Manchuria with the Russian Tsar"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What did the powers do after China's defeat by Japan in 1895?",
-    "options": [
-     "They gave back Hong Kong, Macao and the other treaty ports",
-     "They competed for leases, railways and spheres of influence",
-     "They sent armies to help China win back Taiwan and Korea",
-     "They signed a pact that ended all foreign trade with China"
     ],
     "answer": 1
    },
    {
-    "q": "What was the American \"Open Door\" policy of 1899?",
+    "q": "What did the powers do after China's defeat by Japan in 1895?",
     "options": [
-     "All countries should be able to trade in China, and China should stay whole",
-     "All Chinese people should be able to settle in the USA without any limits",
-     "China should open its doors to American troops but to no other foreigners",
-     "China should be divided into equal parts with an open border between them"
+     "They competed for leases, railways and spheres of influence",
+     "They gave back Hong Kong, Macao and the other treaty ports",
+     "They sent armies to help China win back Taiwan and Korea",
+     "They signed a pact that ended all foreign trade with China"
     ],
     "answer": 0
+   },
+   {
+    "q": "What was the American \"Open Door\" policy of 1899?",
+    "options": [
+     "All Chinese people should be able to settle in the USA without any limits",
+     "China should open its doors to American troops but to no other foreigners",
+     "China should be divided into equal parts with an open border between them",
+     "All countries should be able to trade in China, and China should stay whole"
+    ],
+    "answer": 3
    },
    {
     "q": "Why did China feel betrayed by the Treaty of Versailles?",
     "options": [
      "German rights in Shandong were given to Russia although China had stayed neutral",
      "China was made to pay for damage in France although it had sent no help to anyone",
-     "China was refused a seat at the talks although it had been promised part of Germany",
-     "German rights in Shandong were given to Japan although China had joined the Allies"
+     "German rights in Shandong were given to Japan although China had joined the Allies",
+     "China was refused a seat at the talks although it had been promised part of Germany"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "How did the USSR influence China in the 1920s?",
     "options": [
      "It invaded Manchuria and helped the emperor Puyi to win back his old throne",
-     "It banned the Communist Party and helped the warlords to hold on to Beijing",
      "It advised and armed the Guomindang and helped to found the Communist Party",
+     "It banned the Communist Party and helped the warlords to hold on to Beijing",
      "It refused to have any contact with China until Mao came to power in 1949"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did the United States treat Jiang Jieshi after 1949?",
-    "options": [
-     "It handed his government on Taiwan over to Beijing",
-     "It protected and recognised his government on Taiwan",
-     "It put him on trial for losing the civil war to Mao",
-     "It asked Japan to rule Taiwan in place of his party"
     ],
     "answer": 1
    },
    {
-    "q": "What role did China play in Asia in the 1950s and 1960s?",
+    "q": "How did the United States treat Jiang Jieshi after 1949?",
     "options": [
-     "It fought in Korea, took control of Tibet, fought India and helped North Vietnam",
-     "It stayed out of Korea, left Tibet alone, joined India and helped South Vietnam",
-     "It gave up its claims to Taiwan, and spent its money on aid for Japan and Korea",
-     "It joined the American alliance, and sent troops to help the French in Indochina"
+     "It protected and recognised his government on Taiwan",
+     "It handed his government on Taiwan over to Beijing",
+     "It put him on trial for losing the civil war to Mao",
+     "It asked Japan to rule Taiwan in place of his party"
     ],
     "answer": 0
+   },
+   {
+    "q": "What role did China play in Asia in the 1950s and 1960s?",
+    "options": [
+     "It stayed out of Korea, left Tibet alone, joined India and helped South Vietnam",
+     "It gave up its claims to Taiwan, and spent its money on aid for Japan and Korea",
+     "It joined the American alliance, and sent troops to help the French in Indochina",
+     "It fought in Korea, took control of Tibet, fought India and helped North Vietnam"
+    ],
+    "answer": 3
    },
    {
     "q": "What change came in relations with Britain in 1984?",
     "options": [
      "A joint declaration agreed that Hong Kong would stay British for ever",
      "British troops invaded Guangdong and the two countries broke off relations",
-     "Britain recognised Mao's government, which it had refused to do before",
-     "A joint declaration agreed that Hong Kong would return to China in 1997"
+     "A joint declaration agreed that Hong Kong would return to China in 1997",
+     "Britain recognised Mao's government, which it had refused to do before"
     ],
-    "answer": 3
+    "answer": 2
    }
   ],
   "red": [
@@ -80837,101 +84400,101 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
     "q": "Which view of the USA's role from 1944 to 1946 is best supported?",
     "options": [
      "It took no part, since President Truman had refused to send anyone to China",
-     "It armed both sides equally, since it wanted a long war to weaken the USSR",
      "It tried to act as an honest broker while it also armed and moved GMD troops",
+     "It armed both sides equally, since it wanted a long war to weaken the USSR",
      "It backed the CCP openly, since Marshall thought that Jiang could not win"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which evidence best supports the view that the Korean War helped Mao at home?",
-    "options": [
-     "China lost hundreds of thousands of men in the fighting",
-     "Mass campaigns used the war to unite people and find \"enemies\"",
-     "The USSR charged China for the weapons that it sent",
-     "The war ended close to where it had begun"
     ],
     "answer": 1
    },
    {
-    "q": "How did foreign policy feed into politics at home?",
+    "q": "Which evidence best supports the view that the Korean War helped Mao at home?",
     "options": [
-     "The USSR became a warning of what \"revisionists\" could do to a revolution",
-     "The USSR became a model for the changes that Mao wished to see in China",
-     "The USA became an ally, so that leaders no longer needed to fear a war",
-     "India became an ally, so that leaders could cut the size of the army"
+     "Mass campaigns used the war to unite people and find \"enemies\"",
+     "China lost hundreds of thousands of men in the fighting",
+     "The USSR charged China for the weapons that it sent",
+     "The war ended close to where it had begun"
     ],
     "answer": 0
+   },
+   {
+    "q": "How did foreign policy feed into politics at home?",
+    "options": [
+     "The USSR became a model for the changes that Mao wished to see in China",
+     "The USA became an ally, so that leaders no longer needed to fear a war",
+     "India became an ally, so that leaders could cut the size of the army",
+     "The USSR became a warning of what \"revisionists\" could do to a revolution"
+    ],
+    "answer": 3
    },
    {
     "q": "Which best describes the change in China's place in the world from 1839 to 1989?",
     "options": [
      "From a weak colony ruled by foreigners to an empire that had conquered most of its Asian neighbours",
      "From a leading industrial power that ruled the seas to a poor country that no one was willing to recognise",
-     "From a friend and equal of the Western powers to a state that was occupied by them for the whole period",
-     "From a proud empire forced to give way to foreigners to an independent power with a seat among the great"
+     "From a proud empire forced to give way to foreigners to an independent power with a seat among the great",
+     "From a friend and equal of the Western powers to a state that was occupied by them for the whole period"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which foreign power did most harm to China between 1839 and 1945?",
     "options": [
      "Britain, because it occupied the whole country from 1842 and ruled it through a Viceroy",
-     "The USA, because it took the largest share of land and refused to give up its treaty ports",
      "Japan, because its invasions brought far greater death and destruction than any Western war",
+     "The USA, because it took the largest share of land and refused to give up its treaty ports",
      "Germany, because its troops held Beijing and Nanjing from 1897 until the end of the war"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What was the most important turning point in China's relations with the outside world?",
-    "options": [
-     "1900, because the Boxers succeeded in driving every foreign company and army out of China",
-     "1949, because it ended a century in which foreigners had enjoyed special power in China",
-     "1915, because the Twenty-One Demands gave China control over Japanese trade and railways",
-     "1927, because the USSR and the USA agreed to protect China from every kind of foreign attack"
     ],
     "answer": 1
    },
    {
-    "q": "How independent was Communist China of the USSR?",
+    "q": "What was the most important turning point in China's relations with the outside world?",
     "options": [
-     "It needed Soviet help at first but followed its own course and became a rival by the 1960s",
-     "It was a Soviet colony until 1989, with Russian ministers in charge of each department",
-     "It never had any contact with the USSR, because Mao refused all offers of help in 1950",
-     "It led the USSR from the start, because Stalin had asked Mao to plan the Soviet economy"
+     "1949, because it ended a century in which foreigners had enjoyed special power in China",
+     "1900, because the Boxers succeeded in driving every foreign company and army out of China",
+     "1915, because the Twenty-One Demands gave China control over Japanese trade and railways",
+     "1927, because the USSR and the USA agreed to protect China from every kind of foreign attack"
     ],
     "answer": 0
+   },
+   {
+    "q": "How independent was Communist China of the USSR?",
+    "options": [
+     "It was a Soviet colony until 1989, with Russian ministers in charge of each department",
+     "It never had any contact with the USSR, because Mao refused all offers of help in 1950",
+     "It led the USSR from the start, because Stalin had asked Mao to plan the Soviet economy",
+     "It needed Soviet help at first but followed its own course and became a rival by the 1960s"
+    ],
+    "answer": 3
    },
    {
     "q": "How far did ideology shape foreign policy after 1949?",
     "options": [
      "It decided every action, and China refused to deal with any country that was not Communist",
      "It had no influence, because Mao and Zhou never spoke of revolution or of imperialism",
-     "It mattered only after 1978, when Deng tried to spread communism through all of Asia",
-     "It mattered in language and alliances, but security and national interest often decided action"
+     "It mattered in language and alliances, but security and national interest often decided action",
+     "It mattered only after 1978, when Deng tried to spread communism through all of Asia"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Why did contact with foreigners so often lead to upheaval inside China?",
     "options": [
      "Trade made all Chinese people rich, and they no longer felt any need for a government",
-     "Foreigners always chose the ruler, and so there was a new dynasty after every treaty",
      "Defeat and humiliation made rulers look weak and new ideas offered other ways to govern",
+     "Foreigners always chose the ruler, and so there was a new dynasty after every treaty",
      "Foreign armies stayed in every village, and so peasants had no choice but to rebel"
     ],
-    "answer": 2
+    "answer": 1
    },
    {
     "q": "Which overall judgement on China and the world from 1839 to 1989 is best supported?",
     "options": [
-     "China ignored the outside world in the whole period, and other countries showed little interest in it",
      "Resisting or copying the outside world was a constant dilemma that each ruler answered in a different way",
+     "China ignored the outside world in the whole period, and other countries showed little interest in it",
      "China welcomed foreign influence at all times, and opposition came only from a few monks and students",
      "Relations with foreigners improved steadily each year, with no break from the First Opium War onwards"
     ],
-    "answer": 1
+    "answer": 0
    }
   ]
  },
@@ -80943,200 +84506,200 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
     "options": [
      "Shanghai",
      "Tianjin",
-     "Hong Kong",
-     "Canton (Guangzhou)"
+     "Canton (Guangzhou)",
+     "Hong Kong"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What was the group of Chinese merchants with the sole right to trade with foreigners called?",
     "options": [
      "The Zongli Yamen",
-     "The Grand Council",
      "The Cohong",
+     "The Grand Council",
      "The Banners"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which British envoy failed to win trade rights on a mission to the emperor in 1793?",
-    "options": [
-     "Lord Amherst",
-     "Lord Macartney",
-     "Lord Napier",
-     "Lord Elgin"
     ],
     "answer": 1
    },
    {
-    "q": "Which company lost its monopoly of British trade with China in 1834?",
+    "q": "Which British envoy failed to win trade rights on a mission to the emperor in 1793?",
     "options": [
-     "The East India Company",
-     "The Hudson's Bay Company",
-     "Jardine, Matheson and Company",
-     "The Royal African Company"
+     "Lord Macartney",
+     "Lord Amherst",
+     "Lord Napier",
+     "Lord Elgin"
     ],
     "answer": 0
+   },
+   {
+    "q": "Which company lost its monopoly of British trade with China in 1834?",
+    "options": [
+     "The Hudson's Bay Company",
+     "Jardine, Matheson and Company",
+     "The Royal African Company",
+     "The East India Company"
+    ],
+    "answer": 3
    },
    {
     "q": "Where was most of the opium sold in China grown?",
     "options": [
      "Hong Kong",
      "Egypt",
-     "Burma",
-     "British India"
+     "British India",
+     "Burma"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which emperor ruled China during the First Opium War?",
     "options": [
      "Qianlong",
-     "Xianfeng",
      "Daoguang",
+     "Xianfeng",
      "Guangxu"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which official was sent to Canton in 1839 to stop the opium trade?",
-    "options": [
-     "Li Hongzhang",
-     "Lin Zexu",
-     "Zeng Guofan",
-     "Qishan"
     ],
     "answer": 1
    },
    {
-    "q": "What did Commissioner Lin do with over 20,000 chests of opium?",
+    "q": "Which official was sent to Canton in 1839 to stop the opium trade?",
     "options": [
-     "Destroyed them",
-     "Sold them to France",
-     "Sent them to Beijing",
-     "Returned them to India"
+     "Lin Zexu",
+     "Li Hongzhang",
+     "Zeng Guofan",
+     "Qishan"
     ],
     "answer": 0
+   },
+   {
+    "q": "What did Commissioner Lin do with over 20,000 chests of opium?",
+    "options": [
+     "Sold them to France",
+     "Sent them to Beijing",
+     "Returned them to India",
+     "Destroyed them"
+    ],
+    "answer": 3
    },
    {
     "q": "To which ruler did Lin write a letter that asked for an end to the trade?",
     "options": [
      "The Tsar of Russia",
      "The King of France",
-     "The Governor of Bengal",
-     "Queen Victoria"
+     "Queen Victoria",
+     "The Governor of Bengal"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which British official handed the merchants' opium over to Lin?",
     "options": [
      "Henry Pottinger",
-     "Lord Palmerston",
      "Charles Elliot",
-     "Robert Peel"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which British Foreign Secretary decided to send a force to China?",
-    "options": [
-     "Lord Aberdeen",
      "Lord Palmerston",
-     "Lord John Russell",
-     "George Canning"
+     "Robert Peel"
     ],
     "answer": 1
    },
    {
-    "q": "Which young MP attacked the war as \"unjust in its origin\"?",
+    "q": "Which British Foreign Secretary decided to send a force to China?",
     "options": [
-     "William Gladstone",
-     "Benjamin Disraeli",
-     "John Bright",
-     "Robert Peel"
+     "Lord Palmerston",
+     "Lord Aberdeen",
+     "Lord John Russell",
+     "George Canning"
     ],
     "answer": 0
+   },
+   {
+    "q": "Which young MP attacked the war as \"unjust in its origin\"?",
+    "options": [
+     "Benjamin Disraeli",
+     "John Bright",
+     "Robert Peel",
+     "William Gladstone"
+    ],
+    "answer": 3
    },
    {
     "q": "What was the iron steamship used with great effect by the British?",
     "options": [
      "Warrior",
      "Dreadnought",
-     "Victory",
-     "Nemesis"
+     "Nemesis",
+     "Victory"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which 1841 agreement was rejected by both governments?",
     "options": [
      "The Treaty of the Bogue",
-     "The Treaty of Tianjin",
      "The Convention of Chuanbi",
+     "The Treaty of Tianjin",
      "The Convention of Beijing"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which treaty ended the First Opium War?",
-    "options": [
-     "Shimonoseki",
-     "Nanjing",
-     "Tianjin",
-     "Wangxia"
     ],
     "answer": 1
    },
    {
-    "q": "In which year was that treaty signed?",
+    "q": "Which treaty ended the First Opium War?",
     "options": [
-     "1842",
-     "1839",
-     "1844",
-     "1860"
+     "Nanjing",
+     "Shimonoseki",
+     "Tianjin",
+     "Wangxia"
     ],
     "answer": 0
+   },
+   {
+    "q": "In which year was that treaty signed?",
+    "options": [
+     "1839",
+     "1844",
+     "1860",
+     "1842"
+    ],
+    "answer": 3
    },
    {
     "q": "Which island did China give up to Britain by the treaty?",
     "options": [
      "Taiwan",
      "Macao",
-     "Hainan",
-     "Hong Kong Island"
+     "Hong Kong Island",
+     "Hainan"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "How many ports were opened to British trade?",
     "options": [
      "One",
-     "Ten",
      "Five",
+     "Ten",
      "Fourteen"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which 1843 treaty gave Britain \"most favoured nation\" status?",
-    "options": [
-     "The Treaty of Shimonoseki",
-     "The Treaty of the Bogue",
-     "The Treaty of Wangxia",
-     "The Treaty of Versailles"
     ],
     "answer": 1
    },
    {
-    "q": "Which country gained similar rights by the Treaty of Wangxia in 1844?",
+    "q": "Which 1843 treaty gave Britain \"most favoured nation\" status?",
     "options": [
-     "The USA",
-     "Germany",
-     "Japan",
-     "Russia"
+     "The Treaty of the Bogue",
+     "The Treaty of Shimonoseki",
+     "The Treaty of Wangxia",
+     "The Treaty of Versailles"
     ],
     "answer": 0
+   },
+   {
+    "q": "Which country gained similar rights by the Treaty of Wangxia in 1844?",
+    "options": [
+     "Germany",
+     "Japan",
+     "Russia",
+     "The USA"
+    ],
+    "answer": 3
    }
   ],
   "amber": [
@@ -81145,200 +84708,200 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
     "options": [
      "As equal states whose envoys should live in the capital",
      "As trading partners who should set up their own laws in China",
-     "As allies who should help to defend the northern frontier",
-     "As lesser peoples who should bring tribute to the emperor"
+     "As lesser peoples who should bring tribute to the emperor",
+     "As allies who should help to defend the northern frontier"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Why were British merchants unhappy with the Canton system?",
     "options": [
      "They had to trade in all of the ports, all year round, and with thousands of merchants",
-     "They were allowed to buy silk and tea only if they agreed to live in Beijing as well",
      "They could trade in one port only, for part of the year, and through a few merchants",
+     "They were allowed to buy silk and tea only if they agreed to live in Beijing as well",
      "They were made to sell their cotton cloth to the emperor at a price that he had set"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why did British merchants turn to selling opium?",
-    "options": [
-     "China bought too many British goods, and opium was cheaper than tea to produce",
-     "China bought few British goods, and opium paid for the tea that Britain wanted",
-     "The emperor had asked for it as medicine for soldiers on the northern frontier",
-     "The British Parliament had ordered them to sell it in place of gold and silver"
     ],
     "answer": 1
    },
    {
-    "q": "How did the opium trade affect China's economy?",
+    "q": "Why did British merchants turn to selling opium?",
     "options": [
-     "Silver flowed out of China, which made taxes harder for peasants to pay",
-     "Silver flowed into China, which made peasants rich and ended their taxes",
-     "It had little effect, because opium was exchanged for rice and pottery",
-     "It helped farming, because farmers used opium to improve their harvests"
+     "China bought few British goods, and opium paid for the tea that Britain wanted",
+     "China bought too many British goods, and opium was cheaper than tea to produce",
+     "The emperor had asked for it as medicine for soldiers on the northern frontier",
+     "The British Parliament had ordered them to sell it in place of gold and silver"
     ],
     "answer": 0
+   },
+   {
+    "q": "How did the opium trade affect China's economy?",
+    "options": [
+     "Silver flowed into China, which made peasants rich and ended their taxes",
+     "It had little effect, because opium was exchanged for rice and pottery",
+     "It helped farming, because farmers used opium to improve their harvests",
+     "Silver flowed out of China, which made taxes harder for peasants to pay"
+    ],
+    "answer": 3
    },
    {
     "q": "What were the two sides of the debate at the Chinese court in 1836 to 1838?",
     "options": [
      "Making war on Britain at once, or giving it the whole of Canton",
      "Making opium in China only, or buying it from Russia instead",
-     "Making the emperor resign, or letting him keep his own supply",
-     "Making opium legal and taxing it, or stamping it out completely"
+     "Making opium legal and taxing it, or stamping it out completely",
+     "Making the emperor resign, or letting him keep his own supply"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "How did Lin force the foreign merchants to hand over their opium?",
     "options": [
      "He burned their ships in harbour and put their captains on trial for theft",
-     "He paid them twice what it was worth and gave them passes to go to Beijing",
      "He stopped trade and shut them inside their buildings for about six weeks",
+     "He paid them twice what it was worth and gave them passes to go to Beijing",
      "He asked the French navy to block the river until they agreed to his terms"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why did Elliot's promise of payment to the merchants matter?",
-    "options": [
-     "It turned a claim on the British government into a loss by private smugglers",
-     "It turned a loss by private smugglers into a claim on the British government",
-     "It persuaded the merchants to give up the opium trade for good",
-     "It persuaded Lin that Britain would pay for the damage in full"
     ],
     "answer": 1
    },
    {
-    "q": "What happened at Kowloon in July 1839 that made matters worse?",
+    "q": "Why did Elliot's promise of payment to the merchants matter?",
     "options": [
-     "British sailors killed a villager, and Elliot refused to hand them to Chinese justice",
-     "Chinese sailors killed a missionary, and Lin refused to hand them to British justice",
-     "British troops captured a fort, and Elliot refused to give it back to the emperor",
-     "Chinese troops burned a church, and Lin refused to pay for the cost of repairs"
+     "It turned a loss by private smugglers into a claim on the British government",
+     "It turned a claim on the British government into a loss by private smugglers",
+     "It persuaded the merchants to give up the opium trade for good",
+     "It persuaded Lin that Britain would pay for the damage in full"
     ],
     "answer": 0
+   },
+   {
+    "q": "What happened at Kowloon in July 1839 that made matters worse?",
+    "options": [
+     "Chinese sailors killed a missionary, and Lin refused to hand them to British justice",
+     "British troops captured a fort, and Elliot refused to give it back to the emperor",
+     "Chinese troops burned a church, and Lin refused to pay for the cost of repairs",
+     "British sailors killed a villager, and Elliot refused to hand them to Chinese justice"
+    ],
+    "answer": 3
    },
    {
     "q": "How did British ministers justify the war?",
     "options": [
      "They spoke of the need to sell more opium and to make addicts of the Chinese",
      "They spoke of the wish to make all of China into a colony ruled from India",
-     "They spoke of an old treaty that had promised them the port of Shanghai",
-     "They spoke of insult to the Crown, danger to British subjects and lost property"
+     "They spoke of insult to the Crown, danger to British subjects and lost property",
+     "They spoke of an old treaty that had promised them the port of Shanghai"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "How close was the vote on the war in the House of Commons in April 1840?",
     "options": [
      "The government won by two hundred votes",
-     "The government lost by nine votes",
      "The government won by nine votes",
+     "The government lost by nine votes",
      "There was no vote, because all agreed"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why were the Chinese forces so easily beaten?",
-    "options": [
-     "They had no soldiers in the south and had sent all of their ships to Japan",
-     "They had old guns, poor training and no answer to steamships in the rivers",
-     "They had modern guns but had run out of powder by the first month of war",
-     "They had agreed to lose in return for a large payment from the merchants"
     ],
     "answer": 1
    },
    {
-    "q": "What strategy brought the war to an end in 1842?",
+    "q": "Why were the Chinese forces so easily beaten?",
     "options": [
-     "British ships entered the Yangzi, cut the Grand Canal and threatened Nanjing",
-     "British troops marched overland from India and captured the city of Beijing",
-     "British agents persuaded the southern provinces to elect their own emperor",
-     "British ships blocked only Canton, and trade came to a stop within a week"
+     "They had old guns, poor training and no answer to steamships in the rivers",
+     "They had no soldiers in the south and had sent all of their ships to Japan",
+     "They had modern guns but had run out of powder by the first month of war",
+     "They had agreed to lose in return for a large payment from the merchants"
     ],
     "answer": 0
+   },
+   {
+    "q": "What strategy brought the war to an end in 1842?",
+    "options": [
+     "British troops marched overland from India and captured the city of Beijing",
+     "British agents persuaded the southern provinces to elect their own emperor",
+     "British ships blocked only Canton, and trade came to a stop within a week",
+     "British ships entered the Yangzi, cut the Grand Canal and threatened Nanjing"
+    ],
+    "answer": 3
    },
    {
     "q": "Why was Qishan disgraced in 1841?",
     "options": [
      "He had destroyed the opium without telling the emperor about it",
      "He had won a battle and then refused to give the emperor his report",
-     "He had fled to Britain with the money that was meant for the army",
-     "He had agreed to give up Hong Kong without the emperor's approval"
+     "He had agreed to give up Hong Kong without the emperor's approval",
+     "He had fled to Britain with the money that was meant for the army"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which matter was hardly mentioned in the Treaty of Nanjing?",
     "options": [
      "The size of the payment",
-     "The opening of new ports",
      "The future of the opium trade",
+     "The opening of new ports",
      "The end of the Cohong"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How much did China have to pay under the treaty?",
-    "options": [
-     "21 thousand silver dollars",
-     "21 million silver dollars",
-     "450 million ounces of silver",
-     "Nothing at all"
     ],
     "answer": 1
    },
    {
-    "q": "What did \"most favoured nation\" status mean?",
+    "q": "How much did China have to pay under the treaty?",
     "options": [
-     "Any right that China gave to another power would be given to Britain as well",
-     "Any goods that Britain sold in China would be bought by the emperor himself",
-     "Britain would be the only foreign country allowed to trade in any Chinese port",
-     "Britain would defend China against attack in return for the use of its ports"
+     "21 million silver dollars",
+     "21 thousand silver dollars",
+     "450 million ounces of silver",
+     "Nothing at all"
     ],
     "answer": 0
+   },
+   {
+    "q": "What did \"most favoured nation\" status mean?",
+    "options": [
+     "Any goods that Britain sold in China would be bought by the emperor himself",
+     "Britain would be the only foreign country allowed to trade in any Chinese port",
+     "Britain would defend China against attack in return for the use of its ports",
+     "Any right that China gave to another power would be given to Britain as well"
+    ],
+    "answer": 3
    },
    {
     "q": "Why did the war not settle relations between China and Britain?",
     "options": [
      "Trade grew so fast that merchants asked for new limits, and China demanded more treaties",
      "Britain gave back the ports within a year, and China then closed them to every nation",
-     "Britain had taken the whole coast, and the Chinese army had begun to train in Hong Kong",
-     "Trade did not grow as merchants had hoped, and Chinese officials resisted the treaties"
+     "Trade did not grow as merchants had hoped, and Chinese officials resisted the treaties",
+     "Britain had taken the whole coast, and the Chinese army had begun to train in Hong Kong"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "How did the war affect the standing of the Qing dynasty in the south?",
     "options": [
      "Victory made the Manchus popular and brought an end to all unrest until the Boxers in 1900",
-     "Defeat led to an election in Canton, in which a new Chinese dynasty was chosen by merchants",
      "Defeat made the Manchus look weak and added to the unrest that led to the Taiping Rebellion",
+     "Defeat led to an election in Canton, in which a new Chinese dynasty was chosen by merchants",
      "It had no effect, because the court told no one that there had been any fighting with Britain"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did the opening of Shanghai affect Canton?",
-    "options": [
-     "Trade doubled, and many porters and boatmen in the south became very wealthy",
-     "Trade moved away, and many porters and boatmen in the south lost their work",
-     "Trade stayed the same, because foreigners refused to use the port of Shanghai",
-     "Trade ended at once, because the British navy had destroyed Canton's harbour"
     ],
     "answer": 1
    },
    {
-    "q": "What did Chinese reformers such as Wei Yuan argue after the war?",
+    "q": "How did the opening of Shanghai affect Canton?",
     "options": [
-     "China should learn the superior techniques of the foreigners in order to control them",
-     "China should adopt Christianity and choose its rulers by election as the British did",
-     "China should close all of its ports and forget that the foreigners had ever existed",
-     "China should ask Britain to run its government until the army had been fully trained"
+     "Trade moved away, and many porters and boatmen in the south lost their work",
+     "Trade doubled, and many porters and boatmen in the south became very wealthy",
+     "Trade stayed the same, because foreigners refused to use the port of Shanghai",
+     "Trade ended at once, because the British navy had destroyed Canton's harbour"
     ],
     "answer": 0
+   },
+   {
+    "q": "What did Chinese reformers such as Wei Yuan argue after the war?",
+    "options": [
+     "China should adopt Christianity and choose its rulers by election as the British did",
+     "China should close all of its ports and forget that the foreigners had ever existed",
+     "China should ask Britain to run its government until the army had been fully trained",
+     "China should learn the superior techniques of the foreigners in order to control them"
+    ],
+    "answer": 3
    }
   ],
   "red": [
@@ -81347,100 +84910,100 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
     "options": [
      "It was not a cause, because the trade in opium had come to an end several years before 1839",
      "It was the only cause, because the two sides agreed on trade, on law and on diplomacy",
-     "It was an excuse invented by historians, because no opium was ever destroyed in Canton",
-     "It was the immediate cause, but trade limits and clashing ideas of diplomacy lay beneath it"
+     "It was the immediate cause, but trade limits and clashing ideas of diplomacy lay beneath it",
+     "It was an excuse invented by historians, because no opium was ever destroyed in Canton"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "How far was Lin Zexu responsible for the outbreak of war?",
     "options": [
      "He wanted war from the start, and he ordered an attack on British India in early 1839",
-     "He was not involved, because he had been sent into exile before the trouble had begun",
      "His firm action set off the crisis, but he was enforcing Chinese law against smugglers",
+     "He was not involved, because he had been sent into exile before the trouble had begun",
      "He tried to protect the smugglers, and it was the emperor who ordered the destruction"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What does the vote in Parliament in 1840 suggest?",
-    "options": [
-     "British opinion was united in support of the opium trade",
-     "British opinion was divided over the justice of the war",
-     "British opinion was united against any trade with Asia",
-     "British opinion had not yet been told about the crisis"
     ],
     "answer": 1
    },
    {
-    "q": "Why do some historians prefer the name \"First Anglo-Chinese War\"?",
+    "q": "What does the vote in Parliament in 1840 suggest?",
     "options": [
-     "They think that trade, status and diplomacy mattered more than opium alone",
-     "They think that the fighting took place in the Channel and not in China",
-     "They think that opium was not known in China until a much later period",
-     "They think that several other European powers fought beside the British"
+     "British opinion was divided over the justice of the war",
+     "British opinion was united in support of the opium trade",
+     "British opinion was united against any trade with Asia",
+     "British opinion had not yet been told about the crisis"
     ],
     "answer": 0
+   },
+   {
+    "q": "Why do some historians prefer the name \"First Anglo-Chinese War\"?",
+    "options": [
+     "They think that the fighting took place in the Channel and not in China",
+     "They think that opium was not known in China until a much later period",
+     "They think that several other European powers fought beside the British",
+     "They think that trade, status and diplomacy mattered more than opium alone"
+    ],
+    "answer": 3
    },
    {
     "q": "How \"unequal\" was the Treaty of Nanjing?",
     "options": [
      "China and Britain made the same concessions, and each of them gained the use of five ports",
      "Britain made most of the concessions, because it wanted to keep the emperor's friendship",
-     "Neither side made concessions, because the treaty only repeated the rules of the old system",
-     "China made all of the concessions under the threat of force and gained nothing but peace"
+     "China made all of the concessions under the threat of force and gained nothing but peace",
+     "Neither side made concessions, because the treaty only repeated the rules of the old system"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which was the most damaging long-term effect of the settlement?",
     "options": [
      "The loss of Hong Kong, which had been China's largest city before 1842",
-     "The payment of silver, which was not completed until the fall of the Qing",
      "The loss of legal and tariff control, which other powers then copied",
+     "The payment of silver, which was not completed until the fall of the Qing",
      "The end of the Cohong, which had governed the whole of southern China"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Did the war mark the start of modern Chinese history?",
-    "options": [
-     "It did, because nothing of any importance had changed in China during the previous thousand years",
-     "It opened an age of foreign pressure, but population growth and unrest were already changing China",
-     "It did not, because foreigners left China in 1842 and did not return until the twentieth century",
-     "It did not, because the emperor at once built a modern navy that kept all foreigners away"
     ],
     "answer": 1
    },
    {
-    "q": "Why did the Qing court fail to learn more from its defeat?",
+    "q": "Did the war mark the start of modern Chinese history?",
     "options": [
-     "Many officials saw it as a local setback on the coast, not as a threat to the whole system",
-     "Many officials had been killed, so that there was nobody left who could report the defeat",
-     "Many officials had moved to Britain, where they were being trained in Western methods",
-     "Many officials wanted the British to win, because they hoped to gain posts in Hong Kong"
+     "It opened an age of foreign pressure, but population growth and unrest were already changing China",
+     "It did, because nothing of any importance had changed in China during the previous thousand years",
+     "It did not, because foreigners left China in 1842 and did not return until the twentieth century",
+     "It did not, because the emperor at once built a modern navy that kept all foreigners away"
     ],
     "answer": 0
+   },
+   {
+    "q": "Why did the Qing court fail to learn more from its defeat?",
+    "options": [
+     "Many officials had been killed, so that there was nobody left who could report the defeat",
+     "Many officials had moved to Britain, where they were being trained in Western methods",
+     "Many officials wanted the British to win, because they hoped to gain posts in Hong Kong",
+     "Many officials saw it as a local setback on the coast, not as a threat to the whole system"
+    ],
+    "answer": 3
    },
    {
     "q": "Which argument best supports the view that Britain fought for free trade rather than for opium?",
     "options": [
      "The government of India earned a large part of its income from the sale of opium",
      "The treaty made China pay six million dollars for the opium that Lin had destroyed",
-     "William Jardine advised Palmerston on how the war against China should be fought",
-     "Merchants and ministers had asked for open ports and fixed tariffs for many years"
+     "Merchants and ministers had asked for open ports and fixed tariffs for many years",
+     "William Jardine advised Palmerston on how the war against China should be fought"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which overall judgement on the First Opium War is best supported?",
     "options": [
      "A large war with small effects, because millions died but the two countries soon went back to old ways",
-     "A war that China won in the long run, because it kept control of its trade, its ports and its own courts",
      "A small war with large effects, because it exposed Qing weakness and set the pattern for later treaties",
+     "A war that China won in the long run, because it kept control of its trade, its ports and its own courts",
      "A war that was of interest only to merchants, because it had no influence on Chinese politics or society"
     ],
-    "answer": 2
+    "answer": 1
    }
   ]
  },
@@ -81450,506 +85013,506 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
    {
     "q": "In which province did the Boxer movement begin?",
     "options": [
-     "Shandong",
      "Guangdong",
      "Sichuan",
-     "Fujian"
+     "Fujian",
+     "Shandong"
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "What was the Chinese name of the Boxers?",
     "options": [
      "Guomindang",
      "Taiping",
-     "Tongmenghui",
-     "Yihetuan"
+     "Yihetuan",
+     "Tongmenghui"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What did \"I-ho ch'uan\", an early name of the movement, mean?",
     "options": [
      "Sons of the Yellow Dragon",
-     "Brothers of the White Lotus",
      "Righteous and Harmonious Fists",
+     "Brothers of the White Lotus",
      "Army of the Green Standard"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What did the Boxers believe that their rituals would do?",
-    "options": [
-     "Bring back the Ming at once",
-     "Protect them from bullets",
-     "Turn stones into silver",
-     "Make them speak all languages"
     ],
     "answer": 1
    },
    {
-    "q": "Which group of Chinese people did the Boxers attack most often?",
+    "q": "What did the Boxers believe that their rituals would do?",
     "options": [
-     "Christian converts",
-     "Buddhist monks",
-     "Manchu nobles",
-     "Confucian teachers"
+     "Protect them from bullets",
+     "Bring back the Ming at once",
+     "Turn stones into silver",
+     "Make them speak all languages"
     ],
     "answer": 0
+   },
+   {
+    "q": "Which group of Chinese people did the Boxers attack most often?",
+    "options": [
+     "Buddhist monks",
+     "Manchu nobles",
+     "Confucian teachers",
+     "Christian converts"
+    ],
+    "answer": 3
    },
    {
     "q": "Which European country seized Jiaozhou Bay in Shandong in 1897?",
     "options": [
      "Britain",
      "Russia",
-     "Italy",
-     "Germany"
+     "Germany",
+     "Italy"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which ruler carried out a coup in September 1898 that ended the reforms?",
     "options": [
      "The Guangxu Emperor",
-     "Prince Gong",
      "The Dowager Empress Cixi",
+     "Prince Gong",
      "General Yuan Shikai"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which slogan did many Boxers use?",
-    "options": [
-     "Land, bread and peace for all",
-     "Support the Qing, destroy the foreigner",
-     "Down with the Qing and the landlords",
-     "Science and democracy for China"
     ],
     "answer": 1
    },
    {
-    "q": "Which German envoy was killed in Beijing in June 1900?",
+    "q": "Which slogan did many Boxers use?",
     "options": [
-     "Clemens von Ketteler",
-     "Alfred von Waldersee",
-     "Claude MacDonald",
-     "Ernest Satow"
+     "Support the Qing, destroy the foreigner",
+     "Land, bread and peace for all",
+     "Down with the Qing and the landlords",
+     "Science and democracy for China"
     ],
     "answer": 0
+   },
+   {
+    "q": "Which German envoy was killed in Beijing in June 1900?",
+    "options": [
+     "Alfred von Waldersee",
+     "Claude MacDonald",
+     "Ernest Satow",
+     "Clemens von Ketteler"
+    ],
+    "answer": 3
    },
    {
     "q": "Which part of Beijing was besieged for 55 days?",
     "options": [
      "The Summer Palace",
      "The Forbidden City",
-     "The Temple of Heaven",
-     "The Legation Quarter"
+     "The Legation Quarter",
+     "The Temple of Heaven"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "On what date did Cixi declare war on the foreign powers?",
     "options": [
      "14 August 1900",
-     "7 September 1901",
      "21 June 1900",
+     "7 September 1901",
      "1 January 1900"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How many nations sent troops to relieve the legations?",
-    "options": [
-     "Three",
-     "Eight",
-     "Five",
-     "Twelve"
     ],
     "answer": 1
    },
    {
-    "q": "Which country sent the largest number of troops to the relief force of August 1900?",
+    "q": "How many nations sent troops to relieve the legations?",
     "options": [
-     "Japan",
-     "Italy",
-     "Austria-Hungary",
-     "The USA"
+     "Eight",
+     "Three",
+     "Five",
+     "Twelve"
     ],
     "answer": 0
+   },
+   {
+    "q": "Which country sent the largest number of troops to the relief force of August 1900?",
+    "options": [
+     "Italy",
+     "Austria-Hungary",
+     "The USA",
+     "Japan"
+    ],
+    "answer": 3
    },
    {
     "q": "When did foreign troops enter Beijing?",
     "options": [
      "June 1900",
      "December 1900",
-     "September 1901",
-     "August 1900"
+     "August 1900",
+     "September 1901"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "To which city did Cixi flee?",
     "options": [
      "Nanjing",
-     "Shanghai",
      "Xi'an",
+     "Shanghai",
      "Chongqing"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What was the peace settlement of September 1901 called?",
-    "options": [
-     "The Treaty of Nanjing",
-     "The Boxer Protocol",
-     "The Open Door Notes",
-     "The Treaty of Portsmouth"
     ],
     "answer": 1
    },
    {
-    "q": "How large was the payment that China had to make?",
+    "q": "What was the peace settlement of September 1901 called?",
     "options": [
-     "450 million taels of silver",
-     "21 million taels of silver",
-     "45 thousand taels of silver",
-     "No payment was demanded"
+     "The Boxer Protocol",
+     "The Treaty of Nanjing",
+     "The Open Door Notes",
+     "The Treaty of Portsmouth"
     ],
     "answer": 0
+   },
+   {
+    "q": "How large was the payment that China had to make?",
+    "options": [
+     "21 million taels of silver",
+     "45 thousand taels of silver",
+     "No payment was demanded",
+     "450 million taels of silver"
+    ],
+    "answer": 3
    },
    {
     "q": "Which country used the crisis to occupy Manchuria?",
     "options": [
      "Japan",
      "Britain",
-     "France",
-     "Russia"
+     "Russia",
+     "France"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which American Secretary of State issued the Open Door Notes?",
     "options": [
      "William McKinley",
-     "Theodore Roosevelt",
      "John Hay",
+     "Theodore Roosevelt",
      "Elihu Root"
     ],
-    "answer": 2
+    "answer": 1
    },
    {
     "q": "Which great northern port was captured by allied troops in July 1900?",
     "options": [
-     "Shanghai",
      "Tianjin",
+     "Shanghai",
      "Dalian",
      "Ningbo"
     ],
-    "answer": 1
+    "answer": 0
    }
   ],
   "amber": [
    {
     "q": "How did natural disasters help the Boxers to grow?",
     "options": [
-     "Floods of the Yellow River and then drought left many young men hungry and without work",
      "Earthquakes in the south and then plague left many foreign merchants without any homes",
      "Good rains and rich harvests gave young men the time and money to train as fighters",
-     "Heavy snow closed the railways and gave the young men paid work as porters in the ports"
+     "Heavy snow closed the railways and gave the young men paid work as porters in the ports",
+     "Floods of the Yellow River and then drought left many young men hungry and without work"
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "Why were Christian missionaries resented?",
     "options": [
      "They refused to learn Chinese, stayed inside the ports and were protected by the Boxers",
      "They paid high taxes to the local officials and bought up most of the farms in Shandong",
-     "They supported the old religion of the villages and asked the emperor to expel converts",
-     "They interfered in lawsuits, rejected village rites and were protected by foreign power"
+     "They interfered in lawsuits, rejected village rites and were protected by foreign power",
+     "They supported the old religion of the villages and asked the emperor to expel converts"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "How did railways and steamships add to the anger?",
     "options": [
      "They gave boatmen and porters high wages and were said to bring good luck to the villages",
-     "They carried only opium to the north and had been paid for by the taxes of the converts",
      "They put boatmen and porters out of work and were said to disturb the spirits of the land",
+     "They carried only opium to the north and had been paid for by the taxes of the converts",
      "They were built by the emperor alone and had been kept secret from all foreign powers"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did defeat by Japan in 1895 prepare the way for the Boxers?",
-    "options": [
-     "It showed the strength of China and ended all of the leases and spheres of influence",
-     "It showed the weakness of China and began a rush for leases and spheres of influence",
-     "It brought Japanese missionaries to Shandong who trained the first Boxer groups",
-     "It led the court to spend its money on new schools for the villagers of the north"
     ],
     "answer": 1
    },
    {
-    "q": "What was the effect of the coup of 1898 on policy towards foreigners?",
+    "q": "How did defeat by Japan in 1895 prepare the way for the Boxers?",
     "options": [
-     "Conservatives who hated foreign influence gained power at court",
-     "Reformers who admired foreign ideas gained full power at court",
-     "Foreign advisers were brought in to run each government ministry",
-     "The court moved to Shanghai to be closer to the foreign bankers"
+     "It showed the weakness of China and began a rush for leases and spheres of influence",
+     "It showed the strength of China and ended all of the leases and spheres of influence",
+     "It brought Japanese missionaries to Shandong who trained the first Boxer groups",
+     "It led the court to spend its money on new schools for the villagers of the north"
     ],
     "answer": 0
+   },
+   {
+    "q": "What was the effect of the coup of 1898 on policy towards foreigners?",
+    "options": [
+     "Reformers who admired foreign ideas gained full power at court",
+     "Foreign advisers were brought in to run each government ministry",
+     "The court moved to Shanghai to be closer to the foreign bankers",
+     "Conservatives who hated foreign influence gained power at court"
+    ],
+    "answer": 3
    },
    {
     "q": "Why did the court change its mind about the Boxers?",
     "options": [
      "Some officials saw them as Christians who could be used to calm the foreigners",
      "The emperor had trained them in secret and had chosen each of their leaders",
-     "The Boxers had captured the palace and had put a new emperor on the throne",
-     "Some officials saw them as loyal fighters who could be used against foreigners"
+     "Some officials saw them as loyal fighters who could be used against foreigners",
+     "The Boxers had captured the palace and had put a new emperor on the throne"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "How had Yuan Shikai treated the Boxers as governor of Shandong?",
     "options": [
      "He supported them, and many joined his New Army",
-     "He ignored them, and they left for the far west",
      "He suppressed them, and many moved north into Zhili",
+     "He ignored them, and they left for the far west",
      "He paid them, and they guarded the missionaries"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What decided Cixi to declare war in June 1900?",
-    "options": [
-     "Allied ships had left the Dagu forts, and she was told that the powers had agreed to go home",
-     "Allied ships had demanded the Dagu forts, and she was told that the powers wanted to remove her",
-     "The Boxers had captured Shanghai, and she was told that all of the foreigners had been killed",
-     "Japan had promised to help her, and she was told that its troops would land within the week"
     ],
     "answer": 1
    },
    {
-    "q": "Why was there little fighting in the south-east?",
+    "q": "What decided Cixi to declare war in June 1900?",
     "options": [
-     "Governors there ignored the declaration of war and made their own deal with the powers",
-     "Governors there led the fighting and had driven out all of the foreigners by early June",
-     "The Boxers there were stronger and had already killed all of the officials of the Qing",
-     "Foreign troops there had taken every city and had put the governors on trial at Canton"
+     "Allied ships had demanded the Dagu forts, and she was told that the powers wanted to remove her",
+     "Allied ships had left the Dagu forts, and she was told that the powers had agreed to go home",
+     "The Boxers had captured Shanghai, and she was told that all of the foreigners had been killed",
+     "Japan had promised to help her, and she was told that its troops would land within the week"
     ],
     "answer": 0
+   },
+   {
+    "q": "Why was there little fighting in the south-east?",
+    "options": [
+     "Governors there led the fighting and had driven out all of the foreigners by early June",
+     "The Boxers there were stronger and had already killed all of the officials of the Qing",
+     "Foreign troops there had taken every city and had put the governors on trial at Canton",
+     "Governors there ignored the declaration of war and made their own deal with the powers"
+    ],
+    "answer": 3
    },
    {
     "q": "Why did the defenders of the legations survive?",
     "options": [
      "The siege was very short, because the relief force had arrived on the first day by railway",
      "The Boxers had no numbers, because only a few dozen of them had been able to reach Beijing",
-     "The defenders had heavy artillery, because each country had sent its best guns before June",
-     "The siege was half-hearted, because leading generals such as Ronglu did not press the attack"
+     "The siege was half-hearted, because leading generals such as Ronglu did not press the attack",
+     "The defenders had heavy artillery, because each country had sent its best guns before June"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What happened to the first relief force under Admiral Seymour?",
     "options": [
      "It reached Beijing in three days and ended the siege in June",
-     "It was sunk by the Chinese navy before it could reach land",
      "It was forced back by Boxers and Chinese troops in June 1900",
+     "It was sunk by the Chinese navy before it could reach land",
      "It changed sides and joined the Boxers at the Dagu forts"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did foreign troops behave after they took Beijing?",
-    "options": [
-     "They repaired palaces and homes, and gave food to many of the families of the Boxers",
-     "They looted palaces and homes, and killed many people who had no link with the Boxers",
-     "They left within a day, and let Chinese officials look for the leaders of the Boxers",
-     "They stayed in their camps, and were forbidden to enter any part of the capital"
     ],
     "answer": 1
    },
    {
-    "q": "What did the Boxer Protocol demand apart from money?",
+    "q": "How did foreign troops behave after they took Beijing?",
     "options": [
-     "Executions of officials, foreign guards in Beijing and an end to the Dagu forts",
-     "Free elections, a new emperor in Beijing and an end to the old examinations",
-     "The sale of Manchuria, British rule in Tibet and an end to the treaty ports",
-     "The return of Hong Kong, a Chinese navy and an end to all the foreign loans"
+     "They looted palaces and homes, and killed many people who had no link with the Boxers",
+     "They repaired palaces and homes, and gave food to many of the families of the Boxers",
+     "They left within a day, and let Chinese officials look for the leaders of the Boxers",
+     "They stayed in their camps, and were forbidden to enter any part of the capital"
     ],
     "answer": 0
+   },
+   {
+    "q": "What did the Boxer Protocol demand apart from money?",
+    "options": [
+     "Free elections, a new emperor in Beijing and an end to the old examinations",
+     "The sale of Manchuria, British rule in Tibet and an end to the treaty ports",
+     "The return of Hong Kong, a Chinese navy and an end to all the foreign loans",
+     "Executions of officials, foreign guards in Beijing and an end to the Dagu forts"
+    ],
+    "answer": 3
    },
    {
     "q": "How was the payment to be made?",
     "options": [
      "In one year without interest, from the sale of the palaces",
      "Over five years with interest, from the farms of the Boxers",
-     "In goods without interest, from the tea fields of the south",
-     "Over 39 years with interest, from customs and salt taxes"
+     "Over 39 years with interest, from customs and salt taxes",
+     "In goods without interest, from the tea fields of the south"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Why did the powers not divide China up after 1901?",
     "options": [
      "They trusted each other fully and had agreed that China should become a strong power",
-     "They had been defeated in battle and could no longer keep any troops in East Asia",
      "They distrusted each other and preferred a weak Chinese government that would pay them",
+     "They had been defeated in battle and could no longer keep any troops in East Asia",
      "They had lost all interest in trade with China and wished to spend more on Africa"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did the crisis affect relations between Russia and Japan?",
-    "options": [
-     "Russia's troops left Manchuria, and the two countries became allies",
-     "Russia's troops stayed in Manchuria, and rivalry led to war in 1904",
-     "Japan gave Korea to Russia, and the two countries divided up China",
-     "Japan stayed neutral, and Russia took over Korea without any war"
     ],
     "answer": 1
    },
    {
-    "q": "How did the crisis affect reform in China?",
+    "q": "How did the crisis affect relations between Russia and Japan?",
     "options": [
-     "Cixi accepted changes that she had blocked in 1898, such as new schools and a modern army",
-     "Cixi refused all changes, and she brought back the Boxers as the new national army in 1902",
-     "The Guangxu Emperor returned to power and carried out the reforms that he had begun in 1898",
-     "The foreign powers wrote a democratic constitution, and elections were held during 1901"
+     "Russia's troops stayed in Manchuria, and rivalry led to war in 1904",
+     "Russia's troops left Manchuria, and the two countries became allies",
+     "Japan gave Korea to Russia, and the two countries divided up China",
+     "Japan stayed neutral, and Russia took over Korea without any war"
     ],
     "answer": 0
+   },
+   {
+    "q": "How did the crisis affect reform in China?",
+    "options": [
+     "Cixi refused all changes, and she brought back the Boxers as the new national army in 1902",
+     "The Guangxu Emperor returned to power and carried out the reforms that he had begun in 1898",
+     "The foreign powers wrote a democratic constitution, and elections were held during 1901",
+     "Cixi accepted changes that she had blocked in 1898, such as new schools and a modern army"
+    ],
+    "answer": 3
    },
    {
     "q": "Why did many Chinese people turn against the dynasty after 1901?",
     "options": [
      "It looked like a friend of the peasants, refusing to pay foreigners",
      "It had moved the capital to Xi'an and left the north without officials",
-     "It had handed the throne to a Chinese family that was hated by all",
-     "It looked like a tool of the foreigners, collecting taxes to pay them"
+     "It looked like a tool of the foreigners, collecting taxes to pay them",
+     "It had handed the throne to a Chinese family that was hated by all"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What did Western newspapers report about the siege in July 1900?",
     "options": [
      "True stories that all of the foreigners had been released",
-     "False stories that the Boxers had surrendered to the British",
      "False stories that all of the foreigners had been massacred",
+     "False stories that the Boxers had surrendered to the British",
      "True stories that Cixi was protecting the envoys in person"
     ],
-    "answer": 2
+    "answer": 1
    },
    {
     "q": "How did the Open Door policy relate to the crisis?",
     "options": [
-     "The USA asked the powers to divide China and to give it Shandong",
      "The USA asked the powers to keep China whole and its trade open to all",
+     "The USA asked the powers to divide China and to give it Shandong",
      "The USA told China to close its doors to all trade except its own",
      "The USA told the Boxers to open the gates of the legations at once"
     ],
-    "answer": 1
+    "answer": 0
    }
   ],
   "red": [
    {
     "q": "Which best explains the origins of the Boxer movement?",
     "options": [
-     "Local hardship and quarrels with Christians in Shandong, made worse by foreign aggression",
      "A plan made at court by Cixi, who chose its leaders and paid for its weapons from 1895",
      "A reform movement of students in Beijing, who had read Western books on politics",
-     "A revolt of the southern provinces, which wished to restore the Ming to the throne"
+     "A revolt of the southern provinces, which wished to restore the Ming to the throne",
+     "Local hardship and quarrels with Christians in Shandong, made worse by foreign aggression"
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "Were the Boxers rebels or loyalists?",
     "options": [
      "They fought to remove the dynasty from the start, and the court never gave them any support",
      "They were regular soldiers of the emperor, and all of them were under his officers' command",
-     "They had no political views, and attacked Chinese officials and foreigners in equal numbers",
-     "They began outside the law but supported the dynasty, and the court then took up their cause"
+     "They began outside the law but supported the dynasty, and the court then took up their cause",
+     "They had no political views, and attacked Chinese officials and foreigners in equal numbers"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "How far was Cixi responsible for the disaster of 1900?",
     "options": [
      "She had no responsibility, because the emperor ruled alone and had sent her away from Beijing",
-     "She was fully responsible, because she had founded the movement and led its attacks in person",
      "She made the fatal choice for war, but under great pressure from court, crowd and foreign ships",
+     "She was fully responsible, because she had founded the movement and led its attacks in person",
      "She had little responsibility, because war had been declared by governors in the south-east"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why is the south-east's refusal to fight so significant?",
-    "options": [
-     "It showed that the Boxers had more support in the south than they had in the north",
-     "It showed that central power was breaking down and that governors could act for themselves",
-     "It showed that foreign powers had no interest in the trade of Shanghai and the Yangzi",
-     "It showed that Cixi's orders were obeyed exactly in every one of the Chinese provinces"
     ],
     "answer": 1
    },
    {
-    "q": "What was the most serious long-term result of the crisis for the Qing?",
+    "q": "Why is the south-east's refusal to fight so significant?",
     "options": [
-     "Debt and lost authority left the dynasty dependent on late and risky reform",
-     "Loss of the south-east left the dynasty with no land outside Beijing itself",
-     "The death of Cixi in the siege left the dynasty without any experienced ruler",
-     "The loss of the army left the dynasty unable to prevent a Japanese conquest"
+     "It showed that central power was breaking down and that governors could act for themselves",
+     "It showed that the Boxers had more support in the south than they had in the north",
+     "It showed that foreign powers had no interest in the trade of Shanghai and the Yangzi",
+     "It showed that Cixi's orders were obeyed exactly in every one of the Chinese provinces"
     ],
     "answer": 0
+   },
+   {
+    "q": "What was the most serious long-term result of the crisis for the Qing?",
+    "options": [
+     "Loss of the south-east left the dynasty with no land outside Beijing itself",
+     "The death of Cixi in the siege left the dynasty without any experienced ruler",
+     "The loss of the army left the dynasty unable to prevent a Japanese conquest",
+     "Debt and lost authority left the dynasty dependent on late and risky reform"
+    ],
+    "answer": 3
    },
    {
     "q": "How should eyewitness accounts from the legations be judged?",
     "options": [
      "They are the best source on the Boxers' motives because the writers had joined them",
      "They are of no use because all of the writers had left Beijing before the siege",
-     "They are fully balanced because Chinese and foreign writers agreed on every point",
-     "They are vivid and useful on the siege but know little of the Boxers' own motives"
+     "They are vivid and useful on the siege but know little of the Boxers' own motives",
+     "They are fully balanced because Chinese and foreign writers agreed on every point"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Can the Boxers be called nationalists?",
     "options": [
      "Fully, because they had a written programme for a modern Chinese republic with a parliament",
-     "Not at all, because most of their members were foreigners who had settled in the north",
      "Partly, because they defended China against foreigners, though in the language of village religion",
+     "Not at all, because most of their members were foreigners who had settled in the north",
      "Partly, because they wanted democracy, though they also wished to protect the missionaries"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How important was foreign imperialism as a cause?",
-    "options": [
-     "It was unimportant, because there were no foreigners at all in northern China at any time before 1900",
-     "It was vital, because leases, missions and threats turned local anger into a movement against foreigners",
-     "It was the only cause, because there had been no hardship or conflict in the villages of the region",
-     "It was helpful, because foreign aid had brought prosperity and peace to the villages of Shandong"
     ],
     "answer": 1
    },
    {
-    "q": "Did the uprising save China from being divided?",
+    "q": "How important was foreign imperialism as a cause?",
     "options": [
-     "It showed the powers how costly direct rule would be, though their rivalry mattered as much",
-     "It did, because the Boxers defeated the eight powers and forced them to sign a treaty",
-     "It did not, because China was divided into eight colonies by the Protocol of 1901",
-     "It had no bearing on this, because the powers had never thought of dividing China up"
+     "It was vital, because leases, missions and threats turned local anger into a movement against foreigners",
+     "It was unimportant, because there were no foreigners at all in northern China at any time before 1900",
+     "It was the only cause, because there had been no hardship or conflict in the villages of the region",
+     "It was helpful, because foreign aid had brought prosperity and peace to the villages of Shandong"
     ],
     "answer": 0
+   },
+   {
+    "q": "Did the uprising save China from being divided?",
+    "options": [
+     "It did, because the Boxers defeated the eight powers and forced them to sign a treaty",
+     "It did not, because China was divided into eight colonies by the Protocol of 1901",
+     "It had no bearing on this, because the powers had never thought of dividing China up",
+     "It showed the powers how costly direct rule would be, though their rivalry mattered as much"
+    ],
+    "answer": 3
    },
    {
     "q": "Which overall judgement on the Boxer crisis is best supported?",
     "options": [
      "A well-planned revolution that ended foreign power in China and brought in a modern republic",
      "A minor riot in a distant province that was quickly forgotten by the court and the powers alike",
-     "A victory for reformers at court that made the Qing dynasty stronger than it had been since 1839",
-     "A desperate protest against foreign power that ended by increasing it and weakening the dynasty"
+     "A desperate protest against foreign power that ended by increasing it and weakening the dynasty",
+     "A victory for reformers at court that made the Qing dynasty stronger than it had been since 1839"
     ],
-    "answer": 3
+    "answer": 2
    }
   ]
  },
@@ -81959,506 +85522,506 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
    {
     "q": "Who wrote the play \"Hai Rui Dismissed from Office\"?",
     "options": [
-     "Yao Wenyuan",
      "Wu Han",
+     "Yao Wenyuan",
      "Lao She",
      "Deng Tuo"
     ],
-    "answer": 1
+    "answer": 0
    },
    {
     "q": "Who wrote the newspaper attack on the Hai Rui play in November 1965?",
     "options": [
-     "Yao Wenyuan",
      "Wu Han",
      "Peng Zhen",
-     "Lu Dingyi"
+     "Lu Dingyi",
+     "Yao Wenyuan"
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "In which year did the Cultural Revolution begin?",
     "options": [
      "1949",
      "1958",
-     "1976",
-     "1966"
+     "1966",
+     "1976"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Who were the Red Guards?",
     "options": [
      "Soldiers of the USSR",
-     "Guards at the emperor's palace",
      "Young people who supported Mao",
+     "Guards at the emperor's palace",
      "Workers from Taiwan"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What was the Little Red Book?",
-    "options": [
-     "A list of enemies of the party",
-     "A book of Mao's sayings",
-     "A school history book",
-     "A novel about the Civil War"
     ],
     "answer": 1
    },
    {
-    "q": "What were the \"four olds\"?",
+    "q": "What was the Little Red Book?",
     "options": [
-     "Old ideas, culture, customs and habits",
-     "Old men, women, soldiers and leaders",
-     "Old temples, books, songs and food",
-     "Old laws, taxes, coins and maps"
+     "A book of Mao's sayings",
+     "A list of enemies of the party",
+     "A school history book",
+     "A novel about the Civil War"
     ],
     "answer": 0
+   },
+   {
+    "q": "What were the \"four olds\"?",
+    "options": [
+     "Old men, women, soldiers and leaders",
+     "Old temples, books, songs and food",
+     "Old laws, taxes, coins and maps",
+     "Old ideas, culture, customs and habits"
+    ],
+    "answer": 3
    },
    {
     "q": "Who was Mao's wife, who led attacks on old culture?",
     "options": [
      "Soong Mei-ling",
      "Wang Guangmei",
-     "Deng Yingchao",
-     "Jiang Qing"
+     "Jiang Qing",
+     "Deng Yingchao"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which head of state was removed in the Cultural Revolution and died in prison in 1969?",
     "options": [
      "Zhou Enlai",
-     "Lin Biao",
      "Liu Shaoqi",
+     "Lin Biao",
      "Peng Zhen"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Who was named as Mao's successor in 1969?",
-    "options": [
-     "Deng Xiaoping",
-     "Lin Biao",
-     "Liu Shaoqi",
-     "Zhou Enlai"
     ],
     "answer": 1
    },
    {
-    "q": "How did Lin Biao die in 1971?",
+    "q": "Who was named as Mao's successor in 1969?",
     "options": [
-     "In a plane crash in Mongolia",
-     "In a prison in Beijing",
-     "In a battle in Korea",
-     "In hospital in Moscow"
+     "Lin Biao",
+     "Deng Xiaoping",
+     "Liu Shaoqi",
+     "Zhou Enlai"
     ],
     "answer": 0
+   },
+   {
+    "q": "How did Lin Biao die in 1971?",
+    "options": [
+     "In a prison in Beijing",
+     "In a battle in Korea",
+     "In hospital in Moscow",
+     "In a plane crash in Mongolia"
+    ],
+    "answer": 3
    },
    {
     "q": "What was \"Up to the mountains and down to the villages\"?",
     "options": [
      "A plan to build roads in Tibet",
      "A march by the PLA in the Civil War",
-     "A holiday scheme for workers",
-     "A campaign that sent city youths to the countryside"
+     "A campaign that sent city youths to the countryside",
+     "A holiday scheme for workers"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Who took over from Mao in 1976?",
     "options": [
      "Lin Biao",
-     "Jiang Qing",
      "Hua Guofeng",
+     "Jiang Qing",
      "Liu Shaoqi"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How many people were in the \"Gang\" arrested in October 1976?",
-    "options": [
-     "Two",
-     "Four",
-     "Ten",
-     "Seven"
     ],
     "answer": 1
    },
    {
-    "q": "What did Mao do in July 1966 to show that he was fit and strong?",
+    "q": "How many people were in the \"Gang\" arrested in October 1976?",
     "options": [
-     "He swam in the Yangtze River",
-     "He climbed the Great Wall",
-     "He rode a horse to Beijing",
-     "He ran in a race"
+     "Four",
+     "Two",
+     "Ten",
+     "Seven"
     ],
     "answer": 0
+   },
+   {
+    "q": "What did Mao do in July 1966 to show that he was fit and strong?",
+    "options": [
+     "He climbed the Great Wall",
+     "He rode a horse to Beijing",
+     "He ran in a race",
+     "He swam in the Yangtze River"
+    ],
+    "answer": 3
    },
    {
     "q": "Where did Mao greet huge rallies of Red Guards in 1966?",
     "options": [
      "The Summer Palace",
      "The port of Shanghai",
-     "Lushan",
-     "Tiananmen Square"
+     "Tiananmen Square",
+     "Lushan"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What was a struggle session?",
     "options": [
      "A training exercise for the PLA",
-     "A lesson in farming for students",
      "A meeting where a person was accused and humiliated",
+     "A lesson in farming for students",
      "A debate between party leaders"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What did Mao call people in the party who wanted capitalism?",
-    "options": [
-     "Red Guards",
-     "Capitalist roaders",
-     "Barefoot doctors",
-     "Speak bitterness men"
     ],
     "answer": 1
    },
    {
-    "q": "What happened to schools and universities in 1966?",
+    "q": "What did Mao call people in the party who wanted capitalism?",
     "options": [
-     "Most of them were closed",
-     "Most of them were made larger",
-     "They were given to the Church",
-     "They were opened to foreigners"
+     "Capitalist roaders",
+     "Red Guards",
+     "Barefoot doctors",
+     "Speak bitterness men"
     ],
     "answer": 0
+   },
+   {
+    "q": "What happened to schools and universities in 1966?",
+    "options": [
+     "Most of them were made larger",
+     "They were given to the Church",
+     "They were opened to foreigners",
+     "Most of them were closed"
+    ],
+    "answer": 3
    },
    {
     "q": "Which group did Mao use to bring back order in 1967–68?",
     "options": [
      "The Red Guards",
      "The Nationalists",
-     "The Soviet army",
-     "The PLA"
+     "The PLA",
+     "The Soviet army"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which leader was sent to work in a tractor factory and later returned to power?",
     "options": [
      "Liu Shaoqi",
-     "Lin Biao",
      "Deng Xiaoping",
+     "Lin Biao",
      "Peng Dehuai"
     ],
-    "answer": 2
+    "answer": 1
    }
   ],
   "amber": [
    {
     "q": "Why did Mao dislike the reforms of Liu and Deng?",
     "options": [
-     "He thought that they were not giving peasants enough freedom",
      "He thought that they were taking China back towards capitalism",
+     "He thought that they were not giving peasants enough freedom",
      "He thought that they had been ordered to do this by the USSR",
      "He thought that they would make another famine more likely"
     ],
-    "answer": 1
+    "answer": 0
    },
    {
     "q": "How did a play about Hai Rui help to start the Cultural Revolution?",
     "options": [
-     "It was attacked as a hidden criticism of Mao's treatment of Peng Dehuai",
      "It praised the Red Guards and was shown in every city",
      "It was written by Jiang Qing to attack the memory of Stalin",
-     "It called on workers to strike against the party's rule"
+     "It called on workers to strike against the party's rule",
+     "It was attacked as a hidden criticism of Mao's treatment of Peng Dehuai"
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "How did the Socialist Education Movement reveal a split among the leaders?",
     "options": [
      "Mao used party work teams, while Liu wanted the masses to criticise the party",
      "Liu wanted to use the army, while Mao wanted to stop the movement at once",
-     "Mao wanted Soviet advisers, while Liu wanted to train Chinese teachers",
-     "Liu used party work teams, while Mao wanted the masses to criticise the party"
+     "Liu used party work teams, while Mao wanted the masses to criticise the party",
+     "Mao wanted Soviet advisers, while Liu wanted to train Chinese teachers"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "How did Lin Biao make the army more political?",
     "options": [
      "He made soldiers vote for their officers and join a trade union",
-     "He made soldiers read Western books and take exams in English",
      "He made soldiers study Mao's works and ended the use of ranks",
+     "He made soldiers read Western books and take exams in English",
      "He made soldiers leave politics alone and train only for war"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why did Mao rely on the army in these years?",
-    "options": [
-     "He feared an invasion by the armies of Taiwan alone",
-     "He felt that he had lost control of the party machine",
-     "He wanted to replace the farmers who had left the land",
-     "He had been elected as its commander in a secret vote"
     ],
     "answer": 1
    },
    {
-    "q": "What did the February Outline of 1966 try to do?",
+    "q": "Why did Mao rely on the army in these years?",
     "options": [
-     "Keep the argument about the play as an academic debate",
-     "Make the argument about the play into a mass campaign",
-     "Give Mao full power to dismiss any member of the Politburo",
-     "Give the army full power to close schools and newspapers"
+     "He felt that he had lost control of the party machine",
+     "He feared an invasion by the armies of Taiwan alone",
+     "He wanted to replace the farmers who had left the land",
+     "He had been elected as its commander in a secret vote"
     ],
     "answer": 0
+   },
+   {
+    "q": "What did the February Outline of 1966 try to do?",
+    "options": [
+     "Make the argument about the play into a mass campaign",
+     "Give Mao full power to dismiss any member of the Politburo",
+     "Give the army full power to close schools and newspapers",
+     "Keep the argument about the play as an academic debate"
+    ],
+    "answer": 3
    },
    {
     "q": "What did the \"16 May Circular\" of 1966 warn about?",
     "options": [
      "Enemies of the revolution hidden inside Taiwan",
      "A shortage of grain in the northern provinces",
-     "A plan by students to attack foreign embassies",
-     "Enemies of the revolution hidden inside the party"
+     "Enemies of the revolution hidden inside the party",
+     "A plan by students to attack foreign embassies"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "How did Lin Biao help Mao?",
     "options": [
      "He used the PLA to protect Liu and Deng from attack",
-     "He wrote to the USSR to ask for help against Mao",
      "He used the PLA to spread Mao's ideas and support him",
+     "He wrote to the USSR to ask for help against Mao",
      "He closed the newspapers that printed Mao's speeches"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why did Mao end the Red Guard movement in 1968?",
-    "options": [
-     "They had lost all interest in politics and gone back to school",
-     "Rival groups were fighting each other, and China was in chaos",
-     "They had joined with Liu Shaoqi and planned to attack Mao",
-     "They had been beaten by the army of the Soviet Union in the north"
     ],
     "answer": 1
    },
    {
-    "q": "What was the effect of the Cultural Revolution on industry?",
+    "q": "Why did Mao end the Red Guard movement in 1968?",
     "options": [
-     "Output fell in 1967–68, as workers fought and experts were removed",
-     "Output doubled in 1967–68, as workers and experts worked together",
-     "There was no effect, as the factories were all in private hands",
-     "All of the factories were closed, and none of them opened again"
+     "Rival groups were fighting each other, and China was in chaos",
+     "They had lost all interest in politics and gone back to school",
+     "They had joined with Liu Shaoqi and planned to attack Mao",
+     "They had been beaten by the army of the Soviet Union in the north"
     ],
     "answer": 0
+   },
+   {
+    "q": "What was the effect of the Cultural Revolution on industry?",
+    "options": [
+     "Output doubled in 1967–68, as workers and experts worked together",
+     "There was no effect, as the factories were all in private hands",
+     "All of the factories were closed, and none of them opened again",
+     "Output fell in 1967–68, as workers fought and experts were removed"
+    ],
+    "answer": 3
    },
    {
     "q": "Why did Mao turn against Lin Biao?",
     "options": [
      "He found that Lin had been working for the USA",
      "He was angry that Lin had lost the war in Vietnam",
-     "He wanted Lin to lead the Red Guards, but he refused",
-     "He feared that Lin was becoming too powerful"
+     "He feared that Lin was becoming too powerful",
+     "He wanted Lin to lead the Red Guards, but he refused"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What did \"permanent revolution\" mean to Mao?",
     "options": [
      "China must send troops to support revolts in other countries",
-     "Leaders should be changed by election every four years",
      "Class struggle must go on or the party would grow soft and corrupt",
+     "Leaders should be changed by election every four years",
      "The economy should be rebuilt from the start in each plan"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What was the message of Mao's poster \"Bombard the Headquarters\"?",
-    "options": [
-     "Attack the offices of foreign firms",
-     "Attack leaders in the party itself",
-     "Attack the army's main base in Beijing",
-     "Attack the Nationalists on Taiwan"
     ],
     "answer": 1
    },
    {
-    "q": "Why were the police told not to stop the Red Guards in 1966?",
+    "q": "What was the message of Mao's poster \"Bombard the Headquarters\"?",
     "options": [
-     "Mao wanted the attacks to spread without limits",
-     "The police had all been sent to the border with the USSR",
-     "The courts had ruled that the attacks were legal",
-     "The Red Guards had promised not to use violence"
+     "Attack leaders in the party itself",
+     "Attack the offices of foreign firms",
+     "Attack the army's main base in Beijing",
+     "Attack the Nationalists on Taiwan"
     ],
     "answer": 0
+   },
+   {
+    "q": "Why were the police told not to stop the Red Guards in 1966?",
+    "options": [
+     "The police had all been sent to the border with the USSR",
+     "The courts had ruled that the attacks were legal",
+     "The Red Guards had promised not to use violence",
+     "Mao wanted the attacks to spread without limits"
+    ],
+    "answer": 3
    },
    {
     "q": "How was Liu Shaoqi treated?",
     "options": [
      "He was sent abroad as an ambassador and never came home",
      "He was tried in public and shot in Tiananmen Square in 1966",
-     "He was sent to a factory and later returned to power",
-     "He was beaten, expelled from the party and died in prison in 1969"
+     "He was beaten, expelled from the party and died in prison in 1969",
+     "He was sent to a factory and later returned to power"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Why did Deng Xiaoping survive when Liu did not?",
     "options": [
      "He had left China for Moscow before the attacks began",
-     "He had led the Red Guards against Liu in 1966",
      "Mao saw him as useful and did not expel him from the party",
+     "He had led the Red Guards against Liu in 1966",
      "The PLA hid him in Tibet until the death of Mao"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What happened in Wuhan in July 1967?",
-    "options": [
-     "The Red Guards of the city gave up their weapons to the police",
-     "Local army units backed one faction and seized men sent from Beijing",
-     "Mao announced the end of the Cultural Revolution to a rally",
-     "Foreign diplomats were expelled after a fire at their embassy"
     ],
     "answer": 1
    },
    {
-    "q": "What was the \"Cleansing of the Class Ranks\" (1968 to 1971)?",
+    "q": "What happened in Wuhan in July 1967?",
     "options": [
-     "An army-led purge in which hundreds of thousands died",
-     "A campaign to improve public health in the villages",
-     "A plan to let the children of landlords join the party",
-     "A new exam system for entry to the universities"
+     "Local army units backed one faction and seized men sent from Beijing",
+     "The Red Guards of the city gave up their weapons to the police",
+     "Mao announced the end of the Cultural Revolution to a rally",
+     "Foreign diplomats were expelled after a fire at their embassy"
     ],
     "answer": 0
+   },
+   {
+    "q": "What was the \"Cleansing of the Class Ranks\" (1968 to 1971)?",
+    "options": [
+     "A campaign to improve public health in the villages",
+     "A plan to let the children of landlords join the party",
+     "A new exam system for entry to the universities",
+     "An army-led purge in which hundreds of thousands died"
+    ],
+    "answer": 3
    },
    {
     "q": "How were foreigners in China treated in 1967?",
     "options": [
      "All were ordered to join a Red Guard unit",
      "They were given protection and kept their schools",
-     "None were left, as all had gone home in 1949",
-     "Some were attacked, and the British embassy was burned"
+     "Some were attacked, and the British embassy was burned",
+     "None were left, as all had gone home in 1949"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "How many young people were sent to the countryside between 1967 and 1972?",
     "options": [
      "About 100,000",
-     "Fewer than one million",
      "More than 12 million",
+     "Fewer than one million",
      "Around 50 million"
     ],
-    "answer": 2
+    "answer": 1
    }
   ],
   "red": [
    {
     "q": "Which was Mao's most important motive for the Cultural Revolution?",
     "options": [
-     "He wanted to improve schools, and the Red Guards gave him a way to train teachers",
      "He wanted to regain power, and his ideas gave him a reason to attack his rivals",
+     "He wanted to improve schools, and the Red Guards gave him a way to train teachers",
      "He wanted to save old culture, and the party gave him the money that he needed",
      "He wanted to end communism, and young people gave him the support to do this"
     ],
-    "answer": 1
+    "answer": 0
    },
    {
     "q": "Why did Mao need the PLA both to start and to end the Cultural Revolution?",
     "options": [
-     "It supported the Red Guards at first and then crushed them when they went too far",
      "It fought the Red Guards at first and then helped them to take over the cities",
      "It stayed out of politics at first and then removed Mao from his post as leader",
-     "It was led by Liu at first and then by the Gang of Four after a vote in the party"
+     "It was led by Liu at first and then by the Gang of Four after a vote in the party",
+     "It supported the Red Guards at first and then crushed them when they went too far"
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "Which statement about the number of victims is best supported?",
     "options": [
      "Exact records show that fewer than one hundred people died in all",
      "No one died, because the Red Guards attacked only buildings and books",
-     "Everyone agrees that 45 million people died in the cities of China",
-     "Estimates vary widely, but at least several hundred thousand people died"
+     "Estimates vary widely, but at least several hundred thousand people died",
+     "Everyone agrees that 45 million people died in the cities of China"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Was Zhou Enlai an opponent or a supporter of the Cultural Revolution?",
     "options": [
      "He led the attack on Mao and was put in prison for it",
-     "He was the leader of the Red Guards in Shanghai",
      "He stayed loyal to Mao but tried to limit the damage",
+     "He was the leader of the Red Guards in Shanghai",
      "He had left politics and played no part in events"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which evidence best supports the view that power was Mao's main motive?",
-    "options": [
-     "He wrote many articles about the ideas of Marx",
-     "Those he blamed for his loss of influence were removed first",
-     "Schools and universities were closed for several years",
-     "He feared that the young had never known revolution"
     ],
     "answer": 1
    },
    {
-    "q": "Which evidence best supports the view that ideas mattered to Mao?",
+    "q": "Which evidence best supports the view that power was Mao's main motive?",
     "options": [
-     "He had warned since 1957 that the party was becoming a new ruling class",
-     "He appeared at eight mass rallies in Beijing in 1966",
-     "He let the PLA restore order once Liu had fallen",
-     "He allowed Deng to return to office in 1973"
+     "Those he blamed for his loss of influence were removed first",
+     "He wrote many articles about the ideas of Marx",
+     "Schools and universities were closed for several years",
+     "He feared that the young had never known revolution"
     ],
     "answer": 0
+   },
+   {
+    "q": "Which evidence best supports the view that ideas mattered to Mao?",
+    "options": [
+     "He appeared at eight mass rallies in Beijing in 1966",
+     "He let the PLA restore order once Liu had fallen",
+     "He allowed Deng to return to office in 1973",
+     "He had warned since 1957 that the party was becoming a new ruling class"
+    ],
+    "answer": 3
    },
    {
     "q": "Why did the terror of 1968 to 1971 kill more people than the Red Guards did?",
     "options": [
      "It was carried out by foreign troops with modern weapons",
      "It was limited to a few schools and offices in Beijing",
-     "It was ordered by courts that followed strict new laws",
-     "It was organised by the army and new committees across the whole country"
+     "It was organised by the army and new committees across the whole country",
+     "It was ordered by courts that followed strict new laws"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "How far had Mao achieved his aims by 1969?",
     "options": [
      "He had failed completely, as Liu and Deng still ran the party",
-     "He had won everything, since China was rich, calm and equal",
      "His rivals were gone, but the party was damaged and the revolution had stalled",
+     "He had won everything, since China was rich, calm and equal",
      "He had achieved nothing, because no one had joined the campaign"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why was the fall of Lin Biao a political disaster for Mao?",
-    "options": [
-     "It led to a war with the USSR that China quickly lost",
-     "His chosen heir was called a traitor, so Mao's judgement looked poor",
-     "It handed control of the army to the Nationalists",
-     "It made the Gang of Four leave politics for good"
     ],
     "answer": 1
    },
    {
-    "q": "A Red Guard diary of 1966 says \"today we smashed the old world\". What is it most useful for?",
+    "q": "Why was the fall of Lin Biao a political disaster for Mao?",
     "options": [
-     "The excitement and beliefs of young people who took part",
-     "The number of temples that were destroyed in China",
-     "The private aims of Mao and Lin Biao",
-     "The views of teachers who were attacked"
+     "His chosen heir was called a traitor, so Mao's judgement looked poor",
+     "It led to a war with the USSR that China quickly lost",
+     "It handed control of the army to the Nationalists",
+     "It made the Gang of Four leave politics for good"
     ],
     "answer": 0
+   },
+   {
+    "q": "A Red Guard diary of 1966 says \"today we smashed the old world\". What is it most useful for?",
+    "options": [
+     "The number of temples that were destroyed in China",
+     "The private aims of Mao and Lin Biao",
+     "The views of teachers who were attacked",
+     "The excitement and beliefs of young people who took part"
+    ],
+    "answer": 3
    }
   ]
  },
@@ -82469,3056 +86032,92 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
     "q": "What was a zemstvo?",
     "options": [
      "A secret police unit",
-     "A peasant land bank",
      "An elected local council",
+     "A peasant land bank",
      "A village church school"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Who was the tutor and adviser of Alexander III?",
-    "options": [
-     "Milyutin",
-     "Pobedonostsev",
-     "Loris-Melikov",
-     "Plekhanov"
     ],
     "answer": 1
    },
    {
-    "q": "What was the Okhrana?",
+    "q": "Who was the tutor and adviser of Alexander III?",
     "options": [
-     "The Tsar's secret police",
-     "The Tsar's parliament",
-     "A radical newspaper",
-     "The State Bank"
+     "Pobedonostsev",
+     "Milyutin",
+     "Loris-Melikov",
+     "Plekhanov"
     ],
     "answer": 0
+   },
+   {
+    "q": "What was the Okhrana?",
+    "options": [
+     "The Tsar's parliament",
+     "A radical newspaper",
+     "The State Bank",
+     "The Tsar's secret police"
+    ],
+    "answer": 3
    },
    {
     "q": "What was the Holy Synod?",
     "options": [
      "The highest law court in the empire",
      "The committee that freed the serfs",
-     "The council of the Tsar's generals",
-     "The body that ran the Orthodox Church"
+     "The body that ran the Orthodox Church",
+     "The council of the Tsar's generals"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What did the Tsar promise in the October Manifesto of 1905?",
     "options": [
      "Free land for every peasant family",
-     "The end of the war with Germany",
      "An elected parliament and more freedom",
+     "The end of the war with Germany",
      "Votes for all women and men over 18"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What were the Fundamental Laws of 1906?",
-    "options": [
-     "Laws that gave all power to the Duma",
-     "Rules that kept supreme power with the Tsar",
-     "Laws that ended redemption payments",
-     "Rules that made Russia a republic"
     ],
     "answer": 1
    },
    {
-    "q": "What was the Cheka?",
+    "q": "What were the Fundamental Laws of 1906?",
     "options": [
-     "The Bolshevik secret police",
-     "A type of Russian coin",
-     "A new parliament",
-     "A peasant army"
+     "Rules that kept supreme power with the Tsar",
+     "Laws that gave all power to the Duma",
+     "Laws that ended redemption payments",
+     "Rules that made Russia a republic"
     ],
     "answer": 0
+   },
+   {
+    "q": "What was the Cheka?",
+    "options": [
+     "A type of Russian coin",
+     "A new parliament",
+     "A peasant army",
+     "The Bolshevik secret police"
+    ],
+    "answer": 3
    },
    {
     "q": "What was the Politburo?",
     "options": [
      "The army's planning staff",
      "The office for foreign trade",
-     "The parliament of the soviets",
-     "The small group at the top of the party"
+     "The small group at the top of the party",
+     "The parliament of the soviets"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What was the name of Stalin's secret police in the 1930s?",
     "options": [
      "KKK",
-     "Gestapo",
      "NKVD",
+     "Gestapo",
      "Okhrana"
     ],
-    "answer": 2
-   },
-   {
-    "q": "Who gave the \"Secret Speech\" in 1956?",
-    "options": [
-     "Malenkov",
-     "Khrushchev",
-     "Beria",
-     "Bulganin"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What does \"de-Stalinisation\" mean?",
-    "options": [
-     "Moving away from Stalin's methods and cult",
-     "Moving Stalin's old officials to better posts",
-     "Building new statues of Stalin in each city",
-     "Making all children study Stalin's writings"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What is an autocracy?",
-    "options": [
-     "Rule by an elected parliament and its ministers",
-     "Rule by a group of landowners in each province",
-     "Rule by priests in the name of the Church",
-     "Rule by one person with unlimited power"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "What does \"totalitarian\" mean?",
-    "options": [
-     "Trying to share power among several parties",
-     "Trying to give each region its own government",
-     "Trying to control every part of people's lives",
-     "Trying to limit the state to defence and law"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which ideology did the Soviet rulers claim to follow?",
-    "options": [
-     "Slavophilism",
-     "Marxism-Leninism",
-     "Liberalism",
-     "Populism"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What did \"democratic centralism\" mean in the Communist Party?",
-    "options": [
-     "Debate was allowed until a decision, which all then had to obey",
-     "Every town could vote on whether to follow the leaders' decisions",
-     "Members of all parties sat together in one central government",
-     "The people chose the head of the party in a free election each year"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Who ruled Russia from 1855 to 1881?",
-    "options": [
-     "Alexander III",
-     "Nicholas I",
-     "Nicholas II",
-     "Alexander II"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Who became leader of the USSR after the struggle for power of the 1920s?",
-    "options": [
-     "Trotsky",
-     "Bukharin",
-     "Stalin",
-     "Kamenev"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What was the nomenklatura?",
-    "options": [
-     "A secret prison for officials who had broken party rules",
-     "A list of important posts filled with the party's approval",
-     "A newspaper that printed the decisions of the government",
-     "A group of nobles who had advised the last three Tsars"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What was the Supreme Soviet, set up in 1936?",
-    "options": [
-     "The parliament of the USSR",
-     "The highest army command",
-     "The security police force",
-     "The body that ran the farms"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which part of the state did the KGB replace in 1954?",
-    "options": [
-     "The planning office",
-     "The foreign ministry",
-     "The council of ministers",
-     "The security police"
-    ],
-    "answer": 3
-   }
-  ],
-  "amber": [
-   {
-    "q": "What was the limit on the power of the zemstva?",
-    "options": [
-     "Peasants dominated them and nobles refused to take part",
-     "They could make laws but could not collect any money",
-     "Nobles dominated them and governors could overrule them",
-     "They met only in time of war and only in the capital"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What did Loris-Melikov propose in 1881?",
-    "options": [
-     "The Tsar should hand over power to a parliament",
-     "Elected people should advise on some laws",
-     "The peasants should be made serfs once more",
-     "All towns should have their own armies"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What did the Statute of State Security of 1881 allow?",
-    "options": [
-     "Government without normal law in areas of unrest",
-     "Free elections in areas that had been peaceful",
-     "Peasants to take land after a poor harvest",
-     "Workers to form unions with police approval"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What did the electoral law of June 1907 do?",
-    "options": [
-     "Gave all adult men an equal vote for the Duma",
-     "Took the vote away from all of the nobles",
-     "Let the Duma choose the Tsar's ministers",
-     "Gave landowners far more weight in the Duma"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Why did Lenin close the Constituent Assembly?",
-    "options": [
-     "The SRs had refused to take up the seats they had won",
-     "The Germans demanded that Russia should have no parliament",
-     "The Bolsheviks had won only about a quarter of the seats",
-     "The army would not guard the building in which it met"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why was the post of General Secretary so useful to Stalin?",
-    "options": [
-     "He could command the army without a vote",
-     "He could appoint loyal people across the party",
-     "He could pass laws without the Politburo",
-     "He could write all of the news in Pravda"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "How did Stalin use the murder of Kirov?",
-    "options": [
-     "As the reason for a law that sped up trials and executions",
-     "As the reason to end the work of the secret police",
-     "As a chance to bring back his old rivals to help him",
-     "As proof that the kulaks had been treated too harshly"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "How did the 1921 ban on factions strengthen the leadership?",
-    "options": [
-     "Critics could be shot without any trial",
-     "Members had to vote on each policy in secret",
-     "Members could join only one trade union",
-     "Critics could be expelled for forming groups"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "What was the \"Anti-Party Group\" of 1957?",
-    "options": [
-     "Writers who wanted to end one-party rule",
-     "Generals who wanted a new war with the West",
-     "Senior leaders who tried to remove Khrushchev",
-     "Workers who went on strike in Novocherkassk"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What did both Tsars and Soviet leaders refuse to accept for long?",
-    "options": [
-     "A secret police that could arrest its critics",
-     "A legal opposition that could remove them",
-     "A large army that could be used at home",
-     "A central government that sat in one city"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "How did the reasons given for absolute power differ before and after 1917?",
-    "options": [
-     "Tsars said that God had chosen them, and communists spoke for the workers",
-     "Tsars said that the workers had chosen them, and communists spoke for God",
-     "Tsars said that they had won elections, and communists had seized the crown",
-     "Tsars said that the nobles had chosen them, and communists spoke for farmers"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "How did the role of the Church in government change after 1917?",
-    "options": [
-     "It went from a target of attack to a pillar of the state",
-     "It stayed the official voice of the state in both periods",
-     "It gained control of the schools, courts and local councils",
-     "It went from a pillar of the state to a target of attack"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "What was the main difference between the Okhrana and the NKVD?",
-    "options": [
-     "The Okhrana worked in the open and had to answer to the Duma",
-     "The NKVD dealt only with foreign spies and never with citizens",
-     "The NKVD worked on a far larger scale and killed many more",
-     "The Okhrana had its own army and ran most of Russia's industry"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did the zemstva compare with the local soviets by the 1930s?",
-    "options": [
-     "Zemstva were run by peasants alone, while soviets were run by nobles",
-     "Zemstva had some real freedom, while soviets carried out party orders",
-     "Zemstva controlled the police and army, while soviets had none at all",
-     "Zemstva were chosen by the Tsar in person, while soviets chose Stalin"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "How did Lenin's decree on the press in 1917 affect political life?",
-    "options": [
-     "It let the new government close newspapers that opposed it",
-     "It ended the censorship that had been in place since 1881",
-     "It allowed each political party to print one daily paper",
-     "It gave the control of all printing to the trade unions"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Why did Russian rulers rely so heavily on officials?",
-    "options": [
-     "The country was small and had too many elected bodies with power",
-     "The law banned rulers from giving any orders to their own ministers",
-     "The nobles had refused to pay their taxes unless officials asked them",
-     "The country was vast and had few elected bodies with real power"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Which period had the widest political freedom?",
-    "options": [
-     "1881 to 1894",
-     "1929 to 1941",
-     "February to October 1917",
-     "1953 to 1964"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What was new about government under Khrushchev after 1953?",
-    "options": [
-     "Defeated rivals were allowed to form a new party",
-     "Defeated rivals were sacked or moved and not shot",
-     "Defeated rivals were tried by a jury in open court",
-     "Defeated rivals were elected to govern the regions"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "How did the Tsars treat ideas from the West about government?",
-    "options": [
-     "They borrowed some methods but feared limits on their power",
-     "They copied the British system of cabinets and elections",
-     "They banned all contact with foreigners from 1855 to 1917",
-     "They let foreign advisers write a new constitution in 1861"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Why did reform from above often lead to repression?",
-    "options": [
-     "Change made people so content that police had nothing to do",
-     "Change was ordered by foreign powers that wanted control",
-     "Change was carried out only after opponents had taken power",
-     "Change raised hopes that rulers were not willing to meet"
-    ],
-    "answer": 3
-   }
-  ],
-  "red": [
-   {
-    "q": "Which statement on continuity is best supported?",
-    "options": [
-     "Free elections, open courts and local power lasted through the whole period",
-     "The role of the Church and the nobility stayed the same after 1917",
-     "Central control, police and limits on opposition lasted through the period",
-     "The secret police was abolished in 1917 and was never brought back"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which was the most important change in the nature of government?",
-    "options": [
-     "The start of the zemstva in 1864, which ended the Tsar's power",
-     "The one-party state after 1917, which aimed to reshape society",
-     "The Duma of 1906, which gave ministers to an elected majority",
-     "The fall of Beria in 1953, which gave power to a new parliament"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "How far does the phrase \"Red Tsar\" fit Stalin?",
-    "options": [
-     "It fits his personal power but hides the role of party and ideology",
-     "It fits his descent from the Romanovs but hides his military weakness",
-     "It fits his belief in God's will but hides his respect for the zemstva",
-     "It fits his love of parliaments but hides his fear of the secret police"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which ruler best fits the idea of reform followed by reaction?",
-    "options": [
-     "Alexander III, before and after the famine that began in 1891",
-     "Stalin, before and after the murder of Kirov in late 1934",
-     "Lenin, before and after the end of the Civil War in 1920",
-     "Alexander II, before and after the attempt on his life in 1866"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Which is the best argument that autocracy ended in 1917 only for a time?",
-    "options": [
-     "The Romanovs were soon brought back to the throne",
-     "The Provisional Government was itself led by a Tsar",
-     "Lenin and Stalin soon held more power than any Tsar",
-     "The Constituent Assembly chose a new emperor in 1918"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which is the best argument that Khrushchev's rule was a real break?",
-    "options": [
-     "Free elections were held, and other parties were made legal",
-     "Mass terror ended, and the Politburo could remove its leader",
-     "The party lost its power, and the army ran the government",
-     "The secret police was closed, and all censorship was ended"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "How did the aims of repression differ between Alexander III and Stalin?",
-    "options": [
-     "One wanted to keep an old order, and the other to force a new one",
-     "One wanted to force a new order, and the other to keep an old one",
-     "Both wanted to bring back serfdom, but only one of them succeeded",
-     "Both wanted to protect the peasants from landlords and officials"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Why was opposition more effective in 1905 and 1917 than at other times?",
-    "options": [
-     "Police had been disbanded, and the press was fully free",
-     "Leaders in exile had returned with a large foreign army",
-     "Peasants had taken control of the government in the cities",
-     "War had weakened the state, and many groups acted at once"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "What is the best evidence that local government never had real power for long?",
-    "options": [
-     "The zemstva collected all taxes, and the soviets chose the Politburo",
-     "The Tsars let the zemstva pass laws, and the soviets could veto them",
-     "The Tsars limited the zemstva, and the party controlled the soviets",
-     "The zemstva ran the army, and the soviets decided on foreign policy"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which judgement is best supported across the period?",
-    "options": [
-     "The forms of rule stayed the same, but power passed to the people",
-     "The forms of rule changed greatly, but power stayed in few hands",
-     "Both the forms of rule and the spread of power changed each decade",
-     "Neither ideas nor methods of rule changed at all from 1855 to 1964"
-    ],
-    "answer": 1
-   }
-  ]
- },
- "Y318.2": {
-  "name": "Russia and its Rulers: Economy and Society",
-  "green": [
-   {
-    "q": "What was a serf?",
-    "options": [
-     "A free farmer who paid rent",
-     "A soldier in the Tsar's guard",
-     "A worker in a state factory",
-     "A peasant owned by a landowner"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "What was the mir?",
-    "options": [
-     "The Tsar's council",
-     "A tax on salt",
-     "The village commune",
-     "A type of land court"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What were redemption payments?",
-    "options": [
-     "Fines paid by nobles who beat their serfs",
-     "Yearly payments by peasants for their land",
-     "Taxes paid by towns to keep their councils",
-     "Money paid to soldiers after long service"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Which finance minister raised taxes and grain exports from 1887?",
-    "options": [
-     "Vyshnegradsky",
-     "Reutern",
-     "Bunge",
-     "Witte"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which railway was built across Russia from the 1890s?",
-    "options": [
-     "The Orient Express",
-     "The Moscow Metro",
-     "The Baltic Line",
-     "The Trans-Siberian Railway"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Which minister pushed for the growth of industry in the 1890s?",
-    "options": [
-     "Peter Stolypin",
-     "Alexander Kerensky",
-     "Sergei Witte",
-     "Leon Trotsky"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What was War Communism?",
-    "options": [
-     "A plan to spread revolution by invading Germany and Poland",
-     "Strict state control of food and industry in the Civil War",
-     "A policy that let peasants sell grain for profit",
-     "A promise to end all wars after 1918"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What did the NEP allow peasants to do?",
-    "options": [
-     "Sell extra grain for profit",
-     "Vote for the Tsar's return",
-     "Leave Russia with their gold",
-     "Own factories with thousands of workers"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What was collectivisation?",
-    "options": [
-     "Collecting taxes from factory workers",
-     "Moving factories into the countryside",
-     "Sharing out land to individual peasants",
-     "Joining small farms into large ones run together"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Who were the kulaks?",
-    "options": [
-     "Factory managers",
-     "Army officers",
-     "Richer peasants",
-     "Party leaders"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Who was Alexei Stakhanov?",
-    "options": [
-     "A poet who was sent to a camp",
-     "A coal miner praised as a model worker",
-     "A general who led the Red Army",
-     "A film maker who worked for Stalin"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Which new steel city was built in the Ural Mountains?",
-    "options": [
-     "Magnitogorsk",
-     "Leningrad",
-     "Baku",
-     "Smolensk"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What was the Virgin Lands scheme?",
-    "options": [
-     "Giving farms in Ukraine back to the former owners",
-     "Planting forests along the borders of the USSR",
-     "Building new cities in the far north",
-     "Ploughing unused land in Kazakhstan and Siberia"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Which crop was Khrushchev famous for promoting?",
-    "options": [
-     "Rice",
-     "Cotton",
-     "Maize",
-     "Barley"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What were people who traded for profit under the NEP called?",
-    "options": [
-     "Kulaks",
-     "Nepmen",
-     "Cossacks",
-     "Mensheviks"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Which law gave Russian serfs their freedom?",
-    "options": [
-     "The Emancipation Edict of 1861",
-     "The October Manifesto of 1905",
-     "The Decree on Land of 1917",
-     "The Fundamental Laws of 1906"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What was a Five-Year Plan?",
-    "options": [
-     "A timetable for elections to the soviets",
-     "A scheme for training new army officers",
-     "A loan that had to be paid back to France",
-     "A set of targets for the whole economy"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "In which decade were the largest gains made in teaching Russian adults to read?",
-    "options": [
-     "The 1860s",
-     "The 1880s",
-     "The 1930s",
-     "The 1900s"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which famine of 1921 to 1922 killed about five million people?",
-    "options": [
-     "The Baltic famine",
-     "The Volga famine",
-     "The Siberian famine",
-     "The Moscow famine"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What were khrushchevki?",
-    "options": [
-     "Cheap blocks of small flats",
-     "Private plots on state farms",
-     "Large tractors for new land",
-     "Holiday camps for workers"
-    ],
-    "answer": 0
-   }
-  ],
-  "amber": [
-   {
-    "q": "Why were many peasants disappointed by Emancipation?",
-    "options": [
-     "They were moved to towns and lost their homes",
-     "They had to serve in the army for 25 years",
-     "They were not allowed to marry without consent",
-     "They got less land than before and had to pay for it"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "How did the mir limit change on the land?",
-    "options": [
-     "It sold land to the richest farmers in each village",
-     "It forced all peasants to grow crops for export",
-     "It shared out strips and controlled who could leave",
-     "It let nobles take back land after bad harvests"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What caused the famine of 1891 to be so severe?",
-    "options": [
-     "War with Germany had destroyed the harvest",
-     "High taxes and grain exports had left no reserves",
-     "Peasants had left the land to work in the towns",
-     "Landowners had stopped growing any grain"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What was the social cost of Witte's policies?",
-    "options": [
-     "High taxes on peasants and poor city conditions",
-     "The end of all peasant communes in Russia",
-     "The loss of land by most of the nobility",
-     "A shortage of workers in the new factories"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What was Stolypin's \"wager on the strong\"?",
-    "options": [
-     "Giving the army more control over the villages",
-     "Making the strongest workers join the police",
-     "Offering nobles money to keep up their estates",
-     "Helping able peasants to set up their own farms"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "What limited Stolypin's land reform?",
-    "options": [
-     "The Duma refused to pass any of his land laws",
-     "Peasants had already been given all the nobles' land",
-     "Few left the mir, and war stopped the process",
-     "He gave up the plan when he became prime minister"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What did War Communism do to industry?",
-    "options": [
-     "Gave it back to the owners, who paid a tax in goods",
-     "Nationalised it, and put workers under strict discipline",
-     "Left it to the trade unions, which could set wages",
-     "Sold it to foreign firms in return for loans and food"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Why did Stalin want collective farms?",
-    "options": [
-     "To control grain and pay for industry",
-     "To give each peasant a bigger share of land",
-     "To repay debts owed to foreign banks",
-     "To win back the support of the kulaks"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What caused the famine of 1932 to 1933?",
-    "options": [
-     "A long war with Poland that burned the crops",
-     "A ban on selling grain to foreign countries",
-     "Too many workers moving back to the villages",
-     "High state grain demands after falling harvests"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "What happened to literacy in the 1930s?",
-    "options": [
-     "It fell, because most schools were closed",
-     "It stayed at about the level of 1917",
-     "It rose sharply, to over 80 per cent by 1939",
-     "It rose in the cities but fell in villages"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What changed in housing under Khrushchev?",
-    "options": [
-     "Private builders took over from the state",
-     "Millions of small, cheap flats were built",
-     "All flats were sold to the people in them",
-     "House building stopped to pay for the space race"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Why was the Gulag cut back after 1953?",
-    "options": [
-     "Risings and poor output made it a burden",
-     "All prisoners had served their full terms",
-     "The USA had made this a condition of trade",
-     "The camps had been destroyed in the war"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "How did redemption payments affect peasants after 1861?",
-    "options": [
-     "They gave most of them the money to buy new machines",
-     "They were paid by nobles to those who had lost work",
-     "They were a reward for serving in the Tsar's army",
-     "They tied most of them to the mir and kept them poor"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Why did both Witte and Stalin squeeze the peasants?",
-    "options": [
-     "They wanted peasants to leave Russia for other lands",
-     "They wanted to raise the price of bread in the towns",
-     "They wanted grain to sell abroad to pay for industry",
-     "They wanted to give land back to the noble families"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What did peasants gain from the Decree on Land and lose again by 1930?",
-    "options": [
-     "The right to vote for their Tsar",
-     "Control of their own strips of land",
-     "Freedom to leave the Orthodox Church",
-     "Cheap loans from the Peasant Land Bank"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "How did workers' conditions in the 1890s compare with those of the early 1930s?",
-    "options": [
-     "In both, fast growth brought crowded housing and strict discipline",
-     "In both, slow growth brought high wages and short working hours",
-     "In the first there were free unions, and in the second there were none",
-     "In the first there was no industry, and in the second there was plenty"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "How did government policy towards religion change after 1917?",
-    "options": [
-     "Church land was doubled, and belief was made compulsory",
-     "The Church was moved abroad, and priests kept their pay",
-     "The Church was put in charge of all schools and hospitals",
-     "Church land was taken, and belief was mocked and punished"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "How did opportunities for women change over the period?",
-    "options": [
-     "Education and paid work fell, but home duties were shared",
-     "Women gained the vote in 1861 but lost it again in 1917",
-     "Education and paid work grew, but home duties mostly stayed",
-     "Women were banned from factory work after the year 1936"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why did living standards rise for many people after 1953?",
-    "options": [
-     "Private firms were allowed to run most of the factories",
-     "More was spent on housing, pensions and consumer goods",
-     "The land was given back to peasants as private property",
-     "The USSR received large loans and gifts from the USA"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What did the zemstva do for ordinary people before 1917?",
-    "options": [
-     "They built schools, clinics and roads in the countryside",
-     "They set the wages of all workers in the large factories",
-     "They gave land to any peasant who asked them for a farm",
-     "They ran the railways and the ports for the Tsar's army"
-    ],
-    "answer": 0
-   }
-  ],
-  "red": [
-   {
-    "q": "Which group suffered most often from economic policy across the period?",
-    "options": [
-     "Nobles, who paid for growth under Stalin and Khrushchev",
-     "Factory owners, who were taxed heavily under each regime",
-     "Party officials, who had to live on the lowest food ration",
-     "Peasants, who paid for growth under Tsars and communists"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Which is the best argument that Emancipation was the greatest social change?",
-    "options": [
-     "It ended poverty in the villages in less than ten years",
-     "It gave peasants the same income as noble landowners",
-     "It ended the legal ownership of over 20 million people",
-     "It created a modern farming system all over the country"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which is the best argument that collectivisation was the greatest change?",
-    "options": [
-     "It ended food shortages in the USSR for the rest of the century",
-     "It ended peasant farming as a way of life within a few years",
-     "It allowed farmers to choose what they wished to grow and sell",
-     "It brought nearly all of the city workers back to the villages"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "How did the aims of industrial growth stay alike?",
-    "options": [
-     "Rulers wanted to catch up with the West and be strong in war",
-     "Rulers wanted to make goods that workers could buy cheaply",
-     "Rulers wanted to give private owners more freedom to trade",
-     "Rulers wanted to keep people in the villages and out of towns"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Why were famines a feature of both regimes?",
-    "options": [
-     "The state gave away too much grain, and farms were too large",
-     "The population was falling, and there were too few to work",
-     "The climate had changed for ever, and nothing would grow",
-     "The state took too much grain, and farming methods were weak"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Which judgement on education is best supported?",
-    "options": [
-     "It shrank under both, but the Tsars brought it to nearly every child",
-     "It was free of political control under both the Tsars and the communists",
-     "It grew under both, but communist rule brought it to almost everyone",
-     "It was open only to the children of nobles in the years 1855 to 1964"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How far did communist rule create equality?",
-    "options": [
-     "All differences in pay and status had disappeared by the late 1930s",
-     "Old classes went, but officials and skilled workers gained privileges",
-     "The nobles kept their land, but peasants were given equal wages",
-     "Workers became poorer than peasants, and officials had no benefits"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Which period brought the fastest industrial growth?",
-    "options": [
-     "The 1930s, under the first Five-Year Plans",
-     "The 1860s, just after the end of serfdom",
-     "The 1880s, under Alexander III and Bunge",
-     "The early 1920s, under War Communism"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which best supports the view that the NEP years were unusual?",
-    "options": [
-     "The state banned all private trade and moved peasants to the towns",
-     "The state sold the railways and the banks to investors from France",
-     "The state gave the Church its land back and paid for new schools",
-     "The state allowed small private trade and left most peasants alone"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Which overall judgement is best supported?",
-    "options": [
-     "Living standards rose quickly and steadily from 1855 up to 1964",
-     "Living standards fell in each decade, as nothing had been improved",
-     "Living standards rose slowly and unevenly, with terrible setbacks",
-     "Living standards stayed the same, as each regime ignored the economy"
-    ],
-    "answer": 2
-   }
-  ]
- },
- "Y318.3": {
-  "name": "Russia and its Rulers: War and Revolution",
-  "green": [
-   {
-    "q": "Which war was Russia losing when Alexander II became Tsar?",
-    "options": [
-     "The Crimean War",
-     "The Napoleonic War",
-     "The war with Japan",
-     "The First World War"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which country defeated Russia in the war of 1904 to 1905?",
-    "options": [
-     "Germany",
-     "Turkey",
-     "Britain",
-     "Japan"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "When did Russia enter the First World War?",
-    "options": [
-     "April 1917",
-     "November 1918",
-     "August 1914",
-     "January 1905"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "On which battleship did sailors mutiny in 1905?",
-    "options": [
-     "Aurora",
-     "Potemkin",
-     "Petropavlovsk",
-     "Borodino"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Where were Russian armies badly beaten in August 1914?",
-    "options": [
-     "Tannenberg",
-     "Gallipoli",
-     "Mukden",
-     "Sevastopol"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which treaty took Russia out of the First World War?",
-    "options": [
-     "Versailles",
-     "Trianon",
-     "Rapallo",
-     "Brest-Litovsk"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Which two main sides fought in the Russian Civil War?",
-    "options": [
-     "Reds and Blues",
-     "Greens and Blacks",
-     "Reds and Whites",
-     "North and South"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which city was under siege for almost 900 days?",
-    "options": [
-     "Moscow",
-     "Leningrad",
-     "Stalingrad",
-     "Kiev"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Which battle ended in February 1943 with the surrender of a German army?",
-    "options": [
-     "Stalingrad",
-     "Kursk",
-     "Smolensk",
-     "Berlin"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What was Lend-Lease?",
-    "options": [
-     "Soviet loans to Eastern Europe",
-     "Land rented to German farmers",
-     "British help for Poland only",
-     "US supplies sent to the Allies"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "In which year did the Crimean War end?",
-    "options": [
-     "1861",
-     "1878",
-     "1856",
-     "1905"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which country did Russia fight in 1877 to 1878?",
-    "options": [
-     "The Empire of Japan",
-     "The Ottoman Empire",
-     "The Kingdom of Prussia",
-     "The Republic of France"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "At which naval battle was the Russian fleet destroyed in May 1905?",
-    "options": [
-     "Tsushima",
-     "Jutland",
-     "Sinope",
-     "Navarino"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which treaty ended the war with Japan?",
-    "options": [
-     "The Treaty of San Stefano",
-     "The Treaty of Riga",
-     "The Treaty of Paris",
-     "The Treaty of Portsmouth"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Which war was called the Great Patriotic War in the USSR?",
-    "options": [
-     "The war against Japan, 1904 to 1905",
-     "The Civil War of 1918 to 1921",
-     "The war against Germany, 1941 to 1945",
-     "The war against Finland, 1939 to 1940"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which crisis of October 1962 brought the USSR and USA close to war?",
-    "options": [
-     "The Berlin Blockade",
-     "The Cuban Missile Crisis",
-     "The Suez Crisis",
-     "The Korean War"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Which offensive of 1916 was Russia's greatest success of the First World War?",
-    "options": [
-     "The Brusilov Offensive",
-     "The Kornilov Offensive",
-     "The Tannenberg Offensive",
-     "The Kerensky Offensive"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which uprising of 1905 in the capital's rival city was crushed in December?",
-    "options": [
-     "The Kiev uprising",
-     "The Odessa uprising",
-     "The Warsaw uprising",
-     "The Moscow uprising"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "What was the St Petersburg Soviet of 1905?",
-    "options": [
-     "A court that tried mutinous sailors",
-     "A bank that lent money to peasants",
-     "A council chosen by striking workers",
-     "A party of rich landowners"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which agreement did the USSR sign with Germany in August 1939?",
-    "options": [
-     "The Treaty of Rapallo",
-     "The Nazi-Soviet Pact",
-     "The Warsaw Pact",
-     "The Treaty of Locarno"
-    ],
-    "answer": 1
-   }
-  ],
-  "amber": [
-   {
-    "q": "Why did defeat in the Crimean War lead to reform?",
-    "options": [
-     "It showed that Russia had fallen behind in arms and transport",
-     "It gave the serfs weapons, which they then refused to return",
-     "It cost Russia most of its land in Poland and Ukraine",
-     "It forced the Tsar to accept a constitution from Britain"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "How did the defeat by Japan harm the Tsar?",
-    "options": [
-     "It led to the loss of all Siberia east of the Urals",
-     "It forced him to give up command of the army",
-     "It brought Germany into the war against Russia",
-     "It exposed poor leadership and caused unrest at home"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Why did the 1905 Revolution fail to remove the Tsar?",
-    "options": [
-     "Opponents had no support from workers or peasants",
-     "Foreign armies came to the aid of the Tsar's government",
-     "Opponents were divided and most of the army stayed loyal",
-     "The Tsar agreed to hand over his power to the Duma"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did Russia's people react to war in August 1914?",
-    "options": [
-     "With a general strike that lasted for months",
-     "With patriotic support for the Tsar at first",
-     "With a rising led by the Bolshevik Party",
-     "With demands that the Duma should be closed"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What gave the Reds an advantage in the Civil War?",
-    "options": [
-     "They held the centre with its railways and factories",
-     "They had more help from foreign armies than the Whites",
-     "They held the coast and all of the grain lands",
-     "They had far more experienced generals at the start"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Why were factories moved east in 1941?",
-    "options": [
-     "To be nearer to supplies sent by the Japanese",
-     "To make room for refugees in the western cities",
-     "To punish workers who had supported Germany",
-     "To keep up arms production out of German reach"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Why did the war make Stalin's position stronger?",
-    "options": [
-     "He gave more power to the party and to the soviets",
-     "He had brought about victory with very few losses",
-     "He was seen as the leader who had saved the country",
-     "He had led his troops into battle in person"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why did Lenin insist on accepting Brest-Litovsk?",
-    "options": [
-     "He trusted Germany to give the land back soon",
-     "The new regime could not survive more war",
-     "He wanted to please the Allies and get loans",
-     "The Left SRs had refused to go on fighting"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "How did the Crimean War influence the army?",
-    "options": [
-     "It led to shorter service, better training and wider call-up",
-     "It led to longer service and an army made up only of nobles",
-     "It led to the end of the army and the use of paid foreigners",
-     "It led to rule by generals and the closing of the ministries"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What effect did the Congress of Berlin have on opinion at home in 1878?",
-    "options": [
-     "People were proud that Russia had been given Constantinople",
-     "People were relieved that the Tsar had agreed to leave Poland",
-     "People were pleased that a new parliament had been promised",
-     "People were angry that gains from the war had been cut down"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "How did the First World War damage the economy at home?",
-    "options": [
-     "It ended all factory work and drove people out of the towns",
-     "It cut taxes, lowered prices and left too much grain unsold",
-     "It broke the railways, raised prices and emptied the shops",
-     "It closed the banks and brought back payment only in goods"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did the Civil War shape the way in which the Bolsheviks ruled?",
-    "options": [
-     "It made them ready to share power and hold open local elections",
-     "It made them used to command, terror and control from the centre",
-     "It made them end the army and rely on unpaid groups of workers",
-     "It made them return factories to their owners and trust the market"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "How did the 1905 Revolution change government?",
-    "options": [
-     "It forced the Tsar to allow a Duma and legal parties",
-     "It forced the Tsar to abdicate in favour of his son",
-     "It led to a republic with an elected president at once",
-     "It ended the police and gave all power to the soviets"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Why did victory in 1945 not bring reform?",
-    "options": [
-     "Stalin had been wounded and could not carry on ruling",
-     "Stalin had promised Hitler that nothing would change",
-     "Stalin had given control of the USSR to the Allies",
-     "Stalin felt stronger and feared ideas from the West"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "How did the Cold War affect Soviet spending?",
-    "options": [
-     "Arms were cut to almost nothing to pay for new farms",
-     "Money was borrowed from the USA to pay for the army",
-     "Arms and space took money that homes and farms needed",
-     "Money was moved from the space race to the Church"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What did the Great Reforms and the October Manifesto have in common?",
-    "options": [
-     "Both followed a victory that had made the Tsar very popular",
-     "Both followed a defeat or crisis that had shaken the state",
-     "Both were demanded by the army and written by its generals",
-     "Both were ended within a week by a new and stricter Tsar"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "How did war help the spread of ideas about change in 1917?",
-    "options": [
-     "Millions of peasants in uniform met agitators and shared complaints",
-     "Millions of peasants stayed at home and heard nothing of politics",
-     "Millions of officers were trained in the West and became Marxists",
-     "Millions of workers were sent abroad and returned as liberals"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What effect did the Russo-Japanese War have on the 1905 Revolution?",
-    "options": [
-     "It ended the unrest and gave the Tsar a year of full peace",
-     "It took place two years later and had no link with the events",
-     "It was won by Russia and made the liberals support the Tsar",
-     "It added to unrest that already existed and used up troops"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Why did the Soviet system survive the crisis of 1941 when tsarism fell in 1917?",
-    "options": [
-     "It had an elected government, a free press and a loyal opposition",
-     "It had a smaller war, a weaker enemy and much shorter front lines",
-     "It had tight control, a planned economy and no organised rivals",
-     "It had been well prepared, and the enemy had been stopped at once"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did the Kronstadt rising and peasant revolts affect policy?",
-    "options": [
-     "They persuaded Lenin to call the Constituent Assembly again",
-     "They persuaded Lenin to drop War Communism for the NEP",
-     "They persuaded Lenin to give up power to the Mensheviks",
-     "They persuaded Lenin to end the Cheka and free prisoners"
-    ],
-    "answer": 1
-   }
-  ],
-  "red": [
-   {
-    "q": "Which war had the greatest effect on Russian government?",
-    "options": [
-     "The First World War, as it helped to end tsarism altogether",
-     "The Crimean War, as it brought an elected parliament to Russia",
-     "The war with Japan, as it led at once to a communist takeover",
-     "The war of 1877, as it led the Tsar to give up his throne"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which is the best argument that war speeded up change and did not cause it?",
-    "options": [
-     "Problems of land, power and poverty began only after 1914",
-     "Russia was a stable democracy until the war with Japan",
-     "Russia had no opposition groups until the war of 1914",
-     "Problems of land, power and poverty existed before 1914"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "How did the effects of defeat and victory differ?",
-    "options": [
-     "Defeat often strengthened the ruler, while victory often led to reform",
-     "Defeat and victory both led to the end of the regime within a few years",
-     "Defeat often led to reform, while victory often strengthened the ruler",
-     "Defeat and victory had no effect at all on how Russia was governed"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which is the strongest example of revolution leading to greater repression?",
-    "options": [
-     "1905, which led to a free press and an open Duma",
-     "1917, which led to the Cheka and a one-party state",
-     "1861, which led to legal freedom for the serfs",
-     "1956, which led to the release of many prisoners"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "How did revolution in 1905 differ from February 1917?",
-    "options": [
-     "The army mostly stayed loyal in 1905, but it did not in 1917",
-     "The Tsar abdicated in 1905, but he kept his throne in 1917",
-     "Workers stayed calm in 1905, but they went on strike in 1917",
-     "Russia was at peace in 1905, and it was at peace in 1917 too"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which best explains the effect of the Civil War on the economy?",
-    "options": [
-     "It allowed private firms to grow rich and pay more tax",
-     "It had almost no effect, as fighting was far from Russia",
-     "It brought in foreign loans that rebuilt every factory",
-     "It pushed the state into full control and near collapse"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "What does the period 1941 to 1945 show about Soviet government?",
-    "options": [
-     "It depended wholly on the vote of an elected assembly",
-     "It could not move factories or feed the army at all",
-     "It could mobilise people and factories on a huge scale",
-     "It gave up central planning and trusted private owners"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which is the best argument that the Cold War shaped Khrushchev's rule?",
-    "options": [
-     "Cuba and Berlin were settled long before he had gained power",
-     "Cuba and Berlin affected his spending, his image and his fall",
-     "He refused to spend any money on missiles, rockets or space",
-     "He stayed out of foreign affairs and left them to Parliament"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "How far were the reforms of the 1860s caused by war?",
-    "options": [
-     "Defeat gave the push, but serfdom had been questioned before",
-     "Defeat was the only cause, as nobody had ever criticised serfdom",
-     "Defeat had no effect, as the reforms were all planned in 1825",
-     "Defeat came afterwards, so it cannot have been a cause of them"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which judgement across the period is best supported?",
-    "options": [
-     "War always destroyed the regime, whatever its strength had been before",
-     "War never affected home policy, since foreign and home affairs were apart",
-     "War always led to democracy, because soldiers had demanded elections",
-     "War exposed weakness, and the regime's strength decided what came next"
-    ],
-    "answer": 3
-   }
-  ]
- },
- "Y318.4": {
-  "name": "Russia and its Rulers: Empire and Nationalities",
-  "green": [
-   {
-    "q": "What was a pogrom?",
-    "options": [
-     "A tax on alcohol",
-     "A violent attack on Jews",
-     "A peasant festival",
-     "A type of town council"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What was Russification?",
-    "options": [
-     "Forcing Russian language and ways on others",
-     "Selling Russian goods to other countries",
-     "Moving Russian peasants to the cities",
-     "Giving Russian land to the other nations"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which land did Russia sell to the USA in 1867?",
-    "options": [
-     "Finland",
-     "Crimea",
-     "Manchuria",
-     "Alaska"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Which country fought Russia in 1920 to 1921?",
-    "options": [
-     "Finland",
-     "Turkey",
-     "Poland",
-     "China"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "In which year did the Poles rebel against Alexander II?",
-    "options": [
-     "1855",
-     "1863",
-     "1874",
-     "1881"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Which city was founded on the Pacific coast in 1860?",
-    "options": [
-     "Vladivostok",
-     "Leningrad",
-     "Odessa",
-     "Sevastopol"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which people of the Caucasus were finally defeated by Russia in the years 1859 to 1864?",
-    "options": [
-     "Estonians and Latvians",
-     "Poles and Lithuanians",
-     "Finns and Karelians",
-     "Chechens and Circassians"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Which region of cotton-growing cities did Russia conquer in the 1860s to 1880s?",
-    "options": [
-     "Scandinavia",
-     "The Balkans",
-     "Central Asia",
-     "Manchuria"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What was the Pale of Settlement?",
-    "options": [
-     "The border strip along the Chinese frontier",
-     "The area where most Jews were made to live",
-     "The land given to serfs who had been freed",
-     "The part of Siberia that was used for camps"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Which of these peoples gained independence in 1917 to 1918 and kept it?",
-    "options": [
-     "Finns",
-     "Ukrainians",
-     "Georgians",
-     "Uzbeks"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which three Baltic states did the USSR take over in 1940?",
-    "options": [
-     "Finland, Sweden and Norway",
-     "Poland, Hungary and Romania",
-     "Georgia, Armenia and Ukraine",
-     "Estonia, Latvia and Lithuania"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "When was the Union of Soviet Socialist Republics set up?",
-    "options": [
-     "October 1917",
-     "March 1918",
-     "December 1922",
-     "January 1924"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What was a satellite state?",
-    "options": [
-     "A country that had been the first to launch rockets",
-     "A country formally free but controlled by the USSR",
-     "A country that traded with both of the superpowers",
-     "A country that had been made part of the USSR itself"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Which military alliance did the USSR set up in 1955?",
-    "options": [
-     "The Warsaw Pact",
-     "The Comintern",
-     "Comecon",
-     "The Grand Alliance"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which country did Soviet tanks invade in November 1956?",
-    "options": [
-     "Austria",
-     "Finland",
-     "Yugoslavia",
-     "Hungary"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Which communist leader broke with Stalin in 1948?",
-    "options": [
-     "Gomulka of Poland",
-     "Ulbricht of East Germany",
-     "Tito of Yugoslavia",
-     "Rakosi of Hungary"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What was built across a German city in August 1961?",
-    "options": [
-     "The Warsaw Gate",
-     "The Berlin Wall",
-     "The Dresden Line",
-     "The Potsdam Bridge"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Which nationality did Stalin himself belong to?",
-    "options": [
-     "Georgian",
-     "Ukrainian",
-     "Polish",
-     "Armenian"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What did Khrushchev give to Ukraine in 1954?",
-    "options": [
-     "Latvia",
-     "Moldova",
-     "Belarus",
-     "Crimea"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Which part of the empire kept its own parliament until the 1900s?",
-    "options": [
-     "Poland",
-     "Ukraine",
-     "Finland",
-     "Georgia"
-    ],
-    "answer": 2
-   }
-  ],
-  "amber": [
-   {
-    "q": "What was the effect of the May Laws of 1882?",
-    "options": [
-     "Jews were given the vote in all town councils",
-     "Jews were barred from living in rural areas",
-     "Jews were allowed to live anywhere in the empire",
-     "Jews were made to join the Orthodox Church"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Why was the nationalities question difficult in 1922?",
-    "options": [
-     "Stalin wanted less freedom for republics than Lenin did",
-     "Lenin wanted to give the republics back to Poland",
-     "Trotsky wanted to rule Georgia as a separate country",
-     "The republics all refused to join the new union"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What do some historians and Ukraine's government argue about the Holodomor?",
-    "options": [
-     "It was caused by drought and nothing else",
-     "It killed only a few thousand people",
-     "It was the result of foreign grain blockades",
-     "It was a deliberate attack on Ukrainians"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Why did some people in Ukraine and the Baltic states first welcome the Germans?",
-    "options": [
-     "They wanted to join the German army's leaders",
-     "They had been promised land in Germany",
-     "They hoped to be freed from Stalin's rule",
-     "They had never been part of the USSR before"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What happened to the Chechens and Crimean Tatars in 1944?",
-    "options": [
-     "They were given republics as a reward for loyalty",
-     "They were deported and accused of helping Germany",
-     "They were made the leaders of the partisans",
-     "They were moved to Moscow to work in factories"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What was the effect of the Secret Speech in Eastern Europe?",
-    "options": [
-     "It helped to set off unrest in Poland and Hungary",
-     "It ended Soviet control over East Germany at once",
-     "It led all of the parties to support Khrushchev",
-     "It had no effect, as it was never heard of there"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "How did Alexander II punish Poland after the revolt of 1863?",
-    "options": [
-     "Leaders were pardoned, and Poland was given its own army and king",
-     "Leaders were moved to Moscow, and Poland was sold to the Austrians",
-     "Leaders were put in the Duma, and Poland was given lower taxes",
-     "Leaders were hanged or exiled, and Russian became the official language"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "How did Alexander II treat Finland differently from Poland?",
-    "options": [
-     "He made it part of the Pale of Settlement",
-     "He banned its language and closed its schools",
-     "He let it keep its own parliament and laws",
-     "He gave it back to the kingdom of Sweden"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why did Russia expand into Central Asia and the Far East?",
-    "options": [
-     "For access to the wine and olives of the south",
-     "For trade, security, prestige and land for settlers",
-     "For revenge against peoples who had taken Moscow",
-     "For a place in which to hold the first Duma"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Why did Alexander III push Russification so hard?",
-    "options": [
-     "He thought that one language and faith would hold the empire together",
-     "He thought that many languages and faiths would make Russia richer",
-     "He had been asked to do so by the leaders of the national minorities",
-     "He wanted to please Germany by weakening the Baltic nobles' enemies"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "How did minorities behave in the 1905 Revolution?",
-    "options": [
-     "Poles, Finns, Georgians and others fought for the Tsar",
-     "Poles, Finns, Georgians and others stayed calm at home",
-     "Poles, Finns, Georgians and others moved to the cities",
-     "Poles, Finns, Georgians and others demanded more freedom"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "What did the Bolsheviks promise national groups in November 1917?",
-    "options": [
-     "The right to join the German Empire",
-     "A seat for each group in a new Duma",
-     "The right to decide their own future",
-     "A return to the borders of the year 1855"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did the policy known as \"korenizatsiya\" work in the 1920s?",
-    "options": [
-     "It moved whole nations from their homes to the far east",
-     "It promoted local languages and local people in the republics",
-     "It made Russian the only language allowed in every school",
-     "It gave each republic its own army, currency and police"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "How did policy towards the nationalities change in the 1930s?",
-    "options": [
-     "Local leaders were purged, and Russian was made compulsory in schools",
-     "Local leaders were given more power, and Russian was dropped in schools",
-     "Republics were allowed to leave the USSR after holding a free vote",
-     "Republics were closed, and their borders were removed from the maps"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Why did Stalin want friendly governments in Eastern Europe?",
-    "options": [
-     "To provide a place where Soviet people could live freely",
-     "To help the USA rebuild the ruined European economies",
-     "To allow the old kings to return to their thrones",
-     "To protect the USSR from another invasion from the west"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "What did Comecon, founded in 1949, do?",
-    "options": [
-     "It joined the armies of Eastern Europe under Moscow",
-     "It spread news about communism to Western countries",
-     "It linked the economies of Eastern Europe to the USSR",
-     "It settled quarrels between the churches of the region"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why did Khrushchev treat Poland and Hungary differently in 1956?",
-    "options": [
-     "Poland tried to leave the pact, but Hungary stayed loyal to it",
-     "Poland stayed loyal to the pact, but Hungary tried to leave it",
-     "Poland asked for American troops, but Hungary refused them",
-     "Poland was already independent, but Hungary was in the USSR"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "How were relations with China changing by the early 1960s?",
-    "options": [
-     "The two communist powers had become open rivals",
-     "The two communist powers had joined as one state",
-     "China had become a satellite controlled by Moscow",
-     "China had left communism and allied with the USA"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Why was the Berlin Wall built?",
-    "options": [
-     "Too many Western tourists were moving to the East",
-     "The Allies had asked for a border between the zones",
-     "The USSR wished to protect West Berlin from attack",
-     "Too many skilled people were leaving East Germany"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "What did the Brest-Litovsk treaty mean for the old empire?",
-    "options": [
-     "It lost Siberia, the Caucasus and all of Central Asia",
-     "It gained Poland, Finland, Ukraine and the Baltic lands",
-     "It lost Poland, Finland, Ukraine and the Baltic lands",
-     "It kept its borders but had to pay a very heavy fine"
-    ],
-    "answer": 2
-   }
-  ],
-  "red": [
-   {
-    "q": "Which statement best sums up policy towards the nationalities?",
-    "options": [
-     "Rulers let the nationalities leave whenever they had voted to do so",
-     "Rulers mixed concessions and force, but always put the centre first",
-     "Rulers used only force from the year 1855 until the year 1964",
-     "Rulers used only concessions, as force was banned by the law"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "How far was Stalin's policy a return to that of Alexander III?",
-    "options": [
-     "Both pressed Russian culture, but Stalin also moved whole peoples",
-     "Both ignored Russian culture, but Stalin also freed whole peoples",
-     "Both gave more power to the regions, but Stalin closed the camps",
-     "Both gave up land in the west, but Stalin also sold off Alaska"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which is the best argument that Poland was the most difficult problem?",
-    "options": [
-     "It never rebelled, and it was given its freedom by Alexander III",
-     "It was too far away for any Russian ruler to send an army there",
-     "It was the only region in which every person spoke fluent Russian",
-     "It rebelled in 1863, fought in 1920 and caused trouble again in 1956"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Which is the best argument that the empire was larger in effect in 1945 than ever before?",
-    "options": [
-     "The USSR gave up lost lands but had taken over Western Europe",
-     "The USSR lost the Baltic states but gained the whole of China",
-     "The USSR regained lost lands and also controlled Eastern Europe",
-     "The USSR kept its 1921 borders but ruled Turkey and Iran"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did the reason for control of Poland differ between 1863 and 1945?",
-    "options": [
-     "In 1863 it was a shield, and in 1945 it was part of the empire",
-     "In 1863 it was part of the empire, and in 1945 it was a shield",
-     "In 1863 it was communist, and in 1945 it was ruled by a Tsar",
-     "In 1863 it was a republic, and in 1945 it was a new kingdom"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Why did wars change Russia's relations with its nationalities?",
-    "options": [
-     "Weakness at the centre gave them a chance to break away",
-     "Victory at the front always led to freedom for all of them",
-     "War brought the end of national feeling in every region",
-     "War made rulers give each nation an army and a parliament"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which is the best evidence that Soviet promises to the nationalities were limited?",
-    "options": [
-     "Finland was invaded in 1918, and the party had no members in Russia",
-     "Poland was given Ukraine in 1945, and the party left the republic",
-     "Estonia was freed in 1940, and the party moved its base to Tallinn",
-     "Georgia was invaded in 1921, and the party controlled every republic"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "How was expansion in Asia different from expansion in Europe?",
-    "options": [
-     "It met stronger states and caused a world war within just a few months",
-     "It was led by the Church and never involved any soldiers or railways",
-     "It met weaker states and caused less worry among the great powers at first",
-     "It took place only after 1945 and was ordered by Khrushchev himself"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What did the events of 1956 show about de-Stalinisation?",
-    "options": [
-     "Change was allowed even if a country chose to join the West",
-     "Change was allowed only while party rule and the pact were safe",
-     "Change was banned everywhere, and nothing had been altered",
-     "Change was ordered by the United Nations and not by Moscow"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Which judgement is best supported across the period?",
-    "options": [
-     "Methods changed, but keeping control of the borderlands was a constant aim",
-     "Methods stayed the same, but rulers slowly lost any interest in the empire",
-     "Rulers wanted to free the borderlands, but the people had asked them to stay",
-     "Rulers had no policy for the borderlands, and events there were all accidents"
-    ],
-    "answer": 0
-   }
-  ]
- },
- "Y318.5": {
-  "name": "Russia and its Rulers: Depth Study: Alexander II",
-  "green": [
-   {
-    "q": "Which Tsar came to the throne in 1855?",
-    "options": [
-     "Nicholas I",
-     "Alexander III",
-     "Alexander II",
-     "Nicholas II"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which war was Russia losing when Alexander II became Tsar?",
-    "options": [
-     "The Napoleonic War",
-     "The Crimean War",
-     "The war with Japan",
-     "The First World War"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What was a serf?",
-    "options": [
-     "A peasant owned by a landowner",
-     "A free farmer who paid rent",
-     "A soldier in the Tsar's guard",
-     "A worker in a state factory"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "In which year were the serfs emancipated?",
-    "options": [
-     "1855",
-     "1874",
-     "1881",
-     "1861"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "What was the mir?",
-    "options": [
-     "The Tsar's council",
-     "A tax on salt",
-     "The village commune",
-     "A type of land court"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What were redemption payments?",
-    "options": [
-     "Fines paid by nobles who beat their serfs",
-     "Yearly payments by peasants for their land",
-     "Taxes paid by towns to keep their councils",
-     "Money paid to soldiers after long service"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What was a zemstvo?",
-    "options": [
-     "An elected local council",
-     "A secret police unit",
-     "A peasant land bank",
-     "A village church school"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Who carried out the army reforms of 1874?",
-    "options": [
-     "Sergei Witte",
-     "Dmitry Tolstoy",
-     "Mikhail Loris-Melikov",
-     "Dmitry Milyutin"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Which group killed Alexander II?",
-    "options": [
-     "The Black Partition",
-     "The Social Democrats",
-     "The People's Will",
-     "The Union of Liberation"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "In which year was Alexander II killed?",
-    "options": [
-     "1866",
-     "1881",
-     "1894",
-     "1861"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What did \"Going to the People\" in 1874 mean?",
-    "options": [
-     "Students went to teach revolution in villages",
-     "Nobles went to live as peasants for a year",
-     "Priests went to factories to give help",
-     "The Tsar toured the country to meet serfs"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Who was the Minister of Finance who built up railways and the budget from 1862?",
-    "options": [
-     "Sergei Witte",
-     "Ivan Vyshnegradsky",
-     "Pyotr Stolypin",
-     "Mikhail Reutern"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Which official did much of the work on the Emancipation law?",
-    "options": [
-     "Dmitry Karakozov",
-     "Konstantin Pobedonostsev",
-     "Nikolai Milyutin",
-     "Pavel Milyukov"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Who tried to shoot Alexander II in 1866?",
-    "options": [
-     "Vera Zasulich",
-     "Dmitry Karakozov",
-     "Sergei Nechaev",
-     "Andrei Zhelyabov"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Who was found not guilty in 1878 after she had shot the governor of St Petersburg?",
-    "options": [
-     "Vera Zasulich",
-     "Sofia Perovskaya",
-     "Vera Figner",
-     "Catherine Dolgorukova"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which new elected councils were set up in towns in 1870?",
-    "options": [
-     "Soviets",
-     "Communes",
-     "Senates",
-     "Dumas"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Which minister was put in charge of schools after 1866?",
-    "options": [
-     "Leo Tolstoy",
-     "Alexander Golovnin",
-     "Dmitry Tolstoy",
-     "Mikhail Reutern"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How long did army service last for most men called up after 1874?",
-    "options": [
-     "Twenty-five years, with no reserve",
-     "Six years, then nine in the reserve",
-     "One year, then two in the reserve",
-     "Forty years, then ten in the reserve"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Over how many years were redemption payments to be made?",
-    "options": [
-     "49",
-     "9",
-     "19",
-     "99"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What were peace mediators in 1861?",
-    "options": [
-     "Officers who arranged the end of the war with Britain",
-     "Priests who heard complaints about marriage and family",
-     "Judges who dealt with quarrels between the zemstva",
-     "Officials who settled land terms between nobles and peasants"
-    ],
-    "answer": 3
-   }
-  ],
-  "amber": [
-   {
-    "q": "Why did defeat in the Crimean War lead to reform?",
-    "options": [
-     "It gave the serfs weapons, which they then refused to return",
-     "It cost Russia most of its land in Poland and Ukraine",
-     "It showed that Russia had fallen behind in arms and transport",
-     "It forced the Tsar to accept a constitution from Britain"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why did Alexander II say it was better to abolish serfdom \"from above\"?",
-    "options": [
-     "He wanted nobles to feel that he was above the law",
-     "He feared that it would end through revolt from below",
-     "He had been ordered to do so by the Orthodox Church",
-     "He believed that serfs were ready to rule themselves"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Why were many peasants disappointed by Emancipation?",
-    "options": [
-     "They got less land than before and had to pay for it",
-     "They were moved to towns and lost their homes",
-     "They had to serve in the army for 25 years",
-     "They were not allowed to marry without consent"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "How did the mir limit change on the land?",
-    "options": [
-     "It sold land to the richest farmers in each village",
-     "It forced all peasants to grow crops for export",
-     "It let nobles take back land after bad harvests",
-     "It shared out strips and controlled who could leave"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Why were many nobles unhappy after 1861?",
-    "options": [
-     "They had to give up their titles and posts at court",
-     "They had to pay the same taxes as the serfs",
-     "They lost labour and much of their payment went on debts",
-     "They lost all of their land to the peasants"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What was new about the law courts after 1864?",
-    "options": [
-     "Secret trials with military judges",
-     "Open trials, juries and independent judges",
-     "Trials in which landowners were judges",
-     "Church courts that judged all serious crimes"
-    ],
     "answer": 1
-   },
-   {
-    "q": "What was the limit on the power of the zemstva?",
-    "options": [
-     "Nobles dominated them and governors could overrule them",
-     "Peasants dominated them and nobles refused to take part",
-     "They could make laws but could not collect any money",
-     "They met only in time of war and only in the capital"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "How did the army reforms of 1874 change service?",
-    "options": [
-     "Only nobles had to serve, for a longer time",
-     "Only serfs had to serve, for 25 years",
-     "No one had to serve in time of peace",
-     "All classes had to serve, for a shorter time"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Why did Alexander II become more cautious after 1866?",
-    "options": [
-     "The army refused to accept the new reforms",
-     "The nobles demanded that he should abdicate",
-     "An attempt was made on his life by a student",
-     "Russia was defeated in a war with Turkey"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What did Dmitry Tolstoy do as Minister of Education after 1866?",
-    "options": [
-     "He opened free secondary schools in all villages",
-     "He put schools and universities under tighter control",
-     "He gave students the right to run universities",
-     "He closed all of the schools run by the Church"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Why did \"Going to the People\" fail?",
-    "options": [
-     "Peasants distrusted the students and often reported them",
-     "Students were too few, as no one had volunteered to go",
-     "The government gave in and granted the peasants land",
-     "Peasants had already joined a party led by Plekhanov"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What did Loris-Melikov propose in 1881?",
-    "options": [
-     "The Tsar should hand over power to a parliament",
-     "The peasants should be made serfs once more",
-     "All towns should have their own armies",
-     "Elected people should advise on some laws"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "How did the reform of 1863 change the universities?",
-    "options": [
-     "They were closed to everyone who was not a noble",
-     "They were moved out of St Petersburg and Moscow",
-     "They were given more control over their own affairs",
-     "They were placed under the control of the army"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why did censorship become an issue after 1865?",
-    "options": [
-     "Stricter rules had closed every single newspaper",
-     "Looser rules had let critics write more openly",
-     "The Church had been given control of all printing",
-     "The zemstva had begun to censor private letters"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Why did many nobles sell their land after 1861?",
-    "options": [
-     "They were in debt and could not run estates without serfs",
-     "They were made to give all of it to the Orthodox Church",
-     "They were offered new land in Alaska by the government",
-     "They were called into the army and could not live at home"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which people were left out of the new jury system?",
-    "options": [
-     "Nobles in the cities, who kept their own private courts",
-     "Judges in the capital, who refused to take any part in it",
-     "Merchants in the ports, who had asked to be left out of it",
-     "Peasants at the volost level, who kept their own courts"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "What did state peasants gain that private serfs did not?",
-    "options": [
-     "A full pardon from all taxes for the rest of the century",
-     "The right to elect the members of the State Council",
-     "Better terms and more land when they were freed in 1866",
-     "A share of the profits made by the new railway companies"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why did the zemstva attract people with liberal ideas?",
-    "options": [
-     "They gave writers, students and others a chance to plan a rebellion",
-     "They gave doctors, teachers and others a chance to do useful work",
-     "They gave nobles, bishops and others a chance to bring back serfdom",
-     "They gave officers, soldiers and others a chance to leave the army"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "How did the Tsar react to requests for a national assembly?",
-    "options": [
-     "He refused, as he would not limit his own power",
-     "He agreed, and one met every year from 1865",
-     "He agreed, but only nobles were allowed to vote",
-     "He refused, as the zemstva had voted against it"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What was the effect of the explosion in the Winter Palace in 1880?",
-    "options": [
-     "It led the Tsar to leave Russia and live in Germany",
-     "It killed the Tsar and brought his son to the throne",
-     "It destroyed the zemstva and ended the legal reforms",
-     "It led the Tsar to give wide powers to Loris-Melikov"
-    ],
-    "answer": 3
-   }
-  ],
-  "red": [
-   {
-    "q": "Which argument best supports the title \"Tsar Liberator\"?",
-    "options": [
-     "He kept autocracy and refused a constitution",
-     "He used force against the Polish rising of 1863",
-     "He ended serfdom and gave Russia open courts",
-     "He let Tolstoy control what schools could teach"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which best explains why Alexander II's reforms were limited?",
-    "options": [
-     "He was too weak to make any noble accept a change",
-     "He wanted to strengthen autocracy, not to replace it",
-     "He did not know that the peasants were unhappy",
-     "He had promised France to keep the old system"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "How were reform and opposition linked under Alexander II?",
-    "options": [
-     "Reform raised hopes that he would not then satisfy",
-     "Reform satisfied his critics, so opposition ended",
-     "Opposition came only from those who hated reform",
-     "Opposition began before 1855 and ended by 1861"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which best sums up the effect of Emancipation on the economy?",
-    "options": [
-     "It turned Russia into an industrial power by 1870",
-     "It had no effect, as peasants stayed as serfs",
-     "It ruined farming, so that grain exports ended",
-     "It allowed some growth but left farming backward"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Why did the murder of Alexander II not bring revolution?",
-    "options": [
-     "The army had already taken control of the country",
-     "The People's Will had no plan to kill the Tsar",
-     "The peasants stayed loyal and the radicals were few",
-     "The new Tsar gave the radicals what they wanted"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which is the best argument that fear drove the Emancipation?",
-    "options": [
-     "He told peasants that they should rise against any landlord who refused",
-     "He told nobles that freedom should come from above and not from below",
-     "He told ministers that serfs were happier than any other group in Russia",
-     "He told generals that the army had no need for soldiers who were free"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Which is the best argument that the reforms after 1861 were linked?",
-    "options": [
-     "Freeing serfs ended nobles' control over local justice and order",
-     "Freeing serfs ended the need for an army, courts or local councils",
-     "Freeing serfs gave the zemstva power to choose the next Tsar",
-     "Freeing serfs brought the Church control over the universities"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "How should 1866 be judged as a turning point?",
-    "options": [
-     "Policy became more generous, as the reformers had won at last",
-     "Policy did not change at all, as the Tsar had not noticed the shot",
-     "Policy stopped completely, and no more reforms were passed by him",
-     "Policy became more cautious, but army and town reforms still followed"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Which reform is the strongest evidence of a new spirit in Russia?",
-    "options": [
-     "The redemption payments, which peasants were glad to make",
-     "The mir, which gave each peasant freedom to go where he liked",
-     "The law courts, where even the state could lose a case",
-     "The censorship rules, which let critics attack the Tsar himself"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which judgement on Alexander II is best supported?",
-    "options": [
-     "He made small changes because he wanted a democratic state",
-     "He made great changes to save autocracy, not to replace it",
-     "He made great changes because the peasants had overthrown him",
-     "He made no changes that lasted beyond the end of his own reign"
-    ],
-    "answer": 1
-   }
-  ]
- },
- "Y318.6": {
-  "name": "Russia and its Rulers: Depth Study: Provisional Government",
-  "green": [
-   {
-    "q": "Who ruled Russia after the Tsar abdicated?",
-    "options": [
-     "The Bolshevik Party",
-     "The German army",
-     "Rasputin",
-     "The Provisional Government"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Who was the leader of the Provisional Government from July 1917?",
-    "options": [
-     "Leon Trotsky",
-     "Vladimir Lenin",
-     "Alexander Kerensky",
-     "Lavr Kornilov"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What was a soviet?",
-    "options": [
-     "A type of Russian farm",
-     "A council of workers, soldiers or peasants",
-     "A palace of the Tsar",
-     "A unit of Russian money"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What did Lenin call his demands of April 1917?",
-    "options": [
-     "The April Theses",
-     "The October Manifesto",
-     "The Fundamental Laws",
-     "The Five Year Plan"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which order said that soldiers should obey only the Soviet on army matters?",
-    "options": [
-     "The April Theses",
-     "The Decree on Peace",
-     "The October Manifesto",
-     "Soviet Order No. 1"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Which general marched towards Petrograd in August 1917?",
-    "options": [
-     "Kolchak",
-     "Denikin",
-     "Kornilov",
-     "Yudenich"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What was the Military Revolutionary Committee?",
-    "options": [
-     "The Tsar's group of generals",
-     "The group that organised the takeover",
-     "A court that tried soldiers",
-     "The government after February"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Which party had the most support among peasants in 1917?",
-    "options": [
-     "Socialist Revolutionaries",
-     "Bolsheviks",
-     "Kadets",
-     "Mensheviks"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Who was the first head of the Provisional Government?",
-    "options": [
-     "Milyukov",
-     "Guchkov",
-     "Kornilov",
-     "Prince Lvov"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Which liberal party was led by Milyukov?",
-    "options": [
-     "The Octobrists",
-     "The Trudoviks",
-     "The Kadets",
-     "The Mensheviks"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What role did Kerensky have in both the Soviet and the government in March 1917?",
-    "options": [
-     "Commander in one and treasurer in the other",
-     "Vice-chairman in one and minister in the other",
-     "President in one and ambassador in the other",
-     "Secretary in one and army chaplain in the other"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "When did Kerensky become Prime Minister?",
-    "options": [
-     "July 1917",
-     "March 1917",
-     "May 1917",
-     "October 1917"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What was the Constituent Assembly meant to do?",
-    "options": [
-     "Choose generals for the army",
-     "Fix the price of bread in towns",
-     "Try the Tsar for his crimes",
-     "Write a constitution for Russia"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "In which month was the last Russian offensive of the war launched?",
-    "options": [
-     "February 1917",
-     "September 1917",
-     "June 1917",
-     "November 1917"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What were the July Days?",
-    "options": [
-     "A holiday to mark the fall of the Tsar",
-     "Armed protests in Petrograd that failed",
-     "A week of talks on peace with Germany",
-     "A strike by nobles against land reform"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Which foreign minister wrote a note about keeping Russia's war aims?",
-    "options": [
-     "Pavel Milyukov",
-     "Georgy Lvov",
-     "Victor Chernov",
-     "Alexander Guchkov"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which SR leader became Minister of Agriculture in May 1917?",
-    "options": [
-     "Leon Trotsky",
-     "Julius Martov",
-     "Pavel Milyukov",
-     "Victor Chernov"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "What was the death penalty's position in the army during 1917?",
-    "options": [
-     "Brought in for the first time in October",
-     "Kept without any change from February on",
-     "Ended in March, then brought back in July",
-     "Ended in July, then brought back in March"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What was the Pre-Parliament of October 1917?",
-    "options": [
-     "A secret meeting of the Bolshevik committee",
-     "A temporary body meant to support the government",
-     "A court set up to try General Kornilov",
-     "A council of nobles who wanted the Tsar back"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Who were the Red Guards?",
-    "options": [
-     "Armed groups of factory workers",
-     "The Tsar's palace soldiers",
-     "Cossack cavalry from the south",
-     "Police in red uniforms"
-    ],
-    "answer": 0
-   }
-  ],
-  "amber": [
-   {
-    "q": "What was the \"dual authority\" of 1917?",
-    "options": [
-     "Lenin and Trotsky shared the Bolshevik leadership",
-     "The Tsar and the Duma shared the right to make law",
-     "Kerensky and Kornilov shared command of the army",
-     "The Provisional Government and the Soviet shared power"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Why did the Petrograd Soviet not take power in February 1917?",
-    "options": [
-     "Its leaders had all been arrested by the Tsar's police",
-     "The army was loyal to the Provisional Government alone",
-     "Its leaders thought a middle-class stage must come first",
-     "Lenin had ordered it to wait until the war was won"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which claim did Lenin make in the April Theses?",
-    "options": [
-     "Bolsheviks should join the government",
-     "Power should pass to the soviets at once",
-     "The war should go on until victory",
-     "Land reform should wait for an assembly"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Why did Milyukov resign in May 1917?",
-    "options": [
-     "His note promised to fight on to victory",
-     "His plan for land reform was rejected",
-     "He had supported the Bolsheviks in secret",
-     "He had lost an election to the Kadets"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What was the effect of the June offensive?",
-    "options": [
-     "Victory saved Kerensky for a time",
-     "Germany asked Russia for peace terms",
-     "The army took control of the capital",
-     "Defeat led to mass desertion"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "How did the July Days end for the Bolsheviks?",
-    "options": [
-     "Lenin was arrested and Trotsky fled to Finland",
-     "They took over the Petrograd Soviet at once",
-     "Trotsky was arrested and Lenin fled to Finland",
-     "They were invited to join the government"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why did the Kornilov affair weaken Kerensky?",
-    "options": [
-     "He had to give the army control over Petrograd",
-     "He armed the Red Guards and lost the army's trust",
-     "He had to call off the elections to the Duma",
-     "He lost the support of France and Britain"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What happened in the Petrograd Soviet in September 1917?",
-    "options": [
-     "The Bolsheviks won a majority and Trotsky led it",
-     "The Mensheviks won a majority and Lenin left",
-     "It voted to close itself down after Kornilov",
-     "It elected Kerensky as its chairman for life"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What was the Duma's Provisional Committee of February 1917?",
-    "options": [
-     "The group that ran the Bolshevik rising in October",
-     "A body of generals who kept the war effort going",
-     "A council of workers and soldiers in Petrograd",
-     "The group that became the Provisional Government"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Why did many soldiers support the Bolsheviks by autumn 1917?",
-    "options": [
-     "They promised better officers and more pay",
-     "They promised a quick victory over Germany",
-     "They promised peace and land straight away",
-     "They promised to bring back the old discipline"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What freedoms did the Provisional Government bring in during March 1917?",
-    "options": [
-     "Free land, free bread and an end to the war with Germany",
-     "Free speech, free meetings and an end to the death penalty",
-     "Free housing, free schools and an end to private business",
-     "Free votes for women alone and an end to the Orthodox Church"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Why did the government say that land reform must wait?",
-    "options": [
-     "Only an elected assembly could decide, and soldiers might desert",
-     "Only the Tsar could decide, and he was not willing to sign the law",
-     "Only the Bolsheviks could decide, and they had refused to discuss it",
-     "Only the Church could decide, and it had asked for more time to pray"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Why did the government keep Russia in the war?",
-    "options": [
-     "It expected Germany to surrender within a few days",
-     "It had been ordered to fight on by the Petrograd Soviet",
-     "It hoped to bring the Tsar back after a great victory",
-     "It feared German victory and needed loans from the Allies"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Why were elections to the Constituent Assembly delayed?",
-    "options": [
-     "Voting was not allowed by the laws that the Tsar had left",
-     "Voting had already taken place during the month of March",
-     "Voting in wartime was hard, and leaders feared the result",
-     "Voting had been banned by the Allies until the war was over"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What did the summer of 1917 show about the countryside?",
-    "options": [
-     "Peasants were returning land that they had taken in 1905",
-     "Peasants were taking land without waiting for the law",
-     "Peasants were leaving the land to work in German factories",
-     "Peasants were selling their land to Bolshevik supporters"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "How did the economy change between February and October 1917?",
-    "options": [
-     "Prices rose, food ran short and factories closed",
-     "Prices fell, food was plentiful and factories grew",
-     "Prices were fixed, and food was given out for free",
-     "Prices were steady, but no one could find any work"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Why did the coalition of May 1917 not solve the government's problems?",
-    "options": [
-     "Socialists took every post and drove all of the liberals abroad",
-     "Liberals gave way on land and peace, but the Soviet refused",
-     "Liberals and socialists agreed so well that they lost interest",
-     "Socialists now shared the blame but could not agree on policy"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "What was Kornilov trying to do in August 1917?",
-    "options": [
-     "Bring the army home and hand all of the land to peasants",
-     "Help the Bolsheviks to take the Winter Palace by night",
-     "Restore order in Petrograd, perhaps by military rule",
-     "Arrest the Tsar and put him on trial in front of the Duma"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why did Kerensky misjudge the Bolsheviks in October?",
-    "options": [
-     "He thought that they had promised to support him",
-     "He thought that he could easily crush any rising",
-     "He thought that Lenin was still living in Germany",
-     "He thought that they had only a few dozen members"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What was the government's position on national groups such as Ukrainians?",
-    "options": [
-     "It delayed, and by summer it had quarrelled over self-rule",
-     "It agreed at once, and Ukraine became independent in March",
-     "It sent in the Tsar, who promised a new federal kingdom",
-     "It ignored them, as no groups had asked for any changes"
-    ],
-    "answer": 0
-   }
-  ],
-  "red": [
-   {
-    "q": "Why was the Provisional Government's delay over land so costly?",
-    "options": [
-     "Peasants stopped caring about land and joined the Kadets",
-     "Nobles used the delay to give their land to the soldiers",
-     "The Soviet used the delay to bring back the monarchy",
-     "Peasants seized land anyway, so it lost control and support"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Which fact best supports the view that October was a coup?",
-    "options": [
-     "Bolshevik votes rose in both Petrograd and Moscow",
-     "Peasants were already seizing land for themselves",
-     "It was timed to come before the Congress of Soviets met",
-     "Soldiers were deserting from the front in large numbers"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which fact best supports the view that October had popular support?",
-    "options": [
-     "Only small numbers took part in the attack in Petrograd",
-     "Bolsheviks had won majorities in the main city soviets",
-     "Zinoviev and Kamenev spoke out against the rising",
-     "Trams and theatres in Petrograd ran as normal"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "How did the Kornilov affair link to the success of October?",
-    "options": [
-     "It made the Bolsheviks look like defenders of the revolution",
-     "It gave Lenin command of the regular army in Petrograd",
-     "It ended the war, so soldiers were free to go home",
-     "It forced the Provisional Government to hold elections"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Why did liberals fail to hold power in 1917?",
-    "options": [
-     "They had no experience of politics of any kind",
-     "They wanted the Tsar back and said so in public",
-     "They refused to let the Soviet meet in the capital",
-     "They put the law and the war before urgent demands"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Which is the best overall judgement on 1917?",
-    "options": [
-     "Bolshevik strength alone would have won, whatever others did",
-     "The October Revolution was certain once the Tsar had gone",
-     "The government's failures created a chance that the Bolsheviks took",
-     "The war had been lost before 1917 and so it did not matter"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which is the best argument that the Provisional Government was not doomed from the start?",
-    "options": [
-     "In March it had full control of the army, police and railways",
-     "In March it had wide support, even from the Soviet's leaders",
-     "In March it had already ended the war and shared out the land",
-     "In March it had been elected by a large majority of the people"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Which failure did most to destroy its support among soldiers?",
-    "options": [
-     "The June offensive, which cost lives and gained nothing",
-     "The Decree on Peace, which gave away far too much land",
-     "The end of the monarchy, which most soldiers had opposed",
-     "The arrest of Kornilov, whom most soldiers had admired"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Why can the government's liberal beliefs be seen as a weakness?",
-    "options": [
-     "It would not allow meetings or newspapers that criticised it",
-     "It would not accept any help from the socialist parties at all",
-     "It would not promise elections or an end to the secret police",
-     "It would not use force early or act without an elected assembly"
-    ],
-    "answer": 3
    },
-   {
-    "q": "Which evidence would best support the view that Kerensky was to blame?",
-    "options": [
-     "His refusal to take office left the government without a leader",
-     "His decision to end the war in June angered Britain and France",
-     "His quarrel with Kornilov left him with no friends on either side",
-     "His friendship with Lenin led him to hand over power willingly"
-    ],
-    "answer": 2
-   }
-  ]
- },
- "Y318.7": {
-  "name": "Russia and its Rulers: Depth Study: Khrushchev",
-  "green": [
    {
     "q": "Who gave the \"Secret Speech\" in 1956?",
     "options": [
@@ -85536,6 +86135,525 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
      "Building new statues of Stalin in each city",
      "Making all children study Stalin's writings",
      "Moving away from Stalin's methods and cult"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is an autocracy?",
+    "options": [
+     "Rule by an elected parliament and its ministers",
+     "Rule by a group of landowners in each province",
+     "Rule by one person with unlimited power",
+     "Rule by priests in the name of the Church"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does \"totalitarian\" mean?",
+    "options": [
+     "Trying to share power among several parties",
+     "Trying to control every part of people's lives",
+     "Trying to give each region its own government",
+     "Trying to limit the state to defence and law"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which ideology did the Soviet rulers claim to follow?",
+    "options": [
+     "Marxism-Leninism",
+     "Slavophilism",
+     "Liberalism",
+     "Populism"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did \"democratic centralism\" mean in the Communist Party?",
+    "options": [
+     "Every town could vote on whether to follow the leaders' decisions",
+     "Members of all parties sat together in one central government",
+     "The people chose the head of the party in a free election each year",
+     "Debate was allowed until a decision, which all then had to obey"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who ruled Russia from 1855 to 1881?",
+    "options": [
+     "Alexander III",
+     "Nicholas I",
+     "Alexander II",
+     "Nicholas II"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who became leader of the USSR after the struggle for power of the 1920s?",
+    "options": [
+     "Trotsky",
+     "Stalin",
+     "Bukharin",
+     "Kamenev"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the nomenklatura?",
+    "options": [
+     "A list of important posts filled with the party's approval",
+     "A secret prison for officials who had broken party rules",
+     "A newspaper that printed the decisions of the government",
+     "A group of nobles who had advised the last three Tsars"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the Supreme Soviet, set up in 1936?",
+    "options": [
+     "The highest army command",
+     "The security police force",
+     "The body that ran the farms",
+     "The parliament of the USSR"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which part of the state did the KGB replace in 1954?",
+    "options": [
+     "The planning office",
+     "The foreign ministry",
+     "The security police",
+     "The council of ministers"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "What was the limit on the power of the zemstva?",
+    "options": [
+     "Peasants dominated them and nobles refused to take part",
+     "Nobles dominated them and governors could overrule them",
+     "They could make laws but could not collect any money",
+     "They met only in time of war and only in the capital"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Loris-Melikov propose in 1881?",
+    "options": [
+     "Elected people should advise on some laws",
+     "The Tsar should hand over power to a parliament",
+     "The peasants should be made serfs once more",
+     "All towns should have their own armies"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Statute of State Security of 1881 allow?",
+    "options": [
+     "Free elections in areas that had been peaceful",
+     "Peasants to take land after a poor harvest",
+     "Workers to form unions with police approval",
+     "Government without normal law in areas of unrest"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the electoral law of June 1907 do?",
+    "options": [
+     "Gave all adult men an equal vote for the Duma",
+     "Took the vote away from all of the nobles",
+     "Gave landowners far more weight in the Duma",
+     "Let the Duma choose the Tsar's ministers"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Lenin close the Constituent Assembly?",
+    "options": [
+     "The SRs had refused to take up the seats they had won",
+     "The Bolsheviks had won only about a quarter of the seats",
+     "The Germans demanded that Russia should have no parliament",
+     "The army would not guard the building in which it met"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was the post of General Secretary so useful to Stalin?",
+    "options": [
+     "He could appoint loyal people across the party",
+     "He could command the army without a vote",
+     "He could pass laws without the Politburo",
+     "He could write all of the news in Pravda"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Stalin use the murder of Kirov?",
+    "options": [
+     "As the reason to end the work of the secret police",
+     "As a chance to bring back his old rivals to help him",
+     "As proof that the kulaks had been treated too harshly",
+     "As the reason for a law that sped up trials and executions"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the 1921 ban on factions strengthen the leadership?",
+    "options": [
+     "Critics could be shot without any trial",
+     "Members had to vote on each policy in secret",
+     "Critics could be expelled for forming groups",
+     "Members could join only one trade union"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the \"Anti-Party Group\" of 1957?",
+    "options": [
+     "Writers who wanted to end one-party rule",
+     "Senior leaders who tried to remove Khrushchev",
+     "Generals who wanted a new war with the West",
+     "Workers who went on strike in Novocherkassk"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did both Tsars and Soviet leaders refuse to accept for long?",
+    "options": [
+     "A legal opposition that could remove them",
+     "A secret police that could arrest its critics",
+     "A large army that could be used at home",
+     "A central government that sat in one city"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the reasons given for absolute power differ before and after 1917?",
+    "options": [
+     "Tsars said that the workers had chosen them, and communists spoke for God",
+     "Tsars said that they had won elections, and communists had seized the crown",
+     "Tsars said that the nobles had chosen them, and communists spoke for farmers",
+     "Tsars said that God had chosen them, and communists spoke for the workers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the role of the Church in government change after 1917?",
+    "options": [
+     "It went from a target of attack to a pillar of the state",
+     "It stayed the official voice of the state in both periods",
+     "It went from a pillar of the state to a target of attack",
+     "It gained control of the schools, courts and local councils"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the main difference between the Okhrana and the NKVD?",
+    "options": [
+     "The Okhrana worked in the open and had to answer to the Duma",
+     "The NKVD worked on a far larger scale and killed many more",
+     "The NKVD dealt only with foreign spies and never with citizens",
+     "The Okhrana had its own army and ran most of Russia's industry"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the zemstva compare with the local soviets by the 1930s?",
+    "options": [
+     "Zemstva had some real freedom, while soviets carried out party orders",
+     "Zemstva were run by peasants alone, while soviets were run by nobles",
+     "Zemstva controlled the police and army, while soviets had none at all",
+     "Zemstva were chosen by the Tsar in person, while soviets chose Stalin"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Lenin's decree on the press in 1917 affect political life?",
+    "options": [
+     "It ended the censorship that had been in place since 1881",
+     "It allowed each political party to print one daily paper",
+     "It gave the control of all printing to the trade unions",
+     "It let the new government close newspapers that opposed it"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Russian rulers rely so heavily on officials?",
+    "options": [
+     "The country was small and had too many elected bodies with power",
+     "The law banned rulers from giving any orders to their own ministers",
+     "The country was vast and had few elected bodies with real power",
+     "The nobles had refused to pay their taxes unless officials asked them"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which period had the widest political freedom?",
+    "options": [
+     "1881 to 1894",
+     "February to October 1917",
+     "1929 to 1941",
+     "1953 to 1964"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was new about government under Khrushchev after 1953?",
+    "options": [
+     "Defeated rivals were sacked or moved and not shot",
+     "Defeated rivals were allowed to form a new party",
+     "Defeated rivals were tried by a jury in open court",
+     "Defeated rivals were elected to govern the regions"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the Tsars treat ideas from the West about government?",
+    "options": [
+     "They copied the British system of cabinets and elections",
+     "They banned all contact with foreigners from 1855 to 1917",
+     "They let foreign advisers write a new constitution in 1861",
+     "They borrowed some methods but feared limits on their power"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did reform from above often lead to repression?",
+    "options": [
+     "Change made people so content that police had nothing to do",
+     "Change was ordered by foreign powers that wanted control",
+     "Change raised hopes that rulers were not willing to meet",
+     "Change was carried out only after opponents had taken power"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "Which statement on continuity is best supported?",
+    "options": [
+     "Free elections, open courts and local power lasted through the whole period",
+     "Central control, police and limits on opposition lasted through the period",
+     "The role of the Church and the nobility stayed the same after 1917",
+     "The secret police was abolished in 1917 and was never brought back"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which was the most important change in the nature of government?",
+    "options": [
+     "The one-party state after 1917, which aimed to reshape society",
+     "The start of the zemstva in 1864, which ended the Tsar's power",
+     "The Duma of 1906, which gave ministers to an elected majority",
+     "The fall of Beria in 1953, which gave power to a new parliament"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How far does the phrase \"Red Tsar\" fit Stalin?",
+    "options": [
+     "It fits his descent from the Romanovs but hides his military weakness",
+     "It fits his belief in God's will but hides his respect for the zemstva",
+     "It fits his love of parliaments but hides his fear of the secret police",
+     "It fits his personal power but hides the role of party and ideology"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which ruler best fits the idea of reform followed by reaction?",
+    "options": [
+     "Alexander III, before and after the famine that began in 1891",
+     "Stalin, before and after the murder of Kirov in late 1934",
+     "Alexander II, before and after the attempt on his life in 1866",
+     "Lenin, before and after the end of the Civil War in 1920"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which is the best argument that autocracy ended in 1917 only for a time?",
+    "options": [
+     "The Romanovs were soon brought back to the throne",
+     "Lenin and Stalin soon held more power than any Tsar",
+     "The Provisional Government was itself led by a Tsar",
+     "The Constituent Assembly chose a new emperor in 1918"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which is the best argument that Khrushchev's rule was a real break?",
+    "options": [
+     "Mass terror ended, and the Politburo could remove its leader",
+     "Free elections were held, and other parties were made legal",
+     "The party lost its power, and the army ran the government",
+     "The secret police was closed, and all censorship was ended"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the aims of repression differ between Alexander III and Stalin?",
+    "options": [
+     "One wanted to force a new order, and the other to keep an old one",
+     "Both wanted to bring back serfdom, but only one of them succeeded",
+     "Both wanted to protect the peasants from landlords and officials",
+     "One wanted to keep an old order, and the other to force a new one"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was opposition more effective in 1905 and 1917 than at other times?",
+    "options": [
+     "Police had been disbanded, and the press was fully free",
+     "Leaders in exile had returned with a large foreign army",
+     "War had weakened the state, and many groups acted at once",
+     "Peasants had taken control of the government in the cities"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the best evidence that local government never had real power for long?",
+    "options": [
+     "The zemstva collected all taxes, and the soviets chose the Politburo",
+     "The Tsars limited the zemstva, and the party controlled the soviets",
+     "The Tsars let the zemstva pass laws, and the soviets could veto them",
+     "The zemstva ran the army, and the soviets decided on foreign policy"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which judgement is best supported across the period?",
+    "options": [
+     "The forms of rule changed greatly, but power stayed in few hands",
+     "The forms of rule stayed the same, but power passed to the people",
+     "Both the forms of rule and the spread of power changed each decade",
+     "Neither ideas nor methods of rule changed at all from 1855 to 1964"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "Y318.2": {
+  "name": "Russia and its Rulers: Economy and Society",
+  "green": [
+   {
+    "q": "What was a serf?",
+    "options": [
+     "A free farmer who paid rent",
+     "A soldier in the Tsar's guard",
+     "A peasant owned by a landowner",
+     "A worker in a state factory"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the mir?",
+    "options": [
+     "The Tsar's council",
+     "The village commune",
+     "A tax on salt",
+     "A type of land court"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were redemption payments?",
+    "options": [
+     "Yearly payments by peasants for their land",
+     "Fines paid by nobles who beat their serfs",
+     "Taxes paid by towns to keep their councils",
+     "Money paid to soldiers after long service"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which finance minister raised taxes and grain exports from 1887?",
+    "options": [
+     "Reutern",
+     "Bunge",
+     "Witte",
+     "Vyshnegradsky"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which railway was built across Russia from the 1890s?",
+    "options": [
+     "The Orient Express",
+     "The Moscow Metro",
+     "The Trans-Siberian Railway",
+     "The Baltic Line"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which minister pushed for the growth of industry in the 1890s?",
+    "options": [
+     "Peter Stolypin",
+     "Sergei Witte",
+     "Alexander Kerensky",
+     "Leon Trotsky"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was War Communism?",
+    "options": [
+     "Strict state control of food and industry in the Civil War",
+     "A plan to spread revolution by invading Germany and Poland",
+     "A policy that let peasants sell grain for profit",
+     "A promise to end all wars after 1918"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the NEP allow peasants to do?",
+    "options": [
+     "Vote for the Tsar's return",
+     "Leave Russia with their gold",
+     "Own factories with thousands of workers",
+     "Sell extra grain for profit"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was collectivisation?",
+    "options": [
+     "Collecting taxes from factory workers",
+     "Moving factories into the countryside",
+     "Joining small farms into large ones run together",
+     "Sharing out land to individual peasants"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who were the kulaks?",
+    "options": [
+     "Factory managers",
+     "Richer peasants",
+     "Army officers",
+     "Party leaders"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was Alexei Stakhanov?",
+    "options": [
+     "A coal miner praised as a model worker",
+     "A poet who was sent to a camp",
+     "A general who led the Red Army",
+     "A film maker who worked for Stalin"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which new steel city was built in the Ural Mountains?",
+    "options": [
+     "Leningrad",
+     "Baku",
+     "Smolensk",
+     "Magnitogorsk"
     ],
     "answer": 3
    },
@@ -85560,204 +86678,164 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
     "answer": 1
    },
    {
-    "q": "Who became the first person in space in 1961?",
+    "q": "What were people who traded for profit under the NEP called?",
     "options": [
-     "Yuri Gagarin",
-     "Neil Armstrong",
-     "Alexei Leonov",
-     "John Glenn"
+     "Nepmen",
+     "Kulaks",
+     "Cossacks",
+     "Mensheviks"
     ],
     "answer": 0
    },
    {
-    "q": "What was the \"Thaw\"?",
+    "q": "Which law gave Russian serfs their freedom?",
     "options": [
-     "The end of winter in the siege of Leningrad",
-     "A peace treaty with Germany signed in 1955",
-     "The melting of ice that opened new sea routes",
-     "A time of looser cultural control after 1953"
+     "The October Manifesto of 1905",
+     "The Decree on Land of 1917",
+     "The Fundamental Laws of 1906",
+     "The Emancipation Edict of 1861"
     ],
     "answer": 3
    },
    {
-    "q": "Who took over as party leader when Khrushchev fell?",
+    "q": "What was a Five-Year Plan?",
     "options": [
-     "Kosygin",
-     "Suslov",
-     "Brezhnev",
-     "Andropov"
+     "A timetable for elections to the soviets",
+     "A scheme for training new army officers",
+     "A set of targets for the whole economy",
+     "A loan that had to be paid back to France"
     ],
     "answer": 2
    },
    {
-    "q": "In which year did Khrushchev fall from power?",
+    "q": "In which decade were the largest gains made in teaching Russian adults to read?",
     "options": [
-     "1956",
-     "1964",
-     "1961",
-     "1968"
+     "The 1860s",
+     "The 1930s",
+     "The 1880s",
+     "The 1900s"
     ],
     "answer": 1
    },
    {
-    "q": "Which writer published \"One Day in the Life of Ivan Denisovich\"?",
+    "q": "Which famine of 1921 to 1922 killed about five million people?",
     "options": [
-     "Solzhenitsyn",
-     "Pasternak",
-     "Sholokhov",
-     "Akhmatova"
+     "The Volga famine",
+     "The Baltic famine",
+     "The Siberian famine",
+     "The Moscow famine"
     ],
     "answer": 0
    },
    {
-    "q": "At which party congress was the Secret Speech given?",
+    "q": "What were khrushchevki?",
     "options": [
-     "The Tenth",
-     "The Fourteenth",
-     "The Thirtieth",
-     "The Twentieth"
+     "Private plots on state farms",
+     "Large tractors for new land",
+     "Holiday camps for workers",
+     "Cheap blocks of small flats"
     ],
     "answer": 3
-   },
-   {
-    "q": "Which city was renamed Volgograd in 1961?",
-    "options": [
-     "Leningrad",
-     "Petrograd",
-     "Stalingrad",
-     "Sverdlovsk"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Whose body was moved out of the mausoleum on Red Square in 1961?",
-    "options": [
-     "Lenin's",
-     "Stalin's",
-     "Kirov's",
-     "Beria's"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Which two men took the main posts when Khrushchev fell?",
-    "options": [
-     "Brezhnev and Kosygin",
-     "Molotov and Malenkov",
-     "Beria and Bulganin",
-     "Zhukov and Kaganovich"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which marshal helped Khrushchev to defeat his rivals in June 1957?",
-    "options": [
-     "Voroshilov",
-     "Tukhachevsky",
-     "Budyonny",
-     "Zhukov"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "What was Sputnik, launched in October 1957?",
-    "options": [
-     "The first rocket to land on the Moon",
-     "The first jet plane to cross the Atlantic",
-     "The first satellite to orbit the Earth",
-     "The first submarine with nuclear power"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What were the sovnarkhozy, set up in 1957?",
-    "options": [
-     "Farms on which workers were paid in goods",
-     "Regional councils that managed the economy",
-     "Schools that trained officers for the army",
-     "Courts that dealt with cases against Stalin"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Which writer was forced to refuse the Nobel Prize in 1958?",
-    "options": [
-     "Boris Pasternak",
-     "Maxim Gorky",
-     "Mikhail Sholokhov",
-     "Alexander Solzhenitsyn"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What was closed in 1958, so that farms could buy their own tractors?",
-    "options": [
-     "The State Planning Committee",
-     "The Virgin Lands Ministry",
-     "The Central Union of Farmers",
-     "The Machine Tractor Stations"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "In which town were strikers shot in June 1962?",
-    "options": [
-     "Kronstadt",
-     "Magnitogorsk",
-     "Novocherkassk",
-     "Vladivostok"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What did Khrushchev promise that the USSR would reach by 1980?",
-    "options": [
-     "A free market",
-     "Full communism",
-     "Free elections",
-     "A war with China"
-    ],
-    "answer": 1
    }
   ],
   "amber": [
    {
-    "q": "What did the Secret Speech criticise?",
+    "q": "Why were many peasants disappointed by Emancipation?",
     "options": [
-     "Stalin's cult and his crimes against the party",
-     "Lenin's decision to bring in the New Economic Policy",
-     "The way in which the war was won in 1945",
-     "Collectivisation and the Five-Year Plans as a whole"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What was the effect of the Secret Speech in Eastern Europe?",
-    "options": [
-     "It ended Soviet control over East Germany at once",
-     "It led all of the parties to support Khrushchev",
-     "It had no effect, as it was never heard of there",
-     "It helped to set off unrest in Poland and Hungary"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "What was the \"Anti-Party Group\" of 1957?",
-    "options": [
-     "Writers who wanted to end one-party rule",
-     "Generals who wanted a new war with the West",
-     "Senior leaders who tried to remove Khrushchev",
-     "Workers who went on strike in Novocherkassk"
+     "They were moved to towns and lost their homes",
+     "They had to serve in the army for 25 years",
+     "They got less land than before and had to pay for it",
+     "They were not allowed to marry without consent"
     ],
     "answer": 2
    },
    {
-    "q": "Why did the Virgin Lands scheme fade after early success?",
+    "q": "How did the mir limit change on the land?",
     "options": [
-     "Peasants refused to leave the cities to work there",
-     "Soil erosion and poor planning cut the harvests",
-     "The land was given back to private owners in 1956",
-     "The USA stopped the sale of grain to the USSR"
+     "It sold land to the richest farmers in each village",
+     "It shared out strips and controlled who could leave",
+     "It forced all peasants to grow crops for export",
+     "It let nobles take back land after bad harvests"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What caused the famine of 1891 to be so severe?",
+    "options": [
+     "High taxes and grain exports had left no reserves",
+     "War with Germany had destroyed the harvest",
+     "Peasants had left the land to work in the towns",
+     "Landowners had stopped growing any grain"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the social cost of Witte's policies?",
+    "options": [
+     "The end of all peasant communes in Russia",
+     "The loss of land by most of the nobility",
+     "A shortage of workers in the new factories",
+     "High taxes on peasants and poor city conditions"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was Stolypin's \"wager on the strong\"?",
+    "options": [
+     "Giving the army more control over the villages",
+     "Making the strongest workers join the police",
+     "Helping able peasants to set up their own farms",
+     "Offering nobles money to keep up their estates"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What limited Stolypin's land reform?",
+    "options": [
+     "The Duma refused to pass any of his land laws",
+     "Few left the mir, and war stopped the process",
+     "Peasants had already been given all the nobles' land",
+     "He gave up the plan when he became prime minister"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did War Communism do to industry?",
+    "options": [
+     "Nationalised it, and put workers under strict discipline",
+     "Gave it back to the owners, who paid a tax in goods",
+     "Left it to the trade unions, which could set wages",
+     "Sold it to foreign firms in return for loans and food"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Stalin want collective farms?",
+    "options": [
+     "To give each peasant a bigger share of land",
+     "To repay debts owed to foreign banks",
+     "To win back the support of the kulaks",
+     "To control grain and pay for industry"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What caused the famine of 1932 to 1933?",
+    "options": [
+     "A long war with Poland that burned the crops",
+     "A ban on selling grain to foreign countries",
+     "High state grain demands after falling harvests",
+     "Too many workers moving back to the villages"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What happened to literacy in the 1930s?",
+    "options": [
+     "It fell, because most schools were closed",
+     "It rose sharply, to over 80 per cent by 1939",
+     "It stayed at about the level of 1917",
+     "It rose in the cities but fell in villages"
     ],
     "answer": 1
    },
@@ -85772,256 +86850,2741 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
     "answer": 0
    },
    {
-    "q": "What happened at Novocherkassk in 1962?",
-    "options": [
-     "Farmers took over the collective farms by force",
-     "Students began the first legal opposition party",
-     "Sailors mutinied and sank their own ship",
-     "Troops shot workers who protested over prices"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "How did Khrushchev treat the Church?",
-    "options": [
-     "He gave it the right to run schools once more",
-     "He left it alone, as Stalin had done in the war",
-     "He closed thousands of churches in a new campaign",
-     "He made the Patriarch a member of the government"
-    ],
-    "answer": 2
-   },
-   {
     "q": "Why was the Gulag cut back after 1953?",
     "options": [
      "All prisoners had served their full terms",
-     "Risings and poor output made it a burden",
      "The USA had made this a condition of trade",
-     "The camps had been destroyed in the war"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What did splitting the party into farming and industrial sections in 1962 do?",
-    "options": [
-     "It angered the officials who had backed him",
-     "It doubled the output of the collective farms",
-     "It ended the power of the local secretaries",
-     "It won him new friends in the Politburo"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Why was Khrushchev removed in October 1964?",
-    "options": [
-     "He was too ill to work and had asked to be allowed to retire",
-     "He had lost a war with China over the border in Siberia",
-     "He had planned to end one-party rule and hold free elections",
-     "Colleagues blamed him for failed schemes and rash behaviour"
+     "The camps had been destroyed in the war",
+     "Risings and poor output made it a burden"
     ],
     "answer": 3
    },
    {
-    "q": "Why did the Central Committee matter in the crisis of June 1957?",
+    "q": "How did redemption payments affect peasants after 1861?",
     "options": [
-     "Khrushchev used it to hold a national election against Molotov",
-     "Khrushchev closed it so that his rivals had nowhere to meet",
-     "Khrushchev used it to overturn a vote against him in the Presidium",
-     "Khrushchev asked it to choose Zhukov as the new head of state"
+     "They gave most of them the money to buy new machines",
+     "They were paid by nobles to those who had lost work",
+     "They tied most of them to the mir and kept them poor",
+     "They were a reward for serving in the Tsar's army"
     ],
     "answer": 2
    },
    {
-    "q": "What was new about the treatment of the Anti-Party Group?",
+    "q": "Why did both Witte and Stalin squeeze the peasants?",
     "options": [
-     "They were allowed to form a legal opposition",
-     "They were given minor jobs and were not killed",
-     "They were sent to live in the United States",
-     "They were tried and shot within the same week"
+     "They wanted peasants to leave Russia for other lands",
+     "They wanted grain to sell abroad to pay for industry",
+     "They wanted to raise the price of bread in the towns",
+     "They wanted to give land back to the noble families"
     ],
     "answer": 1
    },
    {
-    "q": "What did Khrushchev do about the camps after 1956?",
+    "q": "What did peasants gain from the Decree on Land and lose again by 1930?",
     "options": [
-     "He released large numbers of prisoners and cleared many names",
-     "He filled them again with people who had supported Stalin",
-     "He moved them all to Ukraine and gave them to the army",
-     "He opened them to foreign visitors as places of learning"
+     "Control of their own strips of land",
+     "The right to vote for their Tsar",
+     "Freedom to leave the Orthodox Church",
+     "Cheap loans from the Peasant Land Bank"
     ],
     "answer": 0
    },
    {
-    "q": "Why did price rises in 1962 cause protest?",
+    "q": "How did workers' conditions in the 1890s compare with those of the early 1930s?",
     "options": [
-     "Vodka and tobacco were banned while taxes were being raised",
-     "Rents and fares had doubled while pensions were being ended",
-     "Books and newspapers were rationed while schools were closing",
-     "Meat and butter became much dearer while wages were being cut"
+     "In both, slow growth brought high wages and short working hours",
+     "In the first there were free unions, and in the second there were none",
+     "In the first there was no industry, and in the second there was plenty",
+     "In both, fast growth brought crowded housing and strict discipline"
     ],
     "answer": 3
    },
    {
-    "q": "How did Khrushchev try to improve workers' lives?",
+    "q": "How did government policy towards religion change after 1917?",
     "options": [
-     "He gave them shares, free cars and longer holidays abroad",
-     "He ended food queues, closed night shifts and banned targets",
-     "He raised the lowest wages, cut hours and improved pensions",
-     "He allowed free unions, strikes and private shops in each town"
+     "Church land was doubled, and belief was made compulsory",
+     "The Church was moved abroad, and priests kept their pay",
+     "Church land was taken, and belief was mocked and punished",
+     "The Church was put in charge of all schools and hospitals"
     ],
     "answer": 2
    },
    {
-    "q": "Why did many managers dislike the regional councils of 1957?",
+    "q": "How did opportunities for women change over the period?",
     "options": [
-     "They gave far too much power to ministries that were based in Moscow",
-     "They broke links between ministries and factories in different areas",
-     "They let private owners take over the best factories in each region",
-     "They stopped every factory from making any goods apart from weapons"
+     "Education and paid work fell, but home duties were shared",
+     "Education and paid work grew, but home duties mostly stayed",
+     "Women gained the vote in 1861 but lost it again in 1917",
+     "Women were banned from factory work after the year 1936"
     ],
     "answer": 1
    },
    {
-    "q": "What was the Seven-Year Plan of 1959 meant to do?",
+    "q": "Why did living standards rise for many people after 1953?",
     "options": [
-     "Develop chemicals, housing and consumer goods",
-     "Return the farms to the peasants who worked them",
-     "Build a navy larger than that of the United States",
-     "Move the capital from Moscow to the Virgin Lands"
+     "More was spent on housing, pensions and consumer goods",
+     "Private firms were allowed to run most of the factories",
+     "The land was given back to peasants as private property",
+     "The USSR received large loans and gifts from the USA"
     ],
     "answer": 0
    },
    {
-    "q": "Why did Khrushchev's education reforms annoy many parents?",
+    "q": "What did the zemstva do for ordinary people before 1917?",
     "options": [
-     "Pupils had to pay high fees to stay on at secondary school",
-     "Pupils had to learn in the languages of other republics",
-     "Pupils had to study religion for several hours each week",
-     "Pupils had to spend time working in factories or on farms"
+     "They set the wages of all workers in the large factories",
+     "They gave land to any peasant who asked them for a farm",
+     "They ran the railways and the ports for the Tsar's army",
+     "They built schools, clinics and roads in the countryside"
     ],
     "answer": 3
-   },
+   }
+  ],
+  "red": [
    {
-    "q": "How did the growing quarrel with China affect Khrushchev at home?",
+    "q": "Which group suffered most often from economic policy across the period?",
     "options": [
-     "It made him so popular that no one dared to criticise him",
-     "It ended the need for arms and freed money for housing",
-     "It gave his critics another reason to call him reckless",
-     "It forced him to bring back Stalin's allies to the government"
+     "Nobles, who paid for growth under Stalin and Khrushchev",
+     "Factory owners, who were taxed heavily under each regime",
+     "Peasants, who paid for growth under Tsars and communists",
+     "Party officials, who had to live on the lowest food ration"
     ],
     "answer": 2
    },
    {
-    "q": "Why did the grain harvest of 1963 embarrass the government?",
+    "q": "Which is the best argument that Emancipation was the greatest social change?",
     "options": [
-     "It was so large that much of it had to be burned in fields",
-     "It was so poor that the USSR had to buy wheat from abroad",
-     "It was sold to China at a price that was lower than its cost",
-     "It was kept secret until foreign journalists had stolen the figures"
+     "It ended poverty in the villages in less than ten years",
+     "It ended the legal ownership of over 20 million people",
+     "It gave peasants the same income as noble landowners",
+     "It created a modern farming system all over the country"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which is the best argument that collectivisation was the greatest change?",
+    "options": [
+     "It ended peasant farming as a way of life within a few years",
+     "It ended food shortages in the USSR for the rest of the century",
+     "It allowed farmers to choose what they wished to grow and sell",
+     "It brought nearly all of the city workers back to the villages"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the aims of industrial growth stay alike?",
+    "options": [
+     "Rulers wanted to make goods that workers could buy cheaply",
+     "Rulers wanted to give private owners more freedom to trade",
+     "Rulers wanted to keep people in the villages and out of towns",
+     "Rulers wanted to catch up with the West and be strong in war"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why were famines a feature of both regimes?",
+    "options": [
+     "The state gave away too much grain, and farms were too large",
+     "The population was falling, and there were too few to work",
+     "The state took too much grain, and farming methods were weak",
+     "The climate had changed for ever, and nothing would grow"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which judgement on education is best supported?",
+    "options": [
+     "It shrank under both, but the Tsars brought it to nearly every child",
+     "It grew under both, but communist rule brought it to almost everyone",
+     "It was free of political control under both the Tsars and the communists",
+     "It was open only to the children of nobles in the years 1855 to 1964"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How far did communist rule create equality?",
+    "options": [
+     "Old classes went, but officials and skilled workers gained privileges",
+     "All differences in pay and status had disappeared by the late 1930s",
+     "The nobles kept their land, but peasants were given equal wages",
+     "Workers became poorer than peasants, and officials had no benefits"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which period brought the fastest industrial growth?",
+    "options": [
+     "The 1860s, just after the end of serfdom",
+     "The 1880s, under Alexander III and Bunge",
+     "The early 1920s, under War Communism",
+     "The 1930s, under the first Five-Year Plans"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which best supports the view that the NEP years were unusual?",
+    "options": [
+     "The state banned all private trade and moved peasants to the towns",
+     "The state sold the railways and the banks to investors from France",
+     "The state allowed small private trade and left most peasants alone",
+     "The state gave the Church its land back and paid for new schools"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which overall judgement is best supported?",
+    "options": [
+     "Living standards rose quickly and steadily from 1855 up to 1964",
+     "Living standards rose slowly and unevenly, with terrible setbacks",
+     "Living standards fell in each decade, as nothing had been improved",
+     "Living standards stayed the same, as each regime ignored the economy"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "Y318.3": {
+  "name": "Russia and its Rulers: War and Revolution",
+  "green": [
+   {
+    "q": "Which war was Russia losing when Alexander II became Tsar?",
+    "options": [
+     "The Napoleonic War",
+     "The war with Japan",
+     "The First World War",
+     "The Crimean War"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which country defeated Russia in the war of 1904 to 1905?",
+    "options": [
+     "Germany",
+     "Turkey",
+     "Japan",
+     "Britain"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "When did Russia enter the First World War?",
+    "options": [
+     "April 1917",
+     "August 1914",
+     "November 1918",
+     "January 1905"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "On which battleship did sailors mutiny in 1905?",
+    "options": [
+     "Potemkin",
+     "Aurora",
+     "Petropavlovsk",
+     "Borodino"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where were Russian armies badly beaten in August 1914?",
+    "options": [
+     "Gallipoli",
+     "Mukden",
+     "Sevastopol",
+     "Tannenberg"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which treaty took Russia out of the First World War?",
+    "options": [
+     "Versailles",
+     "Trianon",
+     "Brest-Litovsk",
+     "Rapallo"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which two main sides fought in the Russian Civil War?",
+    "options": [
+     "Reds and Blues",
+     "Reds and Whites",
+     "Greens and Blacks",
+     "North and South"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which city was under siege for almost 900 days?",
+    "options": [
+     "Leningrad",
+     "Moscow",
+     "Stalingrad",
+     "Kiev"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which battle ended in February 1943 with the surrender of a German army?",
+    "options": [
+     "Kursk",
+     "Smolensk",
+     "Berlin",
+     "Stalingrad"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was Lend-Lease?",
+    "options": [
+     "Soviet loans to Eastern Europe",
+     "Land rented to German farmers",
+     "US supplies sent to the Allies",
+     "British help for Poland only"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which year did the Crimean War end?",
+    "options": [
+     "1861",
+     "1856",
+     "1878",
+     "1905"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which country did Russia fight in 1877 to 1878?",
+    "options": [
+     "The Ottoman Empire",
+     "The Empire of Japan",
+     "The Kingdom of Prussia",
+     "The Republic of France"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "At which naval battle was the Russian fleet destroyed in May 1905?",
+    "options": [
+     "Jutland",
+     "Sinope",
+     "Navarino",
+     "Tsushima"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which treaty ended the war with Japan?",
+    "options": [
+     "The Treaty of San Stefano",
+     "The Treaty of Riga",
+     "The Treaty of Portsmouth",
+     "The Treaty of Paris"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which war was called the Great Patriotic War in the USSR?",
+    "options": [
+     "The war against Japan, 1904 to 1905",
+     "The war against Germany, 1941 to 1945",
+     "The Civil War of 1918 to 1921",
+     "The war against Finland, 1939 to 1940"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which crisis of October 1962 brought the USSR and USA close to war?",
+    "options": [
+     "The Cuban Missile Crisis",
+     "The Berlin Blockade",
+     "The Suez Crisis",
+     "The Korean War"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which offensive of 1916 was Russia's greatest success of the First World War?",
+    "options": [
+     "The Kornilov Offensive",
+     "The Tannenberg Offensive",
+     "The Kerensky Offensive",
+     "The Brusilov Offensive"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which uprising of 1905 in the capital's rival city was crushed in December?",
+    "options": [
+     "The Kiev uprising",
+     "The Odessa uprising",
+     "The Moscow uprising",
+     "The Warsaw uprising"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the St Petersburg Soviet of 1905?",
+    "options": [
+     "A court that tried mutinous sailors",
+     "A council chosen by striking workers",
+     "A bank that lent money to peasants",
+     "A party of rich landowners"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which agreement did the USSR sign with Germany in August 1939?",
+    "options": [
+     "The Nazi-Soviet Pact",
+     "The Treaty of Rapallo",
+     "The Warsaw Pact",
+     "The Treaty of Locarno"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did defeat in the Crimean War lead to reform?",
+    "options": [
+     "It gave the serfs weapons, which they then refused to return",
+     "It cost Russia most of its land in Poland and Ukraine",
+     "It forced the Tsar to accept a constitution from Britain",
+     "It showed that Russia had fallen behind in arms and transport"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the defeat by Japan harm the Tsar?",
+    "options": [
+     "It led to the loss of all Siberia east of the Urals",
+     "It forced him to give up command of the army",
+     "It exposed poor leadership and caused unrest at home",
+     "It brought Germany into the war against Russia"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the 1905 Revolution fail to remove the Tsar?",
+    "options": [
+     "Opponents had no support from workers or peasants",
+     "Opponents were divided and most of the army stayed loyal",
+     "Foreign armies came to the aid of the Tsar's government",
+     "The Tsar agreed to hand over his power to the Duma"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Russia's people react to war in August 1914?",
+    "options": [
+     "With patriotic support for the Tsar at first",
+     "With a general strike that lasted for months",
+     "With a rising led by the Bolshevik Party",
+     "With demands that the Duma should be closed"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What gave the Reds an advantage in the Civil War?",
+    "options": [
+     "They had more help from foreign armies than the Whites",
+     "They held the coast and all of the grain lands",
+     "They had far more experienced generals at the start",
+     "They held the centre with its railways and factories"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why were factories moved east in 1941?",
+    "options": [
+     "To be nearer to supplies sent by the Japanese",
+     "To make room for refugees in the western cities",
+     "To keep up arms production out of German reach",
+     "To punish workers who had supported Germany"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the war make Stalin's position stronger?",
+    "options": [
+     "He gave more power to the party and to the soviets",
+     "He was seen as the leader who had saved the country",
+     "He had brought about victory with very few losses",
+     "He had led his troops into battle in person"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Lenin insist on accepting Brest-Litovsk?",
+    "options": [
+     "The new regime could not survive more war",
+     "He trusted Germany to give the land back soon",
+     "He wanted to please the Allies and get loans",
+     "The Left SRs had refused to go on fighting"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the Crimean War influence the army?",
+    "options": [
+     "It led to longer service and an army made up only of nobles",
+     "It led to the end of the army and the use of paid foreigners",
+     "It led to rule by generals and the closing of the ministries",
+     "It led to shorter service, better training and wider call-up"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What effect did the Congress of Berlin have on opinion at home in 1878?",
+    "options": [
+     "People were proud that Russia had been given Constantinople",
+     "People were relieved that the Tsar had agreed to leave Poland",
+     "People were angry that gains from the war had been cut down",
+     "People were pleased that a new parliament had been promised"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the First World War damage the economy at home?",
+    "options": [
+     "It ended all factory work and drove people out of the towns",
+     "It broke the railways, raised prices and emptied the shops",
+     "It cut taxes, lowered prices and left too much grain unsold",
+     "It closed the banks and brought back payment only in goods"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the Civil War shape the way in which the Bolsheviks ruled?",
+    "options": [
+     "It made them used to command, terror and control from the centre",
+     "It made them ready to share power and hold open local elections",
+     "It made them end the army and rely on unpaid groups of workers",
+     "It made them return factories to their owners and trust the market"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the 1905 Revolution change government?",
+    "options": [
+     "It forced the Tsar to abdicate in favour of his son",
+     "It led to a republic with an elected president at once",
+     "It ended the police and gave all power to the soviets",
+     "It forced the Tsar to allow a Duma and legal parties"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did victory in 1945 not bring reform?",
+    "options": [
+     "Stalin had been wounded and could not carry on ruling",
+     "Stalin had promised Hitler that nothing would change",
+     "Stalin felt stronger and feared ideas from the West",
+     "Stalin had given control of the USSR to the Allies"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the Cold War affect Soviet spending?",
+    "options": [
+     "Arms were cut to almost nothing to pay for new farms",
+     "Arms and space took money that homes and farms needed",
+     "Money was borrowed from the USA to pay for the army",
+     "Money was moved from the space race to the Church"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Great Reforms and the October Manifesto have in common?",
+    "options": [
+     "Both followed a defeat or crisis that had shaken the state",
+     "Both followed a victory that had made the Tsar very popular",
+     "Both were demanded by the army and written by its generals",
+     "Both were ended within a week by a new and stricter Tsar"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did war help the spread of ideas about change in 1917?",
+    "options": [
+     "Millions of peasants stayed at home and heard nothing of politics",
+     "Millions of officers were trained in the West and became Marxists",
+     "Millions of workers were sent abroad and returned as liberals",
+     "Millions of peasants in uniform met agitators and shared complaints"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What effect did the Russo-Japanese War have on the 1905 Revolution?",
+    "options": [
+     "It ended the unrest and gave the Tsar a year of full peace",
+     "It took place two years later and had no link with the events",
+     "It added to unrest that already existed and used up troops",
+     "It was won by Russia and made the liberals support the Tsar"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the Soviet system survive the crisis of 1941 when tsarism fell in 1917?",
+    "options": [
+     "It had an elected government, a free press and a loyal opposition",
+     "It had tight control, a planned economy and no organised rivals",
+     "It had a smaller war, a weaker enemy and much shorter front lines",
+     "It had been well prepared, and the enemy had been stopped at once"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the Kronstadt rising and peasant revolts affect policy?",
+    "options": [
+     "They persuaded Lenin to drop War Communism for the NEP",
+     "They persuaded Lenin to call the Constituent Assembly again",
+     "They persuaded Lenin to give up power to the Mensheviks",
+     "They persuaded Lenin to end the Cheka and free prisoners"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "Which war had the greatest effect on Russian government?",
+    "options": [
+     "The Crimean War, as it brought an elected parliament to Russia",
+     "The war with Japan, as it led at once to a communist takeover",
+     "The war of 1877, as it led the Tsar to give up his throne",
+     "The First World War, as it helped to end tsarism altogether"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which is the best argument that war speeded up change and did not cause it?",
+    "options": [
+     "Problems of land, power and poverty began only after 1914",
+     "Russia was a stable democracy until the war with Japan",
+     "Problems of land, power and poverty existed before 1914",
+     "Russia had no opposition groups until the war of 1914"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the effects of defeat and victory differ?",
+    "options": [
+     "Defeat often strengthened the ruler, while victory often led to reform",
+     "Defeat often led to reform, while victory often strengthened the ruler",
+     "Defeat and victory both led to the end of the regime within a few years",
+     "Defeat and victory had no effect at all on how Russia was governed"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which is the strongest example of revolution leading to greater repression?",
+    "options": [
+     "1917, which led to the Cheka and a one-party state",
+     "1905, which led to a free press and an open Duma",
+     "1861, which led to legal freedom for the serfs",
+     "1956, which led to the release of many prisoners"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did revolution in 1905 differ from February 1917?",
+    "options": [
+     "The Tsar abdicated in 1905, but he kept his throne in 1917",
+     "Workers stayed calm in 1905, but they went on strike in 1917",
+     "Russia was at peace in 1905, and it was at peace in 1917 too",
+     "The army mostly stayed loyal in 1905, but it did not in 1917"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which best explains the effect of the Civil War on the economy?",
+    "options": [
+     "It allowed private firms to grow rich and pay more tax",
+     "It had almost no effect, as fighting was far from Russia",
+     "It pushed the state into full control and near collapse",
+     "It brought in foreign loans that rebuilt every factory"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the period 1941 to 1945 show about Soviet government?",
+    "options": [
+     "It depended wholly on the vote of an elected assembly",
+     "It could mobilise people and factories on a huge scale",
+     "It could not move factories or feed the army at all",
+     "It gave up central planning and trusted private owners"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which is the best argument that the Cold War shaped Khrushchev's rule?",
+    "options": [
+     "Cuba and Berlin affected his spending, his image and his fall",
+     "Cuba and Berlin were settled long before he had gained power",
+     "He refused to spend any money on missiles, rockets or space",
+     "He stayed out of foreign affairs and left them to Parliament"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How far were the reforms of the 1860s caused by war?",
+    "options": [
+     "Defeat was the only cause, as nobody had ever criticised serfdom",
+     "Defeat had no effect, as the reforms were all planned in 1825",
+     "Defeat came afterwards, so it cannot have been a cause of them",
+     "Defeat gave the push, but serfdom had been questioned before"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which judgement across the period is best supported?",
+    "options": [
+     "War always destroyed the regime, whatever its strength had been before",
+     "War never affected home policy, since foreign and home affairs were apart",
+     "War exposed weakness, and the regime's strength decided what came next",
+     "War always led to democracy, because soldiers had demanded elections"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "Y318.4": {
+  "name": "Russia and its Rulers: Empire and Nationalities",
+  "green": [
+   {
+    "q": "What was a pogrom?",
+    "options": [
+     "A violent attack on Jews",
+     "A tax on alcohol",
+     "A peasant festival",
+     "A type of town council"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was Russification?",
+    "options": [
+     "Selling Russian goods to other countries",
+     "Moving Russian peasants to the cities",
+     "Giving Russian land to the other nations",
+     "Forcing Russian language and ways on others"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which land did Russia sell to the USA in 1867?",
+    "options": [
+     "Finland",
+     "Crimea",
+     "Alaska",
+     "Manchuria"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which country fought Russia in 1920 to 1921?",
+    "options": [
+     "Finland",
+     "Poland",
+     "Turkey",
+     "China"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which year did the Poles rebel against Alexander II?",
+    "options": [
+     "1863",
+     "1855",
+     "1874",
+     "1881"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which city was founded on the Pacific coast in 1860?",
+    "options": [
+     "Leningrad",
+     "Odessa",
+     "Sevastopol",
+     "Vladivostok"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which people of the Caucasus were finally defeated by Russia in the years 1859 to 1864?",
+    "options": [
+     "Estonians and Latvians",
+     "Poles and Lithuanians",
+     "Chechens and Circassians",
+     "Finns and Karelians"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which region of cotton-growing cities did Russia conquer in the 1860s to 1880s?",
+    "options": [
+     "Scandinavia",
+     "Central Asia",
+     "The Balkans",
+     "Manchuria"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the Pale of Settlement?",
+    "options": [
+     "The area where most Jews were made to live",
+     "The border strip along the Chinese frontier",
+     "The land given to serfs who had been freed",
+     "The part of Siberia that was used for camps"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which of these peoples gained independence in 1917 to 1918 and kept it?",
+    "options": [
+     "Ukrainians",
+     "Georgians",
+     "Uzbeks",
+     "Finns"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which three Baltic states did the USSR take over in 1940?",
+    "options": [
+     "Finland, Sweden and Norway",
+     "Poland, Hungary and Romania",
+     "Estonia, Latvia and Lithuania",
+     "Georgia, Armenia and Ukraine"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "When was the Union of Soviet Socialist Republics set up?",
+    "options": [
+     "October 1917",
+     "December 1922",
+     "March 1918",
+     "January 1924"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was a satellite state?",
+    "options": [
+     "A country formally free but controlled by the USSR",
+     "A country that had been the first to launch rockets",
+     "A country that traded with both of the superpowers",
+     "A country that had been made part of the USSR itself"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which military alliance did the USSR set up in 1955?",
+    "options": [
+     "The Comintern",
+     "Comecon",
+     "The Grand Alliance",
+     "The Warsaw Pact"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which country did Soviet tanks invade in November 1956?",
+    "options": [
+     "Austria",
+     "Finland",
+     "Hungary",
+     "Yugoslavia"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which communist leader broke with Stalin in 1948?",
+    "options": [
+     "Gomulka of Poland",
+     "Tito of Yugoslavia",
+     "Ulbricht of East Germany",
+     "Rakosi of Hungary"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was built across a German city in August 1961?",
+    "options": [
+     "The Berlin Wall",
+     "The Warsaw Gate",
+     "The Dresden Line",
+     "The Potsdam Bridge"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which nationality did Stalin himself belong to?",
+    "options": [
+     "Ukrainian",
+     "Polish",
+     "Armenian",
+     "Georgian"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Khrushchev give to Ukraine in 1954?",
+    "options": [
+     "Latvia",
+     "Moldova",
+     "Crimea",
+     "Belarus"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which part of the empire kept its own parliament until the 1900s?",
+    "options": [
+     "Poland",
+     "Finland",
+     "Ukraine",
+     "Georgia"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "What was the effect of the May Laws of 1882?",
+    "options": [
+     "Jews were barred from living in rural areas",
+     "Jews were given the vote in all town councils",
+     "Jews were allowed to live anywhere in the empire",
+     "Jews were made to join the Orthodox Church"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the nationalities question difficult in 1922?",
+    "options": [
+     "Lenin wanted to give the republics back to Poland",
+     "Trotsky wanted to rule Georgia as a separate country",
+     "The republics all refused to join the new union",
+     "Stalin wanted less freedom for republics than Lenin did"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What do some historians and Ukraine's government argue about the Holodomor?",
+    "options": [
+     "It was caused by drought and nothing else",
+     "It killed only a few thousand people",
+     "It was a deliberate attack on Ukrainians",
+     "It was the result of foreign grain blockades"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did some people in Ukraine and the Baltic states first welcome the Germans?",
+    "options": [
+     "They wanted to join the German army's leaders",
+     "They hoped to be freed from Stalin's rule",
+     "They had been promised land in Germany",
+     "They had never been part of the USSR before"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What happened to the Chechens and Crimean Tatars in 1944?",
+    "options": [
+     "They were deported and accused of helping Germany",
+     "They were given republics as a reward for loyalty",
+     "They were made the leaders of the partisans",
+     "They were moved to Moscow to work in factories"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the effect of the Secret Speech in Eastern Europe?",
+    "options": [
+     "It ended Soviet control over East Germany at once",
+     "It led all of the parties to support Khrushchev",
+     "It had no effect, as it was never heard of there",
+     "It helped to set off unrest in Poland and Hungary"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Alexander II punish Poland after the revolt of 1863?",
+    "options": [
+     "Leaders were pardoned, and Poland was given its own army and king",
+     "Leaders were moved to Moscow, and Poland was sold to the Austrians",
+     "Leaders were hanged or exiled, and Russian became the official language",
+     "Leaders were put in the Duma, and Poland was given lower taxes"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Alexander II treat Finland differently from Poland?",
+    "options": [
+     "He made it part of the Pale of Settlement",
+     "He let it keep its own parliament and laws",
+     "He banned its language and closed its schools",
+     "He gave it back to the kingdom of Sweden"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Russia expand into Central Asia and the Far East?",
+    "options": [
+     "For trade, security, prestige and land for settlers",
+     "For access to the wine and olives of the south",
+     "For revenge against peoples who had taken Moscow",
+     "For a place in which to hold the first Duma"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Alexander III push Russification so hard?",
+    "options": [
+     "He thought that many languages and faiths would make Russia richer",
+     "He had been asked to do so by the leaders of the national minorities",
+     "He wanted to please Germany by weakening the Baltic nobles' enemies",
+     "He thought that one language and faith would hold the empire together"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did minorities behave in the 1905 Revolution?",
+    "options": [
+     "Poles, Finns, Georgians and others fought for the Tsar",
+     "Poles, Finns, Georgians and others stayed calm at home",
+     "Poles, Finns, Georgians and others demanded more freedom",
+     "Poles, Finns, Georgians and others moved to the cities"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Bolsheviks promise national groups in November 1917?",
+    "options": [
+     "The right to join the German Empire",
+     "The right to decide their own future",
+     "A seat for each group in a new Duma",
+     "A return to the borders of the year 1855"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the policy known as \"korenizatsiya\" work in the 1920s?",
+    "options": [
+     "It promoted local languages and local people in the republics",
+     "It moved whole nations from their homes to the far east",
+     "It made Russian the only language allowed in every school",
+     "It gave each republic its own army, currency and police"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did policy towards the nationalities change in the 1930s?",
+    "options": [
+     "Local leaders were given more power, and Russian was dropped in schools",
+     "Republics were allowed to leave the USSR after holding a free vote",
+     "Republics were closed, and their borders were removed from the maps",
+     "Local leaders were purged, and Russian was made compulsory in schools"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Stalin want friendly governments in Eastern Europe?",
+    "options": [
+     "To provide a place where Soviet people could live freely",
+     "To help the USA rebuild the ruined European economies",
+     "To protect the USSR from another invasion from the west",
+     "To allow the old kings to return to their thrones"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Comecon, founded in 1949, do?",
+    "options": [
+     "It joined the armies of Eastern Europe under Moscow",
+     "It linked the economies of Eastern Europe to the USSR",
+     "It spread news about communism to Western countries",
+     "It settled quarrels between the churches of the region"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Khrushchev treat Poland and Hungary differently in 1956?",
+    "options": [
+     "Poland stayed loyal to the pact, but Hungary tried to leave it",
+     "Poland tried to leave the pact, but Hungary stayed loyal to it",
+     "Poland asked for American troops, but Hungary refused them",
+     "Poland was already independent, but Hungary was in the USSR"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How were relations with China changing by the early 1960s?",
+    "options": [
+     "The two communist powers had joined as one state",
+     "China had become a satellite controlled by Moscow",
+     "China had left communism and allied with the USA",
+     "The two communist powers had become open rivals"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was the Berlin Wall built?",
+    "options": [
+     "Too many Western tourists were moving to the East",
+     "The Allies had asked for a border between the zones",
+     "Too many skilled people were leaving East Germany",
+     "The USSR wished to protect West Berlin from attack"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Brest-Litovsk treaty mean for the old empire?",
+    "options": [
+     "It lost Siberia, the Caucasus and all of Central Asia",
+     "It lost Poland, Finland, Ukraine and the Baltic lands",
+     "It gained Poland, Finland, Ukraine and the Baltic lands",
+     "It kept its borders but had to pay a very heavy fine"
     ],
     "answer": 1
    }
   ],
   "red": [
    {
-    "q": "Which best describes de-Stalinisation?",
+    "q": "Which statement best sums up policy towards the nationalities?",
     "options": [
-     "A real change in methods inside an unchanged one-party system",
-     "A full break that ended the leading role of the Communist Party",
-     "A change of words alone, as mass terror went on as before",
-     "A return to Lenin's NEP, with private farms and factories"
+     "Rulers mixed concessions and force, but always put the centre first",
+     "Rulers let the nationalities leave whenever they had voted to do so",
+     "Rulers used only force from the year 1855 until the year 1964",
+     "Rulers used only concessions, as force was banned by the law"
     ],
     "answer": 0
+   },
+   {
+    "q": "How far was Stalin's policy a return to that of Alexander III?",
+    "options": [
+     "Both ignored Russian culture, but Stalin also freed whole peoples",
+     "Both gave more power to the regions, but Stalin closed the camps",
+     "Both gave up land in the west, but Stalin also sold off Alaska",
+     "Both pressed Russian culture, but Stalin also moved whole peoples"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which is the best argument that Poland was the most difficult problem?",
+    "options": [
+     "It never rebelled, and it was given its freedom by Alexander III",
+     "It was too far away for any Russian ruler to send an army there",
+     "It rebelled in 1863, fought in 1920 and caused trouble again in 1956",
+     "It was the only region in which every person spoke fluent Russian"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which is the best argument that the empire was larger in effect in 1945 than ever before?",
+    "options": [
+     "The USSR gave up lost lands but had taken over Western Europe",
+     "The USSR regained lost lands and also controlled Eastern Europe",
+     "The USSR lost the Baltic states but gained the whole of China",
+     "The USSR kept its 1921 borders but ruled Turkey and Iran"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the reason for control of Poland differ between 1863 and 1945?",
+    "options": [
+     "In 1863 it was part of the empire, and in 1945 it was a shield",
+     "In 1863 it was a shield, and in 1945 it was part of the empire",
+     "In 1863 it was communist, and in 1945 it was ruled by a Tsar",
+     "In 1863 it was a republic, and in 1945 it was a new kingdom"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did wars change Russia's relations with its nationalities?",
+    "options": [
+     "Victory at the front always led to freedom for all of them",
+     "War brought the end of national feeling in every region",
+     "War made rulers give each nation an army and a parliament",
+     "Weakness at the centre gave them a chance to break away"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which is the best evidence that Soviet promises to the nationalities were limited?",
+    "options": [
+     "Finland was invaded in 1918, and the party had no members in Russia",
+     "Poland was given Ukraine in 1945, and the party left the republic",
+     "Georgia was invaded in 1921, and the party controlled every republic",
+     "Estonia was freed in 1940, and the party moved its base to Tallinn"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How was expansion in Asia different from expansion in Europe?",
+    "options": [
+     "It met stronger states and caused a world war within just a few months",
+     "It met weaker states and caused less worry among the great powers at first",
+     "It was led by the Church and never involved any soldiers or railways",
+     "It took place only after 1945 and was ordered by Khrushchev himself"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the events of 1956 show about de-Stalinisation?",
+    "options": [
+     "Change was allowed only while party rule and the pact were safe",
+     "Change was allowed even if a country chose to join the West",
+     "Change was banned everywhere, and nothing had been altered",
+     "Change was ordered by the United Nations and not by Moscow"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which judgement is best supported across the period?",
+    "options": [
+     "Methods stayed the same, but rulers slowly lost any interest in the empire",
+     "Rulers wanted to free the borderlands, but the people had asked them to stay",
+     "Rulers had no policy for the borderlands, and events there were all accidents",
+     "Methods changed, but keeping control of the borderlands was a constant aim"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "Y318.5": {
+  "name": "Russia and its Rulers: Depth Study: Alexander II",
+  "green": [
+   {
+    "q": "Which Tsar came to the throne in 1855?",
+    "options": [
+     "Nicholas I",
+     "Alexander II",
+     "Alexander III",
+     "Nicholas II"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which war was Russia losing when Alexander II became Tsar?",
+    "options": [
+     "The Crimean War",
+     "The Napoleonic War",
+     "The war with Japan",
+     "The First World War"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was a serf?",
+    "options": [
+     "A free farmer who paid rent",
+     "A soldier in the Tsar's guard",
+     "A worker in a state factory",
+     "A peasant owned by a landowner"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which year were the serfs emancipated?",
+    "options": [
+     "1855",
+     "1874",
+     "1861",
+     "1881"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the mir?",
+    "options": [
+     "The Tsar's council",
+     "The village commune",
+     "A tax on salt",
+     "A type of land court"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were redemption payments?",
+    "options": [
+     "Yearly payments by peasants for their land",
+     "Fines paid by nobles who beat their serfs",
+     "Taxes paid by towns to keep their councils",
+     "Money paid to soldiers after long service"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was a zemstvo?",
+    "options": [
+     "A secret police unit",
+     "A peasant land bank",
+     "A village church school",
+     "An elected local council"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who carried out the army reforms of 1874?",
+    "options": [
+     "Sergei Witte",
+     "Dmitry Tolstoy",
+     "Dmitry Milyutin",
+     "Mikhail Loris-Melikov"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which group killed Alexander II?",
+    "options": [
+     "The Black Partition",
+     "The People's Will",
+     "The Social Democrats",
+     "The Union of Liberation"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which year was Alexander II killed?",
+    "options": [
+     "1881",
+     "1866",
+     "1894",
+     "1861"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did \"Going to the People\" in 1874 mean?",
+    "options": [
+     "Nobles went to live as peasants for a year",
+     "Priests went to factories to give help",
+     "The Tsar toured the country to meet serfs",
+     "Students went to teach revolution in villages"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was the Minister of Finance who built up railways and the budget from 1862?",
+    "options": [
+     "Sergei Witte",
+     "Ivan Vyshnegradsky",
+     "Mikhail Reutern",
+     "Pyotr Stolypin"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which official did much of the work on the Emancipation law?",
+    "options": [
+     "Dmitry Karakozov",
+     "Nikolai Milyutin",
+     "Konstantin Pobedonostsev",
+     "Pavel Milyukov"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who tried to shoot Alexander II in 1866?",
+    "options": [
+     "Dmitry Karakozov",
+     "Vera Zasulich",
+     "Sergei Nechaev",
+     "Andrei Zhelyabov"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was found not guilty in 1878 after she had shot the governor of St Petersburg?",
+    "options": [
+     "Sofia Perovskaya",
+     "Vera Figner",
+     "Catherine Dolgorukova",
+     "Vera Zasulich"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which new elected councils were set up in towns in 1870?",
+    "options": [
+     "Soviets",
+     "Communes",
+     "Dumas",
+     "Senates"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which minister was put in charge of schools after 1866?",
+    "options": [
+     "Leo Tolstoy",
+     "Dmitry Tolstoy",
+     "Alexander Golovnin",
+     "Mikhail Reutern"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How long did army service last for most men called up after 1874?",
+    "options": [
+     "Six years, then nine in the reserve",
+     "Twenty-five years, with no reserve",
+     "One year, then two in the reserve",
+     "Forty years, then ten in the reserve"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Over how many years were redemption payments to be made?",
+    "options": [
+     "9",
+     "19",
+     "99",
+     "49"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What were peace mediators in 1861?",
+    "options": [
+     "Officers who arranged the end of the war with Britain",
+     "Priests who heard complaints about marriage and family",
+     "Officials who settled land terms between nobles and peasants",
+     "Judges who dealt with quarrels between the zemstva"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did defeat in the Crimean War lead to reform?",
+    "options": [
+     "It gave the serfs weapons, which they then refused to return",
+     "It showed that Russia had fallen behind in arms and transport",
+     "It cost Russia most of its land in Poland and Ukraine",
+     "It forced the Tsar to accept a constitution from Britain"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Alexander II say it was better to abolish serfdom \"from above\"?",
+    "options": [
+     "He feared that it would end through revolt from below",
+     "He wanted nobles to feel that he was above the law",
+     "He had been ordered to do so by the Orthodox Church",
+     "He believed that serfs were ready to rule themselves"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why were many peasants disappointed by Emancipation?",
+    "options": [
+     "They were moved to towns and lost their homes",
+     "They had to serve in the army for 25 years",
+     "They were not allowed to marry without consent",
+     "They got less land than before and had to pay for it"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the mir limit change on the land?",
+    "options": [
+     "It sold land to the richest farmers in each village",
+     "It forced all peasants to grow crops for export",
+     "It shared out strips and controlled who could leave",
+     "It let nobles take back land after bad harvests"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why were many nobles unhappy after 1861?",
+    "options": [
+     "They had to give up their titles and posts at court",
+     "They lost labour and much of their payment went on debts",
+     "They had to pay the same taxes as the serfs",
+     "They lost all of their land to the peasants"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was new about the law courts after 1864?",
+    "options": [
+     "Open trials, juries and independent judges",
+     "Secret trials with military judges",
+     "Trials in which landowners were judges",
+     "Church courts that judged all serious crimes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the limit on the power of the zemstva?",
+    "options": [
+     "Peasants dominated them and nobles refused to take part",
+     "They could make laws but could not collect any money",
+     "They met only in time of war and only in the capital",
+     "Nobles dominated them and governors could overrule them"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the army reforms of 1874 change service?",
+    "options": [
+     "Only nobles had to serve, for a longer time",
+     "Only serfs had to serve, for 25 years",
+     "All classes had to serve, for a shorter time",
+     "No one had to serve in time of peace"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Alexander II become more cautious after 1866?",
+    "options": [
+     "The army refused to accept the new reforms",
+     "An attempt was made on his life by a student",
+     "The nobles demanded that he should abdicate",
+     "Russia was defeated in a war with Turkey"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Dmitry Tolstoy do as Minister of Education after 1866?",
+    "options": [
+     "He put schools and universities under tighter control",
+     "He opened free secondary schools in all villages",
+     "He gave students the right to run universities",
+     "He closed all of the schools run by the Church"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did \"Going to the People\" fail?",
+    "options": [
+     "Students were too few, as no one had volunteered to go",
+     "The government gave in and granted the peasants land",
+     "Peasants had already joined a party led by Plekhanov",
+     "Peasants distrusted the students and often reported them"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Loris-Melikov propose in 1881?",
+    "options": [
+     "The Tsar should hand over power to a parliament",
+     "The peasants should be made serfs once more",
+     "Elected people should advise on some laws",
+     "All towns should have their own armies"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the reform of 1863 change the universities?",
+    "options": [
+     "They were closed to everyone who was not a noble",
+     "They were given more control over their own affairs",
+     "They were moved out of St Petersburg and Moscow",
+     "They were placed under the control of the army"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did censorship become an issue after 1865?",
+    "options": [
+     "Looser rules had let critics write more openly",
+     "Stricter rules had closed every single newspaper",
+     "The Church had been given control of all printing",
+     "The zemstva had begun to censor private letters"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did many nobles sell their land after 1861?",
+    "options": [
+     "They were made to give all of it to the Orthodox Church",
+     "They were offered new land in Alaska by the government",
+     "They were called into the army and could not live at home",
+     "They were in debt and could not run estates without serfs"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which people were left out of the new jury system?",
+    "options": [
+     "Nobles in the cities, who kept their own private courts",
+     "Judges in the capital, who refused to take any part in it",
+     "Peasants at the volost level, who kept their own courts",
+     "Merchants in the ports, who had asked to be left out of it"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did state peasants gain that private serfs did not?",
+    "options": [
+     "A full pardon from all taxes for the rest of the century",
+     "Better terms and more land when they were freed in 1866",
+     "The right to elect the members of the State Council",
+     "A share of the profits made by the new railway companies"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the zemstva attract people with liberal ideas?",
+    "options": [
+     "They gave doctors, teachers and others a chance to do useful work",
+     "They gave writers, students and others a chance to plan a rebellion",
+     "They gave nobles, bishops and others a chance to bring back serfdom",
+     "They gave officers, soldiers and others a chance to leave the army"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the Tsar react to requests for a national assembly?",
+    "options": [
+     "He agreed, and one met every year from 1865",
+     "He agreed, but only nobles were allowed to vote",
+     "He refused, as the zemstva had voted against it",
+     "He refused, as he would not limit his own power"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the effect of the explosion in the Winter Palace in 1880?",
+    "options": [
+     "It led the Tsar to leave Russia and live in Germany",
+     "It killed the Tsar and brought his son to the throne",
+     "It led the Tsar to give wide powers to Loris-Melikov",
+     "It destroyed the zemstva and ended the legal reforms"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "Which argument best supports the title \"Tsar Liberator\"?",
+    "options": [
+     "He kept autocracy and refused a constitution",
+     "He ended serfdom and gave Russia open courts",
+     "He used force against the Polish rising of 1863",
+     "He let Tolstoy control what schools could teach"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which best explains why Alexander II's reforms were limited?",
+    "options": [
+     "He wanted to strengthen autocracy, not to replace it",
+     "He was too weak to make any noble accept a change",
+     "He did not know that the peasants were unhappy",
+     "He had promised France to keep the old system"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How were reform and opposition linked under Alexander II?",
+    "options": [
+     "Reform satisfied his critics, so opposition ended",
+     "Opposition came only from those who hated reform",
+     "Opposition began before 1855 and ended by 1861",
+     "Reform raised hopes that he would not then satisfy"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which best sums up the effect of Emancipation on the economy?",
+    "options": [
+     "It turned Russia into an industrial power by 1870",
+     "It had no effect, as peasants stayed as serfs",
+     "It allowed some growth but left farming backward",
+     "It ruined farming, so that grain exports ended"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the murder of Alexander II not bring revolution?",
+    "options": [
+     "The army had already taken control of the country",
+     "The peasants stayed loyal and the radicals were few",
+     "The People's Will had no plan to kill the Tsar",
+     "The new Tsar gave the radicals what they wanted"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which is the best argument that fear drove the Emancipation?",
+    "options": [
+     "He told nobles that freedom should come from above and not from below",
+     "He told peasants that they should rise against any landlord who refused",
+     "He told ministers that serfs were happier than any other group in Russia",
+     "He told generals that the army had no need for soldiers who were free"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which is the best argument that the reforms after 1861 were linked?",
+    "options": [
+     "Freeing serfs ended the need for an army, courts or local councils",
+     "Freeing serfs gave the zemstva power to choose the next Tsar",
+     "Freeing serfs brought the Church control over the universities",
+     "Freeing serfs ended nobles' control over local justice and order"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How should 1866 be judged as a turning point?",
+    "options": [
+     "Policy became more generous, as the reformers had won at last",
+     "Policy did not change at all, as the Tsar had not noticed the shot",
+     "Policy became more cautious, but army and town reforms still followed",
+     "Policy stopped completely, and no more reforms were passed by him"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which reform is the strongest evidence of a new spirit in Russia?",
+    "options": [
+     "The redemption payments, which peasants were glad to make",
+     "The law courts, where even the state could lose a case",
+     "The mir, which gave each peasant freedom to go where he liked",
+     "The censorship rules, which let critics attack the Tsar himself"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which judgement on Alexander II is best supported?",
+    "options": [
+     "He made great changes to save autocracy, not to replace it",
+     "He made small changes because he wanted a democratic state",
+     "He made great changes because the peasants had overthrown him",
+     "He made no changes that lasted beyond the end of his own reign"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "Y318.6": {
+  "name": "Russia and its Rulers: Depth Study: Provisional Government",
+  "green": [
+   {
+    "q": "Who ruled Russia after the Tsar abdicated?",
+    "options": [
+     "The Bolshevik Party",
+     "The German army",
+     "The Provisional Government",
+     "Rasputin"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was the leader of the Provisional Government from July 1917?",
+    "options": [
+     "Leon Trotsky",
+     "Alexander Kerensky",
+     "Vladimir Lenin",
+     "Lavr Kornilov"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was a soviet?",
+    "options": [
+     "A council of workers, soldiers or peasants",
+     "A type of Russian farm",
+     "A palace of the Tsar",
+     "A unit of Russian money"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Lenin call his demands of April 1917?",
+    "options": [
+     "The October Manifesto",
+     "The Fundamental Laws",
+     "The Five Year Plan",
+     "The April Theses"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which order said that soldiers should obey only the Soviet on army matters?",
+    "options": [
+     "The April Theses",
+     "The Decree on Peace",
+     "Soviet Order No. 1",
+     "The October Manifesto"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which general marched towards Petrograd in August 1917?",
+    "options": [
+     "Kolchak",
+     "Kornilov",
+     "Denikin",
+     "Yudenich"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the Military Revolutionary Committee?",
+    "options": [
+     "The group that organised the takeover",
+     "The Tsar's group of generals",
+     "A court that tried soldiers",
+     "The government after February"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which party had the most support among peasants in 1917?",
+    "options": [
+     "Bolsheviks",
+     "Kadets",
+     "Mensheviks",
+     "Socialist Revolutionaries"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was the first head of the Provisional Government?",
+    "options": [
+     "Milyukov",
+     "Guchkov",
+     "Prince Lvov",
+     "Kornilov"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which liberal party was led by Milyukov?",
+    "options": [
+     "The Octobrists",
+     "The Kadets",
+     "The Trudoviks",
+     "The Mensheviks"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What role did Kerensky have in both the Soviet and the government in March 1917?",
+    "options": [
+     "Vice-chairman in one and minister in the other",
+     "Commander in one and treasurer in the other",
+     "President in one and ambassador in the other",
+     "Secretary in one and army chaplain in the other"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When did Kerensky become Prime Minister?",
+    "options": [
+     "March 1917",
+     "May 1917",
+     "October 1917",
+     "July 1917"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Constituent Assembly meant to do?",
+    "options": [
+     "Choose generals for the army",
+     "Fix the price of bread in towns",
+     "Write a constitution for Russia",
+     "Try the Tsar for his crimes"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which month was the last Russian offensive of the war launched?",
+    "options": [
+     "February 1917",
+     "June 1917",
+     "September 1917",
+     "November 1917"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were the July Days?",
+    "options": [
+     "Armed protests in Petrograd that failed",
+     "A holiday to mark the fall of the Tsar",
+     "A week of talks on peace with Germany",
+     "A strike by nobles against land reform"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which foreign minister wrote a note about keeping Russia's war aims?",
+    "options": [
+     "Georgy Lvov",
+     "Victor Chernov",
+     "Alexander Guchkov",
+     "Pavel Milyukov"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which SR leader became Minister of Agriculture in May 1917?",
+    "options": [
+     "Leon Trotsky",
+     "Julius Martov",
+     "Victor Chernov",
+     "Pavel Milyukov"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the death penalty's position in the army during 1917?",
+    "options": [
+     "Brought in for the first time in October",
+     "Ended in March, then brought back in July",
+     "Kept without any change from February on",
+     "Ended in July, then brought back in March"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the Pre-Parliament of October 1917?",
+    "options": [
+     "A temporary body meant to support the government",
+     "A secret meeting of the Bolshevik committee",
+     "A court set up to try General Kornilov",
+     "A council of nobles who wanted the Tsar back"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who were the Red Guards?",
+    "options": [
+     "The Tsar's palace soldiers",
+     "Cossack cavalry from the south",
+     "Police in red uniforms",
+     "Armed groups of factory workers"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "What was the \"dual authority\" of 1917?",
+    "options": [
+     "Lenin and Trotsky shared the Bolshevik leadership",
+     "The Tsar and the Duma shared the right to make law",
+     "The Provisional Government and the Soviet shared power",
+     "Kerensky and Kornilov shared command of the army"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the Petrograd Soviet not take power in February 1917?",
+    "options": [
+     "Its leaders had all been arrested by the Tsar's police",
+     "Its leaders thought a middle-class stage must come first",
+     "The army was loyal to the Provisional Government alone",
+     "Lenin had ordered it to wait until the war was won"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which claim did Lenin make in the April Theses?",
+    "options": [
+     "Power should pass to the soviets at once",
+     "Bolsheviks should join the government",
+     "The war should go on until victory",
+     "Land reform should wait for an assembly"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Milyukov resign in May 1917?",
+    "options": [
+     "His plan for land reform was rejected",
+     "He had supported the Bolsheviks in secret",
+     "He had lost an election to the Kadets",
+     "His note promised to fight on to victory"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the effect of the June offensive?",
+    "options": [
+     "Victory saved Kerensky for a time",
+     "Germany asked Russia for peace terms",
+     "Defeat led to mass desertion",
+     "The army took control of the capital"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the July Days end for the Bolsheviks?",
+    "options": [
+     "Lenin was arrested and Trotsky fled to Finland",
+     "Trotsky was arrested and Lenin fled to Finland",
+     "They took over the Petrograd Soviet at once",
+     "They were invited to join the government"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the Kornilov affair weaken Kerensky?",
+    "options": [
+     "He armed the Red Guards and lost the army's trust",
+     "He had to give the army control over Petrograd",
+     "He had to call off the elections to the Duma",
+     "He lost the support of France and Britain"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What happened in the Petrograd Soviet in September 1917?",
+    "options": [
+     "The Mensheviks won a majority and Lenin left",
+     "It voted to close itself down after Kornilov",
+     "It elected Kerensky as its chairman for life",
+     "The Bolsheviks won a majority and Trotsky led it"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Duma's Provisional Committee of February 1917?",
+    "options": [
+     "The group that ran the Bolshevik rising in October",
+     "A body of generals who kept the war effort going",
+     "The group that became the Provisional Government",
+     "A council of workers and soldiers in Petrograd"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did many soldiers support the Bolsheviks by autumn 1917?",
+    "options": [
+     "They promised better officers and more pay",
+     "They promised peace and land straight away",
+     "They promised a quick victory over Germany",
+     "They promised to bring back the old discipline"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What freedoms did the Provisional Government bring in during March 1917?",
+    "options": [
+     "Free speech, free meetings and an end to the death penalty",
+     "Free land, free bread and an end to the war with Germany",
+     "Free housing, free schools and an end to private business",
+     "Free votes for women alone and an end to the Orthodox Church"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the government say that land reform must wait?",
+    "options": [
+     "Only the Tsar could decide, and he was not willing to sign the law",
+     "Only the Bolsheviks could decide, and they had refused to discuss it",
+     "Only the Church could decide, and it had asked for more time to pray",
+     "Only an elected assembly could decide, and soldiers might desert"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the government keep Russia in the war?",
+    "options": [
+     "It expected Germany to surrender within a few days",
+     "It had been ordered to fight on by the Petrograd Soviet",
+     "It feared German victory and needed loans from the Allies",
+     "It hoped to bring the Tsar back after a great victory"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why were elections to the Constituent Assembly delayed?",
+    "options": [
+     "Voting was not allowed by the laws that the Tsar had left",
+     "Voting in wartime was hard, and leaders feared the result",
+     "Voting had already taken place during the month of March",
+     "Voting had been banned by the Allies until the war was over"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the summer of 1917 show about the countryside?",
+    "options": [
+     "Peasants were taking land without waiting for the law",
+     "Peasants were returning land that they had taken in 1905",
+     "Peasants were leaving the land to work in German factories",
+     "Peasants were selling their land to Bolshevik supporters"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the economy change between February and October 1917?",
+    "options": [
+     "Prices fell, food was plentiful and factories grew",
+     "Prices were fixed, and food was given out for free",
+     "Prices were steady, but no one could find any work",
+     "Prices rose, food ran short and factories closed"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the coalition of May 1917 not solve the government's problems?",
+    "options": [
+     "Socialists took every post and drove all of the liberals abroad",
+     "Liberals gave way on land and peace, but the Soviet refused",
+     "Socialists now shared the blame but could not agree on policy",
+     "Liberals and socialists agreed so well that they lost interest"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was Kornilov trying to do in August 1917?",
+    "options": [
+     "Bring the army home and hand all of the land to peasants",
+     "Restore order in Petrograd, perhaps by military rule",
+     "Help the Bolsheviks to take the Winter Palace by night",
+     "Arrest the Tsar and put him on trial in front of the Duma"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Kerensky misjudge the Bolsheviks in October?",
+    "options": [
+     "He thought that he could easily crush any rising",
+     "He thought that they had promised to support him",
+     "He thought that Lenin was still living in Germany",
+     "He thought that they had only a few dozen members"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the government's position on national groups such as Ukrainians?",
+    "options": [
+     "It agreed at once, and Ukraine became independent in March",
+     "It sent in the Tsar, who promised a new federal kingdom",
+     "It ignored them, as no groups had asked for any changes",
+     "It delayed, and by summer it had quarrelled over self-rule"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "Why was the Provisional Government's delay over land so costly?",
+    "options": [
+     "Peasants stopped caring about land and joined the Kadets",
+     "Nobles used the delay to give their land to the soldiers",
+     "Peasants seized land anyway, so it lost control and support",
+     "The Soviet used the delay to bring back the monarchy"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which fact best supports the view that October was a coup?",
+    "options": [
+     "Bolshevik votes rose in both Petrograd and Moscow",
+     "It was timed to come before the Congress of Soviets met",
+     "Peasants were already seizing land for themselves",
+     "Soldiers were deserting from the front in large numbers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which fact best supports the view that October had popular support?",
+    "options": [
+     "Bolsheviks had won majorities in the main city soviets",
+     "Only small numbers took part in the attack in Petrograd",
+     "Zinoviev and Kamenev spoke out against the rising",
+     "Trams and theatres in Petrograd ran as normal"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the Kornilov affair link to the success of October?",
+    "options": [
+     "It gave Lenin command of the regular army in Petrograd",
+     "It ended the war, so soldiers were free to go home",
+     "It forced the Provisional Government to hold elections",
+     "It made the Bolsheviks look like defenders of the revolution"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did liberals fail to hold power in 1917?",
+    "options": [
+     "They had no experience of politics of any kind",
+     "They wanted the Tsar back and said so in public",
+     "They put the law and the war before urgent demands",
+     "They refused to let the Soviet meet in the capital"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which is the best overall judgement on 1917?",
+    "options": [
+     "Bolshevik strength alone would have won, whatever others did",
+     "The government's failures created a chance that the Bolsheviks took",
+     "The October Revolution was certain once the Tsar had gone",
+     "The war had been lost before 1917 and so it did not matter"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which is the best argument that the Provisional Government was not doomed from the start?",
+    "options": [
+     "In March it had wide support, even from the Soviet's leaders",
+     "In March it had full control of the army, police and railways",
+     "In March it had already ended the war and shared out the land",
+     "In March it had been elected by a large majority of the people"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which failure did most to destroy its support among soldiers?",
+    "options": [
+     "The Decree on Peace, which gave away far too much land",
+     "The end of the monarchy, which most soldiers had opposed",
+     "The arrest of Kornilov, whom most soldiers had admired",
+     "The June offensive, which cost lives and gained nothing"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why can the government's liberal beliefs be seen as a weakness?",
+    "options": [
+     "It would not allow meetings or newspapers that criticised it",
+     "It would not accept any help from the socialist parties at all",
+     "It would not use force early or act without an elected assembly",
+     "It would not promise elections or an end to the secret police"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which evidence would best support the view that Kerensky was to blame?",
+    "options": [
+     "His refusal to take office left the government without a leader",
+     "His quarrel with Kornilov left him with no friends on either side",
+     "His decision to end the war in June angered Britain and France",
+     "His friendship with Lenin led him to hand over power willingly"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "Y318.7": {
+  "name": "Russia and its Rulers: Depth Study: Khrushchev",
+  "green": [
+   {
+    "q": "Who gave the \"Secret Speech\" in 1956?",
+    "options": [
+     "Malenkov",
+     "Beria",
+     "Bulganin",
+     "Khrushchev"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does \"de-Stalinisation\" mean?",
+    "options": [
+     "Moving Stalin's old officials to better posts",
+     "Building new statues of Stalin in each city",
+     "Moving away from Stalin's methods and cult",
+     "Making all children study Stalin's writings"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the Virgin Lands scheme?",
+    "options": [
+     "Giving farms in Ukraine back to the former owners",
+     "Ploughing unused land in Kazakhstan and Siberia",
+     "Planting forests along the borders of the USSR",
+     "Building new cities in the far north"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which crop was Khrushchev famous for promoting?",
+    "options": [
+     "Maize",
+     "Rice",
+     "Cotton",
+     "Barley"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who became the first person in space in 1961?",
+    "options": [
+     "Neil Armstrong",
+     "Alexei Leonov",
+     "John Glenn",
+     "Yuri Gagarin"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the \"Thaw\"?",
+    "options": [
+     "The end of winter in the siege of Leningrad",
+     "A peace treaty with Germany signed in 1955",
+     "A time of looser cultural control after 1953",
+     "The melting of ice that opened new sea routes"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who took over as party leader when Khrushchev fell?",
+    "options": [
+     "Kosygin",
+     "Brezhnev",
+     "Suslov",
+     "Andropov"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which year did Khrushchev fall from power?",
+    "options": [
+     "1964",
+     "1956",
+     "1961",
+     "1968"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which writer published \"One Day in the Life of Ivan Denisovich\"?",
+    "options": [
+     "Pasternak",
+     "Sholokhov",
+     "Akhmatova",
+     "Solzhenitsyn"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "At which party congress was the Secret Speech given?",
+    "options": [
+     "The Tenth",
+     "The Fourteenth",
+     "The Twentieth",
+     "The Thirtieth"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which city was renamed Volgograd in 1961?",
+    "options": [
+     "Leningrad",
+     "Stalingrad",
+     "Petrograd",
+     "Sverdlovsk"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Whose body was moved out of the mausoleum on Red Square in 1961?",
+    "options": [
+     "Stalin's",
+     "Lenin's",
+     "Kirov's",
+     "Beria's"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which two men took the main posts when Khrushchev fell?",
+    "options": [
+     "Molotov and Malenkov",
+     "Beria and Bulganin",
+     "Zhukov and Kaganovich",
+     "Brezhnev and Kosygin"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which marshal helped Khrushchev to defeat his rivals in June 1957?",
+    "options": [
+     "Voroshilov",
+     "Tukhachevsky",
+     "Zhukov",
+     "Budyonny"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was Sputnik, launched in October 1957?",
+    "options": [
+     "The first rocket to land on the Moon",
+     "The first satellite to orbit the Earth",
+     "The first jet plane to cross the Atlantic",
+     "The first submarine with nuclear power"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were the sovnarkhozy, set up in 1957?",
+    "options": [
+     "Regional councils that managed the economy",
+     "Farms on which workers were paid in goods",
+     "Schools that trained officers for the army",
+     "Courts that dealt with cases against Stalin"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which writer was forced to refuse the Nobel Prize in 1958?",
+    "options": [
+     "Maxim Gorky",
+     "Mikhail Sholokhov",
+     "Alexander Solzhenitsyn",
+     "Boris Pasternak"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was closed in 1958, so that farms could buy their own tractors?",
+    "options": [
+     "The State Planning Committee",
+     "The Virgin Lands Ministry",
+     "The Machine Tractor Stations",
+     "The Central Union of Farmers"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which town were strikers shot in June 1962?",
+    "options": [
+     "Kronstadt",
+     "Novocherkassk",
+     "Magnitogorsk",
+     "Vladivostok"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Khrushchev promise that the USSR would reach by 1980?",
+    "options": [
+     "Full communism",
+     "A free market",
+     "Free elections",
+     "A war with China"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "What did the Secret Speech criticise?",
+    "options": [
+     "Lenin's decision to bring in the New Economic Policy",
+     "The way in which the war was won in 1945",
+     "Collectivisation and the Five-Year Plans as a whole",
+     "Stalin's cult and his crimes against the party"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the effect of the Secret Speech in Eastern Europe?",
+    "options": [
+     "It ended Soviet control over East Germany at once",
+     "It led all of the parties to support Khrushchev",
+     "It helped to set off unrest in Poland and Hungary",
+     "It had no effect, as it was never heard of there"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the \"Anti-Party Group\" of 1957?",
+    "options": [
+     "Writers who wanted to end one-party rule",
+     "Senior leaders who tried to remove Khrushchev",
+     "Generals who wanted a new war with the West",
+     "Workers who went on strike in Novocherkassk"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the Virgin Lands scheme fade after early success?",
+    "options": [
+     "Soil erosion and poor planning cut the harvests",
+     "Peasants refused to leave the cities to work there",
+     "The land was given back to private owners in 1956",
+     "The USA stopped the sale of grain to the USSR"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What changed in housing under Khrushchev?",
+    "options": [
+     "Private builders took over from the state",
+     "All flats were sold to the people in them",
+     "House building stopped to pay for the space race",
+     "Millions of small, cheap flats were built"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What happened at Novocherkassk in 1962?",
+    "options": [
+     "Farmers took over the collective farms by force",
+     "Students began the first legal opposition party",
+     "Troops shot workers who protested over prices",
+     "Sailors mutinied and sank their own ship"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Khrushchev treat the Church?",
+    "options": [
+     "He gave it the right to run schools once more",
+     "He closed thousands of churches in a new campaign",
+     "He left it alone, as Stalin had done in the war",
+     "He made the Patriarch a member of the government"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was the Gulag cut back after 1953?",
+    "options": [
+     "Risings and poor output made it a burden",
+     "All prisoners had served their full terms",
+     "The USA had made this a condition of trade",
+     "The camps had been destroyed in the war"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did splitting the party into farming and industrial sections in 1962 do?",
+    "options": [
+     "It doubled the output of the collective farms",
+     "It ended the power of the local secretaries",
+     "It won him new friends in the Politburo",
+     "It angered the officials who had backed him"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was Khrushchev removed in October 1964?",
+    "options": [
+     "He was too ill to work and had asked to be allowed to retire",
+     "He had lost a war with China over the border in Siberia",
+     "Colleagues blamed him for failed schemes and rash behaviour",
+     "He had planned to end one-party rule and hold free elections"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the Central Committee matter in the crisis of June 1957?",
+    "options": [
+     "Khrushchev used it to hold a national election against Molotov",
+     "Khrushchev used it to overturn a vote against him in the Presidium",
+     "Khrushchev closed it so that his rivals had nowhere to meet",
+     "Khrushchev asked it to choose Zhukov as the new head of state"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was new about the treatment of the Anti-Party Group?",
+    "options": [
+     "They were given minor jobs and were not killed",
+     "They were allowed to form a legal opposition",
+     "They were sent to live in the United States",
+     "They were tried and shot within the same week"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Khrushchev do about the camps after 1956?",
+    "options": [
+     "He filled them again with people who had supported Stalin",
+     "He moved them all to Ukraine and gave them to the army",
+     "He opened them to foreign visitors as places of learning",
+     "He released large numbers of prisoners and cleared many names"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did price rises in 1962 cause protest?",
+    "options": [
+     "Vodka and tobacco were banned while taxes were being raised",
+     "Rents and fares had doubled while pensions were being ended",
+     "Meat and butter became much dearer while wages were being cut",
+     "Books and newspapers were rationed while schools were closing"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Khrushchev try to improve workers' lives?",
+    "options": [
+     "He gave them shares, free cars and longer holidays abroad",
+     "He raised the lowest wages, cut hours and improved pensions",
+     "He ended food queues, closed night shifts and banned targets",
+     "He allowed free unions, strikes and private shops in each town"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did many managers dislike the regional councils of 1957?",
+    "options": [
+     "They broke links between ministries and factories in different areas",
+     "They gave far too much power to ministries that were based in Moscow",
+     "They let private owners take over the best factories in each region",
+     "They stopped every factory from making any goods apart from weapons"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the Seven-Year Plan of 1959 meant to do?",
+    "options": [
+     "Return the farms to the peasants who worked them",
+     "Build a navy larger than that of the United States",
+     "Move the capital from Moscow to the Virgin Lands",
+     "Develop chemicals, housing and consumer goods"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Khrushchev's education reforms annoy many parents?",
+    "options": [
+     "Pupils had to pay high fees to stay on at secondary school",
+     "Pupils had to learn in the languages of other republics",
+     "Pupils had to spend time working in factories or on farms",
+     "Pupils had to study religion for several hours each week"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the growing quarrel with China affect Khrushchev at home?",
+    "options": [
+     "It made him so popular that no one dared to criticise him",
+     "It gave his critics another reason to call him reckless",
+     "It ended the need for arms and freed money for housing",
+     "It forced him to bring back Stalin's allies to the government"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the grain harvest of 1963 embarrass the government?",
+    "options": [
+     "It was so poor that the USSR had to buy wheat from abroad",
+     "It was so large that much of it had to be burned in fields",
+     "It was sold to China at a price that was lower than its cost",
+     "It was kept secret until foreign journalists had stolen the figures"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "Which best describes de-Stalinisation?",
+    "options": [
+     "A full break that ended the leading role of the Communist Party",
+     "A change of words alone, as mass terror went on as before",
+     "A return to Lenin's NEP, with private farms and factories",
+     "A real change in methods inside an unchanged one-party system"
+    ],
+    "answer": 3
    },
    {
     "q": "Which is the best evidence of real change after 1953?",
     "options": [
      "The party still controlled all of the newspapers",
      "Troops were used against workers in 1962",
-     "Boris Pasternak could not collect his Nobel Prize",
-     "Leaders who lost power were dismissed and not shot"
+     "Leaders who lost power were dismissed and not shot",
+     "Boris Pasternak could not collect his Nobel Prize"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which is the best judgement on Khrushchev's farming policy?",
     "options": [
      "It failed from the start, as output fell in every year after 1953",
-     "It solved the food problem, so the USSR became a major exporter",
      "Output rose at first, but the USSR still had to buy grain abroad",
+     "It solved the food problem, so the USSR became a major exporter",
      "It made no difference, as he left farming to local officials"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why did the Secret Speech attack Stalin but not the system?",
-    "options": [
-     "Khrushchev did not know about collectivisation or famine",
-     "Khrushchev and others had shared in it and relied on it",
-     "Stalin's supporters had written the speech for him",
-     "The system had already been abolished before 1956"
     ],
     "answer": 1
    },
    {
-    "q": "How did Khrushchev's own style help to cause his fall?",
+    "q": "Why did the Secret Speech attack Stalin but not the system?",
     "options": [
-     "He made changes quickly without the support of his colleagues",
-     "He refused to make any decision without a vote by the people",
-     "He stayed out of public view, so that he had no supporters",
-     "He relied on terror, so that his colleagues feared for their lives"
+     "Khrushchev and others had shared in it and relied on it",
+     "Khrushchev did not know about collectivisation or famine",
+     "Stalin's supporters had written the speech for him",
+     "The system had already been abolished before 1956"
     ],
     "answer": 0
+   },
+   {
+    "q": "How did Khrushchev's own style help to cause his fall?",
+    "options": [
+     "He refused to make any decision without a vote by the people",
+     "He stayed out of public view, so that he had no supporters",
+     "He relied on terror, so that his colleagues feared for their lives",
+     "He made changes quickly without the support of his colleagues"
+    ],
+    "answer": 3
    },
    {
     "q": "Which statement about living standards by 1964 is best supported?",
     "options": [
      "Worse than in 1953, as housing and wages had both fallen",
      "Equal to those of the USA, as Khrushchev had promised",
-     "Unchanged since 1953, as all money had gone on arms",
-     "Better than in 1953, but well below the promises made"
+     "Better than in 1953, but well below the promises made",
+     "Unchanged since 1953, as all money had gone on arms"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which is the best argument that Khrushchev was a reformer?",
     "options": [
      "He allowed other parties to compete with the communists",
-     "He returned the collective farms to private ownership",
      "He gave up mass terror and spent more on ordinary people",
+     "He returned the collective farms to private ownership",
      "He gave the republics the right to leave the Soviet Union"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which is the best argument that he remained a man of Stalin's system?",
-    "options": [
-     "He kept show trials, mass purges and the cult of Stalin",
-     "He kept one-party rule, censorship and attacks on religion",
-     "He kept Beria as head of police until the autumn of 1964",
-     "He kept all prisoners in the camps until his fall from power"
     ],
     "answer": 1
    },
    {
-    "q": "What does the publication of Solzhenitsyn's novel in 1962 suggest?",
+    "q": "Which is the best argument that he remained a man of Stalin's system?",
     "options": [
-     "The Thaw depended on what suited Khrushchev at the time",
-     "The Thaw had ended all control over writers and editors",
-     "The Thaw had been forced on Khrushchev by the KGB",
-     "The Thaw was popular with every member of the Presidium"
+     "He kept one-party rule, censorship and attacks on religion",
+     "He kept show trials, mass purges and the cult of Stalin",
+     "He kept Beria as head of police until the autumn of 1964",
+     "He kept all prisoners in the camps until his fall from power"
     ],
     "answer": 0
+   },
+   {
+    "q": "What does the publication of Solzhenitsyn's novel in 1962 suggest?",
+    "options": [
+     "The Thaw had ended all control over writers and editors",
+     "The Thaw had been forced on Khrushchev by the KGB",
+     "The Thaw was popular with every member of the Presidium",
+     "The Thaw depended on what suited Khrushchev at the time"
+    ],
+    "answer": 3
    },
    {
     "q": "Which best explains why he fell peacefully?",
     "options": [
      "The army had surrounded the Kremlin and taken him prisoner",
      "The people had chosen Brezhnev in a free national election",
-     "The Americans had demanded his removal after the Cuban crisis",
-     "The party leaders had become strong enough to vote him out"
+     "The party leaders had become strong enough to vote him out",
+     "The Americans had demanded his removal after the Cuban crisis"
     ],
-    "answer": 3
+    "answer": 2
    }
   ]
  },
@@ -86031,232 +89594,2777 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
    {
     "q": "Which change to the Constitution ended slavery?",
     "options": [
-     "The 14th Amendment",
      "The 13th Amendment",
+     "The 14th Amendment",
      "The 15th Amendment",
      "The 18th Amendment"
     ],
-    "answer": 1
+    "answer": 0
    },
    {
     "q": "What were the \"Black Codes\"?",
     "options": [
-     "Laws that limited the freedom of former slaves",
      "Secret signs used by the Ku Klux Klan",
      "Rules for workers in the coal mines",
-     "Lists of people who could not vote in the North"
+     "Lists of people who could not vote in the North",
+     "Laws that limited the freedom of former slaves"
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "Which organisation for Black rights was set up in 1909?",
     "options": [
      "The SCLC",
      "CORE",
-     "SNCC",
-     "The NAACP"
+     "The NAACP",
+     "SNCC"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What was the Great Migration?",
     "options": [
      "Farmers moving from the Plains to California",
-     "Europeans moving to the USA before 1914",
      "Black southerners moving to northern cities",
+     "Europeans moving to the USA before 1914",
      "Native Americans moving to reservations"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which 1954 court case said that segregated schools were illegal?",
-    "options": [
-     "Roe v Wade",
-     "Brown v Board of Education",
-     "Plessy v Ferguson",
-     "The Scopes Trial"
     ],
     "answer": 1
    },
    {
-    "q": "Who refused to give up her seat on a bus in Montgomery in 1955?",
+    "q": "Which 1954 court case said that segregated schools were illegal?",
     "options": [
-     "Rosa Parks",
-     "Betty Friedan",
-     "Eleanor Roosevelt",
-     "Phyllis Schlafly"
+     "Brown v Board of Education",
+     "Roe v Wade",
+     "Plessy v Ferguson",
+     "The Scopes Trial"
     ],
     "answer": 0
+   },
+   {
+    "q": "Who refused to give up her seat on a bus in Montgomery in 1955?",
+    "options": [
+     "Betty Friedan",
+     "Eleanor Roosevelt",
+     "Phyllis Schlafly",
+     "Rosa Parks"
+    ],
+    "answer": 3
    },
    {
     "q": "Where did troops protect nine Black students in 1957?",
     "options": [
      "Dallas",
      "Detroit",
-     "Selma",
-     "Little Rock"
+     "Little Rock",
+     "Selma"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which lawyer argued the Brown case for the NAACP?",
     "options": [
      "Earl Warren",
-     "Martin Luther King",
      "Thurgood Marshall",
+     "Martin Luther King",
      "Dwight Eisenhower"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which law of 1964 banned segregation in public places?",
-    "options": [
-     "The Equal Pay Act",
-     "The Civil Rights Act",
-     "The Voting Rights Act",
-     "The Social Security Act"
     ],
     "answer": 1
    },
    {
-    "q": "What did the Voting Rights Act of 1965 end?",
+    "q": "Which law of 1964 banned segregation in public places?",
     "options": [
-     "Literacy tests for voting",
-     "Segregation on buses",
-     "The draft",
-     "Poverty in the cities"
+     "The Civil Rights Act",
+     "The Equal Pay Act",
+     "The Voting Rights Act",
+     "The Social Security Act"
     ],
     "answer": 0
+   },
+   {
+    "q": "What did the Voting Rights Act of 1965 end?",
+    "options": [
+     "Segregation on buses",
+     "The draft",
+     "Poverty in the cities",
+     "Literacy tests for voting"
+    ],
+    "answer": 3
    },
    {
     "q": "What did the Fifteenth Amendment of 1870 say?",
     "options": [
      "All people born in the USA were citizens of the country",
      "No person could be made to work for another without pay",
-     "Schools could not be separate for Black and white pupils",
-     "The right to vote could not be refused because of race"
+     "The right to vote could not be refused because of race",
+     "Schools could not be separate for Black and white pupils"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which 1896 case allowed \"separate but equal\" facilities?",
     "options": [
      "Brown v Board of Education",
-     "Roe v Wade",
      "Plessy v Ferguson",
+     "Roe v Wade",
      "Dred Scott v Sandford"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Who founded the Tuskegee Institute in Alabama in 1881?",
-    "options": [
-     "W. E. B. Du Bois",
-     "Booker T. Washington",
-     "Marcus Garvey",
-     "Ida B. Wells"
     ],
     "answer": 1
    },
    {
-    "q": "Which journalist led a campaign against lynching in the 1890s?",
+    "q": "Who founded the Tuskegee Institute in Alabama in 1881?",
     "options": [
-     "Ida B. Wells",
-     "Rosa Parks",
-     "Ella Baker",
-     "Betty Friedan"
+     "Booker T. Washington",
+     "W. E. B. Du Bois",
+     "Marcus Garvey",
+     "Ida B. Wells"
     ],
     "answer": 0
+   },
+   {
+    "q": "Which journalist led a campaign against lynching in the 1890s?",
+    "options": [
+     "Rosa Parks",
+     "Ella Baker",
+     "Betty Friedan",
+     "Ida B. Wells"
+    ],
+    "answer": 3
    },
    {
     "q": "Who led the Universal Negro Improvement Association in the 1920s?",
     "options": [
      "Philip Randolph",
      "Malcolm X",
-     "Jesse Jackson",
-     "Marcus Garvey"
+     "Marcus Garvey",
+     "Jesse Jackson"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which union leader planned a march on Washington in 1941?",
     "options": [
      "Samuel Gompers",
-     "Cesar Chavez",
      "A. Philip Randolph",
+     "Cesar Chavez",
      "John L. Lewis"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What did the Freedmen's Bureau do after 1865?",
-    "options": [
-     "It sent former slaves to live in colonies in Africa",
-     "It helped former slaves with schools, food and work",
-     "It returned former slaves to those who had owned them",
-     "It paid former slaves the wages that they had been owed"
     ],
     "answer": 1
    },
    {
-    "q": "What was sharecropping?",
+    "q": "What did the Freedmen's Bureau do after 1865?",
     "options": [
-     "Farming another person's land in return for part of the crop",
-     "Sharing the profits of a factory among all of its workers",
-     "Owning a farm together with other families in one village",
-     "Selling crops at a price that had been fixed by the state"
+     "It helped former slaves with schools, food and work",
+     "It sent former slaves to live in colonies in Africa",
+     "It returned former slaves to those who had owned them",
+     "It paid former slaves the wages that they had been owed"
     ],
     "answer": 0
+   },
+   {
+    "q": "What was sharecropping?",
+    "options": [
+     "Sharing the profits of a factory among all of its workers",
+     "Owning a farm together with other families in one village",
+     "Selling crops at a price that had been fixed by the state",
+     "Farming another person's land in return for part of the crop"
+    ],
+    "answer": 3
    },
    {
     "q": "Who ran for the Democratic nomination for President in 1984 and 1988?",
     "options": [
      "Thurgood Marshall",
      "Andrew Young",
-     "Stokely Carmichael",
-     "Jesse Jackson"
+     "Jesse Jackson",
+     "Stokely Carmichael"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "In which city did riots follow the Rodney King verdict in 1992?",
     "options": [
      "Detroit",
-     "Birmingham",
      "Los Angeles",
+     "Birmingham",
      "Chicago"
     ],
-    "answer": 2
+    "answer": 1
    }
   ],
   "amber": [
    {
     "q": "Why did many former slaves stay poor after 1865?",
     "options": [
-     "They were not allowed by law to work for any wage",
      "They had no land and were tied to landowners by debt",
+     "They were not allowed by law to work for any wage",
      "They had all moved to cities where there was no work",
      "They had to pay their former owners for their freedom"
     ],
-    "answer": 1
+    "answer": 0
    },
    {
     "q": "How did progressivism fail Black Americans?",
     "options": [
-     "Reformers mostly ignored segregation, and Wilson extended it in government",
      "Reformers put civil rights first, but the Supreme Court had stopped them",
      "Reformers gave Black Americans land in the West far from their homes",
-     "Reformers ended segregation in the South but brought it into the North"
+     "Reformers ended segregation in the South but brought it into the North",
+     "Reformers mostly ignored segregation, and Wilson extended it in government"
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "What was the main disagreement between Du Bois and Booker T. Washington?",
     "options": [
      "Du Bois wanted slow progress through work, Washington wanted equal rights at once",
      "Du Bois wanted all Black people to go to Africa, Washington wanted them to go north",
-     "Du Bois wanted Black people to fight in the war, Washington was against all wars",
-     "Du Bois wanted equal rights at once, Washington wanted slow progress through work"
+     "Du Bois wanted equal rights at once, Washington wanted slow progress through work",
+     "Du Bois wanted Black people to fight in the war, Washington was against all wars"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the New Deal affect Black Americans?",
+    "options": [
+     "All gained equal treatment, as segregation was banned",
+     "Some gained jobs and relief, but discrimination went on",
+     "None gained anything, as all schemes were for whites only",
+     "Most lost the vote, as new taxes were placed on them"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Truman support civil rights more than earlier presidents?",
+    "options": [
+     "He was shocked by attacks on Black soldiers and needed northern votes",
+     "He had led the NAACP in Missouri before he entered politics",
+     "He had been ordered to do so by the Supreme Court and Congress",
+     "He wanted to win the support of the southern Democrats"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the war help the cause of civil rights?",
+    "options": [
+     "Segregation in the South had been ended to help the war effort",
+     "The army had been fully mixed since the start of the war",
+     "Black Americans had been given the vote in all of the states",
+     "Black Americans had fought for freedom and expected it at home"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the second Brown ruling of 1955 say about speed?",
+    "options": [
+     "Schools should desegregate by the start of the next term",
+     "Schools could wait until each state had held a vote",
+     "Schools should desegregate \"with all deliberate speed\"",
+     "Schools could choose whether to desegregate or not"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was the Montgomery Bus Boycott important?",
+    "options": [
+     "It was the first time that a law against segregation was passed",
+     "It showed the power of peaceful mass action and made King known",
+     "It forced Eisenhower to send federal troops into Alabama",
+     "It led to the end of segregation in all public places at once"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was important about the Civil Rights Act of 1964?",
+    "options": [
+     "It banned segregation in public places and discrimination at work",
+     "It gave the vote to all Black Americans in the southern states",
+     "It ended discrimination in the sale and renting of homes",
+     "It made mixed marriages legal in each of the fifty states"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was important about the Voting Rights Act of 1965?",
+    "options": [
+     "It lowered the voting age to 18 in each of the states",
+     "It gave Black Americans a fixed number of seats in Congress",
+     "It ended the power of states to hold their own elections",
+     "Federal officials could register voters in the South"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the end of Reconstruction in 1877 matter for Black Americans?",
+    "options": [
+     "Federal law took away the citizenship that they had gained",
+     "Northern states closed their borders to people from the South",
+     "Federal troops stopped protecting their rights in the South",
+     "Southern states agreed to give land to all of the freed slaves"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Southern states stop Black men voting without naming race?",
+    "options": [
+     "With new amendments that limited the vote to property",
+     "With poll taxes, literacy tests and grandfather clauses",
+     "With laws that moved each election day to the winter",
+     "With orders from the President to close polling stations"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Supreme Court do to the Civil Rights Act of 1875?",
+    "options": [
+     "It struck the act down in 1883",
+     "It widened the act in 1883",
+     "It ordered states to obey it in 1883",
+     "It passed the act a second time in 1883"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the Great Migration give Black Americans more political power?",
+    "options": [
+     "They took control of Congress, so parties needed their permission",
+     "They were given extra votes, so parties feared to upset them",
+     "They formed their own state, so parties sent leaders to meet them",
+     "They could vote in Northern cities, so parties wanted their support"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Executive Order 8802 of 1941 try to stop?",
+    "options": [
+     "Segregation in all of the armed forces",
+     "Lynching in the states of the Deep South",
+     "Discrimination in defence industries",
+     "Poll taxes in elections for Congress"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Truman's Executive Order 9981 of 1948 do?",
+    "options": [
+     "It ended segregation in the schools of the South",
+     "It began to end segregation in the armed forces",
+     "It gave the vote to all Black men over twenty-one",
+     "It made lynching a crime under federal law"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is affirmative action?",
+    "options": [
+     "Steps to improve chances for groups held back by discrimination",
+     "Laws that separate people in public places because of their race",
+     "Protests in which people sit down and refuse to leave a building",
+     "Payments made by the government to people without any work"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Supreme Court decide in the Bakke case of 1978?",
+    "options": [
+     "Universities had to admit equal numbers from every race",
+     "Universities had to stop thinking about race in any way",
+     "Black students could be taught in separate colleges again",
+     "Fixed racial quotas were wrong, but race could be one factor"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did busing cause anger in the 1970s?",
+    "options": [
+     "Children were made to pay for the buses that took them to school",
+     "Black drivers were not allowed to work on the routes for schools",
+     "Children were sent to schools outside their area to mix the races",
+     "White parents were banned from sending children to private schools"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Reagan's presidency affect civil rights policy?",
+    "options": [
+     "Enforcement was stronger, as new laws were passed each year",
+     "Enforcement was weaker, although the main laws stayed in place",
+     "The Voting Rights Act was ended, and poll taxes came back",
+     "Segregation was made legal again in the schools of the South"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "Which statement about progress is best supported?",
+    "options": [
+     "It was uneven, with gains in the 1860s and 1960s and long delays between",
+     "It was steady, with a new civil rights law in almost every single decade",
+     "It was reversed after 1964, when Jim Crow laws were brought back in",
+     "It was complete by 1870, when equality had been reached in every state"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How should federal government be judged over the whole period?",
+    "options": [
+     "It was always the leading supporter of civil rights",
+     "It was always the main opponent of any civil rights",
+     "It had no legal power to act on any of the issues",
+     "It could be a powerful ally or a silent bystander"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the same constitutional amendments mean little in 1900 and much in 1965?",
+    "options": [
+     "Voters in the South had asked for them to be written into state law",
+     "The amendments had been removed and then passed again in 1964",
+     "Courts, Congress and Presidents had become willing to enforce them",
+     "The amendments had applied only to the Northern states before then"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which is the best argument for the importance of the NAACP?",
+    "options": [
+     "Its armed patrols protected people in the cities",
+     "Its long legal campaign led to the Brown decision",
+     "Its leader was elected President of the United States",
+     "Its members returned to Africa to found a new state"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which is the best argument that Black Americans won their own rights?",
+    "options": [
+     "Boycotts, sit-ins and marches forced politicians to act",
+     "Presidents had offered reforms before anyone had asked",
+     "The Supreme Court had always ruled in favour of equality",
+     "Southern governors had chosen to end segregation early"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How far had economic equality been reached by 1992?",
+    "options": [
+     "Black and white incomes were equal, and poverty had been ended in the cities",
+     "There had been no change in work or income of any kind since the year 1865",
+     "Black incomes were higher on average, but the vote had been taken away again",
+     "A larger middle class had grown, but poverty was still far higher than for whites"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which opponent did most harm between 1877 and 1950?",
+    "options": [
+     "Northern trade unions, with strikes backed by the churches",
+     "The federal courts, with rulings against all of the states",
+     "Southern state governments, with laws backed by violence",
+     "Foreign governments, with money for the Ku Klux Klan"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does Booker T. Washington's approach compare with King's?",
+    "options": [
+     "One used armed force, and the other wanted a separate Black state",
+     "One accepted segregation for a time, and the other challenged it openly",
+     "One led mass marches, and the other trained people for skilled jobs",
+     "Both refused to work with any white supporters or with Presidents"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which is the strongest case for the Second World War as a turning point?",
+    "options": [
+     "It raised NAACP membership, moved millions and exposed hypocrisy",
+     "It ended all segregation in schools, on buses and in the workplace",
+     "It led at once to a law that protected the right to vote",
+     "It ended racism in the North, so protest was needed only in the South"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which overall judgement is best supported by 1992?",
+    "options": [
+     "Real equality had been won, but legal equality had not",
+     "Neither legal nor real equality had changed since 1865",
+     "Both legal and real equality had been won by the 1970s",
+     "Legal equality had been won, but real equality had not"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "Y319.2": {
+  "name": "Civil Rights in the USA: Trade Unions and Workers",
+  "green": [
+   {
+    "q": "Which union led by Terence Powderly grew quickly in the 1880s?",
+    "options": [
+     "The Teamsters",
+     "The Knights of Labor",
+     "The CIO",
+     "The United Farm Workers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What happened in the Haymarket Square in Chicago in 1886?",
+    "options": [
+     "A bomb exploded at a workers' meeting",
+     "A fire destroyed much of the city",
+     "A President was shot",
+     "The first department store opened"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which union group was led by Samuel Gompers from 1886?",
+    "options": [
+     "The Knights of Labor",
+     "The Congress of Industrial Organizations",
+     "The Industrial Workers of the World",
+     "The American Federation of Labor"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "At which steelworks near Pittsburgh was there a violent strike in 1892?",
+    "options": [
+     "Pullman",
+     "Lowell",
+     "Homestead",
+     "Flint"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who led the American Railway Union in the Pullman strike of 1894?",
+    "options": [
+     "Samuel Gompers",
+     "Eugene Debs",
+     "Terence Powderly",
+     "John L. Lewis"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which 1935 law gave workers a legal right to join a union and bargain?",
+    "options": [
+     "The Wagner Act",
+     "The Taft-Hartley Act",
+     "The Clayton Act",
+     "The Landrum-Griffin Act"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which 1947 law limited the power of trade unions?",
+    "options": [
+     "The Wagner Act",
+     "The Fair Labor Standards Act",
+     "The Norris-La Guardia Act",
+     "The Taft-Hartley Act"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the CIO?",
+    "options": [
+     "A government office that settled railway strikes",
+     "A company police force used to break up pickets",
+     "A union group for all workers in mass industries",
+     "A court that ruled on disputes about factory pay"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which city did car workers hold a sit-down strike in 1936 to 1937?",
+    "options": [
+     "Chicago",
+     "Flint",
+     "Seattle",
+     "Birmingham"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which group of strikers did President Reagan sack in 1981?",
+    "options": [
+     "Air traffic controllers",
+     "Steelworkers",
+     "Coal miners",
+     "Lorry drivers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who led farm workers in the grape boycott of the 1960s?",
+    "options": [
+     "Jimmy Hoffa",
+     "Walter Reuther",
+     "George Meany",
+     "Cesar Chavez"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was a \"yellow-dog contract\"?",
+    "options": [
+     "A deal that raised pay every five years",
+     "A licence for children to work in a mine",
+     "A promise by a worker not to join a union",
+     "A payment made to workers who had been hurt"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is an injunction?",
+    "options": [
+     "A vote by workers to choose a new union leader",
+     "A court order that could be used to stop a strike",
+     "A meeting between owners and workers to fix pay",
+     "A fund to help the families of workers on strike"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is collective bargaining?",
+    "options": [
+     "Talks in which a union agrees pay and conditions for all its members",
+     "Sales in which a group of firms agrees to charge the same high price",
+     "Votes in which each state decides whether unions should be legal",
+     "Schemes in which workers join together to buy shares in a factory"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which two union groups joined together in 1955?",
+    "options": [
+     "The Knights and the AFL",
+     "The IWW and the CIO",
+     "The Teamsters and the NLU",
+     "The AFL and the CIO"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which union for sleeping car porters did Philip Randolph lead?",
+    "options": [
+     "The American Railway Union of the South",
+     "The National Colored Labor Federation",
+     "The Brotherhood of Sleeping Car Porters",
+     "The United Farm Workers Association"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which 1938 law set a minimum wage and limited hours?",
+    "options": [
+     "The National Labor Relations Act",
+     "The Fair Labor Standards Act",
+     "The Occupational Safety Act",
+     "The Equal Pay Act"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were the Pinkertons?",
+    "options": [
+     "Private guards hired to break strikes",
+     "Government inspectors of factories",
+     "Union officials who collected fees",
+     "Lawyers who defended union leaders"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was \"welfare capitalism\" in the 1920s?",
+    "options": [
+     "Payments from the state to all people without a job",
+     "Taxes on rich owners to pay for schools and roads",
+     "Loans from unions to firms that were losing money",
+     "Benefits offered by firms partly to keep unions out"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which year did a nationwide railway strike shock America after wage cuts?",
+    "options": [
+     "1865",
+     "1901",
+     "1877",
+     "1914"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did strikes often fail in this period?",
+    "options": [
+     "Workers were so well paid that few wished to join a strike",
+     "Employers used force, and courts and governments supported them",
+     "Unions were run by the state, and could not call their own strikes",
+     "Employers always agreed to talk before a strike could begin"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Wagner Act of 1935 protect?",
+    "options": [
+     "Workers' right to join unions and bargain",
+     "Farmers' right to a fair price for wheat",
+     "Black voters' right to vote in the South",
+     "Employers' right to dismiss strikers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the Knights of Labor decline after 1886?",
+    "options": [
+     "They merged with the AFL and shared the same leaders",
+     "They won all of their aims and so were no longer needed",
+     "They were banned from existing by an act of Congress",
+     "They were blamed for the Haymarket bomb and lost strikes"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the AFL differ from the Knights of Labor?",
+    "options": [
+     "It accepted all workers and wanted to replace capitalism",
+     "It was a political party and stood in most elections",
+     "It organised skilled workers by trade and had limited aims",
+     "It was only for women and Black workers in the South"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the Supreme Court use the Sherman Act against unions?",
+    "options": [
+     "It treated unions as if they were state banks",
+     "It treated strikes as illegal limits on trade",
+     "It ordered firms to sign deals with the unions",
+     "It gave unions the power to break up trusts"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did unions gain ground during the First World War?",
+    "options": [
+     "Labour was scarce, and the government wanted no strikes",
+     "Labour was plentiful, and the firms wanted lower wages",
+     "The government had taken over and closed the factories",
+     "The army had refused to take any man who was in a union"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did union membership fall in the 1920s?",
+    "options": [
+     "Government ownership, high taxes and new laws made unions illegal",
+     "The Wagner Act, the CIO and sit-down strikes had divided workers",
+     "War, military service and rationing had taken workers from the towns",
+     "Prosperity, hostile courts and employers' tactics weakened unions"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Norris-La Guardia Act of 1932 do?",
+    "options": [
+     "It created a minimum wage and ended child labour",
+     "It banned closed shops and allowed state limits",
+     "It limited injunctions and ended yellow-dog contracts",
+     "It sent troops to protect workers who were on strike"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the CIO break away from the AFL?",
+    "options": [
+     "It wanted to keep out immigrants and all Black workers",
+     "It wanted to organise unskilled workers in whole industries",
+     "It wanted to end strikes and work only through the courts",
+     "It wanted to leave politics and support the Republicans"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the Second World War affect unions?",
+    "options": [
+     "Membership grew, but Congress acted against wartime strikes",
+     "Membership collapsed, but Congress gave unions more rights",
+     "Membership stayed level, as most workers were in the army",
+     "Membership was banned, as all factories were run by soldiers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Taft-Hartley allow states to do?",
+    "options": [
+     "Pass \"minimum wage\" laws that doubled the old rate",
+     "Set up their own unions for all government workers",
+     "Send home workers who had come from other countries",
+     "Pass \"right-to-work\" laws that banned the union shop"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was labour divided by race for much of the period?",
+    "options": [
+     "Many unions were led by Black workers, who kept out all whites",
+     "Federal law did not allow people of different races in one union",
+     "Many unions kept out Black workers, who were then used in strikes",
+     "Black workers earned far more and did not wish to join a union"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How were women workers treated by most unions before the 1930s?",
+    "options": [
+     "They were given half of the posts in each of the unions",
+     "They were often ignored or seen as a threat to men's pay",
+     "They were banned by law from joining any of the unions",
+     "They were made to join a union before they could work"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the United Farm Workers achieve by 1970?",
+    "options": [
+     "Grape growers signed contracts after a long boycott",
+     "Farm workers were given land by the state of California",
+     "Congress passed a law that ended all seasonal work",
+     "Growers agreed to stop hiring any Mexican Americans"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did union power decline after the 1970s?",
+    "options": [
+     "Old industries grew, jobs were secure, and politics became kinder",
+     "The Wagner Act was repealed, and unions became illegal in 1981",
+     "The AFL and the CIO split, and both of them were soon closed",
+     "Old industries shrank, jobs moved, and politics became more hostile"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did corruption harm unions in the 1950s?",
+    "options": [
+     "Scandals such as those in the Senate led to the end of the AFL",
+     "Scandals such as those in the car firms led to the Wagner Act",
+     "Scandals such as those in the Teamsters led to stricter law in 1959",
+     "Scandals such as those in the courts led to the end of strikes"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Equal Pay Act of 1963 require?",
+    "options": [
+     "The same pay for workers in every state and industry",
+     "The same pay for men and women doing the same job",
+     "The same pay for skilled and unskilled factory workers",
+     "The same pay for farm workers and government staff"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did federal attitudes to strikes change between 1894 and 1937?",
+    "options": [
+     "Troops had once broken strikes, but now the state refused to help the owners",
+     "Troops had once protected strikes, but now the state sent them to end each one",
+     "Federal courts had once favoured strikes, but now they had made them illegal",
+     "Federal officials had once led strikes, but now they had left it to the owners"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the PATCO strike of 1981 show?",
+    "options": [
+     "The government was unable to run airports without a union",
+     "The public was ready to join a general strike in support",
+     "The courts were certain to protect government workers",
+     "The government was ready to replace strikers for good"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did many Americans distrust unions around 1919?",
+    "options": [
+     "They linked strikes with the campaign for women's votes",
+     "They believed that unions had caused the war with Germany",
+     "They linked strikes with communism and foreign radicals",
+     "They believed that unions had been set up by large firms"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "Which period saw the greatest gains for unions?",
+    "options": [
+     "1865 to 1877, with new laws, the NLU and rapid growth",
+     "1933 to 1945, with new laws, the CIO and rapid growth",
+     "1919 to 1929, with high wages and a friendly government",
+     "1981 to 1992, with new industries and a friendly President"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which best explains weak union power before 1933?",
+    "options": [
+     "Courts, employers and the state were usually all on the same side",
+     "Workers were well paid and had no reason to complain about hours",
+     "Congress had passed strong laws that unions had chosen not to use",
+     "Unions had won full rights in 1886 and then decided to disband"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How far was federal government the key to union success?",
+    "options": [
+     "Not at all, as membership never changed from 1865 on",
+     "Slightly, as it had never passed any laws about unions",
+     "Fully, as the state itself had run all of the unions",
+     "Very far, as membership rose and fell with its support"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which is the best argument that divisions held labour back?",
+    "options": [
+     "All workers belonged to a single union with one simple policy",
+     "Workers of every race marched together in the strikes of 1877",
+     "Skill, race, gender and origin split workers into rival groups",
+     "Employers were divided and paid workers to form larger unions"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did unions compare with the civil rights movement in the 1960s?",
+    "options": [
+     "All gave money and support, and none had kept anyone out before",
+     "Some gave money and support, but others kept Black members out",
+     "None gave any support, as the two had never been in contact",
+     "All opposed it openly, as it threatened to close the factories"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which is the best argument that Taft-Hartley was a turning point?",
+    "options": [
+     "It ended the growth of rights that had begun under Roosevelt",
+     "It began the growth of rights that ended under Eisenhower",
+     "It gave unions control of all wages in the defence industries",
+     "It brought the two largest union groups together for good"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was 1955 less of a success than it seemed?",
+    "options": [
+     "The merged AFL-CIO covered few workers, but its share grew for thirty years",
+     "The merged AFL-CIO was closed by law, and its leaders were sent to prison",
+     "The merged AFL-CIO left out skilled workers, who formed their own party",
+     "The merged AFL-CIO covered many workers, but its share soon began to fall"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which judgement about violence in strikes is best supported?",
+    "options": [
+     "It always came from the workers, and it usually won them the strike",
+     "It never took place, as strikes were settled by the courts at once",
+     "It often came from both sides, but it usually damaged the unions",
+     "It was used only by the government, and only after the year 1935"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How should gains for non-union workers be explained?",
+    "options": [
+     "They had no gains, since laws covered only members",
+     "Laws on hours, safety and pay helped them as well",
+     "Employers gave them more in order to please unions",
+     "They had left their jobs to set up small businesses"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which judgement is best supported for the whole period?",
+    "options": [
+     "Workers gained legal rights, but union power had passed its peak by 1992",
+     "Workers had no legal rights, but union power was at its peak by 1992",
+     "Workers lost their legal rights, and unions had disappeared by the 1970s",
+     "Workers gained legal rights early, and little changed after the 1880s"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "Y319.3": {
+  "name": "Civil Rights in the USA: Native Americans",
+  "green": [
+   {
+    "q": "What did the Dawes Act of 1887 do?",
+    "options": [
+     "Gave Native Americans the vote",
+     "Set up the first reservations",
+     "Split reservation land into private plots",
+     "Ended the wars on the Plains"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was a reservation?",
+    "options": [
+     "A fort built by the army to guard a railway",
+     "Land set aside by the government for a tribe",
+     "A school for the children of white settlers",
+     "A farm shared by several families of settlers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "At which battle did Sioux and Cheyenne warriors defeat Custer in 1876?",
+    "options": [
+     "Little Bighorn",
+     "Wounded Knee",
+     "Sand Creek",
+     "Bull Run"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where did US troops kill about 250 or more Sioux in December 1890?",
+    "options": [
+     "Little Bighorn",
+     "Fort Laramie",
+     "Alcatraz",
+     "Wounded Knee"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which religious movement alarmed the government in 1890?",
+    "options": [
+     "The Sun School",
+     "The Rain March",
+     "The Ghost Dance",
+     "The Red Prayer"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which animal did the Plains peoples depend on before the 1880s?",
+    "options": [
+     "The sheep",
+     "The buffalo",
+     "The horse",
+     "The deer"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which school in Pennsylvania aimed to remove Indian culture from children?",
+    "options": [
+     "Carlisle",
+     "Tuskegee",
+     "Howard",
+     "Hampton Roads"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When were all Native Americans made US citizens?",
+    "options": [
+     "1870",
+     "1887",
+     "1964",
+     "1924"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which 1934 law ended allotment and supported tribal government?",
+    "options": [
+     "The Indian Removal Act",
+     "The Indian Claims Act",
+     "The Indian Reorganization Act",
+     "The Dawes Act"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was Commissioner of Indian Affairs during the New Deal?",
+    "options": [
+     "Henry Dawes",
+     "John Collier",
+     "Harold Ickes",
+     "Dillon Myer"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the policy of \"termination\" in the 1950s mean?",
+    "options": [
+     "Ending the special status of tribes and federal support",
+     "Ending the use of the vote in elections for tribal chiefs",
+     "Ending all trade between the tribes and white-owned firms",
+     "Ending the right of Indians to leave their reservations"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which group occupied Alcatraz Island in 1969?",
+    "options": [
+     "The Black Panthers",
+     "The Ghost Dancers",
+     "The Navajo Council",
+     "Indians of All Tribes"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was AIM?",
+    "options": [
+     "The Agency for Indian Migration",
+     "The Alliance of Indian Mothers",
+     "The American Indian Movement",
+     "The Army of Independent Mohawks"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which village did AIM members hold for 71 days in 1973?",
+    "options": [
+     "Little Rock",
+     "Wounded Knee",
+     "Fort Sill",
+     "Standing Rock"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the code talkers do in the Second World War?",
+    "options": [
+     "Sent secret messages in their own languages",
+     "Broke the codes used by the German navy",
+     "Translated letters written by prisoners",
+     "Taught English to new army recruits"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the National Congress of American Indians, founded in 1944?",
+    "options": [
+     "A court that dealt with crimes on tribal land",
+     "A school that trained Indians to be teachers",
+     "A company that ran casinos on reservations",
+     "A group that spoke for many different tribes"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which President backed \"self-determination\" for tribes in 1970?",
+    "options": [
+     "Dwight Eisenhower",
+     "Andrew Jackson",
+     "Richard Nixon",
+     "Calvin Coolidge"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did a law of 1988 allow and control on tribal land?",
+    "options": [
+     "Gold mining",
+     "Gambling businesses",
+     "Private armies",
+     "Nuclear testing"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which commission was set up in 1946 to deal with old land disputes?",
+    "options": [
+     "The Indian Claims Commission",
+     "The Warren Commission",
+     "The Kerner Commission",
+     "The Dawes Commission"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the Trail of Broken Treaties in 1972?",
+    "options": [
+     "A forced march of tribes to Oklahoma",
+     "A film about the wars on the Great Plains",
+     "A road built through the Navajo lands",
+     "A protest journey that ended in Washington"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "What was the aim of the Dawes Act?",
+    "options": [
+     "To protect the culture and lands of the nations",
+     "To give back land that settlers had taken",
+     "To make Native Americans live like white farmers",
+     "To move all Native Americans into the cities"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the railways harm the Plains peoples?",
+    "options": [
+     "They carried Indians to the cities and gave them well-paid factory jobs",
+     "They brought settlers and hunters and helped to destroy the buffalo",
+     "They were built by the tribes, who were then taxed for using them",
+     "They stopped all trade in horses and food between tribes and settlers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What happened to much of the land after allotment?",
+    "options": [
+     "Land left over was sold to settlers, and many plots were soon lost",
+     "Land left over was kept for hunting, and the herds soon came back",
+     "Land was returned to the tribes after they had farmed it for a year",
+     "Land was sold to railway companies, who then gave it to schools"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why were children sent to boarding schools?",
+    "options": [
+     "To help them to become leaders of their own tribes",
+     "To keep them safe during the wars on the Plains",
+     "To teach white teachers the languages of the tribes",
+     "To make them give up their language and way of life"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Meriam Report of 1928 reveal?",
+    "options": [
+     "Rapid growth, good health and fine schools on reservations",
+     "A plan by some of the tribes to start a new war on the Plains",
+     "Severe poverty, poor health and bad schools on reservations",
+     "A large sum of money that had been stolen from the tribes"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did some Indians oppose the Indian Reorganization Act?",
+    "options": [
+     "It took away the right to vote in national elections",
+     "It pushed a white style of government on to the tribes",
+     "It forced each family to sell its land to settlers",
+     "It ended all payments that had been agreed in treaties"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the Second World War affect Native Americans?",
+    "options": [
+     "About 25,000 served, and many others left to work in cities",
+     "None were allowed to serve, and most stayed on reservations",
+     "All reservations were closed and used as army training camps",
+     "Most tribes supported Germany and were punished after the war"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was relocation in the 1950s?",
+    "options": [
+     "A scheme to move settlers away from tribal lands",
+     "A scheme to return the Cherokee to the state of Georgia",
+     "A scheme to join small reservations into a larger one",
+     "A scheme to move Indians from reservations to cities"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did termination cause such anger?",
+    "options": [
+     "Tribes such as the Menominee were given too much new land",
+     "Tribes such as the Menominee were sent to live in Canada",
+     "Tribes such as the Menominee lost land, services and income",
+     "Tribes such as the Menominee were made to join the army"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the occupation of Alcatraz achieve?",
+    "options": [
+     "It gained full ownership of the island for the tribes",
+     "It gained publicity and helped to change federal policy",
+     "It ended in a battle that killed over two hundred people",
+     "It led Congress to bring back the policy of termination"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did \"Red Power\" borrow from the Black civil rights movement?",
+    "options": [
+     "It used direct action, pride in identity and the media",
+     "It used secret ballots, party politics and new taxes",
+     "It rejected protest, publicity and the use of courts",
+     "It copied Jim Crow laws, separate schools and curfews"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Indian Self-Determination Act of 1975 do?",
+    "options": [
+     "It ended the reservations and divided the land among families",
+     "It gave each tribe its own seat in the United States Senate",
+     "It ordered tribes to move to cities in order to receive help",
+     "It let tribes run their own schools, health and other services"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Supreme Court decide about the Black Hills in 1980?",
+    "options": [
+     "The Sioux should leave the land because they had never owned it",
+     "The Sioux should be given back all of South Dakota straight away",
+     "The Sioux should be paid because the land had been taken wrongly",
+     "The Sioux should pay a fine because they had broken the treaty"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the Sioux refuse the money offered for the Black Hills?",
+    "options": [
+     "They wanted a larger sum to spend on new casinos",
+     "They wanted the sacred land itself to be returned",
+     "They had sold the land already to a mining company",
+     "They feared that Congress would tax the payment"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Native Americans find it hard to act as one group?",
+    "options": [
+     "They belonged to hundreds of tribes with different needs",
+     "They all lived together on one very crowded reservation",
+     "They were not allowed to speak to members of other tribes",
+     "They had no complaints that were shared by any two tribes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Native American Graves Protection Act of 1990 require?",
+    "options": [
+     "Museums to pay a yearly rent to each of the tribes",
+     "Tribes to give their sacred objects to a museum",
+     "Tribes to move burial sites away from the cities",
+     "Museums to return human remains and sacred objects"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How were many Indians kept from voting even after 1924?",
+    "options": [
+     "Congress cancelled the law and did not restore it until 1992",
+     "They had to live in a city for ten years before they could vote",
+     "States such as Arizona and New Mexico blocked them until 1948",
+     "They were made to give up their land in order to be registered"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the end of the treaty system in 1871 mean?",
+    "options": [
+     "Congress agreed to give every tribe a treaty of its own",
+     "Congress no longer treated tribes as independent nations",
+     "Tribes could now make treaties with foreign countries",
+     "Tribes were allowed to change the terms of old treaties"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the courts help tribes in the 1970s?",
+    "options": [
+     "They upheld old treaty rights such as fishing and land claims",
+     "They ruled that all the treaties had come to an end in 1871",
+     "They banned the tribes from taking cases to federal courts",
+     "They gave AIM control over the Bureau of Indian Affairs"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was life like on many reservations by 1992?",
+    "options": [
+     "Income, education and health were all well above national levels",
+     "Most were empty, as almost everyone had moved to live in cities",
+     "Most were run by the army, and no one could enter or leave them",
+     "Poverty, unemployment and poor health were still far above average"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "Which aim did the Dawes Act and termination share?",
+    "options": [
+     "To make tribes stronger and more independent of Washington",
+     "To give back land that had been taken in the wars of the 1870s",
+     "To make Indians live like other Americans and not as tribes",
+     "To protect Indian religion, languages and family customs"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Native American aims differ from those of most Black campaigners before 1965?",
+    "options": [
+     "Many wanted to join the mainstream quickly and to give up separate land",
+     "Many wanted to protect separate land and culture, not to join the mainstream",
+     "Many wanted to return to a homeland that lay on the far side of the ocean",
+     "Many wanted to end all contact with courts, Congress and the President"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which is the best argument that the New Deal was a turning point?",
+    "options": [
+     "It reversed allotment and accepted that tribes had a future",
+     "It ended poverty on reservations within its first two years",
+     "It gave the whole of the Great Plains back to the Sioux nation",
+     "It passed the first law that made Native Americans citizens"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which is the best argument that change after 1968 mattered more?",
+    "options": [
+     "Tribes lost control as the federal government took over again",
+     "Tribes were given citizenship and the vote for the first time",
+     "Tribes were united under one leader who sat in the Cabinet",
+     "Tribes gained real control through their own protest and new laws"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How should federal policy across the period be described?",
+    "options": [
+     "It always supported tribes and gave them more land in each decade",
+     "It always ignored Indians and passed no laws that affected them",
+     "It swung between forcing Indians to assimilate and supporting tribes",
+     "It moved steadily from support for tribes to forcing assimilation"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which is the strongest evidence that citizenship in 1924 changed little?",
+    "options": [
+     "All states gave the vote at once, and poverty soon ended",
+     "Some states still refused the vote, and poverty stayed severe",
+     "The law was struck down by the Supreme Court within a year",
+     "The law applied only to those who lived outside the USA"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was land so central to Native American rights?",
+    "options": [
+     "It was the basis of religion, income and independence",
+     "It was the only thing that could be taxed by the state",
+     "It was needed to grow cotton for sale in the North",
+     "It was a new idea that had been brought by settlers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How far did violence help AIM?",
+    "options": [
+     "It won back all lost land and led to a new treaty",
+     "It had no effect, as the press did not report it",
+     "It ended the movement within a week of its start",
+     "It won headlines but also lost support and led to trials"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which judgement about 1890 is best supported?",
+    "options": [
+     "It began armed resistance and marked the highest point of tribal power",
+     "It brought citizenship and opened the way to equal rights in the states",
+     "It ended armed resistance and marked the lowest point of tribal power",
+     "It ended allotment and gave the tribes a chance to rebuild their life"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which overall judgement for 1865 to 1992 is best supported?",
+    "options": [
+     "Tribes grew steadily richer and stronger in every decade of the period",
+     "Tribes came close to destruction, survived and regained some control",
+     "Tribes had vanished by 1924, and no separate rights existed after then",
+     "Tribes had full independence in 1865 and still kept all of it in 1992"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "Y319.4": {
+  "name": "Civil Rights in the USA: Women",
+  "green": [
+   {
+    "q": "Which amendment gave women the vote across the USA in 1920?",
+    "options": [
+     "The Thirteenth",
+     "The Fifteenth",
+     "The Twenty-first",
+     "The Nineteenth"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which territory was the first to give women the vote, in 1869?",
+    "options": [
+     "New York",
+     "Virginia",
+     "Wyoming",
+     "California"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which campaigner was arrested for voting in 1872?",
+    "options": [
+     "Jane Addams",
+     "Susan B. Anthony",
+     "Alice Paul",
+     "Frances Willard"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who led the more militant National Woman's Party?",
+    "options": [
+     "Alice Paul",
+     "Carrie Chapman Catt",
+     "Betty Friedan",
+     "Phyllis Schlafly"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which movement did the WCTU, founded in 1874, support?",
+    "options": [
+     "An end to divorce",
+     "A shorter working day",
+     "Free trade with Britain",
+     "A ban on alcohol"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who opened Hull House in Chicago in 1889?",
+    "options": [
+     "Eleanor Roosevelt",
+     "Ida B. Wells",
+     "Jane Addams",
+     "Margaret Sanger"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who opened a birth control clinic in 1916?",
+    "options": [
+     "Lucretia Mott",
+     "Margaret Sanger",
+     "Frances Perkins",
+     "Gloria Steinem"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was the first woman in the US Cabinet, from 1933?",
+    "options": [
+     "Frances Perkins",
+     "Eleanor Roosevelt",
+     "Sandra Day O'Connor",
+     "Geraldine Ferraro"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was the wartime poster figure of a woman factory worker?",
+    "options": [
+     "Molly the Miner",
+     "Sally the Soldier",
+     "Nancy the Nurse",
+     "Rosie the Riveter"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who wrote \"The Feminine Mystique\" in 1963?",
+    "options": [
+     "Gloria Steinem",
+     "Harriet Beecher Stowe",
+     "Betty Friedan",
+     "Kate Millett"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was NOW, founded in 1966?",
+    "options": [
+     "The New Order for Workers",
+     "The National Organization for Women",
+     "The National Office of Welfare",
+     "The Northern Organisation of Women"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which case of 1973 gave women a right to abortion in the USA?",
+    "options": [
+     "Roe v Wade",
+     "Plessy v Ferguson",
+     "Muller v Oregon",
+     "Brown v Board of Education"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did ERA stand for?",
+    "options": [
+     "Economic Recovery Agency",
+     "Equal Representation Act",
+     "Education Reform Association",
+     "Equal Rights Amendment"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who led the campaign against the ERA in the 1970s?",
+    "options": [
+     "Betty Friedan",
+     "Shirley Chisholm",
+     "Phyllis Schlafly",
+     "Bella Abzug"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who became the first woman on the Supreme Court, in 1981?",
+    "options": [
+     "Geraldine Ferraro",
+     "Sandra Day O'Connor",
+     "Frances Perkins",
+     "Ruth Bader Ginsburg"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was the first woman to run for Vice-President for a major party, in 1984?",
+    "options": [
+     "Geraldine Ferraro",
+     "Shirley Chisholm",
+     "Nancy Reagan",
+     "Elizabeth Dole"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which 1972 law banned sex discrimination in schools and colleges that received federal money?",
+    "options": [
+     "Title VII",
+     "The Mann Act",
+     "The Hyde Amendment",
+     "Title IX"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the \"Cult of Domesticity\"?",
+    "options": [
+     "The belief that women should have the vote in all states",
+     "The belief that servants should be paid a proper wage",
+     "The belief that a woman's proper place was in the home",
+     "The belief that families should live on farms, not in towns"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which medicine, approved in 1960, gave women more control over having children?",
+    "options": [
+     "The polio vaccine",
+     "The contraceptive pill",
+     "Penicillin",
+     "Aspirin"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which group led by Carrie Chapman Catt worked state by state for the vote?",
+    "options": [
+     "NAWSA",
+     "AIM",
+     "NAACP",
+     "SNCC"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did women win the vote by 1920?",
+    "options": [
+     "A new law passed by the Supreme Court in 1914",
+     "A promise that Wilson had made to Britain's leaders",
+     "A general strike by women in the southern states",
+     "Long campaigns and women's work in the war"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did life in the suburbs shape the role of women?",
+    "options": [
+     "It ended the idea that women should run the home",
+     "It gave most women well-paid jobs close to home",
+     "It encouraged the ideal of the full-time housewife",
+     "It made most women choose to live without children"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the women's movement grow in the 1960s?",
+    "options": [
+     "Most women had given up paid work and had more time for politics",
+     "More women were educated and at work but were treated unequally",
+     "Congress had refused to pass any law against discrimination",
+     "Women had lost the vote in several of the southern states"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the women's movement split in 1869?",
+    "options": [
+     "Leaders disagreed about the Fifteenth Amendment, which left out women",
+     "Leaders disagreed about slavery, which some of them wanted to restore",
+     "Leaders disagreed about marriage, which some of them wanted to abolish",
+     "Leaders disagreed about alcohol, which some of them wanted to tax more"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Comstock Act of 1873 do?",
+    "options": [
+     "It banned married women from owning a house or a business",
+     "It gave women the right to divorce a husband who was cruel",
+     "It gave women the same pay as men in government offices",
+     "It banned sending information about birth control by post"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Prohibition campaigns help women's rights?",
+    "options": [
+     "They gave women the right to vote before the First World War",
+     "They gave women control of the money that was made from beer",
+     "They gave women experience of organising and speaking in public",
+     "They gave women seats in the Senate for the first time"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Muller v Oregon case of 1908 allow?",
+    "options": [
+     "Laws that gave women equal pay for the same work",
+     "Laws that limited the hours that women could work",
+     "Laws that stopped women from working after marriage",
+     "Laws that allowed women to sit on juries in court"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the First World War help the campaign for the vote?",
+    "options": [
+     "Women's work made it harder to refuse them the vote",
+     "Women's groups refused to support the war of any kind",
+     "Women replaced men in Congress while they were away",
+     "Women were given the vote by the army as soldiers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the vote bring limited change in the 1920s?",
+    "options": [
+     "Women were not allowed to stand for any office until 1945",
+     "Women lost the vote again under the laws against immigration",
+     "Women had all agreed to vote in the same way as their husbands",
+     "Women did not vote as one group, and old attitudes remained"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the New Deal treat women?",
+    "options": [
+     "All gained jobs and posts, and every scheme gave equal pay",
+     "They were banned from every scheme by order of Congress",
+     "Some gained jobs and posts, but many schemes paid them less",
+     "They were given the best jobs, and men were paid far less"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What happened to many women workers in 1945 to 1946?",
+    "options": [
+     "They were promoted to run factories as men stayed abroad",
+     "They were pushed out of better-paid jobs as men came home",
+     "They were given equal pay by law as men began to complain",
+     "They were sent to Europe to help with the task of rebuilding"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was sex included in Title VII of the Civil Rights Act of 1964?",
+    "options": [
+     "An opponent added it, perhaps to defeat the bill, but it passed",
+     "A march by a million women had forced the President to add it",
+     "The Supreme Court had ruled that every law must include women",
+     "The Equal Rights Amendment had already become part of the law"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did \"the personal is political\" mean?",
+    "options": [
+     "Politicians should be judged only by how they behaved at home",
+     "Women should keep their political views private from their family",
+     "Voting should be decided by personal friendship and not by party",
+     "Issues such as housework and abuse were matters of public concern"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the ERA fail in 1982?",
+    "options": [
+     "The Supreme Court had struck it down as illegal",
+     "The President had vetoed it more than three times",
+     "Too few states had approved it by the final date",
+     "The House of Representatives had never voted on it"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did some women oppose the ERA?",
+    "options": [
+     "They feared that it would take away the vote from Black women",
+     "They feared losing protection, support and their traditional role",
+     "They believed that it did not go far enough on equal pay for men",
+     "They believed that it would end the right to own private property"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the Hyde Amendment of 1976 limit Roe v Wade?",
+    "options": [
+     "It stopped most federal money being used for abortions",
+     "It made abortion a crime again in each of the states",
+     "It said that only married women could have an abortion",
+     "It moved the decision to a vote of the whole country"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Webster (1989) and Casey (1992) show?",
+    "options": [
+     "States had lost any right to make their own rules about abortion",
+     "The Supreme Court had stopped hearing any cases about abortion",
+     "The Supreme Court had returned to the rules of the Comstock Act",
+     "States could add limits, though the basic right to abortion remained"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the \"Year of the Woman\", 1992?",
+    "options": [
+     "A year in which the first woman was elected President of the USA",
+     "A year in which the Equal Rights Amendment became part of the law",
+     "A year in which a record number of women won seats in Congress",
+     "A year in which women were given the vote in the last few states"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the experience of Black women differ from that of white women?",
+    "options": [
+     "They were less likely to work and faced neither racism nor sexism",
+     "They were more likely to work and faced racism as well as sexism",
+     "They gained the vote earlier and led most of the women's groups",
+     "They were banned from joining any of the civil rights movements"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How large was the pay gap in the early 1960s?",
+    "options": [
+     "Women earned about 60 cents for every dollar earned by a man",
+     "Women earned about 95 cents for every dollar earned by a man",
+     "Women earned about 10 cents for every dollar earned by a man",
+     "Women earned about the same as a man in almost all of the jobs"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "Which statement about the vote in 1920 is best supported?",
+    "options": [
+     "It was a small legal change that women themselves had opposed",
+     "It brought full equality at work and at home within five years",
+     "It applied only to unmarried women who owned their own homes",
+     "It was a great legal victory that did not bring full equality"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which is the best argument that the Second World War was a turning point?",
+    "options": [
+     "Women gained equal pay by law, and all of them kept their jobs",
+     "Women gained the vote in 1945, and half of Congress was female",
+     "More married women worked, and numbers rose again in the 1950s",
+     "Women left paid work for good, and few ever wanted to go back"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which is the best argument that it was not?",
+    "options": [
+     "Women had never worked in factories at any time during the war",
+     "Women lost many of the jobs, and the ideal of the home came back",
+     "Women had already won equal pay in the time of the New Deal",
+     "Women were given all of the best posts when peace had returned"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did aims of the women's movement change over the period?",
+    "options": [
+     "From the vote and temperance to equal work and control of the body",
+     "From control of the body and equal work to the vote and temperance",
+     "From equal pay in factories to a return of women to work at home",
+     "From ending slavery to gaining a separate state for women alone"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which factor best explains long delays in progress?",
+    "options": [
+     "Laws against women meeting together were kept until the 1960s",
+     "Women had no organisations of any kind before the year 1966",
+     "The federal government had no power to pass laws about women",
+     "Beliefs about women's natural role were shared by many women too"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which is the best argument that economic change mattered more than campaigns?",
+    "options": [
+     "Office and service jobs were closed to women until the ERA passed",
+     "Factory work had disappeared by 1900, so women had to stay at home",
+     "Office and service jobs drew women into work whatever the law said",
+     "Farm work had been the only paid work for women in 1865 and 1992"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How united was the women's movement?",
+    "options": [
+     "It spoke with one voice from 1865 until the 1990s",
+     "Class, race and views on equality often divided it",
+     "It was divided only about foreign affairs and taxes",
+     "It was united by one leader who served for fifty years"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How far did the federal government help women after 1960?",
+    "options": [
+     "A good deal in law, but enforcement was often slow or weak",
+     "Not at all, as it had refused to pass any laws about women",
+     "Completely, as all discrimination had been ended by 1964",
+     "Only through the army, which gave women the best careers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the failure of the ERA suggest?",
+    "options": [
+     "Most Americans had never heard about the amendment by 1982",
+     "Women had lost all of the gains that they had made since 1920",
+     "Congress was opposed to it and had refused to give it a vote",
+     "Many Americans still valued traditional roles in the 1980s"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which judgement for the whole period is best supported?",
+    "options": [
+     "Women's legal and working lives stayed the same, and few had ever complained",
+     "Women had won full equality by 1920, so later campaigns were not needed",
+     "Women's legal and working lives changed greatly, but equality was unfinished",
+     "Women had lost more rights than they had gained by the end of the period"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "Y319.5": {
+  "name": "Civil Rights in the USA: Depth Study: Gilded Age",
+  "green": [
+   {
+    "q": "What did the Homestead Act of 1862 offer?",
+    "options": [
+     "160 acres of land to settlers",
+     "Free homes for soldiers in cities",
+     "A vote to all who owned a farm",
+     "Gold rights to settlers in California"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who controlled most of the US oil industry by the 1880s?",
+    "options": [
+     "Andrew Carnegie",
+     "J. P. Morgan",
+     "Cornelius Vanderbilt",
+     "John D. Rockefeller"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which industry did Andrew Carnegie make his fortune?",
+    "options": [
+     "Oil",
+     "Banking",
+     "Steel",
+     "Meat"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Dawes Act of 1887 do?",
+    "options": [
+     "Gave Native Americans the vote",
+     "Split reservation land into private plots",
+     "Set up the first reservations",
+     "Ended the wars on the Plains"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which union led by Terence Powderly grew quickly in the 1880s?",
+    "options": [
+     "The Knights of Labor",
+     "The Teamsters",
+     "The CIO",
+     "The United Farm Workers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What happened in the Haymarket Square in Chicago in 1886?",
+    "options": [
+     "A fire destroyed much of the city",
+     "A President was shot",
+     "The first department store opened",
+     "A bomb exploded at a workers' meeting"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does the name \"Gilded Age\" suggest?",
+    "options": [
+     "A time when gold coins were first used",
+     "A period in which everyone grew rich",
+     "A shining surface that hid serious problems",
+     "An age of great religious feeling"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who wrote the novel that gave the Gilded Age its name?",
+    "options": [
+     "Upton Sinclair and Jack London",
+     "Mark Twain and Charles Warner",
+     "Horatio Alger and Edith Wharton",
+     "Harriet Beecher Stowe and Walt Whitman"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was Social Darwinism?",
+    "options": [
+     "The belief that the strongest naturally succeed in society",
+     "The belief that all people should share wealth equally",
+     "The belief that science should replace religion in school",
+     "The belief that animals should be protected by the law"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who wrote about the \"Gospel of Wealth\" in 1889?",
+    "options": [
+     "John D. Rockefeller",
+     "J. P. Morgan",
+     "Henry Ford",
+     "Andrew Carnegie"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which year did the Supreme Court strike down the Civil Rights Act of 1875?",
+    "options": [
+     "1877",
+     "1890",
+     "1883",
+     "1896"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which state's constitution of 1890 set an example for stopping Black men voting?",
+    "options": [
+     "Massachusetts",
+     "Mississippi",
+     "Kansas",
+     "Kentucky"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Chinese group was barred from entering the USA by an act of 1882?",
+    "options": [
+     "Labourers",
+     "Merchants",
+     "Students",
+     "Diplomats"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which strike of 1894 spread along the railways from a company town near Chicago?",
+    "options": [
+     "The Homestead strike",
+     "The Lawrence strike",
+     "The Flint strike",
+     "The Pullman strike"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which President sent troops against the strikers of 1894?",
+    "options": [
+     "Benjamin Harrison",
+     "William McKinley",
+     "Grover Cleveland",
+     "Rutherford Hayes"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was the Sioux leader killed by Indian police in December 1890?",
+    "options": [
+     "Crazy Horse",
+     "Sitting Bull",
+     "Geronimo",
+     "Red Cloud"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Apache leader surrendered in 1886?",
+    "options": [
+     "Geronimo",
+     "Sitting Bull",
+     "Chief Joseph",
+     "Cochise"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who led the WCTU from 1879?",
+    "options": [
+     "Susan B. Anthony",
+     "Jane Addams",
+     "Alice Paul",
+     "Frances Willard"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which year did the two main groups for women's votes join as NAWSA?",
+    "options": [
+     "1869",
+     "1876",
+     "1890",
+     "1895"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What kind of work did most women with paid jobs do in the 1880s?",
+    "options": [
+     "Office typing",
+     "Domestic service",
+     "Nursing",
+     "Railway work"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did industry grow so fast after 1865?",
+    "options": [
+     "Railways, raw materials, immigration and tariffs",
+     "State ownership, high wages and free trade",
+     "Overseas colonies, slave labour and low tariffs",
+     "War with Britain, new banks and falling population"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was a trust?",
+    "options": [
+     "A bank that lent money to poor farmers in the West",
+     "A promise by employers not to cut workers' wages",
+     "A club for rich families in the city of New York",
+     "A group of companies run together to limit competition"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did strikes often fail in this period?",
+    "options": [
+     "Workers were so well paid that few wished to join a strike",
+     "Unions were run by the state, and could not call their own strikes",
+     "Employers used force, and courts and governments supported them",
+     "Employers always agreed to talk before a strike could begin"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did immigration change by the 1880s?",
+    "options": [
+     "More people came from China and Japan than from Europe",
+     "More people came from southern and eastern Europe",
+     "Fewer people came, as the USA had closed its ports",
+     "Most people came from Africa to work in the cities"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the aim of the Dawes Act?",
+    "options": [
+     "To make Native Americans live like white farmers",
+     "To protect the culture and lands of the nations",
+     "To give back land that settlers had taken",
+     "To move all Native Americans into the cities"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the presidential deal of 1877 so important for Black Americans?",
+    "options": [
+     "Tilden became President, and new troops were sent in order to protect them",
+     "Hayes lost the election, and Congress passed a new and stronger rights law",
+     "Tilden lost the election, and Southern states agreed to share out the land",
+     "Hayes became President, and the last troops protecting them were withdrawn"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was lynching used in the South?",
+    "options": [
+     "To punish white officials who had taken money from the railways",
+     "To stop Northern workers from moving to the farms of the South",
+     "To frighten Black people and keep them from claiming their rights",
+     "To protest against the high taxes that the government had raised"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was convict leasing?",
+    "options": [
+     "Letting prisoners buy their freedom by joining the army",
+     "Hiring out prisoners, mostly Black, to private employers",
+     "Sending prisoners to farm empty land in the Far West",
+     "Paying former prisoners to train as railway engineers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was an \"Exoduster\"?",
+    "options": [
+     "A Black migrant who left the South for Kansas",
+     "A white farmer who lost his land in a dust storm",
+     "A Chinese miner who returned home from California",
+     "A worker who cleaned the dust from cotton mills"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the Homestead strike of 1892 fail?",
+    "options": [
+     "Federal courts closed the works, and the owner went bankrupt",
+     "Workers won their demands, but the union then broke them",
+     "Workers in other towns refused to buy any goods from the firm",
+     "State troops protected the works, and new men were hired"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Interstate Commerce Act of 1887 try to control?",
+    "options": [
+     "Wages in the coal mines",
+     "The sale of alcohol",
+     "Unfair railway rates",
+     "The price of cotton"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the reservation system change life for the Plains peoples?",
+    "options": [
+     "It let them hunt freely and made them rich from trade in furs",
+     "It ended the hunting life and made them depend on government food",
+     "It gave them the vote and a share of the seats in state government",
+     "It moved them to the cities and gave them work in the new factories"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did settlement houses such as Hull House help poor women?",
+    "options": [
+     "They offered child care, classes and advice",
+     "They offered high wages, homes and land",
+     "They offered votes, seats and public office",
+     "They offered travel, farms and free railway passes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did new colleges affect some middle-class women?",
+    "options": [
+     "They trained them for the army and a life spent on the frontier",
+     "They stopped them from marrying and from owning any property",
+     "They kept them out of teaching and out of the work of reform",
+     "They gave them skills and a wish to use them in public life"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did immigration make union organisation harder?",
+    "options": [
+     "Workers from abroad were all given the best-paid jobs",
+     "Workers from abroad were not allowed to work in factories",
+     "Workers were divided by language, religion and custom",
+     "Workers were all members of European unions already"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Black workers rarely benefit from unions at this time?",
+    "options": [
+     "Most craft unions were led by them and served only the South",
+     "Most craft unions kept them out or made separate branches",
+     "Most of them worked in offices, where unions were not allowed",
+     "Most of them earned too much to be interested in joining one"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Congress do in 1871 about dealing with Indian tribes?",
+    "options": [
+     "It stopped making treaties with them",
+     "It gave them two seats in the Senate",
+     "It returned the land around the Black Hills",
+     "It moved the Indian Office to the Plains"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What happened at Haymarket to harm the labour movement?",
+    "options": [
+     "A fire killed workers, and unions were blamed for poor safety",
+     "A vote was lost, and the unions agreed to give up all strikes",
+     "A bank failed, and the unions lost the savings of their members",
+     "A bomb killed police, and unions were linked with anarchists"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did some Southern states close the vote to Black men after 1890?",
+    "options": [
+     "They had been ordered to do so by the federal government",
+     "They wished to reward the Republicans for their support",
+     "They feared an alliance of poor white and Black farmers",
+     "They believed that all of the Black voters had moved north"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did most politicians of both parties believe about government in these years?",
+    "options": [
+     "It should own the railways, mines, oil wells and steelworks",
+     "It should interfere as little as possible in economy and society",
+     "It should provide work, pensions and housing for all citizens",
+     "It should protect the rights of tribes, women and workers first"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "Which group lost most in these years?",
+    "options": [
+     "Native Americans, who lost land, food supply and independence",
+     "White farmers, who lost the vote, their citizenship and the land",
+     "Skilled craftsmen, who lost their unions, homes and right to work",
+     "Factory owners, who lost their profits, trusts and political power"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which is the best argument that the Gilded Age brought some progress in civil rights?",
+    "options": [
+     "Black men, women and Indians had all gained the vote by the year 1895",
+     "Federal laws had ended child labour, lynching and all company stores",
+     "The courts had begun to rule against segregation, trusts and allotment",
+     "Women's groups, Black colleges and national unions were all being built"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which is the best argument that civil rights went backwards?",
+    "options": [
+     "Slavery, serfdom and private armies had all come back in the South",
+     "Women, workers and farmers all lost their right to own property",
+     "Segregation, lost votes and allotment all took hold in these years",
+     "Congress repealed the Thirteenth, Fourteenth and Fifteenth Amendments"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the four groups have in common?",
+    "options": [
+     "All were promised equality by each President but were let down by states",
+     "All faced courts and politicians who put property and order first",
+     "All lived mainly in the South and depended on the price of cotton",
+     "All worked together in one party that was led by Samuel Gompers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did employers win most major strikes?",
+    "options": [
+     "They could call on police, troops, courts and new workers",
+     "They could call on the unions, churches and newspapers of Europe",
+     "They paid such high wages that few workers wanted to strike at all",
+     "They had been given the right to vote on behalf of their workers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How far can the Supreme Court be blamed for the loss of Black rights?",
+    "options": [
+     "Not at all, as it struck down each law that the Southern states had made",
+     "Slightly, as it had never been asked to judge a case about race",
+     "Completely, as it had ordered the states to pass segregation laws",
+     "A great deal, as it left them to states that had no wish to protect them"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which is the best argument that reformers harmed Native Americans even when they meant well?",
+    "options": [
+     "They believed that Indian people should be sent back to live in Asia",
+     "They believed that Indian people should be left alone without contact",
+     "They believed that ending tribal life was the way to save Indian people",
+     "They believed that tribes should be given back the whole of the Plains"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did women's organisations gain influence without the vote?",
+    "options": [
+     "They used armed force to take control of the saloons",
+     "They used the idea of moral duty to enter public life",
+     "They used their seats in Congress to change the law",
+     "They used the unions to call strikes in every mill"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did economic growth affect civil rights?",
+    "options": [
+     "It created wealth and jobs but gave owners great power over others",
+     "It created equality of income and so ended the need for any protest",
+     "It destroyed the large firms and gave power to small farmers",
+     "It had no effect, as there was no link between work and rights"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which judgement is best supported?",
+    "options": [
+     "New groups won most of their aims, as their opponents were divided",
+     "No groups organised, as people were too contented with their lives",
+     "All groups won equal rights, as the government gave them its support",
+     "New groups learned to organise, but their opponents were far stronger"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "Y319.6": {
+  "name": "Civil Rights in the USA: Depth Study: New Deal",
+  "green": [
+   {
+    "q": "What was the New Deal?",
+    "options": [
+     "Hoover's promise of a car for every family",
+     "Roosevelt's plan to end the Depression",
+     "A trade agreement with Britain and Canada",
+     "A card game that was popular in the 1930s"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "About what share of US workers had no job in 1933?",
+    "options": [
+     "One in four",
+     "One in twenty",
+     "One in a hundred",
+     "Nine out of ten"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What were the three aims of the New Deal?",
+    "options": [
+     "Rest, reward and riches",
+     "Roads, rails and rivers",
+     "Rights, respect and religion",
+     "Relief, recovery and reform"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who became President in March 1933?",
+    "options": [
+     "Herbert Hoover",
+     "Calvin Coolidge",
+     "Franklin D. Roosevelt",
+     "Harry Truman"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Social Security Act of 1935 provide?",
+    "options": [
+     "Free hospital care for every American family",
+     "Old-age pensions and unemployment insurance",
+     "Equal pay for men and women in all jobs",
+     "Land for sharecroppers in the Southern states"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the CCC do?",
+    "options": [
+     "It gave young men work on conservation projects",
+     "It gave loans to banks that were about to close",
+     "It gave farmers money to grow less cotton",
+     "It gave unions the right to call a strike"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the WPA do?",
+    "options": [
+     "It fixed the price of wheat in world markets",
+     "It ran hospitals for the armed forces",
+     "It built homes for government officials",
+     "It paid the unemployed to work on public projects"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the \"Black Cabinet\"?",
+    "options": [
+     "A secret plan for the enlargement of the Supreme Court",
+     "A committee of bankers who opposed Roosevelt's plans",
+     "A group of Black advisers to the New Deal agencies",
+     "A cupboard in which secret files on unions were kept"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who led the youth work for Black Americans in the National Youth Administration?",
+    "options": [
+     "Rosa Parks",
+     "Mary McLeod Bethune",
+     "Ida B. Wells",
+     "Eleanor Roosevelt"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which singer performed at the Lincoln Memorial in 1939 after being refused a hall because of her race?",
+    "options": [
+     "Marian Anderson",
+     "Billie Holiday",
+     "Ella Fitzgerald",
+     "Bessie Smith"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was arrested in the Scottsboro case of 1931?",
+    "options": [
+     "Nine union leaders",
+     "Nine women strikers",
+     "Nine Sioux chiefs",
+     "Nine young Black men"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which member of the Roosevelt family spoke out for Black rights?",
+    "options": [
+     "Theodore",
+     "Sara",
+     "Eleanor",
+     "James"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which office did Harold Ickes hold?",
+    "options": [
+     "Secretary of Labor",
+     "Secretary of the Interior",
+     "Attorney General",
+     "Chief Justice"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Section 7(a) of the NIRA of 1933 promise?",
+    "options": [
+     "The right of workers to organise in unions",
+     "The right of women to earn equal pay",
+     "The right of tribes to govern themselves",
+     "The right of Black Americans to vote"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who founded the CIO and led the coal miners?",
+    "options": [
+     "Samuel Gompers",
+     "Eugene Debs",
+     "Philip Randolph",
+     "John L. Lewis"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the AAA pay farmers to do?",
+    "options": [
+     "Move to cities",
+     "Join a union",
+     "Produce less",
+     "Hire more workers"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was Secretary of Labor from 1933 to 1945?",
+    "options": [
+     "Harold Ickes",
+     "Frances Perkins",
+     "Henry Wallace",
+     "Harry Hopkins"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which law of 1934 is known as the Indian New Deal?",
+    "options": [
+     "The Indian Reorganization Act",
+     "The Indian Citizenship Act",
+     "The Indian Claims Commission Act",
+     "The Indian Self-Determination Act"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "About how much of the US workforce was in unions by 1940?",
+    "options": [
+     "One in a hundred",
+     "Two-thirds",
+     "Nine out of ten",
+     "A quarter or a little more"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "To which party did many Black voters move in 1936?",
+    "options": [
+     "The Republicans",
+     "The Socialists",
+     "The Democrats",
+     "The Progressives"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "What did \"relief\" mean in the New Deal?",
+    "options": [
+     "Long-term rules to control the banks",
+     "Quick help with food, money or work",
+     "A rise in the output of the factories",
+     "A cut in the taxes paid by business"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Wagner Act of 1935 protect?",
+    "options": [
+     "Workers' right to join unions and bargain",
+     "Farmers' right to a fair price for wheat",
+     "Black voters' right to vote in the South",
+     "Employers' right to dismiss strikers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the Supreme Court oppose parts of the New Deal?",
+    "options": [
+     "It ruled that the federal government had not done enough to help",
+     "It was controlled by the trade unions and the Democratic Party",
+     "It wanted the states to give up all of their powers to Washington",
+     "It ruled that the federal government had gone beyond its powers"
     ],
     "answer": 3
    },
@@ -86271,2709 +92379,164 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
     "answer": 2
    },
    {
-    "q": "Why did Truman support civil rights more than earlier presidents?",
-    "options": [
-     "He had led the NAACP in Missouri before he entered politics",
-     "He was shocked by attacks on Black soldiers and needed northern votes",
-     "He had been ordered to do so by the Supreme Court and Congress",
-     "He wanted to win the support of the southern Democrats"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "How did the war help the cause of civil rights?",
-    "options": [
-     "Black Americans had fought for freedom and expected it at home",
-     "Segregation in the South had been ended to help the war effort",
-     "The army had been fully mixed since the start of the war",
-     "Black Americans had been given the vote in all of the states"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What did the second Brown ruling of 1955 say about speed?",
-    "options": [
-     "Schools should desegregate by the start of the next term",
-     "Schools could wait until each state had held a vote",
-     "Schools could choose whether to desegregate or not",
-     "Schools should desegregate \"with all deliberate speed\""
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Why was the Montgomery Bus Boycott important?",
-    "options": [
-     "It was the first time that a law against segregation was passed",
-     "It forced Eisenhower to send federal troops into Alabama",
-     "It showed the power of peaceful mass action and made King known",
-     "It led to the end of segregation in all public places at once"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What was important about the Civil Rights Act of 1964?",
-    "options": [
-     "It gave the vote to all Black Americans in the southern states",
-     "It banned segregation in public places and discrimination at work",
-     "It ended discrimination in the sale and renting of homes",
-     "It made mixed marriages legal in each of the fifty states"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What was important about the Voting Rights Act of 1965?",
-    "options": [
-     "Federal officials could register voters in the South",
-     "It lowered the voting age to 18 in each of the states",
-     "It gave Black Americans a fixed number of seats in Congress",
-     "It ended the power of states to hold their own elections"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Why did the end of Reconstruction in 1877 matter for Black Americans?",
-    "options": [
-     "Federal law took away the citizenship that they had gained",
-     "Northern states closed their borders to people from the South",
-     "Southern states agreed to give land to all of the freed slaves",
-     "Federal troops stopped protecting their rights in the South"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "How did Southern states stop Black men voting without naming race?",
-    "options": [
-     "With new amendments that limited the vote to property",
-     "With laws that moved each election day to the winter",
-     "With poll taxes, literacy tests and grandfather clauses",
-     "With orders from the President to close polling stations"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What did the Supreme Court do to the Civil Rights Act of 1875?",
-    "options": [
-     "It widened the act in 1883",
-     "It struck the act down in 1883",
-     "It ordered states to obey it in 1883",
-     "It passed the act a second time in 1883"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Why did the Great Migration give Black Americans more political power?",
-    "options": [
-     "They could vote in Northern cities, so parties wanted their support",
-     "They took control of Congress, so parties needed their permission",
-     "They were given extra votes, so parties feared to upset them",
-     "They formed their own state, so parties sent leaders to meet them"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What did Executive Order 8802 of 1941 try to stop?",
-    "options": [
-     "Segregation in all of the armed forces",
-     "Lynching in the states of the Deep South",
-     "Poll taxes in elections for Congress",
-     "Discrimination in defence industries"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "What did Truman's Executive Order 9981 of 1948 do?",
-    "options": [
-     "It ended segregation in the schools of the South",
-     "It gave the vote to all Black men over twenty-one",
-     "It began to end segregation in the armed forces",
-     "It made lynching a crime under federal law"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What is affirmative action?",
-    "options": [
-     "Laws that separate people in public places because of their race",
-     "Steps to improve chances for groups held back by discrimination",
-     "Protests in which people sit down and refuse to leave a building",
-     "Payments made by the government to people without any work"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What did the Supreme Court decide in the Bakke case of 1978?",
-    "options": [
-     "Fixed racial quotas were wrong, but race could be one factor",
-     "Universities had to admit equal numbers from every race",
-     "Universities had to stop thinking about race in any way",
-     "Black students could be taught in separate colleges again"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Why did busing cause anger in the 1970s?",
-    "options": [
-     "Children were made to pay for the buses that took them to school",
-     "Black drivers were not allowed to work on the routes for schools",
-     "White parents were banned from sending children to private schools",
-     "Children were sent to schools outside their area to mix the races"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "How did Reagan's presidency affect civil rights policy?",
-    "options": [
-     "Enforcement was stronger, as new laws were passed each year",
-     "The Voting Rights Act was ended, and poll taxes came back",
-     "Enforcement was weaker, although the main laws stayed in place",
-     "Segregation was made legal again in the schools of the South"
-    ],
-    "answer": 2
-   }
-  ],
-  "red": [
-   {
-    "q": "Which statement about progress is best supported?",
-    "options": [
-     "It was steady, with a new civil rights law in almost every single decade",
-     "It was uneven, with gains in the 1860s and 1960s and long delays between",
-     "It was reversed after 1964, when Jim Crow laws were brought back in",
-     "It was complete by 1870, when equality had been reached in every state"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "How should federal government be judged over the whole period?",
-    "options": [
-     "It could be a powerful ally or a silent bystander",
-     "It was always the leading supporter of civil rights",
-     "It was always the main opponent of any civil rights",
-     "It had no legal power to act on any of the issues"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Why did the same constitutional amendments mean little in 1900 and much in 1965?",
-    "options": [
-     "Voters in the South had asked for them to be written into state law",
-     "The amendments had been removed and then passed again in 1964",
-     "The amendments had applied only to the Northern states before then",
-     "Courts, Congress and Presidents had become willing to enforce them"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Which is the best argument for the importance of the NAACP?",
-    "options": [
-     "Its armed patrols protected people in the cities",
-     "Its leader was elected President of the United States",
-     "Its long legal campaign led to the Brown decision",
-     "Its members returned to Africa to found a new state"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which is the best argument that Black Americans won their own rights?",
-    "options": [
-     "Presidents had offered reforms before anyone had asked",
-     "Boycotts, sit-ins and marches forced politicians to act",
-     "The Supreme Court had always ruled in favour of equality",
-     "Southern governors had chosen to end segregation early"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "How far had economic equality been reached by 1992?",
-    "options": [
-     "A larger middle class had grown, but poverty was still far higher than for whites",
-     "Black and white incomes were equal, and poverty had been ended in the cities",
-     "There had been no change in work or income of any kind since the year 1865",
-     "Black incomes were higher on average, but the vote had been taken away again"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which opponent did most harm between 1877 and 1950?",
-    "options": [
-     "Northern trade unions, with strikes backed by the churches",
-     "The federal courts, with rulings against all of the states",
-     "Foreign governments, with money for the Ku Klux Klan",
-     "Southern state governments, with laws backed by violence"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "How does Booker T. Washington's approach compare with King's?",
-    "options": [
-     "One used armed force, and the other wanted a separate Black state",
-     "One led mass marches, and the other trained people for skilled jobs",
-     "One accepted segregation for a time, and the other challenged it openly",
-     "Both refused to work with any white supporters or with Presidents"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which is the strongest case for the Second World War as a turning point?",
-    "options": [
-     "It ended all segregation in schools, on buses and in the workplace",
-     "It raised NAACP membership, moved millions and exposed hypocrisy",
-     "It led at once to a law that protected the right to vote",
-     "It ended racism in the North, so protest was needed only in the South"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Which overall judgement is best supported by 1992?",
-    "options": [
-     "Legal equality had been won, but real equality had not",
-     "Real equality had been won, but legal equality had not",
-     "Neither legal nor real equality had changed since 1865",
-     "Both legal and real equality had been won by the 1970s"
-    ],
-    "answer": 0
-   }
-  ]
- },
- "Y319.2": {
-  "name": "Civil Rights in the USA: Trade Unions and Workers",
-  "green": [
-   {
-    "q": "Which union led by Terence Powderly grew quickly in the 1880s?",
-    "options": [
-     "The Teamsters",
-     "The CIO",
-     "The Knights of Labor",
-     "The United Farm Workers"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What happened in the Haymarket Square in Chicago in 1886?",
-    "options": [
-     "A fire destroyed much of the city",
-     "A bomb exploded at a workers' meeting",
-     "A President was shot",
-     "The first department store opened"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Which union group was led by Samuel Gompers from 1886?",
-    "options": [
-     "The American Federation of Labor",
-     "The Knights of Labor",
-     "The Congress of Industrial Organizations",
-     "The Industrial Workers of the World"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "At which steelworks near Pittsburgh was there a violent strike in 1892?",
-    "options": [
-     "Pullman",
-     "Lowell",
-     "Flint",
-     "Homestead"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Who led the American Railway Union in the Pullman strike of 1894?",
-    "options": [
-     "Samuel Gompers",
-     "Terence Powderly",
-     "Eugene Debs",
-     "John L. Lewis"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which 1935 law gave workers a legal right to join a union and bargain?",
-    "options": [
-     "The Taft-Hartley Act",
-     "The Wagner Act",
-     "The Clayton Act",
-     "The Landrum-Griffin Act"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Which 1947 law limited the power of trade unions?",
-    "options": [
-     "The Taft-Hartley Act",
-     "The Wagner Act",
-     "The Fair Labor Standards Act",
-     "The Norris-La Guardia Act"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What was the CIO?",
-    "options": [
-     "A government office that settled railway strikes",
-     "A company police force used to break up pickets",
-     "A court that ruled on disputes about factory pay",
-     "A union group for all workers in mass industries"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "In which city did car workers hold a sit-down strike in 1936 to 1937?",
-    "options": [
-     "Chicago",
-     "Seattle",
-     "Flint",
-     "Birmingham"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which group of strikers did President Reagan sack in 1981?",
-    "options": [
-     "Steelworkers",
-     "Air traffic controllers",
-     "Coal miners",
-     "Lorry drivers"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Who led farm workers in the grape boycott of the 1960s?",
-    "options": [
-     "Cesar Chavez",
-     "Jimmy Hoffa",
-     "Walter Reuther",
-     "George Meany"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What was a \"yellow-dog contract\"?",
-    "options": [
-     "A deal that raised pay every five years",
-     "A licence for children to work in a mine",
-     "A payment made to workers who had been hurt",
-     "A promise by a worker not to join a union"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "What is an injunction?",
-    "options": [
-     "A vote by workers to choose a new union leader",
-     "A meeting between owners and workers to fix pay",
-     "A court order that could be used to stop a strike",
-     "A fund to help the families of workers on strike"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What is collective bargaining?",
-    "options": [
-     "Sales in which a group of firms agrees to charge the same high price",
-     "Talks in which a union agrees pay and conditions for all its members",
-     "Votes in which each state decides whether unions should be legal",
-     "Schemes in which workers join together to buy shares in a factory"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Which two union groups joined together in 1955?",
-    "options": [
-     "The AFL and the CIO",
-     "The Knights and the AFL",
-     "The IWW and the CIO",
-     "The Teamsters and the NLU"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which union for sleeping car porters did Philip Randolph lead?",
-    "options": [
-     "The American Railway Union of the South",
-     "The National Colored Labor Federation",
-     "The United Farm Workers Association",
-     "The Brotherhood of Sleeping Car Porters"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Which 1938 law set a minimum wage and limited hours?",
-    "options": [
-     "The National Labor Relations Act",
-     "The Occupational Safety Act",
-     "The Fair Labor Standards Act",
-     "The Equal Pay Act"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What were the Pinkertons?",
-    "options": [
-     "Government inspectors of factories",
-     "Private guards hired to break strikes",
-     "Union officials who collected fees",
-     "Lawyers who defended union leaders"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What was \"welfare capitalism\" in the 1920s?",
-    "options": [
-     "Benefits offered by firms partly to keep unions out",
-     "Payments from the state to all people without a job",
-     "Taxes on rich owners to pay for schools and roads",
-     "Loans from unions to firms that were losing money"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "In which year did a nationwide railway strike shock America after wage cuts?",
-    "options": [
-     "1865",
-     "1901",
-     "1914",
-     "1877"
-    ],
-    "answer": 3
-   }
-  ],
-  "amber": [
-   {
-    "q": "Why did strikes often fail in this period?",
-    "options": [
-     "Workers were so well paid that few wished to join a strike",
-     "Unions were run by the state, and could not call their own strikes",
-     "Employers used force, and courts and governments supported them",
-     "Employers always agreed to talk before a strike could begin"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What did the Wagner Act of 1935 protect?",
-    "options": [
-     "Farmers' right to a fair price for wheat",
-     "Workers' right to join unions and bargain",
-     "Black voters' right to vote in the South",
-     "Employers' right to dismiss strikers"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Why did the Knights of Labor decline after 1886?",
-    "options": [
-     "They were blamed for the Haymarket bomb and lost strikes",
-     "They merged with the AFL and shared the same leaders",
-     "They won all of their aims and so were no longer needed",
-     "They were banned from existing by an act of Congress"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "How did the AFL differ from the Knights of Labor?",
-    "options": [
-     "It accepted all workers and wanted to replace capitalism",
-     "It was a political party and stood in most elections",
-     "It was only for women and Black workers in the South",
-     "It organised skilled workers by trade and had limited aims"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "How did the Supreme Court use the Sherman Act against unions?",
-    "options": [
-     "It treated unions as if they were state banks",
-     "It ordered firms to sign deals with the unions",
-     "It treated strikes as illegal limits on trade",
-     "It gave unions the power to break up trusts"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why did unions gain ground during the First World War?",
-    "options": [
-     "Labour was plentiful, and the firms wanted lower wages",
-     "Labour was scarce, and the government wanted no strikes",
-     "The government had taken over and closed the factories",
-     "The army had refused to take any man who was in a union"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Why did union membership fall in the 1920s?",
-    "options": [
-     "Prosperity, hostile courts and employers' tactics weakened unions",
-     "Government ownership, high taxes and new laws made unions illegal",
-     "The Wagner Act, the CIO and sit-down strikes had divided workers",
-     "War, military service and rationing had taken workers from the towns"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What did the Norris-La Guardia Act of 1932 do?",
-    "options": [
-     "It created a minimum wage and ended child labour",
-     "It banned closed shops and allowed state limits",
-     "It sent troops to protect workers who were on strike",
-     "It limited injunctions and ended yellow-dog contracts"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Why did the CIO break away from the AFL?",
-    "options": [
-     "It wanted to keep out immigrants and all Black workers",
-     "It wanted to end strikes and work only through the courts",
-     "It wanted to organise unskilled workers in whole industries",
-     "It wanted to leave politics and support the Republicans"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did the Second World War affect unions?",
-    "options": [
-     "Membership collapsed, but Congress gave unions more rights",
-     "Membership grew, but Congress acted against wartime strikes",
-     "Membership stayed level, as most workers were in the army",
-     "Membership was banned, as all factories were run by soldiers"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What did Taft-Hartley allow states to do?",
-    "options": [
-     "Pass \"right-to-work\" laws that banned the union shop",
-     "Pass \"minimum wage\" laws that doubled the old rate",
-     "Set up their own unions for all government workers",
-     "Send home workers who had come from other countries"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Why was labour divided by race for much of the period?",
-    "options": [
-     "Many unions were led by Black workers, who kept out all whites",
-     "Federal law did not allow people of different races in one union",
-     "Black workers earned far more and did not wish to join a union",
-     "Many unions kept out Black workers, who were then used in strikes"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "How were women workers treated by most unions before the 1930s?",
-    "options": [
-     "They were given half of the posts in each of the unions",
-     "They were banned by law from joining any of the unions",
-     "They were often ignored or seen as a threat to men's pay",
-     "They were made to join a union before they could work"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What did the United Farm Workers achieve by 1970?",
-    "options": [
-     "Farm workers were given land by the state of California",
-     "Grape growers signed contracts after a long boycott",
-     "Congress passed a law that ended all seasonal work",
-     "Growers agreed to stop hiring any Mexican Americans"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Why did union power decline after the 1970s?",
-    "options": [
-     "Old industries shrank, jobs moved, and politics became more hostile",
-     "Old industries grew, jobs were secure, and politics became kinder",
-     "The Wagner Act was repealed, and unions became illegal in 1981",
-     "The AFL and the CIO split, and both of them were soon closed"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "How did corruption harm unions in the 1950s?",
-    "options": [
-     "Scandals such as those in the Senate led to the end of the AFL",
-     "Scandals such as those in the car firms led to the Wagner Act",
-     "Scandals such as those in the courts led to the end of strikes",
-     "Scandals such as those in the Teamsters led to stricter law in 1959"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "What did the Equal Pay Act of 1963 require?",
-    "options": [
-     "The same pay for workers in every state and industry",
-     "The same pay for skilled and unskilled factory workers",
-     "The same pay for men and women doing the same job",
-     "The same pay for farm workers and government staff"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did federal attitudes to strikes change between 1894 and 1937?",
-    "options": [
-     "Troops had once protected strikes, but now the state sent them to end each one",
-     "Troops had once broken strikes, but now the state refused to help the owners",
-     "Federal courts had once favoured strikes, but now they had made them illegal",
-     "Federal officials had once led strikes, but now they had left it to the owners"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What did the PATCO strike of 1981 show?",
-    "options": [
-     "The government was ready to replace strikers for good",
-     "The government was unable to run airports without a union",
-     "The public was ready to join a general strike in support",
-     "The courts were certain to protect government workers"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Why did many Americans distrust unions around 1919?",
-    "options": [
-     "They linked strikes with the campaign for women's votes",
-     "They believed that unions had caused the war with Germany",
-     "They believed that unions had been set up by large firms",
-     "They linked strikes with communism and foreign radicals"
-    ],
-    "answer": 3
-   }
-  ],
-  "red": [
-   {
-    "q": "Which period saw the greatest gains for unions?",
-    "options": [
-     "1865 to 1877, with new laws, the NLU and rapid growth",
-     "1919 to 1929, with high wages and a friendly government",
-     "1933 to 1945, with new laws, the CIO and rapid growth",
-     "1981 to 1992, with new industries and a friendly President"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which best explains weak union power before 1933?",
-    "options": [
-     "Workers were well paid and had no reason to complain about hours",
-     "Courts, employers and the state were usually all on the same side",
-     "Congress had passed strong laws that unions had chosen not to use",
-     "Unions had won full rights in 1886 and then decided to disband"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "How far was federal government the key to union success?",
-    "options": [
-     "Very far, as membership rose and fell with its support",
-     "Not at all, as membership never changed from 1865 on",
-     "Slightly, as it had never passed any laws about unions",
-     "Fully, as the state itself had run all of the unions"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which is the best argument that divisions held labour back?",
-    "options": [
-     "All workers belonged to a single union with one simple policy",
-     "Workers of every race marched together in the strikes of 1877",
-     "Employers were divided and paid workers to form larger unions",
-     "Skill, race, gender and origin split workers into rival groups"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "How did unions compare with the civil rights movement in the 1960s?",
-    "options": [
-     "All gave money and support, and none had kept anyone out before",
-     "None gave any support, as the two had never been in contact",
-     "Some gave money and support, but others kept Black members out",
-     "All opposed it openly, as it threatened to close the factories"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which is the best argument that Taft-Hartley was a turning point?",
-    "options": [
-     "It began the growth of rights that ended under Eisenhower",
-     "It ended the growth of rights that had begun under Roosevelt",
-     "It gave unions control of all wages in the defence industries",
-     "It brought the two largest union groups together for good"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Why was 1955 less of a success than it seemed?",
-    "options": [
-     "The merged AFL-CIO covered many workers, but its share soon began to fall",
-     "The merged AFL-CIO covered few workers, but its share grew for thirty years",
-     "The merged AFL-CIO was closed by law, and its leaders were sent to prison",
-     "The merged AFL-CIO left out skilled workers, who formed their own party"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which judgement about violence in strikes is best supported?",
-    "options": [
-     "It always came from the workers, and it usually won them the strike",
-     "It never took place, as strikes were settled by the courts at once",
-     "It was used only by the government, and only after the year 1935",
-     "It often came from both sides, but it usually damaged the unions"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "How should gains for non-union workers be explained?",
-    "options": [
-     "They had no gains, since laws covered only members",
-     "Employers gave them more in order to please unions",
-     "Laws on hours, safety and pay helped them as well",
-     "They had left their jobs to set up small businesses"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which judgement is best supported for the whole period?",
-    "options": [
-     "Workers had no legal rights, but union power was at its peak by 1992",
-     "Workers gained legal rights, but union power had passed its peak by 1992",
-     "Workers lost their legal rights, and unions had disappeared by the 1970s",
-     "Workers gained legal rights early, and little changed after the 1880s"
-    ],
-    "answer": 1
-   }
-  ]
- },
- "Y319.3": {
-  "name": "Civil Rights in the USA: Native Americans",
-  "green": [
-   {
-    "q": "What did the Dawes Act of 1887 do?",
-    "options": [
-     "Gave Native Americans the vote",
-     "Set up the first reservations",
-     "Ended the wars on the Plains",
-     "Split reservation land into private plots"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "What was a reservation?",
-    "options": [
-     "A fort built by the army to guard a railway",
-     "A school for the children of white settlers",
-     "Land set aside by the government for a tribe",
-     "A farm shared by several families of settlers"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "At which battle did Sioux and Cheyenne warriors defeat Custer in 1876?",
-    "options": [
-     "Wounded Knee",
-     "Little Bighorn",
-     "Sand Creek",
-     "Bull Run"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Where did US troops kill about 250 or more Sioux in December 1890?",
-    "options": [
-     "Wounded Knee",
-     "Little Bighorn",
-     "Fort Laramie",
-     "Alcatraz"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which religious movement alarmed the government in 1890?",
-    "options": [
-     "The Sun School",
-     "The Rain March",
-     "The Red Prayer",
-     "The Ghost Dance"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Which animal did the Plains peoples depend on before the 1880s?",
-    "options": [
-     "The sheep",
-     "The horse",
-     "The buffalo",
-     "The deer"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which school in Pennsylvania aimed to remove Indian culture from children?",
-    "options": [
-     "Tuskegee",
-     "Carlisle",
-     "Howard",
-     "Hampton Roads"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "When were all Native Americans made US citizens?",
-    "options": [
-     "1924",
-     "1870",
-     "1887",
-     "1964"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which 1934 law ended allotment and supported tribal government?",
-    "options": [
-     "The Indian Removal Act",
-     "The Indian Claims Act",
-     "The Dawes Act",
-     "The Indian Reorganization Act"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Who was Commissioner of Indian Affairs during the New Deal?",
-    "options": [
-     "Henry Dawes",
-     "Harold Ickes",
-     "John Collier",
-     "Dillon Myer"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What did the policy of \"termination\" in the 1950s mean?",
-    "options": [
-     "Ending the use of the vote in elections for tribal chiefs",
-     "Ending the special status of tribes and federal support",
-     "Ending all trade between the tribes and white-owned firms",
-     "Ending the right of Indians to leave their reservations"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Which group occupied Alcatraz Island in 1969?",
-    "options": [
-     "Indians of All Tribes",
-     "The Black Panthers",
-     "The Ghost Dancers",
-     "The Navajo Council"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What was AIM?",
-    "options": [
-     "The Agency for Indian Migration",
-     "The Alliance of Indian Mothers",
-     "The Army of Independent Mohawks",
-     "The American Indian Movement"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Which village did AIM members hold for 71 days in 1973?",
-    "options": [
-     "Little Rock",
-     "Fort Sill",
-     "Wounded Knee",
-     "Standing Rock"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What did the code talkers do in the Second World War?",
-    "options": [
-     "Broke the codes used by the German navy",
-     "Sent secret messages in their own languages",
-     "Translated letters written by prisoners",
-     "Taught English to new army recruits"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What was the National Congress of American Indians, founded in 1944?",
-    "options": [
-     "A group that spoke for many different tribes",
-     "A court that dealt with crimes on tribal land",
-     "A school that trained Indians to be teachers",
-     "A company that ran casinos on reservations"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which President backed \"self-determination\" for tribes in 1970?",
-    "options": [
-     "Dwight Eisenhower",
-     "Andrew Jackson",
-     "Calvin Coolidge",
-     "Richard Nixon"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "What did a law of 1988 allow and control on tribal land?",
-    "options": [
-     "Gold mining",
-     "Private armies",
-     "Gambling businesses",
-     "Nuclear testing"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which commission was set up in 1946 to deal with old land disputes?",
-    "options": [
-     "The Warren Commission",
-     "The Indian Claims Commission",
-     "The Kerner Commission",
-     "The Dawes Commission"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What was the Trail of Broken Treaties in 1972?",
-    "options": [
-     "A protest journey that ended in Washington",
-     "A forced march of tribes to Oklahoma",
-     "A film about the wars on the Great Plains",
-     "A road built through the Navajo lands"
-    ],
-    "answer": 0
-   }
-  ],
-  "amber": [
-   {
-    "q": "What was the aim of the Dawes Act?",
-    "options": [
-     "To protect the culture and lands of the nations",
-     "To give back land that settlers had taken",
-     "To move all Native Americans into the cities",
-     "To make Native Americans live like white farmers"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Why did the railways harm the Plains peoples?",
-    "options": [
-     "They carried Indians to the cities and gave them well-paid factory jobs",
-     "They were built by the tribes, who were then taxed for using them",
-     "They brought settlers and hunters and helped to destroy the buffalo",
-     "They stopped all trade in horses and food between tribes and settlers"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What happened to much of the land after allotment?",
-    "options": [
-     "Land left over was kept for hunting, and the herds soon came back",
-     "Land left over was sold to settlers, and many plots were soon lost",
-     "Land was returned to the tribes after they had farmed it for a year",
-     "Land was sold to railway companies, who then gave it to schools"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Why were children sent to boarding schools?",
-    "options": [
-     "To make them give up their language and way of life",
-     "To help them to become leaders of their own tribes",
-     "To keep them safe during the wars on the Plains",
-     "To teach white teachers the languages of the tribes"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What did the Meriam Report of 1928 reveal?",
-    "options": [
-     "Rapid growth, good health and fine schools on reservations",
-     "A plan by some of the tribes to start a new war on the Plains",
-     "A large sum of money that had been stolen from the tribes",
-     "Severe poverty, poor health and bad schools on reservations"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Why did some Indians oppose the Indian Reorganization Act?",
-    "options": [
-     "It took away the right to vote in national elections",
-     "It forced each family to sell its land to settlers",
-     "It pushed a white style of government on to the tribes",
-     "It ended all payments that had been agreed in treaties"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did the Second World War affect Native Americans?",
-    "options": [
-     "None were allowed to serve, and most stayed on reservations",
-     "About 25,000 served, and many others left to work in cities",
-     "All reservations were closed and used as army training camps",
-     "Most tribes supported Germany and were punished after the war"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What was relocation in the 1950s?",
-    "options": [
-     "A scheme to move Indians from reservations to cities",
-     "A scheme to move settlers away from tribal lands",
-     "A scheme to return the Cherokee to the state of Georgia",
-     "A scheme to join small reservations into a larger one"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Why did termination cause such anger?",
-    "options": [
-     "Tribes such as the Menominee were given too much new land",
-     "Tribes such as the Menominee were sent to live in Canada",
-     "Tribes such as the Menominee were made to join the army",
-     "Tribes such as the Menominee lost land, services and income"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "What did the occupation of Alcatraz achieve?",
-    "options": [
-     "It gained full ownership of the island for the tribes",
-     "It ended in a battle that killed over two hundred people",
-     "It gained publicity and helped to change federal policy",
-     "It led Congress to bring back the policy of termination"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did \"Red Power\" borrow from the Black civil rights movement?",
-    "options": [
-     "It used secret ballots, party politics and new taxes",
-     "It used direct action, pride in identity and the media",
-     "It rejected protest, publicity and the use of courts",
-     "It copied Jim Crow laws, separate schools and curfews"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What did the Indian Self-Determination Act of 1975 do?",
-    "options": [
-     "It let tribes run their own schools, health and other services",
-     "It ended the reservations and divided the land among families",
-     "It gave each tribe its own seat in the United States Senate",
-     "It ordered tribes to move to cities in order to receive help"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What did the Supreme Court decide about the Black Hills in 1980?",
-    "options": [
-     "The Sioux should leave the land because they had never owned it",
-     "The Sioux should be given back all of South Dakota straight away",
-     "The Sioux should pay a fine because they had broken the treaty",
-     "The Sioux should be paid because the land had been taken wrongly"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Why did the Sioux refuse the money offered for the Black Hills?",
-    "options": [
-     "They wanted a larger sum to spend on new casinos",
-     "They had sold the land already to a mining company",
-     "They wanted the sacred land itself to be returned",
-     "They feared that Congress would tax the payment"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why did Native Americans find it hard to act as one group?",
-    "options": [
-     "They all lived together on one very crowded reservation",
-     "They belonged to hundreds of tribes with different needs",
-     "They were not allowed to speak to members of other tribes",
-     "They had no complaints that were shared by any two tribes"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What did the Native American Graves Protection Act of 1990 require?",
-    "options": [
-     "Museums to return human remains and sacred objects",
-     "Museums to pay a yearly rent to each of the tribes",
-     "Tribes to give their sacred objects to a museum",
-     "Tribes to move burial sites away from the cities"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "How were many Indians kept from voting even after 1924?",
-    "options": [
-     "Congress cancelled the law and did not restore it until 1992",
-     "They had to live in a city for ten years before they could vote",
-     "They were made to give up their land in order to be registered",
-     "States such as Arizona and New Mexico blocked them until 1948"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "What did the end of the treaty system in 1871 mean?",
-    "options": [
-     "Congress agreed to give every tribe a treaty of its own",
-     "Tribes could now make treaties with foreign countries",
-     "Congress no longer treated tribes as independent nations",
-     "Tribes were allowed to change the terms of old treaties"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did the courts help tribes in the 1970s?",
-    "options": [
-     "They ruled that all the treaties had come to an end in 1871",
-     "They upheld old treaty rights such as fishing and land claims",
-     "They banned the tribes from taking cases to federal courts",
-     "They gave AIM control over the Bureau of Indian Affairs"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What was life like on many reservations by 1992?",
-    "options": [
-     "Poverty, unemployment and poor health were still far above average",
-     "Income, education and health were all well above national levels",
-     "Most were empty, as almost everyone had moved to live in cities",
-     "Most were run by the army, and no one could enter or leave them"
-    ],
-    "answer": 0
-   }
-  ],
-  "red": [
-   {
-    "q": "Which aim did the Dawes Act and termination share?",
-    "options": [
-     "To make tribes stronger and more independent of Washington",
-     "To give back land that had been taken in the wars of the 1870s",
-     "To protect Indian religion, languages and family customs",
-     "To make Indians live like other Americans and not as tribes"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "How did Native American aims differ from those of most Black campaigners before 1965?",
-    "options": [
-     "Many wanted to join the mainstream quickly and to give up separate land",
-     "Many wanted to return to a homeland that lay on the far side of the ocean",
-     "Many wanted to protect separate land and culture, not to join the mainstream",
-     "Many wanted to end all contact with courts, Congress and the President"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which is the best argument that the New Deal was a turning point?",
-    "options": [
-     "It ended poverty on reservations within its first two years",
-     "It reversed allotment and accepted that tribes had a future",
-     "It gave the whole of the Great Plains back to the Sioux nation",
-     "It passed the first law that made Native Americans citizens"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Which is the best argument that change after 1968 mattered more?",
-    "options": [
-     "Tribes gained real control through their own protest and new laws",
-     "Tribes lost control as the federal government took over again",
-     "Tribes were given citizenship and the vote for the first time",
-     "Tribes were united under one leader who sat in the Cabinet"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "How should federal policy across the period be described?",
-    "options": [
-     "It always supported tribes and gave them more land in each decade",
-     "It always ignored Indians and passed no laws that affected them",
-     "It moved steadily from support for tribes to forcing assimilation",
-     "It swung between forcing Indians to assimilate and supporting tribes"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Which is the strongest evidence that citizenship in 1924 changed little?",
-    "options": [
-     "All states gave the vote at once, and poverty soon ended",
-     "The law was struck down by the Supreme Court within a year",
-     "Some states still refused the vote, and poverty stayed severe",
-     "The law applied only to those who lived outside the USA"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why was land so central to Native American rights?",
-    "options": [
-     "It was the only thing that could be taxed by the state",
-     "It was the basis of religion, income and independence",
-     "It was needed to grow cotton for sale in the North",
-     "It was a new idea that had been brought by settlers"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "How far did violence help AIM?",
-    "options": [
-     "It won headlines but also lost support and led to trials",
-     "It won back all lost land and led to a new treaty",
-     "It had no effect, as the press did not report it",
-     "It ended the movement within a week of its start"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which judgement about 1890 is best supported?",
-    "options": [
-     "It began armed resistance and marked the highest point of tribal power",
-     "It brought citizenship and opened the way to equal rights in the states",
-     "It ended allotment and gave the tribes a chance to rebuild their life",
-     "It ended armed resistance and marked the lowest point of tribal power"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Which overall judgement for 1865 to 1992 is best supported?",
-    "options": [
-     "Tribes grew steadily richer and stronger in every decade of the period",
-     "Tribes had vanished by 1924, and no separate rights existed after then",
-     "Tribes came close to destruction, survived and regained some control",
-     "Tribes had full independence in 1865 and still kept all of it in 1992"
-    ],
-    "answer": 2
-   }
-  ]
- },
- "Y319.4": {
-  "name": "Civil Rights in the USA: Women",
-  "green": [
-   {
-    "q": "Which amendment gave women the vote across the USA in 1920?",
-    "options": [
-     "The Nineteenth",
-     "The Thirteenth",
-     "The Fifteenth",
-     "The Twenty-first"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which territory was the first to give women the vote, in 1869?",
-    "options": [
-     "New York",
-     "Virginia",
-     "California",
-     "Wyoming"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Which campaigner was arrested for voting in 1872?",
-    "options": [
-     "Jane Addams",
-     "Alice Paul",
-     "Susan B. Anthony",
-     "Frances Willard"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Who led the more militant National Woman's Party?",
-    "options": [
-     "Carrie Chapman Catt",
-     "Alice Paul",
-     "Betty Friedan",
-     "Phyllis Schlafly"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Which movement did the WCTU, founded in 1874, support?",
-    "options": [
-     "A ban on alcohol",
-     "An end to divorce",
-     "A shorter working day",
-     "Free trade with Britain"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Who opened Hull House in Chicago in 1889?",
-    "options": [
-     "Eleanor Roosevelt",
-     "Ida B. Wells",
-     "Margaret Sanger",
-     "Jane Addams"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Who opened a birth control clinic in 1916?",
-    "options": [
-     "Lucretia Mott",
-     "Frances Perkins",
-     "Margaret Sanger",
-     "Gloria Steinem"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Who was the first woman in the US Cabinet, from 1933?",
-    "options": [
-     "Eleanor Roosevelt",
-     "Frances Perkins",
-     "Sandra Day O'Connor",
-     "Geraldine Ferraro"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Who was the wartime poster figure of a woman factory worker?",
-    "options": [
-     "Rosie the Riveter",
-     "Molly the Miner",
-     "Sally the Soldier",
-     "Nancy the Nurse"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Who wrote \"The Feminine Mystique\" in 1963?",
-    "options": [
-     "Gloria Steinem",
-     "Harriet Beecher Stowe",
-     "Kate Millett",
-     "Betty Friedan"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "What was NOW, founded in 1966?",
-    "options": [
-     "The New Order for Workers",
-     "The National Office of Welfare",
-     "The National Organization for Women",
-     "The Northern Organisation of Women"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which case of 1973 gave women a right to abortion in the USA?",
-    "options": [
-     "Plessy v Ferguson",
-     "Roe v Wade",
-     "Muller v Oregon",
-     "Brown v Board of Education"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What did ERA stand for?",
-    "options": [
-     "Equal Rights Amendment",
-     "Economic Recovery Agency",
-     "Equal Representation Act",
-     "Education Reform Association"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Who led the campaign against the ERA in the 1970s?",
-    "options": [
-     "Betty Friedan",
-     "Shirley Chisholm",
-     "Bella Abzug",
-     "Phyllis Schlafly"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Who became the first woman on the Supreme Court, in 1981?",
-    "options": [
-     "Geraldine Ferraro",
-     "Frances Perkins",
-     "Sandra Day O'Connor",
-     "Ruth Bader Ginsburg"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Who was the first woman to run for Vice-President for a major party, in 1984?",
-    "options": [
-     "Shirley Chisholm",
-     "Geraldine Ferraro",
-     "Nancy Reagan",
-     "Elizabeth Dole"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Which 1972 law banned sex discrimination in schools and colleges that received federal money?",
-    "options": [
-     "Title IX",
-     "Title VII",
-     "The Mann Act",
-     "The Hyde Amendment"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What was the \"Cult of Domesticity\"?",
-    "options": [
-     "The belief that women should have the vote in all states",
-     "The belief that servants should be paid a proper wage",
-     "The belief that families should live on farms, not in towns",
-     "The belief that a woman's proper place was in the home"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Which medicine, approved in 1960, gave women more control over having children?",
-    "options": [
-     "The polio vaccine",
-     "Penicillin",
-     "The contraceptive pill",
-     "Aspirin"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which group led by Carrie Chapman Catt worked state by state for the vote?",
-    "options": [
-     "AIM",
-     "NAWSA",
-     "NAACP",
-     "SNCC"
-    ],
-    "answer": 1
-   }
-  ],
-  "amber": [
-   {
-    "q": "Why did women win the vote by 1920?",
-    "options": [
-     "Long campaigns and women's work in the war",
-     "A new law passed by the Supreme Court in 1914",
-     "A promise that Wilson had made to Britain's leaders",
-     "A general strike by women in the southern states"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "How did life in the suburbs shape the role of women?",
-    "options": [
-     "It ended the idea that women should run the home",
-     "It gave most women well-paid jobs close to home",
-     "It made most women choose to live without children",
-     "It encouraged the ideal of the full-time housewife"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Why did the women's movement grow in the 1960s?",
-    "options": [
-     "Most women had given up paid work and had more time for politics",
-     "Congress had refused to pass any law against discrimination",
-     "More women were educated and at work but were treated unequally",
-     "Women had lost the vote in several of the southern states"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why did the women's movement split in 1869?",
-    "options": [
-     "Leaders disagreed about slavery, which some of them wanted to restore",
-     "Leaders disagreed about the Fifteenth Amendment, which left out women",
-     "Leaders disagreed about marriage, which some of them wanted to abolish",
-     "Leaders disagreed about alcohol, which some of them wanted to tax more"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What did the Comstock Act of 1873 do?",
-    "options": [
-     "It banned sending information about birth control by post",
-     "It banned married women from owning a house or a business",
-     "It gave women the right to divorce a husband who was cruel",
-     "It gave women the same pay as men in government offices"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "How did Prohibition campaigns help women's rights?",
-    "options": [
-     "They gave women the right to vote before the First World War",
-     "They gave women control of the money that was made from beer",
-     "They gave women seats in the Senate for the first time",
-     "They gave women experience of organising and speaking in public"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "What did the Muller v Oregon case of 1908 allow?",
-    "options": [
-     "Laws that gave women equal pay for the same work",
-     "Laws that stopped women from working after marriage",
-     "Laws that limited the hours that women could work",
-     "Laws that allowed women to sit on juries in court"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did the First World War help the campaign for the vote?",
-    "options": [
-     "Women's groups refused to support the war of any kind",
-     "Women's work made it harder to refuse them the vote",
-     "Women replaced men in Congress while they were away",
-     "Women were given the vote by the army as soldiers"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Why did the vote bring limited change in the 1920s?",
-    "options": [
-     "Women did not vote as one group, and old attitudes remained",
-     "Women were not allowed to stand for any office until 1945",
-     "Women lost the vote again under the laws against immigration",
-     "Women had all agreed to vote in the same way as their husbands"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "How did the New Deal treat women?",
-    "options": [
-     "All gained jobs and posts, and every scheme gave equal pay",
-     "They were banned from every scheme by order of Congress",
-     "They were given the best jobs, and men were paid far less",
-     "Some gained jobs and posts, but many schemes paid them less"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "What happened to many women workers in 1945 to 1946?",
-    "options": [
-     "They were promoted to run factories as men stayed abroad",
-     "They were given equal pay by law as men began to complain",
-     "They were pushed out of better-paid jobs as men came home",
-     "They were sent to Europe to help with the task of rebuilding"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why was sex included in Title VII of the Civil Rights Act of 1964?",
-    "options": [
-     "A march by a million women had forced the President to add it",
-     "An opponent added it, perhaps to defeat the bill, but it passed",
-     "The Supreme Court had ruled that every law must include women",
-     "The Equal Rights Amendment had already become part of the law"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What did \"the personal is political\" mean?",
-    "options": [
-     "Issues such as housework and abuse were matters of public concern",
-     "Politicians should be judged only by how they behaved at home",
-     "Women should keep their political views private from their family",
-     "Voting should be decided by personal friendship and not by party"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Why did the ERA fail in 1982?",
-    "options": [
-     "The Supreme Court had struck it down as illegal",
-     "The President had vetoed it more than three times",
-     "The House of Representatives had never voted on it",
-     "Too few states had approved it by the final date"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Why did some women oppose the ERA?",
-    "options": [
-     "They feared that it would take away the vote from Black women",
-     "They believed that it did not go far enough on equal pay for men",
-     "They feared losing protection, support and their traditional role",
-     "They believed that it would end the right to own private property"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did the Hyde Amendment of 1976 limit Roe v Wade?",
-    "options": [
-     "It made abortion a crime again in each of the states",
-     "It stopped most federal money being used for abortions",
-     "It said that only married women could have an abortion",
-     "It moved the decision to a vote of the whole country"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What did Webster (1989) and Casey (1992) show?",
-    "options": [
-     "States could add limits, though the basic right to abortion remained",
-     "States had lost any right to make their own rules about abortion",
-     "The Supreme Court had stopped hearing any cases about abortion",
-     "The Supreme Court had returned to the rules of the Comstock Act"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What was the \"Year of the Woman\", 1992?",
-    "options": [
-     "A year in which the first woman was elected President of the USA",
-     "A year in which the Equal Rights Amendment became part of the law",
-     "A year in which women were given the vote in the last few states",
-     "A year in which a record number of women won seats in Congress"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "How did the experience of Black women differ from that of white women?",
-    "options": [
-     "They were less likely to work and faced neither racism nor sexism",
-     "They gained the vote earlier and led most of the women's groups",
-     "They were more likely to work and faced racism as well as sexism",
-     "They were banned from joining any of the civil rights movements"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How large was the pay gap in the early 1960s?",
-    "options": [
-     "Women earned about 95 cents for every dollar earned by a man",
-     "Women earned about 60 cents for every dollar earned by a man",
-     "Women earned about 10 cents for every dollar earned by a man",
-     "Women earned about the same as a man in almost all of the jobs"
-    ],
-    "answer": 1
-   }
-  ],
-  "red": [
-   {
-    "q": "Which statement about the vote in 1920 is best supported?",
-    "options": [
-     "It was a great legal victory that did not bring full equality",
-     "It was a small legal change that women themselves had opposed",
-     "It brought full equality at work and at home within five years",
-     "It applied only to unmarried women who owned their own homes"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which is the best argument that the Second World War was a turning point?",
-    "options": [
-     "Women gained equal pay by law, and all of them kept their jobs",
-     "Women gained the vote in 1945, and half of Congress was female",
-     "Women left paid work for good, and few ever wanted to go back",
-     "More married women worked, and numbers rose again in the 1950s"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Which is the best argument that it was not?",
-    "options": [
-     "Women had never worked in factories at any time during the war",
-     "Women had already won equal pay in the time of the New Deal",
-     "Women lost many of the jobs, and the ideal of the home came back",
-     "Women were given all of the best posts when peace had returned"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did aims of the women's movement change over the period?",
-    "options": [
-     "From control of the body and equal work to the vote and temperance",
-     "From the vote and temperance to equal work and control of the body",
-     "From equal pay in factories to a return of women to work at home",
-     "From ending slavery to gaining a separate state for women alone"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Which factor best explains long delays in progress?",
-    "options": [
-     "Beliefs about women's natural role were shared by many women too",
-     "Laws against women meeting together were kept until the 1960s",
-     "Women had no organisations of any kind before the year 1966",
-     "The federal government had no power to pass laws about women"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which is the best argument that economic change mattered more than campaigns?",
-    "options": [
-     "Office and service jobs were closed to women until the ERA passed",
-     "Factory work had disappeared by 1900, so women had to stay at home",
-     "Farm work had been the only paid work for women in 1865 and 1992",
-     "Office and service jobs drew women into work whatever the law said"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "How united was the women's movement?",
-    "options": [
-     "It spoke with one voice from 1865 until the 1990s",
-     "It was divided only about foreign affairs and taxes",
-     "Class, race and views on equality often divided it",
-     "It was united by one leader who served for fifty years"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How far did the federal government help women after 1960?",
-    "options": [
-     "Not at all, as it had refused to pass any laws about women",
-     "A good deal in law, but enforcement was often slow or weak",
-     "Completely, as all discrimination had been ended by 1964",
-     "Only through the army, which gave women the best careers"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What does the failure of the ERA suggest?",
-    "options": [
-     "Many Americans still valued traditional roles in the 1980s",
-     "Most Americans had never heard about the amendment by 1982",
-     "Women had lost all of the gains that they had made since 1920",
-     "Congress was opposed to it and had refused to give it a vote"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which judgement for the whole period is best supported?",
-    "options": [
-     "Women's legal and working lives stayed the same, and few had ever complained",
-     "Women had won full equality by 1920, so later campaigns were not needed",
-     "Women had lost more rights than they had gained by the end of the period",
-     "Women's legal and working lives changed greatly, but equality was unfinished"
-    ],
-    "answer": 3
-   }
-  ]
- },
- "Y319.5": {
-  "name": "Civil Rights in the USA: Depth Study: Gilded Age",
-  "green": [
-   {
-    "q": "What did the Homestead Act of 1862 offer?",
-    "options": [
-     "Free homes for soldiers in cities",
-     "160 acres of land to settlers",
-     "A vote to all who owned a farm",
-     "Gold rights to settlers in California"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Who controlled most of the US oil industry by the 1880s?",
-    "options": [
-     "John D. Rockefeller",
-     "Andrew Carnegie",
-     "J. P. Morgan",
-     "Cornelius Vanderbilt"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "In which industry did Andrew Carnegie make his fortune?",
-    "options": [
-     "Oil",
-     "Banking",
-     "Meat",
-     "Steel"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "What did the Dawes Act of 1887 do?",
-    "options": [
-     "Gave Native Americans the vote",
-     "Set up the first reservations",
-     "Split reservation land into private plots",
-     "Ended the wars on the Plains"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which union led by Terence Powderly grew quickly in the 1880s?",
-    "options": [
-     "The Teamsters",
-     "The Knights of Labor",
-     "The CIO",
-     "The United Farm Workers"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What happened in the Haymarket Square in Chicago in 1886?",
-    "options": [
-     "A bomb exploded at a workers' meeting",
-     "A fire destroyed much of the city",
-     "A President was shot",
-     "The first department store opened"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What does the name \"Gilded Age\" suggest?",
-    "options": [
-     "A time when gold coins were first used",
-     "A period in which everyone grew rich",
-     "An age of great religious feeling",
-     "A shining surface that hid serious problems"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Who wrote the novel that gave the Gilded Age its name?",
-    "options": [
-     "Upton Sinclair and Jack London",
-     "Horatio Alger and Edith Wharton",
-     "Mark Twain and Charles Warner",
-     "Harriet Beecher Stowe and Walt Whitman"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What was Social Darwinism?",
-    "options": [
-     "The belief that all people should share wealth equally",
-     "The belief that the strongest naturally succeed in society",
-     "The belief that science should replace religion in school",
-     "The belief that animals should be protected by the law"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Who wrote about the \"Gospel of Wealth\" in 1889?",
-    "options": [
-     "Andrew Carnegie",
-     "John D. Rockefeller",
-     "J. P. Morgan",
-     "Henry Ford"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "In which year did the Supreme Court strike down the Civil Rights Act of 1875?",
-    "options": [
-     "1877",
-     "1890",
-     "1896",
-     "1883"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Which state's constitution of 1890 set an example for stopping Black men voting?",
-    "options": [
-     "Massachusetts",
-     "Kansas",
-     "Mississippi",
-     "Kentucky"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which Chinese group was barred from entering the USA by an act of 1882?",
-    "options": [
-     "Merchants",
-     "Labourers",
-     "Students",
-     "Diplomats"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Which strike of 1894 spread along the railways from a company town near Chicago?",
-    "options": [
-     "The Pullman strike",
-     "The Homestead strike",
-     "The Lawrence strike",
-     "The Flint strike"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which President sent troops against the strikers of 1894?",
-    "options": [
-     "Benjamin Harrison",
-     "William McKinley",
-     "Rutherford Hayes",
-     "Grover Cleveland"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Who was the Sioux leader killed by Indian police in December 1890?",
-    "options": [
-     "Crazy Horse",
-     "Geronimo",
-     "Sitting Bull",
-     "Red Cloud"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which Apache leader surrendered in 1886?",
-    "options": [
-     "Sitting Bull",
-     "Geronimo",
-     "Chief Joseph",
-     "Cochise"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Who led the WCTU from 1879?",
-    "options": [
-     "Frances Willard",
-     "Susan B. Anthony",
-     "Jane Addams",
-     "Alice Paul"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "In which year did the two main groups for women's votes join as NAWSA?",
-    "options": [
-     "1869",
-     "1876",
-     "1895",
-     "1890"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "What kind of work did most women with paid jobs do in the 1880s?",
-    "options": [
-     "Office typing",
-     "Nursing",
-     "Domestic service",
-     "Railway work"
-    ],
-    "answer": 2
-   }
-  ],
-  "amber": [
-   {
-    "q": "Why did industry grow so fast after 1865?",
-    "options": [
-     "State ownership, high wages and free trade",
-     "Railways, raw materials, immigration and tariffs",
-     "Overseas colonies, slave labour and low tariffs",
-     "War with Britain, new banks and falling population"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What was a trust?",
-    "options": [
-     "A group of companies run together to limit competition",
-     "A bank that lent money to poor farmers in the West",
-     "A promise by employers not to cut workers' wages",
-     "A club for rich families in the city of New York"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Why did strikes often fail in this period?",
-    "options": [
-     "Workers were so well paid that few wished to join a strike",
-     "Unions were run by the state, and could not call their own strikes",
-     "Employers always agreed to talk before a strike could begin",
-     "Employers used force, and courts and governments supported them"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "How did immigration change by the 1880s?",
-    "options": [
-     "More people came from China and Japan than from Europe",
-     "Fewer people came, as the USA had closed its ports",
-     "More people came from southern and eastern Europe",
-     "Most people came from Africa to work in the cities"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What was the aim of the Dawes Act?",
-    "options": [
-     "To protect the culture and lands of the nations",
-     "To make Native Americans live like white farmers",
-     "To give back land that settlers had taken",
-     "To move all Native Americans into the cities"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Why was the presidential deal of 1877 so important for Black Americans?",
-    "options": [
-     "Hayes became President, and the last troops protecting them were withdrawn",
-     "Tilden became President, and new troops were sent in order to protect them",
-     "Hayes lost the election, and Congress passed a new and stronger rights law",
-     "Tilden lost the election, and Southern states agreed to share out the land"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Why was lynching used in the South?",
-    "options": [
-     "To punish white officials who had taken money from the railways",
-     "To stop Northern workers from moving to the farms of the South",
-     "To protest against the high taxes that the government had raised",
-     "To frighten Black people and keep them from claiming their rights"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "What was convict leasing?",
-    "options": [
-     "Letting prisoners buy their freedom by joining the army",
-     "Sending prisoners to farm empty land in the Far West",
-     "Hiring out prisoners, mostly Black, to private employers",
-     "Paying former prisoners to train as railway engineers"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What was an \"Exoduster\"?",
-    "options": [
-     "A white farmer who lost his land in a dust storm",
-     "A Black migrant who left the South for Kansas",
-     "A Chinese miner who returned home from California",
-     "A worker who cleaned the dust from cotton mills"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Why did the Homestead strike of 1892 fail?",
-    "options": [
-     "State troops protected the works, and new men were hired",
-     "Federal courts closed the works, and the owner went bankrupt",
-     "Workers won their demands, but the union then broke them",
-     "Workers in other towns refused to buy any goods from the firm"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What did the Interstate Commerce Act of 1887 try to control?",
-    "options": [
-     "Wages in the coal mines",
-     "The sale of alcohol",
-     "The price of cotton",
-     "Unfair railway rates"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "How did the reservation system change life for the Plains peoples?",
-    "options": [
-     "It let them hunt freely and made them rich from trade in furs",
-     "It gave them the vote and a share of the seats in state government",
-     "It ended the hunting life and made them depend on government food",
-     "It moved them to the cities and gave them work in the new factories"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did settlement houses such as Hull House help poor women?",
-    "options": [
-     "They offered high wages, homes and land",
-     "They offered child care, classes and advice",
-     "They offered votes, seats and public office",
-     "They offered travel, farms and free railway passes"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "How did new colleges affect some middle-class women?",
-    "options": [
-     "They gave them skills and a wish to use them in public life",
-     "They trained them for the army and a life spent on the frontier",
-     "They stopped them from marrying and from owning any property",
-     "They kept them out of teaching and out of the work of reform"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Why did immigration make union organisation harder?",
-    "options": [
-     "Workers from abroad were all given the best-paid jobs",
-     "Workers from abroad were not allowed to work in factories",
-     "Workers were all members of European unions already",
-     "Workers were divided by language, religion and custom"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Why did Black workers rarely benefit from unions at this time?",
-    "options": [
-     "Most craft unions were led by them and served only the South",
-     "Most of them worked in offices, where unions were not allowed",
-     "Most craft unions kept them out or made separate branches",
-     "Most of them earned too much to be interested in joining one"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What did Congress do in 1871 about dealing with Indian tribes?",
-    "options": [
-     "It gave them two seats in the Senate",
-     "It stopped making treaties with them",
-     "It returned the land around the Black Hills",
-     "It moved the Indian Office to the Plains"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What happened at Haymarket to harm the labour movement?",
-    "options": [
-     "A bomb killed police, and unions were linked with anarchists",
-     "A fire killed workers, and unions were blamed for poor safety",
-     "A vote was lost, and the unions agreed to give up all strikes",
-     "A bank failed, and the unions lost the savings of their members"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Why did some Southern states close the vote to Black men after 1890?",
-    "options": [
-     "They had been ordered to do so by the federal government",
-     "They wished to reward the Republicans for their support",
-     "They believed that all of the Black voters had moved north",
-     "They feared an alliance of poor white and Black farmers"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "What did most politicians of both parties believe about government in these years?",
-    "options": [
-     "It should own the railways, mines, oil wells and steelworks",
-     "It should provide work, pensions and housing for all citizens",
-     "It should interfere as little as possible in economy and society",
-     "It should protect the rights of tribes, women and workers first"
-    ],
-    "answer": 2
-   }
-  ],
-  "red": [
-   {
-    "q": "Which group lost most in these years?",
-    "options": [
-     "White farmers, who lost the vote, their citizenship and the land",
-     "Native Americans, who lost land, food supply and independence",
-     "Skilled craftsmen, who lost their unions, homes and right to work",
-     "Factory owners, who lost their profits, trusts and political power"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Which is the best argument that the Gilded Age brought some progress in civil rights?",
-    "options": [
-     "Women's groups, Black colleges and national unions were all being built",
-     "Black men, women and Indians had all gained the vote by the year 1895",
-     "Federal laws had ended child labour, lynching and all company stores",
-     "The courts had begun to rule against segregation, trusts and allotment"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which is the best argument that civil rights went backwards?",
-    "options": [
-     "Slavery, serfdom and private armies had all come back in the South",
-     "Women, workers and farmers all lost their right to own property",
-     "Congress repealed the Thirteenth, Fourteenth and Fifteenth Amendments",
-     "Segregation, lost votes and allotment all took hold in these years"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "What did the four groups have in common?",
-    "options": [
-     "All were promised equality by each President but were let down by states",
-     "All lived mainly in the South and depended on the price of cotton",
-     "All faced courts and politicians who put property and order first",
-     "All worked together in one party that was led by Samuel Gompers"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why did employers win most major strikes?",
-    "options": [
-     "They could call on the unions, churches and newspapers of Europe",
-     "They could call on police, troops, courts and new workers",
-     "They paid such high wages that few workers wanted to strike at all",
-     "They had been given the right to vote on behalf of their workers"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "How far can the Supreme Court be blamed for the loss of Black rights?",
-    "options": [
-     "A great deal, as it left them to states that had no wish to protect them",
-     "Not at all, as it struck down each law that the Southern states had made",
-     "Slightly, as it had never been asked to judge a case about race",
-     "Completely, as it had ordered the states to pass segregation laws"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which is the best argument that reformers harmed Native Americans even when they meant well?",
-    "options": [
-     "They believed that Indian people should be sent back to live in Asia",
-     "They believed that Indian people should be left alone without contact",
-     "They believed that tribes should be given back the whole of the Plains",
-     "They believed that ending tribal life was the way to save Indian people"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Why did women's organisations gain influence without the vote?",
-    "options": [
-     "They used armed force to take control of the saloons",
-     "They used their seats in Congress to change the law",
-     "They used the idea of moral duty to enter public life",
-     "They used the unions to call strikes in every mill"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did economic growth affect civil rights?",
-    "options": [
-     "It created equality of income and so ended the need for any protest",
-     "It created wealth and jobs but gave owners great power over others",
-     "It destroyed the large firms and gave power to small farmers",
-     "It had no effect, as there was no link between work and rights"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Which judgement is best supported?",
-    "options": [
-     "New groups learned to organise, but their opponents were far stronger",
-     "New groups won most of their aims, as their opponents were divided",
-     "No groups organised, as people were too contented with their lives",
-     "All groups won equal rights, as the government gave them its support"
-    ],
-    "answer": 0
-   }
-  ]
- },
- "Y319.6": {
-  "name": "Civil Rights in the USA: Depth Study: New Deal",
-  "green": [
-   {
-    "q": "What was the New Deal?",
-    "options": [
-     "Hoover's promise of a car for every family",
-     "A trade agreement with Britain and Canada",
-     "Roosevelt's plan to end the Depression",
-     "A card game that was popular in the 1930s"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "About what share of US workers had no job in 1933?",
-    "options": [
-     "One in twenty",
-     "One in four",
-     "One in a hundred",
-     "Nine out of ten"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What were the three aims of the New Deal?",
-    "options": [
-     "Relief, recovery and reform",
-     "Rest, reward and riches",
-     "Roads, rails and rivers",
-     "Rights, respect and religion"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Who became President in March 1933?",
-    "options": [
-     "Herbert Hoover",
-     "Calvin Coolidge",
-     "Harry Truman",
-     "Franklin D. Roosevelt"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "What did the Social Security Act of 1935 provide?",
-    "options": [
-     "Free hospital care for every American family",
-     "Equal pay for men and women in all jobs",
-     "Old-age pensions and unemployment insurance",
-     "Land for sharecroppers in the Southern states"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What did the CCC do?",
-    "options": [
-     "It gave loans to banks that were about to close",
-     "It gave young men work on conservation projects",
-     "It gave farmers money to grow less cotton",
-     "It gave unions the right to call a strike"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What did the WPA do?",
-    "options": [
-     "It paid the unemployed to work on public projects",
-     "It fixed the price of wheat in world markets",
-     "It ran hospitals for the armed forces",
-     "It built homes for government officials"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What was the \"Black Cabinet\"?",
-    "options": [
-     "A secret plan for the enlargement of the Supreme Court",
-     "A committee of bankers who opposed Roosevelt's plans",
-     "A cupboard in which secret files on unions were kept",
-     "A group of Black advisers to the New Deal agencies"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Who led the youth work for Black Americans in the National Youth Administration?",
-    "options": [
-     "Rosa Parks",
-     "Ida B. Wells",
-     "Mary McLeod Bethune",
-     "Eleanor Roosevelt"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which singer performed at the Lincoln Memorial in 1939 after being refused a hall because of her race?",
-    "options": [
-     "Billie Holiday",
-     "Marian Anderson",
-     "Ella Fitzgerald",
-     "Bessie Smith"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Who was arrested in the Scottsboro case of 1931?",
-    "options": [
-     "Nine young Black men",
-     "Nine union leaders",
-     "Nine women strikers",
-     "Nine Sioux chiefs"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Which member of the Roosevelt family spoke out for Black rights?",
-    "options": [
-     "Theodore",
-     "Sara",
-     "James",
-     "Eleanor"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Which office did Harold Ickes hold?",
-    "options": [
-     "Secretary of Labor",
-     "Attorney General",
-     "Secretary of the Interior",
-     "Chief Justice"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What did Section 7(a) of the NIRA of 1933 promise?",
-    "options": [
-     "The right of women to earn equal pay",
-     "The right of workers to organise in unions",
-     "The right of tribes to govern themselves",
-     "The right of Black Americans to vote"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Who founded the CIO and led the coal miners?",
-    "options": [
-     "John L. Lewis",
-     "Samuel Gompers",
-     "Eugene Debs",
-     "Philip Randolph"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What did the AAA pay farmers to do?",
-    "options": [
-     "Move to cities",
-     "Join a union",
-     "Hire more workers",
-     "Produce less"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Who was Secretary of Labor from 1933 to 1945?",
-    "options": [
-     "Harold Ickes",
-     "Henry Wallace",
-     "Frances Perkins",
-     "Harry Hopkins"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which law of 1934 is known as the Indian New Deal?",
-    "options": [
-     "The Indian Citizenship Act",
-     "The Indian Reorganization Act",
-     "The Indian Claims Commission Act",
-     "The Indian Self-Determination Act"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "About how much of the US workforce was in unions by 1940?",
-    "options": [
-     "A quarter or a little more",
-     "One in a hundred",
-     "Two-thirds",
-     "Nine out of ten"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "To which party did many Black voters move in 1936?",
-    "options": [
-     "The Republicans",
-     "The Socialists",
-     "The Progressives",
-     "The Democrats"
-    ],
-    "answer": 3
-   }
-  ],
-  "amber": [
-   {
-    "q": "What did \"relief\" mean in the New Deal?",
-    "options": [
-     "Long-term rules to control the banks",
-     "A rise in the output of the factories",
-     "Quick help with food, money or work",
-     "A cut in the taxes paid by business"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What did the Wagner Act of 1935 protect?",
-    "options": [
-     "Farmers' right to a fair price for wheat",
-     "Workers' right to join unions and bargain",
-     "Black voters' right to vote in the South",
-     "Employers' right to dismiss strikers"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Why did the Supreme Court oppose parts of the New Deal?",
-    "options": [
-     "It ruled that the federal government had gone beyond its powers",
-     "It ruled that the federal government had not done enough to help",
-     "It was controlled by the trade unions and the Democratic Party",
-     "It wanted the states to give up all of their powers to Washington"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "How did the New Deal affect Black Americans?",
-    "options": [
-     "All gained equal treatment, as segregation was banned",
-     "None gained anything, as all schemes were for whites only",
-     "Most lost the vote, as new taxes were placed on them",
-     "Some gained jobs and relief, but discrimination went on"
-    ],
-    "answer": 3
-   },
-   {
     "q": "Why did Roosevelt not support a law against lynching?",
     "options": [
      "He believed that lynching had already come to a complete end",
-     "He had been told by the NAACP that no new law was needed",
      "He needed the votes of Southern Democrats for his other plans",
+     "He had been told by the NAACP that no new law was needed",
      "He thought that the Supreme Court had already made one"
     ],
-    "answer": 2
+    "answer": 1
    },
    {
     "q": "How did the AAA harm many sharecroppers?",
     "options": [
-     "Owners were made to pay them more than they could afford",
      "Owners took land out of use and pushed them off it",
+     "Owners were made to pay them more than they could afford",
      "Owners gave them land that was too poor for them to farm",
      "Owners had to send them north to work in the factories"
     ],
-    "answer": 1
+    "answer": 0
    },
    {
     "q": "How did segregation appear in New Deal schemes?",
     "options": [
-     "CCC camps and TVA housing kept the races apart",
      "WPA projects hired only white men in all regions",
      "Social Security was open only to Black workers",
-     "NYA classes were held only in Southern churches"
+     "NYA classes were held only in Southern churches",
+     "CCC camps and TVA housing kept the races apart"
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "How did Social Security leave out many Black and female workers?",
     "options": [
      "It did not cover people who lived in the big cities",
      "It did not cover anyone who had been in a union",
-     "It did not cover people who had been born in the North",
-     "It did not cover farm workers or domestic servants"
+     "It did not cover farm workers or domestic servants",
+     "It did not cover people who had been born in the North"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What share of WPA jobs went to Black Americans in some years?",
     "options": [
      "None, as they were not allowed to apply",
-     "Almost all, as white men had refused them",
      "More than their share of the population",
+     "Almost all, as white men had refused them",
      "Less than one in every hundred of the jobs"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why did Black voters turn to Roosevelt in spite of the limits of the New Deal?",
-    "options": [
-     "He had ended segregation, and lynching was now a federal crime",
-     "Relief and jobs reached many, and he and his wife seemed to care",
-     "The Republicans had stopped them from joining, and he had sent troops",
-     "He had given them land, and the vote had been restored in the South"
     ],
     "answer": 1
    },
    {
-    "q": "How did NRA codes affect women's pay?",
+    "q": "Why did Black voters turn to Roosevelt in spite of the limits of the New Deal?",
     "options": [
-     "Many codes allowed lower wages for women than for men",
-     "Every code gave women the same wages as men had been paid",
-     "The codes stopped women from working in any factory at all",
-     "The codes gave women higher wages than men in most trades"
+     "Relief and jobs reached many, and he and his wife seemed to care",
+     "He had ended segregation, and lynching was now a federal crime",
+     "The Republicans had stopped them from joining, and he had sent troops",
+     "He had given them land, and the vote had been restored in the South"
     ],
     "answer": 0
+   },
+   {
+    "q": "How did NRA codes affect women's pay?",
+    "options": [
+     "Every code gave women the same wages as men had been paid",
+     "The codes stopped women from working in any factory at all",
+     "The codes gave women higher wages than men in most trades",
+     "Many codes allowed lower wages for women than for men"
+    ],
+    "answer": 3
    },
    {
     "q": "Why were married women criticised for working in the 1930s?",
     "options": [
      "People said that they were too skilled for the work on offer",
      "People said that they had refused to join any of the unions",
-     "People said that they were paid far more than men had been",
-     "People said that they took jobs from men who had families"
+     "People said that they took jobs from men who had families",
+     "People said that they were paid far more than men had been"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What did John Collier want for Native Americans?",
     "options": [
      "A rapid end to tribes, languages and reservations",
-     "A move of all tribes to the cities of the East",
      "A revival of tribal government, land and culture",
+     "A move of all tribes to the cities of the East",
      "A return to the policy set out in the Dawes Act"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why did the Navajo resent the Indian New Deal?",
-    "options": [
-     "The government made them move away from Arizona",
-     "The government made them reduce their sheep and goats",
-     "The government gave their land to white sheep farmers",
-     "The government closed their schools and hospitals"
     ],
     "answer": 1
    },
    {
-    "q": "How many tribes voted on the Indian Reorganization Act, and with what result?",
+    "q": "Why did the Navajo resent the Indian New Deal?",
     "options": [
-     "Most of those that voted accepted it, but over seventy refused",
-     "All of them accepted it, and none had asked for any changes",
-     "All of them refused it, so the act never came into force",
-     "Only two of them voted, and each came to a different decision"
+     "The government made them reduce their sheep and goats",
+     "The government made them move away from Arizona",
+     "The government gave their land to white sheep farmers",
+     "The government closed their schools and hospitals"
     ],
     "answer": 0
+   },
+   {
+    "q": "How many tribes voted on the Indian Reorganization Act, and with what result?",
+    "options": [
+     "All of them accepted it, and none had asked for any changes",
+     "All of them refused it, so the act never came into force",
+     "Only two of them voted, and each came to a different decision",
+     "Most of those that voted accepted it, but over seventy refused"
+    ],
+    "answer": 3
    },
    {
     "q": "Why did sit-down strikes work better than ordinary ones?",
     "options": [
      "Owners were forced by law to pay strikers for each day inside",
      "Owners had to ask the Supreme Court before they could reply",
-     "Owners were happy to close the factories and save on wages",
-     "Owners could not bring in new workers or run the machines"
+     "Owners could not bring in new workers or run the machines",
+     "Owners were happy to close the factories and save on wages"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What happened at the Memorial Day clash in Chicago in 1937?",
     "options": [
      "Strikers blew up a railway bridge and killed ten soldiers",
-     "Unions and owners signed the first national steel contract",
      "Police killed ten people at a protest by steelworkers",
+     "Unions and owners signed the first national steel contract",
      "The President spoke to a crowd of ten thousand car workers"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why were business leaders so opposed to the Wagner Act?",
-    "options": [
-     "It raised all wages by half and stopped owners from selling goods abroad",
-     "It banned company unions and unfair ways of stopping workers from organising",
-     "It gave the state ownership of all firms with more than one hundred workers",
-     "It let each union choose the directors of any firm where it had members"
     ],
     "answer": 1
    },
    {
-    "q": "What did the Supreme Court do in 1937 that helped workers?",
+    "q": "Why were business leaders so opposed to the Wagner Act?",
     "options": [
-     "It upheld the Wagner Act",
-     "It struck down the Wagner Act",
-     "It banned the CIO from Detroit",
-     "It ended the minimum wage"
+     "It banned company unions and unfair ways of stopping workers from organising",
+     "It raised all wages by half and stopped owners from selling goods abroad",
+     "It gave the state ownership of all firms with more than one hundred workers",
+     "It let each union choose the directors of any firm where it had members"
     ],
     "answer": 0
+   },
+   {
+    "q": "What did the Supreme Court do in 1937 that helped workers?",
+    "options": [
+     "It struck down the Wagner Act",
+     "It banned the CIO from Detroit",
+     "It ended the minimum wage",
+     "It upheld the Wagner Act"
+    ],
+    "answer": 3
    },
    {
     "q": "How did the Depression first affect Black workers?",
     "options": [
      "They were often the last to be sacked, as their wages were low",
      "They were not affected, as few of them had worked for wages",
-     "They were moved into better jobs that white workers had left",
-     "They were often the first to be sacked, as whites took their jobs"
+     "They were often the first to be sacked, as whites took their jobs",
+     "They were moved into better jobs that white workers had left"
     ],
-    "answer": 3
+    "answer": 2
    }
   ],
   "red": [
@@ -88981,101 +92544,101 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
     "q": "Which criticism of the New Deal came from the left?",
     "options": [
      "It gave too much power to the President and the state",
-     "It took away the freedom of business to set wages",
      "It did too little to share wealth and help the poorest",
+     "It took away the freedom of business to set wages",
      "It spent too much of the taxpayers' money on relief"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did the New Deal change the role of government?",
-    "options": [
-     "People came to expect that the states would do everything",
-     "People came to expect help from Washington in hard times",
-     "People lost the right to vote for the President directly",
-     "People stopped paying taxes to the federal government"
     ],
     "answer": 1
    },
    {
-    "q": "Which group gained most from the New Deal in terms of civil rights?",
+    "q": "How did the New Deal change the role of government?",
     "options": [
-     "Organised workers, who gained legal protection and power",
-     "Black Americans, who gained the vote and an end to Jim Crow",
-     "Women, who gained equal pay and an equal rights amendment",
-     "Native Americans, who gained back all of their lost territory"
+     "People came to expect help from Washington in hard times",
+     "People came to expect that the states would do everything",
+     "People lost the right to vote for the President directly",
+     "People stopped paying taxes to the federal government"
     ],
     "answer": 0
+   },
+   {
+    "q": "Which group gained most from the New Deal in terms of civil rights?",
+    "options": [
+     "Black Americans, who gained the vote and an end to Jim Crow",
+     "Women, who gained equal pay and an equal rights amendment",
+     "Native Americans, who gained back all of their lost territory",
+     "Organised workers, who gained legal protection and power"
+    ],
+    "answer": 3
    },
    {
     "q": "Which is the best argument that the New Deal helped Black Americans in the long run?",
     "options": [
      "It ended segregation in the army, schools, transport and public housing",
      "It broke the power of Southern Democrats in Congress for the next decades",
-     "It moved most Black farmers from rented land to farms of their own",
-     "It brought federal power into daily life and tied them to the Democrats"
+     "It brought federal power into daily life and tied them to the Democrats",
+     "It moved most Black farmers from rented land to farms of their own"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which is the best argument that the New Deal failed Black Americans?",
     "options": [
      "It took away the vote from those who had moved to the North",
-     "It closed the NAACP and put its leaders under arrest",
      "It accepted segregation and passed no civil rights law",
+     "It closed the NAACP and put its leaders under arrest",
      "It refused to give any relief at all to Black families"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How should Eleanor Roosevelt's importance be judged?",
-    "options": [
-     "She wrote most of the main laws and forced Congress to pass them",
-     "She gave campaigners a voice at the top but could not make policy",
-     "She had no interest in race or women's work and stayed out of politics",
-     "She led the NAACP and the women's movement for more than ten years"
     ],
     "answer": 1
    },
    {
-    "q": "Did unions gain their rights from the government or from their own action?",
+    "q": "How should Eleanor Roosevelt's importance be judged?",
     "options": [
-     "Both, as the law opened the door and strikes forced owners through it",
-     "The government alone, as workers did not strike during the 1930s",
-     "Their own action alone, as the Wagner Act was never put into effect",
-     "Neither, as the owners had chosen to accept unions of their own free will"
+     "She gave campaigners a voice at the top but could not make policy",
+     "She wrote most of the main laws and forced Congress to pass them",
+     "She had no interest in race or women's work and stayed out of politics",
+     "She led the NAACP and the women's movement for more than ten years"
     ],
     "answer": 0
+   },
+   {
+    "q": "Did unions gain their rights from the government or from their own action?",
+    "options": [
+     "The government alone, as workers did not strike during the 1930s",
+     "Their own action alone, as the Wagner Act was never put into effect",
+     "Neither, as the owners had chosen to accept unions of their own free will",
+     "Both, as the law opened the door and strikes forced owners through it"
+    ],
+    "answer": 3
    },
    {
     "q": "How radical was the Indian New Deal?",
     "options": [
      "Radical in its use of force and still opposed by the army",
      "Not radical at all, as it carried on the policy of the Dawes Act",
-     "Not radical at all, as it had been written by the tribes themselves",
-     "Radical in its respect for tribes but still run from Washington"
+     "Radical in its respect for tribes but still run from Washington",
+     "Not radical at all, as it had been written by the tribes themselves"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which statement about women and the New Deal is best supported?",
     "options": [
      "Most gained high office, and the schemes treated women as breadwinners",
-     "None gained any office, and women were banned from relief by the law",
      "A few gained high office, but the schemes treated men as breadwinners",
+     "None gained any office, and women were banned from relief by the law",
      "All gained equal treatment, and the schemes ignored the family entirely"
     ],
-    "answer": 2
+    "answer": 1
    },
    {
     "q": "Which overall judgement is best supported?",
     "options": [
-     "Civil rights were the first aim of the New Deal, and most were achieved",
      "Civil rights were not an aim of the New Deal, though it changed their future",
+     "Civil rights were the first aim of the New Deal, and most were achieved",
      "Civil rights were destroyed by the New Deal, and none had been regained by 1945",
      "Civil rights were unaffected by the New Deal, which dealt only with the banks"
     ],
-    "answer": 1
+    "answer": 0
    }
   ]
  },
@@ -89087,200 +92650,200 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
     "options": [
      "The right to vote",
      "Segregation in schools",
-     "Equal pay for women",
-     "Discrimination in housing"
+     "Discrimination in housing",
+     "Equal pay for women"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Who first made the slogan \"Black Power\" famous in 1966?",
     "options": [
      "Martin Luther King",
-     "Rosa Parks",
      "Stokely Carmichael",
+     "Rosa Parks",
      "James Meredith"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Who started the Black Panther Party in 1966?",
-    "options": [
-     "King and Abernathy",
-     "Huey Newton and Bobby Seale",
-     "Smith and Carlos",
-     "Goodman and Schwerner"
     ],
     "answer": 1
    },
    {
-    "q": "In which area of Los Angeles was there a major riot in August 1965?",
+    "q": "Who started the Black Panther Party in 1966?",
     "options": [
-     "Watts",
-     "Harlem",
-     "Newark",
-     "Brooklyn"
+     "Huey Newton and Bobby Seale",
+     "King and Abernathy",
+     "Smith and Carlos",
+     "Goodman and Schwerner"
     ],
     "answer": 0
+   },
+   {
+    "q": "In which area of Los Angeles was there a major riot in August 1965?",
+    "options": [
+     "Harlem",
+     "Newark",
+     "Brooklyn",
+     "Watts"
+    ],
+    "answer": 3
    },
    {
     "q": "Which report of 1968 blamed riots on white racism and poverty?",
     "options": [
      "The Warren Report",
      "The Brown Report",
-     "The Johnson Report",
-     "The Kerner Report"
+     "The Kerner Report",
+     "The Johnson Report"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "When was Martin Luther King murdered?",
     "options": [
      "August 1963",
-     "February 1965",
      "April 1968",
+     "February 1965",
      "November 1963"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which religious group did Malcolm X join in prison?",
-    "options": [
-     "The Baptist Church",
-     "The Nation of Islam",
-     "The Black Panthers",
-     "The Moorish Temple"
     ],
     "answer": 1
    },
    {
-    "q": "Who led the Nation of Islam in the 1950s and 1960s?",
+    "q": "Which religious group did Malcolm X join in prison?",
     "options": [
-     "Elijah Muhammad",
-     "Louis Farrakhan",
-     "Marcus Garvey",
-     "Martin Luther King"
+     "The Nation of Islam",
+     "The Baptist Church",
+     "The Black Panthers",
+     "The Moorish Temple"
     ],
     "answer": 0
+   },
+   {
+    "q": "Who led the Nation of Islam in the 1950s and 1960s?",
+    "options": [
+     "Louis Farrakhan",
+     "Marcus Garvey",
+     "Martin Luther King",
+     "Elijah Muhammad"
+    ],
+    "answer": 3
    },
    {
     "q": "In which year was Malcolm X murdered?",
     "options": [
      "1963",
      "1968",
-     "1970",
-     "1965"
+     "1965",
+     "1970"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which city did Malcolm X visit in 1964 on a journey that changed his views?",
     "options": [
      "Cairo",
-     "London",
      "Mecca",
+     "London",
      "Jerusalem"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which speech by Malcolm X in 1964 offered a choice between two things?",
-    "options": [
-     "The Dream or the Nightmare",
-     "The Ballot or the Bullet",
-     "The Fire or the Flood",
-     "The Church or the State"
     ],
     "answer": 1
    },
    {
-    "q": "In which Californian city were the Black Panthers founded?",
+    "q": "Which speech by Malcolm X in 1964 offered a choice between two things?",
     "options": [
-     "Oakland",
-     "San Diego",
-     "Sacramento",
-     "Los Angeles"
+     "The Ballot or the Bullet",
+     "The Dream or the Nightmare",
+     "The Fire or the Flood",
+     "The Church or the State"
     ],
     "answer": 0
+   },
+   {
+    "q": "In which Californian city were the Black Panthers founded?",
+    "options": [
+     "San Diego",
+     "Sacramento",
+     "Los Angeles",
+     "Oakland"
+    ],
+    "answer": 3
    },
    {
     "q": "What was the name of the Panthers' list of demands?",
     "options": [
      "The Port Huron Statement",
      "The Freedom Charter",
-     "The Southern Manifesto",
-     "The Ten-Point Programme"
+     "The Ten-Point Programme",
+     "The Southern Manifesto"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which student group did Stokely Carmichael lead in 1966?",
     "options": [
      "CORE",
-     "SCLC",
      "SNCC",
+     "SCLC",
      "NAACP"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "On which march in Mississippi was the slogan \"Black Power\" made famous?",
-    "options": [
-     "The March on Washington",
-     "The March Against Fear",
-     "The Selma March",
-     "The Poor People's March"
     ],
     "answer": 1
    },
    {
-    "q": "What did two American sprinters do at the Olympic Games in Mexico in 1968?",
+    "q": "On which march in Mississippi was the slogan \"Black Power\" made famous?",
     "options": [
-     "They raised a gloved fist on the winners' stand",
-     "They refused to run against athletes from the South",
-     "They burned the American flag before their race",
-     "They gave their medals to the Black Panthers"
+     "The March Against Fear",
+     "The March on Washington",
+     "The Selma March",
+     "The Poor People's March"
     ],
     "answer": 0
+   },
+   {
+    "q": "What did two American sprinters do at the Olympic Games in Mexico in 1968?",
+    "options": [
+     "They refused to run against athletes from the South",
+     "They burned the American flag before their race",
+     "They gave their medals to the Black Panthers",
+     "They raised a gloved fist on the winners' stand"
+    ],
+    "answer": 3
    },
    {
     "q": "What did the Panthers offer to poor children?",
     "options": [
      "Free housing",
      "Free bus travel",
-     "Free college places",
-     "Free breakfasts"
+     "Free breakfasts",
+     "Free college places"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which FBI programme worked against Black Power groups?",
     "options": [
      "HUAC",
-     "VISTA",
      "COINTELPRO",
+     "VISTA",
      "MEDICAID"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which Panther leader was shot dead by Chicago police in December 1969?",
-    "options": [
-     "Bobby Seale",
-     "Fred Hampton",
-     "Eldridge Cleaver",
-     "Huey Newton"
     ],
     "answer": 1
    },
    {
-    "q": "What did \"Black is beautiful\" celebrate?",
+    "q": "Which Panther leader was shot dead by Chicago police in December 1969?",
     "options": [
-     "Pride in Black looks, history and culture",
-     "The success of the first Black film stars",
-     "The opening of new parks in Black areas",
-     "A fashion for wearing dark winter clothes"
+     "Fred Hampton",
+     "Bobby Seale",
+     "Eldridge Cleaver",
+     "Huey Newton"
     ],
     "answer": 0
+   },
+   {
+    "q": "What did \"Black is beautiful\" celebrate?",
+    "options": [
+     "The success of the first Black film stars",
+     "The opening of new parks in Black areas",
+     "A fashion for wearing dark winter clothes",
+     "Pride in Black looks, history and culture"
+    ],
+    "answer": 3
    }
   ],
   "amber": [
@@ -89289,200 +92852,200 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
     "options": [
      "A promise to use only non-violent methods",
      "A plan for all Black Americans to join the army",
-     "A political party led by Martin Luther King",
-     "Black pride, control of local affairs and self-defence"
+     "Black pride, control of local affairs and self-defence",
+     "A political party led by Martin Luther King"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Why did Black Power divide the civil rights movement?",
     "options": [
      "It asked for less change than the SCLC and the NAACP",
-     "It wanted segregation in the South to be brought back",
      "It questioned non-violence and the role of white supporters",
+     "It wanted segregation in the South to be brought back",
      "It was led by white students from the northern states"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why did King's work in Chicago in 1966 have little success?",
-    "options": [
-     "The city had no Black people who would support him",
-     "Poverty and housing were harder to change than laws",
-     "The mayor had already met each of his demands",
-     "He refused to hold any marches outside the South"
     ],
     "answer": 1
    },
    {
-    "q": "What did Malcolm X think of the non-violence preached by King?",
+    "q": "Why did King's work in Chicago in 1966 have little success?",
     "options": [
-     "He said that Black people had a right to defend themselves",
-     "He said that it was the only way that would ever succeed",
-     "He said that it was too violent and would frighten whites",
-     "He said that it should be used only in the Northern cities"
+     "Poverty and housing were harder to change than laws",
+     "The city had no Black people who would support him",
+     "The mayor had already met each of his demands",
+     "He refused to hold any marches outside the South"
     ],
     "answer": 0
+   },
+   {
+    "q": "What did Malcolm X think of the non-violence preached by King?",
+    "options": [
+     "He said that it was the only way that would ever succeed",
+     "He said that it was too violent and would frighten whites",
+     "He said that it should be used only in the Northern cities",
+     "He said that Black people had a right to defend themselves"
+    ],
+    "answer": 3
    },
    {
     "q": "Why did the Nation of Islam appeal to many poor Black people in the North?",
     "options": [
      "It offered jobs in the government and seats in the Senate",
      "It offered an end to segregation through cases in the courts",
-     "It offered free land in the South and money to buy machines",
-     "It offered pride, discipline and an explanation of white racism"
+     "It offered pride, discipline and an explanation of white racism",
+     "It offered free land in the South and money to buy machines"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Why did Malcolm X leave the Nation of Islam in 1964?",
     "options": [
      "He had been elected to Congress and had no time for religion",
-     "He had become a Christian and joined Martin Luther King's church",
      "He fell out with its leader and wanted to play a part in politics",
+     "He had become a Christian and joined Martin Luther King's church",
      "He was asked to lead the Black Panthers in the city of Oakland"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did Malcolm X's ideas change after his journey in 1964?",
-    "options": [
-     "He became less willing to speak, and he gave up politics entirely",
-     "He became more willing to work with others, white people included",
-     "He became a supporter of segregation as it was in the South",
-     "He became convinced that Black people should all move to Egypt"
     ],
     "answer": 1
    },
    {
-    "q": "Why did civil rights laws mean little to many people in Northern ghettos?",
+    "q": "How did Malcolm X's ideas change after his journey in 1964?",
     "options": [
-     "They already had the vote, but faced poverty, bad housing and harsh police",
-     "They had never been citizens, and so the laws did not apply to them",
-     "They had good jobs and homes, and so they had no need of the laws",
-     "They were mostly white, and so the laws had been made for others"
+     "He became more willing to work with others, white people included",
+     "He became less willing to speak, and he gave up politics entirely",
+     "He became a supporter of segregation as it was in the South",
+     "He became convinced that Black people should all move to Egypt"
     ],
     "answer": 0
+   },
+   {
+    "q": "Why did civil rights laws mean little to many people in Northern ghettos?",
+    "options": [
+     "They had never been citizens, and so the laws did not apply to them",
+     "They had good jobs and homes, and so they had no need of the laws",
+     "They were mostly white, and so the laws had been made for others",
+     "They already had the vote, but faced poverty, bad housing and harsh police"
+    ],
+    "answer": 3
    },
    {
     "q": "What started the Watts riot of 1965?",
     "options": [
      "The murder of Martin Luther King in a motel",
      "The closing of a school by the state governor",
-     "The march of the Ku Klux Klan through the streets",
-     "The arrest of a young Black driver by white police"
+     "The arrest of a young Black driver by white police",
+     "The march of the Ku Klux Klan through the streets"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What did SNCC and CORE do about white members after 1966?",
     "options": [
      "They put them in charge",
-     "They paid them higher wages",
      "They moved to exclude them",
+     "They paid them higher wages",
      "They sent them to Vietnam"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What was the Black Panthers' attitude to the police?",
-    "options": [
-     "They joined them on patrol and wore the same kind of uniform",
-     "They watched them on patrol and carried guns in self-defence",
-     "They ignored them on patrol and trusted in the courts of law",
-     "They thanked them on patrol and raised money for their pay"
     ],
     "answer": 1
    },
    {
-    "q": "How did Black Power influence education?",
+    "q": "What was the Black Panthers' attitude to the police?",
     "options": [
-     "Students won courses in Black history and studies",
-     "Schools in all states closed to white teachers",
-     "Colleges banned any teaching about slavery",
-     "Universities stopped taking students from the South"
+     "They watched them on patrol and carried guns in self-defence",
+     "They joined them on patrol and wore the same kind of uniform",
+     "They ignored them on patrol and trusted in the courts of law",
+     "They thanked them on patrol and raised money for their pay"
     ],
     "answer": 0
+   },
+   {
+    "q": "How did Black Power influence education?",
+    "options": [
+     "Schools in all states closed to white teachers",
+     "Colleges banned any teaching about slavery",
+     "Universities stopped taking students from the South",
+     "Students won courses in Black history and studies"
+    ],
+    "answer": 3
    },
    {
     "q": "How did Black Power affect politics in the cities?",
     "options": [
      "Fewer Black people were allowed to vote after 1967",
      "The Panthers won control of the Congress in 1968",
-     "Both of the main parties refused to choose Black candidates",
-     "More Black mayors and officials were elected from 1967"
+     "More Black mayors and officials were elected from 1967",
+     "Both of the main parties refused to choose Black candidates"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Why did many white Americans react against Black Power?",
     "options": [
      "They linked it with churches, hymns and peaceful marches",
-     "They thought that it had been started by the government",
      "They linked it with riots, guns and hatred of whites",
+     "They thought that it had been started by the government",
      "They thought that it wanted to bring back segregation laws"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did Nixon use the reaction to unrest in 1968?",
-    "options": [
-     "He promised to join the Panthers and won over the young",
-     "He promised \"law and order\" and won over worried voters",
-     "He promised to end all policing and won over the cities",
-     "He promised a new civil rights law and won over the South"
     ],
     "answer": 1
    },
    {
-    "q": "Why did the Black Panthers decline in the early 1970s?",
+    "q": "How did Nixon use the reaction to unrest in 1968?",
     "options": [
-     "Arrests, killings, FBI action and quarrels broke them up",
-     "Victory in elections meant that they were no longer needed",
-     "Lack of publicity meant that few people had heard of them",
-     "A ban on wearing uniforms led all of their members to resign"
+     "He promised \"law and order\" and won over worried voters",
+     "He promised to join the Panthers and won over the young",
+     "He promised to end all policing and won over the cities",
+     "He promised a new civil rights law and won over the South"
     ],
     "answer": 0
+   },
+   {
+    "q": "Why did the Black Panthers decline in the early 1970s?",
+    "options": [
+     "Victory in elections meant that they were no longer needed",
+     "Lack of publicity meant that few people had heard of them",
+     "A ban on wearing uniforms led all of their members to resign",
+     "Arrests, killings, FBI action and quarrels broke them up"
+    ],
+    "answer": 3
    },
    {
     "q": "What part did women play in the Black Panthers?",
     "options": [
      "They were not allowed to join and formed a rival group in the South",
      "They were only a few of the members and had no part in daily work",
-     "They were given all of the top posts from the time it was founded",
-     "They were many of the members and ran much of the community work"
+     "They were many of the members and ran much of the community work",
+     "They were given all of the top posts from the time it was founded"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "How did Black Power influence other groups?",
     "options": [
      "Native Americans, Mexican Americans and women all rejected its ideas",
-     "Trade unions, churches and employers joined together to support it",
      "Native Americans, Mexican Americans and women copied its pride and protest",
+     "Trade unions, churches and employers joined together to support it",
      "Southern governors, judges and sheriffs used it to end segregation"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did King respond to the slogan \"Black Power\"?",
-    "options": [
-     "He welcomed the words and asked every church to begin using them",
-     "He understood the anger but thought that the words were harmful",
-     "He had never heard it, as he was in prison from 1966 until 1968",
-     "He supported it in public but told the FBI to arrest its leaders"
     ],
     "answer": 1
    },
    {
-    "q": "What did cultural nationalists such as Ron Karenga promote?",
+    "q": "How did King respond to the slogan \"Black Power\"?",
     "options": [
-     "African traditions, including the festival of Kwanzaa",
-     "European traditions, including the festival of Christmas",
-     "Workers' traditions, including the May Day holiday",
-     "Southern traditions, including the old cotton fairs"
+     "He understood the anger but thought that the words were harmful",
+     "He welcomed the words and asked every church to begin using them",
+     "He had never heard it, as he was in prison from 1966 until 1968",
+     "He supported it in public but told the FBI to arrest its leaders"
     ],
     "answer": 0
+   },
+   {
+    "q": "What did cultural nationalists such as Ron Karenga promote?",
+    "options": [
+     "European traditions, including the festival of Christmas",
+     "Workers' traditions, including the May Day holiday",
+     "Southern traditions, including the old cotton fairs",
+     "African traditions, including the festival of Kwanzaa"
+    ],
+    "answer": 3
    }
   ],
   "red": [
@@ -89491,100 +93054,100 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
     "options": [
      "Laws were passed only after the last of the riots had ended",
      "Laws applied only to people who lived in northern cities",
-     "Laws had taken rights away from people in the poorest areas",
-     "Laws did not deal with jobs, housing and policing in the cities"
+     "Laws did not deal with jobs, housing and policing in the cities",
+     "Laws had taken rights away from people in the poorest areas"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "How important was Malcolm X?",
     "options": [
      "He led the campaign for the Voting Rights Act of 1965 in Selma",
-     "He was unknown until after his death, so he had no influence",
      "He won few laws but gave many people pride and a different voice",
+     "He was unknown until after his death, so he had no influence",
      "He persuaded the NAACP to give up the use of the courts"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which is the best argument that Black Power helped the struggle for equality?",
-    "options": [
-     "It persuaded Congress to pass the Civil Rights and Voting Rights Acts",
-     "It built pride and local services and spoke for people whom laws had missed",
-     "It united all campaigners behind one leader with a single clear programme",
-     "It won the support of the police and of most white voters in the suburbs"
     ],
     "answer": 1
    },
    {
-    "q": "Which is the best argument that it harmed the struggle?",
+    "q": "Which is the best argument that Black Power helped the struggle for equality?",
     "options": [
-     "It split the movement and cost it white support and money",
-     "It ended the vote for Black people in the Northern states",
-     "It made Martin Luther King give up the idea of non-violence",
-     "It persuaded the Supreme Court to bring segregation back"
+     "It built pride and local services and spoke for people whom laws had missed",
+     "It persuaded Congress to pass the Civil Rights and Voting Rights Acts",
+     "It united all campaigners behind one leader with a single clear programme",
+     "It won the support of the police and of most white voters in the suburbs"
     ],
     "answer": 0
+   },
+   {
+    "q": "Which is the best argument that it harmed the struggle?",
+    "options": [
+     "It ended the vote for Black people in the Northern states",
+     "It made Martin Luther King give up the idea of non-violence",
+     "It persuaded the Supreme Court to bring segregation back",
+     "It split the movement and cost it white support and money"
+    ],
+    "answer": 3
    },
    {
     "q": "How far were Malcolm X and King opposites?",
     "options": [
      "They agreed on method, but their aims had always been opposed",
      "They were rivals for the same post in the Nation of Islam",
-     "They were close friends who had planned each campaign together",
-     "They disagreed on method, but by 1965 their aims had come closer"
+     "They disagreed on method, but by 1965 their aims had come closer",
+     "They were close friends who had planned each campaign together"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Why is it misleading to date Black Power only from 1966?",
     "options": [
      "The slogan had been used by Lincoln in his speeches to soldiers",
-     "The Panthers had been founded by former slaves in the year 1866",
      "Garvey and Malcolm X had preached pride and self-reliance before",
+     "The Panthers had been founded by former slaves in the year 1866",
      "Carmichael had been elected to Congress on the idea in 1954"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How should the Black Panthers' violence be judged?",
-    "options": [
-     "The image of guns was false, as none of them had owned a weapon",
-     "The image of guns was real, but much of their work was social",
-     "They killed thousands of people and had no other kind of activity",
-     "They fought only in Vietnam and never within the United States"
     ],
     "answer": 1
    },
    {
-    "q": "Which evidence best supports the view that the state destroyed the Panthers?",
+    "q": "How should the Black Panthers' violence be judged?",
     "options": [
-     "FBI files show plans to divide, discredit and weaken them",
-     "FBI files show that the agency had never heard of them",
-     "Panther leaders were elected and then given safe seats",
-     "Panther leaders were paid by the state to stay at home"
+     "The image of guns was real, but much of their work was social",
+     "The image of guns was false, as none of them had owned a weapon",
+     "They killed thousands of people and had no other kind of activity",
+     "They fought only in Vietnam and never within the United States"
     ],
     "answer": 0
+   },
+   {
+    "q": "Which evidence best supports the view that the state destroyed the Panthers?",
+    "options": [
+     "FBI files show that the agency had never heard of them",
+     "Panther leaders were elected and then given safe seats",
+     "Panther leaders were paid by the state to stay at home",
+     "FBI files show plans to divide, discredit and weaken them"
+    ],
+    "answer": 3
    },
    {
     "q": "What does the Kerner Report suggest about the causes of the riots?",
     "options": [
      "Communist agents mattered more than racism, poverty or bad housing",
      "Hot weather mattered more than anything that the police had done",
-     "Black Power leaders had planned every one of the riots in advance",
-     "White racism and poverty mattered more than the work of agitators"
+     "White racism and poverty mattered more than the work of agitators",
+     "Black Power leaders had planned every one of the riots in advance"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which judgement is best supported?",
     "options": [
      "It won many laws but changed nothing in how Black Americans saw themselves",
-     "It won neither laws nor supporters and was soon completely forgotten",
      "It won few laws but changed how many Black Americans saw themselves",
+     "It won neither laws nor supporters and was soon completely forgotten",
      "It won complete equality for Black Americans by the end of the 1960s"
     ],
-    "answer": 2
+    "answer": 1
    }
   ]
  },
@@ -89594,506 +93157,506 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
    {
     "q": "Who ruled India on the spot for the British Crown?",
     "options": [
-     "The Viceroy",
      "The Maharajah",
      "The Lord Mayor",
-     "The Chief Justice"
+     "The Chief Justice",
+     "The Viceroy"
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "What was the \"jewel in the crown\"?",
     "options": [
      "The largest diamond mine in Bengal",
      "A medal given to Indian soldiers",
-     "The Viceroy's palace in the hills",
-     "A name for India in the British Empire"
+     "A name for India in the British Empire",
+     "The Viceroy's palace in the hills"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Where was a conference on Africa held in 1884 to 1885?",
     "options": [
      "London",
-     "Paris",
      "Berlin",
+     "Paris",
      "Brussels"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Who founded the company that ruled much of the Niger region?",
-    "options": [
-     "Sir William Mackinnon",
-     "Sir George Goldie",
-     "Cecil Rhodes",
-     "Lord Lugard"
     ],
     "answer": 1
    },
    {
-    "q": "What was the name of Rhodes's chartered company of 1889?",
+    "q": "Who founded the company that ruled much of the Niger region?",
     "options": [
-     "The British South Africa Company",
-     "The Imperial British East Africa Company",
-     "The Royal Niger Company",
-     "The East India Company"
+     "Sir George Goldie",
+     "Sir William Mackinnon",
+     "Cecil Rhodes",
+     "Lord Lugard"
     ],
     "answer": 0
+   },
+   {
+    "q": "What was the name of Rhodes's chartered company of 1889?",
+    "options": [
+     "The Imperial British East Africa Company",
+     "The Royal Niger Company",
+     "The East India Company",
+     "The British South Africa Company"
+    ],
+    "answer": 3
    },
    {
     "q": "Who really ruled Egypt for Britain from 1883 as Consul-General?",
     "options": [
      "Sir Garnet Wolseley",
      "Lord Lytton",
-     "Sir Bartle Frere",
-     "Sir Evelyn Baring (Lord Cromer)"
+     "Sir Evelyn Baring (Lord Cromer)",
+     "Sir Bartle Frere"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Who was Colonial Secretary from 1895 to 1903?",
     "options": [
      "Lord Curzon",
-     "Cecil Rhodes",
      "Joseph Chamberlain",
-     "Lord Milner"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Who became Prime Minister of the Cape Colony in 1890?",
-    "options": [
-     "Paul Kruger",
      "Cecil Rhodes",
-     "Jan Smuts",
-     "Alfred Milner"
+     "Lord Milner"
     ],
     "answer": 1
    },
    {
-    "q": "Which Viceroy divided Bengal in 1905?",
+    "q": "Who became Prime Minister of the Cape Colony in 1890?",
     "options": [
-     "Lord Curzon",
-     "Lord Minto",
-     "Lord Lytton",
-     "Lord Hardinge"
+     "Cecil Rhodes",
+     "Paul Kruger",
+     "Jan Smuts",
+     "Alfred Milner"
     ],
     "answer": 0
+   },
+   {
+    "q": "Which Viceroy divided Bengal in 1905?",
+    "options": [
+     "Lord Minto",
+     "Lord Lytton",
+     "Lord Hardinge",
+     "Lord Curzon"
+    ],
+    "answer": 3
    },
    {
     "q": "Which reforms of 1909 gave Indians a small role in councils?",
     "options": [
      "The Montagu-Chelmsford reforms",
      "The Curzon reforms",
-     "The Cromer reforms",
-     "The Morley-Minto reforms"
+     "The Morley-Minto reforms",
+     "The Cromer reforms"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What was a \"mandate\" after the First World War?",
     "options": [
      "A tax that was paid by each of the Dominions for the upkeep of the navy",
-     "A treaty that promised independence to the colonies within five years",
      "A former enemy territory run by a power on behalf of the League of Nations",
+     "A treaty that promised independence to the colonies within five years",
      "A vote by which the people of a colony chose their own governor"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which Act of 1931 gave the Dominions full power over their own laws?",
-    "options": [
-     "The Government of India Act",
-     "The Statute of Westminster",
-     "The Colonial Development Act",
-     "The Ottawa Agreement"
     ],
     "answer": 1
    },
    {
-    "q": "What was agreed at Ottawa in 1932?",
+    "q": "Which Act of 1931 gave the Dominions full power over their own laws?",
     "options": [
-     "Lower tariffs within the Empire than for other countries",
-     "Independence for all colonies with an elected parliament",
-     "A joint navy that would be based in the port of Sydney",
-     "A ban on trade between the colonies and the United States"
+     "The Statute of Westminster",
+     "The Government of India Act",
+     "The Colonial Development Act",
+     "The Ottawa Agreement"
     ],
     "answer": 0
+   },
+   {
+    "q": "What was agreed at Ottawa in 1932?",
+    "options": [
+     "Independence for all colonies with an elected parliament",
+     "A joint navy that would be based in the port of Sydney",
+     "A ban on trade between the colonies and the United States",
+     "Lower tariffs within the Empire than for other countries"
+    ],
+    "answer": 3
    },
    {
     "q": "What does \"decolonisation\" mean?",
     "options": [
      "The process by which settlers took over new lands",
      "The sale of colonies by one European power to another",
-     "The movement of people from Britain to the Dominions",
-     "The process by which colonies became independent"
+     "The process by which colonies became independent",
+     "The movement of people from Britain to the Dominions"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which Colonial Secretary sped up independence in Africa from 1959 to 1961?",
     "options": [
      "Joseph Chamberlain",
-     "Alan Lennox-Boyd",
      "Iain Macleod",
+     "Alan Lennox-Boyd",
      "Ernest Bevin"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which department in London was in charge of most colonies outside India?",
-    "options": [
-     "The Home Office",
-     "The Colonial Office",
-     "The Board of Trade",
-     "The War Office"
     ],
     "answer": 1
    },
    {
-    "q": "What was the title of the British official who usually headed a Crown colony?",
+    "q": "Which department in London was in charge of most colonies outside India?",
     "options": [
-     "Governor",
-     "Viceroy",
-     "Consul",
-     "President"
+     "The Colonial Office",
+     "The Home Office",
+     "The Board of Trade",
+     "The War Office"
     ],
     "answer": 0
+   },
+   {
+    "q": "What was the title of the British official who usually headed a Crown colony?",
+    "options": [
+     "Viceroy",
+     "Consul",
+     "President",
+     "Governor"
+    ],
+    "answer": 3
    },
    {
     "q": "What does \"indirect rule\" mean?",
     "options": [
      "Ruling from an office in London alone",
      "Ruling by the army without any courts",
-     "Ruling with help from other empires",
-     "Ruling through local chiefs and princes"
+     "Ruling through local chiefs and princes",
+     "Ruling with help from other empires"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which colony gained self-government as a Dominion in 1867?",
     "options": [
      "Australia",
-     "New Zealand",
      "Canada",
+     "New Zealand",
      "South Africa"
     ],
-    "answer": 2
+    "answer": 1
    },
    {
     "q": "What does \"trusteeship\" mean in colonial policy?",
     "options": [
-     "Holding land in a bank until its owners had paid off their debts",
      "Ruling on behalf of local people until they could rule themselves",
+     "Holding land in a bank until its owners had paid off their debts",
      "Sharing the rule of a colony equally between two great powers",
      "Giving a company the right to trade without paying any taxes"
     ],
-    "answer": 1
+    "answer": 0
    }
   ],
   "amber": [
    {
     "q": "What was \"informal empire\"?",
     "options": [
-     "Influence through trade, loans and naval power without direct rule",
      "Rule by a governor who had not been approved by Parliament",
      "Land that had been claimed by explorers but had no people in it",
-     "Colonies that had their own parliaments and their own kings"
+     "Colonies that had their own parliaments and their own kings",
+     "Influence through trade, loans and naval power without direct rule"
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "Which area is a good example of Britain's informal empire?",
     "options": [
      "Canada, where British soldiers had taken control of all the farms",
      "Bengal, where British officials collected taxes in every single village",
-     "Natal, where British settlers had set up a parliament of their own",
-     "Argentina, where British money built railways and bought beef and grain"
+     "Argentina, where British money built railways and bought beef and grain",
+     "Natal, where British settlers had set up a parliament of their own"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What was agreed at the Berlin Conference?",
     "options": [
      "Powers had to leave Africa within ten years and give the land to its rulers",
-     "Powers had to share all colonies equally and rule them through one parliament",
      "Powers had to show real occupation to claim land and had to inform the others",
+     "Powers had to share all colonies equally and rule them through one parliament",
      "Powers had to ask African rulers to vote on which country would govern them"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What were the main causes of the Scramble for Africa?",
-    "options": [
-     "A shortage of food in Europe, the end of all trade with Asia and orders from the Pope",
-     "Rivalry between powers, hopes of trade, strategic needs and action by men on the spot",
-     "A request by African rulers, the failure of the Suez Canal and a war with America",
-     "A treaty between Britain and Germany, a famine in India and a lack of sailors"
     ],
     "answer": 1
    },
    {
-    "q": "Why did governments like to use chartered companies?",
+    "q": "What were the main causes of the Scramble for Africa?",
     "options": [
-     "They extended British control at little cost to the taxpayer",
-     "They were run by African rulers who knew the local customs",
-     "They were forced by law to give all their profits to schools",
-     "They were able to declare war on France without any warning"
+     "Rivalry between powers, hopes of trade, strategic needs and action by men on the spot",
+     "A shortage of food in Europe, the end of all trade with Asia and orders from the Pope",
+     "A request by African rulers, the failure of the Suez Canal and a war with America",
+     "A treaty between Britain and Germany, a famine in India and a lack of sailors"
     ],
     "answer": 0
+   },
+   {
+    "q": "Why did governments like to use chartered companies?",
+    "options": [
+     "They were run by African rulers who knew the local customs",
+     "They were forced by law to give all their profits to schools",
+     "They were able to declare war on France without any warning",
+     "They extended British control at little cost to the taxpayer"
+    ],
+    "answer": 3
    },
    {
     "q": "What problem did chartered companies cause?",
     "options": [
      "They refused to trade and spent all their money on churches and hospitals",
      "They were so popular with Africans that the government closed them down",
-     "They sold their land to Germany as soon as it had been explored",
-     "They put profit first and often drew the government into wars and debts"
+     "They put profit first and often drew the government into wars and debts",
+     "They sold their land to Germany as soon as it had been explored"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What did Chamberlain mean by calling the colonies \"undeveloped estates\"?",
     "options": [
      "The colonies should be sold to the highest bidder at once",
-     "The colonies should be left to manage without any British help",
      "The state should invest in them to increase trade and welfare",
+     "The colonies should be left to manage without any British help",
      "The state should send all of the unemployed to live there"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did the Liberal governments after 1905 differ in imperial policy?",
-    "options": [
-     "They gave independence to all the colonies and brought the navy and army home",
-     "They gave self-government to the Boers and some reform in India but kept the Empire",
-     "They conquered large new areas of Africa and ended self-government in Canada",
-     "They handed the Empire over to private companies and closed the Colonial Office"
     ],
     "answer": 1
    },
    {
-    "q": "What was \"indirect rule\" as used by Lugard in Northern Nigeria?",
+    "q": "How did the Liberal governments after 1905 differ in imperial policy?",
     "options": [
-     "British officials governed through local rulers and customs",
-     "British officials governed by telegraph from offices in London",
-     "African rulers governed parts of Britain on behalf of the King",
-     "African voters elected the British officials who governed them"
+     "They gave self-government to the Boers and some reform in India but kept the Empire",
+     "They gave independence to all the colonies and brought the navy and army home",
+     "They conquered large new areas of Africa and ended self-government in Canada",
+     "They handed the Empire over to private companies and closed the Colonial Office"
     ],
     "answer": 0
+   },
+   {
+    "q": "What was \"indirect rule\" as used by Lugard in Northern Nigeria?",
+    "options": [
+     "British officials governed by telegraph from offices in London",
+     "African rulers governed parts of Britain on behalf of the King",
+     "African voters elected the British officials who governed them",
+     "British officials governed through local rulers and customs"
+    ],
+    "answer": 3
    },
    {
     "q": "What was \"dyarchy\" under the Act of 1919?",
     "options": [
      "Two Viceroys ruled together, one of them for Hindus and the other for Muslims",
      "Each province had two capitals, so that government could move with the seasons",
-     "Britain and France shared control of the ports, railways and customs of India",
-     "Some provincial subjects went to Indian ministers and others stayed with the Governor"
+     "Some provincial subjects went to Indian ministers and others stayed with the Governor",
+     "Britain and France shared control of the ports, railways and customs of India"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What did the Balfour Report of 1926 say about the Dominions?",
     "options": [
      "They were lower in status than Britain and had to obey laws made in London",
-     "They were to become republics and leave the Empire within a period of ten years",
      "They were equal in status to Britain and freely associated in the Commonwealth",
+     "They were to become republics and leave the Empire within a period of ten years",
      "They were to be joined together in a single state with its capital in Canada"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How much did government spend on colonial development before 1939?",
-    "options": [
-     "A great deal, as each colony was given its own steelworks",
-     "Little, as colonies were expected to pay their own way",
-     "Nothing, as all spending in the colonies was against the law",
-     "Most of its budget, as the army at home had been closed down"
     ],
     "answer": 1
    },
    {
-    "q": "Why did Britain hold on to much of its Empire after 1947?",
+    "q": "How much did government spend on colonial development before 1939?",
     "options": [
-     "Colonies such as Malaya earned dollars, and ministers believed that Britain was still a world power",
-     "Colonies such as India had asked it to stay, and the United Nations had voted against independence",
-     "It had no debts, and ministers wanted to spend their extra money on new schools in every colony",
-     "It had just won new land in Africa, and ministers planned to move the capital there after the war"
+     "Little, as colonies were expected to pay their own way",
+     "A great deal, as each colony was given its own steelworks",
+     "Nothing, as all spending in the colonies was against the law",
+     "Most of its budget, as the army at home had been closed down"
     ],
     "answer": 0
+   },
+   {
+    "q": "Why did Britain hold on to much of its Empire after 1947?",
+    "options": [
+     "Colonies such as India had asked it to stay, and the United Nations had voted against independence",
+     "It had no debts, and ministers wanted to spend their extra money on new schools in every colony",
+     "It had just won new land in Africa, and ministers planned to move the capital there after the war",
+     "Colonies such as Malaya earned dollars, and ministers believed that Britain was still a world power"
+    ],
+    "answer": 3
    },
    {
     "q": "What was the idea behind colonial development after 1945?",
     "options": [
      "To close down all farms and mines so that the people would move to Britain",
      "To give each colony the same income and services as people had in London",
-     "To prepare all of the colonies for union with the United States by 1950",
-     "To raise output and welfare in ways that would also help Britain's recovery"
+     "To raise output and welfare in ways that would also help Britain's recovery",
+     "To prepare all of the colonies for union with the United States by 1950"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What was the Central African Federation of 1953 to 1963?",
     "options": [
      "A union of Kenya, Uganda and Tanganyika, which Africans had asked for since 1945",
-     "A trade agreement between Ghana, Nigeria and France, which settlers had opposed",
      "A union of the two Rhodesias and Nyasaland, which Africans opposed as settler rule",
+     "A trade agreement between Ghana, Nigeria and France, which settlers had opposed",
      "A military alliance of all African states, which was led by South Africa and Egypt"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which best describes the forms of British rule by 1914?",
-    "options": [
-     "A single system in which every colony was governed by a Viceroy under the India Office",
-     "A mixture of Dominions, Crown colonies, protectorates, princely states and informal influence",
-     "A group of equal states that each sent members to sit in the Parliament at Westminster",
-     "A set of company lands in which the Crown had no legal power and kept no officials"
     ],
     "answer": 1
    },
    {
-    "q": "Why did Britain rely on collaboration with local elites?",
+    "q": "Which best describes the forms of British rule by 1914?",
     "options": [
-     "It had few officials and soldiers, and local allies made rule cheap and more accepted",
-     "It had promised the League of Nations in 1857 that only local people would hold power",
-     "It wanted to train the elites to take over the government of Britain at a later date",
-     "It had more officials than it could use, and local allies gave them a place to live"
+     "A mixture of Dominions, Crown colonies, protectorates, princely states and informal influence",
+     "A single system in which every colony was governed by a Viceroy under the India Office",
+     "A group of equal states that each sent members to sit in the Parliament at Westminster",
+     "A set of company lands in which the Crown had no legal power and kept no officials"
     ],
     "answer": 0
+   },
+   {
+    "q": "Why did Britain rely on collaboration with local elites?",
+    "options": [
+     "It had promised the League of Nations in 1857 that only local people would hold power",
+     "It wanted to train the elites to take over the government of Britain at a later date",
+     "It had more officials than it could use, and local allies gave them a place to live",
+     "It had few officials and soldiers, and local allies made rule cheap and more accepted"
+    ],
+    "answer": 3
    },
    {
     "q": "How did technology help Britain to govern?",
     "options": [
      "Radio and aircraft allowed all orders to come from London by 1857",
      "Machine tools let every colony build its own army and its own navy",
-     "Printing presses stopped the spread of news about protests in India",
-     "Telegraphs, steamships and railways sped up orders, troops and trade"
+     "Telegraphs, steamships and railways sped up orders, troops and trade",
+     "Printing presses stopped the spread of news about protests in India"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What was the theory of \"gentlemanly capitalism\"?",
     "options": [
      "Factory owners in the north drove expansion more than bankers in the City did",
-     "Explorers from noble families paid for all of the colonies from their own wealth",
      "Landed and City of London interests drove expansion more than factory owners did",
+     "Explorers from noble families paid for all of the colonies from their own wealth",
      "Colonial farmers were asked to behave politely in their dealings with merchants"
     ],
-    "answer": 2
+    "answer": 1
    },
    {
     "q": "What were the Colonial Development and Welfare Acts of 1940 and 1945 meant to do?",
     "options": [
-     "Make the colonies pay the full cost of the two World Wars",
      "Spend British money on services and growth in the colonies",
+     "Make the colonies pay the full cost of the two World Wars",
      "Hand over all colonial land to large companies in Britain",
      "Send all unemployed British workers to farms in the colonies"
     ],
-    "answer": 1
+    "answer": 0
    }
   ],
   "red": [
    {
     "q": "Was the British Empire in this period built by trade or by strategy?",
     "options": [
-     "Both: trade created interests, and governments acted most readily to protect the route to India",
      "Only by trade: governments never spent money or sent soldiers to protect any strategic point",
      "Only by strategy: British merchants had no interest in Africa or Asia until after the year 1890",
-     "Neither: the colonies had all been left to Britain in the wills of explorers and missionaries"
+     "Neither: the colonies had all been left to Britain in the wills of explorers and missionaries",
+     "Both: trade created interests, and governments acted most readily to protect the route to India"
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "What does the idea of the \"man on the spot\" suggest?",
     "options": [
      "London planned each step, and local officials had no influence at all",
      "African rulers chose which officials would be sent to their lands",
-     "Newspapers decided policy, and ministers read about it afterwards",
-     "Local officials and traders often led policy, and London followed"
+     "Local officials and traders often led policy, and London followed",
+     "Newspapers decided policy, and ministers read about it afterwards"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Why did Robinson and Gallagher stress Egypt and strategy?",
     "options": [
      "They argued that British industry needed Egypt as the largest market for its cotton goods",
-     "They argued that ordinary voters had forced ministers to conquer the whole of North Africa",
      "They argued that crises on the edge of empire drew Britain in to protect routes to India",
+     "They argued that ordinary voters had forced ministers to conquer the whole of North Africa",
      "They argued that Britain had never had any plans or interests outside Egypt and the Sudan"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which argument best supports the view that expansion after 1870 was defensive?",
-    "options": [
-     "Britain claimed land only after it had been attacked by Africans",
-     "Britain often claimed land to keep out France, Germany or Russia",
-     "Britain claimed no new land at all in Africa or Asia after 1870",
-     "Britain claimed land only where nobody else wanted to trade or settle"
     ],
     "answer": 1
    },
    {
-    "q": "How far was British policy between the wars one of \"concession and control\"?",
+    "q": "Which argument best supports the view that expansion after 1870 was defensive?",
     "options": [
-     "Reforms offered a share of power but kept the key matters in British hands",
-     "Reforms gave away all power at once but kept British flags on public buildings",
-     "No reforms were made, since all protest was met only with military force",
-     "No control was kept, since the army had been brought home from every colony"
+     "Britain often claimed land to keep out France, Germany or Russia",
+     "Britain claimed land only after it had been attacked by Africans",
+     "Britain claimed no new land at all in Africa or Asia after 1870",
+     "Britain claimed land only where nobody else wanted to trade or settle"
     ],
     "answer": 0
+   },
+   {
+    "q": "How far was British policy between the wars one of \"concession and control\"?",
+    "options": [
+     "Reforms gave away all power at once but kept British flags on public buildings",
+     "No reforms were made, since all protest was met only with military force",
+     "No control was kept, since the army had been brought home from every colony",
+     "Reforms offered a share of power but kept the key matters in British hands"
+    ],
+    "answer": 3
    },
    {
     "q": "What best explains the speed of decolonisation after 1957?",
     "options": [
      "Nationalist pressure had ended, so that Britain could leave without fear of any violence",
      "British voters had forced each government to leave by voting for anti-colonial parties",
-     "The United States had bought the colonies and had fixed a date for each to be given up",
-     "Nationalist pressure met a British government that judged the cost of staying to be too high"
+     "Nationalist pressure met a British government that judged the cost of staying to be too high",
+     "The United States had bought the colonies and had fixed a date for each to be given up"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Why was independence harder in colonies with many white settlers?",
     "options": [
      "Settlers wanted majority rule, but African leaders were against it",
-     "Settlers were all citizens of France and refused to obey London",
      "Settlers held the best land and power and resisted majority rule",
+     "Settlers were all citizens of France and refused to obey London",
      "Settlers had already left, so that nobody was able to run elections"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which best describes change in the way the Empire was governed from 1857 to 1965?",
-    "options": [
-     "A steady move from consultation to command, with local councils abolished by 1947",
-     "A slow move from command to consultation, though force remained in use to the end",
-     "A sudden change in 1914, after which all colonies had elected governments",
-     "No change of any kind, since the methods of 1857 were still in use in 1965"
     ],
     "answer": 1
    },
    {
-    "q": "Which was the most important turning point in imperial government?",
+    "q": "Which best describes change in the way the Empire was governed from 1857 to 1965?",
     "options": [
-     "1947, because the loss of India removed the centre around which the rest had been organised",
-     "1884, because the Berlin Conference gave every African colony its own elected parliament",
-     "1919, because the Treaty of Versailles took away most of the lands that Britain had held",
-     "1902, because the end of the Boer War led Britain to give up the policy of white Dominions"
+     "A slow move from command to consultation, though force remained in use to the end",
+     "A steady move from consultation to command, with local councils abolished by 1947",
+     "A sudden change in 1914, after which all colonies had elected governments",
+     "No change of any kind, since the methods of 1857 were still in use in 1965"
     ],
     "answer": 0
+   },
+   {
+    "q": "Which was the most important turning point in imperial government?",
+    "options": [
+     "1884, because the Berlin Conference gave every African colony its own elected parliament",
+     "1919, because the Treaty of Versailles took away most of the lands that Britain had held",
+     "1902, because the end of the Boer War led Britain to give up the policy of white Dominions",
+     "1947, because the loss of India removed the centre around which the rest had been organised"
+    ],
+    "answer": 3
    },
    {
     "q": "How far was the Empire run by \"men on the spot\"?",
     "options": [
      "They took all decisions throughout the period, and London learned of new colonies from the newspapers",
      "They never acted without written orders, and so every advance in Africa had been planned in London",
-     "They had influence only after 1945, when London lost interest in the government of its African colonies",
-     "They often took the lead before the telegraph and in frontier crises, but London kept the power to stop them"
+     "They often took the lead before the telegraph and in frontier crises, but London kept the power to stop them",
+     "They had influence only after 1945, when London lost interest in the government of its African colonies"
     ],
-    "answer": 3
+    "answer": 2
    }
   ]
  },
@@ -90103,506 +93666,506 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
    {
     "q": "Which nationalist officer led the revolt in Egypt in 1881 to 1882?",
     "options": [
-     "The Mahdi",
      "Arabi Pasha",
+     "The Mahdi",
      "Khedive Ismail",
      "Sultan Barghash"
     ],
-    "answer": 1
+    "answer": 0
    },
    {
     "q": "Which African people defeated a British force at Isandlwana in 1879?",
     "options": [
-     "The Zulu",
      "The Asante",
      "The Ndebele",
-     "The Sotho"
+     "The Sotho",
+     "The Zulu"
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "Who were the Boers?",
     "options": [
      "British miners who had settled on the Gold Coast",
      "African farmers who lived north of the Zambezi",
-     "French traders who controlled the port of Durban",
-     "Descendants of Dutch settlers in southern Africa"
+     "Descendants of Dutch settlers in southern Africa",
+     "French traders who controlled the port of Durban"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Who was President of the Transvaal in the 1890s?",
     "options": [
      "Louis Botha",
-     "Jan Smuts",
      "Paul Kruger",
+     "Jan Smuts",
      "Leander Jameson"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "At which battle did Kitchener defeat the Mahdi's successor in 1898?",
-    "options": [
-     "Isandlwana",
-     "Omdurman",
-     "Spion Kop",
-     "Tel-el-Kebir"
     ],
     "answer": 1
    },
    {
-    "q": "Which city saw a massacre at the Jallianwala Bagh in April 1919?",
+    "q": "At which battle did Kitchener defeat the Mahdi's successor in 1898?",
     "options": [
-     "Amritsar",
-     "Lucknow",
-     "Lahore",
-     "Karachi"
+     "Omdurman",
+     "Isandlwana",
+     "Spion Kop",
+     "Tel-el-Kebir"
     ],
     "answer": 0
+   },
+   {
+    "q": "Which city saw a massacre at the Jallianwala Bagh in April 1919?",
+    "options": [
+     "Lucknow",
+     "Lahore",
+     "Karachi",
+     "Amritsar"
+    ],
+    "answer": 3
    },
    {
     "q": "What does \"satyagraha\" mean?",
     "options": [
      "Home rule within a year",
      "War of the holy cause",
-     "Land for the farmers",
-     "Truth force, or soul force"
+     "Truth force, or soul force",
+     "Land for the farmers"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "To which place on the coast did Gandhi march in 1930?",
     "options": [
      "Goa",
-     "Karachi",
      "Dandi",
+     "Karachi",
      "Madras"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What was the name of the campaign launched by Congress in August 1942?",
-    "options": [
-     "Non-cooperation",
-     "Quit India",
-     "Direct Action",
-     "Home Rule"
     ],
     "answer": 1
    },
    {
-    "q": "Which African colony became independent as Ghana in 1957?",
+    "q": "What was the name of the campaign launched by Congress in August 1942?",
     "options": [
-     "The Gold Coast",
-     "Nigeria",
-     "Kenya",
-     "Uganda"
+     "Quit India",
+     "Non-cooperation",
+     "Direct Action",
+     "Home Rule"
     ],
     "answer": 0
+   },
+   {
+    "q": "Which African colony became independent as Ghana in 1957?",
+    "options": [
+     "Nigeria",
+     "Kenya",
+     "Uganda",
+     "The Gold Coast"
+    ],
+    "answer": 3
    },
    {
     "q": "Who led Ghana to independence?",
     "options": [
      "Jomo Kenyatta",
      "Julius Nyerere",
-     "Nnamdi Azikiwe",
-     "Kwame Nkrumah"
+     "Kwame Nkrumah",
+     "Nnamdi Azikiwe"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "In which colony did Britain fight Communist rebels from 1948 to 1960?",
     "options": [
      "Burma",
-     "Hong Kong",
      "Malaya",
+     "Hong Kong",
      "Ceylon"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Who declared Rhodesia independent without British consent in 1965?",
-    "options": [
-     "Roy Welensky",
-     "Ian Smith",
-     "Hendrik Verwoerd",
-     "Joshua Nkomo"
     ],
     "answer": 1
    },
    {
-    "q": "On which Mediterranean island did EOKA fight the British?",
+    "q": "Who declared Rhodesia independent without British consent in 1965?",
     "options": [
-     "Cyprus",
-     "Malta",
-     "Crete",
-     "Sicily"
+     "Ian Smith",
+     "Roy Welensky",
+     "Hendrik Verwoerd",
+     "Joshua Nkomo"
     ],
     "answer": 0
+   },
+   {
+    "q": "On which Mediterranean island did EOKA fight the British?",
+    "options": [
+     "Malta",
+     "Crete",
+     "Sicily",
+     "Cyprus"
+    ],
+    "answer": 3
    },
    {
     "q": "Which organisation, founded in 1885, led the campaign for Indian self-rule?",
     "options": [
      "The Muslim League",
      "The Swaraj Party",
-     "The Servants of India",
-     "The Indian National Congress"
+     "The Indian National Congress",
+     "The Servants of India"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Who led the Muslim League and called for Pakistan?",
     "options": [
      "Jawaharlal Nehru",
-     "Mohandas Gandhi",
      "Muhammad Ali Jinnah",
+     "Mohandas Gandhi",
      "Subhas Chandra Bose"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which city hosted the Pan-African Congress of 1945?",
-    "options": [
-     "Accra",
-     "Manchester",
-     "London",
-     "Nairobi"
     ],
     "answer": 1
    },
    {
-    "q": "In which colony did the Morant Bay rebellion take place in 1865?",
+    "q": "Which city hosted the Pan-African Congress of 1945?",
     "options": [
-     "Jamaica",
-     "Trinidad",
-     "Barbados",
-     "Ceylon"
+     "Manchester",
+     "Accra",
+     "London",
+     "Nairobi"
     ],
     "answer": 0
+   },
+   {
+    "q": "In which colony did the Morant Bay rebellion take place in 1865?",
+    "options": [
+     "Trinidad",
+     "Barbados",
+     "Ceylon",
+     "Jamaica"
+    ],
+    "answer": 3
    },
    {
     "q": "Which party did Nkrumah found in 1949?",
     "options": [
      "The African National Congress",
      "The Kenya African Union",
-     "The United Gold Coast Convention",
-     "The Convention People's Party"
+     "The Convention People's Party",
+     "The United Gold Coast Convention"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Who led the Mahdist state in the Sudan after the Mahdi's death in 1885?",
     "options": [
      "The Khedive",
-     "Arabi Pasha",
      "The Khalifa",
+     "Arabi Pasha",
      "Zaghlul"
     ],
-    "answer": 2
+    "answer": 1
    }
   ],
   "amber": [
    {
     "q": "Why did the First Boer War of 1880 to 1881 break out?",
     "options": [
-     "The Zulus had asked the Boers to help them to drive the British out",
      "The Transvaal wanted back the independence that it had lost in 1877",
+     "The Zulus had asked the Boers to help them to drive the British out",
      "The Boers wanted to take the Suez Canal from the British by force",
      "The British had promised the gold mines to the Germans in 1877"
     ],
-    "answer": 1
+    "answer": 0
    },
    {
     "q": "How were African peoples in southern Africa affected by expansion?",
     "options": [
-     "They lost land and independence and became a source of cheap labour",
      "They gained land and the vote and became the owners of the diamond mines",
      "They were hardly affected, as the settlers never went beyond the coast",
-     "They were all moved to other colonies, so that the land was left empty"
+     "They were all moved to other colonies, so that the land was left empty",
+     "They lost land and independence and became a source of cheap labour"
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "What were the main causes of the Boer War in 1899?",
     "options": [
      "Diamonds, the rights of the Zulu, Gladstone's pressure and Rhodes's death",
      "A German invasion, the end of trade, a famine and Kruger's visit to London",
-     "A quarrel over the Suez Canal, new taxes on cotton and the death of Gordon",
-     "Gold, the rights of Uitlanders, Milner's pressure and Kruger's refusal to bend"
+     "Gold, the rights of Uitlanders, Milner's pressure and Kruger's refusal to bend",
+     "A quarrel over the Suez Canal, new taxes on cotton and the death of Gordon"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "How did Kitchener fight the guerrilla war?",
     "options": [
      "He offered free land, closed the camps and sent his soldiers home",
-     "He bombed the cities, blocked the ports and used poison gas",
      "He burned farms, built blockhouses and moved families into camps",
+     "He bombed the cities, blocked the ports and used poison gas",
      "He armed the Zulu, left the towns and waited for the Boers to give up"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why did the partition of Bengal in 1905 cause protest?",
-    "options": [
-     "It moved the whole population of Calcutta to the west of India",
-     "It seemed meant to divide Hindus and Muslims and weaken nationalism",
-     "It gave the province its own parliament, which the princes opposed",
-     "It raised the price of British cloth, which most Indians wanted to buy"
     ],
     "answer": 1
    },
    {
-    "q": "What was the swadeshi movement?",
+    "q": "Why did the partition of Bengal in 1905 cause protest?",
     "options": [
-     "A boycott of British goods in favour of Indian ones",
-     "A plan to send Indian students to London universities",
-     "A religious society that wanted to restore the Mughals",
-     "A police force that was recruited by Congress leaders"
+     "It seemed meant to divide Hindus and Muslims and weaken nationalism",
+     "It moved the whole population of Calcutta to the west of India",
+     "It gave the province its own parliament, which the princes opposed",
+     "It raised the price of British cloth, which most Indians wanted to buy"
     ],
     "answer": 0
+   },
+   {
+    "q": "What was the swadeshi movement?",
+    "options": [
+     "A plan to send Indian students to London universities",
+     "A religious society that wanted to restore the Mughals",
+     "A police force that was recruited by Congress leaders",
+     "A boycott of British goods in favour of Indian ones"
+    ],
+    "answer": 3
    },
    {
     "q": "Why did Gandhi choose salt as the issue for his campaign in 1930?",
     "options": [
      "Salt was the most valuable export that India sold abroad",
      "Only rich merchants used salt, so that few would be hurt",
-     "The salt works belonged to the Indian princes alone",
-     "The tax hit everyone, rich or poor, Hindu or Muslim"
+     "The tax hit everyone, rich or poor, Hindu or Muslim",
+     "The salt works belonged to the Indian princes alone"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "How did the British respond to Quit India?",
     "options": [
      "They opened talks with Gandhi and promised to leave when the war ended",
-     "They withdrew their forces from Bihar and let Congress govern the province",
      "They arrested the leaders within hours and used troops to crush the revolt",
+     "They withdrew their forces from Bihar and let Congress govern the province",
      "They took no action until 1944, as they feared a rising in the Indian Army"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did nationalism develop in Africa before 1945?",
-    "options": [
-     "Rapidly, so that most of the colonies had driven out the British by 1930",
-     "Slowly, through educated groups, newspapers, unions and returning soldiers",
-     "Not at all, as there were no schools, towns or newspapers anywhere in Africa",
-     "Only among white settlers, who wanted to join with Germany against Britain"
     ],
     "answer": 1
    },
    {
-    "q": "Why did the riots in Accra in 1948 matter?",
+    "q": "How did nationalism develop in Africa before 1945?",
     "options": [
-     "They pushed Britain to speed up reform in the Gold Coast",
-     "They led Britain to give up the whole of West Africa at once",
-     "They forced Nkrumah to leave politics and to move to Kenya",
-     "They persuaded settlers to take control of the government"
+     "Slowly, through educated groups, newspapers, unions and returning soldiers",
+     "Rapidly, so that most of the colonies had driven out the British by 1930",
+     "Not at all, as there were no schools, towns or newspapers anywhere in Africa",
+     "Only among white settlers, who wanted to join with Germany against Britain"
     ],
     "answer": 0
+   },
+   {
+    "q": "Why did the riots in Accra in 1948 matter?",
+    "options": [
+     "They led Britain to give up the whole of West Africa at once",
+     "They forced Nkrumah to leave politics and to move to Kenya",
+     "They persuaded settlers to take control of the government",
+     "They pushed Britain to speed up reform in the Gold Coast"
+    ],
+    "answer": 3
    },
    {
     "q": "Why did Britain fight in Malaya?",
     "options": [
      "It wanted to protect the Suez Canal and to stop Nasser",
      "It wanted to keep India and to stop the Muslim League",
-     "It wanted to win back Singapore, which was held by Japan",
-     "It wanted to protect rubber and tin and to stop Communism"
+     "It wanted to protect rubber and tin and to stop Communism",
+     "It wanted to win back Singapore, which was held by Japan"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What methods were used against the rebels in Malaya?",
     "options": [
      "Dropping nuclear weapons, closing the ports and refusing to talk about any form of independence",
-     "Giving the country to the Communists in the north and keeping only the city of Singapore",
      "Moving villagers to guarded settlements, winning \"hearts and minds\" and promising independence",
+     "Giving the country to the Communists in the north and keeping only the city of Singapore",
      "Bringing in Japanese troops, ending elections and sending all Chinese people back to China"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why was Rhodesia such a problem for Harold Wilson?",
-    "options": [
-     "African nationalists refused independence, and the settlers wanted to go home",
-     "White settlers refused majority rule, and sanctions failed to bring them down",
-     "It had joined the Soviet side in the Cold War, and the USA wanted to invade it",
-     "It had refused to trade with South Africa, and British firms there had closed"
     ],
     "answer": 1
    },
    {
-    "q": "What was Pan-Africanism?",
+    "q": "Why was Rhodesia such a problem for Harold Wilson?",
     "options": [
-     "The belief that people of African descent shared a cause and should unite against colonial rule",
-     "The belief that all of Africa should be placed under one governor who was chosen in London",
-     "The belief that African colonies should join together with the white settlers of the south",
-     "The belief that Africans should return to the religions and tools of the time before trade"
+     "White settlers refused majority rule, and sanctions failed to bring them down",
+     "African nationalists refused independence, and the settlers wanted to go home",
+     "It had joined the Soviet side in the Cold War, and the USA wanted to invade it",
+     "It had refused to trade with South Africa, and British firms there had closed"
     ],
     "answer": 0
+   },
+   {
+    "q": "What was Pan-Africanism?",
+    "options": [
+     "The belief that all of Africa should be placed under one governor who was chosen in London",
+     "The belief that African colonies should join together with the white settlers of the south",
+     "The belief that Africans should return to the religions and tools of the time before trade",
+     "The belief that people of African descent shared a cause and should unite against colonial rule"
+    ],
+    "answer": 3
    },
    {
     "q": "Why was the Wafd important in Egypt after 1918?",
     "options": [
      "It led armed attacks on the canal and forced Britain out in 1922",
      "It ran the country for Britain and put down the protests of 1922",
-     "It joined Egypt to the Sudan and set up a republic there in 1922",
-     "It led mass protest for independence and won concessions in 1922"
+     "It led mass protest for independence and won concessions in 1922",
+     "It joined Egypt to the Sudan and set up a republic there in 1922"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Why did Indian nationalism become a mass movement after 1919?",
     "options": [
      "War, Amritsar and Gandhi's armed bands drew in soldiers and princes",
-     "A new law gave every adult in India the vote for a national parliament",
      "War, Amritsar and Gandhi's simple methods drew in peasants and women",
+     "A new law gave every adult in India the vote for a national parliament",
      "The Viceroy asked Congress to organise the villages for the next war"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why were African resistance movements before 1914 usually defeated?",
-    "options": [
-     "They were often well armed, but had no wish to keep their land",
-     "They were often local and divided, and faced modern weapons",
-     "They were united across Africa, but had no leaders of any kind",
-     "They were paid by Germany, which ended its help without warning"
     ],
     "answer": 1
    },
    {
-    "q": "Why did British officials often negotiate with leaders whom they had jailed?",
+    "q": "Why were African resistance movements before 1914 usually defeated?",
     "options": [
-     "Only leaders with mass support could make a settlement last",
-     "Only leaders who had been in jail were allowed to be ministers",
-     "Only leaders with money could pay for the cost of elections",
-     "Only leaders from royal families were trusted by the settlers"
+     "They were often local and divided, and faced modern weapons",
+     "They were often well armed, but had no wish to keep their land",
+     "They were united across Africa, but had no leaders of any kind",
+     "They were paid by Germany, which ended its help without warning"
     ],
     "answer": 0
+   },
+   {
+    "q": "Why did British officials often negotiate with leaders whom they had jailed?",
+    "options": [
+     "Only leaders who had been in jail were allowed to be ministers",
+     "Only leaders with money could pay for the cost of elections",
+     "Only leaders from royal families were trusted by the settlers",
+     "Only leaders with mass support could make a settlement last"
+    ],
+    "answer": 3
    },
    {
     "q": "How did education help nationalism to grow?",
     "options": [
      "Western-educated lawyers, teachers and clerks were made to serve as soldiers in the frontier wars",
      "Village schools taught children in secret to make weapons for use against the colonial officials",
-     "Mission schools refused to teach any English, so that pupils turned to other European countries",
-     "Western-educated lawyers, teachers and clerks used British ideas of liberty against British rule"
+     "Western-educated lawyers, teachers and clerks used British ideas of liberty against British rule",
+     "Mission schools refused to teach any English, so that pupils turned to other European countries"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Why did the British divide opponents so often along lines of religion or people?",
     "options": [
      "It followed the wish of all of the nationalist movements",
-     "It was ordered by the League of Nations in its mandates",
      "It weakened united opposition and gave Britain local allies",
+     "It was ordered by the League of Nations in its mandates",
      "It saved Britain from having to keep any troops abroad"
     ],
-    "answer": 2
+    "answer": 1
    }
   ],
   "red": [
    {
     "q": "How strong was resistance to British rule before 1890?",
     "options": [
-     "Very weak, as most peoples had asked to join the Empire and had never fought against it",
      "Often fierce, but local, and usually beaten by better weapons and by alliances with rivals",
+     "Very weak, as most peoples had asked to join the Empire and had never fought against it",
      "Always successful, as British forces lost every battle in Africa and Asia during the period",
      "Well coordinated, as all the peoples of Africa had joined together in a single large army"
     ],
-    "answer": 1
+    "answer": 0
    },
    {
     "q": "How serious were challenges to British rule by 1914?",
     "options": [
-     "Growing, but still scattered, and British control was not in immediate danger",
      "So serious that British troops had already left both India and Egypt by 1912",
      "Absent, since there had been no protests in any colony since the year 1890",
-     "Serious only in Canada and Australia, which had both declared independence"
+     "Serious only in Canada and Australia, which had both declared independence",
+     "Growing, but still scattered, and British control was not in immediate danger"
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "What best explains why nationalism was stronger in India than in Africa before 1945?",
     "options": [
      "India had been part of the Empire for a shorter time and had never had any British troops",
      "India had no religious or regional divisions, while Africa was made up of many different peoples",
-     "India had been promised independence in 1858, while Africa had been promised nothing at all",
-     "India had an older national movement, a larger educated class and limited elected bodies"
+     "India had an older national movement, a larger educated class and limited elected bodies",
+     "India had been promised independence in 1858, while Africa had been promised nothing at all"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "How far was British withdrawal peaceful?",
     "options": [
      "Always orderly, as no British soldiers were used in any colony after 1947",
-     "Always violent, as each colony won its freedom only after a long civil war",
      "Often orderly in West Africa, but violent in Kenya, Cyprus, Malaya and Aden",
+     "Always violent, as each colony won its freedom only after a long civil war",
      "Orderly in Kenya and Malaya, but there was a long war in Ghana and Nigeria"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How important were nationalist leaders to the end of Empire?",
-    "options": [
-     "They had little support and were chosen for the task by British governors",
-     "They gave protest organisation and a voice that Britain could bargain with",
-     "They were important only in India, since Africa had no nationalist parties",
-     "They delayed independence, since most of them wanted to stay in the Empire"
     ],
     "answer": 1
    },
    {
-    "q": "Was violent or peaceful opposition more effective from 1857 to 1965?",
+    "q": "How important were nationalist leaders to the end of Empire?",
     "options": [
-     "Mass peaceful pressure usually won more, but violence raised the cost of staying in places such as Palestine and Kenya",
-     "Violence always won at once, and peaceful protest never led Britain to change any law or policy in the whole period",
-     "Peaceful protest was never tried before 1957, so that no fair comparison between the two methods can be made",
-     "Both failed in every colony, and independence came only because Britain had decided on it long before 1857"
+     "They gave protest organisation and a voice that Britain could bargain with",
+     "They had little support and were chosen for the task by British governors",
+     "They were important only in India, since Africa had no nationalist parties",
+     "They delayed independence, since most of them wanted to stay in the Empire"
     ],
     "answer": 0
+   },
+   {
+    "q": "Was violent or peaceful opposition more effective from 1857 to 1965?",
+    "options": [
+     "Violence always won at once, and peaceful protest never led Britain to change any law or policy in the whole period",
+     "Peaceful protest was never tried before 1957, so that no fair comparison between the two methods can be made",
+     "Both failed in every colony, and independence came only because Britain had decided on it long before 1857",
+     "Mass peaceful pressure usually won more, but violence raised the cost of staying in places such as Palestine and Kenya"
+    ],
+    "answer": 3
    },
    {
     "q": "How did opposition change over the period?",
     "options": [
      "From organised national movements seeking power towards local resistance to conquest",
      "From peaceful petitions in 1857 towards full-scale wars between large national armies by 1965",
-     "From movements led by women and peasants towards movements led only by princes and chiefs",
-     "From mostly local resistance to conquest towards organised national movements seeking power"
+     "From mostly local resistance to conquest towards organised national movements seeking power",
+     "From movements led by women and peasants towards movements led only by princes and chiefs"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Why did the same methods work in the Gold Coast but not in Rhodesia?",
     "options": [
      "A powerful navy in Rhodesia protected all the nationalists",
-     "A lack of towns in the Gold Coast stopped all the protests",
      "A powerful settler minority in Rhodesia blocked majority rule",
+     "A lack of towns in the Gold Coast stopped all the protests",
      "A lack of schools in the Gold Coast pleased its governors"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How should 1857 be compared with later opposition?",
-    "options": [
-     "It was a peaceful campaign, and later movements copied its boycotts and its mass marches",
-     "It was the most dangerous armed revolt, but it had no single national programme or leadership",
-     "It was a small local riot, and had no effect on the way that later governments treated India",
-     "It was led by Western-educated lawyers, who went on to found the Congress in the same year"
     ],
     "answer": 1
    },
    {
-    "q": "Which best explains why opposition succeeded after 1945?",
+    "q": "How should 1857 be compared with later opposition?",
     "options": [
-     "Stronger movements faced a weaker Britain in a world that was hostile to empire",
-     "Weaker movements faced a stronger Britain in a world that admired its empire",
-     "Movements had for the first time gained better weapons than the British army",
-     "Movements agreed in 1945 to act together under a single leader based in India"
+     "It was the most dangerous armed revolt, but it had no single national programme or leadership",
+     "It was a peaceful campaign, and later movements copied its boycotts and its mass marches",
+     "It was a small local riot, and had no effect on the way that later governments treated India",
+     "It was led by Western-educated lawyers, who went on to found the Congress in the same year"
     ],
     "answer": 0
+   },
+   {
+    "q": "Which best explains why opposition succeeded after 1945?",
+    "options": [
+     "Weaker movements faced a stronger Britain in a world that admired its empire",
+     "Movements had for the first time gained better weapons than the British army",
+     "Movements agreed in 1945 to act together under a single leader based in India",
+     "Stronger movements faced a weaker Britain in a world that was hostile to empire"
+    ],
+    "answer": 3
    }
   ]
  },
@@ -90613,201 +94176,201 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
     "q": "Which explorer and missionary called for \"Christianity, commerce and civilisation\"?",
     "options": [
      "Henry Stanley",
-     "Richard Burton",
      "David Livingstone",
+     "Richard Burton",
      "John Speke"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What did Kitchener use to hold Boer civilians?",
-    "options": [
-     "Prison ships",
-     "Concentration camps",
-     "Farm schools",
-     "Trading posts"
     ],
     "answer": 1
    },
    {
-    "q": "Who exposed conditions in the camps to the British public?",
+    "q": "What did Kitchener use to hold Boer civilians?",
     "options": [
-     "Emily Hobhouse",
-     "Beatrice Webb",
-     "Florence Nightingale",
-     "Millicent Fawcett"
+     "Concentration camps",
+     "Prison ships",
+     "Farm schools",
+     "Trading posts"
     ],
     "answer": 0
+   },
+   {
+    "q": "Who exposed conditions in the camps to the British public?",
+    "options": [
+     "Beatrice Webb",
+     "Florence Nightingale",
+     "Millicent Fawcett",
+     "Emily Hobhouse"
+    ],
+    "answer": 3
    },
    {
     "q": "Who wrote \"Imperialism: A Study\" in 1902?",
     "options": [
      "Rudyard Kipling",
      "Joseph Chamberlain",
-     "H. G. Wells",
-     "J. A. Hobson"
+     "J. A. Hobson",
+     "H. G. Wells"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Who wrote the poem \"The White Man's Burden\"?",
     "options": [
      "Alfred Tennyson",
-     "W. E. Henley",
      "Rudyard Kipling",
+     "W. E. Henley",
      "Thomas Hardy"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which day was celebrated in schools on Queen Victoria's birthday from 1902?",
-    "options": [
-     "Mafeking Day",
-     "Empire Day",
-     "Jubilee Day",
-     "Trafalgar Day"
     ],
     "answer": 1
    },
    {
-    "q": "Which youth movement did Baden-Powell begin in 1908?",
+    "q": "Which day was celebrated in schools on Queen Victoria's birthday from 1902?",
     "options": [
-     "The Boy Scouts",
-     "The Boys' Brigade",
-     "The Church Lads",
-     "The Army Cadets"
+     "Empire Day",
+     "Mafeking Day",
+     "Jubilee Day",
+     "Trafalgar Day"
     ],
     "answer": 0
+   },
+   {
+    "q": "Which youth movement did Baden-Powell begin in 1908?",
+    "options": [
+     "The Boys' Brigade",
+     "The Church Lads",
+     "The Army Cadets",
+     "The Boy Scouts"
+    ],
+    "answer": 3
    },
    {
     "q": "Where was the great Empire Exhibition of 1924 to 1925 held?",
     "options": [
      "Crystal Palace",
      "Glasgow",
-     "Earl's Court",
-     "Wembley"
+     "Wembley",
+     "Earl's Court"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which ship brought West Indian migrants to Tilbury in June 1948?",
     "options": [
      "The Queen Mary",
-     "The Mayflower",
      "The Empire Windrush",
+     "The Mayflower",
      "The Ark Royal"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which law of 1962 limited migration to Britain?",
-    "options": [
-     "The British Nationality Act",
-     "The Commonwealth Immigrants Act",
-     "The Race Relations Act",
-     "The Colonial Welfare Act"
     ],
     "answer": 1
    },
    {
-    "q": "What name is given to Western ideas that pictured Eastern peoples as exotic and backward?",
+    "q": "Which law of 1962 limited migration to Britain?",
     "options": [
-     "Orientalism",
-     "Jingoism",
-     "Trusteeship",
-     "Pan-Africanism"
+     "The Commonwealth Immigrants Act",
+     "The British Nationality Act",
+     "The Race Relations Act",
+     "The Colonial Welfare Act"
     ],
     "answer": 0
+   },
+   {
+    "q": "What name is given to Western ideas that pictured Eastern peoples as exotic and backward?",
+    "options": [
+     "Jingoism",
+     "Trusteeship",
+     "Pan-Africanism",
+     "Orientalism"
+    ],
+    "answer": 3
    },
    {
     "q": "Which British sport became hugely popular in India and the Caribbean?",
     "options": [
      "Rowing",
      "Rugby league",
-     "Fox hunting",
-     "Cricket"
+     "Cricket",
+     "Fox hunting"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What is jingoism?",
     "options": [
      "Fear of foreign diseases",
-     "Dislike of all colonies",
      "Loud and aggressive patriotism",
+     "Dislike of all colonies",
      "Love of Eastern art"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which medicine helped Europeans to survive malaria in Africa?",
-    "options": [
-     "Penicillin",
-     "Quinine",
-     "Aspirin",
-     "Morphine"
     ],
     "answer": 1
    },
    {
-    "q": "In which Indian province did about three million people die in the famine of 1943?",
+    "q": "Which medicine helped Europeans to survive malaria in Africa?",
     "options": [
-     "Bengal",
-     "Punjab",
-     "Madras",
-     "Bombay"
+     "Quinine",
+     "Penicillin",
+     "Aspirin",
+     "Morphine"
     ],
     "answer": 0
+   },
+   {
+    "q": "In which Indian province did about three million people die in the famine of 1943?",
+    "options": [
+     "Punjab",
+     "Madras",
+     "Bombay",
+     "Bengal"
+    ],
+    "answer": 3
    },
    {
     "q": "What was the \"civilising mission\"?",
     "options": [
      "The claim that Britain had a duty to pay for wars in every colony",
      "The plan to send every British child to be taught in the colonies",
-     "The plan to end all trade that was carried on with poorer nations",
-     "The claim that Britain had a duty to spread its culture and religion"
+     "The claim that Britain had a duty to spread its culture and religion",
+     "The plan to end all trade that was carried on with poorer nations"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which popular entertainment gave the word \"jingo\" to the language in 1878?",
     "options": [
      "A radio play",
-     "A cinema film",
      "A music hall song",
+     "A cinema film",
      "A comic strip"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which great exhibition was held in Glasgow in 1938?",
-    "options": [
-     "The Great Exhibition",
-     "The Empire Exhibition",
-     "The Festival of Britain",
-     "The Colonial and Indian Exhibition"
     ],
     "answer": 1
    },
    {
-    "q": "From which region were many indentured labourers sent to Fiji, Natal and the Caribbean after 1857?",
+    "q": "Which great exhibition was held in Glasgow in 1938?",
     "options": [
-     "India",
-     "West Africa",
-     "Australia",
-     "Canada"
+     "The Empire Exhibition",
+     "The Great Exhibition",
+     "The Festival of Britain",
+     "The Colonial and Indian Exhibition"
     ],
     "answer": 0
+   },
+   {
+    "q": "From which region were many indentured labourers sent to Fiji, Natal and the Caribbean after 1857?",
+    "options": [
+     "West Africa",
+     "Australia",
+     "Canada",
+     "India"
+    ],
+    "answer": 3
    },
    {
     "q": "Which boys' author wrote dozens of adventure stories set in the Empire?",
     "options": [
      "Charles Dickens",
      "Thomas Hardy",
-     "Lewis Carroll",
-     "G. A. Henty"
+     "G. A. Henty",
+     "Lewis Carroll"
     ],
-    "answer": 3
+    "answer": 2
    }
   ],
   "amber": [
@@ -90815,201 +94378,201 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
     "q": "Why was India so important to the British economy in 1914?",
     "options": [
      "It was the only country in the Empire that produced its own steel and coal",
-     "It paid the wages of all the workers in the factories of northern England",
      "It bought British goods, above all cotton cloth, and supplied raw materials",
+     "It paid the wages of all the workers in the factories of northern England",
      "It sold no goods to any country and so had to buy all its food from Britain"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did missionaries affect the Empire?",
-    "options": [
-     "They opposed all contact with Africa and Asia, and they asked the government to give up its colonies",
-     "They spread Christianity and schools and called for British protection, but often despised local customs",
-     "They were mainly traders in gold and ivory, and they had no interest in either religion or education",
-     "They trained African armies to fight against the British and were expelled from most of the colonies"
     ],
     "answer": 1
    },
    {
-    "q": "About how many Boer civilians died in the camps?",
+    "q": "How did missionaries affect the Empire?",
     "options": [
-     "About 28,000, most of them children",
-     "About 500, most of them old men",
-     "About 200,000, most of them soldiers",
-     "About 2,000, most of them farmers"
+     "They spread Christianity and schools and called for British protection, but often despised local customs",
+     "They opposed all contact with Africa and Asia, and they asked the government to give up its colonies",
+     "They were mainly traders in gold and ivory, and they had no interest in either religion or education",
+     "They trained African armies to fight against the British and were expelled from most of the colonies"
     ],
     "answer": 0
+   },
+   {
+    "q": "About how many Boer civilians died in the camps?",
+    "options": [
+     "About 500, most of them old men",
+     "About 200,000, most of them soldiers",
+     "About 2,000, most of them farmers",
+     "About 28,000, most of them children"
+    ],
+    "answer": 3
    },
    {
     "q": "How were black Africans affected by the Boer War and its settlement?",
     "options": [
      "Most of them gained farms from the Boers, and the peace gave them the vote",
      "They took no part in it, and the peace moved them to other British colonies",
-     "They ruled the Transvaal for a time, and the peace gave them equal wages",
-     "Many thousands died in camps, and the peace left them without political rights"
+     "Many thousands died in camps, and the peace left them without political rights",
+     "They ruled the Transvaal for a time, and the peace gave them equal wages"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What was \"National Efficiency\"?",
     "options": [
      "A company that supplied food and uniforms to the army in South Africa",
-     "A plan to replace all the colonial governors with trained businessmen",
      "A movement to improve the health, education and organisation of the nation",
+     "A plan to replace all the colonial governors with trained businessmen",
      "A law that made all the factories work for the Empire for one day a week"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did popular culture spread ideas of empire?",
-    "options": [
-     "Television shows, pop songs, cheap flights and cinema newsreels",
-     "Music halls, adventure stories, adverts, exhibitions and school lessons",
-     "Public debates in Parliament, tax forms, court reports and maps",
-     "Private letters, church bells, coal prices and railway timetables"
     ],
     "answer": 1
    },
    {
-    "q": "What was Hobson's main criticism of imperialism?",
+    "q": "How did popular culture spread ideas of empire?",
     "options": [
-     "It served a small group of financiers and not the nation as a whole",
-     "It gave too much power to African rulers and not enough to traders",
-     "It had been too slow, so that other powers had taken the best lands",
-     "It was good for British workers but harmful to investors and bankers"
+     "Music halls, adventure stories, adverts, exhibitions and school lessons",
+     "Television shows, pop songs, cheap flights and cinema newsreels",
+     "Public debates in Parliament, tax forms, court reports and maps",
+     "Private letters, church bells, coal prices and railway timetables"
     ],
     "answer": 0
+   },
+   {
+    "q": "What was Hobson's main criticism of imperialism?",
+    "options": [
+     "It gave too much power to African rulers and not enough to traders",
+     "It had been too slow, so that other powers had taken the best lands",
+     "It was good for British workers but harmful to investors and bankers",
+     "It served a small group of financiers and not the nation as a whole"
+    ],
+    "answer": 3
    },
    {
     "q": "How did popular culture show the Empire between the wars?",
     "options": [
      "Films, radio and adverts were banned from showing anything about the colonies",
      "Books, songs and schools mostly called for an end to the Empire without delay",
-     "The Empire was shown only in newspapers that were printed for colonial officials",
-     "Films, radio broadcasts, exhibitions and adverts mostly showed it in a proud light"
+     "Films, radio broadcasts, exhibitions and adverts mostly showed it in a proud light",
+     "The Empire was shown only in newspapers that were printed for colonial officials"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What was the Empire Marketing Board, set up in 1926?",
     "options": [
      "A body that sold colonies to companies that wanted to grow tea or rubber",
-     "A body that fixed the prices of all the goods that were sold in the colonies",
      "A body that used posters and films to encourage people to buy Empire goods",
+     "A body that fixed the prices of all the goods that were sold in the colonies",
      "A body that chose which colonies should be given their independence first"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why did people from the Commonwealth migrate to Britain after 1948?",
-    "options": [
-     "Britain had ordered them to come, and the Act of 1948 closed their own countries",
-     "Britain needed workers, and the Act of 1948 let them settle there as citizens",
-     "They had been promised land, and the Act of 1948 gave each family a free farm",
-     "They were soldiers, and the Act of 1948 required them to live in army barracks"
     ],
     "answer": 1
    },
    {
-    "q": "How did some people in Britain react to migration?",
+    "q": "Why did people from the Commonwealth migrate to Britain after 1948?",
     "options": [
-     "There was prejudice in housing and jobs, and riots in Notting Hill in 1958",
-     "There was complete acceptance, and no laws on the subject were ever needed",
-     "There was no reaction, as all of the migrants went to live in the countryside",
-     "There was a general strike, which forced the government to resign in 1958"
+     "Britain needed workers, and the Act of 1948 let them settle there as citizens",
+     "Britain had ordered them to come, and the Act of 1948 closed their own countries",
+     "They had been promised land, and the Act of 1948 gave each family a free farm",
+     "They were soldiers, and the Act of 1948 required them to live in army barracks"
     ],
     "answer": 0
+   },
+   {
+    "q": "How did some people in Britain react to migration?",
+    "options": [
+     "There was complete acceptance, and no laws on the subject were ever needed",
+     "There was no reaction, as all of the migrants went to live in the countryside",
+     "There was a general strike, which forced the government to resign in 1958",
+     "There was prejudice in housing and jobs, and riots in Notting Hill in 1958"
+    ],
+    "answer": 3
    },
    {
     "q": "How did the end of Empire affect British trade?",
     "options": [
      "Links ended at once, and Britain refused to trade with any of the countries that had left",
      "Trade with former colonies doubled each year, and Britain had no interest in joining the EEC",
-     "Trade moved to the Soviet Union, which had taken over the ports of the former British colonies",
-     "Links lasted, but trade shifted towards Europe, and Britain applied to join the EEC in 1961"
+     "Links lasted, but trade shifted towards Europe, and Britain applied to join the EEC in 1961",
+     "Trade moved to the Soviet Union, which had taken over the ports of the former British colonies"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "How did railways affect India?",
     "options": [
      "They moved only passengers, and Indian investors received all of the profits they made",
-     "They were built after 1947, and so they had no effect on the period of British rule",
      "They moved troops, goods and people, but the profits went mainly to British investors",
+     "They were built after 1947, and so they had no effect on the period of British rule",
      "They were closed to Indians, and so they were used by British soldiers and officials"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did British rule affect Indian textile workers?",
-    "options": [
-     "High duties on Lancashire cloth made the handloom weavers rich",
-     "Machine-made cloth from Lancashire ruined many handloom weavers",
-     "A ban on the export of raw cotton gave the weavers far more work",
-     "A law of 1858 forced all weavers to move to factories in England"
     ],
     "answer": 1
    },
    {
-    "q": "Why do historians criticise British policy in the famines of the late nineteenth century?",
+    "q": "How did British rule affect Indian textile workers?",
     "options": [
-     "Officials limited relief to save money while grain was still exported",
-     "Officials gave out so much grain that the farmers had no work to do",
-     "Officials banned railways from moving any food to the hungry areas",
-     "Officials refused to collect any records of the number who had died"
+     "Machine-made cloth from Lancashire ruined many handloom weavers",
+     "High duties on Lancashire cloth made the handloom weavers rich",
+     "A ban on the export of raw cotton gave the weavers far more work",
+     "A law of 1858 forced all weavers to move to factories in England"
     ],
     "answer": 0
+   },
+   {
+    "q": "Why do historians criticise British policy in the famines of the late nineteenth century?",
+    "options": [
+     "Officials gave out so much grain that the farmers had no work to do",
+     "Officials banned railways from moving any food to the hungry areas",
+     "Officials refused to collect any records of the number who had died",
+     "Officials limited relief to save money while grain was still exported"
+    ],
+    "answer": 3
    },
    {
     "q": "How did hut and poll taxes change African life?",
     "options": [
      "They gave many men the money to buy land and to set up their own mines",
      "They ended all paid work and sent the men back to farm in the villages",
-     "They paid for a free health service in each of the African colonies",
-     "They forced many men to leave home to earn wages in mines and on farms"
+     "They forced many men to leave home to earn wages in mines and on farms",
+     "They paid for a free health service in each of the African colonies"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What was the result of mission schools in Africa?",
     "options": [
      "They stopped the spread of reading and English, and helped to keep the old chiefs in power",
-     "They taught only farming to boys, and they were closed by the governors before 1914",
      "They spread reading, Christianity and English, and helped to create a new educated class",
+     "They taught only farming to boys, and they were closed by the governors before 1914",
      "They taught only the children of settlers, and no African was allowed in before 1957"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did colonial rule affect women in many African societies?",
-    "options": [
-     "Women gained paid work and legal rights over land, while men carried more of the farm work",
-     "Men gained paid work and legal rights over land, while women carried more of the farm work",
-     "Women were made chiefs in most areas, because officials believed that they were more loyal",
-     "Women were banned from farm work, and most of them moved into the mines and the towns"
     ],
     "answer": 1
    },
    {
-    "q": "How far did colonial medicine improve health?",
+    "q": "How did colonial rule affect women in many African societies?",
     "options": [
-     "It cut some diseases, such as smallpox, but clinics were few and often served Europeans first",
-     "It ended all disease by 1900, because clinics had been built in every village in the Empire",
-     "It had no effect at all, because doctors were not allowed to work outside Britain until 1945",
-     "It served Africans and Indians first, and Europeans were sent back home for any treatment"
+     "Men gained paid work and legal rights over land, while women carried more of the farm work",
+     "Women gained paid work and legal rights over land, while men carried more of the farm work",
+     "Women were made chiefs in most areas, because officials believed that they were more loyal",
+     "Women were banned from farm work, and most of them moved into the mines and the towns"
     ],
     "answer": 0
+   },
+   {
+    "q": "How far did colonial medicine improve health?",
+    "options": [
+     "It ended all disease by 1900, because clinics had been built in every village in the Empire",
+     "It had no effect at all, because doctors were not allowed to work outside Britain until 1945",
+     "It served Africans and Indians first, and Europeans were sent back home for any treatment",
+     "It cut some diseases, such as smallpox, but clinics were few and often served Europeans first"
+    ],
+    "answer": 3
    },
    {
     "q": "How did the Empire shape national identity in Britain?",
     "options": [
      "It encouraged a dislike of the monarchy that appeared in schools, adverts and songs",
      "It was kept a secret from the public, so that few people knew that the colonies existed",
-     "It made people in Scotland and Wales refuse any part in trade, war or work overseas",
-     "It encouraged pride and a sense of superiority that appeared in schools, adverts and songs"
+     "It encouraged pride and a sense of superiority that appeared in schools, adverts and songs",
+     "It made people in Scotland and Wales refuse any part in trade, war or work overseas"
     ],
-    "answer": 3
+    "answer": 2
    }
   ],
   "red": [
@@ -91017,101 +94580,101 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
     "q": "How popular was empire with working people around 1900?",
     "options": [
      "There was none at all, since working people were not allowed to read about the war",
-     "It was the only subject that mattered to them, and no other issue affected elections",
      "There was real excitement at times, but it is hard to know how deep or lasting it was",
+     "It was the only subject that mattered to them, and no other issue affected elections",
      "It was hated by all of them, and the crowds at Mafeking were made up of the middle class"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How important was economic weakness to imperial retreat by 1947?",
-    "options": [
-     "Of no importance: Britain was richer in 1947 than it had been at any time since 1914",
-     "Very important: debts and shortages made it hard to pay for troops in India and Palestine",
-     "Important only in Canada: Britain could not afford the cost of its border with America",
-     "Harmful to nationalists: Britain spent more on the Empire because it had less at home"
     ],
     "answer": 1
    },
    {
-    "q": "How deeply did the loss of Empire affect the British public?",
+    "q": "How important was economic weakness to imperial retreat by 1947?",
     "options": [
-     "There was some regret and argument, but most people were more concerned with life at home",
-     "There was a revolution, in which crowds demanded that the colonies should be taken back",
-     "There was no awareness at all, since the news was kept from newspapers and from television",
-     "There was great joy, since every household was given a share of the money that was saved"
+     "Very important: debts and shortages made it hard to pay for troops in India and Palestine",
+     "Of no importance: Britain was richer in 1947 than it had been at any time since 1914",
+     "Important only in Canada: Britain could not afford the cost of its border with America",
+     "Harmful to nationalists: Britain spent more on the Empire because it had less at home"
     ],
     "answer": 0
+   },
+   {
+    "q": "How deeply did the loss of Empire affect the British public?",
+    "options": [
+     "There was a revolution, in which crowds demanded that the colonies should be taken back",
+     "There was no awareness at all, since the news was kept from newspapers and from television",
+     "There was great joy, since every household was given a share of the money that was saved",
+     "There was some regret and argument, but most people were more concerned with life at home"
+    ],
+    "answer": 3
    },
    {
     "q": "How should the economic effect of empire on the colonies be judged?",
     "options": [
      "It built industry in every colony, and these soon became richer and more independent than Britain",
      "It had no effect on farming or trade, because Britain did not buy or sell goods in its colonies",
-     "It was the same in each colony, because Britain planned one economic system for the whole Empire",
-     "It built railways and export trades, but these often served British needs and left colonies dependent"
+     "It built railways and export trades, but these often served British needs and left colonies dependent",
+     "It was the same in each colony, because Britain planned one economic system for the whole Empire"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Was the Empire a benefit to the British economy?",
     "options": [
      "It gave no markets of any kind, and most British trade with it had ended before 1900",
-     "It paid for the whole British budget, so that there was no income tax before 1945",
      "It gave safe markets and investments, but may also have hidden the need to modernise",
+     "It paid for the whole British budget, so that there was no income tax before 1945",
      "It cost nothing to defend, and so it was all profit for British workers and investors"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How deeply did imperial culture reach ordinary people in Britain?",
-    "options": [
-     "Images of empire were banned from schools and shops, but most people knew the history well",
-     "Images of empire were everywhere, but historians disagree over how much people cared or knew",
-     "Images of empire reached only the rich, because working people had no newspapers or music halls",
-     "Images of empire appeared only after 1945, when people wished to remember what had been lost"
     ],
     "answer": 1
    },
    {
-    "q": "Did British rule destroy indigenous cultures?",
+    "q": "How deeply did imperial culture reach ordinary people in Britain?",
     "options": [
-     "It damaged many, but people also adapted, resisted and used British ideas for their own ends",
-     "It destroyed all of them, and no local languages or religions were left in the Empire by 1965",
-     "It protected all of them, because missionaries refused to change any local belief or custom",
-     "It had no effect, because the British were banned by law from living near to local people"
+     "Images of empire were everywhere, but historians disagree over how much people cared or knew",
+     "Images of empire were banned from schools and shops, but most people knew the history well",
+     "Images of empire reached only the rich, because working people had no newspapers or music halls",
+     "Images of empire appeared only after 1945, when people wished to remember what had been lost"
     ],
     "answer": 0
+   },
+   {
+    "q": "Did British rule destroy indigenous cultures?",
+    "options": [
+     "It destroyed all of them, and no local languages or religions were left in the Empire by 1965",
+     "It protected all of them, because missionaries refused to change any local belief or custom",
+     "It had no effect, because the British were banned by law from living near to local people",
+     "It damaged many, but people also adapted, resisted and used British ideas for their own ends"
+    ],
+    "answer": 3
    },
    {
     "q": "How do ideas of race help to explain the impact of empire?",
     "options": [
      "They had no effect on law, pay and land, because all subjects were treated just the same",
      "They became important for the first time in 1948, when the first migrants came to Britain",
-     "They were rejected by all British governments, but were strongly held by Indian princes",
-     "They justified unequal law, pay and land, and also shaped attitudes to migrants in Britain"
+     "They justified unequal law, pay and land, and also shaped attitudes to migrants in Britain",
+     "They were rejected by all British governments, but were strongly held by Indian princes"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which statement about change over time is best supported?",
     "options": [
      "Britain spent most on colonial welfare in the 1860s, and it cut the spending every ten years down to 1965",
-     "Britain spent the same share of its budget on schools in the colonies as on schools at home in the whole period",
      "Britain claimed a greater duty to develop its colonies as time went on, but spending stayed small until the 1940s",
+     "Britain spent the same share of its budget on schools in the colonies as on schools at home in the whole period",
      "Britain accepted no duty to develop its colonies at any time, and no law on the subject was passed before 1965"
     ],
-    "answer": 2
+    "answer": 1
    },
    {
     "q": "Whose lives were changed most by the Empire?",
     "options": [
-     "Those of the British working class, most of whom moved to the colonies before 1914",
      "Those of colonised peoples, whose land, work and laws were altered without their consent",
+     "Those of the British working class, most of whom moved to the colonies before 1914",
      "Those of the Dominion governments, which lost their powers over local affairs in 1931",
      "Those of British women, who were given the vote so that they could govern the colonies"
     ],
-    "answer": 1
+    "answer": 0
    }
   ]
  },
@@ -91123,200 +94686,200 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
     "options": [
      "The Panama Canal",
      "The Kiel Canal",
-     "The Red Sea Canal",
-     "The Suez Canal"
+     "The Suez Canal",
+     "The Red Sea Canal"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Who bought shares in that canal for Britain in 1875?",
     "options": [
      "William Gladstone",
-     "Lord Salisbury",
      "Benjamin Disraeli",
+     "Lord Salisbury",
      "Cecil Rhodes"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which country did Britain occupy in 1882?",
-    "options": [
-     "Morocco",
-     "Egypt",
-     "Sudan",
-     "Ethiopia"
     ],
     "answer": 1
    },
    {
-    "q": "Where did British and French forces face each other in 1898?",
+    "q": "Which country did Britain occupy in 1882?",
     "options": [
-     "Fashoda",
-     "Khartoum",
-     "Cairo",
-     "Entebbe"
+     "Egypt",
+     "Morocco",
+     "Sudan",
+     "Ethiopia"
     ],
     "answer": 0
+   },
+   {
+    "q": "Where did British and French forces face each other in 1898?",
+    "options": [
+     "Khartoum",
+     "Cairo",
+     "Entebbe",
+     "Fashoda"
+    ],
+    "answer": 3
    },
    {
     "q": "In which years was the Second Boer War fought?",
     "options": [
      "1880–81",
      "1895–96",
-     "1904–06",
-     "1899–1902"
+     "1899–1902",
+     "1904–06"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which British base fell to Japan in February 1942?",
     "options": [
      "Malta",
-     "Gibraltar",
      "Singapore",
+     "Gibraltar",
      "Aden"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which naval base was completed in 1938 to protect the Empire in Asia?",
-    "options": [
-     "Malta",
-     "Singapore",
-     "Gibraltar",
-     "Simonstown"
     ],
     "answer": 1
    },
    {
-    "q": "Who called the fall of that base \"the worst disaster\" in British history?",
+    "q": "Which naval base was completed in 1938 to protect the Empire in Asia?",
     "options": [
-     "Winston Churchill",
-     "Clement Attlee",
-     "Neville Chamberlain",
-     "Lord Mountbatten"
+     "Singapore",
+     "Malta",
+     "Gibraltar",
+     "Simonstown"
     ],
     "answer": 0
+   },
+   {
+    "q": "Who called the fall of that base \"the worst disaster\" in British history?",
+    "options": [
+     "Clement Attlee",
+     "Neville Chamberlain",
+     "Lord Mountbatten",
+     "Winston Churchill"
+    ],
+    "answer": 3
    },
    {
     "q": "Which Egyptian leader took over the Suez Canal Company in July 1956?",
     "options": [
      "King Farouk",
      "Anwar Sadat",
-     "Saad Zaghlul",
-     "Gamal Abdel Nasser"
+     "Gamal Abdel Nasser",
+     "Saad Zaghlul"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which British Prime Minister resigned after the Suez Crisis?",
     "options": [
      "Harold Macmillan",
-     "Clement Attlee",
      "Anthony Eden",
+     "Clement Attlee",
      "Winston Churchill"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which countries joined Britain in the attack on Egypt in 1956?",
-    "options": [
-     "The USA and Canada",
-     "France and Israel",
-     "India and Pakistan",
-     "Turkey and Iraq"
     ],
     "answer": 1
    },
    {
-    "q": "Which country left the Commonwealth in 1961 because of criticism of apartheid?",
+    "q": "Which countries joined Britain in the attack on Egypt in 1956?",
     "options": [
-     "South Africa",
-     "Rhodesia",
-     "Ghana",
-     "India"
+     "France and Israel",
+     "The USA and Canada",
+     "India and Pakistan",
+     "Turkey and Iraq"
     ],
     "answer": 0
+   },
+   {
+    "q": "Which country left the Commonwealth in 1961 because of criticism of apartheid?",
+    "options": [
+     "Rhodesia",
+     "Ghana",
+     "India",
+     "South Africa"
+    ],
+    "answer": 3
    },
    {
     "q": "What name was given to Britain's policy of avoiding alliances in the late nineteenth century?",
     "options": [
      "Collective security",
      "Appeasement",
-     "The balance sheet",
-     "Splendid isolation"
+     "Splendid isolation",
+     "The balance sheet"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "With which Asian power did Britain sign an alliance in 1902?",
     "options": [
      "China",
-     "Siam",
      "Japan",
+     "Siam",
      "Persia"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "With which country did Britain settle colonial quarrels in the Entente Cordiale of 1904?",
-    "options": [
-     "Russia",
-     "France",
-     "Germany",
-     "Italy"
     ],
     "answer": 1
    },
    {
-    "q": "With which country did Britain settle disputes over Persia and Afghanistan in 1907?",
+    "q": "With which country did Britain settle colonial quarrels in the Entente Cordiale of 1904?",
     "options": [
-     "Russia",
      "France",
-     "Turkey",
-     "Japan"
+     "Russia",
+     "Germany",
+     "Italy"
     ],
     "answer": 0
+   },
+   {
+    "q": "With which country did Britain settle disputes over Persia and Afghanistan in 1907?",
+    "options": [
+     "France",
+     "Turkey",
+     "Japan",
+     "Russia"
+    ],
+    "answer": 3
    },
    {
     "q": "Which international body supervised the mandates after 1919?",
     "options": [
      "The United Nations",
      "The Commonwealth",
-     "The Congress of Berlin",
-     "The League of Nations"
+     "The League of Nations",
+     "The Congress of Berlin"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which French leader refused Britain entry to the EEC in 1963?",
     "options": [
      "Georges Clemenceau",
-     "Robert Schuman",
      "Charles de Gaulle",
+     "Robert Schuman",
      "François Mitterrand"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which naval treaty of 1922 forced Britain to accept equality with the US navy?",
-    "options": [
-     "The Locarno Treaty",
-     "The Washington Treaty",
-     "The London Treaty",
-     "The Lausanne Treaty"
     ],
     "answer": 1
    },
    {
-    "q": "Which organisation passed a resolution in 1960 calling for a quick end to colonial rule?",
+    "q": "Which naval treaty of 1922 forced Britain to accept equality with the US navy?",
     "options": [
-     "The United Nations",
-     "The EEC",
-     "NATO",
-     "The World Bank"
+     "The Washington Treaty",
+     "The Locarno Treaty",
+     "The London Treaty",
+     "The Lausanne Treaty"
     ],
     "answer": 0
+   },
+   {
+    "q": "Which organisation passed a resolution in 1960 calling for a quick end to colonial rule?",
+    "options": [
+     "The EEC",
+     "NATO",
+     "The World Bank",
+     "The United Nations"
+    ],
+    "answer": 3
    }
   ],
   "amber": [
@@ -91325,200 +94888,200 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
     "options": [
      "Most ships that used it were French, and it kept them away from the Atlantic",
      "It gave water to British farms in Egypt, which grew most of Britain's wheat",
-     "It let the navy reach the Black Sea, where Britain had its largest colonies",
-     "Most ships that used it were British, and it was the shortest route to India"
+     "Most ships that used it were British, and it was the shortest route to India",
+     "It let the navy reach the Black Sea, where Britain had its largest colonies"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Why did Britain occupy Egypt in 1882?",
     "options": [
      "It wanted to punish France for sending an army to conquer the Sudan alone",
-     "It wanted to end slavery in Egypt, as Arabi Pasha had brought it back",
      "It wanted to protect the canal and its loans from disorder and nationalism",
+     "It wanted to end slavery in Egypt, as Arabi Pasha had brought it back",
      "It wanted a base for a war with Germany, which had occupied Palestine"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why did Britain reconquer the Sudan in 1896 to 1898?",
-    "options": [
-     "To find gold, open a new canal and settle Boers who had lost land",
-     "To secure the Nile and Egypt, keep France out and avenge Gordon",
-     "To punish Egypt, help the Mahdi and end the use of railways there",
-     "To please Germany, protect the Belgian Congo and reduce the army"
     ],
     "answer": 1
    },
    {
-    "q": "Why was the Fashoda crisis important?",
+    "q": "Why did Britain reconquer the Sudan in 1896 to 1898?",
     "options": [
-     "It nearly caused war with France, but the French withdrew and relations later improved",
-     "It led to a war with France, in which Britain lost control of the Sudan and of Egypt",
-     "It gave France control of the whole of the Nile, and the British had to leave Uganda",
-     "It showed that France and Germany had agreed to divide the whole of Africa between them"
+     "To secure the Nile and Egypt, keep France out and avenge Gordon",
+     "To find gold, open a new canal and settle Boers who had lost land",
+     "To punish Egypt, help the Mahdi and end the use of railways there",
+     "To please Germany, protect the Belgian Congo and reduce the army"
     ],
     "answer": 0
+   },
+   {
+    "q": "Why was the Fashoda crisis important?",
+    "options": [
+     "It led to a war with France, in which Britain lost control of the Sudan and of Egypt",
+     "It gave France control of the whole of the Nile, and the British had to leave Uganda",
+     "It showed that France and Germany had agreed to divide the whole of Africa between them",
+     "It nearly caused war with France, but the French withdrew and relations later improved"
+    ],
+    "answer": 3
    },
    {
     "q": "How did the Empire help Britain in the First World War?",
     "options": [
      "It gave about 25,000 troops, but it refused to send any food or materials",
      "It stayed neutral, as each colony was allowed to make its own peace",
-     "It fought only in Africa, as none of its troops were sent to Europe",
-     "It gave about 2.5 million troops, along with food, raw materials and money"
+     "It gave about 2.5 million troops, along with food, raw materials and money",
+     "It fought only in Africa, as none of its troops were sent to Europe"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "How did the First World War change relations with the Dominions?",
     "options": [
      "They lost confidence, gave up their parliaments and asked to be ruled from London",
-     "They all left the Empire in 1919 and formed a new union with the United States",
      "They gained confidence, signed the peace treaties themselves and wanted equal status",
+     "They all left the Empire in 1919 and formed a new union with the United States",
      "They were punished for their losses at Gallipoli and had to pay for the war alone"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did the Second World War weaken Britain's hold on its Empire?",
-    "options": [
-     "It left Britain richer, raised its prestige in Asia and ended nationalist movements",
-     "It left Britain in debt, damaged its prestige in Asia and strengthened nationalism",
-     "It moved the capital of the Empire to India, which then refused to give it back",
-     "It gave the Empire to the United States as payment for the use of its warships"
     ],
     "answer": 1
    },
    {
-    "q": "What did the Atlantic Charter of 1941 say that encouraged nationalists?",
+    "q": "How did the Second World War weaken Britain's hold on its Empire?",
     "options": [
-     "All peoples had the right to choose their own form of government",
-     "All colonies would be given to the United States after the war",
-     "All empires had to pay their subjects for the use of their land",
-     "All colonial soldiers would be given land and votes in Britain"
+     "It left Britain in debt, damaged its prestige in Asia and strengthened nationalism",
+     "It left Britain richer, raised its prestige in Asia and ended nationalist movements",
+     "It moved the capital of the Empire to India, which then refused to give it back",
+     "It gave the Empire to the United States as payment for the use of its warships"
     ],
     "answer": 0
+   },
+   {
+    "q": "What did the Atlantic Charter of 1941 say that encouraged nationalists?",
+    "options": [
+     "All colonies would be given to the United States after the war",
+     "All empires had to pay their subjects for the use of their land",
+     "All colonial soldiers would be given land and votes in Britain",
+     "All peoples had the right to choose their own form of government"
+    ],
+    "answer": 3
    },
    {
     "q": "Why did Nasser take over the canal company in 1956?",
     "options": [
      "To stop Israel from building a new canal after France had given it the money",
      "To force the Soviet Union to leave Egypt after it had refused to sell weapons",
-     "To please the British, who had asked him to take over the costs of running it",
-     "To pay for the Aswan High Dam after the USA and Britain withdrew their loans"
+     "To pay for the Aswan High Dam after the USA and Britain withdrew their loans",
+     "To please the British, who had asked him to take over the costs of running it"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Why did Britain have to withdraw from Suez?",
     "options": [
      "A clear military defeat, a shortage of soldiers and an order from the French and Israelis",
-     "A general strike at home, the death of Eden and a new revolt in India against the invasion",
      "American financial pressure, a falling pound and criticism from the UN and the Commonwealth",
+     "A general strike at home, the death of Eden and a new revolt in India against the invasion",
      "A promise from Nasser to return the canal, a new trade deal and an attack by the Soviet army"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What did Suez show about Britain?",
-    "options": [
-     "It could still act alone and win any war that it chose to fight",
-     "It could no longer act as a great power without American support",
-     "It had lost interest in the Middle East and had no oil supplies",
-     "It had the strongest economy and currency in the western world"
     ],
     "answer": 1
    },
    {
-    "q": "Why did Britain announce withdrawal from \"east of Suez\" in the late 1960s?",
+    "q": "What did Suez show about Britain?",
     "options": [
-     "The economy was weak and defence costs were too high",
-     "The Cold War had ended and there were no threats left",
-     "Singapore had asked Britain to send many more troops",
-     "The Suez Canal had been closed to British ships for ever"
+     "It could no longer act as a great power without American support",
+     "It could still act alone and win any war that it chose to fight",
+     "It had lost interest in the Middle East and had no oil supplies",
+     "It had the strongest economy and currency in the western world"
     ],
     "answer": 0
+   },
+   {
+    "q": "Why did Britain announce withdrawal from \"east of Suez\" in the late 1960s?",
+    "options": [
+     "The Cold War had ended and there were no threats left",
+     "Singapore had asked Britain to send many more troops",
+     "The Suez Canal had been closed to British ships for ever",
+     "The economy was weak and defence costs were too high"
+    ],
+    "answer": 3
    },
    {
     "q": "How did the \"Great Game\" affect British policy in the nineteenth century?",
     "options": [
      "Fear of a French advance towards India shaped policy in South Africa, Kenya and Uganda",
      "Rivalry with the USA over China shaped policy in the Philippines, Korea and Hong Kong",
-     "Rivalry with Germany over cricket and trade shaped policy in Samoa, Fiji and New Guinea",
-     "Fear of a Russian advance towards India shaped policy in Afghanistan, Persia and Turkey"
+     "Fear of a Russian advance towards India shaped policy in Afghanistan, Persia and Turkey",
+     "Rivalry with Germany over cricket and trade shaped policy in Samoa, Fiji and New Guinea"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Why did the Boer War encourage Britain to look for allies?",
     "options": [
      "It showed that the army was strong enough to fight all rivals at once",
-     "It was won with the help of French troops who then had to be repaid",
      "It showed how few friends Britain had and how stretched its army was",
+     "It was won with the help of French troops who then had to be repaid",
      "It was ended by the League of Nations, which ordered Britain to do so"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did imperial rivalry affect relations with Germany before 1914?",
-    "options": [
-     "The Kruger telegram, the naval race and Morocco created a firm alliance",
-     "The Kruger telegram, the naval race and Morocco created suspicion",
-     "The sale of East Africa to Germany in 1890 led to a war in the Pacific",
-     "The German refusal to take any colonies left Britain with no competitors"
     ],
     "answer": 1
    },
    {
-    "q": "How did the USA influence British imperial policy after 1945?",
+    "q": "How did imperial rivalry affect relations with Germany before 1914?",
     "options": [
-     "It disliked old empires but often backed Britain where Communism seemed a danger",
-     "It supported every empire and gave Britain troops to hold on to India and Egypt",
-     "It took no interest in empires and refused to discuss colonies with Britain at all",
-     "It wanted Britain to win back its lost colonies and paid for the war in Palestine"
+     "The Kruger telegram, the naval race and Morocco created suspicion",
+     "The Kruger telegram, the naval race and Morocco created a firm alliance",
+     "The sale of East Africa to Germany in 1890 led to a war in the Pacific",
+     "The German refusal to take any colonies left Britain with no competitors"
     ],
     "answer": 0
+   },
+   {
+    "q": "How did the USA influence British imperial policy after 1945?",
+    "options": [
+     "It supported every empire and gave Britain troops to hold on to India and Egypt",
+     "It took no interest in empires and refused to discuss colonies with Britain at all",
+     "It wanted Britain to win back its lost colonies and paid for the war in Palestine",
+     "It disliked old empires but often backed Britain where Communism seemed a danger"
+    ],
+    "answer": 3
    },
    {
     "q": "How did the United Nations affect the British Empire?",
     "options": [
      "It ran all of the British colonies from New York after 1945",
      "It gave Britain the right to keep its colonies for ever",
-     "It banned colonies from trading with one another after 1947",
-     "New member states used it to criticise colonial rule"
+     "New member states used it to criticise colonial rule",
+     "It banned colonies from trading with one another after 1947"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "How did the Cold War shape the timing of independence?",
     "options": [
      "Britain preferred to keep every colony, because the USSR had promised to defend them all",
-     "Britain handed several colonies to the USSR in return for peace in Berlin and in Korea",
      "Britain preferred friendly independent states to colonies that might turn to Communism",
+     "Britain handed several colonies to the USSR in return for peace in Berlin and in Korea",
      "Britain refused to discuss independence while any Communist state was a member of the UN"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why did Britain apply to join the EEC in 1961?",
-    "options": [
-     "Trade with the Commonwealth had been banned by the United Nations",
-     "Trade with Europe was growing faster than trade with the Commonwealth",
-     "The United States had told Britain to leave the Commonwealth at once",
-     "The Commonwealth had voted to end all of its links with the monarchy"
     ],
     "answer": 1
    },
    {
-    "q": "How did the Empire affect appeasement in the 1930s?",
+    "q": "Why did Britain apply to join the EEC in 1961?",
     "options": [
-     "Britain feared war in Europe, the Mediterranean and Asia at the same time",
-     "Britain feared that the Dominions would attack it if Germany were defeated",
-     "Britain hoped that Germany would help to defend India against Congress",
-     "Britain had no colonies in Asia, and so it took no interest in Japan"
+     "Trade with Europe was growing faster than trade with the Commonwealth",
+     "Trade with the Commonwealth had been banned by the United Nations",
+     "The United States had told Britain to leave the Commonwealth at once",
+     "The Commonwealth had voted to end all of its links with the monarchy"
     ],
     "answer": 0
+   },
+   {
+    "q": "How did the Empire affect appeasement in the 1930s?",
+    "options": [
+     "Britain feared that the Dominions would attack it if Germany were defeated",
+     "Britain hoped that Germany would help to defend India against Congress",
+     "Britain had no colonies in Asia, and so it took no interest in Japan",
+     "Britain feared war in Europe, the Mediterranean and Asia at the same time"
+    ],
+    "answer": 3
    }
   ],
   "red": [
@@ -91527,100 +95090,100 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
     "options": [
      "Smaller than ever in size, but richer and with no nationalist movements left",
      "Unchanged in size and power, since it had taken no part in the peace settlement",
-     "Ended as a world power, since all of its colonies had been given to the League",
-     "Larger than ever in size, but with fewer resources and more demands to meet"
+     "Larger than ever in size, but with fewer resources and more demands to meet",
+     "Ended as a world power, since all of its colonies had been given to the League"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Was the Statute of Westminster a sign of strength or weakness?",
     "options": [
      "It was forced on Britain by war, and it led to an immediate break with all the Dominions",
-     "It gave Britain more control than ever before over the laws and taxes of the Dominions",
      "It recognised what already existed and kept goodwill, though it ended formal control",
+     "It gave Britain more control than ever before over the laws and taxes of the Dominions",
      "It applied only to African colonies, and it was cancelled when the Depression had ended"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which is the best judgement on the impact of the Second World War?",
-    "options": [
-     "It had no impact, since the date of independence for India had been fixed in 1919",
-     "It sped up changes that had begun earlier and turned a slow retreat into a quick one",
-     "It stopped all change, since nationalists had lost support by fighting for Japan",
-     "It began all change, since there had been no nationalist movements before 1939"
     ],
     "answer": 1
    },
    {
-    "q": "Was Suez the cause of decolonisation?",
+    "q": "Which is the best judgement on the impact of the Second World War?",
     "options": [
-     "It exposed weakness and hurt prestige, but independence was already planned for some colonies",
-     "It was the only cause, since no colony had asked for or been promised independence before 1956",
-     "It had no effect at all, since the British public was never told that the invasion had failed",
-     "It delayed the process, since Britain took back both India and Ghana in order to show its power"
+     "It sped up changes that had begun earlier and turned a slow retreat into a quick one",
+     "It had no impact, since the date of independence for India had been fixed in 1919",
+     "It stopped all change, since nationalists had lost support by fighting for Japan",
+     "It began all change, since there had been no nationalist movements before 1939"
     ],
     "answer": 0
+   },
+   {
+    "q": "Was Suez the cause of decolonisation?",
+    "options": [
+     "It was the only cause, since no colony had asked for or been promised independence before 1956",
+     "It had no effect at all, since the British public was never told that the invasion had failed",
+     "It delayed the process, since Britain took back both India and Ghana in order to show its power",
+     "It exposed weakness and hurt prestige, but independence was already planned for some colonies"
+    ],
+    "answer": 3
    },
    {
     "q": "What does the Commonwealth show about the legacy of Empire?",
     "options": [
      "It allowed Britain to control the foreign policy of all its former colonies after 1960",
      "It broke up within a few years, so that no ties of any kind were left by the year 1967",
-     "It was led by South Africa and Rhodesia, which stayed members until the very end",
-     "Ties of language, trade and sport lasted, but it did not give Britain back its old power"
+     "Ties of language, trade and sport lasted, but it did not give Britain back its old power",
+     "It was led by South Africa and Rhodesia, which stayed members until the very end"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "How did the Cold War affect decolonisation?",
     "options": [
      "It had no effect, since neither the USA nor the USSR took any interest in the colonies",
-     "It made Britain give every colony to the USSR in order to avoid a war in Europe",
      "It made the USA press for change but also support Britain where Communism was feared",
+     "It made Britain give every colony to the USSR in order to avoid a war in Europe",
      "It ended decolonisation, since the USA had asked Britain to take back its old colonies"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Did the Empire make Britain more or less secure from 1857 to 1965?",
-    "options": [
-     "It gave no help in either World War, but it cost so little that the army and navy were never stretched",
-     "It gave men and resources in two World Wars, but it also spread British forces dangerously thin",
-     "It made Britain completely secure, because no other power had any interest in Asia or in Africa",
-     "It made Britain less secure in 1914 only, because the Dominions had refused to join in the war"
     ],
     "answer": 1
    },
    {
-    "q": "Was imperial rivalry the main reason for the end of \"splendid isolation\"?",
+    "q": "Did the Empire make Britain more or less secure from 1857 to 1965?",
     "options": [
-     "It was a major reason, because colonial strain in Africa and Asia made friends in Europe and Japan useful",
-     "It was not a reason, because Britain had no colonial quarrels left with any country by the year 1895",
-     "It was the only reason, because Britain had no concerns at all about the balance of power in Europe",
-     "It was a minor reason, because isolation had come to an end with the purchase of the Suez shares in 1875"
+     "It gave men and resources in two World Wars, but it also spread British forces dangerously thin",
+     "It gave no help in either World War, but it cost so little that the army and navy were never stretched",
+     "It made Britain completely secure, because no other power had any interest in Asia or in Africa",
+     "It made Britain less secure in 1914 only, because the Dominions had refused to join in the war"
     ],
     "answer": 0
+   },
+   {
+    "q": "Was imperial rivalry the main reason for the end of \"splendid isolation\"?",
+    "options": [
+     "It was not a reason, because Britain had no colonial quarrels left with any country by the year 1895",
+     "It was the only reason, because Britain had no concerns at all about the balance of power in Europe",
+     "It was a minor reason, because isolation had come to an end with the purchase of the Suez shares in 1875",
+     "It was a major reason, because colonial strain in Africa and Asia made friends in Europe and Japan useful"
+    ],
+    "answer": 3
    },
    {
     "q": "How did Britain's relationship with the USA change its Empire?",
     "options": [
      "American power had no effect on Britain, because the two never discussed the subject",
      "American power forced Britain to keep India until 1965 against the wishes of Parliament",
-     "American power ended the Empire in 1918, when Britain could not repay its war debts",
-     "American power first protected and then limited Britain's freedom to act, as Suez showed"
+     "American power first protected and then limited Britain's freedom to act, as Suez showed",
+     "American power ended the Empire in 1918, when Britain could not repay its war debts"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which best describes the place of the Commonwealth in British foreign policy by 1965?",
     "options": [
      "It gave Britain command of a single army, which was larger than those of the superpowers",
-     "It had been closed down, because its members had joined the EEC and the Warsaw Pact",
      "It gave some influence and goodwill, but it could not replace the power of the Empire",
+     "It had been closed down, because its members had joined the EEC and the Warsaw Pact",
      "It was a military alliance against the USA, led by India and supported by South Africa"
     ],
-    "answer": 2
+    "answer": 1
    }
   ]
  },
@@ -91630,506 +95193,506 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
    {
     "q": "In which year did the Indian Mutiny, or Great Rebellion, begin?",
     "options": [
-     "1857",
      "1815",
      "1882",
-     "1899"
+     "1899",
+     "1857"
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "Which body lost its right to rule India in 1858?",
     "options": [
      "The Royal Niger Company",
      "The Indian National Congress",
-     "The Hudson's Bay Company",
-     "The East India Company"
+     "The East India Company",
+     "The Hudson's Bay Company"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "At which army station did the rising begin in May 1857?",
     "options": [
      "Lucknow",
-     "Madras",
      "Meerut",
+     "Madras",
      "Lahore"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What were Indian soldiers in the Company's army called?",
-    "options": [
-     "Zamindars",
-     "Sepoys",
-     "Nawabs",
-     "Ryots"
     ],
     "answer": 1
    },
    {
-    "q": "Which old emperor did the rebels name as their leader in Delhi?",
+    "q": "What were Indian soldiers in the Company's army called?",
     "options": [
-     "Bahadur Shah II",
-     "Akbar II",
-     "Tipu Sultan",
-     "Nana Sahib"
+     "Sepoys",
+     "Zamindars",
+     "Nawabs",
+     "Ryots"
     ],
     "answer": 0
+   },
+   {
+    "q": "Which old emperor did the rebels name as their leader in Delhi?",
+    "options": [
+     "Akbar II",
+     "Tipu Sultan",
+     "Nana Sahib",
+     "Bahadur Shah II"
+    ],
+    "answer": 3
    },
    {
     "q": "Which state had the Company taken over in 1856?",
     "options": [
      "Hyderabad",
      "Mysore",
-     "Kashmir",
-     "Awadh"
+     "Awadh",
+     "Kashmir"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Who was Governor-General from 1848 to 1856?",
     "options": [
      "Lord Canning",
-     "Lord Lytton",
      "Lord Dalhousie",
+     "Lord Lytton",
      "Lord Curzon"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What was the \"doctrine of lapse\"?",
-    "options": [
-     "The Company gave up any land that had not paid its taxes for a year",
-     "The Company took over states whose ruler died without a natural heir",
-     "The Company let old laws end if nobody had used them for ten years",
-     "The Company returned states to rulers who had served it in a war"
     ],
     "answer": 1
    },
    {
-    "q": "Which new rifle was said to use greased cartridges?",
+    "q": "What was the \"doctrine of lapse\"?",
     "options": [
-     "The Enfield",
-     "The Mauser",
-     "The Martini-Henry",
-     "The Lee-Metford"
+     "The Company took over states whose ruler died without a natural heir",
+     "The Company gave up any land that had not paid its taxes for a year",
+     "The Company let old laws end if nobody had used them for ten years",
+     "The Company returned states to rulers who had served it in a war"
     ],
     "answer": 0
+   },
+   {
+    "q": "Which new rifle was said to use greased cartridges?",
+    "options": [
+     "The Mauser",
+     "The Martini-Henry",
+     "The Lee-Metford",
+     "The Enfield"
+    ],
+    "answer": 3
    },
    {
     "q": "Which Indian queen died fighting the British in 1858?",
     "options": [
      "The Begum of Awadh",
      "The Rani of Kittur",
-     "The Begum of Bhopal",
-     "The Rani of Jhansi"
+     "The Rani of Jhansi",
+     "The Begum of Bhopal"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which leader was blamed for the killings at Cawnpore?",
     "options": [
      "Tantia Tope",
-     "Kunwar Singh",
      "Nana Sahib",
+     "Kunwar Singh",
      "Bahadur Shah II"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "In which city was a British garrison besieged in the Residency for months?",
-    "options": [
-     "Calcutta",
-     "Lucknow",
-     "Bombay",
-     "Agra"
     ],
     "answer": 1
    },
    {
-    "q": "Which nickname was given to the Governor-General who tried to limit revenge?",
+    "q": "In which city was a British garrison besieged in the Residency for months?",
     "options": [
-     "Clemency Canning",
-     "Bloody Bill",
-     "Iron Duke",
-     "Gentleman Johnny"
+     "Lucknow",
+     "Calcutta",
+     "Bombay",
+     "Agra"
     ],
     "answer": 0
+   },
+   {
+    "q": "Which nickname was given to the Governor-General who tried to limit revenge?",
+    "options": [
+     "Bloody Bill",
+     "Iron Duke",
+     "Gentleman Johnny",
+     "Clemency Canning"
+    ],
+    "answer": 3
    },
    {
     "q": "Which newly conquered region largely stayed loyal and sent troops to help the British?",
     "options": [
      "Bengal",
      "Awadh",
-     "Bihar",
-     "Punjab"
+     "Punjab",
+     "Bihar"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What did the British do with Bahadur Shah II after the rising?",
     "options": [
      "Had him hanged at Delhi",
-     "Made him Viceroy of Delhi",
      "Sent him into exile in Burma",
+     "Made him Viceroy of Delhi",
      "Gave him a seat in the Lords"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Who became the first Viceroy of India?",
-    "options": [
-     "Lord Dalhousie",
-     "Lord Canning",
-     "Lord Mayo",
-     "Lord Lytton"
     ],
     "answer": 1
    },
    {
-    "q": "What did Queen Victoria's Proclamation of 1858 promise?",
+    "q": "Who became the first Viceroy of India?",
     "options": [
-     "Respect for religion and for the rights of princes",
-     "Votes for all men who owned land in the villages",
-     "Independence for India within the next fifty years",
-     "An end to all taxes on salt, land and cotton cloth"
+     "Lord Canning",
+     "Lord Dalhousie",
+     "Lord Mayo",
+     "Lord Lytton"
     ],
     "answer": 0
+   },
+   {
+    "q": "What did Queen Victoria's Proclamation of 1858 promise?",
+    "options": [
+     "Votes for all men who owned land in the villages",
+     "Independence for India within the next fifty years",
+     "An end to all taxes on salt, land and cotton cloth",
+     "Respect for religion and for the rights of princes"
+    ],
+    "answer": 3
    },
    {
     "q": "What did the Indian Councils Act of 1861 allow?",
     "options": [
      "All adult Indians could elect a national parliament",
      "Indian princes could pass laws for British India",
-     "Indian lawyers could sit in the House of Commons",
-     "A few Indians could be named to advise on laws"
+     "A few Indians could be named to advise on laws",
+     "Indian lawyers could sit in the House of Commons"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Who opened talks with educated Muslims by founding the college at Aligarh in 1875?",
     "options": [
      "Muhammad Ali Jinnah",
-     "Dadabhai Naoroji",
      "Sayyid Ahmad Khan",
+     "Dadabhai Naoroji",
      "Rammohun Roy"
     ],
-    "answer": 2
+    "answer": 1
    },
    {
     "q": "Which member of the royal family toured India in 1875 to 1876?",
     "options": [
-     "Prince Albert",
      "The Prince of Wales",
+     "Prince Albert",
      "Queen Victoria",
      "The Duke of Wellington"
     ],
-    "answer": 1
+    "answer": 0
    }
   ],
   "amber": [
    {
     "q": "Why did the Indian Army matter to Britain?",
     "options": [
-     "It was a large force paid for by Indian taxes and usable across the Empire",
      "It was made up only of British soldiers who had volunteered to live in Asia",
      "It protected the coast of England while the Royal Navy was in the Pacific",
-     "It was the only army in the world that had tanks and aircraft before 1914"
+     "It was the only army in the world that had tanks and aircraft before 1914",
+     "It was a large force paid for by Indian taxes and usable across the Empire"
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "What were the main causes of the Indian Mutiny?",
     "options": [
      "Rumours about the Queen's death, higher wages, free land and lack of any soldiers",
      "A plan by Russia, the end of the railways and a ban on Indian goods in London",
-     "A demand for votes, the opening of the Suez Canal and a war with Afghanistan",
-     "Rumours about cartridges, loss of land, new taxes and fear for religion and custom"
+     "Rumours about cartridges, loss of land, new taxes and fear for religion and custom",
+     "A demand for votes, the opening of the Suez Canal and a war with Afghanistan"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "How did British rule in India change after 1858?",
     "options": [
      "The Company was given wider powers, British troops went home, and all the princes lost their lands",
-     "Indians were given control of the government, and the Viceroy became no more than an adviser to them",
      "The Crown took over, more British troops were sent, and princes and customs were treated with more care",
+     "Indians were given control of the government, and the Viceroy became no more than an adviser to them",
      "India was divided between Britain and France, and the princes had to choose which they would obey"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did the Mutiny affect British attitudes?",
-    "options": [
-     "Racial equality became law, and mixed clubs were set up everywhere",
-     "Racial distrust grew, and the British kept themselves more apart",
-     "Interest in India was lost, and most of the British sold up and left",
-     "Admiration for Indian soldiers grew, and all of the officers were Indian"
     ],
     "answer": 1
    },
    {
-    "q": "Why did the cartridges cause such anger?",
+    "q": "How did the Mutiny affect British attitudes?",
     "options": [
-     "Soldiers had to bite them, and the grease was said to come from cows and pigs",
-     "Soldiers had to buy them, and the price was said to be half of a year's pay",
-     "Soldiers had to make them, and the powder was said to cause a fatal disease",
-     "Soldiers had to return them, and the losses were said to be taken from pay"
+     "Racial distrust grew, and the British kept themselves more apart",
+     "Racial equality became law, and mixed clubs were set up everywhere",
+     "Interest in India was lost, and most of the British sold up and left",
+     "Admiration for Indian soldiers grew, and all of the officers were Indian"
     ],
     "answer": 0
+   },
+   {
+    "q": "Why did the cartridges cause such anger?",
+    "options": [
+     "Soldiers had to buy them, and the price was said to be half of a year's pay",
+     "Soldiers had to make them, and the powder was said to cause a fatal disease",
+     "Soldiers had to return them, and the losses were said to be taken from pay",
+     "Soldiers had to bite them, and the grease was said to come from cows and pigs"
+    ],
+    "answer": 3
    },
    {
     "q": "Why did the annexation of Awadh matter to the army?",
     "options": [
      "Many British officers came from there and lost their large farms and rents",
      "The state had supplied all of the guns that the Company's army depended on",
-     "The state had been the only place in which the army could train its recruits",
-     "Many sepoys came from there and their families lost standing and rights"
+     "Many sepoys came from there and their families lost standing and rights",
+     "The state had been the only place in which the army could train its recruits"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Why did sepoys fear service overseas?",
     "options": [
      "High-caste Hindus believed that the Company would refuse to pay for food",
-     "Muslims were told that they would never be allowed to return to their homes",
      "High-caste Hindus believed that crossing the sea would break their caste",
+     "Muslims were told that they would never be allowed to return to their homes",
      "Muslims were told that they would have to fight against other Indian states"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why did some landlords and peasants join the rising?",
-    "options": [
-     "Company schools and hospitals had taken their sons away from home",
-     "Company land settlements and taxes had cost them land or income",
-     "Company laws had ended all taxes and ruined the village officials",
-     "Company banks had offered them loans if they would leave their land"
     ],
     "answer": 1
    },
    {
-    "q": "How did reforms of custom, such as the ban on widow burning, affect feeling?",
+    "q": "Why did some landlords and peasants join the rising?",
     "options": [
-     "Some Indians feared that the British meant to destroy their religion",
-     "Some Indians hoped that the British would then leave India for good",
-     "Most Indians had asked for them and were pleased with their success",
-     "Most Indians had not heard of them, as they were kept a secret"
+     "Company land settlements and taxes had cost them land or income",
+     "Company schools and hospitals had taken their sons away from home",
+     "Company laws had ended all taxes and ruined the village officials",
+     "Company banks had offered them loans if they would leave their land"
     ],
     "answer": 0
+   },
+   {
+    "q": "How did reforms of custom, such as the ban on widow burning, affect feeling?",
+    "options": [
+     "Some Indians hoped that the British would then leave India for good",
+     "Most Indians had asked for them and were pleased with their success",
+     "Most Indians had not heard of them, as they were kept a secret",
+     "Some Indians feared that the British meant to destroy their religion"
+    ],
+    "answer": 3
    },
    {
     "q": "Why was the capture of Delhi in September 1857 so important?",
     "options": [
      "It gave the rebels control of all the railways in northern India",
      "It ended all of the fighting in India within a single afternoon",
-     "It cut off the British from their supplies in Calcutta and Madras",
-     "It took from the rebels the symbol of a restored Mughal emperor"
+     "It took from the rebels the symbol of a restored Mughal emperor",
+     "It cut off the British from their supplies in Calcutta and Madras"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which areas of India took little part in the rising?",
     "options": [
      "Delhi, Awadh, Bihar and most of the central states",
-     "Cawnpore, Lucknow, Jhansi and the Ganges valley",
      "Bengal's cities, Madras, Bombay and most of the south",
+     "Cawnpore, Lucknow, Jhansi and the Ganges valley",
      "Meerut, Agra, Allahabad and the north-west plains"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why did the rebels fail to act together?",
-    "options": [
-     "They had one leader who refused to let any group leave its village",
-     "They had different leaders and aims, and no single plan or command",
-     "They had agreed to fight only in the winter, and the war began in May",
-     "They had joined the British by the time that the siege of Delhi began"
     ],
     "answer": 1
    },
    {
-    "q": "How did communications help the British?",
+    "q": "Why did the rebels fail to act together?",
     "options": [
-     "The telegraph gave warning, and ships brought troops that were on their way to China",
-     "The telegraph was cut in every city, and so officers were free to make their own plans",
-     "Railways joined every city, so that a whole army could reach Delhi within a single day",
-     "Aircraft and radio let the generals see where each of the rebel armies was camped"
+     "They had different leaders and aims, and no single plan or command",
+     "They had one leader who refused to let any group leave its village",
+     "They had agreed to fight only in the winter, and the war began in May",
+     "They had joined the British by the time that the siege of Delhi began"
     ],
     "answer": 0
+   },
+   {
+    "q": "How did communications help the British?",
+    "options": [
+     "The telegraph was cut in every city, and so officers were free to make their own plans",
+     "Railways joined every city, so that a whole army could reach Delhi within a single day",
+     "Aircraft and radio let the generals see where each of the rebel armies was camped",
+     "The telegraph gave warning, and ships brought troops that were on their way to China"
+    ],
+    "answer": 3
    },
    {
     "q": "How did British soldiers take revenge?",
     "options": [
      "They held proper trials in every case, and sent most of the suspects home to their farms",
      "They sent all the captured sepoys to prison camps in Britain, where most of them died",
-     "They forced the captured sepoys to join new regiments that were then sent to the Crimea",
-     "They hanged suspects without proper trial, and tied some to cannon and blew them apart"
+     "They hanged suspects without proper trial, and tied some to cannon and blew them apart",
+     "They forced the captured sepoys to join new regiments that were then sent to the Crimea"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "How did the British press report Cawnpore?",
     "options": [
      "Stories of murdered women and children were kept out of all of the newspapers",
-     "Reports praised the rebels for the care that they had taken of their prisoners",
      "Stories of murdered women and children produced a fierce demand for revenge",
+     "Reports praised the rebels for the care that they had taken of their prisoners",
      "Reports blamed the Queen for sending women and children to live in Cawnpore"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did the Army in India change after 1857?",
-    "options": [
-     "Fewer British troops, artillery handed to Indian officers, and recruits from Awadh alone",
-     "More British troops, artillery kept in British hands, and recruits from groups thought loyal",
-     "An end to all Indian recruits, so that the army was made up only of men sent from Britain",
-     "An end to all British officers, so that the army was led only by the sons of Indian princes"
     ],
     "answer": 1
    },
    {
-    "q": "Why did the British stop taking over princely states after 1858?",
+    "q": "How did the Army in India change after 1857?",
     "options": [
-     "Princes had been useful allies, and were seen as breakwaters against revolt",
-     "Princes had bought their land back, and the money paid for the entire war",
-     "Princes had all been killed in the war, so that no states were left to take",
-     "Princes had moved to London, where they were given seats in the Commons"
+     "More British troops, artillery kept in British hands, and recruits from groups thought loyal",
+     "Fewer British troops, artillery handed to Indian officers, and recruits from Awadh alone",
+     "An end to all Indian recruits, so that the army was made up only of men sent from Britain",
+     "An end to all British officers, so that the army was led only by the sons of Indian princes"
     ],
     "answer": 0
+   },
+   {
+    "q": "Why did the British stop taking over princely states after 1858?",
+    "options": [
+     "Princes had bought their land back, and the money paid for the entire war",
+     "Princes had all been killed in the war, so that no states were left to take",
+     "Princes had moved to London, where they were given seats in the Commons",
+     "Princes had been useful allies, and were seen as breakwaters against revolt"
+    ],
+    "answer": 3
    },
    {
     "q": "How did the pace of social reform change after 1858?",
     "options": [
      "Officials became more active and banned all of the old religious customs",
      "Reform was handed to missionaries, who were given control of all courts",
-     "Reform was handed to the princes, who had to follow orders from bishops",
-     "Officials became more cautious about interfering with custom and religion"
+     "Officials became more cautious about interfering with custom and religion",
+     "Reform was handed to the princes, who had to follow orders from bishops"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What was the international effect of the rising?",
     "options": [
      "It led Russia and France to invade India and to divide the northern provinces in 1858",
-     "It led the USA to send ships and troops to India to help the rebels to capture Bombay",
      "It worried Britain about Russia and showed other powers that its rule could be shaken",
+     "It led the USA to send ships and troops to India to help the rebels to capture Bombay",
      "It had none, because news of the rising did not reach any other country until 1876"
     ],
-    "answer": 2
+    "answer": 1
    },
    {
     "q": "Why did Disraeli give Victoria the title Empress of India in 1876?",
     "options": [
-     "To please the Liberals and to reduce the cost of rule",
      "To tie the princes to the Crown and to impress Russia",
+     "To please the Liberals and to reduce the cost of rule",
      "To prepare India for self-government within the year",
      "To replace the Viceroy with a member of her family"
     ],
-    "answer": 1
+    "answer": 0
    }
   ],
   "red": [
    {
     "q": "What is the best judgement on the impact of the Mutiny?",
     "options": [
-     "It led to a more cautious style of rule but also to deeper racial separation",
      "It led to the end of British rule within a few years of the first outbreak",
      "It had no effect, since the East India Company continued to rule as before",
-     "It led to equal treatment, since the British accepted that they had failed"
+     "It led to equal treatment, since the British accepted that they had failed",
+     "It led to a more cautious style of rule but also to deeper racial separation"
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "Which best explains why the rising of 1857 took place?",
     "options": [
      "Army grievances were the only cause, because no civilian took any part in the fighting",
      "A plan by Russia was the main cause, because its agents had supplied the cartridges",
-     "A plan by Congress was the main cause, because it wanted elections across all India",
-     "Army grievances set it off, but wider anger over land, power and religion let it spread"
+     "Army grievances set it off, but wider anger over land, power and religion let it spread",
+     "A plan by Congress was the main cause, because it wanted elections across all India"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which name for the events of 1857 is easiest to defend?",
     "options": [
      "\"Mutiny\", because it involved only soldiers, and no landlord, peasant or prince ever joined in",
-     "\"War of independence\", because all of India rose together under one leader with a single plan",
      "\"Rebellion\", because soldiers and many civilians took part, but not across the whole of India",
+     "\"War of independence\", because all of India rose together under one leader with a single plan",
      "\"Riot\", because it lasted for a single day and was over before any British troops could arrive"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What was the main reason for the failure of the rising?",
-    "options": [
-     "Lack of courage meant that the rebels gave up before any serious fighting began",
-     "Division and limited spread allowed the British to use loyal troops and new forces",
-     "Lack of support in Delhi meant that the rebels never controlled any large city",
-     "British use of machine guns meant that the war was over after only two battles"
     ],
     "answer": 1
    },
    {
-    "q": "How far did British rule change after 1858?",
+    "q": "What was the main reason for the failure of the rising?",
     "options": [
-     "The form changed greatly, but British control and Indian exclusion from power continued",
-     "The form stayed the same, because the East India Company kept all its powers until 1876",
-     "Everything changed, because Indians were given most of the seats in the Viceroy's council",
-     "Nothing changed, because Parliament refused to pass any laws on the government of India"
+     "Division and limited spread allowed the British to use loyal troops and new forces",
+     "Lack of courage meant that the rebels gave up before any serious fighting began",
+     "Lack of support in Delhi meant that the rebels never controlled any large city",
+     "British use of machine guns meant that the war was over after only two battles"
     ],
     "answer": 0
+   },
+   {
+    "q": "How far did British rule change after 1858?",
+    "options": [
+     "The form stayed the same, because the East India Company kept all its powers until 1876",
+     "Everything changed, because Indians were given most of the seats in the Viceroy's council",
+     "Nothing changed, because Parliament refused to pass any laws on the government of India",
+     "The form changed greatly, but British control and Indian exclusion from power continued"
+    ],
+    "answer": 3
    },
    {
     "q": "How did the events of 1857 affect race relations?",
     "options": [
      "They removed all distrust, because both of the sides agreed to forget what had happened",
      "They had no effect, because the British in India already lived in the villages with Indians",
-     "They ended the idea of racial difference, because the Proclamation made everyone equal",
-     "They deepened distrust and separation, though racial attitudes had been hardening before"
+     "They deepened distrust and separation, though racial attitudes had been hardening before",
+     "They ended the idea of racial difference, because the Proclamation made everyone equal"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which argument best supports the view that the rising was a national war?",
     "options": [
      "Most of the princes stayed loyal or neutral during the whole conflict",
-     "Many of the soldiers who recaptured Delhi for the British were Indians",
      "Hindus and Muslims fought together in the name of the Mughal emperor",
+     "Many of the soldiers who recaptured Delhi for the British were Indians",
      "The Punjab and the south of India saw very little of the actual fighting"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why should British accounts of Cawnpore written in 1857 be used with care?",
-    "options": [
-     "They were written by Indian rebels, and all of them were printed in Persian",
-     "They were shaped by grief and anger, and some of the stories were exaggerated",
-     "They were written forty years later, and none of the authors had been in India",
-     "They were censored by Nana Sahib, and give only the point of view of the rebels"
     ],
     "answer": 1
    },
    {
-    "q": "Was the Queen's Proclamation of 1858 important?",
+    "q": "Why should British accounts of Cawnpore written in 1857 be used with care?",
     "options": [
-     "It set a promise of fair treatment that later Indians could quote against British rule",
-     "It gave Indians full equality at once, and they held most senior posts before 1876",
-     "It was never published in India, and so no Indian politician ever knew of its words",
-     "It ended British rule in most of the country and gave power back to the Mughals"
+     "They were shaped by grief and anger, and some of the stories were exaggerated",
+     "They were written by Indian rebels, and all of them were printed in Persian",
+     "They were written forty years later, and none of the authors had been in India",
+     "They were censored by Nana Sahib, and give only the point of view of the rebels"
     ],
     "answer": 0
+   },
+   {
+    "q": "Was the Queen's Proclamation of 1858 important?",
+    "options": [
+     "It gave Indians full equality at once, and they held most senior posts before 1876",
+     "It was never published in India, and so no Indian politician ever knew of its words",
+     "It ended British rule in most of the country and gave power back to the Mughals",
+     "It set a promise of fair treatment that later Indians could quote against British rule"
+    ],
+    "answer": 3
    },
    {
     "q": "Which overall judgement on 1857 to 1876 is best supported?",
     "options": [
      "Britain ruled more generously, and by 1876 it had prepared a date to leave India",
      "Britain ruled more weakly, and by 1876 it had lost control of most provinces",
-     "Britain ruled in the same way, and by 1876 it had forgotten the events of 1857",
-     "Britain ruled more carefully and more firmly, but with less trust on both sides"
+     "Britain ruled more carefully and more firmly, but with less trust on both sides",
+     "Britain ruled in the same way, and by 1876 it had forgotten the events of 1857"
     ],
-    "answer": 3
+    "answer": 2
    }
   ]
  },
@@ -92139,506 +95702,506 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
    {
     "q": "Which of these did Britain hold as a mandate in the Middle East?",
     "options": [
-     "Syria",
      "Palestine",
+     "Syria",
      "Lebanon",
      "Turkey"
     ],
-    "answer": 1
+    "answer": 0
    },
    {
     "q": "What did the Balfour Declaration of 1917 support?",
     "options": [
-     "A national home for the Jewish people in Palestine",
      "A single Arab kingdom with its capital in Baghdad",
      "An independent Egypt under a new British governor",
-     "A union of Palestine with the Kingdom of Jordan"
+     "A union of Palestine with the Kingdom of Jordan",
+     "A national home for the Jewish people in Palestine"
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "In which mandate did an Arab revolt break out in 1936?",
     "options": [
      "Iraq",
      "Transjordan",
-     "Tanganyika",
-     "Palestine"
+     "Palestine",
+     "Tanganyika"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which empire ruled Palestine in 1914?",
     "options": [
      "The Russian Empire",
-     "The Persian Empire",
      "The Ottoman Empire",
+     "The Persian Empire",
      "The Austro-Hungarian Empire"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What is Zionism?",
-    "options": [
-     "The movement for a single state for all of the Arabs",
-     "The movement for a Jewish national home in Palestine",
-     "The movement for the return of the Ottoman Sultans",
-     "The movement for Christian control of Jerusalem"
     ],
     "answer": 1
    },
    {
-    "q": "Who organised the first Zionist Congress in 1897?",
+    "q": "What is Zionism?",
     "options": [
-     "Theodor Herzl",
-     "Chaim Weizmann",
-     "David Ben-Gurion",
-     "Arthur Balfour"
+     "The movement for a Jewish national home in Palestine",
+     "The movement for a single state for all of the Arabs",
+     "The movement for the return of the Ottoman Sultans",
+     "The movement for Christian control of Jerusalem"
     ],
     "answer": 0
+   },
+   {
+    "q": "Who organised the first Zionist Congress in 1897?",
+    "options": [
+     "Chaim Weizmann",
+     "David Ben-Gurion",
+     "Arthur Balfour",
+     "Theodor Herzl"
+    ],
+    "answer": 3
    },
    {
     "q": "Which Zionist leader worked closely with British ministers in the First World War?",
     "options": [
      "Theodor Herzl",
      "Menachem Begin",
-     "Golda Meir",
-     "Chaim Weizmann"
+     "Chaim Weizmann",
+     "Golda Meir"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which general captured Jerusalem for Britain in December 1917?",
     "options": [
      "Douglas Haig",
-     "T. E. Lawrence",
      "Edmund Allenby",
+     "T. E. Lawrence",
      "Archibald Wavell"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which secret agreement of 1916 planned to divide Ottoman lands between Britain and France?",
-    "options": [
-     "The Balfour Report",
-     "The Sykes-Picot Agreement",
-     "The Treaty of Sèvres",
-     "The Treaty of London"
     ],
     "answer": 1
    },
    {
-    "q": "To which Arab leader did Sir Henry McMahon write in 1915 to 1916?",
+    "q": "Which secret agreement of 1916 planned to divide Ottoman lands between Britain and France?",
     "options": [
-     "Sharif Hussein of Mecca",
-     "Ibn Saud of Riyadh",
-     "King Farouk of Egypt",
-     "Haj Amin al-Husseini"
+     "The Sykes-Picot Agreement",
+     "The Balfour Report",
+     "The Treaty of Sèvres",
+     "The Treaty of London"
     ],
     "answer": 0
+   },
+   {
+    "q": "To which Arab leader did Sir Henry McMahon write in 1915 to 1916?",
+    "options": [
+     "Ibn Saud of Riyadh",
+     "King Farouk of Egypt",
+     "Haj Amin al-Husseini",
+     "Sharif Hussein of Mecca"
+    ],
+    "answer": 3
    },
    {
     "q": "Who was the first British High Commissioner for Palestine?",
     "options": [
      "Ronald Storrs",
      "Harold MacMichael",
-     "Alan Cunningham",
-     "Herbert Samuel"
+     "Herbert Samuel",
+     "Alan Cunningham"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which Arab leader was Mufti of Jerusalem?",
     "options": [
      "Emir Abdullah",
-     "King Faisal",
      "Haj Amin al-Husseini",
+     "King Faisal",
      "Sharif Hussein"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "In which city were Jewish residents massacred in August 1929?",
-    "options": [
-     "Haifa",
-     "Hebron",
-     "Jaffa",
-     "Nablus"
     ],
     "answer": 1
    },
    {
-    "q": "What did the Peel Commission of 1937 recommend?",
+    "q": "In which city were Jewish residents massacred in August 1929?",
     "options": [
-     "Partition",
-     "A single Arab state",
-     "Rule by the United Nations",
-     "An end to the mandate in 1938"
+     "Hebron",
+     "Haifa",
+     "Jaffa",
+     "Nablus"
     ],
     "answer": 0
+   },
+   {
+    "q": "What did the Peel Commission of 1937 recommend?",
+    "options": [
+     "A single Arab state",
+     "Rule by the United Nations",
+     "An end to the mandate in 1938",
+     "Partition"
+    ],
+    "answer": 3
    },
    {
     "q": "What did the White Paper of 1939 limit?",
     "options": [
      "Arab immigration",
      "The number of British troops",
-     "The export of oranges",
-     "Jewish immigration"
+     "Jewish immigration",
+     "The export of oranges"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What was the main Jewish defence force called?",
     "options": [
      "The Irgun",
-     "The Stern Gang",
      "The Haganah",
+     "The Stern Gang",
      "The Knesset"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which building in Jerusalem did the Irgun blow up in July 1946?",
-    "options": [
-     "The Western Wall",
-     "The King David Hotel",
-     "The Dome of the Rock",
-     "The Central Post Office"
     ],
     "answer": 1
    },
    {
-    "q": "Which ship carrying Holocaust survivors was turned back by Britain in 1947?",
+    "q": "Which building in Jerusalem did the Irgun blow up in July 1946?",
     "options": [
-     "Exodus 1947",
-     "St Louis",
-     "Empire Windrush",
-     "Mayflower"
+     "The King David Hotel",
+     "The Western Wall",
+     "The Dome of the Rock",
+     "The Central Post Office"
     ],
     "answer": 0
+   },
+   {
+    "q": "Which ship carrying Holocaust survivors was turned back by Britain in 1947?",
+    "options": [
+     "St Louis",
+     "Empire Windrush",
+     "Mayflower",
+     "Exodus 1947"
+    ],
+    "answer": 3
    },
    {
     "q": "Which body voted for partition in November 1947?",
     "options": [
      "The League of Nations",
      "The Arab League",
-     "The House of Commons",
-     "The United Nations"
+     "The United Nations",
+     "The House of Commons"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "On which date did the British Mandate end and the state of Israel come into being?",
     "options": [
      "29 November 1947",
-     "1 April 1948",
      "14 to 15 May 1948",
+     "1 April 1948",
      "8 May 1945"
     ],
-    "answer": 2
+    "answer": 1
    }
   ],
   "amber": [
    {
     "q": "Why did British promises in the Middle East cause conflict?",
     "options": [
-     "Britain had promised nothing to anybody, so that each group felt it was ignored",
      "Arabs, Jews and the French had all been promised things that did not fit together",
+     "Britain had promised nothing to anybody, so that each group felt it was ignored",
      "Turkey had been promised the return of its empire once the war had been won",
      "Russia had been promised Palestine, and it sent an army to occupy the country"
     ],
-    "answer": 1
+    "answer": 0
    },
    {
     "q": "Why did Britain give up the Palestine mandate?",
     "options": [
-     "Violence, cost, American pressure and no agreement between Jews and Arabs",
      "Peace, profit, French pressure and full agreement between Jews and Arabs",
      "The discovery of oil, which made Palestine too rich for Britain to control",
-     "A defeat by Egypt, which had occupied Palestine at the end of the war in 1945"
+     "A defeat by Egypt, which had occupied Palestine at the end of the war in 1945",
+     "Violence, cost, American pressure and no agreement between Jews and Arabs"
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "Why did Jewish immigration to Palestine begin to grow in the 1880s?",
     "options": [
      "Attacks on Jews in the British Empire drove many to seek safety",
      "The Ottoman Sultan offered free land to all Jews from Germany",
-     "The discovery of oil near Haifa created thousands of new jobs",
-     "Attacks on Jews in the Russian Empire drove many to seek safety"
+     "Attacks on Jews in the Russian Empire drove many to seek safety",
+     "The discovery of oil near Haifa created thousands of new jobs"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Why did many Palestinian Arabs oppose Zionism by 1914?",
     "options": [
      "They feared that Zionists would bring back the Ottoman Sultans",
-     "They wanted to remain part of the French Empire in the Middle East",
      "They feared the loss of land and of their position as the majority",
+     "They wanted to remain part of the French Empire in the Middle East",
      "They wanted all of the Christians to leave the city of Jerusalem"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What did the Balfour Declaration say about the rest of the population?",
-    "options": [
-     "Nothing should prevent the removal of all non-Jewish communities to Egypt",
-     "Nothing should harm the civil and religious rights of non-Jewish communities",
-     "Non-Jewish communities should be given a state of their own within ten years",
-     "Non-Jewish communities should have a veto over any new Jewish immigration"
     ],
     "answer": 1
    },
    {
-    "q": "Which reasons best explain why Britain issued the Balfour Declaration?",
+    "q": "What did the Balfour Declaration say about the rest of the population?",
     "options": [
-     "Winning Jewish support in the war, guarding Suez, and sympathy for Zionism",
-     "Winning Arab support in the war, guarding India, and sympathy for Turkey",
-     "Paying a debt to France, finding oil in Haifa, and pleasing the Mufti",
-     "Ending the war with Russia, saving money, and pleasing Sharif Hussein"
+     "Nothing should harm the civil and religious rights of non-Jewish communities",
+     "Nothing should prevent the removal of all non-Jewish communities to Egypt",
+     "Non-Jewish communities should be given a state of their own within ten years",
+     "Non-Jewish communities should have a veto over any new Jewish immigration"
     ],
     "answer": 0
+   },
+   {
+    "q": "Which reasons best explain why Britain issued the Balfour Declaration?",
+    "options": [
+     "Winning Arab support in the war, guarding India, and sympathy for Turkey",
+     "Paying a debt to France, finding oil in Haifa, and pleasing the Mufti",
+     "Ending the war with Russia, saving money, and pleasing Sharif Hussein",
+     "Winning Jewish support in the war, guarding Suez, and sympathy for Zionism"
+    ],
+    "answer": 3
    },
    {
     "q": "Why did Arabs believe that Britain had broken its word?",
     "options": [
      "McMahon's letters seemed to promise that Britain would stop all trade with Jewish merchants",
      "The Balfour Declaration had promised that Palestine would be joined to the kingdom of Egypt",
-     "The Treaty of Versailles had promised that Turkey would keep all of its lands in the region",
-     "McMahon's letters seemed to promise independence for Arab lands that rose against the Turks"
+     "McMahon's letters seemed to promise independence for Arab lands that rose against the Turks",
+     "The Treaty of Versailles had promised that Turkey would keep all of its lands in the region"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What was the difficulty at the heart of the Mandate?",
     "options": [
      "Britain had to govern without soldiers and also pay for a new army for the Arab majority",
-     "Britain had to share power with France and also with a council that was elected in Geneva",
      "Britain had to build a Jewish national home and also protect the rights of the Arab majority",
+     "Britain had to share power with France and also with a council that was elected in Geneva",
      "Britain had to hold elections every year and also keep out all of the Jewish immigrants"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did Jewish organisation develop under the Mandate?",
-    "options": [
-     "The Jewish Agency was banned, and there were no schools, unions or defence force",
-     "The Jewish Agency, schools, unions and a defence force worked almost like a state",
-     "The Jewish Agency joined with Arab parties in a single government for Palestine",
-     "The Jewish Agency was run from London by the Colonial Office and had no powers"
     ],
     "answer": 1
    },
    {
-    "q": "Why was Arab leadership weaker than Jewish leadership in the 1920s and 1930s?",
+    "q": "How did Jewish organisation develop under the Mandate?",
     "options": [
-     "It was divided between great families such as the Husseinis and the Nashashibis",
-     "It was united under a single elected leader who refused to talk to any officials",
-     "It was based in Turkey and had little contact with the villages of Palestine",
-     "It was controlled by the French, who wanted to take Palestine from Britain"
+     "The Jewish Agency, schools, unions and a defence force worked almost like a state",
+     "The Jewish Agency was banned, and there were no schools, unions or defence force",
+     "The Jewish Agency joined with Arab parties in a single government for Palestine",
+     "The Jewish Agency was run from London by the Colonial Office and had no powers"
     ],
     "answer": 0
+   },
+   {
+    "q": "Why was Arab leadership weaker than Jewish leadership in the 1920s and 1930s?",
+    "options": [
+     "It was united under a single elected leader who refused to talk to any officials",
+     "It was based in Turkey and had little contact with the villages of Palestine",
+     "It was controlled by the French, who wanted to take Palestine from Britain",
+     "It was divided between great families such as the Husseinis and the Nashashibis"
+    ],
+    "answer": 3
    },
    {
     "q": "Why did immigration rise so sharply after 1933?",
     "options": [
      "The Peel Commission paid the travel costs of all Jewish families",
      "The Arab leaders had agreed to welcome new settlers in the north",
-     "The British government ended all controls on travel in its colonies",
-     "Nazi persecution drove many German and other European Jews to leave"
+     "Nazi persecution drove many German and other European Jews to leave",
+     "The British government ended all controls on travel in its colonies"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What did the general strike and the revolt of 1936 to 1939 demand?",
     "options": [
      "An end to British taxes on oranges, and an alliance with Turkey",
-     "A larger share of the oil from Haifa, and union with the French",
      "An end to Jewish immigration and land sales, and self-government",
+     "A larger share of the oil from Haifa, and union with the French",
      "A return to Ottoman law, and the removal of the Hashemite kings"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did Britain put down the Arab revolt?",
-    "options": [
-     "About 200 police officers used talks, new elections and a promise of quick reform",
-     "About 20,000 troops used collective punishment, detention and Jewish auxiliaries",
-     "The League of Nations sent an army that was made up of French and Italian soldiers",
-     "The Haganah acted alone, since Britain had taken its own troops away before 1936"
     ],
     "answer": 1
    },
    {
-    "q": "Why did Britain issue the White Paper of 1939?",
+    "q": "How did Britain put down the Arab revolt?",
     "options": [
-     "It needed Arab goodwill as war approached",
-     "It needed Jewish loans as war approached",
-     "It wanted to hand the Mandate to France",
-     "It wanted to honour a vote of the League"
+     "About 20,000 troops used collective punishment, detention and Jewish auxiliaries",
+     "About 200 police officers used talks, new elections and a promise of quick reform",
+     "The League of Nations sent an army that was made up of French and Italian soldiers",
+     "The Haganah acted alone, since Britain had taken its own troops away before 1936"
     ],
     "answer": 0
+   },
+   {
+    "q": "Why did Britain issue the White Paper of 1939?",
+    "options": [
+     "It needed Jewish loans as war approached",
+     "It wanted to hand the Mandate to France",
+     "It wanted to honour a vote of the League",
+     "It needed Arab goodwill as war approached"
+    ],
+    "answer": 3
    },
    {
     "q": "How did Zionists respond to the outbreak of war in 1939?",
     "options": [
      "Most supported Germany against Britain in return for a Jewish state",
      "All of them ended their protests and accepted the White Paper in full",
-     "All of them left Palestine to join the armies of the United States",
-     "Most supported Britain against Hitler while still opposing the White Paper"
+     "Most supported Britain against Hitler while still opposing the White Paper",
+     "All of them left Palestine to join the armies of the United States"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "What was the Biltmore Programme of 1942?",
     "options": [
      "An Arab demand for an independent state in Palestine, backed in the USSR",
-     "A British plan to divide Palestine into three, backed by the Arab League",
      "A Zionist demand for a Jewish commonwealth in Palestine, backed in the USA",
+     "A British plan to divide Palestine into three, backed by the Arab League",
      "An American plan to move all refugees to Kenya, backed by the Colonial Office"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did the Holocaust affect the question of Palestine?",
-    "options": [
-     "It reduced support for a Jewish state and led most of the survivors to stay in Germany",
-     "It increased support for a Jewish state and created urgent pressure to admit survivors",
-     "It had no effect, because news of it did not reach Britain or the USA until after 1948",
-     "It led Britain to end all limits on immigration in 1945 and to welcome all survivors"
     ],
     "answer": 1
    },
    {
-    "q": "Why did President Truman's policy annoy the British government?",
+    "q": "How did the Holocaust affect the question of Palestine?",
     "options": [
-     "He pressed for 100,000 Jewish refugees to be admitted but would not share the military burden",
-     "He pressed for all Jewish refugees to be sent to Britain but would not pay for their travel",
-     "He sent American troops to run the Mandate and did not tell the British commander in advance",
-     "He supported the Arab League in public and promised it weapons to use against British troops"
+     "It increased support for a Jewish state and created urgent pressure to admit survivors",
+     "It reduced support for a Jewish state and led most of the survivors to stay in Germany",
+     "It had no effect, because news of it did not reach Britain or the USA until after 1948",
+     "It led Britain to end all limits on immigration in 1945 and to welcome all survivors"
     ],
     "answer": 0
+   },
+   {
+    "q": "Why did President Truman's policy annoy the British government?",
+    "options": [
+     "He pressed for all Jewish refugees to be sent to Britain but would not pay for their travel",
+     "He sent American troops to run the Mandate and did not tell the British commander in advance",
+     "He supported the Arab League in public and promised it weapons to use against British troops",
+     "He pressed for 100,000 Jewish refugees to be admitted but would not share the military burden"
+    ],
+    "answer": 3
    },
    {
     "q": "Why did Bevin hand the problem to the United Nations in February 1947?",
     "options": [
      "The Mandate had made a large profit, and Britain no longer had any need of the income",
      "The Arabs and the Jews had agreed a plan, and it needed only a vote to make it legal",
-     "The United States had ordered him to do so, and had threatened to invade Palestine",
-     "The Mandate was costly in lives and money, and neither side would accept a compromise"
+     "The Mandate was costly in lives and money, and neither side would accept a compromise",
+     "The United States had ordered him to do so, and had threatened to invade Palestine"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "How did Arab and Jewish leaders respond to the UN partition plan?",
     "options": [
      "Arab leaders accepted it, and Jewish leaders rejected it",
-     "Both of them accepted it, and Britain refused to allow it",
      "Jewish leaders accepted it, and Arab leaders rejected it",
+     "Both of them accepted it, and Britain refused to allow it",
      "Both of them rejected it, and the plan was then given up"
     ],
-    "answer": 2
+    "answer": 1
    }
   ],
   "red": [
    {
     "q": "Which best explains why British policy in Palestine failed?",
     "options": [
-     "It gave everything to the Arabs from 1917, and so the Jewish community had no reason to stay",
      "It tried to meet promises that could not be combined, and satisfied neither community",
+     "It gave everything to the Arabs from 1917, and so the Jewish community had no reason to stay",
      "It left the running of the country to France, and so British officials had no real power",
      "It was successful until 1948, when an unexpected invasion by Turkey ended the Mandate"
     ],
-    "answer": 1
+    "answer": 0
    },
    {
     "q": "Was the Balfour Declaration the main cause of the conflict?",
     "options": [
-     "It gave Zionism the support of a great power, but tension over land and immigration had already begun",
      "It created Zionism, because nobody had thought of a Jewish home in Palestine before November 1917",
      "It had no effect, because Britain withdrew it as soon as the Mandate had begun its work in 1920",
-     "It settled the conflict for twenty years, because both sides had agreed on the wording in advance"
+     "It settled the conflict for twenty years, because both sides had agreed on the wording in advance",
+     "It gave Zionism the support of a great power, but tension over land and immigration had already begun"
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "How important was the Arab revolt of 1936 to 1939?",
     "options": [
      "It defeated the British army, and gave the Arab community full control of the government until 1948",
      "It was a small protest, and neither the British nor the Zionists paid any attention to its demands",
-     "It united Arabs and Jews against Britain, and led both of them to accept the Peel Commission's plan",
-     "It changed British policy, but left the Arab community weakened and divided for the later struggle"
+     "It changed British policy, but left the Arab community weakened and divided for the later struggle",
+     "It united Arabs and Jews against Britain, and led both of them to accept the Peel Commission's plan"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Did violence drive Britain out of Palestine?",
     "options": [
      "It was the only reason, because Britain had enough money and full American support for its policy",
-     "It had no influence, because there were no attacks on British soldiers or on officials after 1939",
      "It raised the cost and broke public support, but debt, American pressure and world opinion also counted",
+     "It had no influence, because there were no attacks on British soldiers or on officials after 1939",
      "It failed, because Britain stayed until 1956 and left only after the Suez Crisis had weakened it"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What made the years 1945 to 1948 different from earlier crises in the Mandate?",
-    "options": [
-     "Arab unity, French support and British strength all came together at one time",
-     "Holocaust survivors, American interest and British weakness all came together",
-     "Immigration had stopped, the two communities were at peace and oil was found",
-     "The League of Nations returned, and it took command of the police and army"
     ],
     "answer": 1
    },
    {
-    "q": "Which argument best supports the view that Britain favoured the Zionists?",
+    "q": "What made the years 1945 to 1948 different from earlier crises in the Mandate?",
     "options": [
-     "It allowed immigration and Jewish institutions to grow while refusing an Arab-led government",
-     "It limited immigration to 75,000 over five years and turned away many refugee ships",
-     "It gave the Arab leaders control of Jewish schools, the Jewish Agency and the Haganah",
-     "It offered an independent state with an Arab majority within ten years in May 1939"
+     "Holocaust survivors, American interest and British weakness all came together",
+     "Arab unity, French support and British strength all came together at one time",
+     "Immigration had stopped, the two communities were at peace and oil was found",
+     "The League of Nations returned, and it took command of the police and army"
     ],
     "answer": 0
+   },
+   {
+    "q": "Which argument best supports the view that Britain favoured the Zionists?",
+    "options": [
+     "It limited immigration to 75,000 over five years and turned away many refugee ships",
+     "It gave the Arab leaders control of Jewish schools, the Jewish Agency and the Haganah",
+     "It offered an independent state with an Arab majority within ten years in May 1939",
+     "It allowed immigration and Jewish institutions to grow while refusing an Arab-led government"
+    ],
+    "answer": 3
    },
    {
     "q": "Which argument best supports the view that Britain failed the Jewish people?",
     "options": [
      "The Balfour Declaration promised to support a Jewish national home in 1917",
      "The Peel Commission suggested that there should be a small Jewish state",
-     "The Haganah was given some British training in the years of the Arab revolt",
-     "The White Paper restricted entry just as the danger in Europe became greatest"
+     "The White Paper restricted entry just as the danger in Europe became greatest",
+     "The Haganah was given some British training in the years of the Arab revolt"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "How should Britain's withdrawal in May 1948 be judged?",
     "options": [
      "A planned exit that left peace and stable borders, by a power that had kept control",
-     "A forced exit that followed the defeat of the British army by the Arab League",
      "A hurried exit that left war and refugees behind, by a power that had lost control",
+     "A forced exit that followed the defeat of the British army by the Arab League",
      "A partial exit that left British governors in charge of Jerusalem and Haifa"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What were the immediate consequences of the events of 1948?",
-    "options": [
-     "A single shared state, a peace with Arab neighbours and the return of all the refugees",
-     "A new state of Israel, a war with Arab neighbours and about 700,000 Palestinian refugees",
-     "A new Palestinian state, a war with Britain and about 700,000 refugees from Jordan",
-     "A French Mandate, a peace with Turkey and the removal of all of the Jewish settlers"
     ],
     "answer": 1
    },
    {
-    "q": "Which overall judgement on Britain and Palestine from 1914 to 1948 is best supported?",
+    "q": "What were the immediate consequences of the events of 1948?",
     "options": [
-     "Imperial interest took Britain in, and its contradictory promises and weakness forced it out",
-     "Religious duty took Britain in, and its complete success allowed it to leave in peace",
-     "Arab invitation took Britain in, and a vote by the local people asked it to leave",
-     "American pressure took Britain in, and the discovery of oil led it to leave early"
+     "A new state of Israel, a war with Arab neighbours and about 700,000 Palestinian refugees",
+     "A single shared state, a peace with Arab neighbours and the return of all the refugees",
+     "A new Palestinian state, a war with Britain and about 700,000 refugees from Jordan",
+     "A French Mandate, a peace with Turkey and the removal of all of the Jewish settlers"
     ],
     "answer": 0
+   },
+   {
+    "q": "Which overall judgement on Britain and Palestine from 1914 to 1948 is best supported?",
+    "options": [
+     "Religious duty took Britain in, and its complete success allowed it to leave in peace",
+     "Arab invitation took Britain in, and a vote by the local people asked it to leave",
+     "American pressure took Britain in, and the discovery of oil led it to leave early",
+     "Imperial interest took Britain in, and its contradictory promises and weakness forced it out"
+    ],
+    "answer": 3
    }
   ]
  },
@@ -92649,201 +96212,201 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
     "q": "Who made the \"wind of change\" speech in 1960?",
     "options": [
      "Harold Wilson",
-     "Anthony Eden",
      "Harold Macmillan",
+     "Anthony Eden",
      "Iain Macleod"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "In which colony did the Mau Mau revolt take place?",
-    "options": [
-     "Malaya",
-     "Kenya",
-     "Cyprus",
-     "Ghana"
     ],
     "answer": 1
    },
    {
-    "q": "Which people made up most of the Mau Mau fighters?",
+    "q": "In which colony did the Mau Mau revolt take place?",
     "options": [
-     "The Kikuyu",
-     "The Asante",
-     "The Yoruba",
-     "The Zulu"
+     "Kenya",
+     "Malaya",
+     "Cyprus",
+     "Ghana"
     ],
     "answer": 0
+   },
+   {
+    "q": "Which people made up most of the Mau Mau fighters?",
+    "options": [
+     "The Asante",
+     "The Yoruba",
+     "The Zulu",
+     "The Kikuyu"
+    ],
+    "answer": 3
    },
    {
     "q": "Who was imprisoned as a supposed Mau Mau leader and later led Kenya?",
     "options": [
      "Dedan Kimathi",
      "Kenneth Kaunda",
-     "Hastings Banda",
-     "Jomo Kenyatta"
+     "Jomo Kenyatta",
+     "Hastings Banda"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "In which year did Kenya become independent?",
     "options": [
      "1957",
-     "1960",
      "1963",
+     "1960",
      "1965"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What was the fertile area kept for white settlers called?",
-    "options": [
-     "The Rift Lands",
-     "The White Highlands",
-     "The Copperbelt",
-     "The Garden Colony"
     ],
     "answer": 1
    },
    {
-    "q": "Which political party did Kenyatta lead from 1947?",
+    "q": "What was the fertile area kept for white settlers called?",
     "options": [
-     "The Kenya African Union",
-     "The Kenya African Democratic Union",
-     "The Kikuyu Central Association",
-     "The Convention People's Party"
+     "The White Highlands",
+     "The Rift Lands",
+     "The Copperbelt",
+     "The Garden Colony"
     ],
     "answer": 0
+   },
+   {
+    "q": "Which political party did Kenyatta lead from 1947?",
+    "options": [
+     "The Kenya African Democratic Union",
+     "The Kikuyu Central Association",
+     "The Convention People's Party",
+     "The Kenya African Union"
+    ],
+    "answer": 3
    },
    {
     "q": "What did Mau Mau supporters swear to show loyalty?",
     "options": [
      "A contract",
      "A psalm",
-     "A pardon",
-     "An oath"
+     "An oath",
+     "A pardon"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "In which month did the governor declare a state of emergency in 1952?",
     "options": [
      "January",
-     "May",
      "October",
+     "May",
      "December"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which governor declared the Emergency?",
-    "options": [
-     "Sir Philip Mitchell",
-     "Sir Evelyn Baring",
-     "Sir Patrick Renison",
-     "Malcolm MacDonald"
     ],
     "answer": 1
    },
    {
-    "q": "Whose murder on 7 October 1952 helped to bring on the Emergency?",
+    "q": "Which governor declared the Emergency?",
     "options": [
-     "Senior Chief Waruhiu",
-     "Tom Mboya",
-     "Dedan Kimathi",
-     "General Erskine"
+     "Sir Evelyn Baring",
+     "Sir Philip Mitchell",
+     "Sir Patrick Renison",
+     "Malcolm MacDonald"
     ],
     "answer": 0
+   },
+   {
+    "q": "Whose murder on 7 October 1952 helped to bring on the Emergency?",
+    "options": [
+     "Tom Mboya",
+     "Dedan Kimathi",
+     "General Erskine",
+     "Senior Chief Waruhiu"
+    ],
+    "answer": 3
    },
    {
     "q": "Which village saw a massacre by Mau Mau in March 1953?",
     "options": [
      "Hola",
      "Nyeri",
-     "Embu",
-     "Lari"
+     "Lari",
+     "Embu"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which forest leader of Mau Mau was captured in 1956 and hanged in 1957?",
     "options": [
      "Waruhiu Itote",
-     "Jomo Kenyatta",
      "Dedan Kimathi",
+     "Jomo Kenyatta",
      "Bildad Kaggia"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What was the name of the operation of 1954 that rounded up Kikuyu in Nairobi?",
-    "options": [
-     "Operation Musketeer",
-     "Operation Anvil",
-     "Operation Legacy",
-     "Operation Agatha"
     ],
     "answer": 1
    },
    {
-    "q": "What was the loyalist force of Africans who fought Mau Mau called?",
+    "q": "What was the name of the operation of 1954 that rounded up Kikuyu in Nairobi?",
     "options": [
-     "The Home Guard",
-     "The Haganah",
-     "The Black Watch",
-     "The Askari Union"
+     "Operation Anvil",
+     "Operation Musketeer",
+     "Operation Legacy",
+     "Operation Agatha"
     ],
     "answer": 0
+   },
+   {
+    "q": "What was the loyalist force of Africans who fought Mau Mau called?",
+    "options": [
+     "The Haganah",
+     "The Black Watch",
+     "The Askari Union",
+     "The Home Guard"
+    ],
+    "answer": 3
    },
    {
     "q": "Which trade union leader became a leading nationalist in the 1950s?",
     "options": [
      "Oginga Odinga",
      "Ronald Ngala",
-     "Daniel arap Moi",
-     "Tom Mboya"
+     "Tom Mboya",
+     "Daniel arap Moi"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which party, founded in 1960, won the election of May 1963?",
     "options": [
      "KADU",
-     "KAU",
      "KANU",
+     "KAU",
      "TANU"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Which party spoke for smaller peoples who feared Kikuyu and Luo control?",
-    "options": [
-     "KANU",
-     "KADU",
-     "KAU",
-     "KCA"
     ],
     "answer": 1
    },
    {
-    "q": "In which London building were the talks on Kenya's future held in 1960?",
+    "q": "Which party spoke for smaller peoples who feared Kikuyu and Luo control?",
     "options": [
-     "Lancaster House",
-     "Downing Street",
-     "Marlborough House",
-     "Chequers"
+     "KADU",
+     "KANU",
+     "KAU",
+     "KCA"
     ],
     "answer": 0
+   },
+   {
+    "q": "In which London building were the talks on Kenya's future held in 1960?",
+    "options": [
+     "Downing Street",
+     "Marlborough House",
+     "Chequers",
+     "Lancaster House"
+    ],
+    "answer": 3
    },
    {
     "q": "Which community from Asia ran many of Kenya's shops and trades?",
     "options": [
      "Chinese",
      "Malays",
-     "Burmese",
-     "Indians"
+     "Indians",
+     "Burmese"
     ],
-    "answer": 3
+    "answer": 2
    }
   ],
   "amber": [
@@ -92851,201 +96414,201 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
     "q": "What were the main causes of the Mau Mau revolt?",
     "options": [
      "A quarrel over the canal, high wages, new schools and the end of white settlement",
-     "Support for Communism in China, the price of rubber and the arrival of the Japanese",
      "Loss of land to white settlers, poverty, low wages and lack of political rights",
+     "Support for Communism in China, the price of rubber and the arrival of the Japanese",
      "Anger at the return of slavery, the closing of mines and a ban on all churches"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did Britain respond to Mau Mau?",
-    "options": [
-     "With immediate independence, free land, elections and payments to families",
-     "With a state of emergency, mass detention, executions and forced villages",
-     "With a peace treaty signed by Kenyatta in the first month of the rising",
-     "With a United Nations force that took over the government of the colony"
     ],
     "answer": 1
    },
    {
-    "q": "What was the Hola Camp scandal of 1959?",
+    "q": "How did Britain respond to Mau Mau?",
     "options": [
-     "Eleven prisoners were beaten to death, and officials tried to hide it",
-     "Eleven British soldiers deserted and joined the side of the rebels",
-     "Eleven settlers were found to have stolen money from the government",
-     "Eleven ministers had visited the camp and praised it in Parliament"
+     "With a state of emergency, mass detention, executions and forced villages",
+     "With immediate independence, free land, elections and payments to families",
+     "With a peace treaty signed by Kenyatta in the first month of the rising",
+     "With a United Nations force that took over the government of the colony"
     ],
     "answer": 0
+   },
+   {
+    "q": "What was the Hola Camp scandal of 1959?",
+    "options": [
+     "Eleven British soldiers deserted and joined the side of the rebels",
+     "Eleven settlers were found to have stolen money from the government",
+     "Eleven ministers had visited the camp and praised it in Parliament",
+     "Eleven prisoners were beaten to death, and officials tried to hide it"
+    ],
+    "answer": 3
    },
    {
     "q": "How did the Second World War affect African opinion in Kenya?",
     "options": [
      "Soldiers came home with large pensions and bought the settler farms",
      "Soldiers were not allowed home, and their families moved to London",
-     "Soldiers were made chiefs, and most of them supported the governor",
-     "Soldiers came home with new ideas and found few jobs and no land"
+     "Soldiers came home with new ideas and found few jobs and no land",
+     "Soldiers were made chiefs, and most of them supported the governor"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Who were the \"squatters\"?",
     "options": [
      "Settlers who had taken over the shops of Indian traders in the centre of Nairobi",
-     "Indians who had built houses beside the railway without asking the governor's leave",
      "Africans who lived and worked on settler farms in return for the use of a little land",
+     "Indians who had built houses beside the railway without asking the governor's leave",
      "Soldiers who had refused to leave their camps when the war in Burma came to an end"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why did the position of squatters get worse after 1945?",
-    "options": [
-     "Settlers gave them the farms but made them pay very high taxes to the state",
-     "Settlers cut their plots and cattle or evicted them as farms were mechanised",
-     "The government sent them to work in Uganda in return for land in the towns",
-     "The government gave them the vote but took away their right to look for work"
     ],
     "answer": 1
    },
    {
-    "q": "Why was Nairobi important to the growth of Mau Mau?",
+    "q": "Why did the position of squatters get worse after 1945?",
     "options": [
-     "Poverty, crime, bad housing and unemployment made young men ready for radical action",
-     "Wealth, good housing and high wages gave young men the money to pay for an army",
-     "The governor allowed the movement to train in the city in return for its support",
-     "The settlers lived only in the city, so that there were no targets in the country"
+     "Settlers cut their plots and cattle or evicted them as farms were mechanised",
+     "Settlers gave them the farms but made them pay very high taxes to the state",
+     "The government sent them to work in Uganda in return for land in the towns",
+     "The government gave them the vote but took away their right to look for work"
     ],
     "answer": 0
+   },
+   {
+    "q": "Why was Nairobi important to the growth of Mau Mau?",
+    "options": [
+     "Wealth, good housing and high wages gave young men the money to pay for an army",
+     "The governor allowed the movement to train in the city in return for its support",
+     "The settlers lived only in the city, so that there were no targets in the country",
+     "Poverty, crime, bad housing and unemployment made young men ready for radical action"
+    ],
+    "answer": 3
    },
    {
     "q": "Why did moderate African politicians find it hard to win reform before 1952?",
     "options": [
      "Settlers had no influence, and Africans had all of the elected seats on the council",
      "The Colonial Office wanted reform, but Africans asked for the old system to be kept",
-     "The Labour government had promised independence in 1947, so nobody saw any need",
-     "Settlers had great influence, and Africans had only a few chosen seats on the council"
+     "Settlers had great influence, and Africans had only a few chosen seats on the council",
+     "The Labour government had promised independence in 1947, so nobody saw any need"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Why was Kenyatta arrested?",
     "options": [
      "Officials believed, rightly as most historians think, that he had killed a settler",
-     "He had asked to be arrested in order to escape from his enemies in the forests",
      "Officials believed, wrongly as most historians think, that he directed Mau Mau",
+     "He had asked to be arrested in order to escape from his enemies in the forests",
      "He had refused to pay his taxes and had led a strike of the railway workers"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did \"villagisation\" work?",
-    "options": [
-     "Over a million settlers were moved into guarded villages for their protection",
-     "Over a million Kikuyu were moved into guarded villages to cut off the fighters",
-     "Farmers were paid to build new villages in the forests for the freed fighters",
-     "Villages were given back their old land in return for handing in their weapons"
     ],
     "answer": 1
    },
    {
-    "q": "Why can Mau Mau be seen as a civil war among the Kikuyu?",
+    "q": "How did \"villagisation\" work?",
     "options": [
-     "Loyalists and rebels fought over land and leadership, and most of the dead were Kikuyu",
-     "Loyalists and rebels were all settlers, and hardly any Kikuyu took part in the violence",
-     "Kikuyu Christians fought against Kikuyu Muslims, and the British did not get involved",
-     "Kikuyu in the north fought against Kikuyu in the south over the building of a railway"
+     "Over a million Kikuyu were moved into guarded villages to cut off the fighters",
+     "Over a million settlers were moved into guarded villages for their protection",
+     "Farmers were paid to build new villages in the forests for the freed fighters",
+     "Villages were given back their old land in return for handing in their weapons"
     ],
     "answer": 0
+   },
+   {
+    "q": "Why can Mau Mau be seen as a civil war among the Kikuyu?",
+    "options": [
+     "Loyalists and rebels were all settlers, and hardly any Kikuyu took part in the violence",
+     "Kikuyu Christians fought against Kikuyu Muslims, and the British did not get involved",
+     "Kikuyu in the north fought against Kikuyu in the south over the building of a railway",
+     "Loyalists and rebels fought over land and leadership, and most of the dead were Kikuyu"
+    ],
+    "answer": 3
    },
    {
     "q": "What was the Swynnerton Plan of 1954?",
     "options": [
      "A programme to give settlers more land and to stop Africans from growing crops such as coffee",
      "A plan to move the capital from Nairobi and to hand the old city to the Indian community",
-     "A plan to arm the settlers and to give them control of the police in the central province",
-     "A programme to give Africans secure land titles and to let them grow cash crops such as coffee"
+     "A programme to give Africans secure land titles and to let them grow cash crops such as coffee",
+     "A plan to arm the settlers and to give them control of the police in the central province"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "How did African political representation change from 1954 to 1960?",
     "options": [
      "Africans lost their few seats step by step until only settlers sat on the council",
-     "Africans were given a majority at once in 1954, and it was taken away again in 1960",
      "Africans moved step by step from a few elected seats to a promise of majority rule",
+     "Africans were given a majority at once in 1954, and it was taken away again in 1960",
      "Africans refused all seats until 1960, when they were given control of the army"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why did Hola matter so much in London?",
-    "options": [
-     "Deaths of settlers showed that the government had not used enough force",
-     "Deaths in custody showed that colonial rule by force could not be defended",
-     "It ended the fighting and made Kenya a cheap and peaceful colony to run",
-     "It led the Labour Party to call for the Emergency to last for ten years"
     ],
     "answer": 1
    },
    {
-    "q": "Why did Macleod decide to move quickly to majority rule?",
+    "q": "Why did Hola matter so much in London?",
     "options": [
-     "He thought that delay would bring more bloodshed than haste",
-     "He thought that settlers had asked for African rule at once",
-     "He had been told by the Queen that Kenya must leave in 1960",
-     "He wanted to sell the settlers' land to the government of Uganda"
+     "Deaths in custody showed that colonial rule by force could not be defended",
+     "Deaths of settlers showed that the government had not used enough force",
+     "It ended the fighting and made Kenya a cheap and peaceful colony to run",
+     "It led the Labour Party to call for the Emergency to last for ten years"
     ],
     "answer": 0
+   },
+   {
+    "q": "Why did Macleod decide to move quickly to majority rule?",
+    "options": [
+     "He thought that settlers had asked for African rule at once",
+     "He had been told by the Queen that Kenya must leave in 1960",
+     "He wanted to sell the settlers' land to the government of Uganda",
+     "He thought that delay would bring more bloodshed than haste"
+    ],
+    "answer": 3
    },
    {
     "q": "How were settlers persuaded to accept independence?",
     "options": [
      "Britain gave each of them a seat for life in the parliament of the new state",
      "Britain promised to send back its troops if they lost any of their servants",
-     "Britain forced all of them to leave before the first election had been held",
-     "Britain helped to pay for a scheme that bought their land for African farmers"
+     "Britain helped to pay for a scheme that bought their land for African farmers",
+     "Britain forced all of them to leave before the first election had been held"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Why was Kenyatta released in 1961?",
     "options": [
      "African politicians had forgotten him, and he was no longer thought to be important",
-     "He had agreed to leave politics for ever and to live in Britain as a private citizen",
      "African politicians of both parties would not form a stable government without him",
+     "He had agreed to leave politics for ever and to live in Britain as a private citizen",
      "He had won his appeal in a London court, which said that Mau Mau had never existed"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How did Kenyatta treat the settlers after independence?",
-    "options": [
-     "He took all of the farms without payment and ordered every settler to leave the country within a week",
-     "He asked people to forgive the past and let settlers stay if they became citizens or sold up fairly",
-     "He gave the settlers the most important ministries and refused to let any Africans buy their farms",
-     "He put the leading settlers on trial for the deaths at Hola and closed all of the European schools"
     ],
     "answer": 1
    },
    {
-    "q": "How did the Cold War affect Kenya's independence?",
+    "q": "How did Kenyatta treat the settlers after independence?",
     "options": [
-     "Britain wanted a friendly government that would keep out Communist influence",
-     "Britain wanted a Communist government that would trade with Eastern Europe",
-     "The USSR ran the talks in London and chose the members of the first Cabinet",
-     "The USA sent troops to Kenya and made it a member of the NATO alliance"
+     "He asked people to forgive the past and let settlers stay if they became citizens or sold up fairly",
+     "He took all of the farms without payment and ordered every settler to leave the country within a week",
+     "He gave the settlers the most important ministries and refused to let any Africans buy their farms",
+     "He put the leading settlers on trial for the deaths at Hola and closed all of the European schools"
     ],
     "answer": 0
+   },
+   {
+    "q": "How did the Cold War affect Kenya's independence?",
+    "options": [
+     "Britain wanted a Communist government that would trade with Eastern Europe",
+     "The USSR ran the talks in London and chose the members of the first Cabinet",
+     "The USA sent troops to Kenya and made it a member of the NATO alliance",
+     "Britain wanted a friendly government that would keep out Communist influence"
+    ],
+    "answer": 3
    },
    {
     "q": "What did Kenya's Indian community fear as independence came near?",
     "options": [
      "Losing its large farms in the highlands as the settlers moved to India",
      "Being forced to serve in the army that was fighting in the forests",
-     "Being joined to a new colony that was ruled from Bombay and Madras",
-     "Losing its place in trade and government jobs as Africans took over"
+     "Losing its place in trade and government jobs as Africans took over",
+     "Being joined to a new colony that was ruled from Bombay and Madras"
     ],
-    "answer": 3
+    "answer": 2
    }
   ],
   "red": [
@@ -93053,101 +96616,101 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
     "q": "Which best explains the causes of Mau Mau?",
     "options": [
      "A return to ancient religion, made worse by a hatred of schools and modern medicine",
-     "A plan by Kenyatta, made worse by weapons and money that were sent from the USSR",
      "Land hunger and settler power, made worse by post-war poverty and blocked politics",
+     "A plan by Kenyatta, made worse by weapons and money that were sent from the USSR",
      "A quarrel over cattle, made worse by a drought and by the building of new railways"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Did Mau Mau win or lose?",
-    "options": [
-     "It won in the forests, and the British army left Kenya after a clear defeat in the field in 1956",
-     "It was beaten in the forests, but it showed that settler rule would need endless force from Britain",
-     "It lost completely, and its story had no effect on what Britain decided to do in Africa later on",
-     "It won the election of 1957, and its commanders then formed the first government of the country"
     ],
     "answer": 1
    },
    {
-    "q": "How important was Kenyatta to the end of British rule?",
+    "q": "Did Mau Mau win or lose?",
     "options": [
-     "He was a vital symbol and a unifier by 1961, but the pressure had been built by many others",
-     "He was the only cause, because no other African leader or party existed in Kenya before 1963",
-     "He had no importance, because he was in prison or in London for the whole of the period",
-     "He slowed it down, because he had asked for British rule to go on for another fifty years"
+     "It was beaten in the forests, but it showed that settler rule would need endless force from Britain",
+     "It won in the forests, and the British army left Kenya after a clear defeat in the field in 1956",
+     "It lost completely, and its story had no effect on what Britain decided to do in Africa later on",
+     "It won the election of 1957, and its commanders then formed the first government of the country"
     ],
     "answer": 0
+   },
+   {
+    "q": "How important was Kenyatta to the end of British rule?",
+    "options": [
+     "He was the only cause, because no other African leader or party existed in Kenya before 1963",
+     "He had no importance, because he was in prison or in London for the whole of the period",
+     "He slowed it down, because he had asked for British rule to go on for another fifty years",
+     "He was a vital symbol and a unifier by 1961, but the pressure had been built by many others"
+    ],
+    "answer": 3
    },
    {
     "q": "Why has the history of the Emergency been revised since 2000?",
     "options": [
      "Settlers and newly released files proved that there had not been any camps",
      "New counts showed that no Africans had been killed by Mau Mau fighters",
-     "New laws banned historians from using any African evidence on the period",
-     "Survivors and newly released files gave more evidence of abuse in the camps"
+     "Survivors and newly released files gave more evidence of abuse in the camps",
+     "New laws banned historians from using any African evidence on the period"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Was settler power the main obstacle to peaceful change?",
     "options": [
      "Yes at all times, and it was the settlers who led the country to independence at the end of 1963",
-     "No, because the settlers had asked for majority rule in 1945 and had given up most of their farms",
      "Yes for most of the period, but by 1960 settlers were divided and London no longer backed them",
+     "No, because the settlers had asked for majority rule in 1945 and had given up most of their farms",
      "No, because there were no settlers left in Kenya by the time that the Emergency was declared"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What best explains the change in British policy between 1957 and 1960?",
-    "options": [
-     "Macmillan's government had been voted out, and Labour had promised to leave every African colony",
-     "Macmillan's government saw that the price of holding on was greater than the value of the colony",
-     "The settlers had moved to Rhodesia, and there was no one left who wished for British rule in Kenya",
-     "The United Nations had taken command in Nairobi, and Britain had lost its power to make decisions"
     ],
     "answer": 1
    },
    {
-    "q": "How does Kenya compare with the Gold Coast?",
+    "q": "What best explains the change in British policy between 1957 and 1960?",
     "options": [
-     "Settlers made the road to independence longer and far more violent in Kenya",
-     "Settlers made the road to independence shorter and far more peaceful in Kenya",
-     "Both became independent in the same year after wars of about equal length",
-     "Neither had any national leaders, and Britain chose their first governments"
+     "Macmillan's government saw that the price of holding on was greater than the value of the colony",
+     "Macmillan's government had been voted out, and Labour had promised to leave every African colony",
+     "The settlers had moved to Rhodesia, and there was no one left who wished for British rule in Kenya",
+     "The United Nations had taken command in Nairobi, and Britain had lost its power to make decisions"
     ],
     "answer": 0
+   },
+   {
+    "q": "How does Kenya compare with the Gold Coast?",
+    "options": [
+     "Settlers made the road to independence shorter and far more peaceful in Kenya",
+     "Both became independent in the same year after wars of about equal length",
+     "Neither had any national leaders, and Britain chose their first governments",
+     "Settlers made the road to independence longer and far more violent in Kenya"
+    ],
+    "answer": 3
    },
    {
     "q": "How should the independence settlement be judged?",
     "options": [
      "It was violent and ended all private property, but the landless gained large farms",
      "It was unfair to Britain, which lost its trade and its bases within a few months",
-     "It was rejected by KANU, which went on fighting British troops until after 1965",
-     "It was orderly and protected property, but many poor and landless people gained little"
+     "It was orderly and protected property, but many poor and landless people gained little",
+     "It was rejected by KANU, which went on fighting British troops until after 1965"
     ],
-    "answer": 3
+    "answer": 2
    },
    {
     "q": "Which evidence best supports the view that Mau Mau was a nationalist movement?",
     "options": [
      "Most of its members came from the Kikuyu, Embu and Meru peoples of the central highlands",
-     "Many of its victims were African chiefs, teachers and Christians who had stayed loyal",
      "Fighters called themselves the Land and Freedom Army and demanded an end to colonial rule",
+     "Many of its victims were African chiefs, teachers and Christians who had stayed loyal",
      "It had little contact with leaders in the west or on the coast during the Emergency"
     ],
-    "answer": 2
+    "answer": 1
    },
    {
     "q": "Which overall judgement on Kenya from 1945 to 1965 is best supported?",
     "options": [
-     "A generous plan made in 1945 was carried out by Britain exactly as it had been intended",
      "A violent revolt and patient politics together made settler rule impossible to maintain",
+     "A generous plan made in 1945 was carried out by Britain exactly as it had been intended",
      "A foreign invasion forced Britain to give up a colony that was content with its rulers",
      "A settler rebellion drove out the British and led to a republic ruled by its farmers"
     ],
-    "answer": 1
+    "answer": 0
    }
   ]
  }
