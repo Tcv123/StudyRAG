@@ -4880,7 +4880,7 @@
       emoji: '📜',
       page: 'diagnostics/history-edexcel-alevel-diagnostic.html',
       examinedTotal: 16,
-      /* One option from each of three papers, so 16 of these 117 topics are examined.
+      /* One option from each of three papers, so 16 of these 124 topics are examined.
          Pearson links the papers: 1A goes with 2A, 1B goes with 2B, 1C with 2C, 1D with 2D, 1E with 2E, 1F with 2F, 1G with 2G and 1H with 2H.
          Pearson has more options than these; they are added when their content is built. */
       optionGroups: [
@@ -4926,6 +4926,7 @@
           prompt: 'Which Paper 3 option are you taking?',
           choices: [
             { value: '31', label: '31 Rebellion and Disorder under the Tudors 1485–1603', prefix: '31.' },
+            { value: '35.1', label: '35.1 Britain: Losing and Gaining an Empire 1763–1914', prefix: '35.1.' },
             { value: '36.1', label: '36.1 Protest, Agitation and Parliamentary Reform in Britain c1780–1928', prefix: '36.1.' },
             { value: '39.1', label: '39.1 Civil Rights and Race Relations in the USA 1850–2009', prefix: '39.1.' },
           ],
@@ -5035,6 +5036,13 @@
         { id: '31.5', name: 'Tudor Rebellion: Kett’s Rebellion, 1549', sub: 'Enclosure, Norwich, Dussindale' },
         { id: '31.6', name: 'Tudor Rebellion: The Northern Earls, 1569–70', sub: 'Mary Stuart and the North' },
         { id: '31.7', name: 'Tudor Rebellion: Tyrone’s Rebellion, 1594–1603', sub: 'Tyrone, the Nine Years’ War, Ireland' },
+        { id: '35.1.1', name: 'Gaining an Empire: The Changing Nature of Trade', sub: 'The slave trade, free trade, China and Suez' },
+        { id: '35.1.2', name: 'Gaining an Empire: The Changing Royal Navy', sub: 'Ships, sailors, bases and the jobs of the navy' },
+        { id: '35.1.3', name: 'Gaining an Empire: Loss of the American Colonies, 1770–83', sub: 'The Tea Party, Saratoga, Yorktown and the peace' },
+        { id: '35.1.4', name: 'Gaining an Empire: British Australia, 1788–1829', sub: 'Convicts, Macquarie, expansion and Aboriginal peoples' },
+        { id: '35.1.5', name: 'Gaining an Empire: Canada and the Durham Report, 1837–40', sub: 'The rebellions of 1837, Durham and the Act of Union' },
+        { id: '35.1.6', name: 'Gaining an Empire: Learning to Rule India, 1829–58', sub: 'Sati, thuggee, Dalhousie and the rising of 1857' },
+        { id: '35.1.7', name: 'Gaining an Empire: The Nile Valley, 1882–98', sub: 'Arabi, Baring, Gordon, Kitchener and Omdurman' },
         { id: '36.1.1', name: 'Protest and Reform: Reform of Parliament', sub: 'The vote, the seats and cleaner elections, 1780s to 1928' },
         { id: '36.1.2', name: 'Protest and Reform: Changing Influences on Parliament', sub: 'Crown, aristocracy, parties and the rise of Labour' },
         { id: '36.1.3', name: 'Protest and Reform: Radical Reformers, c1790–1819', sub: 'The London Corresponding Society to Peterloo' },
