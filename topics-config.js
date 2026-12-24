@@ -4604,7 +4604,7 @@
       emoji: '📜',
       page: 'diagnostics/history-ocr-alevel-diagnostic.html',
       examinedTotal: 18,
-      /* One unit from each of three groups, so 18 of these 202 topics are examined.
+      /* One unit from each of three groups, so 18 of these 209 topics are examined.
          Y106 and Y107 share the EQ enquiry, so a Unit 1 choice names what it hides.
          OCR has more units than these; they are added when their content is built. */
       optionGroups: [
@@ -4664,6 +4664,7 @@
             { value: 'Y318', label: 'Y318 Russia and its Rulers 1855–1964', prefix: 'Y318.' },
             { value: 'Y319', label: 'Y319 Civil Rights in the USA 1865–1992', prefix: 'Y319.' },
             { value: 'Y320', label: 'Y320 From Colonialism to Independence: The British Empire 1857–1965', prefix: 'Y320.' },
+            { value: 'Y321', label: 'Y321 The Middle East 1908–2011', prefix: 'Y321.' },
           ],
         },
       ],
@@ -4870,6 +4871,13 @@
         { id: 'Y320.5', name: 'The British Empire: Depth Study: The War of 1857', sub: 'The rising, its failure, the Raj to 1876' },
         { id: 'Y320.6', name: 'The British Empire: Depth Study: Palestine 1914–48', sub: 'Balfour, the Mandate, revolt, 1948' },
         { id: 'Y320.7', name: 'The British Empire: Depth Study: Kenya 1945–65', sub: 'Land, Mau Mau, Hola, Kenyatta' },
+        { id: 'Y321.1', name: 'The Middle East: The Great Powers, 1908–2011', sub: 'Mandates, oil, the Cold War, the Gulf Wars' },
+        { id: 'Y321.2', name: 'The Middle East: Zionism, Israel and the Palestinians, 1908–2011', sub: 'Balfour, 1948, 1967, the PLO, the peace process' },
+        { id: 'Y321.3', name: 'The Middle East: Statehood and Pan-Arabism, 1908–2011', sub: 'Atatürk, the Baath, monarchies, Iran, the Arab Spring' },
+        { id: 'Y321.4', name: 'The Middle East: Religion, Ethnicity and Minorities, 1908–2011', sub: 'Sunni and Shi’a, the Brotherhood, Kurds, Armenians, Lebanon' },
+        { id: 'Y321.5', name: 'The Middle East: British Policy, 1908–48', sub: 'Wartime promises, Iraq, Egypt, Palestine' },
+        { id: 'Y321.6', name: 'The Middle East: The Arab-Israeli Conflict, 1948–56', sub: 'The first war, refugees, Suez' },
+        { id: 'Y321.7', name: 'The Middle East: Nasserism, 1952–70', sub: 'Arab Socialism, the UAR, Yemen, 1967' },
       ],
     },
     'Politics_AQA|alevel': {

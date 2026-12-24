@@ -2062,6 +2062,13 @@
       { num: 'Y320.5', name: 'The British Empire: Depth Study: The War of 1857' },
       { num: 'Y320.6', name: 'The British Empire: Depth Study: Palestine 1914–48' },
       { num: 'Y320.7', name: 'The British Empire: Depth Study: Kenya 1945–65' },
+      { num: 'Y321.1', name: 'The Middle East: The Great Powers, 1908–2011' },
+      { num: 'Y321.2', name: 'The Middle East: Zionism, Israel and the Palestinians, 1908–2011' },
+      { num: 'Y321.3', name: 'The Middle East: Statehood and Pan-Arabism, 1908–2011' },
+      { num: 'Y321.4', name: 'The Middle East: Religion, Ethnicity and Minorities, 1908–2011' },
+      { num: 'Y321.5', name: 'The Middle East: British Policy, 1908–48' },
+      { num: 'Y321.6', name: 'The Middle East: The Arab-Israeli Conflict, 1948–56' },
+      { num: 'Y321.7', name: 'The Middle East: Nasserism, 1952–70' },
     ],
     'Politics|AQA|alevel': [
       { num: '1.1', name: 'The Constitution' },
