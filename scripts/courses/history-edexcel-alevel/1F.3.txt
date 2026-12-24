@@ -1,0 +1,63 @@
+# Society and culture in change in the USA, 1917-80
+## green
+@history-ocr-alevel/Y319.4.green 1,7,8,9,10,11,12,13,14,19
+@2H.1.1.green 16,17,19
+@2H.1.3.green 18,19
+@2H.1.4.green 18,19
+Which system did the immigration laws of the 1920s use? | Quotas by country of origin | A test of skill in farming | A tax on each ship's captain | A lottery held once a year
+Which law of 1965 ended national quotas for immigration? | The Hart-Celler Act | The Wagner Act | The Taft-Hartley Act | The Johnson-Reed Act
+Which newsreader's doubts about Vietnam in 1968 worried President Johnson? | Walter Cronkite | Ed Sullivan | Orson Welles | Father Coughlin
+## amber
+@history-ocr-alevel/Y319.4.amber 9,10,11,14,15
+@2H.1.1.amber 2,6,13
+@2H.2.1.amber 4,19
+@2H.1.4.amber 16,20
+@2H.1.3.amber 19
+@2H.2.3.amber 19,20
+How did the Depression affect immigrants from Mexico? | Hundreds of thousands were pressed or forced to leave the country | They were given citizenship so that they could join work schemes | They took over most of the farms that others had left in Oklahoma | They were moved to New York to work in the new clothing factories
+What was the Bracero Programme, which lasted from 1942 to 1964? | An agreement that let Mexicans come to work for a time, mainly on farms | A plan to move Mexican Americans from the cities to land in the north | A scheme that gave American farmers free land on the Mexican border | A law that banned the hiring of any worker who had been born in Mexico
+What did the McCarran-Walter Act of 1952 do? | It kept quotas but allowed small numbers of Asians to become citizens | It ended all quotas and opened the country to everyone who had a job | It closed the borders to everybody until the Korean War had come to an end | It gave citizenship at once to all illegal immigrants already in the USA
+What was the Hays Code, enforced from 1934? | Rules on what films could show about sex, crime and morals | A secret system used by immigrants to enter the country by sea | A law that made radio stations give equal time to each party | An agreement on wages between Hollywood and its trade unions
+How did the USA respond to refugees from communism after 1945? | It let in groups such as Hungarians, Cubans and Vietnamese outside the quotas | It refused them all because it feared that they were working as Soviet spies | It accepted them only if they agreed to join the American army for ten years | It sent them on to Canada and Mexico, which had agreed to give them homes
+## red
+@history-ocr-alevel/Y319.4.red 2,3,7
+Which best explains why immigration was limited in the 1920s? | Fear of radicals and of southern and eastern Europeans, and worry about jobs | A shortage of ships after the war, which made it hard to cross the Atlantic | A request from Italy and Poland, which wanted to stop losing their workers | A lack of any demand for labour, since all of the factories had been closed
+Which is the best argument that immigration enriched city life in 1919 to 1941? | Newcomers built communities with their own food, press, music and politics | Newcomers all moved to farms, which left more room for others in the cities | Newcomers gave up their languages and customs within a few months of landing | Newcomers were the only people who had jobs during the years of Depression
+How significant was the Immigration Act of 1965? | It opened the way to large new migration from Asia and Latin America | It closed the country to all migrants other than those from Britain | It returned to the quotas of the 1920s, which had been ended in 1945 | It had no effect, as the number of immigrants fell in each later year
+Which is the best evidence that television changed politics? | Kennedy gained from the debates of 1960, and pictures of war and Watergate shaped opinion | Presidents stopped giving speeches, since nobody owned a radio after the year 1950 | Congress banned all political news in 1960, so that viewers saw only games and comedies | Elections were decided by a vote of television company owners from 1960 to 1980
+Which best compares radio in the 1930s with television in the 1950s? | Both created shared national experiences, but television made image matter as well | Both were owned by the government, but only radio was allowed to carry adverts | Radio reached only the rich, while television sets were given to all poor families | Radio was used only for news, while television was used only for sport and music
+How far did popular culture challenge traditional values by 1980? | Jazz, rock and film often did so, but business and censors also limited them | It never did so, because all films and records had to be passed by the churches | It did so only in the 1920s, after which films and music became wholly religious | It did so completely, since no traditional families or churches were left by 1980
+Which overall judgement on women from 1917 to 1980 is best supported? | They gained rights and jobs in waves, but home duties and lower pay lasted | They lost ground in each decade, so that fewer women had jobs in 1980 than in 1917 | They won full equality at work in the 1920s and kept it through to the end of the 1970s | They saw no change, since laws, jobs and family life were the same at the end
+## w-green
+O4 | changes for some women in the 1920s. | Vote; Office jobs; Flappers; Labour-saving goods; More divorce
+O4 | effects of immigration on American cities between 1919 and 1941. | Crowded districts; Foreign newspapers; Churches; Political machines; Tension
+O4 | ways in which cinema affected society. | Mass audiences; Stars and fashion; Escape in the Depression; Moral panic and the Hays Code
+O6 | gains made by women between 1961 and 1980. | Equal Pay Act, 1963; Civil Rights Act, 1964; NOW, 1966; Title IX, 1972; Roe v. Wade, 1973; More students and jobs; Equal credit, 1974
+## w-amber
+@history-ocr-alevel/Y319.4.w-amber 3,4
+@2H.1.1.practice 9
+P10 | Explain why television became so influential after 1950. | Cheap sets; Suburbs; Adverts; Shared programmes; News and politics
+## w-red
+E25 | The Second World War did more than any other event to change the lives of American women in the years 1917 to 1980. | For: jobs, wages, confidence; Against: return home, 1960s, pill, vote; Judgement
+E25 | Broadcast news changed American politics more than popular entertainment changed American society in the years 1920 to 1980. | News: Roosevelt, Vietnam, Watergate; Entertainment: film, rock, youth; Judgement
+## practice
+O4 | features of suburban life for women in the 1950s. | Housework and children; New appliances; Isolation; Pressure to conform; Part-time jobs
+O4 | groups that came to the USA between 1941 and 1980. | Mexican workers; Refugees from Hungary and Cuba; Asians after 1965; Vietnamese refugees
+O4 | effects of radio before 1950. | Fireside chats; National adverts; Sport and music; News of the war; Soap operas
+O4 | aims of the women's liberation movement. | Equal pay; Control over having children; Child care; End to sexism; ERA
+O6 | immigration laws and policies from 1917 to 1980. | Literacy test, 1917; Quota laws, 1921 and 1924; Deportation in the 1930s; Bracero Programme; McCarran-Walter, 1952; Hart-Celler, 1965; Refugee Act, 1980
+O6 | forms of popular music from 1917 to 1980. | Jazz; Blues; Swing; Country; Rock'n'roll; Soul; Disco
+O6 | ways in which broadcast news affected events. | Fireside chats; War reports; McCarthy; Civil rights; Vietnam; Watergate; Iran
+P10 | Explain why some women disliked the feminist movement of the 1970s. | Religion; Value of home; Fear of the draft; Schlafly; Class
+P10 | Explain why the lives of women changed less than expected after 1920. | Old attitudes; Low pay; Depression; Marriage bars; Women did not vote as one group
+P10 | Explain why the immigration laws were changed in 1965. | Civil rights; Cold War image; Kennedy's plan; Need for skills; Family links
+P10 | Explain why the cinema was so popular in the 1920s and 1930s. | Low price; Sound; Stars; Escape; Many local theatres
+E25 | The 1920s were a decade of liberation for American women. | For: vote, jobs, fashion; Against: rural women, pay, home; Judgement
+E25 | The women's liberation movement achieved its main aims in the years 1961 to 1980. | For: laws, Roe, education; Against: ERA, pay, child care; Judgement
+E25 | Hostility to immigrants was the main feature of American attitudes to immigration in the years 1917 to 1980. | For: quotas, raids, internment, deportation; Against: 1965, refugees, city life; Judgement
+E25 | Government policy was the main influence on immigration to the USA in the years 1917 to 1980. | For: 1924, 1965, braceros; Against: slump, war, poverty abroad, illegal entry; Judgement
+E25 | Television did more than cinema to change American society in the years 1917 to 1980. | Television: home, politics, adverts; Cinema: stars, morals, earlier; Judgement
+E25 | Popular culture united Americans in the years 1917 to 1980. | For: radio, films, shared programmes; Against: age, race, religion, 1960s; Judgement
+E25 | Economic change did more than political campaigns to alter the position of women in the years 1917 to 1980. | Economic: war, services, appliances; Political: vote, NOW, laws; Judgement
+E25 | The New Deal did little for American women. | For: codes with lower pay, CCC, married women; Against: Perkins, Eleanor Roosevelt, relief, Social Security; Judgement
+E25 | The social impact of popular music was greater in the 1950s than in the 1920s. | 1950s: youth, race, records; 1920s: jazz, dance, radio; Judgement

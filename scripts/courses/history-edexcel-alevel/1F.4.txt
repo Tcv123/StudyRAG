@@ -1,0 +1,69 @@
+# The changing quality of life in the USA, 1917-80
+## green
+@history-aqa-alevel/1K.3.green 1,2,3,10,14,15,16
+@2H.1.1.green 9
+@2H.1.2.green 4,13
+@2H.1.4.green 2,14
+@2H.2.1.green 7
+@history-aqa-alevel/2Q.4.green 13,14
+@2H.2.3.green 14
+Which airline helped to make cheap air travel popular and was the first to fly jets across the Atlantic for the USA? | Pan Am | The Pony Express | Amtrak | Greyhound
+Which baseball player became the biggest sports star of the 1920s? | Babe Ruth | Jackie Robinson | Joe Louis | Muhammad Ali
+What was a "drive-in"? | A cinema or restaurant used from the car | A protest that blocked a main road | A factory in which cars were made | A school that taught people to drive
+What did OPEC do in 1973 that hit American drivers? | It cut supplies of oil and raised the price | It banned the sale of foreign cars in the USA | It closed the motorways between the states | It bought the three largest US car makers
+## amber
+@history-aqa-alevel/1K.3.amber 3,4,9,18
+@2H.1.1.amber 12,17,18
+@2H.1.2.amber 7
+@2H.1.4.amber 1,12,15
+@2H.2.2.amber 2,3
+@2H.2.3.amber 9,16,18
+Why did leisure time increase between 1917 and 1980? | Working hours fell, paid holidays spread and machines cut housework | The government made it illegal to work for more than three days a week | Schools closed for half of the year so that families could travel | Most people gave up paid work, because the state gave them an income
+How did air travel change after 1945? | Larger planes, jets from 1958 and lower fares made flying common | It became so expensive that only the armed forces could afford to fly | It was replaced by the railways, which won back most of the passengers | It was limited by law to journeys between the USA and other countries
+How did the car change the way in which people used their free time? | It led to motels, road trips, shopping malls and visits to national parks | It led people to stay at home, since the roads were too dangerous to use | It led to the end of professional sport, because crowds stopped travelling | It led more people to use trains and trams to reach the centres of cities
+What did the Airline Deregulation Act of 1978 do? | It let airlines set their own fares and choose their routes | It put all airlines under the control of the federal government | It banned supersonic flights over the cities of the east coast | It gave free tickets to all Americans over the age of sixty-five
+## red
+Which is the best argument that prosperity was never shared by all between 1917 and 1980? | Farmers, minorities and the old industrial areas were left behind in each boom | The number of people with jobs was lower in 1960 than it had been in 1933 | No American family below the middle class owned a car before the year 1980 | The federal government refused to give any help to the poor in these years
+Which best compares the booms of the 1920s and the 1950s? | Both were led by consumer goods, but the later one was wider and had more support from government | Both were ended by a crash, but the earlier one was longer and was shared by far more people | Both were caused by war in Europe, but only the first led to more cars, homes and leisure time | Both were limited to the cities, but the later one was built on farming, coal and cotton exports
+Why were the problems of the 1970s so hard to solve? | Prices and unemployment rose together, so the cure for one made the other worse | The government had no powers to change taxes, spending or interest rates at that time | The country had run out of farmland, so that food had to be bought from abroad | Workers refused all jobs in new industries, although there were enough for everyone
+How far did the New Deal raise living standards? | It protected many from the worst, but full recovery came only with the war | It brought back full employment and high wages within two years of its start | It made no difference, because no money ever reached people who were in need | It lowered them, since it cut pensions and closed most of the public works
+What was the most important long-term effect of the GI Bill? | It helped to build a larger, better educated and home-owning middle class | It made the armed forces the largest employer in the USA until the 1980s | It ended segregation in housing, schools and universities in the South | It gave farmers the money that they needed to stay out of the cities
+How successful was the War on Poverty? | Poverty fell to about 12 per cent by the 1970s, but deep pockets remained | Poverty rose to about 40 per cent by the 1970s, as the poor were ignored | Poverty was ended by 1970, so that welfare was no longer needed by anyone | Poverty did not change, because Congress had refused to vote for any money
+Which is the best evidence that sport became big business? | Television companies paid huge sums, and players became highly paid stars | The government took over all the teams and used the profits to cut taxes | Players were not allowed to receive money for playing until the 1980s | Crowds fell each year, so that most stadiums were turned into factories
+What were the costs of a car-owning culture? | Pollution, decline of city centres and public transport, and dependence on oil | Fewer jobs in industry, less housing and an end to travel for pleasure | A fall in trade between the states and the closure of most small businesses | The end of the suburbs, as families moved back to be closer to their work
+What do the lives of migrant farm workers in the 1960s show about affluence? | Growth in the nation's wealth did not by itself reach the lowest paid | Farm wages had become higher than those that were paid in the car industry | Most of the food eaten in the USA was by then grown in other countries | The government had set the same minimum wage for each kind of worker
+Which overall judgement on the quality of life from 1917 to 1980 is best supported? | It rose greatly for most, though unevenly and with sharp setbacks | It fell for most, apart from a short period of growth in the 1920s | It stayed level, since wages and prices always rose at the same rate | It rose at a steady rate in each decade and for each group of people
+## w-green
+O4 | causes of the boom of the 1920s. | Mass production; Credit; Advertising; New industries; Low taxes; Gains from the First World War
+O4 | signs of consumer society in the 1950s. | Televisions; Cars; Credit cards; Shopping malls; Fridges and washing machines; Advertising
+O4 | effects of improved air travel. | Holidays far from home; Business travel; National sports leagues; Decline of railways; Growth of the West
+O6 | ups and downs of the economy between 1917 and 1980. | War boom; Slump of 1920 to 1921; Boom of the 1920s; Crash and Depression; Recovery and slump of 1937; War growth; Long boom; Stagflation
+## w-amber
+@history-aqa-alevel/1K.3.w-amber 2
+@history-aqa-alevel/2Q.6.w-amber 2
+@history-aqa-alevel/2Q.2.w-amber 2
+P10 | Explain why spectator sports became so popular in the years 1917 to 1980. | More free time; Radio and television; Stars; Cars and planes; Money from adverts
+## w-red
+E25 | The Second World War was the main reason for improved living standards in the years 1917 to 1980. | For: jobs, savings, GI Bill; Against: 1920s, New Deal, long boom, Great Society; Judgement
+E25 | Most Americans did not share in the prosperity of the years 1917 to 1980. | For: farmers, minorities, 1930s, 1970s; Against: homes, cars, wages, leisure; Judgement
+## practice
+O4 | effects of the Depression on living standards. | Unemployment; Lost homes; Hoovervilles; Hunger and breadlines; Fewer marriages and births
+O4 | anti-poverty policies between 1961 and 1980. | Food stamps; Head Start; Medicaid; Job Corps; Higher Social Security
+O4 | ways in which the car changed leisure. | Drive-ins; Motels; National parks; Shopping malls; Trips to the coast
+O4 | causes of economic trouble in the 1970s. | Oil prices; Cost of Vietnam; Foreign competition; Inflation; Old factories
+O6 | groups that were left out of affluence between 1941 and 1969. | Black Americans in cities; Migrant workers; Native Americans; Old people; Appalachia; Single mothers; Sharecroppers
+O6 | ways in which Americans spent more leisure time by 1980. | Television; Sport; Cinema; Travel; Music; Shopping; Hobbies and do-it-yourself
+O6 | ways in which the federal government affected living standards from 1933 to 1980. | Relief; Social Security; Minimum wage; GI Bill; Highways; Medicare; Food stamps
+P10 | Explain why the US economy grew for so long after 1945. | Consumer demand; Defence; Cheap oil; Little competition; Population growth
+P10 | Explain why economic divisions remained wide in the years 1961 to 1980. | Loss of factory jobs; Race; Weak schools; Inflation; Limits of welfare
+P10 | Explain why car ownership grew so quickly in the 1920s and the 1950s. | Lower prices; Credit; Roads; Suburbs; Status and adverts
+P10 | Explain why farmers' living standards fell in the 1920s and 1930s. | Over-production; Prices; Debt; Dust Bowl; Machines
+E25 | Government did more than business to improve the quality of life in the years 1917 to 1980. | Government: New Deal, GI Bill, Medicare; Business: mass production, wages, goods; Judgement
+E25 | The 1920s changed American living standards more than the 1950s did. | 1920s: cars, radio, credit; 1950s: scale, homes, television; Judgement
+E25 | The growth of leisure was the result of higher wages in the years 1917 to 1980. | For: spending, holidays; Against: shorter hours, technology, roads, adverts; Judgement
+E25 | The car did more than any other invention to change American life in the years 1917 to 1980. | For: suburbs, jobs, leisure; Against: radio, television, planes, appliances; Judgement
+E25 | The Depression had only a temporary effect on the American economy in the years 1917 to 1980. | For: recovery by 1941; Against: banks, welfare, role of the state, memory; Judgement
+E25 | Anti-poverty policies failed in the years 1961 to 1980. | For: cities, dependence, 1970s; Against: poverty rate, health, old people; Judgement
+E25 | War was the main driver of economic growth in the years 1917 to 1980. | For: 1917, 1941, Cold War; Against: consumer demand, technology, cost of Vietnam; Judgement
+E25 | Spectator sport did more to unite than to divide Americans in the years 1917 to 1980. | Unite: teams, Louis, Robinson, television; Divide: colour bar, Ali, 1968; Judgement
+E25 | The 1970s ended the American dream for most people. | For: stagflation, closures, oil; Against: Sunbelt, homes, more women at work, technology; Judgement

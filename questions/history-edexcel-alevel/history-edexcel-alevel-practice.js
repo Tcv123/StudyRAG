@@ -1254,6 +1254,631 @@ const HISTORY_EDEXCEL_ALEVEL_PRACTICE = {
    }
   ]
  },
+ "1F.1": {
+  "name": "USA 1917–96: The Political Environment",
+  "questions": [
+   {
+    "q": "Outline two policies of the Republican presidents of the 1920s.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Low taxes\nHigh tariffs\nLittle regulation\nLimits on immigration\nFew foreign promises\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two effects of the First World War on American politics.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Rejection of the League\nRed Scare\nRepublican victory in 1920\nWish for normalcy\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two reasons for the rise of the conservative reaction in the 1960s and 1970s.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Riots\nCounter-culture\nTaxes\nReligion\nDislike of big government\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two results of the Watergate affair for politics.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Nixon resigned\nWar Powers Act\nCampaign finance law\nLoss of trust\nDemocrat gains in 1974\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three signs of anti-communism in the USA between 1917 and 1980.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Palmer Raids\nSacco and Vanzetti\nHUAC\nLoyalty checks\nMcCarthy\nBlacklists\nVietnam\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three reasons why the presidency grew stronger after 1941.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "War powers\nAtomic bomb\nNational Security Council and CIA\nRole as world leader\nRadio and television\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three features of liberalism in the 1960s.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "War on Poverty\nCivil rights laws\nMedicare\nSupreme Court under Warren\nBelief in government\nEducation\nVotes at 18\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the USA became isolationist after 1919.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "War dead\nDistrust of Europe\nSenate\nWish for low taxes\nOceans gave safety\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Roosevelt won four elections.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Hope and radio talks\nNew Deal coalition\nWeak rivals\nWar leadership\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the USA did not go back to isolation after 1945.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Lessons of the 1930s\nFear of the USSR\nTrade\nAtomic weapons\nNew alliances\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why confidence in the presidency fell between 1968 and 1980.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Vietnam\nWatergate\nEconomy\nPardon\nIran\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"Republican dominance in the years 1917 to 1933 was the result of prosperity alone.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: boom, Hoover's win in 1928\nAgainst: normalcy, Democrat splits, culture\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Presidents had more success at home than abroad in the years 1945 to 1980.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Home: GI Bill, Great Society\nAbroad: containment, China\nFailures of both\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Fear of communism shaped American politics more than any other factor in the years 1917 to 1980.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: two Red Scares, Korea, Vietnam\nAgainst: economy, race, New Deal\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Roosevelt was the only president to change the role of government in the years 1917 to 1980.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: New Deal, war\nAgainst: Wilson, Johnson, Nixon\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"War weakened American presidents in the years 1917 to 1980.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Wilson, Truman, Johnson\nAgainst: Roosevelt, new powers\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The conservative reaction of the 1960s and 1970s was mainly a response to the counter-culture.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: silent majority, religion\nAgainst: taxes, race, Great Society\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The style of presidents mattered more than their policies in the years 1933 to 1980.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Style: radio, television, Kennedy, Carter\nPolicy: New Deal, Vietnam\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"American politics changed more in the 1930s than in the 1960s.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "1930s: federal power, coalition\n1960s: rights, end of the Solid South\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The USA rejected isolation only because it was attacked in 1941.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Neutrality Acts, Pearl Harbor\nAgainst: Lend-Lease, trade, Cold War choices\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "1F.2": {
+  "name": "USA 1917–96: The Quest for Civil Rights",
+  "questions": [
+   {
+    "q": "Outline two reasons for the Great Migration.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "War jobs\nLynching\nPoor farms\nBlack newspapers\nFamily already in the North\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two actions taken by Truman on civil rights.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Committee and report, 1946 to 1947\nSpeech to the NAACP\nOrder 9981\nCivil rights programme, 1948\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two actions of the American Indian Movement.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Street patrols in Minneapolis\nTrail of Broken Treaties\nWounded Knee, 1973\nLongest Walk, 1978\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two gains made by gay rights campaigners by 1980.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Stonewall and new groups\nEnd of classification as an illness, 1973\nHarvey Milk elected\nSome local laws\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three stages of the southern civil rights campaign from 1955 to 1965.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Montgomery\nLittle Rock\nSit-ins\nFreedom Rides\nBirmingham\nWashington\nSelma\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three limits of progress for Black Americans by 1980.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Lower income\nGhettos\nWhite flight\nSchool segregation in fact\nUnemployment\nBakke\nFew senior posts\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three organisations that campaigned for civil rights between 1917 and 1980.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "NAACP\nUNIA\nCORE\nSCLC\nSNCC\nBlack Panthers\nAIM\nUFW\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the New Deal had mixed results for Black Americans.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Jobs and relief\nSegregation\nSouthern Democrats\nServants and farm workers left out\nSwitch to Democrats\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Black Power emerged in the mid-1960s.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Slow change\nNorthern poverty\nMalcolm X\nViolence against marchers\nPride\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why minority campaigns had limited success by 1980.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Small numbers\nDivisions\nBacklash\nPoverty\nWeak economy\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the campaigns of 1963 to 1965 led to new laws.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Birmingham\nTelevision\nKennedy's death\nJohnson\nSelma\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"Black Americans made little progress in the years 1917 to 1955.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Jim Crow, lynching, New Deal limits\nAgainst: migration, army, Brown, NAACP\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Martin Luther King was the most important figure in the campaign for Black civil rights in the years 1917 to 1980.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Birmingham, Washington, Selma\nAgainst: Marshall, Randolph, Johnson, local people\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Direct action achieved more than legal challenge in the years 1917 to 1980.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Direct: Montgomery, Birmingham\nLegal: Brown, Smith v. Allwright\nEach needed the other\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Civil rights laws did little to change the lives of Black Americans in the years 1955 to 1980.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: income, housing, riots\nAgainst: vote, jobs, middle class\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Black Power harmed the campaign for civil rights in the years 1965 to 1980.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Harm: split, backlash\nHelp: pride, community work, studies\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Minority groups other than Black Americans achieved little in the years 1960 to 1980.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: poverty, few laws\nAgainst: self-determination, UFW, gay rights\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Migration to the North did more than protest to change the position of Black Americans in the years 1917 to 1955.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Migration: vote, jobs, culture\nProtest: Randolph, NAACP, Brown\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"White opposition was the main obstacle to civil rights in the years 1917 to 1980.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Klan, southern Congressmen, Citizens' Councils\nAgainst: poverty, divisions, presidents\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The civil rights movement began long before 1955.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: NAACP, Garvey, Randolph, 1940s\nAgainst: new mass scale, new method, television\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "1F.3": {
+  "name": "USA 1917–96: Society and Culture in Change",
+  "questions": [
+   {
+    "q": "Outline two features of suburban life for women in the 1950s.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Housework and children\nNew appliances\nIsolation\nPressure to conform\nPart-time jobs\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two groups that came to the USA between 1941 and 1980.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Mexican workers\nRefugees from Hungary and Cuba\nAsians after 1965\nVietnamese refugees\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two effects of radio before 1950.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Fireside chats\nNational adverts\nSport and music\nNews of the war\nSoap operas\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two aims of the women's liberation movement.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Equal pay\nControl over having children\nChild care\nEnd to sexism\nERA\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three immigration laws and policies from 1917 to 1980.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Literacy test, 1917\nQuota laws, 1921 and 1924\nDeportation in the 1930s\nBracero Programme\nMcCarran-Walter, 1952\nHart-Celler, 1965\nRefugee Act, 1980\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three forms of popular music from 1917 to 1980.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Jazz\nBlues\nSwing\nCountry\nRock'n'roll\nSoul\nDisco\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three ways in which broadcast news affected events.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Fireside chats\nWar reports\nMcCarthy\nCivil rights\nVietnam\nWatergate\nIran\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why some women disliked the feminist movement of the 1970s.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Religion\nValue of home\nFear of the draft\nSchlafly\nClass\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the lives of women changed less than expected after 1920.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Old attitudes\nLow pay\nDepression\nMarriage bars\nWomen did not vote as one group\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the immigration laws were changed in 1965.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Civil rights\nCold War image\nKennedy's plan\nNeed for skills\nFamily links\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the cinema was so popular in the 1920s and 1930s.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Low price\nSound\nStars\nEscape\nMany local theatres\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"The 1920s were a decade of liberation for American women.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: vote, jobs, fashion\nAgainst: rural women, pay, home\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The women's liberation movement achieved its main aims in the years 1961 to 1980.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: laws, Roe, education\nAgainst: ERA, pay, child care\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Hostility to immigrants was the main feature of American attitudes to immigration in the years 1917 to 1980.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: quotas, raids, internment, deportation\nAgainst: 1965, refugees, city life\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Government policy was the main influence on immigration to the USA in the years 1917 to 1980.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1924, 1965, braceros\nAgainst: slump, war, poverty abroad, illegal entry\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Television did more than cinema to change American society in the years 1917 to 1980.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Television: home, politics, adverts\nCinema: stars, morals, earlier\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Popular culture united Americans in the years 1917 to 1980.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: radio, films, shared programmes\nAgainst: age, race, religion, 1960s\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Economic change did more than political campaigns to alter the position of women in the years 1917 to 1980.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Economic: war, services, appliances\nPolitical: vote, NOW, laws\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The New Deal did little for American women.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: codes with lower pay, CCC, married women\nAgainst: Perkins, Eleanor Roosevelt, relief, Social Security\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The social impact of popular music was greater in the 1950s than in the 1920s.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "1950s: youth, race, records\n1920s: jazz, dance, radio\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "1F.4": {
+  "name": "USA 1917–96: Quality of Life",
+  "questions": [
+   {
+    "q": "Outline two effects of the Depression on living standards.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Unemployment\nLost homes\nHoovervilles\nHunger and breadlines\nFewer marriages and births\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two anti-poverty policies between 1961 and 1980.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Food stamps\nHead Start\nMedicaid\nJob Corps\nHigher Social Security\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two ways in which the car changed leisure.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Drive-ins\nMotels\nNational parks\nShopping malls\nTrips to the coast\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two causes of economic trouble in the 1970s.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Oil prices\nCost of Vietnam\nForeign competition\nInflation\nOld factories\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three groups that were left out of affluence between 1941 and 1969.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Black Americans in cities\nMigrant workers\nNative Americans\nOld people\nAppalachia\nSingle mothers\nSharecroppers\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three ways in which Americans spent more leisure time by 1980.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Television\nSport\nCinema\nTravel\nMusic\nShopping\nHobbies and do-it-yourself\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three ways in which the federal government affected living standards from 1933 to 1980.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Relief\nSocial Security\nMinimum wage\nGI Bill\nHighways\nMedicare\nFood stamps\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the US economy grew for so long after 1945.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Consumer demand\nDefence\nCheap oil\nLittle competition\nPopulation growth\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why economic divisions remained wide in the years 1961 to 1980.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Loss of factory jobs\nRace\nWeak schools\nInflation\nLimits of welfare\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why car ownership grew so quickly in the 1920s and the 1950s.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Lower prices\nCredit\nRoads\nSuburbs\nStatus and adverts\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why farmers' living standards fell in the 1920s and 1930s.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Over-production\nPrices\nDebt\nDust Bowl\nMachines\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"Government did more than business to improve the quality of life in the years 1917 to 1980.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Government: New Deal, GI Bill, Medicare\nBusiness: mass production, wages, goods\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The 1920s changed American living standards more than the 1950s did.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "1920s: cars, radio, credit\n1950s: scale, homes, television\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The growth of leisure was the result of higher wages in the years 1917 to 1980.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: spending, holidays\nAgainst: shorter hours, technology, roads, adverts\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The car did more than any other invention to change American life in the years 1917 to 1980.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: suburbs, jobs, leisure\nAgainst: radio, television, planes, appliances\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The Depression had only a temporary effect on the American economy in the years 1917 to 1980.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: recovery by 1941\nAgainst: banks, welfare, role of the state, memory\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Anti-poverty policies failed in the years 1961 to 1980.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: cities, dependence, 1970s\nAgainst: poverty rate, health, old people\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"War was the main driver of economic growth in the years 1917 to 1980.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1917, 1941, Cold War\nAgainst: consumer demand, technology, cost of Vietnam\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Spectator sport did more to unite than to divide Americans in the years 1917 to 1980.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Unite: teams, Louis, Robinson, television\nDivide: colour bar, Ali, 1968\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The 1970s ended the American dream for most people.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: stagflation, closures, oil\nAgainst: Sunbelt, homes, more women at work, technology\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "1F.5": {
+  "name": "USA 1917–96: The Impact of the Reagan Presidency",
+  "questions": [
+   {
+    "q": "Outline two areas in which Reagan cut regulation.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Banks and savings\nOil prices\nEnvironment\nBroadcasting\nSafety at work\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two tax changes in the years 1981 to 1996.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Cut of 1981\nReform of 1986, top rate 28 per cent\nBush's rise in 1990\nClinton's rise in 1993\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two effects of the Iran-Contra affair.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Hearings in Congress\nAdvisers dismissed or tried\nLoss of trust\nQuestions about Reagan's control\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two groups that gained most from the growth of the 1980s.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "The rich\nPeople with shares\nSkilled office workers\nSunbelt states\nDefence industries\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three ways in which American society changed between 1981 and 1996.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "More women at work\nMore Hispanic and Asian immigration\nAIDS\nCrack and prisons\nWider income gap\nReligious Right\nNew technology\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three limits on what Reagan could achieve.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Democrat House\nSocial Security popular\nDefence costs\nCourts\nInterest groups\nIran-Contra\nRecession of 1981 to 1982\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three events in politics between 1989 and 1996.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Bush's tax rise\nGulf War\nLos Angeles riot\nClinton's win\nFailure of health reform\nRepublican Congress, 1994\nGovernment shutdown\nClinton re-elected\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why trade unions became weaker in the 1980s.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Air traffic strike\nDecline of industry\nForeign competition\nService jobs\nHostile officials\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Reagan won a landslide victory in 1984.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Recovery\nOptimism\nWeak opponent\nTelevision adverts\nPatriotism\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the federal government did not shrink in the 1980s.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Defence\nPensions\nCongress\nInterest on debt\nPopular programmes\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Republicans won control of Congress in 1994.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Clinton's health plan\nTax rise\nContract with America\nAnger at Washington\nSouthern voters\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"Reagan's greatest achievement was to restore confidence in the presidency.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: style, two terms, 1984\nAgainst: Iran-Contra, economy, Cold War\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Reagan's presidency widened social divisions in the USA in the years 1981 to 1996.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: income, race, prisons, AIDS\nAgainst: older causes, middle class growth, Clinton years\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Clinton did more to continue than to reverse Reagan's work in the years 1993 to 1996.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Continue: welfare, trade, balanced budget\nReverse: tax on the rich, health plan, family leave\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Religious Right gained little from the Reagan presidency.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: few laws, Roe survived\nAgainst: judges, party, public debate\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The economic recovery of the 1980s owed little to Reagan.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Federal Reserve, oil prices\nAgainst: tax cuts, confidence, defence orders\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Extract 1: After murder, resignation and defeat, the office had seemed too big for any man. Reagan made it look easy. He gave Congress a few clear aims, spoke past it to the people, and got his way. Voters who had stayed at home or voted Democrat for a lifetime came to him. No president since Roosevelt had so changed what others thought possible.\nExtract 2: Reagan read his lines well, but the play was often written by others. He did not know what his own staff were doing with Iranian money. Turnout at elections did not recover, distrust of Washington, which he encouraged, grew, and by the 1990s the two parties could barely speak to each other.\n(The extracts were written for this question.)\nIn the light of differing interpretations, how convincing do you find the view that Reagan revitalised the presidency and American politics? To explain your answer, analyse and evaluate the material in both extracts, using your own knowledge of the issues.",
+    "marks": 20,
+    "command": "How convincing is this view?",
+    "markScheme": "Extract 1: leadership, clear aims, Reagan Democrats\nExtract 2: weak control, turnout, distrust, division\nKnowledge: 1981 tax act, Iran-Contra, elections, 1994, shutdown of 1995 to 1996\nJudgement\n\nLevel 5 (17 to 20 marks): explains both views and the basis of each argument, tests them with exact knowledge, and reaches a convincing judgement on the view in the question.\nLevel 4 (13 to 16): explains both views and compares them, using good knowledge. The judgement on the view is supported.\nLevel 3 (8 to 12): explains the key points of both extracts and links them to some knowledge. The judgement has limited support.\nLevel 2 (4 to 7): picks out points from the extracts and adds knowledge that is not well linked.\nLevel 1 (1 to 3): copies or rewords parts of the extracts.\nAll 20 marks are for AO3. Work with both extracts and your own knowledge, and answer the view in the question."
+   },
+   {
+    "q": "Extract 1: The 1980s turned the country round. Patriotism, faith and family were spoken of without shame. Teenage drug use fell, crime laws were made tougher, and a generation of young people voted Republican. The values of the 1960s were on the retreat.\nExtract 2: Reagan talked of the family of 1950 while the family of 1990 took shape around him. More mothers worked, more couples divorced or never married, and more Americans were born abroad. Gay men and women, forced by AIDS to organise, became more visible and not less. He could slow none of this and, perhaps, did not much try.\n(The extracts were written for this question.)\nIn the light of differing interpretations, how convincing do you find the view that the Reagan years brought major social change to the USA? To explain your answer, analyse and evaluate the material in both extracts, using your own knowledge of the issues.",
+    "marks": 20,
+    "command": "How convincing is this view?",
+    "markScheme": "Extract 1: values, drugs, crime, young voters\nExtract 2: families, immigration, gay activism\nKnowledge: Moral Majority, Just Say No, 1986 immigration law, Webster, ACT UP\nJudgement\n\nLevel 5 (17 to 20 marks): explains both views and the basis of each argument, tests them with exact knowledge, and reaches a convincing judgement on the view in the question.\nLevel 4 (13 to 16): explains both views and compares them, using good knowledge. The judgement on the view is supported.\nLevel 3 (8 to 12): explains the key points of both extracts and links them to some knowledge. The judgement has limited support.\nLevel 2 (4 to 7): picks out points from the extracts and adds knowledge that is not well linked.\nLevel 1 (1 to 3): copies or rewords parts of the extracts.\nAll 20 marks are for AO3. Work with both extracts and your own knowledge, and answer the view in the question."
+   },
+   {
+    "q": "Extract 1: Cuts fell on those who could least resist them. Half a million people lost disability support, school meals were trimmed until a sauce was counted as a vegetable, and families slept in cars in the richest country on earth. By 1996 even a Democrat would sign away the promise of help that Roosevelt had made.\nExtract 2: Poverty was rising before 1981 and fell in each year from 1984 until the end of Reagan's term. Spending on the poor grew more slowly but it did grow. The tax reform of 1986 took about six million of the lowest paid out of income tax altogether. What the poor most needed was a job, and the 1980s produced them.\n(The extracts were written for this question.)\nIn the light of differing interpretations, how convincing do you find the view that the poor paid the price for Reagan's policies? To explain your answer, analyse and evaluate the material in both extracts, using your own knowledge of the issues.",
+    "marks": 20,
+    "command": "How convincing is this view?",
+    "markScheme": "Extract 1: cuts, homelessness, 1996\nExtract 2: poverty trend, tax reform, jobs\nKnowledge: minimum wage frozen, income shares, crack, Medicaid, welfare law\nJudgement\n\nLevel 5 (17 to 20 marks): explains both views and the basis of each argument, tests them with exact knowledge, and reaches a convincing judgement on the view in the question.\nLevel 4 (13 to 16): explains both views and compares them, using good knowledge. The judgement on the view is supported.\nLevel 3 (8 to 12): explains the key points of both extracts and links them to some knowledge. The judgement has limited support.\nLevel 2 (4 to 7): picks out points from the extracts and adds knowledge that is not well linked.\nLevel 1 (1 to 3): copies or rewords parts of the extracts.\nAll 20 marks are for AO3. Work with both extracts and your own knowledge, and answer the view in the question."
+   },
+   {
+    "q": "Extract 1: The administration opposed affirmative action, delayed the renewal of voting rights and left civil rights offices without staff or money. When a jury freed the policemen who had beaten Rodney King, Los Angeles burned. It was the bill for ten years of neglect.\nExtract 2: The Black middle class grew faster in the 1980s than ever before. Women entered law, medicine and business in record numbers, one sat on the Supreme Court and another ran for Vice-President. Progress did not need a friend in the White House.\n(The extracts were written for this question.)\nIn the light of differing interpretations, how convincing do you find the view that the 1980s were a decade of missed chances for minorities and women? To explain your answer, analyse and evaluate the material in both extracts, using your own knowledge of the issues.",
+    "marks": 20,
+    "command": "How convincing is this view?",
+    "markScheme": "Extract 1: policy, courts, 1992\nExtract 2: middle class, professions, O'Connor, Ferraro\nKnowledge: Voting Rights renewal of 1982, Jackson, income gap, Anita Hill, 1992 elections\nJudgement\n\nLevel 5 (17 to 20 marks): explains both views and the basis of each argument, tests them with exact knowledge, and reaches a convincing judgement on the view in the question.\nLevel 4 (13 to 16): explains both views and compares them, using good knowledge. The judgement on the view is supported.\nLevel 3 (8 to 12): explains the key points of both extracts and links them to some knowledge. The judgement has limited support.\nLevel 2 (4 to 7): picks out points from the extracts and adds knowledge that is not well linked.\nLevel 1 (1 to 3): copies or rewords parts of the extracts.\nAll 20 marks are for AO3. Work with both extracts and your own knowledge, and answer the view in the question."
+   }
+  ]
+ },
  "1G.1": {
   "name": "Germany 1918–89: Government",
   "questions": [
@@ -2501,6 +3126,1006 @@ const HISTORY_EDEXCEL_ALEVEL_PRACTICE = {
     "marks": 20,
     "command": "How convincing is this view?",
     "markScheme": "Extract 1: trends, Callaghan, other countries\nExtract 2: will, 1981, miners\nKnowledge: IMF 1976, \"the lady's not for turning\", 364 economists, coal stocks\nJudgement\n\nLevel 5 (17 to 20 marks): explains both views and the basis of each argument, tests them with exact knowledge, and reaches a convincing judgement on the view in the question.\nLevel 4 (13 to 16): explains both views and compares them, using good knowledge. The judgement on the view is supported.\nLevel 3 (8 to 12): explains the key points of both extracts and links them to some knowledge. The judgement has limited support.\nLevel 2 (4 to 7): picks out points from the extracts and adds knowledge that is not well linked.\nLevel 1 (1 to 3): copies or rewords parts of the extracts.\nAll 20 marks are for AO3. Work with both extracts and your own knowledge, and answer the view in the question."
+   }
+  ]
+ },
+ "2F.1.1": {
+  "name": "India: The First World War and Its Impact, 1914–20",
+  "questions": [
+   {
+    "q": "Outline two features of the British Raj in 1914.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Viceroy\nSecretary of State in London\nIndian Civil Service\nProvinces and princely states\nIndian Army\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two effects of the war on the Indian economy.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Prices nearly doubled\nHigher taxes\nShortages\nGrowth of Indian cotton and steel\nLess trade with Britain\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two terms of the Lucknow Pact.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Separate electorates accepted\nExtra seats for Muslims where they were few\nDemand for more self-government\nCongress and League to work together\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two actions of the British authorities in the Punjab in 1919.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Arrest of leaders\nFiring at Amritsar\nMartial law\nCrawling order\nPublic floggings\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three groups in Indian society in 1914.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Hindus of many castes\nMuslims\nSikhs\nPrinces\nEducated middle class\nLandlords\nPeasants\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three steps by which Gandhi became a national figure by 1920.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Work in South Africa\nReturn in 1915\nHelp for peasants in Champaran\nKheda\nAhmedabad strike\nHartal against the Rowlatt Acts\nKhilafat movement\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three reasons why nationalists disliked the Act of 1919.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Dyarchy\nFew voters\nGovernors could overrule\nViceroy not answerable to the assembly\nSeparate electorates\nCame with the Rowlatt Acts\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the Montagu Declaration was important.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "First clear promise\n\"Responsible government\"\nRaised hopes\nNo date\nLed to the Act of 1919\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Congress and the Muslim League were able to work together in 1916.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Shared wish for self-rule\nTurkey\nJinnah\nTilak\nYounger leaders\nWar gave a chance\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Gandhi was able to win wide support so quickly.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Simple dress and speech\nReligious language\nLocal successes\nNon-violence\nLinks with Muslims\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Britain introduced reform in 1919.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Reward for the war\nPromise of 1917\nKeep moderates\nCheaper rule\nLiberal opinion\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"British rule in India was secure in 1914.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: army, princes, loyal officials, divided people\nAgainst: Congress, unrest in Bengal, few officials\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Amritsar did more than any other event to weaken British rule in the years 1914 to 1920.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: loss of trust, Gandhi, moderates\nAgainst: war, Rowlatt, limits of reform\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Government of India Act of 1919 was a genuine step towards self-government.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Indian ministers, voters, assembly\nAgainst: finance and order kept, veto, few voters\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Lucknow Pact was the most important development in Indian politics during the First World War.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: unity, demands\nAgainst: Montagu, Home Rule Leagues, Gandhi, did not last\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Indian nationalism was a movement of the educated few in the years 1914 to 1920.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: lawyers, towns, English language\nAgainst: Champaran, hartal, Punjab crowds\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Britain's response to nationalism in the years 1914 to 1920 was mainly one of repression.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Rowlatt, Amritsar, martial law\nAgainst: 1917, 1919 Act, Hunter\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The economic effects of the war mattered more than its political effects in India in the years 1914 to 1920.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Economic: prices, taxes, industry\nPolitical: promises, Turkey, pact\nLinks\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter home by an Indian soldier in France, 1915, copied by the army censor. \"Do not worry. We have eaten the King's salt and will not shame it. But tell my brother not to join. Here men fall like leaves.\"\nSource 2: From a speech by a Congress leader at Bombay, December 1915. \"We stand by England in her hour of need. When it is over, we shall ask that the freedom for which our sons died in Flanders be known also on the Ganges.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate Indian attitudes to the war in the years 1914 to 1916? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: private, honour and fear\nWriter may know that letters are read\nSource 2: public, loyalty with a price\nAn educated leader\nTogether: duty below, hopes above\nKnowledge: over a million served, Lucknow, recruiting in Punjab\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From the report of the committee led by Justice Rowlatt, July 1918 (adapted). \"The plots that we have traced aim at one end, the overthrow of British rule by force. The ordinary courts have failed, since witnesses are killed or frightened into silence.\"\nSource 2: From a letter by an Indian member of the Viceroy's council as he resigned, March 1919. \"Not one Indian elected to this council voted for the bill. A government that passes such a law in time of peace no longer has the right to be called civilised.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the reasons for the passing of the Rowlatt Acts? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: official, gives evidence of plots and failed trials\nAims to support new powers\nSource 2: insider and critic, shows that opinion was ignored\nAngry\nTogether: security against consent\nKnowledge: Bengal terrorism, Ghadar plot, end of the wartime Defence Act\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2F.1.2": {
+  "name": "India: Changing Political Relationships, 1920–30",
+  "questions": [
+   {
+    "q": "Outline two changes made to Congress in 1920.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Cheap membership\nLocal and provincial committees\nWorking committee\nAim of swaraj by peaceful means\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two reasons why Gandhi was sent to prison in 1922.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Leader of non-cooperation\nArticles against the government\nCampaign had weakened\nCharged with causing disaffection\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two points in the Nehru Report.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Dominion status\nElected parliament\nEqual rights\nNo separate electorates\nSome seats kept for Muslims\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two demands in Jinnah's Fourteen Points.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Separate electorates\nFederal system with strong provinces\nOne third of central seats\nProtection of Muslim culture\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three ways in which the British responded to nationalism in the 1920s.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Arrests\nPrison for Gandhi\nCouncils kept going\nSimon Commission\nIrwin Declaration\nOffer of talks\nMass arrests in 1930\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three leaders of Indian politics in the 1920s.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Gandhi\nMotilal Nehru\nJawaharlal Nehru\nC. R. Das\nBose\nPatel\nJinnah\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three groups that took part in civil disobedience in 1930.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Students\nWomen\nMerchants\nPeasants\nWorkers\nSome Muslims in the north-west\nCongress volunteers\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why Gandhi ended the non-cooperation campaign.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Chauri Chaura\nNon-violence\nLoss of control\nRiots by the Moplahs\nFear of repression\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Swaraj Party was formed.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Gandhi in prison\nFailure to win swaraj\nWish to use councils\nSplit among leaders\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Labour government of 1929 made a difference to India.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "MacDonald's sympathy\nIrwin Declaration\nRound Table plan\nBut minority government\nConservative and Liberal opposition\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why few Muslims joined civil disobedience in 1930.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Nehru Report\nFear of Hindu rule\nJinnah stood apart\nRiots of the 1920s\nNo cause like Khilafat\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"Non-cooperation was a failure.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: no swaraj, violence, called off\nAgainst: mass movement, new organisation, shaken Raj\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Khilafat movement did more to divide than to unite Hindus and Muslims in the years 1920 to 1930.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Unite: joint action, Gandhi\nDivide: religion in politics, Moplahs, collapse in 1924\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Simon Commission was the most important reason for the revival of protest in the years 1927 to 1930.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: insult, boycott\nAgainst: younger leaders, slump, Irwin, Gandhi\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"British policy in India in the years 1920 to 1930 was based on concession and not on force.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: councils, Irwin, talks\nAgainst: arrests, prison, Dharasana\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Congress achieved little in the years 1922 to 1928.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: splits, riots, fewer members\nAgainst: Swaraj Party, village work, funds, new leaders\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Jinnah was responsible for the failure to reunite Congress and the Muslim League in the 1920s.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Fourteen Points, demands\nAgainst: Nehru Report, Mahasabha, riots, British electorates\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Salt March was the greatest success of Gandhi's career to 1930.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: publicity, numbers, women\nAgainst: no change in law, few Muslims, 1920 to 1922\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From an article by Gandhi, February 1922 (adapted). \"I would rather be called a coward than see our cause stained with blood. God has warned me that there is not yet in India the truthful spirit which alone can make us free.\"\nSource 2: From the memoirs of a Congress worker, published in 1936. \"We heard the news in prison and could not believe it. The government was tired, the people were ready, and all was thrown away because of one mob in one village that no one had heard of.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate Gandhi's decision to end non-cooperation in 1922? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: the leader's own reason, public, religious tone\nMay hide other motives\nSource 2: shows anger of followers\nWritten later, by a man in prison\nTogether: principle against politics\nKnowledge: Chauri Chaura, Moplahs, Gandhi's arrest in March\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a speech by a leader of the Muslim League at Calcutta, December 1928. \"We ask for safeguards and you offer us arithmetic. Seven votes against two will always be seven votes against two. Give us security and we will march beside you.\"\nSource 2: From a letter by a Muslim member of Congress to a friend, January 1929. \"I shall stay. The peasant in my district is robbed by the same landlord, whether he prays facing Mecca or not. But I am called a traitor at my own mosque.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate Muslim attitudes to Congress in the late 1920s? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: public, bargaining, explains fear of majority rule\nSource 2: private, shows that not all Muslims agreed, and the pressure on them\nTogether: division among Muslims, growing distrust\nKnowledge: Nehru Report, Fourteen Points, Azad, riots\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2F.1.3": {
+  "name": "India: Consultation and Confrontation, 1930–42",
+  "questions": [
+   {
+    "q": "Outline two terms of the Gandhi-Irwin Pact.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "End of civil disobedience\nRelease of most prisoners\nSalt could be made on the coast\nCongress to attend talks\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two minorities whose rights were discussed in 1931 to 1932.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Muslims\nSikhs\nUntouchables\nChristians\nAnglo-Indians\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two arguments used in Britain against reform in India.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Loss of prestige\nHarm to trade\nIndians not ready\nDuty to the princes and minorities\nCommunal violence\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two actions of Congress governments in the provinces from 1937 to 1939.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Freed prisoners\nHelped tenants and debtors\nSchools\nLimits on alcohol\nUsed Congress flags and songs\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three steps from the Salt March to the Act of 1935.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "First Conference\nGandhi-Irwin Pact\nSecond Conference\nCommunal Award\nPoona Pact\nThird Conference\nWhite Paper\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three divisions within Congress in the 1930s.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Socialists and conservatives\nNehru and Patel\nBose and Gandhi\nTaking office or not\nVillage and city\nAttitude to war\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three effects of the outbreak of war on Indian politics between 1939 and 1942.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Ministries resigned\nDay of Deliverance\nLahore Resolution\nAugust Offer\nIndividual protest\nBose escaped\nLeague grew closer to Britain\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the Communal Award led to a crisis in 1932.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Separate seats for Untouchables\nGandhi's fast\nFear of his death\nAmbedkar under pressure\nPoona Pact\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Churchill opposed reform in India.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Empire\nTrade\nLow view of Gandhi\nProtection of minorities\nOwn career\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why relations between Congress and the League grew worse after 1937.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "No coalition in the United Provinces\nCongress symbols\nAppeal to Muslim masses\nJinnah's pride\nReports of abuse\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Bose broke with Gandhi.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Wished for faster action\nAccepted force\nSocialist ideas\nQuarrel over the presidency in 1939\nWar as a chance\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"The Round Table Conferences were a waste of time.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: absent Congress, no deal\nAgainst: federation, contact, led to 1935\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Divisions among Indians did more than British policy to delay self-government in the years 1930 to 1942.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Divisions: League, princes, Untouchables\nBritish: safeguards, war, arrests\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Congress misused its power in the provinces in the years 1937 to 1939.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: no coalition, symbols\nAgainst: reforms, limits of time, false claims\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Gandhi's importance in Indian politics declined in the years 1931 to 1942.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: left Congress in 1934, Nehru, Jinnah\nAgainst: Poona, defeat of Bose, 1940 protest\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Second World War was a gift to the Muslim League in the years 1939 to 1942.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: resignations, British need, Lahore\nAgainst: growth began in 1937, Congress errors\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Britain never intended to give India real power in the years 1930 to 1939.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: safeguards, Viceroy, separate seats\nAgainst: provinces, voters, Act of 1935\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The elections of 1937 were a turning point in relations between Hindus and Muslims.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: League's defeat, United Provinces\nAgainst: 1928, Communal Award, war\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a speech by Gandhi in London, November 1931 (adapted). \"All the other parties at this meeting represent sections. Congress alone claims to represent the whole of India, all interests. Yet you treat it as one party among many.\"\nSource 2: From the diary of a British official at the conference, November 1931. \"The Mahatma sat wrapped in his shawl while each minority asked for its seats. He told them to settle freedom first and seats later. They looked at him as men look at a lawyer who asks for his fee in advance.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the failure of the Second Round Table Conference? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: shows his claim and why others were angry\nPublic\nSource 2: private, close view, mocking tone\nBritish bias\nTogether: representation was the block\nKnowledge: Ambedkar, Muslim claims, National Government, Communal Award\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a statement by the Congress Working Committee, September 1939 (adapted). \"A free India would gladly join other free nations against aggression. But India cannot fight for freedom for others when that freedom is denied to her.\"\nSource 2: From a telegram from the Viceroy to London, October 1939. \"The Punjab recruits come faster than we can clothe them. The princes offer men and money. Congress wants a price that we cannot pay, and I propose to go on without it.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate reactions in India to the outbreak of war in 1939? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: official Congress line, conditions for support\nAims to press Britain\nSource 2: confident private view, shows other groups' loyalty\nMay play down trouble\nTogether: division between politicians and recruits\nKnowledge: resignations, League, 2.5 million men\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2F.1.4": {
+  "name": "India: The Road to Independence, 1942–48",
+  "questions": [
+   {
+    "q": "Outline two causes of the Bengal famine of 1943.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Loss of Burma's rice\nCyclone\nHigh prices and hoarding\nBoats taken away\nSlow response\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two problems faced by Wavell as Viceroy.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Famine\nChurchill's lack of interest\nQuarrel between Congress and League\nRiots\nWeak administration\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two parts of the Cabinet Mission plan.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "United India\nWeak centre for defence and foreign affairs\nThree groups of provinces\nAssembly to write a constitution\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two terms of the plan of 3 June 1947.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Two states\nVotes in Punjab and Bengal on division\nPrinces to choose\nBoundary Commission\nPower handed over in August\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three ways in which the Second World War weakened British rule.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Defeats in Asia\nDebt\nFamine\nQuit India\nFewer British recruits to the ICS\nINA\nAmerican pressure\nPromises of self-government\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three people who shaped the settlement of 1947.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Jinnah\nNehru\nPatel\nGandhi\nAttlee\nMountbatten\nRadcliffe\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three problems facing India and Pakistan in 1947 to 1948.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Refugees\nKilling\nKashmir\nDivision of army and money\nPrincely states\nMurder of Gandhi\nPakistan in two halves\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why Gandhi launched Quit India in 1942.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Cripps failed\nFear of Japan\nPressure for action\nBritish seemed weak\nWish to keep control of the movement\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the elections of 1945 to 1946 were important.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "League won nearly all Muslim seats\nCongress won the rest\nClaim to Pakistan stronger\nMiddle parties faded\nNew talks\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Mountbatten moved so quickly.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Violence\nWeak police and army\nAgreement might not last\nAttlee's wish\nFear of civil war\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the interim government of 1946 to 1947 did not work.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "League joined late to block\nFinance under Liaquat\nNo trust\nRiots\nNo shared aim\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"The Quit India campaign was a serious mistake.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: prison, League, repression\nAgainst: showed British weakness, kept Congress respected\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Jinnah was more responsible than any other individual for the partition of India.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Lahore, Simla, Direct Action\nAgainst: Nehru, Mountbatten, long-term fears\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Britain's handling of the transfer of power was a disaster.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: haste, borders, deaths\nAgainst: agreement, risk of civil war, two states in the Commonwealth\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"By 1945 the partition of India could not have been avoided.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: League support, distrust\nAgainst: Cabinet Mission, vague Pakistan, choices\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Congress played the leading role in the winning of independence in the years 1942 to 1947.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: mass support, elections, 1942\nAgainst: war, Labour, navy mutiny, prison\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The election of a Labour government in 1945 made little difference to the future of India.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Little: debt, wartime promises\nDifference: Attlee, Cabinet Mission, deadline\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Religious hatred was the main cause of the violence of 1946 to 1948.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: riots, revenge\nAgainst: politics, borders, land, armed gangs, British withdrawal\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by Lord Wavell to the government in London, early 1944 (adapted). \"This famine is one of the greatest disasters that has befallen any people under British rule. The damage to our name, both here and abroad, is beyond measure.\"\nSource 2: From the memoirs of a relief worker in Calcutta, published in 1950. \"They did not break into the shops. They lay down on the pavement beside the rice and died. Those of us who stepped over them each morning did not go on believing in anyone's Empire.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the impact of the Bengal famine on British rule? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: the Viceroy, private and frank\nWants London to act\nSource 2: eyewitness, moral effect on educated Indians\nWritten after independence\nTogether: loss of trust above and below\nKnowledge: up to 3 million deaths, Burma, Churchill, Wavell used the army\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a statement by Jinnah to reporters, July 1946 (adapted). \"Today we have said goodbye to constitutional methods. The British have their guns and Congress has its mass struggle. We too have made a pistol, and we are ready to use it.\"\nSource 2: From a letter by a British businessman in Calcutta to his family, 20 August 1946. \"The vultures are so fat that they cannot fly. For three days no one governed this city. We are guests who have stayed too late, and even the hosts are fighting.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the political situation in India in 1946? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: public threat, shows end of trust in talks\nAims to press Britain\nSource 2: private eyewitness, shows results and British mood\nOne city\nTogether: from words to violence\nKnowledge: Cabinet Mission, Direct Action Day, about 4,000 dead, interim government\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2F.2.1": {
+  "name": "South Africa: The Response to Apartheid, 1948–59",
+  "questions": [
+   {
+    "q": "Outline two features of life in the townships around 1948.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Overcrowding\nPoor water and light\nLong journeys to work\nPolice raids for passes\nStrong culture of music and churches\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two features of Afrikaner culture and politics.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Afrikaans language\nDutch Reformed Church\nMemory of the Great Trek\nBroederbond\nNational Party\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two ways in which the government suppressed its opponents in the 1950s.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Suppression of Communism Act\nBanning orders\nCriminal Law Amendment Act\nTreason Trial\nPolice raids\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two effects of the pass laws on Africans.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Arrests\nFamilies split\nLimits on finding work\n72-hour rule in towns\nWomen included from the mid-1950s\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three ways in which Africans were already treated unequally before 1948.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Land Act of 1913\nNo vote in most areas\nPass laws\nJob colour bar\nSeparate townships\nLow wages\nPoor schools\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three groups that opposed apartheid in the 1950s.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "ANC\nIndian Congress\nCongress of Democrats\nColoured organisations\nCommunists\nBlack Sash\nLiberal Party\nChurchmen such as Trevor Huddleston\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three steps by which Coloured voters lost their rights in the 1950s.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Law of 1951\nCourts rejected it\nSenate made larger\nMore judges added\nLaw of 1956\nColoured voters removed from the common roll\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why life was hard in the reserves around 1948.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Too little land\nSoil worn out\nMen away at work\nTaxes\nFew schools or hospitals\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the government introduced Bantu Education.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "End mission schools\nLow-paid labour\nTribal identity\nControl of ideas\nWhite fears of competition\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the destruction of Sophiatown caused such anger.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Africans had owned homes there\nLively culture\nForce used\nMoved to Meadowlands\nShowed what Group Areas meant\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Congress of the People was held in 1955.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Unite groups\nSet out aims\nAfter the Defiance Campaign\nShow mass support\nAnswer apartheid\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"Fear of Black South Africans was the main reason for the victory of the National Party in 1948.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: towns, jobs, slogan\nAgainst: Afrikaner culture, voting system, Smuts\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Apartheid in the years 1948 to 1959 was simply a continuation of earlier segregation.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Land Act, passes, colour bar\nAgainst: scale, race groups, education, politics\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Defiance Campaign was the most important act of resistance in the years 1948 to 1959.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: numbers, new method\nAgainst: Charter, women's march, no change\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The National Party relied more on law than on force in the years 1948 to 1959.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Law: acts, courts\nForce: police, Sophiatown, bans\nLink between them\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Divisions among its opponents were the main strength of the National Party in the years 1948 to 1959.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: PAC, race, liberals\nAgainst: white votes, police, laws, economy\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Bantustan policy was the most important part of apartheid in the years 1948 to 1959.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: long-term aim, chiefs\nAgainst: little money, passes, schools\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Afrikaner nationalism explains the growth of apartheid in the years 1948 to 1959.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Broederbond, language, Church\nAgainst: economy, English-speaking support, fear\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From the memoirs of a volunteer from Port Elizabeth, published in 1965. \"We walked through the door marked 'Europeans Only', singing. The policeman wrote our names slowly. In the cells that night we were not prisoners. We were the first free people in the town.\"\nSource 2: From a report by a police commander to the Minister of Justice, November 1952. \"Some 8,000 have been convicted. Fines no longer frighten them, for they refuse to pay. The law must be made to hurt, or it will be laughed at.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the impact of the Defiance Campaign of 1952? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: personal, shows pride and new confidence\nWritten later in exile\nSource 2: official, admits that the law was failing, calls for harsher action\nTogether: raised spirits and harsher laws\nKnowledge: 100,000 members, laws of 1953, riots in the Eastern Cape\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a speech by an Africanist at a meeting in Orlando, April 1959. \"The land was taken from the African, and it is the African who must take it back. No sheep ever asked the wolf to join its committee.\"\nSource 2: From a letter by an ANC branch secretary to a friend, May 1959. \"Good young men have gone. They call us the servants of whites and communists. I ask them who stood bail for us in the Treason Trial. They do not answer, but the hall is full when they speak.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the growth of divisions within African nationalism by 1959? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: public, rouses\nExplains wish for African leadership\nSource 2: private, shows loss, defence of allies\nAn opponent of the PAC\nTogether: race and alliances at the heart\nKnowledge: Freedom Charter, Sobukwe, Youth League roots\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2F.2.2": {
+  "name": "South Africa: Radicalisation and National Party Power, 1960–68",
+  "questions": [
+   {
+    "q": "Outline two terms or effects of the state of emergency of 1960.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "About 18,000 arrested\nMeetings banned\nArmy on the streets\nANC and PAC banned in April\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two points made by Macmillan in his speech of February 1960.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Growth of African nationalism\nNeed to accept it\nBritain could not support apartheid\nCold War choices\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two features of the Bantustan policy in the 1960s.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Based on tribes\nTranskei self-governing in 1963\nChiefs on government pay\nForced moves\nFactories on the borders\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two groups or people who helped the ANC abroad in the 1960s.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Soviet Union\nTanzania\nZambia\nAnti-Apartheid Movement\nSweden\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three events of 1960 to 1961 in South Africa.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Wind of change speech\nSharpeville\nLanga march\nEmergency\nBans\nReferendum\nRepublic\nLeaving the Commonwealth\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three problems facing the ANC in exile.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Far from home\nMoney\nSpies\nNo friendly neighbour\nQuarrels\nLow morale in camps\nRhodesian defeats\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three reasons why the armed struggle had so little effect by 1964.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Few weapons\nAmateur methods\nInformers\nHarsh laws\nRaid at Rivonia\nNo bases nearby\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the police fired at Sharpeville.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Large crowd\nFear after Cato Manor\nPoor leadership\nRacial attitudes\nNo warning system\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the ANC survived the 1960s better than the PAC.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Tambo\nSoviet aid\nAlliances\nClear structure\nQuarrels in the PAC\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why other countries did so little to punish South Africa in the 1960s.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Gold and trade\nInvestment\nCold War\nVeto at the UN\nSea route\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the government developed the Bantustans in the 1960s.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Answer critics\nDivide Africans\nRemove political rights\nControl of labour\nVerwoerd's theory\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"The Sharpeville Massacre was the main turning point in South Africa in the years 1960 to 1968.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: bans, violence, world\nAgainst: republic, Rivonia, state stronger\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The decision to use armed struggle was a mistake.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: harsh laws, leaders lost\nAgainst: no choice, morale, limits kept\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Verwoerd was the most successful leader of the National Party in the years 1948 to 1968.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: republic, growth, Bantustans\nAgainst: Malan, Vorster's police, isolation\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Economic growth did more than repression to keep the National Party in power in the years 1960 to 1968.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Growth: white wealth, investors\nRepression: laws, prison\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"South Africa was seriously isolated by 1968.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Commonwealth, Olympics, UN\nAgainst: trade, investment, Malawi, Portugal and Rhodesia\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"African nationalism posed little threat to the government in the years 1961 to 1968.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: arrests, informers, exile\nAgainst: sabotage, Poqo, need for harsh laws\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Separate development was only a disguise for white control in the years 1960 to 1968.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: land, money, chiefs\nAgainst: sincere belief of some, Transkei\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a speech by a government minister in Parliament, 22 March 1960. \"The police did their duty before a mob of thousands who had come armed with sticks and stones. The riots were got up by agitators who care nothing for the Bantu.\"\nSource 2: From a letter by a priest who visited the hospital, 24 March 1960. \"I went from bed to bed. The doctors say that most were hit from behind. An old man asked me if he would still have to carry his pass.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate reactions to the shootings at Sharpeville? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: official, quick defence, blames agitators\nSource 2: eyewitness of the wounded, moving\nSympathetic\nTogether: clash of accounts, need to test\nKnowledge: 69 dead, shot in the back, emergency, UN\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a booklet by the South African Department of Information, 1966. \"The Transkei has its own Parliament, its own flag and its own song. No other African people has been led to nationhood so peacefully or at such cost to its friends.\"\nSource 2: From an interview with a woman moved to a settlement in the Ciskei, recorded in 1969. \"They gave us a tin hut and food for three days. There is no work, so my husband went back to the city. If he is caught, he is a foreigner. He was born there.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the reality of separate development in the 1960s? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: propaganda for foreign readers\nShows the claim\nSource 2: personal, shows cost\nOne case, but typical\nTogether: theory against practice\nKnowledge: 13 per cent, forced moves, pass laws, migrant labour\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2F.2.3": {
+  "name": "South Africa: Redefining Resistance, 1968–83",
+  "questions": [
+   {
+    "q": "Outline two reasons for the Durban strikes of 1973.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Very low wages\nRising prices\nNo legal unions\nExample of others\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two actions of the government after the death of Biko in 1977.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Banned 18 organisations\nClosed The World newspaper\nArrested leaders\nRefused to charge the police\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two effects of the cultural and sporting boycotts.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "No Olympics\nFew rugby and cricket tours\nPerformers stayed away\nWhites felt cut off\nSome mixed sport allowed\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two reforms made under P. W. Botha between 1978 and 1983.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Black unions legal\nSome petty apartheid ended\nLong leases for homes in townships\nNew constitution of 1983\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three ways in which the ANC was strengthened between 1969 and 1983.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Morogoro\nTambo's diplomacy\nUN recognition\nSoweto recruits\nCamps in Angola\nAttacks such as Sasol, 1980\nLinks with groups at home\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three events in southern Africa that worried the government between 1974 and 1983.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Coup in Portugal\nMozambique free\nAngola free\nCuban troops\nWar in Namibia\nZimbabwe, 1980\nANC bases\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three features of \"total strategy\".",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Threat of communism\nLarger army\nState Security Council\nRaids on neighbours\nSome reforms\nHearts and minds in townships\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the ANC was in decline in the early 1970s.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Rivonia\nExile\nFailed raids\nNo news at home\nQuarrels\nBlack Consciousness filled the gap\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Bantustans failed to solve the National Party's problems.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Poverty\nCorruption\nNo recognition\nUnrest\nCost\nButhelezi's refusal\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the National Party split in 1982.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Power-sharing\nFears of white workers\nTreurnicht\nReform of unions\nLoss of trust after the scandal\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why defence cost so much by the early 1980s.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Angola\nNamibia\nRaids\nArms ban meant own weapons\nLonger national service\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"The Soweto uprising was more significant than the Sharpeville Massacre.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Soweto: length, spread, recruits\nSharpeville: bans, armed struggle\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The ANC played little part in the struggle against apartheid in the years 1968 to 1983.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: exile, Soweto not its work\nAgainst: recruits, Sasol, diplomacy\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Economic problems were the greatest challenge to the National Party in the years 1974 to 1983.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: growth, skills, strikes\nAgainst: Soweto, neighbours, scandal\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"International pressure had little effect on South Africa in the years 1968 to 1983.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: trade, vetoes\nAgainst: sport, arms ban, morale\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Opposition to apartheid grew steadily stronger in the years 1968 to 1983.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: strikes, Soweto, unions, ANC\nAgainst: bans of 1977, arrests, divisions\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"P. W. Botha's reforms were intended to preserve white power and not to end it.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1983 constitution, no Black vote\nAgainst: unions, petty apartheid\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Steve Biko was more important in death than in life.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Life: SASO, ideas\nDeath: world anger, arms ban, martyr\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From an article by a member of SASO in a student newsletter, 1971. \"We do not hate the white liberal. We only ask him to get off the stage. For too long he has acted our parts and then told us how well we did.\"\nSource 2: From a security police report on a student meeting in Durban, 1972. \"The speakers used no threats. They talked of clinics, plays and Black history. I consider this more dangerous than sabotage, since there is nothing that we can charge them with.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the aims of Black Consciousness? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: inside view, aimed at students, shows wish to lead\nSource 2: hostile but observant, shows methods and official alarm\nTogether: mind and community before force\nKnowledge: NUSAS split, community programmes, bans of 1973\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From an interview with a white rugby supporter in a Johannesburg newspaper, 1981. \"I can live without the United Nations. But when a man cannot watch his own team play abroad because of politics, he starts to ask what the politics are for.\"\nSource 2: From a speech by a government minister to businessmen, 1979. \"They refused us arms, so we built our own, and now we sell them. Every boycott has made us stronger. Let them try another.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the impact of international pressure on South Africa? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: ordinary view, shows that sport hurt\nOne person\nSource 2: public confidence, aims to reassure investors\nPartly true of arms\nTogether: morale against material strength\nKnowledge: Gleneagles, Armscor, New Zealand tour of 1981, disinvestment\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2F.2.4": {
+  "name": "South Africa: The End of Apartheid, 1984–94",
+  "questions": [
+   {
+    "q": "Outline two features of the constitution of 1983.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Three houses, for whites, Coloureds and Indians\nStrong president\nWhite majority safe\nNo Black vote\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two economic pressures on South Africa in the 1980s.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Bank loans ended\nFall of the rand\nUS sanctions of 1986\nFirms left\nSlow growth and inflation\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two effects of the state of emergency from 1985.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Thousands held without trial\nPress limits\nArmy in townships\nProtest reduced but not ended\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two results of the election of April 1994.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "ANC won about 63 per cent\nNational Party about 20 per cent\nInkatha about 10 per cent\nMandela became President\nUnity government\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three people who helped to bring about the settlement of 1994.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Mandela\nDe Klerk\nRamaphosa\nMeyer\nSlovo\nTutu\nTambo\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three reasons why there was so much violence between 1984 and 1994.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Police and army\n\"Comrades\" and informers\nInkatha and the ANC\nHostels\n\"Third force\"\nWhite extremists\nPoverty\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three changes in the wider world that affected South Africa in the late 1980s.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "US sanctions\nFall of the Berlin Wall\nSoviet withdrawal\nPeace in Angola\nIndependence of Namibia, 1990\nConcert for Mandela, 1988\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the United Democratic Front was so effective.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Many groups under one roof\nLocal issues\nChurches\nLegal at first\nClear link with the Freedom Charter\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why international sanctions grew in the mid-1980s.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Television pictures\nEmergency\nRubicon speech\nUS Congress\nCommonwealth pressure\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Inkatha and the ANC became enemies.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Buthelezi's role in KwaZulu\nControl of areas\nSanctions and violence\nPolice help\nFear of being left out\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why most white voters supported reform in the referendum of March 1992.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Fear of isolation\nBusiness\nSport\nTrust in de Klerk\nPromise of power-sharing\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"Mandela's leadership was the main reason for the peaceful end of apartheid.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1993 broadcast, trust\nAgainst: de Klerk, Slovo, shared fear, economy\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Revolt in the townships did more than economic sanctions to end apartheid.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Revolt: ungovernable, cost\nSanctions: loans, morale\nLinks\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The end of the Cold War made the end of apartheid certain.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: no Soviet threat, ANC lost arms\nAgainst: talks had begun, economy, UDF\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"P. W. Botha's presidency was a complete failure.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: revolt, debt, emergency\nAgainst: reforms, contact with Mandela, Namibia deal\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The violence of 1990 to 1994 did more to help than to delay a settlement.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Help: fear, urgency after Hani\nDelay: Boipatong, Bisho, Inkatha\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The settlement of 1994 was a victory for the ANC.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: majority rule, Mandela\nAgainst: power-sharing, jobs kept, economy unchanged\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Resistance inside South Africa was more important than the ANC in exile in the years 1984 to 1990.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Inside: UDF, COSATU\nExile: diplomacy, symbol, MK\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From an interview with a young \"comrade\" from Alexandra, recorded in 1986. \"We have our own courts now and we clean our own streets. If you pay rent, we ask you why. If you talk to the police, we do not ask.\"\nSource 2: From a letter by a white soldier on national service to his parents, 1986. \"They told us that we were fighting Russians. I have seen none. I have seen children with stones, and an old lady who gave me water and then said that she hoped I would go home.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the situation in the townships in 1985 to 1986? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: participant, shows new forms of power and threat\nProud\nSource 2: private, shows doubt among whites\nOne young man\nTogether: state losing hearts on both sides\nKnowledge: street committees, necklacing, emergency, End Conscription Campaign\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a television broadcast by Nelson Mandela, 13 April 1993 (adapted). \"A white man full of hate came to our country and killed. A white woman, of Afrikaner origin, risked her life so that we may know this man. Now is the time for all South Africans to stand together.\"\nSource 2: From the diary of a shopkeeper in Germiston, 14 April 1993. \"I put up the shutters and filled the bath with water. My neighbour has bought a gun. But it was Mandela who spoke to us last night, not the President. We all noticed.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the mood in South Africa after the murder of Chris Hani in 1993? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: public appeal at a moment of danger\nAims to calm\nSource 2: private fear, shows shift in authority\nOne white person\nTogether: danger and leadership\nKnowledge: Boipatong, date set for the election, Record of Understanding\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
    }
   ]
  },

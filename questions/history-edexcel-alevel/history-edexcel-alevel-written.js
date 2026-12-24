@@ -784,6 +784,396 @@ const HISTORY_EDEXCEL_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "1F.1": {
+  "green": [
+   {
+    "q": "Outline two reasons why the Republicans won the elections of the 1920s.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Return to normalcy\n• Prosperity\n• Low taxes\n• Divided Democrats\n• Dislike of Wilson's foreign policy",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two ways in which Roosevelt changed the presidency.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Hundred Days\n• Fireside chats\n• Large White House staff\n• More federal agencies\n• Four elections",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two effects of the Second Red Scare on political life.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Loyalty checks\n• HUAC\n• McCarthy\n• Weaker left\n• Harder foreign policy",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three presidents from 1945 to 1980 and one feature of each.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Truman: Fair Deal\n• Eisenhower: middle way\n• Kennedy: New Frontier\n• Johnson: Great Society\n• Nixon: Watergate\n• Ford: pardon\n• Carter: outsider",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Republicans dominated politics in the 1920s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Prosperity\n• Wish for normalcy\n• Divided Democrats\n• Support of business",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the USA followed a policy of isolation in the 1930s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Memory of the war\n• Depression\n• Nye Committee\n• Neutrality Acts\n• Distance",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Americans lost trust in their government in the 1970s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Vietnam\n• Watergate\n• Pardon\n• CIA and FBI secrets\n• Economic failure",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why conservative ideas became more popular by 1980.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Taxes\n• Religion\n• Social change\n• Crime\n• Soviet threat\n• Failure of liberal solutions",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Depression was the most important influence on American politics in the years 1917 to 1980.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: New Deal, federal power, Democrats\n• Against: Cold War, Vietnam, civil rights, Watergate\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The power of the President grew steadily in the years 1917 to 1980.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Roosevelt, Cold War, Johnson\n• Against: 1920s, Congress after Watergate, Ford and Carter\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "1F.2": {
+  "green": [
+   {
+    "q": "Outline two features of life for Black Americans in the South in 1917.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Jim Crow laws\n• Lynching\n• No vote for most\n• Sharecropping\n• Poor schools",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two effects of the Second World War on Black Americans.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Jobs in industry\n• Migration\n• Double V campaign\n• NAACP grew\n• Forces still segregated",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two methods used by minority groups after 1960.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Marches\n• Occupations\n• Boycotts\n• Court cases\n• Voter registration",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three laws and rulings that advanced civil rights between 1948 and 1978.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Order 9981, 1948\n• Brown, 1954\n• Civil Rights Act, 1964\n• Voting Rights Act, 1965\n• Fair Housing Act, 1968\n• Self-Determination Act, 1975\n• Bakke, 1978",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Red Power developed in the 1960s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Relocation to cities\n• Termination\n• Black civil rights\n• Students\n• Poverty",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the civil rights movement split after 1965.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Slow gains in the North\n• Black Power\n• Violence against activists\n• Vietnam\n• Different aims\n• Rivalry",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why life for Black Americans in the South was so hard in the years 1917 to 1932.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Jim Crow\n• Klan\n• Sharecropping\n• No vote\n• Fall in cotton prices",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Hispanic Americans became more active in the 1960s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Chávez\n• Low pay\n• Example of Black protest\n• Growing numbers\n• Younger Chicano leaders",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The federal government did more than campaigners to advance Black civil rights in the years 1917 to 1980.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Truman, courts, 1964, 1965\n• Against: NAACP, King, pressure first, slow presidents\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The Second World War was the main turning point for Black Americans in the years 1917 to 1980.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: jobs, migration, NAACP\n• Against: 1954 to 1965, segregation went on\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "1F.3": {
+  "green": [
+   {
+    "q": "Outline two changes for some women in the 1920s.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Vote\n• Office jobs\n• Flappers\n• Labour-saving goods\n• More divorce",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two effects of immigration on American cities between 1919 and 1941.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Crowded districts\n• Foreign newspapers\n• Churches\n• Political machines\n• Tension",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two ways in which cinema affected society.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Mass audiences\n• Stars and fashion\n• Escape in the Depression\n• Moral panic and the Hays Code",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three gains made by women between 1961 and 1980.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Equal Pay Act, 1963\n• Civil Rights Act, 1964\n• NOW, 1966\n• Title IX, 1972\n• Roe v. Wade, 1973\n• More students and jobs\n• Equal credit, 1974",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the women's movement grew in the 1960s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Friedan\n• Civil rights\n• Education\n• Pill\n• Work",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Equal Rights Amendment was defeated.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Schlafly\n• State rules\n• Fear of the draft\n• Religious right\n• Divisions",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why immigration was restricted in the 1920s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Fear of communism\n• Racism towards southern and eastern Europe\n• Jobs\n• Isolation after the war",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why television became so influential after 1950.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Cheap sets\n• Suburbs\n• Adverts\n• Shared programmes\n• News and politics",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Second World War did more than any other event to change the lives of American women in the years 1917 to 1980.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: jobs, wages, confidence\n• Against: return home, 1960s, pill, vote\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Broadcast news changed American politics more than popular entertainment changed American society in the years 1920 to 1980.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• News: Roosevelt, Vietnam, Watergate\n• Entertainment: film, rock, youth\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "1F.4": {
+  "green": [
+   {
+    "q": "Outline two causes of the boom of the 1920s.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Mass production\n• Credit\n• Advertising\n• New industries\n• Low taxes\n• Gains from the First World War",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two signs of consumer society in the 1950s.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Televisions\n• Cars\n• Credit cards\n• Shopping malls\n• Fridges and washing machines\n• Advertising",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two effects of improved air travel.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Holidays far from home\n• Business travel\n• National sports leagues\n• Decline of railways\n• Growth of the West",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three ups and downs of the economy between 1917 and 1980.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• War boom\n• Slump of 1920 to 1921\n• Boom of the 1920s\n• Crash and Depression\n• Recovery and slump of 1937\n• War growth\n• Long boom\n• Stagflation",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Depression was so severe in the USA.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Bank failures\n• Over-production\n• Unequal wealth\n• Tariffs\n• Hoover's limited action\n• Drought",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the US economy struggled in the 1970s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Oil\n• Cost of Vietnam\n• Foreign competition\n• Falling productivity\n• Rust Belt",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the USA became an affluent society in the 1950s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Defence spending\n• Consumer demand\n• Credit\n• Baby boom\n• Roads and suburbs\n• Cheap energy",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why spectator sports became so popular in the years 1917 to 1980.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• More free time\n• Radio and television\n• Stars\n• Cars and planes\n• Money from adverts",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Second World War was the main reason for improved living standards in the years 1917 to 1980.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: jobs, savings, GI Bill\n• Against: 1920s, New Deal, long boom, Great Society\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Most Americans did not share in the prosperity of the years 1917 to 1980.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: farmers, minorities, 1930s, 1970s\n• Against: homes, cars, wages, leisure\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "1F.5": {
+  "green": [
+   {
+    "q": "Outline two parts of Reagan's economic policy.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Tax cuts\n• Less regulation\n• Welfare cuts\n• Tight money\n• Higher defence spending",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons why Reagan was popular.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Optimism\n• Skill on television\n• Recovery after 1983\n• Survived a shooting in 1981\n• Strong line abroad",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two signs of social division by 1996.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Rich and poor\n• Abortion\n• Race and the Los Angeles riot\n• Gay rights\n• Prisons",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three ways in which Reagan's influence can be seen in politics by 1996.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Republican Congress, 1994\n• Contract with America\n• New Democrats\n• Welfare law of 1996\n• Conservative judges\n• Low top tax rates\n• \"Era of big government is over\"",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the budget deficit grew under Reagan.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Tax cuts\n• Defence up by about 40 per cent\n• Welfare hard to cut\n• Interest on debt\n• Recession in 1982",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Religious Right had limited success.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Congress\n• Courts kept Roe\n• Reagan's other priorities\n• Television preacher scandals in 1987 to 1988\n• Public opinion",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the gap between rich and poor grew in the 1980s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Tax cuts for the rich\n• Loss of factory jobs\n• Weak unions\n• Welfare cuts\n• Rising shares and house prices",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Republicans won three presidential elections in a row.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Weak opponents\n• Economy in 1984 and 1988\n• Religious Right and South\n• Patriotism\n• Reagan's image",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Extract 1: When Reagan took office, prices were rising by more than a tenth each year and Americans had been told to expect less. By the time he left, inflation had been tamed, some sixteen million jobs had been created and the longest peacetime boom on record was under way. Lower taxes had made it worthwhile to work, save and invest. Europe, which kept its old habits, could only look on.\nExtract 2: The boom was bought on credit. In eight years the national debt almost trebled, and the greatest creditor in the world became its greatest debtor. The money did not trickle down. Factory towns emptied, wages for ordinary workers stood still, and the rewards went to those who already had the most. Inflation fell because the Federal Reserve caused a savage slump, not because of tax cuts.\n(The extracts were written for this question.)\nIn the light of differing interpretations, how convincing do you find the view that Reagan's economic policies were good for the USA? To explain your answer, analyse and evaluate the material in both extracts, using your own knowledge of the issues.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Extract 1: inflation, jobs, incentives\n• Extract 2: debt, inequality, role of the Federal Reserve\n• Knowledge: 1981 tax act, recession of 1981 to 1982, Black Monday, deficits under Bush, growth under Clinton\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): explains both views and the basis of each argument, tests them with exact knowledge, and reaches a convincing judgement on the view in the question.\nLevel 4 (13 to 16): explains both views and compares them, using good knowledge. The judgement on the view is supported.\nLevel 3 (8 to 12): explains the key points of both extracts and links them to some knowledge. The judgement has limited support.\nLevel 2 (4 to 7): picks out points from the extracts and adds knowledge that is not well linked.\nLevel 1 (1 to 3): copies or rewords parts of the extracts.\nAll 20 marks are for AO3. Work with both extracts and your own knowledge, and answer the view in the question."
+   },
+   {
+    "q": "Extract 1: Reagan ended the belief that every problem needed a programme in Washington. The top rate of tax fell from 70 to 28 per cent. Pages of rules on banks, buses and broadcasting were thrown away, and power went back to the states. So complete was the victory that in 1996 a Democrat told Congress that the era of big government was over.\nExtract 2: For all the speeches, government was larger when he left than when he came. Spending rose, hundreds of thousands of people joined the public payroll, and no major department was closed. He had promised to abolish two and instead added one, for veterans. Social Security, the largest programme of all, was rescued by a rise in taxes.\n(The extracts were written for this question.)\nIn the light of differing interpretations, how convincing do you find the view that Reagan reduced the role of big government in American life? To explain your answer, analyse and evaluate the material in both extracts, using your own knowledge of the issues.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Extract 1: taxes, rules, ideas, 1996\n• Extract 2: spending, staff, departments, Social Security\n• Knowledge: New Federalism, defence, Congress, welfare law of 1996\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): explains both views and the basis of each argument, tests them with exact knowledge, and reaches a convincing judgement on the view in the question.\nLevel 4 (13 to 16): explains both views and compares them, using good knowledge. The judgement on the view is supported.\nLevel 3 (8 to 12): explains the key points of both extracts and links them to some knowledge. The judgement has limited support.\nLevel 2 (4 to 7): picks out points from the extracts and adds knowledge that is not well linked.\nLevel 1 (1 to 3): copies or rewords parts of the extracts.\nAll 20 marks are for AO3. Work with both extracts and your own knowledge, and answer the view in the question."
+   }
+  ]
+ },
  "1G.1": {
   "green": [
    {
@@ -1561,6 +1951,630 @@ const HISTORY_EDEXCEL_ALEVEL_WRITTEN = {
     "tier": "red",
     "modelAnswer": "• Extract 1: regions, attitudes\n• Extract 2: earlier divisions, wide support\n• Knowledge: miners' strike, right to buy, inequality figures, election results\n• Judgement",
     "marks_scheme": "Level 5 (17 to 20 marks): explains both views and the basis of each argument, tests them with exact knowledge, and reaches a convincing judgement on the view in the question.\nLevel 4 (13 to 16): explains both views and compares them, using good knowledge. The judgement on the view is supported.\nLevel 3 (8 to 12): explains the key points of both extracts and links them to some knowledge. The judgement has limited support.\nLevel 2 (4 to 7): picks out points from the extracts and adds knowledge that is not well linked.\nLevel 1 (1 to 3): copies or rewords parts of the extracts.\nAll 20 marks are for AO3. Work with both extracts and your own knowledge, and answer the view in the question."
+   }
+  ]
+ },
+ "2F.1.1": {
+  "green": [
+   {
+    "q": "Outline two reasons why India was important to Britain in 1914.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Market for British goods\n• Raw materials such as cotton and jute\n• Indian Army\n• Trade routes to the East\n• Prestige",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two ways in which India helped Britain in the First World War.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Well over a million men served\n• Fighting in France and the Middle East\n• Money and war loans\n• Food, horses, cloth and other supplies",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two terms of the Government of India Act of 1919.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Dyarchy in the provinces\n• More people could vote, about one in ten men\n• Separate electorates kept\n• New central assembly\n• Viceroy kept final power",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three events in India between 1914 and 1920 that increased nationalism.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• War and rising prices\n• Lucknow Pact, 1916\n• Home Rule Leagues\n• Montagu Declaration, 1917\n• Rowlatt Acts\n• Amritsar, 1919\n• Disappointment with the Act of 1919",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why most Indian leaders supported Britain at the start of the war.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Loyalty\n• Hope of reform\n• Moderate leaders\n• Trust in British fairness\n• Gains from trade and service",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the war made British rule harder.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Prices and taxes\n• Fewer British troops\n• Turkey and the Caliph\n• Raised hopes\n• Ideas of self-rule from abroad",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Rowlatt Acts caused so much anger.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• No normal trial\n• Came after wartime loyalty\n• All Indian members of the council opposed them\n• Seemed to break the promise of 1917\n• Gandhi's hartal",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Amritsar massacre damaged British rule.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Unarmed crowd\n• Dyer's lack of regret\n• Crawling order\n• Support for Dyer in Britain\n• Moderates lost trust",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The First World War was the main cause of the growth of Indian nationalism in the years 1914 to 1920.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: prices, hopes, Turkey, Lucknow\n• Against: Rowlatt Acts, Amritsar, Gandhi, older grievances\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From the evidence of General Dyer to the official inquiry, November 1919 (adapted). \"I could have scattered them without firing, but they would have come back and laughed. It was no longer a question of one crowd. I had to produce an effect across the Punjab.\"\nSource 2: From a speech by a Liberal member of the House of Commons, July 1920. \"Are we to keep our hold on India by fear, and by making Indians feel small in their own country? If so, we shall lose it, and we shall deserve to.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate British reactions to the massacre at Amritsar? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Source 1: the man himself, under questioning, shows aims and no regret\n• One officer, not the government\n• Source 2: public political speech, shows moral objection and fear for the future\n• Not all agreed\n• Together: rule by force against rule by consent\n• Knowledge: 379 dead, Hunter, fund for Dyer, vote in the Lords\n• Judgement on the enquiry",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2F.1.2": {
+  "green": [
+   {
+    "q": "Outline two methods used in the non-cooperation campaign.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Boycott of schools, courts and councils\n• Refusal of titles\n• Boycott of foreign cloth\n• Spinning khadi\n• Strikes and hartals",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two beliefs of Gandhi.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Satyagraha\n• Non-violence\n• Simple village life\n• Unity of religions\n• Better treatment of Untouchables",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons for anger at the Simon Commission.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• No Indian members\n• Seemed an insult\n• Doubts about British promises\n• Britain alone would decide",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three events between 1928 and 1930 that led to civil disobedience.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Simon Commission\n• Nehru Report\n• Jinnah's Fourteen Points\n• Irwin Declaration\n• Lahore Congress\n• Independence Day, January 1930\n• Eleven demands to Irwin\n• Salt March",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why non-cooperation won so much support in 1920 to 1922.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Amritsar\n• Prices\n• Khilafat\n• Gandhi's appeal\n• Many ways to join in",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the alliance between Hindus and Muslims broke down in the 1920s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• End of the Caliphate\n• Riots\n• Hindu Mahasabha\n• Separate electorates\n• Nehru Report",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Congress demanded complete independence in 1929.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Simon\n• Vague Irwin Declaration\n• Younger leaders\n• British refusal of the Nehru Report\n• Mood of protest",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Salt March was such an effective protest.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Tax on all\n• Simple act\n• Slow build-up\n• World press\n• British did not know how to react",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Gandhi was the main reason for the growth of Congress in the years 1920 to 1930.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: appeal, organisation, salt\n• Against: British mistakes, Nehru and Bose, economy, local leaders\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a report by an American journalist at the Dharasana salt works, May 1930 (adapted). \"The marchers walked up in silence and were struck down. Not one raised an arm. I have reported unrest in twenty countries and have never seen so painful a sight.\"\nSource 2: From a letter by the Governor of an Indian province to the Viceroy, June 1930. \"The salt itself is a trifle, but we look foolish if we ignore it and brutal if we do not. My gaols are full, and respectable men now think it an honour to be in them.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the impact of the Salt March? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Source 1: eyewitness, outsider, for a world audience\n• One place, chosen for its drama\n• Source 2: private and official, admits a dilemma\n• May stress troubles to win help\n• Together: moral impact abroad and strain at home\n• Knowledge: about 60,000 arrests or more, women, few Muslims, Irwin\n• Judgement on the enquiry",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2F.1.3": {
+  "green": [
+   {
+    "q": "Outline two terms of the Government of India Act of 1935.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Self-government in the provinces\n• End of dyarchy there\n• About 35 million voters\n• Planned federation with the princes\n• Viceroy kept defence and foreign affairs",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons why the Round Table Conferences failed.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Congress missed two of them\n• Quarrels over minorities\n• Change of government in Britain\n• Princes lost interest",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons why Congress and the Viceroy quarrelled in 1939.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• War declared without asking\n• No promise of independence\n• Congress disliked empire as well as fascism\n• Ministries resigned",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three steps by which the Muslim League grew stronger between 1937 and 1942.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Lessons of 1937\n• Cheap membership\n• \"Islam in danger\"\n• Reports against Congress rule\n• Day of Deliverance\n• Lahore Resolution\n• British need for support",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Gandhi went to the Second Round Table Conference.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Pact with Irwin\n• Prisoners freed\n• Congress recognised\n• Pressure from business\n• Hope of progress",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Government of India Act of 1935 disappointed Indian nationalists.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• No independence\n• Viceroy's powers\n• Princes could block change\n• Separate electorates\n• No promise of dominion status",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Congress did so well in the elections of 1937.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Organisation\n• Gandhi and Nehru\n• Village promises\n• Weak rivals\n• Memory of the campaigns",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Muslim League adopted the Lahore Resolution in 1940.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Congress rule\n• Fear of a Hindu majority\n• Failure of talks\n• War gave a chance\n• Jinnah's need to unite Muslims",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Government of India Act of 1935 was the most important development in India in the years 1930 to 1942.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: provinces, voters, 1937\n• Against: war, Lahore, federation failed\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a speech by a leading member of the Muslim League at Lucknow, October 1937 (adapted). \"On the very first day that they hold a little power, they have shown their hand. India, they say, is for the Hindus. We must trust to nobody but our own strength.\"\nSource 2: From a report by a British provincial Governor to the Viceroy, March 1939. \"I have looked into some forty complaints of cruelty to Muslims by the ministry. I find clumsy acts, flags and songs, but no plan. Yet the complaint is believed in each bazaar, and that is what counts.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the attitude of the Muslim League to Congress in 1937 to 1940? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Source 1: public speech, aims to rouse and unite after defeat\n• Not balanced\n• Source 2: private official inquiry, tests claims\n• British interests\n• Together: claims exaggerated but powerful\n• Knowledge: United Provinces, Pirpur Report, Day of Deliverance\n• Judgement on the enquiry",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2F.1.4": {
+  "green": [
+   {
+    "q": "Outline two terms of the Cripps offer.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Dominion status after the war\n• Indian body to write a constitution\n• Provinces could stay out\n• Britain kept defence during the war",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two effects of the Quit India campaign.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Leaders in prison until 1944 or 1945\n• Railways and police stations attacked\n• Over 1,000 killed\n• League grew stronger\n• Harder feelings on both sides",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons why Britain decided to leave India.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Debt\n• Labour government\n• Violence\n• Navy mutiny\n• American opinion\n• Too few officials",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three steps from the end of the war to independence.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Simla Conference, 1945\n• Elections, 1945 to 1946\n• Cabinet Mission\n• Direct Action Day\n• Interim government\n• Attlee's deadline, February 1947\n• Mountbatten's plan of 3 June\n• Independence, August 1947",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Cripps Mission failed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• No control of defence\n• Right to stay out\n• Churchill\n• Mistrust\n• Japan seemed to be winning",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why support for the Muslim League grew between 1942 and 1946.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Rivals in prison\n• Simple demand for Pakistan\n• Fear of Hindu rule\n• British need\n• Religious leaders and landlords",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Cabinet Mission did not lead to a united India.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Different readings of groups\n• Nehru's statement\n• League withdrew\n• Mistrust\n• Direct Action",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why partition was followed by so much violence.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Late borders\n• Mixed Punjab\n• Armed groups\n• Few troops\n• Rumour and revenge",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Second World War was the main reason why India became independent in 1947.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: debt, promises, army, Labour\n• Against: Congress since 1920, Act of 1935, violence\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a private report by a senior British official in the Punjab, March 1947 (adapted). \"Villages are burning on both sides of the river. My police now ask a man's name before they decide if they will save him. There is no government here that a paper from Delhi can mend.\"\nSource 2: From a speech by a Congress leader to his party, June 1947. \"I looked at the map and at the interim government, in which no clerk will obey a minister of the other faith. If a limb is poisoned, it must be cut off quickly. Better a strong India than a large one.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the reasons for the decision to partition India in 1947? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Source 1: private, close to events, shows collapse of order\n• One province\n• Source 2: public defence of a hard choice\n• Explains the wish for a strong centre\n• Together: violence and failed coalition\n• Knowledge: Calcutta, Cabinet Mission, Mountbatten, League aims\n• Judgement on the enquiry",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2F.2.1": {
+  "green": [
+   {
+    "q": "Outline two apartheid laws passed between 1949 and 1953.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Mixed Marriages Act, 1949\n• Population Registration Act, 1950\n• Group Areas Act, 1950\n• Separate Amenities Act, 1953\n• Bantu Education Act, 1953",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons why the National Party won the election of 1948.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Afrikaner nationalism\n• Fear of Black workers in towns\n• Slogan of apartheid\n• Weight of country seats\n• Smuts seemed out of touch",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two demands of the Freedom Charter.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Votes for all\n• Equal rights\n• Sharing of land and wealth\n• Free education\n• End of pass laws",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three forms of resistance to apartheid in the 1950s.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Defiance Campaign\n• Freedom Charter\n• Women's march\n• Bus boycotts\n• School boycotts\n• Sophiatown\n• Rural revolts\n• PAC",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why white fears grew in South Africa before the election of 1948.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Growth of towns\n• Black workers in industry\n• Strike of 1946\n• World talk of rights\n• Communism",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the National Party was able to strengthen its power in the years 1948 to 1959.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Jobs for Afrikaners\n• New seats\n• Coloured vote removed\n• Harsh laws\n• Weak opposition",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the ANC became a mass movement in the 1950s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Youth League\n• Programme of Action\n• Defiance Campaign\n• New alliances\n• Harsh new laws",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Pan Africanist Congress was formed in 1959.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Africanist ideas\n• Dislike of white and communist influence\n• Freedom Charter\n• Impatience\n• Freedom elsewhere in Africa",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Resistance to apartheid achieved little in the years 1948 to 1959.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: laws stayed, trial, Sophiatown\n• Against: mass membership, alliances, Charter\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a speech by a government minister to Parliament, 1953 (adapted). \"What is the use of teaching a Bantu child mathematics when he cannot use it in practice? He must be taught from childhood that equality with Europeans is not for him.\"\nSource 2: From a National Party leaflet for white voters, 1953. \"Apartheid is fair to all. Each people will grow in its own area, at its own pace, with its own leaders. The white worker will be safe in his job, and the native will be happy in his home.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the aims of apartheid in the early 1950s? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Source 1: minister explaining policy to his own side, open about inequality\n• Source 2: propaganda, stresses fairness, but shows appeal to white workers\n• Together: gap between claim and aim\n• Knowledge: Bantu Education, Tomlinson, job reservation, Group Areas\n• Judgement on the enquiry",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2F.2.2": {
+  "green": [
+   {
+    "q": "Outline two effects of the Sharpeville Massacre.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• 69 dead\n• State of emergency\n• ANC and PAC banned\n• World criticism\n• Money left the country",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons why Verwoerd wanted a republic.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Afrikaner dream\n• End of ties with the Crown\n• Unite whites\n• Free hand for apartheid",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two features of Umkhonto we Sizwe.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Formed in 1961\n• Led first by Mandela\n• Sabotage of buildings and power lines\n• Tried to avoid deaths\n• Based at Rivonia",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three ways in which the government crushed resistance between 1960 and 1968.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• State of emergency\n• Bans\n• Sabotage Act\n• 90-day law\n• Torture and informers\n• Rivonia Trial\n• 180-day law\n• Terrorism Act, 1967",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why African nationalists turned to armed struggle in 1961.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Sharpeville\n• Bans\n• Failure of peaceful protest\n• Strike of May 1961 crushed\n• Pressure from the young",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why South Africa left the Commonwealth in 1961.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Republic had to reapply\n• New African and Asian members\n• Sharpeville\n• Verwoerd would not change policy\n• Canada's criticism",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Rivonia Trial was important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Leaders removed\n• Mandela's speech\n• World attention\n• No death sentence\n• ANC forced into exile",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the South African economy recovered so quickly after 1960.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Controls on money\n• Foreign investment\n• Gold\n• Cheap labour\n• Calm after the bans",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The National Party was in complete control of South Africa by 1968.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: bans, prison, growth, elections\n• Against: exile movement, world criticism, need for labour\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a speech by a British trade union leader at a meeting in London, June 1964. \"They wanted the world to forget eight men on an island. Instead there is not a dock in Liverpool where the name of Mandela is not known tonight.\"\nSource 2: From a secret report by a South African police colonel, December 1964. \"The movement inside the country has been broken. Those who remain do not trust each other. We have more offers of information than we can use.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the impact of the Rivonia Trial? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Source 1: supporter abroad, may exaggerate\n• Shows fame\n• Source 2: insider, secret, confident\n• May wish to impress\n• Together: victory at home and defeat abroad\n• Knowledge: life sentences, UN vote, quiet years after 1964\n• Judgement on the enquiry",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2F.2.3": {
+  "green": [
+   {
+    "q": "Outline two ideas of Black Consciousness.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Black pride\n• Self-reliance\n• Lead own struggle\n• \"Black\" includes Coloured and Indian\n• Free the mind first",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two results of the Soweto uprising.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Several hundred killed\n• Spread across the country\n• Thousands went abroad to join the ANC\n• Afrikaans rule dropped\n• World criticism",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two external pressures on South Africa between 1974 and 1983.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• End of Portuguese rule\n• UN arms ban\n• Sporting boycotts\n• Independence of Zimbabwe\n• War in Angola",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three problems facing the National Party between 1974 and 1983.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Strikes\n• Soweto\n• Death of Biko\n• Information scandal\n• Slower growth\n• Cost of defence\n• Split of 1982\n• Unrecognised Bantustans",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Soweto uprising took place in 1976.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Afrikaans\n• Poor schools\n• Black Consciousness\n• Jobs and housing\n• Success of Mozambique",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the ANC recovered in the late 1970s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Soweto exiles\n• Tambo\n• Bases in Angola and Mozambique\n• Soviet aid\n• End of rivals in 1977",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the fall of the Portuguese Empire mattered to South Africa.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Lost friendly border\n• ANC bases\n• Angola war\n• Inspired students\n• Rhodesia weakened",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Botha introduced reforms after 1978.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Economy needed skills\n• Soweto\n• Foreign opinion\n• Divide opponents\n• \"Adapt or die\"",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Black Consciousness was the most serious challenge to the National Party in the years 1968 to 1983.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Soweto, mood, Biko\n• Against: ANC, workers, economy, neighbours\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a statement by a student leader to a foreign reporter, June 1976. \"Our fathers were afraid. We are not. First they gave us schools with no windows, and now they want us to do sums in the language of the police.\"\nSource 2: From the evidence of a township official to the government inquiry, late 1976. \"The language matter was only the match. There were ten people to a house and one tap to a street. I wrote to Pretoria in May that there would be trouble. I have had no reply.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the causes of the Soweto uprising? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Source 1: participant, at the time, shows anger and new confidence\n• Speaks for the press\n• Source 2: insider who had warned\n• Shows deeper causes\n• May protect himself\n• Together: spark and fuel\n• Knowledge: Afrikaans order of 1974 to 1976, SASM, Bantu Education spending, Biko\n• Judgement on the enquiry",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2F.2.4": {
+  "green": [
+   {
+    "q": "Outline two methods used by the UDF and its supporters in the 1980s.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Rent boycotts\n• School boycotts\n• Consumer boycotts\n• Mass funerals\n• Stay-aways\n• Street committees",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons why Botha's \"total strategy\" failed.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Townships ungovernable\n• Cost of war\n• Debt crisis\n• Half-hearted reform\n• World opinion",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two steps taken by de Klerk in 1990 and 1991.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Unbanned the ANC and others\n• Released Mandela\n• Lifted the emergency\n• Repealed main apartheid laws\n• Opened talks",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three events from the release of Mandela to the election of 1994.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Release, February 1990\n• ANC suspends armed struggle, August 1990\n• CODESA, December 1991\n• White referendum, March 1992\n• Boipatong, June 1992\n• Record of Understanding, September 1992\n• Hani murdered, April 1993\n• Election, April 1994",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the townships were in revolt in the years 1984 to 1987.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Constitution\n• Rents\n• Unemployment\n• UDF\n• Police violence\n• Young people",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why de Klerk decided to unban the ANC in 1990.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Economy\n• End of the Cold War\n• Emergency was no answer\n• Mandela's approach\n• Hope to control change",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why talks nearly broke down in 1992.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Quarrel over vetoes\n• Boipatong\n• Bisho\n• Mistrust\n• ANC mass action",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the election of 1994 took place largely in peace.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Inkatha joined at the last moment\n• Mandela's appeal\n• Hani's death had frightened both sides\n• Power-sharing\n• Army stayed loyal",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"F. W. de Klerk was mainly responsible for the end of apartheid.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: 1990, referendum, talks\n• Against: UDF, economy, Mandela, Cold War, Botha's contacts\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From the private notes of a National Party minister, December 1989. \"We can hold the townships for ten years, the generals say. And then? The banks will not lend, our sons are leaving, and there will be ten million more of them. It is better to talk while we still have something to sell.\"\nSource 2: From a speech by an ANC leader in Lusaka, January 1990. \"They do not come to the table because their hearts have changed. They come because our people have made the country impossible to govern and the world has made it impossible to pay for.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the reasons why the government began to negotiate with the ANC? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Source 1: private, frank, shows fear for the future from strength\n• One minister\n• Source 2: public, claims credit for the movement\n• Exaggerates loss of control\n• Together: agree on economy, differ on who had the upper hand\n• Knowledge: debt crisis, emergency, Berlin Wall, secret talks\n• Judgement on the enquiry",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
    }
   ]
  },

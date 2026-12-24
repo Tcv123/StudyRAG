@@ -1,0 +1,66 @@
+# The changing political environment in the USA, 1917-80
+## green
+@history-aqa-alevel/1K.3.green 5,6,11,12,13,19
+@2H.1.1.green 11,13
+@2H.1.4.green 1,6,7
+@history-aqa-alevel/2Q.2.green 11
+@history-aqa-alevel/2Q.4.green 11
+@history-aqa-alevel/2Q.6.green 1,2,12
+What did Warren Harding promise in the election of 1920? | A return to "normalcy" | A new war in Europe | A New Deal for all | A Fair Deal for workers
+Who was the President who took the USA into the First World War in 1917? | Woodrow Wilson | Theodore Roosevelt | Calvin Coolidge | Herbert Hoover
+Which President won four elections? | Franklin D. Roosevelt | Dwight D. Eisenhower | Woodrow Wilson | Harry S. Truman
+Which conservative senator was the Republican candidate in 1964? | Barry Goldwater | Ronald Reagan | George Wallace | Hubert Humphrey
+## amber
+@history-aqa-alevel/1K.3.amber 1,10,16
+@history-aqa-alevel/2Q.2.amber 1,3
+@history-aqa-alevel/2Q.4.amber 1,15
+@history-aqa-alevel/2Q.6.amber 1,3,6,13
+Why did the Senate refuse to let the USA join the League of Nations? | Many senators feared that it would drag the country into foreign wars | Many senators thought that the League should have its own large army | Wilson had asked them to vote against it because he disliked the idea | Britain and France had said that the USA would not be welcome in it
+What was "rugged individualism"? | The belief that people should succeed by their own efforts, without state aid | The belief that the federal government should provide work for all citizens | The belief that the western states should rule themselves without Congress | The belief that strong leaders should be free to ignore the constitution
+How did Roosevelt change the role of the President? | He sent Congress a programme of laws and spoke to the people by radio | He gave up the power of veto and let the Supreme Court write the laws | He handed control of the economy to the governors of the separate states | He met Congress only once a year and left all other work to his Cabinet
+What was the New Deal coalition? | Workers, Black voters, southern whites, immigrants and liberals who voted Democrat | Bankers, farmers, factory owners and Protestants who voted Republican after 1932 | A group of senators from both parties who tried to stop Roosevelt's reforms | A treaty between the USA, Britain and Canada to share the cost of recovery
+What did the National Security Act of 1947 create? | The CIA, the National Security Council and a single Defense Department | The FBI, the Federal Reserve and a new court to try foreign spies | The United Nations, NATO and a permanent army based in West Germany | The Peace Corps, NASA and a new office to run foreign aid programmes
+How did the Korean War affect Truman's presidency? | The long stalemate made him unpopular and helped the Republicans in 1952 | The quick victory made him a hero and gave him a third term in the White House | The defeat of South Korea led Congress to remove him from office in 1951 | The war had little effect, since few Americans knew that it was being fought
+What was the "imperial presidency"? | The growth of presidential power in secret and without checks by Congress | The plan to make the USA a monarchy in the style of the British Empire | The period in which the USA took over colonies in Africa and in Asia | The habit of choosing presidents from a small number of rich families
+How did the Vietnam War change trust in government? | Lies and heavy losses made many people doubt what presidents told them | Victory persuaded most people that the government should be given more power | It had no effect on trust, which stayed at the same level from 1960 to 1980 | It made people trust the President more and the army and Congress far less
+What did Carter do to seem different from earlier presidents? | He walked at his own inauguration and promised never to lie to the people | He refused to live in the White House and ruled from his farm in Georgia | He gave up his party and invited Republicans to choose half of his Cabinet | He cancelled the State of the Union speech and gave no interviews to the press
+## red
+@history-aqa-alevel/1K.3.red 1,4,9
+@history-aqa-alevel/2Q.6.red 1,4
+Which best explains the decline of the Republicans by 1933? | The Depression destroyed their claim to be the party of prosperity | The end of Prohibition took away the only policy that they still had | The party had split into two over the question of votes for women | The Democrats had won over the business leaders of the northern cities
+Which best compares the Red Scares of 1919 to 1920 and 1947 to 1954? | Both grew from fear after a war, but the second reached deeper into government and lasted longer | Both were started by the Supreme Court, but only the first led to any arrests or loss of jobs | The first was aimed at spies in government, while the second was aimed only at trade unions | The first was led by a senator, while the second was led by the President and the Attorney General
+Which is the best argument that war did most to increase presidential power in 1917 to 1980? | Both world wars and the Cold War gave presidents control of money, forces and secrets | Congress voted to suspend elections whenever the country was at war or under threat | All presidents who had led the country in war were given special powers for life | War led Congress to abolish the Supreme Court, which had been the main check on presidents
+How should the New Deal be seen in the long view from 1917 to 1980? | It set an expectation that government should act, which later presidents had to accept or fight | It was a brief change that had been completely undone by the time that Truman left office | It was the start of a one-party state that lasted until the election of Eisenhower in 1952 | It returned the country to the ideas of the 1920s by cutting the size of federal government
+Which overall judgement on the presidency from 1917 to 1980 is best supported? | Its power grew greatly, but by the 1970s public confidence in it had fallen | Its power fell steadily, but by the 1970s public confidence in it was at its peak | Its power and its public standing hardly changed between Wilson and Carter | Its power was at its greatest under Harding and Coolidge and then declined
+## w-green
+O4 | reasons why the Republicans won the elections of the 1920s. | Return to normalcy; Prosperity; Low taxes; Divided Democrats; Dislike of Wilson's foreign policy
+O4 | ways in which Roosevelt changed the presidency. | Hundred Days; Fireside chats; Large White House staff; More federal agencies; Four elections
+O4 | effects of the Second Red Scare on political life. | Loyalty checks; HUAC; McCarthy; Weaker left; Harder foreign policy
+O6 | presidents from 1945 to 1980 and one feature of each. | Truman: Fair Deal; Eisenhower: middle way; Kennedy: New Frontier; Johnson: Great Society; Nixon: Watergate; Ford: pardon; Carter: outsider
+## w-amber
+@history-aqa-alevel/1K.3.practice 8,10
+@history-aqa-alevel/2Q.6.w-amber 1,4
+## w-red
+E25 | The Depression was the most important influence on American politics in the years 1917 to 1980. | For: New Deal, federal power, Democrats; Against: Cold War, Vietnam, civil rights, Watergate; Judgement
+E25 | The power of the President grew steadily in the years 1917 to 1980. | For: Roosevelt, Cold War, Johnson; Against: 1920s, Congress after Watergate, Ford and Carter; Judgement
+## practice
+O4 | policies of the Republican presidents of the 1920s. | Low taxes; High tariffs; Little regulation; Limits on immigration; Few foreign promises
+O4 | effects of the First World War on American politics. | Rejection of the League; Red Scare; Republican victory in 1920; Wish for normalcy
+O4 | reasons for the rise of the conservative reaction in the 1960s and 1970s. | Riots; Counter-culture; Taxes; Religion; Dislike of big government
+O4 | results of the Watergate affair for politics. | Nixon resigned; War Powers Act; Campaign finance law; Loss of trust; Democrat gains in 1974
+O6 | signs of anti-communism in the USA between 1917 and 1980. | Palmer Raids; Sacco and Vanzetti; HUAC; Loyalty checks; McCarthy; Blacklists; Vietnam
+@history-aqa-alevel/2Q.1.practice 7
+O6 | features of liberalism in the 1960s. | War on Poverty; Civil rights laws; Medicare; Supreme Court under Warren; Belief in government; Education; Votes at 18
+P10 | Explain why the USA became isolationist after 1919. | War dead; Distrust of Europe; Senate; Wish for low taxes; Oceans gave safety
+@history-aqa-alevel/1K.3.w-amber 3
+@history-aqa-alevel/2Q.1.practice 9
+P10 | Explain why confidence in the presidency fell between 1968 and 1980. | Vietnam; Watergate; Economy; Pardon; Iran
+E25 | Republican dominance in the years 1917 to 1933 was the result of prosperity alone. | For: boom, Hoover's win in 1928; Against: normalcy, Democrat splits, culture; Judgement
+E25 | Presidents had more success at home than abroad in the years 1945 to 1980. | Home: GI Bill, Great Society; Abroad: containment, China; Failures of both; Judgement
+E25 | Fear of communism shaped American politics more than any other factor in the years 1917 to 1980. | For: two Red Scares, Korea, Vietnam; Against: economy, race, New Deal; Judgement
+E25 | Roosevelt was the only president to change the role of government in the years 1917 to 1980. | For: New Deal, war; Against: Wilson, Johnson, Nixon; Judgement
+E25 | War weakened American presidents in the years 1917 to 1980. | For: Wilson, Truman, Johnson; Against: Roosevelt, new powers; Judgement
+E25 | The conservative reaction of the 1960s and 1970s was mainly a response to the counter-culture. | For: silent majority, religion; Against: taxes, race, Great Society; Judgement
+E25 | The style of presidents mattered more than their policies in the years 1933 to 1980. | Style: radio, television, Kennedy, Carter; Policy: New Deal, Vietnam; Judgement
+E25 | American politics changed more in the 1930s than in the 1960s. | 1930s: federal power, coalition; 1960s: rights, end of the Solid South; Judgement
+E25 | The USA rejected isolation only because it was attacked in 1941. | For: Neutrality Acts, Pearl Harbor; Against: Lend-Lease, trade, Cold War choices; Judgement

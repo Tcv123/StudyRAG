@@ -1,0 +1,66 @@
+# The quest for civil rights in the USA, 1917-80
+## green
+@history-aqa-alevel/2Q.2.green 1,2,3,6,8
+@history-aqa-alevel/2Q.4.green 1,5,6,7,18
+@history-ocr-alevel/Y319.1.green 11,12
+@history-ocr-alevel/Y319.3.green 13,14,15
+@2H.2.2.green 19,20
+What was the Great Migration? | The movement of Black Americans from the South to northern cities | The journey of settlers in wagons to California and to Oregon | The arrival of millions of Europeans at Ellis Island in New York | The return of soldiers from Europe at the end of the First World War
+What does NAACP stand for? | National Association for the Advancement of Colored People | North American Alliance for Civil Protest | National Agency for the Aid of Christian People | New Association of African Churches and Pastors
+Who led the Montgomery Improvement Association and the SCLC? | Martin Luther King | Malcolm X | A. Philip Randolph | Thurgood Marshall
+## amber
+@history-ocr-alevel/Y319.1.amber 13,14,15
+@2H.1.3.amber 1,12
+@history-aqa-alevel/2Q.4.amber 7,8,12,13,18
+@history-ocr-alevel/Y319.3.amber 11,15
+@2H.1.4.amber 5
+What drew Black Americans to northern cities between 1917 and 1932? | Jobs in war industry and hope of escape from segregation and lynching | Free farms given by the government to anyone who had left the South | A promise of equal pay that had been made law in all northern states | Orders from southern governors that all Black workers should leave
+What did Black Americans often find in the North? | Crowded ghettos, poor jobs and hostility, but also the right to vote | Full equality in housing, schools and work within a very few years | Signs that kept them out of all buses, parks and voting stations by law | Farms and villages much like those that they had left behind in the South
+What was the NAACP's main method before 1955? | Taking cases to court to show that segregation broke the constitution | Training armed groups to protect Black communities in the southern states | Organising large sit-ins at lunch counters in the cities of the South | Asking Black Americans to move to Africa and to build a new nation there
+What did Hispanic American campaigners win by 1980? | Farm workers' contracts, voting help in Spanish and some bilingual teaching | The return of Texas and California to Mexico under a treaty made in 1975 | A separate Spanish-speaking parliament for the states of the south-west | An end to all limits on migration from Mexico to the United States
+What did gay rights campaigners achieve by 1980? | Homosexuality was no longer classed as an illness, and some cities banned discrimination | Same-sex marriage had been made legal by the Supreme Court in all of the fifty states | Every state had ended its laws against homosexual acts, and the army accepted gay soldiers | The Equal Rights Amendment had been changed to protect gay people and had become law
+Why did minority groups copy the methods of Black campaigners after 1960? | They had seen that marches, court cases and direct action could bring change | They had been told to do so by the federal government as part of a new law | They were led by the same people, who had left the NAACP and the SCLC in 1960 | They had been given money by southern states that hoped to divide the movement
+What did the Fair Housing Act of 1968 fail to do? | It banned discrimination in housing but had weak means to enforce it | It built new homes for all poor families but allowed them to be segregated | It ended segregation in the South but made it legal in the northern cities | It gave Black families the right to buy homes but not the right to rent
+## red
+@history-ocr-alevel/Y319.1.red 3,4,9
+@history-ocr-alevel/Y319.3.red 2
+@history-aqa-alevel/2Q.2.red 3
+Which best explains why direct action replaced legal challenge after 1955? | Court victories had not changed daily life, and mass protest forced others to act | The Supreme Court had ruled that the NAACP could not bring any more cases | President Eisenhower had asked Black leaders to take their case to the streets | The NAACP had won all that it wanted and had closed its offices in the South
+How far did the New Deal help Black Americans? | It gave relief and jobs to many, but it left segregation alone and favoured whites | It ended segregation in the South, but it gave no jobs or relief to Black workers | It gave them equal pay by law, but it took away their right to vote in the North | It did nothing at all, so that Black voters stayed loyal to the Republican Party
+Why did King's northern campaign expose the limits of civil rights laws? | The problems were poverty and housing, which could not be ended by a right to vote | The laws of 1964 and 1965 applied only to the states of the North and the West | Black people in Chicago did not have the vote and were not allowed to protest | King refused to speak about jobs or homes and asked only for desegregated buses
+Which best compares the campaigns of Black and Native Americans in 1960 to 1980? | Black campaigners mostly sought equal treatment, while Native Americans also sought land and self-rule | Black campaigners mostly sought land and self-rule, while Native Americans sought integrated schools | Both groups wanted the same laws, and they worked through a single national organisation from 1968 | Neither group used direct action, because both relied on private talks with presidents and Congress
+Which overall judgement on civil rights by 1980 is best supported? | Legal equality had largely been won, but economic equality had not | Economic equality had largely been won, but legal equality had not | Neither legal nor economic position had changed since the year 1917 | Both had been fully won, so that protest movements were no longer needed
+## w-green
+O4 | features of life for Black Americans in the South in 1917. | Jim Crow laws; Lynching; No vote for most; Sharecropping; Poor schools
+O4 | effects of the Second World War on Black Americans. | Jobs in industry; Migration; Double V campaign; NAACP grew; Forces still segregated
+O4 | methods used by minority groups after 1960. | Marches; Occupations; Boycotts; Court cases; Voter registration
+O6 | laws and rulings that advanced civil rights between 1948 and 1978. | Order 9981, 1948; Brown, 1954; Civil Rights Act, 1964; Voting Rights Act, 1965; Fair Housing Act, 1968; Self-Determination Act, 1975; Bakke, 1978
+## w-amber
+@history-ocr-alevel/Y319.3.w-amber 4
+@2H.2.2.w-amber 1
+P10 | Explain why life for Black Americans in the South was so hard in the years 1917 to 1932. | Jim Crow; Klan; Sharecropping; No vote; Fall in cotton prices
+P10 | Explain why Hispanic Americans became more active in the 1960s. | Chávez; Low pay; Example of Black protest; Growing numbers; Younger Chicano leaders
+## w-red
+E25 | The federal government did more than campaigners to advance Black civil rights in the years 1917 to 1980. | For: Truman, courts, 1964, 1965; Against: NAACP, King, pressure first, slow presidents; Judgement
+E25 | The Second World War was the main turning point for Black Americans in the years 1917 to 1980. | For: jobs, migration, NAACP; Against: 1954 to 1965, segregation went on; Judgement
+## practice
+O4 | reasons for the Great Migration. | War jobs; Lynching; Poor farms; Black newspapers; Family already in the North
+O4 | actions taken by Truman on civil rights. | Committee and report, 1946 to 1947; Speech to the NAACP; Order 9981; Civil rights programme, 1948
+@history-ocr-alevel/Y319.3.practice 2
+O4 | gains made by gay rights campaigners by 1980. | Stonewall and new groups; End of classification as an illness, 1973; Harvey Milk elected; Some local laws
+O6 | stages of the southern civil rights campaign from 1955 to 1965. | Montgomery; Little Rock; Sit-ins; Freedom Rides; Birmingham; Washington; Selma
+O6 | limits of progress for Black Americans by 1980. | Lower income; Ghettos; White flight; School segregation in fact; Unemployment; Bakke; Few senior posts
+O6 | organisations that campaigned for civil rights between 1917 and 1980. | NAACP; UNIA; CORE; SCLC; SNCC; Black Panthers; AIM; UFW
+P10 | Explain why the New Deal had mixed results for Black Americans. | Jobs and relief; Segregation; Southern Democrats; Servants and farm workers left out; Switch to Democrats
+P10 | Explain why Black Power emerged in the mid-1960s. | Slow change; Northern poverty; Malcolm X; Violence against marchers; Pride
+P10 | Explain why minority campaigns had limited success by 1980. | Small numbers; Divisions; Backlash; Poverty; Weak economy
+P10 | Explain why the campaigns of 1963 to 1965 led to new laws. | Birmingham; Television; Kennedy's death; Johnson; Selma
+E25 | Black Americans made little progress in the years 1917 to 1955. | For: Jim Crow, lynching, New Deal limits; Against: migration, army, Brown, NAACP; Judgement
+E25 | Martin Luther King was the most important figure in the campaign for Black civil rights in the years 1917 to 1980. | For: Birmingham, Washington, Selma; Against: Marshall, Randolph, Johnson, local people; Judgement
+E25 | Direct action achieved more than legal challenge in the years 1917 to 1980. | Direct: Montgomery, Birmingham; Legal: Brown, Smith v. Allwright; Each needed the other; Judgement
+E25 | Civil rights laws did little to change the lives of Black Americans in the years 1955 to 1980. | For: income, housing, riots; Against: vote, jobs, middle class; Judgement
+E25 | Black Power harmed the campaign for civil rights in the years 1965 to 1980. | Harm: split, backlash; Help: pride, community work, studies; Judgement
+E25 | Minority groups other than Black Americans achieved little in the years 1960 to 1980. | For: poverty, few laws; Against: self-determination, UFW, gay rights; Judgement
+E25 | Migration to the North did more than protest to change the position of Black Americans in the years 1917 to 1955. | Migration: vote, jobs, culture; Protest: Randolph, NAACP, Brown; Judgement
+E25 | White opposition was the main obstacle to civil rights in the years 1917 to 1980. | For: Klan, southern Congressmen, Citizens' Councils; Against: poverty, divisions, presidents; Judgement
+E25 | The civil rights movement began long before 1955. | For: NAACP, Garvey, Randolph, 1940s; Against: new mass scale, new method, television; Judgement

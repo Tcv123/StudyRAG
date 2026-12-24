@@ -94,8 +94,11 @@ module.exports = {
   topics: {
     ...list('1C', 'Britain 1625–1701', ['Political Stability', 'Religion', 'Society and Ideas', 'Economy, Trade and Empire', 'How Revolutionary was 1688–89?']),
     ...list('1E', 'Russia 1917–91', ['Communist Government', 'Industry and Agriculture', 'Control of the People', 'Social Developments', 'Why did the USSR Fall?']),
+    ...list('1F', 'USA 1917–96', ['The Political Environment', 'The Quest for Civil Rights', 'Society and Culture in Change', 'Quality of Life', 'The Impact of the Reagan Presidency']),
     ...list('1G', 'Germany 1918–89', ['Government', 'Opposition, Control and Consent', 'Economy', 'Life in Germany', 'Hitler and the Second World War']),
     ...list('1H', 'Britain 1918–97', ['Politics and Economy', 'The Welfare State', 'Society in Transition', 'Quality of Life', 'The Impact of Thatcher']),
+    ...list('2F.1', 'India', ['The First World War and Its Impact, 1914–20', 'Changing Political Relationships, 1920–30', 'Consultation and Confrontation, 1930–42', 'The Road to Independence, 1942–48']),
+    ...list('2F.2', 'South Africa', ['The Response to Apartheid, 1948–59', 'Radicalisation and National Party Power, 1960–68', 'Redefining Resistance, 1968–83', 'The End of Apartheid, 1984–94']),
     ...list('2C.1', 'France in Revolution', ['Origins and Onset, 1774–89', 'The Failure of Constitutional Monarchy, 1789–93', 'The Convention, Jacobins and Terror, 1793–94', 'From the Directory to Brumaire, 1795–99']),
     ...list('2C.2', 'Russia in Revolution', ['The Rule of Nicholas II, 1894–1905', 'The End of Romanov Rule, 1906–17', 'The Provisional Government, 1917', 'Defending the Revolution, 1917–24']),
     ...list('2E.1', 'Mao’s China', ['Establishing Communist Rule', 'Agriculture and Industry, 1949–65', 'The Cultural Revolution, 1966–76', 'Social and Cultural Changes']),
