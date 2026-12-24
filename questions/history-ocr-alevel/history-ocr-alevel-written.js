@@ -13030,6 +13030,552 @@ const HISTORY_OCR_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "Y315.1": {
+  "green": [
+   {
+    "q": "Outline two qualities of successful generals between 1792 and 1945.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Speed\n• Planning\n• Morale\n• Adaptation\n• Coalition skill",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of total war.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Conscription\n• Economy\n• Civilians\n• Propaganda\n• State control",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two developments in infantry tactics between 1792 and 1945.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Column\n• Skirmishers\n• Open order\n• Trenches\n• Infiltration\n• Combined arms",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three military thinkers and commanders who influenced war.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Clausewitz\n• Jomini\n• Moltke\n• Schlieffen\n• Foch\n• Fuller\n• Guderian",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Napoleon was so successful as a commander before 1809.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Corps\n• Speed\n• Morale\n• Artillery\n• Weak enemies",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why frontal attacks became more costly after 1850.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Rifles\n• Breech-loaders\n• Trenches\n• Artillery\n• Old tactics",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the war on the Western Front became one of attrition.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Firepower\n• Rail\n• Numbers\n• Flanks\n• Industry",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why mobility returned to warfare by 1940.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Tanks\n• Radio\n• Aircraft\n• Ideas of 1918\n• Training",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Generalship was the most important factor in determining the outcome of wars in the period from 1792 to 1945.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Napoleon, Moltke, Lee's early wins\n• Against: resources, technology, alliances, soldiers\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The First World War was the most important turning point in the conduct of war in the period from 1792 to 1945.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: scale, combined arms, total war\n• Against: 1790s, 1860s, 1939 to 1945\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y315.2": {
+  "green": [
+   {
+    "q": "Outline two developments in infantry weapons between 1792 and 1945.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Musket\n• Rifle\n• Breech-loader\n• Magazine\n• Machine gun",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two uses of railways in war.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Mobilisation\n• Supply\n• Reserves\n• Wounded\n• Target",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two new weapons used in the First World War.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Gas\n• Tank\n• Aircraft\n• Flamethrower\n• Heavy artillery",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three developments in communication and transport that changed war.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Steamship\n• Railway\n• Telegraph\n• Telephone\n• Lorry\n• Radio\n• Radar",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the rifle was so important in the mid-nineteenth century.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Range\n• Accuracy\n• Minié\n• Tactics\n• Casualties",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why railways gave Prussia an advantage in 1866 and 1870.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Lines\n• Planning\n• Speed\n• Staff\n• Numbers",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why artillery dominated the First World War.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Quick fire\n• Shells\n• Trenches\n• Planning\n• Industry",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why tanks were more effective in 1940 than in 1916.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Speed\n• Radio\n• Numbers\n• Tactics\n• Air support",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Developments in weaponry had a greater effect on warfare than developments in transport in the period from 1792 to 1945.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• Weapons: rifle, artillery, tanks\n• Transport: rail, steam, lorry\n• Links\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Technological change was the main reason for the outcome of wars in the period from 1792 to 1945.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: 1866, 1870, 1945\n• Against: leadership, numbers, alliances, 1940\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y315.3": {
+  "green": [
+   {
+    "q": "Outline two duties of a general staff.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Plans\n• Maps\n• Railways\n• Training\n• Intelligence",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons why alliances failed in some wars.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Aims\n• Distrust\n• Distance\n• Command\n• Separate peace",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two weaknesses of army organisation shown by the Crimean War.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Supply\n• Hospitals\n• Officers\n• Departments\n• Transport",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three plans or campaigns that show the value or limits of preparation.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 1805\n• 1812\n• 1866\n• 1870\n• 1914\n• 1941\n• 1944",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Prussian general staff was so effective.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Selection\n• Moltke\n• Railways\n• War games\n• Delegation",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why coalitions against France before 1812 were defeated.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Aims\n• Napoleon\n• Money\n• Separate peace\n• Distance",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Schlieffen Plan did not succeed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Belgium\n• Supply\n• Russia\n• Marne\n• Changes",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Allies were able to plan the Normandy landings successfully.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Command\n• Deception\n• Air power\n• Supplies\n• Time",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Alliances were more important than military plans in determining the outcome of wars in the period from 1792 to 1945.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• Alliances: 1813, 1918, 1945\n• Plans: 1866, 1870, 1940\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The creation of the Prussian general staff was the most important development in the command of armies in the period from 1792 to 1945.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: 1866, copied\n• Against: corps, unity of command, joint staffs\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y315.4": {
+  "green": [
+   {
+    "q": "Outline two ways in which states paid for wars.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Taxes\n• Loans\n• Bonds\n• Inflation\n• Plunder",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two ways in which governments controlled opinion in wartime.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Censorship\n• Posters\n• Films\n• Press\n• Punishment",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two effects of war on civilians.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Rationing\n• Work\n• Bombing\n• Loss\n• Conscription",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three examples of states organising their people for war.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 1793\n• Prussia\n• Union\n• Britain 1916\n• Germany 1916\n• USSR 1941\n• USA 1942",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the levée en masse was important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Numbers\n• Nation\n• Economy\n• Victory\n• Model",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why public opinion mattered in the Crimean War.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Russell\n• Hospitals\n• Middle class\n• Government\n• Reform",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why governments took control of their economies in the First World War.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Shells\n• Labour\n• Food\n• Transport\n• Length",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Allies outproduced Germany in the Second World War.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• USA\n• USSR\n• Lend-Lease\n• Planning\n• German disorder",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Economic resources were the most important factor in deciding the outcome of wars in the period from 1792 to 1945.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Britain, Union, World Wars\n• Against: 1866, 1870, 1940, generals\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Public opinion became more important to the conduct of war as the period from 1792 to 1945 went on.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: press, votes, morale\n• Against: 1793, censorship, dictators\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y315.5": {
+  "green": [
+   {
+    "q": "Outline two weaknesses of the French army in 1792.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Officers gone\n• Discipline\n• Training\n• Supply\n• Distrust",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two changes made to the French army in 1793 to 1794.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Levée\n• Amalgam\n• Divisions\n• Representatives\n• Arms workshops",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons for the failure of the First Coalition.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Aims\n• Poland\n• Slow\n• Separate peace\n• French numbers",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three battles of the French Revolutionary Wars.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Valmy\n• Jemappes\n• Neerwinden\n• Fleurus\n• Rivoli\n• Zürich\n• Marengo",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why France nearly lost the war in 1793.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Dumouriez\n• Vendée\n• Coalition\n• Supply\n• Politics",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Carnot is called the \"Organiser of Victory\".",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Plans\n• Supply\n• Generals\n• Numbers\n• Committee",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why French tactics were effective.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Skirmishers\n• Columns\n• Guns\n• Morale\n• Divisions",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Bonaparte's Italian campaign was important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Austria\n• Money\n• Reputation\n• Peace\n• Politics",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: France was saved by arithmetic. In the summer of 1793 there were enemies on every frontier, and within a year there were more Frenchmen under arms than any state in Europe had ever fed. They were half trained and badly shod. But a regiment lost at the front could be replaced in a month, and an Austrian one could not. The old powers fought with soldiers, and the Republic fought with a people.\nPassage B: A crowd is not an army, and crowds had run away in 1792. What won at Fleurus was order. Raw recruits were set beside veterans, gunners who had learned their trade under the king served the guns and officers rose because they could lead. Behind them Carnot moved men and flour like pieces on a board. The nation gave the numbers, but it was organisation that made them count.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the reasons for French success in 1793 to 1794",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: numbers and national effort\n• Support: levée, 750,000\n• Passage B: organisation and training\n• Support: amalgam, Gribeauval, Carnot\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"The weakness of its enemies was the main reason for French success in the Revolutionary Wars of 1792 to 1802.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: aims, Poland, separate peace\n• Against: levée, tactics, generals\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
+ "Y315.6": {
+  "green": [
+   {
+    "q": "Outline two advantages of the Union in the war.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• People\n• Industry\n• Railways\n• Navy\n• Money",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two new technology used in the war.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Rifled musket\n• Railway\n• Telegraph\n• Ironclads\n• Repeating rifles",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two weaknesses of command in the Union army before 1864.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• McClellan\n• Changes\n• No single plan\n• Politics\n• Caution",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three generals of the American Civil War.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Lee\n• Jackson\n• McClellan\n• Grant\n• Sherman\n• Meade\n• Johnston",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why casualties were so high in the American Civil War.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Rifles\n• Close order\n• Disease\n• Entrenchments\n• Length",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Lee was so successful in 1862 to 1863.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Boldness\n• Jackson\n• Union generals\n• Defence\n• Morale",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why railways were important in the war.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Troops\n• Supply\n• Junctions\n• Union lines\n• Sherman",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Sherman's marches weakened the Confederacy.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Railways\n• Food\n• Morale\n• Desertion\n• Politics",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: The North could lose battles and the South could not. When Burnside threw away twelve thousand men at Fredericksburg, twelve thousand more were on the trains. Behind Grant stood the mills of Massachusetts, the farms of Illinois and twenty thousand miles of railway. Lee might win at Chancellorsville, but he could not make a locomotive. The end was written in the census of 1860.\nPassage B: Numbers do nothing by themselves. For three years the North had more of everything and was beaten in Virginia by an army in rags. What changed was not the census but the command. Lincoln at last found men who understood that the armies must move together and never stop. The North had always had the means. In 1864 it found the will and the plan.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the reasons for Union victory in the American Civil War",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: resources\n• Support: industry, rail, population\n• Passage B: leadership and strategy\n• Support: Grant, Sherman, 1864 plan, Lincoln\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"New weapons were the main reason why the American Civil War was so costly in lives.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: rifle, artillery, trenches\n• Against: tactics, disease, length, aims\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
+ "Y315.7": {
+  "green": [
+   {
+    "q": "Outline two reasons for the stalemate on the Western Front.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Machine guns\n• Artillery\n• Wire\n• Railways\n• No flanks",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two new methods used by the Allies in 1918.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Tanks\n• Creeping barrage\n• Aircraft\n• Surprise\n• Infantry sections",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two ways in which Britain organised its economy for the war.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Munitions\n• Labour\n• Rationing\n• Conscription\n• Loans",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three battles on the Western Front.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Marne\n• Ypres\n• Verdun\n• Somme\n• Passchendaele\n• Cambrai\n• Amiens",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Schlieffen Plan failed in 1914.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Belgium\n• BEF\n• Russia\n• Supply\n• Marne",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Battle of the Somme lasted so long.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Verdun\n• Attrition\n• Haig\n• Hope of breakthrough\n• Weather",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the German army was weaker by the summer of 1918.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Losses\n• Flu\n• Food\n• Morale\n• Americans",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Allies won the battle of Amiens.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Surprise\n• Tanks\n• Artillery\n• Aircraft\n• Tired enemy",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: Haig believed in the breakthrough as other men believe in heaven. At the Somme he had been told that the wire was cut, and it was not. In 1917 he had been told of the rain and the mud, and he went on to Passchendaele. He did not visit the hospitals, because, his son later wrote, it made him ill. A general should know what his orders cost.\nPassage B: The army that Haig took over had fought small wars. In two years he turned it into the largest that Britain has ever had, and in the last hundred days it took more prisoners and guns than the French and Americans together. He asked for tanks before anyone had seen them work. He was not brilliant, but there was no brilliant way to win.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the generalship of Haig",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: costly optimism\n• Support: Somme, Passchendaele\n• Passage B: growth and victory\n• Support: Hundred Days, tanks, learning\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"New technology was the main reason for Allied victory on the Western Front in 1918.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: tanks, aircraft, artillery\n• Against: German exhaustion, USA, blockade, command\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
  "Y316.1": {
   "green": [
    {
