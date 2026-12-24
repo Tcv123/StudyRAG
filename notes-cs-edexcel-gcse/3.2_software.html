@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 3.2 — Software</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.2 Software</h1>
+<p class="spec-ref">Edexcel GCSE Computer Science (1CP2) &mdash; Paper 1: Principles of Computer Science</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need the main jobs of an operating system, five kinds of utility software, and ways to write software that is robust.</p>
+
+<div class="definition">
+    <strong>Software</strong> is the set of programs that run on a computer. <strong>System software</strong> runs the computer itself. <strong>Application software</strong> does jobs for the user.
+</div>
+
+<h3>The Operating System (OS)</h3>
+
+<p>The most important piece of system software is the <strong>operating system</strong>. It sits between the hardware and the applications, performing several key jobs:</p>
+<ul>
+    <li><strong>Processor management</strong> &mdash; deciding which program gets CPU time next, so many programs can appear to run at once (multitasking).</li>
+    <li><strong>Memory management</strong> &mdash; allocating RAM to each running program, preventing them from interfering with each other.</li>
+    <li><strong>File management</strong> &mdash; organising data into files and folders on storage, so programs and users can read and save documents.</li>
+    <li><strong>Peripheral / device management</strong> &mdash; controlling input and output devices (keyboard, screen, printer, network card) via device drivers.</li>
+    <li><strong>User management / security</strong> &mdash; providing user accounts, passwords, permissions and keeping users' files separate.</li>
+    <li><strong>User interface</strong> &mdash; providing a GUI (Windows, icons, menus) or command-line for users to interact with.</li>
+</ul>
+
+<h2>1. The four jobs to know</h2>
+
+<h3>File management</h3>
+
+<ul>
+    <li>Names files and arranges them in folders</li>
+    <li>Keeps track of where each file is on the disk</li>
+    <li>Copies, moves, renames and deletes files</li>
+    <li>Controls who may open or change each file</li>
+</ul>
+
+<h3>Process management</h3>
+
+<ul>
+    <li>Decides which program uses the processor next. This is called <strong>scheduling</strong></li>
+    <li>Switches between programs so quickly that they seem to run at the same time</li>
+    <li>Gives each program its own area of memory</li>
+    <li>Uses <strong>virtual memory</strong> when RAM is full</li>
+</ul>
+
+<div class="definition">
+    <strong>Virtual memory</strong> is part of secondary storage used as if it were RAM. Data that is not being used is moved out of RAM and brought back when needed. This lets more programs stay open, but it is slow.
+</div>
+
+<h3>Peripheral management</h3>
+
+<ul>
+    <li>Controls devices such as keyboards, printers and screens</li>
+    <li>Uses a <strong>device driver</strong>, a small program that lets the operating system talk to each device</li>
+    <li>Holds data in a <strong>buffer</strong> when a device, such as a printer, is slower than the processor</li>
+</ul>
+
+<h3>User management</h3>
+
+<ul>
+    <li>Lets users log in with a name and password</li>
+    <li>Gives each user their own files and settings</li>
+    <li>Sets what each user is allowed to do</li>
+</ul>
+
+<div class="exam-tip">Name the job <strong>and</strong> say what it does. "It manages files" repeats the question. "It keeps track of where each file is stored" gets the mark.</div>
+
+<h2>2. Utility software</h2>
+
+<div class="definition">
+    <strong>Utility software</strong> does housekeeping jobs that keep a computer working well.
+</div>
+
+<table>
+    <tr><th>Utility</th><th>What it does</th><th>Why it is needed</th></tr>
+    <tr><td><strong>File repair</strong></td><td>Tries to fix damaged files</td><td>Files can be damaged if the power fails while saving</td></tr>
+    <tr><td><strong>Backup</strong></td><td>Makes copies of files, which can be restored</td><td>Protects against loss, theft and ransomware</td></tr>
+    <tr><td><strong>Data compression</strong></td><td>Makes files smaller</td><td>Saves space and sends files faster</td></tr>
+    <tr><td><strong>Disk defragmentation</strong></td><td>Moves the parts of each file next to each other on a magnetic disk</td><td>The head moves less, so files open faster</td></tr>
+    <tr><td><strong>Anti-malware</strong></td><td>Finds and removes harmful programs</td><td>Stops data being stolen or damaged</td></tr>
+</table>
+
+<h3>How files become fragmented</h3>
+
+<ol>
+    <li>Files are saved in blocks. When files are deleted, they leave gaps.</li>
+    <li>A new file may be too big for one gap, so its blocks are split up.</li>
+    <li>The read head has to jump around the disk to collect them, which is slow.</li>
+    <li>Defragmentation puts the blocks back together.</li>
+</ol>
+
+<div class="exam-tip">Never recommend defragmentation for a solid state drive. It has no moving head, so there is no gain, and the extra writing wears out the cells.</div>
+
+<h2>3. Robust software</h2>
+
+<div class="definition">
+    <strong>Robust software</strong> keeps working when something unexpected happens, and has as few weaknesses as possible.
+</div>
+
+<p>A <strong>vulnerability</strong> is a weakness that an attacker could use, such as a program that accepts any input without checking it.</p>
+
+<h3>Code reviews</h3>
+
+<p>Other programmers read the code before it is released. They look for:</p>
+
+<ul>
+    <li><strong>Bad practice</strong>, such as missing comments or unclear names</li>
+    <li><strong>Known weaknesses</strong>, such as input that is not checked</li>
+    <li><strong>Logic errors</strong> that the author did not notice</li>
+</ul>
+
+<h3>Audit trails</h3>
+
+<div class="definition">
+    An <strong>audit trail</strong> is a record of every change: <strong>what</strong> was changed, <strong>who</strong> changed it and <strong>when</strong>.
+</div>
+
+<ul>
+    <li>If a new version has a fault, the team can find the change that caused it.</li>
+    <li>The old version can be brought back.</li>
+    <li>It shows who was responsible, which discourages careless or dishonest changes.</li>
+</ul>
+
+<div class="exam-tip">If a question describes "a record of who made each change and when", the answer is <em>audit trail</em>, not <em>backup</em>.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give two tasks for each of the four operating system jobs?</li>
+    <li>Can you explain, step by step, why a full magnetic disk gets slower?</li>
+    <li>Can you say how a code review and an audit trail each make software more robust?</li>
+</ul>
+
+</div>
+</body>
+</html>

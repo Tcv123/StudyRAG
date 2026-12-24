@@ -1,0 +1,15 @@
+wa 4 Describe the role of the three buses that connect the CPU to main memory. || Address bus: carries the memory location to be used, from the CPU to memory; data bus: carries data and instructions; in both directions; control bus: carries signals such as read and write
+wa 4 Describe what happens during the fetch-decode-execute cycle. || The address of the next instruction is placed on the address bus; the instruction is copied from main memory to the CPU along the data bus; the control unit decodes it to find out what to do; the instruction is carried out, for example by the arithmetic logic unit
+wa 4 Compare solid state storage with magnetic storage for a laptop. || Solid state has no moving parts, so it survives being dropped; it has faster access times; it uses less power and makes no noise; magnetic storage costs less for each gigabyte, so it gives more space for the money
+wa 3 Explain why a dishwasher uses an embedded system instead of a general-purpose computer. || It only has to do one job, such as controlling water, heat and time; so it can use simple hardware that is small and cheap; its program is stored in memory that keeps its contents and rarely has to change
+wr 6 A film studio needs storage for editing video, for sending copies to cinemas and for keeping old films. Discuss suitable types of secondary storage. || Solid state for editing; because large files must be read and written quickly; portable solid state or magnetic drives for cinemas, as they hold large files and can be posted; optical discs are cheap and light but hold too little for a cinema film; magnetic storage for old films; because it is the cheapest for large amounts of data that is rarely used; all are non-volatile, so files are kept without power
+c What is the stored program concept? ~~ Instructions and data are both held in main memory and are fetched one at a time by the CPU.
+c What does the clock do? ~~ Sends regular pulses that keep the parts of the CPU in step.
+c What are registers? ~~ Tiny, very fast stores inside the CPU that hold the data and instructions being used now.
+c What does the address bus do? ~~ Carries the address of the memory location to be used, from the CPU to memory.
+c What does the data bus do? ~~ Carries data and instructions between the CPU and memory, in both directions.
+c What does the control bus do? ~~ Carries control signals, such as read, write and the clock pulse.
+c How does magnetic storage work? ~~ A head reads and writes tiny magnetised spots on a spinning disk or tape.
+c How does optical storage work? ~~ A laser reads light reflected from pits and lands on a disc.
+c How does solid state storage work? ~~ Data is held as electrical charge in flash memory cells, with no moving parts.
+c Why is secondary storage needed? ~~ RAM loses its contents without power, so files and programs must be kept somewhere non-volatile.

@@ -378,6 +378,11 @@ const EXAM_DATES = {
     { paper: 'Paper 2 — Depth Study', date: '2027-05-26', time: 'AM', duration: '1h 30m' },
     { paper: 'Paper 3 — Themes in Breadth with Aspects in Depth', date: '2027-06-14', time: 'AM', duration: '2h 15m' },
   ],
+  // Pearson Edexcel GCSE Computer Science 1CP2, from Pearson's final summer 2027 timetable. Paper 2 is on screen.
+  'Computer Science_Edexcel|gcse': [
+    { paper: 'Paper 1 — Principles of Computer Science', date: '2027-05-10', time: 'AM', duration: '1h 30m' },
+    { paper: 'Paper 2 — Application of Computational Thinking (on screen)', date: '2027-05-19', time: 'PM', duration: '2h' },
+  ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Government and Politics of the USA & Comparative', date: '2027-05-24', time: 'PM', duration: '2h' },

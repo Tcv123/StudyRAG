@@ -1,0 +1,65 @@
+g Which Python type stores a number with a decimal point? || float || int || str || bool
+g Which Python function gives the number of characters in a string? || len() || str() || ord() || range()
+g What is the index of the first item in a Python list? || 0 || 1 || −1 || It depends on the list
+g What is a record? || A group of related fields, which can have different types || A list of values that must all have the same type || A single character stored as an ASCII code || A value that cannot be changed by the program
+a What does this print?¦word = "Python"¦print(word[2]) || t || y || P || h
+a What does this print?¦word = "computer"¦print(word[0:4]) || comp || compu || omput || c
+a What does this print?¦print("7" + "3") || 73 || 10 || 7 3 || An error message
+a What does this print?¦nums = [5, 8, 1]¦nums.append(4)¦print(len(nums)) || 4 || 3 || 18 || 5
+a What does "Edexcel".upper() return? || EDEXCEL || edexcel || Edexcel || eDEXCEL
+a What does int(7.9) return? || 7 || 8 || 7.9 || An error message
+a table = [[1, 2, 3], [4, 5, 6]]. What is table[1][0]? || 4 || 1 || 2 || 5
+a Which line changes the second item of the list pets to "cat"? || pets[1] = "cat" || pets[2] = "cat" || pets = "cat" || pets.append("cat")
+a What does ord("A") return? || 65 || A || 1 || 97
+a What does "red,blue,green".split(",") return? || A list of three strings || One string without commas || The number of commas || A list of every letter
+r What does this print?¦s = "abcdef"¦print(s[-1] + s[0]) || fa || af || f0 || ef
+r Which data structure suits a table of temperatures for 7 days and 24 hours? || A two-dimensional list || A single string || A Boolean variable || A one-item list
+r What does this print?¦name = "Asha"¦new = ""¦for ch in name:¦    new = ch + new¦print(new) || ahsA || Asha || AshaAsha || a
+r Why does age = input("Age: ") followed by age + 1 cause an error? || age is a string, and a number cannot be added to it || age is a constant, and it cannot be changed || age has not been given a value yet || age is a list, and it needs an index
+r What does this print?¦items = ["pen", "cup", "key"]¦items.pop(0)¦print(items[0]) || cup || pen || key || An error message
+r A telephone number is stored as a string. Why? || An integer would lose the zero at the start || A string takes up less memory than an integer || An integer cannot have more than ten digits || A string can be used in arithmetic
+r What does "hello world".find("world") return? || 6 || 5 || 7 || True
+r What does this print?¦a = [1, 2, 3]¦print(a[len(a)]) || An error, because the index is out of range || 3, the last item in the list || 1, the first item in the list || 2, the middle item in the list
+wg 2 Give the most suitable Python data type for a person's height in metres and for whether they have paid. || float for the height; bool for whether they have paid
+wa 3 Write Python code that asks for a word and prints its first letter, its last letter and its length. || word = input(...); word[0] and word[-1] or word[len(word) - 1]; len(word)
+wa 4 Explain the difference between a one-dimensional array and a record, using a school as the example. || An array holds items of the same type; for example, the names of all the students in a class; a record holds several fields that can have different types; for example, one student's name, age and whether they have paid for a trip
+wa 3 The list stock holds ["pen", 40, 0.35]. Write Python code that increases the second field by 10 and prints the new list. || Uses the index 1; stock[1] = stock[1] + 10; print(stock)
+wa 4 Write Python code that builds a username from the first three letters of a surname, in lower case, followed by the year of birth. || Input the surname and year; slice surname[0:3]; .lower(); join with +, with the year as a string
+wr 6 A two-dimensional list called results holds one record for each student: name, mark 1 and mark 2. Write a Python program that prints the name and average of each student whose average is 60 or more. || Loop through each record in results; add record[1] and record[2]; divide by 2; compare with >= 60; print record[0] and the average; correct indentation, with the output inside the if
+wr 6 Write a Python program that asks for a sentence and prints the number of vowels and the number of spaces. Upper-case letters must be counted too. || Input the sentence; change it to lower case; set two counters to 0; loop through each character; add 1 to vowels if the character is in "aeiou", and add 1 to spaces if it is " "; print both after the loop
+p 1 Give A program stores the postcode of each customer.¦¦Give the most suitable Python data type for a postcode. || str / string
+p 1 State A program contains this code.¦¦colours = ["red", "green", "blue"]¦print(colours[2])¦¦State the output. || blue
+p 2 State A program contains this code.¦¦code = "AB1234"¦print(code[0:2])¦print(code[2:])¦¦State the two outputs. || AB; 1234
+p 2 Explain A student writes print("Score: " + 25) and gets an error.¦¦Explain why the error happens and how to correct it. || A string and an integer cannot be joined; change the number to a string: str(25)
+p 2 Write The list queue holds names.¦¦Write one line of Python that adds "Sam" to the end of the list and one line that prints the number of names. || queue.append("Sam"); print(len(queue))
+p 3 Describe A library stores the title, number of pages and loan status of one book in a record.¦¦Describe how the record could be stored in Python. || As a list with three items; the title as a string and the pages as an integer; the loan status as a Boolean, with each field reached by its index
+p 4 Write The two-dimensional list grid has 3 rows and 3 columns of whole numbers.¦¦Write Python code that prints the sum of each row. || Loops through each row; resets the total to 0 for each row; adds every item in the row; prints the total once for each row
+p 4 Write A code is valid if it starts with "ED" and is exactly 8 characters long.¦¦Write Python code that asks for a code and prints "Valid" or "Invalid". || Inputs the code; checks len(code) == 8; checks code[0:2] == "ED"; joins the checks with and, then prints the right message
+p 4 Write The list words holds single words.¦¦Write Python code that makes a new list with only the words of more than 5 letters. || Starts with an empty list; loops through words; tests len(word) > 5; appends to the new list
+p 5 Write A message is hidden by replacing every letter with the next letter of the alphabet. Spaces do not change. The message has no letter z.¦¦Write a Python program that hides a message. Use ord() and chr(). || Loops through each character; leaves spaces as they are; uses ord(ch) + 1; uses chr() to get the new letter; builds and prints the new string
+p 5 Write The list prices holds the price of each item in a basket.¦¦Write a Python program that prints the total, the dearest price and the average price to 2 decimal places. || Adds up the prices with a loop; finds the dearest by comparing; divides the total by len(prices); rounds to 2 decimal places; prints three results
+p 6 Write The list students holds records with a name, a year group and a number of late marks.¦¦Write a Python program that asks for a year group and prints the names of the students in that year with more than 3 late marks. Print a message if there are none. || Inputs the year as an integer; loops through every record; checks the year field; checks that late marks are more than 3; prints the name field; uses a flag or counter to print a message when nobody is found
+p 6 Write Write a Python program that carries out a linear search on a list of names. It must stop as soon as the name is found, print its position, or print "Not found". || Inputs the name to find; starts at position 0; while loop with the position below len(names); and not found; sets found to True when the names match, otherwise adds 1 to the position; prints the position or "Not found"
+p 6 Write A palindrome reads the same forwards and backwards, such as "level".¦¦Write a Python program that asks for a word and prints whether it is a palindrome. Capital letters must not matter. || Inputs the word; changes it to one case; builds the reverse with a loop or slice; compares it with the original; prints a suitable message for each case; works for any length of word
+c What is a string? ~~ A sequence of characters in quotation marks.
+c What is an integer? ~~ A whole number, positive, negative or zero. In Python: int.
+c What is a Boolean? ~~ A value that is either True or False. In Python: bool.
+c What does str(25) do? ~~ Turns the number 25 into the string "25".
+c What does int("25") do? ~~ Turns the string "25" into the number 25.
+c What is a one-dimensional array? ~~ A list of items reached with one index, such as marks[3].
+c What is a two-dimensional array? ~~ A table reached with two indexes, the row then the column, such as grid[1][2].
+c What does list.append(x) do? ~~ Adds x to the end of the list.
+c What does word[1:4] give? ~~ The characters at positions 1, 2 and 3.
+c What does concatenation mean? ~~ Joining strings together with +.
+c Which methods change the case of a string? ~~ .upper() and .lower().
+c What does ord() do? ~~ Gives the code number of a character, such as 65 for "A".
+c What does chr() do? ~~ Gives the character for a code number, such as "A" for 65.
+c What does split(",") do? ~~ Cuts a string at each comma and returns a list of the parts.
+c What does strip() do? ~~ Removes spaces and line endings from both ends of a string.
+c How do you reach the last item of a list? ~~ items[len(items) - 1] or items[-1].
+c What is an "index out of range" error? ~~ A runtime error caused by asking for a position that does not exist.
+c How is a record stored in Python? ~~ As a list in which each position holds one field, such as ["Asha", 15, True].
+c How do you create an empty list? ~~ names = [].
+c How do you round to 2 decimal places? ~~ round(value, 2).
+g Which Python type stores text? || str || int || bool || float
+p 3 Write_code The list scores holds whole numbers.¦¦Write Python code that prints the highest score and the lowest score without using max() or min(). || Sets starting values from the first item: high = scores[0] and low = scores[0]; loops through the list: for s in scores:; compares and updates both values, then prints them after the loop

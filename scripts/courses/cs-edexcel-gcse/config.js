@@ -1,0 +1,65 @@
+/* Pearson Edexcel GCSE Computer Science (1CP2). Ids are the specification's own
+   section numbers. 1.1 also covers 1.2 and 5.2 also covers 5.1, because those
+   sections are short. Paper 1 is Topics 1 to 5; Paper 2 is Topic 6, in Python. */
+const P1 = 'Paper 1: Principles of Computer Science', P2 = 'Paper 2: Application of Computational Thinking (onscreen, in Python 3)';
+const CODE = /←|endif|end if|endwhile|endfor|\bnext i\b|\bDIV\b|\bMOD\b|== 0 then|\.length\b|SUBSTRING|\bLEN\(|OUTPUT|USERINPUT|endfunction|endprocedure|FOR i|\n0?1 /;
+const PSEUDO = /←|endif|end if|endwhile|endfor|\bnext i\b|\bDIV\b|\bMOD\b|== 0 then|then print|\.length\b|substring|\.left\(|\.upper\b(?!\()|SUBSTRING|\bLEN\(|OUTPUT|USERINPUT|endfunction|endprocedure|pseudo-?code|PRINT\(|FOR i/i;
+module.exports = {
+  subject: 'Computer Science', board: 'Edexcel', level: 'gcse', levelName: 'GCSE', code: '1CP2',
+  colours: ['#2563eb', '#1e40af', '#1e3a5f', '#dbeafe', '#eff6ff'],
+  size: { g: 15, a: 15, p: 20 },
+  sources: {
+    o: { bank: 'cs/cs-ocr-gcse', notes: 'notes-cs-ocr-gcse', cards: 'cs-ocr-gcse' },
+    a: { bank: 'cs/cs-aqa-gcse', notes: 'notes-cs-aqa-gcse', cards: 'cs-aqa-gcse' },
+  },
+  // Not on the 1CP2 specification.
+  never: /huffman|run.?length|\bRLE\b|insertion sort|big.?o\b|\bO\([n1l]|O\(n|time complexity|space complexity|unicode|UTF|\bMAC\b|\bXN?OR\b|\bNAND\b|\bNOR\b|de morgan|half adder|full adder|\bSQL\b|SELECT .* FROM|pipelin|\bRISC\b|harvard|recurs|linker|\bloader\b|preprocessor|bytecode|just-in-time|\bJIT\b|kernel|thrash|\bDNS\b|subnet|DHCP|\bUDP\b|packet switch|circuit switch|metadata|insertion|net neutrality|freedom of information|creative commons|investigatory|AQA|OCR|J277|8525|exam reference|spec\b|\bMAR\b|\bMDR\b|\bCIR\b|accumulator|memory address register|memory data register|cache|peer.to.peer|pharming|virtual machine|captcha|\bPAN\b|cloud storage|composite key|foreign key|primary key|cellular|bluetooth|\bRAID\b|race condition|interrupt|paging|round-robin|ring topology|structure diagram|wearable|hypervisor|Revision link|32-bit OS|stub/i,
+  drop: 'o2.3.p5 o2.3.p23 o2.3.p41 o1.4.g11 o1.4.g17 o1.4.a8 o1.4.r3 o2.3.g14 o2.3.a3 o2.3.a14 o2.3.a19 o2.3.r2 o2.3.r7 o2.3.r9 o2.2.a6 a3.2.g18 a3.2.a5 a3.2.a19 a3.2.r5 o1.2.p28 a3.4.p3 a3.4.p5 o1.5.wr2 o2.1.wg2 a3.3.r6 a3.3.wg2 a3.3.p2 a3.3.p8 o1.2.p3',
+  fix: [
+    [/ and are tested on every AQA paper/g, ''],
+    [/AQA requires you to know two searches/g, 'You need to know two searches'], [/AQA requires you to know/g, 'You need to know'], [/topologies \(<strong>mesh<\/strong> is covered here for completeness\)/g, 'topologies, and <strong>mesh</strong> too'],
+    [/In an AQA exam, if/g, 'If'], [/AQA requires you to be able to/g, 'You need to be able to'],
+    [/AQA requires you to understand <strong>logical<\/strong> shifts only: a/g, 'Start with <strong>logical</strong> shifts: a'],
+    [/you must know for the AQA specification/g, 'you must know'], [/The AQA specification uses/g, 'The specification uses'],
+    [/The AQA specification requires you to know/g, 'You need to know'], [/topologies \(<strong>mesh<\/strong> is covered here for completeness\)/g, 'topologies, and <strong>mesh</strong> too'],
+    [/The AQA spec lists/g, 'This page lists'], [/AQA expects you to know/g, 'You need to know'], [/topologies \(<strong>mesh<\/strong> is covered here for completeness\)/g, 'topologies, and <strong>mesh</strong> too'],
+  ],
+  topics: {
+    1.1: { name: 'Decomposition, Abstraction & Algorithms', sub: 'Flowcharts, trace tables, errors, searching, sorting, efficiency (1.1 and 1.2)', paper: P1,
+      from: [['o2.1', null, new RegExp(`base case|space|${CODE.source}`)], ['a3.1', null, CODE], ['o2.3', /trace table|syntax error|logic error|runtime/i]] },
+    1.3: { name: 'Truth Tables', sub: 'AND, OR and NOT, up to three inputs', paper: P1,
+      from: [['o2.4', null, /\+ symbol|dot|simplif|law\b|algebra/i], ['a3.4', /\bA\b.*\bB\b|gate|truth table|AND|circuit/]] },
+    2.1: { name: 'Binary & Hexadecimal', sub: "Conversion, two's complement, addition, shifts, overflow", paper: P1,
+      from: [['a3.3', /binary|denary|hexadecimal|overflow|shift|base|8-bit|carry|bits? (is|are)/i, /ascii|bitmap|colour|sound|unicode|kilobyte/i], ['o1.2', /binary|denary|hexadecimal|overflow|shift/i, /colour|image|sound|character/i]] },
+    2.2: { name: 'Text, Images & Sound', sub: 'ASCII, bitmaps, sampling, limits of binary', paper: P1,
+      from: [['a3.3', /ascii|character|pixel|resolution|colour|image|bitmap|sound|sampl|analogue|audio/i, /compress|file size|kilobyte|lossy|lossless/i], ['o1.2', /ascii|character|pixel|resolution|colour|image|sound|sampl|audio/i, /compress|file size|uncompressed|lossy|lossless|size/i]] },
+    2.3: { name: 'Data Storage & Compression', sub: 'Units, file size expressions, lossy and lossless', paper: P1,
+      from: [['a3.3', /compress|lossy|lossless|file size|kilobyte|size of|nibble|how many bits/i], ['o1.2', /compress|lossy|lossless|file size|uncompressed|unit|terabyte|stores more/i, /10 TB/]] },
+    3.1: { name: 'Hardware', sub: 'Von Neumann, CPU, buses, storage, embedded systems', paper: P1,
+      from: [['o1.1', null, /cores?\b|L1/i], ['a3.4', /cpu|register|fetch|von neumann|ram\b|rom\b|volatile|storage|embedded|clock|solid|archive|hdd|ssd|control unit/i, /word|defrag|utility/i], ['o1.2', /ram\b|rom\b|volatile|storage|hdd|ssd|flash|optical|magnetic|disk/i, /compress|colour|sample|binary/i]] },
+    3.2: { name: 'Software', sub: 'Operating systems, utilities, robust software', paper: P1,
+      from: [['o1.5', null, /monolithic|real-time|RTOS|CLI/], ['a3.4', /software|utility|operating system|defrag|programs/i, /embedded|von neumann|register/i], ['o2.3', /robust|review|vulnerab|sanitis|readable|maintain/i]] },
+    3.3: { name: 'Programming Languages', sub: 'High-level and low-level languages, compilers, interpreters', paper: P1,
+      from: [['o2.5', null, /IDE\b|autocomplete|highlighter|debugger|breakpoint|typing|semantic|version control|librar|C\/C/i]] },
+    4.1: { name: 'Networks', sub: 'LAN and WAN, IP, media, protocols, TCP/IP model, topologies', paper: P1,
+      from: [['o1.3', null, /encryption\?|usable host|NIC|repeater|hub/], ['a3.5', null, /MAC|cloud|NAT/]] },
+    4.2: { name: 'Network Security', sub: 'Vulnerabilities, penetration testing, access control, firewalls', paper: P1,
+      from: [['o1.4', /firewall|penetration|access|password|authent|vulnerab|intrusion|least privilege|default|insider|physical|wi-?fi|VPN|unpatched/i], ['a3.6', /firewall|penetration|access|password|authent|vulnerab|administrator|biometric|fingerprint|default|depth|brute|physical/i, /phishing/i]] },
+    5.2: { name: 'Environmental, Ethical & Legal Issues', sub: 'Environment, personal data, AI, intellectual property (5.1 and 5.2)', paper: P1,
+      from: [['o1.6', null, /three-strikes|fair use|digital divide|cyber ?bully|cultural|misinformation/i], ['a3.8', null, /digital divide|social engineering|mental health|cultural|FOI/i]] },
+    5.3: { name: 'Cybersecurity', sub: 'Malware, social engineering, anti-malware, encryption, backup', paper: P1,
+      from: [['a3.6', null, /penetration/i], ['o1.4', null, /penetration|SQL|least privilege/i]] },
+    6.1: { name: 'Developing Code', sub: 'Decomposition, readable code, errors, testing programs', paper: P2,
+      from: [['o2.3', null, PSEUDO], ['a3.2', /structured|test data|error/i, PSEUDO], ['o2.5', /debugger|breakpoint|IDE\b|syntax/i, PSEUDO]] },
+    6.2: { name: 'Constructs', sub: 'Sequence, selection, repetition and iteration in Python', paper: P2,
+      from: [['o2.2', /loop|selection|sequence|iteration|if statement|construct|indentation|constant|variable\?/i, PSEUDO], ['a3.2', /loop|selection|condition/i, PSEUDO]] },
+    6.3: { name: 'Data Types & Structures', sub: 'int, float, bool, str, lists, records, string handling', paper: P2,
+      from: [['a3.2', /data type|casting|int\(|array|string|length/i, PSEUDO], ['o2.2', /data type|string|array|integer|float|cast|concaten|index|boolean/i, PSEUDO]] },
+    6.4: { name: 'Input, Output & Files', sub: 'Keyboard and screen, CSV files, validation, authentication', paper: P2,
+      from: [['o2.3', /check|valid|authent|input/i, PSEUDO], ['a3.2', /input|file|valid/i, PSEUDO], ['o2.2', /input|output \(print|file/i, PSEUDO]] },
+    6.5: { name: 'Operators', sub: 'Arithmetic, relational and logical operators in Python', paper: P2,
+      from: [['a3.2', /operator|boolean expression|value of|result of|true/i, PSEUDO], ['o2.2', /operator|== and =/i, PSEUDO]] },
+    6.6: { name: 'Subprograms', sub: 'Functions, procedures, parameters, local and global variables', paper: P2,
+      from: [['a3.2', /subroutine|function|parameter|local|global|random/i, PSEUDO], ['o2.2', /subroutine|function|parameter|procedure|local|global|return/i, PSEUDO]] },
+  },
+};

@@ -1,0 +1,47 @@
+g How many bytes are in a kibibyte? || 1024 || 1000 || 1048 || 8
+g Which unit is the largest? || Tebibyte || Gibibyte || Mebibyte || Kibibyte
+g Which unit comes next after a mebibyte? || Gibibyte || Kibibyte || Tebibyte || Nibble
+g What is data compression? || Making a file smaller || Making a file more secure || Copying a file to a backup || Splitting a file into packets
+g Which type of compression removes some data for good? || Lossy || Lossless || Both types || Neither type
+g Which type of compression lets you rebuild the exact original? || Lossless || Lossy || Both types || Neither type
+g Which file should NOT be compressed with a lossy method? || A program || A photograph || A song || A film
+g How many nibbles are in a byte? || 2 || 4 || 8 || 16
+a How many mebibytes are in 3 gibibytes? || 3072 || 3000 || 300 || 3096
+a Which expression gives the size of a 10-second mono recording in bytes, at 8000 Hz with 16 bits per sample? || (8000 × 16 × 10) ÷ 8 || 8000 × 16 × 10 || (8000 × 16 × 10) × 8 || (8000 + 16 + 10) ÷ 8
+a Which expression gives the size of an image in bytes, if it is 300 by 200 pixels with 4-bit colour? || (300 × 200 × 4) ÷ 8 || 300 × 200 × 4 || (300 × 200) ÷ 4 || (300 + 200) × 4 ÷ 8
+r Which expression changes a size in bits into mebibytes? || bits ÷ (8 × 1024 × 1024) || bits ÷ (1024 × 1024) || bits × 8 ÷ (1024 × 1024) || bits ÷ (8 × 1000 × 1000)
+r How many 2-mebibyte photographs fit on a 16-gibibyte card? || 8192 || 8000 || 8 || 16 384
+wg 2 Convert 2 kibibytes into bits. Show your working. || 2 × 1024 = 2048 bytes; 2048 × 8 = 16 384 bits
+wg 2 Give two reasons for compressing a file. || It takes up less storage space; it takes less time to send over a network
+wa 3 Construct an expression for the size, in kibibytes, of an image 640 pixels wide and 480 pixels high with a colour depth of 24 bits. You do not need to work it out. || 640 × 480 × 24; ÷ 8 to change bits into bytes; ÷ 1024 to change bytes into kibibytes
+wa 4 Compare lossy and lossless compression. || Lossy removes data permanently; so the original cannot be rebuilt, but files are usually much smaller; lossless keeps all of the data; so the original can be rebuilt exactly, but files are usually larger than with lossy
+wr 6 A photographer keeps original pictures, puts copies on a website and backs up written contracts. Discuss which type of compression suits each one. || Originals should use lossless compression, or none; because editing and large prints need all of the detail; website copies can use lossy compression; because small files load faster and the lost detail is hard to see; contracts must use lossless compression; because losing any character would change or damage the document
+p 2 Construct A bitmap logo is 120 pixels wide and 80 pixels high. It has a colour depth of 3 bits.¦¦Construct an expression to show the size of the image file in bytes. You do not have to do the calculation. || 120 × 80 × 3; ÷ 8¦Allow the values in any order.
+p 3 Construct A 45-second message is recorded with a sample rate of 16 000 Hz and a bit depth of 8 bits.¦¦Construct an expression to show the size of the file in kibibytes. You do not have to do the calculation. || 16 000 × 8 × 45; ÷ 8; ÷ 1024
+p 2 Calculate A hard disk has a capacity of 2 tebibytes.¦¦Calculate its capacity in gibibytes. Show your working. || 2 × 1024; 2048 (gibibytes)
+p 1 Identify These units are used to measure file size: gibibyte, kibibyte, mebibyte, tebibyte.¦¦Identify the smallest of these units. || Kibibyte
+p 2 Explain A band puts a song on its website. The song has been compressed with a lossy method.¦¦Explain one reason why lossy compression is suitable for the song. || The file is much smaller; so it downloads or streams more quickly / the sounds removed are ones that most people cannot hear
+p 2 Explain A developer emails a compressed copy of a program to a customer.¦¦Explain one reason why the developer must use lossless compression. || No data is removed; so the program is rebuilt exactly and will still run / a program with missing instructions would not work
+p 3 Calculate A camera stores each photograph in a file of 4 mebibytes. The memory card holds 32 gibibytes.¦¦Calculate how many photographs the card can store. Show your working. || 32 × 1024; ÷ 4; 8192
+p 4 Compare A school stores recordings of assemblies and copies of exam results.¦¦Compare lossy and lossless compression for these two kinds of file. || Lossy makes the recordings much smaller; the small loss of sound quality does not matter; lossless keeps every mark in the exam results exactly; but it does not shrink a file by as much
+c What is the order of units from a bit to a tebibyte? ~~ Bit, nibble, byte, kibibyte, mebibyte, gibibyte, tebibyte.
+c How many bits are in a nibble and in a byte? ~~ 4 bits in a nibble and 8 bits in a byte.
+c How many bytes are in a kibibyte? ~~ 1024.
+c How many kibibytes are in a mebibyte? ~~ 1024.
+c What do you divide by to go from bits to bytes? ~~ 8.
+c What do you multiply by to go from gibibytes to mebibytes? ~~ 1024.
+c Why are binary units based on 1024 and not 1000? ~~ 1024 is a power of 2 (2 to the power 10), which suits binary.
+c How do you work out the size of a bitmap image in bits? ~~ Width × height × colour depth.
+c How do you work out the size of a mono sound file in bits? ~~ Sample rate × bit depth × length in seconds.
+c What is an expression? ~~ A calculation written out but not worked out, such as (640 × 480 × 8) ÷ 8.
+c What is compression? ~~ Reducing the number of bits needed to store a file.
+c Why are files compressed? ~~ To save storage space and to send them more quickly.
+c What is lossy compression? ~~ Compression that permanently removes some data, such as sounds people cannot hear.
+c What is lossless compression? ~~ Compression that keeps all of the data, so the original can be rebuilt exactly.
+c When is lossy compression suitable? ~~ For photographs, music and video, where a small loss of quality is hard to notice.
+c When must lossless compression be used? ~~ For text, programs and data, where every bit matters.
+c Which gives smaller files, lossy or lossless? ~~ Lossy, because some of the data is thrown away.
+c What is one drawback of lossy compression? ~~ Quality is lost and the original can never be recovered.
+c What is one drawback of lossless compression? ~~ The file is not reduced by as much.
+c A file is 4096 bytes. What is its size in kibibytes? ~~ 4 kibibytes (4096 ÷ 1024).
+c How many bits are in 3 kibibytes? ~~ 3 × 1024 × 8 = 24 576.

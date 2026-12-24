@@ -50,7 +50,8 @@
         screen. About 4,200 reached Politics Edexcel, Physics Edexcel and
         Maths AQA mark schemes that way. LaTeX commands starting with n
         (\neq, \ne, \not, \nu ...) are allowed, inside maths delimiters
-        only. Checked in EVERY file the sweep loads, whatever its shape,
+        only, and so is the complete quoted string "\n" in Python code.
+        Checked in EVERY file the sweep loads, whatever its shape,
         and always a failure.
 
      7. BLANK MODEL ANSWERS — written banks use modelAnswer or marks_scheme.
@@ -207,6 +208,8 @@ function literalNewlines(bank) {
     if (typeof v === 'string') {
       for (const m of v.matchAll(/\\(n[A-Za-z]*)/g)) {
         if (LATEX_N.has(m[1]) && insideMath(v.slice(0, m.index))) continue;
+        // Python's own "\n", written as a complete string in quotes, is meant to be seen.
+        if (m[1] === 'n' && v[m.index - 1] === '"' && v[m.index + 2] === '"') continue;
         found.push(`${at}: …${v.slice(Math.max(0, m.index - 30), m.index + 12).replace(/\n/g, '⏎')}…`);
         break;   // one report per string is enough to find it
       }

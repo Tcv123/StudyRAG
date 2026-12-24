@@ -1,0 +1,11 @@
+wr 6 A games company stores 50 000 player names. New names are added all the time and searches happen many times a second. Discuss whether the company should use a linear search or a binary search. || A linear search checks each item in turn from the start; it works on unsorted data, so new names can simply be added at the end; in the worst case it makes 50 000 comparisons, which is slow when searches are so frequent; a binary search compares with the middle item and discards half the list each time; it needs about 16 comparisons at most, but the list must be kept in order; conclusion: binary search suits frequent searching, as long as each new name is inserted in its correct place
+c What are the three building blocks of every algorithm? ~~ Sequence, selection and repetition (count-controlled or condition-controlled loops), plus iteration over a data structure.
+c What is a subprogram? ~~ A named, self-contained block of code that does one task and can be called whenever it is needed.
+c Give two benefits of using subprograms. ~~ Code can be reused instead of repeated, and each part can be written and tested separately.
+c What are the three types of program error? ~~ Syntax errors, logic errors and runtime errors.
+c What is a runtime error? ~~ An error that happens while the program is running and makes it stop, such as dividing by zero.
+c What is a logic error? ~~ A mistake in the algorithm. The program runs but gives the wrong result.
+c What is the worst case for a bubble sort? ~~ The items are in reverse order, so every comparison leads to a swap.
+c What is the best case for a bubble sort? ~~ The items are already in order. One pass with no swaps shows that the list is sorted.
+c How does a merge sort work? ~~ It splits the list in half until each part has one item, then merges the parts back together in order.
+c What do you use to compare the efficiency of two algorithms? ~~ The number of comparisons, the number of passes through a loop, and the memory used.

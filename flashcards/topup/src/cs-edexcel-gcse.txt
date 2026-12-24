@@ -1,0 +1,577 @@
+deck: Computer Science|Edexcel|gcse
+
+## 1.1
+What are the three building blocks of every algorithm? ~~ Sequence, selection and repetition (count-controlled or condition-controlled loops), plus iteration over a data structure.
+What is a subprogram? ~~ A named, self-contained block of code that does one task and can be called whenever it is needed.
+Give two benefits of using subprograms. ~~ Code can be reused instead of repeated, and each part can be written and tested separately.
+What are the three types of program error? ~~ Syntax errors, logic errors and runtime errors.
+What is a runtime error? ~~ An error that happens while the program is running and makes it stop, such as dividing by zero.
+What is a logic error? ~~ A mistake in the algorithm. The program runs but gives the wrong result.
+What is the worst case for a bubble sort? ~~ The items are in reverse order, so every comparison leads to a swap.
+What is the best case for a bubble sort? ~~ The items are already in order. One pass with no swaps shows that the list is sorted.
+How does a merge sort work? ~~ It splits the list in half until each part has one item, then merges the parts back together in order.
+What do you use to compare the efficiency of two algorithms? ~~ The number of comparisons, the number of passes through a loop, and the memory used.
+What is computational thinking? ~~ Approaching problems in a way that a computer could help solve them, using abstraction, decomposition and algorithmic thinking.
+What is abstraction? ~~ Removing unnecessary detail to focus on the important parts of a problem.
+What is a syntax error? ~~ An error that breaks the rules of the programming language, so the program won't run.
+What is an algorithm? ~~ A finite step-by-step set of instructions to solve a problem or complete a task.
+What does a diamond shape in a flowchart represent? ~~ A decision or condition (branches Yes/No).
+What is pseudocode? ~~ An informal, language-independent description of an algorithm using plain English and code-like structures.
+What is a linear search? ~~ Checking each element one by one from the start until the target is found or the list is exhausted.
+What is the worst case for a linear search on n items? ~~ n comparisons — when the item is last or not present.
+What is the best case for a linear search? ~~ The target is the first element checked — 1 comparison.
+What is decomposition in computational thinking? ~~ Breaking a complex problem into smaller, more manageable sub-problems.
+What is abstraction in computational thinking? ~~ Removing unnecessary detail to focus only on what is important for solving the problem.
+What is a flowchart used for? ~~ Visually representing the steps and logic of an algorithm using standard symbols.
+What does algorithm efficiency measure? ~~ How well the algorithm uses time and memory resources as input size grows.
+What is required before using binary search? ~~ The list must be sorted in order.
+What is a sorting algorithm? ~~ An algorithm that arranges a collection of items into a defined order (e.g. ascending).
+What is bubble sort? ~~ A sort that repeatedly compares adjacent elements and swaps them if they are in the wrong order.
+What is pattern recognition in computational thinking? ~~ Identifying similarities and common features across problems to apply existing solutions.
+What symbol represents the start or end in a flowchart? ~~ Oval/rounded rectangle (terminator).
+How does bubble sort work? ~~ Repeatedly compares adjacent elements and swaps if in the wrong order, "bubbling" larger values to the end each pass.
+How many comparisons does binary search need for 1,024 items in the worst case? ~~ 11.
+
+## 1.3
+What does AND do? ~~ Gives 1 only when both inputs are 1.
+What does OR do? ~~ Gives 1 when at least one input is 1.
+What does NOT do? ~~ Reverses the input: 1 becomes 0 and 0 becomes 1.
+What is a truth table? ~~ A table that shows the output for every possible combination of inputs.
+How many rows does a truth table with n inputs need? ~~ 2 to the power n: 2 rows for one input, 4 for two, 8 for three.
+What are the output values for A AND B, in the order 00, 01, 10, 11? ~~ 0, 0, 0, 1.
+What are the output values for A OR B, in the order 00, 01, 10, 11? ~~ 0, 1, 1, 1.
+In what order should you list the inputs of a truth table? ~~ Count up in binary: 000, 001, 010, 011, 100, 101, 110, 111.
+Which part of a logic expression do you work out first? ~~ The part inside the brackets.
+In what order are NOT, AND and OR worked out when there are no brackets? ~~ NOT first, then AND, then OR.
+Why add extra columns to a truth table? ~~ To work out each part of the expression, such as NOT A, before combining the parts.
+When is A AND (NOT A) equal to 1? ~~ Never. One of the two is always 0.
+When is A OR (NOT A) equal to 0? ~~ Never. One of the two is always 1.
+Which word in a problem usually means AND? ~~ "Both", "and" or "only when ... as well".
+Which word in a problem usually means NOT? ~~ "Unless", "not" or "is off".
+Write an expression for "P is true when A is true or B is false". ~~ P = A OR (NOT B).
+Write an expression for "P is true when A and B are both true, unless C is true". ~~ P = (A AND B) AND (NOT C).
+What is the value of NOT (A OR B) when A = 0 and B = 0? ~~ 1.
+What is the value of (A AND B) OR C when A = 1, B = 0 and C = 1? ~~ 1.
+What Boolean values do 1 and 0 stand for? ~~ 1 stands for True and 0 stands for False.
+What is Boolean logic? ~~ Logic using the values TRUE (1) and FALSE (0).
+What does an AND gate do? ~~ Outputs 1 only if both inputs are 1.
+What is the output of 1 OR 1? ~~ 1.
+What is the output of 0 OR 1? ~~ 1.
+What is the output of NOT 0? ~~ 1.
+What are the three basic logic gates? ~~ AND, OR, NOT.
+What does a NOT gate do? ~~ Inverts the input — outputs 1 when input is 0, and 0 when input is 1.
+How many input combinations does a 2-input truth table have? ~~ 4.
+What is the output of AND gate when both inputs are 0? ~~ 0.
+What is the output of NOT gate when input is 0? ~~ 1.
+
+## 2.1
+What is binary? ~~ The base 2 number system, which uses only the digits 0 and 1.
+Why do computers use binary? ~~ They are made of switches (transistors) with two states: on (1) and off (0).
+How many patterns can n bits make? ~~ 2 to the power n. For example, 8 bits make 256 patterns.
+What is the range of an 8-bit unsigned integer? ~~ 0 to 255.
+What is the range of an 8-bit two's complement integer? ~~ −128 to +127.
+How do you change a negative number into two's complement? ~~ Write the positive number in binary, flip every bit, then add 1.
+How can you tell that a two's complement number is negative? ~~ Its leftmost bit is 1.
+What are the place values of 8-bit two's complement? ~~ −128, 64, 32, 16, 8, 4, 2, 1.
+What does a left shift of n places do to a number? ~~ Multiplies it by 2 to the power n, as long as no 1s are lost.
+What does a right shift of n places do to a number? ~~ Divides it by 2 to the power n. Any remainder is lost.
+What is a logical shift? ~~ The bits move left or right and every empty place is filled with 0.
+What is an arithmetic shift right? ~~ The bits move right and the empty places are filled with copies of the sign bit.
+When do you need an arithmetic shift? ~~ When dividing a signed (two's complement) number, so that it keeps its sign.
+What are the rules of binary addition? ~~ 0+0=0, 0+1=1, 1+1=0 carry 1, 1+1+1=1 carry 1.
+What is overflow? ~~ The result of a calculation needs more bits than are available.
+What is hexadecimal? ~~ The base 16 number system, which uses 0 to 9 and A to F.
+What are the denary values of the hex digits A to F? ~~ A=10, B=11, C=12, D=13, E=14, F=15.
+How do you change binary into hexadecimal? ~~ Split it into groups of four bits from the right, then write one hex digit for each group.
+Where is hexadecimal used? ~~ Memory addresses, colour codes and error messages.
+Why do programmers prefer hexadecimal to binary? ~~ It is shorter, easier to read and copy, and quick to convert.
+What is the base of binary, denary and hexadecimal? ~~ Binary is base 2, denary is base 10, and hexadecimal is base 16.
+What is a bit? ~~ A binary digit: 0 or 1, the smallest unit of data.
+How many different patterns can be made with 4 bits? ~~ 16.
+What is the largest unsigned number that 8 bits can store? ~~ 255.
+What does "unsigned" mean for a binary integer? ~~ It can only be zero or positive.
+What is used to store negative integers in binary? ~~ Two's complement.
+What is the place value of the leftmost bit in an 8-bit unsigned number? ~~ 128.
+What is binary 00000101 in denary? ~~ 5.
+How many bits does one hexadecimal digit stand for? ~~ 4.
+What is an overflow error? ~~ The result needs more bits than are available.
+
+## 2.2
+What is ASCII? ~~ A 7-bit code that gives each character its own number.
+How many characters does 7-bit ASCII have? ~~ 128, with codes 0 to 127.
+What is the ASCII code for "A" and for "a"? ~~ "A" is 65 and "a" is 97.
+How do you work out the ASCII code of another letter? ~~ Count on from a code you know, because the letters are in order.
+What is a pixel? ~~ The smallest dot of colour in a bitmap image.
+What is resolution? ~~ The size of an image in pixels: width by height.
+What is colour depth? ~~ The number of bits used to store the colour of each pixel.
+How do you find the number of colours from the colour depth? ~~ 2 to the power of the colour depth. For example, 3 bits give 8 colours.
+What happens when an image has a higher resolution? ~~ It shows more detail, but the file is larger.
+What happens when an image has a higher colour depth? ~~ It can show more colours, but the file is larger.
+What is analogue data? ~~ Data that changes smoothly, such as a sound wave.
+How is sound stored digitally? ~~ The amplitude is measured at regular intervals, and each measurement is stored in binary.
+What is amplitude? ~~ The height of a sound wave, which we hear as loudness.
+What is the sample rate? ~~ The number of samples taken each second, measured in hertz.
+What is the sample interval? ~~ The time between two samples. It is 1 divided by the sample rate.
+What is bit depth? ~~ The number of bits used to store each sound sample.
+What does a higher sample rate do? ~~ Makes the recording closer to the original, but makes the file larger.
+What does a higher bit depth do? ~~ Stores each amplitude more accurately, but makes the file larger.
+Why is a digital recording never exactly the same as the sound? ~~ Nothing is stored between samples, and each sample is rounded to the nearest level.
+What limits how accurately binary can represent something? ~~ The number of bits available.
+Why can 7-bit ASCII not store every language? ~~ It has only 128 codes.
+How many bits are needed for 5 colours? ~~ 3 bits. Two bits give only 4 colours, and 3 bits give 8.
+How many samples are in a 10-second recording at 8000 Hz? ~~ 80 000.
+What is a bitmap image made of? ~~ A grid of pixels.
+What does amplitude measure in a sound wave? ~~ How loud the sound is.
+What kind of signal is a sound wave in the air? ~~ Analogue.
+How many colours can a 1-bit image have? ~~ 2.
+What does ASCII stand for? ~~ American Standard Code for Information Interchange.
+How many bits does standard ASCII use per character? ~~ 7.
+What does the term "resolution" mean for a bitmap image? ~~ The width × height in pixels.
+
+## 2.3
+What is the order of units from a bit to a tebibyte? ~~ Bit, nibble, byte, kibibyte, mebibyte, gibibyte, tebibyte.
+How many bits are in a nibble and in a byte? ~~ 4 bits in a nibble and 8 bits in a byte.
+How many bytes are in a kibibyte? ~~ 1024.
+How many kibibytes are in a mebibyte? ~~ 1024.
+What do you divide by to go from bits to bytes? ~~ 8.
+What do you multiply by to go from gibibytes to mebibytes? ~~ 1024.
+Why are binary units based on 1024 and not 1000? ~~ 1024 is a power of 2 (2 to the power 10), which suits binary.
+How do you work out the size of a bitmap image in bits? ~~ Width × height × colour depth.
+How do you work out the size of a mono sound file in bits? ~~ Sample rate × bit depth × length in seconds.
+What is an expression? ~~ A calculation written out but not worked out, such as (640 × 480 × 8) ÷ 8.
+What is compression? ~~ Reducing the number of bits needed to store a file.
+Why are files compressed? ~~ To save storage space and to send them more quickly.
+What is lossy compression? ~~ Compression that permanently removes some data, such as sounds people cannot hear.
+What is lossless compression? ~~ Compression that keeps all of the data, so the original can be rebuilt exactly.
+When is lossy compression suitable? ~~ For photographs, music and video, where a small loss of quality is hard to notice.
+When must lossless compression be used? ~~ For text, programs and data, where every bit matters.
+Which gives smaller files, lossy or lossless? ~~ Lossy, because some of the data is thrown away.
+What is one drawback of lossy compression? ~~ Quality is lost and the original can never be recovered.
+What is one drawback of lossless compression? ~~ The file is not reduced by as much.
+A file is 4096 bytes. What is its size in kibibytes? ~~ 4 kibibytes (4096 ÷ 1024).
+How many bits are in 3 kibibytes? ~~ 3 × 1024 × 8 = 24 576.
+What is data compression? ~~ Making a file smaller.
+How many nibbles are in a byte? ~~ 2.
+What is a nibble? ~~ 4 bits.
+What unit is used to measure storage capacity? ~~ Bytes (KB, MB, GB, TB).
+How many mebibytes are in 3 gibibytes? ~~ 3072.
+What is the uncompressed file size (in bits) of a bitmap image that is 100 × 50 pixels with a colour depth of 8 bits per pixel? ~~ 40 000.
+What is the difference between lossy and lossless compression? ~~ Lossy saves more space but permanently removes data; lossless reduces size without losing data.
+What is the formula to calculate the uncompressed size of an image? ~~ Width × Height × Colour depth (bits) ÷ 8.
+What is the relationship between sample rate, bit depth, and audio file size? ~~ Size = sample rate × bit depth × duration × channels — all three directly affect file size.
+
+## 3.1
+What is the stored program concept? ~~ Instructions and data are both held in main memory and are fetched one at a time by the CPU.
+What does the clock do? ~~ Sends regular pulses that keep the parts of the CPU in step.
+What are registers? ~~ Tiny, very fast stores inside the CPU that hold the data and instructions being used now.
+What does the address bus do? ~~ Carries the address of the memory location to be used, from the CPU to memory.
+What does the data bus do? ~~ Carries data and instructions between the CPU and memory, in both directions.
+What does the control bus do? ~~ Carries control signals, such as read, write and the clock pulse.
+How does magnetic storage work? ~~ A head reads and writes tiny magnetised spots on a spinning disk or tape.
+How does optical storage work? ~~ A laser reads light reflected from pits and lands on a disc.
+How does solid state storage work? ~~ Data is held as electrical charge in flash memory cells, with no moving parts.
+Why is secondary storage needed? ~~ RAM loses its contents without power, so files and programs must be kept somewhere non-volatile.
+What is the purpose of the CPU? ~~ To fetch, decode and execute instructions, processing data to run programs.
+What does CPU stand for? ~~ Central Processing Unit.
+What is the main function of the ALU? ~~ Perform arithmetic and logic operations.
+What does increasing clock speed do? ~~ Increases instructions executed per second.
+What is the purpose of the Control Unit? ~~ Direct operations of the processor.
+What is a register? ~~ A small, fast storage location inside the CPU.
+What does the fetch stage of the fetch-execute cycle do? ~~ Retrieves the next instruction from memory into the CPU.
+What is the role of the buses connecting the CPU to memory? ~~ Carry data, addresses, and control signals between CPU and memory.
+What does a faster clock speed measured in GHz mean? ~~ More billions of clock cycles per second.
+What is primary storage? ~~ Storage directly accessible by the CPU, such as RAM and ROM.
+What is Von Neumann architecture? ~~ A design where programs and data share the same memory and buses.
+What does the data bus carry? ~~ Actual data being transferred between CPU and memory.
+What does the address bus carry? ~~ Memory addresses specifying where data should be read from or written to.
+What is the role of the Program Counter (PC)? ~~ Hold the address of the next instruction.
+What happens during the decode stage of the fetch-execute cycle? ~~ The CPU interprets the instruction.
+Why might doubling clock speed NOT double performance? ~~ Memory and other components cannot keep up.
+What is the width of the data bus related to? ~~ The number of bits transferred at once — a wider bus transfers more data per cycle.
+What happens to the PC immediately after fetching an instruction? ~~ It is incremented to point to the next instruction.
+Why is more RAM beneficial for performance? ~~ More data is in fast memory, reducing need for slow virtual memory.
+What is the difference between primary and secondary storage? ~~ Primary is directly accessible by the CPU; secondary is for long-term storage.
+
+## 3.2
+What does process management do? ~~ Shares processor time between programs and gives each one the memory it needs.
+What does peripheral management do? ~~ Controls devices such as printers and keyboards through their drivers.
+What is an audit trail? ~~ A record of the changes made to code or data: what changed, who changed it and when.
+What is a code review? ~~ Other programmers check the code to find mistakes, bad practice and security weaknesses.
+What does file repair software do? ~~ Tries to fix files that have been damaged, so that they can be opened again.
+What is an operating system? ~~ System software that manages hardware and software and provides a user interface.
+What is the purpose of a device driver? ~~ Allow the OS to communicate with specific hardware devices.
+What is multitasking? ~~ The OS giving the appearance of running multiple programs simultaneously by rapidly switching between them.
+What is disk defragmentation? ~~ Reorganising fragmented files on an HDD so they are stored contiguously, improving read speed.
+What is a file system? ~~ The method an OS uses to organise, name, and store files on a storage device.
+What is a user interface? ~~ The means by which a user interacts with a computer system.
+What does memory management in an OS do? ~~ Allocate RAM to running processes and ensure processes do not interfere with each other's memory.
+What is a GUI? ~~ A Graphical User Interface — allows users to interact using visual elements such as windows, icons, and menus.
+What does an OS scheduler do? ~~ Manage which processes run on the CPU and for how long.
+What is virtual memory? ~~ Hard drive space used as overflow RAM when physical RAM is full.
+What is the purpose of antivirus utility software? ~~ Detect and remove malicious software from the system.
+What is a backup utility? ~~ Software that creates copies of data that can be restored if the original is lost or corrupted.
+What is user account management in an OS? ~~ Controlling who can log in, what they can access, and their permission levels.
+What type of software is a web browser? ~~ Application software.
+What is virtual memory and why is it used? ~~ A section of the HDD/SSD used as extra RAM when physical RAM is full, preventing crashes when memory runs out.
+What is process scheduling? ~~ The OS deciding which processes are allocated CPU time, for how long, and in what order.
+Why is disk defragmentation less necessary for SSDs? ~~ SSDs access any location at equal speed regardless of physical position, so fragmentation does not cause slowdown.
+What does a file permissions system do? ~~ Control who can read, write, or execute specific files and directories.
+What role does the OS play in managing peripherals? ~~ The OS uses device drivers to translate between the application's generic requests and device-specific commands.
+What is the advantage of a backup utility? ~~ Ensuring data can be recovered after accidental deletion, hardware failure, or a ransomware attack.
+What is a process in OS terms? ~~ A program that is currently loaded into memory and being executed, with its own allocated resources.
+Why might a school use a network OS rather than standalone OS on each machine? ~~ Central management of user accounts, shared resources, security policies, and software from one server.
+What does defragmentation do to improve performance on an HDD? ~~ Rearranges file fragments so they are stored contiguously, reducing the time the read head needs to seek across the disk.
+What is the difference between batch processing and interactive processing? ~~ Batch processing runs jobs without user interaction, often overnight; interactive processing responds to user input in real time.
+What happens when physical RAM is fully used and virtual memory is also exhausted? ~~ The OS cannot allocate more memory — processes will crash or the system will become completely unresponsive.
+
+## 3.3
+What is machine code? ~~ Binary instructions that a processor can carry out directly.
+What is assembly language? ~~ A low-level language that uses short mnemonics, one for each machine code instruction.
+What is a high-level language? ~~ A language with commands close to English, such as Python, that works on many types of processor.
+What is a low-level language? ~~ A language close to the processor: machine code or assembly language.
+Give one advantage of a high-level language. ~~ It is easier to read, write and correct, and one line can do the work of many machine instructions.
+Give one advantage of a low-level language. ~~ It gives direct control of hardware and can run faster in less memory.
+What does a compiler do? ~~ Translates the whole program into machine code before it is run.
+Give one drawback of a compiler. ~~ The program must be compiled again after every change, and a separate version is needed for each type of processor.
+Give one advantage of an interpreter. ~~ It stops at the line with the error, so mistakes are easy to find.
+Give one drawback of an interpreter. ~~ The program runs more slowly and the interpreter must be on every computer that runs it.
+What does a translator do? ~~ Turns source code into machine code that the processor can run.
+Why does each type of processor need its own machine code? ~~ Each type has its own set of instructions.
+Give an advantage of high-level languages. ~~ They are easier to read, write and debug, and are portable between computers.
+What does an interpreter do? ~~ Translates and runs a program one line at a time.
+What is source code? ~~ The program as the programmer wrote it.
+What do programmers call a language that is close to English? ~~ High-level.
+What is the advantage of high-level over assembly language? ~~ High-level code is easier to write, more readable, and portable across different hardware architectures.
+What is an assembler? ~~ A program that translates assembly language mnemonics into machine code.
+What is object code? ~~ Machine code output produced by a compiler from source code.
+What is the advantage of interpreted languages during development? ~~ Errors are reported immediately at the line where they occur, speeding up the write-test-fix cycle.
+What is the advantage of compiled languages at runtime? ~~ The code is already translated to machine code, so execution is faster than interpretation.
+What are the short codes such as LDA and ADD in assembly language called? ~~ Mnemonics.
+Why might a company sell a compiled program and not its source code? ~~ Customers cannot easily read or copy the code.
+Why do most programmers use a high-level language? ~~ It is closer to English, so it is easier to write.
+Why must a high-level program be translated? ~~ A processor only understands machine code.
+When would a programmer choose assembly language? ~~ To control hardware directly in little memory.
+What is the difference between a compiler and an interpreter? ~~ Compiler translates the entire program to machine code before execution; interpreter translates and executes one line at a time.
+What is the advantage of an interpreter during development? ~~ Errors are identified immediately at the problematic line, without needing a full compilation step.
+Why is machine code hard for humans to write directly? ~~ It consists entirely of binary 1s and 0s, making it extremely difficult to read, write, or debug.
+Why does a compiled program not need the compiler installed on the computer that runs it? ~~ Compilation produces a complete machine-code executable in advance, so nothing needs translating while the program runs.
+
+## 4.1
+What is latency? ~~ The delay between sending data and it arriving.
+How do you work out transmission time? ~~ File size in bits ÷ transmission rate in bits per second.
+What is the difference between a megabit and a megabyte? ~~ A byte is 8 bits, so a megabyte is 8 times as large as a megabit.
+What is a network? ~~ Two or more computers connected together to share data and resources.
+What is a LAN? ~~ A local area network covering a small geographical area, such as a school, using its own hardware.
+What is a WAN? ~~ A network that spans a large geographical area.
+What device connects a home network to the internet? ~~ Router.
+What does HTTP stand for? ~~ HyperText Transfer Protocol.
+What does IP stand for? ~~ Internet Protocol.
+What does a network switch do? ~~ Directs data to specific devices on the local network.
+What does HTTPS add compared to HTTP? ~~ Encryption for secure transfer.
+What is Wi-Fi? ~~ A wireless networking technology based on IEEE 802.11 standards.
+What is the internet? ~~ A global WAN — a worldwide network of interconnected networks.
+What is the World Wide Web? ~~ A service running on the internet — a collection of web pages accessed via HTTP.
+What is a network protocol? ~~ A set of agreed rules for how data is formatted and transmitted between devices.
+What is bandwidth? ~~ The maximum amount of data that can be transmitted per second.
+What does FTP stand for? ~~ File Transfer Protocol.
+What is a client in a client-server network? ~~ A device that requests services or resources from a server.
+What is a server? ~~ A powerful computer that provides services, files, or resources to clients.
+What is the difference between a client and a server? ~~ A server provides resources; a client requests them.
+What is a network topology? ~~ The physical or logical arrangement of devices and connections in a network.
+What is the advantage of a mesh topology? ~~ Multiple paths provide high resilience — if one link fails, data routes around it.
+What is the advantage of a star topology? ~~ If one cable fails, only that device is affected, not the whole network.
+What layer of the TCP/IP model does HTTP operate at? ~~ Application layer.
+What is the advantage of fibre optic cable over copper twisted pair? ~~ Higher bandwidth, faster speeds, and longer distances without signal loss.
+What is the disadvantage of a star topology? ~~ If the central switch fails the whole network goes down.
+What is the purpose of a packet header? ~~ Contain control information such as source/destination IP address, sequence number, and protocol type.
+What is the purpose of SSL/TLS in HTTPS? ~~ Encrypt the data in transit between client and server so it cannot be read if intercepted.
+What does SMTP stand for and what is it used for? ~~ Simple Mail Transfer Protocol — sending emails.
+How many direct links are needed in a FULL mesh network of 5 nodes? ~~ 10.
+
+## 4.2
+What is penetration testing? ~~ Attacking a system with permission to find its weaknesses.
+What is ethical hacking? ~~ Looking for security weaknesses with the owner's permission, so that they can be fixed.
+What is access control? ~~ Deciding which users can open, change or delete each file or system.
+What is physical security? ~~ Protecting equipment with locks, cameras, guards and alarms.
+What is malware? ~~ Malicious software designed to damage, disrupt or gain unauthorised access to computer systems.
+What is shouldering? ~~ Watching someone enter a password or PIN over their shoulder.
+What does physical security protect? ~~ The equipment and the rooms it is in.
+What does a firewall do? ~~ Monitors and filters incoming and outgoing network traffic based on security rules.
+What is two-factor authentication (2FA)? ~~ Requiring two separate forms of verification (e.g. password + SMS code) to access an account.
+What is a brute force attack? ~~ Systematically trying all possible password combinations until the correct one is found.
+What makes a strong password? ~~ A long combination of upper/lower case letters, numbers, and symbols.
+What is a network intrusion? ~~ Unauthorised access to a computer network.
+What is the purpose of a strong password policy in an organisation? ~~ To reduce the risk of accounts being compromised through brute-force or guessing attacks.
+What is a zero-day vulnerability? ~~ A software flaw unknown to the vendor that attackers can exploit before a fix is available.
+What is cyber security? ~~ The practice of protecting computer systems, networks and data from unauthorised access, damage or disruption.
+What is shouldering (shoulder surfing)? ~~ Watching a person’s screen or keyboard to observe passwords, PINs or confidential data.
+What is a keylogger? ~~ A program that records keystrokes to capture passwords and other typed data.
+What is a dictionary attack? ~~ An attack that uses common words and leaked passwords to guess credentials quickly.
+What is biometric authentication? ~~ Identifying a user by a physical characteristic such as a fingerprint, face or iris.
+What is the principle of least privilege? ~~ Users are granted only the minimum access rights they need to perform their job.
+What is a penetration test? ~~ An authorised simulated attack on a system to identify and report vulnerabilities.
+Why should software be kept up to date? ~~ Updates patch known security vulnerabilities that attackers could exploit before the fix is applied.
+What is a network intrusion detection system (IDS)? ~~ Software that monitors network traffic for suspicious patterns and alerts administrators.
+What is the difference between authentication and authorisation? ~~ Authentication verifies who you are; authorisation determines what you are allowed to access.
+Why is using default router passwords a security risk? ~~ Default passwords are well-known and publicly documented, making unauthorised access easy.
+What is the purpose of network access control (NAC)? ~~ Ensure only authorised and compliant devices can connect to a network.
+Why is unpatched software a security risk? ~~ Known vulnerabilities remain open and can be exploited by attackers who may have automated tools to find them.
+What does a VPN do? ~~ Create an encrypted tunnel over a public network so data appears to come from a different location.
+What is access control in security? ~~ Restricting which users or systems can access specific resources or functions.
+Why is multi-factor authentication more secure than a single password? ~~ Even if a password is stolen, an attacker still needs the second factor (e.g. a physical device or biometric) to gain access.
+
+## 5.2
+How does the replacement cycle of devices harm the environment? ~~ People replace devices that still work, so more raw materials are mined and more electronic waste is made.
+What is a patent? ~~ Legal protection for an invention. Others may not make or sell it without permission for a set time.
+What is a trademark? ~~ A registered name, logo or sign that shows who made a product.
+What is the Data Protection Act 2018? ~~ UK law (implementing GDPR) controlling how personal data is collected, stored and used.
+Give three principles of data protection. ~~ Data must be used fairly and lawfully, kept secure, accurate, up to date, and not kept longer than necessary.
+What does the Computer Misuse Act 1990 make illegal? ~~ Unauthorised access to computer systems and programs.
+What is open source software? ~~ Software whose source code is publicly available for anyone to view, modify, and distribute.
+What is proprietary software? ~~ Software owned by a company with restrictions on use, modification, and redistribution.
+What right does the Data Protection Act give individuals? ~~ The right to access, correct, and in some cases request deletion of their personal data.
+What is meant by "intellectual property"? ~~ Creations of the mind — such as software, music, and writing — protected by law.
+What is the environmental impact of large data centres? ~~ They consume vast amounts of electricity and generate heat, contributing significantly to carbon emissions.
+What ethical issues arise from AI decision-making? ~~ Concerns about algorithmic bias, job displacement, lack of transparency, and accountability when AI makes harmful decisions.
+What is a key concern about facial recognition technology? ~~ It can show bias against underrepresented groups and raises serious privacy concerns about surveillance.
+What is a software licence? ~~ A legal agreement specifying how software may be used, copied, or distributed.
+What does the term "carbon footprint of technology" refer to? ~~ The total greenhouse gas emissions from manufacturing, using, and disposing of technology.
+What is meant by accessibility in technology? ~~ How easily people with disabilities or different needs can use technology effectively.
+What is the role of regulatory bodies in overseeing technology companies? ~~ They enforce laws, investigate breaches (e.g. data protection violations), and can impose fines to ensure accountability.
+What does DPA stand for in UK computing law? ~~ Data Protection Act.
+How does automation affect employment? ~~ It can eliminate certain repetitive roles while creating demand for new technical and creative jobs — net effect varies.
+What responsibilities do organisations have under the Data Protection Act? ~~ Collect only necessary data, keep it secure, use it only for the stated purpose, and not keep it longer than needed.
+Why might AI systems show racial or gender bias? ~~ If training data does not represent all groups, the model performs less accurately for those left out.
+How does GDPR extend individual rights regarding personal data? ~~ GDPR gives rights to access, correct, port, and request deletion of personal data, and requires explicit consent for processing.
+Why is it important for software developers to consider the ethical implications of their products? ~~ Software can harm millions through bias, privacy violations and misuse, and is easiest to put right at the design stage.
+What are the advantages and disadvantages of proprietary software compared to open source? ~~ Proprietary has professional support but costs money; open source is free and can be changed but may have less support.
+What is the impact of "always on" cloud services on energy consumption? ~~ Data centres run 24/7 and use a lot of electricity; the carbon impact depends on how that electricity is made.
+Why might increased automation in logistics (e.g. warehouse robots) both help and harm workers? ~~ It is efficient and removes dangerous tasks, but it also cuts many manual jobs, often those of lower-paid workers.
+What does the term "responsible AI" refer to? ~~ Designing AI systems that are fair, transparent, explainable, accountable, and safe for society.
+What are the privacy implications of smart devices (e.g. smart speakers) in the home? ~~ They collect data about habits and conversations, raising concerns about security, consent, and third-party access.
+What ethical responsibility do companies have regarding data breaches? ~~ They must notify those affected promptly, investigate, and improve security, or they may violate GDPR.
+How can reducing e-waste be achieved at the design and policy level? ~~ Designing longer-lasting products, extending support, offering trade-in schemes, and setting stricter recycling rules.
+
+## 5.3
+What is malware? ~~ Software written to damage a system, steal data or gain access without permission.
+How does a virus spread? ~~ It attaches itself to a file and spreads when the file is opened or copied.
+How does a worm spread? ~~ It copies itself across a network without anyone opening a file.
+What does a Trojan do? ~~ It pretends to be useful software so that the user installs it.
+What does ransomware do? ~~ Encrypts files and demands payment for the key.
+What does a key logger do? ~~ Records what is typed, including passwords, and sends it to the attacker.
+What is social engineering? ~~ Tricking people into giving away information or access.
+How does anti-malware find threats? ~~ It compares files with the signatures of known malware and watches for suspicious behaviour.
+How does encryption protect data? ~~ It scrambles the data so that only someone with the key can read it.
+What is an acceptable use policy? ~~ Rules that users agree to, saying what they may and may not do on a system.
+What should a backup and recovery procedure say? ~~ What is copied, how often, where it is kept, and how it is restored and tested.
+Why is unpatched software a risk? ~~ It still has weaknesses that attackers know about.
+What is phishing? ~~ A fake message, often an email, that tricks people into giving away personal details.
+What is a brute-force attack? ~~ Trying every possible password until one works.
+Give three ways to protect a system from malware. ~~ Up-to-date anti-malware, prompt software updates, and training users not to open unknown attachments.
+What is a patch? ~~ An update that fixes a weakness or mistake in software.
+What is an incremental backup? ~~ A copy of only the files that have changed since the last backup.
+What is a key logger? ~~ Malware that records the keys a user presses, so an attacker can steal passwords.
+What is the aim of penetration testing? ~~ To find weak points in a system before an attacker does.
+Why should software patches be installed quickly? ~~ They fix known weak points before attackers can use them.
+What is a computer virus? ~~ Malicious code that attaches to a host file and runs when that file is executed.
+What is a worm? ~~ Self-replicating malware that spreads automatically across a network without needing a host file.
+What is spyware? ~~ Malware that secretly monitors user activity and reports it to the attacker.
+What does DoS stand for in cyber security? ~~ Denial of Service.
+What is a firewall? ~~ Hardware or software that inspects network traffic and allows or blocks packets based on rules.
+What does antivirus software do? ~~ Detect and remove malicious software from a system.
+Why should you not click links in suspicious emails? ~~ They may lead to phishing sites or trigger malware downloads.
+What does encryption do to data? ~~ Converts it into an unreadable format so only authorised parties can read it with the correct key.
+What is the difference between a virus and a worm? ~~ A virus attaches to files and spreads when files are shared; a worm spreads independently across networks without user action.
+What is a man-in-the-middle attack? ~~ An attacker secretly intercepts and potentially alters communication between two parties who believe they are communicating directly.
+
+## 6.1
+What makes Python code easy to read? ~~ Comments, white space, clear layout and meaningful identifiers.
+What is a comment in Python? ~~ A note that starts with # and is ignored when the program runs.
+What is defensive design? ~~ Designing programs to anticipate misuse and handle errors so they don't crash.
+What is boundary test data? ~~ Values at the very edge of what is allowed.
+What is validation? ~~ Automatically checking that data meets defined rules before accepting it.
+What is a syntax error? ~~ Code that breaks the programming language's grammar rules, preventing it from running.
+What is a logic error? ~~ Code that runs without crashing but produces incorrect or unexpected results.
+What is defensive programming? ~~ Writing code that anticipates potential errors, invalid inputs, and misuse, and handles them gracefully.
+What is the purpose of comments in code? ~~ To explain what the code does, improving readability and maintainability for other developers.
+What is a range check? ~~ Checking that a value falls within a specified minimum and maximum (e.g. age between 0 and 120).
+What is a presence check? ~~ Checking that a required field has not been left empty.
+What is a type check? ~~ Verifying that data is of the correct data type (e.g. integer, string, Boolean).
+What is a runtime error? ~~ An error that occurs during program execution (e.g. division by zero, array out of bounds).
+What is the purpose of meaningful variable names? ~~ They make the code self-documenting, easier to understand, debug, and maintain.
+What is a format check? ~~ Checks data matches a required pattern or format (e.g. a date in DD/MM/YYYY, or a valid email format).
+What is meant by maintainability in code? ~~ How easily the code can be understood, updated, and fixed by developers other than the original author.
+What is normal test data? ~~ Typical valid values that the program is expected to handle correctly.
+What is erroneous test data? ~~ Invalid data that the program should reject (e.g. entering "abc" for an age field).
+What does a test plan record? ~~ The data, expected result and actual result.
+What is the difference between a syntax and a runtime error? ~~ A syntax error breaks the grammar rules and is caught before execution; a runtime error occurs during execution.
+What test data should be used for a program accepting ages 0–120? ~~ Normal (e.g. 25, 50), boundary (0, 120), and erroneous (−1, 121, "abc").
+What is the difference between verification and validation? ~~ Validation checks data meets defined rules; verification checks data was entered correctly (e.g. double entry).
+Why use meaningful variable names in code? ~~ To make code self-documenting, so other developers can understand it without extra documentation.
+What is the benefit of modular code? ~~ Modules can be developed and tested independently, bugs are easier to find, and code can be reused.
+Why is testing with only valid (normal) data insufficient? ~~ Programs must also handle boundary values and reject erroneous data, which valid inputs do not test.
+What is iterative testing? ~~ Testing throughout development at each stage — bugs are caught and fixed early when they are cheaper and easier to address.
+What is the advantage of using functions to structure code rather than one long sequence? ~~ Code is reusable, easier to read, each part can be tested independently, and bugs are easier to locate and fix.
+What is the purpose of final (acceptance) testing? ~~ To check that the complete system meets the original requirements from the user's perspective.
+What are the three categories of test data and why are all three needed? ~~ Normal: verifies correct operation; Boundary: tests edge cases; Erroneous: verifies rejection of invalid input.
+What does it mean for code to be "readable"? ~~ It uses meaningful names, indentation, comments, and a clear structure so it is quickly understood.
+
+## 6.2
+What is a count-controlled loop? ~~ A loop that repeats a known number of times. In Python: for with range().
+What is a condition-controlled loop? ~~ A loop that repeats while a condition is true. In Python: while.
+What is iteration in Edexcel's sense? ~~ Visiting every item in a data structure, such as "for name in names:".
+What values does range(5) give? ~~ 0, 1, 2, 3, 4.
+What values does range(3, 7) give? ~~ 3, 4, 5, 6. The stop value is not included.
+What does the third number in range() do? ~~ It sets the step. range(10, 0, -2) counts down in twos.
+What does elif do? ~~ Checks another condition, but only if every condition above it was false.
+What is an infinite loop? ~~ A loop that never ends, because its condition never becomes false.
+How does Python know which lines are inside a loop? ~~ By their indentation.
+What is a nested loop? ~~ A loop inside another loop. The inner one runs in full for each pass of the outer one.
+What is assignment? ~~ Giving a value to a variable, such as score = 0.
+What is the difference between = and == in Python? ~~ = gives a variable a value; == checks whether two values are equal.
+How do you add 1 to a counter in Python? ~~ count = count + 1.
+How do you find the largest item with a loop? ~~ Start with the first item, then replace it whenever you meet a larger one.
+What is a constant? ~~ A value that does not change while the program runs. Its name is usually written in capitals.
+What is a variable? ~~ A named memory location whose value can change while a program runs.
+What does a FOR loop do? ~~ Repeats a block of code a fixed, predetermined number of times.
+What is a WHILE loop? ~~ Continues repeating while a specified condition remains true.
+What is an IF statement for? ~~ Making decisions — executing a block of code only when a condition is true.
+What is a constant in programming? ~~ A named value that is assigned once and cannot change during program execution.
+What is a string data type? ~~ A sequence of characters (letters, numbers, symbols) treated as text.
+What is a sequence in programming? ~~ Lines of code executed one after another in order, top to bottom.
+What is selection in programming? ~~ Choosing which block of code to execute based on a condition (e.g. IF/ELSE).
+What is iteration in programming? ~~ Repeating a block of code (using loops).
+What are the three main programming constructs? ~~ Sequence, Selection, Iteration.
+What is a nested IF statement? ~~ An IF statement placed inside another IF or ELSE block to test additional conditions.
+What is the purpose of indentation in Python? ~~ To define the structure and scope of code blocks — Python uses indentation instead of brackets.
+What does range(2, 10, 3) produce? ~~ 2, 5, 8.
+What is the purpose of initialising a variable? ~~ To give it a starting value before it is used.
+Why is TAX_RATE written in capital letters? ~~ To show that it is a constant.
+
+## 6.3
+What is a string? ~~ A sequence of characters in quotation marks.
+What is an integer? ~~ A whole number, positive, negative or zero. In Python: int.
+What is a Boolean? ~~ A value that is either True or False. In Python: bool.
+What does str(25) do? ~~ Turns the number 25 into the string "25".
+What does int("25") do? ~~ Turns the string "25" into the number 25.
+What is a one-dimensional array? ~~ A list of items reached with one index, such as marks[3].
+What is a two-dimensional array? ~~ A table reached with two indexes, the row then the column, such as grid[1][2].
+What does list.append(x) do? ~~ Adds x to the end of the list.
+What does word[1:4] give? ~~ The characters at positions 1, 2 and 3.
+What does concatenation mean? ~~ Joining strings together with +.
+Which methods change the case of a string? ~~ .upper() and .lower().
+What does ord() do? ~~ Gives the code number of a character, such as 65 for "A".
+What does chr() do? ~~ Gives the character for a code number, such as "A" for 65.
+What does split(",") do? ~~ Cuts a string at each comma and returns a list of the parts.
+What does strip() do? ~~ Removes spaces and line endings from both ends of a string.
+How do you reach the last item of a list? ~~ items[len(items) - 1] or items[-1].
+What is an "index out of range" error? ~~ A runtime error caused by asking for a position that does not exist.
+How is a record stored in Python? ~~ As a list in which each position holds one field, such as ["Asha", 15, True].
+How do you create an empty list? ~~ names = [].
+How do you round to 2 decimal places? ~~ round(value, 2).
+What is the index of the first item in a Python list? ~~ 0.
+What is a record? ~~ A group of related fields, which can have different types.
+What is casting in programming? ~~ Converting a value from one data type to another.
+What is the difference between an integer and a float? ~~ An integer is a whole number; a float (real) has a decimal point and can represent fractional values.
+What is a Boolean data type? ~~ A value that is either TRUE or FALSE (1 or 0).
+What does concatenation mean in programming? ~~ Joining two or more strings together to produce a single string.
+What is a character data type? ~~ A single letter, digit, or symbol stored as one character.
+What does "Edexcel".upper() return? ~~ EDEXCEL.
+What does int(7.9) return? ~~ 7.
+What does ord("A") return? ~~ 65.
+
+## 6.4
+What type does input() return? ~~ Always a string. Use int() or float() to get a number.
+What is validation? ~~ Checking that data is sensible before it is used.
+What does validation not do? ~~ It cannot show that the data is true, only that it is sensible.
+What are the four validation checks on the specification? ~~ Length check, presence check, range check and pattern check.
+How do you write a length check in Python? ~~ if len(text) == 8:
+How do you write a presence check in Python? ~~ if text != "":
+How do you write a range check in Python? ~~ if number >= 1 and number <= 10:
+What is a pattern check? ~~ A check that an entry has the right layout, such as two letters followed by four digits.
+What is authentication? ~~ Checking that users are who they claim to be, usually with a username and password.
+What is a lookup check? ~~ Searching stored data to see whether the entry is there.
+What is a CSV file? ~~ A text file in which each line is a record and commas separate the fields.
+How do you open a file for reading? ~~ file = open("data.csv", "r")
+What does mode "w" do? ~~ Opens a file for writing and replaces anything already in it.
+What does mode "a" do? ~~ Opens a file so that new data is added to the end.
+Why should you close a file? ~~ To make sure all the data is saved and other programs can use the file.
+How do you read a file line by line? ~~ for line in file:
+How do you turn a CSV line into a list? ~~ fields = line.strip().split(",")
+Why is strip() used before split()? ~~ To remove the new-line character at the end of the line.
+How do you write a record to a CSV file? ~~ Join the fields with commas, add "\n", then use file.write().
+Which loop is used to repeat until an entry is valid? ~~ A while loop, because the number of tries is not known.
+What is boundary test data? ~~ Values at the edge of what is allowed, such as 0, 1, 10 and 11 for a range of 1 to 10.
+What is erroneous test data? ~~ Data that should be rejected, such as a letter when a number is needed.
+What is normal test data? ~~ Sensible data that should be accepted.
+How do you limit a login to three attempts? ~~ Count the attempts and use: while attempts < 3 and not found:
+What does print(a, b, sep=",") do? ~~ Prints a and b with a comma between them.
+How do you print without starting a new line? ~~ print(text, end="")
+Why save data in a file? ~~ Variables and lists are lost when the program ends, but a file is kept.
+What must you do before writing a number to a file? ~~ Turn it into a string with str().
+Why should a login message not say which part was wrong? ~~ It would help an attacker to find real usernames.
+What type of value does input() always return? ~~ A string.
+
+## 6.5
+What does % do in Python? ~~ Gives the remainder after division (modulus). 17 % 5 is 2.
+What does // do in Python? ~~ Divides and keeps only the whole-number part. 17 // 5 is 3.
+What does ** do in Python? ~~ Raises to a power (exponentiation). 2 ** 5 is 32.
+What does / do in Python? ~~ Divides and gives a decimal answer. 9 / 2 is 4.5.
+What is an arithmetic operator? ~~ An operator that does a calculation: + - * / // % **.
+What is a relational operator? ~~ An operator that compares two values and gives True or False: == != < > <= >=.
+What are the three logical operators in Python? ~~ and, or, not.
+When is "x and y" True? ~~ Only when both x and y are True.
+When is "x or y" True? ~~ When at least one of them is True.
+What does not do? ~~ Turns True into False and False into True.
+In what order does Python work out a calculation? ~~ Brackets, powers, then * / // %, then + and -.
+How do you test whether n is even? ~~ n % 2 == 0
+How do you test whether n is odd? ~~ n % 2 == 1
+How do you test whether n divides by 5? ~~ n % 5 == 0
+How do you change seconds into minutes and seconds? ~~ total // 60 gives the minutes and total % 60 gives the seconds left.
+How do you get the last digit of a number? ~~ n % 10
+How do you remove the last digit of a number? ~~ n // 10
+What is the difference between = and ==? ~~ = gives a value to a variable; == tests whether two values are equal.
+How do you write "between 1 and 10" as a condition? ~~ n >= 1 and n <= 10
+How do you write "not between 1 and 10" as a condition? ~~ n < 1 or n > 10
+Why put brackets in a long condition? ~~ To make sure the parts are worked out in the order you want.
+Which is done first, and or or? ~~ "and" is done before "or".
+How do you find a square root in Python? ~~ math.sqrt(x), after import math.
+What is the value of 7 // 2 + 7 % 2? ~~ 3 + 1 = 4.
+What is 17 // 5 in Python? ~~ 3.
+What is 2 ** 3 in Python? ~~ 8.
+What is 9 / 2 in Python? ~~ 4.5.
+What is the result of not (5 > 3)? ~~ False.
+What is the result of 4 == 4.0 in Python? ~~ True.
+What is 6 * 7 % 10 in Python? ~~ 2.
+
+## 6.6
+What is a function? ~~ A subprogram that returns a value.
+What is a procedure? ~~ A subprogram that carries out a task but does not return a value.
+What is a parameter? ~~ A variable in the brackets of a subprogram's definition that receives a value.
+What is an argument? ~~ The actual value passed to a subprogram when it is called.
+How do you define a function in Python? ~~ def name(parameters): followed by an indented block that ends with return.
+How do you store what a function returns? ~~ answer = name(arguments)
+What is a local variable? ~~ A variable made inside a subprogram. It can only be used there.
+What is a global variable? ~~ A variable made in the main program. It can be read anywhere.
+Why are local variables better than global ones? ~~ They cannot be changed by accident in another part of the program.
+What are the three kinds of subprogram on the specification? ~~ Built-in, library and user-devised.
+What does random.randint(a, b) return? ~~ A random whole number from a to b, with both included.
+What does random.random() return? ~~ A random decimal from 0 up to, but not including, 1.
+What do math.ceil() and math.floor() do? ~~ ceil rounds up and floor rounds down to a whole number.
+What does time.sleep(n) do? ~~ Pauses the program for n seconds.
+What does the turtle module do? ~~ Draws on the screen by moving a pen, with commands such as forward() and right().
+Which angle do you turn to draw a regular shape with n sides? ~~ 360 ÷ n degrees at each corner.
+Give three benefits of subprograms. ~~ Less repeated code, easier testing, and work can be shared between programmers.
+What happens to code in a function after return? ~~ It does not run, because return ends the function.
+When do you need an import line? ~~ When you use a library module such as random, math, time or turtle.
+What happens if a function has no return? ~~ It gives back None.
+Can a subprogram have no parameters? ~~ Yes. The brackets are left empty, as in def show_menu():
+What is meant by calling a subprogram? ~~ Using its name to run it.
+What does turtle.penup() do? ~~ Lifts the pen, so the turtle moves without drawing.
+Where should subprograms go in a Python program? ~~ Near the top, before the main program that calls them.
+What does a function do that a procedure does not? ~~ Returns a value.
+What are the values passed to a subprogram called? ~~ Arguments.
+What does "import random" do? ~~ Lets the program use the random module.
+Where can a local variable be used? ~~ Only inside the subprogram that made it.
+Where can a global variable be read? ~~ Anywhere in the program.
+What does random.randint(1, 6) return? ~~ A whole number from 1 to 6.

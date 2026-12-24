@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 4.2 — Network Security</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>4.2 Network Security</h1>
+<p class="spec-ref">Edexcel GCSE Computer Science (1CP2) &mdash; Paper 1: Principles of Computer Science</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to explain why network security matters, how weaknesses are found, and how networks are protected.</p>
+
+<h2>1. Why network security matters</h2>
+
+<p>Networks hold data that people rely on. If an attacker gets in:</p>
+
+<ul>
+    <li><strong>Personal data</strong> can be stolen and used for fraud.</li>
+    <li><strong>Files</strong> can be changed, deleted or locked.</li>
+    <li><strong>Services</strong> can stop, such as hospital bookings or online shops.</li>
+    <li>The organisation can lose <strong>money</strong> and <strong>trust</strong>, and may be fined under data protection law.</li>
+</ul>
+
+<div class="definition">
+    A <strong>vulnerability</strong> is a weakness that an attacker could use to get into a system.
+</div>
+
+<h2>2. Identifying Vulnerabilities</h2>
+
+<div class="definition">
+    A <strong>vulnerability</strong> is a weakness in a system that can be exploited by a threat. Threats exist regardless &mdash; vulnerabilities are the open doors that let threats succeed.
+</div>
+
+<p>Many successful attacks do not rely on exotic techniques; they walk through open doors. This page lists the vulnerabilities you must be able to identify and explain.</p>
+
+<h3>Weak and Default Passwords</h3>
+
+<p>Many users still choose obvious passwords (&ldquo;123456&rdquo;, &ldquo;password&rdquo;, their pet&rsquo;s name) or reuse the same password across many sites. Many networked devices (routers, IP cameras, printers, IoT doorbells) ship with <em>default credentials</em> such as <code>admin</code> / <code>admin</code> that users never change. The Mirai botnet famously recruited hundreds of thousands of IoT devices simply by trying a list of default usernames and passwords.</p>
+
+<h3>Unpatched Software</h3>
+
+<p>Every piece of software has bugs, some of which are security vulnerabilities. Once the vendor publishes a patch, attackers race to exploit machines that have not yet applied it. WannaCry (2017) spread mainly through Windows machines that had not applied a patch released two months earlier. Keeping operating systems, applications and firmware up to date &mdash; preferably using <em>automatic updates</em> &mdash; is one of the single most effective defences.</p>
+
+<h3>Misconfigured Access Rights</h3>
+
+<p>A user, share or database is given more access than they need &mdash; for example, every employee being a local administrator, a public-facing cloud storage bucket being left open to the internet, or a shared folder that should be read-only being writable by all staff. The <em>principle of least privilege</em> says each user or process should have <em>only</em> the permissions required for its job, so that if one account is compromised, the damage is limited.</p>
+
+<h3>Removable Media</h3>
+
+<p>USB flash drives, external hard drives and memory cards bypass perimeter defences by travelling physically. Malware can be copied onto a USB stick, which an unaware employee plugs into a company computer, infecting it. Famously, researchers showed that a large proportion of USB sticks &ldquo;dropped&rdquo; in a car park were picked up and plugged in by finders. Defences: disable USB ports where not needed, automatic scanning of removable media, and staff policies that forbid using unknown devices.</p>
+
+<h3>Unsecured Wireless Networks</h3>
+
+<p>Wireless signals leak out of buildings. An open or poorly-secured Wi-Fi network can be joined by anyone nearby, who can then attack the internal LAN, intercept traffic, or use the network as a launchpad for further attacks. Using the outdated WEP standard, or WPA2 with a weak pre-shared key, gives only a thin veneer of security. Modern networks should use WPA2 or WPA3 with a strong key, hide the admin interface, disable WPS, and ideally separate guest devices onto their own isolated VLAN.</p>
+
+<h3>Other Common Vulnerabilities</h3>
+
+<ul>
+    <li><strong>Untrained users</strong> who fall for phishing or share passwords.</li>
+    <li><strong>No backups or untested backups</strong> that cannot be restored when needed.</li>
+    <li><strong>No logging or monitoring</strong> so attacks go unnoticed.</li>
+    <li><strong>Shared or orphaned accounts</strong> that continue to work after staff leave.</li>
+    <li><strong>Physical security gaps</strong> &mdash; unlocked server rooms, unattended workstations, unshredded documents.</li>
+</ul>
+
+<div class="exam-tip">&ldquo;State two vulnerabilities&hellip;&rdquo; questions want <em>specific</em> weaknesses, not threats. &ldquo;Weak passwords&rdquo; or &ldquo;unpatched OS&rdquo; is a vulnerability; &ldquo;malware&rdquo; is a threat. A threat-and-vulnerability pair is the heart of many mark schemes: <em>a brute-force attack (threat) succeeds because the user chose a weak password (vulnerability)</em>.</div>
+
+<h2>3. Penetration testing</h2>
+
+<div class="definition">
+    <strong>Penetration testing</strong> means attacking a system <strong>with permission</strong> to find its weaknesses before criminals do.
+</div>
+
+<ol>
+    <li>The owner agrees what may be tested.</li>
+    <li>The testers try to break in, using the same tools as real attackers.</li>
+    <li>They write a report listing each weakness and how serious it is.</li>
+    <li>The owner fixes the problems, and the system is tested again.</li>
+</ol>
+
+<p>The testers may start with no information, like an outsider, or with a user's login, like a dishonest member of staff.</p>
+
+<h2>4. Ethical hacking</h2>
+
+<div class="definition">
+    An <strong>ethical hacker</strong> looks for weaknesses with the owner's <strong>permission</strong> and reports them so that they can be fixed.
+</div>
+
+<table>
+    <tr><th></th><th>Criminal hacker</th><th>Ethical hacker</th></tr>
+    <tr><td>Permission</td><td>No</td><td>Yes, usually in writing</td></tr>
+    <tr><td>Aim</td><td>To steal, damage or make money</td><td>To make the system safer</td></tr>
+    <tr><td>What they do with a weakness</td><td>Use it or sell it</td><td>Report it to the owner</td></tr>
+    <tr><td>Law</td><td>Breaks the Computer Misuse Act 1990</td><td>Legal, if they stay within what was agreed</td></tr>
+</table>
+
+<p>Many companies pay rewards to people who report weaknesses.</p>
+
+<div class="exam-tip">The word that earns the mark is <strong>permission</strong>. Without it, the same actions are a crime.</div>
+
+<h2>5. Access control</h2>
+
+<div class="definition">
+    <strong>Access control</strong> decides who can use a system, and what each person can do.
+</div>
+
+<ul>
+    <li><strong>Authentication</strong> checks who the user is, with a password, fingerprint or code sent to a phone.</li>
+    <li><strong>Permissions</strong> decide what they can do: no access, read only, or read and write.</li>
+    <li>Give people only what they need for their job. A receptionist may see appointments but not medical notes.</li>
+</ul>
+
+<p>If an account is stolen, the attacker can only reach what that account can reach.</p>
+
+<h2>6. Prevention Methods</h2>
+
+<p>Effective security uses <strong>defence in depth</strong> &mdash; multiple overlapping layers of protection so that if one layer fails, others still provide security. No single measure is sufficient alone.</p>
+
+<table>
+    <tr><th>Prevention</th><th>What It Protects Against</th><th>How It Works</th></tr>
+    <tr><td><strong>Penetration testing</strong></td><td>All vulnerabilities (finds them before attackers do)</td><td>Authorised <strong>ethical hackers</strong> (also called white-hat hackers), with written permission, attempt to break into systems using the same techniques as malicious hackers. They systematically probe for vulnerabilities in networks, applications, and configurations. Findings are documented in a detailed report with recommendations for fixing each weakness. Should be conducted regularly (at least annually and after major system changes). The key distinction from malicious hacking is <strong>authorisation</strong> &mdash; penetration testers have written permission.</td></tr>
+    <tr><td><strong>Anti-malware software</strong></td><td>Malware infections (viruses, worms, trojans, ransomware, spyware)</td><td>Uses two main detection methods: <strong>Signature detection</strong> &mdash; compares files against a database of known malware patterns (signatures). Effective against known threats but cannot detect brand-new (zero-day) malware. <strong>Heuristic/behavioural analysis</strong> &mdash; monitors program behaviour for suspicious patterns (e.g., a program trying to modify system files, encrypt many files rapidly, or send data to unknown servers). Can detect unknown malware but may produce false positives. <strong>Must be kept updated</strong> &mdash; hundreds of thousands of new malware variants are created daily. Provides real-time protection (scanning files as they are opened/downloaded) and scheduled full-system scans.</td></tr>
+    <tr><td><strong>Firewall</strong></td><td>Unauthorised network connections and intrusions</td><td>Monitors all incoming and outgoing network traffic and <strong>allows or blocks</strong> connections based on predefined security rules. Rules filter by IP address, port number, protocol, and direction. Can be <strong>hardware</strong> (standalone device at the network boundary, protecting all devices behind it) or <strong>software</strong> (running on individual computers, protecting just that machine). A firewall does NOT scan file contents for malware &mdash; that is the anti-malware's job. Think of a firewall as a security guard at the door checking ID, while anti-malware is like a detective searching for hidden weapons inside.</td></tr>
+    <tr><td><strong>User access levels</strong></td><td>Damage from compromised accounts; insider threats; accidental damage</td><td>The <strong>principle of least privilege</strong>: each user is given the minimum access rights needed to do their job and no more. An office worker does not need administrator access to the server. If their account is compromised, damage is limited to what that account can access. Common levels: <strong>Administrator</strong> (full control), <strong>Standard user</strong> (run programs, access own files), <strong>Guest</strong> (very limited, read-only). This limits the "blast radius" of any security incident.</td></tr>
+    <tr><td><strong>Strong passwords</strong></td><td>Brute-force attacks, dictionary attacks, guessing</td><td>Passwords should be: <strong>Long</strong> (12+ characters &mdash; length matters most); <strong>Complex</strong> (mix of uppercase, lowercase, digits, symbols); <strong>Unique</strong> (different for every account &mdash; a breach at one site should not compromise all accounts); <strong>Not predictable</strong> (no names, birthdays, dictionary words, or common patterns like "Password1!"). Use a <strong>password manager</strong> to generate and store unique passwords. Enforce password policies: minimum length, complexity requirements, account lockout after failed attempts.</td></tr>
+    <tr><td><strong>Encryption</strong></td><td>Data interception and theft (both in transit and at rest)</td><td>Converts readable <strong>plaintext</strong> into unreadable <strong>ciphertext</strong> using a cryptographic algorithm and a key. Only someone with the correct decryption key can convert it back to plaintext. Protects data <strong>in transit</strong> (HTTPS/TLS encrypts web traffic; VPNs encrypt all network traffic) and <strong>at rest</strong> (full-disk encryption like BitLocker; encrypted databases). Even if data is intercepted or stolen, it is useless without the decryption key. The strength of encryption depends on the key length &mdash; modern AES-256 encryption is considered unbreakable with current technology.</td></tr>
+    <tr><td><strong>Physical security</strong></td><td>Unauthorised physical access to hardware</td><td>Locked server rooms with key card/PIN access; CCTV surveillance; biometric locks (fingerprint, retina scan); cable locks for laptops; visitor sign-in logs and escorts; security guards; locked cabinets for backup media. Physical security is often overlooked but critical &mdash; if an attacker can physically access a server, they can bypass almost all software security measures (e.g., by removing the hard drive, booting from a USB drive, or installing a hardware keylogger).</td></tr>
+    <tr><td><strong>Two-factor authentication (2FA)</strong></td><td>Account compromise even when password is stolen</td><td>Requires <strong>two different categories</strong> of evidence to log in: (1) Something you <strong>know</strong> (password or PIN), (2) Something you <strong>have</strong> (phone for SMS code, authenticator app, security key), or (3) Something you <strong>are</strong> (fingerprint, face recognition, retina scan). Even if an attacker steals the password, they cannot log in without the second factor. Authenticator apps (e.g., Google Authenticator) are more secure than SMS codes (which can be intercepted via SIM swapping).</td></tr>
+    <tr><td><strong>Input sanitisation / validation</strong></td><td>SQL injection, cross-site scripting (XSS), and other injection attacks</td><td>All user input is checked, validated, and <strong>sanitised</strong> before being processed. Special characters that could be interpreted as code (single quotes, angle brackets, semicolons) are either escaped (treated as literal text) or stripped out. The golden rule: <strong>never trust user input</strong>. Use parameterised queries for database operations. Validate data type, length, range, and format before processing.</td></tr>
+    <tr><td><strong>Network policies</strong></td><td>Various threats; accidental exposure</td><td>Acceptable use policies define what users may and may not do on the network. Includes: no personal devices (or BYOD restrictions), mandatory software updates, regular password changes, not sharing passwords, reporting suspicious emails, not installing unauthorised software. Training users is crucial because many attacks exploit human error.</td></tr>
+    <tr><td><strong>Software updates / patching</strong></td><td>Known vulnerabilities exploited by malware and hackers</td><td>Software vendors regularly release security patches that fix discovered vulnerabilities. Unpatched systems are vulnerable to attacks that exploit these known weaknesses. Automatic updates should be enabled where possible. The WannaCry ransomware attack in 2017 primarily affected systems that had not applied a Microsoft patch released two months earlier.</td></tr>
+</table>
+
+<h2>7. Physical security</h2>
+
+<p>A firewall cannot stop someone from walking out with the server.</p>
+
+<ul>
+    <li><strong>Locks and key cards</strong> on server rooms</li>
+    <li><strong>Cameras</strong> and <strong>alarms</strong></li>
+    <li><strong>Security guards</strong> and visitor passes</li>
+    <li>Laptops locked to desks or kept in safes</li>
+</ul>
+
+<h2>8. Firewalls</h2>
+
+<div class="definition">
+    A <strong>firewall</strong> checks the data that enters and leaves a network and blocks anything that breaks its rules.
+</div>
+
+<ul>
+    <li>It can block certain addresses, programs or websites.</li>
+    <li>It can be hardware, software or both.</li>
+    <li>It does <strong>not</strong> stop a user who opens a harmful attachment, or someone with a stolen password.</li>
+</ul>
+
+<h2>9. Putting it together</h2>
+
+<table>
+    <tr><th>Threat</th><th>Best defence</th></tr>
+    <tr><td>Someone guesses a password</td><td>Strong passwords, limited attempts</td></tr>
+    <tr><td>A stranger walks into the office</td><td>Physical security</td></tr>
+    <tr><td>An attack from the internet</td><td>Firewall</td></tr>
+    <tr><td>A member of staff looks at private files</td><td>Access control</td></tr>
+    <tr><td>A weakness that nobody knows about</td><td>Penetration testing</td></tr>
+</table>
+
+<div class="exam-tip">In a long answer, explain why several methods are needed together. Each one leaves a gap that another one fills.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you describe what a penetration tester does, in four steps?</li>
+    <li>Can you give three examples of physical security?</li>
+    <li>Can you say what a firewall cannot stop?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 3.3 — Programming Languages</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.3 Programming Languages</h1>
+<p class="spec-ref">Edexcel GCSE Computer Science (1CP2) &mdash; Paper 1: Principles of Computer Science</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know the difference between low-level and high-level languages, and how compilers and interpreters turn programs into machine code.</p>
+
+<h2>1. Levels of Programming Language</h2>
+
+<p>Programming languages exist at different <strong>levels of abstraction</strong> from the hardware. The "level" refers to how close the language is to the underlying machine &mdash; not how difficult it is. Higher-level languages abstract away hardware details, making programming easier but giving less direct control. Lower-level languages provide direct hardware access but require much more detailed knowledge.</p>
+
+
+<svg viewBox="0 0 600 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:600px;margin:20px auto;display:block;">
+  <text x="300" y="20" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e40af">Programming Language Levels</text>
+  
+  <rect x="50" y="35" width="500" height="45" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="300" y="55" text-anchor="middle" font-size="12" font-weight="bold" fill="#166534">High-Level Languages</text>
+  <text x="300" y="72" text-anchor="middle" font-size="10" fill="#374151">Python, Java, C#, JavaScript — English-like, portable, abstracted</text>
+  <rect x="50" y="90" width="500" height="45" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="300" y="110" text-anchor="middle" font-size="12" font-weight="bold" fill="#92400e">Assembly Language (Low-Level)</text>
+  <text x="300" y="127" text-anchor="middle" font-size="10" fill="#374151">MOV, ADD, LDR — mnemonics, processor-specific, 1:1 mapping</text>
+  <rect x="50" y="145" width="500" height="45" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="300" y="165" text-anchor="middle" font-size="12" font-weight="bold" fill="#991b1b">Machine Code (Lowest Level)</text>
+  <text x="300" y="182" text-anchor="middle" font-size="10" fill="#374151">01001000 10000001 — binary, directly executed by CPU, no translation</text>
+  
+  <text x="30" y="55" text-anchor="end" font-size="10" fill="#16a34a">Easier</text>
+  <text x="30" y="168" text-anchor="end" font-size="10" fill="#dc2626">Harder</text>
+</svg>
+
+<h3>Machine Code</h3>
+<p>Machine code is the <strong>lowest level</strong> of programming language. It consists of binary instructions (patterns of 0s and 1s) that are executed <strong>directly</strong> by the CPU without any translation. Each instruction specifies a precise operation for a specific processor architecture.</p>
+<pre>
+Example machine code (simplified):
+  01001000 10000001    — might mean "load value from address 129"
+  00110001 00000101    — might mean "add 5 to the accumulator"
+
+Each processor family (x86, ARM, RISC-V) has its own unique machine
+code format. Code written for one processor will NOT work on another.
+</pre>
+<ul>
+    <li><strong>Advantages:</strong> Fastest possible execution (no translation overhead); smallest code size; complete and direct control over hardware.</li>
+    <li><strong>Disadvantages:</strong> Extremely difficult to read, write, understand, and debug; processor-specific (code for Intel x86 will not run on ARM); very error-prone; impractical for any program of significant size.</li>
+</ul>
+
+<h3>Assembly Language</h3>
+<p>Assembly language is a <strong>low-level</strong> language that uses human-readable <strong>mnemonics</strong> (short abbreviations) instead of binary. Each mnemonic maps to exactly <strong>one</strong> machine code instruction &mdash; this is called a <strong>one-to-one correspondence</strong>. Assembly code is translated into machine code by a program called an <strong>assembler</strong>.</p>
+<pre>
+Example assembly code:
+  LDR R0, 200     ; Load value from memory address 200 into register R0
+  ADD R0, R0, #5  ; Add 5 to the value in R0
+  STR R0, 200     ; Store the result back to memory address 200
+  MOV R1, #0      ; Set register R1 to 0
+  CMP R0, R1      ; Compare R0 with R1
+  BEQ done        ; If equal, branch (jump) to label "done"
+
+; This is much more readable than:
+; 01001000 11001000 00000101 01100000 ...
+</pre>
+<ul>
+    <li><strong>Advantages:</strong> More readable than machine code while still providing direct hardware control; can access specific registers, memory addresses, and hardware features; essential for device drivers, OS kernels, embedded systems firmware, and performance-critical code.</li>
+    <li><strong>Disadvantages:</strong> Still processor-specific (not portable between different architectures); time-consuming to write complex programs; requires detailed knowledge of the processor's instruction set and architecture; difficult to maintain large codebases.</li>
+</ul>
+
+<h3>High-Level Languages</h3>
+<p>High-level languages use <strong>English-like syntax</strong> with abstractions (variables, loops, functions, objects, data structures) that hide hardware details. One high-level statement typically translates to <strong>many</strong> machine code instructions. Must be translated by a <strong>compiler</strong> or <strong>interpreter</strong> before execution.</p>
+<pre>
+# Python — high-level language:
+total = 0
+for i in range(10):
+    total += i
+print(f"Total is {total}")
+
+// This simple 4-line program might translate into 50+ machine
+// code instructions, handling loop counters, memory allocation,
+// string formatting, and system calls for output.
+</pre>
+<ul>
+    <li><strong>Advantages:</strong> Much easier to read, write, learn, and debug; <strong>portable</strong> (same source code runs on different processor architectures after recompilation/reinterpretation); large standard libraries save development time; faster development cycle; easier to maintain.</li>
+    <li><strong>Disadvantages:</strong> Slightly slower execution than machine code (translation adds overhead); less direct control over hardware; requires a translator (compiler/interpreter) to be available for the target platform.</li>
+</ul>
+
+<h3>Comparison Table</h3>
+<table>
+    <tr><th>Feature</th><th>Machine Code</th><th>Assembly</th><th>High-Level</th></tr>
+    <tr><td>Readability</td><td>Unreadable to humans</td><td>Difficult but possible</td><td>Easy (English-like)</td></tr>
+    <tr><td>Portability</td><td>None (processor-specific)</td><td>None (processor-specific)</td><td>High (recompile for each platform)</td></tr>
+    <tr><td>Execution speed</td><td>Fastest (direct execution)</td><td>Very fast (minimal translation)</td><td>Slower (translation overhead)</td></tr>
+    <tr><td>Hardware control</td><td>Complete</td><td>Complete</td><td>Limited (abstracted away)</td></tr>
+    <tr><td>Development speed</td><td>Extremely slow</td><td>Slow</td><td>Fast</td></tr>
+    <tr><td>Translator needed</td><td>None</td><td>Assembler</td><td>Compiler or interpreter</td></tr>
+    <tr><td>1 statement =</td><td>1 instruction</td><td>1 instruction</td><td>Many instructions</td></tr>
+</table>
+
+<p><strong>Why low-level languages still matter:</strong> Some tasks require direct hardware control that high-level languages cannot provide. These include: writing device drivers (communicating directly with hardware devices); operating system kernels (managing CPU, memory, and I/O at the hardware level); embedded system firmware (programming microcontrollers with limited resources); real-time systems (guaranteed response times); performance-critical code (game physics engines, video encoding, cryptographic algorithms); reverse engineering and security research.</p>
+
+<div class="exam-tip">The key distinction: assembly language has a <strong>one-to-one correspondence</strong> with machine code (one mnemonic = one instruction). High-level languages have a <strong>one-to-many relationship</strong> (one statement = many instructions). Assembly is translated by an <strong>assembler</strong>; high-level languages are translated by a <strong>compiler</strong> or <strong>interpreter</strong>. Always use these precise terms.</div>
+
+<h2>2. Low-level and high-level compared</h2>
+
+<table>
+    <tr><th></th><th>Low-level</th><th>High-level</th></tr>
+    <tr><td>Examples</td><td>Machine code, assembly language</td><td>Python, Java, C++</td></tr>
+    <tr><td>Looks like</td><td>Binary, or short codes such as <code>LDA 25</code></td><td>English words such as <code>while</code> and <code>print</code></td></tr>
+    <tr><td>Works on</td><td>One type of processor</td><td>Many types, once translated</td></tr>
+    <tr><td>Lines needed</td><td>One line for each machine instruction</td><td>One line can do the work of many instructions</td></tr>
+    <tr><td>Control of hardware</td><td>Direct</td><td>Limited</td></tr>
+    <tr><td>Used for</td><td>Device drivers, embedded systems, code that must be very fast or small</td><td>Apps, games, websites, most other programs</td></tr>
+</table>
+
+<div class="exam-tip">For "characteristics of assembly language", say that it uses mnemonics, that one line matches one machine code instruction, and that it is written for one type of processor.</div>
+
+<h2>3. Why programs must be translated</h2>
+
+<div class="definition">
+    A processor can only carry out <strong>machine code</strong>. <strong>Source code</strong>, the program as it was written, has to be translated first.
+</div>
+
+<h2>4. Translators</h2>
+
+<div class="definition">
+    A <strong>translator</strong> converts source code written by a programmer into machine code that the CPU can execute. The CPU can only execute machine code &mdash; it cannot directly understand Python, Java, or assembly. There are three types of translator: assemblers, compilers, and interpreters.
+</div>
+
+<table>
+    <tr><th>Translator</th><th>Input</th><th>How It Works</th><th>Output</th></tr>
+    <tr><td><strong>Assembler</strong></td><td>Assembly language</td><td>Converts each assembly mnemonic to its corresponding machine code instruction. <strong>One-to-one</strong> translation. Specific to one processor architecture (an x86 assembler cannot assemble ARM code).</td><td>Machine code (object code) for a specific processor</td></tr>
+    <tr><td><strong>Compiler</strong></td><td>High-level language source code</td><td>Translates the <strong>entire source code at once</strong> before any of it is executed. Performs multiple passes: lexical analysis (tokenising), syntax checking (parsing), semantic analysis, optimisation, and code generation. Produces a standalone <strong>executable file</strong>.</td><td>Executable file (.exe, binary) that can run independently without the compiler</td></tr>
+    <tr><td><strong>Interpreter</strong></td><td>High-level language source code</td><td>Translates and executes <strong>one line (or statement) at a time</strong>. Reads a line, translates it to machine code, executes it, then moves to the next line. No separate executable is produced. The source code must be re-translated every time the program runs.</td><td>No permanent output file &mdash; code is executed directly, line by line</td></tr>
+</table>
+
+<h3>Compiler vs Interpreter &mdash; Detailed Comparison</h3>
+<table>
+    <tr><th>Feature</th><th>Compiler</th><th>Interpreter</th></tr>
+    <tr><td><strong>Translation</strong></td><td>Entire program translated before any of it runs. Must compile successfully before execution begins.</td><td>One line/statement at a time, during execution. Translation and execution are interleaved.</td></tr>
+    <tr><td><strong>Execution speed</strong></td><td><strong>Fast</strong> &mdash; the compiled executable runs directly as machine code. No translation at runtime.</td><td><strong>Slower</strong> &mdash; must re-translate the code every single time it runs. The translation happens alongside execution.</td></tr>
+    <tr><td><strong>Error reporting</strong></td><td>Lists <strong>all errors</strong> found during compilation. Can be overwhelming but gives a comprehensive picture. The program will not run until ALL syntax errors are fixed.</td><td>Stops at the <strong>first error</strong> encountered. Useful for fixing one error at a time. Lines after the error are never reached in that run.</td></tr>
+    <tr><td><strong>Distribution</strong></td><td>Distribute the <strong>executable only</strong> &mdash; source code stays private. Intellectual property is protected because users cannot see how the program works internally.</td><td><strong>Source code must be distributed</strong> to run the program, since it is translated on the user's machine. Anyone can read and potentially copy the code.</td></tr>
+    <tr><td><strong>Development cycle</strong></td><td>Slower: edit code &rarr; compile (wait, possibly minutes for large projects) &rarr; fix errors &rarr; recompile &rarr; run &rarr; debug &rarr; repeat.</td><td>Faster: edit code &rarr; run immediately. See results instantly. Excellent for prototyping, experimentation, and learning.</td></tr>
+    <tr><td><strong>Portability</strong></td><td>Compiled executable is <strong>platform-specific</strong>. A Windows .exe will not run on macOS or Linux. Must recompile for each target platform.</td><td>Source code is <strong>portable</strong> &mdash; runs on any platform that has the interpreter installed. Write once, run anywhere (as long as the interpreter exists).</td></tr>
+    <tr><td><strong>Optimisation</strong></td><td>Can optimise across the <strong>entire program</strong> because it sees all the code. Techniques include: dead code removal, loop unrolling, function inlining, register allocation.</td><td>Limited optimisation. Can only see one line at a time, so it cannot make global optimisations.</td></tr>
+    <tr><td><strong>Requirement on user's machine</strong></td><td>Compiler is <strong>NOT needed</strong> on the user's machine. Only the executable is needed.</td><td>Interpreter <strong>MUST be installed</strong> on every machine that runs the program.</td></tr>
+    <tr><td><strong>Examples</strong></td><td>C, C++, Rust, Go, Swift, Java (to bytecode)</td><td>Python, JavaScript, Ruby, PHP, Perl</td></tr>
+</table>
+
+<pre>
+// The translation process visualised:
+
+COMPILER approach (e.g., C):
+  source.c  →  [COMPILER]  →  program.exe  →  [CPU executes]
+  (once)                       (runs many times, fast)
+
+INTERPRETER approach (e.g., Python):
+  script.py  →  [INTERPRETER reads line 1]  →  executes line 1
+                [INTERPRETER reads line 2]  →  executes line 2
+                [INTERPRETER reads line 3]  →  executes line 3
+                ... (every time the program runs)
+
+ASSEMBLER approach:
+  code.asm  →  [ASSEMBLER]  →  program.exe  →  [CPU executes]
+  (1:1 translation, processor-specific)
+</pre>
+
+<h2>5. Compiler and interpreter in steps</h2>
+
+<h3>A compiler</h3>
+
+<ol>
+    <li>Reads the <strong>whole</strong> source code.</li>
+    <li>Lists any errors it finds.</li>
+    <li>If there are none, makes an <strong>executable file</strong> in machine code.</li>
+    <li>The file runs on its own. The compiler is not needed again.</li>
+</ol>
+
+<h3>An interpreter</h3>
+
+<ol>
+    <li>Reads <strong>one line</strong> of source code.</li>
+    <li>Translates it and <strong>runs it straight away</strong>.</li>
+    <li>Moves to the next line.</li>
+    <li>Stops at the first line that has an error.</li>
+</ol>
+
+<p>A line inside a loop is translated again on <strong>every</strong> pass. This is the main reason why interpreted programs are slower.</p>
+
+<h2>6. Which one should you choose?</h2>
+
+<table>
+    <tr><th>Situation</th><th>Choice</th><th>Reason</th></tr>
+    <tr><td>Writing and testing a program</td><td>Interpreter</td><td>Shows an error at the line where it happens</td></tr>
+    <tr><td>Selling a finished game</td><td>Compiler</td><td>Runs faster, and customers cannot see the source code</td></tr>
+    <tr><td>Teaching beginners</td><td>Interpreter</td><td>They can try one line at a time</td></tr>
+    <tr><td>Running the same program millions of times</td><td>Compiler</td><td>It is translated only once</td></tr>
+</table>
+
+<div class="exam-tip">In a "compare" answer, make each point about <strong>both</strong>. "A compiler translates the whole program at once, <strong>but</strong> an interpreter translates one line at a time."</div>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Saying that an interpreter "makes a file". It does not. It translates and runs.</li>
+    <li>Saying that a compiler "fixes errors". It only reports them.</li>
+    <li>Saying that high-level languages "do not need translating". They always do.</li>
+    <li>Forgetting that a compiled program works only on the type of processor it was compiled for.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give two advantages of each kind of language?</li>
+    <li>Can you explain why an interpreted loop is slow?</li>
+    <li>Can you choose a translator for a school project and for a program on sale, with reasons?</li>
+</ul>
+
+</div>
+</body>
+</html>

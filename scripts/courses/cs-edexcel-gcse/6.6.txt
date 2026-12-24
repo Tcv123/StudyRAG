@@ -1,0 +1,80 @@
+g Which Python keyword starts the definition of a subprogram? || def || for || return || import
+g What does a function do that a procedure does not? || Returns a value || Takes parameters || Uses a loop || Has a name
+g What are the values passed to a subprogram called? || Arguments || Constants || Operators || Records
+g What does "import random" do? || Lets the program use the random module || Makes a random number straight away || Puts the lines of code in a random order || Copies the program into a new file
+g Which of these is a built-in Python function? || len() || calculate_tax() || show_menu() || get_name()
+g Which line calls a procedure named show_menu? || show_menu() || def show_menu(): || return show_menu || import show_menu
+g Where can a local variable be used? || Only inside the subprogram that made it || Anywhere in the whole program || Only in the first line of the program || Only inside a loop
+g Where can a global variable be read? || Anywhere in the program || Only inside one subprogram || Only in an imported module || Only before the first subprogram
+g What does random.randint(1, 6) return? || A whole number from 1 to 6 || A whole number from 1 to 5 || A decimal between 1 and 6 || The number of dice rolled
+g What does math.ceil(4.2) return? || 5 || 4 || 4.2 || 42
+g What does "return" do in a function? || Sends a value back and ends the function || Prints a value and carries on || Goes back to the first line of the function || Deletes the function's parameters
+g Which of these is a subprogram from a library module? || math.sqrt() || print() || input() || len()
+g What is a user-devised subprogram? || One that the programmer writes || One that is part of Python || One that comes with a module || One that the user types in
+a What does this print?¦def double(n):¦    return n * 2¦print(double(4) + 1) || 9 || 10 || 8 || 41
+a What does this print?¦def greet(name):¦    print("Hi " + name)¦greet("Zoe") || Hi Zoe || Hi name || greet Zoe || Nothing
+a How many parameters does this have?¦def area(width, height): || 2 || 1 || 3 || 0
+a What does math.floor(7.8) return? || 7 || 8 || 7.8 || 0.8
+a What does this print?¦def f(x):¦    x = x + 5¦    return x¦a = 1¦b = f(a)¦print(a) || 1 || 6 || 5 || x
+a A subprogram has two parameters but is called with one argument. What happens? || A runtime error || The second one becomes 0 || The first one is used twice || Nothing is wrong
+a What does time.sleep(2) do? || Pauses the program for 2 seconds || Ends the program after 2 lines || Prints the time twice || Turns off the screen for 2 minutes
+a What does turtle.forward(50) do? || Moves the turtle 50 steps in the direction it faces || Moves the turtle to the position (50, 50) || Turns the turtle by 50 degrees to the right || Draws a circle with a radius of 50
+a What does turtle.penup() do? || Lets the turtle move without drawing || Makes the turtle's line thicker || Moves the turtle up the screen || Hides the turtle from the screen
+a What does this print?¦def biggest(a, b):¦    if a > b:¦        return a¦    return b¦print(biggest(3, 9)) || 9 || 3 || 3 then 9 || True
+r What does this print?¦total = 10¦def change():¦    total = 5¦change()¦print(total) || 10 || 5 || 15 || An error message
+r A function works out a value but the main program prints None. What is missing? || A return statement || A parameter || A comment || An import line
+r A turtle repeats forward(100) and right(90) four times. What does it draw? || A square || A triangle || A circle || A straight line
+r Why are parameters better than global variables for giving data to a subprogram? || The subprogram can be reused with different data || The subprogram will always run more quickly || The data can never be changed by the program || The data is saved when the program is closed
+r Which call matches this definition?¦def cost(price, number): || cost(2.5, 4) || cost(2.5) || cost price, number || def cost(2.5, 4)
+r What angle should a turtle turn at each corner to draw a regular hexagon? || 60 degrees || 120 degrees || 90 degrees || 72 degrees
+wg 2 Give two examples of built-in Python functions. || len(); print() (accept input, int, str, round, range and so on)
+wg 1 State the keyword that sends a value back from a function. || return
+wa 3 Write a Python function called average that takes two numbers and returns their mean. || def average(a, b):; (a + b) / 2; return
+wa 4 Explain the difference between a local variable and a global variable, and why local variables are preferred. || A local variable is made inside a subprogram and exists only there; a global variable is made in the main program and can be read anywhere; a local variable cannot be changed by accident elsewhere; so subprograms can be tested and reused on their own
+wa 4 Write a Python procedure called line that takes a character and a number, and prints that character that many times on one line. || def line(char, number):; for loop with range(number); print(char, end=""); print() afterwards to finish the line¦Allow print(char * number).
+wr 6 Write a Python program for a shop that sells carpet. Use one function to work out the area of a room, a second function to work out the cost at £12.50 per square metre, and a main program that asks for the length and width and prints the cost. || First function has length and width as parameters; it returns length × width; second function has the area as a parameter; it returns area × 12.50; main program inputs the two values as floats; it calls both functions and prints the cost
+p 1 Identify A program contains this code.¦¦1  def total(a, b):¦2      answer = a + b¦3      return answer¦4  print(total(3, 8))¦¦Identify the line that calls the function. || Line 4
+p 1 State A program contains this code.¦¦def triple(n):¦    return n * 3¦print(triple(triple(2)))¦¦State the output. || 18
+p 2 Explain A program works out the price of a ticket in four different places.¦¦Explain one reason why the programmer should use a function. || The code is written only once; so a change to the price rule is made in one place / there is less code to test
+p 2 Identify A program contains this code.¦¦RATE = 0.2¦def tax(price):¦    amount = price * RATE¦    return amount¦¦Identify one global constant and one local variable. || RATE; amount (accept price)
+p 2 Write Write Python code that stores a random whole number from 10 to 99 in a variable called code. || import random; code = random.randint(10, 99)
+p 2 Explain A student says that print() is a procedure and len() is a function.¦¦Explain why the student is right. || len() returns a value that can be stored; print() carries out a task but does not return a useful value
+p 3 Write Write a Python function called is_adult that takes an age and returns True if it is 18 or over, and False if not. || def is_adult(age):; compares age >= 18; returns True or False
+p 3 Write Write a Python procedure called show_list that takes a list and prints each item on its own line. || def with one parameter; loops through the list; prints each item
+p 3 Complete This function should return the larger of two numbers.¦¦def larger(a, b):¦    if ____:¦        ____¦    else:¦        ____¦¦Complete the three gaps. || a > b; return a; return b
+p 4 Write Write Python code that uses the turtle module to draw a triangle with three equal sides of 80 steps. || import turtle; loop that runs 3 times; forward(80); a turn of 120 degrees
+p 4 Write Write a Python function called count_letter that takes a word and a letter, and returns how many times the letter is in the word. || def count_letter(word, letter):; counter set to 0; loop through word, adding 1 when the letters match; returns the counter after the loop
+p 4 Explain A team of four programmers is writing a large game.¦¦Explain two reasons why they should use subprograms. || Each programmer can write a different subprogram; so work goes on at the same time; each subprogram can be tested on its own; so errors are found and corrected more easily
+p 4 Amend This function should return the total of a list, but it returns only the first item.¦¦def add_up(items):¦    total = 0¦    for item in items:¦        total = total + item¦        return total¦¦Amend the function and explain the error. || return total is moved out of the loop; lined up with for; return ends the function; so the loop stopped after one item
+p 5 Write Write a Python function that takes a list of marks and returns the average. It must return 0 if the list is empty. || def with one parameter; checks for len(marks) == 0 and returns 0; adds up the marks in a loop; divides by len(marks); returns the average
+p 5 Write A game needs two dice to be rolled 10 times.¦¦Write a Python function that rolls two dice and returns their total. Then write a main program that calls it 10 times and prints each total. || import random; function with two calls to randint(1, 6); returns the sum; for loop that runs 10 times; prints the value returned each time
+p 6 Write Write a Python function called valid_code that takes a string and returns True only if it has 5 characters and they are all digits. Then write a main program that keeps asking until a valid code is entered. || def valid_code(code):; checks the length is 5; loops through the characters and checks each is from "0" to "9"; returns True or False; main program uses a while loop that calls the function; input is repeated inside the loop
+p 6 Write A film club charges £6 for adults and £4 for children. Orders of £30 or more get 10% off.¦¦Write a Python program with a function that takes the number of adults and children and returns the total cost, and a main program that uses it. || Function with two parameters; works out adults × 6 + children × 4; takes off 10% when the total is 30 or more; returns the total; main program inputs two integers; calls the function and prints the value returned
+p 8 Write A program stores 10 marks in a list. It needs a menu with these choices: 1 show the highest mark, 2 show the average, 3 quit.¦¦Write the program in Python. Use a subprogram for each task. || List of 10 marks; function that returns the highest; function that returns the average; procedure that prints the menu; while loop that repeats until 3 is entered; if and elif to call the right subprogram; message for a choice that is not 1, 2 or 3; data is passed as parameters
+c What is a function? ~~ A subprogram that returns a value.
+c What is a procedure? ~~ A subprogram that carries out a task but does not return a value.
+c What is a parameter? ~~ A variable in the brackets of a subprogram's definition that receives a value.
+c What is an argument? ~~ The actual value passed to a subprogram when it is called.
+c How do you define a function in Python? ~~ def name(parameters): followed by an indented block that ends with return.
+c How do you store what a function returns? ~~ answer = name(arguments)
+c What is a local variable? ~~ A variable made inside a subprogram. It can only be used there.
+c What is a global variable? ~~ A variable made in the main program. It can be read anywhere.
+c Why are local variables better than global ones? ~~ They cannot be changed by accident in another part of the program.
+c What are the three kinds of subprogram on the specification? ~~ Built-in, library and user-devised.
+c What does random.randint(a, b) return? ~~ A random whole number from a to b, with both included.
+c What does random.random() return? ~~ A random decimal from 0 up to, but not including, 1.
+c What do math.ceil() and math.floor() do? ~~ ceil rounds up and floor rounds down to a whole number.
+c What does time.sleep(n) do? ~~ Pauses the program for n seconds.
+c What does the turtle module do? ~~ Draws on the screen by moving a pen, with commands such as forward() and right().
+c Which angle do you turn to draw a regular shape with n sides? ~~ 360 ÷ n degrees at each corner.
+c Give three benefits of subprograms. ~~ Less repeated code, easier testing, and work can be shared between programmers.
+c What happens to code in a function after return? ~~ It does not run, because return ends the function.
+c When do you need an import line? ~~ When you use a library module such as random, math, time or turtle.
+c What happens if a function has no return? ~~ It gives back None.
+c Can a subprogram have no parameters? ~~ Yes. The brackets are left empty, as in def show_menu():
+c What is meant by calling a subprogram? ~~ Using its name to run it.
+c What does turtle.penup() do? ~~ Lifts the pen, so the turtle moves without drawing.
+c Where should subprograms go in a Python program? ~~ Near the top, before the main program that calls them.
+wa 4 Write Python code that uses the turtle module to draw a square with sides of 60 steps. || import turtle; loop that repeats 4 times; turtle.forward(60) inside the loop; turtle.right(90) or turtle.left(90) inside the loop
+a Which call simulates one roll of a six-sided dice? || random.randint(1, 6) || random.random(6) || math.randint(1, 6) || random.randint(0, 5)
+r Which line gives the total of two dice rolls fairly? || random.randint(1, 6) + random.randint(1, 6) || random.randint(2, 12) || random.randint(1, 6) * 2 || random.randint(1, 12)

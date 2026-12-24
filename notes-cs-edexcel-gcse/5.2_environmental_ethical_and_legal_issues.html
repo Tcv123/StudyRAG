@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 5.2 — Environmental, Ethical & Legal Issues</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>5.2 Environmental, Ethical & Legal Issues</h1>
+<p class="spec-ref">Edexcel GCSE Computer Science (1CP2) &mdash; Paper 1: Principles of Computer Science</p>
+
+<h2>What this topic covers</h2>
+
+<p>This page covers sections 5.1 and 5.2: how digital devices affect the environment, and the ethical and legal questions about personal data, artificial intelligence and intellectual property.</p>
+
+<h2>1. Environmental issues through a device's life</h2>
+
+<table>
+    <tr><th>Stage</th><th>Problem</th><th>What helps</th></tr>
+    <tr><td><strong>Manufacture</strong></td><td>Uses rare metals, water and energy. Mining damages land</td><td>Recycled materials, repairable designs</td></tr>
+    <tr><td><strong>Use</strong></td><td>Electricity for devices, networks and data centres</td><td>Low-power modes, renewable energy</td></tr>
+    <tr><td><strong>Replacement</strong></td><td>People replace working devices, so more are made</td><td>Longer support, repair, selling on</td></tr>
+    <tr><td><strong>Disposal</strong></td><td>Electronic waste can leak poisonous metals such as lead</td><td>Proper recycling, take-back schemes</td></tr>
+</table>
+
+<div class="definition">
+    The <strong>replacement cycle</strong> is how often people change their devices. The shorter it is, the more waste is made.
+</div>
+
+<div class="exam-tip">Learn the four stages. A question about "manufacture" does not want an answer about disposal.</div>
+
+<h2>2. Environmental Issues</h2>
+
+<p>Digital technology is often sold as &ldquo;clean&rdquo; &mdash; no smoke, no noise, no visible waste. In reality, the hardware has to be manufactured, powered, and eventually thrown away, and all three stages have significant environmental costs.</p>
+
+<h3>Energy Consumption of Data Centres</h3>
+
+<p>Every time you stream a film, run a web search, train an AI model, or send a message, the work is done on physical servers in large <strong>data centres</strong>. Estimates from the International Energy Agency put global data-centre electricity use at around 1&ndash;2% of total world electricity, roughly comparable to the airline industry and rising fast as AI workloads grow. A single large hyperscale data centre can draw tens of megawatts &mdash; enough to power a small town.</p>
+
+<p>Data centres also use very large volumes of <strong>water</strong> for evaporative cooling, which has become controversial in drought-prone regions. Carbon footprint depends on the local electricity mix &mdash; a data centre in Iceland (geothermal/hydro) is far cleaner than one running on coal.</p>
+
+<p>Industry responses include (a) building in cold climates that need less cooling, (b) using renewable-sourced electricity, (c) raising operating temperatures so less cooling is needed, (d) reusing waste heat (e.g. to heat local homes in Nordic countries), and (e) designing more energy-efficient chips. These help but do not eliminate the impact.</p>
+
+<h3>Manufacturing Footprint of Devices</h3>
+
+<p>Producing a smartphone, laptop or server involves mining and refining dozens of materials, manufacturing chips in extremely energy-intensive fabrication plants, and shipping components around the world. For many devices, <em>over 70% of the lifetime carbon emissions occur before the device is even switched on</em>. Keeping a phone for four years instead of two roughly halves its per-year carbon footprint.</p>
+
+<p>Manufacture also uses large amounts of water and generates toxic by-products, and the social cost can be high &mdash; long hours, low wages, and hazardous chemicals in some electronics-assembly plants.</p>
+
+<h3>Electronic Waste (E-Waste)</h3>
+
+<div class="definition">
+    <strong>E-waste</strong> is discarded electrical and electronic equipment &mdash; phones, laptops, TVs, printers, fridges, vapes, children&rsquo;s toys with batteries, and everything in between. The UN estimates the world generates around 60 million tonnes of e-waste every year, only a small fraction of which is properly recycled.
+</div>
+
+<p>E-waste is harmful because it contains:</p>
+
+<ul>
+    <li><strong>Toxic chemicals</strong> &mdash; lead in solder, mercury in older screens, cadmium in batteries, brominated flame retardants in plastics. In landfill these leach into groundwater; when burned, they enter the air.</li>
+    <li><strong>Valuable materials</strong> &mdash; gold, copper, silver, palladium, lithium, cobalt &mdash; that are lost if the device goes to landfill and must then be mined again at high environmental cost.</li>
+    <li><strong>Unfairly distributed harms</strong> &mdash; significant amounts of e-waste from Europe and North America are exported (often illegally) to informal recycling yards in parts of West Africa and South Asia, where workers including children extract metals in dangerous conditions.</li>
+</ul>
+
+<h3>Recycling and the Circular Economy</h3>
+
+<p>The &ldquo;linear&rdquo; model of technology &mdash; <em>mine &rarr; make &rarr; use &rarr; throw away</em> &mdash; is unsustainable. A <strong>circular economy</strong> aims to keep resources in use for as long as possible through re-use, repair, refurbishment and recycling:</p>
+
+
+<svg viewBox="0 0 760 460" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:760px;margin:20px auto;display:block;">
+  <text x="380" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Linear vs Circular Economy for Electronics</text>
+  <text x="380" y="40" text-anchor="middle" font-size="11" fill="#6b7280">The more loops we close, the less raw material we mine and the less e-waste ends up in landfill.</text>
+
+  
+  <g>
+    <rect x="40" y="80" width="130" height="70" rx="10" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+    <text x="105" y="108" text-anchor="middle" font-size="13" font-weight="bold" fill="#78350f">RAW MATERIALS</text>
+    <text x="105" y="126" text-anchor="middle" font-size="10" fill="#78350f">mine metals,</text>
+    <text x="105" y="140" text-anchor="middle" font-size="10" fill="#78350f">plastics, silicon</text>
+  </g>
+
+  
+  <g stroke="#1e3a5f" stroke-width="2" fill="none">
+    <line x1="170" y1="115" x2="215" y2="115"/>
+    <polygon points="215,115 209,111 209,119" fill="#1e3a5f"/>
+  </g>
+
+  
+  <g>
+    <rect x="220" y="80" width="130" height="70" rx="10" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/>
+    <text x="285" y="108" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e3a5f">MANUFACTURE</text>
+    <text x="285" y="126" text-anchor="middle" font-size="10" fill="#1e3a5f">fab chips,</text>
+    <text x="285" y="140" text-anchor="middle" font-size="10" fill="#1e3a5f">assemble devices</text>
+  </g>
+
+  
+  <g stroke="#1e3a5f" stroke-width="2" fill="none">
+    <line x1="350" y1="115" x2="395" y2="115"/>
+    <polygon points="395,115 389,111 389,119" fill="#1e3a5f"/>
+  </g>
+
+  
+  <g>
+    <rect x="400" y="80" width="130" height="70" rx="10" fill="#d1fae5" stroke="#065f46" stroke-width="2"/>
+    <text x="465" y="108" text-anchor="middle" font-size="13" font-weight="bold" fill="#065f46">USE</text>
+    <text x="465" y="126" text-anchor="middle" font-size="10" fill="#065f46">owner runs</text>
+    <text x="465" y="140" text-anchor="middle" font-size="10" fill="#065f46">the device</text>
+  </g>
+
+  
+  <g stroke="#1e3a5f" stroke-width="2" fill="none">
+    <line x1="530" y1="115" x2="575" y2="115"/>
+    <polygon points="575,115 569,111 569,119" fill="#1e3a5f"/>
+  </g>
+
+  
+  <g>
+    <rect x="580" y="80" width="140" height="70" rx="10" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+    <text x="650" y="108" text-anchor="middle" font-size="13" font-weight="bold" fill="#7f1d1d">END OF LIFE</text>
+    <text x="650" y="126" text-anchor="middle" font-size="10" fill="#7f1d1d">device no</text>
+    <text x="650" y="140" text-anchor="middle" font-size="10" fill="#7f1d1d">longer wanted</text>
+  </g>
+
+  
+  <g stroke="#b91c1c" stroke-width="2" fill="none">
+    <line x1="650" y1="155" x2="650" y2="210"/>
+    <polygon points="650,210 646,204 654,204" fill="#b91c1c"/>
+  </g>
+  <g>
+    <rect x="555" y="215" width="190" height="70" rx="10" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+    <text x="650" y="242" text-anchor="middle" font-size="13" font-weight="bold" fill="#7f1d1d">LANDFILL / DUMPING</text>
+    <text x="650" y="260" text-anchor="middle" font-size="10" fill="#7f1d1d">toxic leaching,</text>
+    <text x="650" y="274" text-anchor="middle" font-size="10" fill="#7f1d1d">lost resources</text>
+  </g>
+  <text x="650" y="302" text-anchor="middle" font-size="10" fill="#7f1d1d" font-weight="bold">(the LINEAR model)</text>
+
+  
+  
+  <path d="M 580 115 Q 650 20 465 60 L 465 75" stroke="#065f46" stroke-width="2" fill="none"/>
+  <polygon points="465,80 461,72 469,72" fill="#065f46"/>
+  <text x="540" y="22" font-size="10" fill="#065f46" font-weight="bold">REUSE (sell / give)</text>
+
+  
+  <path d="M 620 155 Q 500 260 320 160 L 310 155" stroke="#065f46" stroke-width="2" fill="none"/>
+  <polygon points="310,155 315,148 319,156" fill="#065f46"/>
+  <text x="430" y="250" font-size="10" fill="#065f46" font-weight="bold">REFURBISH (repair &amp; resell)</text>
+
+  
+  <path d="M 620 155 Q 400 400 105 180 L 105 160" stroke="#065f46" stroke-width="2" fill="none"/>
+  <polygon points="105,160 101,168 109,168" fill="#065f46"/>
+  <text x="300" y="400" font-size="10" fill="#065f46" font-weight="bold">RECYCLE (recover metals &amp; plastics)</text>
+
+  
+  <g>
+    <rect x="40" y="340" width="330" height="100" rx="8" fill="#f9fafb" stroke="#6b7280" stroke-width="1"/>
+    <text x="55" y="360" font-size="11" font-weight="bold" fill="#1e3a5f">Key (circular economy priorities)</text>
+    <text x="55" y="380" font-size="10" fill="#065f46">&#x2022; Reuse &mdash; sell or donate a working device (best)</text>
+    <text x="55" y="396" font-size="10" fill="#065f46" transform="translate(0 -6)">&#x2022; Refurbish &mdash; replace battery/screen; resell at lower cost</text>
+    <text x="55" y="412" font-size="10" fill="#065f46">&#x2022; Recycle &mdash; break down into raw materials</text>
+    <text x="55" y="428" font-size="10" fill="#7f1d1d">&#x2022; Landfill &mdash; worst outcome, avoid where possible</text>
+  </g>
+</svg>
+
+<h3>Responsible Sourcing and Conflict Minerals</h3>
+
+<p>Smartphones and laptops contain small amounts of <strong>tin, tungsten, tantalum and gold</strong> (the &ldquo;3TG&rdquo; conflict minerals), plus <strong>cobalt</strong> and <strong>lithium</strong> for batteries. A significant share of world cobalt comes from the Democratic Republic of the Congo, where some is mined by children in unsafe artisanal pits. UK and EU rules now require larger companies to audit their supply chains and report on conflict-minerals risk, and many manufacturers publish annual <em>supply-chain responsibility</em> reports. Consumer pressure &mdash; choosing brands with better track records, or demanding repair-friendly designs &mdash; reinforces this.</p>
+
+<h3>Reuse and Refurbishment</h3>
+
+<p>Reuse is nearly always better than recycling: it keeps a working device in service and avoids the energy needed to break it down and rebuild a new one. Ways to reuse and refurbish:</p>
+
+<ul>
+    <li>Sell or donate a phone or laptop you no longer use (after wiping the data).</li>
+    <li>Buy refurbished devices instead of new ones &mdash; often fraction of the price and with a warranty.</li>
+    <li>Replace batteries and screens rather than whole devices; support &ldquo;right to repair&rdquo; legislation that makes spare parts available.</li>
+    <li>Return devices to the manufacturer through trade-in or take-back schemes.</li>
+    <li>For organisations: keep laptops in service for 4&ndash;6 years where practical, wipe and redeploy rather than scrap.</li>
+</ul>
+
+<div class="case-study"><strong>Right to repair in the UK (2021 onwards).</strong> New regulations require some manufacturers of large appliances to supply spare parts and repair information for up to 10 years. Campaigners and MPs continue to push for similar rules for smartphones and laptops. The driver is the environmental argument: if a fridge, washing machine or phone can be repaired instead of replaced, both raw-material extraction and e-waste fall, and consumers save money. Opponents point to the cost of stocking parts and to intellectual-property concerns, illustrating how environmental issues intersect with legal and commercial ones.</div>
+
+<h2>3. Personal data</h2>
+
+<div class="definition">
+    <strong>Personal data</strong> is any information that can identify a living person, such as a name, address, photo or location.
+</div>
+
+<ul>
+    <li><strong>Privacy:</strong> people should be able to decide who knows what about them.</li>
+    <li><strong>Ownership:</strong> who owns the photos and posts that you upload? Often the terms let the company use them.</li>
+    <li><strong>Consent:</strong> companies must ask clearly before they collect data. A long page of terms that nobody reads is poor consent.</li>
+    <li><strong>Misuse:</strong> data can be sold, stolen or used to influence people.</li>
+</ul>
+
+<h3>Data Protection Act 2018 / UK-GDPR</h3>
+
+<div class="definition">
+    The <strong>Data Protection Act 2018</strong> is the UK law that controls how <em>personal data</em> (any information that can identify a living person) is collected, stored, used and shared. It implements the UK version of the EU General Data Protection Regulation (UK-GDPR). The regulator is the <strong>Information Commissioner&rsquo;s Office (ICO)</strong>, which can issue fines of up to &pound;17.5 million or 4% of global annual turnover, whichever is greater.
+</div>
+
+<p>The Act applies to any organisation that handles personal data of people in the UK, whether a multinational company, a local council, a school, or a small club. Personal data includes names, addresses, photos, IP addresses, location data, cookies linked to an account, and anything that can be combined with other information to identify a person.</p>
+
+<h4>The Six (sometimes listed as seven) Data Protection Principles</h4>
+
+<p>Every organisation handling personal data must comply with these principles. Remember them for the exam &mdash; a favourite question is &ldquo;State the principle being broken in the following scenario.&rdquo;</p>
+
+<table>
+    <tr><th>Principle</th><th>What it means</th><th>Example of breach</th></tr>
+    <tr><td>Lawful, fair and transparent</td><td>Data must be collected with a valid legal basis, in a fair way, and people must be told what is happening</td><td>A website silently records your location without any notice or consent</td></tr>
+    <tr><td>Purpose limitation</td><td>Data is collected for a specified, explicit purpose and not reused for a different one</td><td>Email addresses collected for order confirmations are sold to a marketing list</td></tr>
+    <tr><td>Data minimisation</td><td>Only the data that is actually needed is collected</td><td>A fitness app demands your full address and date of birth to track a run</td></tr>
+    <tr><td>Accuracy</td><td>Data must be accurate and kept up to date; errors must be corrected or erased</td><td>A credit-reference agency keeps reporting a debt that has already been paid off</td></tr>
+    <tr><td>Storage limitation</td><td>Data is kept no longer than is necessary for the purpose</td><td>A shop still holds card details of customers who bought something 15 years ago and asked to leave</td></tr>
+    <tr><td>Integrity and confidentiality (security)</td><td>Data is protected against unauthorised access, loss and damage</td><td>A laptop with unencrypted patient records is left on a train</td></tr>
+    <tr><td>Accountability</td><td>The organisation must be able to demonstrate how it complies with the other principles (records, policies, training)</td><td>When the ICO asks, the company has no record of what data it holds or why</td></tr>
+</table>
+
+<h4>Rights of the Data Subject</h4>
+
+<p>The Act gives the individual (the &ldquo;data subject&rdquo;) a set of rights that the organisation (the &ldquo;data controller&rdquo;) must honour, usually within one month and usually for free.</p>
+
+<ul>
+    <li><strong>Right of access</strong> &mdash; to ask what data an organisation holds about you and receive a copy (a &ldquo;subject access request&rdquo;).</li>
+    <li><strong>Right to rectification</strong> &mdash; to have inaccurate data corrected and incomplete data completed.</li>
+    <li><strong>Right to erasure (&ldquo;right to be forgotten&rdquo;)</strong> &mdash; to have data deleted where there is no good reason to keep it.</li>
+    <li><strong>Right to restrict processing</strong> &mdash; to freeze use of your data while you contest it.</li>
+    <li><strong>Right to data portability</strong> &mdash; to receive your data in a common format so you can move it to another service.</li>
+    <li><strong>Right to object</strong> &mdash; to direct marketing, and in some cases to other processing based on legitimate interests.</li>
+    <li><strong>Rights about automated decision-making and profiling</strong> &mdash; not to be subject to a purely automated decision with a legal or similarly significant effect, without human review.</li>
+</ul>
+
+
+<svg viewBox="0 0 760 480" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:760px;margin:20px auto;display:block;">
+  <text x="380" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Data Lifecycle &mdash; Where the DPA 2018 Principles Apply</text>
+  <text x="380" y="40" text-anchor="middle" font-size="11" fill="#6b7280">Every stage has legal duties under the Data Protection Act 2018 / UK-GDPR.</text>
+
+  
+  <g>
+    <rect x="30" y="80" width="130" height="70" rx="10" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/>
+    <text x="95" y="108" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e3a5f">1. COLLECT</text>
+    <text x="95" y="126" text-anchor="middle" font-size="10" fill="#1e3a5f">forms, cookies,</text>
+    <text x="95" y="140" text-anchor="middle" font-size="10" fill="#1e3a5f">sensors, sign-up</text>
+  </g>
+  <text x="95" y="175" text-anchor="middle" font-size="10" fill="#065f46" font-weight="bold">Lawful, fair &amp;</text>
+  <text x="95" y="188" text-anchor="middle" font-size="10" fill="#065f46" font-weight="bold">transparent</text>
+  <text x="95" y="202" text-anchor="middle" font-size="10" fill="#065f46" font-weight="bold">+ Data minimisation</text>
+
+  
+  <g stroke="#1e3a5f" stroke-width="2" fill="none">
+    <line x1="160" y1="115" x2="205" y2="115"/>
+    <polygon points="205,115 199,111 199,119" fill="#1e3a5f"/>
+  </g>
+
+  
+  <g>
+    <rect x="210" y="80" width="130" height="70" rx="10" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/>
+    <text x="275" y="108" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e3a5f">2. PROCESS</text>
+    <text x="275" y="126" text-anchor="middle" font-size="10" fill="#1e3a5f">analyse, decide,</text>
+    <text x="275" y="140" text-anchor="middle" font-size="10" fill="#1e3a5f">personalise</text>
+  </g>
+  <text x="275" y="175" text-anchor="middle" font-size="10" fill="#065f46" font-weight="bold">Purpose limitation</text>
+  <text x="275" y="188" text-anchor="middle" font-size="10" fill="#065f46" font-weight="bold">+ Accuracy</text>
+
+  
+  <g stroke="#1e3a5f" stroke-width="2" fill="none">
+    <line x1="340" y1="115" x2="385" y2="115"/>
+    <polygon points="385,115 379,111 379,119" fill="#1e3a5f"/>
+  </g>
+
+  
+  <g>
+    <rect x="390" y="80" width="130" height="70" rx="10" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/>
+    <text x="455" y="108" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e3a5f">3. STORE</text>
+    <text x="455" y="126" text-anchor="middle" font-size="10" fill="#1e3a5f">databases,</text>
+    <text x="455" y="140" text-anchor="middle" font-size="10" fill="#1e3a5f">backups, cloud</text>
+  </g>
+  <text x="455" y="175" text-anchor="middle" font-size="10" fill="#065f46" font-weight="bold">Integrity &amp;</text>
+  <text x="455" y="188" text-anchor="middle" font-size="10" fill="#065f46" font-weight="bold">confidentiality</text>
+  <text x="455" y="202" text-anchor="middle" font-size="10" fill="#065f46" font-weight="bold">+ Storage limitation</text>
+
+  
+  <g stroke="#1e3a5f" stroke-width="2" fill="none">
+    <line x1="520" y1="115" x2="565" y2="115"/>
+    <polygon points="565,115 559,111 559,119" fill="#1e3a5f"/>
+  </g>
+
+  
+  <g>
+    <rect x="570" y="80" width="160" height="70" rx="10" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/>
+    <text x="650" y="108" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e3a5f">4. SHARE</text>
+    <text x="650" y="126" text-anchor="middle" font-size="10" fill="#1e3a5f">partners, processors,</text>
+    <text x="650" y="140" text-anchor="middle" font-size="10" fill="#1e3a5f">third countries</text>
+  </g>
+  <text x="650" y="175" text-anchor="middle" font-size="10" fill="#065f46" font-weight="bold">Lawful basis for sharing</text>
+  <text x="650" y="188" text-anchor="middle" font-size="10" fill="#065f46" font-weight="bold">+ Transfer safeguards</text>
+
+  
+  <g stroke="#1e3a5f" stroke-width="2" fill="none">
+    <line x1="650" y1="215" x2="650" y2="260"/>
+    <polygon points="650,260 646,254 654,254" fill="#1e3a5f"/>
+  </g>
+
+  
+  <g>
+    <rect x="545" y="265" width="200" height="70" rx="10" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+    <text x="645" y="293" text-anchor="middle" font-size="13" font-weight="bold" fill="#7f1d1d">5. DELETE / ARCHIVE</text>
+    <text x="645" y="311" text-anchor="middle" font-size="10" fill="#7f1d1d">secure erase when</text>
+    <text x="645" y="325" text-anchor="middle" font-size="10" fill="#7f1d1d">no longer needed</text>
+  </g>
+  <text x="645" y="357" text-anchor="middle" font-size="10" fill="#065f46" font-weight="bold">Storage limitation</text>
+  <text x="645" y="370" text-anchor="middle" font-size="10" fill="#065f46" font-weight="bold">+ Right to erasure</text>
+
+  
+  <rect x="30" y="395" width="700" height="65" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="380" y="418" text-anchor="middle" font-size="13" font-weight="bold" fill="#78350f">ACCOUNTABILITY</text>
+  <text x="380" y="438" text-anchor="middle" font-size="11" fill="#78350f">Keep records, train staff, enable subject-access requests, notify the ICO of breaches within 72 hours.</text>
+  <text x="380" y="452" text-anchor="middle" font-size="10" fill="#78350f">Applies to every stage of the lifecycle above.</text>
+</svg>
+
+<div class="case-study"><strong>British Airways data breach (2018).</strong> Poor website security let attackers redirect about 400,000 customers&rsquo; card details and personal data to an attacker-controlled server. The ICO fined BA &pound;20 million under the Data Protection Act 2018 &mdash; at the time, the largest UK data-protection penalty. Key principles breached: <em>integrity and confidentiality</em> (inadequate security) and <em>accountability</em> (insufficient testing and monitoring). The case is a standard exam example of why &ldquo;it was only data&rdquo; is never an acceptable excuse.</div>
+
+<h3>Computer Misuse Act 1990</h3>
+
+<div class="definition">
+    The <strong>Computer Misuse Act 1990</strong> makes it a criminal offence to access or modify computer systems <em>without permission</em>. It was introduced after the case of <em>R v Gold &amp; Schifreen</em> in 1988, where two journalists who hacked a British Telecom computer could only be charged with forgery because no hacking law existed.
+</div>
+
+<p>The Act defines four main offences. You should be able to name and explain each one.</p>
+
+<table>
+    <tr><th>Section</th><th>Offence</th><th>Example</th><th>Maximum penalty (indictment)</th></tr>
+    <tr><td>s.1</td><td>Unauthorised access to computer material</td><td>Guessing a classmate&rsquo;s password and reading their messages</td><td>2 years&rsquo; imprisonment and/or a fine</td></tr>
+    <tr><td>s.2</td><td>Unauthorised access with intent to commit or facilitate further offences</td><td>Hacking a company network as a first step to committing fraud</td><td>5 years&rsquo; imprisonment</td></tr>
+    <tr><td>s.3</td><td>Unauthorised acts with intent to impair the operation of a computer (including modification)</td><td>Writing and releasing a virus; launching a DDoS attack</td><td>10 years&rsquo; imprisonment (life if it endangers lives)</td></tr>
+    <tr><td>s.3A</td><td>Making, supplying or obtaining articles for use in offences under s.1 or s.3</td><td>Selling a hacking tool kit or a malware-as-a-service subscription</td><td>2 years&rsquo; imprisonment</td></tr>
+</table>
+
+<p>Key points the exam likes:</p>
+
+<ul>
+    <li>The key word is <strong>unauthorised</strong>. Looking at data you <em>are</em> allowed to see is never a Computer Misuse Act offence. The Act turns on <em>permission</em>, not on the data itself.</li>
+    <li>You <em>do</em> commit the s.1 offence even if you do no damage &mdash; merely accessing the system without authority is enough.</li>
+    <li>Running a denial-of-service attack is a s.3 offence even if no data is read or altered &mdash; it impairs operation.</li>
+    <li>Writing a virus and giving it away, or running a &ldquo;stresser&rdquo; booter-for-hire service, is a s.3A offence.</li>
+</ul>
+
+<div class="case-study"><strong>WannaCry and the NHS (2017).</strong> The WannaCry ransomware worm infected about 40 NHS trusts in a weekend, cancelling thousands of appointments. The attacker, a North-Korean-linked group, committed offences that would fall under sections 1 and 3 of the Computer Misuse Act 1990 &mdash; unauthorised access and deliberate impairment. The case also illustrates how <em>one</em> attack triggers several legal frameworks at once: Computer Misuse Act (the attack itself), Data Protection Act (loss of patient data), and potentially the Health and Social Care Act (duty of care). Mark schemes reward candidates who spot this overlap.</div>
+
+<h2>4. Artificial intelligence, machine learning and robotics</h2>
+
+<div class="definition">
+    <strong>Artificial intelligence (AI)</strong> is software that does tasks which normally need human thinking. <strong>Machine learning</strong> is AI that finds patterns in data instead of following rules written by a person.
+</div>
+
+<table>
+    <tr><th>Issue</th><th>The question to ask</th><th>Example</th></tr>
+    <tr><td><strong>Accountability</strong></td><td>Who is responsible for a decision?</td><td>A bank's software refuses a loan and nobody can explain why</td></tr>
+    <tr><td><strong>Safety</strong></td><td>Can it cause harm if it goes wrong?</td><td>A factory robot does not notice a person in its way</td></tr>
+    <tr><td><strong>Algorithmic bias</strong></td><td>Does it treat groups unfairly?</td><td>A recruitment tool learns from old data that favoured men</td></tr>
+    <tr><td><strong>Legal liability</strong></td><td>Who pays when something goes wrong?</td><td>A self-driving car crashes: the owner, the maker or the programmer?</td></tr>
+</table>
+
+<h3>Where bias comes from</h3>
+
+<p>Software that learns from data copies the patterns in it. If the data leaves out some groups, or records unfair decisions made in the past, the results will be unfair too. Testing with varied data and having people check decisions both help.</p>
+
+<div class="exam-tip">For "discuss" questions, give a benefit, a risk and a judgement. For example, AI can spot cancer in scans early, but a doctor should check the result, because the software can be wrong and cannot be held responsible.</div>
+
+<h2>5. Intellectual property</h2>
+
+<div class="definition">
+    <strong>Intellectual property</strong> is something that a person has created with their mind, such as music, software, a design or an invention.
+</div>
+
+<table>
+    <tr><th>Protection</th><th>What it covers</th><th>Example</th></tr>
+    <tr><td><strong>Copyright</strong></td><td>Original work such as books, music, pictures and code. It is automatic</td><td>Copying a game and selling it breaks copyright</td></tr>
+    <tr><td><strong>Patent</strong></td><td>An invention or a new way of doing something. You must apply for it</td><td>A new type of touch screen</td></tr>
+    <tr><td><strong>Trademark</strong></td><td>A name, logo or sign that shows who made a product</td><td>A company's logo</td></tr>
+    <tr><td><strong>Licence</strong></td><td>Says what others are allowed to do with the work</td><td>The terms you accept when you install software</td></tr>
+</table>
+
+<h3>Open-source and proprietary software</h3>
+
+<table>
+    <tr><th></th><th>Open source</th><th>Proprietary</th></tr>
+    <tr><td>Source code</td><td>Anyone can see it and change it</td><td>Kept secret</td></tr>
+    <tr><td>Cost</td><td>Usually free</td><td>Usually paid for</td></tr>
+    <tr><td>Changes</td><td>You can adapt and share it</td><td>Not allowed</td></tr>
+    <tr><td>Support</td><td>From a community of users</td><td>From the company</td></tr>
+    <tr><td>Security</td><td>Many people can find and fix weaknesses, but attackers can read it too</td><td>Relies on the company</td></tr>
+</table>
+
+<div class="exam-tip">Match the protection to the thing: <strong>invention</strong> means patent, <strong>logo</strong> means trademark, <strong>written work or code</strong> means copyright.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give one environmental problem for each stage of a phone's life?</li>
+    <li>Can you name three principles of data protection law?</li>
+    <li>Can you explain who might be liable when a robot injures someone?</li>
+</ul>
+
+</div>
+</body>
+</html>

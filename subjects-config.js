@@ -39,7 +39,7 @@
     // GCSE only. AQA is Trilogy (8464), Edexcel is 1SC0, OCR A is Gateway (J250),
     // OCR B is Twenty First Century (J260).
     'Combined Science':    ['AQA', 'Edexcel', 'OCR A', 'OCR B'],
-    'Computer Science':    ['AQA', 'OCR'],
+    'Computer Science':    ['AQA', 'Edexcel', 'OCR'],
     'Physics':             ['AQA', 'Edexcel', 'OCR A', 'OCR B'],
     'Economics':           ['AQA', 'Edexcel A', 'Edexcel B', 'OCR'],
     'Geography':           ['AQA', 'Edexcel', 'Eduqas', 'OCR'],

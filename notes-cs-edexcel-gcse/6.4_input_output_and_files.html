@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 6.4 — Input, Output & Files</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>6.4 Input, Output & Files</h1>
+<p class="spec-ref">Edexcel GCSE Computer Science (1CP2) &mdash; Paper 2: Application of Computational Thinking (onscreen, in Python 3)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to take input from the user, show output, read and write CSV files, check that input is sensible, and check who the user is.</p>
+
+<h2>1. Keyboard and screen</h2>
+
+<pre>
+name = input("Name: ")
+age = int(input("Age: "))
+height = float(input("Height in metres: "))
+print("Hello", name)
+</pre>
+
+<div class="definition">
+    <code>input()</code> <strong>always gives a string</strong>. Use <code>int()</code> or <code>float()</code> before you do any arithmetic.
+</div>
+
+<table>
+    <tr><th>Code</th><th>Output</th></tr>
+    <tr><td><code>print("Score:", 20)</code></td><td>Score: 20</td></tr>
+    <tr><td><code>print("Score: " + str(20))</code></td><td>Score: 20</td></tr>
+    <tr><td><code>print("a", end="")</code></td><td>Prints a and stays on the same line</td></tr>
+    <tr><td><code>print("a", "b", sep="-")</code></td><td>a-b</td></tr>
+    <tr><td><code>print(round(3.14159, 2))</code></td><td>3.14</td></tr>
+</table>
+
+<div class="exam-tip"><code>"Score: " + 20</code> gives an error, because you cannot join a string and a number. Use a comma, or <code>str()</code>.</div>
+
+<h2>2. CSV files</h2>
+
+<div class="definition">
+    A <strong>CSV (comma separated values)</strong> file is plain text. Each line is one record, and commas separate the fields.
+</div>
+
+<pre>
+Asha,15,82
+Ben,14,67
+</pre>
+
+<h3>Opening a file</h3>
+
+<table>
+    <tr><th>Mode</th><th>What it does</th></tr>
+    <tr><td><code>"r"</code></td><td>Reads the file</td></tr>
+    <tr><td><code>"w"</code></td><td>Writes a new file. <strong>Anything already in it is lost</strong></td></tr>
+    <tr><td><code>"a"</code></td><td>Adds to the end of the file</td></tr>
+</table>
+
+<h3>Reading a file</h3>
+
+<pre>
+file = open("marks.csv", "r")
+students = []
+for line in file:
+    line = line.strip()
+    fields = line.split(",")
+    fields[2] = int(fields[2])
+    students.append(fields)
+file.close()
+</pre>
+
+<ol>
+    <li><strong>Open</strong> the file.</li>
+    <li>Take each <strong>line</strong> in turn.</li>
+    <li><code>strip()</code> removes the new-line character at the end.</li>
+    <li><code>split(",")</code> cuts the line into a list of fields.</li>
+    <li><strong>Convert</strong> the numbers. Everything read from a file is a string.</li>
+    <li><strong>Close</strong> the file.</li>
+</ol>
+
+<h3>Writing a file</h3>
+
+<pre>
+file = open("marks.csv", "w")
+for student in students:
+    line = student[0] + "," + str(student[1]) + "," + str(student[2])
+    file.write(line + "\n")
+file.close()
+</pre>
+
+<div class="exam-tip">Three slips cost the most marks: forgetting <code>"\n"</code>, forgetting <code>str()</code> for numbers, and forgetting to close the file.</div>
+
+<h2>3. Validation</h2>
+
+<div class="definition">
+    <strong>Validation</strong> checks that input is <strong>sensible</strong> before the program uses it. It cannot show that it is true.
+</div>
+
+<table>
+    <tr><th>Check</th><th>What it tests</th><th>Example condition for valid data</th></tr>
+    <tr><td><strong>Length check</strong></td><td>Number of characters</td><td><code>len(pin) == 4</code></td></tr>
+    <tr><td><strong>Presence check</strong></td><td>Something has been entered</td><td><code>name != ""</code></td></tr>
+    <tr><td><strong>Range check</strong></td><td>Between two limits</td><td><code>month &gt;= 1 and month &lt;= 12</code></td></tr>
+    <tr><td><strong>Pattern check</strong></td><td>The right layout</td><td>Two letters and then three digits</td></tr>
+</table>
+
+<h3>Asking again</h3>
+
+<pre>
+mark = int(input("Mark from 0 to 100: "))
+while mark &lt; 0 or mark &gt; 100:
+    print("Please enter a number from 0 to 100")
+    mark = int(input("Mark from 0 to 100: "))
+</pre>
+
+<div class="exam-tip">The loop runs while the data is <strong>wrong</strong>, so use <code>or</code>. No number is both below 0 and above 100, so <code>and</code> would never be true.</div>
+
+<h3>A pattern check</h3>
+
+<p>A code must be two capital letters followed by three digits, such as <code>AB123</code>.</p>
+
+<pre>
+def valid_code(code):
+    if len(code) != 5:
+        return False
+    for letter in code[0:2]:
+        if letter &lt; "A" or letter &gt; "Z":
+            return False
+    for digit in code[2:5]:
+        if digit &lt; "0" or digit &gt; "9":
+            return False
+    return True
+</pre>
+
+<p>Check the length <strong>first</strong>. If the code were too short, there would be nothing to test at positions 2 to 4.</p>
+
+<h2>4. Authentication</h2>
+
+<div class="definition">
+    <strong>Authentication</strong> checks that users are who they say they are, usually with an ID and a password that are looked up in stored data.
+</div>
+
+<pre>
+users = [["asha", "green42"], ["ben", "tiger7"]]
+
+attempts = 0
+logged_in = False
+while attempts &lt; 3 and not logged_in:
+    username = input("Username: ")
+    password = input("Password: ")
+    for user in users:
+        if user[0] == username and user[1] == password:
+            logged_in = True
+    attempts = attempts + 1
+
+if logged_in:
+    print("Welcome")
+else:
+    print("Account locked")
+</pre>
+
+<ul>
+    <li>The <strong>lookup</strong> compares the input with each stored record.</li>
+    <li>Three attempts stop someone from guessing for ever.</li>
+    <li>The program does not say which part was wrong, because that would help an attacker.</li>
+</ul>
+
+<table>
+    <tr><th></th><th>Validation</th><th>Authentication</th></tr>
+    <tr><td>Question it answers</td><td>Is this data sensible?</td><td>Is this the right person?</td></tr>
+    <tr><td>Example</td><td>Age is from 0 to 120</td><td>Username and password match a stored record</td></tr>
+</table>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you write the six steps for reading a CSV file?</li>
+    <li>Can you write a loop that repeats until a number from 1 to 6 is entered?</li>
+    <li>Can you explain the difference between modes <code>"w"</code> and <code>"a"</code>?</li>
+</ul>
+
+</div>
+</body>
+</html>

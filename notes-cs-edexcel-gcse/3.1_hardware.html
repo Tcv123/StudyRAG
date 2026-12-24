@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 3.1 — Hardware</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.1 Hardware</h1>
+<p class="spec-ref">Edexcel GCSE Computer Science (1CP2) &mdash; Paper 1: Principles of Computer Science</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to describe the von Neumann stored program concept and the job of each part, the three types of secondary storage and how they work, and embedded systems.</p>
+
+<h2>1. The von Neumann model</h2>
+
+<div class="definition">
+    In the <strong>stored program concept</strong>, instructions and data are both held in <strong>main memory (RAM)</strong>. The CPU fetches them one at a time and carries them out.
+</div>
+
+<table>
+    <tr><th>Part</th><th>Job</th></tr>
+    <tr><td><strong>Main memory (RAM)</strong></td><td>Holds the instructions and data being used now</td></tr>
+    <tr><td><strong>Control unit (CU)</strong></td><td>Decodes instructions and sends signals to the other parts</td></tr>
+    <tr><td><strong>Arithmetic logic unit (ALU)</strong></td><td>Does calculations and comparisons</td></tr>
+    <tr><td><strong>Registers</strong></td><td>Tiny, very fast stores inside the CPU</td></tr>
+    <tr><td><strong>Clock</strong></td><td>Sends regular pulses that keep everything in step</td></tr>
+</table>
+
+<p>The clock speed is measured in hertz. A 3 GHz clock gives 3 000 000 000 pulses each second. A faster clock lets the CPU carry out more instructions each second, but it also makes more heat.</p>
+
+<h2>2. The three buses</h2>
+
+<p>A <strong>bus</strong> is a set of wires that joins the CPU to memory.</p>
+
+<table>
+    <tr><th>Bus</th><th>Carries</th><th>Direction</th></tr>
+    <tr><td><strong>Address bus</strong></td><td>The address of the memory location to use</td><td>From the CPU to memory</td></tr>
+    <tr><td><strong>Data bus</strong></td><td>Data and instructions</td><td>Both ways</td></tr>
+    <tr><td><strong>Control bus</strong></td><td>Signals such as read, write and the clock</td><td>Both ways</td></tr>
+</table>
+
+<ul>
+    <li>A <strong>wider address bus</strong> can reach more memory locations: n wires give 2ⁿ addresses.</li>
+    <li>A <strong>wider data bus</strong> moves more bits at once.</li>
+</ul>
+
+<div class="exam-tip">The address bus carries <em>where</em>. The data bus carries <em>what</em>. The control bus carries <em>what to do</em>.</div>
+
+<h2>3. The fetch-decode-execute cycle</h2>
+
+<ol>
+    <li><strong>Fetch.</strong> The address of the next instruction goes along the address bus. The control bus carries a read signal. The instruction comes back along the data bus and is held in a register.</li>
+    <li><strong>Decode.</strong> The control unit works out what the instruction means.</li>
+    <li><strong>Execute.</strong> The instruction is carried out. The ALU may do a calculation, or data may be read from or written to memory.</li>
+</ol>
+
+<p>Then the cycle starts again. It repeats billions of times each second for as long as the computer is on.</p>
+
+<h3>RAM vs ROM</h3>
+<table>
+    <tr><th>Feature</th><th>RAM (Random Access Memory)</th><th>ROM (Read Only Memory)</th></tr>
+    <tr><td><strong>Volatile?</strong></td><td><strong>Yes</strong> &mdash; all data lost when power is removed. This is why unsaved work is lost during a power cut.</td><td><strong>No</strong> &mdash; data retained without power. Contents are permanent.</td></tr>
+    <tr><td><strong>Read/Write?</strong></td><td>Both &mdash; data can be freely read and written millions of times</td><td>Read only during normal operation (contents cannot be changed by the CPU during normal use)</td></tr>
+    <tr><td><strong>Purpose</strong></td><td>Holds the <strong>OS</strong>, <strong>currently running programs</strong>, and their <strong>active data</strong>. When you open a program, it is loaded from secondary storage into RAM so the CPU can access it quickly.</td><td>Stores the <strong>BIOS/UEFI boot firmware</strong>. When the computer is first powered on, the CPU executes instructions from ROM to perform the POST (Power-On Self-Test), check hardware, and load the OS from secondary storage into RAM.</td></tr>
+    <tr><td><strong>Capacity</strong></td><td>Typically 4-64 GB (upgradeable by adding more RAM sticks)</td><td>Typically a few MB (sufficient for boot firmware)</td></tr>
+    <tr><td><strong>Speed</strong></td><td>Fast (~50-100 ns)</td><td>Slower than RAM but still fast enough for boot-up</td></tr>
+    <tr><td><strong>Effect of more</strong></td><td>More RAM = more programs can run simultaneously without slowdown. Less reliance on slow virtual memory.</td><td>Amount of ROM is not a performance factor for the user</td></tr>
+</table>
+
+<p><strong>What happens when you open a program:</strong> The OS locates the program's files on secondary storage (HDD/SSD), copies them into RAM, and tells the CPU to begin executing the instructions at the RAM address where the program was loaded. This is why programs with more features take longer to open &mdash; more data needs to be copied from slow secondary storage into fast RAM.</p>
+
+<h2>4. Secondary Storage</h2>
+
+<p>Main memory (RAM) is fast but volatile and relatively small. To save files and programs between power-offs, computers need <strong>secondary storage</strong>.</p>
+
+<div class="definition">
+    <strong>Secondary storage</strong> is <em>non-volatile</em> storage used to hold programs and data long-term. It is separate from main memory: the CPU cannot execute instructions from it directly &mdash; they must first be copied into RAM. Secondary storage is typically <strong>larger, cheaper per byte, and slower</strong> than RAM.
+</div>
+
+<h3>Why Secondary Storage Is Needed</h3>
+
+<ul>
+    <li><strong>Non-volatility</strong> &mdash; data survives when the computer is switched off, so documents, photos, programs and the operating system itself are preserved.</li>
+    <li><strong>Capacity</strong> &mdash; modern hard drives hold terabytes, far more than is practical in RAM.</li>
+    <li><strong>Cost</strong> &mdash; price per byte is a tiny fraction of RAM, making it affordable to store large libraries of files.</li>
+    <li><strong>Portability</strong> &mdash; removable media (USB sticks, SD cards, DVDs) let data be moved between computers.</li>
+</ul>
+
+<h3>The Three Types of Secondary Storage</h3>
+
+<h4>1. Magnetic Storage &mdash; e.g. Hard Disk Drive (HDD)</h4>
+
+<p>An HDD stores data as patterns of magnetised regions on spinning metal platters. A moving read/write head hovers above the surface, and the platter spins at high speed (typically 5,400 or 7,200 RPM). Magnetic tape (used for backups in large data centres) also falls in this category.</p>
+<ul>
+    <li><strong>Advantages:</strong> very high capacity for low cost, long-established technology, good for bulk storage of archives and backups.</li>
+    <li><strong>Disadvantages:</strong> contains moving parts so can fail if dropped or shaken; slower than SSDs; produces some noise and heat; uses more power than flash.</li>
+</ul>
+
+<h4>2. Optical Storage &mdash; CD, DVD, Blu-ray</h4>
+
+<p>Optical media store data as microscopic pits in a reflective layer. A laser reads them &mdash; the difference between a pit and a flat (land) changes the reflected light. Capacities range from CD (~700 MB), to DVD (~4.7 GB single-layer), to Blu-ray (~25 GB single-layer).</p>
+<ul>
+    <li><strong>Advantages:</strong> cheap per disc, portable, widely compatible, good for distributing software and films.</li>
+    <li><strong>Disadvantages:</strong> low capacity compared with HDDs and SSDs; slow read/write; easy to scratch; read speed much slower than flash or HDD; many modern laptops no longer have optical drives.</li>
+</ul>
+
+<h4>3. Solid-State Storage &mdash; SSD, USB Flash Drive, SD Card</h4>
+
+<p>Solid-state storage uses <strong>flash memory</strong> &mdash; silicon chips with no moving parts. Each cell stores bits by trapping electrons in a floating gate. SSDs fit into the same slots as HDDs but are much faster; USB sticks and SD cards use the same technology in more portable form factors.</p>
+<ul>
+    <li><strong>Advantages:</strong> very fast (no seek time), silent, durable (no moving parts so survive drops), low power use, small and light.</li>
+    <li><strong>Disadvantages:</strong> more expensive per GB than HDD; flash cells have a limited number of write cycles (thousands to around 100,000, but finite); capacity currently lower at the top end than the largest HDDs.</li>
+</ul>
+
+<h3>Comparison Table &mdash; HDD vs SSD vs Optical vs Flash</h3>
+
+<table>
+    <tr><th>Feature</th><th>HDD (magnetic)</th><th>SSD (solid state)</th><th>Optical (DVD/Blu-ray)</th><th>Flash (USB/SD)</th></tr>
+    <tr><td>Speed</td><td>Moderate</td><td>Very fast</td><td>Slow</td><td>Fast (slower than an internal SSD)</td></tr>
+    <tr><td>Capacity</td><td>Very high (TBs)</td><td>High (hundreds of GB to multi-TB)</td><td>Low (~700 MB CD / 4.7 GB DVD / 25 GB Blu-ray)</td><td>Low-to-medium (usually GBs)</td></tr>
+    <tr><td>Cost per GB</td><td>Very low</td><td>Higher than HDD</td><td>Very low (per disc)</td><td>Moderate</td></tr>
+    <tr><td>Durability</td><td>Fragile (moving parts)</td><td>Very durable (no moving parts)</td><td>Surface easily scratched</td><td>Very durable</td></tr>
+    <tr><td>Portability</td><td>Heavy (internal); external HDD portable but bulky</td><td>Very portable internally; external SSDs are small</td><td>Highly portable (a disc)</td><td>Extremely portable (pocket-size)</td></tr>
+    <tr><td>Power use</td><td>Higher (motor spinning platter)</td><td>Low</td><td>Moderate (when drive is spinning)</td><td>Very low</td></tr>
+    <tr><td>Typical use</td><td>Bulk storage, backups, desktops, servers</td><td>OS drive, laptops, fast gaming storage</td><td>Distributing films and software; archival</td><td>Moving files between devices; camera storage</td></tr>
+</table>
+
+<h3>Choosing the Right Storage &mdash; Worked Scenarios</h3>
+
+<ul>
+    <li><strong>A laptop for a student to take to lessons:</strong> SSD. Durable (survives being dropped in a bag), silent, fast boot, low battery drain.</li>
+    <li><strong>A server for a small business to store six years of customer files:</strong> HDD (or a RAID array of HDDs). Cheap per GB, huge capacity, speed is not critical for archive access.</li>
+    <li><strong>Distributing a film to customers:</strong> Blu-ray disc. Cheap to mass-produce, reliable, widely compatible with TV players.</li>
+    <li><strong>Moving a 2 GB report from home to school:</strong> USB flash drive. Pocket-sized, universally supported by USB-A/C ports.</li>
+    <li><strong>A professional photographer's camera:</strong> SD card (flash). Fast writes for high-resolution images, durable, removable.</li>
+</ul>
+
+<div class="exam-tip">When a question asks you to recommend a storage type, it is <strong>never enough</strong> just to name one &mdash; you must justify it using at least two relevant features from the list above (speed, capacity, cost, durability, portability, power). Link each feature back to the scenario ("durable so it survives being thrown in a bag").</div>
+
+<h2>5. How each type stores data</h2>
+
+<table>
+    <tr><th>Type</th><th>How it works</th><th>Examples</th></tr>
+    <tr><td><strong>Magnetic</strong></td><td>A head changes and reads the direction of tiny magnetised areas on a spinning disk or a tape</td><td>Hard disk, magnetic tape</td></tr>
+    <tr><td><strong>Optical</strong></td><td>A laser shines on the disc. <strong>Pits</strong> and <strong>lands</strong> reflect the light differently, which gives 0s and 1s</td><td>CD, DVD, Blu-ray</td></tr>
+    <tr><td><strong>Solid state</strong></td><td>Electrical charge is trapped in flash memory cells. There are no moving parts</td><td>SSD, USB stick, memory card</td></tr>
+</table>
+
+<div class="exam-tip">"Pits and lands" always means optical storage. "No moving parts" always means solid state.</div>
+
+<h2>6. Embedded Systems</h2>
+
+<div class="definition">
+    An <strong>embedded system</strong> is a computer system that is built into a larger device to perform a specific, dedicated function. Unlike a general-purpose computer, an embedded system is not designed to run arbitrary software &mdash; its hardware and software are specialised to do one job well, reliably and efficiently.
+</div>
+
+<p>Embedded systems are everywhere and vastly outnumber "normal" computers. Most are invisible to the people using them: the "computer" inside a washing machine, a microwave, a car's engine management unit, a smart thermostat, a pacemaker, a pair of headphones, or an industrial robot. Each of these devices has a small processor, some ROM containing its dedicated program (the <em>firmware</em>), a little RAM, and specific input/output hardware for its task (sensors, buttons, motors, displays).</p>
+
+<h3>Common Examples</h3>
+
+<ul>
+    <li><strong>Washing machine.</strong> Sensors detect water level and temperature; the embedded controller runs the chosen wash program, timing each stage and actuating valves, heaters and the drum motor.</li>
+    <li><strong>Car engine control unit (ECU).</strong> Reads sensors for air flow, oxygen, engine temperature and throttle position, then computes how much fuel to inject and when to fire the spark plugs, in real time, hundreds of times per second.</li>
+    <li><strong>Smart thermostat.</strong> Takes inputs from temperature sensors and a user's phone app, and controls the heating/cooling output to keep the room at the set temperature, often learning patterns over time.</li>
+    <li><strong>Microwave oven.</strong> Reads the keypad, shows a countdown on the display, controls the magnetron and turntable motor, and sounds an alarm when done.</li>
+    <li><strong>Medical equipment.</strong> Heart-rate monitors, insulin pumps, pacemakers &mdash; each runs dedicated firmware with strong reliability and safety requirements.</li>
+    <li><strong>Consumer electronics.</strong> Smart TVs, set-top boxes, digital cameras, smart speakers, fitness trackers.</li>
+    <li><strong>Traffic light controller.</strong> Runs a fixed cycle of signal patterns, reacts to pedestrian buttons and inductive loops in the road surface, and keeps strict timing to coordinate with neighbouring junctions.</li>
+</ul>
+
+<h3>Why Embedded Systems Use Specialised Hardware and Software</h3>
+
+<p>Because an embedded system only has to do one job, its hardware and software can be heavily tailored to that job:</p>
+<ul>
+    <li><strong>Low cost</strong> &mdash; no need for an expensive general-purpose CPU; a simple microcontroller is enough. A washing machine does not need a 16-core desktop processor.</li>
+    <li><strong>Small size and low power</strong> &mdash; important when the system must fit into a fridge or run on a small battery for years.</li>
+    <li><strong>Reliability</strong> &mdash; fewer features and a dedicated program mean fewer things can go wrong; the firmware is tested specifically for that device.</li>
+    <li><strong>Real-time response</strong> &mdash; an embedded ECU must react to sensors within milliseconds, so the software is stripped of anything that might add delay (no multitasking OS, etc.).</li>
+    <li><strong>Fixed program</strong> &mdash; the software is usually stored in ROM/flash and changes only via a manufacturer's firmware update. Users cannot install arbitrary software, reducing security and stability risks.</li>
+</ul>
+
+<h3>Embedded System vs General-Purpose Computer</h3>
+
+<table>
+    <tr><th>Feature</th><th>Embedded system</th><th>General-purpose computer</th></tr>
+    <tr><td>Purpose</td><td>Performs one specific task</td><td>Can run any software the user chooses</td></tr>
+    <tr><td>Hardware</td><td>Specialised microcontroller + task-specific sensors/actuators</td><td>Powerful general CPU, large RAM, many peripheral ports</td></tr>
+    <tr><td>Software</td><td>Fixed firmware in ROM / flash, rarely updated</td><td>OS plus user-installable applications, updated frequently</td></tr>
+    <tr><td>User interface</td><td>Minimal &mdash; a few buttons, a small screen, or none at all</td><td>Rich &mdash; keyboard, mouse, high-res display, GUI</td></tr>
+    <tr><td>Cost</td><td>Cheap to mass-produce</td><td>Relatively expensive</td></tr>
+    <tr><td>Power use</td><td>Very low; may run on batteries for years</td><td>Higher; usually mains-powered</td></tr>
+    <tr><td>Examples</td><td>Washing machine, car ECU, thermostat, pacemaker</td><td>Desktop PC, laptop, smartphone, server</td></tr>
+</table>
+
+<div class="exam-tip">A common exam question: "Give an example of an embedded system and explain why a specialised design is used rather than a general-purpose computer." Pick one concrete example (e.g. "a washing machine"), then give two reasons linked to the example (e.g. "it only needs to run one dedicated wash-cycle program, so a cheap microcontroller is sufficient; it must respond to sensors in real time, which a general OS might fail to guarantee").</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you label the CPU, main memory and the three buses on a diagram?</li>
+    <li>Can you describe the cycle in three steps and say which bus is used for what?</li>
+    <li>Can you choose a type of storage for a phone, a film archive and a music album, and give reasons?</li>
+</ul>
+
+</div>
+</body>
+</html>

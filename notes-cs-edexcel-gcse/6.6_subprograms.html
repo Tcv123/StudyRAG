@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 6.6 — Subprograms</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>6.6 Subprograms</h1>
+<p class="spec-ref">Edexcel GCSE Computer Science (1CP2) &mdash; Paper 2: Application of Computational Thinking (onscreen, in Python 3)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to use subprograms that come with Python, subprograms from library modules, and subprograms that you write yourself. You also need to understand parameters, return values, and local and global variables.</p>
+
+<h2>1. Three kinds of subprogram</h2>
+
+<table>
+    <tr><th>Kind</th><th>Where it comes from</th><th>Examples</th></tr>
+    <tr><td><strong>Built-in</strong></td><td>Part of Python</td><td><code>print()</code>, <code>input()</code>, <code>len()</code>, <code>int()</code>, <code>round()</code></td></tr>
+    <tr><td><strong>Library</strong></td><td>A module that you import</td><td><code>random.randint()</code>, <code>math.sqrt()</code></td></tr>
+    <tr><td><strong>User-devised</strong></td><td>You write it</td><td><code>calculate_cost()</code></td></tr>
+</table>
+
+<h2>2. Functions and procedures</h2>
+
+<div class="definition">
+    A <strong>function</strong> returns a value. A <strong>procedure</strong> does a job but does not return a value.
+</div>
+
+<pre>
+def area(length, width):          # a function
+    return length * width
+
+def show_title(title):            # a procedure
+    print("=====", title, "=====")
+
+show_title("Room")                # call the procedure
+size = area(4, 3)                 # call the function and store the result
+print(size)
+</pre>
+
+<ul>
+    <li><code>def</code> starts the definition. The indented lines belong to the subprogram.</li>
+    <li>Nothing inside runs until the subprogram is <strong>called</strong>.</li>
+    <li>You call a procedure on a line of its own. You call a function where you need its value.</li>
+</ul>
+
+<div class="exam-tip">If a function prints its answer and does not return it, the main program gets <code>None</code>. When a question says "return", write <code>return</code>.</div>
+
+<h2>3. Parameters and arguments</h2>
+
+<div class="definition">
+    A <strong>parameter</strong> is the variable in the brackets of the definition. An <strong>argument</strong> is the actual value passed in the call.
+</div>
+
+<p>In <code>area(4, 3)</code>, the arguments are 4 and 3. Inside the function, <code>length</code> is 4 and <code>width</code> is 3.</p>
+
+<ul>
+    <li>The arguments must be in the <strong>same order</strong> as the parameters.</li>
+    <li>There must be the <strong>same number</strong> of them.</li>
+    <li>Parameters let you use one subprogram with different data.</li>
+</ul>
+
+<h2>4. The return statement</h2>
+
+<p><code>return</code> sends a value back <strong>and ends the function</strong>. Lines after it do not run.</p>
+
+<pre>
+def add_up(items):
+    total = 0
+    for item in items:
+        total = total + item
+    return total
+</pre>
+
+<p>If <code>return total</code> were indented one step further, it would be inside the loop, and the function would stop after the first item.</p>
+
+<p>A function can return <code>True</code> or <code>False</code>, which makes conditions easy to read:</p>
+
+<pre>
+def is_even(number):
+    return number % 2 == 0
+
+if is_even(14):
+    print("Even")
+</pre>
+
+<h2>5. Local and global variables</h2>
+
+<div class="definition">
+    A <strong>local variable</strong> is made inside a subprogram and exists only there. A <strong>global variable</strong> is made in the main program and can be read anywhere.
+</div>
+
+<pre>
+total = 10
+def change():
+    total = 5       # a new local variable
+change()
+print(total)        # prints 10
+</pre>
+
+<p>The two variables called <code>total</code> are different. Changing the local one does not change the global one.</p>
+
+<table>
+    <tr><th></th><th>Local</th><th>Global</th></tr>
+    <tr><td>Where it can be used</td><td>Inside its own subprogram</td><td>Anywhere</td></tr>
+    <tr><td>How long it lasts</td><td>Until the subprogram ends</td><td>Until the program ends</td></tr>
+    <tr><td>Risk</td><td>Little</td><td>Any part of the program could change it by mistake</td></tr>
+</table>
+
+<div class="exam-tip">Pass data in with <strong>parameters</strong> and send it back with <strong>return</strong>. Then each subprogram can be tested and reused on its own.</div>
+
+<h2>6. Library modules</h2>
+
+<p>Write the <code>import</code> lines at the top of the program.</p>
+
+<h3>random</h3>
+
+<table>
+    <tr><th>Code</th><th>Result</th></tr>
+    <tr><td><code>random.randint(1, 6)</code></td><td>A whole number from 1 to 6, with both included</td></tr>
+    <tr><td><code>random.random()</code></td><td>A decimal from 0 up to, but not including, 1</td></tr>
+</table>
+
+<h3>math</h3>
+
+<table>
+    <tr><th>Code</th><th>Result</th></tr>
+    <tr><td><code>math.ceil(4.2)</code></td><td>5, rounded up</td></tr>
+    <tr><td><code>math.floor(4.8)</code></td><td>4, rounded down</td></tr>
+    <tr><td><code>math.sqrt(49)</code></td><td>7.0</td></tr>
+    <tr><td><code>math.pi</code></td><td>3.14159...</td></tr>
+</table>
+
+<h3>time</h3>
+
+<p><code>time.sleep(2)</code> pauses the program for 2 seconds.</p>
+
+<h3>turtle</h3>
+
+<table>
+    <tr><th>Code</th><th>What it does</th></tr>
+    <tr><td><code>turtle.forward(100)</code></td><td>Moves 100 steps and draws a line</td></tr>
+    <tr><td><code>turtle.right(90)</code></td><td>Turns right by 90 degrees</td></tr>
+    <tr><td><code>turtle.left(45)</code></td><td>Turns left by 45 degrees</td></tr>
+    <tr><td><code>turtle.penup()</code> and <code>turtle.pendown()</code></td><td>Stops and starts drawing</td></tr>
+    <tr><td><code>turtle.setpos(50, 20)</code></td><td>Moves to a point on the screen</td></tr>
+    <tr><td><code>turtle.circle(40)</code></td><td>Draws a circle with a radius of 40</td></tr>
+</table>
+
+<pre>
+import turtle
+
+def polygon(sides, length):
+    for side in range(sides):
+        turtle.forward(length)
+        turtle.right(360 / sides)
+
+polygon(6, 50)
+</pre>
+
+<p>This draws a regular hexagon. At each corner the turtle turns 360 ÷ 6 = 60 degrees.</p>
+
+<div class="exam-tip">You do not have to remember every command. The Programming Language Subset booklet lists them in the exam. Practise finding things in it quickly.</div>
+
+<h2>7. Why use subprograms?</h2>
+
+<ul>
+    <li><strong>Less repeated code:</strong> write it once and call it many times.</li>
+    <li><strong>Easier to correct:</strong> a mistake is fixed in one place.</li>
+    <li><strong>Easier to test:</strong> each part is tested on its own.</li>
+    <li><strong>Teamwork:</strong> people can write different parts at the same time.</li>
+    <li><strong>Easier to read:</strong> the main program becomes a short list of steps.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain the difference between a function and a procedure?</li>
+    <li>Can you write a function that returns the largest item in a list, without <code>max()</code>?</li>
+    <li>Can you say what a program prints when a local variable has the same name as a global one?</li>
+</ul>
+
+</div>
+</body>
+</html>

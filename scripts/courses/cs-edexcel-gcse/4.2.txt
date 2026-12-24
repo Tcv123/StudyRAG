@@ -1,0 +1,9 @@
+g What does physical security protect? || The equipment and the rooms it is in || The passwords that people choose || The data as it travels on a cable || The addresses given to computers
+wg 2 Give two physical security measures that could protect a server room. || Locked doors with key cards; security cameras or guards
+wg 1 State the purpose of a firewall. || To check traffic entering and leaving a network and block anything that breaks its rules
+wa 4 Describe the role of an ethical hacker in keeping a network secure. || Is given permission by the owner to attack the network; uses the same methods as a criminal; finds weaknesses before criminals do; reports them so that they can be fixed
+wr 6 A hospital stores patient records on its network. Discuss how it could identify weaknesses and protect the network. || Penetration testing: experts attack the network with permission; to find weaknesses to fix first; access control gives each member of staff only the records they need; physical security such as locked server rooms stops theft and tampering; firewalls block unwanted traffic; no single method is enough, because staff mistakes and new attacks can still get through, so they should be combined and tested often
+c What is penetration testing? ~~ Attacking a system with permission to find its weaknesses.
+c What is ethical hacking? ~~ Looking for security weaknesses with the owner's permission, so that they can be fixed.
+c What is access control? ~~ Deciding which users can open, change or delete each file or system.
+c What is physical security? ~~ Protecting equipment with locks, cameras, guards and alarms.

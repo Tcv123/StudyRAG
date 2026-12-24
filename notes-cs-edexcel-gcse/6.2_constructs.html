@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 6.2 — Constructs</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>6.2 Constructs</h1>
+<p class="spec-ref">Edexcel GCSE Computer Science (1CP2) &mdash; Paper 2: Application of Computational Thinking (onscreen, in Python 3)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to write Python using sequence, selection, repetition and iteration. Nearly every mark in Paper 2 depends on these.</p>
+
+<h2>1. Sequence and assignment</h2>
+
+<div class="definition">
+    <strong>Assignment</strong> gives a value to a variable. The first assignment is called <strong>initialisation</strong>.
+</div>
+
+<pre>
+count = 0           # initialisation
+count = count + 1   # the new value is 1
+LIMIT = 50          # a constant, written in capitals
+</pre>
+
+<p>The right-hand side is worked out first. Then the answer is stored in the variable on the left.</p>
+
+<div class="exam-tip">A total or counter must be given a starting value <strong>before</strong> the loop. If you put <code>total = 0</code> inside the loop, it is reset on every pass.</div>
+
+<h2>2. Selection</h2>
+
+<pre>
+if mark &gt;= 80:
+    print("Distinction")
+elif mark &gt;= 60:
+    print("Merit")
+elif mark &gt;= 40:
+    print("Pass")
+else:
+    print("Not yet")
+</pre>
+
+<ul>
+    <li>Python checks from the top and runs the <strong>first</strong> block whose condition is true. The rest are skipped.</li>
+    <li>So put the highest boundary first. If <code>mark &gt;= 40</code> came first, a mark of 90 would print "Pass".</li>
+    <li><code>else</code> has no condition. It catches everything that is left.</li>
+</ul>
+
+<h3>Nested selection</h3>
+
+<pre>
+if member:
+    if age &lt; 16:
+        price = 3
+    else:
+        price = 5
+else:
+    price = 8
+</pre>
+
+<h2>3. Count-controlled repetition</h2>
+
+<p>Use <code>for</code> with <code>range()</code> when you know how many times to repeat.</p>
+
+<table>
+    <tr><th>Code</th><th>Values of n</th></tr>
+    <tr><td><code>range(5)</code></td><td>0, 1, 2, 3, 4</td></tr>
+    <tr><td><code>range(1, 6)</code></td><td>1, 2, 3, 4, 5</td></tr>
+    <tr><td><code>range(2, 11, 4)</code></td><td>2, 6, 10</td></tr>
+    <tr><td><code>range(5, 0, -1)</code></td><td>5, 4, 3, 2, 1</td></tr>
+</table>
+
+<div class="exam-tip">The stop value is <strong>never</strong> included. To count from 1 to 10, write <code>range(1, 11)</code>.</div>
+
+<h2>4. Condition-controlled repetition</h2>
+
+<p>Use <code>while</code> when you do not know how many times to repeat.</p>
+
+<pre>
+answer = input("Continue? ")
+while answer != "no":
+    print("Going on")
+    answer = input("Continue? ")
+</pre>
+
+<ul>
+    <li>The condition is tested <strong>before</strong> each pass, so the loop may not run at all.</li>
+    <li>Something inside the loop must change the condition. If nothing does, the loop never ends.</li>
+</ul>
+
+<table>
+    <tr><th>Use <code>for</code> when</th><th>Use <code>while</code> when</th></tr>
+    <tr><td>There are 20 students</td><td>You ask until the input is valid</td></tr>
+    <tr><td>You need the numbers 1 to 12</td><td>A game runs until someone wins</td></tr>
+    <tr><td>You visit every item in a list</td><td>A search stops when the item is found</td></tr>
+</table>
+
+<h2>5. Iteration over a data structure</h2>
+
+<pre>
+names = ["Asha", "Ben", "Cai"]
+for name in names:
+    print(name)
+</pre>
+
+<p>If you also need the <strong>position</strong>, use the index:</p>
+
+<pre>
+for i in range(len(names)):
+    print(i + 1, names[i])
+</pre>
+
+<h2>6. Nested loops</h2>
+
+<p>The inner loop runs in full for every pass of the outer loop.</p>
+
+<pre>
+for row in range(3):
+    for column in range(4):
+        print("*", end="")
+    print()
+</pre>
+
+<p>This prints 3 rows of 4 stars. The star is printed 3 × 4 = 12 times. The empty <code>print()</code> starts a new line, so it belongs to the outer loop.</p>
+
+<h2>7. Patterns to learn</h2>
+
+<h3>Total and average</h3>
+
+<pre>
+total = 0
+for mark in marks:
+    total = total + mark
+average = total / len(marks)
+</pre>
+
+<h3>Counting</h3>
+
+<pre>
+passes = 0
+for mark in marks:
+    if mark &gt;= 50:
+        passes = passes + 1
+</pre>
+
+<h3>Highest value</h3>
+
+<pre>
+highest = marks[0]
+for mark in marks:
+    if mark &gt; highest:
+        highest = mark
+</pre>
+
+<div class="exam-tip">Start <code>highest</code> at the first item, not at 0. If every value is negative, 0 would be wrong.</div>
+
+<h3>Linear search that stops early</h3>
+
+<pre>
+position = 0
+found = False
+while position &lt; len(names) and not found:
+    if names[position] == target:
+        found = True
+    else:
+        position = position + 1
+if found:
+    print("Found at", position)
+else:
+    print("Not found")
+</pre>
+
+<h2>8. Single entry and exit points</h2>
+
+<p>A loop or subprogram should be entered at the top and left at the bottom. Code that jumps out from the middle is harder to follow and test. This is why the search above uses a flag called <code>found</code>.</p>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you say what <code>range(3, 12, 3)</code> gives? (3, 6, 9)</li>
+    <li>Can you write the four patterns without looking?</li>
+    <li>Can you turn a <code>for</code> loop into a <code>while</code> loop?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 2.3 — Data Storage & Compression</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.3 Data Storage & Compression</h1>
+<p class="spec-ref">Edexcel GCSE Computer Science (1CP2) &mdash; Paper 1: Principles of Computer Science</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need the binary units, expressions for file sizes, and the difference between lossless and lossy compression. In Paper 1 you often write the <strong>expression</strong> and do not have to work it out.</p>
+
+<h2>1. Units of storage</h2>
+
+<table>
+    <tr><th>Unit</th><th>Size</th></tr>
+    <tr><td>Bit</td><td>A single 0 or 1</td></tr>
+    <tr><td>Nibble</td><td>4 bits</td></tr>
+    <tr><td>Byte</td><td>8 bits</td></tr>
+    <tr><td>Kibibyte (KiB)</td><td>1024 bytes</td></tr>
+    <tr><td>Mebibyte (MiB)</td><td>1024 kibibytes</td></tr>
+    <tr><td>Gibibyte (GiB)</td><td>1024 mebibytes</td></tr>
+    <tr><td>Tebibyte (TiB)</td><td>1024 gibibytes</td></tr>
+</table>
+
+<div class="definition">
+    The binary units go up in steps of <strong>1024</strong>, because 1024 is 2 to the power 10.
+</div>
+
+<ul>
+    <li>Going <strong>up</strong> to a larger unit, <strong>divide</strong> by 1024.</li>
+    <li>Going <strong>down</strong> to a smaller unit, <strong>multiply</strong> by 1024.</li>
+    <li>Between bits and bytes, use <strong>8</strong>.</li>
+</ul>
+
+<div class="exam-tip">Kilobyte (1000 bytes) and kibibyte (1024 bytes) are different. This exam uses kibibyte, mebibyte, gibibyte and tebibyte, so use 1024. Some of our practice questions give sizes in kilobytes or megabytes, and those use 1000.</div>
+
+<h3>Examples</h3>
+
+<ul>
+    <li>3 GiB in MiB: 3 × 1024 = 3072 MiB</li>
+    <li>6144 bytes in KiB: 6144 ÷ 1024 = 6 KiB</li>
+    <li>2 KiB in bits: 2 × 1024 × 8 = 16 384 bits</li>
+</ul>
+
+<h2>2. Image file size</h2>
+
+<div class="definition">
+    Size in bits = <strong>width × height × colour depth</strong>
+</div>
+
+<p><strong>Example.</strong> An image is 315 pixels wide and 923 pixels high, with a colour depth of 7 bits. Write an expression for its size in bytes.</p>
+
+<p>(315 × 923 × 7) ÷ 8</p>
+
+<p>To change it into kibibytes, divide by 1024 as well: (315 × 923 × 7) ÷ (8 × 1024)</p>
+
+<h2>3. Sound file size</h2>
+
+<div class="definition">
+    Size in bits = <strong>sample rate × bit depth × length in seconds</strong>
+</div>
+
+<p><strong>Example.</strong> A 45-second recording has a sample rate of 16 000 Hz and a bit depth of 8 bits. Write an expression for its size in kibibytes.</p>
+
+<p>(16 000 × 8 × 45) ÷ (8 × 1024)</p>
+
+<div class="exam-tip">If the length is in minutes, multiply by 60. If the sample rate is in kHz, multiply by 1000. Both are easy marks to lose.</div>
+
+<h2>4. Text file size</h2>
+
+<p>Each character in 7-bit ASCII takes 7 bits, although it is often stored in a whole byte. The question will tell you how many bits to use.</p>
+
+<p>Size in bits = number of characters × bits for each character. Remember that spaces and full stops are characters too.</p>
+
+<h2>5. How many files will fit?</h2>
+
+<p><strong>Example.</strong> How many 4 MiB photographs fit on a 32 GiB card?</p>
+
+<ol>
+    <li>Make the units match: 32 × 1024 = 32 768 MiB</li>
+    <li>Divide: 32 768 ÷ 4 = <strong>8192</strong> photographs</li>
+</ol>
+
+<h3>Why Compress?</h3>
+
+<ul>
+    <li><strong>Storage:</strong> more files fit on a disk, phone or cloud drive.</li>
+    <li><strong>Bandwidth:</strong> smaller files download and stream faster over slow or mobile networks.</li>
+    <li><strong>Cost:</strong> cloud providers and mobile networks charge by the gigabyte; smaller files cost less to send and host.</li>
+    <li><strong>Responsiveness:</strong> a compressed web page loads quickly, improving user experience and SEO.</li>
+</ul>
+
+<p>There are two fundamentally different approaches: <strong>lossy</strong> and <strong>lossless</strong>.</p>
+
+<h3>Lossy Compression</h3>
+
+<p><strong>Lossy</strong> compression permanently discards data that is considered less important &mdash; for example, high-frequency sounds a human cannot easily hear, or fine colour variations the eye struggles to distinguish. The original file cannot be reconstructed exactly; decompressing a lossy file always returns a slightly different version.</p>
+
+<ul>
+    <li>Can achieve very large size reductions (a JPEG photo is often 10&times; smaller than the original).</li>
+    <li>The quality loss is <strong>irreversible</strong> &mdash; save-as-JPEG-again and information is lost each time.</li>
+    <li>Common formats: JPEG (photos), MP3 (music), MP4 / H.264 (video).</li>
+</ul>
+
+<h3>Lossless Compression</h3>
+
+<p><strong>Lossless</strong> compression encodes the data so that it is smaller, but every original bit can be perfectly recovered when the file is decompressed. This is essential for text documents, executable code, spreadsheets and archives &mdash; any data where losing a bit would corrupt it.</p>
+
+<ul>
+    <li>Typical size reduction is more modest (maybe 40&ndash;70% for text).</li>
+    <li>Decompression produces an <strong>identical</strong> copy of the original.</li>
+    <li>Common formats: PNG (images), FLAC (music), ZIP, GZIP (archives).</li>
+</ul>
+
+<h3>Lossy vs Lossless Comparison</h3>
+
+<table>
+    <tr><th>Feature</th><th>Lossy</th><th>Lossless</th></tr>
+    <tr><td>Original file perfectly recoverable?</td><td>No &mdash; data is discarded</td><td>Yes &mdash; identical copy</td></tr>
+    <tr><td>Typical size reduction</td><td>Very large (e.g. 90%)</td><td>Smaller (e.g. 30&ndash;60%)</td></tr>
+    <tr><td>Quality after decompression</td><td>Lower than original</td><td>Identical to original</td></tr>
+    <tr><td>Used for</td><td>Photos, music, video streaming</td><td>Text, code, spreadsheets, archives</td></tr>
+    <tr><td>Example formats</td><td>JPEG, MP3, MP4, AAC</td><td>PNG, FLAC, ZIP, GIF</td></tr>
+    <tr><td>Repeat compression safe?</td><td>No &mdash; quality degrades each time</td><td>Yes &mdash; no further loss</td></tr>
+</table>
+
+<div class="exam-tip">A very common exam question is "should the company use lossy or lossless, and why?" Always link your answer to the <em>type of data</em> and what the user does with it. Source code or spreadsheets must be lossless (even one wrong bit can corrupt the file). Streaming music or uploading holiday photos to social media is usually lossy, because a small drop in quality is imperceptible and saves a lot of bandwidth.</div>
+
+<h2>6. Choosing a type of compression</h2>
+
+<table>
+    <tr><th>File</th><th>Best choice</th><th>Reason</th></tr>
+    <tr><td>Photograph on a website</td><td>Lossy</td><td>Loads quickly, and the lost detail is hard to see</td></tr>
+    <tr><td>Song on a streaming service</td><td>Lossy</td><td>Uses less data, and removes sounds most people cannot hear</td></tr>
+    <tr><td>Program</td><td>Lossless</td><td>One wrong bit could stop it running</td></tr>
+    <tr><td>Written contract</td><td>Lossless</td><td>Every character must be kept</td></tr>
+    <tr><td>Original photograph for editing</td><td>Lossless</td><td>Full detail is needed for later changes</td></tr>
+</table>
+
+<div class="exam-tip">Do not write only "it makes the file smaller". Both types do that. Say what happens to the <strong>data</strong>: lossy removes it for good, and lossless lets you rebuild it exactly.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you put all seven units in order?</li>
+    <li>Can you write an expression for a sound file in mebibytes?</li>
+    <li>Can you explain why a program must not be compressed with a lossy method?</li>
+</ul>
+
+</div>
+</body>
+</html>

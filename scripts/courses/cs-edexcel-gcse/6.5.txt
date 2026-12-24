@@ -1,0 +1,91 @@
+g Which Python operator gives the remainder of a division? || % || / || // || **
+g Which Python operator gives a whole-number division? || // || / || % || **
+g Which Python operator raises a number to a power? || ** || ^^ || % || //
+g What is 17 // 5 in Python? || 3 || 2 || 3.4 || 4
+g What is 17 % 5 in Python? || 2 || 3 || 3.4 || 5
+g What is 2 ** 3 in Python? || 8 || 6 || 5 || 9
+g Which Python operator means "not equal to"? || != || == || <> || =
+g Which Python operator means "greater than or equal to"? || >= || => || > || <=
+g Which of these is a logical operator? || and || + || == || %
+g What is 9 / 2 in Python? || 4.5 || 4 || 5 || 1
+g What is the result of not (5 > 3)? || False || True || 5 || 3
+g What is the result of 4 == 4.0 in Python? || True || False || 4 || An error message
+a What is 3 + 4 * 2 in Python? || 11 || 14 || 9 || 24
+a What is (3 + 4) * 2 in Python? || 14 || 11 || 9 || 10
+a Which condition is true only when n is even? || n % 2 == 0 || n / 2 == 0 || n // 2 == 0 || n % 2 == 1
+a What is 23 % 10? || 3 || 2 || 2.3 || 13
+a What is 23 // 10? || 2 || 3 || 2.3 || 20
+a Which expression gives the number of full boxes when 50 eggs are packed in sixes? || 50 // 6 || 50 % 6 || 50 / 6 || 50 * 6
+a What is the result of 5 > 3 and 2 > 4? || False || True || 5 || An error message
+a What is the result of 5 > 3 or 2 > 4? || True || False || 3 || An error message
+a What is 10 - 2 ** 3? || 2 || 512 || 4 || −2
+a Which condition is true for ages from 13 to 19? || age >= 13 and age <= 19 || age >= 13 or age <= 19 || age > 13 and age < 19 || age == 13 and age == 19
+a What does -7 + 3 * 2 give? || −1 || −8 || −13 || 1
+a What does 100 // 7 % 5 give? || 4 || 2 || 14 || 0
+a What is the result of "cat" < "dog" in Python? || True || False || cat || An error message
+r Which expression gives the tens digit of a two-digit number n? || n // 10 || n % 10 || n / 10 || n - 10
+r Which expression gives the last digit of any positive whole number n? || n % 10 || n // 10 || n / 10 || 10 % n
+r total is 200 seconds. Which pair gives the minutes and the seconds left over? || total // 60 and total % 60 || total % 60 and total // 60 || total / 60 and total * 60 || total // 60 and total / 60
+r What is the value of not True or True? || True || False || None || An error message
+r What is the value of 7 > 3 and not 2 == 2? || False || True || 2 || An error message
+r How many of the values 5, 10, 15 and 20 make x % 10 == 0 or x > 12 true? || 3 || 2 || 4 || 1
+r Which expression rounds the number of coaches UP, for p people and 50 seats on each coach? || (p + 49) // 50 || p // 50 || p % 50 || (p + 50) // 50
+r A condition should be true unless a is 1 and b is 1. Which is correct? || not (a == 1 and b == 1) || not a == 1 and not b == 1 || a == 1 and b != 1 || a != 1 and b != 1
+r What is 2 + 6 / 3 ** 1? || 4.0 || 2.6 || 8.0 || 6.0
+r What is the value of 5 // 2 * 2 + 5 % 2? || 5 || 6 || 4 || 7
+wg 2 Give the values of 29 // 4 and 29 % 4. || 7; 1
+wg 1 State the Python operator for exponentiation. || **
+wg 2 State the difference between / and // in Python. || / gives the exact answer as a decimal; // gives only the whole-number part
+wg 2 Give two relational operators in Python and what each one means. || == means equal to; != means not equal to
+wa 3 A program holds a number of days in the variable days. Write Python code that prints the number of whole weeks and the days left over. || days // 7; days % 7; prints both
+wa 3 Work out the value of 4 + 18 // 5 * 2 - 3 % 2. Show the order in which it is done. || 18 // 5 = 3 and 3 * 2 = 6; 3 % 2 = 1; 4 + 6 − 1 = 9
+wa 4 A ride is open to people who are at least 1.2 m tall and either over 12 years old or with an adult. Write a Python condition for this, using the variables height, age and adult. || height >= 1.2; and; (age > 12 or adult == True); brackets round the or part, so that the height always counts
+wa 3 Explain why x % 2 == 0 tests whether x is even. || % gives the remainder after division; an even number divided by 2 leaves no remainder; so the expression is True only for even numbers
+wr 6 A till gives change using as few coins as possible: 50p, 20p, 10p, 5p, 2p and 1p. Write a Python program that asks for an amount in pence and prints how many of each coin are needed. || Input the amount as an integer; store the coin values in a list, largest first; loop through each coin; number = amount // coin; amount = amount % coin; print the coin and the number inside the loop
+wr 6 A leap year divides by 4. Years that divide by 100 are not leap years, unless they also divide by 400. Write a Python program that asks for a year and prints whether it is a leap year. || Input the year as an integer; uses year % 4 == 0; uses year % 100 != 0; uses or year % 400 == 0; joins the conditions correctly with and, or and brackets; prints the right message for both cases
+p 1 State A program contains this code.¦¦print(38 % 5)¦¦State the output. || 3
+p 1 State A program contains this code.¦¦print(3 ** 2 + 1)¦¦State the output. || 10
+p 1 Give A program must check that a password and its copy are not the same.¦¦Give the Python operator that means "not equal to". || !=
+p 2 State A program contains this code.¦¦sweets = 47¦children = 6¦print(sweets // children)¦print(sweets % children)¦¦State the two outputs. || 7; 5
+p 2 Explain A student writes if total = 100: and gets an error.¦¦Explain what is wrong and give the correct line. || = assigns a value and does not compare; if total == 100:
+p 2 Write A gym lets people in if they are a member or have a day ticket. The variables member and ticket are Boolean.¦¦Write a Python if statement for this rule. || if member; or ticket:
+p 2 State The variables a, b and c hold 6, 2 and 9.¦¦State whether each of these is True or False.¦a > b and b > c¦a > b or b > c || False; True
+p 2 Amend A program should add VAT of 20% to the price of two items.¦¦cost = price1 + price2 * 1.2¦¦Amend the line so that VAT is added to both. || Adds brackets round price1 + price2; cost = (price1 + price2) * 1.2
+p 3 Write The variable mins holds a time in minutes.¦¦Write Python code that prints it in the form 2 hours 15 minutes. || mins // 60; mins % 60; prints both with the words
+p 3 Complete A film is rated 12. Children under 12 need an adult.¦¦if age ____ 12 ____ adult == ____:¦    print("Allowed")¦¦Complete the three gaps. || >=; or; True
+p 3 Calculate Calculate the value of each Python expression.¦50 - 6 ** 2¦7 * (9 // 2)¦(8 + 4) % 5 || 14; 28; 2
+p 3 Write A taxi charges £3 plus £2 for each mile.¦¦Write Python code that asks for the number of miles and prints the fare. || Inputs the miles as a number; 3 + 2 * miles; prints the fare
+p 4 Write A bakery packs rolls in bags of 6 and boxes of 24.¦¦Write Python code that asks for a number of rolls and prints the boxes, the bags and the single rolls, using as many boxes as possible. || rolls // 24 for boxes; rolls % 24 for what is left; that amount // 6 for bags; and % 6 for single rolls
+p 4 Explain A program checks a mark with if mark > 0 or mark < 100:¦¦Explain why this accepts every mark, and give the correct condition for 0 to 100. || or needs only one part to be true; every number is above 0 or below 100; and is needed; mark >= 0 and mark <= 100
+p 4 Write The area of a circle is π times the radius squared.¦¦Write a Python program that asks for the radius and prints the area to 1 decimal place. Use the math module. || import math; inputs the radius as a float; math.pi * radius ** 2; rounds to 1 decimal place and prints
+p 4 Write A number is a multiple of both 3 and 5 if it divides by each of them exactly.¦¦Write Python code that prints every multiple of both 3 and 5 from 1 to 100. || for loop with range(1, 101); n % 3 == 0; and n % 5 == 0; prints n
+p 5 Write A school trip needs one adult for every 8 students. Any extra students need one more adult.¦¦Write a Python program that asks for the number of students and prints the number of adults needed. || Inputs an integer; students // 8; students % 8; adds 1 when the remainder is not 0; prints the result
+p 6 Write Write a Python program that asks for a whole number and prints the sum of its digits. Use // and %. For example, 472 gives 13. || Inputs an integer; total starts at 0; loop while the number is above 0; adds number % 10; number = number // 10; prints the total after the loop
+p 6 Write A player wins a prize if they score more than 500, or score more than 300 and finish in under 60 seconds. Players who used a hint never win.¦¦Write a Python program that asks for the score, the time and whether a hint was used, and prints the result. || Inputs the score and time as numbers; inputs the hint answer; score > 500; or (score > 300 and time < 60); and no hint used, with brackets round the or part; prints the right message
+p 6 Write Write a Python program that asks for a whole number greater than 1 and prints whether it is prime. || Inputs an integer; assumes that it is prime, with a flag; loops through possible factors from 2 up to number − 1; tests number % factor == 0; changes the flag when a factor is found; prints the right message after the loop
+c What does % do in Python? ~~ Gives the remainder after division (modulus). 17 % 5 is 2.
+c What does // do in Python? ~~ Divides and keeps only the whole-number part. 17 // 5 is 3.
+c What does ** do in Python? ~~ Raises to a power (exponentiation). 2 ** 5 is 32.
+c What does / do in Python? ~~ Divides and gives a decimal answer. 9 / 2 is 4.5.
+c What is an arithmetic operator? ~~ An operator that does a calculation: + - * / // % **.
+c What is a relational operator? ~~ An operator that compares two values and gives True or False: == != < > <= >=.
+c What are the three logical operators in Python? ~~ and, or, not.
+c When is "x and y" True? ~~ Only when both x and y are True.
+c When is "x or y" True? ~~ When at least one of them is True.
+c What does not do? ~~ Turns True into False and False into True.
+c In what order does Python work out a calculation? ~~ Brackets, powers, then * / // %, then + and -.
+c How do you test whether n is even? ~~ n % 2 == 0
+c How do you test whether n is odd? ~~ n % 2 == 1
+c How do you test whether n divides by 5? ~~ n % 5 == 0
+c How do you change seconds into minutes and seconds? ~~ total // 60 gives the minutes and total % 60 gives the seconds left.
+c How do you get the last digit of a number? ~~ n % 10
+c How do you remove the last digit of a number? ~~ n // 10
+c What is the difference between = and ==? ~~ = gives a value to a variable; == tests whether two values are equal.
+c How do you write "between 1 and 10" as a condition? ~~ n >= 1 and n <= 10
+c How do you write "not between 1 and 10" as a condition? ~~ n < 1 or n > 10
+c Why put brackets in a long condition? ~~ To make sure the parts are worked out in the order you want.
+c Which is done first, and or or? ~~ "and" is done before "or".
+c How do you find a square root in Python? ~~ math.sqrt(x), after import math.
+c What is the value of 7 // 2 + 7 % 2? ~~ 3 + 1 = 4.
+g What is 6 * 7 % 10 in Python? || 2 || 42 || 4.2 || 7
+a What is 2 ** 5 in Python? || 32 || 10 || 25 || 7

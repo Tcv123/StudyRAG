@@ -1,0 +1,6 @@
+r A file of 30 megabytes is sent at 12 megabits per second. Which expression gives the time in seconds? || (30 × 8) ÷ 12 || 30 ÷ 12 || (30 × 12) ÷ 8 || 30 × 8 × 12
+r A video call has high bandwidth but a long delay before each person hears the other. What is the cause? || High latency || Low resolution || Short range || Low bandwidth
+wa 4 A file is 5 megabytes. Construct an expression for the time in seconds to send it at 20 megabits per second, and explain one reason why it may take longer. || 5 × 8; ÷ 20; other users share the bandwidth; so less of it is available for this file
+c What is latency? ~~ The delay between sending data and it arriving.
+c How do you work out transmission time? ~~ File size in bits ÷ transmission rate in bits per second.
+c What is the difference between a megabit and a megabyte? ~~ A byte is 8 bits, so a megabyte is 8 times as large as a megabit.

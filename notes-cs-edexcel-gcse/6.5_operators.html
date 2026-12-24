@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 6.5 — Operators</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>6.5 Operators</h1>
+<p class="spec-ref">Edexcel GCSE Computer Science (1CP2) &mdash; Paper 2: Application of Computational Thinking (onscreen, in Python 3)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to use arithmetic, relational and logical operators in Python, and put them together in expressions and conditions.</p>
+
+<h2>1. Arithmetic operators</h2>
+
+<table>
+    <tr><th>Operator</th><th>Meaning</th><th>Example</th><th>Result</th></tr>
+    <tr><td><code>+</code></td><td>Add</td><td><code>7 + 2</code></td><td>9</td></tr>
+    <tr><td><code>-</code></td><td>Subtract</td><td><code>7 - 2</code></td><td>5</td></tr>
+    <tr><td><code>*</code></td><td>Multiply</td><td><code>7 * 2</code></td><td>14</td></tr>
+    <tr><td><code>/</code></td><td>Divide</td><td><code>7 / 2</code></td><td>3.5</td></tr>
+    <tr><td><code>//</code></td><td>Integer division: whole number only</td><td><code>7 // 2</code></td><td>3</td></tr>
+    <tr><td><code>%</code></td><td>Modulus: the remainder</td><td><code>7 % 2</code></td><td>1</td></tr>
+    <tr><td><code>**</code></td><td>Exponentiation: to the power of</td><td><code>7 ** 2</code></td><td>49</td></tr>
+</table>
+
+<div class="exam-tip"><code>/</code> always gives a decimal answer, even when it divides exactly: <code>8 / 2</code> is <code>4.0</code>.</div>
+
+<h2>2. Using // and %</h2>
+
+<p>These two operators work as a pair. One gives how many whole groups there are, and the other gives what is left.</p>
+
+<h3>Changing units</h3>
+
+<pre>
+total = 200
+minutes = total // 60     # 3
+seconds = total % 60      # 20
+</pre>
+
+<h3>Is a number even?</h3>
+
+<pre>
+if number % 2 == 0:
+    print("Even")
+</pre>
+
+<p>An even number divided by 2 leaves no remainder. In the same way, <code>n % 5 == 0</code> tests for a multiple of 5.</p>
+
+<h3>Splitting up digits</h3>
+
+<table>
+    <tr><th>Code</th><th>Result when n is 472</th></tr>
+    <tr><td><code>n % 10</code></td><td>2, the last digit</td></tr>
+    <tr><td><code>n // 10</code></td><td>47, everything except the last digit</td></tr>
+    <tr><td><code>n // 100</code></td><td>4, the first digit</td></tr>
+</table>
+
+<pre>
+total = 0
+while n &gt; 0:
+    total = total + n % 10
+    n = n // 10
+</pre>
+
+<p>This adds up the digits: 2 + 7 + 4 = 13.</p>
+
+<h3>Rounding up</h3>
+
+<p>How many coaches with 50 seats are needed for 120 people? <code>120 // 50</code> gives 2, but 20 people are left over.</p>
+
+<pre>
+coaches = people // 50
+if people % 50 &gt; 0:
+    coaches = coaches + 1
+</pre>
+
+<h2>3. Order of operations</h2>
+
+<ol>
+    <li>Brackets</li>
+    <li><code>**</code></li>
+    <li><code>*</code>, <code>/</code>, <code>//</code> and <code>%</code>, from left to right</li>
+    <li><code>+</code> and <code>-</code>, from left to right</li>
+    <li>Relational operators, such as <code>&lt;</code> and <code>==</code></li>
+    <li><code>not</code>, then <code>and</code>, then <code>or</code></li>
+</ol>
+
+<p><strong>Example.</strong> <code>4 + 18 // 5 * 2 - 3 % 2</code></p>
+
+<ul>
+    <li><code>18 // 5</code> is 3, and <code>3 * 2</code> is 6</li>
+    <li><code>3 % 2</code> is 1</li>
+    <li>4 + 6 − 1 = <strong>9</strong></li>
+</ul>
+
+<h2>4. Relational operators</h2>
+
+<p>These compare two values. The result is always <code>True</code> or <code>False</code>.</p>
+
+<table>
+    <tr><th>Operator</th><th>Meaning</th></tr>
+    <tr><td><code>==</code></td><td>Equal to</td></tr>
+    <tr><td><code>!=</code></td><td>Not equal to</td></tr>
+    <tr><td><code>&lt;</code></td><td>Less than</td></tr>
+    <tr><td><code>&gt;</code></td><td>Greater than</td></tr>
+    <tr><td><code>&lt;=</code></td><td>Less than or equal to</td></tr>
+    <tr><td><code>&gt;=</code></td><td>Greater than or equal to</td></tr>
+</table>
+
+<div class="exam-tip">One <code>=</code> <strong>stores</strong> a value. Two, <code>==</code>, <strong>compare</strong> values. <code>if total = 5:</code> is a syntax error.</div>
+
+<h3>Watch the boundary</h3>
+
+<table>
+    <tr><th>Words</th><th>Condition</th></tr>
+    <tr><td>"over 18"</td><td><code>age &gt; 18</code></td></tr>
+    <tr><td>"18 or over"</td><td><code>age &gt;= 18</code></td></tr>
+    <tr><td>"at least 5"</td><td><code>n &gt;= 5</code></td></tr>
+    <tr><td>"no more than 5"</td><td><code>n &lt;= 5</code></td></tr>
+    <tr><td>"fewer than 5"</td><td><code>n &lt; 5</code></td></tr>
+</table>
+
+<p>Strings can be compared too. <code>"cat" &lt; "dog"</code> is <code>True</code>, because c comes before d. Every capital letter comes before every lower-case letter, so <code>"Zoe" &lt; "adam"</code> is also <code>True</code>.</p>
+
+<h2>5. Logical operators</h2>
+
+<table>
+    <tr><th>Operator</th><th>True when</th></tr>
+    <tr><td><code>and</code></td><td>Both sides are true</td></tr>
+    <tr><td><code>or</code></td><td>At least one side is true</td></tr>
+    <tr><td><code>not</code></td><td>The condition is false</td></tr>
+</table>
+
+<h3>Inside and outside a range</h3>
+
+<pre>
+if age &gt;= 13 and age &lt;= 19:     # inside the range
+    print("Teenager")
+
+if mark &lt; 0 or mark &gt; 100:      # outside the range
+    print("Not valid")
+</pre>
+
+<ul>
+    <li><strong>Inside</strong> a range needs <code>and</code>.</li>
+    <li><strong>Outside</strong> a range needs <code>or</code>.</li>
+</ul>
+
+<h3>Write each condition in full</h3>
+
+<p><code>if age &gt; 12 and &lt; 20:</code> does not work. Python needs a value on both sides of every operator: <code>if age &gt; 12 and age &lt; 20:</code></p>
+
+<p>In the same way, <code>if day == "Sat" or "Sun":</code> is always true. Write <code>if day == "Sat" or day == "Sun":</code></p>
+
+<h3>Brackets with and and or</h3>
+
+<p>A ride is open to people who are at least 1.2 m tall and are either over 12 or with an adult.</p>
+
+<pre>
+if height &gt;= 1.2 and (age &gt; 12 or with_adult):
+</pre>
+
+<p>Without the brackets, <code>and</code> is done first. Then anyone with an adult could ride, however short they are.</p>
+
+<h2>6. The math module</h2>
+
+<pre>
+import math
+print(math.sqrt(49))     # 7.0
+print(math.pi * 3 ** 2)  # area of a circle with radius 3
+</pre>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give <code>38 // 5</code> and <code>38 % 5</code>? (7 and 3)</li>
+    <li>Can you write a condition for a number that divides by both 3 and 5?</li>
+    <li>Can you say what is wrong with <code>if x &gt; 0 or x &lt; 100:</code> as a range check?</li>
+</ul>
+
+</div>
+</body>
+</html>

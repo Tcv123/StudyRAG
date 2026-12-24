@@ -52371,6 +52371,22 @@ window.SUBJECTS = [
       },
     ],
   },
+  {
+    name: 'Computer Science', icon: '💻',
+    boards: [
+      // ── Edexcel GCSE Computer Science 1CP2. Pearson has not put the June 2024 question papers on its open pages. Print-only: links to the board's own files, no transcribed questions. Every link checked 2026-12-24.
+      { board: 'Edexcel (Pearson)', specCode: '1CP2', level: 'gcse',
+        officialPageUrl: 'https://qualifications.pearson.com/en/qualifications/edexcel-gcses/computer-science-2020.html',
+        papers: [
+          {"id": "cs-edx-1cp2-2025-p1", "year": "June 2025", "paperName": "Paper 1 — Principles of Computer Science", "paperCode": "1CP2/01", "totalMarks": 75, "durationMins": 90, "qpUrl": "https://qualifications.pearson.com/content/dam/pdf/GCSE/Computer-science/2020/Exam-materials/1cp2-01-que-20250513.pdf", "msUrl": "https://qualifications.pearson.com/content/dam/pdf/GCSE/Computer-science/2020/Exam-materials/1cp2-01-rms-20250821.pdf"},
+          {"id": "cs-edx-1cp2-2025-p2", "year": "June 2025", "paperName": "Paper 2 — Application of Computational Thinking", "paperCode": "1CP2/02", "totalMarks": 75, "durationMins": 120, "qpUrl": "https://qualifications.pearson.com/content/dam/pdf/GCSE/Computer-science/2020/Exam-materials/1cp2-02-que-20250521.pdf", "msUrl": "https://qualifications.pearson.com/content/dam/pdf/GCSE/Computer-science/2020/Exam-materials/1cp2-02-rms-20250821.pdf"},
+          {"id": "cs-edx-1cp2-2023-p1", "year": "June 2023", "paperName": "Paper 1 — Principles of Computer Science", "paperCode": "1CP2/01", "totalMarks": 75, "durationMins": 90, "qpUrl": "https://qualifications.pearson.com/content/dam/pdf/GCSE/Computer-science/2020/Exam-materials/1cp2-01-que-20230520.pdf", "msUrl": "https://qualifications.pearson.com/content/dam/pdf/GCSE/Computer-science/2020/Exam-materials/1cp2-01-rms-20230824.pdf"},
+          {"id": "cs-edx-1cp2-2023-p2", "year": "June 2023", "paperName": "Paper 2 — Application of Computational Thinking", "paperCode": "1CP2/02", "totalMarks": 75, "durationMins": 120, "qpUrl": "https://qualifications.pearson.com/content/dam/pdf/GCSE/Computer-science/2020/Exam-materials/1cp2-02-que-20230526.pdf", "msUrl": "https://qualifications.pearson.com/content/dam/pdf/GCSE/Computer-science/2020/Exam-materials/1cp2-02-rms-20230824.pdf"},
+          {"id": "cs-edx-1cp2-2022-p1", "year": "June 2022", "paperName": "Paper 1 — Principles of Computer Science", "paperCode": "1CP2/01", "totalMarks": 75, "durationMins": 90, "qpUrl": "https://qualifications.pearson.com/content/dam/pdf/GCSE/Computer-science/2020/Exam-materials/1cp2-01-que-20220517.pdf", "msUrl": "https://qualifications.pearson.com/content/dam/pdf/GCSE/Computer-science/2020/Exam-materials/1cp2-01-rms-20220825.pdf"},
+          {"id": "cs-edx-1cp2-2022-p2", "year": "June 2022", "paperName": "Paper 2 — Application of Computational Thinking", "paperCode": "1CP2/02", "totalMarks": 75, "durationMins": 120, "qpUrl": "https://qualifications.pearson.com/content/dam/pdf/GCSE/Computer-science/2020/Exam-materials/1cp2-02-que-20220528.pdf", "msUrl": "https://qualifications.pearson.com/content/dam/pdf/GCSE/Computer-science/2020/Exam-materials/1cp2-02-rms-20220825.pdf"},
+        ] },
+    ],
+  },
 ];
 
 // Flatten every direct paper across subjects/boards for paper-attempt.html lookups.

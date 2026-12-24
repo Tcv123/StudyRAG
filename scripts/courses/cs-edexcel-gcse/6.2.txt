@@ -1,0 +1,64 @@
+g Which Python keyword starts a condition-controlled loop? || while || for || if || def
+a What does this print?¦for n in range(1, 4):¦    print(n, end=" ") || 1 2 3 || 1 2 3 4 || 0 1 2 3 || 4 3 2 1
+a What does this print?¦total = 0¦for n in range(5):¦    total = total + n¦print(total) || 10 || 15 || 5 || 4
+a What does this print?¦n = 20¦while n > 5:¦    n = n - 6¦print(n) || 2 || 8 || 5 || −4
+a What does this print?¦mark = 70¦if mark >= 80:¦    print("A")¦elif mark >= 60:¦    print("B")¦else:¦    print("C") || B || A || C || B then C
+a Which loop is best for visiting every item in a list called names? || for name in names: || while names: || if name in names: || for name == names:
+a What does range(2, 10, 3) produce? || 2, 5, 8 || 2, 5, 8, 11 || 3, 6, 9 || 2, 4, 6, 8
+a What is wrong with this code?¦while count < 5¦    count = count + 1 || The colon is missing after the condition || The variable name count is not allowed || The second line should not be indented || The symbol < cannot be used in a loop
+a What happens when this runs?¦n = 1¦while n != 10:¦    n = n + 2 || It never stops, because n is never 10 || It stops when n reaches 10 || It stops after two passes of the loop || It does not start, because n is 1
+a How many times does this print "Hi"?¦for a in range(3):¦    for b in range(2):¦        print("Hi") || 6 || 5 || 3 || 2
+a What is the purpose of initialising a variable? || To give it a starting value before it is used || To stop its value from changing || To delete it when the program ends || To show its value on the screen
+a Why is TAX_RATE written in capital letters? || To show that it is a constant || Because Python needs it to run || To show that it is a list || Because it is a global variable
+r What does this print?¦count = 0¦for ch in "banana":¦    if ch == "a":¦        count = count + 1¦print(count) || 3 || 6 || 2 || a
+r What does this print?¦values = [4, 9, 2]¦best = values[0]¦for v in values:¦    if v < best:¦        best = v¦print(best) || 2 || 4 || 9 || 0
+r A programmer writes "if age > 12 and < 20:". Why does it not work? || The second part needs a variable to compare || The word "and" cannot be used after "if" || The numbers must be written as strings || The two parts must be in the opposite order
+r Which loop should be used to keep asking for a password until it is right? || while, because the number of tries is not known || for, because the number of tries is not known || for, because the password is a string || while, because the loop runs a set number of times
+r What does this print?¦for row in [[1, 2], [3, 4]]:¦    print(row[1], end=" ") || 2 4 || 1 3 || 3 4 || 1 2
+r What does this print?¦x = 3¦while x > 0:¦    x = x - 1¦    if x == 1:¦        print("one")¦print(x) || one then 0 || one then 1 || 0 only || one then −1
+r A subprogram should have a single entry and a single exit point. Why? || It is easier to follow, test and correct || It uses less secondary storage space || It cannot be written in any other way || It lets the code run without a translator
+r Two if statements are used instead of if and elif. What can go wrong? || Both blocks could run when only one should || Neither block could run at any time || The program would give a syntax error || The second condition would be ignored
+wg 1 State the name of the construct that chooses between different blocks of code. || Selection
+wg 2 Write a Python loop that prints the numbers 1 to 5. || for n in range(1, 6):; print(n), indented inside the loop
+wg 2 State the difference between count-controlled and condition-controlled repetition. || Count-controlled repeats a known number of times (for); condition-controlled repeats while a condition is true (while)
+wg 2 Give the values produced by range(0, 10, 4). || 0, 4 and 8; 10 is not included
+wa 4 Write Python code that adds up every number in the list scores and prints the total. || total = 0; for score in scores:; total = total + score, indented; print(total) after the loop
+wa 4 Write Python code that keeps asking for a number until the user enters one from 1 to 10. || number = int(input(...)); while number < 1 or number > 10:; ask again inside the loop, with int(input(...)); correct indentation, so that the loop ends on a valid number
+wr 6 A theatre charges £12 for a ticket. Under 16s pay £8. Groups of 10 or more get 10% off the total. Write a Python program that asks how many people there are, asks for each person's age, and prints the total cost. || Input the number of people as an integer; use a for loop with range(people); input each age as an integer inside the loop; add 8 if the age is under 16, otherwise add 12; after the loop, multiply the total by 0.9 if there are 10 or more people; print the total
+wr 6 Write a Python program that finds the highest and lowest values in a list called temps, without using max() or min(), and prints both. || Set highest and lowest to the first item; loop through every item in temps; if the item is greater than highest, update highest; if the item is less than lowest, update lowest; print both after the loop; works for negative values, because neither variable starts at 0
+p 1 State A program contains this code.¦¦for seat in range(4):¦    print(seat)¦¦State the last value that is printed. || 3
+p 1 Identify A program contains this code.¦¦1  speed = int(input("Speed: "))¦2  if speed > 70:¦3      print("Too fast")¦4  print("Done")¦¦Identify the line that contains the condition. || Line 2
+p 2 State A program contains this code.¦¦n = 1¦while n < 20:¦    n = n * 3¦print(n)¦¦State the value printed and the number of times the loop repeats. || 27; three times
+p 2 Explain A quiz has exactly 15 questions. The programmer uses a for loop to ask them.¦¦Explain one reason why a for loop is suitable. || The number of repetitions is known before the loop starts; so a count-controlled loop can be set to run 15 times
+p 2 Explain A cash machine keeps asking for a PIN until it is correct.¦¦Explain one reason why a while loop is suitable. || It is not known how many attempts are needed; so the loop repeats for as long as the PIN is wrong
+p 2 Amend This code should print "Freezing" when the temperature is 0 or below, but it does not do so for 0.¦¦if temp < 0:¦    print("Freezing")¦¦Amend the code so that it works. || Changes < to <=; if temp <= 0:
+p 2 Amend This code should count down from 5 to 1.¦¦for n in range(5, 1, -1):¦    print(n)¦¦Amend the first line so that 1 is printed too. || Changes the stop value to 0; for n in range(5, 0, -1):
+p 3 Write A shop gives free delivery on orders of £40 or more. Other orders cost £3.99 to deliver.¦¦Write Python code that sets a variable called delivery to the right amount. Use a variable called order. || if order >= 40:; delivery = 0; else: delivery = 3.99
+p 3 Write Write Python code that prints the 7 times table from 7 to 84. || for loop with range(1, 13); multiplies by 7 inside the loop; prints each result¦Allow range(7, 85, 7).
+p 3 Complete This code should count how many marks in a list are 50 or more.¦¦passes = ____¦for mark in marks:¦    if ____:¦        passes = ____¦¦Complete the three gaps. || 0; mark >= 50; passes + 1
+p 4 Complete Complete a trace table with the columns n, total and output for this code.¦¦total = 0¦for n in range(1, 5):¦    if n % 2 == 0:¦        total = total + n¦print(total) || n is 1, 2, 3, 4; total starts at 0 and changes to 2 when n is 2; total changes to 6 when n is 4; output is 6
+p 4 Write A lift can carry 8 people. The list waiting holds the names of the people in the queue.¦¦Write Python code that prints the first 8 names, or every name if there are fewer than 8. || Sets a position or count to 0; loop condition checks the count is below 8; and checks the count is below len(waiting); prints the name and moves on¦Allow a for loop over waiting[:8].
+p 4 Write The list times holds race times in seconds. The world record is held in the variable record.¦¦Write Python code that prints how many of the times beat the record. || Counter starts at 0; loops through every time; selection with time < record; prints the counter after the loop
+p 5 Write A game rolls a dice until a 6 is rolled.¦¦Write a Python program that rolls the dice, prints each number, and then prints how many rolls it took. || import random; random.randint(1, 6) used; while loop repeats until the roll is 6; counts each roll, including the last; prints each roll and the final count
+p 5 Write A car park charges £2 for the first hour and £1.50 for each extra hour, up to a limit of £10.¦¦Write a Python program that asks for the number of whole hours and prints the charge. || Inputs the hours as an integer; uses 2 for one hour; adds 1.50 for each hour after the first; limits the charge to 10; prints the result
+p 5 Write Write a Python program that prints a grid of 4 rows. Each row has 6 stars with no spaces between them. Use nested loops. || Outer loop runs 4 times; inner loop runs 6 times; prints a star with end=""; starts a new line after each row; correct indentation
+p 6 Write The list readings holds rainfall in millimetres for 30 days.¦¦Write a Python program that prints the wettest reading, the day number on which it happened (starting from day 1) and the number of dry days. || Sets the wettest to the first reading and the day to 1; loops through each position; updates the wettest and its day when a larger reading is found; counts readings equal to 0; day number is the position plus 1; prints all three results after the loop
+p 6 Write A number-guessing game picks a random whole number from 1 to 50. The player has up to 6 guesses. After each guess the program prints "Too high", "Too low" or "Correct".¦¦Write the game in Python. || Imports random and picks a number with randint(1, 50); counts the guesses; loop stops after 6 guesses; or when the guess is right; compares and prints the correct message; input changed to an integer
+p 6 Write The 2D list seats has 5 rows of 8 seats. Each item is "free" or "taken".¦¦Write a Python program that prints the number of free seats in each row and the total for the whole theatre. || Outer loop visits each row; row counter reset to 0 for each row; inner loop visits each seat; counts seats equal to "free"; prints the count for each row; keeps and prints a total
+p 8 Write A gym records the ages of its members in a list called ages. It wants to know how many are in each group: under 18, 18 to 39, 40 to 64, and 65 or over. It also wants the average age.¦¦Write a Python program to do this. Print clear messages. || Four counters start at 0; loops through every age; uses if and elif, so each age is counted once; boundaries are correct at 18, 40 and 65; adds up the ages; divides by the number of members after the loop; avoids dividing by zero if the list is empty; prints all of the results with messages
+c What is a count-controlled loop? ~~ A loop that repeats a known number of times. In Python: for with range().
+c What is a condition-controlled loop? ~~ A loop that repeats while a condition is true. In Python: while.
+c What is iteration in Edexcel's sense? ~~ Visiting every item in a data structure, such as "for name in names:".
+c What values does range(5) give? ~~ 0, 1, 2, 3, 4.
+c What values does range(3, 7) give? ~~ 3, 4, 5, 6. The stop value is not included.
+c What does the third number in range() do? ~~ It sets the step. range(10, 0, -2) counts down in twos.
+c What does elif do? ~~ Checks another condition, but only if every condition above it was false.
+c What is an infinite loop? ~~ A loop that never ends, because its condition never becomes false.
+c How does Python know which lines are inside a loop? ~~ By their indentation.
+c What is a nested loop? ~~ A loop inside another loop. The inner one runs in full for each pass of the outer one.
+c What is assignment? ~~ Giving a value to a variable, such as score = 0.
+c What is the difference between = and == in Python? ~~ = gives a variable a value; == checks whether two values are equal.
+c How do you add 1 to a counter in Python? ~~ count = count + 1.
+c How do you find the largest item with a loop? ~~ Start with the first item, then replace it whenever you meet a larger one.
+c What is a constant? ~~ A value that does not change while the program runs. Its name is usually written in capitals.
+a What does this print?¦count = 0¦for n in range(10, 0, -3):¦    count = count + 1¦print(count) || 4 || 3 || 10 || 7

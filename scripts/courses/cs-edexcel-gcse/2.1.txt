@@ -1,0 +1,53 @@
+g How many different patterns can be made with 4 bits? || 16 || 4 || 8 || 32
+g How many different patterns can be made with 7 bits? || 128 || 7 || 14 || 256
+g What is the largest unsigned number that 8 bits can store? || 255 || 128 || 256 || 127
+g What does "unsigned" mean for a binary integer? || It can only be zero or positive || It must be a negative number || It has no fixed number of bits || It is stored as text characters
+g What is used to store negative integers in binary? || Two's complement || Bitmap encoding || ASCII codes || Hexadecimal
+g What is the place value of the leftmost bit in an 8-bit unsigned number? || 128 || 64 || 255 || 256
+g What is binary 00000101 in denary? || 5 || 4 || 6 || 101
+g Which hexadecimal digit stands for denary 12? || C || A || B || D
+g How many bits does one hexadecimal digit stand for? || 4 || 2 || 8 || 16
+g What is an overflow error? || The result needs more bits than are available || The computer runs out of storage space || A binary digit is copied incorrectly || A negative number is stored as positive
+g Which type of shift is used to divide a two's complement number by 2? || Arithmetic shift right || Logical shift right || Logical shift left || Two shifts to the left
+a What range of numbers can 8-bit two's complement store? || −128 to +127 || −127 to +128 || −255 to +255 || 0 to 255
+a What is −1 in 8-bit two's complement? || 1111 1111 || 1000 0001 || 0000 0001 || 1111 1110
+a What is the denary value of the 8-bit two's complement number 1111 1100? || −4 || −3 || 252 || −124
+a What does an arithmetic shift right put into the empty places on the left? || Copies of the sign bit || Always zeros || Always ones || The bits that dropped off the right
+a How do you find the two's complement form of a negative number? || Write the positive number, flip every bit, add 1 || Write the positive number, then reverse the order of the bits || Write the positive number, then change only the first bit || Write the positive number, add 1, then remove the first bit
+r What is −13 in 8-bit two's complement? || 1111 0011 || 1000 1101 || 1111 0010 || 0000 1101
+r What is −100 in 8-bit two's complement? || 1001 1100 || 1110 0100 || 1001 1011 || 0110 0100
+r What is the result of an arithmetic shift right by two places on 1101 0000? || 1111 0100 || 0011 0100 || 0100 0000 || 1101 0100
+r The two's complement number 1111 0000 is −16. What is its value after an arithmetic shift right of 3 places? || −2 || −13 || 30 || −5
+r What is the denary value of the 8-bit two's complement number 1000 0000? || −128 || −0 || 128 || −127
+r A sensor records values from 0 to 500. What is the smallest number of bits that can store every value? || 9 || 8 || 10 || 16
+r Why does a logical shift right give the wrong answer for a negative two's complement number? || The sign bit becomes 0, so the number turns positive || The bits on the right are moved to the left-hand end || The number of bits in the pattern is reduced by one || The number is multiplied by 2 instead of divided by 2
+r 0111 1111 + 0000 0001 is worked out in 8-bit two's complement. What goes wrong? || The result is read as −128, not +128 || The result is read as 0, because the carry is lost || The addition cannot be started, as the signs differ || Nothing goes wrong, as 128 can be stored
+r Which denary number has the 8-bit unsigned pattern that hexadecimal writes as 9F? || 159 || 915 || 144 || 249
+wg 1 State the number of unique values that 5 bits can represent. || 32
+wg 2 Convert denary 25 to 8-bit binary. || 16 + 8 + 1; 0001 1001
+wg 2 Give two characteristics of hexadecimal notation. || It is base 16; it uses the digits 0 to 9 and the letters A to F
+wg 1 State what is meant by overflow. || The result of a calculation is too large for the number of bits available
+wa 3 Convert denary −37 to 8-bit two's complement. Show your working. || +37 is 0010 0101; flip the bits: 1101 1010; add 1: 1101 1011
+wa 4 The pattern 1010 1000 is an 8-bit two's complement number. Show the result of an arithmetic shift right by two places, and give the denary value before and after. || 1110 1010; copies of the sign bit fill the left; before: −88; after: −22
+wr 6 Explain how the same 8-bit pattern, 1100 1000, can stand for two different numbers, and what happens to it under a logical shift right and an arithmetic shift right of one place. || Unsigned: 128 + 64 + 8 = 200; two's complement: −128 + 64 + 8 = −56; the program has to know which method was used; logical shift right gives 0110 0100, which is 100, correct for the unsigned value; arithmetic shift right copies the sign bit to give 1110 0100; this is −28, correct for the signed value
+wr 5 Two 8-bit unsigned numbers, 1011 0110 and 0110 1011, are added. Work out the sum, explain the problem that occurs, and give one way to avoid it. || The columns are added with carries; full result is 1 0010 0001; the result needs nine bits (182 + 107 = 289); overflow occurs because 8 bits hold at most 255, so the carry is lost and 0010 0001 (33) is stored; store the result in more bits, such as 16
+c What is binary? ~~ The base 2 number system, which uses only the digits 0 and 1.
+c Why do computers use binary? ~~ They are made of switches (transistors) with two states: on (1) and off (0).
+c How many patterns can n bits make? ~~ 2 to the power n. For example, 8 bits make 256 patterns.
+c What is the range of an 8-bit unsigned integer? ~~ 0 to 255.
+c What is the range of an 8-bit two's complement integer? ~~ −128 to +127.
+c How do you change a negative number into two's complement? ~~ Write the positive number in binary, flip every bit, then add 1.
+c How can you tell that a two's complement number is negative? ~~ Its leftmost bit is 1.
+c What are the place values of 8-bit two's complement? ~~ −128, 64, 32, 16, 8, 4, 2, 1.
+c What does a left shift of n places do to a number? ~~ Multiplies it by 2 to the power n, as long as no 1s are lost.
+c What does a right shift of n places do to a number? ~~ Divides it by 2 to the power n. Any remainder is lost.
+c What is a logical shift? ~~ The bits move left or right and every empty place is filled with 0.
+c What is an arithmetic shift right? ~~ The bits move right and the empty places are filled with copies of the sign bit.
+c When do you need an arithmetic shift? ~~ When dividing a signed (two's complement) number, so that it keeps its sign.
+c What are the rules of binary addition? ~~ 0+0=0, 0+1=1, 1+1=0 carry 1, 1+1+1=1 carry 1.
+c What is overflow? ~~ The result of a calculation needs more bits than are available.
+c What is hexadecimal? ~~ The base 16 number system, which uses 0 to 9 and A to F.
+c What are the denary values of the hex digits A to F? ~~ A=10, B=11, C=12, D=13, E=14, F=15.
+c How do you change binary into hexadecimal? ~~ Split it into groups of four bits from the right, then write one hex digit for each group.
+c Where is hexadecimal used? ~~ Memory addresses, colour codes and error messages.
+c Why do programmers prefer hexadecimal to binary? ~~ It is shorter, easier to read and copy, and quick to convert.

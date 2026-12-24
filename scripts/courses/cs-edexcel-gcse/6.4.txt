@@ -1,0 +1,97 @@
+g Which Python function reads text that the user types? || input() || print() || open() || read()
+g What type of value does input() always return? || A string || An integer || A float || A Boolean
+g What does CSV stand for? || Comma separated values || Computer stored variables || Code structure validation || Character string value
+g What does a presence check do? || Makes sure that something has been entered || Makes sure that a number is not too large || Makes sure that the user is logged in || Makes sure that a file has been closed
+g What does a range check do? || Makes sure that a value is between two limits || Makes sure that text has the right length || Makes sure that a box is not left empty || Makes sure that a letter comes before a number
+g What does a length check do? || Counts the characters in an entry || Counts the lines in a file || Checks that a number is positive || Checks that a user exists
+g What does a pattern check do? || Tests that an entry has the right layout || Tests that an entry is typed twice || Tests that an entry is spelt correctly || Tests that an entry is in a file
+g What is authentication? || Checking who the user is || Checking that data is sensible || Checking a program for errors || Checking that a file exists
+g Which mode opens a file for reading in Python? || "r" || "w" || "a" || "x"
+g What should a program do when it has finished with a file? || Close it || Rename it || Delete it || Print it
+g Which character separates the fields in a CSV file? || A comma || A full stop || A dash || A slash
+g Which check suits an entry that must be a month number? || A range check from 1 to 12 || A length check of 12 characters || A presence check on its own || A pattern check for letters
+g Which pair is most often used for authentication? || A username and password || A name and an age || A file and a folder || A length and a range
+g What does print() do? || Shows output on the screen || Reads a line from a file || Saves output in a variable || Sends a file to a printer
+a What does opening a file with mode "w" do to a file that already exists? || Replaces its contents || Adds to the end of it || Opens it for reading || Makes a second copy
+a What does opening a file with mode "a" do? || Adds new data to the end of the file || Replaces all of the data in the file || Reads all of the data in the file || Arranges the data in the file
+a What does "\n" do at the end of a line written to a file? || Starts a new line || Adds a comma || Closes the file || Marks a number
+a line = "Mia,14,Leeds". What does line.split(",")[1] give? || 14 || Mia || Leeds || Mia,14
+a Which condition is a range check for ages 11 to 18? || age >= 11 and age <= 18 || age >= 11 or age <= 18 || age > 11 and age < 18 || age == 11 and age == 18
+a Which condition is a presence check on the string name? || name != "" || name == "" || name > 0 || name.lower()
+a Which condition checks that a PIN has 4 characters? || len(pin) == 4 || pin == 4 || pin[4] == "" || len(pin) <= 4
+a A value read from a file will be used in a sum. What must be done first? || Convert it with int() or float() || Convert it with str() || Print it on the screen || Add a comma after it
+a Why is strip() used on a line read from a file? || To remove the new-line character at the end || To remove the commas between the fields || To remove the first field on the line || To remove the numbers from the line
+a Which check would reject "ABC123" when the layout must be two letters then four digits? || A pattern check || A presence check || A length check || No check would
+a An entry passes validation. What does this show? || It is sensible, but it may still be wrong || It is correct, because it has been checked || It has been typed by the right person || It has been saved in a file
+a Which loop should be used to ask again until an entry is valid? || A while loop || A for loop || A nested for loop || No loop is needed
+a What does "for line in file:" do? || Visits each line of the file in turn || Visits each letter of the file name || Adds a line to the end of the file || Counts the files in the folder
+a What does lookup mean in authentication? || Searching stored details for a match || Making the user type it twice || Hiding the password with stars || Choosing a stronger password
+a Which line writes a name and score as one CSV line? || file.write(name + "," + str(score) + "\n") || file.write(name, score) || file.write(name + score) || file.read(name + "," + str(score))
+r What is wrong with this check for a mark from 0 to 100?¦while mark < 0 and mark > 100:¦    mark = int(input("Mark: ")) || "and" should be "or", as no number meets both || The loop should be a for loop with 100 passes || The signs should be <= and >= instead || mark should be changed to a string first
+r A program reads marks from a file and joins them as "4550" instead of adding to 95. Why? || The marks were not converted to integers || The file was opened in the wrong mode || The marks were separated by commas || The loop ran one time too many
+r A program should add today's sales to a file, but only today's sales are left. Why? || The file was opened with "w" and not "a" || The file was opened with "r" and not "w" || The file was closed too early || The sales were not converted to strings
+r Why should a login program not say "Password wrong, but that username exists"? || It tells an attacker that the username is real || It makes the program take longer to run || It stops the real user from trying again || It breaks the rules for naming variables
+r Which entry passes both a length check of 5 and a check that every character is a digit? || 00417 || 4.175 || 417 || 4175A
+r Which data tests the boundary of a range check from 1 to 50? || 0, 1, 50 and 51 || 10, 20 and 30 || "ten" and "fifty" || 25 only
+r A login gives three attempts. What should the loop condition be? || attempts < 3 and not logged_in || attempts < 3 or not logged_in || attempts == 3 and logged_in || attempts > 3 or logged_in
+r Why is data stored in a file and not only in a list? || A list is lost when the program ends || A list cannot hold more than 100 items || A list can only hold numbers || A list cannot be changed by the program
+r A program reads the line Khan,Year 10,87 from a file and uses split(","). Why does item 2 need strip() to be compared as text with "87"? || It still ends with the new-line character || It still starts with the name Khan || It still has a comma at each end || It has already become an integer
+r Which test shows that authentication works? || A right username with a wrong password is refused || A mark of 101 is refused by the program || An empty box is refused by the program || A date with too many digits is refused
+wg 2 State what is meant by validation. || Checking that data is sensible; before the program uses it
+wg 2 Give two types of validation check and what each one tests. || Range check: a value is between two limits; length check: an entry has the right number of characters
+wg 1 State the purpose of authentication. || To check that a user is who they claim to be
+wg 2 Write a line of Python that asks for the user's age and stores it as an integer. || age = int(...); input("...") inside the brackets
+wa 4 Write Python code that keeps asking for a password until it has at least 8 characters. || password = input(...); while len(password) < 8:; asks again inside the loop; correct indentation, and the loop ends when it is long enough
+wa 4 Describe how a program can read a CSV file into a two-dimensional list. || Open the file for reading; loop through each line; strip the line ending and split at the commas; append the list of fields to the main list, then close the file
+wa 3 Explain the difference between validation and authentication. || Validation checks that data is sensible, such as an age from 0 to 120; authentication checks who the user is; for example by comparing a username and password with stored details
+wr 6 The file members.csv holds a username and password on each line. Write a Python program that asks for a username and password and prints "Welcome" if they match a line in the file, or "Access denied" if not. || Input the username and password; open the file for reading; set a flag to False; loop through each line, using strip() and split(","); compare both fields and set the flag to True on a match; close the file and print the right message
+wr 6 Write a Python program that asks for the names and marks of 5 students and saves them in marks.csv. Each mark must be from 0 to 100. || Open the file with "w"; loop 5 times; input a name and mark, with the mark as an integer; while the mark is below 0 or above 100, ask again; write the name, a comma, the mark as a string and a new line; close the file after the loop
+p 1 Identify A form will not accept a telephone number unless it has 11 characters.¦¦Identify the type of validation check. || Length check
+p 1 Identify A form shows an error if the email box is left empty.¦¦Identify the type of validation check. || Presence check
+p 1 State A program opens a file with open("scores.csv", "a").¦¦State what the "a" allows the program to do. || Append / add data to the end of the file
+p 2 Explain A website asks users for their date of birth and checks that it has the layout DD/MM/YYYY.¦¦Explain why the date could still be wrong. || A pattern check only tests the layout; so a real date that is not the user's birthday would pass
+p 2 Give A ticket machine accepts whole numbers from 1 to 9.¦¦Give one item of boundary data and one item of erroneous data that could test it. || Boundary: 1 or 9 (or 0 or 10); erroneous: a letter or a decimal, such as "two"
+p 2 Write The variable file refers to an open text file. The variable town holds a string.¦¦Write one line of Python that writes the town to the file, followed by a new line. || file.write(town ...); + "\n")
+p 2 Explain A login program locks an account after three wrong passwords.¦¦Explain one reason for this. || It limits the number of guesses; so a program that tries many passwords cannot get in
+p 3 Write The file names.txt has one name on each line.¦¦Write Python code that prints every name without blank lines between them. || Opens the file for reading; loops through each line; prints line.strip()
+p 3 Complete This code should accept only a size of S, M or L.¦¦size = input("Size: ")¦while ____ not in ____:¦    size = ____¦¦Complete the three gaps. || size; ["S", "M", "L"]; input("Size: ")
+p 3 Describe A program checks that a product code is two capital letters followed by three digits.¦¦Describe how the program could do this. || Checks that the length is 5; checks that the first two characters are from A to Z; checks that the last three characters are digits
+p 4 Write A bus company accepts between 1 and 6 passengers for each booking.¦¦Write Python code that asks for the number of passengers and keeps asking until it is valid. || Inputs and converts to an integer; while passengers < 1; or passengers > 6; asks again inside the loop
+p 4 Write The list visitors holds names.¦¦Write Python code that saves the names in visitors.txt, with one name on each line. || Opens the file with "w"; loops through the list; writes each name followed by "\n"; closes the file after the loop
+p 4 Explain A school saves test marks in a CSV file.¦¦Explain two reasons for using a file and not a list in the program. || The marks are kept when the program ends; because a file is held in secondary storage; the file can be opened by other programs; such as a spreadsheet
+p 5 Write The file temps.csv has a town and a temperature on each line, such as Leeds,14.¦¦Write a Python program that prints the towns with a temperature above 20. || Opens the file for reading; loops through each line; splits the line at the comma; converts the temperature to a number; prints the town if it is above 20
+p 5 Write A password is accepted if it has at least 10 characters and contains at least one digit.¦¦Write a Python program that asks for a password and prints whether it is accepted. || Inputs the password; checks the length is at least 10; loops through the characters to look for a digit; uses a flag or counter for the digit; prints the right message when both rules are met
+p 6 Write The list users holds records with a username and password, such as ["asha", "green42"].¦¦Write a Python program that gives the user three attempts to log in. Print "Logged in" or "Account locked". || Counts the attempts; loop stops after three attempts; or when the login succeeds; inputs both values inside the loop; looks through every record for a match on both fields; prints the right final message
+p 6 Write The file stock.csv has a product name and quantity on each line.¦¦Write a Python program that prints each product with fewer than 5 left, and then the number of such products. || Opens and closes the file; loops through each line; strips and splits the line; converts the quantity to an integer; prints the name when the quantity is below 5; counts these products and prints the count
+p 6 Write A club asks for a member number. It must have 6 characters, start with "M" and end with five digits.¦¦Write a Python program that keeps asking until the entry is valid. || Loop repeats until valid; checks the length is 6; checks the first character is "M"; checks each of the other five characters is a digit; asks again with an error message; ends with a message that the number was accepted
+p 8 Write The file results.csv holds a name and three marks on each line.¦¦Write a Python program that reads the file, works out each student's total, and writes the name and total to a new file called totals.csv. || Opens results.csv for reading; opens totals.csv for writing; loops through each line; strips and splits the line; converts the three marks to integers; adds them; writes the name, a comma, the total as a string and "\n"; closes both files
+p 8 Write A cinema has 100 seats. A program must ask for bookings until all of the seats are sold or the user enters 0. Each booking must be for 1 to 8 seats and there must be enough seats left.¦¦Write the program in Python. || Starts with 100 seats; loop runs while seats are left; and stops when 0 is entered; converts the input to an integer; rejects bookings below 0 or above 8; rejects bookings larger than the seats left; takes the booking away from the total; prints clear messages, including the seats left
+c What type does input() return? ~~ Always a string. Use int() or float() to get a number.
+c What is validation? ~~ Checking that data is sensible before it is used.
+c What does validation not do? ~~ It cannot show that the data is true, only that it is sensible.
+c What are the four validation checks on the specification? ~~ Length check, presence check, range check and pattern check.
+c How do you write a length check in Python? ~~ if len(text) == 8:
+c How do you write a presence check in Python? ~~ if text != "":
+c How do you write a range check in Python? ~~ if number >= 1 and number <= 10:
+c What is a pattern check? ~~ A check that an entry has the right layout, such as two letters followed by four digits.
+c What is authentication? ~~ Checking that users are who they claim to be, usually with a username and password.
+c What is a lookup check? ~~ Searching stored data to see whether the entry is there.
+c What is a CSV file? ~~ A text file in which each line is a record and commas separate the fields.
+c How do you open a file for reading? ~~ file = open("data.csv", "r")
+c What does mode "w" do? ~~ Opens a file for writing and replaces anything already in it.
+c What does mode "a" do? ~~ Opens a file so that new data is added to the end.
+c Why should you close a file? ~~ To make sure all the data is saved and other programs can use the file.
+c How do you read a file line by line? ~~ for line in file:
+c How do you turn a CSV line into a list? ~~ fields = line.strip().split(",")
+c Why is strip() used before split()? ~~ To remove the new-line character at the end of the line.
+c How do you write a record to a CSV file? ~~ Join the fields with commas, add "\n", then use file.write().
+c Which loop is used to repeat until an entry is valid? ~~ A while loop, because the number of tries is not known.
+c What is boundary test data? ~~ Values at the edge of what is allowed, such as 0, 1, 10 and 11 for a range of 1 to 10.
+c What is erroneous test data? ~~ Data that should be rejected, such as a letter when a number is needed.
+c What is normal test data? ~~ Sensible data that should be accepted.
+c How do you limit a login to three attempts? ~~ Count the attempts and use: while attempts < 3 and not found:
+c What does print(a, b, sep=",") do? ~~ Prints a and b with a comma between them.
+c How do you print without starting a new line? ~~ print(text, end="")
+c Why save data in a file? ~~ Variables and lists are lost when the program ends, but a file is kept.
+c What must you do before writing a number to a file? ~~ Turn it into a string with str().
+c Why should a login message not say which part was wrong? ~~ It would help an attacker to find real usernames.

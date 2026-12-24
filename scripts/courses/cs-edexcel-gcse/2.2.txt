@@ -1,0 +1,57 @@
+g How many characters can 7-bit ASCII represent? || 128 || 127 || 256 || 7
+g What is a bitmap image made of? || A grid of pixels || A list of shapes || A set of sound samples || A string of ASCII codes
+g What does amplitude measure in a sound wave? || How loud the sound is || How long the sound lasts || How many channels there are || How the file is stored
+g What kind of signal is a sound wave in the air? || Analogue || Digital || Binary || Bitmapped
+g What is the sample interval? || The time between one sample and the next || The number of bits in each sample || The length of the whole recording || The loudest point of the recording
+g How many colours can a 1-bit image have? || 2 || 1 || 8 || 16
+g An image is 40 pixels wide and 30 pixels high. How many pixels does it have? || 1200 || 70 || 140 || 2400
+g In ASCII, "B" is 66. What is "C"? || 67 || 65 || 68 || 98
+a How many colours can be shown with a colour depth of 4 bits? || 16 || 4 || 8 || 64
+a An image uses 200 different colours. What is the smallest colour depth it needs? || 8 bits || 7 bits || 200 bits || 16 bits
+a What happens when the sample rate is increased? || The recording is closer to the original and the file is larger || The recording is closer to the original and the file is smaller || The recording is louder and the file stays the same size || The recording is shorter and the file is larger
+a What happens when the bit depth of a recording is increased? || Each sample is stored more accurately || Samples are taken more often || The recording lasts for longer || The sound has more channels
+a The sample rate is 1000 Hz. What is the sample interval? || 0.001 seconds || 1000 seconds || 0.01 seconds || 1 second
+a The ASCII code for "a" is 97. What is the code for "e"? || 101 || 100 || 102 || 69
+a Why does a photograph look blocky when it is made much larger? || It has a fixed number of pixels, so each one is drawn bigger || Its colour depth is reduced as the picture is made larger || Its file is compressed again each time that it is resized || Its pixels are removed to make the picture fit the screen
+a Which change makes a bitmap file larger but does not add any pixels? || Using a higher colour depth || Using a higher resolution || Using a lower colour depth || Cropping the image
+a How is the text "Hi" stored in ASCII? || As one code for each character || As one code for the whole word || As a small picture of each letter || As a sound sample for each letter
+a Why is the character "5" stored differently from the number 5? || "5" is stored as its ASCII code, 53 || "5" needs a decimal point || "5" is always stored in 16 bits || "5" cannot be stored in binary
+a How many samples are taken in 4 seconds at 8000 Hz? || 32 000 || 2000 || 8004 || 8000
+r Why can a computer not store every real sound exactly? || A sound changes smoothly, but only some points are measured and rounded || A sound can only be stored when it is quieter than a set level || A sound has to be turned into text before it can be saved as binary || A sound uses hexadecimal, which cannot be changed into binary
+r What limits the number of different colours an image can show? || The number of bits used for each pixel || The number of pixels in each row || The physical size of the screen || The number of images in the file
+r An image is changed from 8-bit to 4-bit colour. What happens? || The file halves in size and only 16 colours are left || The file halves in size and 128 colours are left || The file stays the same size with half as many pixels || The file is one quarter of the size with 16 colours
+r An 8-bit recording rounds each sample to one of how many levels? || 256 || 8 || 16 || 128
+r A program adds 32 to the ASCII code of "G" (71). Which character does it get? || g || Q || 7 || H
+r Why can standard ASCII not store Chinese text? || It has only 128 codes, which are not enough || It can only store numbers, not characters || It uses two bytes for each of its characters || It can only be read by programs written in English
+r The sample rate doubles and the bit depth doubles. How does the number of bits in the recording change? || It is multiplied by 4 || It doubles || It is multiplied by 8 || It stays the same
+r Two images have the same number of pixels, but one looks sharper when printed. Why? || Its pixels are packed into a smaller area || Its pixels are stored in a different order || Its file has been given a different name || Its colours have all been changed to grey
+wg 2 The ASCII code for "D" is 68. Give the ASCII codes for "F" and "A". || F is 70; A is 65
+wa 3 Describe how a black and white image is stored in binary. || The image is split into a grid of pixels; each pixel is given one bit, for example 0 for white and 1 for black; the bits are stored row by row, along with the width and height
+wa 4 A music app offers recordings at 22 kHz or 44 kHz. Explain two effects of choosing 44 kHz. || Samples are taken twice as often; so the recording is closer to the original sound; twice as many samples have to be stored; so the file is twice as large and takes longer to download
+wa 4 Explain two ways in which the number of bits available limits how data can be stored. || Colour depth limits the number of colours; for example, 3 bits allow only 8 colours, so shades are lost; bit depth limits the number of levels for each sound sample; so amplitudes are rounded to the nearest level and the sound is less accurate
+wr 6 A museum is storing photographs of paintings and recordings of interviews. Discuss how it should choose the resolution, colour depth, sample rate and bit depth. || High resolution keeps fine detail when visitors zoom in; high colour depth keeps small differences between shades; both make the image files larger; speech needs a lower sample rate than music, because it has fewer high sounds; a moderate bit depth is enough for clear speech; the museum must balance quality against storage space and loading time, for example by keeping a high-quality original and a smaller copy for the website
+c What is ASCII? ~~ A 7-bit code that gives each character its own number.
+c How many characters does 7-bit ASCII have? ~~ 128, with codes 0 to 127.
+c What is the ASCII code for "A" and for "a"? ~~ "A" is 65 and "a" is 97.
+c How do you work out the ASCII code of another letter? ~~ Count on from a code you know, because the letters are in order.
+c What is a pixel? ~~ The smallest dot of colour in a bitmap image.
+c What is resolution? ~~ The size of an image in pixels: width by height.
+c What is colour depth? ~~ The number of bits used to store the colour of each pixel.
+c How do you find the number of colours from the colour depth? ~~ 2 to the power of the colour depth. For example, 3 bits give 8 colours.
+c What happens when an image has a higher resolution? ~~ It shows more detail, but the file is larger.
+c What happens when an image has a higher colour depth? ~~ It can show more colours, but the file is larger.
+c What is analogue data? ~~ Data that changes smoothly, such as a sound wave.
+c How is sound stored digitally? ~~ The amplitude is measured at regular intervals, and each measurement is stored in binary.
+c What is amplitude? ~~ The height of a sound wave, which we hear as loudness.
+c What is the sample rate? ~~ The number of samples taken each second, measured in hertz.
+c What is the sample interval? ~~ The time between two samples. It is 1 divided by the sample rate.
+c What is bit depth? ~~ The number of bits used to store each sound sample.
+c What does a higher sample rate do? ~~ Makes the recording closer to the original, but makes the file larger.
+c What does a higher bit depth do? ~~ Stores each amplitude more accurately, but makes the file larger.
+c Why is a digital recording never exactly the same as the sound? ~~ Nothing is stored between samples, and each sample is rounded to the nearest level.
+c What limits how accurately binary can represent something? ~~ The number of bits available.
+c Why can 7-bit ASCII not store every language? ~~ It has only 128 codes.
+c How many bits are needed for 5 colours? ~~ 3 bits. Two bits give only 4 colours, and 3 bits give 8.
+c How many samples are in a 10-second recording at 8000 Hz? ~~ 80 000.
+r A sensor with 3 bits measures temperatures from 0 to 80 °C. Why is it not very accurate? || It has only 8 levels, about 10 °C apart || It can take only 3 measurements each day || It cannot store any number larger than 3 || It stores each temperature as 3 characters
+wg 2 State what is meant by the resolution of a bitmap image and give an example. || The number of pixels in the image, given as width by height; for example, 1920 × 1080
