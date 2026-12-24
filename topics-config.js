@@ -5038,7 +5038,7 @@
       emoji: '📜',
       page: 'diagnostics/history-edexcel-alevel-diagnostic.html',
       examinedTotal: 16,
-      /* One option from each of three papers, so 16 of these 201 topics are examined.
+      /* One option from each of three papers, so 16 of these 208 topics are examined.
          Pearson links the papers: 1A goes with 2A, 1B goes with 2B, 1C with 2C, 1D with 2D, 1E with 2E, 1F with 2F, 1G with 2G and 1H with 2H.
          Pearson has more options than these; they are added when their content is built. */
       optionGroups: [
@@ -5098,6 +5098,7 @@
             { value: '38.1', label: '38.1 The Making of Modern Russia, 1855–1991', prefix: '38.1.' },
             { value: '38.2', label: '38.2 The Making of Modern China, 1860–1997', prefix: '38.2.' },
             { value: '39.1', label: '39.1 Civil Rights and Race Relations in the USA 1850–2009', prefix: '39.1.' },
+            { value: '39.2', label: '39.2 Mass Media and Social Change in Britain, 1882–2004', prefix: '39.2.' },
           ],
         },
       ],
@@ -5303,6 +5304,13 @@
         { id: '39.1.5', name: 'Civil Rights USA: The New Deal and Race, 1933–41', sub: 'Alphabet agencies, relief, politics' },
         { id: '39.1.6', name: 'Civil Rights USA: ‘I Have a Dream’, 1954–68', sub: 'Montgomery to Selma, Black Power' },
         { id: '39.1.7', name: 'Civil Rights USA: Obama’s Campaign, 2004–09', sub: 'Obama’s rise and the election of 2008' },
+        { id: '39.2.1', name: 'Mass Media and Social Change in Britain: The Changing Role and Status of Women', sub: 'Property, the vote, the pill, work, war and equal pay' },
+        { id: '39.2.2', name: 'Mass Media and Social Change in Britain: Changing Leisure and Mobility', sub: 'Bicycles, cars, jets, cinema, radio, television and the web' },
+        { id: '39.2.3', name: 'Mass Media and Social Change in Britain: The Influence of the Press Barons, 1914–36', sub: 'Northcliffe, Rothermere, Beaverbrook and the Daily Herald' },
+        { id: '39.2.4', name: 'Mass Media and Social Change in Britain: The Importance of Wireless, 1939–45', sub: 'Churchill, morale, Lord Haw-Haw and black propaganda' },
+        { id: '39.2.5', name: 'Mass Media and Social Change in Britain: The Influence of the Media in the Sixties', sub: 'Satire, Cathy Come Home, Mary Whitehouse and Swinging London' },
+        { id: '39.2.6', name: 'Mass Media and Social Change in Britain: The Thatcher Years, 1979–90', sub: 'Channel 4, Ingham, the Falklands and the miners’ strike' },
+        { id: '39.2.7', name: 'Mass Media and Social Change in Britain: The Iraq Dossiers, 2002–04', sub: 'The case for war, the BBC, Hutton and Butler' },
       ],
     },
     'Geography_Eduqas A|gcse': {
